@@ -1266,6 +1266,8 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 **DA GRATIFICAÇÃO POR ATIVIDADE EXTRA**
 
+Art. 162-A. Os membros da Comissão de Processo Disciplinar farão jus à gratificação, entendidos os seus trabalhos como atividades extras, no valor correspondente à 15% dos vencimentos dos cargos que têm por requisito o 3º Grau, Referência “A”, da Tabela de Vencimentos do pessoal do Município, por processo concluído.
+
 **SUBSEÇÃO X**
 
 **DA GRATIFICAÇÃO POR ATUAÇÃO EM COMISSÃO DE CONCURSO PÚBLICO OU PROCESSO SELETIVO**
