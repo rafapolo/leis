@@ -2304,6 +2304,8 @@ II - trinta dias aos que perceberem por quinzena ou mês, ou que tenham mais de 
 
 § 3º Em se tratando de salário pago na base de tarefa, o cálculo, para os efeitos dos parágrafos anteriores, será feito de acordo com a média dos últimos doze meses de serviço.
 
+§ 4º É devido o aviso prévio na despedida indireta.
+
 Art. 488. O horário normal de trabalho do empregado, durante o prazo do aviso, e se a rescisão tiver sido promovida pelo empregador, será reduzido de 2 (duas) horas diárias, sem prejuízo do salário integral.
 
 Parágrafo único. É facultado ao empregado trabalhar sem a redução das 2 (duas) horas diárias previstas neste artigo, caso em que poderá faltar ao serviço, sem prejuízo do salário integral, por 1 (um) dia, na hipótese do inciso I, e por 7 (sete) dias corridos, na hipótese do inciso II do art. 487 desta Consolidação.
