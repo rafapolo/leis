@@ -810,15 +810,7 @@ ADI STF 1628, de 1997 (expressão "por oito anos", inserida no parágrafo único
 
 § 2º O voto dos representantes do Estado nos conselhos administrativos das Sociedades de Economia Mista, que implique em alteração do estatuto social, será precedido de autorização do Poder Legislativo, pela maioria absoluta dos seus membros. (Redação do §2º, incluída pela EC/52, de 2010).
 
-Art. 41. A Assembleia Legislativa ou qualquer de suas comissões poderão convocar Secretários de Estado para prestar, pessoalmente, informações sobre assuntos previamente determinados, importando em crime de responsabilidade a ausência sem justificação adequada.
-
-§ 1º Os Secretários de Estado poderão comparecer a Assembleia Legislativa, ou a qualquer de suas comissões, por sua iniciativa e mediante entendimentos com a Mesa, para expor assunto de relevância de sua Secretaria.
-
-§ 2º A Mesa da Assembleia Legislativa encaminhará, após deliberação do Plenário, pedidos de informação ao Governador e aos Secretários de Estado, importando em crime de responsabilidade a recusa ou o não atendimento no prazo de trinta dias, bem como a prestação de informações falsa.
-
-Art. 41. A Assembleia Legislativa ou qualquer de suas comissões poderá convocar Secretário de Estado e titulares de Fundações, Autarquias e Empresas Públicas para prestar, pessoalmente, informações sobre assuntos previamente determinados, importando a ausência injustificada em crime de responsabilidade.
-
-§ 1º Os Secretários de Estado e titulares de Fundações, Autarquias e Empresas Públicas poderão comparecer a Assembleia Legislativa, ou a qualquer de suas comissões, por sua iniciativa e mediante entendimento cm a Mesa, para expor assunto de relevância de sua Secretaria ou órgãos.
+§ 2º A Mesa da Assembleia Legislativa encaminhará, após deliberação do Plenário, pedidos de informação ao Governador, aos Secretários de Estado e aos titulares de Fundações, Autarquias e Empresas Públicas, importando em crime de responsabilidade a recusa ou não atendimento no prazo de trinta dias, bem como a prestação de informações falsas..
 
 Art. 41. A Assembleia Legislativa ou qualquer de suas comissões poderá convocar Secretário de Estado e titulares de Fundações, Autarquias, Empresas Públicas e Sociedades de Economia Mista para prestar, pessoalmente, informações sobre assuntos previamente determinados, importando a ausência injustificada em crime de responsabilidade.
 
@@ -1617,6 +1609,8 @@ XI – processar e julgar, originariamente:
 a) nos crimes comuns, o Vice-Governador do Estado, os Deputados e o Procurador-Geral de Justiça;
 
 b) nos crimes comuns e de responsabilidade, os Secretários de Estado, salvo a hipótese prevista no art. 75, os juizes, os membros do Ministério Público e os Prefeitos, ressalvada a competência da Justiça Eleitoral;
+
+b) nos crimes comuns e de responsabilidade, os Secretários de Estado, salvo a hipótese prevista no art. 75, os juízes, os membros do Ministério Público, os Prefeitos, bem como os titulares de Fundações, Autarquias e Empresas Públicas, nos crimes de responsabilidade, ressalvada a competência da Justiça Eleitoral;.
 
 (ADI STF 3279, de 2004 - Decisão Final: julgada procedente para declarar a inconstitucionalidade, com efeitos ex-tunc, da da expressão “bem como os titulares de Fundações, Autarquias e Empresas Públicas, nos crimes de responsabilidade” do art. 83, XI, b; 16.11.2011.)
 
