@@ -16,11 +16,15 @@ Art. 3º [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+I - sem certidão da Secretaria do Patrimônio da União - SPU que declare:
+
 a) [redação anterior não preservada na fonte]
 
 b) [redação anterior não preservada na fonte]
 
 c) [redação anterior não preservada na fonte]
+
+II - sem a observância das normas estabelecidas em regulamento.
 
 § 3º [redação anterior não preservada na fonte]
 
@@ -31,6 +35,8 @@ c) [redação anterior não preservada na fonte]
 § 6º É vedado o loteamento ou o desmembramento de áreas objeto de ocupação sem preferência ao aforamento, nos termos dos arts. 105 e 215 do Decreto-Lei nº 9.760, de 1946, exceto quando:
 
 a) realizado pela própria União, em razão do interesse público;
+
+b) solicitado pelo próprio ocupante, comprovada a existência de benfeitoria suficiente para caracterizar, nos termos da legislação vigente, o aproveitamento efetivo e independente da parcela a ser desmembrada.
 
 § 2º A multa de que trata o § 1º deste artigo:
 
@@ -49,6 +55,8 @@ Art. 5º [redação anterior não preservada na fonte]
 I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
+
+Parágrafo único. Considera-se de interesse do serviço público todo imóvel necessário ao desenvolvimento de projetos públicos, sociais ou econômicos de interesse nacional, à preservação ambiental, à proteção dos ecossistemas naturais e à defesa nacional, independentemente de se encontrar situado em zona declarada de interesse do serviço público, mediante portaria do Secretário do Patrimônio da União.
 
 Art. 6º [redação anterior não preservada na fonte]
 
