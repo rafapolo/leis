@@ -3787,7 +3787,9 @@ g) exercer, em geral, no interesse da Justiça do Trabalho, as demais atribuiç�
 
 # Dos Presidentes dos Tribunais Regionais
 
-Art. 681 [redação anterior não preservada na fonte]
+Art. 681. Os presidentes e vice-presidentes dos Tribunais Regionais do Trabalho tomarão posse perante os respectivos Tribunais.
+
+Parágrafo único. (Revogado)
 
 Art. 682. Competem privativamente aos presidentes dos Tribunais Regionais, além das que forem conferidas neste e no título e das decorrentes do seu cargo, as seguintes atribuições:
 
