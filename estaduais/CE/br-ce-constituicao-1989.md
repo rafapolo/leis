@@ -356,6 +356,8 @@ II – o pleno exercício dos direitos políticos; § 1º Se, decorridos dez dia
 
 60 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+§ 3º Aplicam-se ao Vice-Governador as vedações contidas nas I – nomear e exonerar os Secretários de Estado; alíneas “a”, “b” e “d”, do parágrafo anterior. II – exercer, com o auxílio dos Secretários de Estado e dos Coman-. dantes da Policia Militar e do Corpo de Bombeiros, a direção supe- Art. 87. Vagando os cargos de Governador e Vice-Governador do rior da administração estadual; Estado, proceder-se-á eleição noventa dias depois de aberta a última vaga. III – iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição; § 1º Ocorrendo a vacância nos últimos dois anos do período governamental, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pela
+
 32 Havia uma Ação Direta de Inconstitucionalidade questionando o dispositivo (ADI nº 3728). No entanto, houve a perda do objeto questionado devido à EC nº 59/2006 ter revogado o dispositivo impugnado. 33 A EC nº 59/2006 assegura a possibilidade de aplicação do disposto no § 2º do art. 87 da Constituição do Estado do Ceará, acrescido pela EC nº 50/2002, aos que tenham preenchido os requisitos nele previstos entre a data da publicação da EC nº 50/2002 e a da publicação da EC nº 59/2006. No entanto, esse entendimento foi declarado inconstitucional pela ADI nº 5767. Data da sessão de julgamento: 10/10/2018. Ver ADI nº 5767, no anexo II.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 61
