@@ -1660,6 +1660,8 @@ IV - mediante concurso de duas ou mais pessoas.
 
 I - aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional;
 
+§ 5º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.
+
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
 I - com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;
@@ -1705,6 +1707,10 @@ Art. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave a
 II - se há o concurso de duas ou mais pessoas;
 
 III - se a vítima está em serviço de transporte de valores e o agente conhece tal circunstância;
+
+IV - se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior;
+
+V - se o agente mantém a vítima em seu poder, restringindo sua liberdade;
 
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
@@ -2010,15 +2016,25 @@ DA RECEPTAÇÃO
 
 Receptação
 
-Art. 180 [redação anterior não preservada na fonte]
+Art. 180. Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:
+
+Receptação qualificada
 
 § 1º Adquirir, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime:
 
-§ 2º [redação anterior não preservada na fonte]
+Pena - reclusão, de três a oito anos, e multa.
+
+§ 2º Equipara-se à atividade comercial, para efeito do parágrafo anterior, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em residência.
 
 § 3º Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:
 
+Pena - detenção, de um mês a um ano, ou multa, ou ambas as penas.
+
 § 4º A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.
+
+§ 5º
+
+§ 6º Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.
 
 Art. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:
 
@@ -3192,9 +3208,19 @@ Pena - detenção, de um a três anos, e multa.
 
 Parágrafo único. Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional:
 
+Pena - reclusão, de um a quatro anos, e multa.
+
 Art. 310. Prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a este é vedada por lei a propriedade ou a posse de tais bens:
 
+Pena - detenção, de seis meses a três anos, e multa.
+
 Art. 311 [redação anterior não preservada na fonte]
+
+Pena - reclusão, de três a seis anos, e multa.
+
+§ 1º Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço.
+
+§ 2º Incorrem nas mesmas penas do caput deste artigo:
 
 CAPÍTULO V
 
