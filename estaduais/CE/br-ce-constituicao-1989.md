@@ -574,6 +574,8 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 98 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+Art. 185 [redação anterior não preservada na fonte]
+
 Parágrafo único. O corpo funcional das delegacias especializadas Parágrafo único. A lei disciplinará o efetivo da Polícia Militar, de atendimento à mulher será composto, preferencialmente, por dispondo sobre sua organização, funcionamento e medidas apli- servidores do sexo feminino. cáveis, para garantir a sua eficiência operacional, distribuindo as responsabilidades em consonância com os graus hierárquicos. Art. 186. O delegado titular residirá na respectiva circunscrição policial.
 
 Seção III SEÇÃO IV Da Polícia Militar Do Corpo de Bombeiros Militar
