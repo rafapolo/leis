@@ -304,9 +304,13 @@ XVIII – [redação anterior não preservada na fonte]
 
 44 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
-IV – [redação anterior não preservada na fonte]
+IV – planos e programas regionais e setoriais de desenvolvimento; § 3º Os Deputados serão processados e julgados pelo Tribunal de Justiça do Estado. V – limites dos territórios estaduais e municipais; § 3º Recebida a denúncia, por crime ocorrido após a diplomação, o Tribunal dará ciência à Assembleia Legislativa, que, por iniciativa VI – criação, incorporação, subdivisão ou desmembramento de de partido político nela representado e pelo voto da maioria de seus Municípios, ouvidas em plebiscito as populações interessadas; membros, poderá, até a decisão final, sustar o andamento da ação.. VII – transferência temporária da sede do Governo Estadual; § 4º Os Deputados não serão obrigados a testemunhar sobre informações rece- VIII – criação, transformação e extinção de cargos, empregos e bidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas funções públicas; que lhes confiaram ou deles receberam informações. § 4º O pedido de sustação será apreciado pela Assembleia Legis- IX – criação, estruturação e atribuições das Secretarias de Estado lativa no prazo improrrogável de quarenta e cinco dias do seu e órgãos da administração pública estadual; recebimento pela Mesa Diretora.. X – atividades financeiras em geral; § 5º A remuneração dos Deputados será fixada, em cada legislatura para a XI – fixação das custas judiciais; subsequente, pela Assembléia Legislativa, sujeita aos impostos gerais, inclu- sive o de renda. XII – planos e programas regionais e setoriais de investimento e § 5º A remuneração dos Deputados Estaduais será fixada em cada legislatura, de desenvolvimento; para a subsequente, pela Assembleia Legislativa, observado o que dispõe os Arts. 150, II, 153, III e 153 § 2º, I, na razão de, no máximo 75% daquela estabelecida XIII – bens de domínio do Estado e proteção do patrimônio público; em espécie para os Deputados Federais. (Redação da Emenda Constitucional nº 07, de 26 de junho de 1992). XIV – organização administrativa, judiciária, do Ministério Público, da Defensoria Pública e da Procuradoria-Geral do Estado; § 5º A sustação do processo suspende a prescrição, enquanto durar o mandato. XV – fiscalização das tarifas do serviço público.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 45
+
+..
+
+§ 6º Os Deputados Estaduais não serão obrigados a testemunhar Art. 53. Perderá o mandato o Deputado: sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles I – que infringir qualquer das proibições estabelecidas no artigo receberam informações. anterior;. II – cujo procedimento for declarado incompatível com o decoro § 7º A incorporação às Forças Armadas de Deputados Estaduais, parlamentar; embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa. III – que deixar de comparecer, em cada sessão legislativa, a terça parte das sessões ordinárias da Assembleia, salvo licença ou mis-. são, por esta autorizada; § 8º As imunidades dos Deputados Estaduais subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois IV – que perder ou tiver suspensos seus direitos políticos; terços dos membros da Assembleia Legislativa, nos casos de atos, praticados fora do recinto da Assembleia, que sejam incompatíveis V – que, por decisão da Justiça Eleitoral, for condenado por abuso com a execução da medida. do poder econômico ou do poder político;. VI – que sofrer condenação criminal em sentença transitada em Art. 52. Os Deputados não poderão: julgado.
 
 46 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
@@ -377,6 +381,8 @@ Art. 81 [redação anterior não preservada na fonte]
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 59
 
 II – o pleno exercício dos direitos políticos; § 1º Se, decorridos dez dias da data fixada para a posse, o Gover- nador ou o Vice-Governador, salvo comprovado motivo de força III – o alistamento eleitoral; maior, não tiver assumido o cargo, será este declarado vago. § 2º O Governador e o Vice-Governador deverão, no ato de posse e no término IV – o domicílio eleitoral na circunscrição; do mandato, fazer declaração pública de bens.
+
+V – [redação anterior não preservada na fonte]
 
 § 7º [redação anterior não preservada na fonte]
 
@@ -505,6 +511,8 @@ Art. 136 [redação anterior não preservada na fonte]
 67 Arguida a inconstitucionalidade na ADI nº 145-1. Contudo, o STF declarou o dispositivo constitucional. Ver ADI n° 145-1 no Anexo II. 68 Ver ADI n° 3.160-1 no Anexo II. 69 Havia uma suspensão por medida cautelar deferida pelo STF na ADI nº 145-1 Contudo, julgada prejudicada em relação a esse parágrafo único por mudança substancial promovida pela EC 65/09. Ver ADI nº 145-1 no Anexo II.
 
 78 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
+
+III – [redação anterior não preservada na fonte]
 
 70 Havia uma suspensão por medida cautelar deferida pelo STF na ADI nº 145-1 Contudo, julgada prejudicada em relação a esse inciso III por mudança substancial promovida pela EC nº 65/09. Ver ADI nº 145-1 no Anexo II. 71 Arguida a inconstitucionalidade na ADI nº 145-1. Contudo, julgada prejudicada devido à revogação promovida pela EC nº 65/09. Ver ADI nº 145-1 no Anexo II. 72 Ver Lei Complementar nº 06, de 28 de abril de 1997; alterada pelas Leis Complementares nº 11, de 17 de junho de 1999; Lei Complementar n° 20, de 29 de junho de 2000; e Lei Complementar n° 27 de 17, de janeiro de 2001, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
