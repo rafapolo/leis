@@ -2350,7 +2350,11 @@ Art. 215-A. Praticar contra alguém e sem a sua anuência ato libidinoso com o o
 
 Atentado ao pudor mediante fraude
 
+Assédio sexual
+
 Art. 216-A. Constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função.
+
+Pena - detenção, de 1 (um) a 2 (dois) anos.
 
 Parágrafo único. [(VETADO na Lei nº 10.224, de 15/5/2001)](https://www2.camara.leg.br/legin/fed/lei/2001/lei-10224-15-maio-2001-332602-veto-14630-pl.html)
 
