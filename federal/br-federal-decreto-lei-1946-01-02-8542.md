@@ -18,6 +18,8 @@ Art. 3º. Os funcionários que servem atualmente na Delegacia do Tesouro Brasile
 
 Art. 4º Os funcionários em exercício na Delegacia do Tesouro Brasileiro no exterior e na Contadoria Seccional junto à mesma Delegacia, perceberão, quando no exterior, além do respectivo vencimento ou remuneração, uma gratificação de representação, arbitrada pelo Ministro da Fazenda, até o máximo de três vezes o vencimento ou salário mensal.
 
+Parágrafo único., (Revogado)
+
 Art. 5º A gratificação de representação deverá ser fixada na moeda do país em que forem servir.
 
 Parágrafo único. Em qualquer hipótese, os funcionários que servirem na Delegacia do Tesouro no Exterior não poderão perceber remuneração superior à que fôr paga ao Delegado.
