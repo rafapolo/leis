@@ -1948,6 +1948,8 @@ IV - a vinculação da receita de impostos a órgão, fundo ou despesa, ressalva
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 115
 
+de crédito por antecipação de receita, exceto o disposto no § 4° deste artigo;
+
 V - a abertura de crédito suplementar ou especial semprévia autorização legislativa e sem indicação dos recursos correspondentes;
 
 VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, sem prévia autorização legislativa;
@@ -1967,6 +1969,8 @@ IX - a instituição de fundos de qualquer natureza, sem prévia autorização l
 § 4° É permitida a vinculação de receitas próprias geradas pelos impostos a que se referem os arts. 127 e 128 e dos recursos de que tratam os arts. 129 e 130 desta Constituição e art. 159,
 
 116 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+I, a e b, e II, da Constituição Federal, para a prestação de garan- tia ou contragarantia a União, para pagamento de débitos para com esta.
 
 Art. 139. Os recursos correspondentes às dotações orça- mentárias, compreendidos os créditos suplementares e especiais destinados aos órgãos dos Poderes Legislativo e Judiciário e do Ministério Público, ser-lhes-ão entregues até o dia 20 de cada mês, na forma da lei complementar a que se refere o art. 136, § 9°.
 
