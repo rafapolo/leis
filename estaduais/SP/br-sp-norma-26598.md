@@ -1,10 +1,10 @@
 # LEI Nº 5.329, DE 25 DE SETEMBRO DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 270, de 1986, do Deputado Sérgio Santos )
 
 ### _Dá denominação de "Profª Carmen Silva" à EEPG(A) do Córrego das Pedras, em São Sebastião da Grama._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
