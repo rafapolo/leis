@@ -94,7 +94,7 @@ Art. 20. Sem prejuízo do disposto em leis especiais, são obrigatórios os segu
 
 a) danos pessoais a passageiros de aeronaves comerciais;
 
-b) [redação anterior não preservada na fonte]
+b) responsabilidade civil do proprietário de aeronaves e do transportador aéreo;
 
 c) responsabilidade civil do construtor de imóveis em zonas urbanas por danos a pessoas ou coisas;
 
@@ -109,6 +109,8 @@ h) incêndio e transporte de bens pertencentes a pessoas jurídicas, situados no
 j) crédito à exportação, quando julgado conveniente pelo CNSP, ouvido o Conselho Nacional do Comércio Exterior (CONCEX).
 
 l) danos pessoais causados por embarcações, ou por sua carga, a pessoas transportadas ou não;
+
+m) responsabilidade civil dos transportadores terrestres, marítimos, fluviais e lacustres, por danos à carga transportada.
 
 Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-se ao segurado para os eleitos de contratação e manutenção do seguro.
 
