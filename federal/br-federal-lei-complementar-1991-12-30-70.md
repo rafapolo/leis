@@ -24,7 +24,13 @@ Art. 5º A contribuição será convertida, no primeiro dia do mês subseqüente
 
 Art. 6º São isentas da contribuição:
 
+I - (Revogado)
+
 II - as sociedades civis de que trata o art. 1º, do Decreto-Lei nº 2.397, de 21 de dezembro de 1987;
+
+III - (Revogado)
+
+Art. 7º (Revogado)
 
 Art. 8º (VETADO).
 

@@ -68,13 +68,23 @@ Art. 7º ) (Revogado)
 
 Art. 8º Os bens desembaraçados como bagagem, com isenção ou com o pagamento de tributos, não poderão ser depositados para fins comerciais ou expostos à venda nem vendidos, senão com o pagamento dos tributos dispensados, segundo as normas vigentes, e, no caso de que trata o artigo 3º deste Decreto-Lei, com o cumprimento das demais obrigações exigidas para o regime de importação comum.
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º O regime especial de entreposto aduaneiro na importação permite a armazenagem de mercadoria estrangeira em local alfandegado de uso público, com suspensão do pagamento dos impostos incidentes na importação.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. O regime de entreposto aduaneiro na exportação compreende as modalidades de regimes comum e extraordinário e permite a armazenagem de mercadoria destinada a exportação, em local alfandegado:
 
-§ 1º [redação anterior não preservada na fonte]
+I - de uso público, com suspensão do pagamento de impostos, no caso da modalidade de regime comum;
 
-§ 2º [redação anterior não preservada na fonte]
+II - de uso privativo, com direito a utilização dos benefícios fiscais previstos para incentivo à exportação, antes do seu efetivo embarque para o exterior, quando se tratar da modalidade de regime extraordinário.
+
+§ 1º O regime de entreposto aduaneiro na exportação, na modalidade extraordinário, somente poderá ser outorgado a empresa comercial exportadora constituída na forma prevista pelo Decreto-Lei nº 1.248, de 29 de novembro de 1972, mediante autorização da Secretaria da Receita Federal.
+
+§ 2º Na hipótese de que trata o § 1º, as mercadorias que forem destinadas a embarque direto para o exterior, no prazo estabelecido em regulamento, poderão ficar armazenadas em local não alfandegado.
+
+Art. 11. (Revogado)
+
+Art. 12. (Revogado)
+
+Art. 13. (Revogado)
 
 Art. 14. A Secretaria da Receita Federal, a fim de possibilitar a simplificação e a descentralização do processamento do despacho aduaneiro, conforme previsto nos artigos 46 e 49 do Decreto-Lei nº 37, de 18 de novembro de 1966, poderá permitir, nos termos e condições fixados em regulamento, que a conferência e o desembaraço aduaneiro das mercadorias importadas sejam efetuados em terminais rodoviários e ferroviários, ou em outros locais que admitir.
 
@@ -94,17 +104,33 @@ Art. 15-A. Poderá ser autorizada a instalação de lojas francas para a venda d
 
 § 1º A autorização mencionada no caput deste artigo poderá ser concedida às sedes de Municípios caracterizados como cidades gêmeas de cidades estrangeiras na linha de fronteira do Brasil, a critério da autoridade competente.
 
-Art. 16 [redação anterior não preservada na fonte]
+Art. 16. O regime especial de entreposto aduaneiro na importação permite, ainda, a armazenagem de mercadoria estrangeira destinada a exposição em feira, congresso, mostra ou evento semelhante, realizado em recinto de uso privativo, previamente alfandegado pela Secretaria da Receita Federal para esse fim, a título temporário.
 
-Art. 18 [redação anterior não preservada na fonte]
+Art. 17. (Revogado)
 
-Parágrafo único [redação anterior não preservada na fonte]
+Art. 18. A autoridade fiscal poderá exigir, a qualquer tempo, a apresentação da mercadoria submetida ao regime de entreposto aduaneiro, bem assim proceder aos inventários que entender necessários.
 
-Art. 19 [redação anterior não preservada na fonte]
+Parágrafo único. Ocorrendo falta ou avaria de mercadoria submetida ao regime, o depositário responde pelo pagamento:
+
+I - dos impostos suspensos, bem assim da multa, de mora ou de ofício, e demais acréscimos legais cabíveis, quando se tratar de mercadoria submetida ao regime de entreposto aduaneiro na importação ou na exportação, na modalidade de regime comum;
+
+II - dos impostos que deixaram de ser pagos e dos benefícios fiscais de qualquer natureza acaso auferidos, bem assim da multa, de mora ou de ofício, e demais acréscimos legais cabíveis, no caso de mercadoria submetida ao regime de entreposto aduaneiro na exportação, na modalidade de regime extraordinário.
+
+Art. 19. O Poder Executivo estabelecerá, relativamente ao regime de entreposto aduaneiro na importação e na exportação:
+
+I - o prazo de vigência;
+
+II - os requisitos e as condições para sua aplicação, bem assim as hipóteses e formas de suspensão ou cassação do regime;
+
+III - as operações comerciais e as industrializações admitidas; e
+
+IV - as formas de extinção admitidas.
 
 Parágrafo único. Somente poderão ser admitidas no regime de entreposto aduaneiro as mercadorias relacionadas pelo Ministro da Fazenda.
 
 Art. 20. Aplicam-se no regime de entreposto aduaneiro, no que couber, as disposições contidas no Decreto-Lei nº 37, de 18 de novembro de 1966.
+
+Art. 21. (Revogado)
 
 Art. 22. O regulamento fixará a forma de ressarcimento pelos permissionários beneficiários, concessionários ou usuários, das despesas administrativas decorrentes de atividades extraordinárias de fiscalização, nos casos de que tratam os artigos 9º a 21 deste Decreto-Lei, que constituirá receita do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, criado pelo Decreto-Lei número 1.437, de 17 de dezembro de 1975.
 

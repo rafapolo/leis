@@ -658,6 +658,8 @@ III - O comandante ou condutor de veículo nos casos do inciso anterior, quando 
 
 IV - A pessoa natural ou jurídica, em razão do despacho que promover, de qualquer mercadoria;
 
+V - conjunta ou isoladamente, o adquirente de mercadoria de procedência estrangeira, no caso da importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora;
+
 CAPÍTULO II
 
 PENALIDADES

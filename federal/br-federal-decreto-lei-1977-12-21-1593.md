@@ -8,7 +8,7 @@ DECRETA:
 
 Art. 1º [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As empresas fabricantes de cigarros estarão ainda obrigadas a constituir-se sob a forma de sociedade e com o capital mínimo estabelecido pelo Secretário da Receita Federal.
 
 § 2º A concessão do registro especial dar-se-á por estabelecimento industrial e estará, também, na hipótese de produção, condicionada à instalação de contadores automáticos da quantidade produzida e, nos termos e condições a serem estabelecidos pela Secretaria da Receita Federal, à comprovação da regularidade fiscal por parte:
 
@@ -16,15 +16,19 @@ I - da pessoa jurídica requerente ou detentora do registro especial;
 
 II - de seus sócios, pessoas físicas, diretores, gerentes, administradores e procuradores;
 
-III - [redação anterior não preservada na fonte]
+III - das pessoas jurídicas controladoras da pessoa jurídica referida no inciso I, bem assim de seus respectivos sócios, diretores, gerentes administradores e procuradores.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O disposto neste artigo aplica-se também à importação de cigarros, exceto quando destinados à venda em loja franca, no País.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O registro especial será concedido por autoridade designada pelo Secretário da Receita Federal.
+
+§ 5º Do ato que indeferir o pedido de registro especial caberá recurso ao Secretário da Receita Federal, no prazo de trinta dias, contado da data em que o contribuinte tomar ciência do indeferimento, sendo definitiva a decisão na esfera administrativa.
+
+§ 6º O registro especial poderá também ser exigido dos estabelecimentos que industrializarem ou importarem outros produtos, a serem especificados por meio de ato do Secretário da Receita Federal.
 
 Art. 1º-A
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º O registro especial poderá ser cancelado, a qualquer tempo, pela autoridade concedente, se, após a sua concessão, ocorrer um dos seguintes fatos:
 
 I - desatendimento dos requisitos que condicionaram a concessão do registro;
 
@@ -39,6 +43,16 @@ III - [redação anterior não preservada na fonte]
 § 3º A autoridade concedente do registro decidirá sobre a procedência dos esclarecimentos e das provas apresentadas, expedindo ato declaratório cancelando o registro especial, no caso de improcedência ou falta de regularização da situação fiscal, dando ciência de sua decisão à empresa.
 
 § 4º Será igualmente expedido ato declaratório cancelando o registro especial se decorrido o prazo previsto no § 2º sem qualquer manifestação da parte interessada.
+
+§ 5º Do ato que cancelar o registro especial caberá recurso ao Secretário da Receita Federal, sem efeito suspensivo, dentro de trinta dias, contados da data de sua publicação, sendo definitiva a decisão na esfera administrativa.
+
+§ 6º O cancelamento da autorização ou sua ausência implica, sem prejuízo da exigência dos impostos e das contribuições devidos e da imposição de sanções previstas na legislação tributária e penal, apreensão do estoque de matérias-primas, produtos em elaboração, produtos acabados e materiais de embalagem, existente no estabelecimento.
+
+§ 7º O estoque apreendido na forma do § 6º poderá ser liberado se, no prazo de noventa dias, contado da data do cancelamento ou da constatação da falta de registro especial, for restabelecido ou concedido o registro, respectivamente.
+
+§ 8º Serão destruídos em conformidade ao disposto no art. 14 deste Decreto-Lei, os produtos apreendidos que não tenham sido liberados, nos termos do § 7º.
+
+§ 9º O disposto neste artigo aplica-se também aos demais produtos cujos estabelecimentos produtores ou importadores estejam sujeitos a registro especial.
 
 Art. 2º-B. Fica vedada a concessão de novo registro especial, pelo prazo de 5 (cinco) anos-calendário, à pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º.
 
@@ -76,6 +90,8 @@ I - identificação do importador, no caso de produto importado; e
 
 II -
 
+Parágrafo único. Quando se tratar de produto nacional, a embalagem conterá, ainda, código de barras, no padrão estabelecido pela Secretaria da Receita Federal, devendo conter, no mínimo, informações da marca comercial e do tipo de embalagem.
+
 Art. 7º O Ministro da Fazenda poderá baixar instruções sobre a marcação dos volumes de tabaco em folha.
 
 Art. 8º Os produtos classificados nos códigos 24.02.02.02 e 24.02.02.99 da TIPI, destinados à exportação, somente estarão isentos do Imposto sobre Produtos Industrializados quando a sua exportação for efetuada pelo respectivo estabelecimento industrial diretamente para o importador no exterior, ressalvados os seguintes casos:
@@ -93,6 +109,14 @@ Art. 9º Ressalvadas as operações realizadas pelas empresas comerciais exporta
 Art. 10. (Revogado)
 
 Art. 12 [redação anterior não preservada na fonte]
+
+§ 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão Somente para exportação - proibida a venda no Brasil, admitida sua substituição por dizeres com exata correspondência em outro idioma.
+
+§ 2º O disposto no § 1º também se aplica às embalagens destinadas a venda, para consumo ou revenda, em embarcações ou aeronaves em tráfego internacional, inclusive por meio de ship's chandler.
+
+§ 3º As disposições relativas à rotulagem ou marcação de produtos previstas nos arts. 43, 44 e 46, caput, da Lei nº 4.502, de 30 de novembro de 1964, com as alterações do art. 1º do Decreto-Lei nº 1.118, de 10 de agosto de 1970, e do art. 1º da Lei nº 6.137, de 7 de novembro de 1974, no art. 1º da Lei nº 4.557, de 10 de dezembro de 1964, com as alterações do art. 2º da Lei nº 6.137, de 1974, e no art. 6º-A deste Decreto-Lei não se aplicam aos cigarros destinados à exportação.
+
+§ 4º O disposto neste artigo não exclui as exigências referentes a selo de controle.
 
 § 5º A Secretaria da Receita Federal do Brasil poderá, na forma, condições e prazos por ela estabelecidos, dispensar a aplicação do disposto nos §§ 1º e 4º, desde que:
 
