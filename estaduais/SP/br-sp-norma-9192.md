@@ -1,10 +1,10 @@
 # LEI Nº 9.575, DE 02 DE MAIO DE 1997
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 206, de 1996, do Deputado Renato Amary - PSDB)
 
 ### _Dá denominação de "Alceu Gomes da Silva" à EEPG(A) Vila Mazzei, em Itapetininga_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
