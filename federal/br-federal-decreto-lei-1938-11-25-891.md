@@ -84,7 +84,7 @@ Para extrair, produzir, fabricar, transformar, preparar, possuir, importar, expo
 
 Artigo 4º
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não será concedido certificado de importação de entorpecente a quem haja sofrido condenação em processo que tiver por causa a infração prevista nesta lei, nem à sociedade comercial de que faça parte.
 
 § 2º Os importadores que na data da publicação da presente lei tiverem caução inferior à quantia mínima estabelecida neste artigo, terão o prazo de três meses para elevá-la ao que for arbitrado pela autoridade sanitária; findo este prazo, sem satisfazer tal determinação, cessarão os seus direitos como importadores de entorpecentes.
 
@@ -396,7 +396,7 @@ A Comissão Nacional de Fiscalização de Entorpecentes, criada pelo decreto n. 
 
 § 1º O Ministério das Relações Exteriores baixará o regulamento referente à organização, atribuições e funcionamento da Comissão Nacional de Fiscalização de Entorpecentes.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Correrá por conta do orçamento do Ministério das Relações Exteriores a verba anual de 40:000$0 (quarenta contos de réis) para atender às despesas gerais da Comissão Nacional de Fiscalização de Entorpecentes.
 
 Artigo 45
 
