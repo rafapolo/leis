@@ -3064,13 +3064,17 @@ Parágrafo único. Não será admissível a reiteração do pedido, salvo se fun
 
 Art. 623. A revisão poderá ser pedida pelo próprio réu ou por procurador legalmente habilitado ou, no caso de morte do réu, pelo cônjuge, ascendente, descendente ou irmão.
 
-Art. 624 [redação anterior não preservada na fonte]
+Art. 624. As revisões criminais serão processadas e julgadas:
 
-I - [redação anterior não preservada na fonte]
+I - pelo Supremo Tribunal Federal, quanto às condenações por ele proferidas;
 
-II - [redação anterior não preservada na fonte]
+II - pelo Tribunal Federal de Recursos, Tribunais de Justiça ou de Alçada, nos demais casos.
 
 § 1º No Supremo Tribunal Federal e no Tribunal Federal de Recursos o processo e julgamento obedecerão ao que for estabelecido no respectivo Regimento Interno. [(Parágrafo único transformado em § 1º e com redação dada pelo Decreto-Lei nº 504, de 18/3/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-504-18-marco-1969-376470-norma-pe.html)
+
+§ 2º Nos Tribunais de Justiça ou de Alçada, o julgamento será efetuado pelas Câmaras ou Turmas Criminais, reunidas em sessão conjunta, quando houver mais de uma, e, no caso contrário, pelo Tribunal pleno.
+
+§ 3º Nos Tribunais onde houver quatro ou mais Câmaras ou Turmas Criminais, poderão ser constituídos dois ou mais Grupos de Câmaras ou Turmas para o julgamento de revisão, obedecido o que for estabelecido no respectivo Regimento Interno.
 
 Art. 625. O requerimento será distribuído a um relator e a um revisor, devendo funcionar como relator um desembargador que não tenha pronunciado decisão em qualquer fase do processo.
 
