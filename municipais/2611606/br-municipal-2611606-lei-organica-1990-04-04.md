@@ -1399,6 +1399,7 @@ vier a falecer em conseqüência de acidente em serviço ou de moléstia
 dele decorrente;
 XXVIII - participação de seus representantes sindicais nos órgãos
 normativos e deliberativos de previdência social;
+XXX - revogado
 XXXII - revogado
 XXXIII - Os servidores da Administração Direta ou Indireta, fundacional,
 autárquica ou economia mista, ativos e inativos, detentores da vantagem
