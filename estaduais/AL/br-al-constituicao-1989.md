@@ -304,6 +304,8 @@ Art. 83. A Assembleia Legislativa terá comissões permanentes e temporárias, c
 
 59
 
+responsabilidade o não atendimento no prazo de 30 (trinta) dias, assim como da prestação de informações falsas.. § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno, serão criadas pela Assembleia Legislativa, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazos certo sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores. NOTA: Houve um erro material, porquanto a palavra prazos deste parágrafo foi grafada no plural, recomendando-se a sua interpretação no singular. § 4º Durante o recesso, salvo convocação extraordinária, haverá uma comissão representativa da Assembleia Legislativa, eleita na última sessão ordinária do período legislativo, cuja composição guardará, quanto possível, a proporcionalidade da representação partidária, com atribuições deﬁnidas no Regimento Interno.
+
 Seção V Do Processo Legislativo
 
 Subseção I Disposição Geral
