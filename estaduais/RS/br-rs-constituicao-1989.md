@@ -1078,22 +1078,29 @@ rateio entre os pensionistas remanescentes.
 
 O Estado manterá órgão ou entidade de previdência e assistência à saúde
 para seus servidores e dependentes, mediante contribuição, na forma da lei
+previdenciária própria.
 
 refere o “caput” será composta paritariamente por representantes dos segurados
+e do Estado, na forma da lei a que se refere este artigo.
 
 Os recursos devidos ao órgão ou entidade de previdência deverão ser
+repassados:
 
 - no mesmo dia e mês do pagamento, de forma automática, quando se tratar da
+contribuição dos servidores, descontada em folha de pagamento;
 
 - até o dia quinze do mês seguinte ao de competência, quando se tratar de
+parcela devida pelo Estado e pelas entidades conveniadas.
 
 O benefício da pensão por morte corresponderá a totalidade dos
 vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei
 previdenciária própria, observadas as disposições do parágrafo
 3.º do artigo 38 desta Constituição e do inciso XI do artigo 37 da
+Constituição Federal.
 
 O valor da pensão por morte será rateado, na forma de lei previdenciária
 própria, entre os dependentes do servidor falecido, extinguindo-se a cota
+individual de pensão com a perda da qualidade de pensionista.
 
 O órgão ou entidade a que se refere o “caput” não poderá retardar o início do pagamento de benefícios por mais
 de quarenta dias após o protocolo de requerimento, comprovada a evidência do
@@ -1105,6 +1112,7 @@ função de nova união ou casamento destes.
 do Estado não será retirado de seu cônjuge ou companheiro em função de nova
 união ou casamento destes, vedada a acumulação de percepção do benefício, mas
 facultada a opção pela pensão mais conveniente, no caso de ter direito a mais
+de uma.
 
 Art. 41. O RPPS/RS tem caráter contributivo e
 solidário, mediante a contribuição do Estado e dos servidores civis e dos
