@@ -62,6 +62,8 @@ Art. 34 [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
 
+Art. 37 [redação anterior não preservada na fonte]
+
 Seção IV Do Processo Legislativo
 
 Art. 38 [redação anterior não preservada na fonte]
@@ -317,6 +319,8 @@ Art. 178. A Polícia Civil, órgão permanente do Poder Público, dirigida por D
 Seção II Da Polícia Militar
 
 Art. 179 [redação anterior não preservada na fonte]
+
+VIII - [redação anterior não preservada na fonte]
 
 Seção III Do Sistema Penitenciário
 
