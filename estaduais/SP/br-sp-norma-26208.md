@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 515, DE 19 DE MAIO DE 1987
 
-### _Aplica as disposições da Lei Complementar n. 457, de 19 de maio de 1986, aos Cirurgiões-Dentistas do Quadro da Secretaria do Tribunal de Alçada Criminal_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Aplica as disposições da Lei Complementar n. 457, de 19 de maio de 1986, aos Cirurgiões-Dentistas do Quadro da Secretaria do Tribunal de Alçada Criminal_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,15 +20,9 @@ ORESTES QUÉRCIA
 
 Mario Sérgio Duarte Garcia
 
-Secretário da Justiça
-
 José de Castro Coimbra
 
-Secretário da Administração
-
 Antonio Carlos Mesquita
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 19 de maio de 1987.
 
