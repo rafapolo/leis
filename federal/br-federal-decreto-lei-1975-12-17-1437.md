@@ -28,7 +28,9 @@ Art. 8º Constituirão, também, recursos do FUNDAF:
 
 I - Dotações específicas consignadas na Lei de Orçamento ou em créditos adicionais;
 
-III - [redação anterior não preservada na fonte]
+II - (Revogado)
+
+III - receitas diversas, decorrentes de atividades próprias da Secretaria da Receita Federal; e.
 
 IV - Outras receitas que lhe forem atribuídas por Lei.
 
