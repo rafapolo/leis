@@ -199,10 +199,9 @@ vigilância e a fiscalização sanitárias, e proteção ao meio-ambiente, ao
 sossego, à higiene e à funcionalidade, bem como dispor sobre as penalidades por
 infração às leis e regulamentos locais;
 
-II - dispor sobre o horário de funcionamento do
 comércio local;
 
-II - dispor sobre o
+horário e dias de funcionamento do comércio local;
 
 II -
 dispor sobre o horário e dias de funcionamento do comércio local e de eventos
@@ -6835,11 +6834,9 @@ públicos inativos, pensionistas e dependentes, e à atualização dos proventos
 pensões a eles devidos, a fim de ajustá-los ao disposto no § 3.º do art. 38 e
 no § 3.º do art. 41.
 
-Art. 13. No prazo de noventa dias da promulgação da
 Constituição, será efetuado levantamento completo da dívida do Estado para com
 o Instituto de Previdência do Estado, em valores atualizados. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-Parágrafo único. Findo o prazo, o Poder Executivo encaminhará
 projeto de lei estabelecendo cronograma de pagamento da dívida. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
 Art. 14. No prazo máximo de um ano da promulgação da
