@@ -2244,6 +2244,8 @@ VI - no período de tempo em que tiver de cumprir as exigências do Serviço Mil
 
 VII - nos dias em que estiver comprovadamente realizando provas de exame vestibular para ingresso em estabelecimento de ensino superior;
 
+VIII - pelo tempo que se fizer necessário, quando tiver que comparecer a juízo;
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
