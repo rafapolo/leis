@@ -14,8 +14,6 @@ Art. 1º Fica instituído, na forma do art. 185 e seguintes da Lei Orgânica do
 
 Art. 2º O Conselho Municipal de Educação - COMERV, é órgão de natureza consultiva, deliberativa e de supervisão, componente do Sistema Municipal de Educação, tendo por finalidades precípuas:
 
-Art. 2º O Conselho Municipal de Educação - COMERV, é órgão de natureza consultiva, deliberativa, normativa e de supervisão, componente do Sistema Municipal de Educação, tendo por finalidades precípuas:
-
 I - manter intercâmbio com os Conselhos Nacional, Estaduais e Municipais de Educação de outros sistemas, visando à consecução dos seus objetivos fundamentais;
 
 II - analisar, interpretar, cumprir e fazer cumprir as disposições legais superiores que fixam as diretrizes e bases da educação;
@@ -31,10 +29,6 @@ Art. 3º A indicação dos membros do COMERV será feita pela comunidade, atrav�
 Art. 4º A composição do COMERV observará o critério de representação do ensino privado na razão de um terço do número de vagas destinadas à representação do ensino público.
 
 Art. 5º A nomeação dos membros do Conselho Municipal de Educação será feita por ato do Chefe do Poder Executivo, para mandato de 04 (quatro) anos, assegurada a recondução de 1/3.
-
-Art. 5º A nomeação dos membros do COMERV dependerá de prévia do Poder Legislativo e será feita pelo Chefe do Poder Executivo.
-
-Art. 5º A nomeação dos membros do COMERV dependerá de prévia aprovação do Poder Legislativo e será feita pelo Chefe do Poder Executivo.
 
 Art. 6º A autonomia do COMERV será assegurada por sua individualização no Orçamento Municipal e por sua vinculação direta ao Prefeito Municipal.
 
