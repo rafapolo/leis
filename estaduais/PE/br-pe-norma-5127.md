@@ -26,7 +26,7 @@ III - promover a cobrança da dívida ativa do Estado de Pernambuco e das autarq
 
 IV - promover medidas de natureza jurídica objetivando proteger o patrimônio dos órgãos e entidades da administração pública estadual;
 
-V - [redação anterior não preservada na fonte]
+V - defender e representar o Estado de Pernambuco e suas autarquias junto aos contenciosos administrativos e fiscais, inclusive fiscalizando o fiel cumprimento da Lei;
 
 VI - prestar assessoramento ao Governador do Estado, em matéria legislativa, elaborando ou revendo anteprojetos de lei, projetos de decreto, mensagens, vetos e atos normativos;
 
@@ -48,7 +48,7 @@ XIV - uniformizar a jurisprudência administrativa, garantindo a correta aplica�
 
 XV - opinar previamente e intervir em contratos, convênios e consórcios celebrados pelo Estado de Pernambuco e suas autarquias;
 
-XVI - [redação anterior não preservada na fonte]
+XVI - representar o Estado de Pernambuco e suas autarquias em assembleia de acionistas de sociedade de economia mista, ressalvadas apenas as hipóteses de prévia e expressa designação, pelo Chefe do Poder Executivo, do Secretário de Estado a cuja pasta se vincule a sociedade.
 
 § 1º Os órgãos jurídicos da administração indireta estadual subordinam-se à supervisão da Procuradoria Geral do Estado.
 
@@ -84,6 +84,8 @@ f) [redação anterior não preservada na fonte]
 
 g) [redação anterior não preservada na fonte]
 
+h) (REVOGADA)
+
 II - [redação anterior não preservada na fonte]
 
 a) a Diretoria de Administração, compreendendo:
@@ -108,7 +110,7 @@ Art. 6º A Procuradoria Geral do Estado será chefiada e dirigida pelo Procurado
 
 § 1º O Procurador Geral do Estado, em suas ausências e impedimentos, será substituído pelo Procurador Geral Adjunto do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Procurador Geral do Estado terá as prerrogativas e os vencimentos de Secretário de Estado, merecendo o tratamento a este concedido.
 
 § 3º Incumbe ao Procurador Geral do Estado referendar os atos e decretos assinados pelo Governador do Estado, que se relacionem com as atribuições da Procuradoria Geral do Estado.
 
@@ -514,7 +516,7 @@ V - [redação anterior não preservada na fonte]
 
 § 3º Todos os membros do Conselho terão direito a voto, cabendo ainda ao Procurador Geral do Estado, quando for o caso, o voto de desempate.
 
-Art. 45 [redação anterior não preservada na fonte]
+Art. 45. À Procuradoria do Contencioso compete representar o Estado de Pernambuco e suas autarquias em Juízo, ressalvada a competência da Procuradoria da Fazenda Estadual e das Procuradorias Regionais.
 
 Parágrafo único. O Regimento Interno disporá sobre a estruturação de Subprocuradorias especializadas.
 
@@ -530,13 +532,13 @@ IV - elaborar e analisar vetos a projetos de lei aprovados, a serem apostos pelo
 
 V - executar outras tarefas de natureza jurídica que lhe sejam atribuídas pelo Governador do Estado e pelo Procurador Geral do Estado.
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. À Procuradoria Consultiva, ressalvada a competência da Procuradoria da Fazenda Estadual, compete:
 
-I - [redação anterior não preservada na fonte]
+I - emitir parecer em processos sobre matéria jurídica de interesse da Administração Estadual; ](https://legis.alepe.pe.gov.br/?lc51992)
 
-II - [redação anterior não preservada na fonte]
+II - opinar nos processos administrativos disciplinares em que houver recurso ao Governador do Estado;
 
-III - [redação anterior não preservada na fonte]
+III - minutar atos, termos e contratos administrativos e representar o Estado de Pernambuco no ato de assinatura, ressalvadas as hipóteses de prévia e expressa designação pelo Chefe do Poder Executivo de outrem para representá-lo.
 
 IV - (VETADO).
 
@@ -551,6 +553,8 @@ II - representar a Fazenda Estadual em ações que versem sobre matéria tribut�
 III - exercer a consultoria jurídica no âmbito da Secretaria da Fazenda;
 
 IV - realizar trabalhos concernentes ao estudo e à divulgação da legislação fiscal.
+
+Art. 49. (REVOGADO)
 
 Art. 51 [redação anterior não preservada na fonte]
 
@@ -586,7 +590,7 @@ II - nas pessoas do Procurador Geral do Estado, do Procurador Geral Adjunto e do
 
 III - nas pessoas do Procurador Geral do Estado, do Procurador Geral Adjunto e do Procurador Chefe da Fazenda Estadual, nas causas relativas à cobrança da dívida ativa do Estado de Pernambuco e nas que versem sobre matéria tributária;
 
-IV - [redação anterior não preservada na fonte]
+IV - nas pessoas do Procurador Geral do Estado, do Procurador Geral Adjunto e do Procurador Chefe da Procuradoria do Contencioso nas causas de interesses de todas as autarquias estaduais e em todos os demais casos.
 
 Art. 57 [redação anterior não preservada na fonte]
 
@@ -614,9 +618,11 @@ III - Subprocurador Judicial 02 (dois) cargos e Subprocurador Judicial Autárqui
 
 IV - Subprocurador Judicial Autárquico 01 (um) cargo vago, como Procurador do Estado, PE-I.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os cargos de Procurador do Estado PE-III que por força do disposto neste artigo excederem o limite previsto no inciso III do art. 58 e que vierem a vagar serão inicialmente providos, observado o disposto no art. 18, em decorrência da promoção dos atuais ocupantes dos cargos de Procurador do Estado PE-II e, posteriormente, transformados automaticamente em cargos de Procurador do Estado PE-II e PE-I até atingir, respectivamente, os quantitativos previstos nos incisos II e I do art. 58.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os cargos de Procurador do Estado PE-II que vierem a vagar em decorrência das promoções previstas no §1º deste artigo e das aposentadorias havidas até a data da vigência desta Lei, serão automaticamente transformados em cargos de Procurador do Estado PE-I.
+
+§ 3° Observado o disposto nos parágrafos anteriores, serão extintos, à medida que forem vagando e que já tenham sido atingidos os quantitativos fixados no art. 58, os cargos de Procurador do Estado PE-III referidos no inciso II deste artigo que excederem os limites previstos.
 
 Art. 60. Para fins das promoções previstas no art. 18 e parágrafos, em relação às vagas efetivamente existentes, cujo preenchimento deverá ocorrer a partir de janeiro de 1991, será considerado como termo inicial de ingresso na carreira de Procurador do Estado a data do provimento dos cargos de que trata o art. 59.
 

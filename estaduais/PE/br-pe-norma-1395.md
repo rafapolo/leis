@@ -96,7 +96,17 @@ III - quando de nível básico, comprovante de escolaridade até a oitava série
 
 § 2º O diploma ou certificado, nos casos dos incisos I e II do parágrafo anterior, poderá ser dispensado quando o candidato possuir habilitação legal equivalente.
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. O concurso para o provimento efetivo de cargo especificado como de Classe Única ou inicial de série de classe será público, constando de provas ou de provas e títulos.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+§ 1º (SUPRIMIDO) (Revogado)
+
+§ 2º (SUPRIMIDO) (Revogado)
+
+Parágrafo único. O concurso de que trata o _caput_ deste artigo será realizado em uma única etapa, eliminatória e classificatória, permitida a contratação de empresas de notória especialização.
 
 Art. 13. O provimento originário dos cargos públicos far-se-á por nomeação através de:
 
