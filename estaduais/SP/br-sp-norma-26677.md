@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 481, DE 29 DE AGOSTO DE 1986
 
-### _Dispõe sobre integração de Lançadores do extinto Departamento de Águas e Esgotos na série de classes de Auxiliar Administrativo Tributário_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre integração de Lançadores do extinto Departamento de Águas e Esgotos na série de classes de Auxiliar Administrativo Tributário_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -30,8 +30,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **Artigo 8º -** Vetado.
 
-Artigo 2º - Poderão optar pela integração na série de classes de Auxiliar Administrativo Tributário, instituída pelo artigo 4º, inciso I, da [Lei Complementar nº 446, de 22 de abril de 1986](http://www.al.sp.gov.br/norma?id=27017), e desde que satisfaçam a condição especificada no artigo 4º desta lei complementar, os funcionários ocupantes de cargos de Escriturário, Encarregado de Setor (Administração Geral), Encarregado de Setor (Manutenção), Encarregado de Setor (Oficina), Encarregado de Setor (Turma), Encarregado de Setor (Operações), Encarregado de Setor (Arquivo), Encarregado de Setor (Crítica e Conferência Visual), Encarregado de Setor (Emissão Aviso-Guia) e Encarregado de Setor (Transcrição de Dados), Perfurador - Conferidor (Serviços Mecanizados), Operador (Serviços Mecanizados), Operador de Telecomunicações, Secretário e Oficial de Administração, Encarregado de Setor de Ajuizamento, pertencentes aos Subquadros de cargos do Quadro da Secretaria da Fazenda. (NR)
-
 **Artigo 3º -** Poderão optar pela integração na série de classes de Técnico Administrativo Tributário, instituída pelo artigo 4º, inciso II, da [Lei Complementar nº 446, de 22 de abril de 1986](http://www.al.sp.gov.br/norma?id=27017), e desde que satisfaçam a condição especificada no artigo 4º desta lei complementar, os funcionários ocupantes de cargos de Agente do Serviço Civil, Chefe de Seção (Administração Geral), e Técnico de Administração, pertencentes aos Subquadros de cargos do Quadro da Secretaria da Fazenda. (NR)
 
 **Artigo 4º -** As opções de que tratam os artigos 1º e 2º serão facultadas aos titulares de cargos que, em 22 de abril de 1986, estavam lotados em unidades da Coordenação da Administração Tributária da Secretaria da Fazenda: (NR)
@@ -54,8 +52,6 @@ Artigo 2º - Poderão optar pela integração na série de classes de Auxiliar A
 
 "I - nos artigos 11, 12 e 14 das Disposições Transitórias da [Lei Complementar nº 180, de 12 de maio de 1978](http://www.al.sp.gov.br/norma?id=30762), aplicando-se, também, aos atuais Chefes de Secção da área da Coordenação da Administração Tributária, da Secretaria da Fazenda, transformados, as disposições deste artigo". (NR)
 
-_\- Artigos 2º a 8º vetados pelo Governador mas mantidos pela Alesp, em 08/10/1986._
-
 **Artigo 9º -** As despesas com a aplicação desta lei complementar correrão à conta das verbas próprias do Orçamento.
 
 **Artigo 10 -** Esta lei complementar entrará em vigor na data de sua publicação.
@@ -66,15 +62,9 @@ FRANCO MONTORO
 
 Marcos Giannetti da Fonseca
 
-Secretário da Fazenda
-
 Antônio Carlos Mesquita
 
-Secretário da Administração
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 29 de agosto de 1986.
 
