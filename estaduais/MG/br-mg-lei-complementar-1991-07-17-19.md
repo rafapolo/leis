@@ -34,6 +34,8 @@ Art. 4º – Para a criação de municípios devem ser comprovados os seguintes 
 
 I – número mínimo de 2.000 (dois mil) eleitores, exigindo-se, para a transferência de título, o domicílio eleitoral de 1 (hum) ano em seção eleitoral do território a ser emancipado, contado do plebiscito a que se refere o inciso VI do art. 5º desta Lei, e permitidas novas inscrições de eleitores, desde que autorizadas pelo juiz eleitoral até a data do protocolo que dá início ao processo de emancipação, de que trata o inciso II do referido artigo;
 
+II – (Revogado)
+
 Dispositivo revogado:
 
 “II – população estimada não inferior a 7.000 (sete mil) habitantes e, se o núcleo urbano que sediará o novo município estiver a mais de 30 (trinta) quilômetros da sede do município de origem, população estimada não inferior a 6.000 (seis mil) habitantes;”
@@ -56,9 +58,13 @@ c) informação das concessionárias dos serviços públicos, das Secretarias de
 
 d) informação da Secretaria de Estado da Fazenda, no que se refere ao inciso VI.
 
+§ 2º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 2º – A comprovação do atendimento do disposto no inciso I dispensa a prova de cumprimento do requisito estabelecido no inciso II.”
+
+§ 3º – (Revogado)
 
 Dispositivo revogado:
 
