@@ -2160,6 +2160,8 @@ Aliciamento para o fim de emigração
 
 Art. 206. Recrutar trabalhadores, mediante fraude, com o fim de levá-los para território estrangeiro.
 
+Pena: detenção, de um a três anos e multa.
+
 Aliciamento de trabalhadores de um local para outro do território nacional
 
 Art. 207. Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional:
