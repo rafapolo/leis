@@ -80,6 +80,8 @@ c)  correção monetária ou ajustamento cambial dos créditos referidos no art
 
 Art. 10. As sociedades de economia mista controladas pela União ou pelas autarquias federais, são obrigadas a proceder à correção monetária do balanço nos termos dos artigos 4ºa 9º.
 
+Art. 13. (Revogado)
+
 Art. 14. A partir de 1º de janeiro de 1967, ficam revogados os parágrafos 1º e 2º do artigo 15 da Lei nº 4.506, de 30 de novembro de 1964.
 
 Art. 15. Ficam revogados, a partir de 1º de Janeiro de 1967, o art. 2º e seu parágrafo único da Lei número 4.480, de 14 de novembro de 1964 o art. 38 da Lei nº 4.506, de 30 de novembro de 1964, o parágrafo único do art. 10 da Lei nº 4.621, de 30 de abril de 1965, o parágrafo 2º instituído no art. 21 da Lei nº 4.869, de 1º de setembro de 1965, e o art. 8º do Decreto-lei nº 2, de 14 de janeiro de 1966.
