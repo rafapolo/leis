@@ -5191,7 +5191,7 @@ Art. 842. Sendo várias as reclamações e havendo identidade de matéria, poder
 
 # Da Audiência de Julgamento
 
-Art. 843 [redação anterior não preservada na fonte]
+Art. 843. Na audiência de julgamento deverão estar presentes o reclamante e o reclamado, independentemente do comparecimento de seus representantes, salvo nos casos de Reclamatórias Plúrimas ou Ações de Cumprimento, quando os empregados poderão fazer-se representar pelo Sindicato de sua categoria.
 
 § 1º É facultado ao empregador fazer-se substituir pelo gerente, ou qualquer outro preposto que tenha conhecimento do fato, e cujas declarações obrigarão o proponente.
 
