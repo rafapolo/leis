@@ -546,6 +546,8 @@ II - diárias.
 
 **Art. 73** Os valores das indenizações, assim como as condições para a sua concessão, serão estabelecidos em regulamento.
 
+**Art. 74** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
+
 **Redação original.**
 
 At. 74 A ajuda de custo destina-se a compensar as despesas de instalação do servidor que, no interesse do serviço, passar a ter exercício em nova sede, com mudança de domicílio, em caráter permanente.
@@ -554,11 +556,15 @@ At. 74 A ajuda de custo destina-se a compensar as despesas de instalação do se
 
 § 2º A família do servidor que falecer na nova sede são assegurados ajuda de custo e transporte para a localidade de origem, dentro do prazo de 06 (seis) meses, contado do óbito.
 
+**Art. 75** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
+
 **Redação original.**
 
 Art. 75 A ajuda de custo é calculada sobre a remuneração do cargo do servidor, conforme se dispuser em regulamento, não podendo exceder a importância correspondente a 02 (dois) meses.
 
 **Art. 76** Não será concedida a ajuda de custo ao servidor que se afastar do cargo, ou reassumi-lo, em virtude de mandato eletivo.
+
+**Art. 77** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
 
 **Redação original.**
 
@@ -834,9 +840,13 @@ Parágrafo único Concluído o serviço militar, o servidor terá 30 (trinta) di
 
 § 2º É facultado ao servidor fracionar a licença de que trata este artigo, em até 03 (três) parcelas, desde que defina previamente os meses para gozo da licença.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original.**
 
 § 3º Vencido o período aquisitivo da licença-prêmio, o servidor poderá apresentar requerimento com a opção pelo gozo, pela conversão parcial ou total em espécie ou contagem de tempo em dobro para fins de aposentadoria.
+
+§ 4º _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
 
 **Redação original.**
 
@@ -2146,6 +2156,8 @@ Parágrafo único. São estendidos aos inativos quaisquer benefícios ou vantage
 
 **Art. 218**. Quando proporcional ao tempo de serviço, o provento não será inferior a 1/3 (um terço) da remuneração da atividade, nem ao valor do vencimento mínimo do respectivo plano de carreira.
 
+**Art. 219**. _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
+
 **Redação original.**
 
 **Art. 219**. O servidor que contar tempo de serviço para aposentadoria com provento integral, será aposentado:
@@ -2502,6 +2514,8 @@ II - da pensão temporária para os co-beneficiários ou, na falta destes, para 
 
 **Do Pecúlio Especial**
 
+**Art. 254** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/be4a3299df4f2ded042567c10072e023?OpenDocument#LC%2059%2F99)
+
 **Redação original.**
 
 Art. 254 Aos beneficiários do servidor falecido, ativo ou inativo, será pago um pecúlio especial correspondente a 03 (três) vezes o valor total da remuneração ou provento.
@@ -2518,11 +2532,15 @@ IV - Aos herdeiros, na forma da lei civil.
 
 § 2º A declaração para beneficiários será feita ou alterada a qualquer tempo, nela se mencionando o critério de divisão do pecúlio, no caso de mais de um beneficiário.
 
+**Art. 255** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 255 No caso de morte presumida, o pecúlio somente será pago decorridos 60 (sessenta) dias contados da declaração de ausência ou do desaparecimento do servidor.
 
 Parágrafo único Reaparecendo o servidor, o pecúlio será por este restituído, mediante desconto em folha de pagamento à razão da 10% (dez por cento) da remuneração ou dos proventos mensais.
+
+**Art. 256** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2536,6 +2554,8 @@ II - Da data da declaração de ausência ou do dia do desaparecimento do servid
 
 **Do Auxílio-Funeral**
 
+**Art. 257** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 257 O auxílio-funeral é devido à família do servidor falecido na atividade ou do aposentado, em valor equivalente a 03 (três) meses de remuneração ou proventos.
@@ -2546,9 +2566,13 @@ Art. 257 O auxílio-funeral é devido à família do servidor falecido na ativid
 
 § 3º O auxílio será pago no prazo de 48 (quarente e oito) horas, por meio de prodimento sumaríssimo, à pessoa da família que houver custeado o funeral.
 
+**Art. 258** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 258 Se o funeral for custeado por terceiro, este será indenizado, observado o disposto no artigo anterior.
+
+**Art. 259** _(revogado)_ **__**
 
 **Redação original.**
 
