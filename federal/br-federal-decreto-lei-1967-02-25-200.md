@@ -318,7 +318,7 @@ IX - o Alto Comando das Forças Armadas;
 
 X - o Conselho Nacional de Informática e Automação.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Chefe do Gabinete Civil, o Chefe do Gabinete Militar, o Chefe da Secretaria de Planejamento, o Chefe do Serviço Nacional de Informações e o Chefe do Estado-Maior das Forças Armadas são Ministros de Estado titulares dos respectivos órgãos.
 
 Art. 33. Ao Gabinete Civil incumbe:
 
