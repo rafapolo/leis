@@ -1,0 +1,373 @@
+Constituição do Estado de Roraima.
+
+Título I Princípios Fundamentais
+
+Art. 1º [redação anterior não preservada na fonte]
+
+Título II Dos Direitos e Garantias Fundamentais
+
+Capítulo I Dos Direitos e Deveres Individuais e Coletivos
+
+Art. 4º Todos são iguais perante a Lei, nos termos da Constituição Federal.
+
+Capítulo II Dos Direitos Sociais
+
+Art. 5º São direitos sociais: a educação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma do disposto na Constituição Federal.
+
+Título III Da Organização do Estado
+
+Capítulo I Da Organização Político-Administrativa
+
+Art. 6º A organização político-administrativa do Estado compreende os Municípios, que são regidos por Leis Orgânicas próprias, observados os princípios da Constituição Federal e desta. Art. 7º A cidade de Boa Vista é Capital do Estado de Roraima e nela os Poderes têm sua Sede. Parágrafo único. O Governador, com autorização da Assembleia Legislativa, poderá decretar a transferência da Capital, temporariamente, para outra cidade do território estadual. Art. 8º Os limites territoriais do Estado de Roraima compreendem o espaço físico tradicionalmente ocupado pelo extinto Território Federal de Roraima.
+
+Art. 9º Cinco de outubro, data magna de Roraima, é feriado em todo o território do Estado. Art. 10. O Estado adotará como símbolos o hino, a bandeira, o brasão de armas e outros estabelecidos em Lei. Parágrafo único. Os Municípios poderão ter símbolos próprios. Art. 11. Compete ao Estado: I - zelar pela guarda da Constituição, das Leis e das instituições democráticas e conservar o patrimônio público; II - dispor sobre sua organização constitucional, exercer as funções do seu Governo próprio e prover as necessidades da administração autônoma de seus serviços; III - instituir e arrecadar os tributos e aplicar suas rendas; IV - manter a ordem jurídica democrática e a segurança pública; V - elaborar e executar planos de organização do território estadual e de desenvolvimento econômico e social; VI - cuidar da saúde pública e da proteção e garantia às pessoas portadoras de deficiências; VII - proteger os documentos; as obras e outros bens de valor histórico, artístico e cultural; os monumentos; as paisagens naturais notáveis; e os sítios arqueológicos; VIII - impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico e cultural; IX - proporcionar os meios de acesso à educação, cultura, ciência e tecnologia e ministrar o ensino público, incluindo o profissional; X - proteger o meio ambiente e combater a poluição em quaisquer de suas formas; XI - proteger e conservar as florestas, a fauna, a flora e os campos gerais e lavrados; XII - fomentar a produção agropecuária e industrial, assim como organizar o abastecimento alimentar; XIII - promover programas de construção de moradias e melhoria das condições habitacionais e de saneamento básico; XIV - combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos; XV - registrar, acompanhar e fiscalizar as concessões de direito de pesquisa e exploração de recursos hídricos e minerais em seu território; XVI - estabelecer e implantar política de educação para a segurança no trânsito; XVII - Elaborar e executar a política e plano viários estaduais implementando os serviços de transporte intermunicipal diretamente, por concessão ou permissão; XVII - Elaborar e executar a política e plano viários estaduais, implementando os serviços de transporte intermunicipal diretamente - por concessão, permissão e autorização - a empresas de transporte coletivo de passageiros devidamente cadastradas junto ao Conselho Rodoviário
+
+Capítulo II Dos Municípios
+
+Seção I Disposições Gerais
+
+Art. 15. A Lei Orgânica Municipal, pela qual se regerão os Municípios, será votada e promulgada pelas Câmaras Municipais, observando os princípios da Constituição Federal e desta Constituição. Art. 16. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo do Tribunal de Contas do Estado e controle interno do Poder Executivo Municipal, na forma da Lei. § 1º O parecer prévio, emitido pelo órgão competente, sobre as contas que o Prefeito anualmente deve prestar só deixará de prevalecer por decisão de 2/3 (dois terços) dos membros da Câmara Municipal.
+
+Seção II Da Intervenção
+
+Art. 18. O Estado não intervirá no Município, exceto quando: I - deixar este de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada; II - não forem prestadas as contas devidas, na forma da Lei; III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e; IV - o Tribunal de Justiça der provimento à representação para assegurar a observância de princípios indicados nesta Constituição ou para prover a execução de Lei, de ordem ou decisão judicial; § 1º A intervenção será decretada pelo Governador, de ofício, ou mediante solicitação da Câmara Municipal, aprovada pelo voto da maioria absoluta dos seus membros, dependendo sua execução de prévia apreciação e aprovação da Assembleia Legislativa, no prazo de vinte e quatro horas. § 2º Aprovada a intervenção, o Governador nomeará o Interventor, que assumirá seus encargos perante a Mesa da Câmara Municipal ou, se for o caso, perante a autoridade judiciária competente, mediante a prestação do compromisso de cumprir as Constituições, Federal e do Estado, observar as Leis e os limites do Decreto Interventivo, para bem e legalmente desempenhar as funções de seu encargo extraordinário. § 3º Se a Assembleia Legislativa estiver em recesso, será convocada extraordinariamente em 24 (vinte e quatro) horas. § 4º O interventor prestará contas de sua administração à Câmara Municipal e ao Tribunal de Contas, nas mesmas condições estabelecidas para o Prefeito Municipal.
+
+§ 5º No caso do inciso IV deste artigo, dispensada a apreciação pela Assembleia Legislativa, o decreto se limitará a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade. § 6º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a esses retornarão, salvo impedimento legal.
+
+Capítulo III Da Administração Pública
+
+Seção I Disposições Gerais
+
+Art. 19 [redação anterior não preservada na fonte]
+
+Seção II Dos Servidores Públicos Civis e Militares
+
+Art. 27 [redação anterior não preservada na fonte]
+
+Título IV Da Organização Dos Poderes
+
+Capítulo I Do Poder Legislativo
+
+Seção I Da Assembleia Legislativa
+
+Art. 30. O Poder Legislativo é exercido pela Assembleia Legislativa, constituída de Deputados eleitos e investidos na forma da legislação federal para uma legislatura de quatro anos. § 1º O número de Deputados Estaduais corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingindo o número de 36 (trinta e seis), será acrescido de tantos quantos forem os Deputados Federais acima de doze.
+
+II - convocar Secretários de Estado, dirigentes de autarquias, empresas públicas, sociedades de economia mista e fundações instituídas ou mantidas pelo poder público para prestarem pessoalmente, no prazo de 15 (quinze) dias, informações sobre assuntos previamente determinados, importando em crime de responsabilidade a ausência sem justificativa adequada; III - convocar o Procurador-Geral da Justiça, o Procurador-Geral do Estado, o Defensor Público Geral e os Comandantes Militares para prestarem informações a respeito de assuntos previamente fixados, relacionados com a respectiva área; IV - acompanhar a execução orçamentária; V - velar pela completa adequação dos atos do Poder Executivo que regulamentem dispositivos legais; VI - receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas e; VII - apreciar planos de desenvolvimento e programas de obras do Estado e sobre eles emitir pareceres; § 2º As Comissões Parlamentares de Inquérito, observada a legislação, são específicas no que lhes couber; terão poderes de investigação própria das autoridades judiciais, além de outros previstos no Regimento Interno, serão criadas a requerimento de 1/3 (um terço) dos membros da Assembleia Legislativa, e sua aprovação dependerá de deliberação do Plenário, para apuração do fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público ou a outra autoridade competente, para que promova a responsabilidade civil, criminal ou administrativa dos infratores. § 3º A omissão de informações às Comissões Permanentes e Comissões Parlamentares de Inquérito, inclusive as que envolvam sigilo, ou a prestação de informações falsas, constitui crime de responsabilidade.
+
+Seção II Das Atribuições do Poder Legislativo
+
+Seção III Dos Deputados
+
+Art. 34 [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+Seção IV Do Processo Legislativo
+
+Art. 38 [redação anterior não preservada na fonte]
+
+Seção V Da Consultoria da Assembleia Legislativa Da Procuradoria Geral da Assembleia Legislativa
+
+Seção VI Do Tribunal de Contas
+
+Art. 47-C [redação anterior não preservada na fonte]
+
+Art. 48. O Tribunal de Contas, quando do encerramento do exercício financeiro, prestará contas da execução orçamentária anual à Assembleia Legislativa.
+
+Seção VII Da Fiscalização Contábil, Financeira e Orçamentária
+
+I - [redação anterior não preservada na fonte]
+
+DO PODER EXECUTIVO
+
+Seção I Das Disposições Gerais
+
+Art. 50 [redação anterior não preservada na fonte]
+
+Seção II Do Governador e do Vice-Governador do Estado
+
+Art. 54. O Poder Executivo é exercido pelo Governador do Estado com auxílio dos Secretários de Estado. Art. 55. O Governador e o Vice-Governador do Estado serão eleitos simultaneamente, atendido o disposto na Constituição Federal e legislação eleitoral vigente.
+
+Seção III Das Atribuições do Governador
+
+Art. 62 [redação anterior não preservada na fonte]
+
+Seção IV Da Competência do Governador
+
+Art. 63 [redação anterior não preservada na fonte]
+
+Seção V Da Responsabilidade do Governador
+
+Art. 64. São crimes de responsabilidade os atos ou omissões do Governador do Estado que atentem contra a Constituição Federal, esta Constituição e, especialmente, contra: (ADI 5895 - Concedida medida cautelar para suspender a eficácia do deste artigo. Decisão de 16/02/2018, DJE nº 31, divulgado em 20/02/2018, fl. 30). I - a existência da União, do Estado ou os interesses peculiares dos Municípios; (ADI 5895 - Concedida medida cautelar para suspender a eficácia do inciso deste artigo. Decisão de 16/02/2018, DJE nº 31, divulgado em 20/02/2018, fl. 30).
+
+II - [redação anterior não preservada na fonte]
+
+Seção VI Dos Secretários de Estado
+
+Art. 66. Os Secretários de Estado serão escolhidos entre brasileiros maiores de 21 (vinte e um) anos e no exercício dos direitos políticos. Art. 67. Os Secretários de Estado, auxiliares diretos e da confiança do Governador, serão responsáveis pelos atos que praticarem ou referendarem no exercício do cargo.
+
+Capítulo III Do Poder Judiciário
+
+Seção I Disposições Gerais
+
+Art. 68. São órgãos do Poder Judiciário: I - o Tribunal de Justiça; II - os Tribunais do Júri; III - os Juízes de Direito e Juízes Substitutos; IV - a Justiça Militar; V - os Juizados Especiais; VI - os Juizados de Pequenas Causas e; VII - os Juizados de Paz; Art. 69. Ao Poder Judiciário é assegurada autonomia administrativa e financeira.
+
+§ 1º [redação anterior não preservada na fonte]
+
+III - dedicar-se à atividade político-partidária; Art. 74. A Magistratura Estadual terá seu regime jurídico estabelecido no Estatuto da Magistratura, instituído por Lei Complementar Federal.
+
+Seção II Do Tribunal de Justiça
+
+§ 4º [redação anterior não preservada na fonte]
+
+Seção IV Do Tribunal do Júri
+
+Art. 80. Em cada Comarca funcionará pelo menos um Tribunal do Júri, com competência para julgar os crimes dolosos contra a vida, cuja composição e organização serão determinadas em Lei, assegurados os sigilos das votações, a plenitude da defesa e a soberania dos veredictos.
+
+Seção V Dos Juízes de Direito e Juízes Substitutos
+
+Art. 81 [redação anterior não preservada na fonte]
+
+Seção VI Da Justiça Militar
+
+Art. 83 [redação anterior não preservada na fonte]
+
+§ 1º Compete ao Conselho de Justiça Militar julgar os crimes militares definidos em Lei e ao Tribunal de Justiça do Estado, decidir sobre a perda do posto e da patente de oficial e da graduação e permanência na corporação militar. § 2º Os Juízes Auditores terão as mesmas garantias, prerrogativas, vencimentos e impedimentos dos magistrados estaduais da Última Entrância.
+
+Seção VII Dos Juizados Especiais
+
+Art. 84. A competência e a composição dos Juizados Especiais, inclusive dos órgãos de julgamento de seus recursos, serão determinadas na Lei de Organização e Divisão Judiciárias, observado o disposto no art. 98, inciso I, da Constituição Federal.
+
+Seção VIII Dos Juizados de Pequenas Causas
+
+Art. 85. A competência e a composição dos Juizados de Pequenas Causas, inclusive os órgãos de julgamento de seus recursos, serão determinados na Lei de Organização e Divisão Judiciárias.
+
+Seção IX Da Justiça de Paz
+
+Art. 86. A Lei disporá sobre a Justiça de Paz remunerada, composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para celebrar casamentos, verificar, de ofício, ou em face de impugnação apresentada, o processo de habilitação, exercer atribuições conciliatórias, sem caráter jurisdicional, além de outras previstas na legislação própria.
+
+Capítulo IV Das Funções Essenciais à Justiça
+
+Seção I Do Ministério Público
+
+Art. 87. O Ministério Público é instituição permanente e essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais individuais e indisponíveis. Parágrafo único. São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
+
+Art. 88 [redação anterior não preservada na fonte]
+
+Art. 94. O provimento, a aposentadoria e a concessão das vantagens inerentes aos cargos da carreira e dos serviços auxiliares previstos em Lei dar-se-ão por ato do Procurador-Geral. Parágrafo único. Na concessão da aposentadoria aos membros do Ministério Público, no que couber, serão aplicadas as disposições do art. 93, inciso VI, da Constituição Federal. Art. 95. Os proventos da aposentadoria dos membros do Ministério Público serão reajustados na mesma proporção dos aumentos concedidos, a qualquer título, aos que permaneçam em atividade. Art. 96. O benefício da pensão por morte obedecerá ao disposto na Constituição Federal. Art. 97. Os Membros do Ministério Público Estadual têm as mesmas garantias previstas para o Ministério Público da União. Art. 98. Aos membros do Ministério Público é vedado: I - receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais; II - exercer a advocacia, ainda que em disponibilidade; III - participar de sociedade comercial, na forma da Lei; IV - exercer, ainda que em disponibilidade, qualquer outro cargo ou função pública, salvo um de magistério e; V - exercer atividade político-partidária, salvo exceções previstas em Lei; Art. 99. As funções do Ministério Público são privativas dos integrantes da carreira, que deverão residir na Comarca da respectiva lotação. Art. 100. São funções institucionais do Ministério Público Estadual as instituídas no artigo 129 da Constituição Federal.
+
+Seção II Da Procuradoria-Geral do Estado
+
+Seção III Da Defensoria Pública
+
+Art. 102 [redação anterior não preservada na fonte]
+
+Título V Da Tributação e do Orçamento
+
+Capítulo I Do Sistema Tributário
+
+Seção I Dos Princípios Gerais
+
+Art. 104. O Sistema Tributário Estadual será exercido com base na Constituição Federal e Leis Complementares Federais, nas resoluções do Senado Federal, nesta Constituição e em Leis Ordinárias.
+
+Seção II Das Limitações do Poder de Tributar
+
+Art. 105. É vedado ao Estado e aos Municípios instituírem tributos não elencados na Constituição Federal como de suas competências, sem prejuízo, também, da observância dos princípios e fundamentos do Direito Tributário.
+
+Seção III Dos Impostos do Estado
+
+Art. 106. Compete ao Estado instituir impostos previstos no art. 155, e seus respectivos incisos e parágrafos, da Constituição Federal.
+
+Seção IV Dos Impostos dos Municípios
+
+Art. 107. Compete aos Municípios instituírem os impostos previstos no art. 156, e seus respectivos incisos e parágrafos, da Constituição Federal.
+
+Seção V Da Repartição das Receitas
+
+Art. 108. A repartição das receitas tributárias do Estado e as transferências da União obedecerão no que couber ao Estado e aos Municípios, aos dispositivos constantes dos artigos 157 a 162 da Constituição Federal. § 1º O Estado publicará no Diário Oficial, até o último dia do mês subsequente ao da arrecadação, o montante de cada um dos tributos arrecadados, os recursos recebidos e os transferidos sob forma de convênio e os valores de origem tributária entregues e a entregar e a expressão numérica dos outros critérios e rateio. § 2º Os dados divulgados pelo Estado serão discriminados por Município.
+
+Seção VI Da Política de Incentivos
+
+Art. 109. O Estado e os Municípios, em razão de atividades consideradas fundamentais para o desenvolvimento econômico-social, poderão conceder incentivos fiscais relativos aos tributos de suas competências às empresas instaladas ou que venham a instalar-se no Estado de Roraima, bem como ao micro, pequeno e médio produtor rural, com prévia autorização da Assembleia Legislativa. Parágrafo único. No que se refere ao Imposto sobre operações relativas à Circulação de Mercadorias e sobre prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação, as isenções, incentivos e benefícios fiscais serão concedidos e revogados na
+
+forma prevista em Lei Complementar editada com fundamento no art. 155, §2º, inciso XII, alínea “g”, da Constituição Federal. Art. 110. Os incentivos compreendem o apoio gerencial, tecnológico e mercadológico, bem como a concessão de financiamentos através de linhas de crédito subsidiado, voltados aos estabelecimentos de micro e pequeno porte dos setores agropecuário, agroindustrial, industrial, comercial e da prestação de serviços. Parágrafo único. Lei ordinária disporá sobre a concessão, acompanhamento, controle e fiscalização dos incentivos fiscais concedidos.
+
+Seção VII Compensação Financeira aos Municípios
+
+Capítulo II Das Finanças Públicas
+
+Seção I Disposições Gerais
+
+Art. 111 [redação anterior não preservada na fonte]
+
+Seção II Dos Orçamentos
+
+Art. 112. Os princípios norteadores do art. 165 da Constituição Federal serão obedecidos pelo Estado no estabelecimento de suas Diretrizes Orçamentárias, bem como o Plano Plurianual e os Orçamentos Anuais. Art. 113. Os Projetos de Lei relativos ao Plano Plurianual, às Diretrizes Orçamentárias, ao Orçamento Anual e aos Créditos Adicionais, bem como suas emendas, serão apreciados pela Assembleia Legislativa, na forma do Regimento Interno. § 1º As emendas ao Projeto de Lei do Orçamento Anual, ou aos projetos que o modifiquem, serão admitidas desde que:
+
+Título VI Da Ordem Econômica e Financeira
+
+Capítulo I Disposições Gerais
+
+Art. 117. A Ordem Econômica do Estado, observados os princípios da Constituição Federal, será fundamentada na valorização do trabalho humano e na livre iniciativa, tendo por fim assegurar a todos existência digna, conforme os ditames da justiça social. Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, salvo nos casos previstos em Lei. Art. 118. Como agentes promotores e estimuladores da atividade econômica em geral, o Estado e os Municípios incentivarão a iniciativa privada a desempenhar toda atividade
+
+produtiva necessária ao desenvolvimento, observado o regime da Constituição Federal, art. 170. Art. 119. A exploração de atividade econômica pelo Estado não será permitida, salvo quando motivada por relevante interesse coletivo, na forma da Lei. Art. 120. O Estado e os Municípios incentivarão a atividade artesanal, bem como promoverão o turismo como fator de desenvolvimento social e econômico.
+
+Capítulo II Da Política Urbana
+
+Seção I Disposições Gerais
+
+Art. 121. A política urbana, a ser formulada e executada pelo Estado e pelos Municípios, terá como objetivos o pleno desenvolvimento das funções sociais da cidade e a garantia da melhor qualidade de vida de sua população, observadas as disposições constitucionais pertinentes. Parágrafo único. As cidades com população inferior a 20.000 (vinte mil) habitantes receberão assistência de órgão estadual de desenvolvimento urbano na elaboração de normas gerais de ocupação do território, em consonância com o poder público Municipal e no interesse da comunidade.
+
+Seção II Do Saneamento Básico
+
+Art. 122. O Estado definirá em Lei sua política de saneamento básico, estabelecendo diretrizes que promovam programas de construção de moradias e a melhoria das condições habitacionais, observada a legislação própria.
+
+Capítulo III Das Políticas Agrícola, Fundiária, Pesqueira e Minerária
+
+Seção I Disposições Gerais
+
+Art. 123. As políticas fundiária e agrícola serão formuladas e executadas pelo Estado e Municípios, observado o disposto no art. 187 da Constituição Federal e os seguintes preceitos: I - a criação de condições necessárias para a reversão do êxodo rural e fixação do rurícola bem como, promover melhoria de suas condições sócio econômicas e; II - a busca da participação efetiva do setor de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de armazenamento, de transporte e de comercialização;
+
+Seção II Da Política Agrícola
+
+Art. 124. A política agrícola será planejada e executada respeitando as diferentes peculiaridades dos ecossistemas presentes no Estado, representados por várzeas, lavrados, matas e serras, com adequado manejo, observado o disposto na Constituição Federal. Art. 125. O Estado, através de estudos básicos, identificará a vocação e aptidão produtivas de cada região, incluindo suas comunidades, e elaborará seus planos de desenvolvimento e ação integrados. § 1º Incluem-se nos planos as atividades agroindustriais, agropecuárias, pesqueiras e florestais. § 2º Serão compatibilizadas as ações de política agrícola e de reforma agrária. Art. 126. É atribuição do Estado e dos Municípios adotarem uma política de incentivo às atividades produtivas, que se efetivará através de: I - assistência técnica e extensão rural; II - estímulos fiscais; III - crédito subsidiado; IV - suporte informativo de mercado; V - seguro agrícola; VI - pesquisa e tecnologia e; VII - cooperativismo e associativismo; Art. 127. A Lei estabelecerá as diretrizes e bases para o planejamento e operacionalização do desenvolvimento estadual, que incorporará e compatibilizará os planos nacionais, regionais e municipais de desenvolvimento.
+
+Seção III Da Política Fundiária
+
+Art. 128. É facultado ao Estado atuar em colaboração com a União na reforma agrária referente aos imóveis rurais que não estejam cumprindo sua função social, nos termos da Constituição e Legislação Federal. Parágrafo único. A Lei disciplinará sobre a criação e a implementação de projetos de assentamento de colonos, para os quais o Estado alocará, no Orçamento Plurianual, recursos com vistas a atender à necessidade de construção de infraestrutura básica dos projetos no decorrer do processo de assentamento. Art. 129. O Estado promoverá sua política fundiária através da criação de um Instituto de Terras, que será constituído na forma da Lei.
+
+Parágrafo único. Ao Instituto de Terras caberá a responsabilidade de executar as diretrizes globais e setoriais da política fundiária.
+
+Seção IV Da Política Pesqueira
+
+Art. 130. O Estado elaborará uma política para o setor pesqueiro, sobre a qual disporá a Lei Ordinária, com observância da Constituição Federal e legislação federal.
+
+Seção V Da Política Minerária
+
+Art. 131. A Lei disporá sobre a participação do Estado nos recursos resultantes da exploração das riquezas minerais e potenciais de energia hidráulica, com vistas ao aproveitamento racional, consideradas as peculiaridades e necessidades econômico-sociais locais e a autonomia político-administrativa do Estado. Parágrafo único. As empresas mineradoras poderão receber aprovação e licenciamento dos órgãos estaduais competentes quando atenderem aos princípios gerais estabelecidos nesta Constituição e na Legislação pertinente.
+
+Capítulo IV Do Sistema Financeiro
+
+Art. 132 [redação anterior não preservada na fonte]
+
+Título VII Da Ordem Social
+
+Capítulo I Disposições Gerais
+
+Art. 133. A Ordem Social Roraimense tem como base o primado do trabalho e como objetivo a Justiça e o Bem-Estar Social.
+
+Capítulo II Da Seguridade Social
+
+Seção I Disposições Gerais
+
+Art. 134. O Estado garante em seu território o planejamento e desenvolvimento de ações que viabilizem, no âmbito de sua competência, os princípios da seguridade social previstos nos artigos 194 e 195 da Constituição Federal.
+
+Seção II Da Saúde
+
+Seção III Da Assistência Social
+
+Art. 143. O Estado prestará assistência social, independente de contribuição à seguridade social, visando, entre outros, aos seguintes objetivos: I - proteção à família, à maternidade, à infância, à adolescência e à velhice; II - amparo aos carentes e desassistidos; III - promoção da integração no mercado de trabalho e; IV - recuperação e habilitação das pessoas portadoras de deficiências e promoção de sua integração na vida social e comunitária; Art. 144. As ações governamentais na área de assistência social serão implementadas com recursos do orçamento dos Municípios, do Estado, da União e de outras fontes, observadas as seguintes diretrizes: I - participação da população por meio de organizações representativas e; II - descentralização político-administrativa, respeitada a Constituição Federal;
+
+Capítulo III Da Educação, Cultura e Desporto
+
+Seção I Da Educação
+
+Art. 145 [redação anterior não preservada na fonte]
+
+Art. 154 [redação anterior não preservada na fonte]
+
+Seção II Da Cultura
+
+Art. 161. Fica criado o Conselho Estadual de Cultura, cujas estruturação, organização e atribuições serão definidas em Lei.
+
+Seção III Do Desporto
+
+Art. 162. O Sistema Desportivo do Estado será organizado com a observância dos princípios e finalidades da Legislação Federal, das peculiaridades do Estado e da necessidade de integração dos governos Estadual e Municipais, nas ações de interiorização do desporto, valorização profissional e definição de recursos orçamentários, priorizando: I - a promoção do desporto educacional, em termos de recursos humanos, financeiros e materiais em suas atividades meio e fim; II - o esporte comunitário e o lazer popular e; III - a construção e manutenção de espaços devidamente equipados para as práticas desportivas e de lazer; Art. 163. O Estado e os Municípios obrigam-se a reservar áreas nos projetos de urbanização e a construir instalações esportivas acessíveis à comunidade, bem como incluir nos projetos de unidades escolares a construção de áreas cobertas destinadas à prática da educação física e do desporto educacional. Art. 164. O Estado incentivará, mediante benefícios fiscais, o investimento no desporto educacional pela iniciativa privada.
+
+Capítulo IV Da ciência e tecnologia
+
+Art. 165. O Estado promoverá o desenvolvimento científico e tecnológico incentivando as pesquisas básica e aplicada, bem como assegurando a autonomia e capacitação tecnológica e a difusão do conhecimento técnico-científico, observado o disposto no art. 218 da Constituição Federal. Parágrafo único. Fica criado o Conselho Estadual de Meio Ambiente, Ciência e Tecnologia, cujas atribuições e funcionamento serão disciplinados em Lei.
+
+Capítulo V Do Meio Ambiente
+
+Art. 166. O meio ambiente ecologicamente equilibrado é direito de todos, e é dever do Estado, dos Municípios e da coletividade defendê-lo e preservá-lo para as gerações presentes e futuras, garantindo-se a proteção dos ecossistemas e o uso racional dos recursos ambientais.
+
+serão definidas em Lei, bem como o estabelecimento de critérios para sua conservação e preservação.
+
+Capítulo VI Da Família, da Criança, do Adolescente, do Idoso e dos Portadores de Deficiências
+
+Art. 171. A família, base da sociedade, tem especial proteção do Estado, observados os princípios e normas constantes no artigo 226 da Constituição Federal. Parágrafo único. O Estado manterá gratuitamente programas de assistência aos portadores de deficiências físicas, mentais e sensoriais, visando a assegurar sua integração sócio familiar. Art. 172. O poder público proverá amparo à criança, ao adolescente ao idoso e ao portador de deficiência, assegurando-lhes, no limite de sua competência, o tratamento previsto pela Constituição Federal e definido em Lei.
+
+Capítulo VII Dos Indígenas
+
+Art. 173. O Estado e os Municípios promoverão e incentivarão a proteção aos índios, em conformidade com o que dispõe a Constituição Federal. Parágrafo único. Será assegurada à população indígena promoção à integração sócio econômica de suas comunidades, mediante programas de auto sustentação considerando as especificidades ambientais, culturais e tecnológicas do grupo ou comunidade envolvida.
+
+Capítulo VIII Da Defesa do Consumidor
+
+Art. 174 [redação anterior não preservada na fonte]
+
+Capítulo IX Da segurança pública
+
+Seção I Da Polícia Civil
+
+Art. 178. A Polícia Civil, órgão permanente do Poder Público, dirigida por Delegado de policia de carreira e organizada de acordo com os princípios da hierarquia e da disciplina,
+
+Seção II Da Polícia Militar
+
+Art. 179 [redação anterior não preservada na fonte]
+
+Seção III Do Sistema Penitenciário
+
+Art. 181 [redação anterior não preservada na fonte]
+
+Capítulo X Da Política Habitacional
+
+Seção I Da Habitação
+
+Art. 182. O Estado e os Municípios, em conjunto com a União ou isoladamente, promoverão programas de construção de moradias e melhoria das condições habitacionais e de
+
+saneamento básico, incentivando a participação do setor privado e a formação de cooperativas populares de habitação.
+
+Capítulo XI Do sistema de transporte
+
+Art. 183. Compete ao Estado organizar ouprestar, diretamente ou sob o regime de concessão e ou permissão, os serviços públicos de transporte coletivo de interesse estadual e metropolitano. Parágrafo único. A Lei definirá direitos e obrigações das Empresas e usuários, bem como meios necessários à fiscalização e controle dos serviços prestados.
+
+Capítulo XII Da Comunicação Social
+
+Art. 184. A ação do Estado no campo da comunicação, observados os preceitos da Constituição Federal, se fundará sobre os seguintes princípios: I - democratização do acesso às informações; II - pluralismo e multiplicidade das fontes de informações e; III - visão pedagógica dos órgãos e entidades públicas de comunicação;
+
+ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
+
+Deputado Flávio dos Santos Chaves Presidente
+
+Deputado Francisco de Sales Guerra Neto Vice-Presidente
+
+Deputada Vera Regina Guedes da Silveira 1º Secretário
+
+Deputada Eulina Gonçalves Vieira 2º Secretário
+
+Deputada Odete Irene Domingues Relatora
+
+Deputado Aírton Antônio Soligo Deputado Almir Morais Sá Deputado Antônio Evangelista Sobrinho Deputado Célio Rodrigues Wanderley Deputado Édio Vieira Lopes Deputado Evônio Pinheiro de Menezes Deputado HerbsonJairo Ribeiro Bantim DeputadoIradilsonSampaio de Souza Deputado Jeil Valério
+
+Deputado João Alves de Oliveira Deputado José Maria Gomes Carneiro Deputado Luiz Afonso Faccio Deputada Noêmia Bastos Amazonas Deputado Otoniel Ferreira de Souza Deputado Paulo Sérgio Ferreira Mota Deputado Ramiro José Teixeira e Silva Deputado Renan Bekel Pacheco Deputado Rodolfo de Oliveira Braga Deputada Rosa de Almeida Rodrigue
+
+Nossos agradecimentos a todos os servidores do Poder Legislativo, que, de alguma forma, contribuíram na elaboração desta Constituição Estadual.
+
+Agradecemos em especial: Adolfo Moratelli* Aniceto Campanha Wanderley AntonioClerton Farias Antônio da Justa Feijão Douglas Fernandes Lima Rêgo Francisco Carlos de Oliveira João de Carvalho José Chaves da Silva Santos Lucineide Coutinho de Queiroz Luiz RittlerBritto de Lucena* Maria Mércia Freitas Chaves Nora-Ney Queiroz Almeida Paulina Sokolowicz Plínio Vicente da Silva Rosângela Pereira Araújo RiobrancoBrasil Sales Eurico Melgarejo Freitas
+
+Sandra Mara Guedes da Silveira Silvia Maria Macedo Coelho Silvio Glênio da Silva Waldir Abdala*
+
+Colaboradores Adriana Lopes Pacheco Aldenice Josefa Coutinho de Melo Aline Júlia da Silva Rocha Ana Rita Alves Barreto Antônio Batista Nogueira Antônio Garcia de Almeida Antônio Vieira da Silva Filho Dorval Armando Figueiredo Elder Figueiredo Pereira Fernando Heder Nogueira Geane Meire Araujo de Queiroz Rocha Geysa Maria Brasil Xaud Giselda Pinheiro Barros João Alberto Leal Silva Jorge da Silva Fraxe Jucilene Aparecida Gomes dos Santos Kátia Cilene Soares de Souza Lana Katiana Queiroz de Magalhães Mara Cristina Eduardo Xavier Margareth Maria Coimbra dos Reis Miranda Maria do Perpétuo Socorro Barbosa Marques Maria Eliane Gomes Leite Maridalva da Cruz Leitão Marilin Fernandes da Silva Maxemiliano José Souto Maior NeuberFrancisco Melo Uchôa
+
+Rita de Cássia Macedo Coelho Queiroz Roque Luiz Faccioni Rosangela Pereira dos Reis Rosimar Feitosa Felix Salete Soares de Souza Thomé BaimaOestreicher Vanda Magalhães Paiva
+
+Este texto não substitui o original publicado.
+
+Identificação Constituição Estadual n. 1, de 31 de dezembro de 1991 Apelido Constituição Estadual Temas Constituição Ementa PREÂMBULO - Nós, representantes do povo roraimense, livre e democraticamente eleitos, reunidos em Assembleia Estadual Constituinte, inspirados nos princípios constitucionais da República e no ideal de a todos servir e a todos assegurar Justiça e Bem-Estar, invocando a Proteção de Deus, promulgamos a CONSTITUIÇÃO DO ESTADO DE RORAIMA. Situação Vigente Origem Legislativo Fonte 31/12/1991 Alteração Emenda à Constituição n. 1, de 09 de junho de 1993 Emenda à Constituição n. 2, de 10 de junho de 1994 Emenda à Constituição n. 3, de 13 de dezembro de 1995 Emenda à Constituição n. 4, de 02 de julho de 1996 Emenda à Constituição n. 5, de 17 de setembro de 1997 Emenda à Constituição n. 6, de 08 de junho de 1999 Emenda à Constituição n. 7, de 22 de setembro de 1999 Emenda à Constituição n. 8, de 12 de dezembro de 2000 Emenda à Constituição n. 9, de 13 de março de 2001 Emenda à Constituição n. 10, de 20 de novembro de 2001
+
+Emenda à Constituição n. 11, de 19 de dezembro de 2001 Emenda à Constituição n. 12, de 13 de agosto de 2002 Emenda à Constituição n. 13, de 12 de dezembro de 2002 Emenda à Constituição n. 14, de 20 de maio de 2003 Emenda à Constituição n. 15, de 19 de setembro de 2003 Emenda à Constituição n. 16, de 16 de outubro de 2005 Emenda à Constituição n. 17, de 16 de maio de 2006 Emenda à Constituição n. 18, de 03 de janeiro de 2007 Emenda à Constituição n. 19, de 22 de junho de 2007 Emenda à Constituição n. 20, de 05 de dezembro de 2007 Emenda à Constituição n. 21, de 06 de maio de 2008 Emenda à Constituição n. 22, de 17 de março de 2009 Emenda à Constituição n. 23, de 07 de julho de 2009 Emenda à Constituição n. 24, de 05 de maio de 2010 Emenda à Constituição n. 25, de 01 de julho de 2010 Emenda à Constituição n. 26, de 26 de setembro de 2010 Emenda à Constituição n. 27, de 15 de setembro de 2011 Emenda à Constituição n. 28, de 06 de dezembro de 2011 Emenda à Constituição n. 29, de 20 de dezembro de 2011 Emenda à Constituição n. 30, de 23 de outubro de 2012 Emenda à Constituição n. 31, de 14 de novembro de 2012 Emenda à Constituição n. 32, de 26 de dezembro de 2012 Emenda à Constituição n. 33, de 20 de agosto de 2013 Emenda à Constituição n. 34, de 11 de março de 2014 Emenda à Constituição n. 35, de 02 de abril de 2014 Emenda à Constituição n. 36, de 12 de novembro de 2014 Emenda à Constituição n. 37, de 13 de novembro de 2014 Emenda à Constituição n. 38, de 25 de novembro de 2014 Emenda à Constituição n. 39, de 25 de novembro de 2014 Emenda à Constituição n. 40, de 11 de dezembro de 2014 Emenda à Constituição n. 41, de 17 de dezembro de 2014
+
+Emenda à Constituição n. 42, de 18 de dezembro de 2014 Emenda à Constituição n. 43, de 30 de junho de 2015 Emenda à Constituição n. 44, de 29 de fevereiro de 2016 Emenda à Constituição n. 45, de 13 de maio de 2016 Emenda à Constituição n. 46, de 18 de maio de 2016 Emenda à Constituição n. 47, de 13 de julho de 2016 Emenda à Constituição n. 48, de 26 de dezembro de 2016 Emenda à Constituição n. 49, de 06 de abril de 2017 Emenda à Constituição n. 50, de 10 de maio de 2017 Emenda à Constituição n. 51, de 16 de maio de 2017 Emenda à Constituição n. 52, de 23 de maio de 2017 Emenda à Constituição n. 53, de 24 de maio de 2017 Emenda à Constituição n. 54, de 25 de maio de 2017 Emenda à Constituição n. 55, de 28 de junho de 2017 Emenda à Constituição n. 56, de 30 de agosto de 2017 Emenda à Constituição n. 57, de 14 de novembro de 2017 Emenda à Constituição n. 58, de 22 de novembro de 2017 Emenda à Constituição n. 59, de 25 de abril de 2018 Emenda à Constituição n. 60, de 06 de dezembro de 2018 Emenda à Constituição n. 61, de 09 de abril de 2019 Emenda à Constituição n. 62, de 10 de abril de 2019 Emenda à Constituição n. 63, de 11 de abril de 2019 Emenda à Constituição n. 64, de 08 de maio de 2019 Emenda à Constituição n. 65, de 26 de junho de 2019 Emenda à Constituição n. 66, de 01 de agosto de 2019 Emenda à Constituição n. 67, de 01 de agosto de 2019 Emenda à Constituição n. 68, de 20 de agosto de 2019 Emenda à Constituição n. 69, de 12 de dezembro de 2019 Emenda à Constituição n. 70, de 28 de maio de 2020. Emenda à Constituição n. 71, de 07 de julho de 2020 Emenda à Constituição n. 72, de 07 de julho de 2020
+
+Emenda à Constituição n. 73, de 11 de agosto de 2020 Emenda à Constituição n. 74, de 30 de setembro de 2020 Emenda à Constituição n. 75, de 02 de fevereiro de 2021 Emenda à Constituição n. 76, de 02 de junho de 2021 Emenda à Constituição n. 77, de 15 de julho de 2021 Emenda à Constituição n. 78, de 27 de outubro de 2021 Emenda à Constituição n. 79, de 24 de março de 2022 Emenda à Constituição n. 80, de 10 de maio de 2022 Emenda à Constituição n. 81, de 10 de maio de 2022 Emenda à Constituição n. 83, De 27 de junho de 2022. Legislação Correlata Observação ADI n. 819 RR/STF ADI n. 852 RR/STF ADI n. 1019 RR/STF ADI n. 1140 RR/STF ADI n. 2167 RR/STF ADI n. 3825 RR/STF ADI n. 4141 RR/STF ADI n 4169 RR/STF ADI n. 4284 RR/STF ADI n. 4805 RR/STF ADI n. 4978 RR/STF ADI n. 5262 RR/STF ADI n. 5895 RR/STF ADI n. 5946 RR/STF ADI n. 6059 RR/STF ADI n. 6.907 RR/STF ADI n. 9001762-18.2019.8.23.0000 RR/TJRR ADI n. 9001067-30.2020.8.23.0000 RR/TJRR
