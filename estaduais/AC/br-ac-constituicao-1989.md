@@ -2384,6 +2384,8 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Art. 33.** A legislação que cria a Justiça de Paz, prevista nesta Constituição, manterá os atuais Juízes de Paz até a posse dos novos titulares, conferindo-lhes os direitos e atribuições previstos para estes na Constituição Federal.
 
+**Art. 34.** As sete primeiras vagas de Desembargadores do Tribunal de Justiça do Estado, de que trata o art. 92 desta Constituição, serão imediatamente preenchidas, sendo que a oitava e a nona somente quando a estatística da Corregedoria constatar que, num exercício, setecentos feitos foram distribuídos, relatados e decididos, e quando estiverem instaladas todas as Comarcas criadas no Estado, com suas Varas preenchidas com Juízes titulares e o quadro de Juízes Substitutos estiver completo, incluindo concursados necessários ao preenchimento das vagas que ocorrerem por promoção. (Revogado)
+
 **Art. 35.** Na elaboração da lei complementar a que se refere o § 4º do art. 18 da Constituição Federal, o Estado considerará, de modo especial, a situação dos Municípios criados pelo art. 55 da Constituição Estadual de 1963 e que não foram instalados.
 
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
