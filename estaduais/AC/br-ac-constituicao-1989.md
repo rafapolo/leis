@@ -466,6 +466,8 @@
 
 **§ 1º** Dar-se-á a convocação de suplente somente nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a 120 (cento e vinte) dias.
 
+**§ 1º** Dar-se-á a convocação de suplente nos casos de vaga, de investidura em funções previstas neste artigo, de licença para tratamento de saúde por prazo superior a 120 (cento e vinte) dias e de licença para tratar, sem remuneração, de interesse particular, por prazo superior a 60 (sessenta) dias.
+
 **§ 2º** Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la, se faltarem mais de quinze meses para o término do mandato.
 
 **§ 3º** Na hipótese do inciso I deste artigo, o Deputado poderá optar pela remuneração do mandato.
