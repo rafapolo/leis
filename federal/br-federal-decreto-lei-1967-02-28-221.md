@@ -20,9 +20,25 @@ TÍTULO I
 
 DAS EMBARCAÇÕES PESQUEIRAS
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Toda embarcação nacional ou estrangeira que se dedique à pesca, além do cumprimento das exigências das autoridades marítimas, deverá ser inscrita na Superintendência do Desenvolvimento da Pesca - SUDEPE, mediante pagamento anual de taxa, variável conforme o comprimento total da embarcação, no valor correspondente a:
 
 I - até 8m - isento;
+
+II - acima de 8m até 12m - 5 OTNs;
+
+III - acima de 12m até 16m - 25 OTNs;
+
+IV - acima de 16m até 20m - 50 OTNs;
+
+V - acima de 20m até 24m - 80 OTNs;
+
+VI - acima de 24m até 28m - 105 OTNs;
+
+VII - acima de 28m até 32m - 125 OTNs;
+
+VIII - acima de 32m - 140 OTNs.
+
+§ 1º As taxas fixadas neste artigo serão acrescidas em cinquenta por cento quanto se tratar de embarcação licenciada para a pesca de crustáceos e em vinte por cento quando se tratar de embarcação licenciada para a pesca de sardinha (Sardinella brasiliensis), pargo (Lutjanus purpureus), piramutaba(Brachyplastystoma vaillantti) e de peixes demersais capturados em pesca de arrasto na Região Sudeste-Sul.
 
 § 2º A inobservância deste artigo implicará na interdição do barco até a satisfação das exigências impostas pelas autoridades competentes. [(Parágrafo único transformado em § 2º pelo Decreto-Lei nº 2.467, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2467-1-setembro-1988-366935-norma-pe.html)
 
@@ -32,7 +48,7 @@ TÍTULO II
 
 DAS EMPRESAS PESQUEIRAS
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19. Nenhuma indústria pesqueira poderá exercer suas atividades no Território Nacional, sem prévia inscrição no Registro Geral da Pesca, sob a responsabilidade da Superintendência do Desenvolvimento da Pesca - SUDEPE, mediante pagamento da taxa anual no valor correspondente a 50 OTNs.
 
 Parágrafo único. Qualquer infração aos dispositivos deste artigo importará na interdição do funcionamento do estabelecimento respectivo sem prejuízo da multa que for aplicável.
 
@@ -56,7 +72,11 @@ DAS LICENÇAS PARA AMADORES DE PESCA E PARA CIENTISTAS
 
 Art. 29. Será concedida autorização para o exercício da pesca a amadores, nacionais ou estrangeiros, mediante licença anual.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º  A concessão da licença ao pescador amador ficará sujeita ao pagamento de uma taxa anual nos valores correspondentes a:
+
+a) 10 OTNs - para pescador embarcado;
+
+b) 3 OTNs - para pescador desembarcado § 2º O amador de pesca só poderá utilizar embarcações arroladas na classe de recreio.
 
 § 3º  Ficam dispensados da licença de que trata este artigo os pescadores amadores que utilizem linha na mão e que não sejam filiados aos clubes ou associações referidos no art. 31, desde que, em nenhuma hipótese, venha a importar em atividade comercial.
 
@@ -96,9 +116,9 @@ DA AQUICULTURA E SEU COMÉRCIO
 
 Art. 51. Será mantido registro de aqüicultores amadores e profissionais.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os aquicultores pagarão uma taxa anual conforme a tabela anexa.
 
-Art. 52 [redação anterior não preservada na fonte]
+Art. 52. As empresas que comerciarem com animais aquáticos ficam sujeitas ao pagamento de taxa anual no valor equivalente a 10 OTNs.
 
 CAPÍTULO V
 
@@ -146,7 +166,7 @@ Art. 91 a 92. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após deco
 
 Art. 93. Fica instituído o Registro Geral da Pesca, sob a responsabilidade da SUDEPE.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O registro dos armadores de pesca será feito mediante o pagamento de uma taxa anual correspondente a 20 OTNs.
 
 Art. 95 a 99. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
