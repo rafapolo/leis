@@ -1120,7 +1120,7 @@ h) a assinatura do inscrito.
 
 Parágrafo único. A carteira destinada aos profissionais a que se refere o § 1º do art. 325 deverá, em vez das declarações indicadas nas alíneas "d", "e" e "f" deste artigo, e além do título - licenciado - posto em destaque, conter a menção do título de nomeação ou admissão e respectiva data, se funcionário público, ou do atestado relativo ao exercício, na qualidade de químico, de um cargo em empresa particular, com designação desta e da data inicial do exercício.
 
-Art. 330 [redação anterior não preservada na fonte]
+Art. 330. A Carteira de Trabalho e Previdência Social, expedida nos termos desta Seção, é obrigatória para o exercício da profissão, substitui em todos os casos o diploma ou título e servirá de carteira de identidade.
 
 Art. 331. Nenhuma autoridade poderá receber impostos relativos ao exercício profissional de químico, senão à vista da prova de que o interessado se acha registrado de acordo com a presente Seção, e essa prova será também exigida para a realização de concursos periciais e todos os outros atos oficiais que exijam capacidade técnica de químico.
 
