@@ -958,6 +958,8 @@ Art. 45. Aos comissários da extinta Secretaria de Estado da Segurança Pública
 
 remuneração não inferior à dos oficiais escreventes, sem prejuízo de outras vantagens pessoais asseguradas por lei.
 
+Art. 46. (Revogado)
+
 Art. 47. Da Constituição Estadual serão elaborados nove autógrafos, destinados respectivamente, ao Governo do Estado, ao Tribunal de Justiça, à Assembleia Legislativa, à Biblioteca Pública, à Biblioteca Nacional, ao Arquivo Público Nacional, ao Arquivo Público Estadual, ao Instituto Geográfico Histórico do Amazonas e à Academia Amazonense de Letras.
 
 Art. 48. O órgão oficial de imprensa e as demais gráficas do Estado, da administração direta ou indireta, promoverão edição popular do texto integral desta Constituição, que será posta, gratuitamente, à disposição das escolas, dos cartórios, dos sindicatos, dos quartéis, das igrejas e de outras instituições representativas da comunidade.
