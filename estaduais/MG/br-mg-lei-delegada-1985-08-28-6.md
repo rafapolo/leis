@@ -558,6 +558,8 @@ b) Conselho Estadual de Geologia e Mineração;
 
 XI – à Secretaria de Estado do Planejamento e Coordenação Geral:
 
+a) (Revogado)
+
 Dispositivo revogado:
 
 “a) Conselho Técnico de Desenvolvimento;”
@@ -593,6 +595,8 @@ XVI – à Secretaria de Estado de Assuntos Municipais:
 a) Comissão de Desenvolvimento do Vale do Jequitinhonha – CODEVALE.
 
 .
+
+Art. 20 – (Revogado)
 
 Dispositivo revogado:
 
