@@ -2972,6 +2972,8 @@ Art. 600. Assinado o termo de apelação, o apelante e, depois dele, o apelado t
 
 § 3º Quando forem dois ou mais os apelantes ou apelados, os prazos serão comuns.
 
+§ 4º Se o apelante declarar, na petição ou no termo, ao interpor a apelação, que deseja arrazoar na Superior Instância serão os autos remetidos ao Tribunal ad quem onde será aberta vista às partes, observados os prazos legais, notificadas as partes pela publicação oficial.
+
 Art. 601. Findos os prazos para razões, os autos serão remetidos à instância superior, com as razões ou sem elas, no prazo de cinco dias, salvo no caso do art. 603, segunda parte, em que o prazo será de trinta dias.
 
 § 1º Se houver mais de um réu, e não houverem todos sido julgados, ou não tiverem todos apelado, caberá ao apelante promover extração do traslado dos autos, o qual deverá ser remetido à instância superior no prazo de trinta dias, contado da data da entrega das últimas razões de apelação, ou do vencimento do prazo para a apresentação das do apelado.
