@@ -568,7 +568,7 @@ Art. 89. Os crimes cometidos em qualquer embarcação nas águas territoriais da
 
 Art. 90. Os crimes praticados a bordo de aeronave nacional, dentro do espaço aéreo correspondente ao território brasileiro, ou ao alto-mar, ou a bordo de aeronave estrangeira, dentro do espaço aéreo correspondente ao território nacional, serão processados e julgados pela justiça da comarca em cujo território se verificar o pouso após o crime, ou pela da comarca de onde houver partido a aeronave.
 
-Art. 91 [redação anterior não preservada na fonte]
+Art. 91. Quando incerta e não se determinar de acordo com as normas estabelecidas nos arts. 89 e 90, a competência se firmará pela prevenção.
 
 # TÍTULO VI
 
