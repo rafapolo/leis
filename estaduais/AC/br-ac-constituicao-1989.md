@@ -454,6 +454,8 @@
 
 **§ 1º** Nos casos dos incisos I, II, IV e VII, a perda do mandato será decidida pelo plenário, por voto secreto e maioria absoluta de seus membros, mediante provocação da Mesa Diretora ou de partido político com representação na Assembléia Legislativa, assegurada ampla defesa.
 
+**§ 1º** Nos casos dos incisos I, II, IV e VII, a perda do mandato será decidida pelo plenário, por voto nominal e maioria absoluta de seus membros, mediante provocação da Mesa Diretora ou de partido político com representação na Assembléia Legislativa, assegurada ampla defesa.
+
 **§ 2º** Nos casos previstos nos incisos III, V e VI, a perda do mandato será declarada pela Mesa Diretora, de ofício ou mediante provocação de qualquer deputado ou partido político com representante na Assembleia Legislativa, assegurada ampla defesa.
 
 **Art. 43.** Não perderá o mandato o Deputado:
@@ -803,6 +805,8 @@
 **§ 3º** Decorrido o prazo de que trata o § 1º, o silêncio do Governador do Estado importará em sanção.
 
 **§ 4º** As razões do veto serão apreciadas, dentro de tinta dias, a contar de seu recebimento, e somente serão rejeitadas pelo voto da maioria absoluta dos Deputados Estaduais, em escrutínio secreto.
+
+**§ 4º** As razões do veto serão apreciadas, dentro de trinta dias, a contar de seu recebimento, e somente serão rejeitadas pelo voto da maioria absoluta dos Deputados Estaduais, em votação nominal.
 
 **§ 5º** Havendo rejeição do veto, será o projeto enviado ao Governador do Estado, para promulgação.
 
