@@ -6643,7 +6643,6 @@ consciência pública voltada para a defesa dos interesses do consumidor;
 VI - prestar atendimento e
 orientação ao consumidor, através de órgão especializado;
 
-VII - fiscalizar a qualidade de
 bens e serviços, assim como seus preços, pesos e medidas, observada a
 competência da União;
 
@@ -6655,6 +6654,7 @@ dada pela Emenda Constitucional n.º 42, de
 20/05/04 )
 
 VIII - estimular o consumo
+sustentável.
 
 TÍTULO
 VIII
