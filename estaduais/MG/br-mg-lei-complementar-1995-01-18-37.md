@@ -208,6 +208,8 @@ Art. 20 – Enquanto não for instalado o novo município, a administração e a
 
 Parágrafo único – Consideram-se receita do novo município, para os fins desta Lei, os valores dos tributos municipais arrecadados em seu território e as transferências a que faz jus, conforme os critérios estabelecidos nos artigos 158 e 159 da Constituição Federal.
 
+Art. 21 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 21 – No prazo de 60 (sessenta) dias a contar da publicação da Lei que criar município, a Secretaria de Estado da Fazenda divulgará a alteração dos índices definitivos de participação do novo município e do município remanescente na parcela de ICMS que lhes for devida, creditando imediatamente ao novo município, em estabelecimento bancário estadual mais próximo, os valores que lhe pertençam.”.
