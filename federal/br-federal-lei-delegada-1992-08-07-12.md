@@ -5,7 +5,3 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 [Texto para impressão](https://www.planalto.gov.br/ccivil_03/leis/ldl/Ldl12impressao.htm)
 
 Produção de efeito
-
-Dispõe sobre a instituição de Gratificação de Atividade Militar para os servidores militares federais das Forças Armadas.
-
-O PRESIDENTE DA REPÚBLICA, Faço saber que, no uso da delegação constante da Resolução n° 1, de 1992 - CN, decreto a seguinte lei:
