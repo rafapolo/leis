@@ -172,6 +172,8 @@ Parágrafo único - Qualquer membro do Ministério Público poderá representar 
 
 Art. 8º - O Procurador-Geral de Justiça será substituído, automaticamente, em seus afastamentos, ausências e impedimentos temporários, pelo Procurador-Geral de Justiça Adjunto Jurídico, pelo Procurador-Geral de Justiça Adjunto Administrativo e pelo Procurador-Geral de Justiça Adjunto Institucional, observado o disposto no artigo 89, § 4º, desta Lei.
 
+.
+
 § 1º - Em caso de suspeição, o Procurador-Geral de Justiça será substituído pelo membro mais antigo da Câmara de Procuradores de Justiça.
 
 § 2º - Caso o Procurador-Geral de Justiça seja responsável por ato passível de apuração, atuará o membro mais antigo da Câmara de Procuradores de Justiça.
@@ -1582,6 +1584,8 @@ Art. 87 - O cargo de Diretor-Geral da Procuradoria-Geral de Justiça será provi
 
 Parágrafo único - Exige-se, para o preenchimento do cargo de que trata este artigo, formação superior compatível com as funções a ele inerentes.
 
+.
+
 Seção V
 
 Dos Órgãos de Assessoramento
@@ -1595,6 +1599,8 @@ II - o Gabinete do Procurador-Geral de Justiça;
 III - a Secretaria-Geral;
 
 IV - a Assessoria Especial.
+
+.
 
 Subseção I
 
@@ -1645,6 +1651,8 @@ IV - promover a cooperação entre o Ministério Público e as entidades relacio
 V - exercer outras atribuições que lhe sejam conferidas ou delegadas.
 
 § 4º - Na hipótese de vacância, impedimento, afastamento ou ausência dos Procuradores-Gerais de Justiça Adjuntos, o Procurador-Geral de Justiça será substituído temporariamente pelo Procurador de Justiça mais antigo na instância."
+
+.
 
 Subseção II
 
