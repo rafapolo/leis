@@ -12,7 +12,7 @@ Art. 1º A ratificação das alienações e concessões de terras devolutas na f
 
 § 2º Ficam igualmente sujeitas às disposições do presente Decreto-Lei as terras devolutas estaduais, localizadas na faixa de interesse da segurança nacional, alienadas ou concedidas sem o prévio assentimento do Conselho de Segurança Nacional.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Compete ao Instituto Nacional de Colonização e Reforma Agrária - INCRA, ouvido o Conselho de Segurança Nacional, através da Secretaria-Geral do Conselho de Segurança Nacional, efetivar a ratificação, de ofício ou a requerimento da parte interessada..
 
 Art. 3º O requerimento será instruído com o título ou Certidão do título expedido pela Governo Estadual, bem assim com a prova da transcrição porventura levada a efeito no Registro de Imóveis da jurisdição respectiva.
 
@@ -22,15 +22,19 @@ Art. 3º O requerimento será instruído com o título ou Certidão do título e
 
 Art. 4º  A ratificação será precedida de processo administrativo, através do qual o INCRA examinará.
 
-I - [redação anterior não preservada na fonte]
+I - quando se tratar de imóvel rural:
+
+a) se foram cumpridas as cláusulas constantes do título de alienação ou concessão;
 
 b) se, no caso do § 2º do artigo anterior, as frações não são inferiores ao módulo de exploração indefinida, previsto para a região, salvo se o parcelamento antecedeu a 1º de janeiro de 1967;
 
-II - [redação anterior não preservada na fonte]
+c) se o imóvel está sendo explorado, não se exigindo a condição de morada habitual;
+
+II - quando se tratar de áreas ocupadas ou que vierem a ser ocupadas por vilas, povoados e adensamentos urbanos, se as terras perderam sua vocação agrícola ou se destinam ao aproveitamento urbano
 
 III - Se, em qualquer hipótese, a utilização das terras se coaduna com os objetivos do Estatuto da Terra.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º  Verificado que foram atendidas as condições previstas no presente Decreto-lei, o INCRA expedirá título, do qual deverá constar o memorial descritivo da área objeto da medida, ratificando, no todo ou em parte, a concessão ou alienação original.
 
 Parágrafo único. O título de ratificação terá força de escritura pública e será levado ao Registro de Imóveis, para fins de averbação. [(Primitivo § 1º transformado em parágrafo único pela Lei nº 6.925, de 29/6/1981)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6925-29-junho-1981-366133-norma-pl.html)
 
