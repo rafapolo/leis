@@ -126,6 +126,8 @@ Art. 16. A despesa operacional relativa à remuneração dos sócios, diretores 
 
 § 2º Em qualquer hipótese mesmo no caso de prejuízo será sempre admitida para cada um dos sócios, diretores ou administradores, retirada mensal igual ao valor do limite mínimo de isenção para efeito do desconto na fonte de rendimentos do trabalho assalariado.
 
+Art. 17. (Revogado)
+
 Art. 18. O artigo 56, suas alíneas e parágrafo único, da Lei nº 4.506, de 30 de novembro de 1964, passam a vigorar com a seguinte redação:
 
 "Art. 56. Deverão ser escrituradas em conta especial do Ativo Pendente, para compensação na subseqüente correção monetária do ativo imobilizado ou da manutenção do capital de giro próprio, conforme o caso, as perdas de câmbio verificadas no decurso do ano-base, mediante: [(“Caput” do artigo retificado no DOU de 8/1/1969)](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-401-30-dezembro-1968-376454-retificacao-30051-pe.html)
