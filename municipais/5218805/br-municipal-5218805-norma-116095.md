@@ -6650,6 +6650,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fotógrafo | 02 |
 | Fiscal de Serviços | 30 | (Revogado)
 | Fiscal de Posturas | 30 |
+| Fiscal de Posturas (I) | 15 40 |
 | Fiscal de Edificações e Loteamento | 10 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
 | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
