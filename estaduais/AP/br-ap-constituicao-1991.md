@@ -230,6 +230,8 @@ Art. 94. Compete à Assembleia Legislativa, com sanção do Governador do Estado
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 38
 
+XIII - [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 39
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 40
