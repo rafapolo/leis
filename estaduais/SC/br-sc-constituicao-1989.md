@@ -1806,9 +1806,9 @@ I – vitaliciedade, após dois anos de exercício, não podendo perder o cargo 
 
 II – inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente, integrante de sua estrutura, por voto de dois terços de seus membros, assegurada ampla defesa;
 
-III – irredutibilidade de vencimentos, assegurada isonomia com cargos assemelhados do Poder Judiciário.
-
 ADI STF 431, de 1991 (parte final do inciso III, do art. 99). Decisão final: prejudicado. Brasília, 11.4.2002.
+
+III – Irredutibilidade de vencimentos;.
 
 Art. 100. Os membros do Ministério Público sujeitam-se as seguintes vedações:
 
