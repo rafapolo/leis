@@ -148,6 +148,8 @@ III – Secretaria de Estado de Agricultura e Pecuária;
 
 IV – Secretaria de Estado de Assuntos Especiais;
 
+.
+
 V – Secretaria de Estado de Ciência e Tecnologia;
 
 .
@@ -229,6 +231,8 @@ XIX – Secretaria de Estado do Trabalho e Ação Social;
 XX – Secretaria de Estado dos Transportes.
 
 .
+
+Parágrafo único – (Revogado)
 
 Dispositivo revogado:
 
@@ -587,6 +591,8 @@ b) Conselho Estadual de Trânsito – CETRAN/MG.
 XVI – à Secretaria de Estado de Assuntos Municipais:
 
 a) Comissão de Desenvolvimento do Vale do Jequitinhonha – CODEVALE.
+
+.
 
 Dispositivo revogado:
 
