@@ -136,7 +136,7 @@ c) os ministros do Superior Tribunal Militar;
 
 d) os ministros e juízes togados do Tribunal Superior do Trabalho e dos Tribunais Regionais do Trabalho;
 
-e) [redação anterior não preservada na fonte]
+e) os desembargadores, os juízes dos Tribunais de Alçada e dos Tribunais de segunda instância da Justiça Militar dos Estados;
 
 II - após 2 (dois) anos de exercício:
 
@@ -146,11 +146,11 @@ b) os juízes-auditores e juízes-auditores substitutos da Justiça Militar da U
 
 c) os juízes do trabalho presidentes de Junta de Conciliação e Julgamento e os juízes do trabalho substitutos;
 
-d) [redação anterior não preservada na fonte]
+d) os juízes de direito e os juízes substitutos da Justiça dos Estados, do Distrito Federal e dos Territórios, bem assim os juízes-auditores da Justiça Militar dos Estados.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os juízes mencionados no inciso II deste artigo, mesmo que não hajam adquirido a vitaliciedade, não poderão perder o cargo senão por proposta do tribunal ou do órgão especial competente, adotada pelo voto de dois terços de seus membros efetivos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os juízes a que se refere o inciso II deste artigo, mesmo que não hajam adquirido a vitaliciedade, poderão praticar todos os atos reservados por lei aos juízes vitalícios.
 
 Art. 23. Os juízes e membros de tribunais e Juntas Eleitorais, no exercício de suas funções e no que lhes for aplicável, gozarão de plenas garantias e serão inamovíveis.
 
@@ -504,7 +504,7 @@ Art. 71. O magistrado licenciado não pode exercer qualquer das suas funções j
 
 § 1º Os períodos de licenças concedidos aos magistrados não terão limites inferiores aos reconhecidos por lei ao funcionalismo da mesma pessoa de direito público.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Salvo contra-indicação médica, o magistrado licenciado poderá proferir decisões em processos que, antes da licença, lhe hajam sido conclusos para julgamento ou tenham recebido o seu visto como relator ou revisor.
 
 # CAPÍTULO IV
 
@@ -518,7 +518,7 @@ II - falecimento de cônjuge, ascendente, descendente ou irmão.
 
 Art. 73. Conceder-se-á afastamento ao magistrado, sem prejuízo de seus vencimentos e vantagens:
 
-I - [redação anterior não preservada na fonte]
+I - para freqüência a cursos ou seminários de aperfeiçoamento e estudos, a critério do tribunal ou de seu órgão especial, pelo prazo máximo de 2 (dois) anos;
 
 II - para a prestação de serviços, exclusivamente à Justiça Eleitoral;
 
@@ -800,15 +800,15 @@ c) nas ações de acidentes do trabalho;
 
 d) nas ações de procedimento sumaríssimo, em razão da matéria;
 
-e) [redação anterior não preservada na fonte]
+e) nas execuções por título extrajudicial, exceto as relativas à matéria fiscal da competência dos Estados;
 
 IV - limitar-se a competência do Tribunal de Alçada, em matéria penal, a habeas corpus e recursos:
 
 a) nos crimes contra o patrimônio, seja qual for a natureza da pena cominada;
 
-b) [redação anterior não preservada na fonte]
+b) nas demais infrações a que não seja cominada pena de reclusão, isolada, cumulativa ou alternativamente, excetuados os crimes ou contravenções relativas a tóxicos ou entorpecentes, e a falência.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Nos Estados em que houver mais de um Tribunal de Alçada, caberá privativamente a um deles, pelo menos, exercer a competência prevista no inciso IV deste artigo.
 
 Art. 109. Nos casos de conexão ou continência entre ações de competência do Tribunal de Justiça e do Tribunal de Alçada, prorrogar-se-á a do primeiro, o mesmo ocorrendo quando, em matéria penal, houver desclassificação para crime de competência do último.
 
@@ -890,6 +890,8 @@ Parágrafo único. Nas sessões do tribunal pleno ou órgão que o substituir, o
 
 Art. 129. O magistrado, pelo exercício em órgão disciplinar ou de correição, nenhuma vantagem pecuniária perceberá, salvo transporte e diária para alimentação e pousada, quando se deslocar de sua sede.
 
+Art. 130. (Revogado)
+
 Art. 131. Ao magistrado que responder a processo disciplinar, findo este, dar-se-á certidão de suas peças, se o requerer.
 
 Art. 132. Aplicam-se à Justiça do Distrito Federal e dos Territórios, no que couber, as normas referentes à Justiça dos Estados.
@@ -898,7 +900,7 @@ Art. 133. O presidente do Supremo Tribunal Federal adotará as providências nec
 
 Art. 134. Concluídas as instalações que possam atender à nova composição do Tribunal Federal de Recursos, serão preenchidos 8 (oito) cargos de ministro, para completar o número de 27 (vinte e sete), nos termos do art. 4º, devendo o presidente do tribunal, no prazo de 30 (trinta) dias, tornar efetiva a reorganização determinada nesta Lei e promover a adaptação do Regimento Interno às regras nela estabelecidas.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. As disposições dos artigos 115 e 118 da Lei Complementar nº 35, de 14 de março de 1979, não se aplicarão ao Tribunal Federal de Recursos, enquanto não forem preenchidos os oito cargos de ministro, para completar o número de vinte e sete, nos termos previstos neste artigo.
 
 Art. 135. O mandato dos membros do Conselho Nacional da Magistratura eleitos no prazo do artigo anterior, com início na data de sua eleição, terminará juntamente com o do presidente e do vice-presidente do Supremo Tribunal Federal eleitos em substituição aos atuais.
 
@@ -910,9 +912,9 @@ Art. 138. Aos juízes togados, nomeados mediante concurso de provas e ainda suje
 
 Art. 139. Dentro de 6 (seis) meses, contados da vigência desta Lei, os Estados adaptarão sua organização judiciária aos preceitos nela estabelecidos e aos constantes da Constituição Federal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Nos Estados em que houver Tribunal de Alçada, os Tribunais de Justiça observarão, quanto à competência, o disposto no art. 108, III e IV.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os Tribunais de Justiça e os de Alçada conservarão, residualmente, sua competência, para o processo e julgamento dos feitos e recursos que houverem sido entregues, nas respectivas secretarias, até a data da entrada em vigor da lei estadual de adaptação prevista no art. 202 da Constituição, ainda que não tenham sido registrados ou autuados.
 
 Art. 140. Vencido o prazo do artigo anterior, ficarão extintos os cargos de juiz substituto de segunda instância, qualquer que seja a sua denominação, e seus ocupantes, em disponibilidade, com vencimentos integrais até serem aproveitados.
 
