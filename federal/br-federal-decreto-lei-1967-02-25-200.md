@@ -718,6 +718,8 @@ V - Forças Navais e Aeronavais (elementos próprios - navios e helicópteros - 
 
 \- Comando do Controle Naval do Tráfego Marítimo.
 
+Art. 58. (Revogado)
+
 Seção II
 
 Do Ministério do Exército
