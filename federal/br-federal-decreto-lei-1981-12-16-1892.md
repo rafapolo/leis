@@ -10,9 +10,9 @@ Art. 1º  Para efeito de imposto de renda, as pessoas jurídicas poderão exclu
 
 I - o imóvel conste registrado como ativo imobilizado de pessoa jurídica vendedora e a participação societária como investimento, pelo menos desde 31 de dezembro de 1978;
 
-II - [redação anterior não preservada na fonte]
+II - no caso de imóveis, a venda se efetive mediante instrumento público registrado no cartório competente até 30 de junho, 30 de setembro ou 31 de dezembro de 1983, conforme o disposto no § 7º deste artigo;
 
-III - [redação anterior não preservada na fonte]
+III - no caso de participações societárias permanentes, a cessão seja legalmente formalizada até as mesmas datas indicadas no item anterior;
 
 IV - o pagamento do preço seja feito integralmente em dinheiro, no prazo máximo de três anos contados da data da celebração do contrato.
 
@@ -20,7 +20,7 @@ IV - o pagamento do preço seja feito integralmente em dinheiro, no prazo máxim
 
 § 2º  Nas vendas ou cessões efetuadas para recebimento do preço após o término do exercício social, a exclusão de que trata este artigo fica condicionada à observância do disposto no artigo 6º deste Decreto-Lei.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º  O valor do ganho de capital excluído do lucro líquido, nos termos deste artigo, constituirá reserva específica, que somente poderá ser utilizada para incorporação ao capital ou absorção de prejuízos.
 
 § 4º  O aumento do capital social com utilização da reserva constituída na forma do parágrafo anterior não será considerado reinvestimento para os efeitos da Lei nº 4.131, de 3 de setembro de 1962, alterada pela Lei nº 4.390, de 29 de agosto de 1964.
 
@@ -58,7 +58,7 @@ Art. 3º  Perderá o direito à exclusão de que trata o artigo 1º o contribui
 
 Parágrafo único. A restrição de que trata este artigo aplica-se, inclusive, nos casos de fusão, incorporação ou cisão de empresas.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º  Observado o disposto no § 6º do artigo 1º, a exclusão de que trata este Decreto-Lei aplica-se, também, aos resultados decorrentes de desapropriação de imóveis efetuadas até 31 de dezembro de 1983.
 
 Art. 5º  A infringência de qualquer das disposições deste Decreto-Lei implicará perda do direito à exclusão e conseqüente cobrança do respectivo imposto, corrigido monetariamente, calculado como devido no exercício ou exercícios financeiros em que tiver sido efetuada a exclusão do lucro, acrescido de juros de mora e multa de lançamento de ofício, na forma da legislação em vigor.
 
