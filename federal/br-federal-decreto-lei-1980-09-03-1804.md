@@ -40,6 +40,8 @@ US$ 20,00
 
 I - não se aplicam os limites previstos nos §§ 2º-A e § 2º-B aos medicamentos classificados pela Anvisa como sem similar nacional; e
 
+§ 3º (Revogado)
+
 § 4º Poderão ser estabelecidos requisitos e condições para aplicação do disposto neste artigo.
 
 Art. 1º-A. O exercício da competência prevista no § 2º-B do art. 1º observará os princípios da isonomia concorrencial entre bens importados por remessa internacional e bens produzidos, comercializados ou importados pelas vias ordinárias, da livre concorrência, da valorização do trabalho e da proteção do emprego e da renda nacionais, do desenvolvimento e da competitividade da indústria e do comércio varejista brasileiros e da transparência e motivação dos atos regulatórios, assim como a garantia de preços acessíveis ao consumidor, nos termos dos arts. 1º, inciso IV, 3º, 170 e 219 da Constituição Federal.
