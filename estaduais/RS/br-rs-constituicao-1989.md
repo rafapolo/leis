@@ -5190,15 +5190,14 @@ concessão dos recursos e de fiscalização, pela comunidade, das entidades
 mencionadas no “caput” a fim de verificar o cumprimento dos requisitos dos
 incisos I e II.
 
-§ 3.º O Estado aplicará meio por cento da receita
 líquida de impostos próprios na manutenção e desenvolvimento do ensino superior
 comunitário, cabendo a lei complementar regular a alocação e fiscalização desse
 recurso.
 
-§ 3.º O Estado aplicará 0,5% (meio por cento) da
 receita líquida de impostos próprios na manutenção e desenvolvimento do ensino
 superior comunitário, através de crédito educativo e de bolsa de estudos,
 integral ou parcial, cabendo à lei complementar regular a alocação e
+fiscalização desse recurso.
 
 § 3.º O Estado aplicará 0,5% (meio por cento) da
 receita líquida de impostos próprios na manutenção e desenvolvimento do ensino
@@ -5216,7 +5215,6 @@ do ensino público.
 transferida pelo Estado aos Municípios não é considerada receita do Estado para
 efeito do cálculo previsto neste artigo.
 
-§ 2.º Não menos de dez por cento dos recursos
 destinados ao ensino previstos neste artigo serão aplicados na manutenção e
 conservação das escolas públicas estaduais, através de transferências
 trimestrais de verbas às unidades escolares, de forma a criar condições que
