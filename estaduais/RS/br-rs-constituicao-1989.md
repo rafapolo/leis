@@ -524,6 +524,7 @@ extinção da Companhia Estadual de Energia Elétrica – CEEE, Companhia
 Rio-grandense de Mineração – CRM, Companhia de Gás do Estado do Rio Grande do
 Sul – SULGÁS e Companhia Estadual de Silos e Armazéns – CESA, somente poderão
 ser realizadas após manifestação favorável da população expressa em consulta
+plebiscitária.
 
 acionário, cisão, incorporação, fusão ou extinção da Companhia Estadual de
 Energia Elétrica – CEEE –, Companhia Rio-grandense de Mineração – CRM – e da
