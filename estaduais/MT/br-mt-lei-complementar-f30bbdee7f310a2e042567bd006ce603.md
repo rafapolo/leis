@@ -1128,7 +1128,7 @@ VI - _Vetado_.
 
 **Art. 133**. Cabe pedido de reconsideração à autoridade que houver expedido o ato ou proferido a primeira decisão, não podendo ser renovado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O requerimento e o pedido da reconsideração de que tratam os artigos anteriores deverão ser despachados no prazo de 05 (cinco) dias e decididos dentro de 30 (trinta) dias, contados a partir do recebimento dos autos pela autoridade julgadora, após a apreciação pela Procuradoria-Geral do Estado, consoante estabelece o art. 14, II, da Lei Complementar nº 111, de 1º de julho de 2002. **__**
 
 **Redação original,** efeitos até 30/06/2003.
 
@@ -1928,7 +1928,7 @@ Parágrafo único Quando o relatório da comissão contrariar as provas dos auto
 
 **Art. 196**. Verificada a existência de vício insanável, a autoridade julgadora declarará a nulidade total ou parcial do processo e ordenará a constituição de outra comissão, para a instauração de novo processo.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O julgamento fora do prazo legal não implica nulidade do processo. **__**
 
 **Redação original.** Efeitos até 30/06/2003.
 
