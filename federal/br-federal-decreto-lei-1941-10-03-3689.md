@@ -242,6 +242,8 @@ Art. 24. Nos crimes de ação pública, esta será promovida por denúncia do Mi
 
 § 1º No caso de morte do ofendido ou quando declarado ausente por decisão judicial, o direito de representação passará ao cônjuge, ascendente, descendente ou irmão. [(Parágrafo único transformado em § 1º pela Lei nº 8.699, de 27/8/1993)](http://www2.camara.leg.br/legin/fed/lei/1993/lei-8699-27-agosto-1993-363200-norma-pl.html)
 
+§ 2º Seja qual for o crime, quando praticado em detrimento do patrimônio ou interesse da União, Estado e Município, a ação penal será pública.
+
 Art. 25. A representação será irretratável, depois de oferecida a denúncia.
 
 Art. 26. A ação penal, nas contravenções, será iniciada com o auto de prisão em flagrante ou por meio de portaria expedida pela autoridade judiciária ou policial.
