@@ -952,6 +952,8 @@
 
 **Art. 73.** O mandato do Governador é de quatro anos, vedada a reeleição para o período subsequente, e terá início em primeiro de janeiro do ano seguinte ao de sua eleição.
 
+**Art. 73.** O mandato do Governador é de quatro anos, no curso do mandato poderá ser reeleito para um único período subseqüente e terá início em 1º de janeiro do ano seguinte ao de sua eleição.
+
 **Art. 74.** O Governador e o Vice-Governador do Estado não poderão ausentar-se do País, por qualquer tempo, e do Estado, quando a ausência exceder a quinze dias, sem licença da Assembleia Legislativa.
 
 **Art. 75.** Perderá o mandato o Governador do Estado que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público.
