@@ -6,6 +6,8 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 55, it
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º Fica o Ministro de Estado da Fazenda autorizado a dilatar o período de apuração referido no artigo anterior.
 
 Art. 3º Este Decreto-Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
