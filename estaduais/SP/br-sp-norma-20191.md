@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 657, DE 01 DE JULHO DE 1991
 
-### _Atribui ao Procurador Geral de Justiça a titularidade da ação civil para a decretação da perda de cargo de membro vitalício do Ministério Público, define infrações disciplinares, respectivas sanções e dá outras providências._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Atribui ao Procurador Geral de Justiça a titularidade da ação civil para a decretação da perda de cargo de membro vitalício do Ministério Público, define infrações disciplinares, respectivas sanções e dá outras providências._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

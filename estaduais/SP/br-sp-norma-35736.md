@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 304, DE 28 DE DEZEMBRO DE 1982
 
-### _Lei Orgânica do Ministério Público_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Lei Orgânica do Ministério Público_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -17,10 +17,6 @@ Da Organização
 CAPÍTULO I
 
 Dos Órgãos do Ministério Público
-
-Artigo 1º - O Ministério Público, instituição permanente e essencial a função jurisdicional do Estado, e responsável, perante o Judiciário, pela defesa da ordem jurídica e dos interesses indisponíveis da sociedade, bem como pela fiel observância da Constituição e das leis, e será organizado de acordo com as normas gerais desta lei complementar.
-
-Artigo 2º - O Ministério Público será integrado pelos seguintes órgãos:
 
 **I -** de administração superior:
 
@@ -62,10 +58,6 @@ SEÇÃO I
 
 Da Procuradoria Geral de Justiça
 
-Artigo 6º - A Procuradoria Geral de Justiça, órgão executivo da administração superior do Ministério Público, tem por Chefe o Procurador Geral de Justiça, nomeado pelo Governador do Estado, com prerrogativas e representação de Secretário de Estado, para um mandato de 2 (dois) anos, dentre uma lista tríplice integrada por Procuradores de Justiça.
-
-**§ 1º -** A lista tríplice será elaborada, mediante votação secreta, na segunda quinzena de março dos anos impares, pelo Colégio de Procuradores.
-
 **§ 2º -** Organizada a lista de que trata o presente artigo e seus parágrafos, será ela remetida, no mesmo dia, ao Governador do Estado.
 
 **§ 3º -** O Procurador Geral de Justiça poderá ser reconduzido apenas por mais um biênio, observado o processo estabelecido neste artigo.
@@ -91,10 +83,6 @@ Artigo 6º - A Procuradoria Geral de Justiça, órgão executivo da administraç
 #### SEÇÃO II
 
 Do Colégio de Procuradores
-
-Artigo 9º - O Colégio de Procuradores, órgão opinativo e deliberativo da administração superior do Ministério Público, e integrado por Procuradores de Justiça e presidido pelo Procurador Geral de Justiça.
-
-**§ 1º -** O Colégio de Procuradores opinará sobre matéria de estrito interesse institucional, recomendando providências ao seu Presidente pela maioria simples de seus membros, presente a maioria absoluta à reunião, cabendo ao Presidente também o voto de desempate.
 
 **§ 2º -** As deliberações do Colégio de Procuradores ficam restritas à matéria disciplinar recursal, à votação de lista tríplice para a escolha do Procurador Geral de Justiça e do Corregedor Geral do Ministério Público, à votação dos membros que, na forma desta lei, integram o Conselho Superior do Ministério Público e à votação da proposta de destituição do mandato do Procurador Geral de Justiça, em caso de abuso de poder.
 
@@ -125,10 +113,6 @@ Artigo 9º - O Colégio de Procuradores, órgão opinativo e deliberativo da adm
 #### SEÇÃO III
 
 Do Conselho Superior do Ministério Público
-
-Artigo 12 - O Conselho Superior do Ministério Público, órgão incumbido de fiscalizar e superintender a atuação do Ministério Público, bem como de velar pelos seus princípios institucionais, é integrado pelo Procurador Geral de Justiça, seu Presidente, pelo Corregedor Geral do Ministério Público e por mais 9 (nove) Procuradores de Justiça, eleitos, anualmente, em escrutínio secreto, sendo 3 (três), pelo Colégio de Procuradores dentre os seus integrantes, e 6 (seis), pelos demais membros da Instituição.
-
-Parágrafo único - As deliberações do Conselho Superior serão tomadas por maioria simples de votos, presente a maioria absoluta de seus membros, cabendo ao Presidente também o voto de desempate.
 
 **Artigo 13 -** A eleição dos membros do Conselho Superior será realizada na sede da Procuradoria Geral de Justiça no período de 1º a 15 de dezembro de cada ano, de acordo com instruções baixadas pelo Procurador Geral de Justiça, observadas as seguintes normas:
 
@@ -174,10 +158,6 @@ Parágrafo único - As deliberações do Conselho Superior serão tomadas por ma
 
 Da Corregedoria Geral do Ministério Público
 
-Artigo 18 - A Corregedoria Geral do Ministério Público é o órgão fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público.
-
-Artigo 19 - O Corregedor Geral do Ministério Público, designado pelo Procurador Geral de Justiça para um mandato de 2 (dois) anos, vedada a recondução, será escolhido dentre uma lista tríplice, integrada por Procuradores de Justiça e elaborada, mediante votação secreta, pelo Colégio de Procuradores, na primeira quinzena de Janeiro dos anos ímpares.
-
 **§ 1º -** Serão suplentes de Corregedor Geral os remanescentes da lista tríplice, observados a ordem da votação que obtiveram e, subsidiariamente, os critérios gerais de desempate.
 
 **§ 2º -** O Corregedor Geral tomará posse perante o Colégio de Procuradores.
@@ -198,13 +178,9 @@ SEÇÃO I
 
 Dos Procuradores de Justiça
 
-Artigo 22 - São órgãos do Ministério Público, na segunda instância, o Procurador Geral de Justiça e os Procuradores de Justiça.
-
 #### SEÇÃO II
 
 Dos Promotores de Justiça
-
-Artigo 23 - São órgãos do Ministério Público, na primeira instância, os Promotores de Justiça.
 
 #### CAPÍTULO IV
 
@@ -213,10 +189,6 @@ Dos Órgãos - Auxiliares do Ministério Público
 SEÇÃO I
 
 Dos Estagiários do Ministério Público
-
-Artigo 24 - Os Estagiários do Ministério Público, auxiliares dos Promotores de Justiça, serão designados pelo Procurador Geral de Justiça, segundo as necessidades do serviço e de comum acordo com o membro do Ministério Público junto ao qual devem servir, dentre alunos dos 2 (dois) últimos anos do curso de bacharelado de direito, de escolas oficiais ou reconhecidas, com idade não superior a 40 (quarenta) anos.
-
-**§ 1º -** Os Estagiários poderão ser dispensados a qualquer tempo, a pedido ou a juízo do Procurador Geral de Justiça, e o serão, obrigatoriamente, quando concluído o curso.
 
 **§ 2º -** A função de Estagiário será gratuita, sendo vedado o exercício de advocacia, sob pena de dispensa.
 
@@ -248,21 +220,9 @@ Artigo 24 - Os Estagiários do Ministério Público, auxiliares dos Promotores d
 
 **§ 3º -** É permitido ao Estagiário afastar-se do serviço, nos dias de seus exames, mediante previa via comunicação ao membro do Ministério Público junto ao qual servir.
 
-Artigo 24 - Revogado.
-
-Artigo 25 - Revogado.
-
-Artigo 26 - Revogado.
-
-_\- Artigos 24 a 26 revogados pela [Lei Complementar nº 686, de 01/10/1992](http://www.al.sp.gov.br/norma?id=17228)._
-
 #### SEÇÃO II
 
 Dos Adjuntos de Curador de Casamento
-
-Artigo 27 - Os Adjuntos de Curador de Casamento, auxiliares dos Curadores de Casamento nos distritos fora da sede do Juízo, serão designados, dentre cidadãos residentes no próprio distrito, pelo Promotor de Justiça competente, mediante autorização do Procurador Geral de Justiça.
-
-Artigo 28 - O Adjunto de Curador de Casamento deverá:
 
 **I -** ser brasileiro;
 
@@ -278,15 +238,9 @@ Artigo 28 - O Adjunto de Curador de Casamento deverá:
 
 Dos Órgãos de Apoio Administrativo
 
-Artigo 29 - Os serviços administrativos do Ministério Público serão organizados por decreto, e o quadro próprio, com cargos que atendam às suas peculiaridades será fixado por lei.
-
 #### SEÇÃO IV
 
 Da Comissão de Concurso
-
-Artigo 30 - A Comissão de Concurso, órgão auxiliar do Ministério Público, incumbida da seleção de candidatos ao ingresso na carreira, é presidida pelo Procurador Geral de Justiça e composta de 4 (quatro) Procuradores de Justiça, indicados pelo Conselho Superior do Ministério Público, e de 1 (um) representante do Conselho Seccional da Ordem dos Advogados do Brasil.
-
-**§ 1º -** O Conselho Superior do Ministério Público, após eleger os membros da Comissão de Concurso, escolherá 3 (três) substitutos.
 
 **§ 2º -** O Procurador Geral de Justiça cientificará o Conselho Seccional da Ordem dos Advogados de São Paulo dos nomes dos eleitos, solicitando a indicação, no prazo de 15 (quinze) dias, de seu representante.
 
@@ -301,10 +255,6 @@ Das Atribuições
 CAPÍTULO I
 
 Do Procurador Geral de Justiça
-
-Artigo 32 - São atribuições do Procurador Geral de Justiça:
-
-**I -** Administrativas:
 
 **1\.** despachar o expediente do Ministério Público, em audiência, com o Governador do Estado;
 
@@ -452,10 +402,6 @@ Artigo 32 - São atribuições do Procurador Geral de Justiça:
 
 Do Colégio de Procuradores de Justiça
 
-Artigo 33 - São atribuições do Colégio de Procuradores:
-
-**I -** sugerir, mediante proposta do Procurador Geral de Justiça, ou pela maioria absoluta de seus membros, medidas a propósito da matéria ou questão de estrito interesse do Ministério Público;
-
 **II -** sugerir, por maioria simples, presente a maioria absoluta à reunião ordinária do Colégio, ao Procurador Geral de Justiça ou ao Corregedor Geral, providências ou medidas, relativas ao aperfeiçoamento e aos interesses da Instituição, bem como promover, com maior eficácia, a defesa de indisponíveis interesses sociais;
 
 **III -** elaborar lista tríplice para a nomeação de Procurador Geral de Justiça, bem como elaborar lista tríplice para a designação de Corregedor Geral do Ministério Público;
@@ -498,10 +444,6 @@ Artigo 33 - São atribuições do Colégio de Procuradores:
 
 Do Conselho Superior do Ministério Público
 
-Artigo 34 - São atribuições do Conselho Superior do Ministério Público:
-
-**I -** indicar, em lista tríplice, os candidatos à promoção ou remoção por merecimento;
-
 **II -** indicar Promotores de Justiça para substituição por convocação e opinar sobre desconvocação de Promotores de Justiça;
 
 **III -** indicar os representantes do Ministério Público que integrarão comissão de concurso;
@@ -539,10 +481,6 @@ Artigo 34 - São atribuições do Conselho Superior do Ministério Público:
 #### CAPÍTULO IV
 
 Do Corregedor Geral do Ministério Público
-
-Artigo 35 - São atribuições do Corregedor Geral do Ministério Público:
-
-**I -** integrar o Conselho Superior do Ministério Público;
 
 **II -** realizar processo administrativo sumário;
 
@@ -582,10 +520,6 @@ Artigo 35 - São atribuições do Corregedor Geral do Ministério Público:
 
 Dos Procuradores de Justiça
 
-Artigo 36 - São atribuições do Procurador de Justiça:
-
-**I -** oficiar, perante os Tribunais de Justiça, de Justiça Militar e de Alçada, emitindo parecer nos processos que lhe forem distribuídos;
-
 **II -** exercer, junto aos Tribunais de Justiça, de Justiça Militar e de Alçada, as funções que lhe forem delegadas pelo Procurador Geral de Justiça;
 
 **III -** exercer inspeção permanente no serviço dos Promotores de Justiça, enviando de modo regular, à Corregedoria Geral do Ministério Público, as observações cabíveis;
@@ -613,10 +547,6 @@ Dos Promotores de Justiça
 SEÇÃO I
 
 Disposições Gerais
-
-Artigo 39 - São atribuições dos Promotores de Justiça:
-
-**I -** representar a União nas comarcas do interior, na forma e nos casos definidos na legislação federal;
 
 **II -** oficiar, junto à Justiça Federal de primeira instância, nas comarcas do interior, ou perante a Justiça Eleitoral, mediante designação do Procurador Geral;
 
@@ -668,17 +598,11 @@ Artigo 39 - São atribuições dos Promotores de Justiça:
 
 **X -** desempenhar outras atribuições prevista em lei.
 
-_\- Vide artigo 10, inciso I, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 41 -** São atribuições do Promotor de Justiça Curador Judicial de Ausentes e Incapazes:
 
 **I -** promover a ação civil pública, nos termos da lei;
 
 **II -** funcionar como curador especial do réu revel, citado por edital ou com hora certa, e que não tenha ciência da ação que lhe está sendo proposta, bem como em favor do réu preso;
-
-**II -** Revogado.
-
-_\- Inciso II revogado pela [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
 
 **III -** homologar acordos extrajudiciais, quando houver interesse de incapazes;
 
@@ -692,8 +616,6 @@ _\- Inciso II revogado pela [Lei Complementar nº 667, de 26/11/1991](http://www
 
 **VIII -** desempenhar outras atribuições de natureza civil previstas em lei.
 
-_\- Vide artigo 10, inciso II, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 42 -** Compete ao Promotor de Justiça Curador Fiscal de Massas Falidas exercer as funções do Ministério Público:
 
 **I -** na falência, concordata e seus incidentes;
@@ -702,8 +624,6 @@ _\- Vide artigo 10, inciso II, da [Lei Complementar nº 667, de 26/11/1991](http
 
 **III -** nos processos de insolvência e seus incidentes.
 
-_\- Vide artigo 10, inciso III, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 43 -** Compete ao Promotor de Justiça Curador de Acidentes do Trabalho:
 
 **I -** oficiar em todas as ações acidentárias, fiscalizando a aplicação da lei e os interesses do acidentado;
@@ -711,8 +631,6 @@ _\- Vide artigo 10, inciso III, da [Lei Complementar nº 667, de 26/11/1991](htt
 **II -** propor a ação competente, quando o acidentado não tiver advogado constituído; e
 
 **III -** nas ações propostas diretamente pelo acidentado, patrocinar seus interesses, até o final.
-
-_\- Vide artigo 10, inciso IV, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
 
 **Artigo 44 -** Compete ao Promotor de Justiça Curador de Família e Sucessões:
 
@@ -756,8 +674,6 @@ _\- Vide artigo 10, inciso IV, da [Lei Complementar nº 667, de 26/11/1991](http
 
 **XX -** intervir em todos os procedimentos de jurisdição voluntária que tramitem nas varas perante as quais oficie.
 
-_\- Vide artigo 10, inciso V, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 45 -** Compete ao Promotor de Justiça Curador de Resíduos:
 
 **I -** oficiar em todos os feitos relativos a testamentos e resíduos;
@@ -773,8 +689,6 @@ _\- Vide artigo 10, inciso V, da [Lei Complementar nº 667, de 26/11/1991](http:
 **VI -** requerer a execução de sentença contra os testamenteiros; e
 
 **VII -** reclamar contra a nomeação do testamenteiros, feita pelo Juiz.
-
-_\- Vide artigo 10, inciso V, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
 
 **Artigo 46 -** Compete ao Promotor de Justiça Curador de Fundações:
 
@@ -801,10 +715,6 @@ _\- Vide artigo 10, inciso V, da [Lei Complementar nº 667, de 26/11/1991](http:
 **XI -** requisitar informações e cópias autenticadas das atas, convenientes à fiscalização das fundações.
 
 **Parágrafo único -** Vetado.
-
-Parágrafo único - A competência especificada neste artigo é extensiva, no que couber, às fundações de direito público instituídas pelo Estado. (NR)
-
-__\- Vide artigo 10, inciso II, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219).__
 
 **Artigo 47 -** Compete ao Promotor de Justiça Curador de Menores:
 
@@ -834,8 +744,6 @@ __\- Vide artigo 10, inciso II, da [Lei Complementar nº 667, de 26/11/1991](htt
 
 **XIII -** requisitar a colaboração de autoridades policiais e dos serviços médicos, hospitalares, educacionais e de assistência social do Estado, para o desempenho de suas atribuições.
 
-_\- Vide artigo 10, inciso VI, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 48 -** Compete ao Promotor de Justiça Curador de Casamentos:
 
 **I -** oficiar nas habilitações de casamento e seus incidentes;
@@ -855,8 +763,6 @@ _\- Vide artigo 10, inciso VI, da [Lei Complementar nº 667, de 26/11/1991](http
 **VIII -** fiscalizar e orientar os serviços dos Adjuntos de Curador de Casamento; e
 
 **IX -** examinar os livros de assentos de casamento e respectivos autos, dos Cartórios de Registro Civil e, sempre que houver conveniência ou lhe for determinado, inspecionar os serviços específicos dos referidos Cartórios.
-
-_\- Vide artigo 10, inciso VII, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
 
 **Artigo 49 -** Compete ao Promotor de Justiça Curador de Registros Públicos:
 
@@ -882,8 +788,6 @@ _\- Vide artigo 10, inciso VII, da [Lei Complementar nº 667, de 26/11/1991](htt
 
 **II -** exercer outras atribuições, que lhe couberem, em conformidade com a legislação pertinente aos registros públicos.
 
-_\- Vide artigo 10, inciso VII, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **Artigo 50 -** Quando for incompatível o exercício simultâneo ou sucessivo de duas ou mais Curadorias ou de atribuições cumuladas, o Promotor de Justiça ficará com aquela em que primeiro tiver funcionado, atuando nas outras os seus substitutos legais.
 
 **Artigo 51 -** Compete ao Promotor de Justiça Substituto:
@@ -895,10 +799,6 @@ _\- Vide artigo 10, inciso VII, da [Lei Complementar nº 667, de 26/11/1991](htt
 #### CAPÍTULO VII
 
 Dos Auxiliares do Ministério Público
-
-Artigo 52 - Compete ao Estagiário do Ministério Público:
-
-**I -** auxiliar o Promotor de Justiça,junto ao qual servir, acompanhando-o em todos os atos e termos judiciais;
 
 **II -** auxiliar o Promotor de Justiça no exame de autos e papéis,realização de pesquisas, organização de notas e fichários e controle do recebimento e devolução de autos, dando-lhe ciência das irregularidades que observar; e
 
@@ -934,10 +834,6 @@ CAPÍTULO I
 
 Do concurso de Ingresso
 
-Artigo 56 - A carreira do Ministério Público inicia-se no cargo de Promotor de Justiça Substituto, provido mediante concurso público de provas de títulos, cuja já realização far-se-á, a juízo exclusivo do Procurador Geral de Justiça, em época por ele designada.
-
-**§ 1º -** Será, no entanto, obrigatória a abertura do concurso, quando o número de vagas atingir a 1/5 (um quinto) dos cargos existentes de Promotor de Justiça Substituto.
-
 **§ 2º -** São requisitos para o ingresso na carreira:
 
 **I -** ser brasileiro;
@@ -972,10 +868,6 @@ Artigo 56 - A carreira do Ministério Público inicia-se no cargo de Promotor de
 
 Da Posse do Compromisso e do Exercício e suas Interrupções
 
-Artigo 60 - O Promotor de Justiça Substituto deverá tomar posse dentro de 30 (trinta) dias, a contar da publicação do decreto de nomeação no "Diário Oficial", podendo o prazo ser prorrogado por igual tempo, ha- motivo de força maior, a critério do Procurador Geral Justiça.
-
-**§ 1º -** A posse será dada pelo Procurador Geral de Justiça, em sessão solene do Colégio de Procuradores, mediante a assinatura de termo de compromisso de desempenhar com retidão as funções do cargo e de cumprir a Constituição e das leis.
-
 **§ 2º -** É condição indispensável, para a posse, ter o nomeado aptidão física e psíquica, comprovada por laudo do Departamento Médico do Serviço Civil do Estado, realizado por requisição do Ministério Público.
 
 **§ 3º -** No ato da posse, o candidato nomeado deverá apresentar declaração de seus bens.
@@ -1002,10 +894,6 @@ Artigo 60 - O Promotor de Justiça Substituto deverá tomar posse dentro de 30 (
 
 Da Confirmação na Carreira
 
-Artigo 63 - Nos dois primeiros anos de exercício no cargo, o membro do Ministério Público terá seu trabalho e sua conduta examinados pelos órgãos de Administração Superior do Ministério Público, a fim de que venha a ser, ao término desse período, confirmado ou não na carreira.
-
-Parágrafo único - Para esse exame, o Corregedor Geral do Ministério Público determinará, através de ato, aos Promotores de Justiça em estágio a remessa de cópias de trabalhos jurídicos apresentados e de relatórios e outras peças que possam influir na avaliação do desempenho funcional.
-
 **Artigo 64 -** O Corregedor Geral do Ministério Público, 6 (seis) meses antes de decorrido o biênio, remeterá ao Conselho Superior do Ministério Público relatório circunstanciado sobre a atuação pessoal e funcional dos Promotores em estágio, concluindo, fundamentadamente, pela sua confirmação ou não.
 
 **§ 1º -** Se a conclusão do relatório for desfavorável à confirmação, o Conselho Superior do Ministério Público ouvirá, no prazo de 10 (dez) dias, o Promotor interessado, que poderá apresentar defesa e requerer provas.
@@ -1029,10 +917,6 @@ Das Promoções e Remoções
 SEÇÃO I
 
 Disposições Preliminares
-
-Artigo 66 - O provimento dos cargos vagos no Ministério Público, que não se deva fazer por concurso curso de ingresso nem por reingresso, far-se-á por concurso de promoção e remoção.
-
-**§ 1º -** A promoção far-se-á, alternadamente, por antiguidade e merecimento. A promoção, por antiguidade, poderá ser obstada pelo Conselho Superior do Ministério Público, que dará ciência ao Colégio de Procuradores que, por sua vez, apreciará o veto, por 2/3 (dois terços) de seus integrantes.
 
 **§ 2º -** A remoção far-se-á, alternadamente, por antiguidade e merecimento, sempre para cargo de igual entrância.
 
@@ -1072,8 +956,6 @@ Artigo 66 - O provimento dos cargos vagos no Ministério Público, que não se d
 
 **Parágrafo único -** Na indicação, qualquer que seja o critério, observar-se-ão as restrições previstas no parágrafo único.
 
-Artigo 71 - As atas das reuniões do Conselho Superior do Ministério Público, serão afixadas em local visível, e publicadas, resumidamente, no Diário Oficial, nelas devendo constar os votos de cada Conselheiro.
-
 **Artigo 72 -** O membro do Ministério Público indicado pela quarta vez consecutiva, em lista de merecimento, para promoção ou remoção, será obrigatoriamente, promovido ou removido.
 
 **§ 1º -** A consecutividade só se considerará interrompida se o candidato der causa, direta ou indiretamente, à sua não indicação.
@@ -1101,10 +983,6 @@ Artigo 71 - As atas das reuniões do Conselho Superior do Ministério Público, 
 #### SEÇÃO II
 
 Da Antiguidade e do Merecimento
-
-Artigo 75 - A antiguidade, para o efeito de promoção, será determinada pelo tempo de efetivo exercício na entrância ou, em se tratando de Promotor de Justiça Substituto, no cargo.
-
-**§ 1º -** O desempate entre Promotores de Justiça Substitutos com o mesmo tempo de exercício far-se-á segundo a classificação obtida no concurso de ingresso.
 
 **§ 2º -** Ocorrendo empate na classificão por antiguidade, terá preferência sucessivamente:
 
@@ -1138,10 +1016,6 @@ Artigo 75 - A antiguidade, para o efeito de promoção, será determinada pelo t
 
 Da opção
 
-Artigo 77 - A elevação a entrância da comarca não acarreta a promoção do respectivo Promotor de Justiça, ficando-lhe assegurado o direito de perceber a diferença de vencimentos.
-
-**§ 1º -** Quando promovido, o Promotor de Justiça de comarca, cuja entrância tiver sido elevada, poderá requerer, no prazo de 10 (dez) dias, que sua promoção se efetive na comarca onde se encontre, ouvido o Conselho Superior do Ministério Público.
-
 **§ 2º -** A opção será motivadamente indeferida, se contrária aos interesses do serviço.
 
 **Artigo 78 -** Deferida a opção, o Governador expedirá o competente decreto e tornará sem efeito o anterior, contando-se da publicação deste a antigüidade na entrância, seguindo-se novo concurso.
@@ -1149,10 +1023,6 @@ Artigo 77 - A elevação a entrância da comarca não acarreta a promoção do r
 #### CAPÍTULO V
 
 Do Reingresso
-
-Artigo 79 - O reingresso dar-se-á somente por reintegração, reversão, aproveitamento ou readmissão decorrente de revisão administrativa.
-
-Artigo 80 - A reintegração importa no retorno do membro do Ministério Público ao cargo que ocupava anteriormente, restabelecidos os direitos e vantagens atingidos pelo ato demissório, observadas as sequintes normas:
 
 **I -** se o cargo estiver extinto, o reintegrando será posto em disponibilidade;
 
@@ -1172,14 +1042,6 @@ Artigo 80 - A reintegração importa no retorno do membro do Ministério Públic
 
 Da Exoneração, Demissão e Aposentadoria
 
-Artigo 83 - A exoneração será concedida ao membro do Ministério Público, desde que não esteja sujeito a processo administrativo ou judicial e observe, no pedido, o disposto nos itens 1 e 2, do parágrafo único, do artigo 68.
-
-Artigo 84 - A Demissão do membro do Ministério Público, após 2 (dois) anos de exercício, só ocorrerá se decretada a perda do cargo por sentença judicial ou processo administrativo, assegurada ampla defesa.
-
-Artigo 84 - Revogado.
-
-_\- Artigo 84 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
 **Artigo 85 -** A aposentadoria de membro do Ministério Público será concedida:
 
 **I -** compulsoriamente, aos 70 (setenta) anos de idade, com vencimentos integrais, se contar, no mínimo, 30 (trinta) anos de serviço público, e proporcionais, se tiver menos tempo;
@@ -1192,10 +1054,6 @@ _\- Artigo 84 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www
 
 **§ 2º -** Computar-se-á como tempo de serviço, para efeito de aposentadoria e disponibilidade, o de efetivo exercício de advocacia, devidamente comprovado, até o máximo de 5 (cinco) anos, sem prejuízo da aplicação da legislação estadual atinente à contagem recíproca de tempo de serviço.
 
-**§ 2º -** Computar-se-á como tempo de serviço, para todos os efeitos, o de efetivo exercício de advocacia, devidamente comprovado por inscrição nos quadros da Ordem dos Advogados do Brasil, até o máximo de 5 (cinco) anos, sem prejuízo da legislação estadual atinente à contagem reciproca de tempo de serviço. (NR)
-
-_\- § 2º com redação dada pela [Lei Complementar nº 308, de 07/02/1983](http://www.al.sp.gov.br/norma?id=35832)._
-
 **§ 3º -** O membro do Ministério Público aposentado não perderá os seus direitos e prerrogativas, salvo os incompatíveis com a sua condição de inativo.
 
 **Artigo 86 -** A pensão por morte, devida aos dependentes de membros do Ministério Público, será reajustada sempre e na mesma proporção que forem alterados os vencimentos dos membros do Ministério Público em atividade.
@@ -1203,10 +1061,6 @@ _\- § 2º com redação dada pela [Lei Complementar nº 308, de 07/02/1983](htt
 #### TÍTULO II
 
 Das Substituições
-
-Artigo 87 - Os Promotores de Justiça são substituídos:
-
-**I -** uns pelos outros, automaticamente, conforme tabela anual organizada pela Procuradoria Geral de Justiça;
 
 **II -** por Promotor de Justiça Substituto, designado pelo Procurador Geral de Justiça;
 
@@ -1256,10 +1110,6 @@ CAPÍTULO I
 
 Dos Deveres, Proibições e Impedimentos
 
-Artigo 93 - São deveres específicos dos membros do Ministério Público:
-
-**I -** zelar pelo prestígio da Justiça, pela dignidade de suas funções, pelo respeito aos Magistrados, Advogados e membros da Instituição;
-
 **II -** obedecer rigorosamente,nos atos em que oficiar, a formalidade exigida dos Juízes na sentença, sendo obrigatório fazer relatório, dar os fundamentos em que analisará as questões de fato e de direito, e lançar, identificadamente, o seu parecer ou requerimento;
 
 **III -** obedecer rigorosamente aos prazos processuais;
@@ -1302,12 +1152,6 @@ Artigo 93 - São deveres específicos dos membros do Ministério Público:
 
 **VI -** outros crimes contra a Administração e a fé públicas.
 
-Artigo 94 - Revogado.
-
-_\- Artigo 94 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
-Artigo 95 - Aos membros do Ministério Público é vedado:
-
 **I -** exercer o comércio ou participar de sociedade comercial, exceto como quotista ou acionista;
 
 **II -** exercer a advocacia.
@@ -1328,10 +1172,6 @@ SEÇÃO I
 
 Dos Vencimentos
 
-Artigo 98 - Os vencimentos dos membros do Ministério Público serão fixados com diferença não excedente de 20% (vinte por cento) de uma para outra entrancia, atribuindo-se aos de entrância mais elevada nao menos de 2/3 (dois terços) dos vencimentos do Procurador Geral de Justiça, assegurados a este; vencimentos não inferiores aos que percebam os Secretários de Estado, a qualquer título.
-
-**§ 1º -** Os vencimentos dos membros do Ministério Público são irredutíveis, salvo os impostos gerais, inclusive o de renda e os extraordinários lançados por motivo de guerra externa.
-
 **§ 2º -** Qualquer que seja o sistema remuneratório a verba de representação será paga a todos os membros do Ministério Público, em igual índice percentual.
 
 **Artigo 99 -** O membro do Ministério Público, convocado para substituição em entrância superior, terá direito a diferença de vencimentos, vedada a percepção de diárias.
@@ -1339,10 +1179,6 @@ Artigo 98 - Os vencimentos dos membros do Ministério Público serão fixados co
 #### SEÇÃO II
 
 Da Ajuda de Custo, Diárias e Despesas com Transporte
-
-Artigo 100 - O membro do Ministério Público que, em virtude de promoção ou remoçãe, passar a ter exercício em nova sede terá direito, a título de ajuda de custo, ao equivalente a 30 (trinta) diárias integrais.
-
-Artigo 101 - O membro do Ministério Público, quando em exercício ou diligência,fora de sua comarca, sede ou circunscrição, terá direito a percepção de diárias integrais e ao reembolso das despesas de transporte, independentemente do tempo de afastamento.
 
 **Parágrafo único -** Quando assumir cargo de superior entrância, fará jus à diferença de vencimentos entre o cargo que ocupar e o de seu efetivo provimento, salvo se for Promotor de Justiça Substituto.
 
@@ -1356,19 +1192,11 @@ Artigo 101 - O membro do Ministério Público, quando em exercício ou diligênc
 
 Das Gratificações
 
-Artigo 104 - Ao Procurador Geral de Justiça e ao Corregedor Geral serão atribuídas gratificações mensais de representação, fixadas em decreto.
-
-Parágrafo único - A gratificação do Prpcurador Geral de Justiça será idêntica à dos Secretários de Estado.
-
 **Artigo 105 -** Aos Assessores do Gabinete do Procurador Geral de Justiça e do Corregedor Geral se rão atribuídas gratificações mensais pelo Procurador Geral de Justiça, em valor idêntico ao estabelecido para os Assessores dos Secretários de Estado.
 
 #### SEÇÃO IV
 
 Das Demais Vantagens Pecuniárias
-
-Artigo 106 - Além dos vencimentos, serão outorgadas, nos termos da lei, as seguintes vantagens:
-
-**I -** ajuda de custo, para despesas de transporte e mudança;
 
 **II -** auxílio-moradia, nas comarcas em que não haja residência oficial para o Promotor de Justiça;
 
@@ -1389,10 +1217,6 @@ Artigo 106 - Além dos vencimentos, serão outorgadas, nos termos da lei, as seg
 #### SEÇÃO V
 
 Das Férias
-
-Artigo 107 - Os membros do Ministério Público gozarão férias coletivas, nas épocas fixadas na Lei de Organização Judiciária.
-
-**§ 1º -** Não gozarão férias coletivas, mas terão direito, anualmente, a 60 (sessenta) dias de férias individuais:
 
 1\. Os Procuradores de Justiça;
 
@@ -1424,10 +1248,6 @@ Artigo 107 - Os membros do Ministério Público gozarão férias coletivas, nas 
 
 Das Licenças
 
-Artigo 111 - Conceder-se-á licença:
-
-**I -** para tratamento de saúde;
-
 **II -** por motivo de doença em pessoa da família; e
 
 **III -** para repouso da gestante.
@@ -1452,10 +1272,6 @@ Artigo 111 - Conceder-se-á licença:
 
 Dos Afastamentos
 
-Artigo 114 - Sem prejuízo do vencimento, da remuneração, ou de qualquer direito ou vantagem legal, o membro do Ministério Público poderá afastar-se de suas funções:
-
-**I -** até 8 (oito) dias consecutivos, por motivo de casamento;
-
 **II -** até 8 (oito) dias, por motivo de falecimento do conjuge, filho, pais e irmãos; e
 
 **III -** até 2 (dois) dias, por motivo de falecimento dos sogros, do padrasto ou da madrasta.
@@ -1477,10 +1293,6 @@ Artigo 114 - Sem prejuízo do vencimento, da remuneração, ou de qualquer direi
 #### CAPÍTULO III
 
 Das Garantias e Prerrogativas
-
-Artigo 116 - Os membros do Ministério Público sujeitam-se a regime jurídico especial e gozam de independência no exercicio de suas funções.
-
-Artigo 117 - Depois de 2 (dois) anos de efetivo exercicio, só perderão o cargo os membros do Ministério Público:
 
 **I -** se condenados a pena privativa de liberdade por crime cometido com abuso de poder ou violação do dever inerente a função pública;
 
@@ -1540,10 +1352,6 @@ CAPÍTULO I
 
 Das Correções
 
-Artigo 124 - A atividade funcional dos membros do Ministério Público está sujeita a:
-
-**I -** inspeção permanente;
-
 **II -** visita de inspeção;
 
 **III -** correição ordinária; e
@@ -1578,21 +1386,11 @@ Artigo 124 - A atividade funcional dos membros do Ministério Público está suj
 
 Das Faltas e Penalidades
 
-Artigo 132 - Os membros do Ministério Público são passíveis das seguintes sanções disciplinares:
-
-**I -** advertência;
-
 **II -** censura;
 
 **III -** suspensão por até 90 (noventa) dias, e
 
 **IV -** demissão ou cassação de aposentadoria ou disponibilidade.
-
-Artigo 132 - Revogado.
-
-_\- Artigo 132 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
-Artigo 133 - A pena de advertência será aplicada por escrito, reservadamente, no caso de negligência no cumprimento dos deveres do cargo, ou de procedimento incorreto. Artigo 134 - A pena de censura será aplicada, por escrito e reservadamente, no caso de reincidência em falta já punida com advertência.
 
 **Artigo 135 -** A pena de suspensão será aplicada no caso de violação das proibições estabelecidas nos incisos I e II do artigo 95, e na reincidência em falta já punida com censura.
 
@@ -1608,12 +1406,6 @@ Artigo 133 - A pena de advertência será aplicada por escrito, reservadamente, 
 
 **III -** no caso de reincidência no exercício da advocacia.
 
-Artigo 136 - Revogado.
-
-_\- Artigo 136 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
-Artigo 137 - Nos processos que tratam de suspensão ou demissão de membro do Ministério Público, terminada a apuração dos fatos, será ouvido o Conselho Superior do Ministério Público.
-
 **Artigo 138 -** A pena de cassação de aposentadoria ou disponibilidade será aplicada se o inativo praticou, quando em atividade, falta punida com pena de demissão.
 
 **Artigo 139 -** São competentes para aplicar as penas;
@@ -1621,12 +1413,6 @@ Artigo 137 - Nos processos que tratam de suspensão ou demissão de membro do Mi
 **I -** O Governador do Estado, nos casos de demissão e de cassação de aposentadoria ou disponibilidade;
 
 **II -** O Procurador Geral de Justiça, nos demais casos.
-
-Artigo 139 - Revogado.
-
-_\- Artigo 139 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
-Artigo 140 - Na aplicação das penas disciplinares consideram-se a natureza e a gravidade da infração, os danos que dela provenham para o serviço e os antecedentes do infrator.
 
 **Artigo 141 -** Prescreve em 2 (dois) anos, a contar da data em que foram cometidas, a punibilidade das faltas sujeitas as sanções previstas no artigo 132.
 
@@ -1649,10 +1435,6 @@ Do Processo Disciplinar
 SEÇÃO I
 
 Disposições Preliminares
-
-Artigo 146 - A apuração das infrações disciplinares será feita mediante:
-
-**I -** processo administrativo sumário, quando cabiveis, as penas de advertência, censura e suspensão por até 90 (noventa) dias; e
 
 **II -** processo administrativo ordinário, quando cabíveis as penas de demissão e de cassação da aposentadoria ou de disponibilidade.
 
@@ -1686,10 +1468,6 @@ Artigo 146 - A apuração das infrações disciplinares será feita mediante:
 
 Da Sindicância
 
-Artigo 156 - A sindicância, ressalvada a hipótese do artigo 151, será processada na Corregedoria Geral e terá como sindicante o Corregedor Geral ou membro do Ministério Público, de categoria funcional superior à do sindicado, por indicação daquele e designação do Procurador Geral de Justiça.
-
-**§ 1º -** O Corregedor Geral poderá solicitar ao Procurador Geral de Justiça a designação de membros do Ministério Público de categoria funcional igual ou superior à do sindicado, para auxiliar nos trabalhos.
-
 **§ 2º -** Da instalação dos trabalhos lavra-se-á ata resumida.
 
 **§ 3º -** A sindicância terá carater reservado e deverá estar concluída dentro de 60 (sessenta) dias, a contar da instalação dos trabalhos, prorrogáveis por mais de 30 (trinta) dias, mediante despacho fundamentado do sindicante.
@@ -1709,10 +1487,6 @@ Artigo 156 - A sindicância, ressalvada a hipótese do artigo 151, será process
 #### SEÇÃO III
 
 Do Processo Administrativo Sumário
-
-Artigo 161 - O processo administrativo sumário, para apuração das faltas disciplinares indicadas no artigo 146, inciso I, será feito pelo Corregedor Geral.
-
-Parágrafo único - O Corregedor Geral poderá delegar os atos instrutórios a Assessor seu, se de categoria funcional superior à do inciciado.
 
 **Artigo 162 -** O Procurador Geral de Justiça designará um funcionário, indicado pelo Corregedor Geral, a fim de secretariar os trabalhos.
 
@@ -1760,10 +1534,6 @@ Parágrafo único - O Corregedor Geral poderá delegar os atos instrutórios a A
 
 Do Processo Sumário pela Verdade Sabida
 
-Artigo 172 - Entende-se por verdade sabida o conhecimento pessoal e direto da falta, por parte do Procurador Geral de Justiça.
-
-Artigo 173 - Quando as sanções previstas no inciso I do artigo 146 puderem ser impostas pela verdade sabida, o Procurador Geral de Justiça expedirá portaria nos moldes do artigo 163, fará juntar-lhe a prova procumental, se houver, designará audiência e mandará notificar o indiciado para oferecer defesa prévia, exibir e indicar provas e arrolar até 3 (três) testemunhas com seus endereços, no prazo de 5 (cinco) dias.
-
 **Artigo 174 -** Na audiência, o Procurador Geral de Justiça ou membro designado do Ministério Público, de categoria funcional superior à do indiciado, tomará as declarações deste e das testemunhas.
 
 **Parágrafo único -** Em seguida, o indiciado ou seu procurador terá 15 (quinze) minutos, para alegações finais.
@@ -1775,10 +1545,6 @@ Artigo 173 - Quando as sanções previstas no inciso I do artigo 146 puderem ser
 #### SEÇÃO V
 
 Do Processo Administrativo Ordinário
-
-Artigo 177 - A portaria de instauração do processo administrativo ordinário conterá a qualificação do indiciado, a exposição circunstanciada dos fatos imputados e a previsão legal sancionadora.
-
-Artigo 178 - O processo administrativo ordinário para apuração de infrações punidas com as penas de demissão e cassação de aposentadoria ou disponibilidade, será realizado por uma comissão designada pelo Procurador Geral de Justiça, composta de um Procurador de Justiça, seu presidente, e de dois membros do Ministério Público, de categoria igual ou superior à do indiciado.
 
 **§ 1º -** Os integrantes da comissão processante, bem como seu secretário, poderão ser dispensados de suas funções normais no curso dos trabalhos.
 
@@ -1842,19 +1608,9 @@ Artigo 178 - O processo administrativo ordinário para apuração de infrações
 
 **Parágrafo único -** Se o Procurador Geral de Justiça entender cabível tão só pena de sua competência, aplica-la-á de plano.
 
-Artigo 192 - Revogado.
-
-_\- Artigo 192 revogado pela [Lei Complementar nº 657, de 01/07/1991](http://www.al.sp.gov.br/norma?id=20191)._
-
-Artigo 193 - O indiciado, em qualquer caso, será intimado da decisão na forma prevista no parágrafo único do artigo 171.
-
 #### SEÇÃO VI
 
 Do Recurso e do Pedido de Reconsideração
-
-Artigo 194 - Das decisões condenatórias proferidas pelo Procurador Geral de Justiça caberá recurso, com efeito suspensivo, ao Colégio de Procuradores, que não poderá agravar a pena imposta.
-
-Artigo 195 - O recurso será interposto pelo indiciado ou seu procurador, no prazo de 10 (dez) dias, contados da intimação da decisão, por petição dirigida ao Procurador Geral de Justiça, e deverá conter, desde logo, as razões do recorrente.
 
 **Artigo 196 -** Recebida a petição, o Procurador Geral de Justiça determinará sua juntada ao processo, se tempestiva, sorteará relator dentre os Procuradores com assento no Colégio e convocará uma reunião deste para 15 (quinze) dias depois.
 
@@ -1867,10 +1623,6 @@ Artigo 195 - O recurso será interposto pelo indiciado ou seu procurador, no pra
 #### SEÇÃO VII
 
 Da Revisão do Processo Administrativo
-
-Artigo 199 - Admitir-se-á, a qualquer tempo, a revisão de processo disciplinar de que tenha resultado imposição de pena, sempre que forem alegados fatos ou circunstâncias ainda não apreciados ou vícios insanáveis do procedimento, que possam justificar nova decisão.
-
-**§ 1º -** A simples alegação da injustiça da decisão não será considerada como fundamento para a revisão.
 
 **§ 2º -** Não será admitida a reiteração de pedido pelo mesmo motivo.
 
@@ -1899,10 +1651,6 @@ Artigo 199 - Admitir-se-á, a qualquer tempo, a revisão de processo disciplinar
 #### LIVRO III
 
 Das Disposições Finais
-
-Artigo 208 - É vedado o exercicio das funções do Ministério Público a pessoas a ele estranhas.
-
-Artigo 209 - Os membros do Ministério Público oficiarão junto à Justiça Federal de primeira instância, nas comarcas do interior, ou perante a Justiça Eleitoral, mediante designação do Procurador Geral, na forma a ser por ele fixada, se solicitado pelo Procurador Geral da República ou pelo Procurador Chefe da Procuradoria da República nos Estados.
 
 **Artigo 210 -** Os cargos do Ministério Público terão as seguintes denominações:
 
@@ -1944,8 +1692,6 @@ Artigo 209 - Os membros do Ministério Público oficiarão junto à Justiça Fed
 
 **a)** na entrância especial: 270 (duzentos e setenta) cargos, sendo 132 (cento e trinta e dois) de Promotores de Justiça, 30 (trinta) de Promotores de Justiça Criminal, 56 (cinquenta e seis) de Promotores de Justiça Distrital, 5 (cinco) de Promotores de Justiça Militar,1 (um) de Promotor de Justiça das Execuções Criminais e 46 (quarenta e seis) de Promotores de Justiça Curadores, assim discriminados: 10 (dez) de Familia e Sucessões; 9 (nove) de Massas Falidas; 8 (oito) de Ausentes e Incapazes; 6 (seis) de Acidentes do Trabalho; 3 (três de Fundações; 3 (três) de Residuos; 2 (dois) de Menores; 2 (dois) de Registros Públicos e 3 (três) de Casamentos.
 
-_\- Vide artigo 11, incisos I e III, da [Lei Complementar nº 667, de 26/11/1991](http://www.al.sp.gov.br/norma?id=19219)._
-
 **b)** na terceira entrância: 202 (duzentos e dois)cargos de Promotor de Justiça;
 
 **c)** na segunda entrância: 147 (cento e quarenta e sete) cargos de Promotor de Justiça;
@@ -1972,10 +1718,6 @@ _\- Vide artigo 11, incisos I e III, da [Lei Complementar nº 667, de 26/11/1991
 
 #### DAS DISPOSIÇÕES TRANSITÓRIAS
 
-Artigo 1º - A primeira eleição para a constituição do Colégio de Procuradores a que se refere o § 1º do artigo 11 desta lei complementar realizar-se-á no décimo dia útil, contado da data de sua vigência, exercendo os eleitos mandato que findará em 30 de junho de 1983.
-
-Artigo 2º - Para o mandato dos membros do Conselho Superior, que se iniciará em 1º de janeiro de 1983, assumirão, na qualidade de titulares, os dois Procuradores de Justiça que tiverem conquistado a condição de primeiro e segundo suplentes na eleição realizada, no período de 10 a 15 de dezembro de 1982, de conformidade com as disposições dos artigos 7º e 8º do [Decreto-lei Complementar nº 12, de 9 de março de 1970](http://www.al.sp.gov.br/norma?id=47808).
-
 **Artigo 3º -** O Corregedor Geral do Ministério Público, designado pelo Procurador Geral de Justiça, no ano em curso, terá mandato de 1 (um) ano, permitida a recondução.
 
 **Artigo 4º -** Passam a integrar a Parte Permanente do Quadro do Ministério Público, classificados em entrância especial, Referência VI:
@@ -1996,8 +1738,6 @@ Artigo 2º - Para o mandato dos membros do Conselho Superior, que se iniciará e
 
 **§ 3º -** Vetado.
 
-**§ 3º -** O cargo efetivo do funcionário que, há mais de 10 (dez) anos ininterruptos, desempenhe as funções de Adjunto de Promotor na Justiça Militar do Estado, fica transformado em cargo de Promotor de Justiça Militar, de entrância especial, considerando-se, para efeito de antiguidade, o tempo de exercício no respectivo cargo. (NR)
-
 **Artigo 5º -** Os cargos de Curador Auxiliar de Menores passam a denominar-se Promotor de Justiça Auxiliar da Capital, assegurado aos seus atuais titulares o desempenho das atribuições que venham executando.
 
 **Artigo 6º -** Os novos critérios de classificação da antiguidade dos membros do Ministério Público serão observados a partir da elaboração da próxima lista de antiguidade, respeitada a posição dos que nela, atualmente, já se encontrem classificados.
@@ -2014,24 +1754,14 @@ JOSÉ MARIA MARIN
 
 Manoel Gonçalves Ferreira Filho
 
-Secretário da Justiça
-
 Affonso Celso Pastore
-
-Secretário da Fazenda,
 
 Alberto Brandão Muylaert
 
-Secretário da Administração
-
 Hygino Antonio Baptiston
-
-Secretário de Economia e Planejamento
 
 Publicada na Assessoria Técnico-Legislativa, aos 28 de dezembro de 1982.
 
 Ilka Maria da Costa Aguiar
-
-Diretor (Divisão-Nível II) Substituta.
 
 _\- Revogada pela [Lei Complementar nº 734, de 26/11/1993](http://www.al.sp.gov.br/norma?id=14474)._
