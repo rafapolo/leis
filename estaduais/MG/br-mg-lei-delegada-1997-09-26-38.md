@@ -138,9 +138,13 @@ I – o vencimento básico correspondente à respectiva classe, da tabela de ven
 
 II – o adicional para jornada de 40 (quarenta) horas semanais de trabalho, que fica instituído, no percentual de 33,33% (trinta e três inteiros e trinta e três centésimos por cento), incidente sobre a parcela referida no inciso I;
 
+III – (Revogado)
+
 Dispositivo suprimido:
 
 “III – a referida no § 2º do artigo 6º desta lei, no valor de R$115,00 (cento e quinze reais), que se estende à classe de que trata este artigo, excluída a percepção da parcela prevista no Decreto nº 37.283, de 3 de outubro de 1995;”
+
+IV – (Revogado)
 
 Dispositivo suprimido:
 
