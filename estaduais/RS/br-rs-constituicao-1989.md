@@ -5553,11 +5553,11 @@ d) as obras, objetos, monumentos
 naturais e paisagens, documentos, edificações e demais espaços públicos e
 privados destinados às manifestações políticas, artísticas e culturais;
 
-e) os conjuntos urbanos e sítios de
 valor histórico, paisagístico, artístico, arqueológico, científico e ecológico.
 
 e) os conjuntos urbanos e sítios de
 valor histórico, paisagístico, artístico, arqueológico, paleontológico,
+científico e ecológico.
 
 Parágrafo único. Cabem à administração pública do Estado a
 gestão da documentação governamental e as providências para franquear-lhe a
