@@ -1084,7 +1084,7 @@ a) a de dois cargos de professor;
 
 b) [redação anterior não preservada na fonte]
 
-c) [redação anterior não preservada na fonte]
+c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=427152&PalavrasDestaque=)
 
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público; [__](https://www2.camara.leg.br/legin/fed/emecon/1998/emendaconstitucional-19-4-junho-1998-372816-publicacaooriginal-1-pl.html)
 
