@@ -108,6 +108,8 @@ Art. 86 – Fica vedada a celebração de convênio, consórcio ou outra forma d
 
 Parágrafo único – Os benefícios previdenciários dos servidores municipais cujos requisitos necessários a sua concessão tenham sido implementados após 27 de novembro de 1998 deverão ser custeados pelo Regime Próprio de Previdência, mediante acordo de encontro de contas a ser promovido entre o Tesouro do Estado, o IPSEMG e os municípios, nos termos do regulamento.”
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – Ficam mantidas as alíquotas de 8,3% (oito vírgula três por cento) e de 4,8% (quatro vírgula oito por cento) para o custeio da previdência, respectivamente, para o servidor titular de cargo efetivo cuja vinculação ao serviço público estadual se tenha dado até 31 de dezembro de 2001 e para o inativo.”
