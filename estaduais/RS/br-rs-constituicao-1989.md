@@ -1168,7 +1168,6 @@ Seção III
 
 Dos Servidores Públicos Militares
 
-Art. 46. Os
 integrantes da Brigada Militar, inclusive do Corpo de Bombeiros, são servidores
 públicos militares do Estado, regidos por estatuto próprio, estabelecido em lei
 complementar, observado o seguinte:
@@ -1176,7 +1175,6 @@ complementar, observado o seguinte:
 Art. 46. Os integrantes da Brigada Militar e do Corpo
 de Bombeiros Militar são servidores públicos militares do Estado regidos por
 
-I - remuneração especial do trabalho que exceder à
 jornada de quarenta horas semanais, bem como do trabalho noturno, e outras vantagens que a lei determinar;
 
 I - remuneração
@@ -1193,7 +1191,6 @@ ressalvado o disposto na Constituição Federal;
 IV - estabilidade às praças com cinco anos de efetivo serviço prestado à
 Corporação.
 
-§ 1.º A
 transferência voluntária para a inatividade remunerada será concedida aos
 trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos
 definidos em lei.
@@ -1202,25 +1199,22 @@ definidos em lei.
 complementar disporá, observado o disposto no art. 42, § 1.º, da Constituição
 Federal, sobre as matérias do art. 142, § 3.º, inciso X, da Constituição
 
-§ 2.º O servidor militar que for morto em serviço será
 promovido “post mortem” ao posto ou graduação imediatamente superior.
 
 § 2.º Lei Complementar disporá sobre a promoção
 extraordinária do servidor militar que morrer ou ficar permanentemente inválido
 em virtude de lesão sofrida em serviço, bem como, na mesma situação, praticar
+ato de bravura.
 
-§ 3.º
 Os servidores militares integrantes do Corpo de Bombeiros perceberão
 
 § 4.º É assegurado o direito de livre associação
 profissional.
 
-§ 5.º Fica assegurada a isonomia de remuneração
 entre os integrantes da Brigada Militar e da Polícia Civil. (Declarada
 a inconstitucionalidade do dispositivo na
 ADI n.º 5260/STF, DJE de 29/10/18)
 
-§ 5.º Fica assegurada a isonomia de remuneração
 entre os integrantes da Brigada Militar, do Corpo de Bombeiros Militar e da
 
 Art. 47. Aplicam-se aos servidores públicos militares
