@@ -1,0 +1,1261 @@
+**LEI COMPLEMENTAR Nº 28, DE 14 DE JANEIRO DE 2000.**
+
+Cria o Sistema de Previdência Social dos Servidores do Estado de Pernambuco, a fundação de direito público que o administrará, denomina-a Fundação de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco - FUNAPE, cria os Fundos que lhe serão adstritos, respectivamente, Fundo de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco - FUNAPREV, e Fundo Financeiro de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco - FUNAFIN, ambos com natureza previdenciária, e determina providências pertinentes.
+
+O VICE-GOVERNADOR NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTADO DE PERNAMBUCO:
+
+Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
+
+**TÍTULO I**
+
+**DO SISTEMA DE PREVIDÊNCIA SOCIAL**
+
+**DOS SERVIDORES DO ESTADO DE PERNAMBUCO**
+
+**CAPÍTULO ÚNICO**
+
+**DISPOSIÇÃO INTRODUTÓRIA**
+
+Art. 1º Ficam criados o Sistema de Previdência Social dos Servidores do Estado de Pernambuco e a Fundação de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco - FUNAPE.
+
+§ 1º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+Art. 2º Ficam criados sob a direção, administração e gestão da FUNAPE, os seguintes Fundos:
+
+I - FUNAPREV - Fundo de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco, de natureza previdenciária, do qual participam aqueles considerados elegíveis para este Fundo;
+
+II - FUNAFIN - Fundo Financeiro de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco, igualmente de natureza previdenciária, do qual participam aqueles considerados inelegíveis para o FUNAPREV;
+
+§ 1º Os Fundos de que trata o _caput_ integrarão o patrimônio da FUNAPE, sendo entidades subsidiárias desta, que será o único participante deles.
+
+§ 2º Cada um dos Fundos de que trata o _caput_ terá personalidade jurídica e patrimônio distintos daqueles da FUNAPE e, dos demais Fundos, na forma prevista em lei.
+
+§ 3º Caberá à FUNAPE, por intermédio dos seus órgãos competentes, na forma prevista nesta Lei Complementar, a representação legal, a administração e a gestão dos Fundos de que trata este artigo, sendo remunerada por elas em virtude dessa prestação de serviços.
+
+§ 4º Os Fundos de que trata o _caput_ e a FUNAPE terão registros cadastrais e contabilidade estritamente distintos, capacidades obrigacionais ativas e passivas próprias, não se comunicando entre eles quaisquer obrigações ou direitos, inexistindo solidariedade ou subsidiariedade obrigacionais ativas ou passivas, não podendo a FUNAPE ou um Fundo responder por obrigações de uma ou das demais entidades criadas por esta Lei Complementar.
+
+# TÍTULO II
+
+**DA ESTRUTURA DOS ÓRGÃOS**
+
+**CAPÍTULO I**
+
+**DISPOSIÇÕES PRELIMINARES**
+
+Art. 3º A FUNAPE é entidade fundacional com personalidade jurídica de direito público, integrante da administração indireta do Estado com autonomia administrativa e financeira, nos termos desta Lei Complementar.
+
+§ 1º A FUNAPE terá por finalidade gerir o Sistema de Previdência Social dos Servidores do Estado de Pernambuco e sua duração será por prazo indeterminado.
+
+§ 2º A FUNAPE terá sede e domicílio na Capital do Estado, podendo manter coordenadorias de representação regional e agências de atendimento em outras localidades.
+
+Art. 4º Para fins do disposto nesta Lei Complementar, entender-se-á como:
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+III - Regime Financeiro de Repartição de capital de cobertura: aquele em que deverão estar integralizadas as reservas matemáticas dos benefícios já concedidos;
+
+IV – [redação anterior não preservada na fonte]
+
+V - Modelo Dinâmico de Solvência: o modelo matemático que compatibiliza o passivo atuarial com os ativos financeiros que dão cobertura ao plano de benefícios;
+
+VI - Anuidade Atuarial: o valor dado ao percentual calculado atuarialmente no início de cada exercício, do montante das reservas extraordinárias que dão cobertura ao passivo atuarial existente, o qual se destina ao custeio parcial dos proventos de aposentadoria, de transferência para a inatividade e pensões de responsabilidade do FUNAFIN;
+
+VII - Gestor Financeiro: a entidade financeira escolhida através de licitação para ser responsável pela aplicação dos recursos financeiros dos Fundos objetos da licitação;
+
+VIII - Plano de Custeio Atuarial: o resumo das contribuições recomendadas pelo atuário, relativas aos participantes e ao Estado, que deverão ser praticadas no exercício financeiro vindouro;
+
+IX - Superávit Técnico Atuarial: a diferença positiva entre a totalidade dos ativos financeiros, que dão cobertura ao Fundo, e o passivo atuarial do mesmo;
+
+X - Déficit Técnico Atuarial: a diferença negativa entre a totalidade dos ativos financeiros, que dão cobertura ao Fundo, e o passivo atuarial do mesmo;
+
+XI - Reserva Técnica ou Passivo Atuarial: o valor calculado atuarialmente necessário à cobertura do plano de benefícios;
+
+XII - Avaliação atuarial ou estudo atuarial: o resumo dos resultados básicos do custeio atuarial e das reservas técnicas necessárias à cobertura do plano de benefícios;
+
+XIII - Teoria do Risco Coletivo: a técnica estatística que estuda as distribuições do número de eventos e do total de pagamentos realizados em um determinado período de tempo, que servirão de base para a determinação do custo atuarial;
+
+XIV - Nota Técnica: documento contendo a avaliação atuarial com a indicação dos regimes financeiros adotados, bem como o parecer conclusivo do atuário responsável; e
+
+XV - [redação anterior não preservada na fonte]
+
+**CAPÍTULO II**
+
+**DA VINCULAÇÃO DA INSTITUIÇÃO**
+
+Art. 5º A FUNAPE será vinculada à Secretaria de Administração e Reforma do Estado - SARE, que supervisionará sua atuação, observado o disposto nesta Lei Complementar, e nas suas normas complementares.
+
+Art. 6º Preservada a autonomia da FUNAPE e de seus Fundos financeiros e patrimoniais com fins próprios, a supervisão administrativa a que se refere o artigo anterior terá por finalidade:
+
+I - estabelecer os instrumentos para a atuação, controle e supervisão da instituição, nos campos administrativo, técnico, atuarial e econômico - financeiro;
+
+II - fixar metas;
+
+III - estabelecer as responsabilidades pela execução e pelos prazos referentes aos planos, programas, projetos e atividades a cargo da FUNAPE;
+
+IV - avaliar o desempenho da gestão dos Fundos e recursos financeiros da Fundação, com aferição de sua eficiência e da observância dos princípios da legalidade, legitimidade, moralidade, razoabilidade, proporcionalidade, impessoalidade, economicidade e publicidade, e atendimento aos preceitos constitucionais, legais, regulamentares, estatutários e regimentais aplicáveis;
+
+V - preceituar parâmetros para contratação, gestão e dispensa de pessoal, de forma a assegurar a preservação dos mais elevados e rigorosos padrões técnicos de seus planos, programas e atividades, bem como de seus produtos e serviços;
+
+VI - aprovar a proposta do Plano de Cargos, Carreiras e Vencimentos dos servidores da FUNAPE; e
+
+VII - formalizar outras cláusulas, conforme previsto em dispositivos desta Lei Complementar.
+
+Art. 7º Competirá à Secretaria de Administração e Reforma do Estado - SARE, em relação à FUNAPE:
+
+I - promover os atos necessários à implantação da FUNAPE, na forma determinada por esta Lei Complementar e em decreto do Poder Executivo;
+
+II - homologar, para o fim de conferir-lhes eficácia, os atos referidos nas alíneas “b”, “d”, “e”, “g”, “h”, “i” e “m”, do inciso I, do art. 12;
+
+III - encaminhar as contas anuais da entidade ao Tribunal de Contas do Estado, acompanhadas dos pareceres do Conselho Fiscal, da Consultoria Atuarial e da Auditoria Externa Independente, bem como da deliberação, a respeito, do Conselho de Administração;
+
+IV - [redação anterior não preservada na fonte]
+
+V - praticar os demais atos previstos por esta Lei Complementar como de sua competência.
+
+**CAPÍTULO III**
+
+**DA ESTRUTURA ADMINISTRATIVA SUPERIOR**
+
+**Seção I**
+
+**Dos Órgãos**
+
+Art. 8º A FUNAPE contará, em sua estrutura administrativa superior, com os seguintes órgãos:
+
+I - Conselho de Administração, como órgão de gerenciamento, normatização e deliberação superior;
+
+II - Diretoria, como órgão executivo colegiado, composto por:
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+d) [redação anterior não preservada na fonte]
+
+III - Conselho Fiscal, que atuará como órgão superior consultivo, fiscalizador e de controle interno, com poderes de revisão das contas e da administração dos recursos financeiros dos Fundos e, demais ativos das operações financeiras, dos contratos, das contratações de pessoal e editais de licitação, competindo-lhe, ainda a elaboração:
+
+a) do parecer anual sobre proposta orçamentária; e
+
+b) do parecer sobre as contas dos administradores e sobre a constituição de reservas;
+
+§ 1º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+Art. 9º [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+**Seção II**
+
+**Do Conselho de Administração**
+
+Art. 10 [redação anterior não preservada na fonte]
+
+§ 1º Serão de livre escolha do Governador do Estado:
+
+I - o Presidente do Conselho;
+
+II - 04 (quatro) Conselheiros efetivos, representantes institucionais, e seus respectivos suplentes, de acordo com o estipulado no § 3º, deste artigo.
+
+§ 2º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 3º Os membros do Conselho deverão preencher, alternativamente, ainda uma das seguintes condições:
+
+I - [redação anterior não preservada na fonte]
+
+II - terem sido servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado, que tenham ingressado na inatividade; e
+
+III - serem pensionistas daqueles a que se referem os incisos anteriores deste parágrafo.
+
+§ 4º O Presidente do Conselho de Administração da FUNAPE poderá ser, a critério do Governador, dispensado do cumprimento dos requisitos de que trata o parágrafo anterior.
+
+Art. 11. O Conselho de Administração reunir-se-á, ordinariamente uma vez por mês, com a presença da maioria absoluta dos Conselheiros, e deliberará por maioria simples dos presentes, ressalvadas as exceções prevista nesta Lei Complementar.
+
+§ 1º As sessões ordinárias e extraordinárias serão convocadas formalmente, por escrito, com, no mínimo, 72 (setenta e duas) horas de antecedência por iniciativa:
+
+I - do Governador do Estado;
+
+II - do Secretário de Administração e Reforma do Estado;
+
+III - do Presidente do Conselho;
+
+IV - de pelo menos dois Conselheiros; e
+
+V - do Diretor-Presidente da FUNAPE.
+
+§ 2º O Conselheiro que injustificadamente não comparecer a 20% (vinte por cento) das sessões, convocadas nos termos do parágrafo anterior, num mesmo exercício financeiro, será destituído de seu mandato.
+
+§ 3º Ocorrendo a hipótese prevista no parágrafo anterior, caberá ao respectivo suplente substituir o membro destituído pelo período do mandato que lhe restar, devendo ser indicado novo suplente nos termos do art. 10 desta Lei Complementar.
+
+§ 4º O Presidente do Conselho terá direito a voz e, em caso de empate, a voto.
+
+§ 5º O Diretor-Presidente da FUNAPE será sempre convocado formalmente para participar das sessões ordinárias e extraordinárias do Conselho, nas quais terá direito a voz, mas sem direito a voto.
+
+Art. 12 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+b) as diretrizes gerais de atuação da instituição;
+
+c) o contrato de gestão;
+
+d) a nota técnica atuarial e a regulamentação dos planos de benefícios previdenciários, de custeio, e de aplicações e investimentos;
+
+e) as propostas de orçamento anual e do plano plurianual;
+
+f) a proposta do plano de contas;
+
+g) as normas de administração interna e a proposta do Plano de Cargos, Carreira e Vencimentos do Pessoal da FUNAPE;
+
+h) o regulamento interno de compras e contratações, em todas as suas modalidades;
+
+i) o parecer atuarial do exercício, do qual constará, obrigatoriamente, análise conclusiva sobre a capacidade dos planos de custeio para dar cobertura aos planos de benefícios previdenciários;
+
+j) o relatório anual da fundação;
+
+k) os balancetes mensais, bem como o balanço e as contas anuais da instituição;
+
+l) os relatórios dos consultores independentes, bem como a autorização para a contratação de seus serviços e a aprovação de seus orçamentos e propostas;
+
+m) o edital de licitação para a escolha dos gestores financeiros externos, instituições financeiras idôneas, para o desenvolvimento e aplicação dos recursos e reservas dos Fundos e da Fundação; e
+
+n) o modelo de avaliação dos gestores financeiros de que trata a alínea anterior.
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - pronunciar-se sobre qualquer outro assunto, de interesse da FUNAPE, e que lhe seja submetido pelo Secretário de Administração e Reforma do Estado, pelo Diretor - Presidente, por, pelo menos, dois membros deste conselho ou pelo Conselho Fiscal; e
+
+VII - praticar os demais atos atribuídos, por esta Lei Complementar, à sua competência.
+
+**Seção III**
+
+**Da Diretoria e dos Diretores**
+
+Art. 13 [redação anterior não preservada na fonte]
+
+§ 1º O Diretor-Presidente e os demais Diretores da FUNAPE serão indicados pelo Governador do Estado, dentre as pessoas qualificadas para a função, com formação de nível superior e atuação anterior na mesma área ou em outra afim, e submetidos à apreciação do Conselho de Administração.
+
+§ 2º Aceitas, pelo Conselho de Administração, as indicações feitas pelo Governador do Estado, este, através de ato específico, nomeá-los-á para seus cargos de provimento em comissão.
+
+§ 3º Na hipótese da não aceitação, pelo Conselho de Administração de qualquer dos indicados pelo Governador do Estado, este fará novas indicações, no prazo de 15 (quinze) dias, contados da comunicação da decisão do Conselho.
+
+§ 4º A deliberação do Conselho de Administração acerca da indicação dos Diretores será objeto de sessão convocada especialmente para este fim pelo Governador do Estado, na qual as indicações serão examinadas pelo Conselho, na presença dos indicados, aos quais os membros do Conselho de Administração formularão as questões que julgarem necessárias para sua avaliação.
+
+§ 5º Serão vedados aos diretores da FUNAPE o exercício de qualquer outra atividade ou função remuneradas ou não, bem como a participação acionária ou societária maior que 10% do capital de pessoa jurídica, qualquer que seja o objeto desta.
+
+Art. 14. A diretoria reunir-se-á pelo menos uma vez por mês, competindo-lhe:
+
+I - fixar as normas de administração interna;
+
+II - propor o regulamento interno de compras e contratações, em todas as suas modalidades;
+
+III - [redação anterior não preservada na fonte]
+
+IV - opinar, previamente, pela maioria absoluta de seus membros, acerca da adoção do regime de contrato de gestão;
+
+V - opinar, previamente, pela maioria absoluta de seus membros, acerca da contratação dos gestores financeiros externos, instituições financeiras idôneas, para o desenvolvimento e aplicação dos recursos e reservas dos Fundos e da instituição; e
+
+VI - pronunciar-se sobre qualquer outro assunto, de interesse da FUNAPE, e que lhe seja submetido por um dos seus membros;
+
+Art. 15 [redação anterior não preservada na fonte]
+
+Art. 16 [redação anterior não preservada na fonte]
+
+Art. 17 [redação anterior não preservada na fonte]
+
+Art. 18 [redação anterior não preservada na fonte]
+
+Art. 19 [redação anterior não preservada na fonte]
+
+Art. 20. Caberá ao diretor que vier a ser indicado pelo Diretor-Presidente substituí-lo no exercício de suas competências em decorrência de sua ausência ou afastamento.
+
+# Seção IV
+
+# Do Conselho Fiscal
+
+Art. 21. O Conselho Fiscal, órgão permanente de controle interno e fiscalização da administração da FUNAPE, compor-se-á de seu presidente, de 04 (quatro) conselheiros efetivos e 04 (quatro) suplentes, todos escolhidos dentre pessoas com formação superior, de reconhecida capacidade e experiência comprovada, preferencialmente em uma das seguintes áreas: seguridade, administração, economia, finanças, contabilidade, direito ou engenharia.
+
+§ 1º Serão de livre escolha do Governador do Estado:
+
+I - o Presidente do Conselho; e
+
+II - 02 (dois) Conselheiros efetivos, representantes institucionais e seus suplentes, sendo 01 (um) Conselheiro e seu suplente escolhidos entre os Auditores integrantes do quadro permanente da Secretária da Fazenda e 01 (um) Conselheiro e seu suplente escolhidos entre os servidores integrantes do quadro permanente do Tribunal de Contas do Estado.
+
+§ 2º [redação anterior não preservada na fonte]
+
+I - 01 (uma) vaga reservada aos segurados em atividade e seu respectivo suplente, de acordo com o estipulado no inciso I, do § 3º, deste artigo; e
+
+II - 01 (uma) vaga reservada aos segurados em inatividade, reformados, ou pensionistas e seu respectivo suplente, de acordo com o estipulado nos incisos II e III, do § 3º, deste artigo.
+
+§ 3º Os membros do Conselho deverão preencher, alternativamente, ainda uma das seguintes condições:
+
+I - [redação anterior não preservada na fonte]
+
+II - terem sido servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado, que tenham ingressado na inatividade; e
+
+III - serem pensionistas daqueles a que se referem os incisos anteriores deste parágrafo.
+
+§ 4º Para períodos consecutivos de mandato como membro do Conselho, somente será permitida uma recondução.
+
+§ 5º O Conselho Fiscal reunir-se-á, ordinariamente, 1 (uma) vez por mês.
+
+§ 6º As sessões ordinárias e extraordinárias serão convocadas formalmente com, no mínimo, 72 (setenta e duas) horas de antecedência por iniciativa:
+
+a) do Presidente do Conselho; e
+
+b) de, pelo menos, dois dos conselheiros.
+
+§ 7º O Presidente do Conselho terá direito a voz, em caso de empate, a voto.
+
+Art. 22. Será da competência do Conselho Fiscal:
+
+I - fiscalizar os atos dos administradores e verificar o cumprimento dos deveres legais, regulamentares e regimentais destes;
+
+II - emitir parecer sobre os balancetes mensais, o balanço e as contas anuais da instituição, encaminhando-os ao Conselho de Administração, para deliberação;
+
+III - opinar previamente sobre as propostas do orçamento anual e do plano de aplicações e investimentos, bem como sobre as propostas de alterações estatuárias;
+
+IV - opinar sobre assuntos de natureza econômico-financeira e contábil que lhes sejam submetidos pelo Conselho de Administração, ou pelo Diretor- Presidente da FUNAPE;
+
+V - emitir pareceres prévios a respeito da proposta do Plano de Cargos, Carreira e Vencimentos, e sobre a regularidade das operações previstas no art. 12, inciso III, desta Lei Complementar;
+
+VI - comunicar ao Conselho de Administração os fatos relevantes que apurar no exercício de suas atribuições;
+
+VII - representar aos órgãos de administração, e, se estes não tomarem as providências necessárias para a proteção dos interesses da FUNAPE, ao Ministério Público Estadual e ao Tribunal de Contas do Estado, os erros, fraudes ou crimes que descobrirem; e
+
+VIII - fiscalizar a execução do plano de custeio atuarial.
+
+§ 1º No desempenho de suas funções, o Conselho Fiscal poderá examinar livros e documentos, bem como, se eventualmente necessário, indicar, para contratação, perito de sua escolha.
+
+§ 2º Os órgãos de administração serão obrigados, através de comunicação por escrito, a colocar à disposição dos membros em exercício do Conselho Fiscal, dentro de 10 (dez) dias, cópias das atas das reuniões daqueles órgãos.
+
+# CAPÍTULO IV
+
+# DA ESTRUTURA ORGANIZACIONAL E DO PESSOAL
+
+Art. 23. A estrutura organizacional da FUNAPE e de seus Fundos será estabelecida em Regimento Interno.
+
+Art. 24. O regimento que trata o artigo anterior deverá, em suas diretrizes e artigos zelar pelos princípios da legalidade, impessoalidade, eficiência, moralidade e publicidade.
+
+Art. 25. Lei específica instituirá o Plano de Cargos, Carreira e Vencimentos para o pessoal da FUNAPE, previamente submetido aos órgãos competentes da FUNAPE nos termos desta Lei Complementar.
+
+Art. 25-B [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+**TÍTULO III**
+
+**DOS SEGURADOS E DEPENDENTES E DOS BENEFÍCIOS DO SISTEMA DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO ESTADO DE PERNAMBUCO**
+
+**CAPÍTULO I**
+
+**DOS SEGURADOS E DOS DEPENDENTES**
+
+**Seção I**
+
+**Dos Cadastros**
+
+# Seção II
+
+# Dos Dependentes
+
+Art. 27 [redação anterior não preservada na fonte]
+
+I - o cônjuge ou o companheiro na constância, respectivamente, do casamento ou da união estável;
+
+II - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+§ 7º [redação anterior não preservada na fonte]
+
+**Seção III**
+
+**Da Inscrição dos Servidores**
+
+**CAPÍTULO II**
+
+**DOS BENEFÍCIOS PREVIDENCIÁRIOS**
+
+**Seção I**
+
+**Disposições Introdutórias**
+
+Art. 33 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º Os benefícios previstos no _caput_ deste artigo serão de responsabilidade exclusiva e correrão por conta de cada um dos Fundos previdenciários criados por esta Lei Complementar em que estiver inscrito o segurado que a eles fizer jus.
+
+§ 2º A lei poderá instituir benefícios adicionais, desde que previstos no Regime Geral da Previdência Social e com a correspondente fonte de custeio total.
+
+**Seção II**
+
+**Das Aposentadorias**
+
+**Subseção I**
+
+**Da Aposentadoria por Invalidez**
+
+Art. 34 [redação anterior não preservada na fonte]
+
+§ 1º A concessão de aposentadoria por invalidez permanente dependerá da verificação da condição de incapacidade, mediante exame médico-pericial a cargo do Departamento de Perícias Médicas e Segurança do Trabalho da Secretaria de Administração e Reforma do Estado, nos termos previstos em decreto do Poder Executivo.
+
+§ 2º A aposentadoria por invalidez permanente será devida a partir do mês subseqüente ao da publicação do ato concessório.
+
+§ 3º Em caso de doença que impuser afastamento compulsório, com base em laudo conclusivo da medicina especializada, ratificado pela junta médica, a aposentadoria por invalidez permanente independerá de licença para tratamento de saúde, e será devida a partir do mês subseqüente ao da publicação do ato de sua concessão.
+
+# Subseção II
+
+# Da Aposentadoria Compulsória
+
+Art. 35 [redação anterior não preservada na fonte]
+
+**Subseção III**
+
+**Da Aposentadoria Voluntária por Idade**
+
+**e Tempo de Contribuição, com Proventos Integrais**
+
+Art. 36. O segurado fará jus à aposentadoria voluntária por tempo de contribuição com proventos integrais, desde que preencha, cumulativamente, os seguintes requisitos:
+
+I - tempo mínimo de dez anos de efetivo exercício no serviço público;
+
+II - tempo mínimo de cinco anos de efetivo exercício no cargo respectivo em que se dará a aposentadoria; e
+
+III - sessenta anos de idade e trinta e cinco anos de contribuição, se homem, e cinqüenta e cinco anos de idade e trinta de contribuição, se mulher.
+
+# Subseção IV
+
+# Da Aposentadoria por Idade
+
+Art. 37. O segurado fará jus à aposentadoria por idade, com proventos proporcionais ao tempo de contribuição, desde que preencha, cumulativamente, os seguintes requisitos:
+
+I - tempo mínimo de dez anos de exercício no serviço público;
+
+II - tempo mínimo de cinco anos de efetivo exercício no cargo respectivo em que se der a aposentadoria; e
+
+III - sessenta e cinco anos de idade, se homem, e sessenta anos de idade, se mulher.
+
+Parágrafo único. Para o cálculo dos proventos proporcionais, será considerado o disposto no art. 44, § 1º.
+
+# Subseção V
+
+# Da Aposentadoria Especial de Professor
+
+Art. 38. Será assegurada aposentadoria com proventos integrais ao segurado professor que comprovar exclusivamente tempo de efetivo exercício das funções de magistério na educação infantil, bem como nos ensinos fundamental ou médio, e que possuir, cumulativamente:
+
+I - dez anos de exercício no serviço público;
+
+II - cinco anos de efetivo exercício no cargo respectivo em que se der a aposentadoria; e
+
+III - cinqüenta e cinco anos de idade e trinta de contribuição, se homem, e cinqüenta anos de idade e vinte e cinco de contribuição, se mulher.
+
+# Subseção VI
+
+# Da Transferência do Militar do Estado para a Inatividade
+
+Art. 39. Ao segurado militar será garantida a transferência para a inatividade quando do exercício normal de sua atividade habitual, obedecendo à determinação legal vigente quanto à idade mínima e à contagem de tempo de serviço.
+
+Art. 40. Será assegurado ao Militar do Estado a reforma por incapacidade física, hipótese na qual o laudo emitido pela Junta Superior de Saúde da Polícia Militar, homologado pelo órgão de que trata o § 1º, do art. 34, desta Lei Complementar.
+
+**Subseção VII**
+
+**Das Aposentadorias Calculadas Conforme as Regras de Transição da Emenda Constitucional nº 41, de 19 de dezembro de 2003, à Constituição Federal Vigente**
+
+Art. 41 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+**Subseção VIII**
+
+**Das Disposições Gerais Sobre Aposentadorias e Transferência para Inatividade**
+
+Art. 42. O tempo de serviço, considerado pela legislação vigente, para efeito de aposentadoria, transferência para a inatividade ou reforma, cumprido até que a lei discipline a matéria, será contado como tempo de contribuição, na forma da Constituição Federal, excluído o tempo fictício.
+
+Parágrafo único. Considerar-se-á tempo de contribuição fictício, para os efeitos desta Lei Complementar, todo aquele considerado como tempo de serviço público, para fins de concessão de aposentadoria ou transferência para a inatividade, sem que tenha havido, por parte do segurado, a prestação do serviço e a correspondente contribuição social.
+
+Art. 43. Ressalvadas as aposentadorias decorrentes de cargos acumuláveis na forma da Constituição Federal, será vedada a percepção de mais de uma aposentadoria por conta do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, instituído por esta Lei Complementar.
+
+Parágrafo único. Verificada a inobservância do disposto no _caput_ deste artigo, competirá à FUNAPE decidir à qual aposentadoria fará jus o segurado, notificando o beneficiário para que devolva, sob pena de suspensão do pagamento, as importâncias indevidamente recebidas e tomando todas as demais providências cabíveis, sem prejuízo da responsabilização do segurado pelo ilícito cometido.
+
+Art. 44 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 8º (VETADO)
+
+§ 9º (VETADO)
+
+§ 10. (VETADO)
+
+§ 11. (VETADO)
+
+§ 13 [redação anterior não preservada na fonte]
+
+Art. 45. Será computado, integralmente, o tempo de contribuição no serviço público federal, estadual, distrital e municipal, prestado sob a égide de qualquer regime jurídico, bem como as contribuições feitas para instituições oficiais de previdência social brasileira na forma da lei.
+
+Art. 46 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+# Seção II - A
+
+# Do Salário-Família
+
+**Seção III**
+
+**Da Pensão por Morte**
+
+Art. 48. A pensão por morte consistirá na importância mensal conferida aos dependentes do segurado ativo ou inativo, quando do seu falecimento.
+
+Parágrafo único. O benefício do _caput_ será devido em caráter provisório, quando houver morte presumida do segurado.
+
+Art. 49 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+Art. 50 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º A pensão será rateada em cotas-partes iguais entre os dependentes.
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+§ 9º [redação anterior não preservada na fonte]
+
+Art. 51 [redação anterior não preservada na fonte]
+
+I - pela morte do dependente;
+
+II - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+Parágrafo único. Com a extinção do direito do último pensionista, cessará automaticamente a pensão por morte.
+
+**Seção IV**
+
+**Do Auxílio Reclusão**
+
+**Seção V**
+
+**Da Gratificação Natalina**
+
+Art. 53. A gratificação natalina será devida àquele que, durante o ano, tiver recebido proventos de aposentadoria, transferência para a inatividade, reforma, pensão por morte ou auxílio-reclusão pagos pelos Fundos criados por esta Lei Complementar.
+
+§ 1º A gratificação de que trata o _caput_ deste artigo será proporcional em cada ano ao número de meses de benefícios, vencimentos ou subsídios, pagos conforme o caso, pelo Estado, suas autarquias ou fundações, ou pela FUNAPE, nos doze meses anteriores, em que cada mês corresponderá a um doze avos, incluído o mês em que for paga a gratificação e terá por base o valor do benefício mensal.
+
+§ 2º A gratificação de que trata o _caput_ deste artigo poderá, na forma estabelecida em decreto do Poder Executivo, ser paga antecipadamente dentro do exercício financeiro à ela correspondente.
+
+**Seção VI**
+
+**Disposições Gerais Sobre os Benefícios Previdenciários**
+
+Art. 54 [redação anterior não preservada na fonte]
+
+Art. 55. Sem prejuízo do direito ao benefício não haverá pagamento de atrasados, se este não for requerido no prazo de 05 (cinco) anos previsto no Decreto nº 20.910, de 06 de janeiro de 1932, alterado pelo Decreto-Lei nº 4.597, de 19 de agosto de 1942, contados da data em que deveria ter sido pago.
+
+Art. 56. Qualquer dos benefícios previstos nesta Lei Complementar será pago diretamente ao segurado ou ao pensionista.
+
+§ 1º O disposto no _caput_ deste artigo não se aplica àqueles casos, devidamente comprovados, na ocorrência das seguintes hipóteses:
+
+I - ausência, na forma da lei civil;
+
+II - moléstia contagiosa; e
+
+III - impossibilidade de locomoção.
+
+§ 2º O benefício poderá ser pago a procurador legalmente constituído, cujo mandato específico não exceda de 6 (seis) meses, renováveis.
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+Art. 57. Poderão ser descontados dos proventos ou dos benefícios pagos aos segurados e aos pensionistas pelos Fundos criados por esta Lei Complementar:
+
+I - [redação anterior não preservada na fonte]
+
+II - o valor da restituição do que tiver sido pago indevidamente;
+
+III - o imposto de renda retido na fonte;
+
+IV - [redação anterior não preservada na fonte]
+
+V - as contribuições associativas ou sindicais autorizadas pelos segurados e pensionistas; e
+
+VI - outros valores autorizados pelos segurados, na forma prevista em contrato celebrado entre a FUNAPE e a entidade credora de valores consignados, com ônus para esta última.
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+Art. 58 [redação anterior não preservada na fonte]
+
+Art. 59 [redação anterior não preservada na fonte]
+
+Art. 59-A [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+**TÍTULO IV**
+
+**DO CUSTEIO DO SISTEMA DE PREVIDÊNCIA**
+
+**SOCIAL DOS SERVIDORES DO ESTADO DE PERNAMBUCO**
+
+### CAPÍTULO I
+
+# DO PATRIMÔNIO, DAS RECEITAS E
+
+# DAS FUNÇÕES DA FUNAPE E SEUS FUNDOS
+
+Art. 60. Constituirão receita ou patrimônio da FUNAPE:
+
+I - os Fundos de que trata o art. 2º desta Lei Complementar;
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - o produto da alienação dos bens não financeiros do seu patrimônio;
+
+V - aluguéis e outros rendimentos não financeiros derivados dos bens do seu patrimônio;
+
+VI - outros bens não financeiros cuja propriedade lhe for transferida pelo Estado ou por terceiros;
+
+VII - receitas administrativas oriundas de contratos firmados, com a anuência dos segurados, entre a FUNAPE e entidades credoras de valores consignados; e
+
+VIII - [redação anterior não preservada na fonte]
+
+Art. 61. Constituirão receita ou patrimônio do FUNAPREV:
+
+I - as contribuições sociais do Estado, bem como das suas autarquias e fundações públicas, na forma desta Lei Complementar;
+
+II - [redação anterior não preservada na fonte]
+
+III - o produto das aplicações financeiras e demais investimentos realizados com as receitas previstas neste artigo;
+
+IV - o produto da alienação dos bens não financeiros do seu patrimônio;
+
+V - aluguéis e outros rendimentos não financeiros derivados dos bens do seu patrimônio;
+
+VI - outros bens não financeiros cuja propriedade lhe for transferida pelo Estado ou por terceiros;
+
+VII - as verbas oriundas da compensação financeira entre o Regime Geral de Previdência Social e o regime próprio de previdência social dos servidores estaduais na forma prevista na Lei Federal; e
+
+VIII - demais dotações orçamentárias ou doações que receber.
+
+Art. 62. Constituirão receita ou patrimônio do FUNAFIN:
+
+I - as contribuições sociais do Estado, bem como das autarquias e fundações públicas estaduais, na forma desta Lei Complementar;
+
+II - [redação anterior não preservada na fonte]
+
+III - o produto da alienação dos bens do seu patrimônio;
+
+IV - aluguéis e outros rendimentos não financeiros derivados dos bens do seu patrimônio;
+
+V - outros bens não financeiros cuja propriedade lhe for transferida pelo Estado ou por terceiros;
+
+VI - as verbas oriundas da compensação financeira entre o Regime Geral de Previdência Social e o regime próprio dos servidores estaduais na forma prevista em lei federal;
+
+VIII - o produto das aplicações financeiras e demais investimentos realizados com as receitas previstas neste artigo; e
+
+IX - demais dotações orçamentárias ou doações que receber.
+
+Art. 64. Atuando como representante legal do FUNAPREV em nome e por conta deste, a FUNAPE, por intermédio dos seus órgãos competentes, respondendo exclusivamente o FUNAPREV por todas as obrigações e por todas despesas decorrentes, praticará os seguintes atos:
+
+I - arrecadar e receber, diretamente ou por delegação, as contribuições sociais devidas ao FUNAPREV, de que tratam os incisos I e II, do art. 61, desta Lei Complementar;
+
+II - exigir, no caso de inadimplência, inclusive por via judicial constituindo procuradores, as contribuições de que tratam os incisos I e II, do art. 61, desta Lei Complementar;
+
+III - contratar o gestor financeiro do FUNAPREV, de que trata o art. 12, inciso I, letra "n", desta Lei Complementar, controlando e fiscalizando a atuação deste;
+
+IV - repassar diariamente ao gestor financeiro de que trata o art. 12, inciso I, letra "n", desta Lei Complementar, as quantias do FUNAPREV, disponíveis para aplicação pelo gestor financeiro, já deduzidas da remuneração de que trata o art. 60, inciso II, desta Lei Complementar;
+
+V - receber o produto das aplicações financeiras e demais investimentos do FUNAPREV realizados com as receitas de que trata o art. 61, inciso III, desta Lei Complementar, empregando-o exclusivamente para a satisfação das obrigações do FUNAPREV ou em outros investimentos em favor deste;
+
+VI - efetuar a alienação dos bens não financeiros do patrimônio do FUNAPREV, recebendo o produto desta alienação e empregando-o exclusivamente para a satisfação das obrigações do FUNAPREV ou em outros investimentos em favor deste;
+
+VII - receber os aluguéis e outros rendimentos não financeiros derivados dos bens do patrimônio do FUNAPREV, empregando-o exclusivamente para a satisfação das obrigações do FUNAPREV ou em outros investimentos em favor deste;
+
+VIII - receber bens cuja propriedade for transferida ao FUNAPREV pelo Estado ou por terceiros;
+
+IX - receber as verbas oriundas da compensação financeira entre o Regime Geral de Previdência Social e o regime próprio dos servidores estaduais na forma prevista na lei federal, devidas ao FUNAPREV;
+
+X - receber demais dotações orçamentárias ou aceitar e receber doações feitas ao FUNAPREV;
+
+XI - efetuar, diretamente ou por delegação, o pagamento dos benefícios devidos pelo FUNAPREV aos contribuintes mencionados nos incisos I e II, do art. 61, desta Lei Complementar, bem como aos demais beneficiários;
+
+XIII - manter e fornecer anualmente aos segurados informações constantes de seu registro individualizado, conforme determina a lei federal;
+
+XIV - efetuar, controlar e manter os registros contábeis distintos do FUNAPREV na forma prevista nesta Lei Complementar;
+
+XV - efetuar a prestação de contas anual do FUNAPREV, encaminhando-a aos órgãos competentes para sua apreciação; e
+
+XVI - todos os demais atos de representação legal, direção, administração ou gestão do FUNAPREV, diretamente ou por delegação.
+
+Art. 65. Atuando como representante legal do FUNAFIN em nome e por conta deste, a FUNAPE, por intermédio dos seus órgãos competentes, respondendo exclusivamente o FUNAFIN por todas as obrigações e por todas despesas decorrentes, praticará os seguintes atos:
+
+I - arrecadar e receber, diretamente ou por delegação, as contribuições sociais devidas ao FUNAFIN, de que tratam os incisos I e II, do art. 62, desta Lei Complementar;
+
+II - exigir, no caso de inadimplência, inclusive por via judicial constituindo procuradores, as contribuições de que tratam os incisos I e II, do art. 62, desta Lei Complementar;
+
+III - contratar o gestor financeiro do FUNAFIN, de que trata o art. 12, inciso I, letra "n", desta Lei Complementar, controlando e fiscalizando a atuação deste;
+
+IV - repassar diariamente ao gestor financeiro de que trata o art. 12, inciso I, letra "n", desta Lei Complementar, as quantias do FUNAFIN, disponíveis para aplicação pelo gestor financeiro, já deduzidas da remuneração de que trata o art. 60, inciso II, desta Lei Complementar;
+
+V - receber o produto das aplicações financeiras e demais investimentos do FUNAFIN realizados com as receitas de que trata o art. 62, inciso VIII, desta Lei Complementar, empregando-o exclusivamente para a satisfação das obrigações do FUNAFIN, ou em outros investimentos em favor deste;
+
+VI - efetuar a alienação dos bens não financeiros do patrimônio do FUNAFIN, recebendo o produto desta alienação e empregando-o exclusivamente para a satisfação das obrigações do FUNAFIN, ou em outros investimentos em favor deste;
+
+VII - receber os aluguéis e outros rendimentos não financeiros derivados dos bens do patrimônio do FUNAFIN, empregando-o exclusivamente para a satisfação das obrigações do FUNAFIN, ou em outros investimentos em favor deste;
+
+VIII - receber bens cuja propriedade for transferida ao FUNAFIN pelo Estado ou por terceiros nos termos do art. 84, desta Lei Complementar;
+
+IX - receber as verbas oriundas da compensação financeira entre o Regime Geral de Previdência Social e o regime próprio de previdência social dos servidores estaduais, devidas ao FUNAFIN;
+
+X - receber demais dotações orçamentárias ou aceitar e receber doações feitas ao FUNAFIN;
+
+XI - efetuar, diretamente ou por delegação, o pagamento dos benefícios devidos pelo FUNAFIN aos contribuintes mencionados no inciso II, do art. 62, desta Lei Complementar bem como aos demais beneficiários;
+
+XIII - manter e fornecer anualmente aos segurados informações constantes de seu registro individualizado, conforme determina lei federal;
+
+XIV - efetuar, controlar e manter os registros contábeis distintos do FUNAFIN na forma prevista nesta Lei Complementar;
+
+XV - efetuar a prestação de contas anual do FUNAFIN, encaminhando-a aos órgãos competentes para sua apreciação; e
+
+XVI - todos os demais atos de representação legal, direção, administração ou gestão do FUNAFIN, diretamente ou por delegação.
+
+Art. 66 [redação anterior não preservada na fonte]
+
+**CAPÍTULO II**
+
+**DAS CONTRIBUIÇÕES DOS SEGURADOS E DOS PENSIONISTAS**
+
+(Redação e posição alteradas pelo art. 1º da [Lei Complementar nº 56, de 30 de dezembro de 2003](https://legis.alepe.pe.gov.br/).)
+
+Art. 67 [redação anterior não preservada na fonte]
+
+Art. 68. Atuando por delegação da FUNAPE, que o contratará, em nome e por conta de cada um dos Fundos de que trata o art. 2º, desta Lei Complementar, o gestor financeiro de cada um deles, praticará, sempre de acordo com o plano de aplicações e investimentos de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar, os seguintes atos:
+
+I - receber diariamente, por intermédio da FUNAPE, as quantias dos Fundos disponíveis para aplicação financeira;
+
+II - escolher as formas de investimento financeiro e as instituições em que serão feitas as aplicações financeiras e as modalidades destas;
+
+III - aplicar as quantias recebidas, na forma prevista no inciso I, deste artigo, em investimentos financeiros idôneos e de rentabilidade assegurada;
+
+IV - acompanhar, movimentar e controlar as aplicações e os investimentos financeiros, relacionando-se em nome dos Fundos e por conta destes com as instituições financeiras responsáveis pelas aplicações e pelos investimentos;
+
+V - guardar, diretamente ou por subcontratação, mantendo-os em custódia, títulos e valores financeiros pertencentes aos Fundos;
+
+VI - elaborar os demonstrativos mensais de desempenho das aplicações e investimentos financeiros dos Fundos, encaminhando-os a estes, por intermédio da FUNAPE;
+
+VII - cumprir todas as obrigações tributárias acessórias relativas às aplicações e aos investimentos financeiros que efetuar;
+
+VIII - pagar todos os tributos eventualmente incidentes sobre a prestação de serviços de gestão financeira por ele praticados;
+
+IX - entregar aos Fundos, por intermédio da FUNAPE, o produto das aplicações e demais investimentos financeiros por ele realizados para emprego, pela FUNAPE, na satisfação das obrigações daqueles, ou em outros investimentos não financeiros em favor deles;
+
+X - alienar bens financeiros de propriedade dos Fundos, entregando o produto dessa alienação por ele realizada à FUNAPE para emprego, pela FUNAPE, na satisfação das obrigações dos Fundos, ou em outros investimentos não financeiros em favor deles;
+
+XI - elaborar a sua prestação anual de contas relativa aos atos por ele praticados, encaminhando-a à FUNAPE para a apreciação dos órgãos competentes; e
+
+XII - demais atos de gestão financeira dos Fundos previstos nesta Lei Complementar e nos contratos de gestão financeira celebrados, por intermédio da FUNAPE, na forma desta Lei Complementar.
+
+Parágrafo único. Na implementação do plano de aplicações e investimentos de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar, bem como na realização de quaisquer investimentos, o gestor financeiro, a FUNAPE e os seus Fundos atuarão dentro dos limites e condições de proteção e prudência financeiras, estabelecidos pelo Conselho Monetário Nacional para as entidades de previdência, sendo, desde logo, a eles vedado:
+
+I - a aplicação de recursos em títulos da Dívida Pública dos Estados e dos Municípios, bem como em ações e outros títulos relativos às entidades controladas, direta ou indiretamente, por entes públicos; e
+
+II - a concessão de empréstimos ou financiamentos de qualquer natureza aos respectivos segurados e ao Poder Público, inclusive quaisquer entidades por ele controladas ou mantidas, ressalvada, tão somente a aplicação em títulos da Dívida Pública Federal, desde que remunerados segundo as mesmas condições e taxas dos demais títulos da Dívida Pública Federal colocados no mercado financeiro.
+
+Art. 69 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 70 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+Art. 71 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+Art. 72 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º O sujeito ativo das contribuições de que trata o _caput_ deste artigo será o respectivo Fundo, criado por esta Lei Complementar, para o qual elas se destinem.
+
+§ 2º O Poder Executivo disciplinará, mediante decreto, a elaboração dos cadastros dos contribuintes de cada um dos Fundos criados por esta Lei Complementar, bem como a inclusão e a exclusão de pessoas em cada um desses cadastros, competindo à FUNAPE a guarda, a administração e a gestão deles, praticando todos os atos para tanto necessários na forma prevista em lei.
+
+Art. 73 [redação anterior não preservada na fonte]
+
+I - cobrança ou pagamento espontâneo de tributo indevido ou maior do que o devido, em face do disposto nesta Lei Complementar; e
+
+II - erro na identificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito, ou na elaboração ou conferência de qualquer documento relativo ao pagamento.
+
+# CAPÍTULO III
+
+# DAS CONTRIBUIÇÕES DO ESTADO
+
+Art. 74 [redação anterior não preservada na fonte]
+
+Art. 75 [redação anterior não preservada na fonte]
+
+Art. 76 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º Sem prejuízo das contribuições previstas neste artigo, o Estado ficará responsável pela constituição de reservas, correspondentes a compromissos com o pagamento de benefícios aos segurados vinculados ao FUNAFIN, existentes na data da implantação do Sistema de Previdência dos Servidores do Estado de Pernambuco.
+
+§ 3º As alíquotas das contribuições previstas neste artigo serão objeto de reavaliação obrigatória anual por parte da FUNAPE, atuando em nome e por conta de cada um dos Fundos criados por esta Lei Complementar, de acordo com o plano de custeio atuarial de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar.
+
+§ 4º Ao se verificar, por ocasião da reavaliação de que trata o parágrafo anterior, a existência de superávit ou déficit técnico atuarial, por três anos consecutivos, a FUNAPE, pelos seus órgãos competentes, informará dessa situação o Estado, devendo o Poder Executivo, por sua iniciativa, sob pena de responsabilidade, remeter ao Poder Legislativo projeto de lei alterando as alíquotas das contribuições previstas neste artigo para que, no exercício ou exercícios financeiros seguintes, sejam eles eliminados.
+
+Art. 77 [redação anterior não preservada na fonte]
+
+§ 1º O sujeito ativo das contribuições de que trata o _caput_ deste artigo será o respectivo Fundo, criado por esta Lei Complementar, para o qual elas se destinem.
+
+§ 2º Correrão, por conta dos respectivos créditos orçamentários próprios de cada um dos Poderes do Estado, dos seus órgãos autônomos, suas autarquias e fundações públicas estaduais, as despesas com o pagamento da contribuição de que trata o art. 74, desta Lei Complementar.
+
+Art. 78. O encarregado de ordenar ou de supervisionar o recolhimento das contribuições do Estado, das suas autarquias e fundações públicas, devidas aos Fundos criados por esta Lei Complementar que deixar de as recolher, no prazo legal, será objetiva e pessoalmente responsável, na forma prevista no art. 135, incisos II e III, do Código Tributário Nacional, pelo pagamento dessas contribuições e das penalidades cabíveis, sem prejuízo da sua responsabilidade administrativa, civil e penal, pelo ilícito que eventualmente tiver praticado e da responsabilidade do Poder, órgão autônomo, autarquia ou fundação pública estadual a que for vinculado por essas mesmas contribuições e penalidades.
+
+Parágrafo único. Excluem a aplicação das penalidades de que trata o _caput_ deste artigo a ocorrência, devidamente comprovada, de força maior ou de caso fortuito, em todas as suas modalidades.
+
+**CAPÍTULO IV**
+
+**DAS OBRIGAÇÕES ACESSÓRIAS**
+
+**E DA FORMA E PRAZOS DE RECOLHIMENTO**
+
+Art. 79 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º Os recolhimentos de que trata o _caput_ deste artigo dar-se-ão na forma, modo e local previstos em decreto do Poder Executivo.
+
+§ 2º O Estado fica autorizado, na forma prevista em Decreto do Poder Executivo, a efetuar o recolhimento antecipado ao FUNAPREV das contribuições de que trata o art. 74, desta Lei Complementar, sem prejuízo das demais receitas para ele prevista em lei.
+
+§ 3º As contribuições antecipadas de que trata o parágrafo anterior serão calculadas atuarialmente, efetuando-se, quando da efetiva ocorrência do seu fato gerador presumido e do acertamento da sua efetiva base de cálculo, os necessários ajustes, eventualmente complementando o Estado o pagamento devido das contribuições ou se lhe restituindo o que por ele tiver sido indevidamente pago, no todo ou em parte, conforme for o caso.
+
+§ 4º [redação anterior não preservada na fonte]
+
+Art. 80 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+**CAPÍTULO V**
+
+**DAS PENALIDADES**
+
+Art. 81 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 81-D [redação anterior não preservada na fonte]
+
+Art. 83. As penalidades previstas neste capítulo serão devidas aos Fundos criados por esta Lei Complementar credores das obrigações principais ou acessórias inadimplidas, cabendo à FUNAPE, em nome e por conta dos Fundos credores, tomar as providências necessárias, inclusive se for o caso na esfera judicial, para sua exigência.
+
+**CAPÍTULO VI**
+
+**DAS DOAÇÕES E DOTAÇÕES ORÇAMENTÁRIAS**
+
+Art. 84. O Estado providenciará, por intermédio de cada um dos seus Poderes, órgãos autônomos, autarquias e fundações públicas e entidades competentes, sob pena de responsabilidade e sem prejuízo das demais obrigações a seu cargo na forma prevista nesta Lei Complementar, o seguinte:
+
+I - a inclusão nos projetos da lei do plano plurianual do Estado, da lei de diretrizes orçamentárias, e da lei orçamentária anual:
+
+a) da dotação orçamentária necessária ao pagamento das contribuições do Estado, bem como das suas autarquias e fundações públicas, previstas nos art. 61, inciso I, e art. 62, inciso I, todos dispositivos desta Lei Complementar;
+
+c) das dotações orçamentárias próprias da FUNAPE e dos Fundos criados por esta Lei Complementar; e,
+
+d) das demais dotações orçamentárias do Estado, da FUNAPE e dos Fundos criados por esta Lei Complementar necessárias ao cumprimento das obrigações nela prevista ou dela decorrentes.
+
+III - [redação anterior não preservada na fonte]
+
+IV - a cobertura, em espécie, dos custos e das despesas decorrentes de qualquer ato dos Poderes, órgãos autônomos, autarquias ou fundações públicas estaduais que venha a repercutir negativamente na situação financeira ou atuarial da FUNAPE, do FUNAPREV ou do FUNAFIN.
+
+§ 1º O valor total dos bens e direitos a serem objeto dos atos jurídicos translativos gratuitos de que trata o inciso III deste artigo constará do plano de custeio atuarial de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar.
+
+§ 2º O valor da repercussão negativa financeira ou atuarial dos atos referidos no inciso IV deste artigo será quantificado monetariamente pela FUNAPE, atuando, conforme o caso, em nome próprio ou em nome de qualquer dos Fundos criados por esta Lei Complementar, e comunicado pela FUNAPE ao Poder, órgão autônomo, autarquia ou fundação pública estadual que deu causa ao dano ou à perda para que o Poder, órgão autônomo, autarquia ou fundação pública estadual responsável pelo dano ou pela perda efetue a imediata cobertura dos custos e das despesas decorrentes do ato praticado, tomando a FUNAPE, em caso de inadimplência da obrigação assim constituída, conforme o caso, em seu nome próprio ou em nome de qualquer dos Fundos criados por esta Lei Complementar, as medidas necessárias à sua exigência, inclusive, mediante cobrança judicial.
+
+§ 3º O Estado, por intermédio do Poder Executivo, reterá na fonte, das dotações orçamentárias de que trata o art. 129, da vigente [Constituição do Estado](https://legis.alepe.pe.gov.br/), parcela, em espécie, relativa ao cumprimento das obrigações de que tratam os incisos I, letras "a" e "b", e IV deste artigo e no exato valor destas, repassando-a imediatamente após a sua retenção à FUNAPE para a satisfação dos créditos decorrentes das referidas obrigações.
+
+Art. 85. As doações de que trata o inciso III, do art. 84, desta Lei Complementar, bem como as demais doações que o Estado, porventura vier a fazer à FUNAPE ou a qualquer dos Fundos, sem prejuízo da legislação específica, obedecerão o disposto no Código de Administração Financeira do Estado ao seguinte procedimento:
+
+I - os bens serão previamente avaliados por três peritos ou por empresa especializada idônea, contratados mediante licitação;
+
+II - os peritos ou a empresa avaliadora contratada deverão apresentar laudo fundamentado com a indicação dos critérios de avaliação e dos elementos de comparação adotados e instruído com os documentos relativos aos bens avaliados;
+
+III - a aceitação de qualquer bem será objeto de deliberação do Conselho de Administração da FUNAPE em cuja reunião estarão presentes os peritos ou a empresa avaliadora a fim de prestarem as informações que lhes forem solicitadas;
+
+IV - a aceitação de ações será objeto de apuração de seu preço junto aos mercados organizados, notoriamente reconhecidos, representados pelas Bolsas de Valores e aos mercados de balcão formais, ou por outras entidades de notório saber e conhecimento na área financeira, ou ainda através de licitação, por empresa especializada em avaliação de ativos mobiliários e financeiros;
+
+V - somente poderão ser aceitos pelo Conselho de Administração os bens que se enquadrem nas condições estabelecidas no plano de aplicações e investimentos, revistam-se de boa liquidez e rentabilidade e encontrem-se em situação de regularidade dominial;
+
+VI - o bem oferecido à doação não poderá ser aceito por valor superior ao que lhe for dado no laudo de avaliação;
+
+VII - o bem oferecido à doação somente poderá ser aceito a título de propriedade, se esta for plena, livre e desembaraçada de qualquer ônus;
+
+VIII - a deliberação do Conselho de Administração será tomada dentro de 60 (sessenta) dias, contados da data em que foi realizada a avaliação; e
+
+IX - aceita a doação, o Estado terá o prazo de 120 (cento e vinte) dias, contados da comunicação da deliberação do Conselho de Administração aceitando a doação, para efetivá-la.
+
+§ 1º Os avaliadores responderão pelos danos que causarem, por culpa ou dolo, na avaliação dos bens, sem prejuízo da responsabilidade penal em que tenham incorrido.
+
+§ 2º [redação anterior não preservada na fonte]
+
+**TÍTULO V**
+
+**DO REGIME FINANCEIRO DOS FUNDOS**
+
+**CRIADOS POR ESTA LEI COMPLEMENTAR**
+
+Art. 86 [redação anterior não preservada na fonte]
+
+Art. 88. O regime financeiro do FUNAFIN é o de mera cobertura do passivo atuarial já constituído na data da promulgação desta Lei Complementar e a constituir relativamente aos segurados considerados inelegíveis para vinculação ao FUNAPREV.
+
+Art. 89. Os exercícios financeiros da FUNAPE e dos Fundos criados por esta Lei Complementar coincidirão com o ano civil.
+
+Art. 90. A FUNAPE elaborará as propostas do seu Plano de Contas, do Orçamento Anual e Plurianual, dos Programas de Benefícios Previdenciários, de Custeio Atuarial e de Aplicações e Investimentos, relativos à sua atuação própria e dos Fundos criados por esta Lei Complementar, conforme o caso, visando sempre ao equilíbrio econômico-financeiro e atuarial, além da observância aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência.
+
+Parágrafo único. Os Planos de Contas da FUNAPREV e do FUNAFIN obedecerão, no que couber, às regras federais adotadas para as entidades fechadas de previdência, às medidas ministeriais do Ministério da Previdência e às suas portarias, bem como às regras do Conselho Monetário Nacional.
+
+Art. 91. A FUNAPE contratará, em nome e por conta dos Fundos criados por esta Lei Complementar, a assessoria de atuário externo, que emitirá a Nota Técnica Atuarial, de que trata art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar, e elaborará parecer sobre as contas e as demonstrações financeiras do exercício, do qual constará, obrigatoriamente, análise conclusiva sobre a capacidade dos planos de custeio atuarial, para dar cobertura aos Programas de Benefícios Previdenciários.
+
+**TÍTULO VI**
+
+**DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
+
+Art. 92. Cada um dos Poderes do Estado, os órgãos autônomos, as autarquias e as fundações públicas estaduais fornecerão à FUNAPE, no prazo máximo de 06 (seis) meses, a contar da data da solicitação formalizada por esta, os dados cadastrais disponíveis de cada um de seus beneficiários do Sistema de Previdência dos Servidores do Estado de Pernambuco e de seus dependentes, bem como a documentação relativa aos mesmos, para que esta proceda à sua inclusão nos competentes cadastros dos Fundos criados por esta Lei Complementar.
+
+Parágrafo único. Enquanto não fornecida a documentação competente, a FUNAPE não assumirá o encargo de pagamento aos beneficiários do Sistema de Previdência dos Servidores do Estado de Pernambuco, continuando eles, sob a responsabilidade do Poder, órgão autônomo, autarquia ou fundação de origem.
+
+Art. 93. A FUNAPE e os Fundos criados por esta Lei Complementar poderão celebrar contratos e convênios a fim de realizar seus objetivos institucionais, vedada a celebração de convênios ou a criação de consórcios com outros Estados e com Municípios para concessão ou pagamento de benefícios previdenciários, ressalvados aqueles que tenham como objeto pagamento de benefícios concedidos antes da vigência de lei federal específica.
+
+Art. 94. O Estado é solidariamente responsável, para com a FUNAPE e para com os Fundos criados por esta Lei Complementar, conforme o caso, pelo pagamento dos benefícios previdenciários, a que fizerem jus os segurados, na forma prevista nesta Lei Complementar.
+
+§ 1º A solidariedade de que trata o _caput_ deste artigo compreende, inclusive a complementação dos benefícios previdenciários de responsabilidade do FUNAPREV a que fizerem jus os segurados vinculados àquele Fundo, se vierem a ser insuficientes os resultados do regime financeiro adotado por ele.
+
+§ 2º O Estado e a FUNAPE ficam autorizados a contrair resseguro para assegurar o cumprimento das suas obrigações, sem prejuízo da sua responsabilidade.
+
+Art. 95. A extinção da FUNAPE ou de qualquer dos Fundos criados por esta Lei Complementar dar-se-á, somente no caso de inequívoca comprovação da absoluta impossibilidade de sua manutenção, mediante Lei Complementar.
+
+Parágrafo único. Ocorrendo a hipótese prevista no _caput_ deste artigo, o patrimônio da FUNAPE ou de quaisquer dos Fundos, criados por esta Lei Complementar, será patrimônio destinado ao Estado, sendo obrigação deste atender os direitos adquiridos dos segurados.
+
+Art. 96. A efetiva implantação do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, criado por esta Lei Complementar, dar-se-á, na forma estabelecida em decreto do Poder Executivo, observando-se, até a data da sua total implantação, igualmente declarada em decreto do Poder Executivo, o seguinte:
+
+I - o FUNAFIN será implantado até o primeiro dia do mês seguinte aos 90 (noventa) dias posteriores à vigência desta Lei Complementar, ficando, até a total implantação do FUNAPREV, provisoriamente vinculados ao FUNAFIN os segurados elegíveis, bem como seus dependentes ou pensionistas, sem prejuízo da vinculação dos segurados inelegíveis, seus dependentes e pensionistas ao mesmo FUNAFIN, obedecido sempre o regime financeiro desse Fundo;
+
+II - O Estado aportará, dentro do prazo máximo de 1 (um) ano, contado da data da sanção desta Lei Complementar, bens ao FUNAFIN, no montante equivalente a, no mínimo, 5% (cinco por cento) do passivo atuarial de que trata o inciso VII do art. 62 dela, calculado pela técnica do Modelo Dinâmico de Solvência, trazido a valores presentes, e dispensada, se não implantada a FUNAPE, até a data da efetivação dos aportes previstos neste dispositivo, a observância, para aceitação da doação dos bens aportados, das formalidades previstas no art. 85, desta Lei Complementar;
+
+III - até que seja implantado o FUNAPREV, será o sujeito ativo de todas as contribuições previstas nesta Lei Complementar, inclusive aquela de que trata o seu art. 74, o FUNAFIN, ao qual será destinado, com a dedução da parcela de que trata o art. 60, inciso "II", desta Lei, pertencente à FUNAPE, todo o produto da arrecadação dessas contribuições;
+
+IV - [redação anterior não preservada na fonte]
+
+V - até a implantação da FUNAPE, caberá ao Estado ou ao IPSEP, conforme o caso, conceder benefícios previdenciários e efetuar os pagamentos a que fizerem jus os segurados, observados para a sua concessão, os requisitos e as condições previstas no Estatuto dos Funcionários Públicos Estaduais e leis pertinentes; e
+
+VI - após o primeiro dia do mês seguinte aos 90 (noventa) dias posteriores à vigência desta Lei Complementar, se não houver sido implantada a FUNAPE, na forma prevista no inciso IV deste artigo, o FUNAFIN repassará ao Estado ou ao IPSEP, conforme o caso, os recursos que tiver arrecadado sob a forma de contribuição e de outras receitas previstas para o pagamento dos benefícios previdenciários a que fizerem jus os segurados e pensionistas na forma prevista em lei.
+
+Art. 97. Fica o Poder Executivo autorizado a, mediante decreto:
+
+I - transformar, liquidar ou extinguir o "Instituto de Previdência dos Servidores do Estado de Pernambuco - IPSEP", praticando, diretamente ou por delegação, todos os atos para tanto necessários;
+
+II - estabelecer as normas complementares referentes ao pagamento do passivo e à destinação do ativo do IPSEP, inclusive créditos orçamentários, sendo que os bens constantes deste serão obrigatoriamente transferidos para um dos Fundos criados por esta Lei Complementar de acordo com as suas finalidades;
+
+III - estabelecer as normas relativas ao aproveitamento de pessoal do atual IPSEP, pela FUNAPE ou pelo Estado, de sorte que deste aproveitamento não decorra aumento de despesa para a Administração Pública Estadual e que os servidores do atual IPSEP que forem aproveitados pela FUNAPE ou pelo Estado o sejam em funções similares àquelas que hoje desempenham;
+
+IV - estabelecer as normas complementares referentes à transição e à transferência das atividades previdenciárias do IPSEP para a FUNAPE e para os Fundos criados por esta Lei Complementar;
+
+V - estabelecer, até que lei disponha sobre a matéria, normas relativas à administração do atual IPSEP, à prestação de serviços de saúde aos segurados por ele atendidos e às formas de financiamento e custeio dessas atividades, ressalvadas as matérias reservadas à lei pela Constituição Federal e pela Carta Magna Estadual; e
+
+VI - estabelecer as demais normas relativas à transformação, liquidação e à extinção do IPSEP, inclusive, quanto à nomeação do seu liquidante.
+
+Art. 98. Lei específica autorizará a abertura ou movimentação de créditos do Orçamento Fiscal do Estado para o Exercício Financeiro de 2000, necessárias à implementação do objeto desta Lei Complementar, observado o disposto em lei.
+
+Art. 99. Salvo quando expressamente posto de maneira diversa nesta Lei Complementar, a menção nela contida ao Estado compreende, indistintamente, todos os Poderes e órgãos do Estado de Pernambuco, inclusive os autônomos.
+
+Art. 100. Fica criada a Comissão de Estudos do Novo Sistema de Saúde dos Servidores do Estado de Pernambuco, a ser implantada na forma prevista em portaria do Secretário de Administração e Reforma do Estado, a qual competirá:
+
+§ 1º A comissão de que trata o _caput_, deste artigo, indicada na forma prevista em regulamentação a ser expedida pelo Secretário de Administração e Reforma do Estado, será composta de 8 (oito) membros, presidida pelo Secretário de Administração e Reforma do Estado, da seguinte forma:
+
+I - 2 (dois) representantes do Poder Executivo;
+
+II - 1 (um) representante do Poder Legislativo;
+
+III - 1 (um) representante do Poder Judiciário;
+
+IV - 1 (um) representante do Ministério Público;
+
+V - 1 (um) representante do Tribunal de Contas do Estado; e
+
+VI - 2 (dois) representantes dos servidores.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 101. Integra esta Lei Complementar, para todos os seus efeitos, o Anexo Único, denominado "Das Referências Legislativas".
+
+Art. 102. O Poder Executivo, através de decreto, expedirá as instruções necessárias à fiel execução desta Lei Complementar.
+
+Art. 103. Esta Lei Complementar, observado o seu art. 96, quanto à efetiva implantação do Sistema de Previdência dos Servidores Estaduais por ela criado, entra em vigor na data da sua publicação, produzindo efeitos a partir do primeiro dia do mês seguinte aos 90 (noventa) dias posteriores à sua publicação, mantida, com plena eficácia, até aquela data, a [Lei Estadual nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/), deste Estado, e suas alterações posteriores.
+
+Art. 104. Revogam-se as disposições em contrário e, em especial, a [Lei Estadual nº 11.630, de 28 de janeiro de 1999](https://legis.alepe.pe.gov.br/), a [Lei Estadual nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/), deste Estado, com suas alterações posteriores; os arts. 96 a 102 e 179 a 181, todos, do Estatuto dos Funcionários Públicos Estaduais ([Lei Estadual nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/) e suas alterações posteriores), observado no que diz respeito à concessão de benefícios previdenciários aos segurados o disposto no inciso "V" do art. 96, desta Lei Complementar.
+
+Palácio do Campo das Princesas, em 14 de janeiro de 2000.
+
+# JOSÉ MENDONÇA BEZERRA FILHO
+
+Governador do Estado em Exercício
+
+DORANY DE SÁ BARRETO SAMPAIO
+
+HUMBERTO CABRAL VIEIRA DE MELO
+
+SEBASTIÃO JORGE JATOBÁ BEZERRA DOS SANTOS
+
+EDGAR MOURY FERNANDES SOBRINHO
+
+GUILHERME JOSÉ ROBALINHO DE OLIVERIA CAVALCANTI
+
+ÉFREM DE AGUIAR MARANHÃO
+
+MAURÍCIO ELISEU COSTA ROMÃO
+
+TARCÍSIO PATRÍCIO DE ARAÚJO
+
+CLÁUDIO JOSÉ MARINHO LÚCIO
+
+IRAN PEREIRA DOS SANTOS
+
+TEREZINHA NUNES DA COSTA
+
+FERNANDO ANTÔNIO CAMINHA DUEIRE
+
+CARLOS EDUARDO CINTRA DA COSTA PEREIRA
+
+ANDRÉ CARLOS ALVES DE PAULA FILHO
+
+CARLOS JOSÉ GARCIA DA SILVA
+
+CYRO EUGÊNIO VIANA COELHO
+
+SÍLVIO PESSOA DE CARVALHO
+
+**ANEXO ÚNICO**
+
+## DAS REFERÊNCIAS LEGISLATIVAS
+
+1\) No § 2º, do art. 2º: arts. 24 a 30 do Código Civil Brasileiro (Lei Federal nº 3.071, de 1º de janeiro de 1916), e art. 251 da Lei Federal nº 6.404, de 15 de dezembro de 1976;
+
+2\) No § 2º, do art. 8º: [Lei nº 11.629, de 28 de janeiro de 1999](https://legis.alepe.pe.gov.br/), deste Estado;
+
+3\) No § 6º, do art. 9º: [Lei nº 11.200, de 30 de janeiro de 1995](https://legis.alepe.pe.gov.br/), deste Estado, combinada com a [Lei nº 11.629, de 28 de janeiro de 1999](https://legis.alepe.pe.gov.br/), deste Estado;
+
+4\) No § 7º, do art. 9º: [Lei nº 11.629, de 28 de janeiro de 1999](https://legis.alepe.pe.gov.br/), deste Estado;
+
+5\) Na alínea “c”, do inciso I, do art. 12: o art. 37, § 8º, da Constituição Federal, na redação a ela dada pela Emenda nº 19, de 4 de junho de 1998, e suas alterações;
+
+6\) No inciso IV, do art. 14: o art. 37, § 8º, da Constituição Federal, na redação a ela dada pela Emenda nº 19, de 4 de junho de 1998;
+
+7\) No inciso VI, do art. 15: o art. 37, § 8º, da Constituição Federal, na redação a ela dada pela Emenda Constitucional nº 19, de 4 de junho de 1998;
+
+8\) Na alínea “b”, do inciso II, do art. 27: o art. 5º, da Lei nº 9.717, de 27 de novembro de 1998.
+
+9\) No _caput_, do art. 33: o art. 201 da Constituição Federal vigente, na redação a ela dada pela Emenda Constitucional nº 20, de 15 de dezembro de 1998;
+
+10\) No § 2º, do art. 33: o art. 195, § 5º, da Constituição Federal;
+
+11\) No § 1º, do art. 34: o [Decreto Estadual nº 21.389, de 26 de abril de 1999](https://legis.alepe.pe.gov.br/);
+
+12\) No _caput_ do art. 42: o art. 4º, da Emenda Constitucional nº 20, de 15 de dezembro de 1998, à Constituição Federal;
+
+13\) No _caput_ do art. 45: o art. 202, § 2º, da Constituição Federal, e os art. 94, parágrafo único, 96, incisos I a V, e 99, todos da Lei Federal nº 8.213, de 24 de julho de 1991;
+
+14\) No _caput_ do art. 46: o art. 3º, da [Lei Complementar Estadual nº 2, de 20 de agosto de 1990](https://legis.alepe.pe.gov.br/), o Código de Administração Financeira do Estado [(Lei Estadual nº 7.741, de 23 de outubro de 1978)](https://legis.alepe.pe.gov.br/);
+
+15\) No § 1º, do art. 52: o art. 201 da Constituição Federal, na redação a ela dada pela Emenda Constitucional nº 20, de 15 de dezembro de 1998;
+
+16\) No _caput_ do art. 54: o [Decreto do Poder Executivo nº 21.389, de 26 de abril de 1999](https://legis.alepe.pe.gov.br/);
+
+17\) No § 4º, do art. 56: a Lei Federal nº 6.858, de 24 de novembro de 1980;
+
+18\) No _caput_ do art. 59: art. 37, XI, da Constituição Federal, com a redação da Emenda Constitucional nº 19, de 4 de junho de 1998;
+
+19\) No inciso VII, do art. 61: o art. 201, da Constituição Federal, e Lei Federal nº 9.796, de 5 de maio de 1999;
+
+20\) No inciso VI, do art. 62: o art. 201, da Constituição Federal, e Lei Federal nº 9.796, de 5 de maio de 1999;
+
+21\) No inciso VII do art. 62, correspondente à anuidade atuarial, a ser constituída em prazo não superior a 35 (trinta e cinco) anos, na forma prevista na Lei Federal nº 9.717, de 27 de novembro de 1998; e Lei Complementar Federal nº 96, de 31 de maio de 1999;
+
+22\) No inciso IX, do art. 64: o art. 201, da Constituição Federal, e Lei Federal nº 9.796, de 5 de maio de 1999;
+
+23\) No inciso XIII, do art. 64: Lei Federal nº 9.717, de 27 de novembro de 1998, e a portaria MPAS nº 4.992, de 5 de fevereiro de 1999;
+
+24\) No inciso IX, do art. 65: o art. 201, da Constituição Federal, e Lei Federal nº 9.796, de 5 de maio de 1999;
+
+25\) No inciso XIII, do art. 65: Lei Federal nº 9.717, de 27 de novembro de 1998, e a portaria MPAS nº 4.992, de 5 de fevereiro de 1999;
+
+26\) No § 2º, do art. 69: Lei Federal nº 5.172, de 25 de outubro de 1966;
+
+27\) No § 3º, do art. 69: Emenda Constitucional nº 20, de 15 de dezembro de 1998, à Constituição Federal;
+
+28\) No _caput_ do art. 80: art. 113, §2º, do Código Tributário Nacional (Lei Federal nº 5.172, de 25 de outubro de 1966);
+
+29\) No inciso II, do _caput_ do art. 80: a Lei Federal nº 9.717, de 27 de novembro de 1998, complementada pela Portaria nº 4.992/99, do Ministro da Previdência e Assistência Social;
+
+30\) No _caput_ do art. 81: art. 13 da Lei Federal nº 9.765, de 20 de junho de 1995, e Lei Federal nº 8.383, de 31 de dezembro de 1991:
+
+31\) No _caput_ do art. 84: o art. 173 da [Constituição Estadual](https://legis.alepe.pe.gov.br/), com redação que lhe foi dada pela [Emenda nº 16, de 4 de junho de 1999](https://legis.alepe.pe.gov.br/); Lei Federal nº 4.320, de 17 de março de 1964; Código de Administração Financeira do Estado ([Lei Estadual nº 7.741, de 23 de outubro de 1978](https://legis.alepe.pe.gov.br/), e suas alterações posteriores);
+
+32\) No _caput_ do art. 85: [Lei Estadual nº 7.741, de 23 de outubro de 1978](https://legis.alepe.pe.gov.br/), e suas alterações posteriores;
+
+33\) No _caput_ do art. 93: Lei Federal nº 9.717, de 27 de novembro de 1998;
+
+34\) No inciso IV, do art. 96: [Lei Estadual nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/) e suas alterações posteriores; [Lei Estadual nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/), e suas alterações posteriores; e Emenda nº 20/98 à Constituição Federal com o disposto na Emenda nº 16/99; art. 37, XI, da Constituição Federal; [Emenda Constitucional nº 19, de 4 de junho de 1998](https://legis.alepe.pe.gov.br/) e [Lei Complementar 23, de 21 de maio de 1999](https://legis.alepe.pe.gov.br/), deste Estado;
+
+35\) No inciso V, do art. 96: o Estatuto dos Funcionários Públicos Estaduais ([Lei Estadual nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/) e suas alterações posteriores); a [Lei Estadual nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/), deste Estado; art. 37, inciso XI, da Constituição Federal, com a redação dada pela Emenda Constitucional nº 19, de 4 de junho de 1998; [Lei Complementar nº 23, de 21 de maio de 1999](https://legis.alepe.pe.gov.br/), deste Estado;
+
+36\) No inciso I, do art. 97: Decreto nº 124, de 4 de junho de 1938; e
+
+37\) No _caput_ do art. 98: Lei Federal nº 4.320, de 17 de março de 1964; Código de Administração Financeira do Estado ([Lei Estadual nº 7.741, de 23 de outubro de 1978](https://legis.alepe.pe.gov.br/), e suas alterações posteriores).
