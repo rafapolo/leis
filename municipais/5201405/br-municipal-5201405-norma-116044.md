@@ -88,17 +88,13 @@ Parágrafo único – O sujeito passivo ou responsável pela obrigação tributa
 
 Art. 11 – A Fazenda Publica Municipal será representada no Processo administrativo e fiscal, por um Procurador indicado pela Procuradoria Geral do Município.
 
-Art. 11 – A Fazenda Pública Municipal será representada no Processo Administrativo Tributário pela Coordenadoria Contencioso Fiscal e Dívida Ativa da Secretaria de Finanças.
-
 § 1º A representação aque se refere este artigo far-se á mediante manifestação por escrito e ou oral, no processo ou nas sessões de julgamento do Colegiado, podendo, quando necessário, converte-lo em diligencia.
-
-§ 1º - A representação a que se refere este artigo far-se-á mediante manifestação por escrito e/ou acompanhamento do processo pelo Titular da Coordenadoria que, antes de encaminhar o feito ao Colegiado de Recursos Tributários – CRT, providenciará o seu saneamento, podendo, quando necessário, convertê-lo em diligência.
 
 § 2º - Quando das diligências efetuadas resultarem fatos novos, deverá ser concedida vista do processo ao sujeito passivo para sua manifestação, na forma prevista no § 2º do art. 28 desta lei.
 
 § 3º - A manifestação escrita de que trata o § 1º, deste artigo, será feita mediante parecer no qual constara pedido de manutenção ou reforma da decisão de primeira instancia, antes do encaminhamento dos autos ao colegiado de recursos Tributários- CRT, para julgamento.
 
-§ 3º - A manifestação escrita de que trata o § 1º deste artigo, será feita mediante parecer, antes do encaminhamento dos autos ao Colegiado de Recursos Tributários – CRT, para julgamento.
+.
 
 SEÇÃO IV
 
@@ -116,19 +112,11 @@ Art. 13 – A intimação far-se-á:
 
 I - pessoal, pelo autor do procedimento ou por agente do órgão preparador do processo, na repartição ou fora dela, provada com a assinatura do sujeito passivo, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar;
 
-I – pela ciência direta, mediante a assinatura do contribuinte ou infrator, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar indicando tal situação.
-
-I – pela ciência direta mediante assinatura do contribuinte, seu mandatário ou preposto, ou no caso de recusa, com declaração escrita de quem o intimar;
-
-I – pela ciência direta mediante assinatura do contribuinte, seu mandatário ou preposto, ou, no caso de recusa, com declaração escrita de quem o intimar;
+.
 
 II - por via postal, telegráfica ou por qualquer outro meio ou via, com prova de recebimento no domicílio tributário eleito pelo sujeito passivo;
 
-II – por carta registrada, na qual conste o número do Auto de Infração ou processo, com aviso de recepção;
-
 III - por meio eletrônico, com prova de recebimento, mediante:
-
-III – por edital.
 
 a) envio ao domicílio tributário do sujeito passivo; ou
 
@@ -141,10 +129,6 @@ I - no endereço da administração municipal na internet;
 II - em dependência, franqueada ao público, do órgão encarregado da intimação; ou
 
 III - uma única vez, em órgão da imprensa oficial local.
-
-§ 1º - Considera-se preposto do contribuinte ou infrator, para efeitos de assinar intimações e/ou termos inerentes á ação fiscal, os seus funcionários regulamente registrados ou prestadores de serviços devidamente contratados.
-
-§ 1º - Considera-se preposto do contribuinte ou infrator, para efeitos de assinar intimações e/ou termos inerentes à ação fiscal, os seus funcionários regularmente registrados ou prestadores de serviços devidamente contratados.
 
 § 2° Considera-se feita a intimação:
 
@@ -164,29 +148,13 @@ IV - 15 (quinze) dias após a publicação do edital, se este for o meio utiliza
 
 V – na data da leitura do acórdão proferido pelo Colegiado de Recursos Tributários – CRT, para a parte que se encontrar presente.
 
-§ 2º - Será feita a intimação por edital no caso de o contribuinte ou infrator encontra-se no exterior, sem mandatário ou preposto conhecido no Pais, ou ainda, no de não ser localizado no endereço indicado.
-
-§ 2º - Será feita a intimação por edital no caso de o contribuinte encontrar-se no exterior, sem mandatário ou preposto conhecido no País, ou, ainda, no caso de não ser localizado no endereço declarado.
-
 § 3º. Os meios de intimação previstos nos incisos do caput deste artigo não estão sujeitos a ordem de preferência.
-
-§ 3º - A intimação por edital será feita por publicação em órgão da imprensa local, de preferência oficial, ou, na sua falta, por afixação em local acessível ou público no prédio em que funcionar o órgão preparador do processo, certificando-se dessas circunstâncias.
 
 § 4º. Para fins de intimação, considera-se domicílio tributário do sujeito passivo:
 
 I - o endereço postal por ele fornecido, para fins cadastrais, à administração municipal; e
 
 II - o endereço eletrônico a ele atribuído pela administração municipal, desde que autorizado pelo sujeito passivo
-
-§ 4º - Considerar-se-á feita a intimação:
-
-I – se direta, na data do respectivo ciente ou termo;
-
-II – se por carta, na data do seu recebimento, comprovada pelo aviso de recepção, ou, se esta for omissa, 7 (sete) dias após a entrega da carta na agência postal;
-
-III - se por edital, 10 (dez) dias após a data de sua publicação ou afixação;
-
-IV – na data da leitura do acórdão proferido pelo Colegiado de Recursos Tributários – CRT, para a parte que se encontrar presente.
 
 § 5º. O endereço eletrônico de que trata este artigo somente será implementado com expresso consentimento do sujeito passivo, e a administração municipal informar-lhe-á as normas e condições de sua utilização e manutenção.
 
@@ -212,10 +180,6 @@ I – de 3 (três) dias, para:
 
 a)    - entrega do documento de formalização de crédito tributário ou aplicação da penalidade (Auto de Infração), expedido pelo órgão competente da Secretaria da Fazenda, juntamente com o seu protocolo para formação de processo administrativo;
 
-a)    entrega do documento de formalização de credito ou aplicação da penalidade ( auto de infração), expedido pelo órgão da Secretaria incumbido na preparação do processo;
-
-a)    - entrega do documento de formalização de crédito tributário (Auto de Infração) expedido ao órgão da Secretaria de Finanças, preparador do processo;
-
 b)    - abrir vistas ao(s) autuante(s);
 
 c)    - expedir despachos, termos e certidões, nos processos;
@@ -223,8 +187,6 @@ c)    - expedir despachos, termos e certidões, nos processos;
 d)    - remessa de processos de um para outro órgão da administração.
 
 II – de 10 (dez) dias, contados a partir do recebimento do processo, para:
-
-a)    - apresentação de contra-arrazoamento de impugnação ou recurso;
 
 b)    - cumprimento de diligências;
 
@@ -238,8 +200,6 @@ III – de 20 (vinte) dias, para:
 
 a)    pagamento da importância exigida ou apresentação de impugnação em contencioso administrativo fiscal, contados da data de intimação do documento de formalização de credito tributário ou aplicação de penalidade.
 
-a)    - pagamento da importância exigida ou apresentação de impugnação em contencioso administrativo fiscal, contados da data de intimação do documento de formalização de crédito tributário;
-
 b)    - pagamento da importância exigida ou apresentação de recurso voluntário de decisão da Primeira Instância, contados da data de intimação desta;
 
 c)    - o julgador de Primeira Instância proferir decisão em Contencioso Administrativo Fiscal, contados da data do recebimento deste;
@@ -248,15 +208,13 @@ d)    - o contribuinte contraditar pedido de reforma de sentença recorrida, 
 
 e)-cumprimento da sentença condenatória de segunda instancia administrativa, após este prazo, a importância exigida ou apresentado recurso voluntário da decisão da primeira instancia, o Titular do órgão preparador do processo lavrara o termo de perempção e procedera a inscrição do credito na divida Ativa.
 
-e)    - inscrição do crédito tributário da Dívida Ativa;
+.
 
 f)    - cobrança amigável de dívida ativa, pelo órgão competente da Secretaria de Finanças;
 
 g)    - remessa de certidões de dívida ativa para execução judicial, após o prazo para cobrança amigável;
 
 h) o Secretario de finanças proferir decissão nos processos de consulta e de equidade.
-
-h)    - o Secretário de Finanças proferir decisão nos processos de consultas;
 
 i)    - o Colegiado de Recursos Tributários  - CRT, proceder julgamento de Contencioso Administrativo Fiscal e outros processos de sua competência.
 
@@ -267,8 +225,6 @@ k – as hipóteses de recursos previstas no artigo 48 desta Lei.
 § 1º – Não havendo prazo expressamente previsto, o ato será praticado considerando o que for fixado pelos julgadores de primeira e segunda instâncias e pela representação fazendária.
 
 § 2º - Os prazos referentes aos atos de defesa do contribuinte, terão sua contagem iniciada após citação valida, não sendo o mesmo encontrado, esta deverá se realizar através de edital.
-
-§ Único – Não havendo prazo expressamente previsto, o ato será praticado considerando o que for fixado pelos julgadores de primeira e segunda instâncias e pela representação fazendária.
 
 Art. 18 – Terão prioridades os atos que devam ser praticados por repartições, estabelecimentos e ofícios públicos, inclusive entidades da administração indireta, para atendimento de solicitações dos órgãos do processo administrativo tributário.
 
@@ -282,11 +238,13 @@ Art. 19 – São nulos os atos praticados por autoridade incompetente ou impedid
 
 § 2º - As irregularidades e/ou omissões, verificadas na forma do parágrafo anterior, considerar-se-ão sanadas se a parte a quem deva não orgui-la na primeira ocasião em que falar ou deixar de comparecer no processo.
 
-§ 2º - As irregularidades e/ou omissões, verificadas na forma do parágrafo anterior, considerar-se-ão sanadas se a parte a quem deva não argüi-la na primeira ocasião em que falar no processo.
+.
 
 Art. 20 – A nulidade será declarada pela autoridade competente para praticar o ato ou julgar sua legitimidade.
 
 § Único – Na declaração de nulidade, a, a autoridade dirá os atos alcançados e determinara as providencias necessárias ao prosseguimento ou solução do processo.
+
+.
 
 SEÇÃO VIII
 
@@ -312,7 +270,7 @@ II – com a apreensão de documentos, livros ou objetos, relacionados com os fa
 
 Art. 24 – O inicio do procedimento fiscal exclui a espontaneidade do sujeito passivo em relação aos atos anteriores e, independentemente de intimação, a das demais envolvidas nas infrações verificadas.
 
-Art. 24 – O início do procedimento fiscal exclui a espontaneidade, independentemente de intimação, em relação aos atos do contribuinte e dos demais envolvidos nas infrações praticadas.
+.
 
 § Único – O pagamento espontâneo do tributo, após iniciado o procedimento fiscal, não desobriga o contribuinte da penalidade aplicável.
 
@@ -474,23 +432,15 @@ DO JULGAMENTO
 
 Art. 40º - o julgamento do contencioso administrativo fiscal, compete:
 
-Art. 40 – O julgamento do contencioso administrativo fiscal compete:
-
 I – em primeira Instancia, ao titular da Coordenadoria do Contencioso Fiscal e Divida Ativa, relativamente aos processos de Auto de Infração em que haja impugnação/defesa;
 
-I – ao funcionário para esse fim designado pelo secretario Municipal de Finanças, relativamente ao processo de auto de infração em que haja impugnação/defesa;
-
-I – em Primeira Instância, ao titular da Coordenadoria do Contencioso Fiscal e Dívida Ativa, relativamente ao processos de Autos de Infração em que haja impugnação/defesa;
+.
 
 II - Em Segunda Instância, às Câmaras Julgadoras do Colegiado de Recursos Tributários;
-
-II – em segunda Instancia, ao colegiado de recursos Tributários, quando aos recursos de decisões de primeira Instancia.
 
 III - Em última Instância Administrativa, ao Conselho Pleno, nos casos previstos no § 4º, exceto o inciso V, do artigo 48 desta Lei.
 
 Parágrafo único. Caso seja necessário, o Secretário da Fazenda poderá indicar mais de um julgador de Primeira Instância.
-
-II – ao Colegiado de Recursos Tributários: – quanto aos recursos de decisões de Primeira Instância: – quanto aos processos especiais previstos no artigo 52, desta lei.
 
 Art. 41 – São considerados peremptos os recursos ao Colegiado de Recursos Tributários:
 
@@ -500,7 +450,7 @@ II – quando versarem sobre parte da quantia exigida, sem que tenha efetuado o 
 
 § Único – Compete ao colegiado de Recursos Tributários a declaração de prempção, nos casos previstos nos incisos I e II, deste artigo.
 
-§ Único – Compete ao Colegiado de Recursos Tributários a declaração de prempção.
+.
 
 SEÇÃO VII
 
@@ -518,15 +468,11 @@ IV – ordem de intimação ou de recurso de ofício, conforme o caso.
 
 § 1º. Vencida, total ou parcialmente, a Fazenda Pública Municipal, haverá sempre recurso de ofício ao Colegiado de Recursos Tributários - CRT, na própria decisão, com efeito suspensivo da parte recorrida, salvo se a importância total do litígio não exceder ao valor de 100 (cem) Unidades Valor Fiscal de Aparecida de Goiânia – UVFA’s, vigentes na data da decisão.
 
-§ 1º - Vencida, total ou parcialmente, a fazenda Publica Municipal, Haverá sempre recursos de oficio ao Colegiado de Recursos Tributários- CRT, na própria decisão, com efeito suspensivo da parte recorrida, salvo se o valor do tributo em litígio, atualizado até a data da decisão,não exceder ao valor de 20 (vinte) Unidades Fiscais de Referencia- UFIR, DA União, vigente na mesma data.
-
-§ 1º - Se o funcionário que tiver de julgar o processo não o fizer no prazo estabelecido, sem causa justificada, a decisão será proferida pelo seu substituto designado, observado prazo igual ao para aquele fixado, sob pena de responsabilidade, mencionando-se o ocorrido no processo.
+.
 
 § 2º- Cumpre ao funcionário autor do procedimento, ao seu substituto designado, ou ao representante da fazenda publica Municipal propor o recurso de oficio, quando este tenha sido proposto na decisão.
 
-§ 2º - As inexatidões materiais, devidas a lapso manifesto, ou a erro de escrita ou de cálculo existentes na decisão, poderão ser corrigidas por despacho de ofício ou a requerimento de qualquer das partes interessadas.
-
-§ 3º - Da decisão não caberá pedido de reconsideração.
+.
 
 § 4º - Não se intimará o sujeito passivo da decisão que lhe for inteiramente favorável.
 
@@ -818,13 +764,7 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 
 § 3º O Secretário da Fazenda indicará, em lista simples, os membros/conselheiros representantes da Fazenda Pública, sendo que, no mínimo, 80% (oitenta por cento) destes deverão ser Auditores Fiscais Tributários, Fiscais de Tributos e Auditores Fiscais, com, pelo menos, 3 (três) anos de exercício na função ou no cargo.
 
-§ 3º. O Secretário da Fazenda indicará, em lista simples, os Membros/Conselheiros representantes da Fazenda Pública, sendo que, no minimo 60% (sessenta por cento) destes, deverão ser fiscais com pelo menos 03 (três) anos de exercício da função.
-
-§ 3º O Secretário da Fazenda indicará, em lista simples, os Membros/Conselheiros representantes da Fazenda Pública, sendo que, no mínimo, 80% (oitenta por cento) destes, deverão ser fiscais com pelos menos 03 (três) anos de exercício da função.
-
 § 4º A renovação e/ou substituição dos membros/conselheiros do Colegiado de Recursos Tributários deverá ser feita gradualmente, atingindo, no máximo, 50% (cinquenta por cento) a cada vez, não se aplicando, nesta hipótese, a vedação do § 5º deste artigo.
-
-§ 4º As instituições elencadas nos incisos I a IV do caput indicarão seus representantes em lista simples.
 
 § 5º O Chefe do Poder Executivo poderá recusar nomear dentre os nomes constantes das listas apresentadas, caso em que deverá solicitar nova indicação.
 
@@ -832,37 +772,7 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 
 § 7º Para fins do disposto no § 6º, para a presidência de Câmara Julgadora, deverá ser nomeado conselheiro que já tenha exercido, no mínimo, 01 (um) mandato; e, para a Presidência do Órgão Colegiado, conselheiro que tenha exercido, no mínimo, 01 (um) mandato como presidente de Câmara Julgadora.
 
-Art. 71 – O Colegiado de Recursos Tributários – CRT será composto por 02 (duas) Câmaras Julgadoras, as quais possuirão um quantitativo de 05 (cinco) e/ou 07 (sete) Membros/Conselheiros efetivos e 04 (quatro) e/ou 06 (seis) suplentes observadas à paridade representativa.
-
-§ 1º - De acordo com o aumento do fluxo de processos apreciados pelo Colegiado, mediante a aprovação e proposta de seus Membros/Conselheiros, e sendo de interesse da Administração Pública, e ainda após a aprovação do Secretário da Fazenda do Município, fica permitida a criação de uma 3ª (terceira) Câmara Julgadora.
-
-§ 2º - Os Membros/Conselheiros do Colegiado de Recursos Tributários serão nomeados pelo Prefeito Municipal, dentre brasileiros, com comprovada idoneidade moral e de relativos conhecimentos tributários e fiscais.
-
-§ 3º - Quando da indicação dos Membros/Conselheiros representantes da Fazenda Pública Municipal, no mínimo 80% (oitenta por cento) destes, deverão ser fiscais com pelo menos 03 (três) anos de exercício da função.
-
-§ 4º - O Suplente será convocado em 75 (setenta e cinco) horas nos seguintes casos:
-
-I - De morte;
-
-II – De exoneração; e
-
-III – De licença.
-
-Art. 71 - O Colegiado de Recursos Tributários – CRT compõe-se de 5 (cinco) Membros efetivos e 4 (quatro) suplentes, nomeados pelo Prefeito Municipal, dentre brasileiros, com comprovada idoneidade moral, de relativos conhecimentos fiscais, e que tenham no mínimo segundo grau de escolaridade completo.
-
-Art. 71 – O Colegiado de Recursos Tributários – CRT compõe-se de 5 (cinco) Membros efetivos e 4 (quatro) suplentes, nomeados pelo Prefeito Municipal, dentre brasileiros maiores de 25 (vinte e cinco) anos de idade, de idoneidade moral e de relativos conhecimentos fiscais, e que tenha no mínimo segundo grau de escolaridade completo.
-
-§ 1º - Mediante proposta do Colegiado de Recursos Tributários e aprovação do Secretário Municipal da Fazenda, observada a paridade representativa, o quantitativo de membros a que se refere o “caput” deste artigo, poderá ser modificado até o limite de 7(sete) membros efetivos e 6(seis) suplentes.
-
-§ 2º - Em sendo o quantitativo de processos apreciados pelo Colegiado considerado alto pela maioria de seus membros, sendo interesse da administração pública, mediante proposta deste Colegiado e aprovação do Secretário Municipal da Fazenda, fica permitida a criação de uma (segunda) nova Câmara Julgadora.
-
-§ 3º - Os membros do Colegiado, quando representantes da Fazenda Pública Municipal, terão no mínimo a metade da sua composição formada por fiscais de tributos, com pelo menos 2 (dois) anos de exercício de suas funções.
-
-§ 4º - O Suplente será convocado, em 48 (quarenta e oito) horas, nos casos de morte, exoneração ou licença.
-
-§ Único – Os membros do Colegiado, quando representantes da Fazenda Pública Municipal, deverão, necessariamente, serem lotados na Secretaria Municipal de Finanças.
-
-§ Único – Os membros do Colegiado, quando representantes da Fazenda Pública Municipal, deverão haver exercido suas funções de fiscalização em pelo menos 2 (dois) anos.
+.
 
 Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tributários – CRT será de 02 (dois) anos.
 
@@ -880,27 +790,9 @@ Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tri
 
 § 7º Se ocorrer vaga antes de findar o mandato, novo conselheiro será nomeado para completar o período.
 
-Art. 72 – O mandato dos Membros/Conselheiros do Colegiado de Recursos Tributários – CRT, será de 02 (dois) anos, a iniciar-se no dia de suas posses.
+.
 
-§ 1º - É permitida a recondução do Membro/Conselheiro para um novo mandato.
-
-§ 2º - Os Membros/Conselheiros e seus Suplentes convocados perderão seus mandatos em caso de desídia, caracterizada por inobservância de prazos ou por faltas não justificadas às sessões.
-
-§ 3º - Findo o mandato, nos Membros/Conselheiros continuarão nas suas funções até a entrada em exercícios dos seus sucessores.
-
-Art. 72 - O mandato dos próximos Membros do Colegiado de Recursos Tributários, será de 2 (dois) anos, a iniciar-se no dia de suas posses, ficando preservados os atuais mandatos.
-
-Art. 72 – O mandato de membro do colegiado de Recursos Tributários- CRT é de 3 (três) anos e inicia-se no dia de sua posse, observado o seu Regimento interno na composição da Câmara nova.
-
-Art. 72 – O mandato de Membro do Colegiado de Recursos Fiscais é de 4 (quatro) anos e inicia-se no dia de sua posse.
-
-§ 1º - É permitida a recondução do membro para novo mandato.
-
-§ 2º - Os membros e os suplentes convocados perderão o mandato em caso de desídia, caracterizada por inobservância de prazos ou por faltas não justificadas às sessões.
-
-§ 3º - Findo o mandato, o membro do colegiado continuara nas suas funções, pelo prazo Maximo de 60 (sessenta) dias, ate a entrada em exercício do seu sucessor.
-
-§ 3º - Findo o mandato, o membro do Colegiado continuará nas suas funções até a entrada em exercício do seu sucessor.
+.
 
 Art. 73 Os Membros/Membros/Conselheiros, representantes da Fazenda Pública Municipal, exercerão normalmente suas funções, reunindo-se nas sessões das Câmaras Julgadoras, bem como, nas sessões do Pleno, quando convocados.
 
@@ -988,25 +880,13 @@ Art. 79 – Os Membros/Conselheiros do Colegiado de Recursos Tributários – CR
 
 § 2º O Presidente do CRT fará jus ao recebimento mensal de jetons no limite de sessões estabelecido no caput.
 
-Parágrafo Único – Ao (a) titular da Secretaria Executiva, quando secretariar para as Câmaras Julgadoras e/ou para o Colegiado Pleno, fará jus ao recebimento de jetons nos valores estabelecidos no do caput deste artigo, sendo que seu recebimento não será limitado.
-
-Art. 79 – Os membros do Colegiado de Recursos Tributários – CRT incluindo o titular da Secretaria Executiva não serão remunerados, porém, cada um deles farão jus a um jeton equivalente a 100 (cem) UVFA – Unidade Fiscal de Aparecida de Goiânia, até o limite de 10 (dez) seções mensais, equivalentes.
-
-Art. 79. Os membros do Colegiado de Recursos Tributários – CRT incluindo o titular da Secretaria Executiva não serão remunerados, porem fazem jus e um jeton pôr sessão realizada, até o limite de 10 (dez) pôr mês, equivalentes.
-
-Art. 79 – Os membros do Colegiado de Recursos Tributários – CRT não serão, para esse fim, remunerados, porém, fazem jus a um jeton por sessão realizada, até o limite de 10 (dez) por mês, equivalente:
-
 I - A 64 (sessenta e quatro) UVFA aos representantes dos contribuintes;
 
-I – A 54 (cinqüenta e quatro) UFIR aos representantes dos contribuintes.
-
-I – a 27 (vinte e sete) UFIR, aos representantes dos contribuintes;
+.
 
 II - A 64 (sessenta e quatro) UVFA aos representantes da Fazendo Pública Municipal.
 
-II – A 32 (trinta e dois) UFIR aos representantes da fazenda Publica Municipal.
-
-II – a 16 (desesseis) UFIR, aos representantes da Fazenda Pública Municipal.
+.
 
 Art. 80 – Aplica-se aos processos contenciosos fiscais pendentes, as disposições desta lei, relativamente aos atos processuais subseqüentes a sua vigência.
 
