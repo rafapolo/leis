@@ -3698,13 +3698,13 @@ Parágrafo único.
 O não-cumprimento do prazo fixado neste artigo implica a atualização
 monetária dos valores não repassados.
 
-Art. 144. A receita proveniente de multas por infrações de
 trânsito será do Município onde estas se verificarem, sendo repassadas no mês
 subsequente ao da efetiva arrecadação.
 
 Art. 144. A receita
 proveniente de multas por infração de trânsito, nas vias públicas municipais,
 será do município onde estas se verificarem, sendo repassadas no mês subsequente
+ao da efetiva arrecadação.
 
 Seção II
 
