@@ -12,19 +12,21 @@ Art. 1º Fica instituída uma gratificação a ser concedida aos ocupantes de ca
 
 a) 70% (setenta por cento), no caso dos servidores pertencentes aos Planos de Classificação de Cargos e Empregos, instituídos na conformidade das Leis nºs 5.645, de 10 de dezembro de 1970, e 6.550, de 5 de julho de 1978, à carreira de Diplomata, bem como dos servidores de nível superior do Poder Judiciário e do Tribunal de Contas da União, observado o disposto nas alíneas seguintes:
 
-b) [redação anterior não preservada na fonte]
+b) 60% (sessenta por cento), no caso dos servidores efetivos pertencentes às Carreiras Auditoria do Tesouro Nacional, Finanças e Controle e Orçamento;
 
 c) 50% (cinquenta por cento), no caso dos servidores pertencentes às categorias funcionais de Engenheiro Agrônomo e de Médico Veterinário do Grupo Outras Atividades de Nível Superior dos Planos de Classificação de Cargos e Empregos a que se refere a alínea a, bem assim dos servidores alcançados pelo Decreto-Lei nº 2.358, de 4 de setembro de 1987;
 
 d) 35% (trinta e cinco por cento), no caso dos funcionários pertencentes à Carreira Polícia Federal e à Polícia dos Territórios Federais;
 
-e) [redação anterior não preservada na fonte]
+e) 30% (trinta por cento), no caso dos servidores efetivos pertencentes ao Ministério Público da União e à Advocacia Consultiva da União, excluídos os especialistas a que se refere a parte final da alínea f, assim como dos docentes do magistério civil não alcançados pela Lei n° 7.596, de 10 de abril de 1987;
 
 f) 20% (vinte por cento), no caso dos docentes alcançados pelo disposto no art. 3º e seguintes da Lei nº 7.596, de 1987, e de servidores de nível superior pertencentes às tabelas de especialistas, percentual incidente, quanto aos últimos, na referência NS-25;
 
 g) 5% (cinco por cento), no caso dos servidores efetivos de nível superior das instituições federais de ensino, alcançados pelo disposto no art. 3º e seguintes da Lei nº 7.596, de 1987.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º No caso dos servidores a que se refere a Lei nº 4.341, de 13 de junho de 1964, a gratificação instituída por este artigo é de 38% (trinta e oito por cento), aplicando-se aos níveis médios e superior.
+
+§ 4º Somente farão jus à gratificação de que trata este artigo os servidores em efetivo exercício.
 
 § 5º Considerar-se-ão como de efetivo exercício, para os fins deste artigo, os afastamentos, exclusivamente, em virtude de:
 
@@ -42,13 +44,15 @@ f) requisição para órgãos da União, do Distrito Federal e das respectivas a
 
 g) indicação para ministrar aulas ou submeter-se a treinamento ou aperfeiçoamento relacionados com o cargo ou emprego;
 
+h) missão no estrangeiro, quando o afastamento houver sido autorizado pelo Presidente da República ou Ministro de Estado.
+
 Art. 2º O índice da gratificação a que se refere o Decreto-Lei nº 2.211, de 31 de dezembro de 1984, fica elevado em 55 (cinquenta e cinco) pontos percentuais.
 
 Parágrafo único. A gratificação a que se refere este artigo é estendida aos servidores efetivos, de nível médio, pertencentes:
 
-a) [redação anterior não preservada na fonte]
+a) aos quadros e tabelas dos órgãos do Poder Judiciário e do Tribunal de Contas da União, ao Departamento Nacional de Estradas de Rodagem, alcançados pelo Decreto-lei nº 2.194, de 26 de dezembro de 1984, e ao Departamento de Imprensa Nacional, que percebem a gratificação por produção suplementar, no percentual de 60% (sessenta por cento);
 
-b) [redação anterior não preservada na fonte]
+b) às tabelas de servidores especialistas dos órgãos da Administração Federal direta e das autarquias federais, e ao Grupo Defesa Aérea e Controle de Tráfego Aéreo, alcançados pelo Decreto-Lei nº 2.330, de 22 de maio de 1987, no percentual de 30% (trinta por cento) incidente, quanto aos primeiros, na referência NM-35;
 
 c) ao Ministério da Previdência e Assistência Social e às autarquias da Previdência Social, no percentual de 70% (setenta por cento);
 
@@ -58,7 +62,7 @@ e) ao Plano Único de Classificação e Retribuição de Cargos e Empregos a que
 
 Art. 3º O vencimento ou salário do nível inicial dos cargos em comissão e das funções de confiança, integrantes do Grupo Direção e Assessoramento Superiores dos Planos de Classificação de Cargos e Empregos, a que se refere o art. 1º deste Decreto-Lei, é fixado em CZ$ 15.000,00 (quinze mil cruzados).
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os demais vencimentos e salários serão determinados mediante a variação do valor fixado neste artigo, à razão de 14% (catorze por cento), em relação aos níveis anteriores.
 
 Art. 4º Os atuais índices da representação mensal concernentes aos cargos em comissão e às funções de confiança a que se refere o artigo anterior ficam elevados de 40 (quarenta) pontos percentuais.
 
@@ -72,7 +76,7 @@ Art. 7º Os atuais valores de salários fixados para as funções de assessorame
 
 Parágrafo único. O atual montante de despesa com a retribuição das funções de assessoramento superior fica reajustado no mesmo percentual fixado neste artigo.
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º Os atuais valores da gratificação de representação, devida pelo exercício em órgãos da Presidência da República, e da gratificação pela representação de gabinete ficam reajustados em 38% (trinta e oito por cento).
 
 Art. 9º A gratificação concedida aos docentes, nos termos da letra f do § 1º do art. 1º deste Decreto-Lei, não será considerada para efeito de cálculo:
 
