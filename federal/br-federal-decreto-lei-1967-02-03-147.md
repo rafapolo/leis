@@ -22,6 +22,10 @@ IV - Representar a Fazenda Nacional nos Conselhos de Contribuintes, Superior de 
 
 V - Representar a União nas assembléias gerais das sociedades de economia mista e em outras entidades de cujo capital o Tesouro Nacional participe.
 
+§ 1º O disposto no item I, dêste artigo não se aplica às Sociedades de economia mista, sob a jurisdição do Ministério das Minas e Energia, ficando ratificada, em relação às mesmas entidades, a competência conferida pelo art. 26 da Lei nº 4.904, de 17 de dezembro de 1965.
+
+§ 2º Em tôdas as matérias de interêsse da Fazenda Nacional, o representante da União nas assembléias gerais das entidades a que se refere o parágrafo anterior ouvirá previamente a Procuradoria Geral da Fazenda Nacional.
+
 CAPÍTULO II
 
 DA ESTRUTURA
@@ -589,6 +593,8 @@ b) em até 8 (oito) parcelas, se a dívida fôr igual ou superior a 100 (cem) v�
 § 3º No pagamento das prestações, serão incluídos as custas judiciais e os encargos do artigo 32 e parágrafos.
 
 § 4º As dívidas ativas apuradas, até a data do presente Decreto-lei, já inscritas ou em fase de inscrição nas Procuradorias da Fazenda Nacional, mas ainda não ajuizadas, poderão ter o seu pagamento parcelado, mediante requerimento do devedor, deferido pelo Procurador-Chefe, observadas, no que couber, as normas e formalidades dêste artigo e dos parágrafos anteriores, bem como as do § 6º do artigo 22.
+
+Art. 64. (Revogado)
 
 Art. 65. É aplicável ao Procurador-Geral e aos Procuradores da Fazenda Nacional o disposto no artigo 11 e parágrafos da Lei nº 4.345, de 26 de julho de 1964, e no art. 7º e parágrafos da Lei nº 4.863, de 29 de novembro de 1965.
 
