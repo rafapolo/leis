@@ -5450,6 +5450,8 @@ Art. 78. Ressalvados os créditos definidos em lei como de pequeno valor, os de 
 
 § 3º O prazo referido no _caput_ deste artigo fica reduzido para dois anos, nos casos de precatórios judiciais originários de desapropriação de imóvel residencial do credor, desde que comprovadamente único à época da imissão na posse.
 
+§ 4º O Presidente do Tribunal competente deverá, vencido o prazo ou em caso de omissão no orçamento, ou preterição ao direito de precedência, a requerimento do credor, requisitar ou determinar o seqüestro de recursos financeiros da entidade executada, suficientes à satisfação da prestação. __ __
+
 Art. 79. É instituído, para vigorar até o ano de 2010, no âmbito do Poder Executivo Federal, o Fundo de Combate a Erradicação da Pobreza, a ser regulado por lei complementar com o objetivo de viabilizar a todos os brasileiros acesso a níveis dignos de subsistência, cujos recursos serão aplicados em ações suplementares de nutrição, habitação, educação, saúde, reforço de renda familiar e outros programas de relevante interesse social voltados para melhoria da qualidade de vida. [_(Prazo prorrogado por tempo indeterminado, de acordo com o art. 1º da Emenda Constitucional nº 67, de 2010)_](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-67-22-dezembro-2010-609828-publicacao-131132-pl.html)
 
 Art. 80. Compõem o Fundo de Combate e Erradicação da Pobreza:
