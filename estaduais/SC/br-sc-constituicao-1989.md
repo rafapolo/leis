@@ -444,7 +444,7 @@ I – a de dois cargos de professor;
 
 II – a de um cargo de professor com outro técnico ou científico;
 
-III – a de dois cargos privativos de médico.
+III – a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas..
 
 Parágrafo único. A proibição de acumular cargos estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações instituídas e mantidas pelo Poder Público.
 
