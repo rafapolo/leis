@@ -4652,9 +4652,15 @@ IV - respeito aos valores éticos e sociais da pessoa e da família.
 
 Art. 222. A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros natos ou naturalizados há mais de dez anos, ou de pessoas jurídicas constituídas sob as leis brasileiras e que tenham sede no País. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 36, de 2002)_](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Em qualquer caso, pelo menos setenta por cento do capital total e do capital votante das empresas jornalísticas e de radiodifusão sonora e de sons e imagens deverá pertencer, direta ou indiretamente, a brasileiros natos ou naturalizados há mais de dez anos, que exercerão obrigatoriamente a gestão das atividades e estabelecerão o conteúdo da programação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A responsabilidade editorial e as atividades de seleção e direção da programação veiculada são privativas de brasileiros natos ou naturalizados há mais de dez anos, em qualquer meio de comunicação social. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
+
+§ 3º Os meios de comunicação social eletrônica, independentemente da tecnologia utilizada para a prestação do serviço, deverão observar os princípios enunciados no art. 221, na forma de lei específica, que também garantirá a prioridade de profissionais brasileiros na execução de produções nacionais. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
+
+§ 4º Lei disciplinará a participação de capital estrangeiro nas empresas de que trata o § 1º. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
+
+§ 5º As alterações de controle societário das empresas de que trata o § 1º serão comunicadas ao Congresso Nacional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=458512&PalavrasDestaque=)
 
 Art. 223. Compete ao Poder Executivo outorgar e renovar concessão, permissão e autorização para o serviço de radiodifusão sonora e de sons e imagens, observado o princípio da complementaridade dos sistemas privado, público e estatal.
 
