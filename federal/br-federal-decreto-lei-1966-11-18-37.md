@@ -52,7 +52,13 @@ Art. 8º O tratamento aduaneiro decorrente de ato internacional, aplica-se exclu
 
 Art. 9º Respeitados os critérios decorrentes do ato internacional de que o Brasil participe, entender-se-á por país de origem da mercadoria aquele onde houver sido produzida ou, no caso de mercadoria resultante de material ou mão-de-obra de mais de um país, aquele onde houver recebido transformação substancial.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. Aos produtos isentos do imposto de importação, na forma prevista neste capítulo, poderá ser concedida isenção ou redução de imposto sobre produtos industrializados, nos termos, limites e condições previstos neste artigo e em regulamento a ser baixado pelo Poder Executivo.
+
+§ 1º As importações destinadas à União, Estados, Municípios e Distrito Federal, bem como às Autarquias e demais entidades de direito público interno, ficam também sujeitas às normas previstas neste artigo.
+
+§ 2º O Poder Executivo, em relação a empresas produtoras de bens industriais, poderá condicionar a isenção ou redução a exportações compensatórias.
+
+§ 3º As disposições deste artigo aplicam-se aos casos previstos em leis específicas que autorizam a isenção do imposto sobre produtos industrializados nas importações de equipamento para setores de produção determinados, dependendo de lei prévia a ampliação de período e das condições e espécies das isenções.
 
 Art. 11. Quando a isenção ou redução for vinculada à qualidade do importador, a transferência de propriedade ou uso, a qualquer título, dos bens obriga, na forma do regulamento, ao prévio recolhimento dos tributos e gravames cambiais, inclusive quando tenham sido dispensados apenas estes gravames.
 
