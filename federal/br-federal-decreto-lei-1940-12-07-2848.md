@@ -2464,6 +2464,10 @@ Abandono material
 
 Art. 244 [redação anterior não preservada na fonte]
 
+Pena - detenção de 1 (um) ano a 4 (quatro) anos e multa, de uma a dez vezes o maior salário-mínimo vigente no País.
+
+Parágrafo único. Nas mesmas penas incide quem, sendo solvente, frustra ou ilide, de qualquer modo, inclusive por abandono injustificado de emprego ou função, o pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada.
+
 Entrega de filho menor a pessoa inidônea
 
 Art. 245. Entregar filho menor de dezoito anos a pessoa em cuja companhia saiba ou deva saber que o menor fica moral ou materialmente em perigo.
