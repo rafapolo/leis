@@ -110,7 +110,7 @@ Art. 19. Em cada Estado e no Distrito Federal será instalada, a critério do DN
 
 Parágrafo único. Nos Territórios poderá, também, ser instalada JRPS.
 
-Art. 20 [redação anterior não preservada na fonte]
+Art. 20. Cada JRPS será constituída de 4 (quatro) membros, sendo 2 (dois) representantes do Govêrno, designados pelo Ministro de Estado, dentre servidores do INPS, inclusive aposentados por tempo de serviço, 1 (um) representante dos segurados e 1 (um) representante das emprêsas, eleitos pelas respectivas Federações estaduais ou, na falta destas, pelos Sindicatos, na forma que o regulamento estabelecer, todos com mandato de 2 (dois) anos.
 
 Art. 21. Às JRPS serão presidida por um dos representantes do Govêrno, designado pelo Ministro de Estado, com direito aos votos de qualidade e de desempate.
 
