@@ -9,5 +9,3 @@ Produção de efeito
 Dispõe sobre a instituição de Gratificação de Atividade Militar para os servidores militares federais das Forças Armadas.
 
 O PRESIDENTE DA REPÚBLICA, Faço saber que, no uso da delegação constante da Resolução n° 1, de 1992 - CN, decreto a seguinte lei:
-
-§ 1º Excluem-se do disposto neste artigo as praças prestadoras de serviço militar inicial".
