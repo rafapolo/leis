@@ -76,43 +76,51 @@ Seção II
 
 Bagagem
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. É concedida isenção do imposto de importação, nos termos e condições estabelecidos no regulamento, à bagagem constituída de:
 
-I - [redação anterior não preservada na fonte]
+I - roupas e objetos de uso ou consumo pessoal de passageiro, necessários a sua estada no exterior;
 
-II - [redação anterior não preservada na fonte]
+II - objetos de qualquer natureza, nos limites de quantidade e/ou valor estabelecidos por ato do Ministro da Fazenda;
 
-III - [redação anterior não preservada na fonte]
+III - outros bens de propriedade de:
 
-a) [redação anterior não preservada na fonte]
+a) funcionários da carreira diplomática, quando removidos para a Secretaria de Estado das Relações Exteriores, e os que a eles se assemelharem, pelas funções permanentes de caráter diplomático, ao serem dispensados de função exercida no exterior e cujo término importe em seu regresso ao país;
 
-b) [redação anterior não preservada na fonte]
+b) servidores públicos civis e militares, servidores de autarquias, empresas públicas e sociedades de economia mista, que regressarem ao país, quando dispensados de qualquer função oficial, de caráter permanente, exercida no exterior por mais de 2 (dois) anos ininterruptamente;
 
-c) [redação anterior não preservada na fonte]
+c) brasileiros que regressarem ao País, depois de servirem por mais de 2 (dois) anos ininterruptos em organismo internacional, de que o Brasil faça parte;
 
-d) [redação anterior não preservada na fonte]
+d) estrangeiros radicados no Brasil há mais de 5 (cinco) anos, nas mesmas condições da alínea anterior;
 
-e) [redação anterior não preservada na fonte]
+e) pessoas a que se referem as alíneas anteriores, falecidas no período do desempenho de suas funções no exterior;
 
-f) [redação anterior não preservada na fonte]
+f) brasileiros radicados no exterior por mais de 5 (cinco) anos ininterruptamente, que transfiram seu domicílio para o País;
 
-g) [redação anterior não preservada na fonte]
+g) estrangeiros que transfiram seu domicílio para o país;
 
 h) cientistas, engenheiros e técnicos brasileiros e estrangeiros, radicados no exterior.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O regulamento disporá sobre o tratamento fiscal a ser dispensado à bagagem do tripulante, aplicando-lhe, no que couber, o disposto neste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A isenção a que aludem as alíneas "f" e "g" só se aplicará aos casos de primeira transferência de domicílio ou, em hipótese de outras transferências, se decorridos 5 (cinco) anos de retôrno da pessoa ao exterior.
 
 § 3º Para os efeitos fiscais deste artigo, considera-se função oficial permanente no exterior, a estabelecido regularmente, exercida em terra e que não se extinga com a dispensa do respectivo servidor. [(Primitivo § 4º renumerado com redação dada pelo Decreto-Lei nº 1.123, de 3/9/1970)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1123-3-setembro-1970-375503-publicacaooriginal-1-pe.html)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A isenção de que trata a alínea h só será reconhecida quando ocorrerem cumulativamente as seguintes condições:
+
+I - Que a especialização técnica do interessado esteja enquadrada em Resolução baixada pelo Conselho Nacional de Pesquisas, antes da sua chegada ao País;
+
+II - Que o regresso tenha decorrido de convite do Conselho Nacional de Pesquisas;
+
+III - Que o interessado se comprometa, perante o Conselho Nacional de Pesquisas a exercer sua profissão no Brasil durante o prazo mínimo de 5 (cinco) anos, a partir da data do desembaraço dos bens;
 
 § 5º Os prazos referidos nas alíneas b e c do inciso III deste artigo, poderão ser relevados, em caráter excepcional pelo Ministro da Fazenda, por proposta do Ministro a que o servidor estiver subordinado, atendidas as seguintes condições cumulativas:
 
 I - Designação para função permanente no exterior por prazo superior a 2 (dois) anos;
 
 II - Regresso ao país antes de decorrido o prazo previsto na alínea anterior, por motivo de interesse nacional;
+
+III - Que a interrupção da função tenha se dado, no mínimo, após 1 (um) ano de permanência no exterior.
 
 Seção III
 
