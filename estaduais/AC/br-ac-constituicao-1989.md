@@ -1400,6 +1400,8 @@
 
 **Art. 120.** O ingresso no quadro da Procuradoria-Geral do Estado, que se comporá de Procuradores em três níveis, far-se-á na classe inicial da carreira, mediante concurso público específico de provas e títulos, organizado pelo órgão e com a participação da Ordem dos Advogados do Brasil em toda as suas fases, entre bacharéis em direito, com experiência forense de, pelo menos, dois anos, na qualidade de advogado ou no exercício de atividades correlatas ou assemelhadas, observando-se nas nomeações a ordem de classificação dos candidatos.
 
+**Art. 120 -** O ingresso no quadro da Procuradoria Geral do Estado, que se comporá de Procuradores em três níveis, far-se-á na classe inicial da carreira, mediante concurso público específico de provas e títulos, organizado pelo órgão e com a participação da Ordem dos Advogados do Brasil em todas as suas fases, entre bacharéis em direito, observando-se nas nomeações a ordem de classificação dos candidatos.
+
 **Art. 121.** Os membros da Procuradoria-Geral do Estado são regidos por Estatuto próprio, observadas as disposições contidas nos arts. 132 e 135, da Constituição Federal e as desta Constituição.
 
 **Art. 122.** É vedado aos membros da Procuradoria-Geral do Estado:
