@@ -3758,17 +3758,17 @@ Pena - detenção, de três meses a dois anos, ou multa.
 
 Falso testemunho ou falsa perícia
 
-Art. 342 [redação anterior não preservada na fonte]
+Art. 342. Fazer afirmação falsa, ou negar ou calar a verdade, como testemunha, perito, contador, tradutor ou intérprete em processo judicial, ou administrativo, inquérito policial, ou em juízo arbitral:
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As penas aumentam-se de um sexto a um terço, se o crime é praticado mediante suborno ou se cometido com o fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil em que for parte entidade da administração pública direta ou indireta.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O fato deixa de ser punível se, antes da sentença no processo em que ocorreu o ilícito, o agente se retrata ou declara a verdade.
 
 Art. 343. Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:
 
 Pena - reclusão, de três a quatro anos, e multa.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. As penas aumentam-se de um sexto a um terço, se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que for parte entidade da administração pública direta ou indireta.
 
 Coação no curso do processo
 
