@@ -524,6 +524,8 @@ I - para freqüência a cursos ou seminários de aperfeiçoamento e estudos, a c
 
 II - para a prestação de serviços, exclusivamente à Justiça Eleitoral;
 
+III - para exercer a presidência de associação de classe.
+
 # CAPÍTULO V
 
 DA APOSENTADORIA
