@@ -1042,7 +1042,7 @@ Art. 64. Compete, privativamente, ao Governador do Estado:
 
 66 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-I - [redação anterior não preservada na fonte]
+I - nomear e exonerar os Secretários de Estado ou ocupante de cargo equivalente, o Procurador-Geral do Estado, o Defensor Público-Geral do Estado o Auditor-Geral do Estado e o Comandan- te-Geral da Polícia Militar do Estado;
 
 II - iniciar o processo legislativo na forma e nos casos pre- vistos nesta Constituição;
 
@@ -1078,7 +1078,7 @@ XV - prover e extinguir os cargos públicos estaduais, na forma da lei;
 
 XVI - [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Governador do Estado poderá delegar as atribuições mencionadas nos incisos V e XV, primeira parte, aos Secretários de Estado ou ocupante de cargo equivalente, Procurador-Geral do Estado, Auditoria-Geral do Estado e Defen- sor Público-Geral do Estado, que observarão os seguintes limites traçados nas respectivas delegações.
 
 68 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
@@ -1278,7 +1278,7 @@ Art. 81. Compete ao Tribunal de Justiça processar e julgar, originariamente:
 
 I - a ação direta de inconstitucionalidade de lei ou ato nor- mativo estadual ou municipal, em face desta Constituição;
 
-II - [redação anterior não preservada na fonte]
+II - os Deputados Estaduais, os Secretários de Estado ou ocu- pantes de cargos equivalentes, os Procuradores-Gerais de Justiça e do Estado, o Defensor Público-Geral do Estado, o Auditor-Geral do Estado e os membros do Ministério Público nos crimes comuns e de responsabilidade; (Declarado inconstitucional, em controle concentrado, o trecho “o Defensor Público-Geral do Estado”, pelo Supremo Tribunal Federal na Ação Direta de Incons- titucionalidade n° 6509, DJe de 2 de junho de 2022)
 
 III - os Prefeitos, nos crimes comuns;
 
