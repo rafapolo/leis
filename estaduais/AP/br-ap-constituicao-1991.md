@@ -180,6 +180,8 @@ Art. 67. São servidores militares estaduais os integrantes da Polícia Militar 
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 31
 
+§ 1º [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 32
 
 TÍTULO IV Da Segurança Pública
