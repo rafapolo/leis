@@ -1,8 +1,8 @@
 # LEI Nº 6.982, DE 10 DE OUTUBRO DE 1990
 
-### _Autoriza a Fazenda do Estado a conceder o uso do imóvel situado na Capital, ou a cedê-lo em comodato à Sociedade Teatro Lírico da Equipe._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza a Fazenda do Estado a conceder o uso do imóvel situado na Capital, ou a cedê-lo em comodato à Sociedade Teatro Lírico da Equipe._
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
