@@ -134,7 +134,7 @@ CAPÍTULO IX
 
 DO BEM DE FAMÍLIA
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19. Não há limite de valor para o bem de família desde que o imóvel seja residência dos interessados por mais de dois anos.
 
 Art. 20. Por morte do instituidor, ou de seu cônjuge, o prédio instituído em bem de família não entrará em inventário, nem será partilhado, enquanto continuar a residir nele o cônjuge sobrevivente ou filho de menor idade. Num e outro caso, não sofrerá modificação a transcrição.
 
