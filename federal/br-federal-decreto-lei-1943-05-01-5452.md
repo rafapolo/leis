@@ -5271,7 +5271,7 @@ Art. 830 [redação anterior não preservada na fonte]
 
 Art. 831. A decisão será proferida depois de rejeitada pelas partes a proposta de conciliação.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No caso de conciliação, o termo que for lavrado valerá como decisão irrecorrível, salvo para a Previdência Social quanto às contribuições que lhe forem devidas.
 
 Art. 832. Da decisão deverão constar o nome das partes, o resumo do pedido e da defesa, a apreciação das provas, os fundamentos da decisão e a respectiva conclusão.
 
@@ -5279,9 +5279,13 @@ Art. 832. Da decisão deverão constar o nome das partes, o resumo do pedido e d
 
 § 2º A decisão mencionará sempre as custas que devam ser pagas pela parte vencida.
 
+§ 3º As decisões cognitivas ou homologatórias deverão sempre indicar a natureza jurídica das parcelas constantes da condenação ou do acordo homologado, inclusive o limite de responsabilidade de cada parte pelo recolhimento da contribuição previdenciária, se for o caso.
+
 § 3º-A. Para os fins do § 3º deste artigo, salvo na hipótese de o pedido da ação limitar-se expressamente ao reconhecimento de verbas de natureza exclusivamente indenizatória, a parcela referente às verbas de natureza remuneratória não poderá ter como base de cálculo valor inferior:
 
 I - ao salário-mínimo, para as competências que integram o vínculo empregatício reconhecido na decisão cognitiva ou homologatória; ou
+
+§ 4º A União será intimada das decisões homologatórias de acordos que contenham parcela indenizatória, na forma do art. 20 da Lei nº 11.033, de 21 de dezembro de 2004, facultada a interposição de recurso relativo aos tributos que lhe forem devidos.
 
 Art. 833. Existindo na decisão evidentes erros ou enganos de escrita, de datilografia ou de cálculo, poderão os mesmos, antes da execução, ser corrigidos, ex officio, ou a requerimento dos interessados ou da Procuradoria da Justiça do Trabalho.
 
@@ -5573,17 +5577,29 @@ Das Disposições Preliminares
 
 Art. 876. As decisões passadas em julgado ou das quais não tenha havido recurso com efeito suspensivo; os acordos, quando não cumpridos; os termos de ajuste de conduta firmados perante o Ministério Público do Trabalho e os termos de conciliação firmados perante as Comissões de Conciliação Prévia serão executados pela forma estabelecida neste Capítulo.
 
+Parágrafo único. A Justiça do Trabalho executará, de ofício, as contribuições sociais previstas na alínea a do inciso I e no inciso II do caput do art. 195 da Constituição Federal, e seus acréscimos legais, relativas ao objeto da condenação constante das sentenças que proferir e dos acordos que homologar.
+
 Art. 877. É competente para a execução das decisões o Juiz ou Presidente do Tribunal que tiver conciliado ou julgado originariamente o dissídio.
 
 Art. 877-A. É competente para a execução de título executivo extrajudicial o juiz que teria competência para o processo de conhecimento relativo à matéria.
 
 Art. 878 [redação anterior não preservada na fonte]
 
+Art. 878-A. Faculta-se ao devedor o pagamento imediato da parte que entender devida à Previdência Social, sem prejuízo da cobrança de eventuais diferenças encontradas na execução ex officio.
+
 Art. 879. Sendo ilíquida a sentença exeqüenda, ordenar-se-á, previamente, a sua liquidação, que poderá ser feita por cálculo, por arbitramento ou por artigos.
 
 § 1º Na liquidação, não se poderá modificar ou inovar a sentença liquidanda, nem discutir matéria pertinente à causa principal. [(Parágrafo único transformado em § 1º pela Lei nº 8.432, de 11/6/1992)](http://www2.camara.leg.br/legin/fed/lei/1992/lei-8432-11-junho-1992-372555-publicacaooriginal-1-pl.html)
 
+§ 1º-A. A liquidação abrangerá, também, o cálculo das contribuições previdenciárias devidas.
+
+§ 1º-B. As partes deverão ser previamente intimadas para a apresentação do cálculo de liquidação, inclusive da contribuição previdenciária incidente.
+
 § 2º Elaborada a conta e tornada líquida, o juízo deverá abrir às partes prazo comum de oito dias para impugnação fundamentada com a indicação dos itens e valores objeto da discordância, sob pena de preclusão.
+
+§ 3º Elaborada a conta pela parte ou pelos órgãos auxiliares da Justiça do Trabalho, o juiz procederá à intimação da União para manifestação, no prazo de 10 (dez) dias, sob pena de preclusão.
+
+§ 4º A atualização do crédito devido à Previdência Social observará os critérios estabelecidos na legislação previdenciária.
 
 # Seção II
 
@@ -5648,6 +5664,12 @@ Art. 888. Concluída a avaliação, dentro de 10 (dez) dias, contados da data da
 § 4º Se o arrematante, ou seu fiador, não pagar dentro de 24 (vinte e quatro) horas o preço da arrematação, perderá, em benefício da execução, o sinal de que trata o § 2º deste artigo, voltando à praça os bens executados.
 
 Art. 889. Aos trâmites e incidentes do processo da execução são aplicáveis, naquilo em que não contravierem ao presente Título, os preceitos que regem o processo dos executivos fiscais para a cobrança judicial da dívida ativa da Fazenda Pública Federal.
+
+Art. 889-A. Os recolhimentos das importâncias devidas, referentes às contribuições sociais, serão efetuados nas agências locais da Caixa Econômica Federal ou do Banco do Brasil S.A., por intermédio de documento de arrecadação da Previdência Social, dele se fazendo constar o número do processo.
+
+§ 1º Concedido parcelamento pela Secretaria da Receita Federal do Brasil, o devedor juntará aos autos a comprovação do ajuste, ficando a execução da contribuição social correspondente suspensa até a quitação de todas as parcelas.
+
+§ 2º As Varas do Trabalho encaminharão mensalmente à Secretaria da Receita Federal do Brasil informações sobre os recolhimentos efetivados nos autos, salvo se outro prazo for estabelecido em regulamento.
 
 # Seção V
 
@@ -5784,6 +5806,8 @@ II - facultativamente, com outras peças que o agravante reputar úteis ao desli
 § 6º O agravado será intimado para oferecer resposta ao agravo e ao recurso principal, instruindo-a com as peças que considerar necessárias ao julgamento de ambos os recursos.
 
 § 7º Provido o agravo, a Turma deliberará sobre o julgamento do recurso principal, observando-se, se for o caso, daí em diante, o procedimento relativo a esse recurso.
+
+§ 8º Quando o agravo de petição versar apenas sobre as contribuições sociais, o juiz da execução determinará a extração de cópias das peças necessárias, que serão autuadas em apartado, conforme dispõe o § 3º, parte final, e remetidas à instância superior para apreciação, após contraminuta.
 
 Art. 897-A. Caberão embargos de declaração da sentença ou acórdão, no prazo de cinco dias, devendo seu julgamento ocorrer na primeira audiência ou sessão subseqüente a sua apresentação, registrado na certidão, admitido efeito modificativo da decisão nos casos de omissão e contradição no julgado e manifesto equívoco no exame dos pressupostos extrínsecos do recurso.
 
