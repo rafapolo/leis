@@ -1208,13 +1208,13 @@ Art. 165. O Conselho Nacional de Telecomunicações, cujas atribuições, organi
 
 I - Presidente, o Secretário-Geral do Ministério das Comunicações;
 
-II - [redação anterior não preservada na fonte]
+II - Representante do maior partido de oposição no Congresso Nacional;
 
 III - Representante do Ministério da Educação e Cultura.
 
 IV - Representante do Ministério da Justiça.
 
-V - [redação anterior não preservada na fonte]
+V - Representante do maior partido que apóia o Governo no Congresso Nacional;
 
 VI - Representante do Ministério da Indústria e Comércio.
 
@@ -1225,6 +1225,12 @@ VIII - Representante do Departamento Nacional de Telecomunicações.
 IX - Representante da Empresa Brasileira de Telecomunicações.
 
 X - Representante das Empresas Concessionárias de Serviços de Telecomunicações.
+
+XI - Representante do Ministério da Marinha;
+
+XII - Representante do Ministério do Exército;
+
+XIII - Representante do Ministério da Aeronáutica.
 
 Parágrafo único. O Departamento Nacional de Telecomunicações passa a integrar, como Órgão Central (art. 22, inciso II), o Ministério das Comunicações.
 
