@@ -1783,8 +1783,6 @@ Art. 173. Os animais encontrados nas ruas, praças, estradas ou caminhos públic
 
 Art. 174. O animal recolhido em virtude do disposto neste Capítulo será retirado dentro do prazo máximo de 48 (quarenta e oito) horas, mediante pagamento de multas e taxas de manutenção respectivas.
 
-Art. 174 O animal recolhido em virtude do disposto neste Capítulo será retirado dentro do prazo máximo de sete dias, mediante pagamento de multas e taxas de manutenção respectivas.
-
 § 1º Não sendo retirado o animal nesse prazo deverá a Prefeitura efetuar a sua venda em hasta pública, procedida da necessária publicação.
 
 § 2º Se o animal apreendido for caprino, suíno, bovino ou ave, será remetido à instituição de caridade, para consumo de assistidos pobres, caso não seja efetuada sua venda.
@@ -1799,8 +1797,6 @@ Art. 177. Os cães que forem encontrados nas vias públicas serão apreendidos e
 
 § 1º Tratando-se de cão não registrado será o mesmo sacrificado, se não for retirado por seu dono, dentro de 48 (quarenta e oito) horas, mediante pagamento de multa e das taxas respectivas.
 
-§ 1º Tratando-se de cão não registrado será o mesmo sacrificado, se não for retirado por seu dono, dentro de sete dias, mediante o pagamento da multa e das taxas respectivas.
-
 § 2º Os proprietários de cães registrados serão notificados, devendo retirá-los em idêntico prazo, sem o que serão os animais igualmente sacrificados.
 
 § 3º Quando se tratar de animal de raça, poderá a Prefeitura, a critério, agir de conformidade com o que estipula o parágrafo primeiro do Art. 172 deste código.
@@ -1810,8 +1806,6 @@ Art. 178. Haverá, na Prefeitura, o registro de cães, que será feito anualment
 § 1º Aos proprietários de cães registrados, a Prefeitura fornecerá uma placa de identificação a ser colocada na coleira do animal.
 
 § 2º Para registro de cães é obrigatória a apresentação de comprovante de vacina antirrábica e de prevenção à leptospirose.
-
-§ 2º Para registro de cães é obrigatório, a apresentação de comprovante de vacinação antirrábica.
 
 Art. 179. O cão registrado poderá andar solto na via pública desde que em companhia de seu dono, respondendo este pelas perdas e danos que o animal causar a terceiros.
 
