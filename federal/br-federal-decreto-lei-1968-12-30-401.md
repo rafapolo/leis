@@ -122,6 +122,8 @@ c) as ações, quotas e quaisquer títulos, correspondentes à participação so
 
 d) o saldo não integralizado do capital social.
 
+e)
+
 § 3º [redação anterior não preservada na fonte]
 
 § 4º Nos exercícios financeiros de 1969 e 1970, as pessoas jurídicas adquirirão obrigatòriamente, Obrigações Reajustáveis do Tesouro Nacional, intransferíveis por dois anos, em montante equivalente a 15% (quinze por cento) em cada exercício do total da reserva contabilizada nos têrmos dêste artigo.
@@ -131,6 +133,10 @@ d) o saldo não integralizado do capital social.
 § 6º A não aquisição das obrigações previstas no § 5º dêste artigo, no prazo estabelecido, acarretará a perda do benefício concedido, cobrando-se o impôsto de renda sôbre o total da manutenção do capital de giro que tiver sido deduzida, acrescido da multa de lançamento "ex-offício".
 
 § 7º Excepcionalmente, no exercício de 1969, ano-base de 1968 a contabilização da manutenção do Capital de Giro de que trata êste artigo, poderá ser efetuada até a data de entrega da declaração de rendimentos.
+
+§ 8º A aplicação do disposto neste artigo não poderá, em qualquer hipótese, representar redução superior a 20% (vinte por cento) de impôsto que seria devido sem o abatimento da reserva de manutenção do capital de giro próprio.
+
+§ 9º Não será admitida a constituição da reserva de manutenção do capital de giro próprio, quando o balanço da emprêsa fôr encerrado com prejuízo.
 
 Art. 20. Até 30 de abril de 1969 ficam as pessoas jurídicas autorizadas a retificar a escrituração de seus estoques de mercadorias, matérias-primas, produtos fabricados ou em elaboração, constantes de balanços encerrados até 31 de dezembro de 1968, desde que contabilizem o resultado dessa retificação em conta apropriada do "Passivo não Exigível" para capitalização no prazo de 60 (sessenta) dias.
 
