@@ -328,6 +328,8 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 64
 
 SEÇÃO II Do Tribunal de Justiça
 
+Art. 132 [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 65
 
 e) [redação anterior não preservada na fonte]
