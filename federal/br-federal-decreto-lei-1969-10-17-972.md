@@ -152,6 +152,10 @@ III - prova de contribuição para o Instituto Nacional de Previdência Social, 
 
 § 2º Na instrução do processo relativo ao registro de que trata este artigo a autoridade competente determinará verificação minuciosa dos assentamentos na empresa, em especial, as fôlhas de pagamento ao período considerado, registro de empregados, livros contábeis, relações anuais de empregados e comunicações mensais de admissão e dispensa, guias de recolhimento ao INPS e registro de ponto diário.
 
+§ 3º  Nos municípios com população inferior a cem mil habitantes, exceto se capitais de Estado, os diretores-proprietários de empresas jornalísticas que comprovadamente exerçam a atividade de jornalista há mais de cinco anos poderão, se requerem ao órgão regional competente do Ministério do Trabalho, dentro de noventa dias, contados da publicação desta Lei, obter também o registro de que trata o art. 4º, mediante apresentação de prova de nacionalidade brasileira e folha corrida.
+
+§ 4º  O registro de que trata o parágrafo anterior terá validade exclusiva no município em que o interessado houver exercido a respectiva atividade.
+
 Art. 11. Dentro do primeiro ano de vigência deste Decreto-Lei, o Ministério do Trabalho e Previdência Social promoverá a revisão, de registro de jornalistas profissionais cancelando os viciados por irregularidade insanável.
 
 § 1º A revisão será disciplinada em regulamento, observadas as seguintes normas:
