@@ -550,7 +550,11 @@ CAPÍTULO VII
 
 DA COMPETÊNCIA PELA PRERROGATIVA DE FUNÇÃO
 
-Art. 84 [redação anterior não preservada na fonte]
+Art. 84. A competência pela prerrogativa de função é do Supremo Tribunal Federal, do Superior Tribunal de Justiça, dos Tribunais Regionais Federais e Tribunais de Justiça dos Estados e do Distrito Federal, relativamente às pessoas que devam responder perante eles por crimes comuns e de responsabilidade.
+
+§ 1º
+
+§ 2º
 
 Art. 85. Nos processos por crime contra a honra, em que forem querelantes as pessoas que a Constituição sujeita à jurisdição do Supremo Tribunal Federal e dos Tribunais de Apelação, àquele ou a estes caberá o julgamento, quando oposta e admitida a exceção da verdade.
 
