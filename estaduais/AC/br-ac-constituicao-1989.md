@@ -402,6 +402,8 @@
 
 **§ 3º** Ao início do mandato e ao término de cada ano, deverá o Deputado Estadual apresentar declaração pública de bens.
 
+**§ 3º** Ao início e término do mandato o Deputado Estadual deverá apresentar a sua Declaração Pública de bens.
+
 **Art. 40.** Os Deputados Estaduais são invioláveis no exercício do mandato, por suas opiniões, palavras e votos.
 
 **§ 1º** Desde a expedição do diploma, os Deputados Estaduais não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença da Assembleia Legislativa.
