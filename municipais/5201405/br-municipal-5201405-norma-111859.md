@@ -1738,17 +1738,7 @@ SEÇÃO I
 
 DA APOSENTADORIA
 
-Art. 196 - Os servidores de que trata esta lei serão aposentados nos termos da Constituição Federal e Legislação Complementar.
-
 .
-
-Art. 197 - A aposentadoria voluntária ou por invalidez vigorará a partir da data da publicação do respectivo ato.
-
-§ 1° - A aposentadoria por invalidez será precedida de licença para tratamento de saúde, por período não superior a vinte e quatro meses, observado o disposto no artigo 208 desta lei.
-
-§ 2° - Expirado o prazo de licença e não estando em condições de reassumir o cargo, ou de ser readaptado, o servidor será aposentado.
-
-§ 3° - O lapso de tempo compreendido entre o término da licença médica e a publicação do ato de aposentadoria será considerado como de prorrogação da licença.
 
 .
 
@@ -1866,8 +1856,6 @@ SEÇÃO VII
 
 DA PENSÃO
 
-Art. 217 - Por morte do servidor ativo ou aposentado, os dependentes fazem jus a uma pensão mensal de valor correspondente ao da respectiva remuneração ou provento, a partir da data do óbito, observado o limite estabelecido no artigo 256 desta Lei.
-
 .
 
 Art. 218 - As pensões distinguem-se, quanto à natureza, em vitalícias e temporárias.
@@ -1876,81 +1864,15 @@ Art. 218 - As pensões distinguem-se, quanto à natureza, em vitalícias e tempo
 
 § 2° A pensão temporária é composta de cota ou cotas que podem se extinguir ou reverter por motivo de morte, cessação de invalidez ou maioridade do beneficiário.
 
-Art. 219 - São beneficiários das pensões:
-
-I - vitalícia:
-
-a) o cônjuge;
-
-b) a pessoa desquitada, separada judicialmente ou divorciada, com percepção de pensão alimentícia;
-
-c) o companheiro ou companheira designada que comprove união estável como entidade familiar;
-
-d) a mãe e o pai que comprovem dependência econômica do servidor.
-
-II - temporária:
-
-a) os filhos, ou enteados, até 21 (vinte e um) anos de idade ou, se inválidos, enquanto durar a invalidez;
-
-b) o menor sob guarda ou tutela até 21 (vinte e um) anos de idade;
-
-c) o irmão órfão, até 21 (vinte e um) anos, e o inválido, enquanto durar a invalidez, que comprovem dependência econômica do servidor;
-
-d) a pessoa designada que viva na dependência econômica do servidor, até 21 (vinte e um) anos, ou, se inválida, enquanto durar a invalidez.
-
-§ 1° A concessão de pensão vitalícia aos beneficiários de que tratam as alíneas "a" ou "c" do inciso I deste artigo exclui desse direito os demais beneficiários referidos na alínea "d".
-
-§ 2° A concessão da pensão temporária aos beneficiários de que tratam as alíneas "a" e "b" do inciso II deste artigo exclui desse direito os demais beneficiários referidos nas alíneas "c" e "d".
+.
 
 .
 
-Art. 220 - A pensão será concedida integralmente ao titular da pensão vitalícia, exceto se existirem beneficiários da pensão temporária.
-
-§ 1° Ocorrendo habilitação de vários titulares à pensão vitalícia, o seu valor será distribuído em partes iguais entre os beneficiários habilitados.
-
-§ 2° Ocorrendo habilitação às pensões vitalícia e temporária, metade do valor caberá ao titular ou titulares da pensão vitalícia, sendo a outra metade rateada em partes iguais, entre os titulares da pensão temporária.
-
-§ 3° Ocorrendo habilitação somente à pensão temporária, o valor integral da pensão será rateado, em partes iguais, entre os que se habilitarem.
+.
 
 .
 
-Art. 221 - A pensão poderá ser requerida a qualquer tempo, prescrevendo tão-somente as prestações exigíveis há mais de 1 (um) ano.
-
-Parágrafo único. Concedida a pensão, qualquer prova posterior ou habilitação tardia que implique exclusão de beneficiário ou redução de pensão só produzirá efeitos a partir da data em que for oferecida.
-
 .
-
-Art. 222 - Não faz jus à pensão o beneficiário condenado pela prática de crime doloso de que tenha resultado a morte do servidor.
-
-.
-
-Art. 223 - Será concedida pensão provisória por morte presumida do servidor, nos seguintes casos:
-
-I - declaração de ausência, pela autoridade judiciária competente;
-
-II - desaparecimento em desabamento, inundação, incêndio ou acidente não caracterizado como em serviço;
-
-III - desaparecimento no desempenho das atribuições do cargo ou em missão de segurança.
-
-Parágrafo único. A pensão provisória será transformada em vitalícia ou temporária, conforme o caso, decorridos 5 (cinco) anos de sua vigência, ressalvado o eventual reaparecimento do servidor, hipótese em que o benefício será automaticamente cancelado.
-
-.
-
-Art. 224 - Acarreta perda da qualidade de beneficiário:
-
-I - o seu falecimento;
-
-II - a anulação do casamento, quando a decisão ocorra após a concessão da pensão ao cônjuge;
-
-III - a cessação de invalidez, em se tratando de beneficiário inválido;
-
-IV - a maioridade de filho, irmão órfão ou pessoa designada, aos 21 (vinte e um) anos de idade;
-
-V - a acumulação de pensão na forma do art. 227;
-
-VI - a renúncia expressa;
-
-VII - o auferimento de renda suficiente para a subsistência ou o exercício de atividade remunerada, quando se tratar de beneficiários de pensão temporária.
 
 .
 
@@ -1960,11 +1882,7 @@ I - da pensão vitalícia para os remanescentes desta pensão ou para os titular
 
 II - da pensão temporária para os co-beneficiários ou, na falta destes, para o beneficiário da pensão vitalícia.
 
-Art. 226 - As pensões serão automaticamente atualizadas na mesma data e na mesma proporção dos reajustes dos vencimentos dos servidores, aplicando-se o disposto do art. 198 desta lei.
-
 .
-
-Art. 227 - Ressalvado o direito de opção, é vedada a percepção cumulativa de mais de duas pensões.
 
 .
 
@@ -2114,7 +2032,7 @@ Art. 256 - Ressalvados os casos de acumulação lícita, os servidores municipai
 
 Art. 257 - Esta Lei Complementar entrará em vigor na data de sua publicação, prevalecendo as gratificações a serem concedidas até 31 de maio de 2003 e as que já foram concedidas durante a vigência da Lei Municipal nº 663/87, a qual fica expressamente revogada, juntamente com as Leis Municipais nos 1.496/95, 1.246/93 e demais disposições em contrário.
 
-Art. 257 - Esta Lei Complementar entrará em vigor na data de sua publicação, prevalecendo as gratificações vintenárias a serem concedidas até 31 de maio de 2003 e as que já foram concedidas durante a vigência da Lei Municipal nº 663/87, a qual fica expressamente revogada, juntamente com as Leis Municipais nos 1.496/95, 1.246/93 e demais disposições em contrário.
+.
 
 Gabinete do Prefeito de Aparecida de Goiânia, aos vinte e oito dias do mês de dezembro de dois mil e um.
 
