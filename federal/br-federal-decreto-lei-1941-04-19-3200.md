@@ -218,7 +218,7 @@ Art. 40. A concessão dos favores estabelecidos por este decreto-lei se fará a 
 
 Art. 41. Os Estados e os Municípios deverão expedir os atos necessários à concessão dos mesmos favores de que tratam os arts. 6º, 8º, § 11, 13 e 23 deste decreto-lei.
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. A execução do disposto nos arts. 28 e 29 deste decreto-lei terá início depois que a sua matéria for regulamentada.
 
 Art. 43. Revogam-se as disposições em contrário.
 
