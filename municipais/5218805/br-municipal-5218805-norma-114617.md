@@ -761,7 +761,7 @@ Art. 28. Nos casos em que a presente Lei for omissa, aplicar-se-ão os dispositi
 
 Art. 29. Revogadas disposições em contrário, notadamente as Leis n. 1.748, de 05.09.1980; 1.711, de 20.02.1981; 1.809, de 11.12.1981; 2.197, de 12.05.1987; 2.358 de 17.08.1988, esta Lei entrará em vigor 90 (noventa) dias após a data de sua publicação, à exceção no tocante a desmembramento de lotes urbanos, assim entendida a subdivisão de lote originário de loteamento ou desmembramento regularmente inscrito, cujo prazo para realização nos moldes da Lei Federal nº 6.766, de 19.12.79, fica dilatado até 31 de dezembro de 1988.
 
-Art. 29. Esta Lei entrará em vigor 90 (noventa) dias após a data de sua publicação revogando a Lei N. 1.748 de 05/09/1980, Lei N. 1.771 de 20/02/1981, Lei N. 1.809 de 11/12/1981, Lei N. 2.197 de 12/05/1987, Lei N.2.358 de 17/08/1988 e demais disposições em contrário.
+.
 
 Gabinete do Prefeito Municipal, aos 04 de março de 1998, ano do Sesquicentenário de Rio Verde.
 
