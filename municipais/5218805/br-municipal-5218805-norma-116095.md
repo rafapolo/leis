@@ -6832,7 +6832,11 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | OP - 014 |
 | Operacional | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 015 |
 | Operacional | Fiscal de Serviços [(Alterado para Fiscal de Posturas pela Lei nº. 4.183, de 24 de outubro de 2001)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116302/lei-ordinaria-4183) | OP - 016 |
+| Operacional | Fiscal de Posturas | OP - 016 |
+| Operacional | Fiscal de Edificações e Loteamentos | OP - 016-A |
 | Operacional | Fiscal de Tributos (Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017 |
+| Operacional | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017 |
+| Operacional | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017-A |
 | Operacional | Fiscal de Vigilância Sanitária | OP - 018 |
 | Operacional | Fotógrafo | OP - 019 |
 | Operacional | Impressor Gráfico | OP - 020 |
@@ -7004,6 +7008,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Verificador de Contas | Extinto | \- |
 | Zelador | Zelador | Monitor |
 | Zootecnista | Zootenista | \- |
+| Fiscal de Serviço | Fiscal de Posturas | Fiscal de Serviço |
+| Fiscal de Tributos | Fiscal de Tributos (I) Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos Fiscal de Tributos |
 
 **QUADRO COMPARATIVO DA SITUAÇÃO ATUAL COM A SITUAÇÃO PROPOSTA E CARGOS ABSORVIDOS**
 
