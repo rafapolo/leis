@@ -40,9 +40,9 @@ Art. 8º O artigo 12 da Lei número 4.506, de 30 de novembro de 1964, passa a te
 
 § 2º Quando se tratar de rendimentos pagos a vendedores, viajantes comerciais, corretores ou representantes comerciais autônomos sem vínculo empregatício com a emprêsa vendedora, o impôsto, será de 7% (sete por cento). [(Parágrafo retificado no DOU de 8/1/1969)](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-401-30-dezembro-1968-376454-retificacao-30051-pe.html)"
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º Ficam sujeitos ao desconto do impôsto de renda na fonte, à alíquota de 1,5% (um e meio por cento), como antecipação do impôsto devido na declaração, os valôres brutos pagos aos empreiteiros de estradas, de obras e semelhantes, pessoas jurídicas, pela União, Estados, Distrito Federal, Muncípios, Territórios, e respectivas entidades paraestatais, sociedades de economia mista, emprêsas públicas e concessionários de serviços públicos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O impôsto será descontado no ato do pagamento e recolhido no prazo de 5 (cinco) dias, sob pena de responsabilidade pessoal de quem efetua a retenção.
 
 § 3º
 
