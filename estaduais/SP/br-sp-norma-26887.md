@@ -1,10 +1,10 @@
 # LEI Nº 5.132, DE 23 DE MAIO DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 740, de 1985, do Deputado Néfi Tales)
 
 ### _Dá denominação de "Profª Alayde Maria Vicente" à EEPG(A) do Jardim Alice, em Guarulhos._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

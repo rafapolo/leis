@@ -1,10 +1,10 @@
 # LEI Nº 5.219, DE 03 DE JULHO DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 111, de 1986, do Deputado Ricardo Izar )
 
 ### _Dá denominação de "Prof. Oswaldo Fagundes Almeida" à EEPG do Jardim Maria Alice, em Guarulhos._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
