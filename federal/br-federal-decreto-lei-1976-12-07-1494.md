@@ -24,6 +24,10 @@ Art. 1º  O valor dos rendimentos produzidos por títulos de renda fixa - letra
 
 Art. 2º  Os juros produzidos pelos títulos ou aplicações de que trata o artigo 6º do Decreto-lei nº 1.338, de 23 de julho de 1974, emitidos ou realizadas a partir de 1 de janeiro de 1977, serão tributados na fonte à alíquota de 30% (trinta por cento).
 
+Art. 3 (Revogado)
+
+Art. 4º (Revogado)
+
 Art. 5º  O Conselho Monetário Nacional poderá reduzir ou aumentar em até 50% (cinquenta por cento) as alíquotas previstas nos artigos 1º, 2º e 4º com o fim de atender a situações conjunturais da economia ou em função dos prazos de resgate dos títulos ou das aplicações realizadas.
 
 Art. 6º  Ficam revogadas as alíneas  a,  c,  f,  g  e  h  do artigo 2º do Decreto-lei nº 1.338, de 23 de julho de 1974 passando as alíneas  j,  a,  o  e o § 7º do referido artigo a vigorar com a seguinte redação:

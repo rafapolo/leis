@@ -6,6 +6,8 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º Os resultados obtidos mensalmente por pessoas jurídicas financeiras em suas operações com títulos no mercado aberto ficam sujeitos ao recolhimento antecipado do imposto de renda à alíquota de 4% (quatro por cento).
 
 Parágrafo único. Para os efeitos deste artigo, equiparam-se às pessoas jurídicas financeiras as sociedades corretoras e as sociedades distribuidoras de títulos e valores mobiliários.
