@@ -284,6 +284,8 @@ Seção V Do Conselho de Justiça Militar
 
 Art. 79. A Justiça Militar, com sede na capital e jurisdição em todo o território do Estado, será exercida por Conselho de Justiça e Juiz Auditor Militar, competindo-lhes o
 
+processo e julgamento dos policiais militares e bombeiros militares nos crimes de natureza militar, definidos em lei, com recurso para o Tribunal de Justiça.
+
 Seção VI Dos Juizados Especiais
 
 Art. 80. Os juizados especiais de causas cíveis de menor complexidade e das infrações penais de menor potencial ofensivo terão sua competência, composição, organização e funcionamento definidos na Lei de Organização Judiciária, observados os seguintes princípios: I – conciliação, oferecida obrigatoriamente em dois momentos processuais, julgamento e execução; II – procedimentos orais e sumaríssimos, permitidos nas hipóteses previstas em lei; III – transação e julgamento de recursos por turmas de juízes de primeiro grau; IV – órgãos providos por juízes togados, ou togados e leigos; V – os juizados especiais poderão ser municipais ou distritais, assegurada a participação da comunidade nos litígios de interesse coletivo ou difuso.
@@ -972,6 +974,18 @@ Art. 49. Os Conselheiros e Membros do Ministério Público do extinto Tribunal d
 
 Art. 50. Os Conselheiros, Membros do Ministério Público, Auditores e Auditores Adjuntos do extinto Tribunal de Contas dos Municípios do Estado do Amazonas - TCM, aposentados e postos em disponibilidade pela Emenda Constitucional nº 15, de 16 de março de 1995, passarão a
 
+Art. 51. Enquanto não ocorrer a autonomia orçamentária e implantação do Corpo de Bombeiros Militar, que esta Emenda cria, os atuais policiais bombeiros militares exercerão suas funções, sob a legislação específica da Polícia Militar do Estado.
+
+Art. 52. Poderão integrar o Corpo de Bombeiros Militar do Amazonas os integrantes da Polícia Militar do Amazonas que possuam Curso de Formação de Bombeiros ou que permaneceram classificados no Corpo de Bombeiros da Polícia Militar até abril de
+
 Art. 53. As viaturas, móveis, imóveis, utensílios, ferramentas e insumos utilizados na instalação dos serviços de combate a incêndios e salvamentos, sob controle da Polícia
+
+Militar, passam a integrar o acervo patrimonial do Corpo de Bombeiros Militar do Estado do Amazonas.
+
+Art. 54. Até à elaboração e aprovação da legislação básica, assim como os regulamentos do Corpo de Bombeiros Militar do Amazonas, aplicar-se-á a legislação básica regulamentar da Polícia Militar do Amazonas.
+
+Art. 55. O atual Corpo de Bombeiros passa a denominar-se Corpo de Bombeiros Militar do Estado do Amazonas, dirigida por oficial da ativa do último posto da corporação, no desempenho do cargo de Comandante-Geral, nomeado em comissão pelo Governador do Estado, com direitos e prerrogativas de Secretário de Estado.
+
+Art. 56. Até a implantação definitiva do Corpo de Bombeiros Militar, as despesas inerentes às suas atividades, correrão à conta da unidade orçamentária da Polícia Militar.
 
 Art. 64. Excepcionalmente, em virtude da calamidade pública, devidamente reconhecida pela Assembleia Legislativa do Estado do Amazonas, em razão da grave crise de saúde pública decorrente da pandemia de COVID-19 (novo coronavirus) e suas repercussões nas finanças públicas do Estado do Amazonas, fica o Poder Executivo autorizado, no exercício de 2020, a utilizar nas Ações de Serviços Públicos de Saúde e
