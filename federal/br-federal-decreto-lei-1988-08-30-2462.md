@@ -22,6 +22,8 @@ Art. 3º O desconto do imposto de renda na fonte de que trata o art. 2º do Decr
 
 Art. 4º O depósito para reinvestimento, de que tratam os arts. 23 da Lei nº 5.508, de 11 de outubro de 1968, e 29 do Decreto-Lei nº 756, de 11 de agosto de 1969, com a redação dada pelo art. 4º do Decreto-Lei nº 1.564, de 29 de julho de 1977, é de quarenta por cento do imposto devido, acrescidos de quarenta por cento de recursos próprios, mantidas as demais condições estabelecidas na legislação de regência.
 
+Art. 5º (Revogado)
+
 Art. 6º Este Decreto-Lei entra em vigor na data de sua publicação, aplicando-se o disposto no art. 5º a partir de 16 de setembro de 1988.
 
 Art. 7º Revogam-se as disposições em contrário.
