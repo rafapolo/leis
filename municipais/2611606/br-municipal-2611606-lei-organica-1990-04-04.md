@@ -1355,6 +1355,7 @@ de adoção judicial de criança com deficiência, sem prejuízo do emprego e
 do vencimento, com duração de 180 (cento e oitenta) dias, cabendo ao
 Poder Executivo regulamentar e disciplinar a adoção e os tipos de
 deficiência para efeito do exercício do direito previsto no presente inciso.
+XVIII - revogado
 XIX - licença-prêmio de 03 (três) meses por qüinqüênio de serviço
 prestado ao Município, na forma da lei;
 XXI - revogado
