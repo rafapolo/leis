@@ -1,0 +1,3767 @@
+## DECRETO-LEI Nº 2.848, DE 7 DE DEZEMBRO DE 1940
+
+Código Penal.
+
+O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o art. 180 da Constituição, decreta a seguinte Lei:
+
+CÓDIGO PENAL
+
+# PARTE GERAL
+
+TÍTULO I
+
+DA APLICAÇÃO DA LEI PENAL
+
+### Anterioridade da lei
+
+Art. 1º [redação anterior não preservada na fonte]
+
+Lei penal no tempo
+
+Art. 2º Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Lei excepcional ou temporária
+
+Art. 3º [redação anterior não preservada na fonte]
+
+Tempo do crime
+
+Art. 4º [redação anterior não preservada na fonte]
+
+Territorialidade
+
+Art. 5º Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional.
+
+§ 1º Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Lugar do crime
+
+Art. 6º [redação anterior não preservada na fonte]
+
+Extraterritorialidade
+
+Art. 7º Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:
+
+I - os crimes:
+
+a) contra a vida ou a liberdade do Presidente da República;
+
+b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;
+
+c) contra a administração pública, por quem está a seu serviço;
+
+d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil;
+
+II - os crimes:
+
+a) que, por tratado ou convenção, o Brasil se obrigou a reprimir;
+
+b) praticados por brasileiro;
+
+c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.
+
+§ 1º Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro.
+
+§ 2º Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições:
+
+a) entrar o agente no território nacional;
+
+b) ser o fato punível também no país em que foi praticado;
+
+c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição;
+
+d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena;
+
+e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável.
+
+§ 3º A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior:
+
+a) não foi pedida ou foi negada a extradição;
+
+b) [redação anterior não preservada na fonte]
+
+### Pena cumprida no estrangeiro
+
+Art. 8º [redação anterior não preservada na fonte]
+
+Eficácia de sentença estrangeira
+
+Art. 9º A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas conseqüências, pode ser homologada no Brasil para:
+
+I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis;
+
+II - sujeitá-lo à medida de segurança.
+
+Parágrafo único. A homologação depende:
+
+a) para os efeitos previstos no inciso I, de pedido da parte interessada;
+
+b) [redação anterior não preservada na fonte]
+
+Contagem de prazo
+
+Art. 10 [redação anterior não preservada na fonte]
+
+Frações não computáveis da pena
+
+Art. 11 [redação anterior não preservada na fonte]
+
+Legislação especial
+
+Art. 12 [redação anterior não preservada na fonte]
+
+TÍTULO II
+
+DO CRIME
+
+Relação de causalidade
+
+Art. 13. O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
+
+Superveniência de causa independente
+
+§ 1º A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.
+
+Relevância da omissão
+
+§ 2º A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem:
+
+a) tenha por lei obrigação de cuidado, proteção ou vigilância;
+
+b) de outra forma, assumiu a responsabilidade de impedir o resultado;
+
+c) [redação anterior não preservada na fonte]
+
+Art. 14. Diz-se o crime:
+
+Crime consumado
+
+I - consumado, quando nele se reúnem todos os elementos de sua definição legal;
+
+Tentativa
+
+II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
+
+Pena da tentativa
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Desistência voluntária e arrependimento eficaz
+
+Art. 15 [redação anterior não preservada na fonte]
+
+Arrependimento posterior
+
+Art. 16 [redação anterior não preservada na fonte]
+
+Crime impossível
+
+Art. 17 [redação anterior não preservada na fonte]
+
+Art. 18. Diz-se o crime:
+
+Crime doloso
+
+I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;
+
+Crime culposo
+
+II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Agravação pelo resultado
+
+Art. 19 [redação anterior não preservada na fonte]
+
+Erro sobre elementos do tipo
+
+Art. 20. O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+
+Descriminantes putativas
+
+§ 1º É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
+
+Erro determinado por terceiro
+
+§ 2º Responde pelo crime o terceiro que determina o erro.
+
+Erro sobre a pessoa
+
+§ 3º [redação anterior não preservada na fonte]
+
+Erro sobre a ilicitude do fato
+
+Art. 21. O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Coação irresistível e obediência hierárquica
+
+Art. 22 [redação anterior não preservada na fonte]
+
+Exclusão de ilicitude
+
+Art. 23. Não há crime quando o agente pratica o fato:
+
+I - em estado de necessidade;
+
+II - em legítima defesa;
+
+III - em estrito cumprimento de dever legal ou no exercício regular de direito.
+
+Excesso punível
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Estado de necessidade
+
+Art. 24. Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se.
+
+§ 1º Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.
+
+§ 2º [redação anterior não preservada na fonte]
+
+### Legítima defesa
+
+Art. 25 [redação anterior não preservada na fonte]
+
+TÍTULO III
+
+DA IMPUTABILIDADE PENAL
+
+Inimputáveis
+
+Art. 26. É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+
+Redução de pena
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Menores de dezoito anos
+
+Art. 27 [redação anterior não preservada na fonte]
+
+Emoção e paixão
+
+Art. 28. Não excluem a imputabilidade penal:
+
+I - a emoção ou a paixão;
+
+Embriaguez
+
+II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos.
+
+§ 1º É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+
+§ 2º [redação anterior não preservada na fonte]
+
+TÍTULO IV
+
+DO CONCURSO DE PESSOAS
+
+Art. 29. Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.
+
+§ 1º Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Circunstâncias incomunicáveis
+
+Art. 30 [redação anterior não preservada na fonte]
+
+Casos de impunibilidade
+
+Art. 31 [redação anterior não preservada na fonte]
+
+TÍTULO V
+
+DAS PENAS
+
+CAPÍTULO I
+
+DAS ESPÉCIES DE PENA
+
+Art. 32. As penas são:
+
+I - privativas de liberdade;
+
+II - restritivas de direitos;
+
+III - [redação anterior não preservada na fonte]
+
+Seção I
+
+Das Penas Privativas de Liberdade
+
+### Reclusão e detenção
+
+Art. 33 [redação anterior não preservada na fonte]
+
+§ 1º Considera-se:
+
+a) regime fechado a execução da pena em estabelecimento de segurança máxima ou média;
+
+b) regime semi-aberto a execução da pena em colônia agrícola, industrial ou estabelecimento similar;
+
+c) [redação anterior não preservada na fonte]
+
+§ 2º As penas privativas de liberdade deverão ser executadas em forma progressiva, segundo o mérito do condenado, observados os seguintes critérios e ressalvadas as hipóteses de transferência a regime mais rigoroso:
+
+a) o condenado a pena superior a oito anos deverá começar a cumpri-la em regime fechado;
+
+b) o condenado não reincidente, cuja pena seja superior a quatro anos e não exceda a oito, poderá, desde o princípio, cumpri-la em regime semi-aberto;
+
+c) [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+Regras do regime fechado
+
+Art. 34. O condenado será submetido, no início do cumprimento da pena, a exame criminológico de classificação para individualização da execução.
+
+§ 1º O condenado fica sujeito a trabalho no período diurno e a isolamento durante o repouso noturno.
+
+§ 2º O trabalho será em comum dentro do estabelecimento, na conformidade das aptidões ou ocupações anteriores do condenado, desde que compatíveis com a execução da pena.
+
+§ 3º [redação anterior não preservada na fonte]
+
+### Regras do regime semi-aberto
+
+Art. 35. Aplica-se a norma do art. 34 deste Código, caput, ao condenado que inicie o cumprimento da pena em regime semi-aberto.
+
+§ 1º O condenado fica sujeito a trabalho em comum durante o período diurno, em colônia agrícola, industrial ou estabelecimento similar.
+
+§ 2º [redação anterior não preservada na fonte]
+
+### Regras do regime aberto
+
+Art. 36. O regime aberto baseia-se na autodisciplina e senso de responsabilidade do condenado.
+
+§ 1º O condenado deverá, fora do estabelecimento e sem vigilância, trabalhar, freqüentar curso ou exercer outra atividade autorizada, permanecendo recolhido durante o período noturno e nos dias de folga.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Regime especial
+
+Art. 37 [redação anterior não preservada na fonte]
+
+Direitos do preso
+
+Art. 38 [redação anterior não preservada na fonte]
+
+Trabalho do preso
+
+Art. 39 [redação anterior não preservada na fonte]
+
+Legislação especial
+
+Art. 40 [redação anterior não preservada na fonte]
+
+Superveniência de doença mental
+
+Art. 41 [redação anterior não preservada na fonte]
+
+Detração
+
+Art. 42 [redação anterior não preservada na fonte]
+
+Seção II
+
+Das Penas Restritivas de Direitos
+
+Penas restritivas de direitos
+
+Art. 43 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+Art. 44 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
+
+Conversão das penas restritivas de direitos
+
+Art. 45 [redação anterior não preservada na fonte]
+
+§ 4º [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
+
+Art. 46 [redação anterior não preservada na fonte]
+
+Interdição temporária de direitos
+
+Art. 47 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+Limitação de fim de semana
+
+Art. 48. A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, por cinco horas diárias, em casa de albergado ou outro estabelecimento adequado.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Seção III
+
+Da Pena de Multa
+
+Multa
+
+Art. 49. A pena de multa consiste no pagamento ao fundo penitenciário da quantia fixada na sentença e calculada em dias-multa. Será, no mínimo, de dez e, no máximo, de trezentos e sessenta dias-multa.
+
+§ 1º O valor do dia-multa será fixado pelo juiz não podendo ser inferior a um trigésimo do maior salário mínimo mensal vigente ao tempo do fato, nem superior a cinco vezes esse salário.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Pagamento da multa
+
+Art. 50. A multa deve ser paga dentro de dez dias depois de transitada em julgado a sentença. A requerimento do condenado e conforme as circunstâncias, o juiz pode permitir que o pagamento se realize em parcelas mensais.
+
+§ 1º A cobrança da multa pode efetuar-se mediante desconto no vencimento ou salário do condenado quando:
+
+a) aplicada isoladamente;
+
+b) aplicada cumulativamente com pena restritiva de direitos;
+
+c) concedida a suspensão condicional da pena.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Conversão da multa e revogação
+
+Art. 51 [redação anterior não preservada na fonte]
+
+Suspensão da execução da multa
+
+Art. 52 [redação anterior não preservada na fonte]
+
+CAPÍTULO II
+
+DA COMINAÇÃO DAS PENAS
+
+Penas privativas de liberdade
+
+Art. 53 [redação anterior não preservada na fonte]
+
+Penas restritivas de direitos
+
+Art. 54 [redação anterior não preservada na fonte]
+
+Art. 55 [redação anterior não preservada na fonte]
+
+Art. 56 [redação anterior não preservada na fonte]
+
+Art. 57 [redação anterior não preservada na fonte]
+
+Pena de multa
+
+Art. 58. A multa, prevista em cada tipo legal de crime, tem os limites fixados no art. 49 e seus parágrafos deste Código.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+CAPÍTULO III
+
+DA APLICAÇÃO DA PENA
+
+Fixação da pena
+
+Art. 59. O juiz, atendendo à culpabilidade, aos antecedentes, à conduta social, à personalidade do agente, aos motivos, às circunstâncias e conseqüências do crime, bem como ao comportamento da vítima, estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime:
+
+I - as penas aplicáveis dentre as cominadas;
+
+II - a quantidade de pena aplicável, dentro dos limites previstos;
+
+III - o regime inicial de cumprimento da pena privativa de liberdade;
+
+IV - [redação anterior não preservada na fonte]
+
+Critérios especiais da pena de multa
+
+Art. 60. Na fixação da pena de multa o juiz deve atender, principalmente, à situação econômica do réu.
+
+§ 1º A multa pode ser aumentada até o triplo, se o juiz considerar que, em virtude da situação econômica do réu, é ineficaz, embora aplicada no máximo.
+
+Multa substitutiva
+
+§ 2º [redação anterior não preservada na fonte]
+
+Circunstâncias agravantes
+
+Art. 61 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+d) [redação anterior não preservada na fonte]
+
+e) [redação anterior não preservada na fonte]
+
+f) [redação anterior não preservada na fonte]
+
+g) [redação anterior não preservada na fonte]
+
+h) [redação anterior não preservada na fonte]
+
+i) [redação anterior não preservada na fonte]
+
+j) [redação anterior não preservada na fonte]
+
+l) [redação anterior não preservada na fonte]
+
+Agravantes no caso de concurso de pessoas
+
+Art. 62. A pena será ainda agravada em relação ao agente que:
+
+I - promove, ou organiza a cooperação no crime ou dirige a atividade dos demais agentes;
+
+II - coage ou induz outrem à execução material do crime;
+
+III - instiga ou determina a cometer o crime alguém sujeito à sua autoridade ou não-punível em virtude de condição ou qualidade pessoal;
+
+IV - [redação anterior não preservada na fonte]
+
+Reincidência
+
+Art. 63 [redação anterior não preservada na fonte]
+
+Art. 64. Para efeito de reincidência:
+
+I - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a cinco anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;
+
+II - [redação anterior não preservada na fonte]
+
+Circunstâncias atenuantes
+
+Art. 65 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - ter o agente:
+
+a) cometido o crime por motivo de relevante valor social ou moral;
+
+b) procurado, por sua espontânea vontade e com eficiência, logo após o crime, evitar-lhe ou minorar-lhe as conseqüências, ou ter, antes do julgamento, reparado o dano;
+
+c) cometido o crime sob coação a que podia resistir, ou em cumprimento de ordem de autoridade superior, ou sob a influência de violenta emoção, provocada por ato injusto da vítima;
+
+d) confessado espontaneamente, perante a autoridade, a autoria do crime;
+
+e) [redação anterior não preservada na fonte]
+
+Art. 66 [redação anterior não preservada na fonte]
+
+Concurso de circunstâncias agravantes e atenuantes
+
+Art. 67 [redação anterior não preservada na fonte]
+
+Cálculo da pena
+
+Art. 68. A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Concurso material
+
+Art. 69. Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
+
+§ 1º Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de liberdade, não suspensa, por um dos crimes, para os demais será incabível a substituição de que trata o art. 44 deste Código.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Concurso formal
+
+Art. 70. Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Crime continuado
+
+Art. 71. Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Multas no concurso de crimes
+
+Art. 72 [redação anterior não preservada na fonte]
+
+Erro na execução
+
+Art. 73 [redação anterior não preservada na fonte]
+
+Resultado diverso do pretendido
+
+Art. 74 [redação anterior não preservada na fonte]
+
+Limite das penas
+
+Art. 75 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Concurso de infrações
+
+Art. 76 [redação anterior não preservada na fonte]
+
+CAPÍTULO IV
+
+DA SUSPENSÃO CONDICIONAL DA PENA
+
+Requisitos da suspensão da pena
+
+Art. 77 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 78 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+Art. 79 [redação anterior não preservada na fonte]
+
+Art. 80 [redação anterior não preservada na fonte]
+
+Revogação obrigatória
+
+Art. 81. A suspensão será revogada se, no curso do prazo, o beneficiário:
+
+I - é condenado, em sentença irrecorrível, por crime doloso;
+
+II - frustra, embora solvente, a execução de pena de multa ou não efetua, sem motivo justificado, a reparação do dano;
+
+III - descumpre a condição do § 1º do art. 78 deste Código.
+
+Revogação facultativa
+
+§ 1º A suspensão poderá ser revogada se o condenado descumpre qualquer outra condição imposta ou é irrecorrivelmente condenado, por crime culposo ou por contravenção, a pena privativa de liberdade ou restritiva de direitos.
+
+Prorrogação do período de prova
+
+§ 2º Se o beneficiário está sendo processado por outro crime ou contravenção, considera-se prorrogado o prazo da suspensão até o julgamento definitivo.
+
+§ 3º [redação anterior não preservada na fonte]
+
+Cumprimento das condições
+
+Art. 82 [redação anterior não preservada na fonte]
+
+CAPÍTULO V
+
+DO LIVRAMENTO CONDICIONAL
+
+Requisitos do livramento condicional
+
+Art. 83 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Soma de penas
+
+Art. 84 [redação anterior não preservada na fonte]
+
+Especificações das condições
+
+Art. 85 [redação anterior não preservada na fonte]
+
+Revogação do livramento
+
+Art. 86. Revoga-se o livramento, se o liberado vem a ser condenado a pena privativa de liberdade, em sentença irrecorrível:
+
+I - por crime cometido durante a vigência do benefício;
+
+II - [redação anterior não preservada na fonte]
+
+Revogação facultativa
+
+Art. 87 [redação anterior não preservada na fonte]
+
+Efeitos da revogação
+
+Art. 88 [redação anterior não preservada na fonte]
+
+Extinção
+
+Art. 89 [redação anterior não preservada na fonte]
+
+Art. 90 [redação anterior não preservada na fonte]
+
+CAPÍTULO VI
+
+DOS EFEITOS DA CONDENAÇÃO
+
+Efeitos genéricos e específicos
+
+Art. 91 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé:
+
+a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito;
+
+b) [redação anterior não preservada na fonte]
+
+§ 1º Para efeito da perda prevista no caput deste artigo, entende-se por patrimônio do condenado todos os bens:
+
+I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente; e
+
+Art. 92 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo. [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
+
+§ 2º [redação anterior não preservada na fonte]
+
+I - aplicados os efeitos previstos nos incisos I e II do caput deste artigo;
+
+II - vedadas a sua nomeação, designação ou diplomação em qualquer cargo, função pública ou mandato eletivo entre o trânsito em julgado da condenação até o efetivo cumprimento da pena;
+
+CAPÍTULO VII
+
+DA REABILITAÇÃO
+
+Reabilitação
+
+Art. 93. A reabilitação alcança quaisquer penas aplicadas em sentença definitiva, assegurando ao condenado o sigilo dos registros sobre seu processo e condenação.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 94. A reabilitação poderá ser requerida, decorridos dois anos do dia em que for extinta, de qualquer modo, a pena ou terminar sua execução, computando-se o período de prova da suspensão e o do livramento condicional, se não sobrevier revogação, desde que o condenado:
+
+I - tenha tido domicílio no País no prazo acima referido;
+
+II - tenha dado, durante esse tempo, demonstração efetiva e constante de bom comportamento público e privado;
+
+III - tenha ressarcido o dano causado pelo crime ou demonstre a absoluta impossibilidade de o fazer, até o dia do pedido, ou exiba documento que comprove a renúncia da vítima ou novação da dívida.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 95 [redação anterior não preservada na fonte]
+
+TÍTULO VI
+
+DAS MEDIDAS DE SEGURANÇA
+
+Espécies de medidas de segurança
+
+Art. 96. As medidas de segurança são:
+
+I - internação em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado;
+
+II - sujeição a tratamento ambulatorial.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Imposição da medida de segurança para inimputável
+
+Art. 97. Se o agente for inimputável, o juiz determinará sua internação (art. 26). Se, todavia, o fato previsto como crime for punível com detenção, poderá o juiz submetê-lo a tratamento ambulatorial.
+
+Prazo
+
+§ 1º A internação, ou tratamento ambulatorial, será por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação de periculosidade. O prazo mínimo deverá ser de um a três anos.
+
+Perícia médica
+
+§ 2º A perícia médica realizar-se-á ao termo do prazo mínimo fixado e deverá ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução.
+
+Desinternação ou liberação condicional
+
+§ 3º A desinternação, ou a liberação, será sempre condicional devendo ser restabelecida a situação anterior se o agente, antes do decurso de um ano, pratica fato indicativo de persistência de sua periculosidade.
+
+§ 4º [redação anterior não preservada na fonte]
+
+Substituição da pena por medida de segurança para o semi-imputável
+
+Art. 98 [redação anterior não preservada na fonte]
+
+Direitos do internado
+
+Art. 99 [redação anterior não preservada na fonte]
+
+TÍTULO VII
+
+DA AÇÃO PENAL
+
+Ação pública e de iniciativa privada
+
+Art. 100. A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.
+
+§ 1º A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça.
+
+§ 2º A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.
+
+§ 3º A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
+
+§ 4º [redação anterior não preservada na fonte]
+
+A ação penal no crime complexo
+
+Art. 101 [redação anterior não preservada na fonte]
+
+Irretratabilidade da representação
+
+Art. 102 [redação anterior não preservada na fonte]
+
+Decadência do direito de queixa ou de representação
+
+Art. 103 [redação anterior não preservada na fonte]
+
+Renúncia expressa ou tácita do direito de queixa
+
+Art. 104. O direito de queixa não pode ser exercido quando renunciado expressa ou tacitamente.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Perdão do ofendido
+
+Art. 105 [redação anterior não preservada na fonte]
+
+Art. 106. O perdão, no processo ou fora dele, expresso ou tácito:
+
+I - se concedido a qualquer dos querelados, a todos aproveita;
+
+II - se concedido por um dos ofendidos, não prejudica o direito dos outros;
+
+III - se o querelado o recusa, não produz efeito.
+
+§ 1º Perdão tácito é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação.
+
+§ 2º [redação anterior não preservada na fonte]
+
+TÍTULO VIII
+
+DA EXTINÇÃO DA PUNIBILIDADE
+
+Extinção da punibilidade
+
+Art. 107 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+IX - [redação anterior não preservada na fonte]
+
+Art. 108 [redação anterior não preservada na fonte]
+
+Prescrição antes de transitar em julgado a sentença
+
+Art. 109 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+Prescrição das penas restritivas de direito
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Prescrição depois de transitar em julgado sentença final condenatória
+
+Art. 110 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+Termo inicial da prescrição antes de transitar em julgado a sentença final
+
+Art. 111 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+Termo inicial da prescrição após a sentença condenatória irrecorrível
+
+Art. 112. No caso do art. 110 deste Código, a prescrição começa a correr:
+
+I - do dia em que transita em julgado a sentença condenatória, para a acusação, ou a que revoga a suspensão condicional da pena ou o livramento condicional;
+
+II - [redação anterior não preservada na fonte]
+
+Prescrição no caso de evasão do condenado ou de revogação do livramento condicional
+
+Art. 113 [redação anterior não preservada na fonte]
+
+Prescrição da multa
+
+Art. 114 [redação anterior não preservada na fonte]
+
+Redução dos prazos de prescrição
+
+Art. 115 [redação anterior não preservada na fonte]
+
+Causas impeditivas da prescrição
+
+Art. 116. Antes de passar em julgado a sentença final, a prescrição não corre:
+
+I - enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do crime;
+
+II - [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Causas interruptivas da prescrição
+
+Art. 117 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 118 [redação anterior não preservada na fonte]
+
+Art. 119 [redação anterior não preservada na fonte]
+
+Perdão judicial
+
+Art. 120 [redação anterior não preservada na fonte]
+
+PARTE ESPECIAL
+
+[(Canceladas na Parte Especial quaisquer referências a valores de multas, substituindo-se a expressão "multa de" por "multa", de acordo com o art. 2º da Lei nº 7.209, de 11/7/1984, publicada no DOU de 13/7/1984, em vigor 6 meses após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7209-11-julho-1984-356852-norma-pl.html)
+
+TÍTULO I
+
+DOS CRIMES CONTRA A PESSOA
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA A VIDA
+
+Homicídio simples
+
+Art. 121. Matar alguém:
+
+Pena - reclusão, de seis a vinte anos.
+
+Caso de diminuição de pena
+
+§ 1º Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço.
+
+Homicídio qualificado
+
+§ 2º Se o homicídio é cometido:
+
+I - mediante paga ou promessa de recompensa, ou por outro motivo torpe;
+
+II - por motivo fútil;
+
+III - com emprego de veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel, ou de que possa resultar perigo comum;
+
+IV - à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossível a defesa do ofendido;
+
+V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime;
+
+VIII - com emprego de arma de fogo de uso restrito ou proibido: [(Inciso vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
+
+Pena - reclusão, de doze a trinta anos.
+
+§ 2º-C. A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de:
+
+I - 1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental;
+
+§ 2º-D. Se o homicídio doloso é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
+
+Homicídio culposo
+
+§ 3º Se o homicídio é culposo:
+
+Pena - detenção, de um a três anos.
+
+Aumento de pena
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:
+
+I - violência doméstica e familiar;
+
+§ 2º A pena do feminicídio é aumentada de 1/3 (um terço) até a metade se o crime é praticado:
+
+I - durante a gestação, nos 3 (três) meses posteriores ao parto ou se a vítima é a mãe ou a responsável por criança, adolescente ou pessoa com deficiência de qualquer idade;
+
+II - contra pessoa menor de 14 (catorze) anos, maior de 60 (sessenta) anos, com deficiência ou portadora de doenças degenerativas que acarretem condição limitante ou de vulnerabilidade física ou mental;
+
+III - na presença física ou virtual de descendente ou de ascendente da vítima;
+
+IV - em descumprimento das medidas protetivas de urgência previstas nos incisos I, II e III do caput do art. 22 da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha);
+
+Art. 121-B. Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar.
+
+Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos.
+
+Parágrafo único. A pena do vicaricídio é aumentada de 1/3 (um terço) até a metade se o crime for praticado:
+
+I - na presença da mulher a quem se pretende causar sofrimento, punição ou controle;
+
+II - contra criança ou adolescente ou pessoa idosa ou com deficiência;
+
+Art. 122 [redação anterior não preservada na fonte]
+
+§ 1º Se da automutilação ou da tentativa de suicídio resulta lesão corporal de natureza grave ou gravíssima, nos termos dos §§ 1º e 2º do art. 129 deste Código:
+
+§ 2º Se o suicídio se consuma ou se da automutilação resulta morte:
+
+§ 3º A pena é duplicada:
+
+I - se o crime é praticado por motivo egoístico, torpe ou fútil;
+
+II - se a vítima é menor ou tem diminuída, por qualquer causa, a capacidade de resistência. [(Parágrafo único transformado em § 3º e com redação dada pela Lei nº 13.968, de 26/12/2019)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13968-26-dezembro-2019-789644-publicacaooriginal-159765-pl.html)
+
+Infanticídio
+
+Art. 123. Matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após:
+
+Pena - detenção, de dois a seis anos.
+
+Aborto provocado pela gestante ou com seu consentimento
+
+Art. 124. Provocar aborto em si mesma ou consentir que outrem lho provoque:
+
+Pena - detenção, de um a três anos.
+
+Aborto provocado por terceiro
+
+Art. 125. Provocar aborto, sem o consentimento da gestante:
+
+Pena - reclusão, de três a dez anos.
+
+Art. 126. Provocar aborto com o consentimento da gestante:
+
+Pena - reclusão, de um a quatro anos.
+
+Parágrafo único. Aplica-se a pena do artigo anterior, se a gestante não é maior de quatorze anos, ou é alienada ou débil mental, ou se o consentimento é obtido mediante fraude, grave ameaça ou violência.
+
+Forma qualificada
+
+Art. 127. As penas cominadas nos dois artigos anteriores são aumentadas de um terço, se, em conseqüência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave; e são duplicadas, se, por qualquer dessas causas, lhe sobrevem a morte.
+
+Art. 128. Não se pune o aborto praticado por médico:
+
+Aborto necessário
+
+I - se não há outro meio de salvar a vida da gestante;
+
+Aborto no caso de gravidez resultante de estupro
+
+II - se a gravidez resulta de estupro e o aborto é precedido de consentimento da gestante ou, quando incapaz, de seu representante legal.
+
+CAPÍTULO II
+
+DAS LESÕES CORPORAIS
+
+Lesão corporal
+
+Art. 129. Ofender a integridade corporal ou a saúde de outrem:
+
+Pena - detenção, de três meses a um ano.
+
+Lesão corporal de natureza grave
+
+§ 1º Se resulta:
+
+I - Incapacidade para as ocupações habituais, por mais de trinta dias;
+
+II - perigo de vida;
+
+III - debilidade permanente de membro, sentido ou função;
+
+IV - aceleração de parto:
+
+Pena - reclusão, de um a cinco anos.
+
+§ 2º Se resulta:
+
+I - Incapacidade permanente para o trabalho;
+
+II - enfermidade incurável;
+
+III- perda ou inutilização de membro, sentido ou função; [(Retificado no DOU de 3/1/1941)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-retificacao-13765-pe.html)
+
+IV - deformidade permanente;
+
+V - aborto:
+
+Pena - reclusão, de dois a oito anos.
+
+Lesão corporal seguida de morte
+
+§ 3º Se resulta morte e as circunstâncias evidenciam que o agente não quis o resultado, nem assumiu o risco de produzi-lo:
+
+Pena - reclusão, de quatro a doze anos.
+
+§ 3º-A. No crime previsto no § 3º deste artigo, se cometido no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
+
+Diminuição de pena
+
+§ 4º Se o agente comete o crime impelido por motivo de relevante valor social ou moral ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço.
+
+Substituição da pena
+
+§ 5º O juiz, não sendo graves as lesões, pode ainda substituir a pena de detenção pela de multa:
+
+I - se ocorre qualquer das hipóteses do parágrafo anterior;
+
+II - se as lesões são recíprocas.
+
+Lesão corporal culposa
+
+§ 6º Se a lesão é culposa:
+
+Pena - detenção, de dois meses a um ano.
+
+Aumento de pena
+
+§ 7º [redação anterior não preservada na fonte]
+
+§ 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
+
+CAPÍTULO III
+
+DA PERICLITAÇÃO DA VIDA E DA SAÚDE
+
+Perigo de contágio venéreo
+
+Art. 130. Expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
+§ 1º Se é intenção do agente transmitir a moléstia:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+§ 2º Somente se procede mediante representação.
+
+Perigo de contágio de moléstia grave
+
+Art. 131. Praticar, com o fim de transmitir a outrem moléstia grave de que está contaminado, ato capaz de produzir o contágio:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Perigo para a vida ou saúde de outrem
+
+Art. 132. Expor a vida ou a saúde de outrem a perigo direto e iminente:
+
+Pena - detenção, de três meses a um ano, se o fato não constitui crime mais grave.
+
+Abandono de incapaz
+
+Art. 133. Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade, e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono:
+
+§ 1º Se do abandono resulta lesão corporal de natureza grave:
+
+§ 2º Se resulta a morte:
+
+Aumento de pena
+
+§ 3º As penas cominadas neste artigo aumentam-se de um terço:
+
+I - se o abandono ocorre em lugar ermo;
+
+II - se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima;
+
+Exposição ou abandono de recém-nascido
+
+Art. 134. Expor ou abandonar recém-nascido, para ocultar desonra própria:
+
+Pena - detenção, de seis meses a dois anos.
+
+§ 1º Se do fato resulta lesão corporal de natureza grave:
+
+Pena - detenção, de um a três anos.
+
+§ 2º Se resulta a morte:
+
+Pena - detenção, de dois a seis anos.
+
+Omissão de socorro
+
+Art. 135. Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, a criança abandonada ou extraviada, ou a pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+Parágrafo único. A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte.
+
+Art. 135-A. Exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulários administrativos, como condição para o atendimento médico-hospitalar emergencial:
+
+Pena - detenção, de 3 (três) meses a 1 (um) ano, e multa.
+
+Maus tratos
+
+Art. 136. Expor a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda ou vigilância, para fim de educação, ensino, tratamento ou custódia, quer privando-a de alimentação ou cuidados indispensáveis, quer sujeitando-a a trabalho excessivo ou inadequado, quer abusando de meios de correção ou disciplina:
+
+§ 1º Se do fato resulta lesão corporal de natureza grave:
+
+§ 2º Se resulta a morte:
+
+CAPÍTULO IV
+
+DA RIXA
+
+Rixa
+
+Art. 137. Participar de rixa, salvo para separar os contendores:
+
+Pena - detenção, de quinze dias a dois meses, ou multa.
+
+Parágrafo único. Se ocorre morte ou lesão corporal de natureza grave, aplica-se, pelo fato da participação na rixa, a pena de detenção, de seis meses a dois anos.
+
+CAPÍTULO V
+
+DOS CRIMES CONTRA A HONRA
+
+Calúnia
+
+Art. 138. Caluniar alguém, imputando-lhe falsamente fato definido como crime:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+§ 1º Na mesma pena incorre quem, sabendo falsa a imputação, a propala ou divulga.
+
+§ 2º É punível a calúnia contra os mortos.
+
+Exceção da verdade
+
+§ 3º Admite-se a prova da verdade, salvo:
+
+I - se, constituindo o fato imputado crime de ação privada, o ofendido não foi condenado por sentença irrecorrível;
+
+II - se o fato é imputado a qualquer das pessoas indicadas no nº I do art. 141;
+
+III - se do crime imputado, embora de ação pública, o ofendido foi absolvido por sentença irrecorrível.
+
+Difamação
+
+Art. 139. Difamar alguém, imputando-lhe fato ofensivo à sua reputação:
+
+Pena - detenção, de três meses a um ano, e multa.
+
+Exceção da verdade
+
+Parágrafo único. A exceção da verdade somente se admite se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções.
+
+Injúria
+
+Art. 140. Injuriar alguém, ofendendo-lhe a dignidade ou o decoro:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+§ 1º O juiz pode deixar de aplicar a pena:
+
+I - quando o ofendido, de forma reprovável, provocou diretamente a injúria;
+
+II - no caso de retorsão imediata, que consista em outra injúria.
+
+§ 2º Se a injúria consiste em violência ou vias de fato, que, por sua natureza ou pelo meio empregado, se considerem aviltantes:
+
+Pena - detenção, de três meses a um ano, e multa, além da pena correspondente à violência.
+
+Disposições comuns
+
+Art. 141. As penas cominadas neste capítulo aumentam-se de um terço, se qualquer dos crimes é cometido:
+
+I - contra o Presidente da República, ou contra chefe de governo estrangeiro;
+
+II - [redação anterior não preservada na fonte]
+
+III - na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria;
+
+§ 1º Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. [(Parágrafo único transformado em § 1º pela Lei nº 13.964, de 24/12/2019)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-publicacaooriginal-159754-pl.html)
+
+§ 2º Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
+
+Exclusão do crime
+
+Art. 142. Não constituem injúria ou difamação punível:
+
+I - a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador;
+
+II - a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar;
+
+III - o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício.
+
+Parágrafo único. Nos casos dos ns. I e III, responde pela injúria ou pela difamação quem lhe dá publicidade.
+
+Retratação
+
+Art. 143. O querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação, fica isento de pena.
+
+Art. 144. Se, de referências, alusões ou frases, se infere calúnia, difamação ou injúria, quem se julga ofendido pode pedir explicações em juízo. Aquele que se recusa a dá-las ou, a critério do juiz, não as dá satisfatórias, responde pela ofensa.
+
+Art. 145. Nos crimes previstos neste capítulo somente se procede mediante queixa, salvo, quando no caso do art. 140, § 2º, da violência resulta lesão corporal.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+CAPÍTULO VI
+
+DOS CRIMES CONTRA A LIBERDADE INDIVIDUAL
+
+Seção I
+
+Dos crimes contra a liberdade pessoal
+
+Constrangimento ilegal
+
+Art. 146. Constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite, ou a fazer o que ela não manda:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
+Aumento de pena
+
+§ 1º As penas aplicam-se cumulativamente e em dobro, quando, para a execução do crime, se reúnem mais de três pessoas, ou há emprego de armas.
+
+§ 2º Além das penas cominadas, aplicam-se as correspondentes à violência.
+
+§ 3º Não se compreendem na disposição deste artigo:
+
+I - a intervenção médica ou cirúrgica, sem o consentimento do paciente ou de seu representante legal, se justificada por iminente perigo de vida;
+
+II - a coação exercida para impedir suicídio.
+
+Intimidação sistemática (bullying)
+
+Art. 146-A. Intimidar sistematicamente, individualmente ou em grupo, mediante violência física ou psicológica, uma ou mais pessoas, de modo intencional e repetitivo, sem motivação evidente, por meio de atos de intimidação, de humilhação ou de discriminação ou de ações verbais, morais, sexuais, sociais, psicológicas, físicas, materiais ou virtuais:
+
+Intimidação sistemática virtual (cyberbullying)
+
+Parágrafo único. Se a conduta é realizada por meio da rede de computadores, de rede social, de aplicativos, de jogos on-line ou por qualquer outro meio ou ambiente digital, ou transmitida em tempo real:
+
+Ameaça
+
+Art. 147. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+§ 1º Se o crime é cometido contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código, aplica-se a pena em dobro.  [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
+
+Perseguição
+
+Art. 147-A. Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade.
+
+Pena - reclusão, de 6 (seis) meses a 2 (dois) anos, e multa.
+
+§ 1º A pena é aumentada de metade se o crime é cometido:
+
+I - contra criança, adolescente ou idoso;
+
+II - contra mulher por razões da condição de sexo feminino, nos termos do § 2º-A do art. 121 deste Código;
+
+III - mediante concurso de 2 (duas) ou mais pessoas ou com o emprego de arma.
+
+§ 2º As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
+
+Violência psicológica contra a mulher
+
+Art. 147-C. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
+
+Seqüestro e cárcere privado
+
+Art. 148. Privar alguém de sua liberdade, mediante seqüestro ou cárcere privado:
+
+Pena - reclusão, de um a três anos.
+
+§ 1º A pena é de reclusão, de dois a cinco anos:
+
+I - [redação anterior não preservada na fonte]
+
+II - se o crime é praticado mediante internação da vítima em casa de saúde ou hospital;
+
+III - se a privação da liberdade dura mais de quinze dias;
+
+§ 2º Se resulta à vítima, em razão de maus tratos ou da natureza da detenção, grave sofrimento físico ou moral:
+
+Pena - reclusão, de dois a oito anos.
+
+§ 3º Se cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
+
+Redução a condição análoga à de escravo
+
+Art. 149. Reduzir alguém a condição análoga à de escravo, quer submetendo-o a trabalhos forçados ou a jornada exaustiva, quer sujeitando-o a condições degradantes de trabalho, quer restringindo, por qualquer meio, sua locomoção em razão de dívida contraída com o empregador ou preposto:
+
+§ 1º Nas mesmas penas incorre quem:
+
+I - cerceia o uso de qualquer meio de transporte por parte do trabalhador, com o fim de retê-lo no local de trabalho;
+
+§ 2º A pena é aumentada de metade, se o crime é cometido:
+
+I - contra criança ou adolescente;
+
+Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:
+
+I - remover-lhe órgãos, tecidos ou partes do corpo;
+
+II - submetê-la a trabalho em condições análogas à de escravo;
+
+III - submetê-la a qualquer tipo de servidão;
+
+IV - adoção ilegal; ou
+
+V - exploração sexual.
+
+Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.
+
+§ 1º A pena é aumentada de um terço até a metade se:
+
+I - o crime for cometido por funcionário público no exercício de suas funções ou a pretexto de exercê-las;
+
+II - o crime for cometido contra criança, adolescente ou pessoa idosa ou com deficiência;
+
+III - o agente se prevalecer de relações de parentesco, domésticas, de coabitação, de hospitalidade, de dependência econômica, de autoridade ou de superioridade hierárquica inerente ao exercício de emprego, cargo ou função; ou
+
+IV - a vítima do tráfico de pessoas for retirada do território nacional.
+
+Seção II
+
+Dos crimes contra a inviolabilidade do domicílio
+
+Violação de domicílio
+
+Art. 150. Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia ou em suas dependências:
+
+Pena - detenção, de um a três meses, ou multa.
+
+§ 1º Se o crime é cometido durante a noite, ou em lugar ermo, ou com o emprego de violência ou de arma, ou por duas ou mais pessoas:
+
+Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.
+
+§ 3º Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências:
+
+I - durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência;
+
+II - a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser.
+
+§ 4º A expressão "casa" compreende:
+
+I - qualquer compartimento habitado;
+
+II - aposento ocupado de habitação coletiva;
+
+III - compartimento não aberto ao público, onde alguém exerce profissão ou atividade.
+
+§ 5º Não se compreendem na expressão "casa":
+
+I - hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do nº II do parágrafo anterior;
+
+II - taverna, casa de jogo e outras do mesmo gênero.
+
+Seção III
+
+Dos crimes contra a inviolabilidade de correspondência
+
+Violação de correspondência
+
+Art. 151. Devassar indevidamente o conteúdo de correspondência fechada, dirigida a outrem:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+Sonegação ou destruição de correspondência
+
+§ 1º Na mesma pena incorre:
+
+I - quem se apossa indevidamente de correspondência alheia, embora não fechada e, no todo ou em parte, a sonega ou destrói;
+
+Violação de comunicação telegráfica, radioelétrica ou telefônica
+
+II - quem indevidamente divulga, transmite a outrem ou utiliza abusivamente comunicação telegráfica ou radioelétrica dirigida a terceiro, ou conversação telefônica entre outras pessoas;
+
+III - quem impede a comunicação ou a conversação referidas no número anterior;
+
+IV - quem instala ou utiliza estação ou aparelho radioelétrico, sem observância de disposição legal.
+
+§ 2º As penas aumentam-se de metade, se há dano para outrem.
+
+§ 3º Se o agente comete o crime, com abuso de função em serviço postal, telegráfico, radioelétrico ou telefônico:
+
+Pena - detenção, de um a três anos.
+
+§ 4º Somente se procede mediante representação, salvo nos casos do § 1º, nº IV, e do § 3º.
+
+Correspondência comercial
+
+Art. 152. Abusar da condição de sócio ou empregado de estabelecimento comercial ou industrial para, no todo ou em parte, desviar, sonegar, subtrair ou suprimir correspondência, ou revelar a estranho o seu conteúdo:
+
+Pena - detenção, de três meses a dois anos.
+
+Parágrafo único. Somente se procede mediante representação.
+
+Seção IV
+
+Dos crimes contra a inviolabilidade dos segredos
+
+Divulgação de segredo
+
+Art. 153. Divulgar alguém, sem justa causa, conteúdo de documento particular ou de correspondência confidencial, de que é destinatário ou detentor, e cuja divulgação possa produzir dano a outrem:
+
+Pena – detenção, de um a seis meses, ou multa.
+
+§ 1º Somente se procede mediante representação. [(Parágrafo único transformado em § 1º pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-9983-14-julho-2000-344443-norma-pl.html)
+
+§ 1º\-A. Divulgar, sem justa causa, informações sigilosas ou reservadas, assim definidas em lei, contidas ou não nos sistemas de informações ou banco de dados da Administração Pública.
+
+Violação do segredo profissional
+
+Art. 154. Revelar alguém, sem justa causa, segredo, de que tem ciência em razão de função, ministério, ofício ou profissão, e cuja revelação possa produzir dano a outrem:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
+Parágrafo único. Somente se procede mediante representação.
+
+§ 5º Aumenta-se a pena de um terço à metade se o crime for praticado contra:
+
+I - Presidente da República, governadores e prefeitos;
+
+II - Presidente do Supremo Tribunal Federal;
+
+III - Presidente da Câmara dos Deputados, do Senado Federal, de Assembleia Legislativa de Estado, da Câmara Legislativa do Distrito Federal ou de Câmara Municipal; ou
+
+TÍTULO II
+
+DOS CRIMES CONTRA O PATRIMÔNIO
+
+CAPÍTULO I
+
+DO FURTO
+
+Furto
+
+Art. 155. Subtrair, para si ou para outrem, coisa alheia móvel:
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º Se o criminoso é primário, e é de pequeno valor a coisa furtada, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa.
+
+§ 3º Equipara-se à coisa móvel a energia elétrica ou qualquer outra que tenha valor econômico.
+
+Furto qualificado
+
+§ 4º [redação anterior não preservada na fonte]
+
+I - com destruição ou rompimento de obstáculo à subtração da coisa;
+
+II - com abuso de confiança, ou mediante fraude, escalada ou destreza;
+
+III - com emprego de chave falsa;
+
+IV - mediante concurso de duas ou mais pessoas.
+
+§ 4º\-C. A pena prevista no § 4º-B deste artigo, considerada a relevância do resultado gravoso:
+
+I - aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional;
+
+§ 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
+
+I - com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;
+
+II - mediante o concurso de 2 (duas) ou mais pessoas;
+
+III - com abuso de confiança ou valendo-se de vínculo atual ou passado com o ente lesado; ou
+
+§ 12. Na hipótese do § 10 deste artigo, a pena é aumentada de 2/3 (dois terços) se do crime resulta:
+
+I - suspensão ou paralisação das atividades do estabelecimento;
+
+II - desabastecimento;
+
+III - incêndio;
+
+IV - poluição efetiva ou potencial ao meio ambiente;
+
+V - lesão corporal grave; ou
+
+Furto de coisa comum
+
+Art. 156. Subtrair o condômino, co-herdeiro ou sócio, para si ou para outrem, a quem legitimamente a detém, a coisa comum:
+
+Pena - detenção, de seis meses a dois anos, ou multa.
+
+§ 1º Somente se procede mediante representação.
+
+§ 2º Não é punível a subtração de coisa comum fungível, cujo valor não excede a quota a que tem direito o agente.
+
+CAPÍTULO II
+
+DO ROUBO E DA EXTORSÃO
+
+Roubo
+
+Art. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência:
+
+§ 1º Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, afim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.
+
+§ 2º [redação anterior não preservada na fonte]
+
+II - se há o concurso de duas ou mais pessoas;
+
+III - se a vítima está em serviço de transporte de valores e o agente conhece tal circunstância;
+
+§ 2º\-A. A pena aumenta-se de 2/3 (dois terços):
+
+I - se a violência ou ameaça é exercida com emprego de arma de fogo;
+
+e) [(VETADA na Lei nº 15.517, de 22/9/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-veto-181459-pl.html)
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 5º Se o crime previsto no inciso II do § 3º deste artigo é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, e da violência resulta morte:
+
+Extorsão
+
+Art. 158. Constranger alguém, mediante violência ou grave ameaça, e com o intuito de obter para si ou para outrem indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa:
+
+Pena - reclusão, de quatro a dez anos, e multa.
+
+§ 1º Se o crime é cometido por duas ou mais pessoas, ou com emprego de arma, aumenta-se a pena de um terço até metade.
+
+§ 2º Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo anterior.
+
+Extorsão mediante seqüestro
+
+Art. 159. Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º Se do fato resulta lesão corporal de natureza grave:
+
+§ 3º Se resulta a morte:
+
+Extorsão indireta
+
+Art. 160. Exigir ou receber, como garantia de dívida, abusando da situação de alguém, documento que pode dar causa a procedimento criminal contra a vítima ou contra terceiro:
+
+Pena - reclusão, de um a três anos, e multa.
+
+CAPÍTULO III
+
+DA USURPAÇÃO
+
+Alteração de limites
+
+Art. 161. Suprimir ou deslocar tapume, marco, ou qualquer outro sinal indicativo de linha divisória, para apropriar-se, no todo ou em parte, de coisa imóvel alheia:
+
+Pena - detenção, de um a seis meses, e multa.
+
+§ 1º Na mesma pena incorre quem:
+
+Usurpação de águas
+
+I - desvia ou represa, em proveito próprio ou de outrem, águas alheias;
+
+Esbulho possessório
+
+II - invade, com violência a pessoa ou grave ameaça, ou mediante concurso de mais de duas pessoas, terreno ou edifício alheio, para o fim de esbulho possessório.
+
+§ 2º Se o agente usa de violência, incorre também na pena a esta cominada.
+
+§ 3º Se a propriedade é particular, e não há emprego de violência, somente se procede mediante queixa.
+
+Supressão ou alteração de marca em animais
+
+Art. 162. Suprimir ou alterar, indevidamente, em gado ou rebanho alheio, marca ou sinal indicativo de propriedade:
+
+Pena - detenção, de seis meses a três anos, e multa.
+
+CAPÍTULO IV
+
+DO DANO
+
+Dano
+
+Art. 163. Destruir, inutilizar ou deteriorar coisa alheia:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+Dano qualificado
+
+Parágrafo único. Se o crime é cometido:
+
+I - com violência a pessoa ou grave ameaça;
+
+II - com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave;
+
+III - [redação anterior não preservada na fonte]
+
+IV - por motivo egoístico ou com prejuízo considerável para a vítima:
+
+Pena - detenção, de seis meses a três anos, e multa, além da pena correspondente à violência.
+
+Introdução ou abandono de animais em propriedade alheia
+
+Art. 164. Introduzir ou deixar animais em propriedade alheia, sem consentimento de quem de direito, desde que do fato resulte prejuízo:
+
+Pena - detenção, de quinze dias a seis meses, ou multa.
+
+Dano em coisa de valor artístico, arqueológico ou histórico
+
+Art. 165. Destruir, inutilizar ou deteriorar coisa tombada pela autoridade competente em virtude de valor artístico, arqueológico ou histórico:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+Alteração de local especialmente protegido
+
+Art. 166. Alterar, sem licença da autoridade competente, o aspecto de local especialmente protegido por lei:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Ação penal
+
+Art. 167. Nos casos do art. 163, do n. IV do seu parágrafo e do art. 164, somente se procede mediante queixa.
+
+CAPÍTULO V
+
+DA APROPRIAÇÃO INDÉBITA
+
+Apropriação indébita
+
+Art. 168. Apropriar-se de coisa alheia móvel, de que tem a posse ou a detenção:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Aumento de pena
+
+§ 1º A pena é aumentada de um terço, quando o agente recebeu a coisa:
+
+I - em depósito necessário;
+
+II - na qualidade de tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial;
+
+III - em razão de ofício, emprego ou profissão.
+
+Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:
+
+§ 1º Nas mesmas penas incorre quem deixar de:
+
+I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;
+
+II - recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;
+
+§ 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+
+I - tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou
+
+Apropriação de coisa havida por erro, caso fortuito ou força da natureza
+
+Art. 169. Apropriar-se alguém de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Parágrafo único. Na mesma pena incorre:
+
+Apropriação de tesouro
+
+I - quem acha tesouro em prédio alheio e se apropria, no todo ou em parte, da quota a que tem direito o proprietário do prédio;
+
+Apropriação de coisa achada
+
+II - quem acha coisa alheia perdida e dela se apropria, total ou parcialmente, deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro do prazo de quinze dias.
+
+Art. 170. Nos crimes previstos neste capítulo, aplica-se o disposto no art. 155, § 2º.
+
+CAPÍTULO VI
+
+DO ESTELIONATO E OUTRAS FRAUDES
+
+Estelionato
+
+Art. 171. Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:
+
+§ 1º Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º.
+
+§ 2º Nas mesmas penas incorre quem:
+
+Disposição de coisa alheia como própria
+
+I - vende, permuta, dá em pagamento, em locação ou em garantia coisa alheia como própria;
+
+Alienação ou oneração fraudulenta de coisa própria
+
+II - vende, permuta, dá em pagamento ou em garantia coisa própria inalienável, gravada de ônus ou litigiosa, ou imóvel que prometeu vender a terceiro, mediante pagamento em prestações, silenciando sobre qualquer dessas circunstâncias;
+
+Defraudação de penhor
+
+III - defrauda, mediante alienação não consentida pelo credor ou por outro modo, a garantia pignoratícia, quando tem a posse do objeto empenhado;
+
+Fraude na entrega de coisa
+
+IV - defrauda substância, qualidade ou quantidade de coisa que deve entregar a alguém;
+
+Fraude para recebimento de indenização ou valor de seguro
+
+V - destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o próprio corpo ou a saúde, ou agrava as conseqüências da lesão ou doença, com o intuito de haver indenização ou valor de seguro;
+
+Fraude no pagamento por meio de cheque
+
+VI - emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento.
+
+§ 3º A pena aumenta-se de um terço, se o crime é cometido em detrimento de entidade de direito público ou de instituto de economia popular, assistência social ou beneficência.
+
+Art. 171-A. Organizar, gerir, ofertar ou distribuir carteiras ou intermediar operações que envolvam ativos virtuais, valores mobiliários ou quaisquer ativos financeiros com o fim de obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento.
+
+Duplicata simulada
+
+Art. 172 [redação anterior não preservada na fonte]
+
+Abuso de incapazes
+
+Art. 173. Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo qualquer deles à prática de ato suscetível de produzir efeito jurídico, em prejuízo próprio ou de terceiro:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+Induzimento a especulação
+
+Art. 174. Abusar, em proveito próprio ou alheio, da inexperiência ou da simplicidade ou inferioridade mental de outrem, induzindo-o à prática de jogo ou aposta, ou à especulação com títulos ou mercadorias, sabendo ou devendo saber que a operação é ruinosa:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Fraude no comércio
+
+Art. 175. Enganar, no exercício de atividade comercial, o adquirente ou consumidor:
+
+I - vendendo, como verdadeira ou perfeita, mercadoria falsificada ou deteriorada;
+
+II - entregando uma mercadoria por outra:
+
+Pena - detenção, de seis meses a dois anos, ou multa.
+
+§ 1º Alterar em obra que lhe é encomendada a qualidade ou o peso de metal ou substituir, no mesmo caso, pedra verdadeira por falsa ou por outra de menor valor; vender pedra falsa por verdadeira; vender, como precioso, metal de outra qualidade:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+§ 2º É aplicável o disposto no art. 155, § 2º.
+
+Outras fraudes
+
+Art. 176. Tomar refeição em restaurante, alojar-se em hotel ou utilizar-se de meio de transporte sem dispor de recursos para efetuar o pagamento:
+
+Pena - detenção de quinze dias a dois meses, ou multa.
+
+Parágrafo único. Somente se procede mediante representação, e o juiz pode, conforme as circunstâncias, deixar de aplicar a pena.
+
+Fraudes e abusos na fundação ou administração de sociedade por ações
+
+Art. 177. Promover a fundação de sociedade por ações, fazendo, em prospecto ou em comunicação ao público ou à assembléia, afirmação falsa sobre a constituição da sociedade, ou ocultando fraudulentamente fato a ela relativo:
+
+Pena - reclusão, de um a quatro anos, e multa, se o fato não constitui crime contra a economia popular.
+
+§ 1º Incorrem na mesma pena, se o fato não constitui crime contra a economia popular:
+
+I - o diretor, o gerente ou o fiscal de sociedade por ações, que, em prospecto, relatório, parecer, balanço ou comunicação ao público ou à assembléia, faz afirmação falsa sobre as condições econômicas da sociedade, ou oculta fraudulentamente, no todo ou em parte, fato a elas relativo;
+
+II - o diretor, o gerente ou o fiscal que promove, por qualquer artifício, falsa cotação das ações ou de outros títulos da sociedade;
+
+III - o diretor ou o gerente que toma empréstimo à sociedade ou usa, em proveito próprio ou de terceiro, dos bens ou haveres sociais, sem prévia autorização da assembléia geral;
+
+IV - o diretor ou o gerente que compra ou vende, por conta da sociedade, ações por ela emitidas, salvo quando a lei o permite;
+
+V - o diretor ou o gerente que, como garantia de crédito social, aceita em penhor ou em caução ações da própria sociedade;
+
+VI - o diretor ou o gerente que, na falta de balanço, em desacordo com este, ou mediante balanço falso, distribui lucros ou dividendos fictícios;
+
+VII - o diretor, o gerente ou o fiscal que, por interposta pessoa, ou conluiado com acionista, consegue a aprovação de conta ou parecer;
+
+VIII - o liquidante, nos casos dos ns. I, II, III, IV, V e VII;
+
+IX - o representante da sociedade anônima estrangeira, autorizada a funcionar no país, que pratica os atos mencionados nos ns. I e II, ou dá falsa informação ao Governo.
+
+§ 2º Incorre na pena de detenção, de seis meses a dois anos, e multa, o acionista que, afim de obter vantagem para si ou para outrem, negocia o voto nas deliberações de assembléia geral.
+
+Emissão irregular de conhecimento de depósito ou "warrant"
+
+Art. 178. Emitir conhecimento de depósito ou warrant, em desacordo com disposição legal:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Fraude à execução
+
+Art. 179. Fraudar execução, alienando, desviando, destruindo ou danificando bens, ou simulando dívidas:
+
+Pena - detenção, de seis meses a dois anos, ou multa.
+
+Parágrafo único. Somente se procede mediante queixa.
+
+CAPÍTULO VII
+
+DA RECEPTAÇÃO
+
+Receptação
+
+Art. 180 [redação anterior não preservada na fonte]
+
+§ 1º Adquirir, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime:
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:
+
+Art. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:
+
+CAPÍTULO VIII
+
+DISPOSIÇÕES GERAIS
+
+Art. 181. É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo:
+
+I - do cônjuge, na constância da sociedade conjugal;
+
+II - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.
+
+Art. 182. Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo:
+
+I - do cônjuge desquitado ou judicialmente separado;
+
+II - de irmão, legítimo ou ilegítimo;
+
+III - de tio ou sobrinho, com quem o agente coabita.
+
+Art. 183. Não se aplica o disposto nos dois artigos anteriores:
+
+I - se o crime é de roubo ou de extorsão, ou, em geral, quando haja emprego de grave ameaça ou violência a pessoa;
+
+II - ao estranho que participa do crime;
+
+TÍTULO III
+
+DOS CRIMES CONTRA A PROPRIEDADE IMATERIAL
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA A PROPRIEDADE INTELECTUAL
+
+Violação de direito autoral
+
+Art. 184. Violar direitos de autor e os que lhe são conexos:
+
+§ 1º Se a violação consistir em reprodução total ou parcial, com intuito de lucro direto ou indireto, por qualquer meio ou processo, de obra intelectual, interpretação, execução ou fonograma, sem autorização expressa do autor, do artista intérprete ou executante, do produtor, conforme o caso, ou de quem os represente:
+
+Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. [(Parágrafo único transformado em § 1º pela Lei nº 8.635, de 16/3/1993,](https://www2.camara.leg.br/legin/fed/lei/1993/lei-8635-16-marco-1993-363213-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 10.695, de 1º/7/2003, publicada no DOU de 2/7/2003, em vigor 30 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10695-1-julho-2003-329840-norma-pl.html)
+
+§ 3º Se a violação consistir no oferecimento ao público, mediante cabo, fibra ótica, satélite, ondas ou qualquer outro sistema que permita ao usuário realizar a seleção da obra ou produção para recebê-la em um tempo e lugar previamente determinados por quem formula a demanda, com intuito de lucro, direto ou indireto, sem autorização expressa, conforme o caso, do autor, do artista intérprete ou executante, do produtor de fonograma, ou de quem os represente:
+
+Usurpação de nome ou pseudônimo alheio
+
+Art. 186 [redação anterior não preservada na fonte]
+
+CAPÍTULO II
+
+DOS CRIMES CONTRA O PRIVILÉGIO DE INVENÇÃO
+
+Violação de privilégio de invenção
+
+Falsa atribuição de privilégio
+
+Usurpação ou indevida exploração de modelo ou desenho privilegiado
+
+Falsa declaração de depósito em modelo ou desenho
+
+CAPÍTULO III
+
+DOS CRIMES CONTRA AS MARCAS DE INDÚSTRIA E COMÉRCIO
+
+Violação do direito de marca
+
+Uso indevido de armas, brasões e distintivos públicos
+
+Marca com falsa indicação de procedência
+
+CAPÍTULO IV
+
+DOS CRIMES DE CONCORRÊNCIA DESLEAL
+
+Concorrência desleal
+
+TÍTULO IV
+
+DOS CRIMES CONTRA A ORGANIZAÇÃO DO TRABALHO
+
+Atentado contra a liberdade de trabalho
+
+Art. l97. Constranger alguém, mediante violência ou grave ameaça:
+
+I - a exercer ou não exercer arte, ofício, profissão ou indústria, ou a trabalhar ou não trabalhar durante certo período ou em determinados dias:
+
+Pena - detenção, de um mês a um ano, e multa, além da pena correspondente à violência;
+
+II - a abrir ou fechar o seu estabelecimento de trabalho, ou a participar de parede ou paralisação de atividade econômica:
+
+Pena - detenção, de três meses a um ano, e multa, além da pena correspondente à violência.
+
+Atentado contra a liberdade de contrato de trabalho e boicotagem violenta
+
+Art. 198. Constranger alguém, mediante violência ou grave ameaça, a celebrar contrato de trabalho, ou a não fornecer a outrem ou não adquirir de outrem matéria prima ou produto industrial ou agrícola:
+
+Pena - detenção, de um mês a um ano, e multa, além da pena correspondente à violência.
+
+Atentado contra a liberdade de associação
+
+Art. 199. Constranger alguém, mediante violência ou grave ameaça, a participar ou deixar de participar de determinado sindicato ou associação profissional:
+
+Pena - detenção, de um mês a um ano, e multa, além da pena correspondente à violência.
+
+Paralisação de trabalho, seguida de violência ou perturbação da ordem
+
+Art. 200. Participar de suspensão ou abandono coletivo de trabalho, praticando violência contra pessoa ou contra coisa:
+
+Pena - detenção, de um mês a um ano, e multa, além da pena correspondente à violência.
+
+Parágrafo único. Para que se considere coletivo o abandono de trabalho é indispensável o concurso de, pelo menos, três empregados.
+
+Paralisação de trabalho de interesse coletivo
+
+Art. 201. Participar de suspensão ou abandono coletivo de trabalho, provocando a interrupção de obra pública ou serviço de interesse coletivo:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+Invasão de estabelecimento industrial, comercial ou agrícola. Sabotagem
+
+Art. 202. Invadir ou ocupar estabelecimento industrial, comercial ou agrícola, com o intuito de impedir ou embaraçar o curso normal do trabalho, ou com o mesmo fim danificar o estabelecimento ou as coisas nele existentes ou delas dispor:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Frustração de direito assegurado por lei trabalhista
+
+Art. 203. Frustrar, mediante fraude ou violência, direito assegurado pela legislação do trabalho:
+
+§ 1º Na mesma pena incorre quem:
+
+I - obriga ou coage alguém a usar mercadorias de determinado estabelecimento, para impossibilitar o desligamento do serviço em virtude de dívida;
+
+Frustração de lei sobre a nacionalização do trabalho
+
+Art. 204. Frustrar, mediante fraude ou violência, obrigação legal relativa à nacionalização do trabalho:
+
+Pena - detenção, de um mês a um ano, e multa, além da pena correspondente à violência.
+
+Exercício de atividade com infração de decisão administrativa
+
+Art. 205. Exercer atividade, de que está impedido por decisão administrativa:
+
+Pena - detenção, de três meses a dois anos, ou multa.
+
+Aliciamento para o fim de emigração
+
+Art. 206. Recrutar trabalhadores, mediante fraude, com o fim de levá-los para território estrangeiro.
+
+Aliciamento de trabalhadores de um local para outro do território nacional
+
+Art. 207. Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional:
+
+TÍTULO V
+
+DOS CRIMES CONTRA O SENTIMENTO RELIGIOSO E
+
+CONTRA O RESPEITO AOS MORTOS
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA O SENTIMENTO RELIGIOSO
+
+Ultraje a culto e impedimento ou perturbação de ato a ele relativo
+
+Art. 208. Escarnecer de alguém publicamente, por motivo de crença ou função religiosa; impedir ou perturbar cerimônia ou prática de culto religioso; vilipendiar publicamente ato ou objeto de culto religioso:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Parágrafo único. Se há emprego de violência, a pena é aumentada de um terço, sem prejuízo da correspondente à violência.
+
+CAPÍTULO II
+
+DOS CRIMES CONTRA O RESPEITO AOS MORTOS
+
+Impedimento ou perturbação de cerimônia funerária
+
+Art. 209. Impedir ou perturbar enterro ou cerimônia funerária:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Parágrafo único. Se há emprego de violência a pena é aumentada de um terço, sem prejuízo da correspondente à violência.
+
+Violação de sepultura
+
+Art. 210. Violar ou profanar sepultura ou urna funerária:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Destruição, subtração ou ocultação de cadáver
+
+Art. 211. Destruir, subtrair ou ocultar cadáver ou parte dele:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Vilipêndio a cadáver
+
+Art. 212. Vilipendiar cadáver ou suas cinzas:
+
+Pena - detenção, de um a três anos, e multa.
+
+TÍTULO VI
+
+DOS CRIMES CONTRA A DIGNIDADE SEXUAL
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA A LIBERDADE SEXUAL
+
+Estupro
+
+Art. 213. Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso:
+
+§ 1º Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos:
+
+§ 2º Se da conduta resulta morte:
+
+Atentado violento ao pudor
+
+Art. 215. Ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 215-A. Praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro:
+
+Atentado ao pudor mediante fraude
+
+Art. 216-A. Constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função.
+
+Parágrafo único. [(VETADO na Lei nº 10.224, de 15/5/2001)](https://www2.camara.leg.br/legin/fed/lei/2001/lei-10224-15-maio-2001-332602-veto-14630-pl.html)
+
+CAPÍTULO I-A
+
+DA EXPOSIÇÃO DA INTIMIDADE SEXUAL
+
+Art. 216-B. Produzir, fotografar, filmar ou registrar, por qualquer meio, conteúdo com cena de nudez ou ato sexual ou libidinoso de caráter íntimo e privado sem autorização dos participantes:
+
+Pena - detenção, de 6 (seis) meses a 1 (um) ano, e multa.
+
+CAPÍTULO II
+
+DOS CRIMES SEXUAIS CONTRA VULNERÁVEL
+
+Sedução
+
+Art. 217. ([Revogado pela Lei nº 11.106, de 28/3/2005)](http://www2.camara.leg.br/legin/fed/lei/2005/lei-11106-28-marco-2005-536218-norma-pl.html)
+
+§ 2º [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+Corrupção de menores
+
+Art. 218 [redação anterior não preservada na fonte]
+
+Parágrafo único. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+§ 2º Incorre nas mesmas penas:
+
+I - quem pratica conjunção carnal ou outro ato libidinoso com alguém menor de 18 (dezoito) e maior de 14 (catorze) anos na situação descrita no caput deste artigo;
+
+Aumento de pena
+
+Exclusão de ilicitude
+
+CAPÍTULO III
+
+DO RAPTO
+
+Rapto violento ou mediante fraude
+
+Art. 219. ([Revogado pela Lei nº 11.106, de 28/3/2005)](http://www2.camara.leg.br/legin/fed/lei/2005/lei-11106-28-marco-2005-536218-norma-pl.html)
+
+Rapto consensual
+
+Diminuição de pena
+
+Concurso de rapto e outro crime
+
+CAPÍTULO IV
+
+DISPOSIÇÕES GERAIS
+
+Formas qualificadas
+
+Presunção de violência
+
+Ação penal
+
+Art. 225 [redação anterior não preservada na fonte]
+
+Aumento de pena
+
+Art. 226 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+IV - de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado:
+
+Estupro coletivo
+
+a) mediante concurso de 2 (dois) ou mais agentes;
+
+Estupro corretivo
+
+CAPÍTULO V
+
+DO LENOCÍNIO E DO TRÁFICO DE PESSOA PARA FIM DE PROSTITUIÇÃO OU OUTRA FORMA DE EXPLORAÇÃO SEXUAL
+
+Mediação para servir a lascívia de outrem
+
+Art. 227. Induzir alguém a satisfazer a lascívia de outrem:
+
+Pena - reclusão, de um a três anos.
+
+§ 1º [redação anterior não preservada na fonte]
+
+Pena - reclusão, de dois a cinco anos.
+
+§ 2º Se o crime é cometido com emprego de violência, grave ameaça ou fraude:
+
+Pena - reclusão, de dois a oito anos, além da pena correspondente à violência.
+
+§ 3º Se o crime é cometido com o fim de lucro, aplica-se também multa.
+
+Art. 228. Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone:
+
+§ 1º Se o agente é ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou se assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:
+
+§ 2º Se o crime é cometido com emprego de violência, grave ameaça ou fraude:
+
+Pena - reclusão, de quatro a dez anos, além da pena correspondente à violência.
+
+§ 3º Se o crime é cometido com o fim de lucro, aplica-se também multa.
+
+Casa de prostituição
+
+Art. 229 [redação anterior não preservada na fonte]
+
+Pena - reclusão, de dois a cinco anos, e multa.
+
+Rufianismo
+
+Art. 230. Tirar proveito da prostituição alheia, participando diretamente de seus lucros ou fazendo-se sustentar, no todo ou em parte, por quem a exerça:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+§ 1º Se a vítima é menor de 18 (dezoito) e maior de 14 (catorze) anos ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:
+
+§ 2º Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima:
+
+Art. 232-A. Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
+§ 1º Na mesma pena incorre quem promover, por qualquer meio, com o fim de obter vantagem econômica, a saída de estrangeiro do território nacional para ingressar ilegalmente em país estrangeiro.
+
+§ 2º A pena é aumentada de 1/6 (um sexto) a 1/3 (um terço) se:
+
+I - o crime é cometido com violência; ou
+
+II - a vítima é submetida a condição desumana ou degradante.
+
+CAPÍTULO VI
+
+DO ULTRAJE PÚBLICO AO PUDOR
+
+Ato obsceno
+
+Art. 233. Praticar ato obsceno em lugar público, ou aberto ou exposto ao público:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
+Escrito ou objeto obsceno
+
+Art. 234. Fazer, importar, exportar, adquirir ou ter sob sua guarda, para fim de comércio, de distribuição ou de exposição pública, escrito, desenho, pintura, estampa ou qualquer objeto obsceno:
+
+Pena - detenção, de seis meses a dois anos, ou multa.
+
+§ 1º Incorre na mesma pena quem:
+
+I - vende, distribui ou expõe à venda ou ao público qualquer dos objetos referidos neste artigo;
+
+II - realiza, em lugar público ou acessível ao público, representação teatral, ou exibição cinematográfica de caráter obsceno, ou qualquer outro espetáculo, que tenha o mesmo caráter;
+
+III - realiza, em lugar público ou acessível ao público, ou pelo rádio, audição ou recitação de caráter obsceno.
+
+CAPÍTULO VII
+
+DISPOSIÇÕES GERAIS
+
+I - [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+II - [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+Art. 234-C. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+TÍTULO VII
+
+DOS CRIMES CONTRA A FAMÍLIA
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA O CASAMENTO
+
+Bigamia
+
+Art. 235. Contrair alguém, sendo casado, novo casamento:
+
+Pena - reclusão, de dois a seis anos.
+
+§ 1º Aquele que, não sendo casado, contrai casamento com pessoa casada, conhecendo essa circunstância, é punido com reclusão ou detenção, de um a três anos.
+
+§ 2º Anulado por qualquer motivo o primeiro casamento, ou o outro por motivo que não a bigamia, considera-se inexistente o crime.
+
+Induzimento a erro essencial e ocultação de impedimento
+
+Art. 236. Contrair casamento, induzindo em erro essencial o outro contraente, ou ocultando-lhe impedimento que não seja casamento anterior:
+
+Pena - detenção, de seis meses a dois anos.
+
+Parágrafo único. A ação penal depende de queixa do contraente enganado e não pode ser intentada senão depois de transitar em julgado a sentença que, por motivo de erro ou impedimento, anule o casamento.
+
+Conhecimento prévio de impedimento
+
+Art. 237. Contrair casamento, conhecendo a existência de impedimento que lhe cause a nulidade absoluta:
+
+Pena - detenção, de três meses a um ano.
+
+Simulação de autoridade para celebração de casamento
+
+Art. 238. Atribuir-se falsamente autoridade para celebração de casamento:
+
+Pena - detenção, de um a três anos, se o fato não constitui crime mais grave.
+
+Simulação de casamento
+
+Art. 239. Simular casamento mediante engano de outra pessoa:
+
+Pena - detenção, de um a três anos, se o fato não constitui elemento de crime mais grave.
+
+Adultério
+
+CAPÍTULO II
+
+DOS CRIMES CONTRA O ESTADO DE FILIAÇÃO
+
+Registro de nascimento inexistente
+
+Art. 241. Promover no registo civil a inscrição de nascimento inexistente:
+
+Pena - reclusão, de dois a seis anos.
+
+Parto suposto. Supressão ou alteração de direito inerente ao estado civil de recém-nascido
+
+Art. 242. Dar parto alheio como próprio; registrar como seu o filho de outrem; ocultar recém-nascido ou substituí-lo, suprimindo ou alterando direito inerente ao estado civil:
+
+Pena - reclusão, de dois a seis anos.
+
+Parágrafo único. Se o crime é praticado por motivo de reconhecida nobreza:
+
+Sonegação de estado de filiação
+
+Art. 243. Deixar em asilo de expostos ou outra instituição de assistência filho próprio ou alheio, ocultando-lhe a filiação ou atribuindo-lhe outra, com o fim de prejudicar direito inerente ao estado civil:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+CAPÍTULO III
+
+DOS CRIMES CONTRA A ASSISTÊNCIA FAMILIAR
+
+Abandono material
+
+Art. 244 [redação anterior não preservada na fonte]
+
+Entrega de filho menor a pessoa inidônea
+
+Art. 245. Entregar filho menor de dezoito anos a pessoa em cuja companhia saiba ou deva saber que o menor fica moral ou materialmente em perigo.
+
+§ 1º A pena é de 1 (um) a 4 (quatro) anos de reclusão, se o agente pratica delito para obter lucro, ou se o menor é enviado para o exterior. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 7.251, de 19/11/1984)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7251-19-novembro-1984-356983-norma-pl.html)
+
+Abandono intelectual
+
+Art. 246. Deixar, sem justa causa, prover à instrução primária de filho em idade escolar:
+
+Pena - detenção de quinze dias a um mês, ou multa.
+
+Art. 247. Permitir alguém que menor de dezoito anos, sujeito a seu poder ou confiado a sua guarda ou vigilância:
+
+I - freqüente casa de jogo ou mal-afamada, ou conviva com pessoa viciosa ou de má vida;
+
+II - freqüente espetáculo capaz de pervertê-lo ou de ofender-lhe o pudor, ou participe de representação de igual natureza;
+
+III - resida ou trabalhe em casa de prostituição;
+
+IV - mendigue ou sirva a mendigo para excitar a comiseração pública:
+
+Pena - detenção, de um a três meses, ou multa.
+
+CAPÍTULO IV
+
+DOS CRIMES CONTRA O PÁTRIO PODER, TUTELA OU CURATELA
+
+Induzimento a fuga, entrega arbitrária ou sonegação de incapazes
+
+Art. 248. Induzir menor de dezoito anos, ou interdito, a fugir do lugar em que se acha por determinação de quem sobre ele exerce autoridade, em virtude de lei ou de ordem judicial; confiar a outrem sem ordem do pai, do tutor ou do curador algum menor de dezoito anos ou interdito, ou deixar, sem justa causa, de entregá-lo a quem legitimamente o reclame:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Subtração de incapazes
+
+Art. 249. Subtrair menor de dezoito anos ou interdito ao poder de quem o tem sob sua guarda em virtude de lei ou de ordem judicial:
+
+Pena - detenção, de dois meses a dois anos, se o fato não constitui elemento de outro crime.
+
+§ 1º O fato de ser o agente pai ou tutor do menor ou curador do interdito não o exime de pena, se destituído ou temporariamente privado do pátrio poder, tutela, curatela ou guarda.
+
+§ 2º No caso de restituição do menor ou do interdito, se este não sofreu maus-tratos ou privações, o juiz pode deixar de aplicar pena.
+
+TÍTULO VIII
+
+DOS CRIMES CONTRA A INCOLUMIDADE PÚBLICA
+
+CAPÍTULO I
+
+DOS CRIMES DE PERIGO COMUM
+
+Incêndio
+
+Art. 250. Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:
+
+Pena - reclusão, de três a seis anos, e multa.
+
+Aumento de pena
+
+§ 1º As penas aumentam-se de um terço:
+
+I - se o crime é cometido com intuito de obter vantagem pecuniária em proveito próprio ou alheio;
+
+II - se o incêndio é:
+
+a) em casa habitada ou destinada a habitação;
+
+b) em edifício público ou destinado a uso público ou a obra de assistência social ou de cultura;
+
+c) em embarcação, aeronave, comboio ou veículo de transporte coletivo;
+
+d) em estação ferroviária ou aeródromo;
+
+e) em estaleiro, fábrica ou oficina;
+
+f) em depósito de explosivo, combustível ou inflamável;
+
+g) em poço petrolífero ou galeria de mineração;
+
+h) em lavoura, pastagem, mata ou floresta.
+
+Incêndio culposo
+
+§ 2º Se culposo o incêndio, a pena é de detenção, de seis meses a dois anos.
+
+Explosão
+
+Art. 251. Expor a perigo a vida, a integridade física ou o patrimônio de outrem, mediante explosão, arremesso ou simples colocação de engenho de dinamite ou de substância de efeitos análogos:
+
+Pena - reclusão, de três a seis anos, e multa.
+
+§ 1º Se a substância utilizada não é dinamite ou explosivo de efeitos análogos:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Aumento de pena
+
+§ 2º As penas aumentam-se de um terço, se ocorre qualquer das hipóteses previstas no § 1º, nº I, do artigo anterior, ou é visada ou atingida qualquer das coisas enumeradas no nº II do mesmo parágrafo.
+
+Modalidade culposa
+
+§ 3º No caso de culpa, se a explosão é de dinamite ou substância de efeitos análogos, a pena é de detenção, de seis meses a dois anos; nos demais casos, é de detenção, de três meses a um ano.
+
+Uso de gás tóxico ou asfixiante
+
+Art. 252. Expor a perigo a vida, a integridade física ou o patrimônio de outrem, usando de gás tóxico ou asfixiante:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Modalidade culposa
+
+Parágrafo único. Se o crime é culposo:
+
+Pena - detenção, de três meses a um ano.
+
+Fabrico, fornecimento, aquisição, posse ou transporte de explosivos ou gás tóxico, ou asfixiante
+
+Art. 253. Fabricar, fornecer, adquirir, possuir ou transportar, sem licença da autoridade, substância ou engenho explosivo, gás tóxico ou asfixiante, ou material destinado à sua fabricação:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+Inundação
+
+Art. 254. Causar inundação, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:
+
+Pena - reclusão, de três a seis anos, e multa, no caso de dolo, ou detenção, de seis meses a dois anos, no caso de culpa.
+
+Perigo de inundação
+
+Art. 255. Remover, destruir ou inutilizar, em prédio próprio ou alheio, expondo a perigo a vida, a integridade física ou o patrimônio de outrem, obstáculo natural ou obra destinada a impedir inundação:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Desabamento ou desmoronamento
+
+Art. 256. Causar desabamento ou desmoronamento, expondo a perigo a vida, a integridade física ou o patrimônio de outrem:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Modalidade culposa
+
+Parágrafo único. Se o crime é culposo:
+
+Pena - detenção, de seis meses a um ano.
+
+Subtração, ocultação ou inutilização de material de salvamento
+
+Art. 257. Subtrair, ocultar ou inutilizar, por ocasião de incêndio, inundação, naufrágio, ou outro desastre ou calamidade, aparelho, material ou qualquer meio destinado a serviço de combate ao perigo, de socorro ou salvamento; ou impedir ou dificultar serviço de tal natureza:
+
+Pena - reclusão, de dois a cinco anos, e multa.
+
+Formas qualificadas de crime de perigo comum
+
+Art. 258. Se do crime doloso de perigo comum resulta lesão corporal de natureza grave, a pena privativa de liberdade é aumentada de metade; se resulta morte, é aplicada em dobro. No caso de culpa, se do fato resulta lesão corporal, a pena aumenta-se de metade; se resulta morte, aplica-se a pena cominada ao homicídio culposo, aumentada de um terço.
+
+Difusão de doença ou praga
+
+Art. 259. Difundir doença ou praga que possa causar dano a floresta, plantação ou animais de utilidade econômica:
+
+Pena - reclusão, de dois a cinco anos, e multa.
+
+Modalidade culposa
+
+Parágrafo único. No caso de culpa, a pena é de detenção, de um a seis meses, ou multa.
+
+CAPÍTULO II
+
+DOS CRIMES CONTRA A SEGURANÇA DOS MEIOS DE COMUNICAÇÃO E TRANSPORTE E OUTROS SERVIÇOS PÚBLICOS
+
+Perigo de desastre ferroviário
+
+Art. 260. Impedir ou perturbar serviço de estrada de ferro:
+
+I - destruindo, danificando ou desarranjando, total ou parcialmente, linha férrea, material rodante ou de tração, obra de arte ou instalação;
+
+II - colocando obstáculo na linha;
+
+III - transmitindo falso aviso acerca do movimento dos veículos ou interrompendo ou embaraçando o funcionamento de telégrafo, telefone ou rádio-telegrafia;
+
+IV - praticando outro ato de que possa resultar desastre:
+
+Pena - reclusão, de dois a cinco anos, e multa.
+
+Desastre ferroviário
+
+§ 1º Se do fato resulta desastre:
+
+Pena - reclusão, de quatro a doze anos, e multa.
+
+§ 2º No caso de culpa, ocorrendo desastre:
+
+Pena - detenção, de seis meses a dois anos.
+
+§ 3º Para os efeitos deste artigo, entende-se por estrada de ferro qualquer via de comunicação em que circulem veículos de tração mecânica, em trilhos ou por meio de cabo aéreo.
+
+Atentado contra a segurança de transporte marítimo, fluvial ou aéreo
+
+Art. 261. Expor a perigo embarcação ou aeronave, própria ou alheia, ou praticar qualquer ato tendente a impedir ou dificultar navegação marítima, fluvial ou aérea:
+
+Pena - reclusão, de dois a cinco anos.
+
+Sinistro em transporte marítimo, fluvial ou aéreo
+
+§ 1º Se do fato resulta naufrágio, submersão ou encalhe de embarcação ou a queda ou destruição de aeronave:
+
+Pena - reclusão, de quatro a doze anos.
+
+Prática do crime com o fim de lucro
+
+§ 2º Aplica-se, também, a pena de multa, se o agente pratica o crime com o intuito de obter vantagem econômica, para si ou para outrem.
+
+Modalidade culposa
+
+§ 3º No caso de culpa, se ocorre o sinistro:
+
+Pena - detenção, de seis meses a dois anos.
+
+Atentado contra a segurança de outro meio de transporte
+
+Art. 262. Expor a perigo outro meio de transporte público, impedir-lhe ou dificultar-lhe o funcionamento:
+
+Pena - detenção, de um a dois anos.
+
+§ 1º Se do fato resulta desastre, a pena é de reclusão, de dois a cinco anos.
+
+§ 2º No caso de culpa, se ocorre desastre:
+
+Pena - detenção, de três meses a um ano.
+
+Forma qualificada
+
+Art. 263. Se de qualquer dos crimes previstos nos arts. 260 a 262, no caso de desastre ou sinistro, resulta lesão corporal ou morte, aplica-se o disposto no art. 258.
+
+Arremesso de projetil
+
+Art. 264. Arremessar projetil contra veículo, em movimento, destinado ao transporte público por terra, por água ou pelo ar:
+
+Pena - detenção, de um a seis meses.
+
+Parágrafo único. Se do fato resulta lesão corporal, a pena é de detenção, de seis meses a dois anos; se resulta morte, a pena é a do art. 121, § 3º, aumentada de um terço.
+
+Atentado contra a segurança de serviço de utilidade pública
+
+Art. 265. Atentar contra a segurança ou o funcionamento de serviço de água, luz, força ou calor, ou qualquer outro de utilidade pública:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+Art. 266. Interromper ou perturbar serviço telegráfico, radio-telegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:
+
+§ 2º Aplicam-se as penas em dobro se o crime é cometido: [(Parágrafo único transformado em § 2º pela Lei nº 12.737, de 30/11/2012,](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12737-30-novembro-2012-774695-norma-pl.html) [e com redação dada pela Lei nº 15.397, de 30/4/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15397-30-abril-2026-799020-publicacaooriginal-179083-pl.html)
+
+CAPÍTULO III
+
+DOS CRIMES CONTRA A SAÚDE PÚBLICA
+
+Epidemia
+
+Art. 267. Causar epidemia, mediante a propagação de germes patogênicos:
+
+§ 1º Se do fato resulta morte, a pena é aplicada em dobro.
+
+§ 2º No caso de culpa, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos.
+
+Infração de medida sanitária preventiva
+
+Art. 268. Infringir determinação do poder público, destinada a impedir introdução ou propagação de doença contagiosa:
+
+Pena - detenção, de um mês a um ano, e multa.
+
+Parágrafo único. A pena é aumentada de um terço, se o agente é funcionário da saúde pública ou exerce a profissão de médico, farmacêutico, dentista ou enfermeiro.
+
+Omissão de notificação de doença
+
+Art. 269. Deixar o médico de denunciar à autoridade pública doença cuja notificação é compulsória:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+Envenenamento de água potável ou de substância alimentícia ou medicinal
+
+Art. 270. Envenenar água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo:
+
+§ 1º Está sujeito à mesma pena quem entrega a consumo ou tem em depósito, para o fim de ser distribuída, a água ou a substância envenenada.
+
+Modalidade culposa
+
+§ 2º Se o crime é culposo:
+
+Pena - detenção, de seis meses a dois anos.
+
+Corrupção ou poluição de água potável
+
+Art. 271. Corromper ou poluir água potável, de uso comum ou particular, tornando-a imprópria para consumo ou nociva à saúde:
+
+Pena - reclusão, de dois a cinco anos.
+
+Modalidade culposa
+
+Parágrafo único. Se o crime é culposo:
+
+Pena - detenção, de dois meses a um ano.
+
+Art. 272. Corromper, adulterar, falsificar ou alterar substância ou produto alimentício destinado a consumo, tornando-o nocivo à saúde ou reduzindo-lhe o valor nutritivo:
+
+§ 1º [redação anterior não preservada na fonte]
+
+Modalidade culposa
+
+§ 2º Se o crime é culposo:
+
+Art. 273. Falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais:
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 1º\-B. Está sujeito às penas deste artigo quem pratica as ações previstas no § 1º em relação a produtos em qualquer das seguintes condições:
+
+I - sem registro, quando exigível, no órgão de vigilância sanitária competente;
+
+II - em desacordo com a fórmula constante do registro previsto no inciso anterior;
+
+III - sem as características de identidade e qualidade admitidas para a sua comercialização;
+
+IV - com redução de seu valor terapêutico ou de sua atividade;
+
+V - de procedência ignorada;
+
+Modalidade culposa
+
+§ 2º Se o crime é culposo:
+
+Emprego de processo proibido ou de substância não permitida
+
+Art. 274. Empregar, no fabrico de produto destinado ao consumo, revestimento, gaseificação artificial, matéria corante, substância aromática, anti-séptica, conservadora ou qualquer outra não expressamente permitida pela legislação sanitária:
+
+Invólucro ou recipiente com falsa indicação
+
+Art. 275. Inculcar, em invólucro ou recipiente de produtos alimentícios, terapêuticos ou medicinais, a existência de substância que não se encontra em seu conteúdo ou que nele existe em quantidade menor que a mencionada:
+
+Produto ou substância nas condições dos dois artigos anteriores
+
+Art. 276. Vender, expor à venda, ter em depósito para vender ou, de qualquer forma, entregar a consumo produto nas condições dos arts. 274 e 275:
+
+Substância destinada à falsificação
+
+Art. 277. Vender, expor à venda, ter em depósito ou ceder substância destinada à falsificação de produtos alimentícios, terapêuticos ou medicinais:
+
+Outras substâncias nocivas à saúde pública
+
+Art. 278. Fabricar, vender, expor à venda, ter em depósito para vender ou, de qualquer forma, entregar a consumo coisa ou substância nociva à saúde, ainda que não destinada à alimentação ou a fim medicinal:
+
+Pena - detenção, de um a três anos, e multa.
+
+Modalidade culposa
+
+Parágrafo único. Se o crime é culposo:
+
+Pena - detenção, de dois meses a um ano.
+
+Substância avariada
+
+Medicamento em desacordo com receita médica
+
+Art. 280. Fornecer substância medicinal em desacordo com receita médica:
+
+Pena - detenção, de um a três anos, ou multa.
+
+Modalidade culposa
+
+Parágrafo único. Se o crime é culposo:
+
+Pena - detenção, de dois meses a um ano.
+
+Art. 282 [redação anterior não preservada na fonte]
+
+§ 1º Se o crime é praticado com o fim de lucro, aplica-se também multa. [(Parágrafo único transformado em § 1º pela Lei nº 15.425, de 3/6/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15425-3-junho-2026-799215-publicacaooriginal-179690-pl.html)
+
+Charlatanismo
+
+Art. 283. Inculcar ou anunciar cura por meio secreto ou infalível:
+
+Pena - detenção, de três meses a um ano, e multa.
+
+Curandeirismo
+
+Art. 284. Exercer o curandeirismo:
+
+I - prescrevendo, ministrando ou aplicando, habitualmente, qualquer substância;
+
+II - usando gestos, palavras ou qualquer outro meio;
+
+III - fazendo diagnósticos:
+
+Pena - detenção, de seis meses a dois anos.
+
+Parágrafo único. Se o crime é praticado mediante remuneração, o agente fica também sujeito à multa.
+
+Forma qualificada
+
+Art. 285. Aplica-se o disposto no art. 258 aos crimes previstos neste Capítulo, salvo quanto ao definido no art. 267.
+
+TÍTULO IX
+
+DOS CRIMES CONTRA A PAZ PÚBLICA
+
+Incitação ao crime
+
+Art. 286. Incitar, publicamente, a prática de crime:
+
+Pena - detenção, de três a seis meses, ou multa.
+
+Apologia de crime ou criminoso
+
+Art. 287. Fazer, publicamente, apologia de fato criminoso ou de autor de crime:
+
+Pena - detenção, de três a seis meses, ou multa.
+
+Art. 288 [redação anterior não preservada na fonte]
+
+Pena - reclusão, de 1 (um) a 3 (três) anos.
+
+§ 1º [redação anterior não preservada na fonte]
+
+Art. 288-A. Constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão com a finalidade de praticar qualquer dos crimes previstos neste Código:
+
+TÍTULO X
+
+DOS CRIMES CONTRA A FÉ PÚBLICA
+
+CAPÍTULO I
+
+DA MOEDA FALSA
+
+Moeda falsa
+
+Art. 289. Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:
+
+Pena - reclusão, de três a doze anos, e multa.
+
+§ 1º Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.
+
+§ 2º Quem, tendo recebido de boa fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.
+
+§ 3º É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:
+
+I - de moeda com título ou peso inferior ao determinado em lei;
+
+II - de papel-moeda em quantidade superior à autorizada.
+
+§ 4º Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.
+
+Crimes assimilados ao de moeda falsa
+
+Art. 290. Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros; suprimir em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização; restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização:
+
+Pena - reclusão de dois a oito anos, e multa.
+
+Parágrafo único. O máximo da reclusão é elevado a doze anos e o da multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo.
+
+Petrechos para falsificação de moeda
+
+Art. 291. Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+Emissão de título ao portador sem permissão legal
+
+Art. 292. Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago:
+
+Pena - detenção de um a seis meses, ou multa.
+
+Parágrafo único. Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo, incorre na pena de detenção, de quinze dias a três meses, ou multa.
+
+CAPÍTULO II
+
+DA FALSIDADE DE TÍTULOS E OUTROS PAPÉIS PÚBLICOS
+
+Falsificação de papéis públicos
+
+Art. 293. Falsificar, fabricando-os ou alterando-os:
+
+I - [redação anterior não preservada na fonte]
+
+II - papel de crédito público que não seja moeda de curso legal;
+
+III - vale postal;
+
+IV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;
+
+V - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;
+
+VI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:
+
+Pena - reclusão, de dois a oito anos, e multa.
+
+§ 1º [redação anterior não preservada na fonte]
+
+III - importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:
+
+a) em que tenha sido aplicado selo que se destine a controle tributário, falsificado;
+
+§ 2º Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+§ 3º Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.
+
+§ 4º Quem usa ou restitui à circulação, embora recebido de boa fé, qualquer dos papeis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.
+
+Petrechos de falsificação
+
+Art. 294. Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:
+
+Pena - reclusão, de um a três anos, e multa.
+
+Art. 295. Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+
+CAPÍTULO III
+
+DA FALSIDADE DOCUMENTAL
+
+Falsificação do selo ou sinal público
+
+Art. 296. Falsificar, fabricando-os ou alterando-os:
+
+I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;
+
+II - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+§ 1º Incorre nas mesmas penas:
+
+I - quem faz uso do selo ou sinal falsificado;
+
+II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio;
+
+§ 2º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+
+Falsificação de documento público
+
+Art. 297. Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+§ 1º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+
+§ 2º Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.
+
+§ 3º Nas mesmas penas incorre quem insere ou faz inserir:
+
+I - na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;
+
+II - na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;
+
+Falsificação de documento particular
+
+Art. 298. Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+Falsidade ideológica
+
+Art. 299. Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:
+
+Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão, de um a três anos, e multa, se o documento é particular.
+
+Parágrafo único. Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registo civil, aumenta-se a pena de sexta parte.
+
+Falso reconhecimento de firma ou letra
+
+Art. 300. Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:
+
+Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
+
+Certidão ou atestado ideologicamente falso
+
+Art. 301. Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:
+
+Pena - detenção, de dois meses a um ano.
+
+Falsidade material de atestado ou certidão
+
+§ 1º Falsificar, no todo ou em parte, atestado ou certidão, ou alterar o teor de certidão ou de atestado verdadeiro, para prova de fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:
+
+Pena - detenção, de três meses a dois anos.
+
+§ 2º Se o crime é praticado com o fim de lucro, aplica-se, além da pena privativa de liberdade, a de multa.
+
+Falsidade de atestado médico
+
+Art. 302. Dar o médico, no exercício da sua profissão, atestado falso:
+
+Pena - detenção, de um mês a um ano.
+
+Parágrafo único. Se o crime é cometido com o fim de lucro, aplica-se também multa.
+
+Reprodução ou adulteração de selo ou peça filatélica
+
+Art. 303. Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:
+
+Pena - detenção, de um a três anos, e multa.
+
+Parágrafo único. Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica.
+
+Uso de documento falso
+
+Art. 304. Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os artigos 297 a 302:
+
+Pena - a cominada à falsificação ou à alteração.
+
+Supressão de documento
+
+Art. 305. Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro, de que não podia dispor:
+
+Pena - reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular.
+
+CAPÍTULO IV
+
+DE OUTRAS FALSIDADES
+
+Falsificação do sinal empregado no contraste de metal precioso ou na fiscalização alfandegária, ou para outros fins
+
+Art. 306. Falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza, falsificado por outrem:
+
+Pena - reclusão, de dois a seis anos, e multa.
+
+Parágrafo único. Se a marca ou sinal falsificado é o que usa a autoridade pública para o fim de fiscalização sanitária, ou para autenticar ou encerrar determinados objetos, ou comprovar o cumprimento de formalidade legal:
+
+Pena - reclusão ou detenção, de um a três anos, e multa.
+
+Falsa identidade
+
+Art. 307. Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:
+
+Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui elementos de crime mais grave.
+
+Art. 308. Usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade alheia ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro:
+
+Pena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.
+
+Fraude de lei sobre estrangeiros
+
+Art. 309. Usar o estrangeiro, para entrar ou permanecer no território nacional, nome que não é o seu:
+
+Pena - detenção, de um a três anos, e multa.
+
+Parágrafo único. Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional:
+
+Art. 310. Prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a este é vedada por lei a propriedade ou a posse de tais bens:
+
+Art. 311 [redação anterior não preservada na fonte]
+
+CAPÍTULO V
+
+DAS FRAUDES EM CERTAMES DE INTERESSE PÚBLICO
+
+Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de:
+
+I - concurso público;
+
+II - avaliação ou exame públicos;
+
+III - processo seletivo para ingresso no ensino superior; ou
+
+IV - exame ou processo seletivo previstos em lei:
+
+Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+
+§ 1º Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput.
+
+§ 2º Se da ação ou omissão resulta dano à administração pública:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+
+TÍTULO XI
+
+DOS CRIMES CONTRA A ADMINISTRAÇÃO PÚBLICA
+
+CAPÍTULO I
+
+DOS CRIMES PRATICADOS POR FUNCIONÁRIO PÚBLICO
+
+CONTRA A ADMINISTRAÇÃO EM GERAL
+
+Peculato
+
+Art. 312. Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:
+
+Pena - reclusão, de dois a doze anos, e multa.
+
+§ 1º Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.
+
+Peculato culposo
+
+§ 2º Se o funcionário concorre culposamente para o crime de outrem:
+
+Pena - detenção, de três meses a um ano.
+
+§ 3º No caso do parágrafo anterior, a reparação do dano, se precede a sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.
+
+Peculato mediante erro de outrem
+
+Art. 313. Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
+
+Pena - reclusão, de um a quatro anos, e multa.
+
+Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano;
+
+Art. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:
+
+Pena - detenção, de 3 (três) meses a 2 (dois) anos, e multa.
+
+Extravio, sonegação ou inutilização de livro ou documento
+
+Art. 314. Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente:
+
+Pena - reclusão, de um a quatro anos, se o fato não constitui crime mais grave.
+
+Emprego irregular de verbas ou rendas públicas
+
+Art. 315. Dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei:
+
+Pena - detenção, de um a três meses, ou multa.
+
+Concussão
+
+Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:
+
+Excesso de exação
+
+§ 1º Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza:
+
+§ 2º Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:
+
+Pena - reclusão, de dois a doze anos, e multa.
+
+Corrupção passiva
+
+Art. 317. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
+
+§ 1º A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
+
+§ 2º Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:
+
+Pena - detenção, de três meses a um ano, ou multa.
+
+Facilitação de contrabando ou descaminho
+
+Art. 318. Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334):
+
+Prevaricação
+
+Art. 319. Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal:
+
+Pena - detenção, de três meses a um ano, e multa.
+
+Art. 319-A. Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo:
+
+Condescendência criminosa
+
+Art. 320. Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:
+
+Pena - detenção, de quinze dias a um mês, ou multa.
+
+Advocacia administrativa
+
+Art. 321. Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário:
+
+Pena - detenção de um a três meses, ou multa.
+
+Parágrafo único. Se o interesse é ilegítimo:
+
+Pena - detenção de três meses a um ano, além da multa.
+
+Violência arbitrária
+
+Art. 322. Praticar violência, no exercício de função ou a pretexto de exercê-la:
+
+Pena - detenção, de seis meses a três anos, além da pena correspondente à violência.
+
+Abandono de função
+
+Art. 323. Abandonar cargo público, fora dos casos permitidos em lei:
+
+Pena - detenção, de quinze dias a um mês, ou multa.
+
+§ 1º Se do fato resulta prejuízo público:
+
+Pena - detenção, de três meses a um ano, e multa.
+
+§ 2º Se o fato ocorre em lugar compreendido na faixa de fronteira:
+
+Pena - detenção de um a três anos, e multa.
+
+Exercício funcional ilegalmente antecipado ou prolongado
+
+Art. 324. Entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso:
+
+Pena - detenção, de quinze dias a um mês, ou multa.
+
+Violação de sigilo funcional
+
+Art. 325. Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação:
+
+Pena - detenção, de seis meses a dois anos, ou multa, se o fato não constitui crime mais grave.
+
+§ 1º Nas mesmas penas deste artigo incorre quem:
+
+I - permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública;
+
+§ 2º Se da ação ou omissão resulta dano à Administração Pública ou a outrem:
+
+Violação do sigilo de proposta de concorrência
+
+Art. 326. Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo:
+
+Pena - detenção, de três meses um ano, e multa.
+
+Funcionário público
+
+Art. 327. Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
+
+§ 1º Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. [(Parágrafo único transformado em § 1º pela Lei nº 6.799, de 23/6/1980,](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6799-23-junho-1980-366100-norma-pl.html) e [com nova redação dada pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-9983-14-julho-2000-344443-norma-pl.html)
+
+CAPÍTULO II
+
+DOS CRIMES PRATICADOS POR PARTICULAR
+
+CONTRA A ADMINISTRAÇÃO EM GERAL
+
+Usurpação de função pública
+
+Art. 328. Usurpar o exercício de função pública:
+
+Pena - detenção, de três meses a dois anos, e multa.
+
+Parágrafo único. Se do fato o agente aufere vantagem:
+
+Pena - reclusão, de dois a cinco anos, e multa.
+
+Resistência
+
+Art. 329. Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:
+
+Pena - detenção, de dois meses a dois anos.
+
+§ 1º Se o ato, em razão da resistência, não se executa:
+
+Pena - reclusão, de um a três anos.
+
+§ 2º As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
+
+Desobediência
+
+Art. 330. Desobedecer a ordem legal de funcionário público:
+
+Pena - detenção, de quinze dias a seis meses, e multa.
+
+Desacato
+
+Art. 331. Desacatar funcionário público no exercício da função ou em razão dela:
+
+Pena - detenção, de seis meses a dois anos, ou multa.
+
+Art. 332. Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função.
+
+Pena - Reclusão, de dois a cinco anos, e multa.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Corrupção ativa
+
+Art. 333. Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:
+
+Parágrafo único. A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
+
+Art. 334. Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria:
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 334-A. Importar ou exportar mercadoria proibida:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
+
+§ 1º Incorre na mesma pena quem:
+
+I - pratica fato assimilado, em lei especial, a contrabando;
+
+II - importa ou exporta clandestinamente mercadoria que dependa de registro, análise ou autorização de órgão público competente;
+
+III - reinsere no território nacional mercadoria brasileira destinada à exportação;
+
+IV - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira;
+
+V - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira.
+
+§ 2º Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
+
+Impedimento, perturbação ou fraude de concorrência
+
+Art. 335. Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública, promovida pela administração federal, estadual ou municipal, ou por entidade paraestatal; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem:
+
+Pena - detenção, de seis meses a dois anos, ou multa além da pena correspondente à violência.
+
+Parágrafo único. Incorre na mesma pena quem se abstém de concorrer ou licitar, em razão da vantagem oferecida.
+
+Inutilização de edital ou de sinal
+
+Art. 336. Rasgar ou, de qualquer forma inutilizar ou conspurcar edital afixado por ordem de funcionário público; violar ou inutilizar selo ou sinal empregado, por determinação legal ou por ordem de funcionário público, para identificar ou cerrar qualquer objeto:
+
+Pena - detenção, de um mês a um ano, ou multa.
+
+Subtração ou inutilização de livro ou documento
+
+Art. 337. Subtrair, ou inutilizar, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público:
+
+Pena - reclusão, de dois a cinco anos, se o fato não constitui crime grave.
+
+Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:
+
+I - omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;
+
+II - deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços;
+
+III - omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
+§ 1º É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+
+§ 2º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+
+I - (VETADO)
+
+II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+
+§ 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
+
+CAPÍTULO II-A
+
+DOS CRIMES PRATICADOS POR PARTICULAR CONTRA A
+
+ADMINISTRAÇÃO PÚBLICA ESTRANGEIRA
+
+Art. 337-B. Prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a funcionário público estrangeiro, ou a terceira pessoa, para determiná-lo a praticar, omitir ou retardar ato de ofício relacionado à transação comercial internacional:
+
+Pena - reclusão, de 1 (um) a 8 (oito) anos, e multa.
+
+Art. 337-C. Solicitar, exigir, cobrar ou obter, para si ou para outrem, direta ou indiretamente, vantagem ou promessa de vantagem a pretexto de influir em ato praticado por funcionário público estrangeiro no exercício de suas funções, relacionado a transação comercial internacional:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
+Art. 337-D. Considera-se funcionário público estrangeiro, para os efeitos penais, quem, ainda que transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública em entidades estatais ou em representações diplomáticas de país estrangeiro.
+
+CAPÍTULO II-B
+
+DOS CRIMES EM LICITAÇÕES E CONTRATOS ADMINISTRATIVOS
+
+Contratação direta ilegal
+
+Art. 337-E. Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei:
+
+Frustração do caráter competitivo de licitação
+
+Art. 337-F. Frustrar ou fraudar, com o intuito de obter para si ou para outrem vantagem decorrente da adjudicação do objeto da licitação, o caráter competitivo do processo licitatório:
+
+Patrocínio de contratação indevida
+
+Art. 337-G. Patrocinar, direta ou indiretamente, interesse privado perante a Administração Pública, dando causa à instauração de licitação ou à celebração de contrato cuja invalidação vier a ser decretada pelo Poder Judiciário:
+
+Modificação ou pagamento irregular em contrato administrativo
+
+Art. 337-H. Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade:
+
+Perturbação de processo licitatório
+
+Art. 337-I. Impedir, perturbar ou fraudar a realização de qualquer ato de processo licitatório:
+
+Violação de sigilo em licitação
+
+Art. 337-J. Devassar o sigilo de proposta apresentada em processo licitatório ou proporcionar a terceiro o ensejo de devassá-lo:
+
+Afastamento de licitante
+
+Art. 337-K. Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo:
+
+Fraude em licitação ou contrato
+
+Art. 337-L. Fraudar, em prejuízo da Administração Pública, licitação ou contrato dela decorrente, mediante:
+
+I - entrega de mercadoria ou prestação de serviços com qualidade ou em quantidade diversas das previstas no edital ou nos instrumentos contratuais;
+
+II - fornecimento, como verdadeira ou perfeita, de mercadoria falsificada, deteriorada, inservível para consumo ou com prazo de validade vencido;
+
+III - entrega de uma mercadoria por outra;
+
+IV - alteração da substância, qualidade ou quantidade da mercadoria ou do serviço fornecido;
+
+V - qualquer meio fraudulento que torne injustamente mais onerosa para a Administração Pública a proposta ou a execução do contrato:
+
+Contratação inidônea
+
+Art. 337-M. Admitir à licitação empresa ou profissional declarado inidôneo:
+
+Pena - reclusão, de 1 (um) ano a 3 (três) anos, e multa.
+
+§ 1º Celebrar contrato com empresa ou profissional declarado inidôneo:
+
+Pena - reclusão, de 3 (três) anos a 6 (seis) anos, e multa.
+
+Impedimento indevido
+
+Art. 337-N. Obstar, impedir ou dificultar injustamente a inscrição de qualquer interessado nos registros cadastrais ou promover indevidamente a alteração, a suspensão ou o cancelamento de registro do inscrito:
+
+Omissão grave de dado ou de informação por projetista
+
+Art. 337-O. Omitir, modificar ou entregar à Administração Pública levantamento cadastral ou condição de contorno em relevante dissonância com a realidade, em frustração ao caráter competitivo da licitação ou em detrimento da seleção da proposta mais vantajosa para a Administração Pública, em contratação para a elaboração de projeto básico, projeto executivo ou anteprojeto, em diálogo competitivo ou em procedimento de manifestação de interesse:
+
+Pena - reclusão, de 6 (seis) meses a 3 (três) anos, e multa.
+
+§ 1º Consideram-se condição de contorno as informações e os levantamentos suficientes e necessários para a definição da solução de projeto e dos respectivos preços pelo licitante, incluídos sondagens, topografia, estudos de demanda, condições ambientais e demais elementos ambientais impactantes, considerados requisitos mínimos ou obrigatórios em normas técnicas que orientam a elaboração de projetos.
+
+CAPÍTULO III
+
+DOS CRIMES CONTRA A ADMINISTRAÇÃO DA JUSTIÇA
+
+Reingresso de estrangeiro expulso
+
+Art. 338. Reingressar no território nacional o estrangeiro que dele foi expulso:
+
+Pena - reclusão, de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena.
+
+Art. 338-A. Descumprir decisão judicial que defere medidas protetivas de urgência:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
+§ 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas.
+
+§ 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial pode conceder fiança.
+
+Denunciação caluniosa
+
+Art. 339 [redação anterior não preservada na fonte]
+
+Pena - reclusão, de dois a oito anos, e multa.
+
+§ 1º A pena é aumentada de sexta parte, se o agente se serve de anonimato ou de nome suposto.
+
+§ 2º A pena é diminuída de metade, se a imputação é de prática de contravenção.
+
+Comunicação falsa de crime ou de contravenção
+
+Art. 340. Provocar a ação de autoridade, comunicando-lhe a ocorrência de crime ou de contravenção que sabe não se ter verificado:
+
+Pena - detenção, de um a seis meses, ou multa.
+
+Auto-acusação falsa
+
+Art. 341. Acusar-se, perante a autoridade, de crime inexistente ou praticado por outrem:
+
+Pena - detenção, de três meses a dois anos, ou multa.
+
+Falso testemunho ou falsa perícia
+
+Art. 342 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 343. Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:
+
+Pena - reclusão, de três a quatro anos, e multa.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Coação no curso do processo
+
+Art. 344. Usar de violência ou grave ameaça, com o fim de favorecer interesse próprio ou alheio, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo judicial, policial ou administrativo, ou em juízo arbitral:
+
+Pena - reclusão, de um a quatro anos, e multa, além da pena correspondente à violência.
+
+Exercício arbitrário das próprias razões
+
+Art. 345. Fazer justiça pelas próprias mãos, para satisfazer pretensão, embora legítima, salvo quando a lei o permite:
+
+Pena - detenção, de quinze dias a um mês, ou multa, além da pena correspondente à violência.
+
+Parágrafo único. Se não há emprego de violência, somente se procede mediante queixa.
+
+Art. 346. Tirar, suprimir, destruir ou danificar coisa própria, que se acha em poder de terceiro por determinação judicial ou convenção:
+
+Pena - detenção, de seis meses a dois anos, e multa.
+
+Fraude processual
+
+Art. 347. Inovar artificiosamente, na pendência de processo civil ou administrativo, o estado de lugar, de coisa ou de pessoa, com o fim de induzir a erro o juiz ou o perito:
+
+Pena - detenção, de três meses a dois anos, e multa.
+
+Parágrafo único. Se a inovação se destina a produzir efeito em processo penal, ainda que não iniciado, as penas aplicam-se em dobro.
+
+Favorecimento pessoal
+
+Art. 348. Auxiliar a subtrair-se à ação de autoridade pública autor de crime a que é cominada pena de reclusão:
+
+Pena - detenção, de um a seis meses, e multa.
+
+§ 1º Se ao crime não é cominada pena de reclusão:
+
+Pena - detenção, de quinze dias a três meses, e multa.
+
+§ 2º Se quem presta o auxílio é ascendente, descendente, cônjuge ou irmão do criminoso, fica isento de pena.
+
+Favorecimento real
+
+Art. 349. Prestar a criminoso, fora dos casos de co-autoria ou de receptação, auxílio destinado a tornar seguro o proveito do crime:
+
+Pena - detenção, de um a seis meses, e multa.
+
+Art. 349-A. Ingressar, promover, intermediar, auxiliar ou facilitar a entrada de aparelho telefônico de comunicação móvel, de rádio ou similar, sem autorização legal, em estabelecimento prisional.
+
+Exercício arbitrário ou abuso de poder
+
+Fuga de pessoa presa ou submetida a medida de segurança
+
+Art. 351. Promover ou facilitar a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva:
+
+Pena - detenção, de seis meses a dois anos.
+
+§ 1º Se o crime é praticado à mão armada, ou por mais de uma pessoa, ou mediante arrombamento, a pena é de reclusão, de dois a seis anos.
+
+§ 2º Se há emprego de violência contra pessoa, aplica-se também a pena correspondente à violência.
+
+§ 3º A pena é de reclusão, de um a quatro anos, se o crime é praticado por pessoa sob cuja custódia ou guarda está o preso ou o internado.
+
+§ 4º No caso de culpa do funcionário incumbido da custódia ou guarda, aplica-se a pena de detenção, de três meses a um ano, ou multa.
+
+Evasão mediante violência contra a pessoa
+
+Art. 352. Evadir-se ou tentar evadir-se o preso ou o indivíduo submetido a medida de segurança detentiva, usando de violência contra a pessoa:
+
+Pena - detenção de três meses a um ano, além da pena correspondente à violência.
+
+Arrebatamento de preso
+
+Art. 353. Arrebatar preso, afim de maltratá-lo, do poder de quem o tenha sob custódia ou guarda:
+
+Pena - reclusão, de um a quatro anos, além da pena correspondente à violência.
+
+Motim de presos
+
+Art. 354. Amotinarem-se presos, perturbando a ordem ou disciplina da prisão:
+
+Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.
+
+Patrocínio infiel
+
+Art. 355. Trair, na qualidade de advogado ou procurador, o dever profissional, prejudicando interesse, cujo patrocínio, em juízo, lhe é confiado:
+
+Pena - detenção, de seis meses a três anos e multa.
+
+Patrocínio simultâneo ou tergiversação
+
+Parágrafo único. Incorre na pena deste artigo o advogado ou procurador judicial que defende na mesma causa, simultânea ou sucessivamente, partes contrárias.
+
+Sonegação de papel ou objeto de valor probatório
+
+Art. 356. Inutilizar, total ou parcialmente, ou deixar de restituir autos, documento ou objeto de valor probatório, que recebeu na qualidade de advogado ou procurador:
+
+Pena - detenção, de seis meses a três anos, e multa.
+
+Exploração de prestígio
+
+Art. 357. Solicitar ou receber dinheiro ou qualquer outra utilidade, a pretexto de influir em juiz, jurado, órgão do ministério público, funcionário de justiça, perito, tradutor, intérprete ou testemunha:
+
+Pena - reclusão, de um a cinco anos, e multa.
+
+Parágrafo único. As penas aumentam-se de um terço, se o agente alega ou insinua que o dinheiro ou utilidade também se destina a qualquer das pessoas referidas neste artigo.
+
+Violência ou fraude em arrematação judicial
+
+Art. 358. Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem:
+
+Pena - detenção de dois meses a um ano, ou multa, além da pena correspondente à violência.
+
+Desobediência a decisão judicial sobre perda ou suspensão de direito
+
+Art. 359. Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial:
+
+Pena - detenção, de três meses a dois anos, ou multa.
+
+CAPÍTULO IV
+
+DOS CRIMES CONTRA AS FINANÇAS PÚBLICAS
+
+Art. 359-A. Ordenar, autorizar ou realizar operação de crédito, interno ou externo, sem prévia autorização legislativa:
+
+Pena - reclusão, de 1 (um) a 2 (dois) anos.
+
+Parágrafo único. Incide na mesma pena quem ordena, autoriza ou realiza operação de crédito, interno ou externo:
+
+I - com inobservância de limite, condição ou montante estabelecido em lei ou em resolução do Senado Federal;
+
+Art. 359-B. Ordenar ou autorizar a inscrição em restos a pagar, de despesa que não tenha sido previamente empenhada ou que exceda limite estabelecido em lei:
+
+Art. 359-C. Ordenar ou autorizar a assunção de obrigação, nos dois últimos quadrimestres do último ano do mandato ou legislatura, cuja despesa não possa ser paga no mesmo exercício financeiro ou, caso reste parcela a ser paga no exercício seguinte, que não tenha contrapartida suficiente de disponibilidade de caixa:
+
+Art. 359-D. Ordenar despesa não autorizada por lei:
+
+Art. 359-E. Prestar garantia em operação de crédito sem que tenha sido constituída contragarantia em valor igual ou superior ao valor da garantia prestada, na forma da lei:
+
+Art. 359-F. Deixar de ordenar, de autorizar ou de promover o cancelamento do montante de restos a pagar inscrito em valor superior ao permitido em lei:
+
+Art. 359-G. Ordenar, autorizar ou executar ato que acarrete aumento de despesa total com pessoal, nos cento e oitenta dias anteriores ao final do mandato ou da legislatura:
+
+Art. 359-H. Ordenar, autorizar ou promover a oferta pública ou a colocação no mercado financeiro de títulos da dívida pública sem que tenham sido criados por lei ou sem que estejam registrados em sistema centralizado de liquidação e de custódia:
+
+TÍTULO XII
+
+DOS CRIMES CONTRA O ESTADO DEMOCRÁTICO DE DIREITO
+
+CAPÍTULO I
+
+DOS CRIMES CONTRA A SOBERANIA NACIONAL
+
+Art. 359-I. Negociar com governo ou grupo estrangeiro, ou seus agentes, com o fim de provocar atos típicos de guerra contra o País ou invadi-lo:
+
+Pena - reclusão, de 3 (três) a 8 (oito) anos.
+
+§ 1º Aumenta-se a pena de metade até o dobro, se declarada guerra em decorrência das condutas previstas no caput deste artigo.
+
+§ 2º Se o agente participa de operação bélica com o fim de submeter o território nacional, ou parte dele, ao domínio ou à soberania de outro país:
+
+Art. 359-J. Praticar violência ou grave ameaça com a finalidade de desmembrar parte do território nacional para constituir país independente:
+
+Art. 359-K. Entregar a governo estrangeiro, a seus agentes, ou a organização criminosa estrangeira, em desacordo com determinação legal ou regulamentar, documento ou informação classificados como secretos ou ultrassecretos nos termos da lei, cuja revelação possa colocar em perigo a preservação da ordem constitucional ou a soberania nacional:
+
+Pena - reclusão, de 3 (três) a 12 (doze) anos.
+
+§ 1º Incorre na mesma pena quem presta auxílio a espião, conhecendo essa circunstância, para subtraí-lo à ação da autoridade pública.
+
+§ 2º Se o documento, dado ou informação é transmitido ou revelado com violação do dever de sigilo:
+
+Pena - reclusão, de 6 (seis) a 15 (quinze) anos.
+
+§ 3º Facilitar a prática de qualquer dos crimes previstos neste artigo mediante atribuição, fornecimento ou empréstimo de senha, ou de qualquer outra forma de acesso de pessoas não autorizadas a sistemas de informações:
+
+Pena - detenção, de 1 (um) a 4 (quatro) anos.
+
+CAPÍTULO II
+
+DOS CRIMES CONTRA AS INSTITUIÇÕES DEMOCRÁTICAS
+
+Art. 359-L. Tentar, com emprego de violência ou grave ameaça, abolir o Estado Democrático de Direito, impedindo ou restringindo o exercício dos poderes constitucionais:
+
+Art. 359-M. Tentar depor, por meio de violência ou grave ameaça, o governo legitimamente constituído:
+
+CAPÍTULO III
+
+DOS CRIMES CONTRA O FUNCIONAMENTO DAS INSTITUIÇÕES
+
+DEMOCRÁTICAS NO PROCESSO ELEITORAL
+
+Art. 359-N. Impedir ou perturbar a eleição ou a aferição de seu resultado, mediante violação indevida de mecanismos de segurança do sistema eletrônico de votação estabelecido pela Justiça Eleitoral:
+
+[(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+Art. 359-O. [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+Art. 359-P. Restringir, impedir ou dificultar, com emprego de violência física, sexual ou psicológica, o exercício de direitos políticos a qualquer pessoa em razão de seu sexo, raça, cor, etnia, religião ou procedência nacional:
+
+[(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+Art. 359-Q. [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+CAPÍTULO IV
+
+DOS CRIMES CONTRA O FUNCIONAMENTO DOS SERVIÇOS ESSENCIAIS
+
+Art. 359-R. Destruir ou inutilizar meios de comunicação ao público, estabelecimentos, instalações ou serviços destinados à defesa nacional, com o fim de abolir o Estado Democrático de Direito:
+
+CAPÍTULO V
+
+[(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+CAPÍTULO VI
+
+DISPOSIÇÕES COMUNS
+
+[(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+Art. 359-U. [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
+
+Art. 360. Ressalvada a legislação especial sobre os crimes contra a existência, a segurança e a integridade do Estado e contra a guarda e o emprego da economia popular, os crimes de imprensa e os de falência, os de responsabilidade do Presidente da República e dos Governadores ou Interventores, e os crimes militares, revogam-se as disposições em contrário.
+
+Art. 361. Este Código entrará em vigor no dia 1º de janeiro de 1942.
+
+Rio de Janeiro, 7 de dezembro de 1940; 119º da Independência e 52º da República.
+
+GETULIO VARGAS
+
+Francisco Campos
