@@ -163,7 +163,6 @@ organizados e extintos por lei municipal, observada a legislação estadual.
 § 2.º A sede do
 Município lhe dá o nome.
 
-Art. 9.º A
 criação, incorporação, fusão ou desmembramento de Municípios preservarão a
 continuidade e a unidade histórico-cultural do ambiente urbano, far-se-ão por
 lei estadual, no período entre dezoito e seis meses anteriores às eleições para
@@ -172,6 +171,7 @@ dependerão de consulta prévia, mediante plebiscito, às populações diretamen
 interessadas.
 
 Art. 9.º A criação, incorporação, fusão ou
+desmembramento de Municípios, far-se-ão por lei estadual.
 
 Art. 10. São
 Poderes do Município, independentes e harmônicos entre si, o Legislativo,
@@ -6777,7 +6777,6 @@ de serviço ou de idade, terão direito a perceber vencimentos, avanços,
 gratificações e demais vantagens, com juros e correção monetária, como se em
 atividade estivessem no período do afastamento.
 
-Parágrafo único. O pagamento será efetuado dentro de cento e
 vinte dias da data da promulgação da Constituição, independentemente de
 solicitação pelo funcionário ou por seus descendentes ou herdeiros. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
