@@ -1888,6 +1888,10 @@ Art. 485. Quando cessar a atividade da empresa, por morte do empregador, os empr
 
 Art. 486 [redação anterior não preservada na fonte]
 
+§ 1º Sempre que o empregador invocar em sua defesa o preceito do presente artigo, o tribunal do trabalho competente notificará a pessoa de direito público apontada como responsável pela paralisação do trabalho, para que, no prazo de 30 (trinta) dias, alegue o que entender devido, passando a figurar no processo como chamada à autoria.
+
+§ 2º Sempre que a parte interessada, firmada em documento hábil, invocar defesa baseada na disposição deste artigo e indicar qual o juiz competente, será ouvida a parte contrária, para, dentro de 3 (três) dias, falar sobre essa alegação.
+
 # CAPÍTULO VI
 
 # DO AVISO PRÉVIO
