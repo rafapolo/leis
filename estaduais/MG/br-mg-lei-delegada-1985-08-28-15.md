@@ -42,6 +42,8 @@ Parágrafo único – A incorporação de que trata este artigo não implicará 
 
 3 – fixação da data de início da vigência da nova tabela de vencimento e das medidas complementares.
 
+Art. 3º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º – Os cargos de provimento em comissão constantes do Anexo I, da Lei nº 6.762, de 23 de dezembro de 1975, quando de recrutamento limitado, só poderão ser ocupados, ainda, que interinamente, por funcionários classificados no grau mínimo exigido, conforme previsto no Anexo desta Lei, para cada classe e correspondente ao símbolo de cada cargo em comissão a ser ocupado.
