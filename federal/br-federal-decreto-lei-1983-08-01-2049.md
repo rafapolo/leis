@@ -40,6 +40,8 @@ Art. 8º O processo administrativo de determinação e exigência das contribui�
 
 Art. 9º A ação para cobrança das contribuições devidas ao FINSOCIAL prescreverá no prazo de dez anos, contados a partir da data prevista para seu recolhimento.
 
+Art. 10. (Revogado)
+
 Art. 11. Exigir-se-á prova de inexistência de débitos das contribuições sociais de que trata este Decreto-lei, exclusivamente, nas hipóteses referidas no art. 1º e observado o disposto nos arts. 3º e 4º, caput, do Decreto-lei nº 1.715, de 22 de novembro de 1979.
 
 Art. 12. O Poder Executivo, através do Ministro da Fazenda, poderá expedir instruções para execução do presente Decreto-lei, inclusive referentes a:

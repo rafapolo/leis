@@ -48,6 +48,8 @@ Art. 9º O processo administrativo de determinação e exigência das contribui�
 
 Art. 10. A ação para cobrança das contribuições devidas ao PIS e ao PASEP prescreverá no prazo de dez anos, contados a partir da data prevista para seu recolhimento.
 
+Art. 11. (Revogado)
+
 Art. 12. Os débitos de contribuições para o PIS e o PASEP, vencidos até a data da publicação deste Decreto-lei, poderão ser pagos com dispensa de multa, juros de mora e encargo previsto no item IV do art. 1º deste Decreto-lei, desde que o devedor efetive o recolhimento até 31 de dezembro de 1983.
 
 § 1º  A Caixa Econômica Federal e o Banco do Brasil S.A. poderão autorizar o pagamento parcelado do débito requerido na forma deste artigo, observado o limite máximo de vinte e quatro prestações mensais e consecutivas.
