@@ -1734,6 +1734,12 @@ c)
 
 § 1º Se assim recomendar a situação econômica do preso, a fiança poderá ser: [(Parágrafo único transformado em § 1º pela Lei nº 8.035, de 27/4/1990,](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8035-27-abril-1990-365154-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
 
+I - dispensada, na forma do art. 350 deste Código;
+
+II - reduzida até o máximo de 2/3 (dois terços); ou
+
+§ 2º
+
 Art. 326. Para determinar o valor da fiança, a autoridade terá em consideração a natureza da infração, as condições pessoais de fortuna e vida pregressa do acusado, as circunstâncias indicativas de sua periculosidade, bem como a importância provável das custas do processo, até final julgamento.
 
 Art. 327. A fiança tomada por termo obrigará o afiançado a comparecer perante a autoridade, todas as vezes que for intimado para atos do inquérito e da instrução criminal e para julgamento. Quando o réu não comparecer, a fiança será havida como quebrada.
