@@ -18,6 +18,12 @@ II - o imposto progressivo sobre a renda líquida das pessoas físicas residente
 
 § 2º O recolhimento do adicional será feito através do Departamento de Arrecadação ou de banco autorizado a receber o imposto de renda, que creditará ao Banco Nacional do Desenvolvimento Econômico as importâncias arrecadadas.
 
+§ 3º (Revogado)
+
+§ 4º (Revogado)
+
+§ 5º (Revogado)
+
 Art. 3º Para ter vigência no exercício de 1968, fica o Ministro da Fazenda autorizado a admitir, mediante instruções, o ajustamento dos balanços e contas de lucros e perdas, obedecido o disposto nos artigos 4º a 13.
 
 Art. 4º Nos balanços encerrados a partir de 1 de Janeiro de 1967, as empresas obrigadas a manter escrituração poderão corrigir monetariamente as contas:
