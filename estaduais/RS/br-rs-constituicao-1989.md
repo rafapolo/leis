@@ -8493,15 +8493,12 @@ Deputado Bernardo de Souza, 4.º Secretário.
 
 __________________________________________________
 
-EMENDA CONSTITUCIONAL N.º 19
-
 (Declarada a
 inconstitucionalidade desta Emenda Constitucional
 
 na ADI n.º
 2827/STF, DJE de 14/11/14)
 
-A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO
 GRANDE DO SUL, nos termos do inciso X do artigo 53 da Constituição do Estado e
 parágrafo único do artigo 203 do Regimento Interno, promulga a seguinte Emenda
 Constitucional:
@@ -8532,10 +8529,8 @@ Complementar organizará o Instituto-Geral de Perícias."
 
 Emenda Constitucional entra em vigor na data de sua publicação.
 
-Art. 3.º
 Revogam-se as disposições em contrário.
 
-Assembleia Legislativa do Estado, em Porto Alegre, 16 de
 julho de 1997.
 
 Deputado João Luiz Vargas, Presidente.
@@ -8712,12 +8707,12 @@ penal de sua competência.”
 “Art. 102. Os
 Juizados Especiais terão composição e competência definidos em lei.”
 
-Art. 3.º Fica suprimida a
 Seção III do Capítulo III e revogados os artigos 96 e 97 da Constituição
 Estadual, renumerando-se as seções e os artigos remanescentes.
 
 Art. 3.º Fica
 suprimida a Seção III do Capítulo III e revogados os artigos 96 e 97 da
+Constituição Estadual.
 
 Art. 4.º Os
 atuais cargos de Juiz de Alçada, com seus respectivos ocupantes, são
@@ -9189,7 +9184,6 @@ acompanhado de justificativa com as razões que impossibilitaram a sua
 execução.” (NR) (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 2680/STF, DJE de 24/06/20)
 
-Art. 3.º Esta
 emenda constitucional entra em vigor na data de sua publicação. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
@@ -9270,30 +9264,19 @@ Deputado Marco Peixoto, 4.º Secretário.
 
 __________________________________________________
 
-EMENDA CONSTITUCIONAL N.º 32
-
 (Declarada a
 inconstitucionalidade desta Emenda Constitucional
 
 Na ADI n.º
 70005054010/TJ, DJE de 15/04/03)
 
-A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO
 GRANDE DO SUL, nos termos do inciso X do art. 53 da Constituição do Estado e
 parágrafo único do art. 203 do Regimento Interno, promulga a seguinte Emenda
 Constitucional:
 
-Art.
 1.º O inciso XIII do § 1.º do art. 251
 da Constituição do Estado do Rio Grande do Sul passa a ter a seguinte redação:
 
-“Art. 251..............................
-
-§ 1.º....................................
-
-.............................................
-
-XIII - combater as queimadas, ressalvada a hipótese de
 que, se peculiaridades locais justificarem o emprego do fogo em práticas
 agropastoris ou florestais, ocorra permissão estabelecida em ato do poder
 público municipal, estadual ou federal circunscrevendo as áreas e estabelecendo
