@@ -556,7 +556,7 @@ SUBSEÇÃO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 61 [redação anterior não preservada na fonte]
+Art. 61. O processo Legislativo compreende a elaboração de: I - emendas à Constituição; II - leis complementares; III - leis ordinárias; IV - leis delegadas; V - medidas provisórias; VI - decretos legislativos; VII - resoluções.
 
 SUBSEÇÃO II
 
