@@ -52,7 +52,13 @@ II - O preço de venda no varejo será marcado, nos produtos, pelo fabricante ou
 
 III - No preço de venda do fabricante ou importador serão computadas as despesas acessórias, inclusive as de transporte, bem como o custo do selo de controle de que trata o artigo 46 da Lei nº 4.502, de 30 de novembro de 1964;
 
+IV - (Revogado)
+
+V - (Revogado)
+
 Parágrafo único. Na fixação da percentagem referida no inciso I, o Poder Executivo poderá estabelecer ainda os índices de participação da indústria e do comércio no preço de venda no varejo.
+
+Art. 5º (Revogado)
 
 Art. 6º [(Revogado a partir da data de entrada em vigor dos arts. 14 a 20 da Lei nº 12.546, de 14/12/2011, no primeiro dia do quarto mês subsequente à data de publicação da Medida Provisória nº 540, de 2/8/2011, publicada no DOU de 3/8/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12546-14-dezembro-2011-612002-publicacaooriginal-134621-pl.html)
 
@@ -69,6 +75,8 @@ III - operações decorrentes de compra aos fabricantes, no mercado interno, rea
 Parágrafo único. O Secretário da Receita Federal poderá expedir normas complementares para o controle da exportação desses produtos, especialmente as relativas ao seu trânsito fora do estabelecimento industrial exportador.
 
 Art. 9º Ressalvadas as operações realizadas pelas empresas comerciais exportadoras, instituídas conforme o Decreto-Lei nº 1.248, de 29 de novembro de 1972, a exportação do tabaco em folha só poderá ser feita pelas empresas registradas, para a atividade de beneficiamento e acondicionamento por enfardamento, de acordo com o artigo 1º, atendidas ainda as instruções expedidas pelo Secretário da Receita Federal e pela Carteira de Comércio Exterior do Banco do Brasil S/A (CACEX).
+
+Art. 10. (Revogado)
 
 Art. 12 [redação anterior não preservada na fonte]
 
@@ -110,11 +118,19 @@ Art. 19. Serão ainda aplicadas as seguintes penalidades, na ocorrência de infr
 
 I - Aos fabricantes que coletarem, para qualquer fim, carteiras vazias: multa de duas vezes o valor do imposto sobre os cigarros correspondentes às quantidades de carteiras coletadas, calculado de acordo com a marca do produto, não inferior a Cr$ 10.000,00 (dez mil cruzeiros);
 
+II - (Revogado)
+
+III - (Revogado)
+
 IV - Aos importadores que deixarem de fazer as indicações previstas no artigo 11: multa igual a 50% (cinquenta por cento) do valor comercial das unidades apreendidas, não inferior a Cr$ 20.000,00 (vinte mil cruzeiros);
 
 V - Aos que expuserem à venda o produto sem a indicação do artigo 11: multa igual a 50% (cinquenta por cento) do valor das unidades apreendidas, não inferior a Cr$ 20.000,00 (vinte mil cruzeiros), além da pena de perdimento do produto;
 
+VI - (Revogado)
+
 VII - Aos que derem saída ao produto sem o seu enquadramento na classe de preço de venda no varejo, na forma indicada pelo Ministro da Fazenda: pena de Cr$ 10,00 (dez cruzeiros) por unidade tributada saída do estabelecimento;
+
+VIII - (Revogado)
 
 IX - Aos que derem saída a marca nova de cigarros sem prévia comunicação ao Secretário da Receita Federal de sua classe de preço de venda no varejo: multa de Cr$ 10,00 (dez cruzeiros) por unidade tributada saída do estabelecimento.
 

@@ -62,6 +62,8 @@ Art. 5º Os bens trazidos em bagagem de passageiro para os quais não esteja pre
 
 Art. 6º O Ministro da Fazenda disporá aplicar as disposições deste Decreto-Lei à bagagem de passageiro procedente da Zona Franca de Manaus, podendo, no caso, alterar termos, limites e condições.
 
+Art. 7º ) (Revogado)
+
 )
 
 Art. 8º Os bens desembaraçados como bagagem, com isenção ou com o pagamento de tributos, não poderão ser depositados para fins comerciais ou expostos à venda nem vendidos, senão com o pagamento dos tributos dispensados, segundo as normas vigentes, e, no caso de que trata o artigo 3º deste Decreto-Lei, com o cumprimento das demais obrigações exigidas para o regime de importação comum.
