@@ -1644,6 +1644,10 @@ Pena – detenção, de um a seis meses, ou multa.
 
 § 1º\-A. Divulgar, sem justa causa, informações sigilosas ou reservadas, assim definidas em lei, contidas ou não nos sistemas de informações ou banco de dados da Administração Pública.
 
+Pena - detenção, de 1 (um) a 4 (quatro) anos, e multa.
+
+§ 2º Quando resultar prejuízo para a Administração Pública, a ação penal será incondicionada.
+
 Violação do segredo profissional
 
 Art. 154. Revelar alguém, sem justa causa, segredo, de que tem ciência em razão de função, ministério, ofício ou profissão, e cuja revelação possa produzir dano a outrem:
@@ -1888,7 +1892,11 @@ II - na qualidade de tutor, curador, síndico, liquidatário, inventariante, tes
 
 III - em razão de ofício, emprego ou profissão.
 
+Apropriação indébita previdenciária
+
 Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
 
 § 1º Nas mesmas penas incorre quem deixar de:
 
@@ -1896,9 +1904,15 @@ I - recolher, no prazo legal, contribuição ou outra importância destinada à 
 
 II - recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;
 
+III - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.
+
+§ 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+
 § 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
 
 I - tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou
+
+II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
 
 Apropriação de coisa havida por erro, caso fortuito ou força da natureza
 
@@ -3168,6 +3182,8 @@ I - quem faz uso do selo ou sinal falsificado;
 
 II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio;
 
+III - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública.
+
 § 2º Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
 
 Falsificação de documento público
@@ -3185,6 +3201,10 @@ Pena - reclusão, de dois a seis anos, e multa.
 I - na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;
 
 II - na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;
+
+III - em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado.
+
+§ 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços.
 
 Falsificação de documento particular
 
@@ -3348,11 +3368,19 @@ Art. 313. Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do c
 
 Pena - reclusão, de um a quatro anos, e multa.
 
+Inserção de dados falsos em sistema de informações
+
 Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano;
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+
+Modificação ou alteração não autorizada de sistema de informações
 
 Art. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:
 
 Pena - detenção, de 3 (três) meses a 2 (dois) anos, e multa.
+
+Parágrafo único. As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado.
 
 Extravio, sonegação ou inutilização de livro ou documento
 
@@ -3456,7 +3484,11 @@ Pena - detenção, de seis meses a dois anos, ou multa, se o fato não constitui
 
 I - permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública;
 
+II - se utiliza, indevidamente, do acesso restrito.
+
 § 2º Se da ação ou omissão resulta dano à Administração Pública ou a outrem:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
 
 Violação do sigilo de proposta de concorrência
 
@@ -3572,6 +3604,8 @@ Art. 337. Subtrair, ou inutilizar, total ou parcialmente, livro oficial, process
 
 Pena - reclusão, de dois a cinco anos, se o fato não constitui crime grave.
 
+Sonegação de contribuição previdenciária
+
 Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:
 
 I - omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;
@@ -3591,6 +3625,8 @@ I - (VETADO)
 II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
 
 § 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
+
+§ 4º O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social.
 
 CAPÍTULO II-A
 
