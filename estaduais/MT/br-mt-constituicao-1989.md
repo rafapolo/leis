@@ -544,6 +544,8 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+Art. 165 [redação anterior não preservada na fonte]
+
 Art. 166 Os recursos correspondentes às dotações orçamentárias, inclusive os créditos suplementares e especiais, destinados aos Poderes Legislativo e Judiciário e ao Ministério Público, ser-lhes-ão entregues até o dia vinte de cada mês, nos termos da lei complementar federal a que alude o § 9º, art. 165 da Constituição Federal.
 
 Art. 167 A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal. Parágrafo único A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos ou alteração de estrutura de carreiras, bem como a admissão de pessoal, a qualquer título, pelos órgãos e entidades da
