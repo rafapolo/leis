@@ -154,7 +154,7 @@ Subseção III Das Leis
 
 Art. 34. Não serão admitidas emendas que aumentem a despesa prevista:
 
-I – [redação anterior não preservada na fonte]
+I – nos projetos de iniciativa exclusiva do Governador do Estado, ressalvado o disposto no art. 158, §§ 3º e 4º, desta Constituição; II – nos projetos sobre organização de serviços administrativos da Assembleia Legislativa, do Tribunal de Justiça, do Ministério Público e do Tribunal de Contas do Estado.
 
 Art. 35. O Governador do Estado poderá solicitar urgência para apreciação de projetos de lei de sua iniciativa. § 1º Se, no caso deste artigo, a Assembleia Legislativa não se manifestar, em até quarenta e cinco dias, sobre a proposição, será esta incluída na ordem do dia, sobrestando-se a deliberação quanto aos demais assuntos, para que se ultime a votação. § 2º O prazo do parágrafo anterior não corre nos períodos de recesso da Assembleia Legislativa, nem se aplica aos projetos de leis complementares e orgânicas.
 
