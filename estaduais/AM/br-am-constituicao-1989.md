@@ -490,6 +490,8 @@ Art. 150 [redação anterior não preservada na fonte]
 
 Art. 151 [redação anterior não preservada na fonte]
 
+§ 5º [redação anterior não preservada na fonte]
+
 Art. 152. Os incentivos fiscais e extrafiscais de competência dos Municípios deverão guardar coerência com o que estabelece a legislação federal e estadual.
 
 Art. 153 [redação anterior não preservada na fonte]
