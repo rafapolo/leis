@@ -244,7 +244,7 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 24. Para efeito de cálculo do imposto, os valores expressos em moeda estrangeira serão convertidos em moeda nacional à taxa de câmbio vigente no momento da ocorrência do fato gerador. [(Retificado no DOU de 21/11/1966)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-37-18-novembro-1966-375637-retificacao-36290-pe.html)
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A taxa a que se refere este artigo será a estabelecida para venda da moeda respectiva no último dia útil de cada semana, para vigência na semana subseqüente.
 
 Art. 25 [redação anterior não preservada na fonte]
 
