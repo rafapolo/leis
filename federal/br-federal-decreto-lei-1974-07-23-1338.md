@@ -26,13 +26,15 @@ g) (Revogado)
 
 h) (Revogado)
 
-i) [redação anterior não preservada na fonte]
+i) subscrição de ações de empresas industriais ou agrícolas, consideradas de interesse para o desenvolvimento econômico do Nordeste ou da Amazônia, nos termos da legislação específica, e de quotas dos Fundos de Investimentos do Nordeste (FINOR) ou da Amazônia (FINAM): 45% (quarenta e cinco por cento);
 
-j) [redação anterior não preservada na fonte]
+j) subscrição de ações de sociedades anônimas abertas - 30% (trinta por cento).
 
 l) subscrição de ações de sociedades anônimas de capital aberto, integralizadas mediante a conversão de debêntures, sem prejuízo da redução do imposto que tenha sido utilizada em consequência da aquisição das debêntures convertidas, desde que satisfeitas as condições enumeradas no § 4º do artigo 4º, no caso de levantamento da indisponibilidade ou da custódia, antes do término do prazo ali previsto: 25% (vinte e cinco por cento);
 
 m) subscrição de ações de sociedades anônimas de capital aberto, dedicadas a empreendimentos turísticos aprovados pelo Conselho Nacional de Turismo: 25% (vinte e cinco por cento);
+
+n) (Revogado)
 
 o) depósitos em cadernetas de poupança do Sistema Financeiro da Habitação: 4% (quatro por cento) do saldo médio anual de valor não superior a 400 (quatrocentas) Unidades Padrão de Capital, aprovadas pelo Banco Nacional da Habitação para o mês de dezembro do ano-base.
 
@@ -182,6 +184,8 @@ b) 25% (vinte e cinco por cento), quando distribuídos pelas demais sociedades a
 § 2º No caso de ações nominativas, nominativas endossáveis ou ao portador identificado pertencentes a pessoas físicas, o imposto de que trata este artigo poderá, à opção do contribuinte, ser dispensado ou considerado como antecipação do que for devido na declaração de rendimentos, inclusive no caso de reaplicação de dividendos prevista no artigo 10 desde que o beneficiário inclua os rendimentos em sua declaração, observadas as disposições do artigo 12.
 
 § 4º Excluem-se do disposto no parágrafo anterior os dividendos e bonificações em dinheiro recebidos de sociedades anônimas de capital aberto que tenham seus lucros tributados em razão de alíquotas reduzidas.
+
+Art. 10. (Revogado)
 
 Art. 11. Os rendimentos de bonificações e outros interesses, distribuídos, sob a forma de reinvestimento ou valorização de quotas, a pessoas físicas e jurídicas pelas sociedades de investimento e pelos fundos em condomínio de que trata o artigo 18 deste Decreto-lei, estão isentos de tributação na fonte ou na declaração.
 

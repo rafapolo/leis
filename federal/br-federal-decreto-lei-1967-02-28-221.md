@@ -134,6 +134,8 @@ DAS DEDUÇÕES TRIBUTÁRIAS PARA INVESTIMENTOS
 
 Art. 80 a 85. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
+Art. 86. (Revogado)
+
 Art. 87 a 90. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
 CAPÍTULO IX
