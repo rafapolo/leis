@@ -2774,9 +2774,9 @@ Art. 234. O Estado promoverá e incentivará o desenvolvi- mento científico, a 
 
 § 5° A pesquisa tecnológica voltar-se-á preponderante- mente para a solução de problemas regionais e o desenvolvi- mento produtivo.
 
-§ 6° [redação anterior não preservada na fonte]
+§ 6° O Estado vinculará parcela de sua receita corrente anual, correspondente a meio por cento, para a Fundação de Amparo à Pesquisa e ao Desenvolvimento Científico e Tecnológico do Ma- ranhão – FAPEMA.
 
-§ 7° [redação anterior não preservada na fonte]
+§ 7° As despesas com a administração da FAPEMA, inclusive com pessoal, não poderão ultrapassar a dez por cento do seu orçamento.
 
 Art. 235. A política científica e tecnológica deverá proteger os patrimônios arqueológicos, paleontológicos e históricos, ouvida a comunidade científica.
 
