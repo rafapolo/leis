@@ -1,10 +1,10 @@
 # LEI Nº 5.702, DE 05 DE JUNHO DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 389, de 1986, do Deputado Sérgio Santos)
 
 ### _Concede ao cidadão o direito de acesso às informações nominais sobre sua pessoa_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber qua a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
