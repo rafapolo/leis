@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 377, DE 19 DE DEZEMBRO DE 1984
 
-### _Dispõe sobre a instituição de adicional aos cargos de Agente Técnico Legislativo Médico e Agente Técnico Legislativo Médico-Chefe do Quadro da Secretaria da Assembléia Legislativa do Estado de São Paulo_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a instituição de adicional aos cargos de Agente Técnico Legislativo Médico e Agente Técnico Legislativo Médico-Chefe do Quadro da Secretaria da Assembléia Legislativa do Estado de São Paulo_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,11 +22,7 @@ FRANCO MONTORO
 
 João Sayad
 
-Secretário da Fazenda
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 19 de dezembro de 1984.
 
