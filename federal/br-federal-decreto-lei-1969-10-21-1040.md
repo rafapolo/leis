@@ -10,19 +10,19 @@ Art. 1º [redação anterior não preservada na fonte]
 
 § 1º Os Conselhos Federal e Regionais de Contabilidade serão compostos por contadores e, no mínimo, por um representante dos técnicos em contabilidade, que será eleito no pleito para a renovação de 2/3 (dois terços) do Plenário. [(Primitivo parágrafo único transformado em §1º e com redação dada pela Lei nº 12.932, de 26/12/2013)](http://www2.camara.leg.br/legin/fed/lei/2013/lei-12932-26-dezembro-2013-777775-publicacaooriginal-142524-pl.html)
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Os membros do Conselho Federal de Contabilidade e respectivos suplentes serão eleitos por um colégio eleitoral composto de um representante de cada Conselho Regional de Contabilidade, por este eleito em reunião especialmente convocada.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O colégio eleitoral convocado para a composição do Conselho Federal reunir-se-á, preliminarmente, para exame, discussão, aprovação, e registro das chapas concorrentes, realizando as eleições 24 (vinte e quatro) horas após a sessão preliminar.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O têrço a ser renovado em 1971 terá mandato de 4 (quatro) anos, a iniciar-se em 1º de janeiro de 1972, em substituição ao têrço cujos mandatos se encerram a 31 de dezembro de 1971.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Competirá ao Ministro do Trabalho e Previdência Social baixar as instruções reguladoras das eleições nos Conselhos Federal e Regionais de Contabilidade cabendo-lhe julgar os recursos interpostos contra eventuais irregularidades cometidas no decorrer do pleito.
 
 § 4º O têrço a ser renovado em 1971 terá mandato de 4 (quatro) anos, a iniciar-se em 1.1.1972, em substituição aos têrço cujos mandatos enceram a 31.12.1971.
 
 Art. 3º Os presidentes dos Conselhos Federal e Regionais terão mandato de 2 (dois) anos e serão eleitos dentre seus respectivos membros contadores, admitida uma única reeleição consecutiva, não podendo o período presidencial ultrapassar o término do mandato como conselheiro.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º Os membros dos Conselhos Regionais de Contabilidade e os respectivos suplentes serão eleitos pelo sistema de eleição direta, através de voto pessoal, secreto e obrigatório, aplicando-se pena de multa em importância correspondente a até o valor da anuidade, ao contabilista que deixar de votar sem causa justificada.
 
 § 1º Ao eleitor que deixar de votar na eleição direta sem causa justificada será aplicada pena de multa em importância correspondente ao valor da anuidade devida ao Conselho Regional de Contabilidade.
 
@@ -32,15 +32,17 @@ Art. 5º As eleições para o Conselho Federal e para os Conselhos Regionais ser
 
 Art. 6º O mandato dos membros e respectivos suplentes do Conselho Federal e dos Conselhos Regionais de Contabilidade será de 4 (quatro) anos, revogando-se a sua composição de 2 (dois) em 2 (dois) anos alternadamente, por 1/3 (um terço) e por 2/3 (dois terços).
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º O exercício do mandato de membro do Conselho Federal e dos Conselhos Regionais de Contabilidade, assim como a respectiva eleição, mesmo na condição de suplente, ficarão subordinados, além das exigências constantes do artigo 530 da Consolidação das Leis do Trabalho e legislação complementar, ao preenchimento dos seguintes requisitos e condições básicas:
 
-a) [redação anterior não preservada na fonte]
+a) cidadania brasileira;
 
-b) [redação anterior não preservada na fonte]
+b) habilitação profissional na forma da legislação em vigor;
 
-c) [redação anterior não preservada na fonte]
+c) pleno gozo dos direitos profissionais, civis e políticos;
 
-d) [redação anterior não preservada na fonte]
+d)               inexistência de condenação por crime contra o fisco ou contra a segurança nacional.
+
+Parágrafo único. A receita dos Conselhos Federal e Regionais de Contabilidade só poderá ser aplicada na organização e funcionamento de serviços úteis à fiscalização do exercício profissional, bem como em serviços de caráter assistência, quando solicitados pelas Entidades Sindicais, cabendo ao Ministro do Trabalho e Previdência Social autorizar a compra e venda de bens imóveis.
 
 Art. 8º Aos servidores dos Conselhos Federal e Regionais de Contabilidade se aplicará o regime jurídico da Consolidação das Leis do Trabalho.
 
