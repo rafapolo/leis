@@ -204,6 +204,10 @@ Art. 28. A todo funcionário público, federal, estadual ou municipal, em comiss
 
 § 3º Poderão a União, os Estados, o Distrito Federal e os Municípios, cada qual de acordo com as suas possibilidades financeiras, estabelecer, para os seus servidores, abonos familiares mais amplos ou mais elevados do que os fixados no presente artigo.
 
+Art. 29. (Revogado)
+
+Parágrafo único. (Revogado)
+
 CAPÍTULO XIII
 
 DAS FAMÍLIAS EM SITUAÇÃO DE MISÉRIA
