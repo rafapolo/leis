@@ -324,6 +324,8 @@ Art. 92. Cabe ao Ministério Público o exercício da curadoria de proteção e 
 
 Art. 93. Aos membros da Procuradoria do Tribunal de Contas do Estado, órgão de representação do Ministério Público
 
+junto ao mesmo Tribunal, organizados em quadro próprio com a denominação de Procuradores de Contas, aplicam-se as disposições desta seção pertinentes a direito, vedações e forma de investidura.
+
 Seção III [redação anterior não preservada na fonte]
 
 Art. 94 [redação anterior não preservada na fonte]
@@ -412,13 +414,15 @@ Seção II Do Controle da Administração Municipal Art. 126. A fiscalização f
 
 Conselhos ou Órgãos de Contas.
 
-Art. 127 [redação anterior não preservada na fonte]
+Art. 127. O controle externo das contas dos Municípios será exercido pelas Câmaras Municipais, com auxílio do Tribunal de Contas do Estado. § 1º O Tribunal de Contas do Estado encaminhará, trimestral e anualmente, relatório de suas atividades à Assembleia Legislativa. § 2º O Tribunal de Contas do Estado encaminhará, anualmente, à Câmara Municipal pareceres conclusivos dos relatórios e balanços de que trata o art. 106, desta Constituição. § 3º O Estado, por intermédio de lei complementar, uniformizará os critérios para a apresentação das contas e para a análise da documentação das mesmas, de modo que os ordenadores de despesas nos Municípios tenham conhecimento prévio dos requisitos indispensáveis para a sua correta apresentação ao Tribunal de Contas do Estado. § 4º As Câmaras Municipais não poderão julgar as contas anuais das Prefeituras que ainda não tenham recebido o parecer prévio e definitivo do Tribunal de Contas do Estado. § 5º O julgamento das contas da Prefeitura Municipal pela Câmara de Vereadores se dará no prazo de sessenta dias, após a publicação no Diário Oficial do Estado do parecer prévio emitido pelo Tribunal de Contas do Estado ou, estando a Câmara em recesso, até o sexagésimo dia do início da sessão legislativa seguinte. § 6º Decorrido o prazo estabelecido no parágrafo anterior sem deliberação pela Câmara Municipal, as contas juntamente com o parecer do Tribunal serão incluídos na ordem do dia, sobrestando-se a deliberação quanto aos demais assuntos, para que se ultime a votação. § 7º O parecer prévio, emitido pelo Tribunal de Contas do Estado sobre as contas que o Prefeito deve anualmente
+
+prestar, só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal.
 
 Seção III [redação anterior não preservada na fonte]
 
 Art. 129. A intervenção em Municípios se dará por decreto do Governador, observado o seguinte procedimento: I – nas hipóteses dos itens I a III, do artigo anterior, a denúncia será apresentada ao Governador do Estado por autoridade pública ou por qualquer cidadão; II – comprovada a denúncia, o Governador decretará a intervenção e submeterá o decreto, com a respectiva justificativa, dentro de vinte e quatro horas, à Assembleia Legislativa que, se estiver em recesso, será para tal fim convocada, comunicando o fato à Câmara Municipal; III – o decreto de intervenção, que nomeará o interventor, especificará o prazo de vigência e os limites da medida;
 
-IV – [redação anterior não preservada na fonte]
+IV – na hipótese do inciso IV, do artigo anterior, recebida a solicitação do Tribunal de Justiça, o Governador, se não puder determinar a execução da lei, de ordem ou de decisão judicial, expedirá o decreto de intervenção, comunicando o seu ato à Assembleia Legislativa. § 1º O interventor substituirá o Prefeito e administrará o Município durante o período de intervenção, visando ao restabelecimento da normalidade. § 2º O interventor prestará contas à Assembleia Legislativa por intermédio do Governador, devendo o Tribunal de Contas do Estado emitir parecer sobre a matéria. § 3º Cessados os motivos da intervenção, as autoridades Municipais afastadas de suas funções a elas retornarão, quando for o caso, sem prejuízo da responsabilidade administrativa, civil e criminal decorrente de seus atos. § 4º A intervenção não implica sub-rogação do Estado nos direitos e obrigações do Município, mas o Estado responderá pelos danos resultantes de manifesto abuso de poder praticado pelo interventor, contra quem terá ação regressiva. § 5º A Assembleia Legislativa poderá, a qualquer tempo, suspender a intervenção, desde que tenham cessado os motivos que a determinaram, ouvido previamente o órgão que tenha tomado a iniciativa de sua decretação.
 
 CAPÍTULO X DO DESENVOLVIMENTO URBANO-REGIONAL Seção I Disposições Gerais Art. 130. O Estado, visando ao seu desenvolvimento urbano-regional, guardará obediência às seguintes diretrizes: I – articular sua ação para efeitos administrativos, programação e investimentos, considerando um mesmo contexto regional, tendo em conta seus aspectos geo- econômico-sociais;
 
@@ -864,6 +868,8 @@ Art. 2º No prazo máximo de um ano, a contar da data de promulgação desta Con
 
 Art. 4º Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou administrativo, lavrado a partir da instalação da Assembleia Nacional Constituinte, que tenha por objeto a concessão de estabilidade a servidor admitido sem concurso público da administração direta e indireta, inclusive das fundações instituídas e mantidas pelo Poder Público. Parágrafo único. Para os fins deste artigo, os chefes dos Poderes Legislativo, Executivo e Judiciário, do Tribunal de Contas do Estado e do Ministério Público farão publicar, no prazo de sessenta dias, a contar da data da promulgação desta Constituição, relação nominal dos servidores de cada órgão,
 
+especificados o cargo, o valor da remuneração, a data de ingresso e o regime jurídico.
+
 Art. 5º Os vencimentos, a remuneração, as vantagens e os adicionais, bem como os proventos de aposentadoria que estejam sendo recebidos em desacordo com a Constituição da República e com esta Constituição serão imediatamente reduzidos aos limites delas decorrentes, não se admitindo, neste caso, invocação de direito adquirido ou percepção de excesso a qualquer título. § 1º É assegurado o exercício cumulativo de dois cargos ou empregos privativos de médico que estejam sendo exercidos por médico militar na administração pública direta ou indireta. § 2º É assegurado o exercício cumulativo de dois cargos ou empregos privados de profissionais de saúde na administração pública direta ou indireta e os que venham a exercer exclusivamente no interior do Estado.
 
 Art. 6º [redação anterior não preservada na fonte]
@@ -953,6 +959,8 @@ remuneração não inferior à dos oficiais escreventes, sem prejuízo de outras
 Art. 47. Da Constituição Estadual serão elaborados nove autógrafos, destinados respectivamente, ao Governo do Estado, ao Tribunal de Justiça, à Assembleia Legislativa, à Biblioteca Pública, à Biblioteca Nacional, ao Arquivo Público Nacional, ao Arquivo Público Estadual, ao Instituto Geográfico Histórico do Amazonas e à Academia Amazonense de Letras.
 
 Art. 48. O órgão oficial de imprensa e as demais gráficas do Estado, da administração direta ou indireta, promoverão edição popular do texto integral desta Constituição, que será posta, gratuitamente, à disposição das escolas, dos cartórios, dos sindicatos, dos quartéis, das igrejas e de outras instituições representativas da comunidade.
+
+Art. 49. Os Conselheiros e Membros do Ministério Público do extinto Tribunal de Contas dos Municípios serão postos em disponibilidade, ficando o Tribunal de Contas do Estado autorizado a dispor sobre a situação funcional dos servidores do órgão suprimido, inclusive para transferência das dotações orçamentárias próprias consignadas, mediante lei. Parágrafo único. O Tribunal de Contas do Estado constituirá Comissão para proceder o tombamento e transferência do acervo documental e material do órgão extinto para sua administração.
 
 Art. 50. Os Conselheiros, Membros do Ministério Público, Auditores e Auditores Adjuntos do extinto Tribunal de Contas dos Municípios do Estado do Amazonas - TCM, aposentados e postos em disponibilidade pela Emenda Constitucional nº 15, de 16 de março de 1995, passarão a
 
