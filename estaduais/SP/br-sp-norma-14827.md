@@ -1,10 +1,10 @@
 # LEI Nº 8.414, DE 20 DE OUTUBRO DE 1993
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 236, de 1993, do Deputado Francisco Bezerra de Melo)
 
 ### _Dá denominação de "Luzia de Pinho Melo" ao Hospital das Clínicas ERSA 13-Mogi das Cruzes, em Mogi das Cruzes._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
