@@ -980,15 +980,7 @@ I – discutir, emendar e votar projeto de lei que dispensar, na forma do regime
 
 II – realizar audiências públicas com entidades da sociedade civil;
 
-III IV – convocar Secretários de Estado para prestar informações sobre assuntos inerentes a suas atribuições; (Redação do inciso III, renumerada para IV conforme EC/11, de 1996).
-
-IV V – fiscalizar os atos que envolvam gastos de órgãos e entidades da administração pública; (Redação do inciso III, renumerada para V conforme EC/11, de 1996).
-
-V VI – receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas ou prestadoras de serviços públicos; (Redação do inciso III, renumerada para VI, conforme EC/11, de 1996).
-
-VI VII – solicitar depoimento de qualquer autoridade ou cidadão; (Redação do inciso III, renumerada para VII conforme EC/11, de 1996).
-
-VII VIII – apreciar programas de obras, planos estaduais, regionais e setoriais de desenvolvimento e sobre eles emitir parecer. (Redação do inciso III, renumerada para VIII conforme EC/11, de 1996).
+III – realizar audiência pública em regiões do Estado, para subsidiar o processo legislativo, observada a disponibilidade orçamentária;.
 
 § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios de autoridades judiciais, além de outros previstos no regimento interno da Assembleia, serão constituídas mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público para que promova a responsabilidade civil ou criminal dos infratores.
 
