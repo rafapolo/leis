@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 592, DE 29 DE DEZEMBRO DE 1988
 
-### _Fixa gratificação devida aos membros do Tribunal de Impostos e Taxas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Fixa gratificação devida aos membros do Tribunal de Impostos e Taxas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -12,13 +12,9 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **§ 2º -** A gratificação será devida até o limite máximo de 15 (quinze) sessões por mês.
 
-Artigo 1º - A gratificação devida aos juízes do Tribunal de Impostos e Taxas, por sessão da qual participarem, corresponderá a 20% (vinte por cento) do valor fixado para a faixa 25 da Tabela I da Escala de Vencimentos Cargos em Comissão de que trata o Artigo 6.º da [Lei Complementar n. 556, de 15 de julho de 1988](http://www.al.sp.gov.br/norma?id=25456), com as alterações posteriores. (NR)
-
 **§ 1º -** A gratificação somente será devida ao juiz que atingir o minimo de produtividade estabelecido pelo Secretário da Fazenda. (NR)
 
 **§ 2º -** A gratificação será devida até o limite máximo de 15 (quinze) sessões por mês. (NR)
-
-_\- Artigo 1º com redação dada pela [Lei nº 6.997, de 27/12/1990](http://www.al.sp.gov.br/norma?id=21318), retroagindo seus efeitos a 01/09/1990._
 
 **Artigo 2º -** Os juízes-funcionários continuam sujeitos ao limite máximo de remuneração fixado para os funcionários e servidores públicos.
 
@@ -32,15 +28,11 @@ ORESTES QUÉRCIA
 
 José Machado de Campos Filho
 
-Secretário da Fazenda
-
 Frederico Mathias Mazzucchelli,
 
 Secretário de Economia e Planejamento
 
 Roberto Valle Rollemberg
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 29 de dezembro de 1988.
 
