@@ -42,6 +42,8 @@ IX - educação ambiental e conscientização da comunidade, objetivando capacit
 
 **Da Estrutura do Sistema**
 
+**Art. 2º** O Sistema Estadual do Meio Ambiente tem como finalidade integrar os órgãos e instrumentos da Política Estadual do Meio Ambiente, sob a gestão da Secretaria de Estado do Meio Ambiente - SEMA, sendo composto por: **__**
+
 I - Conselho Estadual do Meio Ambiente - CONSEMA;
 
 II - Conselho Estadual de Recursos Hídricos - CEHIDRO;
@@ -82,13 +84,13 @@ VII - regulamentar a criação, implantação e administração de unidades de c
 
 VIII - propor, quando julgar necessário, o tombamento de bens de valor cultural;
 
-IX - [redação anterior não preservada na fonte]
+IX - decidir, como última instância administrativa em grau de recurso, mediante depósito prévio, sobre as penalidades e multas impostas por infrações administrativas ambientais, conforme dispuser o regulamento; **__**
 
 **Redação original.**
 
 IX - julgar, em última instância, recursos administrativos interpostos contra as penalidades aplicadas com base na legislação ambiental;
 
-X - [redação anterior não preservada na fonte]
+X - apreciar mensalmente o balancete da Secretaria de Estado do Meio Ambiente, bem como o balanço anual, apresentados pelo seu Diretor-Executivo. **__**
 
 **Redação original.**
 
@@ -176,7 +178,7 @@ X - V E T A D O.
 
 § 2º As demais entidades representativas serão eleitas por mandato de dois anos.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A escolha das entidades ambientalistas não governamentais será feita em audiência pública, para mandato de 02 (dois) anos, assegurada a representação de organizações sediadas no interior do Estado, conforme dispuser o regulamento. **__**
 
 **Redação anterior** dada pela LC 86/01.
 
@@ -214,11 +216,15 @@ X - V E T A D O.
 
 § 7º Os integrantes do CONSEMA não receberão qualquer espécie de retribuição pecuniária, sendo sua participação no referido Conselho considerada de relevante interesse público.
 
+§ 8º Os conselheiros terão direito ao pagamento de despesas com locomoção e ao recebimento de diárias, quando necessário, custeadas pelo FEMAM. **__**
+
 **Art. 5º** As decisões do COSEMA serão formalizadas em resoluções, numeradas sequencialmente, que entrarão em vigor na data de sua publicação no Diário Oficial do Estado.
 
 **Seção III**
 
 **Da Fundação Estadual do Meio Ambiente**
+
+**Art. 6º** Compete à Secretaria de Estado do Meio Ambiente - SEMA: **__**
 
 I - formular, propor e executar a política estadual do meio ambiente;
 
@@ -300,9 +306,13 @@ Parágrafo único (VETADO).
 
 **DO FUNDO ESTADUAL DO MEIO AMBIENTE**
 
+**__**
+
 **Redação original.**
 
 Do Fundo Constitucional de Reconstituição de Bens Lesados
+
+**Art. 8º** Fica criado o Fundo Estadual do Meio Ambiente - FEMAM com o objetivo de financiar a implementação de ações visando a restauração ou reconstituição de bens lesados, a defesa do meio ambiente, a regularização de unidades de conservação, as políticas florestal e de recursos hídricos, a educação ambiental, as despesas com custeio e investimentos, incluindo encargos de capacitação, aperfeiçoamento, desenvolvimento e modernização de atividades ambientais. **__**
 
 **Redação anterior,** artigo revogado pela [LC 214/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/635d6837e73434a90425702d0058fc80?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20214%2C%20DE%2023%20DE).
 
@@ -311,6 +321,8 @@ Art. 8º (revogado)
 **Redação original.**
 
 Art. 8º O Fundo Constitucional de Reconstituição dos Bens Lesados - FUNDER tem por objetivo financiar a implementação de ações visando a restauração ou reconstituição dos recursos naturais degradados, bem como a recuperação da qualidade do meio ambiente.
+
+**Art. 9º** Constituem recursos financeiros do FEMAM: **__**
 
 I - receitas decorrentes de compensações ambientais de que trata o art. 36 da Lei Federal nº 9.985, de 18 de julho de 2000;
 
@@ -356,11 +368,11 @@ XV - outras receitas destinadas ao FEMAM.
 
 § 1º O produto arrecadado será repassado à conta específica do FEMAM no momento da realização da receita.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As receitas decorrentes de compensações ambientais serão aplicadas em consonância com a ordem de prioridades definida na legislação federal. **__**
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os recursos relacionados nos incisos II e III serão aplicados exclusivamente na implementação da Política Estadual de Recursos Hídricos, observadas as diretrizes fixadas na legislação federal. **__**
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os recursos mencionados no inciso IV serão aplicados necessariamente em ações que visem à restauração de bens lesados, enquanto que os mencionados nos incisos subseqüentes poderão ser aplicados na defesa e preservação do meio ambiente, bem como no funcionamento e custeio do órgão ambiental estadual. **__**
 
 § 5º As receitas provenientes de multas inerentes a atividade ambiental serão aplicadas preferencialmente onde ocorreram os danos objeto das autuações. **_(__Nova redação dada pela LC_** [**_232/05_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)**_)_**
 
@@ -389,6 +401,8 @@ Parágrafo único. Os recursos mencionados no inciso I e II serão aplicados nec
 **Redação original,** art. 9º-A acrescentado pela LC [199/04](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2229ab3712c0f1a704256f780048f4ea?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20199-04).
 
 **Art. 9º-A** Os recursos financeiros do Fundo Constitucional de Reconstituição de Bens Lesados - FUNDER terão vigência anual e eventuais saldos verificados no final de cada exercício devem ser automaticamente transferidos à conta do tesouro estadual.
+
+**Art. 10** O FEMAM será presidido pelo Secretário de Estado do Meio Ambiente e terá um Diretor Executivo que fará seu gerenciamento administrativo, financeiro e contábil. **__**
 
 § 1º A atividade de arrecadação e a gestão fiscal do FEMAM serão realizadas pelo Diretor Executivo, auxiliado por coordenadoria específica.
 
@@ -424,13 +438,13 @@ VI - o controle, o monitoramento e a fiscalização das atividades efetivas ou p
 
 VII - o Sistema Estadual de Unidades de Conservação;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - as auditorias ambientais; **__**
 
 **Redação original.**
 
 VIII - as auditorias ambientais, e
 
-IX - [redação anterior não preservada na fonte]
+IX - a educação ambiental; **__**
 
 **Redação original.**
 
@@ -493,6 +507,8 @@ V - os planos de controle, fiscalização, acompanhamento, monitoramento, recupe
 **Do Licenciamento Ambiental**
 
 **Art. 17** O licenciamento ambiental tem como objetivo disciplinar a implantação e funcionamento das atividades que utilizem recursos ambientais consideradas efetiva ou potencialmente poluidoras ou degradadoras do meio ambiente.
+
+**Art. 18** As pessoas físicas ou jurídicas, inclusive os órgãos e entidades da administração pública que vierem a construir, instalar, ampliar e funcionar estabelecimentos e atividades utilizadoras de recursos ambientais, considerados efetiva e potencialmente poluidores, bem como os capazes, sob qualquer forma, de causar degradação ambiental, dependerão de prévio licenciamento junto à SEMA, sem prejuízo de outras licenças exigíveis. **__**
 
 **Redação original.**
 
@@ -660,6 +676,10 @@ III - superveniência de graves riscos ambientais e à saúde.
 
 **Art. 22** Os cartórios de registro de imóveis deverão exigir a apresentação da Licença de Instalação, emitida pela SEMA, antes de efetuar o registro de loteamento.
 
+Parágrafo único. Para fins de registro de loteamento será exigida a averbação de, no mínimo, 10% (dez por cento) de área verde, incluindo praças públicas, parques e canteiros centrais. **__**
+
+**Art. 22-A** Os empreendimentos industriais, comerciais e de mineração sujeitos ao licenciamento ambiental deverão comunicar à SEMA a suspensão ou o encerramento das suas atividades. **__**
+
 § 1º A comunicação a que se refere o _caput_ deverá ser acompanhada de um Plano de Desativação que contemple a situação ambiental existente e, se for o caso, informe a implementação das medidas de restauração e de recuperação da qualidade ambiental das áreas que serão desativadas ou desocupadas.
 
 § 2º O órgão competente deverá analisar o Plano de Desativação, verificando a adequação das propostas apresentadas.
@@ -816,17 +836,25 @@ III - a cooperação na fiscalização e o monitoramento do meio ambiente, relac
 
 **Art. 32** O Sistema Estadual de Unidades de Conservação será implantado pelo Poder público estadual, na forma do regulamento, e visará à efetiva proteção de espaços territoriais, com vistas a manter e utilizar racionalmente o patrimônio biofísico e cultural de seu território.
 
+§ 1º A SEMA promoverá a consolidação e a expansão do Sistema Estadual de Unidades de Conservação - SEUC, garantindo a representatividade dos ecossistemas e das ecorregiões e a oferta sustentável dos serviços ambientais e da integridade dos ecossistemas. **__**
+
+§ 2º A SEMA planejará, promoverá, implantará e consolidará corredores ecológicos e outras formas de conectividade de paisagens, como forma de planejamento e gerenciamento regional da biodiversidade, incluindo compatibilização e integração das áreas de reserva legal, de preservação permanente e outras áreas protegidas. **__**
+
 **Art. 33** O Poder público, mediante regulamento e demais normas estabelecidas pelo COSEMA, fixará os critérios de uso, ocupação e manejo das áreas referidas no artigo anterior, sejam elas públicas ou privadas, sendo vedadas quaisquer ações ou atividades que comprometam ou possam a vir comprometer os atributos e características especialemnte protegidos nessas áreas.
 
 Parágrafo único. Nas Unidades de Conservação de domínio estadual, a Secretaria de Estado do Meio Ambiente poderá limitar o acesso de visitantes, através da cobrança de ingresso, devendo o valor arrecadado reverter para a conservação da respectiva Unidade.
 
 **Art. 34** As áreas declaradas de utilidade pública, para fins de desapropriação, objetivando a implantação de Unidades de Conservação Ambiental, serão consideradas espaços territoriais especialmente protegidos, não sendo nelas permitidas atividades que prejudiquem o meio ambiente ou que, por qualquer forma, possam comprometer a integridade das condições ambientais que motivaram a edição do ato declaratório.
 
+**Art. 35** As terras arrecadadas pelo Estado serão declaradas de interesse público, visando à criação de unidades de conservação ou regularização fundiária. **__**
+
 **Redação original.**
 
 Art. 35 São indisponíveis as terras públicas, patrimoniais ou devolutas do Estado, necessárias à proteção, preservação e conservação dos ecossistemas naturais, devendo ter destinação exclusiva para esse fim.
 
 **Art. 36** Nos mapas e cartas oficiais do Estado e municípios, serão obrigatóriamente assinaladas as Unidades de Conservação públicas existentes.
+
+**Art. 37** O Estado poderá decretar limitações administrativas provisórias ao exercício de atividades e empreendimentos efetiva ou potencialmente causadores de degradação ambiental em área submetida a estudo para criação de unidade de conservação, quando, a critério do órgão ambiental competente, houver risco de dano grave aos recursos naturais ali existentes. **__**
 
 **Redação anterior** dada pela LC [208/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8e8914348ea36a0504256f85006494f2?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20208%2C%20DE%2005%20DE).
 
@@ -836,9 +864,21 @@ Art. 37 O Estado criará museus e jardins zoobotânicos representativos de seus 
 
 Art. 37 O Estado criará museus e jardins botânicos representativos de seus principais ecossistemas, visando à pesquisa e à edução ambiental.
 
+§ 1º Sem prejuízo da restrição constante do _caput_, na área submetida a limitações administrativas não serão permitidas atividades que importem em exploração a corte raso de floresta e demais formas de vegetação nativa. **__**
+
+§ 2º Poderá ser dado continuidade ao exercício de atividades em curso, na data de publicação do ato que decretar a limitação administrativa, que estejam de conformidade com a legislação em vigor, ressalvado o disposto no parágrafo anterior. **__**
+
+§ 3º A destinação final da área submetida ao disposto neste artigo será definida no prazo de um ano, prorrogável por igual período, findo o qual fica extinta a limitação administrativa. **__**
+
+**Art. 38** A criação de uma unidade de conservação deve ser precedida de estudos técnicos e de consulta pública que permitam identificar os atributos ecológicos, a localização, a dimensão e os limites mais adequados para a unidade. **__**
+
 **Redação original.**
 
 Art. 38 O Estado criará e estimulará a criação de Centros de Reabilitação e Reintrodução do Habitát de Origem, para animais silvestres vítimas de maus-tratos ou captura ilegal, que funcionarão junto às Unidades de Conservação Estaduais.
+
+§ 1º As Unidades de Conservação a serem criadas deverão preferencialmente estar elencadas como áreas prioritárias para conservação por estudos técnicos-científicos. **__**
+
+§ 2º A desafetação ou redução dos limites de uma unidade de conservação só pode ser feita mediante lei específica, que deve ser precedida de estudos técnicos e de consulta pública. **__**
 
 **Seção VIII**
 
@@ -903,6 +943,8 @@ IV - a garantia de pesquisas e do desenvolvimento de tecnologia de manejo de ban
 **Art. 48** A flora nativa no território mato-grossense constitui bem de interesse comum a todos os habitantes do Estado, que poderão exercer o direito de propriedade, com as limitações que a legislação em geral e especialmente esta lei complementar estabelecer.
 
 **Art. 49** Qualquer espécie ou associação de espécies vegetais poderá ser declarada imune ao corte, na forma da lei, por motivo de sua localização, raridade, beleza, importância científica, econômico-extrativista, histórica, cultural ou ainda na condição de porta-sementes.
+
+**Art. 50** A SEMA poderá autorizar o uso do fogo e a destoca para limpeza e manejo de áreas. **__**
 
 **Redação original.**
 
@@ -1000,6 +1042,16 @@ f) nas bordas dos tabuleiros e chapadas, a partir da linha de ruptura do relevo,
 
 § 2º A proteção da vegetação nas áreas alagáveis do Pantanal do Estado de Mato Grosso, nas faixas que ultrapassam as cidades no _caput_ deste artigo, será normatizada pelo CONSEMA.
 
+§ 3º Nas áreas de preservação permanente dos reservatórios artificiais de barragens hidrelétricas, será respeitada a ocupação antrópica consolidada, atendidas as recomendações técnicas do poder público para a adoção de medidas mitigadoras, sendo vedada a expansão da área ocupada. **__**
+
+§ 4º No caso do parágrafo antecedente, o interessado deverá obter, junto ao órgão ambiental competente, autorização especifica para permanência. **__**
+
+§ 5º Caso necessário, e desde que possível, inclusive face ao disposto no § 3º, o empreendedor adquirirá e custeará a recuperação dos 50 (cinqüenta metros) contíguos ao reservatório artificial das barragens hidroelétricas, após os quais serão mantidos 50 (cinqüenta metros) adicionais para recuperação natural. **__**
+
+§ 6º No caso da área de recuperação natural mencionada no parágrafo antecedente, e naquela exata medida, o empreendedor instituirá servidão nas terras dos proprietários atingidos, os quais, previamente indenizados a valor de mercado, serão responsáveis pela respectiva manutenção e conservação. **__**
+
+§ 7º Não será exigida a revegetação no entorno de reservatórios artificiais fora das áreas de preservação permanente, construídos com finalidade de dessendentação de animais. **__**
+
 **Art. 59** São proibidos, nas áreas de preservação permanente, o depósito de qualquer tipo de resíduos e o exercício de atividades que impliquem na remoção da cobertura vegetal.
 
 Parágrafo único As áreas e a vegetação de preservação permanente somente poderão ser utilizadas mediante licença especial, no caso de obras públicas ou de interesse social comprovado e ainda para as atividades necessárias, sem alternativas economicamente viáveis, a critério do órgão ambiental, exigindo-se nesses casos a apresentação e aprovação do Estudo de Impacto Ambiental - EIA e respectivo Relatório - RIMA.
@@ -1038,23 +1090,31 @@ Da áreas de Reserva Legal
 
 § 2º Para as áreas de cerrados, o percentual mínimo admitido por propriedade será de 20% (vinte por cento).
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Será admitido o cômputo das áreas relativas à vegetação nativa existente em área de preservação permanente, no cálculo do percentual de reserva legal, quando a soma dessas vegetações exceder ao percentual mínimo previsto na legislação nacional. **__**
 
 **Redação original.**
 
 § 3º Para a planície alagável do Pantanal não será ´permitido nenhum tipo de desmatamento, com exceção daqueles feitos para agricultura de subsistência e limpeza de pastagens nativas e artificiais.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A reserva legal deverá, preferencialmente, ser uma extensão das áreas de preservação permanente e confrontar-se com a reserva legal dos imóveis vizinhos. **__**
 
 **Redação original.**
 
 § 4º Para as propriedades rurais limítrofes com as terras indígenas, a reserva legal deverá, preferencialmente, confrontar-se com estas.
+
+§ 5º Nas propriedades rurais limítrofes com áreas protegidas estaduais ou federais, a reserva legal deverá, necessariamente, confrontar-se com estas, ressalvadas as situações existentes quando da criação da área protegida. **__**
+
+§ 6º Somente será concedida a LAU após a averbação da reserva legal. **__**
+
+§ 7º Para averbação da área de reserva legal será exigida a apresentação de imagem da área obtida por sensoreamento remoto, com a identificação da área reservada e suas coordenadas, aprovada pela SEMA. **__**
 
 § 8º [redação anterior não preservada na fonte]
 
 **Redação original**, § 8º acrescentado pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
 § 8º A averbação da reserva legal não será exigida na hipótese de licenciamento ambiental para manejo florestal, bem como no licenciamento de projetos de florestamento e reflorestamento, devendo a SEMA exigir nestes casos as coordenadas geográficas da propriedade ou posse.
+
+§ 9º Para fins de recuperação e/ou compensação de áreas de Reserva Legal em pequenas propriedades será permitido plantio de árvores frutíferas, ornamentais ou industriais, compostas por espécie exóticas cultivadas em sistema intercalado com espécies nativas ou consórcio.**__**
 
 § 10 _(revogado_**_) Revogado pela LC_** [**_788/2024_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b0aa612e9fdc0c9804258aa9007203b7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20788%2C%20DE%201)**_)_**
 
@@ -1079,6 +1139,8 @@ I - no caso da supressão da reserva legal de que trata o § 12 deste artigo, é
 II - serão aceitas como medidas compensatórias a realocação da reserva legal dentro da propriedade, a compensação da reserva extrapropriedade ou a doação de área para unidade de conservação no mesmo bioma;
 
 III - a compensação por reserva extrapropriedade das áreas superficiais ocupadas por atividades minerárias deverá ser prioritariamente implantada no Estado de Mato Grosso, incidindo 5% (cinco por cento) a mais da área equivalente à área minerada que será compensada.
+
+**Art. 62-A** O proprietário ou possuidor de imóvel rural com área de reserva legal cujo percentual seja inferior ao mínimo legal deve adotar as seguintes alternativas, isoladas ou conjuntamente: **__**
 
 I - recompor a reserva legal de sua propriedade mediante o plantio, ou conduzir a sua regeneração;
 
@@ -1126,9 +1188,13 @@ IV - [redação anterior não preservada na fonte]
 
 IV - a fitofisionomia Contato Savana com Savana Estépica será considerada como contato na forma de ecótonos, mas devendo para fins de definição de reserva legal se enquadrar como tipologia cerrado.
 
+**Art. 63** O proprietário ou possuidor rural que empregar técnica de manejo florestal e renunciar, perante a SEMA, em caráter permanente ou temporário, ao direito de supressão, a corte raso, da vegetação nativa em área passível de conversão, receberá a Certidão de Regularização da Propriedade como requisito para habitação a incentivos fiscais, podendo ainda, utilizar o percentual passível de conversão para fins de compensação ambiental, na forma do regulamento. **__**
+
 **Redação original.**
 
 Art. 63 O desmatamento ou alteração indevida da cobertura vegetal situada na área de reserva legal das propriedades constitui infração considerada gravíssima, ficando o proprietário do imóvel obrigado a recompor a vegetação alterada, de acordo com exigências do órgão ambiental, além de sujeitá-lo a outras sanções cabíveis.
+
+Parágrafo único. Tratando-se de posse à renúncia a que se refere o _caput_ deste artigo, assegura ao titular o direito à isenção no pagamento da parte da área objeto da renúncia permanente, quando de sua regularização fundiária, junto ao órgão competente. **__**
 
 **Redação anterior** dada pela LC [232/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
@@ -1138,9 +1204,13 @@ Art. 63 O desmatamento ou alteração indevida da cobertura vegetal situada na �
 
 Art. 64 A reserva legal deverá ser inscrita à margem da matrícula do imóvel, no registro de imóveis competente, sendo vedada a alteração de sua destinação nos casos de transmissão a qualquer título ou de desmembramento da área.
 
+**Art. 65** Na planície alagável do Pantanal não será permitido nenhum tipo de desmatamento nas áreas de cordilheiras, capão de mato, murunduns, landis e similares, com exceção daqueles feitos para agricultura de subsistência e limpeza de pastagens nativas e plantadas ou instalação de empreendimentos de baixo impacto ambiental definidos no regulamento. **__**
+
 **Redação original.**
 
 Art. 65 O uso dos recursos florestais instalados nas reservas legais das propriedades ficará a critério do órgão ambiental, que poderá somente autorizá-lo no caso do atual proprietário se comprometer a usar, na sua exploração, técnicas de manejo que garantam a sua auto-sustentabilidade.
+
+§ 1º Para os efeitos do _caput_ deste artigo, entende-se por limpeza de pastagens, a supressão manual ou mecânica de vegetação considerada invasora, herbácea ou arbustiva, para manutenção da atividade pecuária, mediante autorização disciplinada no regulamento. **__**
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -1218,6 +1288,8 @@ Parágrafo único. É vedada, igualmente, a reprodução, criação e engorda de
 
 **Art. 75** Além da apreensão do produto da pesca predatória, será aplicada ao infrator multa por quilograma de produtos e subprodutos de pescados apreendidos, sem prejuízo das demais penalidades cabíveis.
 
+**Art. 76** A SEMA criará e estimulará a criação de Centros de Reabilitação e Reintrodução no Habitat de Origem, para animais silvestres vítimas de maus-tratos ou captura ilegal, bem como museus e jardins zoobotânicos representativos de seus principais ecossistemas, visando a preservação, a pesquisa e a educação ambiental. **__**
+
 **Redação original.**
 
 Art. 76 São consideradas gravíssimas as infrações ao disposto nesta seção.
@@ -1229,6 +1301,8 @@ Art. 76 São consideradas gravíssimas as infrações ao disposto nesta seção.
 **Art. 77** O Estado estabelecerá diretrizes específicas para a proteção de mananciais, através de planos de uso e ocupação de áreas de drenagem de bacias e sub-bacias hidrográficas.
 
 **Art. 78** O Estado poderá exigir dos usuários dos recursos hídricos o automonitoramento de seus efluentes.
+
+Parágrafo único. As atividades de irrigação serão objeto de regulamentação específica. **__**
 
 **Art. 79** É vedado o lançamento de águas residuárias nos cursos d'água, quando essas não forem compatíveis com a classificação dos mesmos.
 
@@ -1320,6 +1394,8 @@ d) afetem as condições estéticas ou sanitárias do meio ambiente.
 
 **Art. 92** As atividades mineradoras de pequeno porte, poderão ser objeto de licenciamento simplificado, na forma do Regulamento.
 
+Parágrafo único. Fica a SEMA autorizada a regulamentar a extração mineral feita por plataforma flutuante no leito dos rios, vedada à atividade escariante. **__**
+
 **Art. 93** A juízo das autoridades ambientais estaduais, os trabalhos de extração mineral que, contrariando as prescrições técnicas ou restrições constantes das licenças ambientais, estejam sendo executadas em desacordo com normas legais de proteção ambiental, causando danos significativos ao meio ambiente, serão considerados infrações gravíssimas, justificando a suspensão dos trabalhos, ou interdição da atividade.
 
 Parágrafo único. A aplicação da penalidade referida no caput não isentará o titular da lavra de outras penas previstas na legislação federal e estadual.
@@ -1354,11 +1430,13 @@ IV - observar o disposto no art. 14 do Código Florestal.
 
 **Das Infrações e das Penalidades**
 
+**Art. 95** Para os efeitos deste Código, considera-se infração administrativa toda ação ou omissão, que viole as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente ou que importe em inobservância das normas previstas nesta lei complementar e demais atos normativos, incluída a legislação federal pertinente. **__**
+
 **Redação original.**
 
 Art. 95 Para os efeitos deste Código, considera-se infração toda ação ou omissão, voluntária, que importe em inobservância das normas previstas nesta Lei Complementar e demais atos normativos, editados e destinados à sua implementação.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Respondem pela infração, conjunta ou separadamente, todos aqueles que, de qualquer forma, concorrerem para sua prática ou deixarem de adotar medidas preventivas destinadas a evitar a sua ocorrência. **__**
 
 **Redação original.**
 
@@ -1378,9 +1456,15 @@ III - o Corpo de Bombeiros Militar, em circunstâncias que envolvam queimadas il
 
 **Art. 96** Qualquer autoridade que tiver conhecimento ou noticia da ocorrência de infração ambiental deverá noticiar às autoridades ambientais competentes, que serão obrigadas a promover a apuração imediata, mediante processo administrativo próprio, sob pena da lei.
 
+**Art. 97** Qualquer pessoa, constatando infração ambiental, poderá dirigir representação às autoridades relacionadas no artigo anterior, para efeito do exercício do seu poder de polícia. **__**
+
 **Redação original.**
 
 Art. 97 O infrator, pessoa física ou jurídica de direito público ou privado, é responsável pela reparação do dano que causar ao meio ambiente.
+
+Parágrafo único. A autoridade ambiental que tiver conhecimento de infração ambiental fica obrigada a promover a sua apuração imediata, mediante processo administrativo próprio, sob pena de co-responsabilidade.**__**
+
+**Art. 98** As infrações ambientais são apuradas em processo administrativo próprio, assegurado o direito de ampla defesa e o contraditório, observadas as disposições desta lei complementar. **__**
 
 **Redação original.**
 
@@ -1406,11 +1490,15 @@ II – graves: as continuadas, que causem sério risco à incolumidade da saúde
 
 III – gravíssimas: as que causem significativo dano à saúde pública ou ao meio ambiente, as que impliquem na instalação ou operação de obra ou atividade potencialmente degradadora do meio ambiente sem a competente licença ambiental, bem como a desobediência a determinação expressa de autoridade ambiental.
 
+**Art. 100** Sem prejuízo das sanções administrativas previstas nesta lei complementar e na legislação ambiental vigente, verificada a ocorrência de dano ambiental e havendo recusa do infrator em repará-lo, a autoridade administrativa encaminhará à Procuradoria-Geral do Estado cópia do auto de infração acompanhado de laudo técnico caracterizando o dano ocorrido, para eventual propositura de ação civil visando sua reparação. **__**
+
 **Redação original.**
 
 Art. 100 Salvo expressa disposição legal, as infrações às normas desta lei serão classificadas, a critério da autoridade competente, levando-se em consideração as diretrizes previstas no artigo anterior, bem como as circunstâncias atenuantes e agravantes.
 
 Parágrafo único. No regulamento deste Código serão discriminadas, em uma Tabela anexa, as infrações puníveis com multa, assim como o valor mínimo e máximo a ser arbitrado aos transgressores.
+
+**Art. 101** Nos casos em que a infração administrativa configurar crime incumbe ao agente de fiscalização levar ao conhecimento da autoridade policial. **__**
 
 **Redação original.**
 
@@ -1421,6 +1509,8 @@ Parágrafo único. O não cumprimento do compromisso referido no _caput_ deste a
 **Seção II**
 
 **Das Penalidades**
+
+**Art. 102** As infrações administrativas são punidas com as seguintes sanções: **__**
 
 I - advertência;
 
@@ -1465,6 +1555,8 @@ VIII – suspensão ou cassação da licença;
 IX – suspensão de financiamento ou de incentivos governamentais.
 
 Parágrafo único. As penalidades podem ser aplicadas isoladas ou cumulativamente, dependendo da gravidade da infração.
+
+**Art. 103** Para imposição e gradação da penalidade, além das circunstancias atenuantes e agravantes, a autoridade competente observará: **__**
 
 I - a gravidade do fato, tendo em vista os motivos da infração e suas conseqüências para a saúde pública e para o meio ambiente;
 
@@ -1526,6 +1618,8 @@ m) impedir ou dificultar a fiscalização;
 
 n) deixar o infrator de comunicar imediatamente, à FEMA, a ocorrência de acidente com consequências ambientais.
 
+**Art. 104** São circunstâncias que atenuam a sanção: **__**
+
 I - baixo grau de instrução ou escolaridade do infrator;
 
 II - arrependimento do infrator, manifestado pela espontânea reparação do dano, ou limitação significativa da degradação ambiental causada;
@@ -1537,6 +1631,8 @@ IV - colaboração com os agentes encarregados da vigilância e do controle ambi
 **Redação original.**
 
 Art. 104 A penalidade de advertência será aplicada quando for constatada a irregularidade e se tratar de primeira infração de natureza leve, fixando-se, quando for o caso, prazo para que as irregularidades sejam sanadas.
+
+**Art. 105** São circunstâncias que agravam a sanção: **__**
 
 I - reincidência nos crimes de natureza ambiental;
 
@@ -1564,6 +1660,8 @@ i) atingindo espécies ameaçadas, listadas em relatórios oficiais das autorida
 
 **Art. 105** A penalidade de advertência não é aplicável nos casos de infração de natureza grave e gravíssima, ainda que consideradas as circunstâncias atenuantes do caso.
 
+**Art. 106** Se o infrator cometer, simultaneamente, duas ou mais infrações, ser-lhe-ão aplicadas, cumulativamente, as sanções a elas cominadas. **__**
+
 **Redação original.**
 
 **Art. 106** Salvo disposição em contrário, a pena de multa consistirá no pagamento do valor correspondente a:
@@ -1578,6 +1676,8 @@ III – nas infrações de natureza gravíssima – de 501(quinhentas e uma) UPF
 
 § 2º Nas hipóteses de pesca, desmatamento e queimadas ilegais, o valor da multa será fixado considerando-se, respectivamente, o peso e quantidade do pescado e a dimensão da área desmatada ou queimada.
 
+**Art. 107** Constitui reincidência a prática de nova infração ambiental cometida pelo mesmo agente no período de 3 (três) anos, classificada como: **__**
+
 I - específica: cometimento de infração da mesma natureza; ou
 
 II - genérica: o cometimento de infração ambiental de natureza diversa.
@@ -1586,35 +1686,53 @@ II - genérica: o cometimento de infração ambiental de natureza diversa.
 
 **Art. 107** Em caso de reincidência, a multa corresponderá ao dobro da anteriormente imposta.
 
+Parágrafo único. No caso de reincidência específica ou genérica, a multa a ser imposta pela prática da nova infração terá seu valor aumentado ao triplo e ao dobro, respectivamente. **__**
+
+**Art. 108** A advertência será aplicada pela inobservância das disposições desta lei complementar e da legislação em vigor, ou de preceitos regulamentares, sem prejuízo das demais sanções previstas. **__**
+
 **Redação original.**
 
 **Art. 108** Em caso de continuidade da infração, a aplicação da multa poderá ser diária e progressiva, observados os limites e valores estabelecidos no art. 106.
+
+**Art. 109** A multa simples será aplicada sempre que o agente, por negligência ou dolo violar as regras jurídicas de uso, gozo, promoção, proteção e recuperação do meio ambiente, opuser embaraço à fiscalização ou deixar de sanar irregularidade pela qual tenha sido advertido. **__**
 
 **Redação original.**
 
 **Art. 109** A multa diária cessará, quando corrigida a irregularidade, nunca ultrapassando o período de 30(trinta) dias, contados da data de sua imposição.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A multa simples pode ser convertida em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, na forma do regulamento. **__**
 
 **Redação original.**
 
 § 1º Persistindo a infração após o período referido neste artigo, poderá haver nova imposição de multa diária, sem prejuízo de outras penalidades.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A multa diária será aplicada sempre que o cometimento da infração se prolongar no tempo. **__**
 
 **Redação original.**
 
 § 2º É facultado ao infrator, a quem for aplicada multa diária, solicitar oficialmente ao órgão competente, novo prazo para sanar as irregularidades, que poderá ser concedido sem aplicação da multa diária.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A multa diária cessará, quando corrigida a irregularidade nunca ultrapassando o período de 30 (trinta) dias, contados da data de sua imposição.**__**
 
 **Redação original.**
 
 § 3º Sanada a irregularidade, o infrator comunicará o fato ao órgão competente e, uma vez constatada sua veracidade, retroagirá o termo final do curso diário da multa à data da comunicação oficial.
 
+§ 4º Persistindo a infração, após o período referido neste artigo, poderá haver nova imposição de multa diária, sem prejuízo de outras penalidades. **__**
+
+§ 5º É facultado ao infrator, a quem for aplicada multa diária, solicitar oficialmente ao órgão competente novo prazo para sanar as irregularidades, que poderá ser concedido sem aplicação da multa diária. **__**
+
+§ 6º O valor da multa será definido no regulamento desta lei complementar, a ser editado por decreto, e corrigido periodicamente, observada a equivalência com os valores fixados na legislação federal. **__**
+
+§ 7º Nas hipóteses de pesca, desmatamento, irrigação e queimadas ilegais, o valor da multa será fixado considerando-se, respectivamente, o peso e quantidade do pescado e a dimensão da área desmatada, irrigada ou queimada. **__**
+
+**Art. 110** A apreensão dos animais, produtos e subprodutos da fauna e flora, instrumentos, apetrechos, equipamentos ou veículos de qualquer natureza utilizados na infração, bem como a destruição ou inutilização do produto serão precedidas da lavratura dos respectivos termos. **__**
+
 **Redação original.**
 
 **Art. 110** Havendo concurso de circunstâncias atenuantes e agravantes, a pena será aplicada em consideração à circunstância preponderante, entendendo-se como tal aquela que caracterize o conteúdo da vontade do autor ou as consequências da conduta assumida.
+
+**Art. 111** Os animais apreendidos terão a seguinte destinação: **__**
 
 I - libertados em seu habitat natural, após verificação da sua adaptação às condições de vida silvestre;
 
@@ -1628,6 +1746,8 @@ Art. 111 Independente da existência de infração, poderá ser determinada a re
 
 Parágrafo único. Constatada a existência de infração ambiental, nestes casos, a penalidade será aplicada em grau máximo, podendo dar lugar cumulativamente, além de multa, à interdição temporária ou definita do estabelecimento.
 
+**Art. 112** Os produtos e subprodutos perecíveis apreendidos pela fiscalização serão avaliados e doados pela autoridade competente às instituições científicas, hospitalares, públicas e outras com fins beneficentes, lavrando-se os respectivos termos, sendo que, no caso de produtos da fauna não perecíveis, os mesmos serão destruídos ou doados a instituições científicas, culturais ou educacionais; **__**
+
 **Redação original.**
 
 Art. 112 A interdição temporária ou definitiva poderá ser aplicada nos seguintes casos:
@@ -1638,11 +1758,19 @@ II – a partir da Segunda reicindência; ou
 
 III – após o decurso de qualquer dos períodos de multa diária imposta.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os produtos e subprodutos florestais apreendidos serão avaliados e vendidos em pregão, revertendo os recursos arrecadados ao FEMAM. **__**
 
 **Redação original.**
 
 Parágrafo único. A penalidade de interdição temporária ou definitiva será aplicada sem a observância de precedência da penalidade de advertência ou multa, no caso previsto no inciso I deste artigo.
+
+§ 2º Tratando-se de produtos ou subproduto florestal cuja extração seja vedada legalmente os mesmos serão avaliados e doados a instituições com fins beneficentes. **__**
+
+§ 3º Os equipamentos, os apetrechos e os demais instrumentos utilizados na prática da infração serão vendidos pelo órgão ambiental estadual, através de leilão, garantida a sua descaracterização por meio da reciclagem, revertendo os recursos arrecadados ao FEMAM. **__**
+
+§ 4º Caso os instrumentos a que se refere o parágrafo anterior tenham utilidade para uso nas atividades dos órgãos ambientais e de entidades científicas, culturais, educacionais, hospitalares, públicas e outras entidades com fins beneficentes, serão doados a estas, após prévia avaliação do órgão estadual do meio ambiente. **__**
+
+**Art. 113** Tratando-se de apreensão de substâncias ou produtos tóxicos, perigosos ou nocivos à saúde humana ou ao meio ambiente, as medidas a serem adotadas, seja destinação final ou destruição, serão determinadas pelo órgão ambiental e correrão às expensas do infrator. **__**
 
 **Redação original.**
 
@@ -1658,9 +1786,13 @@ Art. 114 Os veículos e as embarcações utilizados na prática da infração, a
 
 Art. 114 O embargo, assim como a interdição, deve paralisar a atividade e o seu desrespeito caracteriza crime de desobediência previsto no Código Penal.
 
+**Art. 115** As sanções indicadas nos incisos VI e IX do art. 102 serão aplicadas, quando o produto, a obra, a atividade ou o estabelecimento não estiverem obedecendo às prescrições legais ou regulamentares. **__**
+
 **Redação original.**
 
 Art. 115 A verificação da utilização irregular de equipamentos, veículos, instrumentos, máquinas, bem como o transporte irregular de produtos animais e vegetais, importará na sua imediata apreensão, mediante a lavratura do competente Termo de Apreensão.
+
+**Art. 116** O embargo deve paralisar a obra ou atividade e o seu desrespeito caracteriza crime de desobediência previsto no Código Penal. **__**
 
 **Redação original.**
 
@@ -1678,6 +1810,8 @@ Art. 116 A demolição será aplicada no caso de obras e construções executada
 
 § 2º Independente da existência de infração, poderá ser determinada a redução ou paralisação temporária de qualquer atividade causadora de poluição, nos casos em que se caracterizar um episódio agudo de poluição ambiental que ponha em risco a saúde ou o bem-estar da população.
 
+**Art. 117** As sanções restritivas de direito são: **__**
+
 I - suspensão de registro, licença ou autorização;
 
 II - cancelamento de registro, licença ou autorização;
@@ -1691,6 +1825,8 @@ V - proibição de contratar com a Administração Pública, pelo período de at
 **Redação original.**
 
 **Art. 117** Em caso de aplicação de penalidades concomitantes, pela União, Estado e Município, prevalecerá a que primeiro tiver sido imposta.
+
+**Art. 118** Em caso de aplicação de penalidades concomitantes, pelo Estado e Município, prevalecerá a que primeiro tiver sido imposta. **__**
 
 **Redação original.**
 
@@ -1706,9 +1842,13 @@ III – leiloados, na forma da legislação em vigor.
 
 **Do Procedimento Administrativo**
 
+**Art. 119** As infrações à legislação ambiental serão apuradas em procedimento administrativo próprio e sua instauração dar-se-á com a lavratura do Auto de Infração, em 3 (três) vias, devendo a segunda via ser destinada a formalização do procedimento. **__**
+
 **Redação original.**
 
 **Art. 119** As infrações à legislação ambiental serão apuradas em procedimento administrativo próprio e sua instauração dar-se-á com a lavratura do Auto de Infração, em 4(quatro) vias, devendo a segunda ser destinada a formalização do procedimento.
+
+**Art. 120** O agente autuante, ao lavrar o auto de infração, indicará a multa prevista para a conduta, bem como, se for o caso, as demais sanções previstas na legislação ambiental em vigor. **__**
 
 **Redação original.**
 
@@ -1738,6 +1878,8 @@ IV – por edital, se estiver o infrator autuado em lugar incerto ou não sabido
 
 Art. 121 Os agentes dos órgãos ambientais são responsáveis administrativa e criminalmente pelas declarações constantes de Auto de Infração que subscreverem.
 
+§ 1º A intimação a que se refere este artigo dar-se-á, sucessivamente, da seguinte forma: **__**
+
 I - pessoalmente;
 
 II - por seu representante legal;
@@ -1745,6 +1887,10 @@ II - por seu representante legal;
 III - por carta registrada com aviso de recebimento;
 
 IV - por edital, se estiver o infrator autuado em lugar incerto ou não sabido.
+
+§ 2º Se o infrator, cientificado pessoalmente, se recusar a apor o seu “ciente”, essa circunstância será expressamente mencionada pelo agente encarregado da diligência. **__**
+
+§ 3º O edital a que se refere o § 1º será publicado uma só vez, na imprensa oficial do Estado, considerando-se efetivada a intimação 5 (cinco) dias após a publicação. **__**
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -1757,6 +1903,8 @@ IV - por edital, se estiver o infrator autuado em lugar incerto ou não sabido.
 **Redação original** acrescentada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 § 5º Decorrido o prazo sem apresentação de defesa, será o autuado considerado revel, caso em que os prazos, a partir daí, correrão independentemente de intimação, salvo se, posteriormente, habilitar-se regularmente nos autos, quando então será intimado dos atos verificados após essa habilitação.
+
+**Art. 122** Os agentes dos órgãos ambientais são responsáveis administrativa e criminalmente pelas declarações constantes do Auto de Infração que subscreverem. **__**
 
 **Redação original.**
 
@@ -1794,7 +1942,7 @@ Art. 125 Decorrido o prazo de recurso da decisão administrativa, se esta for de
 
 § 1º O valor da multa poderá ser parcelado, na forma do regulamento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Fica assegurada a restituição do valor depositado, uma vez julgada improcedente a autuação ocorrida. **__**
 
 **Redação original.**
 
@@ -1806,9 +1954,17 @@ Art. 125 Decorrido o prazo de recurso da decisão administrativa, se esta for de
 
 § 4º Persistindo a irregularidade ou revelando-se a atitude do infrator como meramente paliativa ou procrasinatória, serão cobradas imediatamente as multas sustadas na forma do parágrafo segundo, corrigidas monetariamente e com acréscimo de 30%(trinta por cento) sobre seu montante.
 
+**Art. 126** Transitada em julgado a decisão administrativa será o infrator notificado a recolher, no prazo de trinta dias, a multa. **__**
+
 **Redação original**
 
 Art. 126 Verificado o não recolhimento da multa, a autoridade administrativa providenciará o encaminhamento do processo para cobrança judicial.
+
+§ 1º O valor da multa poderá ser parcelado, na forma do regulamento. **__**
+
+§ 2º Os valores arrecadados em pagamentos de multas por infração ambiental serão revertidos ao FEMAM. **__**
+
+§ 3º Verificado o não recolhimento da multa no prazo estabelecido no artigo anterior a autoridade administrativa providenciará o encaminhamento do processo para inscrição em Dívida Ativa e cobrança judicial. **__**
 
 § 1º Após o julgamento definitivo do processo, por meio de decisão da SEMA ou do CONSEMA, o infrator será notificado para efetuar o pagamento no prazo de 20 (vinte) dias, com 30% (trinta por cento) de desconto da penalidade atualizada, caso seja à vista.
 
