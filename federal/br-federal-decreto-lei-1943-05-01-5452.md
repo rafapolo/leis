@@ -4811,7 +4811,7 @@ Art. 776. O vencimento dos prazos será certificado nos processos pelos escrivã
 
 Art. 777. Os requerimentos e documentos apresentados, os atos e termos processuais, as petições ou razões de recursos e quaisquer outros papéis referentes aos feitos formarão os autos dos processos, os quais ficarão sob a responsabilidade dos escrivães ou secretários.
 
-Art. 778 [redação anterior não preservada na fonte]
+Art. 778. Os autos dos processos da Justiça do Trabalho não poderão sair dos cartórios ou secretarias, salvo se solicitados por advogados regularmente constituído por qualquer das partes, ou quando tiverem de ser remetidos aos órgãos competentes, em caso de recurso ou requisição.
 
 Art. 779. As partes, ou seus procuradores, poderão consultar, com ampla liberdade, os processos nos cartórios ou secretarias.
 
