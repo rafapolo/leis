@@ -24,7 +24,9 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Não estão abrangidos pelo Sistema de Previdência Social dos Servidores Públicos do Estado de Pernambuco, os ocupantes, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de cargos eletivos, de outros cargos temporários, de emprego público, bem como os que, a qualquer título, exerçam, em caráter privado, serviços públicos delegados.
+
+§ 3º Os servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado de Pernambuco, cedidos a órgão ou entidade da administração pública estadual ou cedidos a órgão ou entidade da administração pública de outro ente da Federação, com ou sem ônus para o órgão cessionário, permanecerão vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco e para ele contribuindo nos termos desta Lei Complementar, devendo os órgãos cedentes, na forma prevista em Decreto do Poder Executivo, tomarem as providências necessárias à aplicação do disposto neste parágrafo.
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -124,7 +126,7 @@ II - homologar, para o fim de conferir-lhes eficácia, os atos referidos nas al�
 
 III - encaminhar as contas anuais da entidade ao Tribunal de Contas do Estado, acompanhadas dos pareceres do Conselho Fiscal, da Consultoria Atuarial e da Auditoria Externa Independente, bem como da deliberação, a respeito, do Conselho de Administração;
 
-IV - [redação anterior não preservada na fonte]
+IV - apreciar e enviar ao Governador do Estado, para deliberação deste, após ouvido o Conselho de Administração, propostas de alteração do Estatuto da FUNAPE;
 
 V - praticar os demais atos previstos por esta Lei Complementar como de sua competência.
 
@@ -142,7 +144,7 @@ I - Conselho de Administração, como órgão de gerenciamento, normatização e
 
 II - Diretoria, como órgão executivo colegiado, composto por:
 
-a) [redação anterior não preservada na fonte]
+a) Presidência;
 
 b) [redação anterior não preservada na fonte]
 
@@ -164,6 +166,8 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
+IV- (SUPRIMIDO) (Revogado)
+
 § 2º [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
@@ -180,7 +184,7 @@ Art. 9º [redação anterior não preservada na fonte]
 
 § 5º [redação anterior não preservada na fonte]
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Aos Presidentes do Conselho de Administração e do Conselho Fiscal, seus membros efetivos e suplentes, será atribuída remuneração, por efetivo comparecimento, a cada sessão dos respectivos colegiados, equivalente à gratificação de Função de Supervisão Gratificada, nível 1, símbolo FSG-1, observado o limite máximo de 04 (quatro) sessões mensais remuneradas para o Conselho de Administração e 02 (duas) para o Conselho Fiscal.
 
 **Seção II**
 
@@ -231,6 +235,8 @@ V - do Diretor-Presidente da FUNAPE.
 § 4º O Presidente do Conselho terá direito a voz e, em caso de empate, a voto.
 
 § 5º O Diretor-Presidente da FUNAPE será sempre convocado formalmente para participar das sessões ordinárias e extraordinárias do Conselho, nas quais terá direito a voz, mas sem direito a voto.
+
+§ 6º Os membros do Conselho serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho, sem prejuízo da remuneração a que fizerem jus.
 
 Art. 12 [redação anterior não preservada na fonte]
 
@@ -296,7 +302,7 @@ I - fixar as normas de administração interna;
 
 II - propor o regulamento interno de compras e contratações, em todas as suas modalidades;
 
-III - [redação anterior não preservada na fonte]
+III - propor alterações, pela maioria absoluta de seus membros, do Estatuto e do Regimento Interno da FUNAPE e do regulamento dos fundos criados por esta Lei Complementar;
 
 IV - opinar, previamente, pela maioria absoluta de seus membros, acerca da adoção do regime de contrato de gestão;
 
@@ -304,15 +310,81 @@ V - opinar, previamente, pela maioria absoluta de seus membros, acerca da contra
 
 VI - pronunciar-se sobre qualquer outro assunto, de interesse da FUNAPE, e que lhe seja submetido por um dos seus membros;
 
-Art. 15 [redação anterior não preservada na fonte]
+Parágrafo único. (SUPRIMIDO) (Revogado)
 
-Art. 16 [redação anterior não preservada na fonte]
+a) (SUPRIMIDA) (Revogado)
+
+b) (SUPRIMIDA) (Revogado)
+
+Art. 15. As sessões ordinárias e extraordinárias da diretoria colegiada serão convocadas formalmente, por escrito, com 48 (quarenta e oito) horas de antecedência, por iniciativa:
+
+a) do Diretor-Presidente;
+
+b) de, pelo menos, dois dos diretores.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
+
+VI - (SUPRIMIDO) (Revogado)
+
+VII - (SUPRIMIDO) (Revogado)
+
+Art. 16. A FUNAPE será representada legalmente pelo seu Diretor Presidente.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
 
 Art. 17 [redação anterior não preservada na fonte]
 
-Art. 18 [redação anterior não preservada na fonte]
+I - (SUPRIMIDO) (Revogado)
 
-Art. 19 [redação anterior não preservada na fonte]
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
+
+VI - (SUPRIMIDO) (Revogado)
+
+VII - (SUPRIMIDO) (Revogado)
+
+Art. 18. Competirá aos Procuradores Chefes da Procuradoria da Fazenda Estadual e da Procuradoria do Contencioso, órgãos integrantes da Procuradoria Geral do Estado, receber intimações e notificações, em nome da FUNAPE, e dos fundos criados por esta Lei, respectivamente quanto à matéria tributária e quanto às demais matérias.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+Art. 19. As demais atribuições do Diretor-Presidente, bem como aquelas dos outros órgãos integrantes da estrutura de administração superior da FUNAPE, serão, observados o disposto nesta Lei Complementar, estabelecidas no Estatuto da FUNAPE.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
+
+VI - (SUPRIMIDO) (Revogado)
 
 Art. 20. Caberá ao diretor que vier a ser indicado pelo Diretor-Presidente substituí-lo no exercício de suas competências em decorrência de sua ausência ou afastamento.
 
@@ -354,6 +426,8 @@ b) de, pelo menos, dois dos conselheiros.
 
 § 7º O Presidente do Conselho terá direito a voz, em caso de empate, a voto.
 
+§ 8º Os membros do Conselho serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho, sem prejuízo da remuneração a que fizerem jus.
+
 Art. 22. Será da competência do Conselho Fiscal:
 
 I - fiscalizar os atos dos administradores e verificar o cumprimento dos deveres legais, regulamentares e regimentais destes;
@@ -385,6 +459,8 @@ Art. 23. A estrutura organizacional da FUNAPE e de seus Fundos será estabelecid
 Art. 24. O regimento que trata o artigo anterior deverá, em suas diretrizes e artigos zelar pelos princípios da legalidade, impessoalidade, eficiência, moralidade e publicidade.
 
 Art. 25. Lei específica instituirá o Plano de Cargos, Carreira e Vencimentos para o pessoal da FUNAPE, previamente submetido aos órgãos competentes da FUNAPE nos termos desta Lei Complementar.
+
+Art. 25-A. O quadro inicial de pessoal da FUNAPE poderá ser formado por servidores públicos titulares de cargo efetivo, servidores das autarquias e das fundações públicas titulares de cargo efetivo, membros de Poder, Militares e empregados públicos, a ela cedidos.
 
 Art. 25-B [redação anterior não preservada na fonte]
 
@@ -430,6 +506,8 @@ b) [redação anterior não preservada na fonte]
 
 § 7º [redação anterior não preservada na fonte]
 
+IV - (SUPRIMIDO) (Revogado)
+
 **Seção III**
 
 **Da Inscrição dos Servidores**
@@ -442,11 +520,37 @@ b) [redação anterior não preservada na fonte]
 
 **Disposições Introdutórias**
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. Os benefícios do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, observando-se, no que couber, os requisitos e critérios fixados para o Regime Geral da Previdência Social serão:
 
-I - [redação anterior não preservada na fonte]
+I - quanto ao segurado:
 
-II - [redação anterior não preservada na fonte]
+a) aposentadoria por invalidez;
+
+b) aposentadoria compulsória;
+
+c) aposentadoria por idade e tempo de contribuição;
+
+d) aposentadoria por idade;
+
+e) aposentadoria especial do professor;
+
+f) transferência do militar do Estado para a inatividade; e
+
+II - quanto ao dependente:
+
+a) pensão por morte; e
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
+
+VI - (SUPRIMIDO) (Revogado)
+
+VII - (SUPRIMIDO) (Revogado)
+
+VIII - (SUPRIMIDO) (Revogado)
 
 § 1º Os benefícios previstos no _caput_ deste artigo serão de responsabilidade exclusiva e correrão por conta de cada um dos Fundos previdenciários criados por esta Lei Complementar em que estiver inscrito o segurado que a eles fizer jus.
 
@@ -574,7 +678,7 @@ Art. 45. Será computado, integralmente, o tempo de contribuição no serviço p
 
 Art. 46 [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Caso o ato de concessão não seja aprovado pelo Tribunal de Contas, o processo do benefício será imediatamente revisto, sendo promovidas pela FUNAPE as medidas administrativas pertinentes, inclusive, se couber, recurso junto ao órgão de controle externo, sem prejuízo do disposto no art. 17 desta Lei Complementar.
 
 # Seção II - A
 
@@ -892,7 +996,21 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não integrarão a base de cálculo das contribuições previstas no _caput_ deste artigo, as importâncias pagas, disponibilizadas ou antecipadas aos segurados do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, relativas:
+
+I - à remuneração adicional de férias;
+
+II - ao salário-família;
+
+III - à diária;
+
+IV - à ajuda de custo;
+
+V - ao ressarcimento de despesas de transporte;
+
+VI - ao ressarcimento de despesas de alimentação;
+
+VII - às verbas de natureza meramente indenizatória;
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -940,7 +1058,7 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Caberá, na forma prevista no _caput_ do art. 67, desta Lei Complementar, à fonte pagadora ou disponibilizadora da remuneração, a qualquer título, inclusive de subsídios, oriunda dos cofres públicos estaduais, das autarquias e das fundações públicas estaduais, bem como oriunda dos órgãos ou entidades cessionários, o recolhimento das contribuições por esta devidas, na forma desta Lei Complementar, aos fundos por ela criados.
 
 § 2º Sem prejuízo das contribuições previstas neste artigo, o Estado ficará responsável pela constituição de reservas, correspondentes a compromissos com o pagamento de benefícios aos segurados vinculados ao FUNAFIN, existentes na data da implantação do Sistema de Previdência dos Servidores do Estado de Pernambuco.
 
@@ -948,7 +1066,7 @@ II - [redação anterior não preservada na fonte]
 
 § 4º Ao se verificar, por ocasião da reavaliação de que trata o parágrafo anterior, a existência de superávit ou déficit técnico atuarial, por três anos consecutivos, a FUNAPE, pelos seus órgãos competentes, informará dessa situação o Estado, devendo o Poder Executivo, por sua iniciativa, sob pena de responsabilidade, remeter ao Poder Legislativo projeto de lei alterando as alíquotas das contribuições previstas neste artigo para que, no exercício ou exercícios financeiros seguintes, sejam eles eliminados.
 
-Art. 77 [redação anterior não preservada na fonte]
+Art. 77. Serão contribuintes das contribuições do Estado, das suas autarquias e fundações públicas, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, dos órgãos ou entidades cessionários, para os fundos por ela criados, de que trata o art. 74 desta Lei Complementar, o próprio Estado, as suas autarquias, as suas fundações públicas e os órgãos ou entidades cessionários.
 
 § 1º O sujeito ativo das contribuições de que trata o _caput_ deste artigo será o respectivo Fundo, criado por esta Lei Complementar, para o qual elas se destinem.
 
@@ -986,15 +1104,49 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
+a) (SUPRIMIDA) (Revogado)
+
+b) (SUPRIMIDA) (Revogado)
+
+c) (SUPRIMIDA) (Revogado)
+
+d) (SUPRIMIDA) (Revogado)
+
+e) (SUPRIMIDA) (Revogado)
+
+f) (SUPRIMIDA) (Revogado)
+
+Parágrafo único. (SUPRIMIDO) (Revogado)
+
 **CAPÍTULO V**
 
 **DAS PENALIDADES**
 
 Art. 81 [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O percentual dos juros moratórios, previstos no _caput_ deste artigo, relativos aos meses de vencimento e de pagamento das contribuições em atraso corresponderá a 1% (um por cento).
+
+Art. 81-A. Sobre as contribuições em atraso de que trata o artigo anterior, incidirá, ainda, multa não capitalizável e irrelevável, de 1% (um por cento) sobre o débito, por cada mês ou fração de mês em que perdure o atraso, limitada a penalidade de que trata este artigo ao percentual máximo acumulado de 10% (dez por cento).
+
+Art. 81-B. No caso de inadimplência do Estado, por qualquer dos seus Poderes ou órgãos autônomos, das suas autarquias e fundações públicas, para com quaisquer dos fundos criados por esta Lei Complementar, caberá ao órgão, Poder ou entidade que incorreu na inadimplência efetuar diretamente aos beneficiários dele oriundos o pagamento dos benefícios previdenciários devidos, sem prejuízo da tomada, pela FUNAPE, das medidas jurídicas necessárias à regularização da situação.
+
+Art. 81-C. O Tribunal de Contas do Estado deverá declarar não aprovadas as contas referentes ao pagamento dos servidores, quando não repassadas à FUNAPE as contribuições previstas nesta Lei Complementar, enquanto perdurar o débito.
 
 Art. 81-D [redação anterior não preservada na fonte]
+
+Art. 81-E. Aos valores inadimplidos pelos órgãos e entidades cessionários de segurados vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, aplicar-se-ão, também, os acréscimos pecuniários previstos nos arts. 81 e 81-A desta Lei Complementar.
+
+Art. 81-F. Competirá privativamente aos servidores da FUNAPE, nos termos do seu estatuto, de forma vinculada e sob pena de responsabilidade funcional, constituir créditos correspondentes às contribuições para os fundos criados por esta Lei Complementar e aos seus acessórios (juros moratórios e multa), cabendo-lhes conforme o caso:
+
+I - homologar expressa ou tacitamente, no todo ou em parte, o lançamento cujo pagamento tenha sido antecipado pelo sujeito passivo da obrigação tributária na forma prevista no art. 150 do Código Tributário Nacional - Lei nº 5.172, de 25 de outubro de 1966, ou, em caso de insuficiência ou inexistência de recolhimento de contribuições e seus acessórios, tais como juros moratórios e multas;
+
+II - lavrar auto de infração, fazendo por intermédio dele lançamento oficial, na forma prevista no art. 142 do mesmo diploma legal, relativo ao tributo devido e aos seus acessórios, exigindo o seu pagamento no prazo de 30 (trinta) dias da notificação do auto de infração lavrado.
+
+Art. 81-G. O servidor da FUNAPE designado para proceder ou presidir a quaisquer diligências da fiscalização lavrará, na forma prevista no seu regimento interno, os termos necessários para que se documente o início do procedimento administrativo, fixando o prazo máximo para o desenvolvimento das diligências de fiscalização.
+
+Parágrafo único. O regimento interno da FUNAPE estabelecerá as demais normas de procedimento para a apuração, o lançamento, a inscrição em dívida ativa e para a cobrança administrativa e judicial de créditos tributários de titularidade dos fundos criados por esta Lei Complementar, assegurando-se, sempre ao contribuinte em instância única, o direito de impugnar previamente, no mesmo prazo previsto para seu pagamento, qualquer exigência tributária, suspendendo-se, enquanto pendente de apreciação a impugnação, a exigibilidade do crédito tributário correspondente.
+
+Art. 81-H. Constituirá dívida ativa tributária dos fundos criados por esta Lei Complementar aquela proveniente do crédito tributário regularmente inscrito relativo às contribuições previstas nesta Lei Complementar e a seus acessórios, depois de esgotado o prazo fixado para sua satisfação.
 
 Art. 83. As penalidades previstas neste capítulo serão devidas aos Fundos criados por esta Lei Complementar credores das obrigações principais ou acessórias inadimplidas, cabendo à FUNAPE, em nome e por conta dos Fundos credores, tomar as providências necessárias, inclusive se for o caso na esfera judicial, para sua exigência.
 
@@ -1052,7 +1204,11 @@ IX - aceita a doação, o Estado terá o prazo de 120 (cento e vinte) dias, cont
 
 **CRIADOS POR ESTA LEI COMPLEMENTAR**
 
-Art. 86 [redação anterior não preservada na fonte]
+Art. 86. O regime financeiro do FUNAPREV será de capitalização para todos os benefícios.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
 
 Art. 88. O regime financeiro do FUNAFIN é o de mera cobertura do passivo atuarial já constituído na data da promulgação desta Lei Complementar e a constituir relativamente aos segurados considerados inelegíveis para vinculação ao FUNAPREV.
 
@@ -1092,7 +1248,7 @@ II - O Estado aportará, dentro do prazo máximo de 1 (um) ano, contado da data 
 
 III - até que seja implantado o FUNAPREV, será o sujeito ativo de todas as contribuições previstas nesta Lei Complementar, inclusive aquela de que trata o seu art. 74, o FUNAFIN, ao qual será destinado, com a dedução da parcela de que trata o art. 60, inciso "II", desta Lei, pertencente à FUNAPE, todo o produto da arrecadação dessas contribuições;
 
-IV - [redação anterior não preservada na fonte]
+IV - a FUNAPE será implantada através de decreto do Poder Executivo, ficando o FUNAFIN, até a implantação da FUNAPE, sob a direção, administração e gestão do Estado, por intermédio da Secretaria de Administração e Reforma do Estado - SARE, à qual caberá, até a efetiva implantação da Fundação, atuar como representante legal daquele fundo, praticando todos os atos de que trata o art. 65 desta Lei Complementar;
 
 V - até a implantação da FUNAPE, caberá ao Estado ou ao IPSEP, conforme o caso, conceder benefícios previdenciários e efetuar os pagamentos a que fizerem jus os segurados, observados para a sua concessão, os requisitos e as condições previstas no Estatuto dos Funcionários Públicos Estaduais e leis pertinentes; e
 

@@ -16,21 +16,21 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O SASSEPE destina-se à prestação de serviços de assistência à saúde no âmbito do Estado de Pernambuco, exclusivamente aos seus beneficiários, definidos nos § 2º e 3º deste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Podem ser beneficiários do SASSEPE, exclusivamente na condição de beneficiários titulares, os agentes públicos e pensionistas estaduais abaixo elencados:
 
-I - [redação anterior não preservada na fonte]
+I - servidores públicos estaduais titulares de cargos efetivos em atividade ou inativos que o tenham sido;
 
-II - [redação anterior não preservada na fonte]
+II - servidores públicos estaduais titulares de cargo em comissão;
 
-III - [redação anterior não preservada na fonte]
+III - servidores públicos das autarquias e fundações estaduais titulares de cargos efetivos em atividade ou inativos que o tenham sido;
 
-IV - [redação anterior não preservada na fonte]
+IV - servidores públicos das autarquias e fundações estaduais titulares de cargo em comissão;
 
-V - [redação anterior não preservada na fonte]
+V - membros de Poder Estadual;
 
-VI - [redação anterior não preservada na fonte]
+VI - os agentes políticos estaduais e os detentores de mandato eletivo estadual;
 
 VII - [redação anterior não preservada na fonte]
 
@@ -82,19 +82,43 @@ III - [redação anterior não preservada na fonte]
 
 § 6º [redação anterior não preservada na fonte]
 
-Art. 6º [redação anterior não preservada na fonte]
+§ 7º Os membros do CONDASPE serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho e preservação da remuneração correlata.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 6º O CONDASPE reunir-se-á, ordinariamente, duas vezes por mês, e extraordinariamente sempre que convocado, com a presença da maioria absoluta dos Conselheiros, deliberando por maioria simples dos presentes.
+
+§ 1º (SUPRIMIDO) (Revogado)
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+§ 2º (SUPRIMIDO) (Revogado)
+
+§ 3º (SUPRIMIDO) (Revogado)
+
+§ 4º (SUPRIMIDO) (Revogado)
+
+Art. 7º Competirá ao CONDASPE:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - definir o financiamento do SASSEPE, podendo apreciar propostas de alteração e incremento das verbas arrecadadas;
 
-III - [redação anterior não preservada na fonte]
+III - elaborar as normas de administração do Conselho;
 
-IV - [redação anterior não preservada na fonte]
+IV - apreciar as políticas de custeio, investimentos e administração do SASSEPE, inclusive quanto à necessidade de contratação de serviços de auditorias;
 
-V - [redação anterior não preservada na fonte]
+V - elaborar as normas para contratação e manutenção de prestadoras de serviços contratados;
+
+VI - elaborar pareceres normativos a serem observados pelos demais órgãos integrantes da estrutura do SASSEPE;
+
+VII - apreciar propostas de alteração da política de assistência à saúde dos servidores do Estado; e
+
+VIII - exercer outras atribuições para ele previstas em lei.
 
 Art. 8º [redação anterior não preservada na fonte]
 
@@ -110,7 +134,7 @@ Art. 8º [redação anterior não preservada na fonte]
 
 Art. 9° O Conselho Fiscal do SASSEPE reunir-se-á, ordinariamente, uma vez por mês, e extraordinariamente, com a presença da maioria absoluta dos Conselheiros Fiscais, deliberando por maioria simples dos presentes, observando-se o disposto nos §§ 1° a 3° do artigo 6° desta Lei Complementar.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. Compete ao Conselho Fiscal do SASSEPE;
 
 I - fiscalizar a administração e a gestão do SASSEPE, e, em especial, a administração e a gestão do Hospital de Servidores do Estado - HSE e suas unidades locais e regionais;
 
@@ -118,7 +142,9 @@ II - supervisionar o gerenciamento da conta vinculada para depósito das contrib
 
 III - acompanhar, através de relatórios periódicos, a execução dos planos, programas e orçamentos do SASSEPE, na forma desta Lei Complementar; e,
 
-IV - [redação anterior não preservada na fonte]
+IV - verificar, mensalmente, o equilíbrio econômico e financeiro do SASSEPE, propondo ao CONDASPE a adequação das coberturas do Sistema aos recursos disponíveis pelo regime de caixa, ou seja, levando em consideração exclusivamente os valores disponíveis na conta vinculada para depósito das contribuições destinadas ao custeio do SASSEPE;
+
+V - exercer outras atribuições para ele previstas em lei.
 
 **CAPÍTULO III**
 
@@ -128,7 +154,7 @@ IV - [redação anterior não preservada na fonte]
 
 Art. 11. Considerar-se-ão beneficiários do SASSEPE:
 
-I - [redação anterior não preservada na fonte]
+I - titulares: as pessoas naturais elencadas no § 2º, do artigo 1º, desta Lei Complementar; e
 
 II - [redação anterior não preservada na fonte]
 
@@ -166,7 +192,7 @@ c) [redação anterior não preservada na fonte]
 
 I - os enteados do beneficiário titular que estiverem com ele residindo sob a dependência econômica e sustento alimentar deste, não sendo credores de alimentos nem recebendo benefícios do Estado de Pernambuco ou de outro Sistema de Seguridade Previdenciária, inclusive privado e, caso venha a perceber renda dos seus bens, desde que esta não for superior ao valor correspondente a duas vezes a menor remuneração paga pelo Estado de Pernambuco aos seus servidores; e
 
-II - [redação anterior não preservada na fonte]
+II - os menores que, por determinação judicial, estejam sob tutela do beneficiário titular e se encontrem sob sua dependência e sustento.
 
 § 2º Para efeito do disposto no inciso I, deste artigo, quanto à união estável, será considerada a dependência econômica permanente entre o beneficiário titular e a pessoa a ele ligada.
 
@@ -204,17 +230,23 @@ V - a doença não seja preexistente, na forma definida em regulamento.
 
 Art. 14 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - assistência médica preventiva, compreendo, dentre outras, a profilaxia das doenças transmissíveis, educação sanitária e higiene do trabalho;
 
-II - [redação anterior não preservada na fonte]
+II - tratamento ambulatorial em clínica médica, cirúrgica, odontológica e outras especializadas; e
 
-III - [redação anterior não preservada na fonte]
+III - tratamento hospitalar nas diversas especialidades.
 
 § 1º [redação anterior não preservada na fonte]
 
 § 2º Observado o disposto no _caput_ deste artigo, a cobertura permitida para os programas de assistência à saúde do SASSEPE será aquela constante do rol de procedimentos definidos em resolução do CONDASPE.
 
 § 3º Os programas de assistência à saúde do SASSEPE serão periodicamente revistos pelo CONDASPE, devendo, respeitado sempre o equilíbrio atuarial, computar a co-participação contraprestacional de seus beneficiários.
+
+§ 4º Não será permitido, em nenhuma hipótese, o reembolso, pelo SASSEPE de despesas efetuadas com a prestação de serviços de saúde, aos seus beneficiários.
+
+§ 5º Para os efeitos desta Lei Complementar entende-se por doenças e lesões preexistentes, aquelas que o beneficiário ou seu responsável saiba ser portador ou sofredor, à época da adesão ao SASSEPE, observando-se o disposto em Resolução do CONDASPE quanto à definição dos procedimentos para verificação, caracterização e outras medidas relativas a doenças ou lesões preexistentes.
+
+§ 6º O direito a assistência à saúde pelo beneficiário do SASSEPE dependerá, ainda, da observância dos prazos de carência previstos no regulamento contido em Decreto do Chefe do Poder Executivo Estadual.
 
 **CAPÍTULO V**
 
@@ -242,7 +274,11 @@ VI - [redação anterior não preservada na fonte]
 
 § 4º O SASSEPE terá, na estrutura contábil do IRH-PE, conta específica para movimentação dos recursos para pagamento das despesas de pessoal, custeio e investimento na área da saúde, vedada a transferência e a utilização dos recursos dessa conta para outras finalidades.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A base de cálculo para aplicação da alíquota da contribuição de que trata o inciso I deste artigo será o total bruto da remuneração a qualquer título, subsídio, provento ou pensão que auferir o servidor, membro de Poder ou pensionista, observando-se ainda o seguinte:
+
+a) no caso de servidor ou membro de Poder detentor de mais de um vínculo com o serviço público, bem como no caso de pensionista titular de mais de uma pensão, a base de cálculo será o somatório das suas remunerações, proventos ou pensões, sendo a sua contribuição descontada em cada um das folhas de pagamento em que constar; e
+
+b)      este servidor, membro de Poder ou pensionista somente será beneficiado pela isenção de que trata o art. 20 desta Lei Complementar, se o somatório das suas remunerações à qualquer título, subsídios ou pensões for inferior ao limite estabelecido naquele dispositivo legal.
 
 § 6º [redação anterior não preservada na fonte]
 
@@ -272,7 +308,7 @@ II - com ônus para o Estado e pelo prazo máximo de 3 (três) anos, servidores 
 
 III - instituir e normatizar o Comitê Gestor do Hospital dos Servidores do Estado - HSE. Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. Poderão oferecer, até 31 de dezembro de 2003, assistência à saúde de caráter privado a seus servidores as autarquias e fundações públicas do Estado que não recebam recursos oriundos de transferências ou de repasses financeiros do Tesouro Estadual para pagamento de despesa com pessoal ou de custeio, bem como aquelas que na data da publicação desta Lei Complementar já a ofereçam.
 
 Art. 18 [redação anterior não preservada na fonte]
 
@@ -280,7 +316,7 @@ Parágrafo único. O segurado do IASSEPE definido no _caput_ deste artigo, habil
 
 Art. 19. Os servidores vinculados aos Poderes Legislativo ou Judiciário, bem como ao Ministério Público e Tribunal de Contas, que, na data da vigência desta Lei Complementar, estiverem inscritos no cadastro dos segurados e dependentes do IASSEPE, habilitados, assim, a receberem a prestação de assistência à saúde, considerar-se-ão automaticamente excluídos do cadastro de segurados do SASSEPE, salvo se manifestarem o seu desejo de não desligamento no prazo máximo de 60 (sessenta) dias contados da entrada em vigor desta Lei Complementar, mediante requerimento específico ao IASSEPE. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A opção pela adesão ao SASSEPE, dos servidores de que trata o _caput_ deste artigo, dependerá de prévia anuência do órgão, entidade ou Poder, de cuja respectiva folha de pagamento faça parte o beneficiário, manifestada essa anuência na forma prevista em Decreto do Poder Executivo, para fins de aplicação do disposto no inciso II, do art. 15, desta Lei Complementar.
 
 Art. 20. O beneficiário titular do SASSEPE, servidor ou membro de Poder Estadual em atividade, que auferir mensalmente vencimentos, subsídios ou remuneração a qualquer título no montante bruto total inferior ou igual à R$ 700,00 (setecentos reais), deste cálculo excluída a gratificação natalina (décimo terceiro salário), fica, pelo prazo de 01 (um) ano, contado da data da vigência da presente Lei, prorrogável uma vez por igual período por resolução do CONDASPE, dispensado do pagamento da contribuição mensal de que trata o inciso I, do art. 14, desta Lei Complementar.
 
