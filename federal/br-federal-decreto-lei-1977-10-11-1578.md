@@ -10,6 +10,8 @@ Art. 1º O imposto sobre a exportação, para o estrangeiro, de produto nacional
 
 § 1º Considera-se ocorrido o fato gerador no momento da expedição da guia de exportação ou documento equivalente.
 
+§ 2º (Revogado)
+
 Art. 2º A base de cálculo do imposto é o preço normal que o produto, ou seu similar, alcançaria, ao tempo da exportação, em uma venda em condições de livre concorrência no mercado internacional, observadas as normas expedidas pelo Poder Executivo, mediante ato do Conselho Monetário Nacional.
 
 § 1º O preço à vista do produto, FOB ou posto na fronteira, é indicativo do preço normal.
