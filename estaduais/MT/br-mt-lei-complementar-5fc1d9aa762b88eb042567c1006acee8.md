@@ -1174,6 +1174,8 @@ Parágrafo único As decisões emitidas pela Câmara de Educação Básica tem c
 
 Art. 46 Ficam revogadas as atribuições e competências do Conselho Estadual de Educação criadas pela Lei Estadual nº 1.815, de 07/02/63, e alteradas pelas Leis nº s 1.922, de 05/11/63, e 3.407, de 22/10/73.
 
+**Art. 47** Fica revogado o art. 42, §§ 1º e 2º, da Lei Complementar nº [153/04](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/e96137cfd9ccbd2704256e1c004e588c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20153%20). **__**
+
 **Redação original:**
 
 Art. 47 Consideram-se cumpridos, na data de promulgação desta Lei Complementar, os atuais mandatos que nesta data tenham tido duração igual ou superior à fixada no § 1º, do Artigo 39 desta Lei.
