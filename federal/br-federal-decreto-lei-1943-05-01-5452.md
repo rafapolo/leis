@@ -1802,7 +1802,7 @@ Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos im
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Recuperando o empregado a capacidade de trabalho e sendo a aposentadoria cancelada, ser-lhe-á assegurado o direito à função que ocupava ao tempo da aposentadoria, facultado, porém, ao empregador, o direito de indenizá-lo por rescisão do contrato de trabalho, nos termos dos artigos 477 e 478, salvo na hipótese de ser ele portador de estabilidade, quando a indenização deverá ser paga na forma do art. 497.
 
 § 2º Se o empregador houver admitido substituto para o aposentado, poderá rescindir, com este, o respectivo contrato de trabalho sem indenização, desde que tenha havido ciência inequívoca da interinidade ao ser celebrado o contrato.
 
