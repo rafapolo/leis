@@ -38,6 +38,8 @@ IV - regime de permissão de lavra garimpeira, quando depender de portaria de pe
 
 V - regime de monopolização, quando, em virtude de lei especial, depender de execução direta ou indireta do Governo Federal.
 
+Parágrafo único. O disposto neste artigo não se aplica aos órgãos da administração direta e autárquica da União, dos Estados, do Distrito Federal e dos Municípios, sendo-lhes permitida a extração de substâncias minerais de emprego imediato na construção civil, definidas em Portaria do Ministério de Minas e Energia, para uso exclusivo em obras públicas por eles executadas diretamente, respeitados os direitos minerários em vigor nas áreas onde devam ser executadas as obras e vedada a comercialização.
+
 Art. 3º Este Código regula:
 
 I - os direitos sobre as massas individualizadas de substâncias minerais ou fósseis, encontradas na superfície ou no interior da terra formando os recursos minerais do País;
