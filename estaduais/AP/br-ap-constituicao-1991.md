@@ -96,6 +96,8 @@ Art. 17. Compete aos municípios: I - legislar sobre assuntos de interesse local
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 15
 
+XI - [redação anterior não preservada na fonte]
+
 SEÇÃO III Da Câmara Municipal
 
 Art. 18 [redação anterior não preservada na fonte]
