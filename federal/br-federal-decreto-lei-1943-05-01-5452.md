@@ -2280,6 +2280,8 @@ b) manter serviços de assistência judiciária para os associados;
 
 c) promover a conciliação nos dissídios de trabalho;
 
+d) sempre que possível, e de acordo com as suas possibilidades, manter no seu quadro de pessoal, em convênio com entidades assistenciais ou por conta própria, um assistente social com as atribuições específicas de promover a cooperação operacional na empresa e a integração profissional na Classe.
+
 Parágrafo único. Os Sindicatos de empregados terão, outrossim, o dever de:
 
 a) promover a fundação de cooperativas de consumo e de crédito;
