@@ -1,10 +1,10 @@
 # LEI Nº 5.540, DE 20 DE JANEIRO DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 294, de 1986, do Deputado Roberto Purini)
 
 ### _Dá denominação de "Abílio Francisco de Salles" à EEPG(I) do Distrito de Jacuba, em Arealva_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
