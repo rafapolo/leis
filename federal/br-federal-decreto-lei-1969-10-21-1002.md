@@ -4286,6 +4286,8 @@ Rejeição do pedido
 
 Competência ad referendum do Superior Tribunal Militar
 
+§ 2º (Revogado)
+
 Petição. Requisitos
 
 Art. 471. A petição de habeas corpus conterá:
