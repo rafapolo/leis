@@ -456,13 +456,11 @@ DA REVELIA
 
 Art.37 – Não sendo cumprida nem impugnada a exigência, no prazo estabelecido, o titular da Coordenadoria do Contenciosos Fiscal e Divida Ativa, lavrara termo de revelia e julgara o processo em primeira instancia.
 
-Art. 37 – Não sendo cumprida nem impugnada a exigência, no prazo estabelecido, o titular da Coordenadoria do Contencioso Fiscal e Dívida Ativa da Secretaria de Finanças, lavrará o termo de revelia e encaminhará o processo ao julgador singular, a quem caberá declarar o sujeito passivo revel.
-
 § 1º - Declarada a revelia, o processo será devolvido à Coordenadoria do Contencioso Fiscal para sua inscrição na Dívida Ativa e, conseqüentemente, a cobrança amigável.
 
 § 2º - Na hipótese do parágrafo anterior, não sendo efetuado o pagamento da importância exigida o processo será encaminhado para execução judicial.
 
-§ 2º - Na hipótese do parágrafo anterior, não sendo efetivada a cobrança amigável o processo será encaminhado para execução judicial.
+.
 
 Art. 38 – A autoridade julgadora poderá discordar da exigência não impugnada e, se for o caso, determinará a retificação do lançamento.
 
@@ -642,11 +640,9 @@ Parágrafo único – Os processos previstos na forma deste artigo, devidamente 
 
 Art. 53 – D a decisão proferida nos processos julgados na forma do artigo anterior, será o contribuinte ou infrator notificado para pagamento da importância do credito nela fixado, dentro do prazo de 20 (vinte) dias, contados a partir do “ ciente”, salvo recursos ao colegiado de Recursos Tributários, em idêntico prazo.
 
-Art. 53 – Os processos julgados, na forma do artigo anterior, serão devolvidos à Secretaria de origem para notificação do interessado e, se for o caso, cobrança da importância reclamada.
-
 Parágrafo único – Os processos não quitados, nos prazos previstos neste Código, serão encaminhados à Coordenadoria de Contencioso Fiscal da Secretaria de Finanças, para sua inscrição na Divida Ativa e, consequentimente, proceder, proceder sua execução judicial.
 
-§ Único – Os processos não quitados, nos prazos previstos neste Código, serão encaminhados à Coordenadoria do Contencioso Fiscal da Secretaria de Finanças, para sua inscrição na Dívida Ativa e, consequentemente, proceder sua execução judicial.
+.
 
 CAPÍTULO IV
 
