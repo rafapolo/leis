@@ -4893,6 +4893,12 @@ Art. 899 [redação anterior não preservada na fonte]
 
 § 1º Sendo a condenação de valor até 10 (dez) vezes o salário-mínimo regional, nos dissídios individuais, só será admitido o recurso, inclusive o extraordinário, mediante prévio depósito da respectiva importância. Transitada em julgado a decisão recorrida, ordenar-se-á o levantamento imediato da importância de depósito, em favor da parte vencedora, por simples despacho do juiz. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 75, de 21/11/1966,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-75-21-novembro-1966-375935-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 5.442, de 24/5/1968)](http://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5442-24-maio-1968-359039-publicacaooriginal-1-pl.html)
 
+§ 2º Tratando-se de condenação de valor indeterminado, o depósito corresponderá ao que fôr arbitrado, para efeito de custas, pela Junta ou Juízo de Direito, até o limite de 10 (dez) vezes o salário-mínimo da região.
+
+§ 3º
+
+§ 4º O depósito recursal será feito em conta vinculada ao juízo e corrigido com os mesmos índices da poupança.
+
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
 Art. 901. Sem prejuízo dos prazos previstos neste Capítulo, terão as partes vistas dos autos em cartório ou na secretaria.
