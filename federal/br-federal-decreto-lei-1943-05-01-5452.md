@@ -3901,7 +3901,7 @@ Art. 696. Importará em renúncia o não comparecimento do membro do Tribunal, s
 
 § 2º Para os efeitos do parágrafo anterior, a designação do substituto será feita dentre os nomes constantes das listas de que trata o § 2º do art. 693.
 
-Art. 697 [redação anterior não preservada na fonte]
+Art. 697. Em caso de licença, superior a trinta dias, ou de vacância, enquanto não for preenchido o cargo, os Ministros do Tribunal poderão ser substituídos mediante convocação de Juízes, de igual categoria, de qualquer dos Tribunais Regionais do Trabalho, na forma que dispuser o Regimento do Tribunal Superior do Trabalho.
 
 Art. 698. (Revogado)
 
