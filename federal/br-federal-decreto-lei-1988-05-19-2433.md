@@ -60,6 +60,8 @@ V - [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin
 
 § 1º [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 2.451, de 29/7/1988](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2451-29-julho-1988-375194-norma-pe.html) [revogado pela Lei nº 7.988, de 28/12/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7988-28-dezembro-1989-366011-norma-pl.html) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
+§ 2º e [revogado pela Lei nº 11.482, de 31/5/2007)](http://www2.camara.leg.br/legin/fed/lei/2007/lei-11482-31-maio-2007-554796-norma-pl.html)
+
 Arts. 18 a 29. [(Revogados pela Lei nº 8.661, de 2/6/1993)](http://www2.camara.leg.br/legin/fed/lei/1993/lei-8661-2-junho-1993-374218-norma-pl.html)
 
 Art. 30. Este decreto-lei será regulamentado no prazo de 30 dias.
