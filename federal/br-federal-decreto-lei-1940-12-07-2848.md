@@ -3342,6 +3342,8 @@ Art. 334. Iludir, no todo ou em parte, o pagamento de direito ou imposto devido 
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 3º A pena aplica-se em dobro se o crime de descaminho é praticado em transporte aéreo, marítimo ou fluvial.
+
 Art. 334-A. Importar ou exportar mercadoria proibida:
 
 Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
