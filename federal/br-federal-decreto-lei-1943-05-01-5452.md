@@ -728,6 +728,8 @@ Art. 224 [redação anterior não preservada na fonte]
 
 § 1º A duração normal do trabalho estabelecida neste artigo ficará compreendida entre 7 (sete) e 22 (vinte e duas) horas, assegurando-se ao empregado, no horário diário, um intervalo de 15 (quinze) minutos para alimentação. [(Parágrafo único transformado em § 1º pela Lei nº 1.540, de 3/1/1952,](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1540-3-janeiro-1952-362151-publicacaooriginal-1-pl.html)  [com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
+§ 2º As disposições deste artigo não se aplicam aos que exercem funções de direção, gerência, fiscalização, chefia e equivalentes ou que desempenhem outros cargos de confiança, desde que o valor da gratificação não seja inferior a um terço do salário do cargo efetivo.
+
 Art. 225 [redação anterior não preservada na fonte]
 
 Art. 226 [redação anterior não preservada na fonte]
