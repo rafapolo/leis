@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Os investimentos realizados por produtores rurais, em projetos de irrigação localizados na área de atuação da Superintendência do Desenvolvimento do Nordeste - SUDENE, poderão ter o seu custo parcialmente ressarcido pelo Tesouro Nacional, até o limite de 50% (cinqüenta por cento) do respectivo valor.
 
 § 1º O disposto neste artigo aplica-se exclusivamente aos projetos aprovados pelos órgãos oficiais competentes, a partir da vigência deste Decreto-lei.
 
