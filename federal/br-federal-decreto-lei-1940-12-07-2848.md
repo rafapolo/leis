@@ -1892,6 +1892,8 @@ Duplicata simulada
 
 Art. 172 [redação anterior não preservada na fonte]
 
+Parágrafo único. Nas mesmas penas incorrerá aquele que falsificar ou adulterar a escrituração do Livro de Registro de Duplicatas.
+
 Abuso de incapazes
 
 Art. 173. Abusar, em proveito próprio ou alheio, de necessidade, paixão ou inexperiência de menor, ou da alienação ou debilidade mental de outrem, induzindo qualquer deles à prática de ato suscetível de produzir efeito jurídico, em prejuízo próprio ou de terceiro:
