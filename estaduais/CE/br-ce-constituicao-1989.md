@@ -858,17 +858,23 @@ Art. 324. As bacias ou regiões hidrográficas com mais de um Muni- I – propic
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 133
 
+social, mantido por contribuição dos segurados e pensionistas e por recursos § 1º. O sistema Único de Previdência Social mantido por contribuição previden- do Estado, nos termos da Lei..
+
 134 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
+
+c) [redação anterior não preservada na fonte]
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 135
 
 136 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+§ 8º (Revogado). Art. 332. São direitos dos trabalhadores urbanos e rurais do Estado e dos Municípios:. § 9º Observado o disposto no parágrafo anterior, a contribuição previdenciária a I – assistência gratuita aos filhos e dependentes desde o nasci- ser recolhida pelos serventuários da Justiça, ativos e inativos, não remunerados mento até seis anos de idade em creches e pré-escolas; e pelos cofres públicos e seus pensionistas, corresponderá, no mínimo, a vinte por cento, incidente sobre toda a remuneração, proventos ou pensão percebidos, II – local apropriado, nos estabelecimentos públicos e privados em conforme o caso, nos termos dispostos em Lei.. vigilância e assistência os seus filhos no período de amamentação. § 9º (Revogado). Art. 333. A prevenção da excepcionalidade física e sensorial será objeto de. assistência do Estado, observados aspectos de profilaxia, de diagnóstico precoce, § 10 Observado o disposto nos §§ 8º e 9º, os serventuários da Justiça, não remune- de tratamento e de desenvolvimento da pesquisa especializada. rados pelos cofres públicos terão os proventos de suas aposentadorias fixados Art. 333. (Revogado). de acordo com a média das remunerações que serviu de base de cálculo para as 96 (noventa e seis) últimas contribuições efetivamente recolhidas à entidade. estadual responsável pela previdência social, sendo tais proventos e pensões Parágrafo único. Fica criado o Fundo de Assistência à Excepcionalidade Física e reajustados na mesma época e índice dos reajustes gerais dos servidores do Sensorial FAES, para efeito do cumprimento do disposto no caput deste artigo. Estado.. Parágrafo único. (Revogado). § 10 (Revogado)..
+
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 137
 
 Art. 334. O Estado institucionalizará casas de abrigos e albergues para mulheres vítimas de violência. Art. 335. O pensionista do Instituto da Previdência do Ceará receberá no nível inicial pelo menos um salário mínimo.
 
-Art. 335 [redação anterior não preservada na fonte]
+Art. 335. Nenhum provento ou pensão, pago pelo Sistema Único de Previdência Social do Estado do Ceará, poderá ser superior a cem por cento da totalidade do subsídio ou vencimento do segurado quando na atividade.. Parágrafo único Os pensionistas terão seus benefícios atualizados ao nível do que percebia o funcionário, quando de seu falecimento.143 Parágrafo único. (Revogado)..
 
 Art. 336. São direitos sociais: a educação, a habitação, a saúde, o trabalho, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição.
 
