@@ -436,7 +436,7 @@ Art. 65. Além dos vencimentos, poderão ser outorgados, aos magistrados, nos te
 
 I - ajuda de custo, para despesas de transporte e mudança;
 
-II - [redação anterior não preservada na fonte]
+II - ajuda de custo, para moradia, nas localidades em que não houver residência oficial à disposição do Magistrado;
 
 III - salário-família;
 
@@ -457,6 +457,8 @@ X - gratificação pelo efetivo exercício em comarca de difícil provimento, as
 § 1º A verba de representação, salvo quando concedida em razão do exercício de cargo em função temporária, integra os vencimentos para todos os efeitos legais.
 
 § 2º É vedada a concessão de adicionais ou vantagens pecuniárias não previstas na presente Lei, bem como em bases e limites superiores aos nela fixados.
+
+§ 3º Caberá ao respectivo Tribunal, para aplicação do disposto nos incisos I e II deste artigo, conceder ao Magistrado auxílio-transporte em até 25% (vinte e cinco por cento), auxílio-moradia em até 30% (trinta por cento), calculados os respectivos percentuais sobre os vencimentos e cessando qualquer benefício indireto que, ao mesmo título, venha sendo recebido (VETADO).
 
 # CAPÍTULO II
 
@@ -690,7 +692,7 @@ IV - juiz do trabalho substituto.
 
 Art. 92. O ingresso na magistratura do trabalho dar-se-á no cargo de juiz do trabalho substituto.
 
-Art. 93 [redação anterior não preservada na fonte]
+Art. 93. Aplica-se à Justiça do Trabalho, inclusive quanto à convocação de Juiz de Tribunal Regional do Trabalho para substituir Ministro do Tribunal Superior do Trabalho, o disposto no art. 118 desta Lei.
 
 Parágrafo único. O sorteio, para efeito de substituição nos Tribunais Regionais do Trabalho, será feito entre os juízes presidentes de Junta de Conciliação e Julgamento da sede da Região respectiva.
 
@@ -838,11 +840,13 @@ DA SUBSTITUIÇÃO NOS TRIBUNAIS
 
 Art. 114. O presidente do tribunal é substituído pelo vice-presidente, e este e o corregedor, pelos demais membros, na ordem decrescente de antigüidade.
 
+Art. 115. (Revogado)
+
 Art. 116. Quando o afastamento for por período igual ou superior a 3 (três) dias, serão redistribuídos, mediante oportuna compensação, os habeas corpus, os mandados de segurança e os feitos que, consoante fundada alegação do interessado, reclamem solução urgente. Em caso de vaga, ressalvados esses processos, os demais serão atribuídos ao nomeado para preenchê-la.
 
 Art. 117. Para compor o quorum de julgamento, o magistrado, nos casos de ausência ou impedimento eventual, será substituído por outro da mesma câmara ou turma, na ordem de antigüidade, ou, se impossível, de outra, de preferência da mesma seção especializada, na forma prevista no Regimento Interno. Na ausência de critérios objetivos, a convocação far-se-á mediante sorteio público, realizado pelo presidente da câmara, turma ou seção especializada.
 
-Art. 118 [redação anterior não preservada na fonte]
+Art. 118. Em caso de vaga ou afastamento, por prazo superior a 30 (trinta) dias, de membro dos Tribunais Superiores, dos Tribunais Regionais, dos Tribunais de Justiça e dos Tribunais de Alçada (VETADO) poderão ser convocados Juízes, em Substituição (VETADO) escolhidos (VETADO) por decisão da maioria absoluta do Tribunal respectivo, ou, se houver, de seu Órgão Especial.
 
 § 1º A convocação far-se-á mediante sorteio público dentre:
 
@@ -860,6 +864,8 @@ V - os juízes presidentes de Junta de Conciliação e Julgamento da sede da Reg
 
 § 3º A convocação de juiz de tribunal do trabalho, para substituir ministro do Tribunal Superior do Trabalho, obedecerá ao disposto neste artigo.
 
+§ 4º Em nenhuma hipótese, salvo vacância do cargo, haverá redistribuição de processos aos juízes convocados.
+
 Art. 119. A redistribuição de feitos, a substituição nos casos de ausência ou impedimento eventual e a convocação para complementar quorum de julgamento não autorizam a concessão de qualquer vantagem, salvo diárias e transporte, se for o caso.
 
 TÍTULO X
@@ -874,7 +880,7 @@ Art. 122. Os presidentes e vice-presidentes de tribunal, assim como os corregedo
 
 Art. 123. Poderão ter seus mandatos prorrogados, por igual período, o presidente, o vice-presidente e o corregedor que, por força de disposição regimental, estejam, na data da publicação desta Lei, cumprindo mandato de 1 (um) ano.
 
-Art. 124 [redação anterior não preservada na fonte]
+Art. 124. O Magistrado que for convocado para substituir, em primeira ou segunda instância, perceberá a diferença de vencimentos correspondentes ao cargo que passa a exercer, inclusive diárias e transporte, se for o caso.
 
 Art. 125. O presidente do tribunal, de comum acordo com o vice presidente, poderá delegar-lhe atribuições.
 
