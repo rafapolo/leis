@@ -144,6 +144,12 @@ III -
 
 IV -
 
+Parágrafo único.
+
+a)
+
+b)
+
 Art. 18. (Revogado)
 
 Art. 19. (Revogado)
