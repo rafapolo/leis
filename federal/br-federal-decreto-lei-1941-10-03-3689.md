@@ -1946,6 +1946,8 @@ Art. 370. Nas intimações dos acusados, das testemunhas e demais pessoas que de
 
 § 1º A intimação do defensor constituído, do advogado do querelante e do assistente far-se-á por publicação no órgão incumbido da publicidade dos atos judiciais da comarca, incluindo, sob pena de nulidade, o nome do acusado. [(Parágrafo único transformado em § 1º pela Lei nº 8.701, de 1º/9/1993,](https://www2.camara.leg.br/legin/fed/lei/1993/lei-8701-1-setembro-1993-363202-publicacaooriginal-1-pl.html) e [com nova redação dada pela Lei nº 9.271, de 17/4/1996, publicada no DOU de 18/4/1996, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9271-17-abril-1996-374640-norma-pl.html)
 
+§ 2º Caso não haja órgão de publicação dos atos judiciais na comarca, a intimação far-se-á diretamente pelo escrivão, por mandado, ou via postal com comprovante de recebimento, ou por qualquer outro meio idôneo.
+
 Art. 371. Será admissível a intimação por despacho na petição em que for requerida, observado o disposto no art. 357.
 
 Art. 372. Adiada, por qualquer motivo, a instrução criminal, o juiz marcará desde logo, na presença das partes e testemunhas, dia e hora para seu prosseguimento, do que se lavrará termo nos autos.
