@@ -706,6 +706,8 @@ Parágrafo único. No caso do servidor exercer função de direção, chefia, as
 
 **Art. 96**. O servidor em regime de acumulação lícita perceberá o adicional de férias, calculado sobre a remuneração do cargo em que for gozar as férias.
 
+**Art. 97**. O servidor fará jus a 30 (trinta) dias de férias, que podem ser cumuladas até o máximo de dois períodos, mediante comprovada necessidade de serviço, ressalvadas as hipóteses em que haja legislação específica. **__**
+
 **Redação original.**
 
 Art. 97. O servidor fará jus, anualmente, a 30 (trinta) dias consecutivos de férias, que podem ser acumuladas até no máximo de dois períodos, mediante comprovada necessidade do serviço, exceto o que dispuser em lei complementar.
@@ -724,9 +726,13 @@ Art. 97. O servidor fará jus, anualmente, a 30 (trinta) dias consecutivos de f�
 
 § 5º As férias poderão ser parceladas em até 02 (duas) etapas, se assim requeridas pelo servidor, sendo cada uma destas de 15 (quinze dias).
 
+**Art. 98** Quando em gozo de férias, o servidor terá direito a receber o equivalente a 01 (um) mês de vencimento. **__**
+
 **Redação original.**
 
 Art. 98. Quando em gozo de férias, o servidor terá direito a receber, adiantadamente, 01 (um) mês de vencimento.
+
+Parágrafo único. No caso de férias proporcionais, o servidor perceberá uma remuneração correspondente ao número de dias gozados. **__**
 
 **Art. 99**. O pagamento da remuneração das férias deverá ser efetuado até 2 (dois) dias antes do início do respectivo período, observando-se o disposto no parágrafo primeiro deste artigo.
 
