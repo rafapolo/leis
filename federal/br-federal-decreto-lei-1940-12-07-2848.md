@@ -2078,11 +2078,21 @@ DOS CRIMES CONTRA O PRIVILÉGIO DE INVENÇÃO
 
 Violação de privilégio de invenção
 
+Art. 187. (Revogado)
+
 Falsa atribuição de privilégio
+
+Art. 188. (Revogado)
 
 Usurpação ou indevida exploração de modelo ou desenho privilegiado
 
+Art. 189. (Revogado)
+
 Falsa declaração de depósito em modelo ou desenho
+
+Art. 190. (Revogado)
+
+Art. 191. (Revogado)
 
 CAPÍTULO III
 
@@ -2090,15 +2100,25 @@ DOS CRIMES CONTRA AS MARCAS DE INDÚSTRIA E COMÉRCIO
 
 Violação do direito de marca
 
+Art. 192. (Revogado)
+
 Uso indevido de armas, brasões e distintivos públicos
 
+Art. 193. (Revogado)
+
 Marca com falsa indicação de procedência
+
+Art. 194. (Revogado)
+
+Art. 195. (Revogado)
 
 CAPÍTULO IV
 
 DOS CRIMES DE CONCORRÊNCIA DESLEAL
 
 Concorrência desleal
+
+Art. 196. (Revogado)
 
 TÍTULO IV
 
