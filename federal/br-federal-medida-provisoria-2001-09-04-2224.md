@@ -1,0 +1,27 @@
+MEDIDA PROVISÓRIA Nº 2.224, DE 4 DE SETEMBRO DE 2001
+
+Estabelece multa relativa a informações sobre capitais brasileiros no exterior e dá outras providências.
+
+O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62, da Constituição, adota a seguinte Medida Provisória, com força de lei:
+
+Art. 1º [redação anterior não preservada na fonte]
+
+Parágrafo único. São considerados capitais brasileiros no exterior os valores de qualquer natureza, os ativos em moeda e os bens e direitos detidos fora do território nacional por pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País, assim conceituadas na legislação tributária.
+
+Art. 2º A multa prevista, a ser recolhida ao Banco Central do Brasil, aplica-se às pessoas físicas ou jurídicas residentes, domiciliadas ou com sede no País que detenham, a partir de 5 de setembro de 2001, capitais brasileiros no exterior.
+
+Parágrafo único. Aplica-se a multa, inclusive, às situações em que as pessoas referidas no caput não mais detenham posição de capitais brasileiros no exterior na data da requisição ou exigência da informação.
+
+Art. 4º O art. 6º da Lei nº 4.131, de 1962, passa a vigorar com a seguinte redação:
+
+"Art. 6º...................................................................................................................
+
+Parágrafo único. O não-fornecimento das informações regulamentares exigidas, ou a prestação de informações falsas, incompletas, incorretas ou fora dos prazos e das condições previstas na regulamentação em vigor constituem infrações sujeitas à multa prevista no art. 58 desta Lei." (NR)
+
+Art. 6º Esta Medida Provisória entra em vigor na data de sua publicação.
+
+Brasília, 4 de setembro de 2001; 180º da Independência e 113º da República.
+
+FERNANDO HENRIQUE CARDOSO
+
+Pedro Malan
