@@ -2000,6 +2000,8 @@ DISPOSIÇÕES GERAIS
 
 Art. 442. Contrato individual de trabalho é o acordo tácito ou expresso, correspondente à relação de emprego.
 
+§ 1º Qualquer que seja o ramo de atividade da sociedade cooperativa, não existe vínculo empregatício entre ela e seus associados, nem entre estes e os tomadores de serviços daquela.
+
 Art. 443 [redação anterior não preservada na fonte]
 
 § 1º Considera-se como de prazo determinado o contrato de trabalho cuja vigência dependa de termo prefixado ou da execução de serviços especificados ou ainda da realização de certo acontecimento suscetível de previsão aproximada. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
