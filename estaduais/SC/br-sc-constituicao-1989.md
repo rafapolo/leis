@@ -450,7 +450,7 @@ Parágrafo único. A proibição de acumular cargos estende-se a empregos e fun�
 
 Art. 25. Ao servidor público em exercício de mandato eletivo aplicam-se as seguintes disposições:
 
-I – tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função;
+I – tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função, sendo-lhe facultado optar pela remuneração da carreira funcional como se estivesse em pleno exercício, adicionado o valor da representação do mandato parlamentar;.
 
 II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar por sua remuneração;
 
