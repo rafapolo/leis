@@ -12,43 +12,49 @@ Art. 1º O regime jurídico do servidor público civil, único no âmbito da adm
 
 § 1º Servidor público civil é o ocupante de cargo público, criado por lei, em número certo e pago pelos cofres do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º São direitos desses servidores, além daqueles assegurados pelos arts. 97 e 98 da Constituição do Estado, nos termos do art. 39 da Constituição Federal:
 
-I - [redação anterior não preservada na fonte]
+I - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que a remuneração integral de trinta dias corridos, adquiridas após um ano de efetivo exercício no seu cargo ou emprego no Serviço Público Estadual;
 
-II - [redação anterior não preservada na fonte]
+II - décimo-terceiro salário ou gratificação natalina, calculada sobre o valor da remuneração ou dos proventos integrais, facultado a Administração antecipar o pagamento de parcela de até cinqüenta por cento por ocasião das férias anuais regulares do servidor;
 
-III - [redação anterior não preservada na fonte]
+III - adicional de cinco por cento por quinqüênio de tempo de serviço efetivamente prestado ao Estado, Municípios, a União e Entidades de Direito Público;
 
-IV - [redação anterior não preservada na fonte]
+IV - licença-prêmio de seis meses por cada decênio de efetivo exercício no Serviço Público Estadual ou as Entidades de Direito Público da Administração indireta do Estado;
 
-V - [redação anterior não preservada na fonte]
+V - recebimento do valor da última licença-prêmio não gozada, correspondente a seis meses da remuneração integral do servidor, a época do seu pagamento, em caso de falecimento ou ao se aposentar, quando a contagem do aludido tempo não se torne necessária para efeito de aposentadoria;
 
-VI - [redação anterior não preservada na fonte]
+VI - promoção por merecimento e antigüidade, alternadamente, nos cargos organizados em carreiras e a intervalos não superiores a dez anos;
 
-VII - [redação anterior não preservada na fonte]
+VII - aposentadoria voluntária, compulsória ou por invalidez, na forma e nas condições estabelecidas pela Constituição da República e na legislação complementar;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - revisão dos proventos da aposentadoria na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, ressalvados os direitos e vantagens de caráter individual e as relativas a natureza ou ao loção do trabalho;
 
-IX - [redação anterior não preservada na fonte]
+IX - valor dos proventos, pensão ou benefício de prestação continuada, nunca inferior ao salário mínimo vigente quando de sua percepção;
 
-X - [redação anterior não preservada na fonte]
+X - pensão especial, na forma que a lei vier a estabelecer, a sua família, se vier a falecer em conseqüência de acidente em serviço ou de moléstia dele decorrente;
 
-XI - [redação anterior não preservada na fonte]
+XI - licença de sessenta dias, quando adotar ou mantiver sob a sua guarda criança de até dois anos de idade;
 
-XII - [redação anterior não preservada na fonte]
+XII - participação dos representantes sindicais dos servidores nos órgãos normativos e deliberativos da previdência social estadual;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - contagem, para o efeito de aposentadoria, do tempo de serviço público federal, estadual, municipal e o prestado a empresa privada;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - isonomia de vencimentos para cargos de atribuições iguais ou assemelhados do mesmo Poder ou entre servidores dos Poderes Executivo, Legislativo e Judiciário, ressalvadas as vantagens de caráter individual e as relativas a natureza ou ao local de trabalho, aplicando-se idêntico princípio a cargos de atribuições iguais ou assemelhadas de uma mesma autarquia ou fundação pública;
 
-XV - [redação anterior não preservada na fonte]
+XV - ampla defesa nos processos administrativos, nesta incluído depoimento pessoal, vista dos autos na repartição, produção de provas e assistência de respectivos entidade sindical ou de advogado regularmente constituído;
 
-XVI - [redação anterior não preservada na fonte]
+XVI - livre sindicalização e participação nas atividades sindicais, observado o princípio da unicidade sindical e o grau de representatividade das entidades legalmente constituídas;
 
-XVII - [redação anterior não preservada na fonte]
+XVII - greve, nos termos e limites definidos em lei complementar federal;
 
-XVIII - [redação anterior não preservada na fonte]
+XVIII - colocação a disposição da respectiva entidade sindical que o represente, sem prejuízo de seus direitos, vencimentos e vantagens, na forma e condições estabelecidas em lei ou regulamento.
+
+XIX - (SUPRIMIDO) (Revogado)
+
+XX - (SUPRIMIDO) (Revogado)
+
+§ 3º (REVOGADO)
 
 Art. 2º Para os fins de que trata o artigo anterior, as atuais funções permanentes, existentes no âmbito da administração direta do Poder Executivo, mantidos os respectivos ocupantes e atuais níveis de remuneração, ficam transformadas em Cargos Públicos, com a nomeclatura e quantitativo constantes dos anexos à esta Lei e a síntese de atribuições que lhe são próprios. (Declarado inconstitucional, com modulação dos efeitos, a fim de: (a) ressalvar dos seus efeitos (a.1) os servidores aposentados ou que cumpriram os requisitos para a aposentadoria até a data da publicação do acórdão embargado – 31 de agosto de 2018 –; (a.2) os beneficiários de pensão decorrente do falecimento de servidor abrangido pela norma inconstitucional; (a.3) os servidores que, aprovados em concurso público, permaneceram no exercício do mesmo cargo no novo regime jurídico; (a.4) a estabilidade adquirida por servidores com fundamento no art. 19 do ADCT e a efetivação daqueles que, estáveis, submeteram-se a concurso público previsto no § 1º do citado art. 19; e (b) afastar a necessidade da devolução dos valores recebidos a título de remuneração por ex-servidores abrangidos pelos preceitos; e (ii) reiterar o entendimento firmado em precedentes desta Corte de que o caráter alimentar da verba remuneratória recebida, por significativo lapso temporal, de boa-fé, sob o manto da presunção de constitucionalidade do respectivo quadro normativo, afasta o dever de devolução ou ressarcimento, por decisão do STF, proferida na ADI nº 1476/1996, no dia 21 de março de 2022, publicada no dia 19 de abril de 2022, no DJE, com trânsito em julgado, no dia 28 de abril de 2022.)
 
@@ -120,6 +126,14 @@ I - progressão, implicando na passagem do servidor de um faixa para a seguinte,
 
 II - promoção, implicando na passagem do servidor de uma classe para a superior da série respectiva a que pertencer, obedecidos os critérios de merecimento e antiguidade, observadas, quanto àquele, as exigências e requisitos de qualificação e participação em programa de formação específico;
 
+III - (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
 Art. 15. O Quadro Permanente do Pessoal Civil do Poder Executivo e os Quadros das autarquias e fundações públicas serão reestruturados de formas a assegurar:
 
 I - a organização de carreiras, segundo a natureza das atividades dos órgãos e entidades, subdivididas, quando necessário, em níveis básico, médio e superior de escolaridade exigida para o desempenho dos cargos que a integram;
@@ -135,6 +149,10 @@ Art. 16. (VETADO)
 Art. 17. A Fundação Instituto Tecnológico do Estado de Pernambuco - ITEP, a Fundação do Bem Estar do Menor - FEBEM e a Fundação Centro de Hematologia e Hemoterapia de Pernambuco - HEMOPE, estas últimas redenominadas de Fundação da Criança e do Adolescente - FUNDAC e Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE, passam a ter estrutura básica constante dos anexos desta lei.
 
 Parágrafo único. Para efeito dos procedimentos de natureza orçamentária e financeiras, relativos às entidades redenominadas por força deste artigo, adotar-se-á, até 31 de dezembro de 1990, as denominações constantes da [Lei nº 10.383, de 6 de dezembro de 1989](https://legis.alepe.pe.gov.br/?lo103831989).
+
+Art. 18. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 Art. 19. As despesas com a execução da presente lei correrão à conta das dotações orçamentárias próprias.
 
