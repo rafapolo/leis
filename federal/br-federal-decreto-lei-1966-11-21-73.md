@@ -248,15 +248,15 @@ Seção II
 
 Da Administração da SUSEP
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. A administração da SUSEP será exercida por um Superintendente, nomeado pelo Presidente da República, mediante indicação do Ministro da Indústria e do Comércio, que terá as suas atribuições definidas no Regulamento deste Decreto-lei e seus vencimentos fixados em Portaria do mesmo Ministro.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A organização interna da SUSEP constará de seu Regimento, que será aprovado pelo CNSP.
 
 ### Seção III
 
-Art. 38 [redação anterior não preservada na fonte]
+Art. 38. Os cargos da SUSEP somente poderão ser preenchidas mediante concurso público de provas, ou de provas e títulos, salvo os da direção e os casos de contratação, por prazo determinado, de prestação de serviços técnicos ou de natureza especializada.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O pessoal da SUSEP reger-se-á pela legislação trabalhista e os seus níveis salariais serão fixados pelo Superintendente, com observância do mercado de trabalho, ouvido o CNSP.
 
 Seção IV
 
@@ -848,15 +848,15 @@ Art. 136. Fica extinto o Departamento Nacional de Seguros Privados e Capitaliza�
 
 § 2º Fica extinto, no Quadro de Pessoal do Ministério da Indústria e do Comércio, o cargo em comissão de Diretor-Geral do Departamento Nacional de Seguros Privados e Capitalização, símbolo 2-C.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Serão considerados extintos, no Quadro de Pessoal do Ministério da Indústria e do Comércio, a partir da criação dos cargos correspondentes nos quadros da SUSEP, os 8 (oito) cargos em comissão do Delegado Regional de Seguros, símbolo 5-C.
 
-Art. 137 [redação anterior não preservada na fonte]
+Art. 137. Os funcionários atualmente em exercício do DNSPC continuarão a integrar o Quadro de Pessoal do Ministério da Indústria e do Comércio.
 
-Art. 138 [redação anterior não preservada na fonte]
+Art. 138. Poderá a SUSEP requisitar servidores da administração pública federal, centralizada e descentralizada, sem prejuízo dos vencimentos e vantagens relativos aos cargos que ocuparem.
 
 Art. 139. Os servidores requisitados antes da aprovação, pelo CNSP, do Quadro de Pessoal da SUSEP, poderão nele ser aproveitado, desde que consultados os interesses da Autarquia e dos Servidores.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O aproveitamento de que trata este artigo implica na aceitação do regime de pessoal da SUSEP devendo ser contado o tempo de serviço, no órgão de origem, para todos os efeitos legais.
 
 Art. 140. As dotações consignadas no Orçamento da União, para o exercício de 1967, à conta do DNSPC, serão transferidas para a SUSEP excluídas as relativas às despesas decorrentes de vencimentos e vantagens de Pessoal Permanente.
 
@@ -882,7 +882,7 @@ Art. 146. O Poder Executivo fica autorizado a abrir o crédito especial de Cr$50
 
 Art. 148. As resoluções do Conselho Nacional de Seguros Privados vigorarão imediatamente e serão publicadas no Diário Oficial da União.
 
-Art. 149 [redação anterior não preservada na fonte]
+Art. 149. O Poder Executivo regulamentará este Decreto-lei no prazo de 120 (cento e vinte) dias, vigendo idêntico prazo para a aprovação dos Estatutos do IRB.
 
 Art. 151. Para eleito do artigo precedente ficam suprimidos os cargos e funções de Delegado do Governo Federal e de liquidante designado pela sociedade, a que se referem os artigos 24 e 25 do Decreto nº 22.456, de 10 de fevereiro de 1933, ressalvadas as liquidações decretadas até dezembro de 1965.
 
