@@ -34,6 +34,8 @@ Art. 5º O contribuinte do imposto é o exportador, assim considerado qualquer p
 
 Art. 6º Não efetivada a exportação do produto ou ocorrendo o seu retorno na forma do artigo 11 do Decreto-Lei nº 491, de 5 de março de 1969, a quantia paga a título de imposto será restituída a requerimento do interessado acompanhado da respectiva documentação comprobatória.
 
+Art. 7º (Revogado)
+
 Art. 8º No que couber, aplicar-se-á, subsidiariamente, ao imposto de exportação a legislação relativa ao imposto de importação.
 
 Art. 9º O produto da arrecadação do imposto de exportação constituirá reserva monetária, a crédito do Banco Central do Brasil, a qual só poderá ser aplicada na forma estabelecias pelo Conselho Monetário Nacional.

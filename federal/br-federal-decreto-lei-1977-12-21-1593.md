@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A fabricação de cigarros classificados no código 2402.20.00 da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI, excetuados os classificados no Ex 01, será exercida exclusivamente pelas empresas que, dispondo de instalações industriais adequadas, mantiverem registro especial na Secretaria da Receita Federal do Ministério da Fazenda.
 
 § 1º As empresas fabricantes de cigarros estarão ainda obrigadas a constituir-se sob a forma de sociedade e com o capital mínimo estabelecido pelo Secretário da Receita Federal.
 
@@ -154,7 +154,7 @@ Art. 18. Consideram-se como produtos estrangeiros introduzidos clandestinamente 
 
 § 1º Será exigido do proprietário do produto em infração deste artigo o imposto que deixou de ser pago, aplicando-se-lhe, independentemente de outras sanções cabíveis, a multa de 150% (cento e cinqüenta por cento) do seu valor.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se o proprietário não for identificado, considera-se como tal, para os efeitos do § 1º, o possuidor, transportador ou qualquer outro detentor do produto.
 
 Art. 19. Serão ainda aplicadas as seguintes penalidades, na ocorrência de infrações relativas aos cigarros do código 24.02.02.99 da TIPI:
 
