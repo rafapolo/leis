@@ -468,7 +468,7 @@ DA COMPETÊNCIA PELA NATUREZA DA INFRAÇÃO
 
 Art. 74. A competência pela natureza da infração será regulada pelas leis de organização judiciária, salvo a competência privativa do Tribunal do Júri.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Compete ao Tribunal do Júri o julgamento dos crimes previstos nos arts. 121, §§ 1º e 2º, 122, parágrafo único, 123, 124, 125, 126 e 127 do Código Penal, consumados ou tentados.
 
 § 2º Se, iniciado o processo perante um juiz, houver desclassificação para infração da competência de outro, a este será remetido o processo, salvo se mais graduada for a jurisdição do primeiro, que, em tal caso, terá sua competência prorrogada.
 
@@ -500,7 +500,7 @@ I - duas ou mais pessoas forem acusadas pela mesma infração;
 
 II - no caso de infração cometida nas condições previstas nos arts. 51, § 1º, 53, segunda parte, e 54 do Código Penal.
 
-Art. 78 [redação anterior não preservada na fonte]
+Art. 78. Na determinação da competência por conexão ou continência, serão observadas as seguintes regras:
 
 I - [redação anterior não preservada na fonte]
 
@@ -510,11 +510,11 @@ a) preponderará a do lugar da infração, à qual for cominada a pena mais grav
 
 b) prevalecerá a do lugar em que houver ocorrido o maior número de infrações, se as respectivas penas forem de igual gravidade;
 
-c) [redação anterior não preservada na fonte]
+c) firmar-se-á a competência pela prevenção, nos outros casos;
 
-III - [redação anterior não preservada na fonte]
+III - no concurso de jurisdições de diversas categorias, predominará a de maior graduação;
 
-IV - [redação anterior não preservada na fonte]
+IV - no concurso entre a jurisdição comum e a especial, prevalecerá esta.
 
 Art. 79. A conexão e a continência importarão unidade de processo e julgamento, salvo:
 
@@ -2320,6 +2320,8 @@ Art. 465 [redação anterior não preservada na fonte]
 
 Art. 466 [redação anterior não preservada na fonte]
 
+§ 1º O juiz presidente também advertirá os jurados de que, uma vez sorteados, não poderão comunicar-se entre si e com outrem, nem manifestar sua opinião sobre o processo, sob pena de exclusão do Conselho e multa, na forma do § 2º do art. 436 deste Código.
+
 § 2º A incomunicabilidade será certificada nos autos pelo oficial de justiça. [(Primitivo parágrafo único transformado em § 2º pela Lei nº 263, de 23/2/1948,](https://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-263-23-fevereiro-1948-367239-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 11.689, de 9/6/2008, publicada no DOU de 10/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11689-9-junho-2008-576196-norma-pl.html)
 
 Art. 467 [redação anterior não preservada na fonte]
@@ -2742,6 +2744,8 @@ p) no Supremo Tribunal Federal e nos Tribunais de Apelação, o quorum legal par
 
 IV - por omissão de formalidade que constitua elemento essencial do ato;
 
+Parágrafo único. Ocorrerá ainda a nulidade, por deficiência dos quesitos ou das suas respostas, e contradição entre estas.
+
 Art. 565. Nenhuma das partes poderá argüir nulidade a que haja dado causa, ou para que tenha concorrido, ou referente a formalidade cuja observância só à parte contrária interesse.
 
 Art. 566. Não será declarada a nulidade de ato processual que não houver influído na apuração da verdade substancial ou na decisão da causa.
@@ -2924,19 +2928,27 @@ CAPÍTULO III
 
 DA APELAÇÃO
 
-Art. 593 [redação anterior não preservada na fonte]
+Art. 593. Caberá apelação no prazo de cinco dias:
 
-I - [redação anterior não preservada na fonte]
+I - das sentenças definitivas de condenação ou absolvição proferidas por Juiz singular;
 
-II - [redação anterior não preservada na fonte]
+II - das decisões definitivas, ou com força de definitivas, proferidas por Juiz singular, nos casos não previstos no capítulo anterior;
 
-III - [redação anterior não preservada na fonte]
+III - das decisões do Tribunal do Júri, quando:
 
-a) [redação anterior não preservada na fonte]
+a) ocorrer nulidade posterior à pronúncia;
 
-b) [redação anterior não preservada na fonte]
+b) for a sentença do Juiz Presidente contrária à lei expressa ou à decisão dos jurados;
 
-c) [redação anterior não preservada na fonte]
+c) houver erro ou injustiça no tocante à aplicação da pena ou da medida de segurança;
+
+d) for a decisão dos jurados manifestamente contrária à prova dos autos.
+
+§ 1º Se a sentença do Juiz Presidente for contrária à lei expressa ou divergir das respostas dos jurados aos quesitos, o Tribunal ad quem fará a devida retificação. [
+
+§ 2º Interposta a apelação com fundamento no nº III, letra c, deste artigo, o Tribunal ad quem, se lhe der provimento retificará a aplicação da pena ou da medida de segurança. [
+
+§ 3º Se a apelação se fundar no nº III, letra d, deste artigo, e o Tribunal ad quem se convencer de que a decisão dos jurados é manifestamente contrária à prova dos autos, dar-lhe-á provimento para sujeitar o réu a novo julgamento; não se admite, porém, pelo mesmo motivo, segunda apelação. [
 
 § 4º Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra. [(Parágrafo único transformado em § 4º pela Lei nº 263, de 23/2/1948, publicada no DOU de 26/2/1948, em vigor: no Distrito Federal, 3 dias após a publicação; 10 dias nos Estados do Rio de Janeiro, São Paulo e Minas; e, 20 dias, nos demais Estados e Territórios](http://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-263-23-fevereiro-1948-367239-norma-pl.html))
 
@@ -2969,6 +2981,12 @@ Art. 601. Findos os prazos para razões, os autos serão remetidos à instância
 Art. 602. Os autos serão, dentro dos prazos do artigo anterior, apresentados ao tribunal ad quem ou entregues ao Correio, sob registro.
 
 Art. 603. A apelação subirá nos autos originais e, a não ser no Distrito Federal e nas comarcas que forem sede de Tribunal de Apelação, ficará em cartório traslado dos termos essenciais do processo referidos no art. 564, III.
+
+Art. 604. (Revogado)
+
+Art. 605. (Revogado)
+
+Art. 606. (Revogado)
 
 CAPÍTULO IV
 
