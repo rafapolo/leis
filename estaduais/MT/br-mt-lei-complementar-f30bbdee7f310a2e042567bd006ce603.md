@@ -2048,6 +2048,8 @@ I - garantir meios de subsistência nos eventos de doença, invalidez, velhice, 
 
 II - proteção à maternidade, à adoção e à paternidade;,
 
+III - _(__revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/a0d69238c62a705004256b13004ca30c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2094%2C%20DE%2028%20DE)
+
 **Redação original.**
 
 III - Assistência à saúde.
@@ -2059,6 +2061,8 @@ Parágrafo único. Os benefícios serão concedidos nos termos e condições def
 I - quanto ao servidor:
 
 a) aposentadoria;
+
+b) _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/a0d69238c62a705004256b13004ca30c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2094%2C%20DE%2028%20DE)
 
 **Redação original.**
 
@@ -2084,9 +2088,13 @@ II - quanto aos dependentes:
 
 a) pensão vitalícia e temporária;
 
+b) _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/a0d69238c62a705004256b13004ca30c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2094%2C%20DE%2028%20DE)
+
 **Redação original.**
 
 b) Pecúlio;
+
+c) _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/a0d69238c62a705004256b13004ca30c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2094%2C%20DE%2028%20DE)
 
 **Redação original.**
 
@@ -2599,6 +2607,8 @@ II - metade da remuneração, durante o afastamento em virtude de condenação, 
 **CAPÍTULO III**
 
 **Da Assistência à saúde**
+
+**Art. 261** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/a0d69238c62a705004256b13004ca30c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2094%2C%20DE%2028%20DE)
 
 **Redação original.**
 
