@@ -140,6 +140,8 @@ VIII - O produto da venda do ingresso padronizado e do “bordereau”\-padrão,
 
 Art. 12. A contribuição a que se refere o inciso II do art. 11 é fixada em Cr$ 200 (duzentos cruzeiros) e será atualizada em dezembro de cada ano, de acordo com os índices de correção monetária, aprovados pelo Conselho Nacional de Economia, para vigorar no exercício seguinte.
 
+Parágrafo único. (Revogado)
+
 Art. 13. São extintas a “taxa cinematográfica para educação popular” criada pelo art. 42 do Decreto-lei nº 1.949, de 30 de dezembro de 1939, e o imposto de importação e taxa de despacho aduaneiro sobre filmes cinematográficos compreendidos nos itens 37-06, 37-07-001, 37-07-003, 37-07-004, 37-07-005 e 37-07-006, da Tarifa das Alfândegas.
 
 Parágrafo único. É concedida isenção do imposto de importação e da taxa de despacho aduaneiro, às películas sensibilizadas, filmes virgens, compreendidos nos itens 37-02-001, 37-02-003 e 37-02-004 da Tarifa das Alfândegas, ficando o Poder Executivo autorizado a suspender os benefícios de isenção, quando for necessário estimular a produção nacional daqueles produtos.
