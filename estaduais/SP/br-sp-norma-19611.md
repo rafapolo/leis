@@ -1,8 +1,8 @@
 # LEI Nº 7.523, DE 10 DE OUTUBRO DE 1991
 
-### _Cria o Fundo de Desenvolvimento Econômico e Social do Pontal do Paranapanema._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria o Fundo de Desenvolvimento Econômico e Social do Pontal do Paranapanema._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
