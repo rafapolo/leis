@@ -56,6 +56,8 @@ Art. 8º  O item I do artigo 19 do Decreto-lei n º 1.598, de 23 de dezembro de
 
 Art. 9º  Às entidades, pessoas e empresas mencionadas no artigo 2º do Decreto-lei nº 1.718, de 27 de novembro de 1979, que deixarem de fornecer, nos prazos marcados, as informações ou esclarecimentos solicitados pelas repartições da Secretaria da Receita Federal será aplicada multa de CZ$ 10.000,00 (dez mil cruzados) a CZ$ 50.000,00 (cinqüenta mil cruzados), sem prejuízo de outras sanções legais que couberem.
 
+Art. 13. (Revogado)
+
 Art. 14. Até o exercício financeiro de 1988, será concedida redução do adicional do imposto de renda de que trata o Decreto-lei nº 1.704, de 23 de outubro de 1979, e alterações posteriores, aos exportadores de produtos manufaturados nacionais, relacionados mediante ato do Ministro da Fazenda, de acordo com a seguinte tabela:
 
 Percentagem da receita de exportação incentivada sobre a receita total

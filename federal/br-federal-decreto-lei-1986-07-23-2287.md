@@ -106,6 +106,8 @@ Art. 7º [redação anterior não preservada na fonte]
 
 Art. 9º Os limites de receita bruta previstos para tributação pelo lucro presumido (Lei nº 6.468/77, art.1º) e para isenção das Microempresas (Lei nº 7.256/84, art. 2º) passam a se expressar em cruzados, pelos valores de Cz$ 8.000.000,00 (oito milhões de cruzados) e Cz$ 800.000,00 (oitocentos mil cruzados), respectivamente.
 
+Art. 10. A isenção concedida às Microempresas (Lei nº 7.256/84, art. 2º), não se estende aos rendimentos auferidos pelas pessoas físicas, sócias da pessoa jurídica ou titulares da empresa individual, as quais serão tributadas de acordo com critérios fixados pelo Ministro da Fazenda. (Revogado)
+
 Art. 11. As penalidades previstas na legislação tributária, expressas em ORTN, ficam convertidas para cruzados tomando por base a OTN no valor de Cz$ 106,40 (cento e seis cruzados e quarenta centavos).
 
 Art. 12. Os débitos para com a Fazenda Nacional, decorrentes de tributos ou penalidades, e para com o Fundo de Participação PIS/PASEP, não liquidados até o vencimento, serão atualizados segundo critérios fixados por decreto do Presidente da República.

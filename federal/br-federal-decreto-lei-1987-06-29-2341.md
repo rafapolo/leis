@@ -54,7 +54,7 @@ Art. 4º Art. 4º Os bens do ativo imobilizado e os valores registrados em conta
 
 § 1° Os bens e valores acrescidos no curso do período-base serão corrigidos monetariamente segundo a variação do valor da OTN ocorrida a partir do acréscimo até o mês em que a baixa for efetuada.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° Serão corrigidas monetariamente, na forma deste artigo, as contas retificadoras correspondentes aos bens e valores baixados.
 
 Balanço intermediário
 
@@ -166,11 +166,11 @@ b) no mês em que ocorrer qualquer um dos eventos previstos neste item, quando h
 
 V - os ajustes, baixas, liquidações ou transferências de valores acrescidos, no exercício da correção, às contas do ativo diferido, serão deduzidos dos acréscimos, na ordem cronológica destes, e convertidos para número de OTN pelo valor desta no mês em que ocorrer qualquer um desses eventos;
 
-VI - [redação anterior não preservada na fonte]
+VI - os ajustes, baixas, liquidações ou transferências de valores acrescidos, no exercício da correção, às contas do patrimônio líquido, serão deduzidos dos acréscimos, na ordem cronológica destes, e convertidos para número de OTN pelo valor desta no mês em que ocorrer qualquer um desses eventos;
 
-VII - [redação anterior não preservada na fonte]
+VII - o valor de patrimônio líquido de investimento em coligada ou controlada transferido do período-base anterior e as reduções desse valor, durante o exercício da correção, pelo recebimento de lucros ou dividendos, serão convertidos para número de OTN pelo valor desta no mês em que forem distribuídos;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - os lucros ou dividendos, recebidos durante o período-base, de participação societária avaliada pelo custo de aquisição, na hipótese a que se refere o artigo 2° do Decreto-Lei n° 2.072, de 20 de dezembro de 1983, serão convertidos para número de OTN pelo valor desta no mês da distribuição.
 
 Subseção III
 
