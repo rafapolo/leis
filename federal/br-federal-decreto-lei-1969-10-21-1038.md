@@ -164,6 +164,10 @@ II - No 1º semestre de cada exercício a prova da aplicação dos recursos oriu
 
 § 3º O disposto neste artigo não se aplica aos que tiverem recebido, no exercício anterior ao da elaboração do plano de aplicação, recursos oriundos do impôsto único sôbre minerais em importância inferior a 500 (quinhentas) vêzes o valor do maior salário mínimo vigente no País naquele exercício.
 
+§ 4º As cotas dos Municípios, retidas durante 2 (dois) anos após exercício a que corresponderem, terão os seus valores transferidos pelo Banco do Brasil S.A., à Companhia de Pesquisa de Recursos Minerais C.P.R.M. que, em contrapartida, emitirá ações preferencias em favor dos Municípios, correspondentes aos valores recebidos.
+
+§ 5º Antes da transferência pelo Banco do Brasil à Companhia de Recursos Minerais - C.P.R.M., das cotas retidas, na conformidade do disposto no parágrafo anterior, o Ministério das Minas e Energia concederá à Administração Municipal um prazo extraordinário de reabilitação de noventa dias.
+
 CAPÍTULO VI
 
 Do Fundo Nacional de Mineração
