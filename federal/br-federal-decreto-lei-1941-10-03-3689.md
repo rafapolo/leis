@@ -3462,7 +3462,7 @@ V - [redação anterior não preservada na fonte]
 
 Art. 711 [redação anterior não preservada na fonte]
 
-Art. 712 [redação anterior não preservada na fonte]
+Art. 712. O livramento condicional poderá ser concedido mediante requerimento do sentenciado, de seu cônjuge ou de parente em linha reta, ou por proposta do diretor do estabelecimento penal, ou por iniciativa do Conselho Penitenciário.
 
 Parágrafo único. No caso do artigo anterior, a concessão do livramento competirá ao juiz da execução da pena que o condenado estiver cumprindo.
 
