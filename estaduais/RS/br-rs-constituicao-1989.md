@@ -1269,7 +1269,6 @@ seguir, à da Comissão Representativa de que trata o § 6.º do art. 56.
 Será de dois anos o mandato de membro da Mesa, vedada a recondução para
 o mesmo cargo na eleição imediatamente subsequente.
 
-Art. 50. A Assembleia
 Legislativa reunir-se-á, anualmente, na Capital do Estado, de 15 de fevereiro a
 30 de junho e de 1.º de agosto a 15 de dezembro, salvo prorrogação, ou
 convocação extraordinária.
@@ -1294,14 +1293,15 @@ III - à maioria de seus membros.
 legislativa extraordinária, a Assembleia Legislativa deliberará,
 exclusivamente, sobre a matéria da convocação.
 
-§ 3.º Nas
 situações previstas nos incisos II e III deste artigo e no § 2.º do art. 15, a sessão legislativa
 extraordinária ocorrerá sem ônus adicional para o Estado.
 
 § 3.º A convocação da Assembleia Legislativa, na
 situação prevista no inciso I, destina-se à apreciação de matéria relevante,
+plenamente justificada.
 
 § 4.º A sessão legislativa extraordinária ocorrerá
+sem ônus adicional para o Estado.
 
 Art. 51.
 As deliberações da Assembleia Legislativa, salvo disposição em contrário
@@ -7278,7 +7278,6 @@ serão atribuídas a servidores públicos concursados, ressalvados aqueles que
 desempenhavam, na data da instalação da Assembl eia Constituinte do Estado, as
 atividades referidas no “caput”.
 
-Art. 50. Dentro
 de três anos da promulgação da Constituição, o Estado do Rio Grande do Sul
 concluirá a rodovia RST-101, trecho Osório-São José do Norte. (Declarada
 a inconstitucionalidade do dispositivo na
