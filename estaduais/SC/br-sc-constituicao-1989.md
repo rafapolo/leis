@@ -1716,7 +1716,7 @@ V – velar pelas fundações.
 
 Art. 96. O Ministério Público do Estado é exercido pelo Procurador-Geral de Justiça, pelos Procuradores de Justiça e pelos Promotores de Justiça.
 
-§ 1º Os membros do Ministério Público formarão lista tríplice dentre Procuradores de Justiça para a escolha do Procurador-Geral, que será nomeado pelo Governador do Estado, para mandato de dois anos, permitida uma recondução, e observado o procedimento da investidura originária.
+§ 1º Os membros do Ministério Público formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução..
 
 § 2º A nomeação do Procurador-Geral de Justiça será feita no prazo de quinze dias, devendo o Governador do Estado dar-lhe posse imediata.
 
