@@ -58,7 +58,7 @@ Art. 12. As deduções do imposto devido, de acordo com a declaração, relativa
 
 I - das parcelas relativas a antecipações, duodécimos ou qualquer outra forma de pagamento antecipado, efetuado pela pessoa jurídica;
 
-II - [redação anterior não preservada na fonte]
+II - do saldo do imposto devido, determinado com base no valor da OTN no mês fixado para a apresentação da declaração de rendimentos.
 
 Parágrafo único. A dedução relativa ao Programa de Integração Social (PIS) será determinada pela aplicação do respectivo percentual sobre o valor do imposto expresso em número de OTN, obedecidas as normas relativas ao pagamento do imposto.
 
