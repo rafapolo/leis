@@ -408,8 +408,6 @@
 
 **§ 7º** A incorporação de Deputados Estaduais às Forças Armadas, em tempo de guerra, ainda que militares, dependerá de prévia licença da Assembleia Legislativa, que deliberará em votação secreta e pela maioria absoluta de seus membros.
 
-**§ 8º** As imunidades dos Deputados Estaduais subsistirão durante o estado de sítio, só podendo ser suspensas quando o forem as dos Deputados Federais e Senadores, conforme previsto na Constituição Federal.
-
 **Art. 41.** O Deputado Estadual não poderá:
 
 **I -** desde a expedição do diploma:
@@ -1444,12 +1442,6 @@
 
 **Seção II**
 
-**Da Polícia Civil**
-
-**Seção II**
-
-**Da Polícia Civil e da Polícia Penal**
-
 **SEÇÃO II**
 
 **Da Policia Civil, da Policia Penal e dos Agentes Penais de Trânsito**
@@ -1889,6 +1881,8 @@
 **III -** a garantia do Tesouro do Estado nos depósitos, aplicações e créditos junto ao Banco Oficial;
 
 **IV -** os limites nos financiamentos concedidos pelo Banco Oficial aos Tesouros Estadual e Municipal.
+
+**V -** Da arrecadação mensal dos Impostos do Estado 3% (três por cento) será, obrigatoriamente, destinado a programas de financiamento ao setor produtivo, preferencialmente na agricultura, pecuária, extrativismo e pequenas indústrias, com juros nunca superior a 12% ao ano.
 
 **§ 2º** Lei Complementar que disporá sobre o Sistema Financeiro, Estadual será elaborada e promulgada no prazo de seis meses após a edição da lei complementar federal, que regulamentará o Sistema Financeiro Nacional.
 
