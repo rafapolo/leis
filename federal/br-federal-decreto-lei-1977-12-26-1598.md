@@ -52,6 +52,8 @@ b) a sociedade cindida e a sociedade que absorver parcela do seu patrimônio, no
 
 c) os sócios com poderes de administração da pessoa extinta, no caso do item V.
 
+§ 2º (Revogado)
+
 CAPÍTULO II
 
 LUCRO REAL
@@ -280,15 +282,19 @@ II - os rendimentos e prejuízos das participações societárias; e
 
 III - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Aplicam-se ao lucro da exploração:
 
-a) [redação anterior não preservada na fonte]
+a) as isenções de que tratam os artigos 13 da Lei nº 4.239, de 27 de junho de 1963; 34 da Lei nº 5.508, de 11 de outubro de 1968; 23 do Decreto-Lei nº 756, de 11 de agosto de 1969; 1º do Decreto-Lei nº 1.328, de 20 de maio de 1974; e 1º e 2º do Decreto-Lei nº 1.564, de 29 de julho de 1977;
 
-b) [redação anterior não preservada na fonte]
+b) a redução da alíquota do imposto de que tratam os artigos 14 da Lei nº 4.239, de 27 de junho de 1963; 35 da Lei nº 5.508, de 11 de outubro de 1968; e 22 do Decreto-Lei nº 756, de 11 de agosto de 1969;
 
-c) [redação anterior não preservada na fonte]
+c) a isenção de que trata o artigo 80 do Decreto-Lei nº 221, de 28 de fevereiro de 1967;
 
-§ 2º [redação anterior não preservada na fonte]
+d) as isenções de que tratam os artigos 2º e 3º do Decreto-Lei nº 1.191, de 27 de outubro de 1971;
+
+e) a redução da alíquota do imposto de que tratam os artigos 4º a 6º do Decreto-Lei nº 1.439, de 30 de dezembro de 1975.
+
+§ 2º O valor da exclusão do lucro correspondente a exportações incentivadas e a exploração de atividades monopolizadas será determinado mediante a aplicação, sobre o lucro da exploração referido neste artigo, de porcentagem igual à relação, no mesmo período, entre a receita líquida de vendas nas exportações incentivadas, ou a receita líquida oriunda das vendas correspondentes às atividades monopolizadas, e o total da receita liquida de vendas da pessoa jurídica.
 
 § 3º [redação anterior não preservada na fonte]
 
@@ -299,6 +305,8 @@ a) a restituição de capital aos sócios, em caso de redução do capital socia
 b) [redação anterior não preservada na fonte]
 
 § 5º [redação anterior não preservada na fonte]
+
+§ 6º O benefício fiscal previsto no artigo 23 da Lei nº 5.508, de 11 de outubro de 1968, e 29 do Decreto-Lei nº 756, de 11 de agosto de 1969, com a redação dada pelo artigo 4º do Decreto-Lei nº 1.564, de 29 de julho de 1977, será apurado com base no Imposto de Renda calculado sobre o lucro da exploração, referido neste artigo, das atividades industriais, agrícolas, pecuárias e de serviços básicos.
 
 Subseção II
 
@@ -389,6 +397,10 @@ Art. 24-B. A contrapartida do ajuste negativo na participação societária, men
 § 4º Na hipótese de não ser evidenciada por meio de subconta na forma prevista no § 1º, a perda será considerada indedutível na apuração do lucro real.
 
 Art. 25 [redação anterior não preservada na fonte]
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
 
 Disposições transitórias
 
@@ -490,6 +502,8 @@ I - valor de patrimônio líquido pelo qual o investimento estiver registrado na
 
 II - [redação anterior não preservada na fonte]
 
+III - (Revogado)
+
 § 2º [redação anterior não preservada na fonte]
 
 Participação extinta em fusão, incorporação ou cisão
@@ -500,13 +514,21 @@ Reavaliação de Bens
 
 Tributação na realização
 
-Art. 35 [redação anterior não preservada na fonte]
+Art. 35. A contrapartida do aumento de valor de bens do ativo permanente, em virtude de nova avaliação baseada em laudo nos termos do artigo 8º da Lei nº 6.404, de 15 de dezembro de 1976, não será computada no lucro real enquanto mantida em conta de reserva de reavaliação.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O valor da reserva será computado na determinação do lucro real:
 
-a) [redação anterior não preservada na fonte]
+a) no período-base em que a reserva for utilizada para aumento do capital social, no montante capitalizado;
 
-b) [redação anterior não preservada na fonte]
+b) em cada período-base, no montante do aumento do valor dos bens reavaliados que tenha sido realizado no período, inclusive mediante:
+
+1 - alienação, sob qualquer forma;
+
+2 - depreciação, amortização ou exaustão;
+
+3 - baixa por perecimento;
+
+4 -
 
 § 2º O contribuinte deverá discriminar na reserva de reavaliação os bens reavaliados que a tenham originado, em condições de permitir a determinação do valor realizado em cada período.
 
@@ -516,13 +538,15 @@ Reavaliação na subscrição de capital ou valores mobiliários
 
 Art. 36. A contrapartida do aumento do valor de bens do ativo incorporados ao patrimônio de outra pessoa jurídica, na subscrição em bens de capital social, ou de valores mobiliários emitidos por companhia, não será computada na determinação do lucro real enquanto mantida em conta de reserva de reavaliação.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O valor da reserva deverá ser computado na determinação do lucro real:
 
-a) [redação anterior não preservada na fonte]
+a) na alienação ou liquidação da participação societária ou dos valores mobiliários, pelo montante realizado;
 
-b) [redação anterior não preservada na fonte]
+b) quando a reserva for utilizada para aumento do capital social, pela importância capitalizada;
 
-c) [redação anterior não preservada na fonte]
+c) em cada período-base, em montante igual à parte dos lucros, dividendos, juros ou participações recebidos pelo contribuinte, que corresponder à participação ou aos valores mobiliários adquiridos com o aumento do valor dos bens do ativo; ou
+
+d) proporcionalmente ao valor realizado, no período-base em que a pessoa jurídica que houver recebido os bens reavaliados realizar o valor dos bens, na forma do 1º, letra b, do artigo 35, ou com eles integralizar capital de outra pessoa jurídica.
 
 Reavaliação na fusão, incorporação ou cisão
 
