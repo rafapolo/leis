@@ -3242,28 +3242,25 @@ sociedade participará, através dos Conselhos de Defesa e Segurança da
 Comunidade, no encaminhamento e solução dos problemas atinentes à segurança
 pública, na forma da lei.
 
-Art. 127. O policial, civil ou militar, quando ferido em
 serviço, terá direito ao custeio integral, pelo Estado, das despesas médicas,
 hospitalares e de reabilitação para o exercício de atividades que lhe garantam
 a subsistência.
 
-Art.
 127. O policial
 civil ou militar, e os integrantes dos quadros dos servidores penitenciários e
 do Instituto-Geral de Perícias, quando feridos em serviço, terão direito ao
 custeio integral, pelo Estado, das despesas médicas, hospitalares e de
 
-Art. 127. O
 policial civil ou militar, o bombeiro militar, e os integrantes dos quadros dos
 servidores penitenciários e do Instituto-Geral de Perícias, quando feridos em
 serviço, terão direito ao custeio integral, pelo Estado, das despesas médicas,
 hospitalares e de reabilitação para o exercício de atividades que lhes garantam
 
-Parágrafo
 único. Lei Complementar disporá sobre a
 promoção extraordinária do servidor integrante dos quadros da Polícia Civil, do
 Instituto-Geral de Perícias e dos serviços penitenciários que morrer ou ficar
 permanentemente inválido em virtude de lesão sofrida em serviço, bem como, na
+mesma situação, praticar ato de bravura. (Declarada a inconstitucionalidade da expressão “do Instituto-Geral de Perícias” na ADI n.º 2827/STF, DJE de 14/11/14)
 
 Art. 127. O policial civil e militar, o bombeiro
 militar e os servidores dos quadros do Instituto-Geral de Perícias e da Polícia
