@@ -1,0 +1,117 @@
+# DECRETO-LEI Nº 1.804, DE 3 DE SETEMBRO DE 1980
+
+Dispõe sobre tributação simplificada das remessas postais internacionais.
+
+O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, inciso II, da Constituição,
+
+DECRETA:
+
+Art. 1º Fica instituído o regime de tributação simplificada para a cobrança do imposto de importação incidente sobre bens contidos em remessas postais internacionais, observado o disposto no artigo 2º deste Decreto-lei.
+
+§ 1º Os bens compreendidos no regime previsto neste artigo ficam isentos do imposto sobre produtos industrializados.
+
+§ 2º [redação anterior não preservada na fonte]
+
+De (US$)
+
+Até (US$)
+
+Alíquota
+
+Parcela a Deduzir do Imposto de Importação (US$)
+
+0
+
+50,00
+
+20,0%
+
+-
+
+50,01
+
+3.000,00
+
+60,0%
+
+US$ 20,00
+
+§ 2º-C. No caso de produtos acabados pertencentes a classes de medicamentos sem similar nacional, importados por pessoa física para uso próprio ou individual, para tratamento de doenças raras ou negligenciadas:
+
+I - não se aplicam os limites previstos nos §§ 2º-A e § 2º-B aos medicamentos classificados pela Anvisa como sem similar nacional; e
+
+§ 4º Poderão ser estabelecidos requisitos e condições para aplicação do disposto neste artigo.
+
+Art. 1º-A. O exercício da competência prevista no § 2º-B do art. 1º observará os princípios da isonomia concorrencial entre bens importados por remessa internacional e bens produzidos, comercializados ou importados pelas vias ordinárias, da livre concorrência, da valorização do trabalho e da proteção do emprego e da renda nacionais, do desenvolvimento e da competitividade da indústria e do comércio varejista brasileiros e da transparência e motivação dos atos regulatórios, assim como a garantia de preços acessíveis ao consumidor, nos termos dos arts. 1º, inciso IV, 3º, 170 e 219 da Constituição Federal.
+
+§ 1º O Ministério da Fazenda realizará avaliação periódica dos efeitos econômicos da tributação simplificada das remessas internacionais, devendo a primeira avaliação ser concluída e publicada no prazo de 3 (três) meses e as subsequentes em periodicidade não superior a 6 (seis) meses.
+
+§ 2º A avaliação considerará, no mínimo:
+
+I - o impacto sobre o emprego e a renda no Brasil, com destaque para os setores intensivos em mão de obra;
+
+II - a competitividade da indústria e do comércio varejista nacionais para o consumo interno e para as exportações;
+
+III - a garantia de preços acessíveis a bens, com ênfase nos bens de consumo popular de baixo valor;
+
+IV - a evolução do volume, do valor e da origem das remessas internacionais, por faixa de tributação e por adesão a programa de conformidade;
+
+V - a assimetria concorrencial entre bens importados por remessa e bens equivalentes produzidos ou comercializados no País ou importados pelas vias ordinárias;
+
+VI - os efeitos sobre a arrecadação federal e estadual.
+
+§ 3º A avaliação abrangerá, obrigatoriamente, os seguintes setores, conforme a Nomenclatura Comum do Mercosul - NCM:
+
+I - têxteis e vestuário: itens abarcados nos capítulos 50 a 63 e 65 e nos códigos 9404.10.00, 9404.21.00, 9404.29.00, 9404.30.00, 9404.40.00, 9404.90.00, 9606.10.00, 9606.21.00, 9606.22.00, 9606.29.00, 9607.11.00, 9607.19.00 e 9607.20.00;
+
+II - calçados e partes de calçados: itens abarcados no capítulo 64;
+
+III - acessórios: itens abarcados nas posições 71.13 a 71.17;
+
+IV - brinquedos: itens abarcados no capítulo 95;
+
+V - cosméticos: itens abarcados no capítulo 33.
+
+§ 4º A relação de que trata o § 3º poderá incluir outros setores.
+
+Art. 1º-B. O regime de tributação simplificada das remessas postais internacionais será objeto de avaliação anual pelo Congresso Nacional, com base em relatório de avaliação de impacto fiscal e econômico a ser apresentado pelo Poder Executivo até 30 de abril de cada exercício.
+
+Art. 2º O Ministério da Fazenda, relativamente ao regime de que trata o art. 1º deste Decreto-Lei, estabelecerá a classificação genérica e fixará as alíquotas especiais a que se refere o § 2º do artigo 1º, bem como poderá:
+
+I - dispor sobre normas, métodos e padrões específicos de valoração aduaneira dos bens contidos em remessas postais internacionais;
+
+Parágrafo Único. O Ministério da Fazenda poderá, também, estender a aplicação do regime às encomendas aéreas internacionais transportadas com a emissão de conhecimento aéreo.
+
+Art. 2º-A. A empresa de comércio eletrônico que realizar remessas internacionais no âmbito do regime de tributação simplificada de que trata esta Lei deverá:
+
+I - prestar, no prazo estabelecido pela Secretaria Especial da Receita Federal do Brasil, as informações necessárias ao registro da declaração de importação de remessa previamente à chegada do veículo transportador da remessa ao País; e
+
+II - repassar, direta ou indiretamente, os valores dos tributos federais e estaduais, que deverão ser cobrados do destinatário, para o responsável pelo registro da declaração de importação de remessa no sistema informatizado da Secretaria Especial da Receita Federal do Brasil destinado ao controle das remessas internacionais.
+
+II - [(VETADO na Lei nº 15.071, de 23/12/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-15071-23-dezembro-2024-796799-veto-173905-pl.html)
+
+Art. 3º O inciso XVI do artigo 105, do Decreto-Lei nº 37, de 18 de novembro de 1966, passa a vigorar com a seguinte redação:
+
+"XVI - Fracionada em duas ou mais remessas postais ou encomendas aéreas internacionais visando a elidir, no todo ou em parte, o pagamento dos tributos aduaneiros ou quaisquer normas estabelecidas para o controle das importações ou, ainda, a beneficiar-se de regime de tributação simplificada". [(Retificado no D.O.U. de 4/9/1980)](http://www2.camara.leg.br/legin/fed/declei/1980-1987/decreto-lei-1804-3-setembro-1980-370541-retificacao-20171-pe.html)
+
+Art. 3º-A. As plataformas digitais intermediadoras e os operadores logísticos habilitados no programa de conformidade de que trata o inciso II do § 2º-B do art. 1º deverão adotar mecanismos destinados à identificação de indícios de subfaturamento, fracionamento artificial de remessas e ocultação de remetente.
+
+§ 1º Os mecanismos previstos no caput incluirão:
+
+I - rastreabilidade de vendedores estrangeiros;
+
+II - monitoramento de padrões anômalos de remessas;
+
+III - manutenção de registros eletrônicos das operações; e
+
+IV - cooperação com a Secretaria Especial da Receita Federal do Brasil.
+
+Art. 4º Este Decreto-lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Brasília, em 3 de setembro de 1980; 159º da Independência e 92º da República.
+
+JOÃO FIGUEIREDO
+
+Ernane Galvêas
+
+## Hélio Beltrão
