@@ -24,11 +24,17 @@ c) percentual sobre receita ou lucro de empresas concessionárias, permissionár
 
 d) contratos firmados pela União, suas autarquias e fundações;
 
+II - a fundos constituídos ou que vierem a ser constituídos com vistas a apoiar financeiramente o desenvolvimento científico e tecnológico de setores econômicos específicos.
+
 Art. 3º-B Na utilização dos recursos de que trata o artigo anterior, serão observados:
 
 I - a programação orçamentária em categoria de programação específica no FNDCT;
 
 II - os critérios de administração previstos na forma do regulamento do FNDCT; e
+
+III - a desnecessidade de vinculação entre os projetos financiados e o setor de origem dos recursos.
+
+Parágrafo único. No mínimo, 30% (trinta por cento) dos recursos serão aplicados em instituições sediadas nas regiões Norte, Nordeste e Centro-Oeste, incluindo as respectivas áreas de abrangência das Agências de Desenvolvimento Regional.
 
 Art. 4º O FNDCT será dotado de uma Secretaria-Executiva, cuja organização e funcionamento serão estabelecidos em Regulamento.
 
