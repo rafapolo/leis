@@ -81,11 +81,10 @@ nos casos previstos nesta Constituição.
 Art. 6.º São símbolos do Estado a Bandeira
 Rio-Grandense, o Hino Farroupilha e as Armas, tradicionais.
 
-Parágrafo único. O dia 20 de setembro é a
 data magna estadual.
 
-Parágrafo único.
 O dia 20 de setembro é a data magna, sendo considerado feriado no
+Estado.
 
 § 1.º O dia 20 de setembro é a data magna, sendo
 
