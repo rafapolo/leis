@@ -1,10 +1,10 @@
 # LEI Nº 9.153, DE 15 DE MAIO DE 1995
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 200, de 1992, do Deputado Denis Carvalho)
 
 ### _Autoriza o Poder Executivo a criar linha de crédito especial para estudantes universitários e de ensino técnico, nos termos do artigo 289 da Constituição do Estado_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa do Estado Decreta e eu promulgo, nos termos do § 7° do artigo 28 da Constituição do Estado, a seguinte lei:
 
