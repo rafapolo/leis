@@ -1,0 +1,117 @@
+DECRETO-LEI Nº 667, DE 2 DE JULHO DE 1969
+
+Reorganiza as Polícias Militares e os Corpos de Bombeiros Militares dos Estados, dos Territórios e do Distrito Federal, e dá outras providências.
+
+O PRESIDENTE DA REPÚBLICA, usando das atribuições que lhe confere o § 1º do artigo 2º do Ato Institucional nº 5, de 13 de dezembro de 1968,
+
+DECRETA:
+
+CAPÍTULO I
+
+DEFINIÇÃO E COMPETÊNCIA
+
+Art. 3º [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+CAPÍTULO II
+
+ESTRUTURA E ORGANIZAÇÃO
+
+Arts. 5º a 7º [(Revogados pela Lei nº 14.751, de 12/12/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14751-12-dezembro-2023-795052-publicacaooriginal-170407-pl.html)
+
+CAPÍTULO III
+
+DO PESSOAL DAS POLÍCIAS MILITARES
+
+Arts. 8º a 12. [(Revogados pela Lei nº 14.751, de 12/12/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14751-12-dezembro-2023-795052-publicacaooriginal-170407-pl.html)
+
+CAPÍTULO IV
+
+INSTRUÇÃO E ARMAMENTO
+
+Arts. 13 a 17. [(Revogados pela Lei nº 14.751, de 12/12/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14751-12-dezembro-2023-795052-publicacaooriginal-170407-pl.html)
+
+CAPÍTULO V
+
+JUSTIÇA E DISCIPLINA
+
+Art. 18 [redação anterior não preservada na fonte]
+
+Art. 19. A organização e funcionamento da Justiça Militar Estadual serão regulados em lei especial.
+
+Parágrafo único. O fôro militar é competente para processar e julgar o pessoal das Polícias Militares nos crimes definidos em lei como militares.
+
+Art. 20. A Justiça Militar Estadual de primeira instância é constituída pelos Conselhos de Justiça previstos no Código de Justiça Militar. A de segunda instância será um Tribunal Especial, ou o Tribunal de Justiça.
+
+CAPÍTULO VI
+
+DA COMPETÊNCIA DO ESTADO-MAIOR DO EXÉRCITO, ATRAVÉS DA INSPETORIA-GERAL DAS POLÍCIAS MILITARES
+
+CAPÍTULO VII
+
+DAS VEDAÇÕES, DOS DIREITOS, DOS DEVERES, DA REMUNERAÇÃO, DAS PRERROGATIVAS, DA INATIVIDADE E DA PENSÃO
+
+Art. 24 [redação anterior não preservada na fonte]
+
+Art. 24-A. Observado o disposto nos arts. 24-F e 24-G deste Decreto-Lei, aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios as seguintes normas gerais relativas à inatividade:
+
+I - a remuneração na inatividade, calculada com base na remuneração do posto ou da graduação que o militar possuir por ocasião da transferência para a inatividade remunerada, a pedido, pode ser:
+
+a) integral, desde que cumprido o tempo mínimo de 35 (trinta e cinco) anos de serviço, dos quais no mínimo 30 (trinta) anos de exercício de atividade de natureza militar; ou
+
+b) proporcional, com base em tantas quotas de remuneração do posto ou da graduação quantos forem os anos de serviço, se transferido para a inatividade sem atingir o referido tempo mínimo;
+
+II - a remuneração do militar reformado por invalidez decorrente do exercício da função ou em razão dela é integral, calculada com base na remuneração do posto ou da graduação que possuir por ocasião da transferência para a inatividade remunerada;
+
+III - a remuneração na inatividade é irredutível e deve ser revista automaticamente na mesma data da revisão da remuneração dos militares da ativa, para preservar o valor equivalente à remuneração do militar da ativa do correspondente posto ou graduação; e
+
+IV - a transferência para a reserva remunerada, de ofício, por atingimento da idade-limite do posto ou graduação, se prevista, deve ser disciplinada por lei específica do ente federativo, observada como parâmetro mínimo a idade-limite estabelecida para os militares das Forças Armadas do correspondente posto ou graduação.
+
+Art. 24-B. Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios as seguintes normas gerais relativas à pensão militar:
+
+I - o benefício da pensão militar é igual ao valor da remuneração do militar da ativa ou em inatividade;
+
+II - o benefício da pensão militar é irredutível e deve ser revisto automaticamente, na mesma data da revisão das remunerações dos militares da ativa, para preservar o valor equivalente à remuneração do militar da ativa do posto ou graduação que lhe deu origem; e
+
+Art. 24-C. Incide contribuição sobre a totalidade da remuneração dos militares dos Estados, do Distrito Federal e dos Territórios, ativos ou inativos, e de seus pensionistas, com alíquota igual à aplicável às Forças Armadas, cuja receita é destinada ao custeio das pensões militares e da inatividade dos militares.
+
+§ 1º Compete ao ente federativo a cobertura de eventuais insuficiências financeiras decorrentes do pagamento das pensões militares e da remuneração da inatividade, que não tem natureza contributiva.
+
+Art. 24-D. Lei específica do ente federativo deve dispor sobre outros aspectos relacionados à inatividade e à pensão militar dos militares e respectivos pensionistas dos Estados, do Distrito Federal e dos Territórios que não conflitem com as normas gerais estabelecidas nos arts. 24-A, 24-B e 24-C, vedada a ampliação dos direitos e garantias nelas previstos e observado o disposto no art. 24-F deste Decreto-Lei.
+
+Art. 24-E. O Sistema de Proteção Social dos Militares dos Estados, do Distrito Federal e dos Territórios deve ser regulado por lei específica do ente federativo, que estabelecerá seu modelo de gestão e poderá prever outros direitos, como saúde e assistência, e sua forma de custeio.
+
+Art. 24-G. Os militares dos Estados, do Distrito Federal e dos Territórios que não houverem completado, até 31 de dezembro de 2019, o tempo mínimo exigido pela legislação do ente federativo para fins de inatividade com remuneração integral do correspondente posto ou graduação devem:
+
+I - se o tempo mínimo atualmente exigido pela legislação for de 30 (trinta) anos ou menos, cumprir o tempo de serviço faltante para atingir o exigido na legislação do ente federativo, acrescido de 17% (dezessete por cento); e
+
+II - se o tempo mínimo atualmente exigido pela legislação for de 35 (trinta e cinco) anos, cumprir o tempo de serviço exigido na legislação do ente federativo.
+
+Art. 24-I. Lei específica do ente federativo pode estabelecer:
+
+I - regras para permitir que o militar transferido para a reserva exerça atividades civis em qualquer órgão do ente federativo mediante o pagamento de adicional, o qual não será incorporado ou contabilizado para revisão do benefício na inatividade, não servirá de base de cálculo para outros benefícios ou vantagens e não integrará a base de contribuição do militar; e
+
+II - requisitos para o ingresso de militares temporários, mediante processo seletivo, cujo prazo máximo de permanência no serviço ativo será de 8 (oito) anos, observado percentual máximo de 50% (cinquenta por cento) do efetivo do respectivo posto ou graduação.
+
+§ 1º O militar temporário de que trata o inciso II do caput deste artigo contribuirá de acordo com o disposto no art. 24-C deste Decreto-Lei e fará jus aos benefícios de inatividade por invalidez e pensão militar durante a permanência no serviço ativo.
+
+CAPÍTULO VIII
+
+PRESCRIÇÕES DIVERSAS
+
+Arts. 26 a 28. [(Revogados pela Lei nº 14.751, de 12/12/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14751-12-dezembro-2023-795052-publicacaooriginal-170407-pl.html)
+
+Art. 29. O Poder Executivo regulamentará o presente Decreto-lei no prazo de 90 (noventa) dias, a contar da data de sua publicação.
+
+Art. 30. Êste Decreto-lei entra em vigor na data de sua publicação ficando revogados o Decreto-lei número 317, de 13 de março de 1967 e demais disposições em contrário.
+
+Brasília, 2 de julho de 1969; 148º da Independência e 81º da República.
+
+A. COSTA E SILVA
+
+Aurélio de Lyra Tavares
