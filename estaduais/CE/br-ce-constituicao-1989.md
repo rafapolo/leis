@@ -340,11 +340,15 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 50 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+Seção VI [redação anterior não preservada na fonte]
+
 23 Ver Lei Complementar n° 26, de 15 de janeiro de 2001, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 24 Ver Lei Complementar n° 26, de 15 de janeiro de 2001, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 51
 
 I – [redação anterior não preservada na fonte]
+
+II – [redação anterior não preservada na fonte]
 
 25 Regulamentado pela Lei nº 12.509, de 6.12.1995, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 26 Na redação anterior havia duas arguições de inconstitucionalidade de n° 3076-1 e 3078-7, as quais foram julgadas prejudicadas em decisão monocrática. Ver ADIs n° 3076-1 e 3078-7 no Anexo II.
 
