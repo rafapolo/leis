@@ -22,6 +22,8 @@ I - isenção do imposto sobre produtos industrializados, obedecido o disposto n
 
 II - manutenção e utilização do crédito do imposto sobre produtos industrializados relativo a matérias-primas, produtos intermediários e material de embalagem, efetivamente empregados na industrialização dos produtos, de conformidade com o disposto no artigo 5º do Decreto-Lei nº 491, de 5 de março de 1969;
 
+III - (Revogado)
+
 IV - incentivos fiscais de que trata o artigo 78 do Decreto-Lei nº 37, de 18 de novembro de 1966, decorrente da concessão do regime de draw-back na importação de componentes, sem similar nacional, destinados à fabricação dos produtos citados no caput deste artigo.
 
 Parágrafo único. O disposto neste artigo somente se aplicará às saídas efetuadas, até 31 de agosto de 1981, por fabricantes nacionais diretamente à Petróleo Brasileiro S.A. - PETROBRÁS. [(Prazo prorrogado até 31/12/1985, de acordo com o art. 1º do Decreto-Lei nº 2.101, de 28/12/1983)](http://www2.camara.leg.br/legin/fed/declei/1980-1987/decreto-lei-2101-28-dezembro-1983-363059-norma-pe.html)
