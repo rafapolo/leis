@@ -162,6 +162,8 @@ II - não tenham implantado contribuição previdenciária para os servidores at
 
 III - não tenham limitado suas despesas com aposentados e pensionistas, na forma da legislação em vigor.
 
+Art. 10. (Revogado)
+
 Art. 11. A União assumirá as obrigações decorrentes desta Medida Provisória mediante emissão de títulos do Tesouro Nacional, com características a serem definidas pelo Poder Executivo.
 
 Art. 12. A receita proveniente dos pagamentos dos refinanciamentos concedidos aos Municípios, nos termos desta Medida Provisória, será integralmente utilizada para abatimento da dívida pública de responsabilidade do Tesouro Nacional.
