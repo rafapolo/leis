@@ -130,9 +130,9 @@ c) a nomeação das testemunhas, com indicação de sua profissão e residência
 
 Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá:
 
-I - [redação anterior não preservada na fonte]
+I - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais;
 
-II - [redação anterior não preservada na fonte]
+II - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais.
 
 III - colher todas as provas que servirem para o esclarecimento do fato e suas circunstâncias;
 
@@ -970,7 +970,7 @@ I - requerer a oitiva dos peritos para esclarecerem a prova ou para responderem 
 
 Art. 160. Os peritos elaborarão o laudo pericial, onde descreverão minuciosamente o que examinarem, e responderão aos quesitos formulados.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O laudo pericial será elaborado no prazo máximo de 10 dias, podendo este prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos.
 
 Art. 161. O exame de corpo de delito poderá ser feito em qualquer dia e a qualquer hora.
 
@@ -982,7 +982,7 @@ Art. 163. Em caso de exumação para exame cadavérico, a autoridade providencia
 
 Parágrafo único. O administrador de cemitério público ou particular indicará o lugar da sepultura, sob pena de desobediência. No caso de recusa ou de falta de quem indique a sepultura, ou de encontrar-se o cadáver em lugar não destinado a inumações, a autoridade procederá às pesquisas necessárias, o que tudo constará do auto.
 
-Art. 164 [redação anterior não preservada na fonte]
+Art. 164. Os cadáveres serão sempre fotografados na posição em que forem encontrados, bem como, na medida do possível, todas as lesões externas e vestígios deixados no local do crime.
 
 Art. 165. Para representar as lesões encontradas no cadáver, os peritos, quando possível, juntarão ao laudo do exame provas fotográficas, esquemas ou desenhos, devidamente rubricados.
 
@@ -1001,6 +1001,8 @@ Art. 168. Em caso de lesões corporais, se o primeiro exame pericial tiver sido 
 § 3º A falta de exame complementar poderá ser suprida pela prova testemunhal.
 
 Art. 169. Para o efeito de exame do local onde houver sido praticada a infração, a autoridade providenciará imediatamente para que não se altere o estado das coisas até a chegada dos peritos, que poderão instruir seus laudos com fotografias, desenhos ou esquemas elucidativos.
+
+Parágrafo único. Os peritos registrarão, no laudo, as alterações do estado das coisas e discutirão, no relatório, as conseqüências dessas alterações na dinâmica dos fatos.
 
 Art. 170. Nas perícias de laboratório, os peritos guardarão material suficiente para a eventualidade de nova perícia. Sempre que conveniente, os laudos serão ilustrados com provas fotográficas, ou microfotográficas, desenhos ou esquemas.
 
@@ -1038,7 +1040,7 @@ Parágrafo único. No caso do art. 160, parágrafo único, o laudo, que poderá 
 
 Art. 180. Se houver divergência entre os peritos, serão consignadas no auto do exame as declarações e respostas de um e de outro, ou cada um redigirá separadamente o seu laudo, e a autoridade nomeará um terceiro; se este divergir de ambos, a autoridade poderá mandar proceder a novo exame por outros peritos.
 
-Art. 181 [redação anterior não preservada na fonte]
+Art. 181. No caso de inobservância de formalidades, ou no caso de omissões, obscuridades ou contradições, a autoridade judiciária mandará suprir a formalidade, complementar ou esclarecer o laudo.
 
 Parágrafo único. A autoridade poderá também ordenar que se proceda a novo exame, por outros peritos, se julgar conveniente.
 
