@@ -38,7 +38,7 @@ Art. 3º Os débitos em atraso decorrentes de contrato de aquisição de moradia
 
 § 1º Os Agentes Financeiros terão prazo de até 90 (noventa) dias, contados da data de apresentação do requerimento dos adquirentes, para formalizarem as incorporações de débitos em atraso previstas neste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os adquirentes desempregados ou em estado de invalidez temporária poderão igualmente valer-se da faculdade prevista no caput deste artigo, fazendo jus ao incentivo previsto no art. 1º, na forma ali estabelecida.
 
 Art. 5º O Poder Executivo, para atender às despesas decorrentes da aplicação deste Decreto-Lei, fará consignar, nas Propostas de Orçamento da União relativas aos exercícios de 1985 a 1994, dotação anual de Cr$ 200.000.000.000,00 (duzentos bilhões de cruzeiros), em valores constantes de julho de 1984, atualizados monetariamente com base na variação estimada do valor nominal da Obrigação Reajustável do Tesouro Nacional (ORTN).
 
@@ -52,7 +52,7 @@ I - os prêmios mensais do Seguro de Crédito do Adquirente, da Apólice de Segu
 
 II - as contribuições ao FUNDHAB, a partir do mês de fevereiro de 1984, dos vendedores, pessoas físicas ou jurídicas, de imóveis objeto de financiamento concedido por sua Carteira de Habitação a mutuário final.
 
-III - [redação anterior não preservada na fonte]
+III - o valor equivalente a 30% (trinta por cento) do saldo eventualmente disponível do seguro de crédito, após a liquidação de todas as responsabilidades do referido seguro, mediante adiantamento de recursos, pelo BNH, ajustado em ato específico.
 
 Art. 9º [redação anterior não preservada na fonte]
 
@@ -78,7 +78,7 @@ Art. 10. O critério de obtenção dos índices de aumento das prestações prev
 
 Art. 11. Os adquirentes de moradia própria com contratos que estabeleçam periodicidade de reajuste de prestações semestral ou anual, cujo último reajuste não ultrapasse a dezembro de 1984, poderão, até 30 de novembro deste ano, de acordo com as instruções que vierem a ser expedidas pelo BNH, exercer a opção de reajuste parcial das prestações com base em 80% (oitenta por cento) do salário-mínimo conjugada ou não com a mudança do sistema de amortização, inclusive com efeito retroativo à data do último reajuste.
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. A partir do início da vigência do critério de equivalência salarial previsto no art. 9º, sempre que a época de reajuste da prestação, estabelecida em contrato, não recair no segundo mês subsequente ao da alteração salarial da categoria profissional do adquirente, o primeiro reajustamento com base no critério instituído por este Decreto-Lei será efetuado proporcionalmente ao número de meses transcorridos a partir do último reajuste até a data do reajustamento com base no referido critério.
 
 Parágrafo único. O disposto neste artigo aplica-se, também, às hipóteses de alteração de data-base em razão da mudança da categoria profissional do adquirente ou de seu local de trabalho.
 
