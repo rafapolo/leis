@@ -5623,17 +5623,17 @@ Art. 895. Cabe recurso ordinário para a instância superior:
 
 I - [(VETADO na Lei nº 9.957, de 12/1/2000)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-9957-12-janeiro-2000-370262-veto-14979-pl.html)
 
-Art. 896 [redação anterior não preservada na fonte]
+Art. 896. Cabe Recurso de Revista para Turma do Tribunal Superior do Trabalho das decisões proferidas em grau de recurso ordinário, em dissídio individual, pelos Tribunais Regionais do Trabalho, quando:
 
 a) [redação anterior não preservada na fonte]
 
-b) [redação anterior não preservada na fonte]
+b) derem ao mesmo dispositivo de lei estadual, Convenção Coletiva de Trabalho, Acordo Coletivo, sentença normativa ou regulamento empresarial de observância obrigatória em área territorial que exceda a jurisdição do Tribunal Regional prolator da decisão recorrida, interpretação divergente, na forma da alínea “a”;
 
-c) [redação anterior não preservada na fonte]
+c) proferidas com violação literal de disposição de lei federal ou afronta direta e literal à Constituição Federal.
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Das decisões proferidas pelos Tribunais Regionais do Trabalho ou por suas Turmas, em execução de sentença, inclusive em processo incidente de embargos de terceiro, não caberá Recurso de Revista, salvo na hipótese de ofensa direta e literal de norma da Constituição Federal.
 
 § 5º
 
@@ -5696,6 +5696,16 @@ b) de instrumento, dos despachos que denegarem a interposição de recursos.
 § 3º Na hipótese da alínea “a” deste artigo, o agravo será julgado pelo próprio tribunal, presidido pela autoridade recorrida, salvo se se tratar de decisão de Juiz do Trabalho de 1ª Instância ou de Juiz de Direito, quando o julgamento competirá a uma das Turmas do Tribunal Regional a que estiver subordinado o prolator da sentença, observado o disposto no art. 679, a quem este remeterá as peças necessárias para o exame da matéria controvertida, em autos apartados, ou nos próprios autos, se tiver sido determinada a extração de carta de sentença.
 
 § 4º Na hipótese da alínea “b” deste artigo, o agravo será julgado pelo Tribunal que seria competente para conhecer o recurso cuja interposição foi denegada.
+
+§ 5º Sob pena de não conhecimento, as partes promoverão a formação do instrumento do agravo de modo a possibilitar, caso provido, o imediato julgamento do recurso denegado, instruindo a petição de interposição:
+
+I - obrigatoriamente, com cópias da decisão agravada, da certidão da respectiva intimação, das procurações outorgadas aos advogados do agravante e do agravado, da petição inicial, da contestação, da decisão originária, do depósito recursal referente ao recurso que se pretende destrancar, da comprovação do recolhimento das custas e do depósito recursal a que se refere o § 7º do art. 899 desta Consolidação;
+
+II - facultativamente, com outras peças que o agravante reputar úteis ao deslinde da matéria de mérito controvertida.
+
+§ 6º O agravado será intimado para oferecer resposta ao agravo e ao recurso principal, instruindo-a com as peças que considerar necessárias ao julgamento de ambos os recursos.
+
+§ 7º Provido o agravo, a Turma deliberará sobre o julgamento do recurso principal, observando-se, se for o caso, daí em diante, o procedimento relativo a esse recurso.
 
 Art. 898. Das decisões proferidas em dissídio coletivo que afete empresa de serviço público, ou, em qualquer caso, das proferidas em revisão, poderão recorrer, além dos interessados, o Presidente do Tribunal e a Procuradoria da Justiça do Trabalho.
 
