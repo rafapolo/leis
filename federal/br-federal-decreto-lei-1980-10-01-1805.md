@@ -20,15 +20,25 @@ d) Imposto Único sobre Energia Elétrica - IUEE;
 
 e) Imposto Único sobre Minerais - IUM.
 
+f) Fundo de Participação dos Estados, do Distrito Federal e dos Territórios - FPE;
+
+g) Fundo de Participação dos Municípios - FPM;
+
+h) Fundo Especial - FE.
+
 Art. 2º  Os órgãos federais responsáveis pela fixação das alíquotas ou percentagens dos fundos ou transferências, a que se refere o artigo anterior, comunicarão ao Banco do Brasil S.A, até o último dia útil do mês ou do trimestre seguinte ao do recolhimento, conforme o caso, os percentuais de distribuição ou índices de rateio atribuídos aos Estados, ao Distrito Federal, aos Territórios e aos Municípios.
 
 § 1º Recebida a comunicação de que trata este artigo, o Banco do Brasil S.A. creditará, imediatamente, nas contas especiais nele mantidas pelas entidades credoras, as quantias devidas com base nos respectivos percentuais de distribuição ou índices de rateio.
 
 § 2º Esgotado o prazo previsto no caput deste artigo, sem que tenha recebido a comunicação, o Banco do Brasil S.A. creditará, nas contas especiais das entidades credoras, as quantias devidas com base no mesmo critério de distribuição ou rateio aplicado no último mês ou trimestre pago, procedendo-se aos necessários ajustes ao final do exercício.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º  Na aplicação dos recursos provenientes das parcelas ou quotas-partes de que trata este Decreto-lei, os Estados, o Distrito Federal, os Territórios e os Municípios respeitarão exclusivamente as vinculações a funções de Governo previstas na legislação específica, observadas as peculiaridades locais e as normas, diretrizes e prioridades estabelecidas pela Presidência da República.
+
+§ 1º Ficam extintas, a partir de 1º de janeiro de 1981, as vinculações a categorias econômicas (art. 12, Lei nº 4.320, de 17 de março de 1964).
 
 § 2º O orçamento elaborado conforme a Lei nº 4.320, de 17 de março de 1964, e com observância do disposto neste artigo, constituirá, uma vez aprovado pelo Poder Legislativo competente, prova da adequada destinação dos recursos à sua vinculação a funções de governo. [(Parágrafo único transformado em § 2º pelo Decreto-Lei nº 1.833 de 23/12/1980)](http://www2.camara.leg.br/legin/fed/declei/1980-1987/decreto-lei-1833-23-dezembro-1980-365629-norma-pe.html)
+
+§ 3º Para efeito de conhecimento, e após a aprovação dos orçamentos elaborados nos termos do parágrafo anterior, as entidades referidas neste artigo encaminharão à Secretaria de Planejamento da Presidência da República - SEPLAN informações sobre os recursos aplicados.
 
 Art. 4º  A fiscalização da entrega, às entidades credoras, dos recursos de que trata este Decreto-lei será feita pelo Tribunal de Contas da União, conforme o disposto no artigo 31, item VIII, do Decreto-lei nº 199, de 25 de fevereiro de 1967.
 
@@ -53,6 +63,10 @@ Art. 8º  As parcelas de receita decorrentes do Salário-Educação, de que tra
 Art. 10. Os saldos das contas mantidas no Banco do Brasil S.A. pelos Estados, Distrito Federal, Territórios e Municípios, provenientes de recursos arrecadados pela União e a eles transferidos, poderão ser livremente movimentados independentemente de autorização de qualquer órgão federal.
 
 Art. 11. Ficam revogadas as disposições legais e regulamentares que atribuam competência a órgãos da Administração Federal para orientar ou fiscalizar a aplicação dos recursos transferidos de que tratam os artigos anteriores, e, conseqüentemente, abolidas as exigências de planos de aplicação, programas de trabalho e outros instrumentos de controle, passando a matéria a ser regulada exclusivamente pelo disposto neste Decreto-lei.
+
+Parágrafo único. (Revogado)
+
+Art. 12. (Revogado)
 
 Art. 13. Este Decreto-lei entra em vigor na data de sua publicação, revogados o item X do artigo 31 e o artigo 43 do Decreto-lei nº 199, de 25 de fevereiro de 1967, bem como o artigo 3º do Decreto-lei nº 1.755, de 31 de dezembro de 1979, e demais disposições em contrário.
 
