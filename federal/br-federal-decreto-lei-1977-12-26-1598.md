@@ -1062,6 +1062,8 @@ Art. 64. A pessoa jurídica poderá compensar o prejuízo apurado em um período
 
 § 4º O prejuízo compensável transferido de exercício anterior será absorvido pelo valor da reserva de reavaliação utilizada para compensar na escrituração comercial, prejuízos de exercícios anteriores.
 
+§ 5º (Revogado)
+
 § 6º O prazo para compensação de prejuízos não se aplica no caso de massa falida. [(Primitivo § 7º renumerado pelo Decreto-Lei nº 1.730, de 17/12/1979)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1730-17-dezembro-1979-374543-norma-pe.html)
 
 CAPÍTULO III
