@@ -14,7 +14,7 @@ CAPÍTULO I
 
 INCIDÊNCIA
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º O imposto de importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional.
 
 § 1º Para fins de incidência do imposto, considerar-se-á também estrangeira a mercadoria nacional ou nacionalizada exportada, que retornar ao País, salvo se:
 
@@ -26,7 +26,11 @@ c) por motivo de modificações na sistemática de importação por parte do pa�
 
 d) por motivo de guerra ou calamidade pública;
 
+e) por outros fatores alheios à vontade do exportador.
+
 § 2º Para efeito de ocorrência do fato gerador, considerar-se-á entrada no território nacional a mercadoria que constar como tendo sido importada e cuja falta venha a ser apurada pela autoridade aduaneira. [(Parágrafo único transformado em § 2º com redação dada pelo Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
+
+§ 3º Para fins de aplicação do disposto no § 2º deste artigo, o regulamento poderá estabelecer percentuais de tolerância para a falta apurada na importação de granéis que, por sua natureza ou condições de manuseio na descarga, estejam sujeitos à quebra ou decréscimo de quantidade ou peso.
 
 CAPÍTULO II
 
@@ -36,7 +40,7 @@ Art. 2º A base de cálculo do imposto é:
 
 I - quando a alíquota for específica, a quantidade de mercadoria, expressa na unidade de medida indicada na tarifa;
 
-II - [redação anterior não preservada na fonte]
+II - quando a alíquota for ad valorem o valor aduaneiro apurado segundo as normas do artigo VII do Acordo Geral sobre Tarifas Aduaneiras e Comércio GATT.
 
 Arts. 3º a 6º [(Revogados pelo Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
@@ -276,13 +280,27 @@ CAPÍTULO VI
 
 CONTRIBUINTES E RESPONSÁVEIS
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. É contribuinte do imposto:
 
-I - [redação anterior não preservada na fonte]
+I - o importador, assim considerada qualquer pessoa que promova a entrada de mercadoria estrangeira no território nacional;
 
-II - [redação anterior não preservada na fonte]
+II - o destinatário de remessa postal internacional indicado pelo respectivo remetente;
 
-Art. 32 [redação anterior não preservada na fonte]
+III - o adquirente de mercadoria entrepostada.
+
+Art. 32. É responsável pelo imposto:
+
+I - o transportador, quando transportar mercadoria procedente do exterior ou sob controle aduaneiro, inclusive em percurso interno;
+
+II - o depositário, assim considerada qualquer pessoa incumbida da custódia de mercadoria sob controle aduaneiro.
+
+Parágrafo único. É responsável solidário:
+
+I - o adquirente ou cessionário de mercadoria beneficiada com isenção ou redução do imposto;
+
+II - o representante, no País, do transportador estrangeiro;
+
+III - o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
 
 TÍTULO II
 
@@ -314,6 +332,10 @@ Art. 35. Em tudo o que interessar à fiscalização aduaneira, na zona primária
 
 Art. 36 [redação anterior não preservada na fonte]
 
+§ 1º A administração aduaneira determinará os horários e as condições de realização dos serviços aduaneiros, nos locais referidos no caput.
+
+§ 2º O atendimento em dias e horas fora do expediente normal da repartição aduaneira é considerado serviço extraordinário, caso em que os interessados deverão, na forma estabelecida em regulamento, ressarcir a Administração das despesas decorrentes dos serviços a eles efetivamente prestados, como tais também compreendida a remuneração dos funcionários.
+
 CAPÍTULO II
 
 NORMAS GERAIS DO CONTROLE ADUAREIRO DOS VEÍCULOS
@@ -330,7 +352,7 @@ Art. 39. A mercadoria procedente do exterior e transportada por qualquer via ser
 
 § 2º O veículo responde pelos débitos fiscais, inclusive os decorrentes de multas aplicadas aos transportadores da carga ou a seus condutores.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O veículo poderá ser liberado, antes da conferência final do manifesto, mediante termo de responsabilidade firmado pelo representante do transportador, no País, quanto aos tributos, multas e demais obrigações que venham a ser apuradas.
 
 Art. 40. A autoridade aduaneira disciplinará o funcionamento de lojas, bares e semelhantes, instalados em embarcações, aeronaves e outros veículos empregados no transporte internacional, de modo a impedir a venda de produtos com descumprimento da legislação aduaneira.
 
@@ -358,29 +380,37 @@ Despacho Aduaneiro
 
 Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
-Art. 44 [redação anterior não preservada na fonte]
+Art. 44. Toda mercadoria procedente do exterior por qualquer via, destinada a consumo ou a outro regime, sujeita ou não ao pagamento do imposto, deverá ser submetida a despacho aduaneiro, que será processado com base em declaração apresentada à repartição aduaneira no prazo e na forma prescritos em regulamento.
 
-Art. 45 [redação anterior não preservada na fonte]
+Art. 45. As declarações do importador subsistem para quaisquer efeitos fiscais, ainda quando o despacho seja interrompido e a mercadoria abandonada.
 
-Art. 46 [redação anterior não preservada na fonte]
+Art. 46. Além da declaração de que trata o artigo 44 deste Decreto-Lei e de outros documentos previstos em leis ou regulamentos, serão exigidos, para o processamento do despacho aduaneiro, a prova de posse ou propriedade da mercadoria e a fatura comercial, com as exceções que estabelecer o regulamento.
 
 § 1º O conhecimento aéreo poderá equiparar-se à fatura comercial, se contiver as indicações de quantidade, espécie e valor das mercadorias que lhe correspondam. [(Parágrafo único transformado em § 1º com redação dada pelo Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
-Art. 47 [redação anterior não preservada na fonte]
+§ 2º O regulamento disporá sobre dispensa de visto consular na fatura.
 
-Art. 48 [redação anterior não preservada na fonte]
+Art. 47. Quando exigível depósito ou pagamento de quaisquer ônus financeiros ou cambiais, a tramitação do despacho aduaneiro ficará sujeita à prévia satisfação da mencionada exigência.
 
-Art. 49 [redação anterior não preservada na fonte]
+Art. 48. Na hipótese de mercadoria, cuja importação esteja sujeita a restrições especiais distintas das de natureza cambial, que chegar ao País com inobservância das formalidades pertinentes, a autoridade aduaneira procederá de acordo com as leis e regulamentos que hajam estabelecido as referidas restrições.
+
+Art. 49. O despacho aduaneiro poderá ser efetuado em zona primária ou em outros locais admitidos pela autoridade aduaneira.
 
 Art. 50 [redação anterior não preservada na fonte]
 
 § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador ou do exportador. [(Parágrafo único transformado em § 1º com redação dada pela Medida Provisória nº 135, de 30/10/2003,](http://www2.camara.leg.br/legin/fed/medpro/2003/medidaprovisoria-135-30-outubro-2003-497307-publicacaooriginal-1-pe.html) [convertida na Lei nº 10.833, de 29/12/2003)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10833-29-dezembro-2003-497045-publicacaooriginal-1-pl.html)
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. Concluída a conferência aduaneira, sem exigência fiscal relativamente a valor aduaneiro, classificação ou outros elementos do despacho, a mercadoria será desembaraçada e posta à disposição do importador.
 
-Art. 52 [redação anterior não preservada na fonte]
+§ 1º Se, no curso da conferência aduaneira, houver exigência fiscal na forma deste artigo, a mercadoria poderá ser desembaraçada, desde que, na forma do regulamento, sejam adotadas as indispensáveis cautelas fiscais.
 
-Art. 53 [redação anterior não preservada na fonte]
+§ 2º O regulamento disporá sobre os casos em que a mercadoria poderá ser posta à disposição do importador antecipadamente ao desembaraço.
+
+Art. 52. O regulamento poderá estabelecer procedimentos para simplificação do despacho aduaneiro.
+
+Parágrafo único. A utilização dos procedimentos de que trata este artigo constituirá tratamento especial que poderá ser extinto, cassado ou suspenso, por conveniência administrativa ou por inobservância das regras estabelecidas.
+
+Art. 53. O Ministro da Fazenda poderá autorizar a adoção, em casos determinados, de procedimentos especiais com relação a mercadoria introduzida no País sob fundada suspeita de ilegalidade, com o fim específico de facilitar a identificação de eventuais responsáveis.
 
 Seção II
 
@@ -390,7 +420,7 @@ Conclusão do Despacho
 
 Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
-Art. 54 [redação anterior não preservada na fonte]
+Art. 54. A apuração da regularidade do pagamento do imposto e demais gravames devidos à Fazenda Nacional ou do benefício fiscal aplicado, e da exatidão das informações prestadas pelo importador será realizada na forma que estabelecer o regulamento e processada no prazo de 5 (cinco) anos, contado do registro da declaração de que trata o artigo 44 deste Decreto-Lei.
 
 CAPÍTULO IV
 
@@ -480,17 +510,29 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 71 [redação anterior não preservada na fonte]
+Art. 71. Poderá ser concedida suspensão do imposto incidente na importação de mercadoria despachada sob regime aduaneiro especial, na forma e nas condições previstas em regulamento, por prazo não superior a 1 (um) ano, ressalvado o disposto no § 3º deste artigo.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O prazo estabelecido neste artigo poderá ser prorrogado, a juízo da autoridade aduaneira, por período não superior, no total, a 5 (cinco) anos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A título excepcional, em casos devidamente justificados, a critério do Ministro da Fazenda, o prazo de que trata este artigo poderá ser prorrogado por período superior a 5 (cinco) anos.
 
 § 3º Quando o regime aduaneiro especial for aplicado a mercadoria vinculada a contrato de prestação de serviços por prazo certo, de relevante interesse nacional, nos termos e condições previstos em regulamento, o prazo de que trata este artigo será o previsto no contrato, prorrogável na mesma medida deste.
 
 § 4º A autoridade aduaneira, na forma e nas condições prescritas em regulamento, poderá delimitar áreas destinadas a atividades econômicas vinculadas a regime aduaneiro especial, em que se suspendam os efeitos fiscais destas decorrentes, pendentes sobre as mercadorias de que forem objeto.
 
-Art. 72 [redação anterior não preservada na fonte]
+§ 5º O despacho aduaneiro de mercadoria sob regime aduaneiro especial obedecerá, no que couber, às disposições contidas nos artigos 44 e 53 deste Decreto-Lei.
+
+§ 6º Não será desembaraçada para reexportação a mercadoria sujeita à multa, enquanto não for efetuado o pagamento desta.
+
+Art. 72. Ressalvado o disposto no Capítulo V deste Título, as obrigações fiscais relativas a mercadoria sujeita a regime aduaneiro especial serão constituídas em termo de responsabilidade.
+
+§ 1º No caso deste artigo, a autoridade aduaneira poderá exigir garantia real ou pessoal.
+
+§ 2º O termo de responsabilidade é título representativo de direito líquido e certo da Fazenda Nacional com relação às obrigações fiscais nele constituídas.
+
+§ 3º O termo de responsabilidade não formalizado por quantia certa será liquidado à vista dos elementos constantes do despacho aduaneiro a que estiver vinculado.
+
+§ 4º Aplicam-se as disposições deste artigo e seus parágrafos, no que couber, ao termo de responsabilidade para cumprimento de formalidade ou apresentação de documento.
 
 CAPÍTULO II
 
@@ -576,7 +618,13 @@ CAPÍTULO VI
 
 EXPORTAÇÃO TEMPORÁRIA
 
-Art. 92 [redação anterior não preservada na fonte]
+Art. 92. Poderá ser autorizada, nos termos do regulamento, a exportação de mercadoria que deva permanecer no exterior por prazo fixado, não superior a 1 (um) ano, ressalvado o disposto no § 3º deste artigo.
+
+§ 1º O prazo estabelecido neste artigo poderá ser prorrogado, a juízo da autoridade aduaneira, por período não superior, no total, a 2 (dois) anos.
+
+§ 2º A título excepcional, em casos devidamente justificados, a critério do Ministro da Fazenda, o prazo de que trata este artigo poderá ser prorrogado por período superior a 2 (dois) anos.
+
+§ 3º Quando o regime aduaneiro especial for aplicado a mercadoria vinculada a contrato de prestação de serviços por prazo certo, nos termos e condições previstos em regulamento, o prazo de que trata este artigo será o previsto no contrato, prorrogável na mesma medida deste.
 
 § 4º A reimportação de mercadoria exportada na forma deste artigo não constitui fato gerador do imposto. [(Parágrafo único transformado em § 4º pelo Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
@@ -584,7 +632,7 @@ CAPÍTULO VII
 
 OUTROS REGIMES
 
-Art. 93 [redação anterior não preservada na fonte]
+Art. 93. O regulamento poderá instituir outros regimes aduaneiros especiais, além dos expressamente previstos neste Título, destinados a atender a situações econômicas peculiares, estabelecendo termos, prazos e condições para a sua aplicação.
 
 TÍTULO IV
 
@@ -656,11 +704,15 @@ II - De acordo com interpretação fiscal constante de decisão de primeira inst
 
 III - De acordo com interpretação fiscal constante de circular, instrução, portaria, ordem de serviço e outros atos interpretativos baixados pela autoridade fazendária competente.
 
-Art. 102 [redação anterior não preservada na fonte]
+Art. 102. A denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do imposto e dos acréscimos, excluirá a imposição da correspondente penalidade.
 
 § 1º Não se considera espontânea a denúncia apresentada:
 
 a) no curso do despacho aduaneiro, até o desembaraço da mercadoria;
+
+b) após o início de qualquer outro procedimento fiscal, mediante ato de ofício, escrito, praticado por servidor competente, tendente a apurar a infração.
+
+§ 2º A denúncia espontânea exclui a aplicação de penalidades de natureza tributária ou administrativa, com exceção das penalidades aplicáveis na hipótese de mercadoria sujeita a pena de perdimento.
 
 Art. 103. A aplicação da penalidade fiscal, e seu cumprimento, não elidem, em caso algum, o pagamento dos tributos devidos e a regularização cambial nem prejudicam a aplicação das penas cominadas para o mesmo fato pela legislação criminal e especial.
 
@@ -982,17 +1034,17 @@ DISPOSIÇÕES GERAIS
 
 Art. 138. O direito de exigir o tributo extingue-se em 5 (cinco) anos, a contar do primeiro dia do exercício seguinte àquele em que poderia ter sido lançado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Tratando-se de exigência de diferença de tributo, contar-se-á o prazo a partir do pagamento efetuado.
 
 Art. 139. No mesmo prazo do artigo anterior se extingue o direito de impor penalidade, a contar da data da infração.
 
-Art. 140 [redação anterior não preservada na fonte]
+Art. 140 Prescreve em 5 (cinco) anos, a contar de sua constituição definitiva, a cobrança do crédito tributário.
 
 Art. 141. O prazo a que se refere o artigo anterior não corre:
 
 I - enquanto o processo de cobrança depender de exigência a ser satisfeita pelo contribuinte;
 
-II - [redação anterior não preservada na fonte]
+II - até que a autoridade aduaneira seja diretamente informada pelo Juízo de Direito, Tribunal ou órgão do Ministério Público, da revogação de ordem ou decisão judicial que haja suspenso, anulado ou modificado exigência, inclusive no caso de sobrestamento do processo.
 
 TÍTULO VII
 
