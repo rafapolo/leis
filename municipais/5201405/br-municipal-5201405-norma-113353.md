@@ -14,17 +14,7 @@ Art. 3º – A Guarda Municipal tem por objetivos:
 
 I - Garantir o funcionamento dos serviços de responsabilidade do Município, e, bem com, a sua ação fiscalizadora no desempenho de atividades administrativa.
 
-I – Garantir o funcionamento dos serviços de responsabilidade do Município e bem como sua ação fiscalizadora no desempenho de atividades de polícia Administrativa. II Exercer a vigilância interna e extrema dos próprios Municipais, estações e terminais viários, parques ecológicos, jardins, escolas, creches, postos de saúde, museus, bibliotecas, cemitérios, mercados, feiras livres, áreas de estacionamento no sentido de
-
-a) Protege-los dos crimes contra o patrimônio;
-
-b) prevenir a ocorrência, internamente de qualquer ilícito penal;
-
-c) controla a entrada e saída de veículos;
-
-d) prevenir sinistros;
-
-e) coibir atos de vandalismo e danos ao patrimônio.
+.
 
 III – Prestar colaboração à defesa civil, bem como, na prevenção e combate a incêndios, inundações e outras atividades de vigilância e fiscalização que lhe forem atribuídas;
 
@@ -33,10 +23,6 @@ IV – Orientar o público e trânsito de veículos, em caráter auxiliar à Pol
 Capítulo II
 
 Da Estrutura Administrativa
-
-Art. 4º – A administração da Guarda Municipal será exercida por intermédio da coordenadoria da Guarda Municipal integrante da estrutura da Secretaria Municipal de Administração.
-
-Parágrafo Único – O cardo de Coordenador da Guarda Municipal é cargo comissionado e será exercido por indicação do Poder Executivo e será auxiliado na administração por um conselho consultivo.
 
 .
 
@@ -562,13 +548,13 @@ I – Sujeitas a repreensão.
 
 10\) Sobre ao uniforme, insignas, medalhas, distintivos ou quaisquer outros símbolos de identidades religiosas, políticas e militares.
 
-10) Sobrepor ao uniforme, insígnias medalhas, distintivos ou qualquer outros símbolos de entidades religiosas, políticas e militares sem autorização da autorização da autoridade competente;
+.
 
 11\) Se indiscreto com assuntos de natureza oficial cuja divulgação resultar em prejuízo a disciplina e a ordem interna.
 
 12\) sobrepor ao uniforme comenda ou condecoração.
 
-12) Sobrepor ao uniforme comenda ou condecoração quando não credenciado oficialmente.
+.
 
 13\) Andar com uniforme alterado, desabotoado ou mal ajustado ao corpo.
 
@@ -654,7 +640,7 @@ III – Graves
 
 12\) Fazer mal uso de arma de fogo, ou disparar-la por negligencia ou imprudência quando em serviço ou se pertencente à guarda Municipal, ficando expressamente proibido o uso de arma de fogo fora de serviço.
 
-12 ) Fazer mal uso de arma de fogo ou dispará-lo por negligencia ou imprudência quando em serviço ou se pertencer a Guarda Municipal.
+.
 
 13 ) Espalhar boatos ou notícias falsas prejuízo da ordem e da disciplina interna da Guarda Municipal;
 
@@ -988,9 +974,7 @@ Art. 71 - O uso dos uniformes estabelecidos nesta lei constituem prerrogativa ex
 
 § 3° - É vedado ao Guarda Civil Municipal participar uniformizado de manifestações políticas de qualquer natureza ou utilizar o fardamento fora do serviço, quando afastado oficialmente das atividades por motivo de suspensão disciplinar, dispensa médica superior a 10 (dez) dias, ou por qualquer outro motivo determinado pelo inspetor comandante Geral da Guarda Civil ou por autoridade superior.
 
-Artigo 71 – É  vedado ao guarda Municipal participar de manifestações políticas quando em serviço, fardado ou armado, ou utilizar fardamento ou arma de fogo fora de serviço; quando afastado oficialmente das atividades por motivo de suspensão disciplinar, dispensa medica superior a dez dias; quando na inatividade, ou por qualquer outro motivo determinado pelo coordenador ou autoridade superior.
-
-Art 71- É vedado ao Guarda Municipal participar fardado de manifestações políticas que qualquer natureza ou utilizar o fardamento fora do serviço,quando afastado oficialmente das atividades por motivo de suspensão disciplinar, dispensa médica superior a 10 (dez) dias, quando na inatividade, ou por qualquer outro motivo determinado pelo coordenador ou por autoridade superior.
+.
 
 Art 72- O Guarda Municipal que comparecer fardado as solenidades de atos sociais utilizarão, na ocasião o traje definido em ordem superior especifica.
 
@@ -1330,6 +1314,7 @@ Plano de Carreira
 | Sumário das Atribuições: Executar policiamento ostensivo, preventivo, uniformizado e armado, exercendo a segurança interna das Próprias Municipais |
 | Tarefas Típicas:    Dar garantia as atividades administrativas no âmbito do município.
 
+. Inspecionar dependências do Órgão, fazendo rondas nos períodos diurnos e noturnos; fiscalizar portões de entrada e saída controlando pessoas e veículos.     Exercer a segurança interna e externa dos Órgãos Municipais, Garantir o funcionamento dos serviços de segurança do Município.     Dar Garantia às atividades de polícia administrativa no âmbito do Município.     Prestar colaboração a Defesa Civil.     Colaborar na prevenção e combate a incêndios e inundações. Orientar, fiscalizar e controlar o trânsito municipal de pedestre e veículos na área de suas atribuições.     Colaborar com os diversos Órgãos Públicos nas atividades que lhe digam respeito.     Cumprir fielmente as ordens emanadas de seus superiores hierárquicos     Desempenhar outras atividades correlatas |
 | ESPECIFICAÇÕES DA CLASSE |
 | Formação Escolar: Escolaridade: 1º fase do 1º Grau Cursos Específicos: Curso de formação de Guarda Municipal |
 | Experiência Anterior: Reservista |
