@@ -1,5 +1,7 @@
 # LEI Nº 3.199, DE 23 DE DEZEMBRO DE 1981
 
+# __ (Revogado)
+
 ### _Altera o Artigo 11 da Lei n. 9.591, de 30 de dezembro de 1966 e dá providências correlatas_
 
 O GOVERNADOR DO ESTADO DE SÃO PAULO:
