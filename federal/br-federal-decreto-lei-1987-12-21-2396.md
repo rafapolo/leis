@@ -32,7 +32,7 @@ Art. 3º Sem prejuízo do disposto nos artigos 4° e 5° da Lei n° 7.450, de 23
 
 § 2º O recolhimento deve ser efetuado até o último dia útil dos meses de abril, julho e outubro do ano-base.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A falta do recolhimento implicará cobrança de correção monetária pela variação do valor da OTN, ocorrida a partir do mês em que o débito deveria ter sido pago até o mês de seu pagamento, e das penalidades previstas na legislação do imposto de renda.
 
 § 4º Fica dispensado o recolhimento da antecipação a que se refere este artigo:
 

@@ -64,7 +64,7 @@ Parágrafo único. Para efeito de determinar o lucro real, o lucro apurado em ba
 
 Lucros ou Dividendos de Período-Base não Encerrado
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Os lucros ou dividendos pagos ou creditados por conta de resultado de período-base ainda não encerrado serão registrados em conta redutora do patrimônio líquido, cujo saldo será corrigido monetariamente na forma deste Decreto-Lei.
 
 Exercício da Correção
 
@@ -280,7 +280,7 @@ c) o montante do lucro inflacionário realizado no período-base será determina
 
 Art. 23. A pessoa jurídica deverá considerar realizado, em cada período-base, no mínimo cinco por cento do lucro inflacionário acumulado, quando o valor assim determinado resultar superior ao apurado de acordo com o § 1º do artigo anterior.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. É facultado ao contribuinte considerar realizado valor de lucro inflacionário superior ao determinado na forma deste artigo ou do § 1º do art. 22.
 
 Art. 24. O saldo do lucro inflacionário acumulado, depois de deduzida a parte computada na determinação do lucro real, será transferido para o período-base seguinte.
 

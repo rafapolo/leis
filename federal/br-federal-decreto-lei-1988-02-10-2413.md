@@ -56,6 +56,8 @@ Parágrafo único. No caso de apresentação de declaração em separado, os val
 
 Art. 7º Os lucros apurados, até 31 de dezembro de 1987, pelas sociedades civis de que trata o art. 1º do Decreto-Lei nº 2.397, de 21 de dezembro de 1987, quando pagos ou creditados, serão tributados na fonte à alíquota de 23% (vinte e três por cento), facultado ao beneficiário considerar essa tributação como exclusiva. Se os lucros forem capitalizados, deverá ser observado o disposto no art. 63 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977.
 
+Art. 8º (Revogado)
+
 Art. 9º A partir do mês seguinte ao da publicação deste Decreto-Lei, o desconto do imposto de renda na fonte previsto no artigo 7º do Decreto-Lei nº 1.302, de 31 de dezembro de 1973, com a redação dada pelo art. 3º do Decreto-Lei nº 1.584, de 29 de novembro de 1977, passará a ser feito mediante a aplicação de alíquotas progressivas, de acordo com a tabela de que trata o art. 4º da Lei nº 7.450, de 23 de dezembro de 1985.
 
 Art. 10. O disposto no art. 2º do Decreto-Lei nº 1.695, de 18 de setembro de 1979, aplica-se à Gratificação de Natal concedida aos funcionários, civis e militares, da União, do Distrito Federal, dos Territórios, dos Estados e dos Municípios e das respectivas autarquias, e aos membros do Poder judiciário, do Poder Legislativo e dos Tribunais de Contas.
