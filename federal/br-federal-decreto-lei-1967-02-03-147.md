@@ -370,6 +370,8 @@ Seção II
 
 Dos Cargos de Procurador-Geral e das Funções Gratificadas
 
+Art. 33. (Revogado)
+
 Art. 34. As funções de Procurador-Chefe e Procurador-Assistente serão providas por designação do Procurador-Geral, dentre Procuradores da Fazenda Nacional.
 
 Art. 35. As funções de Procurador-Representante da Fazenda Nacional junto a cada um dos Conselhos de Contribuintes, Superior de Tarifa e de Terras da União, ou respectivas Câmaras, serão providas por livre escolha e designação do Procurador-Geral, dentre Procuradores da Fazenda Nacional, que receberão a gratificação de presença fixada para os membros do Conselho ou Câmara.
