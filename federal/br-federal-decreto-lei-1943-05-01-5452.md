@@ -2981,7 +2981,7 @@ a) o Tribunal Superior do Trabalho;
 
 b) os Tribunais Regionais do Trabalho;
 
-c) [redação anterior não preservada na fonte]
+c) as Juntas de Conciliação e Julgamento ou os Juízos de Direito.
 
 Art. 645. O serviço da Justiça do Trabalho é relevante e obrigatório, ninguém dele podendo eximir-se, salvo motivo justificado.
 
@@ -3001,7 +3001,7 @@ a) um juiz do trabalho, que será seu presidente;
 
 b) dois vogais, sendo um, representante dos empregadores, e outro, dos empregados.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Haverá um suplente para cada vogal.
 
 Art. 648. São incompatíveis entre si, para os trabalhos da mesma Junta, os parentes consangüíneos e afins até o terceiro grau civil.
 
@@ -3072,6 +3072,14 @@ Art. 654 [redação anterior não preservada na fonte]
 § 1º [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
+
+§ 3º Os Juízes Substitutos serão nomeados após aprovação em concurso público de provas e títulos realizado perante o Tribunal Regional do Trabalho da Região, válido por dois anos e prorrogável, a critério do mesmo órgão, por igual período, uma só vez, e organizado de acordo com as instruções expedidas pelo Tribunal Superior do Trabalho.
+
+§ 4º Os candidatos inscritos só serão admitidos ao concurso após apreciação prévia, pelo Tribunal Regional do Trabalho da respectiva Região, dos seguintes requisitos:
+
+§ 5º O preenchimento dos cargos de Presidente de Junta, vagos ou criados por lei, será feito dentro de cada Região:
+
+§ 6º Os juízes do trabalho, presidentes de Junta, juízes substitutos e suplentes de juiz tomarão posse perante o Presidente do Tribunal da respectiva Região. Nos Estados que não forem sede de Tribunal Regional do Trabalho, a posse dar-se-á perante o presidente do Tribunal de Justiça, que remeterá o termo ao presidente do Tribunal Regional da jurisdição do empossado. Nos Territórios, a posse dar-se-á perante o presidente do Tribunal Regional do Trabalho da respectiva Região.
 
 Art. 655. Os presidentes e os presidentes substitutos tomarão posse do cargo perante o presidente do Tribunal Regional da respectiva jurisdição.
 
@@ -3381,6 +3389,8 @@ Art. 685. A escolha dos vogais e suplentes dos Tribunais Regionais, representant
 
 § 2º [redação anterior não preservada na fonte]
 
+Art. 686. (Revogado)
+
 Art. 687. Os juízes representantes classistas dos Tribunais Regionais tomam posse perante o respectivo Presidente. [(Expressão “vogais dos Conselhos Regionais” substituída por “juízes representantes classistas dos Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
 Art. 688. Aos juízes representantes classistas dos Tribunais Regionais aplicam-se as disposições do art. 663, sendo a nova escolha feita dentre os nomes constantes das listas a que se refere art. 685, ou na forma indicada no art. 686 e, bem assim, as dos artigos 665 e 667. [(Expressão “vogais dos Conselhos Regionais” substituída por “juízes representantes classistas dos Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
@@ -3409,9 +3419,21 @@ Art. 692. (Revogado)
 
 Art. 693 [redação anterior não preservada na fonte]
 
+a) onze togados e vitalícios, nomeados pelo Presidente da República, depois de aprovada a escolha pelo Senado Federal, dentre brasileiros natos, maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada;
+
+b) seis classistas, com mandato de três anos em representação paritária dos empregadores e dos empregados nomeados pelo Presidente da República de conformidade com o disposto nos §§ 2º e 3º deste artigo.
+
+§ 1º Dentre os juízes togados do Tribunal Superior do Trabalho, alheios aos interesses profissionais, serão eleitos o presidente o vice-presidente e o corregedor, além dos presidentes das turmas na forma estabelecida em seu regimento interno.
+
+§ 2º Para nomeação trienal dos juízes classistas, o Presidente do Tribunal Superior do Trabalho publicará edital, com antecedência mínima de 15 (quinze) dias, convocando as associações sindicais de grau superior, para que cada uma, mediante maioria de votos do respectivo Conselho de Representantes, organize uma lista de três nomes, que será encaminhada, por intermédio daquele Tribunal, ao Ministro da Justiça e Negócios Interiores dentro do prazo que for fixado no edital.
+
+§ 3º Na lista de que trata o parágrafo anterior figurarão somente brasileiros natos, de reconhecida idoneidade, maiores de 25 anos, quites com o serviço militar, que estejam no gozo de seus direitos civis e políticos e contem mais de dois anos de efetivo exercício da profissão ou se encontrem no desempenho de representação profissional prevista em lei.
+
 § 4º [(VETADO na Lei nº 2.244, de 23/6/1954)](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2244-23-junho-1954-372333-publicacaooriginal-1-pl.html)
 
 Art. 694 [redação anterior não preservada na fonte]
+
+Art. 695. (Revogado)
 
 Art. 696. Importará em renúncia o não comparecimento do membro do Tribunal, sem motivo justificado, a mais de três sessões ordinárias consecutivas.
 
