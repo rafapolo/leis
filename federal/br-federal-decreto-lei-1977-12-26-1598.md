@@ -230,7 +230,7 @@ Art. 14. O custo das mercadorias revendidas e das matérias-primas utilizadas se
 
 § 1º O contribuinte que mantiver sistema de contabilidade de custo integrado e coordenado com o restante da escrituração poderá utilizar os custos apurados para avaliação dos estoques de produtos em fabricação e acabados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O valor dos bens existentes no encerramento do período poderá ser o custo médio ou o dos bens adquiridos ou produzidos mais recentemente, admitida, ainda a avaliação com base no preço de venda, subtraída a margem de lucro.
 
 § 3º Se a escrituração do contribuinte não satisfizer às condições do § 1º, os estoques deverão ser avaliados:
 
@@ -251,6 +251,8 @@ Art. 15 [redação anterior não preservada na fonte]
 § 2º A quota de exaustão, calculada nos termos do Decreto-Lei nº 1.096, de 23 de março de 1970, na parte em que exceder da quota de exaustão com base no custo de aquisição dos direitos minerais, será creditada à conta especial de reserva de lucros, que somente poderá ser utilizada para absorção de prejuízos ou incorporação ao capital social, observado o disposto nos §§ 3º e 4º do artigo 19.
 
 Tributos
+
+Art. 16. (Revogado)
 
 Receitas e despesas financeiras
 
