@@ -2274,7 +2274,7 @@ Art. 515. As associações profissionais deverão satisfazer os seguintes requis
 
 a) reunião de 1/3 (um terço), no mínimo, de empresas legalmente constituídas, sob a forma individual ou de sociedade, se se tratar de associação de empregadores; ou de 1/3 (um terço) dos que integrem a mesma categoria ou exerçam a mesma profissão liberal, se se tratar de associação de empregados ou de trabalhadores ou agentes autônomos ou de profissão liberal;
 
-b) [redação anterior não preservada na fonte]
+b) duração de 3 (três) anos para o mandato da diretoria;
 
 c) exercício do cargo de Presidente por brasileiro nato, e dos demais cargos de administração e representação por brasileiros.
 
@@ -2482,7 +2482,7 @@ b) Conselho de Representantes.
 
 c) Conselho Fiscal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A diretoria será constituída no mínimo de 3 (três) membros e de 3 (três) membros se comporá o Conselho Fiscal os quais serão eleitos pelo Conselho de Representantes com mandato por 3 (três) anos.
 
 § 2º Só poderão ser eleitos os integrantes dos grupos das federações ou dos planos das confederações, respectivamente.
 
