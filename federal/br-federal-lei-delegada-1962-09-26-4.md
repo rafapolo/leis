@@ -12,6 +12,6 @@ O PRESIDENTE DA REPÚBLICA: Faço saber que, no uso da delegação constante do 
 
 Art. 11. Fica sujeito à multa de um têrço (1/3) do valor do salário mínimo vigente no Distrito Federal, à época da infração, até cem (100) vêzes o valor dêsse mesmo salário, sem prejuízo das sanções penais que couberem na forma da lei, aquêle que:
 
-Art. 11. Fica sujeito à multa no valor de cinco mil até duzentas mil vezes o valor do Bônus do Tesouro Nacional - BTN, da data da infração, sem prejuízo das sanções penais que couberem na forma da lei, aquele que:
+Art. 11 Fica sujeito à multa de 150 a 200.000 Unidades Fiscais de Referência - UFIR, vigente na data da infração, sem prejuízo das sanções penais que couberem na forma da lei, aquele que:
 
 \*
