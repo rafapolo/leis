@@ -1,10 +1,10 @@
 # LEI Nº 9.147, DE 09 DE MARÇO DE 1995
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 897, de 1991, do Deputado Afanasio Jazadji)
 
 ### _Dispõe sobre a obrigatoriedade de impressão de advertência nos rótulos das embalagens dos produtos comestíveis produzidos no Estado de São Paulo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
