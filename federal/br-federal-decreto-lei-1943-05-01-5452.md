@@ -492,6 +492,8 @@ Art. 139 [redação anterior não preservada na fonte]
 
 § 1º As férias poderão ser gozadas em dois períodos anuais, desde que nenhum deles seja inferior a 10 (dez) dias corridos. [(Parágrafo único transformado em § 1º pela Lei nº 6.211, de 18/6/1975,](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6211-18-junho-1975-357582-publicacaooriginal-1-pl.html) [com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
 
+§ 2º Para os fins previstos neste artigo, o empregador comunicará ao órgão local do Ministério do Trabalho com a antecedência mínima de 15 (quinze) dias, as datas de início e fim das férias, precisando quais os estabelecimentos ou setores abrangidos pela medida.
+
 Art. 140 [redação anterior não preservada na fonte]
 
 # Seção IV
