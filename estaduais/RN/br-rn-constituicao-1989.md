@@ -1076,6 +1076,8 @@ V – [redação anterior não preservada na fonte]
 
 VI – [redação anterior não preservada na fonte]
 
+Parágrafo único. O Tribunal de Justiça compõe-se de 15 (quinze) desembargadores.
+
 Art. 71. O Tribunal de Justiça tem sede na Capital e jurisdição em todo o território estadual, competindo-lhe, precipuamente, a guarda desta Constituição, com observância da Constituição Federal, e:
 
 I – processar e julgar, originariamente:
