@@ -2104,6 +2104,10 @@ Art. 458. Além do pagamento em dinheiro, compreende-se no salário, para todos 
 
 VII - [(VETADO na Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin/fed/lei/2001/lei-10243-19-junho-2001-329744-veto-14646-pl.html)
 
+§ 3º A habitação e a alimentação fornecidas como salário-utilidade deverão atender aos fins a que se destinam e não poderão exceder, respectivamente, a 25% (vinte e cinco por cento) e 20% (vinte por cento) do salário-contratual.
+
+§ 4º Tratando-se de habitação coletiva, o valor do salário-utilidade a ela correspondente será obtido mediante a divisão do justo valor da habitação pelo número de co-ocupantes, vedada, em qualquer hipótese, a utilização da mesma unidade residencial por mais de uma família.
+
 Art. 459. O pagamento do salário, qualquer que seja a modalidade do trabalho, não deve ser estipulado por período superior a 1 (um) mês, salvo no que concerne a comissões, percentagens e gratificações.
 
 § 1º Quando o pagamento houver sido estipulado por mês, deverá ser efetuado, o mais tardar, até o quinto dia útil do mês subseqüente ao vencido.
