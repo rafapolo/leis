@@ -36,7 +36,7 @@ I - a subscrição e integralização sejam posteriores à publicação deste De
 
 II - na data da publicação deste Decreto-Lei, o imóvel conste de registro público em nome da pessoa física que efetuar a operação.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º  O imóvel incorporado nos termos do artigo anterior deverá ser vendido, pela pessoa jurídica a que foi incorporado, mediante instrumento público registrado até 30 de setembro de 1985, no cartório de imóveis competente, observado o disposto no item II e § 1º do artigo 1º deste Decreto-Lei.
 
 Art. 6º  O ganho ou a perda de capital, decorrente de venda do imóvel incorporado nos termos do artigo 4º deste Decreto-Lei, não será computado na determinação do lucro real da pessoa Jurídica.
 
