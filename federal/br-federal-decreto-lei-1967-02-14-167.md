@@ -50,7 +50,7 @@ III - Cédula Rural Pignoratícia e Hipotecária.
 
 IV - Nota de Crédito Rural.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. A cédula de crédito rural é título civil, líquido e certo, transferível e de livre negociação, exigível pelo seu valor ou pelo valor de seu endosso, além dos juros, da comissão de fiscalização, se houver, e das demais despesas feitas pelo credor para a segurança, a regularidade e a realização de seu direito creditório.
 
 § 1º Se o emitente houver deixado de levantar qualquer parcela do crédito deferido ou tiver feito pagamentos parciais, o credor descenta-los-á da soma declarada na cédula, tornando-se exigível apenas o saldo.
 
@@ -68,7 +68,25 @@ II - autorizar e supervisionar o exercício da atividade prevista no inciso I de
 
 § 3º A autorização de que trata o inciso II do § 2º deste artigo poderá, a critério do Banco Central do Brasil, ser concedida por segmento, por espécie ou por grupos de entidades que atendam a critérios específicos, dispensada a autorização individualizada.
 
+§ 4º As infrações às normas legais e regulamentares que regem a atividade de escrituração eletrônica sujeitam a entidade responsável pelo sistema eletrônico de escrituração, os seus administradores e os membros de seus órgãos estatutários ou contratuais ao disposto na Lei nº 13.506, de 13 de novembro de 2017.
+
 Art. 10-B. A entidade responsável pelo sistema eletrônico de escrituração de que trata o art. 10-A deste Decreto-Lei expedirá, mediante solicitação, certidão de inteiro teor do título, inclusive para fins de protesto e de execução judicial.
+
+Parágrafo único. A certidão de que trata o caput deste artigo poderá ser emitida na forma eletrônica, observados os requisitos de segurança que garantam a autenticidade e a integridade do documento.
+
+Art. 10-C. O Banco Central do Brasil poderá regulamentar aspectos relativos à emissão, à negociação e à liquidação da cédula de crédito rural emitida sob a forma escritural.
+
+Art. 10-D. O sistema eletrônico de escrituração de que trata o caput do art. 10-A deste Decreto-Lei fará constar:
+
+I - os requisitos essenciais do título;
+
+II - o endosso e a respectiva cadeia de endossos, se houver;
+
+III - a forma de pagamento ajustada no título;
+
+IV - os aditamentos, as ratificações e as retificações de que trata o art. 12 deste Decreto-Lei;
+
+Parágrafo único. Na hipótese de serem constituídos garantias e quaisquer outros gravames e ônus, tais ocorrências serão informadas no sistema de que trata o art. 10-A deste Decreto-Lei.
 
 Art. 11\. Importa vencimento de cédula de crédito rural independentemente de aviso ou interpelação judicial ou extrajudicial, a inadimplência de qualquer obrigação convencional ou legal do emitente do título ou, sendo o caso, do terceiro prestante da garantia real.
 
@@ -102,7 +120,7 @@ VII - Praça do pagamento.
 
 VIII - Data e lugar da emissão.
 
-IX - [redação anterior não preservada na fonte]
+IX - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca de seu signatário.
 
 § 1º As cláusulas "Forma de Pagamento" ou "Ajuste de Prorrogação", quando cabíveis, serão incluídas logo após a descrição da garantia, estabelecendo-se, na primeira, os valôres e datas das prestações e na segunda, as prorrogações previstas e as condições a que está sujeita sua efetivação.
 
@@ -140,7 +158,7 @@ VII - Praça do pagamento.
 
 VIII - Data e lugar da emissão.
 
-IX - [redação anterior não preservada na fonte]
+IX - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca de seu signatário.
 
 § 1º Aplicam-se a este artigo as disposições dos §§ 1º e 2º do artigo 14 deste Decreto-lei.
 
@@ -186,7 +204,7 @@ VIII - Praça do pagamento.
 
 IX - Data e lugar da emissão.
 
-X - [redação anterior não preservada na fonte]
+X - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca de seu signatário.
 
 Art. 26\. Aplica-se à hipoteca e ao penhor constituídos pela cédula rural pignoratícia e hipotecária o disposto nas Seções II e III do Capítulo II deste Decreto-lei.
 
@@ -210,7 +228,7 @@ VI - Praça do pagamento.
 
 VII - Data e lugar da emissão.
 
-VIII - [redação anterior não preservada na fonte]
+VIII - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca de seu signatário.
 
 Art. 28\. O crédito pela nota de crédito rural tem privilégio especial sobre os bens discriminados no artigo 1.563 do Código Civil.
 
@@ -250,6 +268,12 @@ Da Nota Promissória Rural
 
 Art. 42\. Nas vendas a prazo de bens de natureza agrícola, extrativa ou pastoril, quando efetuadas diretamente por produtores rurais ou por suas cooperativas; nos recebimentos, pelas cooperativas, de produtos da mesma natureza entregues pelos seus cooperados, e nas entregas de bens de produção ou de consumo, feitas pelas cooperativas aos seus associados poderá ser utilizada, como título de crédito, a nota promissória rural, nos termos deste Decreto-lei.
 
+Parágrafo único. (Revogado)
+
+§ 1º A nota promissória rural emitida pelas cooperativas de produção agropecuária em favor de seus cooperados, ao receberem produtos entregues por eles, constitui promessa de pagamento representativa de adiantamento por conta do preço dos produtos recebidos para venda.
+
+§ 2º A nota promissória rural poderá ser emitida sob a forma escritural, mediante lançamento em sistema eletrônico de escrituração, observado, no que couber, o disposto nos arts. 10-A, 10-B, 10-C e 10-D deste Decreto-Lei.
+
 Art. 43\. A nota promissória rural conterá os seguintes requisitos, lançados no contexto:
 
 I - Denominação "Nota Promissória Rural".
@@ -266,7 +290,7 @@ VI - Indicação dos produtos objeto da compra e venda ou da entrega.
 
 VII - Data e lugar da emissão.
 
-VIII - [redação anterior não preservada na fonte]
+VIII - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca do signatário.
 
 Art. 44\. Cabe ação executiva para a cobrança da nota promissória rural.
 
@@ -279,6 +303,8 @@ CAPÍTULO VI
 Da Duplicata Rural
 
 Art. 46\. Nas vendas a prazo de quaisquer bens de natureza agrícola, extrativa ou pastoril, quando efetuadas diretamente por produtores rurais ou por suas cooperativas, poderá ser utilizada também, como título do crédito, a duplicata rural, nos termos deste Decreto-lei.
+
+Parágrafo único. A duplicata rural poderá ser emitida sob a forma escritural, mediante lançamento em sistema eletrônico de escrituração, observado, no que couber, o disposto nos arts. 10-A, 10-B, 10-C e 10-D deste Decreto-Lei.
 
 Art. 47\. Emitida a duplicata rural pelo vendedor, este ficará obrigado a entregá-la ou a remetê-la ao comprador, que a devolverá depois de assiná-la.
 
@@ -304,7 +330,7 @@ IX - Cláusula à ordem.
 
 X - Reconhecimento de sua exatidão e a obrigação de pagá-la, para ser firmada do próprio punho do comprador ou de representante com poderes especiais.
 
-XI - [redação anterior não preservada na fonte]
+XI - assinatura do emitente ou de representante com poderes especiais, admitida a assinatura sob a forma eletrônica, desde que garantida a identificação inequívoca de seu signatário.
 
 Art. 49\. A perda ou extravio da duplicata rural obriga o vendedor a extrair novo documento que contenha a expressão "segunda via" em linha paralelas que cruzem o título.
 
@@ -380,7 +406,7 @@ Art. 63\. Dentro do prazo da cédula, o credor, se assim o entender poderá auto
 
 Art. 64\. Os bens dados em garantia assegurarão o pagamento do principal, juros, comissões, pena convencional, despesas legais e convencionais com as preferências estabelecidas na legislação em vigor.
 
-Art. 65 [redação anterior não preservada na fonte]
+Art. 65. Na hipótese de redução do valor dos bens oferecidos em garantia, o emitente reforçará a garantia por meio de suporte cartular ou escritural, no prazo de 15 (quinze) dias, contado da data de recebimento da notificação por escrito que o credor lhe fizer.
 
 Parágrafo único. Nos casos de substituição de animais por morte ou inutilização, assiste ao credor o direito de exigir que os substitutos sejam da mesma espécie e categoria dos substituídos.
 
