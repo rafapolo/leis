@@ -198,7 +198,11 @@ Art. 42. Os serviços em postos de assistência médica, unidades hospitalares o
 
 Parágrafo único. A admissão do pessoal a que se refere êste artigo far-se-á mediante concurso público e obedecerá tabelas próprias, aprovadas pelo Ministro de Estado.
 
-Art. 43 [redação anterior não preservada na fonte]
+Art. 43. Caberá ao Departamento Administrativo do Serviço Público a realização dos concursos públicos destinados ao provimento dos cargos efetivos do Quadro do Pessoal do INPS e à admissão do pessoal trabalhista.
+
+§ 1º Fica o DASP autorizado a delegar ao INPS a realização dos concursos, mediante soIicitação dêste, sempre que houver necessidade de provimento dos cargos em determinado prazo ou em localidade do interior.
+
+§ 2º A delegação a que se refere o § 1º será concedida pelo Diretor-Geral do DASP, sem prejuízo do contrôle normativo dos concursos por parte dêsse Departamento, devendo, no caso de recusa, ser esta justificada perante o Presidente da República.
 
 Art. 44. Ficam revogados os artigos 2º e 3º do Decreto-lei nº 4.371, de 10 de junho de 1942, e a Lei número 4.103-A, de 21 de julho de 1962.
 
