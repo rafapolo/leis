@@ -1,10 +1,10 @@
 # LEI Nº 11.500, DE 22 DE OUTUBRO DE 2003
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 308, de 2003, da Deputada Maria Lúcia Amary - PSDB)
 
 ### _Dá denominação de "Dr. Gilberto Delmont" à Delegacia Regional Tributária de Sorocaba_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
