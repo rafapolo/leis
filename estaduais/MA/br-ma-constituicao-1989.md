@@ -676,7 +676,7 @@ Art. 34. Salvo disposição constitucional em contrário, as delibe- rações da
 
 Art. 35. Durante o recesso parlamentar, haverá uma Comissão representativa da Assembleia Legislativa, eleita na última sessão ordinária do período legislativo, com atribuições definidas no Re- gimento Interno, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação partidária.
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 36. Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
 
 § 1° Os Deputados, desde a expedição do diploma, serão sub- metidos a julgamento perante o Tribunal de Justiça do Estado. (Reda- ção dada pela Emenda Constitucional n° 39, de 18 de março de 2003)
 
@@ -684,11 +684,17 @@ Art. 36 [redação anterior não preservada na fonte]
 
 44 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° Recebida a denúncia contra Deputado, por crime ocorri- do após a diplomação, o Tribunal de Justiça do Estado dará ciência à Assembleia Legislativa, que, por iniciativa de partido político nela representado e pelo voto da maioria absoluta de seus membros, poderá, até a decisão final, sustar o andamento da ação.
 
-§ 4° [redação anterior não preservada na fonte]
+§ 4° O pedido de sustação será apreciado no prazo impror- rogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora.
 
-§ 5° [redação anterior não preservada na fonte]
+§ 5° A sustação do processo suspende a prescrição, enquanto durar o mandato.
+
+§ 6° Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
+
+§ 7° As imunidades dos Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa do Estado, nos casos de atos praticados fora do recinto do Poder Legislativo, que sejam incompatíveis com a execução da medida.
+
+§ 8° Aplicam-se aos Deputados as demais regras da Consti- tuição Federal sobre sistema eleitoral, inviolabilidade, imunidades, remuneração, perda do mandato, impedimentos e incorporação às Forças Armadas, não incluídas nesta Constituição.
 
 Art. 37. O Deputado não poderá:
 
