@@ -50,9 +50,19 @@ Seção I
 
 Da Constituição
 
+Art. 15. (Revogado)
+
 Seção II
 
 Das Aplicações do Fundo da Marinha Mercante
+
+Art. 17. (Revogado)
+
+Art. 18. (Revogado)
+
+Art. 19. (Revogado)
+
+Art. 20. (Revogado)
 
 Seção III
 
