@@ -128,7 +128,7 @@ Parágrafo único. Os Procuradores Chefes serão auxiliados e substituídos pelo
 
 Art. 9º A Procuradoria Geral do Estado será integrada pelos Procuradores do Estado, organizados em carreira, por nomeação dos aprovados em concurso público de provas e títulos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O concurso a que se refere o _caput_ deste artigo, constará de provas escritas de múltipla escolha e discursivas, todas eliminatórias, e de prova classificatória de títulos, sendo organizado por uma Comissão integrada por representantes indicados pelo Procurador Geral do Estado, pelo Conselho Superior da Procuradoria Geral do Estado e pela Ordem dos Advogados do Brasil, Secção de Pernambuco, na proporção de 1/3 (um terço) para cada um, permitida para sua realização, a contratação de empresas de notória especialização.
 
 Art. 10.  A carreira de Procurador do Estado compõe-se das seguintes categorias:
 
