@@ -632,6 +632,8 @@ Art. 248. O Estado estimulará a criação e manutenção de instituições volt
 
 SEÇÃO IV DA PREVIDÊNCIA SOCIAL
 
+Art. 251. REVOGADO Dispositivo revogado: Art. 251. É assegurada a aposentadoria, nos termos dos arts. 201 e 202 da Constituição Federal. § 1º Fica o Instituto de Previdência do Estado de Rondônia - IPERON - autorizado a incluir nas suas atribuições e deveres para com os previdenciários a aposentadoria, na forma dos critérios e modalidades básicas aplicadas no caso pelo órgão nacional homólogo. § 2º Lei disporá sobre a previdência social rural a qual garantirá a seus segurados e dependentes os benefícios e serviços que são assegurados aos servidores públicos estaduais.
+
 TÍTULO VII DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
 
 Art. 253. A Procuradoria-Geral do Tribunal de Contas do Estado, integrada por sete Procuradores, é o órgão que representa o Tribunal, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre a sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Tribunal de Contas do Estado. § 1° Os Procuradores do Tribunal de Contas do Estado oficiarão os atos e procedimentos administrativos no que respeita ao controle interno da legalidade dos atos do Tribunal e promoverão a defesa dos interesses legítimos deste, incluídos os de natureza financeira e orçamentária, sem prejuízo das atribuições privativas do Ministério Público. § 2° O Procurador-Geral do Tribunal de Contas do Estado, Chefe da Procuradoria, será nomeado pelo Presidente do Tribunal, dentre os integrantes da Procuradoria-Geral do Tribunal de Contas do Estado. § 3° Aplicam-se às disposições do art. 252 e deste artigo os princípios do art. 135 da Constituição Federal.
