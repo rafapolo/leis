@@ -3306,11 +3306,13 @@ I - não incide sobre a transmissão de bens ou direitos incorporados ao patrim�
 
 II - compete ao Município da situação do bem.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Em relação ao imposto previsto no inciso III do _caput_ deste artigo, cabe à lei complementar: [__ __](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395051&PalavrasDestaque=)
 
 I - fixar as suas alíquotas máximas e mínimas; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395051&PalavrasDestaque=)
 
 II - excluir da sua incidência exportações de serviços para o exterior; [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354966&PalavrasDestaque=)
+
+III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395051&PalavrasDestaque=)
 
 § 4º [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354966&PalavrasDestaque=) (Revogado)
 
@@ -5566,11 +5568,21 @@ Art. 83. Lei federal definirá os produtos e serviços supérfluos a que se refe
 
 Art. 84. A contribuição provisória sobre movimentação ou transmissão de valores e de créditos e direitos de natureza financeira, prevista nos arts. 74, 75 e 80, I, deste Ato das Disposições Constitucionais Transitórias, será cobrada até 31 de dezembro de 2004. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 37, de 2002)_](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
 
+§ 1º Fica prorrogada, até a data referida no _caput_ deste artigo, a vigência da Lei nº 9.311, de 24 de outubro de 1996, e suas alterações. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
 § 2º Do produto da arrecadação da contribuição social de que trata este artigo será destinada a parcela correspondente à alíquota de:
 
 I - vinte centésimos por cento ao Fundo Nacional de Saúde, para financiamento das ações e serviços de saúde;
 
 II - dez centésimos por cento ao custeio da previdência social;
+
+III - oito centésimos por cento ao Fundo de Combate e Erradicação da Pobreza, de que tratam os arts. 80 e 81 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
+§ 3º A alíquota da contribuição de que trata este artigo será de: [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
+I - trinta e oito centésimos por cento, nos exercícios financeiros de 2002 e 2003; [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
+II - _
 
 Art. 85. A contribuição a que se refere o art. 84 deste Ato das Disposições Constitucionais Transitórias não incidirá, a partir do trigésimo dia da data de publicação desta Emenda Constitucional, nos lançamentos:
 
@@ -5594,6 +5606,8 @@ III - em contas de investidores estrangeiros, relativos a entradas no País e a 
 
 § 2º O disposto no inciso I deste artigo aplica-se somente às operações relacionadas em ato do Poder Executivo, dentre aquelas que constituam o objeto social das referidas entidades.
 
+§ 3º O disposto no inciso II deste artigo aplica-se somente a operações e contratos efetuados por intermédio de instituições financeiras, sociedades corretoras de títulos e valores mobiliários, sociedades distribuidoras de títulos e valores mobiliários e sociedades corretoras de mercadorias. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
 Art. 86. Serão pagos conforme disposto no art. 100 da Constituição Federal, não se lhes aplicando a regra de parcelamento estabelecida no _caput_ do art. 78 deste Ato das Disposições Constitucionais Transitórias, os débitos da Fazenda Federal, Estadual, Distrital ou Municipal oriundos de sentenças transitadas em julgado, que preencham, cumulativamente, as seguintes condições:
 
 I - ter sido objeto de emissão de precatórios judiciários;
@@ -5606,15 +5620,21 @@ III - estar, total ou parcialmente, pendentes de pagamento na data da publicaç�
 
 § 2º Os débitos a que se refere o _caput_ deste artigo, se ainda não tiverem sido objeto de pagamento parcial, nos termos do art. 78 deste Ato das Disposições Constitucionais Transitórias, poderão ser pagos em duas parcelas anuais, se assim dispuser a lei.
 
+§ 3º Observada a ordem cronológica de sua apresentação, os débitos de natureza alimentícia previstos neste artigo terão precedência para pagamento sobre todos os demais. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
 Art. 87. Para efeito do que dispõem o § 3º do art. 100 da Constituição Federal e o art. 78 deste Ato das Disposições Constitucionais Transitórias serão considerados de pequeno valor, até que se dê a publicação oficial das respectivas leis definidoras pelos entes da Federação, observado o disposto no § 4º do art. 100 da Constituição Federal, os débitos ou obrigações consignados em precatório judiciário, que tenham valor igual ou inferior a:
 
 I - quarenta salários-mínimos, perante a Fazenda dos Estados e do Distrito Federal;
 
 II - trinta salários-mínimos, perante a Fazenda dos Municípios.
 
+Parágrafo único. Se o valor da execução ultrapassar o estabelecido neste artigo, o pagamento far-se-á, sempre, por meio de precatório, sendo facultada à parte exeqüente a renúncia ao crédito do valor excedente, para que possa optar pelo pagamento do saldo sem o precatório, da forma prevista no § 3º do art. 100. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
+
 Art. 88. Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do _caput_ do mesmo artigo:
 
 I - terá alíquota mínima de dois por cento, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-Lei nº 406, de 31 de dezembro de 1968;
+
+II - não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I. [__](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-37-12-junho-2002-395051-publicacaooriginal-1-pl.html)
 
 Art. 89. Os integrantes da carreira policial militar e os servidores municipais do ex-Território Federal de Rondônia que, comprovadamente, se encontravam no exercício regular de suas funções prestando serviço àquele ex-Território na data em que foi transformado em Estado, bem como os servidores e os policiais militares alcançados pelo disposto no art. 36 da Lei Complementar nº 41, de 22 de dezembro de 1981, e aqueles admitidos regularmente nos quadros do Estado de Rondônia até a data de posse do primeiro Governador eleito, em 15 de março de 1987, constituirão, mediante opção, quadro em extinção da administração federal, assegurados os direitos e as vantagens a eles inerentes, vedado o pagamento, a qualquer título, de diferenças remuneratórias. [_("__Caput__" do artigo acrescido pela Emenda Constitucional nº 38, de 2002,_](https://www2.camara.leg.br/legin/fed/emecon/2002/emendaconstitucional-38-12-junho-2002-395052-publicacaooriginal-1-pl.html) _e [com nova redação dada pela Emenda Constitucional nº 60, de 2009, não produzindo efeitos retroativos)](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-60-11-novembro-2009-592145-publicacaooriginal-117219-pl.html)_
 
