@@ -2942,7 +2942,7 @@ Art. 24. As áreas das nascentes dos rios Parnaíba, Farinha, Itapecuruzinho, Pi
 
 § 1° São indisponíveis as terras devolutas ou arrecadadas pelo Estado por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° As áreas definidas neste artigo terão seu uso e destinação regulados em lei e serão discriminadas no prazo de até quatro anos, contados da promulgação desta Constituição.
 
 Art. 25. O Estado instituirá, vinculado à Secretaria de Saú- de, órgão especial destinado a promover e desenvolver a política estadual de sangue e hemoderivados.
 
@@ -3005,6 +3005,16 @@ Art. 45. (Declarado inconstitucional, em controle concen- trado, pelo Supremo Tr
 Art. 46. O criador de gado bubalino, no prazo previsto no §
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 175
+
+2° do art. 24 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado, deverá efetuar a retirada dos búfalos que estejam sendo criados nos campos públicos naturais inundá- veis das baixadas Ocidental e Oriental Maranhense, observadas as condições estabelecidas nos §§ 1° e 2° deste artigo.
+
+§ 1° A retirada dos búfalos dar-se-á imediatamente após o julgamento dos processos discriminatórios administrativo ou judicial, cabendo ao Poder Executivo a adoção de medidas para o cumprimento do disposto neste parágrafo.
+
+§ 2° Das áreas definidas neste artigo que tenham sido dis- criminadas até 05 de outubro de 1991, a retirada dos búfalos dar-se-á, improrrogavelmente, no prazo de seis meses a contar desta data.
+
+§ 3° Encerrado o prazo a que se refere o “caput” deste ar- tigo, não será permitida a criação de gado bubalino nas Baixadas Ocidental e Oriental Maranhenses, ressalvado o direito de pro- prietários de terras particulares legalmente registradas e reconhe- cidas pelo Estado, desde que o criatório se processe em regime de propriedades cercadas.
+
+§ 4° A Lei de Diretrizes Orçamentárias e os Orçamentos anual e plurianual conterão, obrigatoriamente, recursos destina- dos a discriminação dos campos naturais inundáveis na forma do disposto no § 2° do art. 24 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado.
 
 Art. 47. A imprensa Oficial do Estado promoverá edição popular do texto desta Constituição, que será posta à disposição das escolas, universidades, cartórios, sindicatos, quartéis, igrejas e de outras instituições representativas da comunidade, gratui-
 
