@@ -42,7 +42,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 8
 
 TÍTULO I Dos Princípios Fundamentais
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta Constituição e pelas leis que adotar, nos limites de sua autonomia e do território sob sua jurisdição. Art. 1º O Estado do Amapá, integrante da República Federativa do Brasil, rege-se por esta Constituição e pelas Leis que adotar, observado os princípios da Constituição Federal, nos limites de sua autonomia e no território sob sua jurisdição. § 1º Todo o poder emana do povo e será exercido por seus representantes eleitos, ou diretamente, nos termos da Constituição Federal e desta Constituição. § 2º São Poderes do Estado, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. § 3º Salvo as exceções previstas nesta Constituição é vedado a qualquer dos Poderes delegar atribuições, e quem for investido na função de um deles não poderá exercer a de outro. Art. 2º São princípios fundamentais do Estado, dentre outros constantes, expressa ou implicitamente na Constituição Federal, os seguintes: I - o respeito à unidade da Federação, a esta Constituição, à Constituição Federal e à inviolabilidade dos direitos e garantias fundamentais por elas estabelecidos; II - a defesa dos direitos humanos; III - defesa da igualdade; IV - respeito à moralidade e à probidade administrativas; IV - respeito aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência; V - separação e livre exercício dos Poderes; VI - autonomia municipal; VII - a defesa do meio ambiente e da qualidade da vida; VIII - garantia da aplicação da justiça e da distribuição de rendas; IX - nos processos administrativos, qualquer que seja seu objeto, observar-se-ão, entre outros requisitos de validade, a igualdade entre os administradores, presteza nas decisões e o devido processo legal e especialmente quanto à exigência da publicidade, do contraditório, da ampla defesa e do despacho sempre fundamentado. Art. 3º A soberania popular será exercida pelo sufrágio universal e pelo voto direto e secreto, nos termos desta Constituição e da Lei, mediante: I - plebiscito; II - referendo; III - iniciativa popular. CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 9
 
 TÍTULO II Direitos e Garantias Fundamentais
 
@@ -92,7 +92,7 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 SEÇÃO II Da Competência dos Municípios
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. Compete aos municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual, no que couber; III - instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas, com a obrigação de prestar contas e publicar balancetes nos prazos fixados em lei; IV - adquirir bens, inclusive por meio de desapropriação por necessidade ou por utilidade pública, nos termos da legislação federal; V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial e que poderá ser explorado, se diretamente, por empresa pública ou sociedade de economia mista, submetidas ao regime jurídico das empresas privadas; V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo que tem caráter essencial, o de táxi convencional e o transporte alternativo de moto- táxi, que poderão ser explorados diretamente, por empresas públicas, sociedade de economia mista ou entidade de classe, submetidas ao regime jurídico das empresas privadas; VI - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar e de ensino fundamental; VII - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população; VIII - promover, no que couber, adequado ordenamento territorial local, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; IX - promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual; X - garantir a defesa do meio ambiente e da qualidade de vida, no âmbito de seu território;
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 15
 
@@ -104,11 +104,15 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 16
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 17
 
+§ 1º [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 18
 
-VII - [redação anterior não preservada na fonte]
+VII - de duzentos e cinquenta mil e um a um milhão de habitantes, vinte e um Vereadores; Parágrafo único. O aumento do número de vagas de que trata este artigo, não implicará em aumento dos percentuais constitucionais devido às Câmaras Municipais.
 
 SEÇÃO IV Do Prefeito e do Vice-Prefeito
+
+Art. 28. O Poder Executivo Municipal é exercido pelo Prefeito e Vice- Prefeito, auxiliados pelos secretários ou diretores municipais. Art. 29. O Prefeito e o Vice-Prefeito tomarão posse perante a Câmara Municipal e prestarão o compromisso de defender, cumprir e fazer cumprir a Constituição Federal, a Estadual, e Lei Orgânica respectiva e as leis inerentes ao Município. § 1º Se a Câmara não estiver instalada ou deixar de reunir-se para esse efeito, o Prefeito e o Vice-Prefeito tomarão posse, dentro dos quinze dias subsequentes à data fixada para esta, perante o juiz de direito mais antigo da comarca ou de seu substituto legal. § 2º Se, decorrido esse prazo, o Prefeito ou Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pela Câmara Municipal. Art. 30. O Prefeito será substituído, no caso de impedimento, e sucedido, no de vaga, pelo Vice-Prefeito. Parágrafo único. No caso de impedimento do Prefeito e do Vice-Prefeito ou vacância dos respectivos cargos, serão chamados a ocupar o cargo, sucessivamente, o Presidente da Câmara Municipal e o juiz de direito mais antigo da comarca. Art. 31. Vagando os cargos de Prefeito e Vice-Prefeito, far-se-á nova eleição noventa dias após aberta a última vaga. Parágrafo único. Ocorrendo vacância de ambos os cargos no último ano do mandato, o cargo será exercido pelo Presidente da Câmara Municipal. § 1º Ocorrendo a vacância nos últimos dois anos do mandato do Prefeito, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pela Câmara Municipal, na forma da lei. § 2º Em qualquer dos casos, os substitutos deverão completar o período de seus antecessores. Art. 32. O Prefeito e o Vice-Prefeito residirão no Município e dele não poderão se ausentar durante o exercício do mandato, salvo se a ausência não ultrapassar quinze dias, exigindo-se licença prévia da Câmara Municipal para viagem ao exterior por qualquer tempo. Art. 33. As proibições e incompatibilidades dos Vereadores aplicam-se no que couber, ao Prefeito e ao Vice-Prefeito. Art. 34. São crimes de responsabilidade os atos do Prefeito que atentem contra as Constituições Federal e do Estado, a Lei Orgânica do Município e, especialmente, contra: I - a existência do Município; II - o livre exercício do Poder Legislativo estadual ou municipal, do Poder Judiciário e do Ministério Público; III - o livre exercício dos direitos políticos, individuais e sociais;
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 19
 
@@ -116,9 +120,11 @@ IV - [redação anterior não preservada na fonte]
 
 SEÇÃO V Da Criação, Incorporação, Fusão e Desmembramento dos Municípios
 
-Art. 35 [redação anterior não preservada na fonte]
+Art. 35. Além de outras exigências previstas em lei complementar estadual, a criação, a incorporação, a fusão e o desmembramento de Municípios far- se-ão por lei estadual, obedecendo aos seguintes requisitos: Art. 35. A criação, a incorporação, a fusão e o desmembramento de municípios far-se-á por lei estadual, dentro do período determinado por lei complementar federal, obedecendo aos seguintes requisitos: I - consulta prévia, mediante plebiscito, aos eleitores domiciliados na área a ser incorporada, fundida ou desmembrada; I - consulta prévia, mediante plebiscito, às populações dos municípios envolvidos, após divulgação dos estudos de viabilidade Municipal, apresentados e publicados na forma da lei; II - preservação da continuidade e da unidade histórico-cultural do ambiente urbano; III - não inclusão da área encravada no Município de origem. § 1º O procedimento de criação, incorporação, fusão e desmembramento de Municípios terá início mediante representação dirigida à Assembleia Legislativa, subscrita, no mínimo, por cem eleitores residentes e domiciliados nas áreas diretamente interessadas. § 2º O projeto de criação, incorporação, fusão e desmembramento de Municípios apresentará a área da unidade proposta em divisas claras, precisas e contínuas. § 3º A aprovação prevista no inciso I deste artigo dar-se-á pelo voto da maioria simples, exigindo-se o comparecimento da maioria absoluta do eleitorado. § 4º Se o resultado do plebiscito for desfavorável à proposição, esta não poderá ser renovada na mesma legislatura. § 5º É vedada a criação de município inviabilizando economicamente o Município de origem. § 6º Nenhum Município será criado com denominação igual à de outro já existente no País. § 7º É defeso a denominação de Municípios com nomes de pessoa viva.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 20
+
+§ 8º O Plebiscito para criação de Município poderá ser realizado por ocasião da realização de eleição municipal, na forma disciplinada pelo Tribunal Regional Eleitoral. Art. 36. Quando da criação de Município, ficam asseguradas aos servidores municipais estáveis, que exerçam suas funções na área do Município criado, as seguintes prerrogativas: I - direito de opção pelo quadro de servidores do Município desmembrado, garantida a irredutibilidade do salário e nível funcional; II - manutenção, aos optantes, das vantagens fixas já adquiridas. Parágrafo único. A Prefeitura do Município criará quadro de pessoal para absorver os servidores optantes.
 
 SEÇÃO VI Da Intervenção
 
@@ -134,9 +140,11 @@ CAPÍTULO III Da Administração Pública
 
 SEÇÃO I Disposições Gerais
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. A administração pública direta, indireta ou fundacional, de qualquer dos Poderes do Estado e dos Municípios, obedecerá aos princípios de legalidade, impessoalidade' moralidade, publicidade e, também, ao seguinte: Art. 42. A administração pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios, obedecerá aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, o seguinte: I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei; I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da Lei; II - a investidura em cargo público depende de aprovação prévia, em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão, declarado em lei, de livre nomeação e exoneração; II - a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração;
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 22
+
+III - [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 23
 
@@ -148,15 +156,21 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 25
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 26
 
+Art. 43 [redação anterior não preservada na fonte]
+
 SEÇÃO II Dos Servidores Públicos Civis
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. O Estado e os Municípios instituirão, no âmbito de sua competência, regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas. Art. 47. O Estado e os Municípios instituirão conselho de política de administração e remuneração de pessoal integrado por servidores designados pelos respectivos Poderes. § 1º O regime jurídico único, de que trata este artigo, poderá ser o estatutário ou o celetista, adotando-se o que melhor atender às necessidades da administração direta, das autarquias e das fundações, podendo ser um ou outro em cada um dos três setores, desde que seja único no setor respectivo. § 1º A fixação dos padrões de vencimentos e dos demais componentes do sistema remuneratório observará: I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira; II - os requisitos para investidura; III - a peculiaridade dos cargos.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 27
+
+§ 2º [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 28
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 29
+
+d) [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 30
 
@@ -248,6 +262,8 @@ SEÇÃO VI Do Processo Legislativo
 
 SUBSEÇÃO I Das Disposições Gerais
 
+Art. 102. O processo legislativo compreende a elaboração de: I - emendas à Constituição; II - leis complementares; III - leis ordinárias; IV - leis delegadas; V - decretos legislativos; VI - resoluções. Parágrafo único. Lei complementar disporá sobre a elaboração, alteração e consolidação das leis.
+
 SUBSEÇÃO II Das Emendas à Constituição
 
 Art. 103. A Constituição poderá ser emendada mediante proposta: I - de um terço, no mínimo, dos Deputados Estaduais; II - do Governador do Estado; III - de mais da metade das Câmaras Municipais do Estado, manifestando-se, cada uma delas, pela maioria relativa de seus membros; IV - de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por cento dos eleitores do Estado; § 1º A Constituição não poderá ser emendada na vigência de intervenção federal no Estado, estado de defesa ou estado de sítio. § 2º A proposta será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos membros da Assembleia Legislativa. § 3º A emenda à Constituição será promulgada pela Mesa da Assembleia Legislativa. § 4º Não será objeto de deliberação a proposta de emenda tendente a abolir: I - o princípio federativo; II - a separação dos Poderes; III - os direitos e garantias individuais; IV - o voto direto, secreto, universal e periódico. § 5º A matéria constante da proposta de emenda rejeitada ou havida por prejudicada não poderá ser objeto de nova proposta na mesma sessão legislativa.
@@ -267,6 +283,8 @@ SUBSEÇÃO IV Da Iniciativa Popular
 Art. 110. A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei ou proposta de emenda à Constituição, devidamente articulados e subscritos por, no mínimo, um por cento do eleitorado estadual, distribuídos em, pelo menos, cinco Municípios, com um mínimo de dois por cento dos eleitores de cada um dos Municípios. Art. 110. A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei, subscrito por, no mínimo, um por cento do CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 48
 
 SEÇÃO VII Da Fiscalização Contábil, Financeira e Orçamentária
+
+Art. 111 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 49
 
@@ -289,6 +307,8 @@ CAPÍTULO II Do Poder Executivo
 SEÇÃO I Do Governador e do Vice-Governador do Estado
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 55
+
+§ 1º [redação anterior não preservada na fonte]
 
 SEÇÃO II Das Atribuições do Governador
 
@@ -467,6 +487,8 @@ CAPÍTULO III Do Orçamento
 Art. 174. Os orçamentos anuais do Estado e dos Municípios obedecerão às disposições da Constituição Federal, às normas gerais de direito financeiro e às desta Constituição. Art. 175. Leis de iniciativa do Poder Executivo estabelecerão: I - o plano plurianual; II - as diretrizes orçamentárias anuais; III - os orçamentos anuais. § 1º A lei que instituir o plano plurianual estabelecerá de forma regionalizada, as diretrizes, objetivos e metas da administração pública estadual direta e indireta, para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. § 1º A lei que instituir o plano plurianual estabelecerá, de forma setorizada e regionalizada, as Diretrizes, objetivos e metas da administração pública estadual direta e indireta, para as despesas de capital e outras delas decorrentes e
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 84
+
+para as relativas aos programas de duração continuada. § 2º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize sua inclusão, sob pena de crime de responsabilidade. § 2º O Projeto de Lei do Plano Plurianual, para vigência até o final do primeiro exercício financeiro do mandato do Governador do Estado, subsequente, será encaminhado até 04 (quatro) meses antes do encerramento do primeiro exercício financeiro e devolvido para sanção até o encerramento da Sessão Legislativa. § 2º O Plano Plurianual, cuja elaboração contará com a participação de entidades representativas da sociedade civil organizada e dos Municípios, será aprovado no primeiro ano de cada período de governo, submetido à apreciação da Assembleia Legislativa até o dia trinta e um de agosto, sob pena de crime de responsabilidade do Governador do Estado. § 3º A lei de diretrizes orçamentárias, de caráter anual, compreenderá: I - as metas e prioridades da administração pública estadual direta e indireta; II - as orientações para elaboração da lei orçamentária anual; III - as disposições sobre as alterações na legislação tributária; IV - as políticas de aplicações dos agentes financeiros oficiais de fomento, apresentando o plano de prioridade das aplicações financeiras e destacando os projetos de maior relevância; V - os limites para a elaboração das propostas orçamentárias dos Poderes Legislativo e Judiciário e do Ministério Público. § 3º O não encaminhamento do Projeto de Lei do Plano Plurianual no prazo previsto no parágrafo anterior implicará em crime de responsabilidade do Governador do Estado. § 3º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize sua inclusão, sob pena de crime de responsabilidade. § 4º O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária. § 4º A Lei de Diretrizes Orçamentária anual, compreenderá as metas e prioridades da administração pública estadual, direta e indireta, incluindo as despesas de capital para o exercício financeiro subsequente, orientará a elaboração da Lei Orçamentária anual, disporá sobre as alterações na legislação tributária, estabelecerá a política de aplicação das agências financeiras oficiais de fomento e estabelecerá os limites para a elaboração das propostas Orçamentárias dos Poderes Legislativo, Judiciário e do Ministério Público. § 5º Os planos e programas estaduais, regionais e setoriais previstos nesta Constituição serão elaborados em consonância com o plano plurianual, apreciado e aprovado pela Assembleia Legislativa. § 5º O Projeto de Lei das Diretrizes Orçamentárias será encaminhado à Assembleia Legislativa até 30 (trinta) de abril, para apreciação até 30 (trinta) de junho.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 85
 
