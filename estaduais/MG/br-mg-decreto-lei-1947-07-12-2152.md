@@ -4,6 +4,8 @@ O Governador do Estado de Minas Gerais, usando da atribuição que lhe confere o
 
 Art. 1º - Fica criada a taxa de “Serviços de Recuperação Econômica”, a ser cobrada sobre as transações de qualquer natureza realizadas no Estado, para atender a despesas com a execução do programa de fomento à produção do Estado.
 
+Parágrafo único - (Revogado)
+
 Dispositivo revogado:
 
 “Parágrafo único - Esta taxa vigorará a partir de 1948 até 1953, devendo ser exigida nas seguintes bases:
