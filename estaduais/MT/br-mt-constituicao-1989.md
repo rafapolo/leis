@@ -800,7 +800,7 @@ I - a parcela da arrecadação de impostos transferida pelo Estado, aos Municíp
 
 Art. 246 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 6275, julgada em 08/06/2020, publicada no DJE em 19/08/2020)
 
-Seção II [redação anterior não preservada na fonte]
+Seção II Da Cultura e do Turismo
 
 Art. 247 O Estado de Mato Grosso, através de seus Poderes constituídos, da sociedade e de seu povo, garantirá a todos pleno exercício dos direitos culturais, respeitando o conjunto de valores e símbolos de cada cidadão e o acesso às fontes de cultura, nacional e regional, apoiando e incentivando a produção, a valorização e a difusão das manifestações culturais.
 
@@ -826,7 +826,15 @@ Art. 255 O Estado e os Municípios manterão atualizados o cadastramento do patr
 
 Art. 256 O Estado, reconhecendo que a comunicação é um bem cultural e um direito inalienável de todo o cidadão, incentivará: I - o pluralismo e a multiplicidade das fontes de informação; II - o acesso dos profissionais de comunicação às fontes de informação; III - o acesso de todo cidadão ou grupo social às técnicas de produção e de transmissão de mensagens; IV - o acesso de todo cidadão ou grupo social às mensagens que circulam no meio social; V - a participação da sociedade, através de suas entidades representativas, na definição das políticas de comunicação; VI - o surgimento de emissoras de radiodifusão de baixa potência, geradas por entidades educacionais, culturais e que representam a sociedade civil.
 
+Art. 256-A O Estado definirá a política estadual de turismo, em todas as suas formas, que contemplará primordialmente o aproveitamento racional dos recursos naturais, paisagístico, cultural e histórico e o desenvolvimento harmônico do setor com as demais áreas das atividades sociais, culturais e econômicas. (Enumerado pela EC nº 72, D.O. 15/01/2015)
+
+Art. 256-B A participação do Estado na promoção e no incentivo ao turismo como fator de desenvolvimento econômico e social dar-se-á por lei, mediante: (Enumerado pela EC nº 72, D.O. 15/01/2015) I - estímulo às instituições públicas e privadas para a formação e capacitação técnica dos profissionais que prestam serviços ao setor turístico; II - apoio e incentivo para a realização de eventos turísticos e culturais tradicionais e programados;
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
+
+III - indicação de investimentos públicos ou privados destinados ao turismo, preferencialmente, para município com potencial turístico reconhecido por instituição federal normatizadora e gestora da política de turismo; IV - estabelecimento de requisitos mínimos para a criação e classificação de estâncias e cidades turísticas; V - criação de política de concessão de incentivos tributários às instituições privadas que direcionam investimentos ao ecoturismo e ao turismo sustentável; VI - implementação de política de divulgação do potencial turístico do Estado; VII - criação de fundo estadual de apoio e amparo ao desenvolvimento das atividades turísticas; VIII - garantia de acesso de todo cidadão ou grupo social aos recursos turísticos naturais públicos.
+
+Art. 256-C O Estado criará o Conselho Estadual de Turismo, organizado em câmaras setoriais, na forma da lei. (Enumerado pela EC nº 72, D.O. 15/01/2015)
 
 Seção III Do Desporto
 
