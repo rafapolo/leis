@@ -158,6 +158,8 @@ IX - [redação anterior não preservada na fonte]
 
 XI - Às aeronaves, suas partes, peças e demais materiais de manutenção e reparo, aparelhos e materiais de radiocomunicação, equipamentos de terra e equipamentos para treinamento de pessoal e segurança de vôo, materiais destinados às oficinas de manutenção e de reparo de aeronave nos aeroportos, bases e hangares, importados por empresas nacionais concessionárias de linhas regulares de transporte aéreo, por aeroclubes, considerados de utilidade pública, com funcionamento regular, e por empresas que explorem serviços de táxis-aéreos.
 
+XII - Às aeronaves, equipamentos e material técnico, destinados a operações de aerolevantamento e importados por empresas de capital exclusivamente nacional que explorem atividades pertinentes, conforme previstas na legislação específica sobre aerolevantamento.
+
 Art. 16. Somente podem importar papel com isenção de tributos as pessoas naturais ou jurídicas responsáveis pela exploração da indústria de livro ou de jornal, ou de outra publicação periódica que não contenha, exclusivamente, matéria de propaganda comercial, na forma e mediante o preenchimento dos requisitos indicados no regulamento.
 
 § 1º [redação anterior não preservada na fonte]
