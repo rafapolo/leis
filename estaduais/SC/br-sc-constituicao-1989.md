@@ -78,7 +78,7 @@ III – o sistema penitenciário estadual garantirá a dignidade e integridade f
 
 IV – a lei cominará sanções de natureza administrativa, econômica e financeira a entidades que incorrerem em discriminação por motivo de origem, raça, cor, sexo, idade, estado civil, crença religiosa ou de convicção política ou filosófica, e de outras quaisquer formas, independentemente das medidas judiciais previstas em lei;
 
-IV – [redação anterior não preservada na fonte]
+IV – a lei cominará sanções de natureza administrativa, econômica e financeira a entidades que incorrerem em discriminação por motivo de origem, raça, cor, sexo, idade, estado civil, crença religiosa, orientação sexual ou de convicção política ou filosófica, e de outras quaisquer formas, independentemente das medidas judiciais previstas em lei;.
 
 V – o Poder Judiciário assegurará preferência no julgamento do “habeas-corpus”, do mandado de segurança e de injunção, do “habeas-data”, da ação direta de inconstitucionalidade, popular, indenizar por erro judiciário e da decorrente de atos de improbidade administrativa.
 
