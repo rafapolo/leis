@@ -22,7 +22,7 @@ Art. 2º  Ficam acrescentados ao artigo 11 do Decreto-Lei nº 352, de 17 de jun
 
 § 11  O Ministro da Fazenda poderá avocar o processo de parcelamento, em qualquer fase, para decisão nas condições que estabelecer."
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º O encargo previsto no art. 1º do Decreto-Lei nº 1.025, de 21 de outubro de 1969, calculado sobre montante do débito, inclusive multas, atualizado monetariamente e acrescido dos juros e multa de mora, será reduzida para 10% (dez por cento), caso o débito, inscrito como Dívida Ativada da União, seja pago antes da remessa da respectiva certidão ao competente órgão do Ministério Público, federal ou estadual, para o devido ajuizamento.
 
 Art. 4º  Os bens móveis adjudicados à Fazenda Nacional ou por ela arrematados em execuções judiciais poderão, caso não aproveitados em seus serviços, ser doados a órgãos oficiais, a instituições de educação ou de assistência social, na forma fixada em portaria do Ministro da Fazenda, ou, ainda alienados em concorrência pública ou leilão.
 
