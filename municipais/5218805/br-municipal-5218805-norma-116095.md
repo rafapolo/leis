@@ -688,6 +688,9 @@ Secretário de Administração e Finanças
 | VI a IX | Auxiliar de Farmácia (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Desenhista |   |
 | VI a IX | Cabo de Fogo | Digitador |   |
 | VI a IX | Fiscal de Serviços(Alterado para Fiscal de Posturas pela Lei nº. 4.183, de 24 de outubro de 2001) | Oper. de Comput. |   |
+| VI a IX | Fiscal de Posturas |   |   |
+| VI a IX | Fiscal de Edificações e Loteamentos |   |   |
+| VI a IX | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) |   |   |
 | VI a IX | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Programador [(Em extinção pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) |   |
 | VI a IX | Fotógrafo | Secretária (o) Executiva |   |
 | VI a IX | Laboratorista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Técnico em Contabilidade |   |
@@ -706,6 +709,7 @@ Secretário de Administração e Finanças
 | X a XII | Eng. Agrônomo | Relações Públicas |   |
 | X a XII | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) |   |   |
 | X a XII | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| X a XII | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) |   |   |
 | X a XII | Médico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Médico Veterinário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
@@ -6635,6 +6639,9 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Engenheiro Agrônomo | 02 |
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
 | Fotógrafo | 02 |
+| Fiscal de Serviços | 30 | (Revogado)
+| Fiscal de Posturas | 30 |
+| Fiscal de Edificações e Loteamento | 10 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
 | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Gari | 115 |
@@ -6772,6 +6779,10 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | Topógrafo |   |
 | Zelador | Zelador Monitor |   |
 | Zootecnista | Zootecnista |   |
+| Fiscal de Posturas | Fiscal de Serviços |   |
+| Fiscal de Edificações e Loteamentos | \- |   |
+| Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos |   |
+| Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos |   |
 
 **ANEXO VI**
 
