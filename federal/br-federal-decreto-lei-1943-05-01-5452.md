@@ -1006,7 +1006,7 @@ DAS DISPOSIÇÕES ESPECIAIS SOBRE DURAÇÃO E CONDIÇÕES DE TRABALHO
 
 Dos Bancários
 
-Art. 224 [redação anterior não preservada na fonte]
+Art. 224. A duração normal do trabalho dos empregados em bancos, casas bancárias e Caixa Econômica Federal será de 6 (seis) horas continuas nos dias úteis, com exceção dos sábados, perfazendo um total de 30 (trinta) horas de trabalho por semana.
 
 § 1º A duração normal do trabalho estabelecida neste artigo ficará compreendida entre 7 (sete) e 22 (vinte e duas) horas, assegurando-se ao empregado, no horário diário, um intervalo de 15 (quinze) minutos para alimentação. [(Parágrafo único transformado em § 1º pela Lei nº 1.540, de 3/1/1952,](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1540-3-janeiro-1952-362151-publicacaooriginal-1-pl.html)  [com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
