@@ -183,6 +183,8 @@ b) 25% (vinte e cinco por cento), quando distribuídos pelas demais sociedades a
 
 § 2º No caso de ações nominativas, nominativas endossáveis ou ao portador identificado pertencentes a pessoas físicas, o imposto de que trata este artigo poderá, à opção do contribuinte, ser dispensado ou considerado como antecipação do que for devido na declaração de rendimentos, inclusive no caso de reaplicação de dividendos prevista no artigo 10 desde que o beneficiário inclua os rendimentos em sua declaração, observadas as disposições do artigo 12.
 
+§ 3º (Revogado)
+
 § 4º Excluem-se do disposto no parágrafo anterior os dividendos e bonificações em dinheiro recebidos de sociedades anônimas de capital aberto que tenham seus lucros tributados em razão de alíquotas reduzidas.
 
 Art. 10. (Revogado)
@@ -196,6 +198,8 @@ Art. 11. Os rendimentos de bonificações e outros interesses, distribuídos, so
 § 3º (Revogado)
 
 Parágrafo único. Os rendimentos previstos neste artigo, quando distribuídos em dinheiro a pessoas físicas, também estarão isentos de tributação na fonte ou na declaração.
+
+Art. 12. (Revogado)
 
 Art. 14. A partir do exercício financeiro de 1975, não se excluirão do lucro real das pessoas jurídicas, para apuração do lucro tributável, as receitas havidas de correções monetárias, ainda que sejam capitalizadas pela beneficiária.
 
