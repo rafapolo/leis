@@ -1069,67 +1069,52 @@ tempo como de efetivo exercício para todos os efeitos legais.
 Art. 40. Lei
 estabelecerá as normas e os prazos para análise dos requerimentos de
 
-Art. 41. O Estado manterá órgão ou entidade de previdência e
 assistência médica, odontológica e hospitalar para seus servidores e
 dependentes, mediante contribuição, nos termos da lei.
 
-§ 1.º A direção da entidade previdenciária dos servidores
 públicos estaduais será composta paritariamente por representantes dos
 segurados e do Estado, na forma da lei.
 
-§ 2.º A contribuição dos servidores, descontada em folha de
 pagamento, bem como a parcela devida pelo Estado, e eventualmente pelos
 Municípios, ao órgão ou entidade de previdência, deverão ser repassadas até o
 dia quinze do mês seguinte ao da competência.
 
-§ 3.º O benefício da pensão por morte corresponderá à
 totalidade dos vencimentos ou proventos do servidor falecido, até o limite
 estabelecido em lei, sendo revisto, na mesma proporção e na mesma data, sempre
 que ocorrerem modificações nos vencimentos dos servidores em atividade,
 inclusive quando decorrentes da transformação ou reclassificação do cargo ou
 função em que se deu o falecimento ou a aposentadoria, na forma da lei.
 
-§ 4.º O valor da pensão por morte será rateado, na forma da
 lei, entre os dependentes do servidor falecido e, extinguindo-se o direito de
 um deles, a quota correspondente será acrescida às demais, procedendo-se a novo
 rateio entre os pensionistas remanescentes.
 
-Art. 41.
 O Estado manterá órgão ou entidade de previdência e assistência à saúde
 para seus servidores e dependentes, mediante contribuição, na forma da lei
 
-§ 1.º A direção do órgão ou entidade a que se
 refere o “caput” será composta paritariamente por representantes dos segurados
 
-§ 2.º
 Os recursos devidos ao órgão ou entidade de previdência deverão ser
 
-I
 - no mesmo dia e mês do pagamento, de forma automática, quando se tratar da
 
-II
 - até o dia quinze do mês seguinte ao de competência, quando se tratar de
 
-§ 3.º
 O benefício da pensão por morte corresponderá a totalidade dos
 vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei
 previdenciária própria, observadas as disposições do parágrafo
 3.º do artigo 38 desta Constituição e do inciso XI do artigo 37 da
 
-§ 4.º
 O valor da pensão por morte será rateado, na forma de lei previdenciária
 própria, entre os dependentes do servidor falecido, extinguindo-se a cota
 
-§ 5.º
 O órgão ou entidade a que se refere o “caput” não poderá retardar o início do pagamento de benefícios por mais
 de quarenta dias após o protocolo de requerimento, comprovada a evidência do
 fato gerador.
 
-§ 6.º O benefício da pensão por
 morte de segurado do Estado não será retirado de seu cônjuge ou companheiro em
 função de nova união ou casamento destes.
 
-§ 6.º O benefício da pensão por morte de segurado
 do Estado não será retirado de seu cônjuge ou companheiro em função de nova
 união ou casamento destes, vedada a acumulação de percepção do benefício, mas
 facultada a opção pela pensão mais conveniente, no caso de ter direito a mais
@@ -7124,34 +7109,24 @@ inclusive, sobre caça, pesca, fauna e flora, proteção da natureza, dos cursos
 d'água e dos recursos naturais, e sobre controle da poluição, definindo também
 infrações, penalidades e demais procedimentos peculiares.
 
-Art. 41. O Estado manterá,
 em sua administração indireta, instituição financeira de incentivo e fomento à
 pequena economia privada, tendo por objetivos principais:
 
-I - incentivar os hábitos de poupança da população em geral;
-
-II - orientar a formação de capital nas
 comunidades, especialmente nas menos favorecidas;
 
-III - incrementar o financiamento e a construção de
 habitações populares;
 
-IV - financiar obras públicas estaduais e
 municipais;
 
-V - financiar a produção primária.
-
-§ 1.º A assistência à
 pequena economia privada é serviço público, que o Estado executa por meio da
 Caixa Econômica Estadual, autarquia vinculada a sua administração indireta.
 
-§ 2.º Na prestação dos
 serviços que lhe incumbem, a Caixa Econômica Estadual goza de imunidade
 tributária e de todos os privilégios e regalias inerentes ao serviço público,
 cabendo exclusivamente ao Estado decidir sobre sua organização e funcionamento.
 
-§ 3.º O Estado arcará
 com os recursos necessários ao pagamento dos servidores inativos da instituição
+a que se referem os parágrafos anteriores. (Revogado)
 
 Art. 41. O
 Estado manterá, em sua administração indireta, instituição de fomento ao seu
