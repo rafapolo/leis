@@ -12,7 +12,7 @@ Art. 2º  As transferências às entidades e fundos destinatários dos recursos
 
 Art.  4º O Banco do Brasil S.A. será o banco centralizador de toda a arrecadação de recursos a cargo do Instituto de Administração Financeira da Previdência e Assistência Social - IAPAS.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Banco Central do Brasil no prazo de 30 (trinta) dias, expedirá as instruções necessárias à execução do disposto neste artigo.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
