@@ -46,6 +46,8 @@ II - equivalência terapêutica nas espécies animais a que se destina;
 
 Art. 3º\-B. Os medicamentos de referência e similares de uso veterinário ostentarão também, obrigatoriamente, com o mesmo destaque e de forma legível, nas embalagens, nos rótulos, nas bulas, nos impressos, nos prospectos e nos materiais promocionais, a DCB ou, na sua falta, a DCI.
 
+Art. 5º (Revogado)
+
 Art. 8º A responsabilidade técnica dos estabelecimentos a que se refere este Decreto-Lei, caberá obrigatoriamente a veterinário, farmacêutico ou químico, conforme a natureza do produto, a critério do órgão incumbido de sua execução.
 
 Art. 9º É vedado a todo servidor em exercício no órgão fiscalizador e ao seu consorte, empregarem sua atividade em estabelecimentos particulares que produzam, fracionem, comerciem ou armazenem produtos de uso veterinário, ou manterem com os mesmos qualquer relação comercial, ainda que como acionistas, cotistas ou comanditários.
