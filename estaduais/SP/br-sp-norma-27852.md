@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 361, DE 23 DE NOVEMBRO DE 1984
 
-### _Dispõe sobre contagem de tempo de serviço do pessoal docente em dias corridos e dá outras providências_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre contagem de tempo de serviço do pessoal docente em dias corridos e dá outras providências_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -30,11 +30,7 @@ FRANCO MONTORO
 
 Paulo Renato Costa Souza
 
-Secretário da Educação
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 23 de novembro de 1984.
 

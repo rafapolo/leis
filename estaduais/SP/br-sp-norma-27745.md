@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 375, DE 19 DE DEZEMBRO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 19, de 1983, do Deputado Paulo Frateschi)
 
 ### _Altera disposições da Lei Complementar n. 201, de 9 de novembro de 1978_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

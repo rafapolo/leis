@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 407, DE 19 DE JULHO DE 1985
 
-### _Altera dispositivos da Lei Complementar n. 201, de 9 de novembro de 1978, e dá outras providências_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera dispositivos da Lei Complementar n. 201, de 9 de novembro de 1978, e dá outras providências_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,15 +22,9 @@ FRANCO MONTORO
 
 Paulo Renato Costa Souza
 
-Secretário da Educação
-
 Antônio Carlos Mesquita
 
-Secretário da Administração
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 19 de julho de 1985.
 
