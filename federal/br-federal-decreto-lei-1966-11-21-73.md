@@ -642,6 +642,12 @@ d) cancelamento dos poderes de todos os órgãos de administração da Sociedade
 
 § 1º Durante a liquidação, fica interrompida a prescrição extintiva contra ou a favor da massa liquidanda. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
 
+§ 2º Quando a sociedade tiver oradores por salários ou indenizações trabalhistas, também ficarão suspensas as ações e execuções a que se refere a parte final da alínea a deste artigo.
+
+§ 3º Poderá ser argüida em qualquer fase processual, inclusive quanto às questões trabalhistas, a nulidade dos despachos ou decisões que contravenham o disposto na alínea a deste artigo ou em seu parágrafo 2º. Nos processos sujeitos à suspensão, caberá à sociedade liquidanda, para realização do ativo, requerer o levantamento de penhoras, arrestos e quaisquer outras medidas de apreensão ou reserva de bens, sem prejuízo do estatuído adiante no parágrafo único do artigo 103.
+
+§ 4º A massa liquidanda não estará obrigada a reajustamentos salariais sobrevindos durante a liquidação, nem responderá pelo pagamento de multas, custas, honorários e demais despesas feitas pelos credores em interesse próprio, assim como não se aplicará correção monetária aos créditos pela mora resultante de liquidação.
+
 Art. 99. Além dos poderes gerais de administração, a SUSEP ficará investida de poderes especiais para representar a Sociedade Seguradora liquidanda ativa e passivamente, em juízo ou fora dele, podendo:
 
 a) propor e contestar ações, inclusive para integralização de capital pelos acionistas;
