@@ -948,6 +948,10 @@ V - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de a�
 
 VI - pela retratação do agente, nos casos em que a lei a admite;
 
+VII - (Revogado)
+
+VIII - (Revogado)
+
 IX - pelo perdão judicial, nos casos previstos em lei.
 
 Art. 108. A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro não se estende a este. Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão.
@@ -1520,11 +1524,15 @@ Pena - reclusão, de um a três anos.
 
 § 1º A pena é de reclusão, de dois a cinco anos:
 
-I - [redação anterior não preservada na fonte]
+I - se a vítima é ascendente, descendente, cônjuge ou companheiro do agente ou maior de 60 (sessenta) anos;
 
 II - se o crime é praticado mediante internação da vítima em casa de saúde ou hospital;
 
 III - se a privação da liberdade dura mais de quinze dias;
+
+IV - se o crime é praticado contra menor de 18 (dezoito) anos;
+
+V - se o crime é praticado com fins libidinosos.
 
 § 2º Se resulta à vítima, em razão de maus tratos ou da natureza da detenção, grave sofrimento físico ou moral:
 
@@ -2434,9 +2442,15 @@ Art. 219. ([Revogado pela Lei nº 11.106, de 28/3/2005)](http://www2.camara.leg.
 
 Rapto consensual
 
+Art. 220. (Revogado)
+
 Diminuição de pena
 
+Art. 221. (Revogado)
+
 Concurso de rapto e outro crime
+
+Art. 222. (Revogado)
 
 CAPÍTULO IV
 
@@ -2452,11 +2466,13 @@ Art. 225 [redação anterior não preservada na fonte]
 
 Aumento de pena
 
-Art. 226 [redação anterior não preservada na fonte]
+Art. 226. A pena é aumentada:
 
-I - [redação anterior não preservada na fonte]
+I - de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas;
 
 II - [redação anterior não preservada na fonte]
+
+III - (Revogado)
 
 IV - de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado:
 
@@ -2476,7 +2492,7 @@ Art. 227. Induzir alguém a satisfazer a lascívia de outrem:
 
 Pena - reclusão, de um a três anos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Se a vítima é maior de 14 (catorze) e menor de 18 (dezoito) anos, ou se o agente é seu ascendente, descendente, cônjuge ou companheiro, irmão, tutor ou curador ou pessoa a quem esteja confiada para fins de educação, de tratamento ou de guarda:
 
 Pena - reclusão, de dois a cinco anos.
 
@@ -2511,6 +2527,10 @@ Pena - reclusão, de um a quatro anos, e multa.
 § 1º Se a vítima é menor de 18 (dezoito) e maior de 14 (catorze) anos ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:
 
 § 2º Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima:
+
+Tráfico interno de pessoa para fim de exploração sexual
+
+Art. 231-A.
 
 Art. 232-A. Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro:
 
@@ -2603,6 +2623,8 @@ Art. 239. Simular casamento mediante engano de outra pessoa:
 Pena - detenção, de um a três anos, se o fato não constitui elemento de crime mais grave.
 
 Adultério
+
+Art. 240. (Revogado)
 
 CAPÍTULO II
 
