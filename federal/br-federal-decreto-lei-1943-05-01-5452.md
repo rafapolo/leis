@@ -5851,6 +5851,8 @@ c) proferidas com violação literal de disposição de lei federal ou afronta d
 
 § 6º
 
+Art. 896-A. O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica.
+
 § 1º São indicadores de transcendência, entre outros:
 
 I – econômica, o elevado valor da causa;
