@@ -38,6 +38,8 @@ Art. 7º Os rendimentos e ganhos de capital auferidos pelas sociedades civis de 
 
 § 2º O disposto neste artigo não se aplica aos rendimentos de participações societárias auferidos pela sociedade civil. Nesse caso, quando da redistribuicão dos lucros ou dividendos, o imposto que incidiu na fonte, por ocasião da percepção, pela pessoa jurídica, será igualmente redistribuído e o beneficiário, pessoa física, poderá considerar o rendimento como tributado exclusivamente na fonte.
 
+Art. 8º (Revogado)
+
 Art. 9º Os artigos 6º e 23 do Decreto-Lei nº 2.341, de 29 de junho de 1987, passam a vigorar com a seguinte redação:
 
 "Art. 6º Os lucros ou dividendos pagos ou creditados por conta de resultado de período-base ainda não encerrado serão registrados em conta redutora do patrimônio líquido, cujo saldo será corrigido monetariamente na forma deste Decreto-Lei."

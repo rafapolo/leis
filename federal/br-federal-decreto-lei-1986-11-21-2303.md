@@ -58,6 +58,10 @@ Art. 9º  Às entidades, pessoas e empresas mencionadas no artigo 2º do Decret
 
 Art. 10. (Revogado)
 
+Art. 11. (Revogado)
+
+Art. 12. (Revogado)
+
 Art. 13. (Revogado)
 
 Art. 14. Até o exercício financeiro de 1988, será concedida redução do adicional do imposto de renda de que trata o Decreto-lei nº 1.704, de 23 de outubro de 1979, e alterações posteriores, aos exportadores de produtos manufaturados nacionais, relacionados mediante ato do Ministro da Fazenda, de acordo com a seguinte tabela:

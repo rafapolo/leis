@@ -72,6 +72,8 @@ Art. 8º  Os parágrafos 1º e 2º do artigo 1º do Decreto-Lei nº 1.418, de 3
 
 § 2º - a quantia a que se refere o parágrafo anterior, a ser excluída do lucro líquido, não poderá ser superior ao montante do ingresso de divisas correspondentes às vendas de serviços ao exterior".
 
+Art. 9º (Revogado)
+
 Art. 10. O Ministro da Fazenda disporá sobre os incentivos previstos neste Decreto-Lei, podendo inclusive:
 
 I - fixar base e condições para o cálculo dos incentivos fiscais;

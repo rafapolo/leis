@@ -298,6 +298,10 @@ Art. 27. A baixa de investimento relevante e influente em sociedade coligada ou 
 
 Art. 28. Os valores que devam ser computados na determinação do lucro real de período-base futuro, registrados no Livro de Apuração do Lucro Real, serão corrigidos monetariamente até o balanço do período-base em que ocorrer a respectiva adição, exclusão ou compensação.
 
+Art. 29. (Revogado)
+
+Art. 30. (Revogado)
+
 Art. 31. Além das expressamente admitidas, o Ministro da Fazenda poderá autorizar a dedutibilidade de outras provisões, para efeito de determinar o lucro real da pessoa jurídica.
 
 Art. 32. A pessoa jurídica não poderá compensar seus próprios prejuízos fiscais, se entre a data da apuração e da compensação houver ocorrido, cumulativamente, modificação de seu controle societário e do ramo de atividade.

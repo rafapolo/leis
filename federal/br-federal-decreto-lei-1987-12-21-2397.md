@@ -6,6 +6,10 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Art. 3º As contribuições para o Programa de Integração Social - PIS e para o Fundo de Investimento Social - FINSOCIAL, devidas pelas sociedades de que trata o art. 1°, serão calculadas, na forma da legislação em vigor, sobre o Imposto de Renda, como se devido fosse, apurado sobre os resultados determinados na forma do artigo 1°.
 
 Art. 4º Não são dedutíveis, para efeito de determinar o lucro real, os pagamentos efetuados à sociedade civil de que trata o art. 1°, quando esta for controlada, direta ou indiretamente, por pessoas físicas que sejam diretores, gerentes ou controladores da pessoa jurídica que pagar ou creditar os rendimentos, bem como pelo cônjuge ou parente de primeiro grau das referidas pessoas.

@@ -150,6 +150,8 @@ Art. 5º  O Ministro da Fazenda, atendendo a conveniência administrativa, pode
 
 Art. 6º  Fica isento de imposto de renda o pecúlio de que trata o artigo 5º do Decreto-lei nº 1.642, de 7 de dezembro de 1978, quando o pagamento decorrer de falecimento ou invalidez permanente do participante.
 
+Art. 7º (Revogado)
+
 Art. 8º  No exercício de 1981, o imposto de renda de que trata o artigo 2º do Decreto-lei nº 1.641, de 7 de dezembro de 1978, incidirá sobre a parcela de lucro que exceder a Cr$ 4.000.000,00 (quatro milhões de cruzeiros), no ano-base de 1980.
 
 Art. 9º  Os rendimentos das obrigações ao portador das Centrais Elétricas Brasileira S.A. (ELETROBRÁS), pagos ou creditados a pessoas jurídicas, não estão sujeitos ao desconto do imposto de renda na fonte.

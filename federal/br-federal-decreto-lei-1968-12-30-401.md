@@ -188,6 +188,8 @@ c) de 150% (cento e cinqüenta por cento) sôbre a totalidade ou diferença do i
 
 § 2º Será concedida a redução de 50% (cinqüenta por cento) da multa ao contribuinte que, notificado do lançamento "ex officio", efetuar o pagamento do débito, no prazo legal, independentemente de reclamação ou recurso.
 
+§ 3º (Revogado)
+
 § 4º O disposto nos parágrafos anteriores também se aplica aos procedimentos "ex officio" para exigência do impôsto devido nas fontes.
 
 Art. 22. Estão sujeitas à multa de NCr$ 26,00 (vinte e seis cruzeiros novos) a NCr$ 130,00 (cento trinta cruzeiros novos) tôdas as infrações à legislação do impôsto de renda sem penalidade específica.
