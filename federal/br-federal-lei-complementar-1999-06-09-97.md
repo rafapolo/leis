@@ -122,6 +122,12 @@ DO PREPARO
 
 Art. 13. Para o cumprimento da destinação constitucional das Forças Armadas, cabe aos Comandantes da Marinha, do Exército e da Aeronáutica o preparo de seus órgãos operativos e de apoio, obedecidas as políticas estabelecidas pelo Ministro da Defesa.
 
+§ 1º O preparo compreende, entre outras, as atividades permanentes de planejamento, organização e articulação, instrução e adestramento, desenvolvimento de doutrina e pesquisas específicas, inteligência e estruturação das Forças Armadas, de sua logística e mobilização.
+
+§ 2º No preparo das Forças Armadas para o cumprimento de sua destinação constitucional, poderão ser planejados e executados exercícios operacionais em áreas públicas, adequadas à natureza das operações, ou em áreas privadas cedidas para esse fim.
+
+§ 3º O planejamento e a execução dos exercícios operacionais poderão ser realizados com a cooperação dos órgãos de segurança pública e de órgãos públicos com interesses afins.
+
 Art. 14. O preparo das Forças Armadas é orientado pelos seguintes parâmetros básicos:
 
 I - permanente eficiência operacional singular e nas diferentes modalidades de emprego interdependentes;
@@ -146,11 +152,23 @@ III - diretamente ao respectivo Comandante da Força, respeitada a direção sup
 
 § 2º A atuação das Forças Armadas, na garantia da lei e da ordem, por iniciativa de quaisquer dos poderes constitucionais, ocorrerá de acordo com as diretrizes baixadas em ato do Presidente da República, após esgotados os instrumentos destinados à preservação da ordem pública e da incolumidade das pessoas e do patrimônio, relacionados no art. 144 da Constituição Federal.
 
+§ 3º Consideram-se esgotados os instrumentos relacionados no art. 144 da Constituição Federal quando, em determinado momento, forem eles formalmente reconhecidos pelo respectivo Chefe do Poder Executivo Federal ou Estadual como indisponíveis, inexistentes ou insuficientes ao desempenho regular de sua missão constitucional.
+
+§ 4º Na hipótese de emprego nas condições previstas no § 3º deste artigo, após mensagem do Presidente da República, serão ativados os órgãos operacionais das Forças Armadas, que desenvolverão, de forma episódica, em área previamente estabelecida e por tempo limitado, as ações de caráter preventivo e repressivo necessárias para assegurar o resultado das operações na garantia da lei e da ordem.
+
+§ 5º Determinado o emprego das Forças Armadas na garantia da lei e da ordem, caberá à autoridade competente, mediante ato formal, transferir o controle operacional dos órgãos de segurança pública necessários ao desenvolvimento das ações para a autoridade encarregada das operações, a qual deverá constituir um centro de coordenação de operações, composto por representantes dos órgãos públicos sob seu controle operacional ou com interesses afins.
+
+§ 6º Considera-se controle operacional, para fins de aplicação desta Lei Complementar, o poder conferido à autoridade encarregada das operações, para atribuir e coordenar missões ou tarefas específicas a serem desempenhadas por efetivos dos órgãos de segurança pública, obedecidas as suas competências constitucionais ou legais.
+
+§ 7º A atuação do militar nos casos previstos nos arts. 13, 14, 15, 16-A, nos incisos IV e V do art. 17, no inciso III do art. 17- A, nos incisos VI e VII do art. 18, nas atividades de defesa civil a que se refere o art. 16 desta Lei Complementar e no inciso XIV do art. 23 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), é considerada atividade militar para os fins do art. 124 da Constituição Federal.
+
 ### CAPÍTULO VI
 
 ### DAS DISPOSIÇÕES COMPLEMENTARES
 
 Art. 16. Cabe às Forças Armadas, como atribuição subsidiária geral, cooperar com o desenvolvimento nacional e a defesa civil, na forma determinada pelo Presidente da República.
+
+Parágrafo único. Para os efeitos deste artigo, integra as referidas ações de caráter geral a participação em campanhas institucionais de utilidade pública ou de interesse social.
 
 Art. 16-A. Cabe às Forças Armadas, além de outras ações pertinentes, também como atribuições subsidiárias, preservadas as competências exclusivas das polícias judiciárias, atuar, por meio de ações preventivas e repressivas, na faixa de fronteira terrestre, no mar e nas águas interiores, independentemente da posse, da propriedade, da finalidade ou de qualquer gravame que sobre ela recaia, contra delitos transfronteiriços e ambientais, isoladamente ou em coordenação com outros órgãos do Poder Executivo, executando, dentre outras, as ações de:
 
@@ -169,6 +187,8 @@ II - prover a segurança da navegação aquaviária;
 III - contribuir para a formulação e condução de políticas nacionais que digam respeito ao mar;
 
 IV - implementar e fiscalizar o cumprimento de leis e regulamentos, no mar e nas águas interiores, em coordenação com outros órgãos do Poder Executivo, federal ou estadual, quando se fizer necessária, em razão de competências específicas.
+
+V – cooperar com os órgãos federais, quando se fizer necessário, na repressão aos delitos de repercussão nacional ou internacional, quanto ao uso do mar, águas interiores e de áreas portuárias, na forma de apoio logístico, de inteligência, de comunicações e de instrução.
 
 Parágrafo único. Pela especificidade dessas atribuições, é da competência do Comandante da Marinha o trato dos assuntos dispostos neste artigo, ficando designado como "Autoridade Marítima", para esse fim.
 
@@ -192,7 +212,13 @@ IV - estabelecer, equipar e operar, diretamente ou mediante concessão, a infra-
 
 V - operar o Correio Aéreo Nacional.
 
+VI – cooperar com os órgãos federais, quando se fizer necessário, na repressão aos delitos de repercussão nacional e internacional, quanto ao uso do espaço aéreo e de áreas aeroportuárias, na forma de apoio logístico, de inteligência, de comunicações e de instrução;
+
+VII – preservadas as competências exclusivas das polícias judiciárias, atuar, de maneira contínua e permanente, por meio das ações de controle do espaço aéreo brasileiro, contra todos os tipos de tráfego aéreo ilícito, com ênfase nos envolvidos no tráfico de drogas, armas, munições e passageiros ilegais, agindo em operação combinada com organismos de fiscalização competentes, aos quais caberá a tarefa de agir após a aterragem das aeronaves envolvidas em tráfego aéreo ilícito, podendo, na ausência destes, revistar pessoas, veículos terrestres, embarcações e aeronaves, bem como efetuar prisões em flagrante delito. e  [com  redação dada pela Lei Complementar nº 136, de 26/8/2010)](http://www2.camara.leg.br/legin/fed/leicom/2010/leicomplementar-136-25-agosto-2010-608087-norma-pl.html)
+
 Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 18-A. (VETADO)
 
 ### CAPÍTULO VII
 
