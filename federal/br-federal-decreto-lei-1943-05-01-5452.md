@@ -2376,7 +2376,7 @@ a) os Delegados do Ministério do Trabalho, Indústria e Comércio especialmente
 
 b) os que, como empregados, exerçam cargos no Sindicato mediante autorização da Assembléia Geral.
 
-Art. 526 [redação anterior não preservada na fonte]
+Art. 526. Os empregados do sindicato serão nomeados pela diretoria respectiva ad referendum da Assembléia Geral, não podendo recair tal nomeação nos que estiverem nas condições previstas nos itens "II", "IV", "V", "VI", "VII" e "VIII" do art. 530 e, na hipótese de o nomeado haver sido dirigente sindical, também nas do item "I" do mesmo artigo.
 
 Art. 527. Na sede de cada Sindicato haverá um livro de registro, autenticado pelo funcionário competente do Ministério do Trabalho, Indústria e Comércio e do qual deverão constar:
 
@@ -2415,6 +2415,8 @@ V - os que não estiverem no gozo de seus direitos políticos;
 VI -
 
 VII - má conduta, devidamente comprovada;
+
+VIII -
 
 Parágrafo único. (Revogado)
 
@@ -2546,6 +2548,8 @@ IX - na concessão de bolsas de estudos para si ou para seus filhos, obedecida a
 
 Art. 545 [redação anterior não preservada na fonte]
 
+Parágrafo único. O recolhimento à entidade sindical beneficiária do importe descontado deverá ser feito até o (10º) décimo dia subseqüente ao do desconto, sob pena de juros de mora no valor de 10% (dez por cento) sobre o montante retido, sem prejuízo da multa prevista no [art. 553](https://normas.leg.br/api/Meus%2520documentos/clt-10.htm#Artigo%20553) e das cominações penais relativas à apropriação indébita.
+
 Art. 546. Às empresas sindicalizadas é assegurada preferência, em igualdade de condições, nas concorrências para exploração de serviços públicos, bem como nas concorrências para fornecimento às repartições federais, estaduais e municipais e às entidades paraestatais.
 
 Art. 547. É exigida a qualidade de sindicalizado para o exercício de qualquer função representativa de categoria econômica ou profissional, em órgão oficial de deliberação coletiva, bem como para o gozo de favores ou isenções tributárias, salvo em se tratando de atividades não econômicas.
@@ -2592,7 +2596,19 @@ b) o excesso de arrecadação, assim entendido o saldo positivo da diferença en
 
 Art. 551 [redação anterior não preservada na fonte]
 
-Art. 552 [redação anterior não preservada na fonte]
+§ 1º A escrituração contábil a que se refere este artigo será baseada em documentos de receita e despesa, que ficarão arquivados nos serviços de contabilidade, à disposição dos órgãos responsáveis pelo acompanhamento administrativo e da fiscalização financeira da própria entidade, ou do controle que poderá ser exercido pelos órgãos da União, em face da legislação específica.
+
+§ 2º Os documentos comprobatórios dos atos de receita e despesa, a que se refere o parágrafo anterior, poderão ser incinerados, após decorridos 5 (cinco) anos da data de quitação das contas pelo órgão competente.
+
+§ 3º É obrigatório o uso do livro Diário, encadernado, como folhas seguidas e tipograficamente numeradas, para a escrituração, pelo método das partidas dobradas, diretamente ou por reprodução, dos atos ou operações que modifiquem ou venham a modificar a situação patrimonial da entidade, o qual conterá, respectivamente, na primeira e na última páginas, os termos de abertura e de encerramento.
+
+§ 4º A entidade sindical que se utilizar de sistema mecânico ou eletrônico para sua escrituração contábil, poderá substituir o Diário e os livros facultativos ou auxiliares por fichas ou formulários contínuos, cujos lançamentos deverão satisfazer a todos os requisitos e normas de escrituração exigidos com relação aos livros mercantis, inclusive no que respeita a termos de abertura e de encerramento e numeração seqüencial e tipográfica.
+
+§ 5º Na escrituração por processos de fichas ou formulários contínuos, a entidade adotará livro próprio para inscrição do balanço patrimonial e da demonstração do resultado do exercício o qual conterá os mesmos requisitos exigidos para os livros de escrituração.
+
+§ 6º Os livros e fichas ou formulários contínuos serão obrigatoriamente submetidos a registro e autenticação das Delegacias Regionais do Trabalho localizadas na base territorial da entidade.
+
+Art. 552. Os atos que importem em malversação ou dilapidação do patrimônio das associações ou entidades sindicais ficam equiparados ao crime de peculato julgado e punido na conformidade da legislação penal.
 
 # Seção VIII
 
@@ -2613,6 +2629,8 @@ e) cassação da carta de reconhecimento;
 f) multa de 1/30 (um trinta avos) do salário-mínimo regional, aplicável ao associado que deixar de cumprir, sem causa justificada, o disposto no parágrafo único do artigo 529.
 
 § 1º A imposição de penalidades aos administradores não exclui a aplicação das que este artigo prevê para a associação. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 925, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-925-10-outubro-1969-375283-publicacaooriginal-1-pe.html)
+
+§ 2º Poderá o Ministro do Trabalho e Previdência Social determinar o afastamento preventivo de cargo ou representação sindicais seus exercentes, com fundamento em elementos constantes de denúncia formalizada que constituam indício veemente ou início de prova bastante do fato e da autoria denunciados.
 
 Art. 554. Destituída a administração na hipótese da alínea “c” do artigo anterior, o Ministro do Trabalho, Indústria e Comércio nomeará um delegado para dirigir a associação e proceder, dentro do prazo de 90 dias, em Assembléia Geral por ele convocada e presidida, à eleição dos novos diretores e membros do Conselho Fiscal.
 
@@ -2644,7 +2662,7 @@ b) as demais, pelo Ministro de Estado.
 
 Art. 558. São obrigadas ao registro todas as associações profissionais constituídas por atividades ou profissões idênticas, similares ou conexas, de acordo com o art. 511 e na conformidade do Quadro de Atividades e Profissões a que alude o Capítulo II deste Título. As associações profissionais registradas nos termos deste artigo poderão representar, perante as autoridades administrativas e judiciárias, os interesses individuais dos associados relativos à sua atividade ou profissão, sendo-lhes também extensivas as prerrogativas contidas na alínea “d” e no parágrafo único do art. 513.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O registro a que se refere o presente artigo competirá às Delegacias Regionais do Ministério do Trabalho e Previdência Social ou às repartições autorizadas em virtude da lei.
 
 § 2º O registro das associações far-se-á mediante requerimento, acompanhado da cópia autêntica dos estatutos e da declaração do número de associados, do patrimônio e dos serviços sociais organizados.
 
@@ -2657,6 +2675,8 @@ Art. 560. Não se reputará transmissão de bens, para efeitos fiscais, a incorp
 Art. 561. A denominação "sindicato" é privativa das associações profissionais de primeiro grau, reconhecidas na forma desta Lei.
 
 Art. 562. As expressões "federação" e "confederação", seguidas da designação de uma atividade econômica ou profissional, constituem denominações privativas das entidades sindicais de grau superior.
+
+Art. 563. (Revogado)
 
 Art. 564. Às entidades sindicais, sendo-lhes peculiar e essencial a atribuição representativa e coordenadora das correspondentes categorias ou profissões, é vedado, direta ou indiretamente, o exercício de atividade econômica.
 
@@ -2887,6 +2907,12 @@ i) [redação anterior não preservada na fonte]
 
 j) [redação anterior não preservada na fonte]
 
+l) estudos técnicos e científicos;
+
+m) finalidades desportivas e sociais;
+
+n) educação e formação profissional;
+
 IV - [redação anterior não preservada na fonte]
 
 a) [redação anterior não preservada na fonte]
@@ -2907,9 +2933,13 @@ h) [redação anterior não preservada na fonte]
 
 i) [redação anterior não preservada na fonte]
 
+j) colônias de férias e centros de recreação;
+
 § 1º A aplicação, prevista neste artigo ficará a critério de cada entidade, que, para tal fim, obedecerá, sempre, às peculiaridades do respectivo grupo ou categoria, facultado ao Ministro do Trabalho permitir a inclusão de novos programas, desde que assegurados os serviços assistenciais fundamentais da entidade. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 6.386, de 9/12/1976)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6386-9-dezembro-1976-357245-publicacaooriginal-1-pl.html)
 
 § 2º Os sindicatos poderão destacar, em seus orçamentos anuais até 20% (vinte por cento) dos recursos da contribuição sindical, para o custeio das suas atividades administrativas, independentemente de autorização ministerial.
+
+§ 3º O uso da contribuição sindical prevista no § 2º não poderá exceder do valor total das mensalidades sociais consignadas nos orçamentos dos sindicatos, salvo autorização expressa do Ministro do Trabalho.
 
 Art. 593 [redação anterior não preservada na fonte]
 
@@ -2951,7 +2981,7 @@ Art. 603. Os empregadores são obrigados a prestar aos encarregados da fiscaliza
 
 Art. 605. As entidades sindicais são obrigadas a promover a publicação de editais concernentes ao recolhimento da contribuição sindical, durante 3 (três) dias, nos jornais de maior circulação local e até 10 (dez) dias da data fixada para depósito bancário. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
-Art. 606 [redação anterior não preservada na fonte]
+Art. 606. Às entidades sindicais cabe, em caso de falta de pagamento da contribuição sindical, promover a respectiva cobrança judicial, mediante ação executiva, valendo como título de dívida a certidão expedida pelas autoridades do Ministério do Trabalho e Previdência social.
 
 § 1º O Ministério do Trabalho, Indústria e Comércio baixará as instruções regulando a expedição das certidões a que se refere o presente artigo das quais deverá constar a individualização do contribuinte, a indicação do débito e a designação da entidade a favor da qual será recolhida a importância de imposto, de acordo com o respectivo enquadramento sindical.
 
