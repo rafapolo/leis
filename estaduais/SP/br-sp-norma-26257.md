@@ -1,10 +1,10 @@
 # LEI Nº 5.632, DE 23 DE ABRIL DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 521, de 1986, do Deputado Paulo Frateschi)
 
 ### _Dá denominação de "Rosa Beatriz Gouveia da Silva" à EEPG do Jardim Itaparque, em Mauá._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
