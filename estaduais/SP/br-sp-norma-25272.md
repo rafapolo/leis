@@ -1,10 +1,10 @@
 # LEI Nº 6.246, DE 28 DE NOVEMBRO DE 1988
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 329, de 1988, do Deputado Adilson Monteiro Alves)
 
 ### _Declara de proteção ambiental área compreendida pelas ruas Coroa, Amazonas da Silva, Itê e Doze de Setembro, nesta Capital._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
