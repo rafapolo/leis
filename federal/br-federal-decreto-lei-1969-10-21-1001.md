@@ -78,7 +78,7 @@ a) [redação anterior não preservada na fonte]
 
 b) [redação anterior não preservada na fonte]
 
-c) [redação anterior não preservada na fonte]
+c) por militar em serviço ou atuando em razão da função, em comissão de natureza militar, ou em formatura, ainda que fora do lugar sujeito à administração militar contra militar da reserva, ou reformado, ou civil;
 
 d) [redação anterior não preservada na fonte]
 
