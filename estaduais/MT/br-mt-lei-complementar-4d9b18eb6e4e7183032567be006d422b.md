@@ -862,11 +862,15 @@ Parágrafo único. Na estrutura da Procuradoria Geral do Estado ficam criados, n
 
 **Da Secretaria de Estado de Justiça e Defesa da Cidadania**
 
+**__**
+
 **Redação original.**
 
 seção II
 
 Da Secretaria de Estado de Justiça
+
+**Art. 23** Compete à Secretaria de Estado de Justiça e Defesa da Cidadania superintender e executar a política estadual de preservação da ordem jurídica, garantia, proteção e promoção dos direitos e liberdades do cidadão; dos direitos políticos e das garantias constitucionais; zelar pelo livre exercício dos poderes constituídos; supervisionar, coordenar e controlar o sistema penitenciário; supervisionar, coordenar e promover políticas de emprego e mão-de-obra, o fomento de institutos de defesa ao consumidor, podendo exercer outras atividades necessárias ao cumprimento de suas finalidades, nos termos de seu regimento. **__**
 
 **Redação original.**
 
@@ -997,6 +1001,8 @@ Parágrafo único. Ficam criados, na Secretaria de Estado de Comunicação Socia
 § 2º O Secretário Especial de Meio Ambiente, será o Presidente nato da Fundação Estadual de Meio Ambiente – FEMA, nos termos da Lei instituidora da referida Fundação.
 
 **Art. 39** Ficam extintas as Secretarias de Estado de Transporte e Obras Públicas e de Energia, Saneamento e Habitação, sendo suas atribuições, competências, patrimônio e encargos absorvidos pela Secretaria de estado de Infra-estrutura.
+
+**Art. 40** Fica criada a Secretaria de Estado de Segurança Pública. **__**
 
 § 1º Compete à Secretaria de Estado de Segurança Pública superintender, coordenar e executar a política estadual de preservação da ordem pública e segurança no Estado, a apuração das infrações penais, no que couber ao Estado; bem como supervisionar os serviços de perícias e identificações, prevenção e combate a incêndios, busca e salvamento; controlar, registrar e fiscalizar o fabrico, comércio, transporte e uso de armas, munições, explosivos, combustíveis e inflamáves; auxílio e ação complementar às autoridades da justiça e da segurança nacional; exercendo a segurança do trânsito e o controle e fiscalização nas rodovias estaduais.
 
