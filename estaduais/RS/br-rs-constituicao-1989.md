@@ -4115,10 +4115,7 @@ lei do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais
 serão enviados ao Poder Legislativo, pelo Governador do Estado, nos seguintes
 prazos:
 
-I - o projeto de lei do plano plurianual até 30 de março do primeiro ano do
 mandato do Governador;
-
-I - o projeto de lei do plano plurianual até 15 de maio
 
 I - o projeto de lei do plano plurianual até 1.º de
 agosto do primeiro ano do mandato do Governador; (Redação
@@ -4135,7 +4132,6 @@ de setembro de cada ano.
 projetos de lei de que trata o parágrafo anterior deverão ser encaminhados,
 para sanção, nos seguintes prazos:
 
-I - o projeto de lei do plano plurianual até 15 de
 julho do primeiro ano do mandato do Governador, e o projeto de lei de
 diretrizes orçamentárias até 15 de julho de cada ano;
 
@@ -4243,10 +4239,10 @@ ser convertida em lei no prazo de trinta dias.
 hipótese do parágrafo anterior, o Estado prestará socorro material e financeiro
 ao Município atingido, se lhe for solicitado.
 
-§ 5.º É permitida a
 vinculação de receitas próprias geradas pelos impostos a que se refere o artigo
 145, para a prestação de garantias e contragarantias à União e para pagamento
 de débitos para com ela, limitado a 10% da Receita Própria Líquida do Estado,
+mediante autorização legislativa prévia e específica.
 
 § 5.º É permitida a vinculação de receitas próprias
 geradas pelos impostos a que se refere o artigo 145, para a prestação de
