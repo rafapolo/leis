@@ -1164,6 +1164,7 @@ realize qualquer modalidade de contrato com o Município, sob pena de demissão 
 público;
 XXXII - a participação em Conselhos Municipais, em qualquer nível da Administração, não será
 remunerada, salvo disposição expressa em Lei;
+
 XXXIII - as Comissões executoras de concursos públicos terão, obrigatoriamente, representantes
 de Instituições representativas da sociedade civil, de acordo com área de abrangência de cada
 concurso.
