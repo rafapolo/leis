@@ -5374,6 +5374,10 @@ Art. 75. É prorrogada, por trinta e seis meses, a cobrança da contribuição p
 
 Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 27, de 2000,_](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-27-21-marco-2000-373981-publicacaooriginal-1-pl.html) _[e com nova redação dada pela Emenda Constitucional nº 135, de 2024)](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)_
 
+§ 1º [_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)_
+
+§ 2º Excetua-se da desvinculação de que trata o _caput_ a arrecadação da contribuição social do salário-educação a que se refere o § 5º do art. 212 da Constituição Federal. __
+
 Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 93, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Parágrafo único. Excetuam-se da desvinculação de que trata o _caput_:
