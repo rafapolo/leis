@@ -632,6 +632,14 @@ Parágrafo único. Juntamente com a remuneração de junho será paga como adian
 
 **Do Adicional, Por Tempo de Serviço**
 
+**Art. 86** O adicional por tempo de serviço é devido à razão de 2% (dois por cento), por ano de serviço público estadual, incidente sobre o vencimento - base do cargo efetivo, até o limite de 50% (cinqüenta por cento). **__**
+
+§ 1º O servidor fará jus ao adicional a partir do mês imediato àquele em que completar o anuênio, independente, de requerimento. **__**
+
+§ 2º V E T A D O **__**
+
+§ 3º Fica excluído do teto constitucional o adicional por tempo de serviço. **__**
+
 **Redação anterior** dada pela LC 33/94 (Revogada)
 
 Art. 86 O adicional por tempo de serviço é devido à razão de 2% (dois por cento), por ano de serviço público estadual, incidente sobre a remuneração, até o limite máximo de 50% (cinqüenta por cento)
