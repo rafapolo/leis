@@ -484,6 +484,7 @@ públicas ou de direito público instituídas pelo Estado são equiparadas às
 autarquias, regendo-se por todas as normas a estas aplicáveis.
 
 Art. 22. Dependem de lei específica, mediante aprovação
+por maioria absoluta dos membros da Assembleia Legislativa:
 
 I - a criação, extinção, fusão, incorporação ou cisão
 de qualquer entidade da administração indireta;
@@ -491,14 +492,12 @@ de qualquer entidade da administração indireta;
 II - a alienação do controle acionário de sociedade de
 economia mista.
 
-Parágrafo único. A criação de subsidiárias das entidades
 mencionadas neste artigo assim como a participação delas em empresa privada
 dependerão de autorização legislativa.
 
 § 1.º A criação
 de subsidiárias das entidades mencionadas neste artigo assim como a
 
-§ 2.º
 Especialmente no caso das Sociedades de Economia Mista Banco do Estado
 do Rio Grande do Sul S.A. e Companhia Riograndense de Saneamento a alienação ou
 transferência do seu controle acionário, bem como a sua extinção, fusão,
@@ -513,32 +512,27 @@ implique em abdicar ou restringir seus direitos. (Incluído
 pela Emenda Constitucional n.º 31, de
 18/06/02 )
 
-§ 4.º A
 alienação, transferência do controle acionário, cisão, incorporação, fusão ou
 extinção da Companhia Estadual de Energia Elétrica – CEEE, Companhia
 Rio-grandense de Mineração – CRM, Companhia de Gás do Estado do Rio Grande do
 Sul – SULGÁS e Companhia Estadual de Silos e Armazéns – CESA, somente poderão
 ser realizadas após manifestação favorável da população expressa em consulta
 
-§ 4.º A alienação, transferência do controle
 acionário, cisão, incorporação, fusão ou extinção da Companhia Estadual de
 Energia Elétrica – CEEE –, Companhia Rio-grandense de Mineração – CRM – e da
 Companhia de Gás do Estado do Rio Grande do Sul – SULGÁS – somente poderão ser
 realizadas após manifestação favorável da população expressa em consulta
 
-§ 5.º A
 alienação ou transferência do controle acionário, bem como a extinção, fusão,
 incorporação ou cisão da Companhia de Processamento de Dados do Estado do Rio
 Grande do Sul - PROCERGS -, dependerá de manifestação favorável da população,
 
-§ 6.º O
 disposto no § 4.º não será aplicável relativamente à reestruturação societária
 da Companhia Estadual de Energia Elétrica – CEEE –, que venha a ser procedida
 para atender ao que estabelece a Lei Federal n.º 10.848, de 15 de março de
 2004, no que se refere à necessidade de segregação das atividades de
 distribuição de energia elétrica das demais atividades por ela exercidas,
 
-I - o Estado do Rio Grande do Sul deverá,
 obrigatoriamente, manter o controle acionário e o poder direto de gestão das
 empresas resultantes da reestruturação que venha a ser procedida, conservando,
 no mínimo, 51% (cinquenta e um por cento) do total do capital votante e 51%
@@ -547,9 +541,6 @@ empresas, de forma direta na empresa controladora e através desta, nas
 controladas; (Incluído
 pela Emenda Constitucional n.º 53, de
 
-II - fica vedada à delegação da gestão a pessoa
-
-III - as empresas resultantes, sucessoras ou
 remanescentes da segregação das atividades da CEEE ficarão sujeitas à consulta
 
 Art. 23. Todas as
