@@ -413,6 +413,7 @@ serviços, e as campanhas dos órgãos e entidades da administração pública, 
 que não custeadas diretamente por esta, deverão ter caráter educativo,
 informativo ou de orientação social, nelas não podendo constar símbolos,
 expressões, nomes, “slogans” ideológicos político-partidários ou imagens que
+caracterizem promoção pessoal de autoridade ou de servidores públicos.
 
 § 2.º A ação
 político-administrativa do Estado será acompanhada e avaliada, através de
