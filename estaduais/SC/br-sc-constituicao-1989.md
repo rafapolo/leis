@@ -202,7 +202,7 @@ XIII – assistência jurídica e defensoria pública;
 
 XIV – proteção e integração social das pessoas portadoras de deficiência;
 
-XV – proteção à infância e à juventude;
+XV – proteção à infância, à juventude e à velhice;.
 
 XVI – organização, garantias, direitos e deveres da Polícia Civil.
 
@@ -298,15 +298,11 @@ c) transformação, fusão, cisão, extinção, dissolução, transferência do 
 
 § 3º O disposto no art. 23, II, aplica-se às empresas públicas e às sociedades de economia mista e às suas subsidiárias, que receberem recursos da União, do Estado e do Município, para pagamento de despesas de pessoal ou de custeio em geral. (NR). (Redação do § 3º, incluída pela EC/38, de 2004).
 
-§ 4º A alienação ou qualquer transferência do controle acionário da Centrais Elétricas de Santa Catarina S.A. (Celesc), sua subsidiária Celesc Distribuição S.A. e Companhia Catarinense de Águas e Saneamento S.A. (Casan), dependerá obrigatoriamente de autorização legislativa com posterior consulta popular, sob forma de referendo. (Redação do § 4º, incluída pela EC/54, 2010).
-
 § 4º A alienação ou qualquer transferência do controle acionário da Centrais Elétricas de Santa Catarina S.A. (Celesc), sua subsidiária Celesc Distribuição S.A., dependerá obrigatoriamente de autorização legislativa com posterior consulta popular, sob forma de referendo. (Redação do § 4º, dada pela EC/59, de 2011).
 
 § 5º A alienação superior a quarenta e nove por cento das ações ordinárias da Companhia Catarinense de Águas e Saneamento S.A. (Casan), que implique na troca do controle acionário da Companhia, dependerá obrigatoriamente de autorização legislativa com posterior consulta popular, sob forma de referendo. (Redação do § 5º, incluída pela EC/59, de 2011).
 
 Art. 14. São instrumentos de gestão democrática das ações da administração pública, nos campos administrativo, social e econômico, nos termos da lei:
-
-I – o funcionamento de conselhos estaduais, com representação paritária de membros do Poder Público e da sociedade civil organizada;
 
 I – o funcionamento de conselhos estaduais, com participação paritária de membros do Poder Público e da sociedade civil organizada naqueles de campo administrativo e econômico, e naqueles de cunho social com participação majoritária da sociedade civil; (Redação do inciso I, dada pela EC/67, de 2013).
 
@@ -342,8 +338,6 @@ ADI STF 124, de 1989 (§ 4º do art. 16) – julgada procedente para declarar a 
 
 Art. 17. Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.
 
-Parágrafo único. A licitação e a contratação de obras públicas são proibidas no período de até cento e vinte dias precedentes ao término do mandato do Governador do Estado, salvo situação de comprovada urgência ou se especificadas na lei de diretrizes orçamentárias.
-
 Parágrafo único. A licitação e a contratação de obras públicas são proibidas no período de até cento e vinte dias precedentes ao término do mandato do Governador do Estado, salvo situação de comprovada urgência, especificação na lei de diretrizes orçamentárias ou decorrentes de recursos provenientes de financiamentos externos ou repasses da União. (Redação do Parágrafo único, dada pela EC/08, de 1994).
 
 Art. 17-A. As transferências voluntárias aos Municípios poderão ocorrer mediante celebração de convênio com regime simplificado, observadas as seguintes condições:
@@ -355,8 +349,6 @@ II – a minuta do instrumento deverá ser simplificada; e
 III – a verificação da execução do objeto deverá ocorrer mediante constatação da compatibilidade com o plano de trabalho, conforme previsto em lei.
 
 Parágrafo único. o limite de valor e os requisitos mínimos para celebração de convênio com regime simplificado de que trata este artigo deverão ser fixados por lei. (Redação do Art. 17-A incluída pela EC/95, de 2024)
-
-Art. 18. As reclamações relativas a prestação de serviços públicos serão disciplinadas em lei.
 
 Art. 18. A lei disciplinará a forma de participação do usuário na administração pública direta ou indireta, regulando especialmente:
 
@@ -372,15 +364,9 @@ Parágrafo único. § 1º As entidades e as associações representativas de int
 
 Art. 19. Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
 
-Art. 20. Os convênios, ajustes, acordos e instrumentos congêneres firmados pelos órgãos e entidades da administração pública serão submetidos a Assembleia Legislativa no prazo de trinta dias contados da celebração, e serão apreciados na forma e nos prazos previstos em seu regimento interno.
-
 ADI STF 1857, de 1998 (art. 20). – procedente. DJ 07.03.2003.
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga o art. 20.
-
-Art. 21. Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, observado o seguinte:
-
-I – a investidura em cargo ou admissão em emprego da administração pública depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração;
 
 Art. 21. Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei, observado o seguinte:
 
@@ -389,8 +375,6 @@ I – a investidura em cargo ou a admissão em emprego da administração públi
 II – o prazo de validade do concurso público será de até dois anos, prorrogável uma vez por igual período;
 
 III – durante o prazo improrrogável previsto no edital de convocação, quem for aprovado em concurso público de provas ou de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego na mesma carreira;
-
-IV – os cargos em comissão e as funções de confiança serão exercidos, preferencialmente, por servidores ocupantes de cargo de carreira técnica ou profissional, nos casos e condições previstos em lei;
 
 IV – as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargos efetivos, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento; e (NR). (Redação do inciso IV, dada pela EC/38, de 2004).
 
@@ -711,8 +695,6 @@ Parágrafo único. Cada legislatura terá a duração de quatro anos.
 Art. 34. A eleição para Deputado se fará simultaneamente com as eleições gerais para Governador, Vice-Governador, Senador e Deputado Federal.
 
 Art. 35. O número de Deputados a Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
-
-Art.36. Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
 Art. 36 [redação anterior não preservada na fonte]
 
@@ -1328,21 +1310,13 @@ Art. 68. Vagando os cargos de Governador e Vice-Governador, far-se-á eleição 
 
 § 3º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
 
-Art. 69. O mandato do Governador é de quatro anos, vedada a reeleição para o período subseqüente, e terá início em primeiro de janeiro do ano seguinte ao de sua eleição.
-
 Art. 69. O mandato do Governador é de quatro anos e terá início em primeiro de janeiro do ano seguinte ao de sua eleição.
-
-Parágrafo único. O Governador e quem o houver sucedido ou substituído no curso do mandato, poderá ser reeleito para um único período subsequente. (Redação do caput e do Parágrafo único, dada pela EC/25, de 2002).
 
 § 1º Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 25, I, IV e V.
 
 § 2º O Governador e quem o houver sucedido ou substituído no curso do mandato, poderá ser reeleito para único período subseqüente. (Redação dos §§ 1º e 2º, incluída pela EC/38, de 2004).
 
-Art. 70. O Governador e o Vice-Governador residirão na Capital do Estado e não poderão ausentar-se do Estado, por mais de quinze dias, ou viajar para fora do País, sem licença da Assembleia Legislativa, sob pena de perda do cargo.
-
 Art. 70. O Governador e o Vice-Governador do Estado residirão na Capital do Estado e não poderão, sem licença da Assembleia Legislativa, ausentar-se do território nacional ou estadual por período superior a quinze dias, sob pena de perda do cargo.
-
-Parágrafo único. Em todo o afastamento do território nacional, a Assembleia Legislativa será prévia e oficialmente informada quanto ao período e motivo do afastamento. (Redação do art. 70, dada pela EC/41, de 2005). (Redação do Parágrafo único, revogada pela EC/64, de 2012).
 
 Seção II
 
@@ -1438,15 +1412,9 @@ ADI STF 4386, de 2010. Julga procedente a ação declarando inconstitucional o t
 
 I – nas infrações penais comuns, se recebida a denúncia ou queixa-crime pelo Superior Tribunal de Justiça;
 
-II – nos crimes de responsabilidade, após a instauração do processo pela Assembleia Legislativa.
-
 ADI STF 1628, de 1997 (inciso II do § 1º). Decisão Final: julgada pocedente. DJ 24.11.2006
 
 § 2º Se, decorrido o prazo de cento e oitenta dias, o julgamento não estiver concluído, cessará o afastamento, sem prejuízo do regular prosseguimento do processo.
-
-§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Governador não estará sujeito a prisão.
-
-§ 4º O Governador, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
 
 ADI STF 1024, de 1994 (§§ 3º e 4º, do art. 73). Decisão Final: julgada procedente. DJ 24.11.1995.
 
@@ -1509,24 +1477,6 @@ DO PODER JUDICIÁRIO
 Seção I
 
 Das Disposições Preliminares
-
-Art. 77. São órgãos do Poder Judiciário do Estado:
-
-I – o Tribunal de Justiça;
-
-II – os Tribunais do Júri;
-
-III – os Juizes de Direito e os Juizes Substitutos;
-
-IV – a Justiça Militar;
-
-V – os Juizados Especiais;
-
-V – os Juizados Especiais e as Turmas de Recursos; (NR) (Redação do inciso V, dada pela EC/42, de 2005).
-
-VI – os Juizes de Paz;
-
-VII – outros órgãos instituídos em lei.
 
 Art. 77. São órgãos do Poder Judiciário do Estado:
 
@@ -1766,15 +1716,11 @@ Art. 88. A lei de organização judiciária classificará as comarcas em entrân
 
 § 2º O Tribunal de Justiça poderá prover cargo de juiz especial na comarca ou vara que tenha ultrapassado determinado limite de processos, na forma que vier a ser disciplinada na lei de organização judiciária.
 
-§ 3° O Tribunal de Justiça poderá funcionar descentralizadamente, constituindo Câmaras regionais, com o fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo. (NR) (Redação do § 3º, inserida pela EC/42, de 2005).
-
 § 3º O Tribunal de Justiça funcionará descentralizadamente, instalando de forma definitiva e permanente a Câmara Regional de Chapecó, podendo constituir outras Câmaras regionais, com o fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo. (Redação do § 3º dada pela EC/56, de 2010).
 
 § 4º O Tribunal de Justiça instalará a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários. (NR). (Redação do § 4º inserida pela EC/42, de 2005).
 
 ADI STF 4626, de 2011 – Decisão Monocrática – Extinto o Processo. 07/08/2019.
-
-Art. 89. Para dirimir conflitos fundiários, o Tribunal de Justiça, por ato de seu Presidente, designará juizes de direito, atribuindo-lhes competência exclusiva para questões agrárias.
 
 Art. 89. Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias. (NR). (Redação do caput dada pela EC/42, de 2005).
 
@@ -1846,8 +1792,6 @@ Art. 98. Ao Ministério Público e assegurada autonomia funcional, administrativ
 
 Art. 98. Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, podendo, observado o disposto no art. 118, propor ao Poder Legislativo a criação e a extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos, a política remuneratória e os planos de carreira. (Redação do caput, dada pela EC/38, de 2004).
 
-Parágrafo único. O Ministério Público elaborara sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias, conjuntamente com os Poderes Legislativo, Executivo e Judiciário.
-
 § 1º O Ministério Público elaborará sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias, conjuntamente com os Poderes Legislativo, Executivo e Judiciário. (Redação do § 1º, incluída pela EC/42, de 2005).
 
 § 2º Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1°. (NR) (Redação do § 2º, incluída pela EC/42, de 2005).
@@ -1884,8 +1828,6 @@ Art.101. O Procurador-Geral de Justiça comparecerá, anualmente, a Assembleia L
 
 Art. 102. Aos membros do Ministério Público junto ao Tribunal de Contas aplicam-se as disposições desta seção pertinentes a direitos, vedações e forma de investidura.
 
-Parágrafo único. O Ministério Público junto ao Tribunal de Contas é exercido pelos Procuradores da Fazenda junto ao Tribunal de Contas.
-
 ADI STF 328, de 1990 (Parágrafo único). – julgada procedente. DJ. 6.3.2009.
 
 Seção II
@@ -1905,7 +1847,6 @@ prerrogativas e representação de Secretário de Estado, será nomeado
 pelo Governador dentre brasileiros maiores de trinta e cinco anos,
 advogados, de reconhecido saber jurídico e reputação ilibada.
 
-§
 2º Nos processos judiciais e administrativos que tratem de matéria
 tributária, a representação do Estado incumbe à Procuradoria Fiscal do
 Estado.
@@ -1916,12 +1857,10 @@ disporá sobre o regime jurídico dos integrantes da carreira de
 Procurador do Estado, respeitado o disposto nos arts. 132 e 135 da
 Constituição Federal. (Redação do § 2º dada pela EC/50. de 2009).
 
-§
 3º O ingresso nas classes iniciais das carreiras de Procurador do
 Estado e Procurador Fiscal se fará mediante concurso público de provas
 e títulos.
 
-§ 3° O ingresso nas classes
 iniciais das carreiras de Procurador do Estado e Procurador Fiscal
 dependerá de concurso público de provas e títulos, com a participação
 da Ordem dos Advogados do Brasil em todas as suas fases. (Redação do § 3º, dada pela EC/38, de 2004).
@@ -1930,7 +1869,6 @@ da Ordem dos Advogados do Brasil em todas as suas fases. (Redação do § 3º, d
 dependerá de concurso público de provas e títulos, com a participação
 da Ordem dos Advogados do Brasil em todas as suas fases. (Redação do § 3º, dada pela EC/50, de 2009).
 
-§
 4º As autarquias e fundações públicas terão serviços jurídicos
 próprios, vinculados a Procuradoria-Geral do Estado, nos termos da lei
 complementar.
@@ -1946,7 +1884,6 @@ SEÇÃO III
 
 DA DEFENSORIA PÚBLICA
 
-Art.
 104. A Defensoria Pública será exercida pela Defensoria Dativa e
 Assistência Judiciária Gratuita, nos termos de lei complementar.
 
@@ -2047,7 +1984,6 @@ IV – Instituto Geral de Perícia. (NR) (Redação do inciso IV, incluída pela
 
 V – Polícia Penal. (Redação do inciso V, incluída pela EC/80, de 2020)
 
-Parágrafo único. § 1º A lei disciplinará a organização, a competência, o
 funcionamento
 e os efetivos dos órgãos responsáveis pela segurança pública do Estado,
 de maneira a garantir a eficiência de suas atividades. (Redação do Parágrafo único passa a denominar-se § 1º, pela EC/33, de 2003).
@@ -2241,16 +2177,11 @@ pública. (NR) (Redação do § 4º, incluída pela EC/63, de 2012).
 
 (ADI STF 4873, de 2012 (EC/63) – O Tribunal, por unanimidade, assentou a ilegitimidade ativa da requerente, com extinção do processo sem apreciação da matéria de fundo. 17/10/2021)
 
-Art. 108. A Polícia Militar:
-
-I – é comandada por oficial da ativa do último
 posto da corporação;
 
-II – disporá de quadro de pessoal civil para a
 execução de atividades administrativas auxiliares de apoio e de
 manutenção.
 
-Parágrafo
 único. Os cargos não previstos nos quadros de organização da corporação
 poderão ser exercidos pelo pessoal da Policia Militar, por nomeação do
 Governador do Estado.
@@ -2348,16 +2279,13 @@ CAPÍTULO IV-A
 
 DA POLÍCIA CIENTÍFICA
 
-Art. 109-A. O Instituto Geral de Perícia é o órgão permanente de perícia
 oficial, competindo-lhe a realização de perícias criminais, os serviços
 de identificação civil e criminal, e a pesquisa e desenvolvimento de
 estudos nesta área de atuação.
 
-§ 1º A direção do
 Instituto e das suas diversas áreas de especialização serão exercidas
 por perito oficial de carreira, nomeado pelo Governador do Estado.
 
-§
 2º A lei disciplinará a organização, o funcionamento e o quadro de
 pessoal do Instituto, de maneira a garantir a eficiência de suas
 atividades. (NR) (Redação do Capítulo IV-A e do artigo 109-A, inserida pela EC/39, de 2005).
@@ -2433,71 +2361,51 @@ I-A -
 reeleição do Prefeito e quem o houver sucedido ou substituído no curso
 do mandato, para um único período subseqüente; (Redação do inciso I-A dada pela EC/25, de 2002).
 
-II – eleição dos Vereadores dentre brasileiros maiores de dezoito anos,
 para mandato de quatro anos, mediante pleito simultâneo realizado em
 todo o País, atendidas as demais condições da legislação eleitoral;
 
-III – posse do Prefeito, do Vice-Prefeito e dos Vereadores
 no dia primeiro de janeiro do ano subsequente ao da eleição;
 
-IV – número de Vereadores proporcional a
 população do Município, obedecidos os limites da Constituição Federal e
 os seguintes:
 
-a) até dez mil habitantes, nove Vereadores;
-
-b) de dez mil e um a vinte mil habitantes, até
 onze Vereadores;
 
-c) de vinte mil e um a quarenta mil habitantes,
 até treze Vereadores;
 
-d) de quarenta mil e um a sessenta mil
 habitantes, até quinze Vereadores;
 
-e) de sessenta mil e um a oitenta mil
 habitantes, até dezessete Vereadores;
 
-f) de oitenta mil e um a cem mil habitantes, até
 dezenove Vereadores;
 
-g) de cem mil e um a um milhão de habitantes,
 até vinte e um Vereadores;
 
 ADI STF 2708, de 2002 (art. 111, inciso IV e suas alíneas). Decisão Monocrática Final – Negado seguimento. Brasília, 7.11.2002.
 
-IV – número de Vereadores proporcional à
 população do Município, obedecidos os limites da Constituição Federal.
 (Redação do inciso IV, dada pela EC/24, de 2002).
 
-V – remuneração do Prefeito, do Vice-Prefeito e dos Vereadores fixada
 pela Câmara Municipal até seis meses antes do término da legislatura,
 para a subseqüente, observados os limites estabelecidos em lei
 complementar;
 
-VI – inviolabilidade
 dos Vereadores por suas opiniões, palavras e votos no exercício do
 mandato e na circunscrição do Município;
 
-VII – proibições e incompatibilidades, no exercício na vereança, similares,
 no que couber, ao disposto na Constituição Federal para os membros do
 Congresso Nacional e, nesta Constituição, para os membros da Assembleia
 Legislativa;
 
-VIII – julgamento do Prefeito perante o Tribunal
 de Justiça;
 
-IX – organização das funções legislativas e
 fiscalizadoras da Câmara Municipal;
 
-X – cooperação das associações representativas
 no planejamento municipal;
 
-XI – iniciativa popular de projetos de lei de interesse especifico do
 Município, através de manifestação de pelo menos cinco por cento do
 eleitorado;
 
-XII – perda do mandato
 do Prefeito que assumir outro cargo ou função na administração pública,
 ressalvada a posse em virtude de concurso público, observado o disposto
 no art. 25.
@@ -2554,13 +2462,11 @@ do Prefeito que assumir outro cargo ou função na administração pública,
 ressalvada a posse em virtude de concurso público, observado o disposto
 no art. 25. (NR) (Redação dos incisos II ao XIV, dada pela EC/38, de 2004).
 
-Parágrafo
 único. Os atos municipais que produzam efeitos externos serão
 publicados no órgão oficial do Município ou da respectiva associação
 municipal e em jornal local ou da microrregião que pertencer ou de
 acordo com o que determina a sua lei orgânica.
 
-Parágrafo
 único. Os atos municipais que produzam efeitos externos serão
 publicados no órgão oficial do Município ou da respectiva associação
 municipal ou em jornal local ou da microrregião a que pertencer ou de
@@ -2568,7 +2474,6 @@ acordo com o que determinar a sua lei orgânica.” (Redação do Parágrafo ún
 
 ADI 2500, de 2001 – julga improcedente o pedido formulado. 18/03/2019.
 
-Parágrafo
 único. Os atos municipais que produzam efeitos externos serão
 publicados no órgão oficial do Município ou da respectiva associação
 municipal ou em jornal local ou da microrregião a que pertencer ou de
@@ -2722,7 +2627,6 @@ complementar, o disposto nos arts. 58 a 62.
 contas prestadas anualmente pelo Prefeito só deixará de prevalecer por
 decisão de dois terços dos membros da Câmara Municipal.
 
-§
 3° A Câmara Municipal julgará as contas independente do parecer prévio
 do Tribunal de Contas caso este não o emita até o último dia do
 exercício financeiro em que foram prestadas.
@@ -2840,22 +2744,18 @@ obrigações tributárias.
 Parágrafo único. Essa disposição não se aplica a
 operações de crédito contratadas com instituições financeiras.
 
-Art.
 118. A despesa com pessoal ativo e inativo do Estado e de seus
 Municípios não poderá exceder os limites estabelecidos em lei
 complementar.
 
-Parágrafo único. A
 concessão de qualquer vantagem ou aumento de remuneração, a criação de
 cargos ou alteração de estrutura de carreiras, bem como a admissão de
 pessoal a qualquer título, pelos órgãos ou entidades da administração
 pública, somente poderão ser feitas se houver:
 
-I – prévia dotação orçamentária suficiente para
 atender as projeções de despesa de pessoal e aos acréscimos dela
 decorrentes;
 
-II – autorização específica na lei de diretrizes orçamentárias,
 ressalvadas as empresas públicas e as sociedades de economia mista ou
 suas subsidiárias.
 
@@ -3954,7 +3854,6 @@ concorrência, reprimindo os abusos do poder econômico.
 Art. 136. Para incrementar o desenvolvimento econômico, o
 Estado tomará, entre outras, as seguintes providências:
 
-I – apoio e estímulo ao cooperativismo e outras formas
 associativas;
 
 I
@@ -3973,7 +3872,6 @@ regiões, distribuindo adequadamente os recursos financeiros;
 V – manutenção do serviço de extensão rural, de
 extensão e fiscalização da pesca e de extensão urbana;
 
-VI – tratamento jurídico diferenciado as microempresas e as empresas de
 pequeno porte, aos pescadores artesanais e aos produtores rurais que
 trabalham em regime de economia familiar, assim definidos em lei,
 visando a incentivá-los mediante:
@@ -4328,7 +4226,6 @@ equilibrada e a servir aos interesses da coletividade, é constituído de
 instituições financeiras oficiais que se obrigarão as normas federais
 vigentes.
 
-Parágrafo único. O Estado
 deterá, diretamente ou através de entidade da administração indireta,
 ações representativas do capital social das instituições financeiras
 oficiais em quantidade e valor que lhe assegurem, de modo permanente,
@@ -4560,12 +4457,10 @@ Seção IV
 
 Da Previdência Social
 
-Art.
 158. O Estado, nos termos da lei, manterá sistema de previdência social
 para seus agentes públicos, cujos órgãos gestores serão organizados sob
 forma autárquica.
 
-Parágrafo único. Os Municípios poderão participar de
 programa específico da previdência social estadual, mediante
 contribuição.
 
@@ -5127,7 +5022,6 @@ V – as faixas de proteção de águas superficiais;
 
 VI – as encostas passíveis de deslizamentos.
 
-Art.
 185. A implantação de instalações industriais para produção de energia
 nuclear, no Estado, dependerá, além do atendimento às condições
 ambientais e urbanísticas exigidas em lei, de autorização prévia da
@@ -5137,12 +5031,6 @@ população eleitoral catarinense.
 ADI STF 329 (art. 185) Decisão Final: Procedente. DJ. 28.05.2004.
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga o art. 185.
-
-CAPÍTULO VII
-
-DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO IDOSO
-
-E DA PESSOA PORTADORA DE DEFICIÊNCIA
 
 CAPÍTULO VII
 
@@ -5175,47 +5063,29 @@ encaminhamento de denúncias referentes à violência no seio das relações
 familiares, bem como locais adequados ao acolhimento provisório das
 vítimas de violência familiar.
 
-Seção II
-
-Da Criança e do Adolescente
-
-Art. 187. O Estado assegurará os direitos da
 criança e do adolescente previstos na Constituição Federal.
 
-Parágrafo
 único. O Estado, isoladamente ou em cooperação, manterá programas
 destinados à assistência à criança e ao adolescente com o objetivo de
 assegurar, nos termos da lei:
 
-I – respeito aos direitos humanos;
-
-II – preservação da vida privada na família, no
 domicílio e na ocorrência de intromissões arbitrárias e ilegais;
 
-III – expressão livre de opinião;
-
-IV – atendimento médico e psicológico imediato em caso de exploração
 sexual, tortura, pressão psicológica ou intoxicação por efeito de
 entorpecentes e drogas;
 
-V – acesso do menor trabalhador à escola em
 turno compatível com seu interesse, atendidas as peculiaridades locais;
 
-VI – juizado com especialização e competência exclusiva nas comarcas de
 mais de cem mil habitantes, com plantões permanentes, inclusive de
 juiz, promotor e advogado;
 
-VII – processo administrativo ou judicial
 sigiloso para proteção da intimidade;
 
-VIII – assistência jurídica gratuita, incentivos
 fiscais e subsídios a quem acolher, sob sua guarda, órfão ou
 abandonado;
 
-IX – alternativas educacionais para crianças e
 adolescentes carentes;
 
-X – programas de prevenção e atendimento
 especializado ao adolescente dependente de entorpecentes e drogas.
 
 Seção II
@@ -5429,10 +5299,6 @@ associativismo de trabalho das pessoas idosas que visem ao
 aproveitamento de suas habilidades profissionais e complementação da
 renda para sua sobrevivência.
 
-Seção IV
-
-Da Pessoa Portadora De Deficiência
-
 Art. 190. O Estado assegurará as pessoas
 portadoras de deficiência os direitos previstos na Constituição
 Federal.
@@ -5599,14 +5465,12 @@ para provimento ou de remoção, por mais de seis meses.
 serviços notariais e de registro serão fixados de acordo com a lei
 federal.
 
-Art. 195. O titular do cargo de
 Governador do Estado que o tenha exercido em caráter permanente fará
 jús, a partir da cessação do exercício, a um subsídio mensal vitalício
 igual aos vencimentos de Desembargadores do Tribunal de Justiça.
 
 ADI STF 3861, de 2007 (art. 195). perda de objeto. 05/06/2018.
 
-Parágrafo
 único. O Governador do Estado no exercício do cargo, quando acometido
 de moléstia que o inabilite para o desempenho de suas funções, terá as
 despesas de tratamento médico e hospitalar pagas pelo Estado.
@@ -5640,7 +5504,6 @@ Capital do Estado para o planalto serrano, no Município de Curitibanos.
 Parágrafo único. Lei complementar estabelecerá as
 normas reguladoras deste artigo.
 
-Art.
 4º Enquanto não promulgada a lei prevista no art. 16, § 4º, da
 Constituição, o prazo nele referido é fixado em doze meses, e em seis
 meses para os processos em tramitação, descontado o período necessário
@@ -5746,7 +5609,6 @@ Estado, os serviços jurídicos das autarquias e fundações públicas
 continuarão a exercer suas atividades de representação na área das
 respectivas atribuições.
 
-Art. 14. Fica
 assegurada aos substitutos das serventias, na vacância, a efetivação no
 cargo de titular, desde que, investidos na forma da lei, estejam em
 efetivo exercício, pelo prazo de três anos, na mesma serventia, na data
@@ -5761,7 +5623,6 @@ ADI STF 1573, de 1997 (EC/10) – procedente para declarar a inconstitucionalida
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga o art. 14, ADCT.
 
-Art.
 15. Ficam extintos os efeitos jurídicos de qualquer ato legislativo ou
 administrativo lavrado a partir da instalação da Assembleia Nacional
 Constituinte, convalidados os anteriores, que tenham por objeto a
@@ -5832,7 +5693,6 @@ da instalação de varas distritais.
 Art. 22. A utilização dos veículos oficiais dos três Poderes do Estado será
 regulamentada em lei, no prazo de cento e oitenta dias.
 
-Art.
 23. A Assembleia Legislativa constituirá Comissão Parlamentar para, no
 prazo de dois anos após a promulgação da Constituição, realizar a
 revisão de todas as concessões, doações ou vendas de terras públicas,
@@ -5926,42 +5786,34 @@ Art. 33. O disposto
 no art. 128, § 52, da Constituição não se aplica aos projetos de lei
 encaminhados a Assembleia Legislativa até 31 de dezembro de 1989.
 
-Art.
 34. Fica concedida redução da multa integrante de créditos tributários
 referentes ao imposto sobre operações relativas a circulação de
 mercadorias, lançados ou confessados até 28 de fevereiro de 1989.
 
-§ 1º A redução de que trata este artigo se
 aplicará da seguinte forma:
 
-I – dispensa total de multa, se o imposto exigido, acrescido de correção
 monetária e juros, for recolhido integralmente até cento e vinte dias
 após a promulgação da Constituição;
 
-II – dispensa de noventa por cento das multas, se o imposto exigido,
 acrescido de correção monetária e juros, for objeto de pedido de
 parcelamento em até seis prestações mensais, com comprovação de
 pagamento da primeira prestação até trinta dias após a promulgação da
 Constituição;
 
-III – dispensa de até
 oitenta por cento das multas, se o imposto exigido, acrescido de
 correção monetária e juros, for objeto de pedido de parcelamento em até
 o máximo de doze prestações mensais, com comprovação do pagamento da
 primeira prestação até trinta dias após a promulgação da Constituição;
 
-IV – dispensa de setenta por cento das multas, se o imposto exigido,
 acrescido de correção monetária e juros, for objeto de pedido de
 parcelamento com prazo superior a doze prestações, com comprovação de
 pagamento da primeira prestação até trinta dias após a promulgação da
 Constituição.
 
-§ 2º O disposto neste
 artigo aplica-se as demais modalidades de infração previstas na
 legislação tributária, inclusive as notificações fiscais que exijam
 unicamente multas por infração à obrigação acessória.
 
-§
 3º O disposto neste artigo aplica-se, também, aos créditos tributários
 que tenham sido objeto de parcelamento requerido e/ou concedido, bem
 como inscrito em dívida ativa, inclusive por certidão ajuizada, caso em
