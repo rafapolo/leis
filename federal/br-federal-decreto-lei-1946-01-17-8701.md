@@ -8,6 +8,8 @@ DECRETA:
 
 Art. 1º Fica alterada, na forma da tabela anexa a carreira de Prático de Engenharia do Quadro I - Parte Suplementar do Ministério da Viação e Obras Públicas. [(Artigo retificado no DOU de 6/3/1946)](http://www2.camara.gov.br/legin/fed/declei/1940-1949/decreto-lei-8701-17-janeiro-1946-416686-retificacao-34118-pe.html)
 
+Parágrafo único. (Revogado)
+
 Art. 2º A despesa com a execução do disposto neste Decreto-lei será atendida com os recursos da conta corrente do Quadro. [(Artigo retificado no DOU de 6/3/1946)](http://www2.camara.gov.br/legin/fed/declei/1940-1949/decreto-lei-8701-17-janeiro-1946-416686-retificacao-34118-pe.html)
 
 Art. 3º Este Decreto-lei entrará em vigor na data de sua publicação.
