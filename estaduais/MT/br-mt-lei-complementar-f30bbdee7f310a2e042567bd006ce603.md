@@ -402,9 +402,15 @@ Parágrafo único Fica assegurada a participação dos servidores na elaboraçã
 
 **Da Remoção**
 
+**Art. 51** Remoção é o deslocamento do servidor a pedido ou de oficio, no âmbito do mesmo quadro, com ou sem mudança de sede, observada a lotação existente em cada órgão: **__**
+
 I - de uma para outra repartição do mesmo órgão ou entidade;
 
 II - de um para outro órgão ou entidade, desde que compatíveis a situação funcional e a carreira especifica do servidor removido.
+
+§ 1º A remoção a pedido para outra localidade, por motivo de saúde do servidor, cônjuge, companheiro ou dependente, fica condicionada à apresentação de laudo pericial emitido pela Corregedoria-Geral de Perícia Medica da Secretaria de Estado de Administração - SAD, bem como à existência de vagas. **__**
+
+§ 2º A remoção para outra localidade, baseada no interesse público, deverá ser devidamente fundamentada. **__**
 
 **Redação original.**
 
@@ -425,6 +431,8 @@ Parágrafo único. A remoção a pedido para outra localidade, por motivo de sa�
 **SEÇÃO II**
 
 **Da Redistribuição**
+
+**Art. 53** Redistribuição é o deslocamento do servidor, com o respectivo cargo, para o quadro de pessoal do mesmo ou qualquer órgão ou entidade do Governo, cujo planos de carreira e remuneração sejam idêntico, observado sempre o interesse da administração. **__**
 
 **Redação original.**
 
