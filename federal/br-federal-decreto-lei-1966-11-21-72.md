@@ -132,15 +132,15 @@ Art. 21. Às JRPS serão presidida por um dos representantes do Govêrno, design
 
 Art. 22. Compete às JRPS, no âmbito de sua jurisdição, julgar os recursos voluntários, interpostos pelos interessados no prazo de 30 (trinta) dias, contados da respectiva ciência, contra as decisões proferidas pelas autoridades competentes do INPS, nas questões de interesse dos beneficiários e das emprêsas.
 
-Art. 23 [redação anterior não preservada na fonte]
+Art. 23. Das decisões das Juntas de Recursos da Previdência Social os interessados poderão recorrer para o Conselho de Recursos da Previdência Social, no prazo de 30 (trinta) dias, contados da ciência da decisão.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não será admitido recurso, salvo se se tratar de benefício, para o Conselho de Recursos da Previdência Social, das decisões que não impliquem pagamento ou quando a importância questionada for inferior a Cr$8.000,00 (oito mil cruzeiros), reajustável nos termos do Art. 2º da Lei número 6.205, de 29 de abril de 1975.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A interposição de recurso referente a débito de contribuições independe de garantia da instância, mas o depósito em dinheiro feito no prazo do recurso e mantido até a sua decisão final evitará, a partir da data em que for feito e no limite do valor depositado, a incidência da correção monetária e dos juros de mora.
 
 Art. 24. O Serviço Atuarial, com a organização e as atribuições que lhe são conferidas pela legislação vigente, terá a assistência de um Conselho Atuarial, órgão de deliberação coletiva, presidido pelo Diretor do Serviço, e constituído de 4 (quatro) chefes do mesmo Serviço e de 4 (quatro) atuários, designados pelo Ministro de Estado.
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. O Ministro de Estado poderá rever de ofício atos dos órgãos ou autoridades compreendidas na área de competência do Ministério.
 
 §1º
 
