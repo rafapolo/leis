@@ -20,6 +20,8 @@ Art. 3º  Para os fins da legislação previdenciária, entende-se como valor o
 
 Art. 4º  O débito consolidado compreende o valor originário, atualizado monetariamente, e os acréscimos legais sobre esse valor incidentes.
 
+Art. 5º (Revogado)
+
 Art. 6º  O Ministério da Previdência e Assistência Social baixará normas para a execução deste Decreto-lei.
 
 Art. 7º  Este Decreto-lei entrará em vigor a 1º de janeiro de 1981, revogadas as disposições em contrário.
