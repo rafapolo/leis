@@ -8,6 +8,10 @@ DECRETA:
 
 Art. 1º As emprêsas fabricantes e exportadoras de produtos manufaturados gozarão a título estimulo fiscal, créditos tributários sôbre suas vendas para o exterior, como ressarcimento de tributos pagos internamente.
 
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
 Art. 2º O crédito tributário a que se refere o artigo anterior será calculado sôbre o valor FOB, em moeda nacional, das vendas para o exterior, mediante a aplicação das alíquotas especificadas na Tabela anexa à Lei número 4.502, de 30 de novembro de 1964, ressalvado o disposto no § 1º dêste artigo. [(“Caput” do artigo retificado no DOU de 12/3/1969)](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-491-5-marco-1969-376824-retificacao-29782-pe.html)
 
 § 1º O cálculo previsto neste artigo poderá também ser efetuado sôbre o valor CIF, C & F e C & I das vendas para o exterior, conforme definido em regulamento.
