@@ -1,8 +1,8 @@
 # LEI Nº 7.464, DE 29 DE JULHO DE 1991
 
-### _Altera o limite de sessões do Conselho Penitenciário e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera o limite de sessões do Conselho Penitenciário e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
