@@ -610,6 +610,8 @@
 
 **§ 5º** A Assembléia Legislativa reunir-se-á em sessões preparatórias, a primeiro de fevereiro, para posse de seus membros e, a cada dois anos, para eleição de sua Mesa Diretora, vedada a recondução para o mesmo cargo, no biênio imediatamente subseqüente.
 
+**§ 5º** A Assembleia Legislativa reunir-se-á em sessões preparatórias, a primeiro de fevereiro, para posse de seus membros e, a cada dois anos, para eleição de sua Mesa Diretora, sendo permitida a recondução para o mesmo cargo no biênio imediatamente subsequente.
+
 **§ 6º** A Assembleia Legislativa funcionará em sessões públicas, observadas as seguintes condições:
 
 **I -** não poderá ser realizada mais de uma sessão ordinária por dia, podendo, entretanto, ser realizadas tantas quantas sessões extraordinárias forem necessárias para a aprovação das matérias em pauta;
