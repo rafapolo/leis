@@ -2220,6 +2220,8 @@ V - até 2 (dois) dias consecutivos ou não, para o fim de se alistar eleitor, n
 
 VI - no período de tempo em que tiver de cumprir as exigências do Serviço Militar referidas na letra "c" do art. 65 da Lei nº 4.375, de 17 de agosto de 1964 (Lei do Serviço Militar);
 
+VII - nos dias em que estiver comprovadamente realizando provas de exame vestibular para ingresso em estabelecimento de ensino superior;
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
