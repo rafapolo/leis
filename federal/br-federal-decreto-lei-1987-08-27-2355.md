@@ -56,7 +56,7 @@ Art. 4º Ocorrendo, na forma da legislação pertinente, a requisição de servi
 
 § 1º O reembolso previsto neste artigo não será exigido nos casos de requisição para o exercício do cargo de Secretário de Estado ou de dirigente máximo de entidade da Administração indireta Estadual.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O período em que o servidor federal permanecer requisitado consoante disposto neste artigo será considerado, para todos os efeitos, como de efetivo exercício no órgão ou entidade de origem.
 
 Art. 5º Aos servidores que, na data da publicação deste Decreto-Lei, percebam retribuição superior ao limite fixado, fica assegurada a percepção da diferença, como vantagem pessoal, expressa em valor fixo, em cruzados, nominalmente identificável, a ser absorvida pelos aumentos e reajustes, inclusive automáticos, supervenientes a este decreto-lei.
 
