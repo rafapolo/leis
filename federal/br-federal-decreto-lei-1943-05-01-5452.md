@@ -1726,6 +1726,8 @@ V - impedir o acesso ou adotar critérios subjetivos para deferimento de inscri�
 
 VI - proceder o empregador ou preposto a revistas íntimas nas empregadas ou funcionárias.
 
+Parágrafo único. O disposto neste artigo não obsta a adoção de medidas temporárias que visem ao estabelecimento das políticas de igualdade entre homens e mulheres, em particular as que se destinam a corrigir as distorções que afetam a formação profissional, o acesso ao emprego e as condições gerais de trabalho da mulher.
+
 Art. 374. (Revogado)
 
 Art. 375. (Revogado)
@@ -1790,7 +1792,13 @@ Parágrafo único. Não está compreendida na determinação deste artigo a remo
 
 Art. 390-A. [(VETADO na Lei nº 9.799, de 26/5/1999)](http://www2.camara.leg.br/legin/fed/lei/1999/lei-9799-26-maio-1999-368710-veto-19019-pl.html)
 
+Art. 390-B. As vagas dos cursos de formação de mão-de-obra, ministrados por instituições governamentais, pelos próprios empregadores ou por qualquer órgão de ensino profissionalizante, serão oferecidas aos empregados de ambos os sexos.
+
+Art. 390-C. As empresas com mais de cem empregados, de ambos os sexos, deverão manter programas especiais de incentivos e aperfeiçoamento profissional da mão-de-obra.
+
 Art. 390-D. [(VETADO na Lei nº 9.799, de 26/5/1999)](http://www2.camara.leg.br/legin/fed/lei/1999/lei-9799-26-maio-1999-368710-veto-19019-pl.html)
+
+Art. 390-E. A pessoa jurídica poderá associar-se a entidade de formação profissional, sociedades civis, sociedades cooperativas, órgãos e entidades públicas ou entidades sindicais, bem como firmar convênios para o desenvolvimento de ações conjuntas, visando à execução de projetos relativos ao incentivo ao trabalho da mulher.
 
 # Seção V
 
@@ -1810,7 +1818,11 @@ Art. 392 [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º É garantido à empregada, durante a gravidez, sem prejuízo do salário e demais direitos:
+
+I - transferência de função, quando as condições de saúde o exigirem, assegurada a retomada da função anteriormente exercida, logo após o retorno ao trabalho;
+
+II - dispensa do horário de trabalho pelo tempo necessário para a realização de, no mínimo, seis consultas médicas e demais exames complementares.
 
 § 5º [(VETADO na Lei nº 10.421, de 15/4/2002)](http://www2.camara.leg.br/legin/fed/lei/2002/lei-10421-15-abril-2002-453383-veto-13926-pl.html)
 
