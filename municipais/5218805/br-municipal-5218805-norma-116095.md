@@ -6604,7 +6604,9 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | **CARGOS** | **QUANTITATIVO** |
 | --- | --- |
 | Advogado (Transposto para a Lei Complementar nº. 5.564, de 24 de março de 2009) | 06 |
+| Agente de Proteção da Aviação Civil [(Em extinção pela Lei Complementar nº. 262, de 26 de setembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116486/lei-complementar-262) | 04 |
 | Agrimensor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 03 |
+| Agente Municipal de Trânsito (Transposto para a Lei 4.223, de 14 de dezembro de 2001) | 80 |
 | Agente Comunitário | 90 |
 | Apontador | 15 |
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
