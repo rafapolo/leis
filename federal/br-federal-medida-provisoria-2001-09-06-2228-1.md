@@ -18,13 +18,13 @@ III - obra videofonográfica: obra audiovisual cuja matriz original de captaçã
 
 IV - obra cinematográfica e videofonográfica de produção independente: aquela cuja empresa produtora, detentora majoritária dos direitos patrimoniais sobre a obra, não tenha qualquer associação ou vínculo, direto ou indireto, com empresas de serviços de radiodifusão de sons e imagens ou operadoras de comunicação eletrônica de massa por assinatura;
 
-V - [redação anterior não preservada na fonte]
+V - obra cinematográfica brasileira ou obra videofonográfica brasileira: aquela que atende a um dos seguintes requisitos:
 
-a) [redação anterior não preservada na fonte]
+a) ser produzida por empresa produtora brasileira, observado o disposto no § 1º, registrada na ANCINE, ser dirigida por diretor brasileiro ou estrangeiro residente no País há mais de 3 (três) anos, e utilizar para sua produção, no mínimo, 2/3 (dois terços) de artistas e técnicos brasileiros ou residentes no Brasil há mais de 5 (cinco) anos;
 
 b) ser realizada por empresa produtora brasileira registrada na ANCINE, em associação com empresas de outros países com os quais o Brasil mantenha acordo de co-produção cinematográfica e em consonância com os mesmos;
 
-c) [redação anterior não preservada na fonte]
+c) ser realizada, em regime de co-produção, por empresa produtora brasileira registrada na ANCINE, em associação com empresas de outros países com os quais o Brasil não mantenha acordo de co-produção, assegurada a titularidade de, no mínimo, 40% (quarenta por cento) dos direitos patrimoniais da obra à empresa produtora brasileira e utilizar para sua produção, no mínimo, 2/3 (dois terços) de artistas e técnicos brasileiros ou residentes no Brasil há mais de 3 (três) anos.
 
 VI - segmento de mercado: mercados de salas de exibição, vídeo doméstico em qualquer suporte, radiodifusão de sons e imagens, comunicação eletrônica de massa por assinatura, mercado publicitário audiovisual ou quaisquer outros mercados que veiculem obras cinematográficas e videofonográficas;
 
@@ -38,7 +38,31 @@ X - obra cinematográfica ou videofonográfica seriada: aquela que, sob o mesmo 
 
 XI - telefilme: obra documental, ficcional ou de animação, com no mínimo cinqüenta e no máximo cento e vinte minutos de duração, produzida para primeira exibição em meios eletrônicos;
 
+XII - minissérie: obra documental, ficcional ou de animação produzida em película ou matriz de captação digital ou em meio magnético com, no mínimo, 3 (três) e no máximo 26 (vinte e seis) capítulos, com duração máxima de 1.300 (um mil e trezentos) minutos;
+
+XIII - programadora: empresa que oferece, desenvolve ou produz conteúdo, na forma de canais ou de programações isoladas, destinado às empresas de serviços de comunicação eletrônica de massa por assinatura ou de quaisquer outros serviços de comunicação, que transmitam sinais eletrônicos de som e imagem que sejam gerados e transmitidos por satélite ou por qualquer outro meio de transmissão ou veiculação;
+
+XIV - programação internacional: aquela gerada, disponibilizada e transmitida diretamente do exterior para o Brasil, por satélite ou por qualquer outro meio de transmissão ou veiculação, pelos canais, programadoras ou empresas estrangeiras, destinada às empresas de serviços de comunicação eletrônica de massa por assinatura ou de quaisquer outros serviços de comunicação que transmitam sinais eletrônicos de som e imagem;
+
+XV - programação nacional: aquela gerada e disponibilizada, no território brasileiro, pelos canais ou programadoras, incluindo obras audiovisuais brasileiras ou estrangeiras, destinada às empresas de serviços de comunicação eletrônica de massa por assinatura ou de quaisquer outros serviços de comunicação que transmitam sinais eletrônicos de som e imagem, que seja gerada e transmitida diretamente no Brasil por empresas sediadas no Brasil, por satélite ou por qualquer outro meio de transmissão ou veiculação;
+
+XVI - obra cinematográfica ou videofonográfica publicitária: aquela cuja matriz original de captação é uma película com emulsão fotossensível ou matriz de captação digital, cuja destinação é a publicidade e propaganda, exposição ou oferta de produtos, serviços, empresas, instituições públicas ou privadas, partidos políticos, associações, administração pública, assim como de bens materiais e imateriais de qualquer natureza;
+
+XVII - obra cinematográfica ou videofonográfica publicitária brasileira: aquela que seja produzida por empresa produtora brasileira registrada na ANCINE, observado o disposto no § 1º, realizada por diretor brasileiro ou estrangeiro residente no País há mais de 3 (três) anos, e que utilize para sua produção, no mínimo, 2/3 (dois terços) de artistas e técnicos brasileiros ou residentes no Brasil há mais de 5 (cinco) anos;
+
+XVIII - obra cinematográfica ou videofonográfica publicitária brasileira filmada no exterior: aquela, realizada no exterior, produzida por empresa produtora brasileira registrada na ANCINE, observado o disposto no § 1º, realizada por diretor brasileiro ou estrangeiro residente no Brasil há mais de 3 (três) anos, e que utilize para sua produção, no mínimo, 1/3 (um terço) de artistas e técnicos brasileiros ou residentes no Brasil há mais de 5 (cinco) anos;
+
+XIX - obra cinematográfica ou videofonográfica publicitária estrangeira: aquela que não atende o disposto nos incisos XVII e XVIII do caput;
+
+XX - obra cinematográfica ou videofonográfica publicitária brasileira de pequena veiculação: aquela que seja produzida por empresa produtora brasileira registrada na ANCINE, observado o disposto no § 1º, realizada por diretor brasileiro ou estrangeiro residente no País há mais de 3 (três) anos, e que utilize para sua produção, no mínimo, 2/3 (dois terços) de artistas e técnicos brasileiros ou residentes no Brasil há mais de 3 (três) anos e cuja veiculação esteja restrita a Municípios que totalizem um número máximo de habitantes a ser definido em regulamento;
+
+XXI - claquete de identificação: imagem fixa ou em movimento inserida no início da obra cinematográfica ou videofonográfica contendo as informações necessárias à sua identificação, de acordo com o estabelecido em regulamento.
+
 § 1º Para os fins do inciso V deste artigo, entende-se por empresa brasileira aquela constituída sob as leis brasileiras, com sede e administração no País, cuja maioria do capital total e votante seja de titularidade direta ou indireta, de brasileiros natos ou naturalizados há mais de 10 (dez) anos, os quais devem exercer de fato e de direito o poder decisório da empresa. [(Parágrafo único transformado em § 1º com redação dada pela Lei nº 10.454, de 13/5/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10454-13-maio-2002-382900-publicacaooriginal-1-pl.html)
+
+§ 2º Para os fins do disposto nos incisos XVII, XVIII e XX deste artigo, entende-se por empresa brasileira aquela constituída sob as leis brasileiras, com sede e administração no País, cuja maioria do capital seja de titularidade direta ou indireta de brasileiros natos ou naturalizados há mais de 5 (cinco) anos, os quais devem exercer de fato e de direito o poder decisório da empresa.
+
+§ 3º Considera-se versão de obra publicitária cinematográfica ou videofonográfica, a edição ampliada ou reduzida em seu tempo de duração, realizada a partir do conteúdo original de uma mesma obra cinematográfica ou videofonográfica publicitária, e realizada sob o mesmo contrato de produção.
 
 § 4º Para os fins desta Medida Provisória, entende-se por:
 
@@ -54,7 +78,7 @@ I - promoção da cultura nacional e da língua portuguesa mediante o estímulo 
 
 II - garantia da presença de obras cinematográficas e videofonográficas nacionais nos diversos segmentos de mercado;
 
-III - [redação anterior não preservada na fonte]
+III - programação e distribuição de obras audiovisuais de qualquer origem nos meios eletrônicos de comunicação de massa sob obrigatória e exclusiva responsabilidade, inclusive editorial, de empresas brasileiras, qualificadas na forma do § 1º do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001, com a redação dada por esta Lei;
 
 IV - respeito ao direito autoral sobre obras audiovisuais nacionais e estrangeiras.
 
@@ -300,6 +324,8 @@ Art. 20. Poderá ser estabelecida, por lei, a obrigatoriedade de fornecimento pe
 
 Art. 21. As cópias das obras cinematográficas e videofonográficas destinadas à venda, cessão, empréstimo, permuta, locação, exibição, com ou sem fins lucrativos, bem como as obras cinematográficas e videofonográficas publicitárias deverão conter em seu suporte marca indelével e irremovível com a identificação do detentor do direito autoral no Brasil, com todas as informações que o identifiquem, conforme modelo aprovado pela ANCINE e pela Secretaria da Receita Federal do Ministério da Fazenda, sem prejuízo do que trata a Lei nº 9.610, de 19 de fevereiro de 1998, e o Decreto nº 2.894, 22 de dezembro de 1998.
 
+Parágrafo único. No caso de obras cinematográficas e videofonográficas publicitárias, a marca indelével e irremovível de que trata o caput e nas finalidades ali previstas deverá constar na claquete de identificação.
+
 Art. 22. É obrigatório o registro das empresas de produção, distribuição, exibição de obras cinematográficas e videofonográficas nacionais ou estrangeiras na ANCINE, conforme disposto em regulamento.
 
 Parágrafo único. Para se beneficiar de recursos públicos ou incentivos fiscais destinados à atividade cinematográfica ou videofonográfica a empresa deve estar registrada na ANCINE.
@@ -310,7 +336,7 @@ Parágrafo único. A produção e a adaptação de obra cinematográfica ou vide
 
 Art. 24. Os serviços técnicos de cópia e reprodução de matrizes de obras cinematográficas e videofonográficas que se destinem à exploração comercial no mercado brasileiro deverão ser executados em laboratórios instalados no País.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. As obras cinematográficas e videofonográficas estrangeiras estão dispensadas de copiagem obrigatória no País até o limite de 6 (seis) cópias, bem como seu material de promoção e divulgação nos limites estabelecidos em regulamento.
 
 Art. 25 [redação anterior não preservada na fonte]
 
@@ -318,11 +344,15 @@ Art. 26. A empresa produtora de obra cinematográfica ou videofonográfica com r
 
 Art. 27. As obras cinematográficas e videofonográficas produzidas com recursos públicos ou renúncia fiscal, após decorridos dez anos de sua primeira exibição comercial, poderão ser exibidas em canais educativos mantidos com recursos públicos nos serviços de radiodifusão de sons e imagens e nos canais referidos nas alíneas "b" a "g" do inciso I do art. 23 da Lei nº 8.977, de 6 de janeiro de 1995, e em estabelecimentos públicos de ensino, na forma definida em regulamento, respeitados os contratos existentes.
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. Toda obra cinematográfica e videofonográfica brasileira deverá, antes de sua exibição ou comercialização, requerer à ANCINE o registro do título e o Certificado de Produto Brasileiro - CPB.
+
+§ 1º No caso de obra cinematográfica ou obra videofonográfica publicitária brasileira, após a solicitação do registro do título, a mesma poderá ser exibida ou comercializada, devendo ser retirada de exibição ou ser suspensa sua comercialização, caso seja constatado o não pagamento da CONDECINE ou o fornecimento de informações incorretas.
+
+§ 2º As versões, as adaptações, as vinhetas e as chamadas realizadas a partir da obra cinematográfica e videofonográfica publicitária original, brasileira ou estrangeira, até o limite máximo de 5 (cinco), devem ser consideradas um só título, juntamente com a obra original, para efeito do pagamento da Condecine.
 
 Art. 29. A contratação de direitos de exploração comercial, de licenciamento, produção, co-produção, exibição, distribuição, comercialização, importação e exportação de obras cinematográficas e videofonográficas em qualquer suporte ou veículo no mercado brasileiro, deverá ser informada à ANCINE, previamente à comercialização, exibição ou veiculação da obra, com a comprovação do pagamento da CONDECINE para o segmento de mercado em que a obra venha a ser explorada comercialmente.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No caso de obra cinematográfica ou videofonográfica publicitária, deverá ser enviado à ANCINE, o resumo do contrato firmado entre as partes, conforme modelo a ser estabelecido em regulamento.
 
 Art. 30. Para concessão da classificação etária indicativa de obras cinematográficas e videofonográficas será exigida pelo órgão responsável a comprovação do pagamento da CONDECINE no segmento de mercado a que a classificação etária indicativa se referir.
 
@@ -356,6 +386,8 @@ II - [redação anterior não preservada na fonte]
 
 § 2º Na hipótese do parágrafo único do art. 32, a CONDECINE será determinada mediante a aplicação de alíquota de onze por cento sobre as importâncias ali referidas.
 
+§ 3º A Condecine será devida:
+
 Art. 33-A. Para efeito de interpretação da alínea ‘e’ do inciso I do caput do art. 33 desta Medida Provisória, a oferta de vídeo por demanda, independentemente da tecnologia utilizada, a partir da vigência da contribuição de que trata o inciso I do caput do art. 32 desta Medida Provisória, não se inclui na definição de ‘outros mercados’.” [(Artigo vetado pelo Presidente da República na Lei nº 14.173, de 15/6/2021,](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-veto-pl.pdf) [mantido pelo Congresso Nacional e publicado no DOU de 8/10/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-promulgacaodevetos-163561-pl.html)
 
 Art. 34 [redação anterior não preservada na fonte]
@@ -368,25 +400,33 @@ II - empresa produtora, no caso de obra nacional, ou detentor do licenciamento p
 
 III - [redação anterior não preservada na fonte]
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 36. A CONDECINE deverá ser recolhida à ANCINE, na forma do regulamento:
 
-I - [redação anterior não preservada na fonte]
+I - na data do registro do título para os mercados de salas de exibição e de vídeo doméstico em qualquer suporte, e serviços de comunicação eletrônica de massa por assinatura para as programadoras referidas no inciso XV do art. 1º da Medida Provisória nº 2.228-1, de 6 de setembro de 2001, em qualquer suporte, conforme Anexo I;
 
-II - [redação anterior não preservada na fonte]
+II - na data do registro do título para o mercado de serviços de radiodifusão de sons e imagens e outros mercados, conforme Anexo I;
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - na data do registro do título, para o mercado de serviços de radiodifusão de sons e imagens e de comunicação eletrônica de massa por assinatura, para obra cinematográfica e videofonográfica nacional, conforme Anexo I;
 
-V - [redação anterior não preservada na fonte]
+V - na data do pagamento, crédito, emprego ou remessa das importâncias referidas no parágrafo único do art. 32;
 
-VI - [redação anterior não preservada na fonte]
+VI - na data da concessão do certificado de classificação indicativa, nos demais casos, conforme Anexo I;
+
+VII - anualmente, até o dia 31 de março, para os serviços de que trata o inciso II do art. 32 desta Medida Provisória. (Revogado)
 
 Art. 37. O não recolhimento da CONDECINE no prazo sujeitará o contribuinte às penalidades e acréscimos moratórios previstos nos arts. 44 e 61 da Lei nº 9.430, de 27 de dezembro de 1996.
 
 § 1º A pessoa física ou jurídica que promover a exibição, transmissão, difusão ou veiculação de obra cinematográfica ou videofonográfica que não tenha sido objeto do recolhimento da CONDECINE responde solidariamente por essa contribuição. [(Parágrafo único transformado em § 1º pela Lei nº 10.454, de 13/5/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10454-13-maio-2002-382900-publicacaooriginal-1-pl.html)
 
-Art. 38 [redação anterior não preservada na fonte]
+§ 2º A solidariedade de que trata o § 1º não se aplica à hipótese prevista no parágrafo único do art. 32.
+
+Art. 38. A administração da CONDECINE, inclusive as atividades de arrecadação, tributação e fiscalização, compete à:
+
+I - Secretaria da Receita Federal, na hipótese do parágrafo único do art. 32;
+
+II - ANCINE, nos demais casos.
 
 § 1º Aplicam-se à CONDECINE, na hipótese de que trata o inciso I do caput, as normas do Decreto nº 70.235, de 6 de março de 1972. [(Parágrafo único transformado em § 1º pela Lei nº 12.485, de 12/9/2011, publicada no DOU de 13/9/2011, produzindo efeitos a partir do ano seguinte à sua publicação)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12485-12-setembro-2011-611410-publicacaooriginal-133578-pl.html)
 
@@ -398,13 +438,31 @@ II - a obra cinematográfica e videofonográfica jornalística, bem assim os eve
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - as obras cinematográficas ou videofonográficas publicitárias veiculadas em Municípios que totalizem um número de habitantes a ser definido em regulamento;
 
 V - a exportação de obras cinematográficas e videofonográficas brasileiras e a programação brasileira transmitida para o exterior;
 
-VI - [redação anterior não preservada na fonte]
+VI - as obras audiovisuais brasileiras, produzidas pelas empresas de serviços de radiodifusão de sons e imagens e empresas de serviços de comunicação eletrônica de massa por assinatura, para exibição no seu próprio segmento de mercado ou quando transmitida por força de lei ou regulamento em outro segmento de mercado, observado o disposto no parágrafo único, exceto as obras audiovisuais publicitárias;
+
+VII - o pagamento, o crédito, o emprego, a remessa ou a entrega aos produtores, distribuidores ou intermediários no exterior, das importâncias relativas a rendimentos decorrentes da exploração de obras cinematográficas ou videofonográficas ou por sua aquisição ou importação a preço fixo, bem como qualquer montante referente a aquisição ou licenciamento de qualquer forma de direitos, referentes à programação, conforme definição constante do inciso XV do art. 1º;
+
+VIII - obras cinematográficas e videofonográficas publicitárias brasileiras de caráter beneficente, filantrópico e de propaganda política;
+
+IX - as obras cinematográficas e videofonográficas incluídas na programação internacional de que trata o inciso XIV do art. 1º, quanto à CONDECINE prevista no inciso I, alínea d do art. 33;
+
+X - a CONDECINE de que trata o parágrafo único do art. 32, referente à programação internacional, de que trata o inciso XIV do art. 1º, desde que a programadora beneficiária desta isenção opte por aplicar o valor correspondente a 3% (três por cento) do valor do pagamento, do crédito, do emprego, da remessa ou da entrega aos produtores, distribuidores ou intermediários no exterior, das importâncias relativas a rendimentos ou remuneração decorrentes da exploração de obras cinematográficas ou videofonográficas ou por sua aquisição ou importação a preço fixo, bem como qualquer montante referente a aquisição ou licenciamento de qualquer forma de direitos, em projetos de produção de obras cinematográficas e videofonográficas brasileiras de longa, média e curta metragens de produção independente, de co-produção de obras cinematográficas e videofonográficas brasileiras de produção independente, de telefilmes, minisséries, documentais, ficcionais, animações e de programas de televisão de caráter educativo e cultural, brasileiros de produção independente, aprovados pela ANCINE;
 
 § 1º As obras audiovisuais brasileiras, produzidas pelas empresas de serviços de radiodifusão de sons e imagens e empresas de serviços de comunicação eletrônica de massa por assinatura, estarão sujeitas ao pagamento da CONDECINE se vierem a ser comercializadas em outros segmentos de mercado. [(Parágrafo único transformado em § 1º pela Lei nº 10.454, de 13/5/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10454-13-maio-2002-382900-publicacaooriginal-1-pl.html)
+
+§ 2º Os valores correspondentes aos 3% (três por cento) previstos no inciso X do caput deste artigo deverão ser depositados na data do pagamento, do crédito, do emprego, da remessa ou da entrega aos produtores, distribuidores ou intermediários no exterior das importâncias relativas a rendimentos decorrentes da exploração de obras cinematográficas e videofonográficas ou por sua aquisição ou importação a preço fixo, em conta de aplicação financeira especial em instituição financeira pública, em nome do contribuinte.
+
+§ 3º Os valores não aplicados na forma do inciso X do caput deste artigo, após 270 (duzentos e setenta) dias de seu depósito na conta de que trata o § 2º deste artigo, destinar-se-ão ao FNC e serão alocados em categoria de programação específica denominada Fundo Setorial do Audiovisual.
+
+§ 4º Os valores previstos no inciso X do caput deste artigo não poderão ser aplicados em obras audiovisuais de natureza publicitária.
+
+§ 5º A liberação dos valores depositados na conta de aplicação financeira especial fica condicionada à integralização de pelo menos 50% (cinqüenta por cento) dos recursos aprovados para a realização do projeto.
+
+§ 6º Os projetos produzidos com os recursos de que trata o inciso X do caput deste artigo poderão utilizar-se dos incentivos previstos na Lei nº 8.685, de 20 de julho de 1993, e na Lei nº 8.313, de 23 de dezembro de 1991, limitados a 95% (noventa e cinco por cento) do total do orçamento aprovado pela Ancine para o projeto.
 
 Art. 40. Os valores da CONDECINE ficam reduzidos a:
 
@@ -412,11 +470,13 @@ I - vinte por cento, quando se tratar de obra cinematográfica ou videofonográf
 
 II - [redação anterior não preservada na fonte]
 
-a) [redação anterior não preservada na fonte]
+a) obras audiovisuais destinadas ao segmento de mercado de salas de exibição que sejam exploradas com até 6 (seis) cópias;
 
 b) obras cinematográficas e videofonográficas destinadas à veiculação em serviços de radiodifusão de sons e imagens e cuja produção tenha sido realizada mais de vinte anos antes do registro do contrato no ANCINE;
 
 d) [(VETADA na Lei nº 13.196, de 1/12/2015)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13196-1-dezembro-2015-781983-veto-148792-pl.html)
+
+III - (Revogado)
 
 CAPÍTULO VII
 
@@ -594,6 +654,8 @@ VIII - o valor mensal do aluguel devido.
 
 § 3º Aplica-se, subsidiariamente, ao disposto neste artigo, as normas de arbitramento de lucro previstas no âmbito da legislação tributária federal.
 
+§ 4º Os veículos de comunicação que veicularem cópia ou original de obra cinematográfica ou obra videofonográfica publicitária, sem que conste na claquete de identificação o número do respectivo registro do título, pagarão multa correspondente a 3 (três) vezes o valor do contrato ou da veiculação.
+
 Art. 61 [redação anterior não preservada na fonte]
 
 I - juros moratórios equivalentes à taxa referencial do Sistema especial de Liquidação e Custódia - SELIC, para títulos federais, acumulados mensalmente, calculados a partir do primeiro dia do mês subseqüente ao do recebimento dos recursos até o mês anterior ao do pagamento e de um por cento no mês do pagamento;
@@ -726,7 +788,7 @@ R$ 3.000,00
 
 R$ 750,00
 
-d) [redação anterior não preservada na fonte]
+d) MERCADO DE SERVIÇOS DE COMUNICAÇÃO ELETRÔNICA DE MASSA POR ASSINATURA QUANDO SE TRATAR DE PROGRAMAÇÃO NACIONAL DE QUE TRATA O INCISO XV DO ART 1º (exceto obra publicitária)
 
 - obra cinematográfica ou videofonográfica de até 15 minutos
 
@@ -764,7 +826,7 @@ R$ 750,00
 
 Art. 33 [redação anterior não preservada na fonte]
 
-a) [redação anterior não preservada na fonte]
+a) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA BRASILEIRA FILMADA NO EXTERIOR PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
 
 - obra cinematográfica ou videofonográfica publicitária brasileira filmada no exterior com pagamento simultâneo para todos os segmentos de mercado
 
@@ -788,6 +850,8 @@ R$ 3.500,00
 
 R$ 500,00
 
+b) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA ESTRANGEIRA PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
+
 R$ 200.000,00
 
 R$ 166.670,00
@@ -799,6 +863,10 @@ R$ 14.290,00
 R$ 14.290,00
 
 R$ 2.380,00
+
+c)
+
+d) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA BRASILEIRA PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
 
 R$ 3.570,00
 
