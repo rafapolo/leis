@@ -1,0 +1,29 @@
+# LEI Nº 6.711, DE 15 DE FEVEREIRO DE 1990
+
+## (Projeto de Lei nº 168, de 1989, do Deputado Wadih Helú)
+
+### _Dá denominação de "Prof. Walter Silveira da Mota" à EEPG Conjunto Residencial Cruzeiro do Sul, em Campo Limpo, na Capital._
+
+O GOVERNADOR DO ESTADO DE SÃO PAULO:
+
+Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
+
+**Artigo 1º -** Passa a denominar-se "Prof. Walter Silveira da Mota" a Escola Estadual de 1.º Grau Conjunto Residencial Cruzeiro do Sul, em Campo Limpo, na Capital.
+
+**Artigo 2º -** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio dos Bandeirantes, 15 de fevereiro de 1990.
+
+ORESTES QUÉRCIA
+
+José Goldemberg
+
+Secretário da Educação
+
+Cláudio Ferraz de Alvarenga
+
+Secretário do Governo
+
+Publicada na Assessoria Técnico-Legislativa, aos 15 de fevereiro de 1990.
+
+_\- Revogada pela [Lei n° 9.979, de 21/05/1998](http://www.al.sp.gov.br/norma?id=6620)_.
