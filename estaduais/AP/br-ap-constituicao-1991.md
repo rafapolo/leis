@@ -316,6 +316,8 @@ Art. 119. Compete privativamente ao Governador do Estado, além de outras atribu
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 56
 
+IX - [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 57
 
 SEÇÃO III Da Responsabilidade do Governador do Estado
