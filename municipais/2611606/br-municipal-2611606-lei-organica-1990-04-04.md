@@ -1356,6 +1356,7 @@ Poder Executivo regulamentar e disciplinar a adoção e os tipos de
 deficiência para efeito do exercício do direito previsto no presente inciso.
 XIX - licença-prêmio de 03 (três) meses por qüinqüênio de serviço
 prestado ao Município, na forma da lei;
+XXI - revogado
 XXII - promoção por merecimento e antigüidade, alternadamente, nos
 cargos organizados em carreira;
 XXIII - aposentadoria:
@@ -1398,6 +1399,7 @@ vier a falecer em conseqüência de acidente em serviço ou de moléstia
 dele decorrente;
 XXVIII - participação de seus representantes sindicais nos órgãos
 normativos e deliberativos de previdência social;
+XXXII - revogado
 XXXIII - Os servidores da Administração Direta ou Indireta, fundacional,
 autárquica ou economia mista, ativos e inativos, detentores da vantagem
 CÂMARA MUNICIPAL DO RECIFE
