@@ -1150,7 +1150,7 @@ Art. 168. Reduzido o que couber ao preparador, ao escrivão do processo e classi
 
 Parágrafo único. O denunciante participará do saldo a que se refere este artigo, em igualdade de condições com o apreensor.
 
-Art. 169 [redação anterior não preservada na fonte]
+Art. 169. Constituem infrações administrativas ao controle das importações:
 
 I - importar mercadorias do exterior:
 
@@ -1160,7 +1160,11 @@ Pena: multa de 100% (cem por cento) do valor da mercadoria;
 
 b) sem guia de importação ou documento equivalente, que não implique a falta de depósito ou a falta de pagamento de quaisquer ônus financeiros ou cambiais.
 
+Pena: multa de 30% (trinta por cento) do valor da mercadoria;
+
 II - subfaturar ou superfaturar o preço ou valor da mercadoria.
+
+Pena: multa de 100% (cem por cento) da diferença;
 
 III - descumprir outros requisitos de controle da importação, constantes ou não de guia de importação ou de documento equivalente:
 
@@ -1188,17 +1192,33 @@ Pena: alternativamente, como abaixo indicado, consoante ocorra, respectivamente,
 
 d) - não compreendidos nas alíneas anteriores:
 
+Pena: multa de 20% (vinte por cento) do valor da mercadoria.
+
+§ 1º Após o vencimento dos prazos indicados no inciso III, alínea a, do caput deste artigo, a importação será considerada como tendo sido realizada sem guia de importação ou documento equivalente.
+
+§ 2º As multas previstas neste artigo não poderão ser:
+
+§ 3º Os limites de valor, a que se refere o parágrafo anterior, serão atualizados anualmente pelo Secretário da Receita Federal, de acordo com o índice de correção das Obrigações Reajustáveis do Tesouro Nacional, desprezadas, para o limite mínimo, as frações de Cr$ 100,00 (cem cruzeiros) e, para o limite máximo as frações de Cr$ 1.000,00 (hum mil cruzeiros).
+
+§ 4º Salvo no caso do inciso II do caput deste artigo, na ocorrência simultânea de mais de uma infração, será punida apenas aquela a que for cominada a penalidade mais grave.
+
 § 5º A aplicação das penas previstas neste artigo:
 
 I - não exclui o pagamento dos tributos devidos, nem a imposição de outras penas, inclusive criminais, previstas em legislação específica;
 
 II - não prejudicada a imunidade e, salvo disposição expressa em contrário, a isenção de impostos, de que goze a importação, em virtude de Lei ou de outro ato específico baixado pelo órgão competente;
 
+III - não elide o depósito ou o pagamento de quaisquer ônus financeiros ou cambiais, quando a importação estiver sujeita ao cumprimento de tais requisitos.
+
+§ 6º Para efeito do disposto neste artigo, o valor da mercadoria será aquele obtido segundo a aplicação da legislação relativa à base de cálculo do imposto de importação.
+
 § 7º Não constituirão infrações:
 
 I - a diferença, para mais ou para menos, não superior a 10% (dez por cento) quanto ao preço, e a 5% (cinco por cento) quanto à quantidade ou ao peso, desde que não ocorram concomitantemente;
 
 II - nos casos do inciso III do caput deste artigo, se alterados pelo órgão competente os dados constantes da guia de importação ou de documento equivalente;
+
+III - a importação de máquinas e equipamentos declaradamente originários de determinado país, constituindo um todo integrado, embora contenham partes ou componentes produzidos em outros países que não o indicado na guia de importação.
 
 Art. 170. Constitui infração cambial, punível com a multa de 30% (trinta por cento) do valor, a inobservância dos prazos regulamentares para a chegada, ao ponto de destino, da bagagem e bens de passageiros, salvo quanto a objetos e roupas de uso pessoal, usados. [(Retificado no DOU de 21/11/1966)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-37-18-novembro-1966-375637-retificacao-36290-pe.html)
 
