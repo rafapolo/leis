@@ -550,6 +550,8 @@ Art. 163 Serão estabelecidos em lei os planos e programas estaduais e setoriais
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+Art. 164 [redação anterior não preservada na fonte]
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
@@ -574,9 +576,9 @@ Art. 169 As instituições financeiras estaduais são órgãos de execução da 
 
 Art. 170 A criação, transformação, fusão, cisão, incorporação ou extinção das instituições financeiras oficiais estaduais dependerão sempre de prévia autorização da Assembleia Legislativa.
 
-Art. 171 [redação anterior não preservada na fonte]
+Art. 171 A arrecadação de tributos e demais receitas, dos órgãos da Administração Pública direta e indireta, será efetuada em instituições financeiras públicas e nas privadas em que brasileiros detenham mais de 50% (cinquenta por cento) do capital com direito a voto. (Expressão “em que brasileiros detenham mais de 50% (cinquenta por cento) do capital com direito a voto” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 3565, julgada em 03/07/2023, publicada no DJE em 22/08/2023)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As contribuições sociais devidas também serão, obrigatoriamente, depositadas em instituição financeira pública estadual ou federal e nas privadas em que brasileiros detenham mais de 50% (cinquenta por cento) do capital com direito a voto. § 2º A movimentação de recursos financeiros, do Poder Legislativo, Executivo e Judiciário, deverá ser através de instituição financeira oficial, seja estadual ou federal, e privada em que brasileiros detenham mais de 50% (cinquenta por cento) do capital com direito a voto.
 
 Art. 172 Os recursos financeiros captados pelas instituições oficiais estaduais serão, integralmente, aplicados no interesse do desenvolvimento do Estado. Parágrafo único Os recursos financeiros relativos a programas e projetos de caráter regional, de responsabilidade do Estado, serão depositados em suas instituições financeiras oficiais.
 
