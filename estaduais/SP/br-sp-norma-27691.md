@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 388, DE 14 DE JANEIRO DE 1985
 
-### _Dispõe sobre a extensão do disposto no artigo 3 º da Lei Complementar n. 306, de 11 de janeiro de 1983, aos funcionários e servidores do Primeiro Tribunal de Alçada Civil_
+# __ (Revogado)
 
-A Assembléia Legislativa do Estado de São Paulo decreta e eu, Néli Tales na qualidade de seu Presidente, promulgo, nos termos do 4º do artigo 26 da Constituição do Estado [(Emenda Constitucional nº 2, de 30 de outubro de 1969)](http://www.al.sp.gov.br/norma?id=154951), a seguinte lei
+### _Dispõe sobre a extensão do disposto no artigo 3 º da Lei Complementar n. 306, de 11 de janeiro de 1983, aos funcionários e servidores do Primeiro Tribunal de Alçada Civil_
 
 **Artigo 1º -** Aplica-se, no que couber, ao pessoal do Primeiro Tribunal de Alçada Civil do Estado de São Paulo, o disposto no artigo nº seus incisos e parágrafos, da [Lei Complementar nº 306, de 11 de janeiro de 1983](http://www.al.sp.gov.br/norma?id=35784)
 

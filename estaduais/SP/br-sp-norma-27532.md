@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 406, DE 17 DE JULHO DE 1985
 
-### _Dispõe sobre incorporação ao patrimônio do servidor público da gratificação de representação desde que percebida por mais de cinco anos_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre incorporação ao patrimônio do servidor público da gratificação de representação desde que percebida por mais de cinco anos_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -32,19 +32,11 @@ FRANCO MONTORO
 
 Romeu Ricupero
 
-Respondendo pelo Expediente da Secretaria da Fazenda
-
 Antônio Carlos Mesquita
-
-Secretário da Administração
 
 José Serra
 
-Secretário de Economia e Planejamento
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 17 de julho de 1985.
 
