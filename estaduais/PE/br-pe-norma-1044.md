@@ -218,7 +218,7 @@ I - o Presidente do Conselho;
 
 II - 04 (quatro) Conselheiros efetivos, representantes institucionais, e seus respectivos suplentes, de acordo com o estipulado no § 3º, deste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os segurados ativos e inativos bem como os pensionistas do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, indicarão, na forma que dispuser o regulamento, para nomeação pelo Governador do Estado, dentre si, seus representantes, observada a seguinte composição:
 
 I - 03 (três) vagas reservadas aos segurados em atividade e seus respectivos suplentes, de acordo com o estipulado no inciso I, do § 3º, deste artigo; e
 
@@ -226,7 +226,7 @@ II - 01 (uma) vaga reservada aos segurados em inatividade, reformados ou pension
 
 § 3º Os membros do Conselho deverão preencher, alternativamente, ainda uma das seguintes condições:
 
-I - [redação anterior não preservada na fonte]
+I - serem servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado de Pernambuco, sendo todos ativos, os quais deverão contar com, no mínimo, 03 (três) anos de efetivo exercício em cargo público estadual e vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco;
 
 II - terem sido servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado, que tenham ingressado na inatividade; e
 
@@ -424,7 +424,7 @@ I - o Presidente do Conselho; e
 
 II - 02 (dois) Conselheiros efetivos, representantes institucionais e seus suplentes, sendo 01 (um) Conselheiro e seu suplente escolhidos entre os Auditores integrantes do quadro permanente da Secretária da Fazenda e 01 (um) Conselheiro e seu suplente escolhidos entre os servidores integrantes do quadro permanente do Tribunal de Contas do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os segurados ativos e inativos bem como os pensionistas do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, indicarão, na forma que dispuser o regulamento, para nomeação pelo Governador do Estado, dentre si, seus representantes, observada a seguinte composição:
 
 I - 01 (uma) vaga reservada aos segurados em atividade e seu respectivo suplente, de acordo com o estipulado no inciso I, do § 3º, deste artigo; e
 
@@ -432,7 +432,7 @@ II - 01 (uma) vaga reservada aos segurados em inatividade, reformados, ou pensio
 
 § 3º Os membros do Conselho deverão preencher, alternativamente, ainda uma das seguintes condições:
 
-I - [redação anterior não preservada na fonte]
+I - serem servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado de Pernambuco, sendo todos ativos, os quais deverão contar com, no mínimo, 03 (três) anos de efetivo exercício em cargo público estadual e vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco;
 
 II - terem sido servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado, que tenham ingressado na inatividade; e
 
@@ -504,6 +504,14 @@ Art. 25-B [redação anterior não preservada na fonte]
 
 **Dos Cadastros**
 
+Art. 26. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
 # Seção II
 
 # Dos Dependentes
@@ -535,6 +543,40 @@ IV - (SUPRIMIDO) (Revogado)
 **Seção III**
 
 **Da Inscrição dos Servidores**
+
+Art. 28. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+Art. 29. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+Art. 30. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 31. (REVOGADO)
+
+Art. 32. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
 
 **CAPÍTULO II**
 
@@ -980,6 +1022,8 @@ X - receber demais dotações orçamentárias ou aceitar e receber doações fei
 
 XI - efetuar, diretamente ou por delegação, o pagamento dos benefícios devidos pelo FUNAPREV aos contribuintes mencionados nos incisos I e II, do art. 61, desta Lei Complementar, bem como aos demais beneficiários;
 
+XII - (REVOGADO)
+
 XIII - manter e fornecer anualmente aos segurados informações constantes de seu registro individualizado, conforme determina a lei federal;
 
 XIV - efetuar, controlar e manter os registros contábeis distintos do FUNAPREV na forma prevista nesta Lei Complementar;
@@ -1011,6 +1055,8 @@ IX - receber as verbas oriundas da compensação financeira entre o Regime Geral
 X - receber demais dotações orçamentárias ou aceitar e receber doações feitas ao FUNAFIN;
 
 XI - efetuar, diretamente ou por delegação, o pagamento dos benefícios devidos pelo FUNAFIN aos contribuintes mencionados no inciso II, do art. 62, desta Lei Complementar bem como aos demais beneficiários;
+
+XII - (REVOGADO)
 
 XIII - manter e fornecer anualmente aos segurados informações constantes de seu registro individualizado, conforme determina lei federal;
 
@@ -1066,7 +1112,7 @@ Art. 69. Constituirá fato gerador das contribuições dos segurados e dos pensi
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - de proventos ou de pensões, cujos montantes excedam o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -1082,7 +1128,7 @@ Art. 70. A base de cálculo das contribuições dos segurados e pensionistas par
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - no caso dos proventos e das pensões, apenas o montante que exceder o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal;
 
 III - [redação anterior não preservada na fonte]
 
@@ -1128,13 +1174,15 @@ a) contribuirão para o FUNAPREV: as pessoas naturais mencionadas no inciso II, 
 
 b) contribuirão para o FUNAFIN: as pessoas naturais mencionadas no inciso II, do art. 62, desta Lei Complementar;
 
-II - [redação anterior não preservada na fonte]
+II - de proventos ou de pensões oriundas dos cofres públicos estaduais, das autarquias e das fundações públicas, bem como dos fundos criados por esta Lei Complementar, cujos montantes excedam o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal.
 
 § 1º O sujeito ativo das contribuições de que trata o _caput_ deste artigo será o respectivo Fundo, criado por esta Lei Complementar, para o qual elas se destinem.
 
 § 2º O Poder Executivo disciplinará, mediante decreto, a elaboração dos cadastros dos contribuintes de cada um dos Fundos criados por esta Lei Complementar, bem como a inclusão e a exclusão de pessoas em cada um desses cadastros, competindo à FUNAPE a guarda, a administração e a gestão deles, praticando todos os atos para tanto necessários na forma prevista em lei.
 
-Art. 73 [redação anterior não preservada na fonte]
+§ 3º Os segurados do Sistema de Previdência Social dos Servidores do Estado de Pernambuco que não estiverem, na forma da lei, percebendo remuneração oriunda dos cofres públicos do Estado, de suas autarquias e fundações públicas, excetuado o disposto nos §§ 3º e 4º do art. 1º desta Lei Complementar, poderão continuar a contribuir para o fundo ao qual estiverem vinculados em montantes equivalentes àqueles que seriam recolhidos como contribuições do segurado e do Estado, ou das autarquias e fundações públicas estaduais.
+
+Art. 73. O sujeito passivo das contribuições de que trata esta Lei Complementar terá direito, ressalvado o disposto no § 3º, do art. 72, independentemente de prévio protesto, à restituição total ou parcial do tributo, nos seguintes casos:
 
 I - cobrança ou pagamento espontâneo de tributo indevido ou maior do que o devido, em face do disposto nesta Lei Complementar; e
 
@@ -1161,6 +1209,8 @@ II - [redação anterior não preservada na fonte]
 § 3º As alíquotas das contribuições previstas neste artigo serão objeto de reavaliação obrigatória anual por parte da FUNAPE, atuando em nome e por conta de cada um dos Fundos criados por esta Lei Complementar, de acordo com o plano de custeio atuarial de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar.
 
 § 4º Ao se verificar, por ocasião da reavaliação de que trata o parágrafo anterior, a existência de superávit ou déficit técnico atuarial, por três anos consecutivos, a FUNAPE, pelos seus órgãos competentes, informará dessa situação o Estado, devendo o Poder Executivo, por sua iniciativa, sob pena de responsabilidade, remeter ao Poder Legislativo projeto de lei alterando as alíquotas das contribuições previstas neste artigo para que, no exercício ou exercícios financeiros seguintes, sejam eles eliminados.
+
+§ 5º (REVOGADO)
 
 Art. 77. Serão contribuintes das contribuições do Estado, das suas autarquias e fundações públicas, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, dos órgãos ou entidades cessionários, para os fundos por ela criados, de que trata o art. 74 desta Lei Complementar, o próprio Estado, as suas autarquias, as suas fundações públicas e os órgãos ou entidades cessionários.
 
@@ -1228,7 +1278,7 @@ Art. 81-B. No caso de inadimplência do Estado, por qualquer dos seus Poderes ou
 
 Art. 81-C. O Tribunal de Contas do Estado deverá declarar não aprovadas as contas referentes ao pagamento dos servidores, quando não repassadas à FUNAPE as contribuições previstas nesta Lei Complementar, enquanto perdurar o débito.
 
-Art. 81-D [redação anterior não preservada na fonte]
+Art. 81-D. Aplicar-se-ão os acréscimos pecuniários previstos nos arts. 81 e 81-A desta Lei Complementar aos valores inadimplidos pelos segurados aos quais couber, na forma do § 3º do art. 72 desta Lei Complementar, efetuar diretamente o recolhimento das contribuições nela previstas.
 
 Art. 81-E. Aos valores inadimplidos pelos órgãos e entidades cessionários de segurados vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, aplicar-se-ão, também, os acréscimos pecuniários previstos nos arts. 81 e 81-A desta Lei Complementar.
 

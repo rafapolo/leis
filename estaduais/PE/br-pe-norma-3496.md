@@ -194,6 +194,8 @@ Art. 2º O segurado, em atividade, do Sistema de Previdência Social dos Servido
 
 § 3º O abono de permanência de que trata este artigo, uma vez deferido o requerimento correspondente, retroagirá, observada a prescrição prevista em lei, à data da constituição do direito, sem qualquer atualização ou acréscimo.
 
+§ 4º O abono de permanência de que trata este artigo aplica-se, no que couber e observada a legislação específica, aos militares e bombeiros militares do Estado em atividade.
+
 Art. 3º Os recursos vinculados ao FUNAFIN – Fundo Financeiro de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco, aportados na forma prevista pelo art. 96, inciso "II", da [Lei Complementar n° 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), bem como seus acréscimos financeiros gerados desde a data da efetivação do seu aporte, serão exclusivamente utilizados para pagamento de benefícios previdenciários, através do regime financeiro de repartição simples.
 
 Parágrafo único. Os recursos utilizados na forma prevista no "caput", conforme estabelecido em decreto, serão computados como receita para fins de apuração dos valores da dotação orçamentária específica do Poder Executivo, de que trata o art. 63 da [Lei Complementar n° 28/00](https://legis.alepe.pe.gov.br/?LC282000).
