@@ -732,7 +732,9 @@ Art. 224 [redação anterior não preservada na fonte]
 
 Art. 225 [redação anterior não preservada na fonte]
 
-Art. 226 [redação anterior não preservada na fonte]
+Art. 226. O regime especial de 6 (seis) horas de trabalho também se aplica aos empregados de portaria e de limpeza, tais como porteiros, telefonistas de mesa, contínuos e serventes, empregados em bancos e casas bancárias.
+
+Parágrafo único. A direção de cada banco organizará a escala de serviço do estabelecimento de maneira a haver empregados do quadro da portaria em função, meia hora antes e até meia hora após o encerramento dos trabalhos, respeitado o limite de 6 (seis) horas diárias.
 
 Seção II
 
