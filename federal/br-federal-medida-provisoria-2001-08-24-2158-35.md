@@ -408,6 +408,8 @@ Art. 43. As pessoas jurídicas fabricantes e os importadores dos veículos class
 
 § 1º Na hipótese de que trata este artigo, as contribuições serão calculadas sobre o preço de venda da pessoa jurídica fabricante. [(Parágrafo único transformado em § 1º pela Lei nº 10.637, de 30/12/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10637-30-dezembro-2002-491384-publicacaooriginal-1-pl.html)
 
+§ 2º O disposto neste artigo, no que diz respeito aos produtos classificados nas posições 84.32 e 84.33, alcança apenas os veículos autopropulsados descritos nos Códigos 8432.30, 8432.40.00, 8432.80.00 (exceto rolos para gramados ou campo de esporte), 8433.20, 8433.30.00, 8433.40.00 e 8433.5.
+
 Art. 44. O valor correspondente à Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF, não retido e não recolhido pelas instituições especificadas na Lei nº 9.311, de 24 de outubro de 1996, por força de liminar em mandado de segurança ou em ação cautelar, de tutela antecipada em ação de outra natureza, ou de decisão de mérito, posteriormente revogadas, deverá ser retido e recolhido pelas referidas instituições, na forma estabelecida nesta Medida Provisória.
 
 Art. 45. As instituições responsáveis pela retenção e pelo recolhimento da CPMF deverão:

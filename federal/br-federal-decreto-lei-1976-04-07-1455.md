@@ -160,6 +160,8 @@ V - estrangeiras ou nacionais, na importação ou na exportação, na hipótese 
 
 § 3º [redação anterior não preservada na fonte]
 
+§ 4º O disposto no § 3º não impede a apreensão da mercadoria nos casos previstos no inciso I ou quando for proibida sua importação, consumo ou circulação no território nacional.
+
 Art. 24. Consideram-se igualmente dano ao Erário, punido com a pena prevista no parágrafo único do artigo 23, as infrações definidas nos incisos I a VI do artigo 104 do Decreto-Lei nº 37, de 18 de novembro de 1966.
 
 Art. 25. As mercadorias nas condições dos artigos 23 e 24 serão guardadas em nome e ordem do Ministro da Fazenda, como medida acautelatória dos interesses da Fazenda Nacional.

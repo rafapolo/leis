@@ -244,15 +244,15 @@ Art. 31. A expressão "Indústria Brasileira" poderá ser dispensada da rotulage
 
 Art. 32. Aos que descumprirem as exigências de rotularem ou marcação do artigo 30 ou das instruções baixadas pelo Ministro da Fazenda, na forma prevista no artigo 31, será aplicada a multa de Cr$ 20.000,00 (vinte mil cruzeiros).
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. Aplicam-se as seguintes penalidades, em relação ao selo de controle de que trata o art. 46 da Lei nº 4.502, de 30 de novembro de 1964, na ocorrência das seguintes infrações:
 
-I - [redação anterior não preservada na fonte]
+I - venda ou exposição à venda de produto sem o selo ou com emprego de selo já utilizado: multa igual ao valor comercial do produto, não inferior a R$ 1.000,00 (mil reais);
 
-II - [redação anterior não preservada na fonte]
+II - emprego ou posse de selo legítimo não adquirido pelo próprio estabelecimento diretamente da repartição fornecedora: multa de R$ 1,00 (um real) por unidade, não inferior a R$ 1.000,00 (mil reais);
 
-III - [redação anterior não preservada na fonte]
+III - emprego de selo destinado a produto nacional, quando se tratar de produto estrangeiro, e vice-versa; emprego de selo destinado a produto diverso; emprego de selo não utilizado ou marcado como previsto em ato da Secretaria da Receita Federal; emprego de selo que não estiver em circulação: consideram-se os produtos como não selados, equiparando-se a infração à falta de pagamento do Imposto sobre Produtos Industrializados, que será exigível, além da multa igual a 75% (setenta e cinco por cento) do valor do imposto exigido;
 
-IV - [redação anterior não preservada na fonte]
+IV - fabricação, venda, compra, cessão, utilização ou posse, soltos ou aplicados, de selos de controle falsos: independentemente de sanção penal cabível, multa de R$ 5,00 (cinco reais) por unidade, não inferior a R$ 5.000,00 (cinco mil reais), além da apreensão dos selos não utilizados e da aplicação da pena de perdimento dos produtos em que tenham sido utilizados os selos;
 
 V - transporte de produto sem o selo ou com emprego de selo já utilizado: multa igual a 50% (cinqüenta por cento) do valor comercial do produto, não inferior a R$ 1.000,00 (mil reais).
 
