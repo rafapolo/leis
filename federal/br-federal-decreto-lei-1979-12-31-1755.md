@@ -8,6 +8,8 @@ DECRETA:
 
 Art. 1º  A arrecadação de todas as receitas da União far-se-á na forma estabelecida pelo Ministério da Fazenda, devendo o seu produto ser obrigatoriamente recolhido à conta do Tesouro Nacional.
 
+Art. 3º (Revogado)
+
 Art. 4º  Os órgãos autônomos da administração federal direta promoverão o recolhimento de suas receitas próprias ao Banco do Brasil S.A., à conta do Tesouro Nacional, observando-se o disposto no artigo 2º deste Decreto-Lei.
 
 Parágrafo Único. A receita própria de órgãos autônomos corresponde àquela gerada nas atividades de pesquisa ou ensino ou de caráter industrial, comercial ou agrícola, nos termos do Decreto-Lei nº 200, de 25 de fevereiro de 1967, com a redação dada pelo Decreto-Lei nº 900, de 29 de setembro de 1969, bem como nas relativas prestações de serviços de qualquer natureza.
