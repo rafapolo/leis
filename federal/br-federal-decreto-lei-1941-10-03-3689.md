@@ -1726,6 +1726,12 @@ IV - quando presentes os motivos que autorizam a decretação da prisão prevent
 
 Art. 325 [redação anterior não preservada na fonte]
 
+a)
+
+b)
+
+c)
+
 § 1º Se assim recomendar a situação econômica do preso, a fiança poderá ser: [(Parágrafo único transformado em § 1º pela Lei nº 8.035, de 27/4/1990,](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8035-27-abril-1990-365154-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
 
 Art. 326. Para determinar o valor da fiança, a autoridade terá em consideração a natureza da infração, as condições pessoais de fortuna e vida pregressa do acusado, as circunstâncias indicativas de sua periculosidade, bem como a importância provável das custas do processo, até final julgamento.
@@ -2854,7 +2860,7 @@ III - que julgar procedentes as exceções, salvo a de suspeição;
 
 IV - [redação anterior não preservada na fonte]
 
-V - [redação anterior não preservada na fonte]
+V - que conceder, negar, arbitrar, cassar ou julgar inidônea a fiança, indeferir requerimento de prisão preventiva ou revogá-la, conceder liberdade provisória ou relaxar a prisão em flagrante;
 
 VII - que julgar quebrada a fiança ou perdido o seu valor;
 
