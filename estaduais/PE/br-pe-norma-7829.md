@@ -178,6 +178,8 @@ XIX - Procuradoria Geral do Estado: exercer a representação jurídica, judicia
 
 XX - Gabinete Civil: promover a articulação direta do Executivo com os demais Poderes do Estado e com os Municípios; exercer a coordenação das atividades governamentais concernentes aos aspectos políticos, cívicos e de representação em nível estadual, regional e nacional; e coordenar e executar o processo de comunicação social.
 
+Art. 13 [redação anterior não preservada na fonte]
+
 Parágrafo único. Para fins de remuneração de seus dirigentes, em função da complexidade e gestão operacional, financeira e de pessoal, as autarquias e fundações são assim classificadas:
 
 I - Grupo I:
@@ -412,7 +414,9 @@ I - Policia Civil;
 
 II - Policia Militar; e
 
-III - [redação anterior não preservada na fonte]
+III - Corpo de Bombeiros Militar; e
+
+IV - Secretaria Executiva de Ressocialização – SERES.
 
 Art. 45. Para possibilitar uma maior integração dos órgãos componentes do sistema de defesa social, será unificado o tratamento conferido aos processos de elaboração da folha de pagamento, de ensino, formação e aperfeiçoamento de seus membros.
 
