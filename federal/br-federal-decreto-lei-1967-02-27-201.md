@@ -128,6 +128,8 @@ IV - Incidir nos impedimentos para o exercício do mandato, estabelecidos em lei
 
 § 2º Se o Presidente da Câmara omitir-se nas providências no parágrafo anterior, o suplente do Vereador ou o Prefeito Municipal poderá requerer a declaração de extinção do mandato, por via judicial, e se procedente, o juiz condenará o Presidente omisso nas custas do processo e honorários de advogado que fixará de plano, importando a decisão judicial na destituição automática do cargo da Mesa e no impedimento para nova investidura durante toda a legislatura.
 
+§ 3º O disposto no item III não se aplicará às sessões extraordinárias que forem convocadas pelo Prefeito, durante os períodos de recesso das Câmaras Municipais.
+
 Art. 9º O presente Decreto-Lei entrará em vigor na data de sua publicação, revogadas as Leis ns. 211, de 7 de janeiro de 1948, e 3.528, de 3 de janeiro de 1959, e demais disposições em contrário.
 
 Brasília, 24 de fevereiro de 1967; 146º da Independência e 79º da República.
