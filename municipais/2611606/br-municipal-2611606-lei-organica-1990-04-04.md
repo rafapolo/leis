@@ -2614,6 +2614,7 @@ execução direta ou através de empresa pública, a oferta de alimentos a
 preços subsidiados para a população de baixa renda.
 §2º Os mercados municipais, que tenham sido instalados em prédios
 próprios do município e tenham entrado em funcionamento até 31 de
+dezembro de 1999, não poderão ser privatizados.
 Capítulo XV
 DA POLÍTICA DO TURISMO
 CÂMARA MUNICIPAL DO RECIFE
