@@ -306,8 +306,6 @@ Parágrafo único – A assinatura do contribuinte ou infrator, exigida no incis
 
 Art. 26 - O Auto de Infração será expedido para apuração de infrações às legislações tributária, de postura, de meio ambiente, de obras, do consumidor e de vigilância Sanitária bem como o lançamento de créditos delas decorrentes.
 
-.
-
 §1º - O Auto de infração, expedido na forma deste artigo, será encaminhado pelo seu expedidor ao órgão da Secretaria responsável pela preparação do processo.
 
 .
