@@ -236,6 +236,8 @@ Art. 41. Em todas as atividades será obrigatório para o empregador o registro 
 
 Parágrafo único. Além da qualificação civil ou profissional de cada trabalhador, deverão ser anotados todos os dados relativos à sua admissão no emprego, duração e efetividade do trabalho, a férias, acidentes e demais circunstâncias que interessem à proteção do trabalhador.
 
+Art. 42. (Revogado)
+
 Art. 43. (Revogado)
 
 Art. 44. (Revogado)
@@ -289,6 +291,10 @@ Seção II
 Da Jornada de Trabalho
 
 Art. 58. A duração normal do trabalho, para os empregados em qualquer atividade privada, não excederá de 8 (oito) horas diárias, desde que não seja fixado expressamente outro limite.
+
+§ 1º Não serão descontadas nem computadas como jornada extraordinária as variações de horário no registro de ponto não excedentes de cinco minutos, observado o limite máximo de dez minutos diários.
+
+§ 2º O tempo despendido pelo empregado desde a sua residência até a efetiva ocupação do posto de trabalho e para o seu retorno, caminhando ou por qualquer meio de transporte, inclusive o fornecido pelo empregador, não será computado na jornada de trabalho, por não ser tempo à disposição do empregador.
 
 Art. 59 [redação anterior não preservada na fonte]
 
@@ -2195,6 +2201,18 @@ Art. 458. Além do pagamento em dinheiro, compreende-se no salário, para todos 
 § 1º Os valores atribuídos às prestações in natura deverão ser justos e razoáveis, não podendo exceder, em cada caso, os dos percentuais das parcelas componentes do salário mínimo (artigos 81 e 82).
 
 § 2º Para os efeitos previstos neste artigo, não serão consideradas como salário as seguintes utilidades concedidas pelo empregador: [(Parágrafo único transformado em § 2º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin/fed/lei/2001/lei-10243-19-junho-2001-329744-publicacaooriginal-1-pl.html)
+
+I - vestuários, equipamentos e outros acessórios fornecidos aos empregados e utilizados no local de trabalho, para a prestação do serviço;
+
+II - educação, em estabelecimento de ensino próprio ou de terceiros, compreendendo os valores relativos a matrícula, mensalidade, anuidade, livros e material didático;
+
+III - transporte destinado ao deslocamento para o trabalho e retorno, em percurso servido ou não por transporte público;
+
+IV - assistência médica, hospitalar e odontológica, prestada diretamente ou mediante seguro-saúde;
+
+V - seguros de vida e de acidentes pessoais;
+
+VI - previdência privada;
 
 VII - [(VETADO na Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin/fed/lei/2001/lei-10243-19-junho-2001-329744-veto-14646-pl.html)
 
