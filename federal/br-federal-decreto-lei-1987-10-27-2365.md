@@ -26,6 +26,8 @@ g) 5% (cinco por cento), no caso dos servidores efetivos de nível superior das 
 
 § 2º No caso dos servidores a que se refere a Lei nº 4.341, de 13 de junho de 1964, a gratificação instituída por este artigo é de 38% (trinta e oito por cento), aplicando-se aos níveis médios e superior.
 
+§ 3º (Revogado)
+
 § 4º Somente farão jus à gratificação de que trata este artigo os servidores em efetivo exercício.
 
 § 5º Considerar-se-ão como de efetivo exercício, para os fins deste artigo, os afastamentos, exclusivamente, em virtude de:
