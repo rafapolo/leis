@@ -1,0 +1,207 @@
+DECRETO-LEI Nº 1.593, DE 21 DE DEZEMBRO DE 1977
+
+Altera a legislação do Imposto sobre Produtos Industrializados, em relação aos casos que especifica, e dá outras providências.
+
+O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55, item II, da Constituição,
+
+DECRETA:
+
+Art. 1º [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º A concessão do registro especial dar-se-á por estabelecimento industrial e estará, também, na hipótese de produção, condicionada à instalação de contadores automáticos da quantidade produzida e, nos termos e condições a serem estabelecidos pela Secretaria da Receita Federal, à comprovação da regularidade fiscal por parte:
+
+I - da pessoa jurídica requerente ou detentora do registro especial;
+
+II - de seus sócios, pessoas físicas, diretores, gerentes, administradores e procuradores;
+
+III - [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+Art. 2º [redação anterior não preservada na fonte]
+
+I - desatendimento dos requisitos que condicionaram a concessão do registro;
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+Art. 2º-B. Fica vedada a concessão de novo registro especial, pelo prazo de 5 (cinco) anos-calendário, à pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º.
+
+Parágrafo único. A vedação de que trata o caput também se aplica à concessão de registro especial a pessoas jurídicas que possuam em seu quadro societário:
+
+I - pessoa física que tenha participado, na qualidade de sócio, diretor, gerente ou administrador, de pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º; II - cônjuge, companheiro ou parente em linha reta ou colateral, por consanguinidade ou afinidade, até o terceiro grau, das pessoas físicas mencionadas no inciso I;
+
+Art. 2º-C. [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-norma-pl.html)
+
+Art. 2º-D. É vedada a produção e importação de marcas de cigarros anteriormente comercializadas por fabricantes ou importadores que tiveram o registro especial cancelado conforme disposto no art. 2º.
+
+Art. 3º [redação anterior não preservada na fonte]
+
+Art. 4º Serão observadas as seguintes normas quanto à base de cálculo do Imposto sobre Produtos Industrializados, relativamente aos produtos do código 24.02.02.99 da TIPI:
+
+I - O valor tributável, na saída do estabelecimento industrial ou equiparado a industrial, será obtido mediante aplicação de uma percentagem, fixada pelo Poder Executivo, sobre o preço de venda no varejo;
+
+II - O preço de venda no varejo será marcado, nos produtos, pelo fabricante ou importador, na forma estabelecida em regulamento;
+
+III - No preço de venda do fabricante ou importador serão computadas as despesas acessórias, inclusive as de transporte, bem como o custo do selo de controle de que trata o artigo 46 da Lei nº 4.502, de 30 de novembro de 1964;
+
+Parágrafo único. Na fixação da percentagem referida no inciso I, o Poder Executivo poderá estabelecer ainda os índices de participação da indústria e do comércio no preço de venda no varejo.
+
+Art. 6º [(Revogado a partir da data de entrada em vigor dos arts. 14 a 20 da Lei nº 12.546, de 14/12/2011, no primeiro dia do quarto mês subsequente à data de publicação da Medida Provisória nº 540, de 2/8/2011, publicada no DOU de 3/8/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12546-14-dezembro-2011-612002-publicacaooriginal-134621-pl.html)
+
+Art. 7º O Ministro da Fazenda poderá baixar instruções sobre a marcação dos volumes de tabaco em folha.
+
+Art. 8º [redação anterior não preservada na fonte]
+
+I - Saída diretamente para consumo a bordo de embarcações ou aeronaves de tráfego internacional, aportadas no Brasil, quando essa operação for considerada de exportação, na forma das instruções baixadas pelo Ministro da Fazenda;
+
+II - Venda diretamente às lojas francas de que trata o artigo 15 do Decreto-Lei nº 1.455, de 7 de abril de 1976.
+
+Parágrafo único. O Secretário da Receita Federal poderá expedir normas complementares para o controle da exportação desses produtos, especialmente as relativas ao seu trânsito fora do estabelecimento industrial exportador.
+
+Art. 9º Ressalvadas as operações realizadas pelas empresas comerciais exportadoras, instituídas conforme o Decreto-Lei nº 1.248, de 29 de novembro de 1972, a exportação do tabaco em folha só poderá ser feita pelas empresas registradas, para a atividade de beneficiamento e acondicionamento por enfardamento, de acordo com o artigo 1º, atendidas ainda as instruções expedidas pelo Secretário da Receita Federal e pela Carteira de Comércio Exterior do Banco do Brasil S/A (CACEX).
+
+Art. 12 [redação anterior não preservada na fonte]
+
+§ 5º A Secretaria da Receita Federal do Brasil poderá, na forma, condições e prazos por ela estabelecidos, dispensar a aplicação do disposto nos §§ 1º e 4º, desde que:
+
+I - a dispensa seja necessária para atender as exigências do mercado estrangeiro importador;
+
+II - o importador no exterior seja pessoa jurídica vinculada ao estabelecimento industrial, de acordo com o disposto no art. 23 da Lei nº 9.430, de 27 de dezembro de 1996; e
+
+Art. 13. É vedada aos fabricantes dos cigarros do código 24.02.02.99 da TIPI a coleta, para qualquer fim de carteiras de cigarros vazias, ou de selos de controle já utilizados.
+
+Art. 14 [redação anterior não preservada na fonte]
+
+Art. 15. Apuradas operações com cigarros, tabaco em folha ou papel para cigarros em bobinas, praticadas em desacordo com as exigências referidas neste Decreto-Lei ou nos atos administrativos destinados a complementá-lo, aplicar-se-ão aos infratores as seguintes penalidades:
+
+I - Aos que derem saída ao produto sem estar previamente registrados, quando obrigados a isto, conforme o artigo 1º, ou aos que desatenderem o disposto no artigo 3º ou, ainda, aos que derem saída a papel para cigarros em bobinas para estabelecimentos não autorizados a adquirí-lo: multa igual ao valor comercial da mercadoria;
+
+II - Aos que, nas condições do inciso precedente, adquirirem e tiverem em seu poder tabaco em folha ou papel para cigarros em bobinas: multa igual ao valor comercial da mercadoria;
+
+III - Aos que, embora registrados, deixarem de marcar o produto ou a sua embalagem na forma prevista no inciso II do artigo 4º, no artigo 12 ou nas instruções baixadas pelo Ministro da Fazenda de acordo com o artigo 7º: multa igual ao valor comercial da mercadoria e, quando se tratar de cigarros, de Cr$ 10,00 (dez cruzeiros) por unidade tributada.
+
+Art. 16. Apurada, em estabelecimento industrial de charutos, cigarros, cigarrilhas ou de fumo desfiado, picado, migado, em pó, ou em rolo e em corda, a falta da escrituração, nos assentamentos próprios, da aquisição do tabaco em folha ou do papel para cigarros em bobinas, aplicar-se-á ao estabelecimento infrator multa igual a 20% (vinte por cento) do valor comercial das quantidades não escrituradas.
+
+Art. 17. Ressalvadas as quebras apuradas ou admitidas em regulamento, a diferença de estoque do tabaco em folha verificada à vista dos livros e documentos fiscais do estabelecimento do beneficiador registrado de acordo com o artigo 1º, será considerada, nas quantidades correspondentes:
+
+I - falta, como saída de produto beneficiado pelo estabelecimento sem emissão de nota-fiscal;
+
+II - excesso, como aquisição do tabaco em folha ao produtor sem comprovação da origem.
+
+Parágrafo único. Em qualquer das hipóteses previstas nos incisos I e II, será aplicada ao estabelecimento beneficiador multa igual a 50% (cinquenta por cento) do valor comercial da quantidade em falta ou em excesso.
+
+Art. 18. Consideram-se como produtos estrangeiros introduzidos clandestinamente no território nacional, para todos os efeitos legais, os cigarros nacionais destinados à exportação que forem encontrados no País, salvo se em trânsito, diretamente entre o estabelecimento industrial e os destinos referidos no art. 8º, desde que observadas as formalidades previstas para a operação.
+
+§ 1º Será exigido do proprietário do produto em infração deste artigo o imposto que deixou de ser pago, aplicando-se-lhe, independentemente de outras sanções cabíveis, a multa de 150% (cento e cinqüenta por cento) do seu valor.
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 19. Serão ainda aplicadas as seguintes penalidades, na ocorrência de infrações relativas aos cigarros do código 24.02.02.99 da TIPI:
+
+I - Aos fabricantes que coletarem, para qualquer fim, carteiras vazias: multa de duas vezes o valor do imposto sobre os cigarros correspondentes às quantidades de carteiras coletadas, calculado de acordo com a marca do produto, não inferior a Cr$ 10.000,00 (dez mil cruzeiros);
+
+IV - Aos importadores que deixarem de fazer as indicações previstas no artigo 11: multa igual a 50% (cinquenta por cento) do valor comercial das unidades apreendidas, não inferior a Cr$ 20.000,00 (vinte mil cruzeiros);
+
+V - Aos que expuserem à venda o produto sem a indicação do artigo 11: multa igual a 50% (cinquenta por cento) do valor das unidades apreendidas, não inferior a Cr$ 20.000,00 (vinte mil cruzeiros), além da pena de perdimento do produto;
+
+VII - Aos que derem saída ao produto sem o seu enquadramento na classe de preço de venda no varejo, na forma indicada pelo Ministro da Fazenda: pena de Cr$ 10,00 (dez cruzeiros) por unidade tributada saída do estabelecimento;
+
+IX - Aos que derem saída a marca nova de cigarros sem prévia comunicação ao Secretário da Receita Federal de sua classe de preço de venda no varejo: multa de Cr$ 10,00 (dez cruzeiros) por unidade tributada saída do estabelecimento.
+
+Art. 22. O Ministro da Fazenda poderá exigir das empresas industriais, ou equiparadas a industrial, de produtos do capítulo 22 da tabela de incidência do Imposto sobre Produtos Industrializados (TIPI) o registro especial a que se refere o artigo 1º, estabelecendo os seus requisitos, notadamente quanto à constituição em sociedade, ao capital mínimo e às instalações.
+
+Art. 23. Equipara-se a estabelecimento industrial, para os eleitos do artigo 4º da Lei nº 4.502, de 30 de novembro de 1964, o comerciante de produtos do capítulo 22 da TIPI, cuja industrialização tenha encomendado a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiros ou do próprio executor da encomenda.
+
+Art. 24. No caso do artigo precedente, o valor tributável do produto, na saída do estabelecimento executor da encomenda, será o preço da operação.
+
+Art. 25. Aos que, cientificados pelo remetente do produto, deixarem de fazer a comunicação de que trata o § 2º do artigo 21 será aplicada a multa de Cr$ 20.000,00 (vinte mil cruzeiros).
+
+Art. 26. São fixadas as seguintes alíquotas do Imposto sobre Produtos Industrializados para os produtos classificados nos códigos da Nomenclatura Brasileira de Mercadorias, a seguir relacionados:
+
+87.02.01.00
+
+- Automóveis de passageiros, inclusive os de esporte; camionetas de passageiros; camionetas de uso misto tipos " Sedan ", utilitário, veraneio, furgão e outras camionetas de uso misto;
+
+87.02.01.01
+
+- Com motor até 100 cv (cavalos vapor) de potência bruta (SAE)
+
+24%
+
+37.02.01.02
+
+- Com motor de mais de 100 cv (cavalos vapor) de potência bruta (SAE)
+
+28%
+
+37.02.02.00
+
+- Automóveis especiais para corrida
+
+28%
+
+Art. 27. É acrescentado ao artigo 14 da Lei nº 4.502, de 30 de novembro de 1964, o seguinte parágrafo, transformado em § 2º o seu atual parágrafo único:
+
+"§ 1º  Para efeito de cálculo do imposto será acrescido ao preço da operação o valor das matérias-primas, produtos intermediários e material de embalagem, nos casos de remessa de produtos industrializados por encomenda, e desde que não se destinem a comercio, a emprego na industrialização ou no acondicionamento de produtos tributados, quando esses insumos tenham sido fornecidos pelo próprio encomendante".
+
+Art. 28. São acrescentados ao artigo 15 da Lei nº 4.502, de 30 de novembro de 1964, os seguintes inciso e parágrafos.
+
+"III - ao custo do produto, acrescido das margens de lucro normal da empresa fabricante e do revendedor e, ainda, das demais parcelas que deverão ser adicionadas ao preço da operação, no caso de produtos saídos do estabelecimento industrial, ou do que lhe seja equiparado, com destino a comerciante autônomo, ambulante ou não, para venda direta a consumidor.
+
+Art. 29. O artigo 31 da Lei nº 4.864, de 29 de novembro de 1965, alterado pelo Decreto-Lei nº 400, de 30 de dezembro de 1968, passa a ter a seguinte redação:
+
+"Art. 31. Ficam isentos do Imposto sobre Produtos Industrializados:
+
+I - as edificações (casas, hangares, torres e pontes) pré-fabricadas;
+
+II - os componentes, relacionados pelo Ministro da Fazenda, dos produtos referidos no inciso anterior, desde que se destinem à montagem desses produtos e sejam fornecidos diretamente pela indústria de edificações pré-fabricadas;
+
+III - as preparações e os blocos de concreto, bem como as estruturas metálicas, relacionados ou definidos pelo Ministro da Fazenda, destinados à aplicação em obras hidráulicas ou de construção civil.
+
+§ 1º  A isenção dos produtos referidos neste artigo não exclui a tributação das matérias-primas, produtos intermediários e material de embalagem empregados na sua industrialização.
+
+§ 2º  As estruturas metálicas, bem como os componentes dos produtos referidos no inciso I, quando derivados de aço, ficam excluídos do disposto neste artigo se fornecidos diretamente pelos estabelecimentos siderúrgicos de que trata o Decreto-Lei nº 1.547, de 18 de abril de 1977".
+
+Art. 30. A expressão "Indústria Brasileira" exigida na forma do artigo 43 da Lei nº 4.502, de 30 de novembro de 1964, na rotulagem ou marcação dos produtos e dos volumes que os acondicionam, será feita em caracteres destacados e nas dimensões que o regulamento estabelecer.
+
+Art. 31. A expressão "Indústria Brasileira" poderá ser dispensada da rotulagem ou marcação das bebidas alcoólicas do capítulo 22 da TIPI, importadas em recipientes de capacidade superior a 1 (um) litro e que sejam reacondicionadas no Brasil, no mesmo estado ou após redução do teor alcoólico, bem como de outros produtos importados a granel e reacondicionados no País, atendidas as condições estabelecidas pela Ministro da Fazenda, inclusive quanto à base de cálculo do Imposto sobre Produtos Industrializados.
+
+Art. 32. Aos que descumprirem as exigências de rotularem ou marcação do artigo 30 ou das instruções baixadas pelo Ministro da Fazenda, na forma prevista no artigo 31, será aplicada a multa de Cr$ 20.000,00 (vinte mil cruzeiros).
+
+Art. 33 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+§ 2º Aplicar-se-á ainda a pena de perdimento aos produtos do código 24.02.20.00 da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi):
+
+I - na hipótese de que tratam os incisos I e V do caput;
+
+Art. 34. São excluídos do benefício de que trata o artigo 6º do Decreto-Lei nº 1.435, de 16 de dezembro de 1975, os produtos constantes da TIPI a seguir relacionados:
+
+I - o fumo, do capítulo 24;
+
+II - as bebidas alcóolicas das posições 22.03, 22.05 a 22.07 e subposições 22.09.02.00 a 22.09.99.00.
+
+Art. 35. O Poder Executivo, dentro de 120 (cento e vinte) dias, expedirá novo regulamento de Imposto sobre Produtos Industrializados.
+
+Art. 36. Este Decreto-Lei entrará em vigor a partir de 1º de janeiro de 1978, revogados o artigo 3º do Decreto-Lei nº 1.133, de 6 de novembro de 1970, e as observações 1ª, 3ª, 5ª, 6ª, 7ª, 12ª, 13ª e 15ª do capítulo 24 da tabela anexa à Lei nº 4.502, de 30 de novembro de 1964, com a redação dada pela alteração 29ª do artigo 2º do Decreto-Lei nº 34, de 18 de novembro de 1966, e demais disposições em contrário.
+
+Brasília, 21 de dezembro de 1977; 156º da Independência e 89º da República.
+
+ERNESTO GIESEL
+
+Mário Henrique Simonsen
