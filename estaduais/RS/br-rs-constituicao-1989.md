@@ -4021,6 +4021,7 @@ c) transferências tributárias constitucionais do
 Estado para os Municípios;
 
 d) dotações para investimentos de interesse regional,
+aprovadas em consulta direta à população na forma da lei;
 
 III -
 sejam relacionados com:
