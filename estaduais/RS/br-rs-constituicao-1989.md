@@ -3216,7 +3216,7 @@ Brigada Militar;
 II -
 Polícia Civil;
 
-III - Coordenadoria-Geral de Perícias;
+III - Instituto-Geral de Perícias. (Declarada a inconstitucionalidade da Emenda Constitucional n.º 19, de 16/07/97 na ADI n.º 2827/STF, DJE de 14/11/14)
 
 III - Coordenadoria-Geral de Perícias; (Redação retornou seus efeitos, nos termos da decisão na ADI n.º
 2827/STF, DJE de 14/11/14)
@@ -3400,36 +3400,30 @@ Coordenadoria-Geral de Perícias
 (Redação retornou seus efeitos, nos termos
 da decisão na ADI n.º 2827/STF, DJE de 14/11/14)
 
-Art. 136. À Coordenadoria-Geral de Perícias incumbem as perícias
 médico-legais e criminalísticas, os serviços de identificação e o
 desenvolvimento de estudos e pesquisas em sua área de atuação.
 
-§ 1.º A Coordenadoria-Geral de Perícias, dirigida por
 Perito, com notório conhecimento científico e experiência funcional, de livre
 escolha, nomeação e exoneração pelo Governador do Estado, tem seu pessoal
 organizado em carreira, através de estatuto próprio.
 
-§ 2.º Os integrantes das carreiras do quadro de pessoal da
 Coordenadoria-Geral de Perícias terão regime de trabalho de tempo integral e
 dedicação exclusiva.
 
-§ 3.º Lei complementar organizará a Coordenadoria-Geral de
 Perícias.
 
-Art. 136. Ao
 Instituto-Geral de Perícias incumbem as perícias médico-legais e
 criminalísticas, os serviços de identificação e o desenvolvimento
 de estudos e pesquisas em sua área de atuação. (Redação
 dada pela Emenda Constitucional n.º 19, de 16/07/97 ) (Declarada a inconstitucionalidade da
 Emenda Constitucional n.º 19, de 16/07/97 na ADI n.º 2827/STF, DJE de 14/11/14)
 
-§
 1.º O
 Instituto-Geral de Perícias, dirigido por Perito, com notório conhecimento
 científico e experiência funcional, de livre escolha, nomeação e exoneração
 pelo Governador do Estado, tem seu pessoal organizado em carreira, através de
+estatuto próprio. (Declarada a inconstitucionalidade d a Emenda Constitucional n.º 19, de 16/07/97 na ADI n.º 2827/STF, DJE de 14/11/14)
 
-§ 2.º Os integrantes das carreiras do quadro de
 pessoal do Instituto-Geral de Perícias terão regime de trabalho de tempo
 integral e dedicação exclusiva. (Redação dada
 pela Emenda Constitucional n.º 19, de 16/07/97 ) (Declarada
@@ -3437,25 +3431,21 @@ a inconstitucionalidade d a
 Emenda Constitucional n.º 19, de 16/07/97 na
 ADI n.º 2827/STF, DJE de 14/11/14)
 
-§
 3.º Lei
+Complementar organizará o Instituto-Geral de Perícias. (Declarada a inconstitucionalidade d a Emenda Constitucional n.º 19, de 16/07/97 na ADI n.º 2827/STF, DJE de 14/11/14)
 
-Art. 136. À Coordenadoria-Geral de Perícias incumbem as perícias médico-legais e
 criminalísticas, os serviços de identificação e o desenvolvimento de estudos e
 pesquisas em sua área de atuação. (Redação retornou
 seus efeitos, nos termos da decisão na ADI n.º 2827/STF, DJE de 14/11/14) (REVOGADO
 pela Emenda Constitucional n.º 72, de 07/04/16 )
 
-§ 1.º A Coordenadoria-Geral de Perícias, dirigida por Perito, com notório
 conhecimento científico e experiência funcional, de livre escolha, nomeação e
 exoneração pelo Governador do Estado, tem seu pessoal organizado em carreira,
 através de estatuto próprio. (Redação retornou seus efeitos, nos termos
 
-§ 2.º Os integrantes das carreiras do quadro de
 pessoal da Coordenadoria-Geral de Perícias terão regime de trabalho de tempo
 integral e dedicação exclusiva. (Redação retornou seus efeitos, nos termos
 
-§ 3.º Lei complementar organizará a
 Coordenadoria-Geral de Perícias. (Redação retornou seus efeitos, nos termos
 
 Seção V
