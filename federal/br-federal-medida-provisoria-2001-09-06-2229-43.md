@@ -398,7 +398,7 @@ VII - [(Revogado a partir de 1/1/2002 pela Lei nº 10.302, de 31/10/2001)](http:
 
 Art. 62. Os valores dos vencimentos básicos constantes dos Anexos VII, VIII, IX, X, XI, XII e XVIII não poderão servir de base de cálculo para quaisquer outras gratificações ou vantagens de quaisquer outros servidores.
 
-Art. 63 [redação anterior não preservada na fonte]
+Art. 63. Na hipótese de redução de remuneração decorrente da aplicação do disposto nesta Medida Provisória, a diferença será paga a título de vantagem pessoal nominalmente identificada, a ser absorvida por ocasião da reorganização ou reestruturação dos cargos, carreiras ou tabelas remuneratórias, concessão de reajustes, adicionais, gratificações ou vantagem de qualquer natureza ou do desenvolvimento no cargo ou na carreira.
 
 Parágrafo único. Em se tratando de nomeados para os cargos integrantes das Carreiras da Advocacia-Geral da União, em decorrência de concursos públicos iniciados até 30 de junho de 2000, a diferença será calculada tendo em vista a remuneração inicial de maior valor indicado em edital, assim também se calculando para os demais integrantes das respectivas categorias iniciais das mencionadas Carreiras.
 
