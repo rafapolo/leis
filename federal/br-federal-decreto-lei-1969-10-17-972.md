@@ -36,6 +36,8 @@ Art. 3º Considera-se empresa jornalística, para os efeitos deste Decreto-Lei, 
 
 § 1º Equipara-se a empresa jornalística a seção ou serviço de empresa de radiodifusão, televisão ou divulgação cinematográfica, ou de agência de publicidade, onde sejam exercidas as atividades previstas no artigo 2º.
 
+§ 2º (Revogado)
+
 § 3º A empresa não-jornalística sob cuja responsabilidade se editar publicação destinada a circulação externa, promoverá o cumprimento desta lei relativamente aos jornalistas que contratar, observado, porém, o que determina o artigo 8º, § 4º.
 
 Art. 4º O exercício da profissão de jornalista requer prévio registro no órgão regional competente do Ministério do Trabalho e Previdência Social que se fará mediante a apresentação de:
@@ -46,11 +48,13 @@ II - folha corrida;
 
 III - carteira profissional;
 
+IV - (Revogado)
+
 V - diploma de curso superior de jornalismo, oficial ou reconhecido registrado no Ministério da Educação e Cultura ou em instituição por este credenciada, para as funções relacionadas de a  a g no artigo 6º.
 
 § 1º O regulamento disporá ainda sobre o registro especial de: [(Primitivo § 3º renumerado pela Lei nº 7.360, de 10/9/1985)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7360-10-setembro-1985-356982-norma-pl.html)
 
-a) [redação anterior não preservada na fonte]
+a) colaborador, assim entendido aquele que, mediante remuneração e sem relação de emprego, produz trabalho de natureza técnica, científica ou cultural, relacionado com a sua especialização, para ser divulgado com o nome e qualificação do autor;
 
 b) funcionário público titular de cargo cujas atribuições legais coincidam com as do artigo 2º;
 
