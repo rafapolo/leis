@@ -4052,13 +4052,13 @@ Art. 451. Consumado o crime de deserção, nos casos previsto na lei penal milit
 
 § 1º A contagem dos dias de ausência, para efeito da lavratura do termo de deserção, iniciar-se-á a zero hora do dia seguinte àquele em que for verificada a falta injustificada do militar.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º No caso de deserção especial, prevista no art. 190 do Código Penal Militar, a lavratura do termo será, também, imediata.
 
 Efeitos do termo de deserção
 
-Art. 452 [redação anterior não preservada na fonte]
+Art. 452. O termo de deserção tem o caráter de instrução provisória e destina-se a fornecer os elementos necessários à propositura da ação penal, sujeitando, desde logo, o desertor à prisão.
 
-Art. 453 [redação anterior não preservada na fonte]
+Art. 453. O desertor que não for julgado dentro de sessenta dias, a contar do dia de sua apresentação voluntária ou captura, será posto em liberdade, salvo se tiver dado causa ao retardamento do processo.
 
 #### CAPÍTULO II
 
@@ -4066,15 +4066,17 @@ DO PROCESSO DE DESERÇÃO DE OFICIAL
 
 Lavratura do termo de deserção e sua publicação em boletim
 
-Art. 454 [redação anterior não preservada na fonte]
+Art. 454. Transcorrido o prazo para consumar-se o crime de deserção, o comandante da unidade, ou autoridade correspondente ou ainda a autoridade superior, fará lavrar o termo de deserção circunstanciadamente, inclusive com a qualificação do desertor, assinando-o com duas testemunhas idôneas, publicando-se em boletim ou documento equivalente, o termo de deserção, acompanhado da parte de ausência.
 
 Remessa do termo de deserção e documentos à Auditoria
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O oficial desertor será agregado, permanecendo nessa situação ao apresentar-se ou ser capturado, até decisão transitada em julgado.
 
 Autuação e vista ao Ministério Público
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Feita a publicação, a autoridade militar remeterá, em seguida, o termo de deserção à auditoria competente, juntamente com a parte de ausência, o inventário do material permanente da Fazenda Nacional e as cópias do boletim ou documento equivalente e dos assentamentos do desertor.
+
+§ 3º Recebido o termo de deserção e demais peças, o Juiz-Auditor mandará autuá-los e dar vista do processo por cinco dias, ao Procurador, podendo este requerer o arquivamento, ou que for de direito, ou oferecer denúncia, se nenhuma formalidade tiver sido omitida, ou após o cumprimento das diligências requeridas.
 
 § 4º Recebida a denúncia, o Juiz-Auditor determinará seja aguardada a captura ou apresentação voluntária do desertor. ([Parágrafo acrescido pela Lei nº 8.236, de 20/9/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8236-20-setembro-1991-363147-norma-pl.html)
 
@@ -4088,7 +4090,7 @@ Rito processual
 
 Julgamento
 
-§2º [redação anterior não preservada na fonte]
+§2º Findo o interrogatório, e se nada for requerido ou determinado, ou finda a inquirição das testemunhas arroladas pelas partes e realizadas as diligências ordenadas, o presidente do conselho dará a palavra às partes, para sustentação oral, pelo prazo máximo de trinta minutos, podendo haver réplica e tréplica por tempo não excedente a quinze minutos, para cada uma delas, passando o conselho ao julgamento, observando-se o rito prescrito neste código.
 
 CAPÍTULO III
 
@@ -4114,37 +4116,37 @@ Exclusão do serviço ativo, agregação e remessa à auditoria
 
 Exclusão do serviço ativo
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Comprovada a deserção de cadete, sargento, graduado ou soldado, será ele imediatamente excluído do serviço ativo, fazendo-se, nos livros respectivos, os devidos assentamentos e publicando-se, em boletim, o termo de deserção.
 
 Arquivamento do termo de deserção
 
-Art. 457 [redação anterior não preservada na fonte]
+Art. 457. Recebidos do comandante da unidade, ou da autoridade competente, o termo de deserção e a cópia do boletim, ou documento equivalente que o publicou, acompanhados dos demais atos lavrados e dos assentamentos, o Juiz-Auditor mandará autuá-los e dar vista do processo, por cinco dias, ao procurador, que requererá o que for de direito, aguardando-se a captura ou apresentação voluntária do desertor, se nenhuma formalidade tiver sido omitida, ou após o cumprimento das diligências requeridas.
 
 Inspeção de saúde
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O desertor sem estabilidade que se apresentar ou for capturado deverá ser submetido à inspeção de saúde e, quando julgado apto para o serviço militar, será reincluído.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A ata de inspeção de saúde será remetida, com urgência, à auditoria a que tiverem sido distribuídos os autos, para que, em caso de incapacidade definitiva, seja o desertor sem estabilidade isento da reinclusão e do processo, sendo os autos arquivados, após o pronunciamento do representante do Ministério Público Militar.
 
 Reinclusão
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Reincluída que a praça especial ou a praça sem estabilidade, ou procedida à reversão da praça estável, o comandante da unidade providenciará, com urgência, sob pena de responsabilidade, a remessa à auditoria de cópia do ato de reinclusão ou do ato de reversão. O Juiz-Auditor determinará sua juntada aos autos e deles dará vista, por cinco dias, ao procurador que requererá o arquivamento, ou o que for de direito, ou oferecerá denúncia, se nenhuma formalidade tiver sido omitida, ou após o cumprimento das diligências requeridas.
 
 Substituição por impedimento
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Recebida a denúncia, determinará o Juiz-Auditor a citação do acusado, realizando-se em dia e hora previamente designados, perante o Conselho Permanente de Justiça, o interrogatório do acusado, ouvindo-se, na ocasião, as testemunhas arroladas pelo Ministério Público. A defesa poderá oferecer prova documental e requerer a inquirição de testemunhas, até o número de três, que serão arroladas dentro do prazo de três dias e ouvidas dentro de cinco dias, prorrogáveis até o dobro pelo conselho, ouvido o Ministério Público.
 
 Nomeação de curador
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Feita a leitura do processo, o presidente do conselho dará a palavra às partes, para sustentação oral, pelo prazo máximo de trinta minutos, podendo haver réplica e tréplica por tempo não excedente a quinze minutos, para cada uma delas, passando o conselho ao julgamento, observando-se o rito prescrito neste código.
 
 Designação de advogado
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Em caso de condenação do acusado, o Juiz-Auditor fará expedir, imediatamente, a devida comunicação à autoridade competente, para os devidos fins e efeitos legais.
 
 Audição de testemunhas
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Sendo absolvido o acusado, ou se este já tiver cumprido a pena imposta na sentença, o Juiz-Auditor providenciará, sem demora, para que seja posto em liberdade, mediante alvará de soltura, se por outro motivo não estiver preso.
 
 Vista dos autos
 
@@ -4190,23 +4192,25 @@ Inclusão do insubmisso
 
 Procedimento
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Recebido o termo de insubmissão e os documentos que o acompanham, o Juiz-Auditor determinará sua atuação e dará vista do processo, por cinco dias, ao procurador, que requererá o que for de direito, aguardando-se a captura ou apresentação voluntária do insubmisso, se nenhuma formalidade tiver sido omitida ou após cumprimento das diligências requeridas.
 
 Menagem e inspeção de saúde
 
-Art. 464 [redação anterior não preservada na fonte]
+Art. 464. O insubmisso que se apresentar ou for capturado terá o direito ao quartel por menagem e será submetido à inspeção de saúde. Se incapaz, ficará isento do processo e da inclusão.
 
 Remessa ao Conselho da unidade
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A ata de inspeção de saúde será, pelo comandante da unidade, ou autoridade competente, remetida, com urgência, à auditoria a que tiverem sido distribuídos os autos, para que, em caso de incapacidade para o serviço militar, sejam arquivados, após pronunciar-se o Ministério Público Militar.
 
 Liberdade do insubmisso
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Incluído o insubmisso, o comandante da unidade, ou autoridade correspondente, providenciará, com urgência, a remessa à auditoria de cópia do ato de inclusão. O Juiz-Auditor determinará sua juntada aos autos e deles dará vista, por cinco dias, ao procurador, que poderá requerer o arquivamento, ou o que for de direito, ou oferecer denúncia, se nenhuma formalidade tiver sido omitida ou após o cumprimento das diligências requeridas.
+
+§ 3º O insubmisso que não for julgado no prazo de sessenta dias, a contar do dia de sua apresentação voluntária ou captura, sem que para isso tenha dado causa, será posto em liberdade.
 
 Equiparação ao processo de deserção
 
-Art. 465 [redação anterior não preservada na fonte]
+Art. 465. Aplica-se ao processo de insubmissão, para sua instrução e julgamento, o disposto para o processo de deserção, previsto nos §§ 4º, 5º, 6º e 7º do art. 457 deste código.
 
 Remessa à Auditoria competente
 
