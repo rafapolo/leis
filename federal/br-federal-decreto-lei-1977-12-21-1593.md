@@ -22,6 +22,8 @@ III - [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
 
+Art. 1º-A
+
 Art. 2º [redação anterior não preservada na fonte]
 
 I - desatendimento dos requisitos que condicionaram a concessão do registro;
@@ -61,6 +63,12 @@ Parágrafo único. Na fixação da percentagem referida no inciso I, o Poder Exe
 Art. 5º (Revogado)
 
 Art. 6º [(Revogado a partir da data de entrada em vigor dos arts. 14 a 20 da Lei nº 12.546, de 14/12/2011, no primeiro dia do quarto mês subsequente à data de publicação da Medida Provisória nº 540, de 2/8/2011, publicada no DOU de 3/8/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12546-14-dezembro-2011-612002-publicacaooriginal-134621-pl.html)
+
+Art. 6º-A. Sem prejuízo das exigências determinadas pelos órgãos federais competentes, a embalagem comercial dos produtos referidos no art. 1º conterá as seguintes informações, em idioma nacional:
+
+I - identificação do importador, no caso de produto importado; e
+
+II -
 
 Art. 7º O Ministro da Fazenda poderá baixar instruções sobre a marcação dos volumes de tabaco em folha.
 
