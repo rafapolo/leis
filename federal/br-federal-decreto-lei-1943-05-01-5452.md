@@ -144,11 +144,19 @@ III -
 
 IV -
 
+Art. 18. (Revogado)
+
+Art. 19. (Revogado)
+
 Arts. 22 a 24. [(Revogados pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
 # Seção III
 
 # Da Entrega das Carteiras de Trabalho e Previdência Social
+
+Art. 27. (Revogado)
+
+Art. 28. (Revogado)
 
 ### Seção IV
 
@@ -158,7 +166,15 @@ Art. 29 [redação anterior não preservada na fonte]
 
 § 1º As anotações concernentes à remuneração devem especificar o salário, qualquer que seja sua forma de pagamento, seja ele em dinheiro ou em utilidades, bem como a estimativa da gorjeta.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As anotações na Carteira de Trabalho e Previdência Social serão feitas:
+
+a) na data-base;
+
+b) a qualquer tempo, por solicitação do trabalhador;
+
+c) no caso de rescisão contratual; ou
+
+d) necessidade de comprovação perante a Previdência Social.
 
 § 3º A falta de cumprimento pelo empregador do disposto neste artigo acarretará a lavratura do auto de infração, pelo Fiscal do Trabalho, que deverá, de ofício, comunicar a falta de anotação ao órgão competente, para o fim de instaurar o processo de anotação.
 
@@ -206,7 +222,11 @@ III - para cálculo de indenização por acidente do trabalho ou moléstia profi
 
 Art. 41. Em todas as atividades será obrigatório para o empregador o registro dos respectivos trabalhadores, podendo ser adotados livros, fichas ou sistema eletrônico, conforme instruções a serem expedidas pelo Ministério do Trabalho.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Além da qualificação civil ou profissional de cada trabalhador, deverão ser anotados todos os dados relativos à sua admissão no emprego, duração e efetividade do trabalho, a férias, acidentes e demais circunstâncias que interessem à proteção do trabalhador.
+
+Art. 43. (Revogado)
+
+Art. 44. (Revogado)
 
 Art. 45. (Revogado)
 
@@ -626,7 +646,7 @@ Art. 152. A remuneração do tripulante, no gozo de férias, será acrescida da 
 
 # Das Penalidades
 
-Art. 153 [redação anterior não preservada na fonte]
+Art. 153. As infrações ao disposto neste Capítulo serão punidas com multas de valor igual a 160 BTN por empregado em situação irregular.
 
 Parágrafo único. Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, a multa será aplicada em dobro.
 
@@ -752,9 +772,19 @@ Art. 167. O equipamento de proteção só poderá ser posto à venda ou utilizad
 
 # Das Medidas Preventivas de Medicina do Trabalho
 
-Art. 168 [redação anterior não preservada na fonte]
+Art. 168. Será obrigatório exame médico, por conta do empregador, nas condições estabelecidas neste artigo e nas instruções complementares a serem expedidas pelo Ministério do Trabalho:
+
+­­­I - na admissão;
+
+II - na demissão;
+
+III - periodicamente.
 
 § 1º O Ministério do Trabalho baixará instruções relativas aos casos em que serão exigíveis exames:
+
+a) por ocasião da demissão;
+
+b) complementares.
 
 § 2º Outros exames complementares poderão ser exigidos, a critério médico, para apuração da capacidade ou aptidão física e mental do empregado para a função que deva exercer.
 
@@ -1314,7 +1344,7 @@ Parágrafo único. Para os efeitos do cumprimento deste artigo deverão os preju
 
 # Dos Professores
 
-Art. 317 [redação anterior não preservada na fonte]
+Art. 317. O exercício remunerado do magistério, em estabelecimentos particulares de ensino, exigirá apenas habilitação legal e registro no Ministério da Educação.
 
 Art. 318 [redação anterior não preservada na fonte]
 
@@ -1339,6 +1369,8 @@ Art. 322 [redação anterior não preservada na fonte]
 Art. 323. Não será permitido o funcionamento do estabelecimento particular de ensino que não remunere condignamente os seus professores, ou não lhes pague pontualmente a remuneração de cada mês.
 
 Parágrafo único. Compete ao Ministério da Educação e Saúde fixar os critérios para a determinação da condigna remuneração devida aos professores bem como assegurar a execução do preceito estabelecido no presente artigo.
+
+Art. 324. (Revogado)
 
 # Seção XIII
 
@@ -1668,11 +1700,21 @@ V - impedir o acesso ou adotar critérios subjetivos para deferimento de inscri�
 
 VI - proceder o empregador ou preposto a revistas íntimas nas empregadas ou funcionárias.
 
+Art. 374. (Revogado)
+
+Art. 375. (Revogado)
+
 Art. 377. A adoção de medidas de proteção ao trabalho das mulheres é considerada de ordem pública, não justificando, em hipótese alguma, a redução de salário.
+
+Art. 378. (Revogado)
 
 # Seção II
 
 # Do Trabalho Noturno
+
+Art. 379. (Revogado)
+
+Art. 380. (Revogado)
 
 Art. 381. O trabalho noturno das mulheres terá salário superior ao diurno.
 
@@ -1697,6 +1739,8 @@ Art. 386. Havendo trabalho aos domingos, será organizada uma escala de revezame
 # Seção IV
 
 # Dos Métodos e Locais de Trabalho
+
+Art. 387. (Revogado)
 
 Art. 388. Em virtude de exame e parecer da autoridade competente, o Ministro do Trabalho, Indústria e Comércio poderá estabelecer derrogações totais ou parciais às proibições a que alude o artigo anterior, quando tiver desaparecido, nos serviços considerados perigosos ou insalubres, todo e qualquer caráter perigoso ou prejudicial mediante a aplicação de novos métodos de trabalho ou pelo emprego de medidas de ordem preventiva.
 
@@ -1870,6 +1914,8 @@ Art. 415. Haverá a Carteira de Trabalho e Previdência Social para todos os men
 
 Art. 416. Os menores de 18 anos só poderão ser admitidos, como empregados, nas empresas ou estabelecimentos de fins econômicos e naqueles que lhes forem equiparados, quando possuidores da carteira a que se refere o artigo anterior, salvo a hipótese do art. 422.
 
+Art. 418. (Revogado)
+
 Art. 423. O empregador não poderá fazer outras anotações na Carteira de Trabalho e Previdência Social além das referentes ao salário, data da admissão, férias e saída. [(Expressão “carteira de trabalho do menor” substituída por “Carteira de Trabalho e Previdência Social” pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
 Seção IV
@@ -1964,6 +2010,8 @@ Art. 445. O contrato de trabalho por prazo determinado não poderá ser estipula
 
 Parágrafo único. O contrato de experiência não poderá exceder de 90 (noventa) dias.
 
+Art. 446. (Revogado)
+
 Art. 447. Na falta de acordo ou prova sobre condição essencial ao contrato verbal, esta se presume existente, como se a tivessem estatuído os interessados, na conformidade dos preceitos jurídicos adequados à sua legitimidade.
 
 Art. 448. A mudança na propriedade ou na estrutura jurídica da empresa não afetará os contratos de trabalho dos respectivos empregados.
@@ -2052,7 +2100,7 @@ VII - [(VETADO na Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin
 
 Art. 459. O pagamento do salário, qualquer que seja a modalidade do trabalho, não deve ser estipulado por período superior a 1 (um) mês, salvo no que concerne a comissões, percentagens e gratificações.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Quando o pagamento houver sido estipulado por mês, deverá ser efetuado, o mais tardar, até o quinto dia útil do mês subseqüente ao vencido.
 
 Art. 460. Na falta de estipulação do salário ou não havendo prova sobre a importância ajustada, o empregado terá direito a perceber salário igual ao daquele que, na mesma empresa, fizer serviço equivalente, ou do que for habitualmente pago para serviço semelhante.
 
@@ -2187,6 +2235,16 @@ Art. 477 [redação anterior não preservada na fonte]
 § 4º O pagamento a que fizer jus o empregado será efetuado:
 
 § 5º Qualquer compensação no pagamento de que trata o parágrafo anterior não poderá exceder o equivalente a um mês de remuneração do empregado.
+
+§ 6º A entrega ao empregado de documentos que comprovem a comunicação da extinção contratual aos órgãos competentes bem como o pagamento dos valores constantes do instrumento de rescisão ou recibo de quitação deverão ser efetuados até dez dias contados a partir do término do contrato.
+
+a)
+
+b)
+
+§ 7º
+
+§ 8º A inobservância do disposto no § 6º deste artigo sujeitará o infrator à multa de 160 BTN, por trabalhador, bem assim ao pagamento da multa a favor do empregado, em valor equivalente ao seu salário, devidamente corrigido pelo índice de variação do BTN, salvo quando, comprovadamente, o trabalhador der causa à mora.
 
 § 9º [(VETADO na Lei nº 7.855, de 24/10/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7855-24-outubro-1989-372158-veto-27420-pl.html)
 
