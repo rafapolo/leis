@@ -22,11 +22,15 @@ Art. 2º Os colaterais do terceiro grau, que pretendam casar-se, ou seus represe
 
 § 4º Poderá o exame médico concluir não apenas pela declaração da possibilidade ou da irrestrita inconveniência do casamento, mas ainda pelo reconhecimento de sua viabilidade em época ulterior, uma vez feito, por um dos nubentes ou por ambos, o necessário tratamento de saúde. Nesta última hipótese, provando a realização do tratamento, poderão os interessados pedir ao juiz que determine novo exame médico, na forma do presente artigo.
 
+§ 5º (Revogado)
+
 § 6º O atestado, constante de um só ou mais instrumentos, será entregue aos interessados, não podendo qualquer que se refira ao outro, sob penas do art. 153 do código penal.
 
 § 7º Quando o atestado dos dois médicos, havendo ou não desempatador, ou do único médico, no caso do § 2º deste artigo, afirmar a inexistência de motivo que desaconselhe o matrimônio, poderão os interessados promover o processo de habilitação, apresentando, com o requerimento inicial, a prova de sanidade, devidamente autenticada. Se o atestado declarar a inconveniência do casamento, prevalecerá em toda a plenitude, o impedimento matrimonial.
 
 § 8º Sempre que na localidade não se encontrar médico que possa ser nomeado, o juiz designará profissional de localidade próxima a que irão os nubentes.
+
+§ 9º (Revogado)
 
 Art. 3º Se algum dos nubentes, para frustrar os efeitos do exame médico desfavorável, pretender habilitar-se, ou habilitar-se para casamento, perante outro juiz, incorrerá na pena do art. 237 do Código Penal.
 
