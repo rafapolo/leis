@@ -132,7 +132,7 @@ Seção II Das Atribuições da Assembleia Legislativa
 
 Art. 27. Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, dispor sobre todas as matérias de competência do Estado e, especialmente, sobre: I – tributos, arrecadação e distribuição de rendas; II – plano plurianual, diretrizes orçamentárias, orçamento anual, operações de créditos e dívida pública; III – bens de domínio do Estado; IV – organização administrativa, judiciária, do Ministério Público, da Defensoria Pública e da Procuradoria-Geral do Estado; V – criação, transformação e extinção de cargos, empregos e funções públicas e fixação dos respectivos vencimentos, observados os parâmetros estabelecidos na Lei de Diretrizes Orçamentárias; VI – criação, estruturação e definição de atribuições das Secretarias de Estado e outros Órgãos da administração direta, autárquica e fundacional; VII – criação de empresas públicas e sociedades de economia mista ou quaisquer outras entidades, inclusive subsidiárias, que explorem atividade econômica, assim como a
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. É da competência exclusiva da Assembleia Legislativa: I – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; II – eleger sua Mesa e constituir suas Comissões; III – autorizar o Governador e o Vice-Governador a se ausentarem do Estado e do País, quando o afastamento exceder a 15 (quinze) dias; IV – receber o compromisso do Governador e do Vice- Governador; V – elaborar sua proposta orçamentária, dentro dos limites estabelecidos, conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias; VI – aprovar ou suspender a intervenção nos Municípios;
 
 Seção III Das Reuniões
 
@@ -168,7 +168,7 @@ Parágrafo único. Obedecerão ao mesmo rito as leis que dispuserem sobre os Est
 
 Seção VI Da Fiscalização Contábil, Financeira e Orçamentária
 
-Art. 39 [redação anterior não preservada na fonte]
+Art. 39. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e de todas as entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembleia Legislativa, mediante controle externo, e pelo sistema de controle interno de cada Poder. Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado ou Município respondam, ou que, em nome destes, assuma obrigações de natureza pecuniária.
 
 Art. 40 [redação anterior não preservada na fonte]
 
@@ -180,7 +180,7 @@ Art. 42 [redação anterior não preservada na fonte]
 
 Art. 43. O Tribunal de Contas do Estado, integrado por sete Conselheiros, com quadro próprio de pessoal, instituído por lei, tem jurisdição em todo o território estadual e sede na Capital, exercendo, no que couber, as atribuições previstas no art. 71 desta Constituição. § 1º Os Conselheiros do Tribunal de Contas do Estado serão nomeados, observado o disposto no art. 28, XVII, XVIII, desta Constituição, dentre brasileiros que satisfaçam os seguintes requisitos:
 
-I – [redação anterior não preservada na fonte]
+I – mais de trinta e cinco anos e menos de sessenta e cinco anos de idade; II – idoneidade moral e reputação ilibada; III – notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública; IV – mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior. § 2º A escolha para os cargos de conselheiro obedecerá à seguinte forma: I – três vagas pelo Governador do Estado, com aprovação da Assembleia Legislativa, sendo duas alternadamente dentre os Auditores e Procuradores de Contas, estes, representantes do Ministério Público, com atuação no Tribunal de Contas, indicados em lista tríplice pelo próprio Tribunal, obedecendo os critérios de antiguidade e merecimento; II – quatro vagas destinadas à escolha da Assembleia Legislativa, mediante proposta de um terço de seus Deputados; III – (REVOGADO) § 3º Os Conselheiros do Tribunal de Contas do Estado terão as mesmas garantias, prerrogativas, impedimentos, subsídios dos Desembargadores do Tribunal de Justiça, aplicando-se-lhes quanto à aposentadoria e pensão as normas constantes do artigo 111 desta Constituição.
 
 Art. 44 [redação anterior não preservada na fonte]
 
@@ -200,7 +200,7 @@ Art. 47. O Poder Executivo é exercido pelo Governador, com o auxílio dos Secre
 
 Art. 48 [redação anterior não preservada na fonte]
 
-Art. 49 [redação anterior não preservada na fonte]
+Art. 49. A eleição do Governador do Estado importa a do Vice-Governador com ele registrado por partido político e se realizará no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores. § 1º Não sendo alcançada a maioria absoluta por nenhum candidato, far-se-á nova eleição, concorrendo os dois candidatos mais votados no primeiro turno e elegendo-se, em segundo turno, aquele que obtiver a maioria dos votos válidos. § 2º Ocorrendo falecimento, desistência ou impedimento legal de candidato habilitado ao segundo turno, concorrerá, dentre os remanescentes, o de maior votação na primeira eleição. § 3º Existindo mais de um candidato com o mesmo número de votos no primeiro turno, habilitar-se-á à segunda votação, na hipótese do parágrafo anterior, o mais idoso.
 
 Art. 50. O Governador do Estado e o Vice-Governador tomarão posse perante a Assembleia Legislativa, no dia primeiro de janeiro do ano subsequente ao da eleição, prestando o compromisso de manter, defender e cumprir as Constituições da República e do Estado, observar as leis,
 
@@ -222,7 +222,11 @@ Art. 55. São crimes de responsabilidade os atos do Governador que atentem contr
 
 VII – o cumprimento das leis e das decisões judiciais. § 1º A definição e o processo de apuração e julgamento desses crimes obedecerão às normas da lei. § 2º Qualquer cidadão poderá denunciar o Governador perante a Assembleia Legislativa, por crime de responsabilidade.
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 56. Admitida por dois terços dos integrantes da Assembleia Legislativa a acusação contra o Governador do Estado, será ele submetido a julgamento perante o Superior Tribunal de Justiça, nas infrações penais comuns, ou perante a Assembleia Legislativa, nos crimes de responsabilidade. § 1º O Governador do Estado ficará suspenso de suas funções: I – desde o recebimento da denúncia ou queixa-crime pelo Superior Tribunal de Justiça, quando se tratar de infrações penais comuns; II – após a instauração do processo pela Assembleia Legislativa, nos crimes de responsabilidade. § 2º Cessará o afastamento do Governador do Estado se o julgamento não estiver concluído no prazo de cento e oitenta dias, sem prejuízo do regular prosseguimento do processo. § 3º (REVOGADO) § 4º (REVOGADO)
+
+Art. 57. Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no artigo 109, XVII, alíneas a, d e e desta Constituição. Parágrafo único. Os subsídios do Governador, do Vice-Governador e dos Secretários de Estado serão fixados por lei de iniciativa da Assembleia Legislativa, observado o
+
+que dispõem os arts. 37, XI, 39, § 4º, 150, II e 153, § 2º, I, da Constituição Federal.
 
 Seção IV Dos Secretários de Estado
 
@@ -245,6 +249,8 @@ Art. 64 [redação anterior não preservada na fonte]
 XI – [redação anterior não preservada na fonte]
 
 Art. 65. Os magistrados do Estado gozam das seguintes garantias: I – vitaliciedade, que, no primeiro grau de jurisdição, só será adquirida após dois anos de efetivo exercício, dependendo a perda de cargo, nesse período, de deliberação do Tribunal de Justiça, e, nos demais casos, de sentença judicial transitada em julgado; II – inamovibilidade, salvo por motivo de interesse público, na forma prevista nesta Constituição; III – irredutibilidade de subsídio, ressalvado o disposto
+
+nos arts. 37, X e XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I, da Constituição Federal.
 
 Art. 66 [redação anterior não preservada na fonte]
 
@@ -306,9 +312,9 @@ Art. 84. O Ministério Público é instituição permanente, essencial à funç�
 
 defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. Parágrafo único. São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
 
-Art. 85 [redação anterior não preservada na fonte]
+Art. 85. Ao Ministério Público é assegurada autonomia funcional e administrativa, podendo, observado o disposto no artigo 169 da Constituição Federal, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos, a política remuneratória e os planos de carreira, dispondo a lei sobre sua organização e funcionamento. Parágrafo único. O Ministério Público elaborará sua proposta orçamentária dentro dos limites estipulados na lei de diretrizes orçamentárias, em conjunto com os Poderes Legislativo, Executivo e Judiciário.
 
-Art. 86 [redação anterior não preservada na fonte]
+Art. 86. Lei complementar, de iniciativa do Procurador- Geral da Justiça, estabelecerá a organização, as atribuições e o estatuto do Ministério Público, observadas, relativamente a seus membros: I – as garantias de: a) vitaliciedade, se confirmado no cargo após dois anos de exercício, não podendo perdê-lo senão por sentença judicial transitada em julgado; b) inamovibilidade, salvo por motivo de interesse público, mediante decisão de dois terços dos membros do Órgão colegiado competente do Ministério Público, assegurada ampla defesa; c) irredutibilidade de subsídio, fixado na forma do artigo 39, § 4º, da Constituição Federal e ressalvado o disposto nos arts. 37, X e XI; 150, II; 153, III; 153, § 2º, I, da mesma Constituição. II – as seguintes vedações:
 
 a) receber honorários, percentagens ou custas processuais a qualquer título ou pretexto; b) exercer a advocacia; c) praticar o comércio ou participar de sociedade comercial, salvo como acionista minoritário; d) exercer outra função pública, salvo uma de magistério, ainda que em disponibilidade; e) desenvolver atividade político-partidária, exceto as previstas em lei. Parágrafo único. Aplicam-se, no que couber, aos membros do Ministério Público os princípios estabelecidos no art. 64, I, II e IV a XIII, desta Constituição.
 
@@ -320,9 +326,9 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 89. É obrigatória a presença de membros do Ministério Público na Comarca, não podendo as funções de Promotor de Justiça serem exercidas por estranhos à carreira, inclusive junto à Justiça Militar.
 
-Art. 90 [redação anterior não preservada na fonte]
+Art. 90. A aposentadoria dos membros do Ministério Público e a pensão de seus dependentes observarão o disposto no artigo 111.
 
-Art. 91 [redação anterior não preservada na fonte]
+Art. 91. (REVOGADO)
 
 Art. 92. Cabe ao Ministério Público o exercício da curadoria de proteção e defesa do meio ambiente, do patrimônio cultural e do consumidor.
 
@@ -364,17 +370,31 @@ Subseção II Dos Serviços Públicos
 
 Art. 107. O Poder Público deve assegurar a prestação direta ou indireta dos serviços públicos, na forma da lei, observando: I – os requisitos, entre outros, de eficiência, sendo obrigatório manter serviços adequados, segurança, continuidade e tarifa justa e compensada; II – os direitos dos usuários; III – a autorização, permissão ou concessão para a
 
+prestação de serviços públicos, de forma indireta, serão sempre precedidas de processo licitatório, nos termos da lei, sendo obrigatório o registro da empresa prestadora de serviço no Conselho Profissional competente; IV – o regime das empresas concessionárias e permissionárias, o caráter especial de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização, rescisão da concessão ou permissão. § 1º As pessoas jurídicas de direito público e as de direito privado prestadores de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável, nos casos de dolo ou culpa. § 2º As reclamações relativas à prestação de serviços públicos de que trata este artigo serão disciplinadas em lei, observado o disposto no art. 9º e no § 11 do artigo 105. § 3º Poderá o Poder Público ocupar e usar temporariamente bens e serviços, de propriedade pública ou privada, na hipótese de calamidade pública, respondendo o Estado pelos danos e custos decorrentes.
+
 Seção III Dos Servidores Públicos Subseção I Disposições Gerais
 
 Art. 108 [redação anterior não preservada na fonte]
 
-Art. 109 [redação anterior não preservada na fonte]
+II – [redação anterior não preservada na fonte]
+
+Art. 109. A administração pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte: I – os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei; II – a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração; III – (REVOGADO) IV – o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período; V – durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego na carreira;
+
+VI – [redação anterior não preservada na fonte]
+
+XIV – [redação anterior não preservada na fonte]
 
 1 Produção de efeitos: EC 98, de 2018 – Art. 2° Esta Emenda Constitucional entra em vigor na data de sua publicação, retroagindo seus efeitos à data de vigência da Emenda Constitucional n. 84, de 3 de julho de 2014.
 
-Subseção II [redação anterior não preservada na fonte]
+Subseção II Dos Servidores Públicos Civis Art. 110. O Estado e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. § 1º A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará: I – a natureza, o grau de responsabilidade e a complexidade dos cargos integrantes de cada carreira; II – os requisitos para a investidura; III – as peculiaridades do cargo. § 2º O Estado manterá escola própria para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos com outros entes da Federação. § 3º A lei poderá estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir, garantindo-se aos servidores ocupantes de cargo público os direitos dispostos no artigo 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX, da Constituição Federal, e ainda os que, nos termos, da lei, visam à melhoria de sua condição social e à produtividade no serviço, especialmente: I – adicional por tempo de serviço; II – promoção para os cargos organizados em carreira. § 4º A promoção do servidor estatutário ocorrerá, obrigatoriamente, com interstício máximo de dois anos, obedecidos os critérios de antiguidade e merecimento, alternadamente, na forma da lei. § 5º Fica assegurada, ao servidor público civil, jornada de seis horas para o trabalho realizado em turnos ininterruptos, salvo em casos de superior necessidade da administração e mediante acordo ou convenção coletiva de trabalho. § 6º É livre a associação profissional ou sindical, observado o seguinte: I – a lei não poderá exigir autorização do Estado para fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical; II – é vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será
 
-Art. 112 [redação anterior não preservada na fonte]
+definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município; III – ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas; IV – a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei; V – ninguém será obrigado a filiar-se ou a manter-se filiado ao sindicato; VI – é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho; VII – o aposentado filiado tem direito a votar e ser votado nas organizações sindicais; VIII – é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente até um ano após o final do mandato, salvo se cometer falta grave, nos termos da lei. § 7º O servidor público, investido em função executiva em instituição Sindical representativa de classe, será afastado do serviço pelo tempo que durar seu mandato, sendo-lhe assegurados todos os direitos e vantagens do cargo como se em exercício efetivamente estivesse, exceto promoção por merecimento. § 8º O membro de Poder, o detentor de mandato eletivo, os Secretários de Estado e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação adicional, abono, prêmio, verba de representação ou outra qualquer espécie remuneratória, obedecido, em qualquer caso, o disposto no artigo 37, X e XI da Constituição Federal. § 9º Lei estadual ou municipal poderá estabelecer a relação entre a maior e a menor remuneração dos servidores
+
+públicos, obedecido, em qualquer caso, o disposto no artigo 37, XI, da Constituição da República. § 10. Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos. § 11. A lei disciplinará a aplicação de recursos orçamentários provenientes da economia com despesas em cada órgão, autarquia ou fundação, para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou prêmio de produtividade. § 12. A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do § 8º.
+
+Art. 111 [redação anterior não preservada na fonte]
+
+Art. 112. São estáveis após três anos de exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. § 1º O servidor público estável só perderá o cargo: I – em virtude de sentença judicial transitada em julgado; II – mediante processo administrativo em que lhe seja assegurada ampla defesa; III – mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar federal, assegurada ampla defesa. § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. § 3º Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. § 4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.
 
 Subseção III [redação anterior não preservada na fonte]
 
@@ -390,7 +410,7 @@ Art. 117. (REVOGADO)
 
 CAPÍTULO IX DOS MUNICÍPIOS Seção I Disposições Gerais Art. 118. Os Municípios são unidades territoriais que integram a organização político-administrativa da República Federativa do Brasil, com autonomia política, administrativa e financeira, nos termos assegurados pela Constituição da República, pela Constituição Estadual e pela Lei Orgânica do Município. § 1º Ao candidato eleito para o cargo de Prefeito fica assegurado, 48 (quarenta e oito) horas após o resultado
 
-Art. 119 [redação anterior não preservada na fonte]
+Art. 119. A criação, a incorporação, a fusão e o desmembramento de Municípios, com a preservação da continuidade e da unidade histórico-cultural do ambiente urbano, far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos estudos de viabilidade municipal, apresentados e publicados na forma da lei. § 1º O procedimento para a criação, incorporação, fusão e desmembramento de Municípios terá início mediante representação dirigida à Assembleia Legislativa, subscrita por, no mínimo, cinco por cento dos eleitores residentes e domiciliados nas áreas diretamente interessadas, com a identificação do local exato da residência, do número e da zona do título eleitoral. § 2º Se o comparecimento do eleitorado não tiver sido suficiente ou o resultado do plebiscito for desfavorável à proposição, esta não poderá ser renovada na mesma legislatura.
 
 § 3º A criação de Municípios, sob qualquer forma, dependerá das seguintes condições: I – viabilidade econômica expressa na presença de fatores globais e objetivamente avaliados, capazes de garantir a sustentação do Município projetado e a consecução de metas de seu desenvolvimento socioeconômico; II – população não inferior a vinte por cento da população total e estimada do respectivo Município; III – serviços essenciais a serem fixados em lei complementar estadual; IV – ter condições para a instalação da Prefeitura, da Câmara Municipal, do Fórum e dos Órgãos de segurança pública, saúde e educação; V – delimitação da área da nova unidade proposta, através de divisas claras, precisas e contínuas; VI – inocorrência de perda, pelo Município ou Municípios objeto do desmembramento de qualquer dos requisitos exigidos para a criação. § 4º Poderão ser dispensados os requisitos dos itens I e II, do parágrafo anterior, para a criação de Município em área que apresente atividades econômicas, ou situações especiais, condicionadas, porém, a aprovação pela população em consulta plebiscitária.
 
@@ -528,7 +548,9 @@ Art. 159. São vedados: I – o início de programas ou projetos não incluídos
 
 Art. 160 [redação anterior não preservada na fonte]
 
-Art. 161 [redação anterior não preservada na fonte]
+Art. 161. A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal. § 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos órgãos e
+
+entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo poder público, só poderão ser feitas: I – se houver prévia dotação orçamentária suficiente para atender às projeções de despesas de pessoal e aos acréscimos dela decorrentes; II – se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista. § 2º Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali previstos, serão imediatamente suspensos todos os repasses de verbas estaduais aos Municípios que não observarem os referidos limites. § 3º Para o cumprimento dos limites estabelecidos com base neste artigo, durante o prazo fixado na lei complementar referida no caput, o Estado e os Municípios adotarão as seguintes providências: I – redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de confiança; II – exoneração dos servidores não estáveis. § 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para assegurar o cumprimento da determinação da lei complementar referida neste artigo, o servidor estável poderá perder o cargo, deste que ato normativo de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal. § 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus à indenização correspondente a um mês de remuneração por ano de serviço. § 6º O cargo objeto da redução prevista nos parágrafos
 
 TÍTULO V DA ORDEM ECONÔMICA E SOCIAL CAPÍTULO I DISPOSIÇÕES GERAIS
 
@@ -858,11 +880,31 @@ Art. 270. É obrigatória a concessão de bolsa de estudos para alunos reconheci
 
 Art. 271. Fica criada a Região de Aglomeração, envolvendo a capital e demais municípios que integram a sub- região do Rio Negro/Solimões e sub-região do Médio Amazonas, de que trata o art. 26, do Ato das Disposições Constitucionais Transitórias, desta Constituição, para atendimento precípuo do abastecimento alimentar.
 
-Art. 272 [redação anterior não preservada na fonte]
+Art. 272. O Estado e os Municípios disciplinarão por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos.
 
 Art. 273. O Estado promoverá e estimulará, através das Secretarias de Estado e em convênios com instituições de ensino, pesquisa e científicas competentes, a pesquisa, o
 
+estudo, a catalogação e a exploração, para fins sociais, das plantas amazônicas ditas da medicina indígena ou caseira. Art. 274. O Ministério Público, sem prejuízo de outras dependências, instalará as Promotorias de Justiça, em prédio sob sua administração, integrante do conjunto arquitetônico do Fórum. Art. 275. A lei disporá sobre a criação do Conselho Comunitário Estadual, órgão de representação dos Conselhos Comunitários Municipais. Art. 276. Será criada estrutura laboratorial oficial para a produção de soro antiofídico liofilizado, no prazo de três anos, a partir da promulgação desta Constituição. Art. 277. (Revogado) Art. 278. (Revogado) Art. 279. Com o objetivo de assegurar recursos para o pagamento de proventos de aposentadoria e pensões concedidas aos respectivos servidores e seus dependentes, em adição aos recursos dos respectivos tesouros, o Estado e os Municípios poderão constituir fundos integrados pelos recursos provenientes de contribuições e por bens, direitos e ativos de qualquer natureza, mediante lei que disporá sobre a natureza e administração desses fundos. Art. 280. É assegurada a concessão de aposentadoria e pensão, a qualquer tempo, aos servidores públicos, bem como aos seus dependentes, que até 16 de dezembro de 1998 tenham cumprido os requisitos para a obtenção destes benefícios, com base nos critérios da legislação então vigente. § 1º O servidor de que trata este artigo, que tenha completado as exigências para aposentadoria integral e que opte por permanecer em atividade fará jus à isenção da contribuição previdenciária até completar as exigências para aposentadoria contidas no artigo 111, § 15, III, a, desta Constituição.
+
+§ 2º Os proventos da aposentadoria a ser concedida aos servidores públicos referidos no caput, em termos integrais ou proporcionais ao tempo de serviço já exercido até 16 de dezembro de 1998, bem como as pensões de seus dependentes, serão calculados de acordo com a legislação em vigor à época em que foram atendidas as prescrições nela estabelecidas para a concessão destes benefícios ou nas condições da legislação vigente. § 3º São mantidos todos os direitos assegurados nas disposições constitucionais vigentes na data referida no caput aos servidores e militares, inativos e pensionistas, aos anistiados e aos ex-combatentes, assim como àqueles que já cumpriram, até aquela data, os requisitos para usufruírem tais direitos, observado o disposto no inciso X do artigo 109 desta Constituição. Art. 281. Observado o disposto no § 10 do artigo 111 desta Constituição, o tempo de serviço considerado pela legislação vigente para efeito de aposentadoria, cumprido até que a lei discipline a matéria será contado como tempo de contribuição.
+
+Art. 282. Observado o disposto no artigo anterior e ressalvado o direito de opção de que trata o § 16 do artigo 111, é assegurado o direito à aposentadoria voluntária com proventos calculados de acordo com o § 3º do mesmo artigo aquele que tenha ingressado regularmente em cargo efetivo na Administração Pública, direta, autárquica e fundacional, até 16 de dezembro de 1998, quando o servidor, cumulativamente: I – tiver cinquenta e três anos de idade, se homem, e quarenta e oito anos de idade, se mulher; II – tiver cinco anos de efetivo exercício no cargo em
+
+que se dará a aposentadoria; III – contar tempo de contribuição igual, no mínimo, à soma de: a) trinta e cinco anos, se homem, e trinta anos, se mulher; b) um período adicional de contribuição equivalente a vinte por cento do tempo que, na data referida no caput, faltaria para atingir o limite de tempo constante da alínea anterior. § 1º O servidor de que trata este artigo, desde que atendido o disposto em seus incisos I e II e observado o estabelecido no artigo 281, pode aposentar-se com proventos proporcionais ao tempo de contribuição, quando atendidas as seguintes condições: I – contar tempo de contribuição igual, no mínimo, à soma de: a) trinta anos, se homem, e vinte e cinco anos, se mulher; e b) um período adicional de contribuição equivalente a quarenta por cento do tempo que, em 16 de dezembro de 1998, faltaria para atingir o limite de tempo constante da alínea anterior; II – os proventos da aposentadoria proporcional serão equivalentes a setenta por cento do valor máximo que o servidor poderia obter de acordo com o caput, acrescido de cinco por cento por ano de contribuição que supere a soma a que se refere o inciso anterior, até o limite de cem por cento. § 2º Aplica-se ao magistrado e ao membro do Ministério Público e do Tribunal de Contas o disposto neste artigo. § 3º Na aplicação autorizada pelo parágrafo anterior, o magistrado ou o membro do Ministério Público ou o do Tribunal
+
+de Contas do Estado, se homem, terá o tempo de serviço exercido até a data referida no caput contado com o acréscimo de dezessete por cento. § 4º O professor, servidor do Estado ou de Município, incluídas suas autarquias e fundações, que até 16 de dezembro de 1998 houver ingressado regularmente em cargo de magistério e que opte por aposentar-se na forma do disposto no caput terá o tempo de serviço exercido até aquela data contado com o acréscimo de dezessete por cento, se homem, e de vinte por cento, se mulher, desde que se aposente, exclusivamente, com tempo de efetivo exercício das funções de magistério. § 5º O servidor de que trata este artigo que, após completar as exigências para aposentadoria nele estabelecidas, permanecer em atividade fará jus à isenção da contribuição previdenciária até completar as exigências para aposentadoria contidas no artigo 111, § 1º, III, a, desta Constituição.
+
+Art. 283. O regime de previdência complementar de que trata o parágrafo 14 do artigo 111 somente poderá ser instituído após a publicação da lei complementar federal referida no parágrafo 15 do mesmo artigo.
+
+Art. 284. A vedação fixada pelo § 15 do artigo 105 desta Constituição não se aplica aos membros de poder e aos inativos, servidores e militares que, até 16 de dezembro de 1998, tenham ingressado novamente no serviço público por concurso público de provas ou de provas e títulos e pelas demais formas previstas na Constituição Federal, sendo-lhes proibida a percepção de mais de uma aposentadoria pelo regime de previdência a que se refere o artigo 111, aplicando-se, em qualquer hipótese, o limite de que trata o inciso X do artigo 109.
+
 Art. 285. Não se admitirá excesso a qualquer título,
+
+frente ao que dispõe a Constituição Federal, nos subsídios, vencimentos, remuneração, proventos de aposentadoria e pensões e quaisquer outras espécies remuneratórias pagas pelo Estado ou pelos Municípios.
+
+Art. 286. Consideram-se servidores não estáveis, para os fins do artigo 161, § 3º, II, da Constituição Estadual, aqueles admitidos na administração direta, autárquica e fundacional sem concurso público de provas ou de provas e títulos após o dia 5 de outubro de 1983.
+
+Art. 287. Aos ocupantes temporários da Chefia do Poder Executivo, na ordem de precedência a que se refere o parágrafo único do art. 51 da Constituição Estadual, é devida a representação mensal percebida pelo Governador do Estado. Parágrafo único. A representação pecuniária será paga uma única vez no mês da substituição, ainda que o exercício ocorra em dias consecutivos ou não.
 
 Art. 289-A. Ao detentor de função pública da administração direta, autárquica e fundacional dos Poderes do Estado, do Tribunal de Justiça do Estado do Amazonas, da Assembleia Legislativa do Estado do Amazonas e do Tribunal de Contas do Estado do Amazonas admitido por prazo indeterminado até 5 de outubro de 1989 são assegurados os direitos, as vantagens e as concessões inerentes ao exercício de
 
@@ -993,5 +1035,9 @@ Art. 55. O atual Corpo de Bombeiros passa a denominar-se Corpo de Bombeiros Mili
 Art. 56. Até a implantação definitiva do Corpo de Bombeiros Militar, as despesas inerentes às suas atividades, correrão à conta da unidade orçamentária da Polícia Militar.
 
 Art. 57. Os incentivos extrafiscais e sociais a que se refere o § 1º do artigo 151 da Constituição Estadual poderão também, excepcionalmente, no período de dezembro de 1998 a janeiro de ser aplicado especificamente para pagamento de pessoal dos Poderes Executivo, Legislativo, Judiciário e do Ministério Público Estadual.
+
+Art. 58. É assegurado o prazo de dois anos de efetivo exercício para aquisição da estabilidade aos atuais servidores em estágio probatório, sem prejuízo da avaliação a que se refere o § 4º do artigo 112 da parte permanente desta Constituição.
+
+Art. 59. Até que lei federal discipline o acesso ao salário-família e ao auxílio-reclusão para os servidores, segurados e seus dependentes, esses benefícios serão concedidos apenas àqueles que tenham renda bruta mensal igual ou inferior a R$ 360,00 (trezentos e sessenta reais), que, até a publicação da lei, serão corrigidos pelos mesmos índices aplicados aos benefícios do regime geral de previdência social.
 
 Art. 64. Excepcionalmente, em virtude da calamidade pública, devidamente reconhecida pela Assembleia Legislativa do Estado do Amazonas, em razão da grave crise de saúde pública decorrente da pandemia de COVID-19 (novo coronavirus) e suas repercussões nas finanças públicas do Estado do Amazonas, fica o Poder Executivo autorizado, no exercício de 2020, a utilizar nas Ações de Serviços Públicos de Saúde e
