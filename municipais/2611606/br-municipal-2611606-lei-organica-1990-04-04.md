@@ -787,6 +787,7 @@ constantes do Artigo 41 desta Lei Orgânica.
 impedimento do Presidente da Câmara, assumirá o Presidente do
 Art. 52 - O Prefeito, o Vice-Prefeito e Vereadores, não poderão ausentarem-se do
 Município, por mais de 15 (quinze) dias consecutivos ou do País, por mais de
+8(oito) dias consecutivos, sem licença da Câmara Municipal.
 Art. 53 - A remuneração do Prefeito e do Vice-Prefeito será fixada, observado o
 disposto no Artigo 45 desta Lei Orgânica.
 Seção II
