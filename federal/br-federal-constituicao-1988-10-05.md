@@ -3016,9 +3016,21 @@ Art. 149. Compete exclusivamente à União instituir contribuições sociais, de
 
 § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. _[(Parágrafo único transformado em § 1º pela Emenda Constitucional nº 33, de 2001,](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html) e [com nova redação dada pela Emenda Constitucional nº 103, de 2019)](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html) _
 
+§ 2º As contribuições sociais e de intervenção no domínio econômico de que trata o _caput_ deste artigo: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
+I - não incidirão sobre as receitas decorrentes de exportação; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
+II - incidirão também sobre a importação de produtos estrangeiros ou serviços; _
+
 III - poderão ter alíquotas:
 
 a) _ad valorem_, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;
+
+b) específica, tendo por base a unidade de medida adotada. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
+§ 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
 
 Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 39, de 2002,_](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=473574&PalavrasDestaque=) _e_ [_com nova redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
@@ -3210,7 +3222,7 @@ VIII - [redação anterior não preservada na fonte]
 
 IX - incidirá também:
 
-a) [redação anterior não preservada na fonte]
+a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
 
 b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
 
@@ -3240,6 +3252,10 @@ f) prever casos de manutenção de crédito, relativamente à remessa para outro
 
 g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.
 
+h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, _b_; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
+i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
+
 § 3º [redação anterior não preservada na fonte]
 
 § 4º Na hipótese do inciso XII, _h_, observar-se-á o seguinte: [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
@@ -3255,6 +3271,10 @@ IV - as alíquotas do imposto serão definidas mediante deliberação dos Estado
 a) serão uniformes em todo o território nacional, podendo ser diferenciadas por produto;
 
 b) poderão ser específicas, por unidade de medida adotada, ou _ad valorem_, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência;
+
+c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, _b_. /wfrmVisualizarNorma.aspx?ideNorma=426596)
+
+§ 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, _g_. __ [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 ####
 
@@ -3971,6 +3991,22 @@ II - as condições de contratação;
 III - a estrutura e atribuições do órgão regulador do monopólio da União; [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354957&PalavrasDestaque=)
 
 § 3º A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional. [_(Primitivo § 2º renumerado pela Emenda Constitucional nº 9, de 1995)_](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354957&PalavrasDestaque=)
+
+§ 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos: [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+I - a alíquota da contribuição poderá ser: [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+a) diferenciada por produto ou uso; [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150,III, _b_; [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+II - os recursos arrecadados serão destinados: [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo; [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
+
+c) ao financiamento de programas de infra-estrutura de transportes. [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
 
 Art. 178. A lei disporá sobre a ordenação dos transportes aéreo, aquático e terrestre, devendo, quanto à ordenação do transporte internacional, observar os acordos firmados pela União, atendido o princípio da reciprocidade. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 7, de 1995)_](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=358348&PalavrasDestaque=)
 
