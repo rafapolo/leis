@@ -1,10 +1,10 @@
 # LEI Nº 4.512, DE 17 DE JANEIRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 562, de 1984, do Deputado Ademar de Barros)
 
 ### _Institui a "Semana da Criança Excepcional", a ser comemorada, anualmente, de 21 e 28 de Agosto._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
