@@ -1,8 +1,8 @@
 # LEI Nº 5.763, DE 20 DE JULHO DE 1987
 
-### _Dispõe sobre o Conselho Estadual do Idoso_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre o Conselho Estadual do Idoso_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
