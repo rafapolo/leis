@@ -1,10 +1,10 @@
 # LEI Nº 4.815, DE 04 DE NOVEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 242, de 1983, do Deputado Antonio Rezk)
 
 ### _Declara de utilidade pública o "Instituto Santo Antonio", com sede nesta Capital._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
