@@ -3155,13 +3155,13 @@ Art. 662. A escolha dos vogais das Juntas e seus suplentes far-se-á dentre os n
 
 § 3º Dentro de quinze dias, contados da data da posse, pode ser contestada a investidura do vogal ou do suplente, por qualquer interessado, sem efeito suspensivo, por meio de representação escrita, dirigida ao presidente do Tribunal Regional. [(Expressão “Conselho Regional” substituída por “Tribunal Regional” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Recebida a contestação, o Presidente do Tribunal designará imediatamente relator, o qual, se houver necessidade de ouvir testemunhas ou de proceder a quaisquer diligências, providenciará para que tudo se realize com a maior brevidade, submetendo, por fim, a contestação ao parecer do Tribunal, na primeira sessão.
 
 § 5º [redação anterior não preservada na fonte]
 
-Art. 663 [redação anterior não preservada na fonte]
+Art. 663. A investidura dos vogais das Juntas e seus suplentes é de 3 (três) anos, podendo, entretanto, ser dispensado, a pedido, aquele que tiver servido, sem interrupção, durante metade desse período.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na hipótese da dispensa do vogal a que alude este artigo, assim como nos casos do impedimento, morte ou renúncia, sua substituição far-se-á pelo suplente, mediante convocação do presidente da Junta.
 
 § 2º Na falta do suplente, por impedimento, morte ou renúncia serão designados novo vogal e o respectivo suplente, dentre os nomes constantes das listas a que se refere o art. 662, servindo os designados até o fim do período.
 
@@ -3393,7 +3393,7 @@ Art. 685. A escolha dos vogais e suplentes dos Tribunais Regionais, representant
 
 § 1º Para o efeito deste artigo, o Conselho de Representantes de cada associação sindical de grau superior, na ocasião determinada pelo presidente do Tribunal Superior do Trabalho, organizará, por maioria de votos, uma lista de três nomes. [(Expressão “Conselho Nacional” substituída por “Tribunal Superior” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Presidente do Tribunal Superior do Trabalho submeterá os nomes constantes das listas ao Presidente da República por intermédio do Ministro da Justiça e Negócios Interiores.
 
 Art. 686. (Revogado)
 
@@ -3413,7 +3413,9 @@ Seção I
 
 Disposições Preliminares
 
-Art. 690 [redação anterior não preservada na fonte]
+Art. 690. O Tribunal Superior do Trabalho, com sede na Capital da República e jurisdição em todo o território nacional, é a instância suprema da Justiça do Trabalho.
+
+Parágrafo único. O Tribunal funciona na plenitude de sua composição ou dividido em turmas, com observância da paridade de representação de empregados e empregadores.
 
 Art. 691. (Revogado)
 
@@ -3443,15 +3445,17 @@ Art. 695. (Revogado)
 
 Art. 696. Importará em renúncia o não comparecimento do membro do Tribunal, sem motivo justificado, a mais de três sessões ordinárias consecutivas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Ocorrendo a hipótese prevista neste artigo, o Presidente do Tribunal comunicará imediatamente o fato ao Ministro da Justiça e Negócios Interiores, a fim de que seja feita a substituição do juiz renunciante, sem prejuízo das sanções cabíveis.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para os efeitos do parágrafo anterior, a designação do substituto será feita dentre os nomes constantes das listas de que trata o § 2º do art. 693.
 
 Art. 697 [redação anterior não preservada na fonte]
 
 Art. 698. (Revogado)
 
-Art. 699 [redação anterior não preservada na fonte]
+Art. 699. O Tribunal Superior do Trabalho não poderá deliberar, na plenitude de sua composição, senão com a presença de pelo menos, nove de seus juízes, além do Presidente.
+
+Parágrafo único. As turmas do Tribunal, compostas de 5 (cinco) juízes, só poderão deliberar com a presença de pelo menos, três de seus membros, além do respectivo presidente, cabendo também a este funcionar como relator ou revisor nos feitos que lhe forem distribuídos conforme estabelecer o regimento interno.
 
 Art. 700. O Tribunal reunir-se-á, em dias previamente fixados pelo presidente, o qual poderá, sempre que for necessário, convocar sessões extraordinárias.
 
@@ -3465,7 +3469,7 @@ Art. 701. As sessões do Tribunal serão públicas e começarão às 14 (quatorz
 
 # Da Competência do Tribunal Pleno
 
-Art. 702 [redação anterior não preservada na fonte]
+Art. 702. Ao Tribunal Pleno compete:
 
 I - em única instância:
 
@@ -3491,6 +3495,10 @@ a) julgar os recursos ordinários das decisões proferidas pelos Tribunais Regio
 
 b) julgar os embargos opostos às decisões de que tratam as alíneas “b” e “c” do inciso I deste artigo;
 
+d) julgar os agravos de despachos denegatórios dos presidentes de turmas, em matéria de embargos, na forma estabelecida no regimento interno;
+
+e) julgar os embargos de declaração opostos aos seus acórdãos.
+
 § 1º Quando adotada pela maioria de dois terços dos juízes do Tribunal Pleno, a decisão proferida nos embargos de que trata o inciso II, alínea “c” deste artigo, terá força de prejulgado, nos termos dos §§ 2º e 3º, do art. 902.
 
 § 2º É da competência de cada uma das turmas do Tribunal:
@@ -3502,6 +3510,8 @@ b) julgar, em última instância, os recursos de revista interpostos de decisõe
 c) julgar os agravos de instrumento dos despachos que denegarem a interposição de recursos ordinários ou de revista.
 
 d) julgar os embargos de declaração opostos aos seus acórdãos;
+
+e) julgar as habilitações incidentes e argüições de falsidade, suspeição e outras, nos casos pendentes de sua decisão.
 
 # Seção IV
 
@@ -3548,6 +3558,8 @@ Parágrafo único. O Presidente terá um Secretário, por ele designado dentre o
 # Das Atribuições do Vice-Presidente
 
 Art. 708 [redação anterior não preservada na fonte]
+
+b) (Revogado)
 
 Parágrafo único. Na ausência do Presidente e do Vice-Presidente, será o Tribunal presidido pelo juiz togado mais antigo, ou pelo mais idoso quando igual a antigüidade.
 
@@ -4037,7 +4049,7 @@ Art. 772. Os atos e termos processuais, que devam ser assinados pelas partes int
 
 Art. 773. Os termos relativos ao movimento dos processos constarão de simples notas, datadas e rubricadas pelos secretários ou escrivães.
 
-Art. 774 [redação anterior não preservada na fonte]
+Art. 774. Salvo disposição em contrário, os prazos previstos neste Título contam-se, conforme o caso, a partir da data em que for feita pessoalmente, ou recebida a notificação, daquela em que for publicado o edital no jornal oficial ou no que publicar o expediente da Justiça do Trabalho, ou, ainda, daquela em que for afixado o edital, na sede da Junta, Juízo ou Tribunal.
 
 Parágrafo único. Tratando-se de notificação postal, no caso de não ser encontrado o destinatário, ou no de recusa de recebimento, o Correio ficará obrigado, pena de responsabilidade do servidor, a devolvê-la, no prazo de 48 horas, ao tribunal de origem.
 
@@ -4641,7 +4653,7 @@ Art. 877. É competente para a execução das decisões o Juiz ou Presidente do 
 
 Art. 878 [redação anterior não preservada na fonte]
 
-Art. 879 [redação anterior não preservada na fonte]
+Art. 879. Sendo ilíquida a sentença exeqüenda, ordenar-se-á, previamente, a sua liquidação, que poderá ser feita por cálculo, por arbitramento ou por artigos.
 
 § 1º Na liquidação, não se poderá modificar ou inovar a sentença liquidanda, nem discutir matéria pertinente à causa principal. [(Parágrafo único transformado em § 1º pela Lei nº 8.432, de 11/6/1992)](http://www2.camara.leg.br/legin/fed/lei/1992/lei-8432-11-junho-1992-372555-publicacaooriginal-1-pl.html)
 
@@ -4663,7 +4675,7 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 882 [redação anterior não preservada na fonte]
 
-Art. 883 [redação anterior não preservada na fonte]
+Art. 883. Não pagando o executado, nem garantindo a execução, seguir-se-á penhora dos bens, tantos quantos bastem ao pagamento da importância da condenação, acrescida de custas e juros de mora, sendo estes, em qualquer caso, devidos a partir da data em que for ajuizada a reclamação inicial.
 
 # Seção III
 
@@ -4674,6 +4686,10 @@ Art. 884. Garantida a execução ou penhorados os bens, terá o executado 5 (cin
 § 1º A matéria de defesa será restrita às alegações de cumprimento da decisão ou do acordo, quitação ou prescrição da dívida.
 
 § 2º Se na defesa tiverem sido arroladas testemunhas, poderá o Juiz ou o Presidente do Tribunal, caso julgue necessários seus depoimentos, marcar audiência para a produção das provas, a qual deverá realizar-se dentro de 5 (cinco) dias.
+
+§ 3º Somente nos embargos à penhora poderá o executado impugnar a sentença de liquidação, cabendo ao exeqüente igual direito e no mesmo prazo.
+
+§ 4º Julgar-se-ão na mesma sentença os embargos e as impugnações à liquidação apresentadas pelos credores trabalhista e previdenciário.
 
 # Seção IV
 
