@@ -5303,11 +5303,15 @@ III -a petição inicial não estiver acompanhada de instrumento que a lei consi
 
 Art. 845. O reclamante e o reclamado comparecerão à audiência acompanhados das suas testemunhas, apresentando, nessa ocasião, as demais provas.
 
-Art. 846 [redação anterior não preservada na fonte]
+Art. 846. Aberta a audiência, o juiz ou presidente proporá a conciliação.
 
-Art. 847 [redação anterior não preservada na fonte]
+§ 1º Se houver acordo lavrar-se-á termo, assinado pelo presidente e pelos litigantes, consignando-se o prazo e demais condições para seu cumprimento.
 
-Art. 848 [redação anterior não preservada na fonte]
+§ 2º Entre as condições a que se refere o parágrafo anterior, poderá ser estabelecida a de ficar a parte que não cumprir o acordo obrigada a satisfazer integralmente o pedido ou pagar uma indenização convencionada, sem prejuízo do cumprimento do acordo.
+
+Art. 847. Não havendo acordo, o reclamado terá vinte minutos para aduzir sua defesa, após a leitura da reclamação, quando esta não for dispensada por ambas as partes.
+
+Art. 848. Terminada a defesa, seguir-se-á a instrução do processo, podendo o presidente, ex officio ou a requerimento de qualquer juiz temporário, interrogar os litigantes.
 
 § 1º Findo o interrogatório, poderá qualquer dos litigantes retirar-se, prosseguindo a instrução com o seu representante.
 
