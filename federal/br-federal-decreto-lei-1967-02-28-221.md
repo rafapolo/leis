@@ -58,6 +58,8 @@ Art. 29. Será concedida autorização para o exercício da pesca a amadores, na
 
 § 1º [redação anterior não preservada na fonte]
 
+§ 3º  Ficam dispensados da licença de que trata este artigo os pescadores amadores que utilizem linha na mão e que não sejam filiados aos clubes ou associações referidos no art. 31, desde que, em nenhuma hipótese, venha a importar em atividade comercial.
+
 Art. 30 a 32. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
 CAPÍTULO IV
