@@ -1,0 +1,907 @@
+# DECRETO-LEI Nº 73, DE 21 DE NOVEMBRO DE 1966
+
+O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o artigo 2º do Ato Complementar número 23, de 20 de outubro de 1966,
+
+DECRETA:
+
+CAPÍTULO I
+
+INTRODUÇÃO
+
+Art. 1º [redação anterior não preservada na fonte]
+
+Art. 2º [redação anterior não preservada na fonte]
+
+Art. 3º. Consideram-se operações de seguros privados os seguros de coisas, pessoas, bens, responsabilidades, obrigações, direitos e garantias.
+
+Parágrafo único. Ficam excluídos das disposições deste Decreto-lei os seguros do âmbito da Previdência Social, regidos pela legislação especial pertinente.
+
+Art. 4º Integra-se nas operações de seguros privados o sistema de cosseguro, resseguro e retrocessão, por forma a pulverizar os riscos e fortalecer as relações econômicas do mercado.
+
+Art. 5º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - Evitar evasão de divisas, pelo equilíbrio do balanço dos resultados do intercâmbio, de negócios com o exterior;
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+CAPÍTULO II
+
+DO SISTEMA NACIONAL DE SEGUROS PRIVADOS
+
+Art. 7º [redação anterior não preservada na fonte]
+
+Art. 8º. Fica instituído o Sistema Nacional de Seguros Privados, regulado pelo presente Decreto-lei e constituído:
+
+a) do Conselho Nacional de Seguros Privados - CNSP;
+
+b) da Superintendência de Seguros Privados - SUSEP;
+
+c) [redação anterior não preservada na fonte]
+
+d) [redação anterior não preservada na fonte]
+
+e) dos corretores habilitados.
+
+CAPÍTULO III
+
+DISPOSIÇÕES ESPECIAIS APLICÁVEIS AO SISTEMA
+
+Art. 9º. Os seguros serão contratados mediante propostas assinadas pelo segurado, seu representante legal ou por corretor habilitado, com emissão das respectivas apólices, ressalvado o disposto no artigo seguinte.
+
+Art. 10. É autorizada a contratação de seguros por simples emissão de bilhete de seguro, mediante solicitação verbal do interessado.
+
+§ 1º O CNSP regulamentará os casos previstos neste artigo, padronizando as cláusulas e os impressos necessários.
+
+§ 2º Não se aplicam a tais seguros as disposições do artigo 1.433 do Código Civil.
+
+Art. 11. Quando o seguro for contratado na forma estabelecida no artigo anterior, a boa fé da Sociedade Seguradora, em sua aceitação, constitui presunção "juris tantum ".
+
+§1º Sobrevindo o sinistro, a prova da ocorrência do risco coberto pelo seguro e a justificação de seu valor competirão ao segurado ou beneficiário.
+
+§ 2º Será lícito à Sociedade Seguradora argüir a existência de circunstância relativa ao objeto ou interesse segurado cujo conhecimento prévio influiria na sua aceitação ou na taxa de seguro, para exonerar-se da responsabilidade assumida, até no caso de sinistro. Nessa hipótese, competirá ao segurado ou beneficiário provar que a Sociedade Seguradora teve ciência prévia da circunstância argüida.
+
+§ 3º A violação ou inobservância, pelo segurado, seu preposto ou beneficiário, de qualquer das condições estabelecidas para a contratação de seguros na forma do disposto no artigo 10 exonera a Sociedade Seguradora da responsabilidade assumida. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+§ 4º É vedada a realização de mais de um seguro cobrindo o mesmo objeto ou interesse, desde que qualquer deles seja contratado mediante a emissão de simples certificado, salvo nos casos de seguros de pessoas.
+
+Art. 12. A obrigação do pagamento do prêmio pelo segurado vigerá a partir do dia previsto na apólice ou bilhete de seguro, ficando suspensa a cobertura do seguro até o pagamento do prêmio e demais encargos.
+
+Parágrafo único. Qualquer indenização decorrente do contrato de seguros dependerá de prova de pagamento do prêmio devido, antes da ocorrência do sinistro.
+
+Art. 13. As apólices não poderão conter cláusula que permita rescisão unilateral dos contratos de seguro ou por qualquer modo subtraia sua eficácia e validade além das situações previstas em Lei.
+
+Art. 14. Fica autorizada a contratação de seguros com a cláusula de correção monetária para capitais e valores, observadas equivalência atuarial dos compromissos futuros assumidos pelas partes contratantes, na forma das instruções do Conselho Nacional de Seguros Privados.
+
+Art. 16. É criado o Fundo de Estabilidade do Seguro Rural, com a finalidade de garantir a estabilidade dessas operações e atender à cobertura suplementar dos riscos de catástrofe.
+
+Parágrafo Único. O Fundo será administrado pelo IRB e seus recursos aplicados segundo o estabelecido pelo CNSP.
+
+Art. 17. O Fundo de Estabilidade do Seguro Rural será constituído:
+
+a) dos excedentes do máximo admissível tecnicamente como lucro nas operações de seguros de crédito rural, seus resseguros e suas retrocessões, segundo os limites fixados pelo CNSP;
+
+b) dos recursos previstos no artigo 23 deste decreto-lei; [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+c) por dotações orçamentárias anuais, durante dez anos, a partir do presente decreto-lei ou mediante o crédito especial necessário para cobrir a deficiência operacional do exercício anterior. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967) ](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 20. Sem prejuízo do disposto em leis especiais, são obrigatórios os seguros de:
+
+a) danos pessoais a passageiros de aeronaves comerciais;
+
+b) [redação anterior não preservada na fonte]
+
+c) responsabilidade civil do construtor de imóveis em zonas urbanas por danos a pessoas ou coisas;
+
+e) garantia do cumprimento das obrigações do incorporador e construtor de imóveis;
+
+f) garantia do pagamento a cargo de mutuário da construção civil, inclusive obrigação imobiliária;
+
+g) edifícios divididos em unidades autônomas;
+
+h) incêndio e transporte de bens pertencentes a pessoas jurídicas, situados no País ou nele transportados;
+
+j) [redação anterior não preservada na fonte]
+
+Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-se ao segurado para os eleitos de contratação e manutenção do seguro.
+
+§ 1º Para os efeitos deste decreto-lei, estipulante é a pessoa que contrata seguro por conta de terceiros, podendo acumular a condição de beneficiário.
+
+§ 2º Nos seguros facultativos o estipulante é mandatário dos segurados.
+
+§3º O CNSP estabelecerá os direitos e obrigações do estipulante, quando for o caso, na regulamentação de cada ramo ou modalidade de seguro.
+
+Art. 22. As instituições financeiras públicas não poderão realizar operações ativas de crédito com as pessoas jurídicas e firmas individuais que não tenham em dia os seguros obrigatórios por lei, salvo mediante aplicação da parcela de crédito, que for concedido, no pagamento dos prêmios em atraso. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Parágrafo único. Para participar de concorrências abertas pelo Poder Público, é indispensável comprovar o pagamento dos prêmios dos seguros legalmente obrigatórios.
+
+Art. 24 [redação anterior não preservada na fonte]
+
+Art. 24-A. As sociedades cooperativas de seguros poderão ser constituídas sob a forma de cooperativas singulares de seguros, cooperativas centrais de seguros ou confederações de cooperativas de seguros, na forma regulamentada pelo CNSP.
+
+§ 1º As cooperativas centrais de seguros e as confederações de cooperativas de seguros deverão ser constituídas, respectivamente, somente por cooperativas singulares de seguros e por cooperativas centrais de seguros.
+
+§ 2º O CNSP poderá dispor sobre condições, requisitos e limitações para constituição de cooperativas centrais de seguros formadas por cooperativas singulares de outros segmentos.
+
+§ 3º As cooperativas centrais de seguros e as confederações de cooperativas de seguros poderão prestar serviços pertinentes, complementares ou necessários às atividades realizadas por suas filiadas, vedado a elas, contudo, o exercício da atividade de corretagem de seguros.
+
+§ 4º As cooperativas centrais de seguros e as confederações de cooperativas de seguros poderão aceitar riscos em cosseguro de cooperativas singulares filiadas e das filiadas de suas cooperativas centrais, respectivamente.
+
+Art. 24-B. Não constitui violação do dever de sigilo, nos termos da legislação em vigor:
+
+I - o acesso, pelas cooperativas centrais de seguros, pelas confederações constituídas por cooperativas centrais de seguros e pelas entidades referidas no inciso II do § 1º do art. 88-C deste Decreto-Lei, a dados e a informações detidos por cooperativas singulares de seguros, desde que ocorra exclusivamente no desempenho de atribuições de supervisão, de auditoria e de controle e de execução de funções operacionais das cooperativas de seguros;
+
+II - o compartilhamento, pela Susep, de dados e de informações sobre cooperativa de seguro com a entidade que realizar a atividade de auditoria referida no inciso II do § 1º do art. 88-C deste Decreto-Lei, inclusive informações relativas a operações realizadas pelas instituições auditadas com outras instituições autorizadas a funcionar pela Susep necessárias à realização daquela atividade;
+
+III - o compartilhamento com a Susep, pelas entidades referidas no inciso II do § 1º do art. 88-C deste Decreto-Lei, de dados e de informações que obtiverem no desempenho de suas atividades § 1º A entidade que realizar as atividades referidas no inciso II do § 1º do art. 88-C deste Decreto-Lei:
+
+I - deverá manter sigilo em relação às informações que obtiver no exercício de suas atribuições, bem como comunicar às autoridades competentes indícios de prática de ilícitos penais ou administrativos ou de operações que envolverem recursos provenientes de qualquer prática criminosa;
+
+II - não poderá negar ou dificultar o acesso aos registros, aos livros, aos documentos e aos papéis de trabalho nem deixar de exibi-los ou fornecê-los à Susep.
+
+Art. 24-C. A restituição de cotas de capital das sociedades cooperativas de seguros depende, inclusive, da observância dos requisitos prudenciais na forma da regulamentação vigente, e a devolução parcial é condicionada ainda à autorização específica do conselho de administração da sociedade.
+
+§ 1º São impenhoráveis as cotas-partes do capital de sociedade cooperativa de seguros.
+
+Art. 25. As ações das Sociedades Seguradoras serão sempre nominativas.
+
+Art. 26 [redação anterior não preservada na fonte]
+
+Art. 27 [redação anterior não preservada na fonte]
+
+Art. 28. A partir da vigência deste Decreto-Lei, a aplicação das reservas técnicas das Sociedades Seguradoras será feita conforme as diretrizes do Conselho Monetário Nacional.
+
+Art. 29. Os investimentos compulsórios das Sociedades Seguradoras obedecerão a critérios que garantam remuneração adequada, segurança e liquidez.
+
+Parágrafo único. Nos casos de seguros contratados com a cláusula de correção monetária é obrigatório o investimento das respectivas reservas nas condições estabelecidas neste artigo.
+
+Art. 30. As Sociedades Seguradoras não poderão conceder aos segurados comissões ou bonificações de qualquer espécie, nem vantagens especiais que importem dispensa ou redução de prêmio.
+
+Art. 31. É assegurada ampla defesa em qualquer processo instaurado por infração ao presente Decreto-Lei, sendo nulas as decisões proferidas com inobservância deste preceito. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+CAPÍTULO IV
+
+DO CONSELHO NACIONAL DE SEGUROS PRIVADOS
+
+Art. 32. É criado o Conselho Nacional de Seguros Privados - CNSP, ao qual compete privativamente: [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+I - [redação anterior não preservada na fonte]
+
+II - Regular a constituição, organização, funcionamento e fiscalização dos que exercerem atividades subordinadas a este Decreto-Lei, bem como a aplicação das penalidades previstas;
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+VII - Estabelecer as diretrizes gerais das operações de resseguro;
+
+VIII - [redação anterior não preservada na fonte]
+
+XI - [redação anterior não preservada na fonte]
+
+XII - Disciplinar a corretagem de seguros e a profissão de corretor;
+
+XIV - Decidir sobre sua própria organização, elaborando o respectivo Regimento Interno;
+
+XVI - Regular a instalação e o funcionamento das Bolsas de Seguro.
+
+Art. 33. O CNSP será integrado pelos seguintes membros:
+
+I - Ministro de Estado da Fazenda, ou seu representante;
+
+II - representante do Ministério da Justiça;
+
+III - representante do Ministério da Previdência e Assistência Social;
+
+IV - Superintendente da Superintendência de Seguros Privados -SUSEP;
+
+V - representante do Banco Central do Brasil;
+
+§ 1º O CNSP será presidido pelo Ministro de Estado da Fazenda e, na sua ausência, pelo Superintendente da SUSEP.
+
+§ 2º [redação anterior não preservada na fonte]
+
+CAPÍTULO V
+
+DA SUPERINTENDÊNCIA DE SEGUROS PRIVADOS
+
+## Seção I
+
+Art. 35. Fica criada a Superintendência de Seguros Privados (SUSEP), entidade autárquica, jurisdicionada ao Ministério da Indústria e do Comércio, dotada de personalidade jurídica de Direito Público, com autonomia administrativa e financeira.
+
+Parágrafo único. A sede da SUSEP será na cidade do Rio de Janeiro, Estado da Guanabara, até que o Poder Executivo a fixe, em definitivo, em Brasília.
+
+Art. 36 [redação anterior não preservada na fonte]
+
+a) a j) [(Revogadas pela Lei Complementar nº 213, de 15/1/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-213-15-janeiro-2025-796898-publicacaooriginal-174108-pl.html)
+
+Art. 36-A. Compete, ainda, à Susep:
+
+I - autorizar e supervisionar o exercício da atividade de registro das operações de seguros, previdência complementar aberta, capitalização e resseguros;
+
+II - credenciar e supervisionar o funcionamento de Sociedade Processadora de Ordem do Cliente (Spoc);
+
+III - estabelecer as condições para o exercício das atividades previstas nos incisos I e II do caput deste artigo;
+
+IV - regulamentar o conteúdo informacional a ser registrado e os seus prazos nas operações de seguros, previdência complementar aberta, capitalização e resseguros;
+
+V - aplicar, quanto ao exercício das atividades previstas nos incisos I e II do caput deste artigo, as penalidades administrativas de advertência, multa, suspensão e cassação de autorização ou de credenciamento, na forma a ser regulamentada pela Susep.
+
+§ 1º A atividade de registro, realizada por entidades qualificadas como entidades registradoras, compreende o armazenamento e a disponibilização de informações referentes às operações de que trata o inciso I do caput deste artigo, observadas as hipóteses legais de sigilo.
+
+§ 2º A multa de que trata o inciso V do caput deste artigo compreenderá o valor mínimo de R$ 10.000, 00 (dez mil reais) e o valor máximo de R$ 35.000.000,00 (trinta e cinco milhões de reais), na forma a ser regulamentada pela Susep.
+
+§ 3º As competências previstas neste artigo não afastam as competências do Banco Central do Brasil e da Comissão de Valores Mobiliários quanto:
+
+I - à atividade de registro de ativos financeiros e valores mobiliários e às respectivas entidades registradoras;
+
+Seção II
+
+Da Administração da SUSEP
+
+Art. 37 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+### Seção III
+
+Art. 38 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Seção IV
+
+Dos Recursos Financeiros
+
+Art. 39. Do produto da arrecadação do imposto sobre operações financeiras a que se refere a Lei nº 5.143, de 20-10-66, será destacada a parcela necessária ao custeio das atividades da SUSEP.
+
+Art. 40. Constituem ainda recursos da SUSEP:
+
+I - O produto das multas aplicadas pela SUSEP;
+
+II - Dotação orçamentária específica ou créditos especiais;
+
+III - Juros de depósitos bancários;
+
+IV - A participação que lhe for atribuída pelo CNSP no fundo previsto no art. 16;
+
+V - Outras receitas ou valores adventícios, resultantes de suas atividades.
+
+CAPÍTULO VI
+
+DO INSTITUTO DE RESSEGUROS DO BRASIL
+
+Seção I
+
+Da Natureza Jurídica, Finalidade, Constituição e Competência
+
+Art. 41. O IRB é uma sociedade de economia mista, dotada de personalidade jurídica própria de Direito Privado e gozando de autonomia administrativa e financeira.
+
+Parágrafo único. O IRB será representado em juízo ou fora dele por seu Presidente e responderá no foro comum.
+
+Art. 43 [redação anterior não preservada na fonte]
+
+Seção II
+
+### Da Administração e do Conselho Fiscal
+
+Art. 46 [redação anterior não preservada na fonte]
+
+Art. 47 [redação anterior não preservada na fonte]
+
+Art. 48 [redação anterior não preservada na fonte]
+
+Arts. 49 a 54. [(Revogados pela Lei nº 9.482, de 13/8/1997)](http://www2.camara.leg.br/legin/fed/lei/1997/lei-9482-13-agosto-1997-365404-norma-pl.html)
+
+Seção III
+
+Do Pessoal
+
+Art. 55. Os serviços do IRB serão executados por pessoal admitido mediante concurso público de provas ou de provas e títulos, cabendo aos Estatutos regular suas condições de realização, bem como os direitos, vantagens e deveres dos servidores, inclusive as punições aplicáveis.
+
+§ 1º A nomeação para cargo em comissão será feita pelo Presidente, depois de aprovada sua criação pelo Conselho Técnico.
+
+§ 2º É permitida a contratação de pessoal destinado a funções técnicas especializadas ou para serviços auxiliares de manutenção, transporte, higiene e limpeza.
+
+§ 3º Ficam assegurados aos servidores do IRB os direitos decorrentes de normas legais em vigor, no que digam respeito à participação nos lucros, aposentadoria, enquadramento sindical, estabilidade e aplicação da legislação do trabalho. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Seção IV
+
+Das operações
+
+Seção V
+
+Das liquidações de sinistros
+
+Seção VI
+
+Do balanço e distribuição de lucros
+
+CAPÍTULO VII
+
+## DAS SOCIEDADES SEGURADORAS
+
+#### Seção I
+
+Legislação aplicável
+
+Art. 72. As Sociedades Seguradoras serão reguladas pela legislação geral no que lhes for aplicável e, em especial, pelas disposições do presente decreto-lei.
+
+Art. 73. As Sociedades Seguradoras não poderão explorar qualquer outro ramo de comércio ou indústria.
+
+Seção II
+
+Da autorização para funcionamento
+
+Art. 74 [redação anterior não preservada na fonte]
+
+Art. 75. Concedida a autorização para funcionamento, a Sociedade terá o prazo de noventa dias para comprovar perante a SUSEP, o cumprimento de Todas as formalidades legais ou exigências feitas no ato da autorização.
+
+Art. 76 [redação anterior não preservada na fonte]
+
+Art. 77 [redação anterior não preservada na fonte]
+
+Seção III
+
+Das Operações das Sociedades Seguradoras
+
+Art. 78. As Sociedades Seguradoras só poderão operar em seguros para os quais tenham a necessária autorização, segundo os planos, tarifas e normas aprovadas pelo CNSP.
+
+Art. 79. É vedado às Sociedades Seguradoras reter responsabilidades cujo valor ultrapasse os limites técnico, fixados pela SUSEP de acordo com as normas aprovadas pelo CNSP, e que levarão em conta:
+
+a) a situação econômico-financeira das Sociedades Seguradoras;
+
+b) as condições técnicas das respectivas carteiras;
+
+§ 2º Não haverá cobertura de resseguro para as responsabilidades assumidas pelas Sociedades Seguradoras em desacordo com as normas e instruções em vigor.
+
+Art. 80. As operações de cosseguro obedecerão a critérios fixados pelo CNSP, quanto à obrigatoriedade e normas técnicas.
+
+Art. 83. As apólices, certificados e bilhetes de seguro mencionarão a responsabilidade máxima da Sociedade Seguradora, expressa em moeda nacional, para cobertura dos riscos neles descritos e caracterizados.
+
+Art. 84. Para garantia de Todas as suas obrigações, as Sociedades Seguradoras constituirão reservas técnicas, fundos especiais e provisões, de conformidade com os critérios fixados pelo CNSP, além das reservas e fundos determinados em leis especiais.
+
+Art. 85. Os bens garantidores das reservas técnicas, fundos e previsões serão registrados na SUSEP e não poderão ser alienados, prometidos alienar ou de qualquer forma gravados em sua previa e expressa autorização, sendo nulas de pleno direito, as alienações realizadas ou os gravames constituídos com violação deste artigo. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Parágrafo único. Quando a garantia recair em bem imóvel, será obrigatoriamente inscrita no competente Cartório do Registro Geral de Imóveis, mediante simples requerimento firmado pela Sociedade Seguradora e pela SUSEP.
+
+Art. 86 [redação anterior não preservada na fonte]
+
+Art. 87. As Sociedades Seguradoras não poderão distribuir lucros ou quaisquer fundos correspondentes às reservas patrimoniais, desde que essa distribuição possa prejudicar o investimento obrigatório do capital e reserva, de conformidade com os critérios estabelecidos neste Decreto-lei.
+
+CAPÍTULO VII-A
+
+DAS SOCIEDADES COOPERATIVAS DE SEGUROS
+
+Art. 88-A. As sociedades cooperativas de seguros deverão ser constituídas exclusivamente para essa finalidade e poderão, mediante prévia autorização da Susep, operar em qualquer ramo de seguros privados, exceto naqueles expressamente vedados em regulamentação específica editada pelo CNSP, observado o disposto no art. 36-B e no § 2º do art. 24 deste Decreto-Lei.
+
+§ 1º As sociedades cooperativas operarão seguros somente com seus associados, podendo o CNSP definir as hipóteses em que serão excepcionalmente admitidas operações com não associados, para cumprimento do objeto social da cooperativa.
+
+Art. 88-B. As sociedades cooperativas de seguros serão reguladas pela legislação geral do cooperativismo e, em especial, pela legislação aplicável às sociedades seguradoras, incluídas as disposições deste Decreto-Lei.
+
+Parágrafo único. As sociedades cooperativas de seguros deverão observar, entre outras, as seguintes disposições:
+
+I - a integralização de cotas-partes e de aumento do capital social com bens ou serviços será vedada;
+
+II - a admissão de associados que se efetive mediante aprovação de seu pedido de ingresso pelo órgão de administração não se complementará apenas com a subscrição das cotas-partes de capital social e com a sua assinatura no livro de matrícula;
+
+III - a aprovação do relatório, do balanço e das contas dos órgãos de administração não desonerará seus componentes de suas responsabilidades;
+
+IV - a responsabilidade pessoal de administradores eleitos ou contratados obedecerá ao disposto na legislação específica que rege as sociedades seguradoras;
+
+Art. 88-C. As competências legais do CNSP e da Susep relativas às sociedades seguradoras aplicam-se às sociedades cooperativas de seguros.
+
+§ 1º O CNSP, respeitada a natureza jurídica da sociedade cooperativa, poderá dispor, inclusive, sobre:
+
+I - condições a serem observadas na elaboração do estatuto social, na formação do quadro de associados, na realização de assembleias e reuniões deliberativas e na celebração de contratos com outras instituições;
+
+II - atividades realizadas por entidades de qualquer natureza que tenham por objeto exercer, em relação a um grupo de sociedades cooperativas de seguro, supervisão, controle, auditoria e certificação de empregados e dirigentes, bem como gestão ou execução em maior escala de suas funções operacionais;
+
+III - vinculação a entidades que exerçam, na forma de regulamentação, atividades de supervisão, de controle e de auditoria de sociedades cooperativas de seguros;
+
+IV - condições de participação societária em outras entidades, inclusive de natureza não cooperativa, com vistas ao atendimento de propósitos complementares ou acessórios, no interesse do quadro social e da comunidade;
+
+V - critérios de desfiliação em cooperativas centrais ou confederações;
+
+VI - estrutura de governança, que deverá ser proporcional ao porte da sociedade cooperativa e à complexidade de suas operações;
+
+VII - criação, composição e funcionamento de órgãos estatutários, os quais compreenderão, no mínimo, conselho de administração, diretoria e conselho fiscal.
+
+§ 2º O exercício das atividades a que se refere o inciso II do § 1º deste artigo estará sujeito à fiscalização da Susep, sendo aplicáveis às respectivas entidades e a seus administradores as mesmas sanções previstas na legislação em relação às sociedades seguradoras.
+
+§ 3º A Susep, no exercício de sua competência de fiscalização das sociedades cooperativas de seguro, bem como a entidade que realizar atividades de supervisão, nos termos do inciso II do § 1º deste artigo, poderão convocar assembleia geral extraordinária de instituição supervisionada, à qual poderão enviar representantes com direito a voz.
+
+§ 4º A posse dos administradores e dos conselheiros fiscais das sociedades cooperativas de seguros é sujeita à prévia autorização da Susep, podendo o CNSP dispor sobre hipóteses em que essa autorização será dispensável.
+
+§ 5º Sem prejuízo de outras exigências estabelecidas pelo CNSP, o conselho fiscal de sociedade cooperativa de seguros será constituído de 3 (três) membros efetivos e 1 (um) suplente, todos associados e eleitos pela assembleia geral, com mandato de até 3 (três) anos.
+
+CAPÍTULO VII-B
+
+DA PROTEÇÃO PATRIMONIAL MUTUALISTA
+
+Seção I
+
+Disposições Gerais
+
+Art. 88-D. Considera-se operação de proteção patrimonial mutualista aquela que tenha por objeto a garantia de interesse patrimonial de um grupo de pessoas contra riscos predeterminados que sejam repartidos entre os seus participantes por meio de rateio mutualista de despesas.
+
+§ 1º O rateio mutualista de despesas é o regime por meio do qual as despesas para a cobertura dos eventos ocorridos em um grupo de proteção patrimonial mutualista, em período predeterminado, são repartidas mutuamente entre os seus participantes na forma prevista em contrato de participação, por adesão.
+
+§ 2º O CNSP definirá os danos materiais próprios dos participantes ou de terceiros afetados pelo evento coberto que estarão compreendidos nos riscos patrimoniais passíveis de serem garantidos nas operações de proteção patrimonial mutualista.
+
+Seção II
+
+Do Grupo de Proteção Patrimonial Mutualista
+
+Art. 88-E. Considera-se grupo de proteção patrimonial mutualista a reunião exclusiva de pessoas naturais ou jurídicas que sejam membros de uma mesma associação, para os fins estabelecidos no art. 88-D deste Decreto-Lei.
+
+§ 1º As associações de que trata este Capítulo:
+
+I - deverão prever em seus estatutos sociais, no mínimo:
+
+a) os critérios para a constituição do grupo de proteção patrimonial mutualista; e
+
+b) os critérios e a competência para deliberações sobre seleção e substituição da administradora;
+
+II - observarão as regras gerais da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), que lhes são próprias, sujeitando-se ao disposto neste Decreto-Lei e na regulamentação do CNSP quanto às operações de proteção patrimonial mutualista;
+
+III - atuarão como mandatárias dos grupos de proteção patrimonial mutualista, com poderes para representar e defender os interesses dos participantes dos grupos perante a administradora;
+
+IV - deverão celebrar, como condição para início e continuidade da operação de proteção patrimonial, contrato de prestação de serviços com administradora de operações de proteção patrimonial mutualista, no qual deverão ser estabelecidas as particularidades operacionais do grupo e as obrigações da associação contratante, da administradora contratada e dos participantes do grupo de proteção patrimonial mutualista;
+
+V - poderão realizar atividades de apoio operacional à administradora no interesse do grupo de proteção patrimonial mutualista, conforme regulamentado pelo CNSP e definido em contrato de prestação de serviços.
+
+§ 2º O contrato de prestação de serviços deverá obedecer a critérios estabelecidos pelo CNSP, inclusive no que diz respeito aos direitos e às obrigações da associação contratante, da administradora contratada e dos participantes do grupo de proteção patrimonial mutualista.
+
+§ 3º As associações deverão manter cadastro atualizado na Susep e encaminhar a última versão do seu estatuto social e do contrato de prestação de serviços referido no inciso IV do § 1º deste artigo, na forma regulamentada pelo CNSP.
+
+§ 4º
+
+Art. 88-F. O ingresso do participante no grupo de proteção patrimonial mutualista dar-se-á por meio de contrato de participação por adesão e, nos termos deste Decreto-Lei, tornará o participante obrigado a pagar, nas condições estabelecidas em contrato de participação, os valores referentes:
+
+I - ao custeio das indenizações e das despesas relacionadas aos eventos cobertos, incluída a constituição de provisões técnicas e reservas conforme regulamentação do CNSP;
+
+II - ao ressarcimento das despesas de responsabilidade do grupo eventualmente cobertas pela administradora;
+
+III - ao pagamento da taxa de administração devida à administradora;
+
+IV - a outras despesas de responsabilidade do grupo relacionadas à operação de proteção patrimonial mutualista.
+
+§ 1º A contribuição dos participantes para o rateio mutualista de despesas será apurada pela administradora em conformidade com a regulamentação do CNSP e com o contrato de participação.
+
+§ 2º Somente serão consideradas encargos do grupo de proteção patrimonial mutualista as despesas especificadas em regulamentação do CNSP e expressamente previstas no contrato de prestação de serviços e no contrato de participação.
+
+§ 3º A administradora não poderá conceder aos participantes dos grupos vantagens especiais que importem dispensa ou redução da contribuição para o rateio mutualista de despesas.
+
+§ 4º Na hipótese de desligamento do grupo de proteção patrimonial mutualista, o participante não será responsável por rateios decorrentes de apurações posteriores à rescisão do seu contrato de participação.
+
+§ 5º Paga a indenização pelo grupo de proteção patrimonial mutualista, o grupo sub-rogar-se-á, nos limites do valor respectivo, os direitos e as ações que competirem ao participante contra o autor do dano.
+
+Art. 88-G. A operação de cada grupo terá total independência patrimonial em relação à administradora, às operações de proteção patrimonial de outros grupos, aos seus participantes individualmente considerados e à associação de que seus participantes sejam membros.
+
+§ 1º O patrimônio de cada grupo de proteção patrimonial mutualista:
+
+I - não integra o patrimônio de seus participantes, da associação de que esses participantes sejam membros ou da administradora;
+
+II - não responde direta ou indiretamente por qualquer obrigação de seus participantes, da associação de que esses participantes sejam membros ou da administradora;
+
+III - não compõe o elenco de bens e direitos de seus participantes, da associação de que esses participantes sejam membros ou da administradora para qualquer fim, inclusive para efeito de liquidação judicial ou extrajudicial;
+
+IV - não pode ser dado em garantia por seus participantes, pela associação de que esses participantes sejam membros ou pela administradora;
+
+V - é indivisível em relação aos participantes do grupo de proteção patrimonial mutualista;
+
+VI - deve ser contabilizado de maneira apartada para cada grupo de proteção patrimonial mutualista, na forma de regulamentação do CNSP.
+
+§ 2º A independência patrimonial de que trata este artigo abrange a identidade própria e individualizada nos aspectos regulamentares, cadastrais, atuariais, contábeis e de investimentos e as obrigações, e será operacionalizada por meio da inscrição de cada grupo no Cadastro Nacional da Pessoa Jurídica (CNPJ).
+
+§ 3º O disposto neste artigo não confere personalidade jurídica ao grupo de proteção patrimonial mutualista.
+
+§ 4º A eventual insolvência da administradora não afetará em nenhuma hipótese o patrimônio independente constituído para cada grupo, que continuará afetado e vinculado aos seus grupos de proteção patrimonial mutualista.
+
+§ 5º O patrimônio independente constituído por cada grupo de proteção patrimonial mutualista não será alcançado pelos efeitos da decretação de intervenção, de liquidação extrajudicial ou de falência da administradora e não integrará a massa concursal.
+
+§ 6º O patrimônio do grupo de proteção patrimonial mutualista não será afetado por quaisquer débitos da administradora, inclusive de natureza fiscal, previdenciária ou trabalhista.
+
+§ 7º Os recursos dos grupos de proteção patrimonial mutualista arrecadados pela administradora, a qualquer tempo, devem ser depositados e aplicados, desde a sua disponibilidade e enquanto não utilizados para as finalidades previstas no contrato de participação por adesão, na forma estabelecida:
+
+I - pelo Conselho Monetário Nacional, quanto aos recursos garantidores de provisões técnicas;
+
+Seção III
+
+Da Administradora de Operações de Proteção Patrimonial Mutualista
+
+Art. 88-H. A administração das operações de proteção patrimonial mutualista é privativa de administradora constituída sob a forma de sociedade por ações que tenha por objeto social exclusivo gerir a operação de proteção patrimonial mutualista e que seja previamente autorizada a funcionar pela Susep.
+
+§ 1º A administração das operações de proteção patrimonial mutualista compreende as seguintes atividades, sem prejuízo de outras que vierem a ser estabelecidas pelo CNSP:
+
+I - processamento de adesões ao contrato de participação, bem como de renovações, de alterações, de repactuações e de cancelamentos;
+
+II - arquivamento de dados cadastrais e de documentação de participantes, de beneficiários e, se for o caso, de corretores de seguros, de demais intermediários e seus prepostos;
+
+III - cálculo, cobrança e recolhimento do rateio mutualista de despesas e demais valores previstos no art. 88-F deste Decreto-Lei;
+
+IV - regulação e liquidação de eventos cobertos;
+
+V - pagamento de indenizações e adimplemento de outras obrigações relacionadas à garantia de eventos cobertos.
+
+§ 2º A administradora deve figurar no contrato de participação em grupo de proteção patrimonial mutualista por adesão, na qualidade de administradora das operações e de representante do grupo, nos limites dos poderes outorgados por meio do contrato de prestação de serviços celebrado com a associação.
+
+Art. 88-I. A administradora será remunerada exclusivamente por meio da cobrança de:
+
+I - taxa de administração, como contrapartida pela gestão da operação de proteção patrimonial mutualista; e
+
+Art. 88-J. A administradora é responsável direta pelo ressarcimento de prejuízos do grupo e pelo pagamento de despesas extraordinárias decorrentes de falha operacional, de descumprimento de disposição legal ou regulamentar, de negligência, de administração temerária ou por desvio da finalidade do patrimônio separado.
+
+Art. 88-L. O CNSP estabelecerá as condições para a emissão da autorização para funcionamento da administradora de operações de proteção patrimonial mutualista.
+
+Seção IV
+
+Do Contrato de Participação em Grupo de Proteção Patrimonial Mutualista
+
+Art. 88-N. O contrato de participação é o instrumento pelo qual o associado formaliza sua adesão a grupo de proteção patrimonial mutualista.
+
+§ 1º O contrato de participação por adesão criará vínculos obrigacionais entre os participantes do grupo e destes com a administradora, para as finalidades previstas no art. 88-D deste Decreto-Lei, e deverá dispor, no mínimo, sobre:
+
+I - a identificação completa do participante, da associação e da administradora;
+
+II - os direitos e os deveres de cada parte;
+
+III - os critérios para admissão e exclusão de participantes do grupo;
+
+IV - a descrição do objeto e da garantia, bem como os critérios para sua efetivação;
+
+V - as regras de funcionamento do rateio mutualista de despesas;
+
+VI - o prazo de duração do contrato; e
+
+VII - as regras de funcionamento do grupo de proteção patrimonial mutualista, incluídas as relativas a eventual substituição da administradora e à descontinuidade do grupo.
+
+§ 2º No contrato de participação deverá constar, em destaque, cláusula ou termo no qual o participante declare estar ciente:
+
+I - dos riscos aos quais está sujeito, inclusive quanto à possibilidade de elevação substancial nos valores do rateio em decorrência da necessidade de custeio de todas as despesas para a cobertura dos eventos ocorridos no grupo; e
+
+II - de que as operações de proteção patrimonial mutualista não correspondem a operações de seguros.
+
+CAPÍTULO VII-C
+
+DAS DISPOSIÇÕES COMUNS APLICÁVEIS ÀS INSTITUIÇÕES OPERADORAS
+
+Art. 88-O. As sociedades seguradoras, as sociedades cooperativas de seguros, as administradoras de operações de proteção patrimonial mutualista e os resseguradores obedecerão às normas e às instruções dos órgãos regulador e fiscalizador de seguros sobre operações de seguro, cosseguro, proteção patrimonial mutualista, resseguro e retrocessão, bem como lhes fornecerão dados e informações atinentes a quaisquer aspectos de suas atividades.
+
+Art. 88-P. O descumprimento de proibições de prática de atos, bem como de intimações, de determinações e de requisições da Susep, sujeitará o infrator ao pagamento de multa cominatória por dia de atraso ou descumprimento, a qual não poderá exceder o maior dos seguintes valores:
+
+I - 1/1.000 (um milésimo) do valor do faturamento total individual ou consolidado do grupo prudencial, conforme definido pelo CNSP, auferido no exercício anterior à aplicação da multa; ou
+
+II - R$ 100.000,00 (cem mil reais).
+
+§ 1º A multa de que trata o caput deste artigo será paga mediante recolhimento à Susep, no prazo de 10 (dez) dias, contado da data da intimação para pagamento.
+
+CAPÍTULO VIII
+
+DO REGIME ESPECIAL DE FISCALIZAÇÃO
+
+[(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 89. Em caso de insuficiência de cobertura das reservas técnicas ou de má situação econômico-financeira da Sociedade Seguradora, a critério da SUSEP, poderá esta, além de outras providências cabíveis, inclusive fiscalização especial, nomear, por tempo indeterminado, às expensas da Sociedade Seguradora, um diretor-fiscal com as atribuições e vantagens que lhe forem indicadas pelo CNSP.
+
+§ 1º Sempre que julgar necessário ou conveniente à defesa dos interesses dos segurados, a SUSEP verificará, nas indenizações, o fiel cumprimento do contrato, inclusive a exatidão do cálculo da reserva técnica e se as causas protelatórias do pagamento, porventura existentes, decorrem de dificuldades econômico-financeira da empresa. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 1.115, de 24/7/1970)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1115-24-julho-1970-375481-norma-pe.html)
+
+Art. 90. Não surtindo efeito as medidas especiais ou a intervenção, a SUSEP encaminhará ao CNSP proposta de cassação da autorização para funcionamento da Sociedade Seguradora.
+
+Art. 91. O descumprimento de qualquer determinação do Diretor-Fiscal por Diretores, administradores, gerentes, fiscais ou funcionários da Sociedade Seguradora em regime especial de fiscalização acarretará o afastamento do infrator, sem prejuízo das sanções penais cabíveis.
+
+Art. 92. Os administradores das Sociedades Seguradoras ficarão suspensos do exercício de suas funções desde que instaurado processo-crime por atos ou fatos relativos à respectiva gestão, perdendo imediatamente seu mandato na hipótese de condenação. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 93. Cassada a autorização de uma Sociedade Seguradora para funcionar, a alienação ou gravame de qualquer de seus bens dependerá de autorização da SUSEP, que, para salvaguarda dessa inalienabilidade, terá poderes para controlar o movimento de contas bancárias e promover o levantamento do respectivo ônus junto às Autoridades ou Registros Públicos.
+
+CAPÍTULO IX
+
+DA LIQUIDAÇÃO DAS SOCIEDADES SEGURADORAS
+
+[(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 94. A cessação das operações das Sociedades Seguradoras poderá ser:
+
+a) voluntária, por deliberação dos sócios em Assembléia Geral;
+
+b) [redação anterior não preservada na fonte]
+
+Art. 95 [redação anterior não preservada na fonte]
+
+Art. 96. Além dos casos previstos neste Decreto-lei ou em outras leis, ocorrerá a cessação compulsória das operações da Sociedade Seguradora que:
+
+a) praticar atos nocivos à política de seguros determinada pelo CNSP;
+
+b) não formar as reservas, fundos e provisões a que esteja obrigada ou deixar de aplicá-las pela forma prescrita neste Decreto-lei;
+
+c) [redação anterior não preservada na fonte]
+
+d) configurar a insolvência econômico-financeira.
+
+Art. 97. A liquidação voluntária ou compulsória das Sociedades Seguradoras será processada pela SUSEP. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 98. O ato da cassação será publicado no Diário Oficial da União, produzindo imediatamente os seguintes efeitos:
+
+a) suspensão das ações e execuções judiciais, excetuadas as que tiveram início anteriormente, quando intentadas por credores com privilégio sobre determinados bens da Sociedade Seguradora;
+
+b) vencimento de Todas as obrigações civis ou comerciais da Sociedade Seguradora liquidanda, incluídas as cláusulas penais dos contratos;
+
+c) suspensão da incidência de juros, ainda que estipulados, se a massa liquidanda não bastar para o pagamento do principal;
+
+d) cancelamento dos poderes de todos os órgãos de administração da Sociedade liquidanda.
+
+§ 1º Durante a liquidação, fica interrompida a prescrição extintiva contra ou a favor da massa liquidanda. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 99. Além dos poderes gerais de administração, a SUSEP ficará investida de poderes especiais para representar a Sociedade Seguradora liquidanda ativa e passivamente, em juízo ou fora dele, podendo:
+
+a) propor e contestar ações, inclusive para integralização de capital pelos acionistas;
+
+b) nomear e demitir funcionários;
+
+c) fixar os vencimentos de funcionários;
+
+d) outorgar ou revogar mandatos;
+
+e) transigir;
+
+f) vender valores móveis e bens imóveis.
+
+Art. 100. Dentro de 90 (noventa) dias da cassação para funcionamento, a SUSEP levantará o balanço do ativo e do passivo da Sociedade Seguradora liquidanda e organizará:
+
+a) o arrolamento pormenorizado dos bens do ativo, com as respectivas avaliações, especificando os garantidores das reservas técnicas ou do capital;
+
+b) a lista dos credores por dívida de indenização de sinistro, capital garantidor de reservas técnicas ou restituição de prêmios, com a indicação das respectivas importâncias;
+
+c) [redação anterior não preservada na fonte]
+
+d) a relação dos demais credores, com indicação das importâncias e procedência dos créditos, bem como sua classificação, de acordo com a legislação de falências.
+
+Art. 101. Os interessados poderão impugnar o quadro geral de credores, mas decairão desse direito se não o exercerem no prazo de quinze dias.
+
+Art. 103. Depois da decisão relativa a seus créditos ou aos créditos contra os quais tenham reclamado, os credores não incluídos nas relações a que se refere o art. 100, os delas excluídos, os incluídos sem os privilégios a que se julguem com direito, inclusive por atribuição de importância inferior à reclamada, poderão prosseguir na ação já iniciada ou propor a que lhes competir.
+
+Parágrafo único. Até que sejam julgadas as ações, a SUSEP reservará cota proporcional do ativo para garantia dos credores de que trata este artigo.
+
+Art. 104. A SUSEP promoverá a realização do ativo e efetuará o pagamento dos credores pelo crédito apurado e aprovado, no prazo de seis meses, observados os respectivos privilégios e classificação, de acordo com a cota apurada em rateio.
+
+Art. 106. A SUSEP terá direito à comissão de cinco por cento sobre o ativo apurado nos trabalhos de liquidação, competindo ao Superintendente arbitrar a gratificação a ser paga aos inspetores e funcionários encarregados de executá-los.
+
+Art. 107. Nos casos omissos, são aplicáveis as disposições da legislação de falências, desde que não contrariem as disposições do presente Decreto-lei.
+
+Parágrafo único. Nos casos de cessação parcial, restrita às operações de um ramo, serão observadas as disposições deste Capítulo, na parte aplicável.
+
+CAPÍTULO X
+
+DO REGIME REPRESSIVO
+
+[(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-269-28-fevereiro-1967-378094-norma-pe.html)
+
+Seção I
+
+Art. 108 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+a)
+
+b)
+
+c)
+
+d)
+
+§ 1º-A.
+
+§ 1º-B.
+
+Art. 109. Os Diretores, administradores, gerentes e fiscais das Sociedades Seguradoras responderão solidariamente com a mesma pelos prejuízos causados a terceiros, inclusive aos seus acionistas, em conseqüência do descumprimento de leis, normas e instruções referentes as operações de seguro, cosseguro, resseguro ou retrosseção, e em especial, pela falta de constituição das reservas obrigatórias.
+
+Art. 110. Constitui crime contra a economia popular, punível de acordo com a legislação respectiva, a ação ou omissão, pessoal ou coletiva, de que decorra a insuficiência das reservas e de sua cobertura, vinculadas à garantia das obrigações das Sociedades Seguradoras.
+
+Art. 111. Serão aplicadas multas de até Cr$ 50.000.000 (cinqüenta milhões de cruzeiros) às Sociedades Seguradoras que:
+
+Art. 112 [redação anterior não preservada na fonte]
+
+Art. 113 [redação anterior não preservada na fonte]
+
+Art. 115. A suspensão de autorização para operar em determinado ramo de seguro será aplicada quando verificada má condução técnica ou financeira dos respectivos negócios.
+
+I -
+
+II -
+
+III -
+
+IV -
+
+Art. 117. A cassação da carta patente se fará nas hipóteses de infringência dos artigos 81 e 82, nos casos previstos no artigo 96 ou de reincidência na proibição estabelecida nas letras " c " e " i " do artigo 111, todos do presente Decreto-lei.
+
+Seção II
+
+Art. 118. As infrações serão apuradas mediante processo administrativo que tenha por base o auto, a representação ou a denúncia positivando fatos irregulares, e o CNSP disporá sobre as respectivas instaurações, recursos e seus efeitos, instâncias, prazos, perempção e outros atos processualísticos.
+
+§ 1º
+
+§ 2º
+
+§ 3º.
+
+§ 4º.
+
+§ 5º
+
+§ 6º
+
+§ 7º
+
+§ 8º
+
+Art. 119. As multas aplicadas de conformidade com o disposto neste Capítulo e seguinte serão recolhidas aos cofres da SUSEP.
+
+Art. 120. Os valores monetários das penalidades previstas nos artigos precedentes ficam sujeitos à correção monetária pelo CNSP.
+
+Art. 121. Provada qualquer infração penal a SUSEP remeterá cópia do processo ao Ministério Público para fins de direito.
+
+Seção III
+
+Art. 121-A.
+
+Seção IV
+
+Art. 121-B.
+
+Art. 121-C.
+
+Art. 121-D.
+
+Art. 121-E.
+
+CAPÍTULO XI
+
+DOS CORRETORES DE SEGUROS
+
+[(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 122 [redação anterior não preservada na fonte]
+
+Art. 123 [redação anterior não preservada na fonte]
+
+Art. 124 [redação anterior não preservada na fonte]
+
+Art. 125 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 126. O corretor de seguros responderá civilmente perante os segurados e as Sociedades Seguradoras pelos prejuízos que causar, por omissão, imperícia ou negligência no exercício da profissão.
+
+Art. 127 [redação anterior não preservada na fonte]
+
+Art. 127-A. As entidades autorreguladoras do mercado de corretagem terão autonomia administrativa, financeira e patrimonial, operando sob a supervisão da Superintendência de Seguros Privados (Susep), aplicando-se a elas, inclusive, o disposto no art. 108 deste Decreto-Lei.
+
+Art. 128 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 128-A. Os corretores de seguros que não se associarem ou se filiarem a uma entidade autorreguladora do mercado de corretagem de forma facultativa deverão ser supervisionados pela Susep. [(Artigo vetado na Lei nº 14.430, de 3/8/2022, mantido pelo Congresso Nacional e publicado no DOU de 22/12/2022)](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14430-3-agosto-2022-793067-promulgacaodevetos-166576-pl.html)
+
+CAPÍTULO XII
+
+DISPOSIÇÕES GERAIS E TRANSITÓRIAS
+
+[(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+#### Seção I
+
+Do Seguro-Saúde
+
+Art. 129. Fica instituído o Seguro-Saúde para dar cobertura aos riscos de assistência médica e hospitalar.
+
+Art. 130. A garantia do Seguro-Saúde consistirá no pagamento em dinheiro, efetuado pela Sociedade Seguradora, à pessoa física ou jurídica prestante da assistência médico-hospitalar ao segurado.
+
+§ 1º A cobertura do Seguro-Saúde ficará sujeita ao regime de franquia, de acordo com os critérios fixados pelo CNSP.
+
+§ 2º A livre escolha do médico e do hospital é condição obrigatória nos contratos referidos no artigo anterior.
+
+Art. 131. Para os efeitos do artigo 130 deste Decreto-lei, o CNSP estabelecerá tabelas de honorários médico-hospitalares e fixará percentuais de participação obrigatória dos segurados nos sinistros.
+
+§ 1º Na elaboração das tabelas, o CNSP observará a média regional dos honorários e a renda média dos pacientes, incluindo a possibilidade da ampliação voluntária da cobertura pelo acréscimo do prêmio.
+
+§ 2º Na fixação das percentagens de participação, o CNSP levará em conta os índices salariais dos segurados e seus encargos familiares.
+
+Art. 132. O pagamento das despesas cobertas pelo Seguro-Saúde dependerá de apresentação da documentação médico hospitalar que possibilite a identificação do sinistro. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 133. É vedado às Sociedades Seguradoras acumular assistência financeira com assistência médico-hospitalar.
+
+Art. 134. As sociedades civis ou comerciais que, na data deste Decreto-lei, tenham vendido títulos, contratos, garantias de saúde, segurança de saúde, benefícios de saúde, títulos de saúde ou seguros sob qualquer outra denominação, para atendimento médico, farmacêutico e hospitalar, integral ou parcial, ficam proibidas de efetuar novas transações do mesmo gênero, ressalvado o disposto no art. 135. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+§ 1º As Sociedades civis e comerciais que se enquadrem no disposto neste artigo poderão continuar prestando os serviços nele referidos exclusivamente às pessoas físicas ou jurídicas com as quais os tenham ajustado ante da promulgação deste Decreto-lei, facultada opção bilateral pelo regime do Seguro-Saúde.
+
+§ 2º No caso da opção prevista no parágrafo anterior, as pessoas jurídicas prestantes da assistência médica, farmacêutica e hospitalar, ora regulada, ficarão responsáveis pela contribuição do Seguro-Saúde devida pelas pessoas físicas optantes.
+
+§ 3º Ficam excluídas das obrigações previstas neste artigo as Sociedades Beneficentes que estiverem em funcionamento na data da promulgação desse Decreto-lei, as quais poderão preferir o regime do Seguro-Saúde a qualquer tempo.
+
+Art. 135. As entidades organizadas sem objetivo de lucro, por profissionais médicos e paramédicos ou por estabelecimentos hospitalares, visando a institucionalizar suas atividades para a prática da medicina social e para a melhoria das condições técnicas e econômicas dos serviços assistenciais, isoladamente ou em regime de associação, poderão operar sistemas próprios de pré-pagamento de serviços médicos e/ou hospitalares, sujeitas ao que dispuser a Regulamentação desta Lei, às resoluções do CNSP e à fiscalização dos órgãos competentes.
+
+## Seção II
+
+Art. 136. Fica extinto o Departamento Nacional de Seguros Privados e Capitalização (DNSPC), da Secretaria do Comércio, do Ministério da Indústria e do Comércio, cujo acervo e documentação passarão para a Superintendência de Seguros Privados (SUSEP).
+
+§ 1º Até que entre em funcionamento a SUSEP, as atribuições a ela conferidas pelo presente Decreto-lei continuarão a ser desempenhadas pelo DNSPC.
+
+§ 2º Fica extinto, no Quadro de Pessoal do Ministério da Indústria e do Comércio, o cargo em comissão de Diretor-Geral do Departamento Nacional de Seguros Privados e Capitalização, símbolo 2-C.
+
+§ 3º [redação anterior não preservada na fonte]
+
+Art. 137 [redação anterior não preservada na fonte]
+
+Art. 138 [redação anterior não preservada na fonte]
+
+Art. 139. Os servidores requisitados antes da aprovação, pelo CNSP, do Quadro de Pessoal da SUSEP, poderão nele ser aproveitado, desde que consultados os interesses da Autarquia e dos Servidores.
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 140. As dotações consignadas no Orçamento da União, para o exercício de 1967, à conta do DNSPC, serão transferidas para a SUSEP excluídas as relativas às despesas decorrentes de vencimentos e vantagens de Pessoal Permanente.
+
+Art. 141. Fica dissolvida a Companhia Nacional de Seguro Agrícola, competindo ao Ministério da Agricultura promover sua liquidação e aproveitamento de seu pessoal.
+
+Art. 142. Ficam incorporadas ao Fundo de Estabilidade do Seguro Rural:
+
+a) Fundo de Estabilidade do seguro Agrário, a que se refere o artigo 3º da Lei 2.168, de 11 de janeiro de 1954; [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+b) O Fundo de Estabilização previsto no artigo 3º da Lei nº 4.430, de 20 de outubro de 1964.
+
+Art. 143. Os órgãos do Poder Público que operam em seguros privados enquadrarão suas atividades ao regime deste Decreto-Lei no prazo de cento e oitenta dias, ficando autorizados a constituir a necessária Sociedade Anônima ou Cooperativa.
+
+§ 1º As Associações de Classe, de Beneficência e de Socorros mútuos e os Montepios que instituem pensões ou pecúlios, atualmente em funcionamento, ficam excluídos do regime estabelecido neste Decreto-Lei, facultado ao CNSP mandar fiscalizá-los se e quando julgar conveniente.
+
+§ 2º As Sociedades Seguradoras estrangeiras que operam no País adaptarão suas organizações às novas exigências legais, no prazo deste artigo e nas condições determinadas pelo CNSP. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 144. O CNSP proporá ao Poder Executivo, no prazo de cento e oitenta dias, as normas de regulamentação dos seguros obrigatórios previstos no artigo 20 deste Decreto-Lei. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+Art. 145. Até a instalação do CNSP e da SUSEP, será mantida a jurisdição e a competência do DNSPC, conservadas em vigor as disposições legais e regulamentares, inclusive as baixadas pelo IRB, no que forem cabíveis.
+
+Art. 146. O Poder Executivo fica autorizado a abrir o crédito especial de Cr$500.000.000 (quinhentos milhões de cruzeiros), no exercício de 1967, destinado à instalação do CNSP e da SUSEP.
+
+Art. 148. As resoluções do Conselho Nacional de Seguros Privados vigorarão imediatamente e serão publicadas no Diário Oficial da União.
+
+Art. 149 [redação anterior não preservada na fonte]
+
+Art. 151. Para eleito do artigo precedente ficam suprimidos os cargos e funções de Delegado do Governo Federal e de liquidante designado pela sociedade, a que se referem os artigos 24 e 25 do Decreto nº 22.456, de 10 de fevereiro de 1933, ressalvadas as liquidações decretadas até dezembro de 1965.
+
+Art. 152. O risco de acidente de trabalho continua a ser regido pela legislação específica, devendo ser objeto de nova legislação dentro de 90 dias.
+
+Art. 153. Este Decreto-Lei entrará em vigor na data de sua publicação, ficando revogadas expressamente todas as disposições de leis, decretos e regulamentos que dispuserem em sentido contrário.
+
+Brasília, 21 de novembro de 1966; 145º da Independência e 78º da República.
+
+H. CASTELLO BRANCO
+
+Eduardo Lopes Rodrigues
+
+Severo Fagundes Gomes
+
+L. G. do Nascimento e Silva
+
+Raymundo de Britto
+
+Paulo Egydio Martins
+
+Roberto Campos
