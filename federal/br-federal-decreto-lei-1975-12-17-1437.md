@@ -6,6 +6,10 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Art. 4º Não se considera compreendido pelo acréscimo a que se refere a parte final do artigo 4º do Decreto-Lei nº 1.133, de 16 de novembro de 1970, o imposto sobre produtos industrializados pago pelo importador ou dele exigível por ocasião do desembaraço aduaneiro.
 
 Art. 5º Fica acrescentado ao artigo 3º do Decreto-Lei nº 1.133, de 1970, o seguinte parágrafo:
