@@ -476,6 +476,8 @@
 
 **§ 2º** Nos casos previstos nos incisos III, V e VI, a perda do mandato será declarada pela Mesa Diretora, de ofício ou mediante provocação de qualquer deputado ou partido político com representante na Assembleia Legislativa, assegurada ampla defesa.
 
+**§ 3º.** A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, terá seus efeitos suspensos até as deliberações finais de que tratam os §§ 1º e 2º.
+
 **Art. 43.** Não perderá o mandato o Deputado:
 
 **I -** investido no cargo de Secretário de Estado, de Prefeitura de Capital ou Chefe de missão diplomática ou cultural temporária;
