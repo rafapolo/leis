@@ -4063,6 +4063,8 @@ prazos:
 
 mandato do Governador;
 
+do primeiro ano do mandato do Governador;
+
 I - o projeto de lei do plano plurianual até 1.º de
 agosto do primeiro ano do mandato do Governador; (Redação
 dada pela Emenda Constitucional n.º 59, de
