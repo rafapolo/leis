@@ -1158,7 +1158,7 @@ Parágrafo único. Prestará contas qualquer pessoa física ou entidade pública
 
 Art. 59. O controle externo, a cargo da Assembleia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:
 
-I – apreciar as contas prestadas anualmente pelo Governador, as quais serão anexadas as dos Poderes Legislativo e Judiciário, do Ministério Público e do Tribunal de Contas, mediante parecer prévio que deverá ser elaborado em sessenta dias a contar de seu recebimento;
+I – Apreciar as contas prestadas anualmente pelo Governador, as quais serão anexadas as dos Poderes Legislativo e Judiciário, do Ministério Público e do Tribunal de Contas, mediante parecer prévio que levará em consideração as contas dos três últimos exercícios financeiros e que deverá ser elaborado em sessenta dias a contar de seu recebimento;.
 
 II – julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores da administração direta e indireta, incluídas as sociedades instituídas e mantidas pelo Poder Público estadual, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário;
 
