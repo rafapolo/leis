@@ -146,7 +146,7 @@ IV - Comissões Especiais.
 
 § 1º Os órgãos e instituições representativas do Poder Público serão definidos através de decreto desde que tenham atuação em uma das seguintes áreas: Meio Ambiente, Saúde, Agricultura, Indústria, Mineração, Planejamento, Ensino Superior e Ministério Público.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As entidades representativas da sociedade civil, na forma abaixo enumerada, indicarão seus representantes e respectivos suplentes, para mandato de 02 (dois) anos: **__**
 
 I - um representante do segmento produtivo da indústria;
 
@@ -199,6 +199,10 @@ X - V E T A D O.
 **Redação original.**
 
 § 4º Os integrantes do COSEMA não receberão qualquer espécie de remuneração, sendo sua participação no referido Conselho considerada de relevante interesse público.
+
+§ 5º A Presidência do CONSEMA será exercida pelo Secretário Especial do Meio Ambiente. **__**
+
+§ 6º Serão competência da Presidência as decisões _ad referendum_ do Pleno, em matéria de vacância ou urgência de relevante interesse público. **__**
 
 § 7º [redação anterior não preservada na fonte]
 
