@@ -190,6 +190,10 @@ d) necessidade de comprovação perante a Previdência Social.
 
 § 3º A falta de cumprimento pelo empregador do disposto neste artigo acarretará a lavratura do auto de infração, pelo Fiscal do Trabalho, que deverá, de ofício, comunicar a falta de anotação ao órgão competente, para o fim de instaurar o processo de anotação.
 
+§ 4º É vedado ao empregador efetuar anotações desabonadoras à conduta do empregado em sua Carteira de Trabalho e Previdência Social.
+
+§ 5º O descumprimento do disposto no § 4º deste artigo submeterá o empregador ao pagamento de multa prevista no art. 52 deste Capítulo.
+
 Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29 desta Consolidação ficará sujeito a multa no valor de R$ 3.000,00 (três mil reais) por empregado prejudicado, acrescido de igual valor em cada reincidência.
 
 § 1º No caso de microempresa ou de empresa de pequeno porte, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado prejudicado.
