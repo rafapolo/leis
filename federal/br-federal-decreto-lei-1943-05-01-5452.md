@@ -530,6 +530,8 @@ IV - tiver percebido da Previdência Social prestações de acidente de trabalho
 
 § 2º Iniciar-se-á o decurso de novo período aquisitivo quando o empregado, após o implemento de qualquer das condições previstas neste artigo, retornar ao serviço.
 
+§ 3º Para os fins previstos no inciso III deste artigo, a empresa comunicará ao órgão local do Ministério do Trabalho, com antecedência mínima de quinze dias, as datas de início e fim da paralisação total ou parcial dos serviços da empresa, e, em igual prazo, comunicará, nos mesmos termos, ao sindicato representativo da categoria profissional, bem como afixará aviso nos respectivos locais de trabalho.
+
 § 4º [(VETADO na Lei nº 9.016, de 30/3/1995)](http://www2.camara.leg.br/legin/fed/lei/1995/lei-9016-30-marco-1995-348752-veto-21344-pl.html)
 
 # Seção II
