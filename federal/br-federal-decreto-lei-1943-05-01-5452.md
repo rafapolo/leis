@@ -1796,6 +1796,12 @@ Art. 472. O afastamento do empregado em virtude das exigências do serviço mili
 
 § 2º Nos contratos por prazo determinado, o tempo de afastamento, se assim acordarem as partes interessadas, não será computado na contagem do prazo para a respectiva terminação.
 
+§ 3º Ocorrendo motivo relevante de interesse para a segurança nacional, poderá a autoridade competente solicitar o afastamento do empregado do serviço ou do local de trabalho, sem que se configure a suspensão do contrato de trabalho.
+
+§ 4º O afastamento a que se refere o parágrafo anterior será solicitado pela autoridade competente diretamente ao empregador, em representação fundamentada com audiência da Procuradoria Regional do Trabalho, que providenciará desde logo a instauração do competente inquérito administrativo.
+
+§ 5º Durante os primeiros 90 (noventa) dias desse afastamento, o empregado continuará percebendo sua remuneração.
+
 Art. 473 [redação anterior não preservada na fonte]
 
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
@@ -1879,6 +1885,8 @@ j) ato lesivo da honra ou da boa fama praticado no serviço contra qualquer pess
 k) ato lesivo da honra ou da boa fama ou ofensas físicas praticadas contra o empregador e superiores hierárquicos, salvo em caso de legítima-defesa, própria ou de outrem;
 
 l) prática constante de jogos de azar;
+
+Parágrafo único. Constitui igualmente justa causa para dispensa de empregado, a prática, devidamente comprovada em inquérito administrativo, de atos atentatórios à segurança nacional.
 
 Art. 483. O empregado poderá considerar rescindido o contrato e pleitear a devida indenização quando:
 
@@ -2244,7 +2252,7 @@ a) tratando-se de sindicato de empregadores, a firma, individual ou coletiva, ou
 
 b) tratando-se de sindicato de empregados, ou de agentes ou trabalhadores autônomos ou de profissionais liberais, além do nome, idade, estado civil, nacionalidade, profissão ou função e residência de cada associado, o estabelecimento ou lugar onde exerce a sua profissão ou função, o número e a série da respectiva Carteira de Trabalho e Previdência Social e o número da inscrição no Instituto Nacional de Previdência Social. [(Expressão “carteira profissional” substituída por “Carteira de Trabalho e Previdência Social” pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
-Art. 528 [redação anterior não preservada na fonte]
+Art. 528. Ocorrendo dissídio ou circunstâncias que perturbem o funcionamento de entidade sindical ou motivos relevantes de segurança nacional, o Ministro do Trabalho e Previdência Social poderá nela intervir, por intermédio de Delegado ou de Junta Interventora, com atribuições para administrá-la e executar ou propor as medidas necessárias para normalizar-lhe o funcionamento.
 
 # Seção IV
 
