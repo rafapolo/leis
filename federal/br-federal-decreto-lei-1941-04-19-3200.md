@@ -112,7 +112,11 @@ Art. 14. Nas certidões do registo civil, não se mencionará a circunstância d
 
 Art. 15. Se um dos cônjuges negar consentimento para que resida no lar conjugal o filho natural reconhecido do outro, caberá ao pai ou à mãe, que o reconheceu, prestar-lhe, fora do seu lar, inteira assistência, assim como alimentos correspondentes à condições social em que viva, iguais aos que prestar ao filho legítimo se o tiver.
 
-Art. 16 [redação anterior não preservada na fonte]
+Art. 16. O filho natural enquanto menor ficará sob o poder do genitor que o reconheceu e, se ambos o reconheceram, sob o poder da mãe, salvo se de tal solução advier prejuízo ao menor.
+
+§ 1º Verificado que não deve o filho permanecer em poder da mãe ou do pai, deferirá o Juiz a sua guarda a pessoa notoriamente idônea, de preferência da família de qualquer dos genitores.
+
+§ 2º Havendo motivos graves, devidamente comprovados, poderá o Juiz, à qualquer tempo e caso, decidir de outro modo, no interesse do menor.
 
 CAPÍTULO VIII
 
