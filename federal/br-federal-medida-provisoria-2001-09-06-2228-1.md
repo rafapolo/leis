@@ -304,6 +304,8 @@ Seção IV
 
 Dos Recursos Humanos
 
+Art. 13. (Revogado)
+
 Art. 14. A ANCINE poderá contratar especialistas para a execução de trabalhos nas áreas técnica, administrativa, econômica e jurídica, por projetos ou prazos limitados, observando-se a legislação em vigor.
 
 Art. 15. A ANCINE poderá requisitar, com ônus, servidores de órgãos e entidades integrantes da administração pública federal direta, autárquica e fundacional, quaisquer que sejam as atribuições a serem exercidas.
