@@ -7110,10 +7110,12 @@ a que se referem os parágrafos anteriores. (Revogado)
 
 Art. 41. O
 Estado manterá, em sua administração indireta, instituição de fomento ao seu
+desenvolvimento econômico e social, tendo como principais objetivos:
 
 I - o repasse dos recursos necessários ao
 financiamento da atividade pública e privada, mediante concessão de créditos de
 médio e longo prazos, principalmente para as regiões menos favorecidas do
+Estado;
 
 II - o apoio à pequena economia privada, mediante a
 concessão de empréstimos diferenciados às microempresas e empresas de pequeno
@@ -7127,16 +7129,19 @@ habitação popular, à capacitação tecnológica e de conservação do meio am
 
 IV - o incremento da produção agropecuária, por meio
 da concessão de financiamentos compatíveis com as atividades executadas por
+este setor;
 
 V - o suprimento dos recursos necessários à realização
 de projetos de caráter social e comunitário, principalmente daqueles que visem
 a gerar empregos e melhorar as condições de vida das parcelas menos favorecidas
 da população ou que objetivem diminuir as desigualdades sociais entre as
+diversas regiões do Estado.
 
 Parágrafo único.
 A Caixa Estadual S.A. - Agência de Desenvolvimento poderá, ainda,
 realizar quaisquer outras operações compatíveis com a sua natureza de
 instituição de fomento, observadas as normas aplicáveis à matéria,
+especialmente aquelas fixadas pelo Banco Central do Brasil.
 
 Art. 42. A lei não
 poderá excluir os servidores ferroviários de qualquer direito, garantia ou
