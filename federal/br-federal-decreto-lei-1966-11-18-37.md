@@ -1090,7 +1090,9 @@ V - prestar assistência técnica aos órgãos diretamente interessados na aplic
 
 VI - Administrar o Fundo de Administração da Nomenclatura Brasileira de Mercadorias.
 
-Art. 157 [redação anterior não preservada na fonte]
+VII - Estabelecer critérios e normas de classificação para aplicação uniforme da Nomenclatura Brasileira de Mercadorias (NBM).
+
+Art. 157. O Comitê Brasileiro de Nomenclatura funcionará sob a presidência do Secretário Executivo do Conselho de Política Aduaneira, e será integrado por 6 (seis) membros especializados em nomenclatura, designados pelo Ministro da Fazenda dentre funcionários de órgãos diretamente ligados à aplicação da Nomenclatura Brasileira de Mercadorias (NBM).
 
 § 1º O Comitê disporá de uma Secretaria dirigida por um Secretário-Executivo e integrada por funcionários do Ministério da Fazenda, postos à sua disposição por solicitação do respectivo Presidente.
 
