@@ -2330,6 +2330,16 @@ Parágrafo único. Aos empreendimentos iniciados até 31 de agosto de 1981, não
 
 Art. 29. Fica assegurada ao ex-combatente da Segunda Guerra Mundial, residente no Estado, que tenha participado de operações bélicas, passagem gratuita nos veículos das empresas concessionárias de transporte rodoviário intermunicipal, no Rio Grande do Norte.
 
+Art. 30. A partir da vigência da Constituição Estadual de 3 de outubro de 1989, cabe à Assembleia Legislativa, nos termos do art. 35, inciso XI, da Constituição, escolher os Conselheiros do Tribunal de Contas do Estado para as quatro (4) vagas que se seguirem à primeira, sendo esta de livre escolha do Governador.
+
+§ 1º Preenchidas as cinco primeiras, as duas (2) vagas seguintes serão providas por nomeação do Governador do Estado, com aprovação da Assembleia Legislativa, sendo:
+
+I – a primeira, dentre Auditores do Tribunal de Contas, obedecido o disposto no inciso I do § 2º do art. 56 da Constituição Estadual;
+
+II – a segunda, dentre Membros do Ministério Público junto ao Tribunal de Contas, igualmente observado o disposto no inciso I do § 2º do art. 56 da Constituição Estadual.
+
+§ 2º Providas as sete (7) vagas que se abrirem no Tribunal de Contas do Estado, a partir da vigência da Constituição Estadual, as vagas que se derem em seguida serão providas ou pela Assembleia Legislativa, ou pelo Governador do Estado, conforme tenha sido investido o Conselheiro a ser substituído.
+
 Art. 31. Não serão computados, para efeito dos limites remuneratórios de que trata o art. 26, inciso XI, da Constituição Estadual, valores recebidos a título de indenização prevista em lei, nos termos do art. 37, § 11, da Constituição Federal, o abono
 
 Natal, 03 de outubro de 1989.
