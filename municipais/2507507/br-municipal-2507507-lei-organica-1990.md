@@ -225,6 +225,7 @@ XXIX - dispor sobre os serviços funerários e de Cemitérios, prestando assist�
 pessoas que percebam até 02 (dois) salários mínimos:
 a) O setor responsável pela assistência financeira a pessoas que percebam até 02 (dois) salários
 mínimos será aberto aos finais de semana e feriados, durante 24 (vinte e quatro) horas do dia.
+
 XXX - regulamentar, licenciar, permitir, autorizar e fixação de cartazes e anúncios, bem como a
 utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de
 polícia municipal;
