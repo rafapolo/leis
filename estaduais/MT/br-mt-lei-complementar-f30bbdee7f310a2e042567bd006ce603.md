@@ -2110,7 +2110,7 @@ d) auxílio-reclusão.
 
 **Art. 213**. O servidor será aposentado:
 
-I - [redação anterior não preservada na fonte]
+I - por invalidez permanente, sendo os proventos integrais quando decorrentes de acidentes em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificada em lei, com base de conclusões de junta médica do IPEMAT - Instituto de Previdência do Estado de Mato Grosso e proporcional nos demais casos. **__**
 
 **Redação original.**
 
@@ -2135,6 +2135,10 @@ d) aos 65 (sessenta o cinco) anos de idade, se homem, e aos 60 (sessenta), se mu
 § 1º Consideram-se doenças graves, contagiosas ou incuráveis, a que se refere o inciso I deste artigo, tuberculose ativa, alienação mental, neoplasia malígna, cegueira posterior ao ingresso no serviço público, hanseníase, cardiopatia grave,doença de Parkinson, parilisia irreversivel e incapacitante, expondiloartrose anquilorante, nefropatia grave, estado avançado do mal de Paget, osteite deformante, síndrome da imunodeficiência adquirida, Aids, no caso de magistério surdez permanente, anomalia da fala e outras que a lei indicar com base na medicina especializada.
 
 § 2º Nos casos de exercícios de atividades consideradas insalubres ou perigosas, bem como nas hipóteses previstas no artigo 90, a aposentadoria que trata o inciso III, alíneas "a", "b" e "c", observará o disposto em lei especial.
+
+§ 3º Estende-se aos ocupantes de cargos em comissão, as prerrogativas inseridas no inciso I deste artigo, quando se tratar de acidente em serviço, moléstia profissional e invalidez permanente. **__**
+
+§ 4º Para atender o disposto no inciso I deste artigo, a Junta Médica do IPEMAT terá o prazo de 30 (trinta) dias para expedir o laudo ou atestado de invalidez, contados da data do requerimento do interessado. **__**
 
 **Art. 214**. A aposentadoria compulsória será automática e declarada por ato com vigência a partir do dia imediato àquele em que o servidor atingir a idade limite de permanência no serviço ativo.
 
