@@ -20,6 +20,8 @@ III - de transporte rodoviário de mercadorias ou bens próprios destinados a co
 
 § 1º Não perde a condição de contribuinte a empresa, ou o transportador pessoa física, que subcontratar o serviço de transporte rodoviário com outro transportador. (Parágrafo único. [(Parágrafo único transformado em § 1º pela Lei nº 7.450, de 23/12/1985)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7450-23-dezembro-1985-367965-norma-pl.html)
 
+§ 2º Na subcontratação feita por transportador nas condições previstas no inciso XVII do art. 6º deste Decreto-Lei com outro transportador que não preencha as mesmas condições, será esse último o contribuinte do imposto.
+
 Art. 4º São solidariamente responsáveis pelo pagamento do ISTR:
 
 I - O usuário dos serviços de transporte de cargas, ou, na impossibilidade de sua identificação, o remetente dos bens, mercadorias ou valores transportados;
@@ -27,6 +29,8 @@ I - O usuário dos serviços de transporte de cargas, ou, na impossibilidade de 
 II - Os armazéns, silos, frigoríficos, pátios, terminais e centros de cargas e estabelecimentos congêneres, nos serviços de transporte que contratarem por conta e ordem de seus depositantes;
 
 III - Os despachantes aduaneiros, quando contratarem, por conta e ordem de seus clientes, o transporte de bens, mercadorias e valores cujo despacho alfandegário tenham promovido;
+
+IV - (Revogado)
 
 V - O consignatário, o comissário, o agenciador ou qualquer intermediário que contrate serviços de transporte em nome e por conta de terceiros;
 
@@ -77,6 +81,8 @@ XIV - transporte, para venda ambulante de mercadorias, desde que estas e o veíc
 XV - transporte executado pela Empresa Brasileira de Correios e Telégrafos - ECT, em veículos próprios, necessário à realização de seus objetivos.
 
 XVI - reboque.
+
+XVII - transporte de pessoas ou cargas, realizado por transportador individual autônomo, em veículo único de sua propriedade, ainda que subcontratado o serviço com outro transportador nas mesmas condições.
 
 Art. 7º  A base de cálculo do ISTR é o preço do serviço, que será declarado no documento que instrumentalizar a operação, observadas as normas regulamentares.:
 

@@ -34,6 +34,8 @@ Art. 6º Compete à Secretaria da Receita Federal a fiscalização do recolhimen
 
 Parágrafo único. A Secretaria da Receita Federal poderá celebrar convênios com outros órgãos e entidades para a execução da fiscalização de que trata este artigo, inclusive quanto aos Estados, ao Distrito Federal, aos Municípios e aos Territórios, e a suas entidades da administração indireta e fundações, observadas as disposições legais pertinentes e a existência de dotação orçamentária própria.
 
+Art. 7º (Revogado)
+
 Parágrafo único. A Procuradoria Geral da Fazenda Nacional poderá celebrar convênios com outros órgãos ou entidades para execução do processa de apuração, inscrição e cobrança da Dívida Ativa de que trata este artigo, observadas as disposições legais pertinentes e a existência de dotação orçamentária própria.
 
 Art. 8º As infrações à legislação relativa às contribuições a que se refere este Decreto-lei serão apuradas mediante processo administrativo, que terá por base o auto, quando decorrer do serviço de fiscalização, ou a representação, quando decorrer do serviço interno das repartições do Banco do Brasil S.A. e da Caixa Econômica Federal.

@@ -642,7 +642,7 @@ d) das Prefeituras Municipais, quando se tratar de terreno situado em zona que e
 
 § 5º [redação anterior não preservada na fonte]
 
-Art. 101 [redação anterior não preservada na fonte]
+Art. 101. Os terrenos aforados pela União ficam sujeitos ao foro de 0,6% (seis décimos por cento) do valor do respectivo domínio pleno, que será anualmente atualizado.
 
 Parágrafo único. O não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, importará a caducidade do aforamento. [(Primitivo § 2º transformado em Parágrafo único pela Lei nº 9.636, de 15/5/1998)](http://www2.camara.leg.br/legin/fed/lei/1998/lei-9636-15-maio-1998-367785-norma-pl.html)
 
@@ -965,6 +965,10 @@ Parágrafo único. Até que sejam regularmente instalados nos Territórios Feder
 Art. 204. Na faixa de fronteira observar-se-á rigorosamente, em matéria de concessão de terras, o que a respeito estatuir a lei especial, cujos dispositivos prevalecerão em qualquer circunstância.
 
 Art. 205. A pessoa estrangeira, física ou jurídica, não serão alienadas, concedidos ou transferidos imóveis da União situados nas zonas de que trata a letra a do art. 100, exceto se houver autorização do Presidente da República.
+
+§ 1º Fica dispensada a autorização quando se tratar de unidade autônoma de condomínios, regulados pela Lei nº 4.591, de 16 de dezembro de 1964, desde que o imóvel esteja situado em zona urbana, e as frações ideais pretendidas, em seu conjunto, não ultrapassem 1/3 (um terço) de sua área total.
+
+§ 2º A competência prevista neste artigo poderá ser delegada ao Ministro de Estado do Planejamento, Orçamento e Gestão, permitida a subdelegação ao Secretário do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão.
 
 Art. 206. Os pedidos de aforamento de terrenos da União, já formulados ao S. P U., deverão prosseguir em seu processamento, observadas, porém, as disposições dêste Decreto-Lei, no que fôr aplicável.
 
