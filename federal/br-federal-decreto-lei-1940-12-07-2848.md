@@ -1282,6 +1282,8 @@ Art. 132. Expor a vida ou a saúde de outrem a perigo direto e iminente:
 
 Pena - detenção, de três meses a um ano, se o fato não constitui crime mais grave.
 
+Parágrafo único. A pena é aumentada de um sexto a um terço se a exposição da vida ou da saúde de outrem a perigo decorre do transporte de pessoas para a prestação de serviços em estabelecimentos de qualquer natureza, em desacordo com as normas legais.
+
 Abandono de incapaz
 
 Art. 133. Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade, e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono:
@@ -2220,9 +2222,15 @@ Frustração de direito assegurado por lei trabalhista
 
 Art. 203. Frustrar, mediante fraude ou violência, direito assegurado pela legislação do trabalho:
 
+Pena - detenção de um ano a dois anos, e multa, além da pena correspondente à violência.
+
 § 1º Na mesma pena incorre quem:
 
 I - obriga ou coage alguém a usar mercadorias de determinado estabelecimento, para impossibilitar o desligamento do serviço em virtude de dívida;
+
+II - impede alguém de se desligar de serviços de qualquer natureza, mediante coação ou por meio da retenção de seus documentos pessoais ou contratuais.
+
+§ 2º A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental.
 
 Frustração de lei sobre a nacionalização do trabalho
 
@@ -2245,6 +2253,12 @@ Pena: detenção, de um a três anos e multa.
 Aliciamento de trabalhadores de um local para outro do território nacional
 
 Art. 207. Aliciar trabalhadores, com o fim de levá-los de uma para outra localidade do território nacional:
+
+Pena - detenção de um a três anos, e multa.
+
+§ 1º Incorre na mesma pena quem recrutar trabalhadores fora da localidade de execução do trabalho, dentro do território nacional, mediante fraude ou cobrança de qualquer quantia do trabalhador, ou, ainda, não assegurar condições do seu retorno ao local de origem.
+
+§ 2º A pena é aumentada de um sexto a um terço se a vítima é menor de dezoito anos, idosa, gestante, indígena ou portadora de deficiência física ou mental.
 
 TÍTULO V
 
