@@ -450,6 +450,8 @@ rentes de transformação ou reclassificação do cargo ou função em que se de
 
 § 4° O tempo de serviço público federal, estadual ou muni- cipal será computado integralmente para os efeitos de aposen- tadoria e disponibilidade.
 
+§ 5° No caso de extinção de cargo, emprego ou função, em que se deu a aposentadoria, será assegurado ao servidor apo- sentado a equiparação ao cargo de atividade correlata, também assegurado ao inativo quaisquer benefícios ou vantagens poste- riormente concedidas.
+
 Art. 23 [redação anterior não preservada na fonte]
 
 § 1° O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa.
