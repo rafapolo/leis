@@ -3931,6 +3931,8 @@ VIII - apresentar ao Presidente do Tribunal Regional, até 15 de fevereiro de ca
 
 IX - conceder medida liminar, até decisão final do processo em reclamações trabalhistas que visem a tornar sem efeito transferência disciplinada pelos parágrafos do art. 469 desta Consolidação;
 
+X - conceder medida liminar, até decisão final do processo, em reclamações trabalhistas que visem reintegrar no emprego dirigente sindical afastado, suspenso ou dispensado pelo empregador.
+
 # Seção IV
 
 Dos Vogais das Juntas
