@@ -20,6 +20,8 @@ Art. 2º - É facultado ao Poder Executivo vincular o tributo a que se refere o 
 
 Parágrafo único - O produto líquido de sua arrecadação poderá ser, neste caso, recolhido aos estabelecimentos de crédito previamente designados nos contratos de financiamento.
 
+Art. 3º - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º - Fica o Poder Executivo autorizado a conceder isenção, até o prazo máximo de cinco anos, de impostos estaduais às novas indústrias que se instalarem no Estado, e previstas no programa de fomento à produção, tendo-se em vista as peculiaridades de cada uma.”
