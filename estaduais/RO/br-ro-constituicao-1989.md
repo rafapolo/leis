@@ -398,6 +398,8 @@ Art. 147 [redação anterior não preservada na fonte]
 
 SUBSEÇÃO II DA POLÍCIA MILITAR E DO CORPO DE BOMBEIROS MILITAR
 
+Art. 148. À Polícia Militar, força auxiliar, reserva do Exército e instituição permanente, baseada na hierarquia e na disciplina, cabe a polícia ostensiva, a preservação da ordem pública e execução de atividades de defesa civil, através dos seguintes tipos de policiamento: (NR dada pela EC nº 19, de 09/12/1999 – D.O.E. nº 4397, de 23/12/1999) Redação anterior: Art. 148. À Polícia Militar, força auxiliar, reserva do exército e instituição permanente, baseada na hierarquia e na disciplina, subordinada diretamente ao Governador do Estado, cabe a polícia ostensiva, a preservação da ordem pública e execução de atividades de defesa civil, através dos seguintes tipos de policiamento: I - ostensivo geral, urbano e rural; II - de trânsito; III - florestal e de mananciais; IV - rodoviário e ferroviário, nas estradas estaduais; V - portuário; VI - fluvial e lacustre; VII - de radiopatrulha terrestre e aérea; VIII - de segurança externa dos estabelecimentos penais do Estado; IX – REVOGADO Dispositivo revogado: IX - prevenção e combate a incêndio, busca e salvamento; X - outros, atribuídos por lei.
+
 SUBSEÇÃO II-B DA POLÍCIA PENAL ((Inconstitucional - ADI 0803183-59.2020.8.22.0000 RO Dje n. 076 de 27/04/2022))
 
 Subseção II-C Das Guardas Municipais
