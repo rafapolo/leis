@@ -558,6 +558,8 @@ II - por seu Presidente, em caso de decretação de interven- ção em Municípi
 
 § 6° [redação anterior não preservada na fonte]
 
+§ 7° Havendo medidas provisórias em vigor na data de convocação extraordinária da Assembleia Legislativa, serão elas automaticamente incluídas na pauta da convocação.
+
 Art. 30. Ressalvados os casos de sua competência exclusiva, cabe à Assembleia Legislativa, com a sanção do Governador do
 
 38 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
@@ -748,9 +750,9 @@ tidura em funções previstas neste artigo ou de licença superior a cento e vin
 
 Seção II Do Processo Legislativo
 
-Art. 40 [redação anterior não preservada na fonte]
+Art. 40. O processo legislativo compreende a elaboração de:
 
-I - [redação anterior não preservada na fonte]
+I - emenda à Constituição;
 
 II - leis complementares;
 
@@ -759,6 +761,8 @@ III - leis ordinárias;
 IV - medidas provisórias;
 
 V - decretos legislativos;
+
+VI - resoluções.
 
 Art. 41. A Constituição poderá ser emendada mediante proposta:
 
@@ -784,13 +788,33 @@ Art. 42. A iniciativa das leis complementares e ordinárias cabe a qualquer memb
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 49
 
+§ 2° É vedada a edição de medidas provisórias sobre maté- ria:
+
+I - relativa a:
+
+a) organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros;
+
+b) planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o disposto no art. 138, §3°;
+
+II - reservada a lei complementar;
+
+III - já disciplinada em projeto de lei aprovado pela Assem- bleia Legislativa e pendente de sanção ou veto do Governador do Estado.
+
+§ 3° Medida provisória que implique instituição ou majo- ração de impostos só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada.
+
 § 4° As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 8°, uma vez por igual período, devendo a Assembleia Legislativa disciplinar, por decreto legislativo, as relações jurídicas delas de-
 
 50 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+correntes.
+
 § 5° O prazo a que se refere o § 4° contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso da Assembleia Legislativa.
 
+§ 6° A deliberação da Assembleia Legislativa sobre o mé- rito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais.
+
 § 7° Se a medida provisória não for apreciada em até quaren- ta e cinco dias contados de sua publicação, entrará em regime de urgência, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas que estiverem tramitando. (In- cluído pela Emenda Constitucional n° 38, de 30 de janeiro de 2003)
+
+§ 8° Prorrogar-se-á uma única vez por igual período a vigên- cia de medida provisória que, no prazo de sessenta dias, contando de sua publicação, não tiver a sua votação encerrada na Assem- bleia Legislativa.
 
 § 9° [redação anterior não preservada na fonte]
 
@@ -1078,7 +1102,9 @@ XIV - encaminhar, anualmente, à Assembleia Legislativa, dentro de sessenta dias
 
 XV - prover e extinguir os cargos públicos estaduais, na forma da lei;
 
-XVI - [redação anterior não preservada na fonte]
+XVI - editar medidas provisórias com força de lei, nos termos do art. 42, § 1° da Constituição do Estado;
+
+XVII - exercer as demais atribuições previstas nesta Cons- tituição.
 
 Parágrafo único. O Governador do Estado poderá delegar as atribuições mencionadas nos incisos V e XV, primeira parte, aos Secretários de Estado ou ocupante de cargo equivalente, Procurador-Geral do Estado, Auditoria-Geral do Estado e Defen- sor Público-Geral do Estado, que observarão os seguintes limites traçados nas respectivas delegações.
 
