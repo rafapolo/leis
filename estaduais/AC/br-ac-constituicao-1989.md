@@ -296,6 +296,8 @@
 
 **Art. 32.** O servidor fará jus ao adicional por tempo de serviço, correspondente a cinco por cento do vencimento ou salário do respectivo emprego de cargo de carreira, até o máximo de trinta e cinco por cento, não cumulativamente.
 
+**Art. 32.** **\-** O servidor fará jus ao adicional por tempo de serviço, à razão de 1% (um por cento) por ano de serviço público efetivo, incidente sobre o vencimento, a partir do mês que completar o anuênio, até o máximo de trinta e cinco por cento, não cumulativo.
+
 **Art. 34.** O servidor público estadual e municipal ser aposentado:
 
 **b)** aos trinta anos de efetivo exercício, em funções de magistério, se professor, e aos vinte e cinco, se professora, com proventos integrais;
