@@ -1,10 +1,10 @@
 # LEI Nº 8.556, DE 07 DE MARÇO DE 1994
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 1.065, de 1991, do Deputado Campos Machado)
 
 ### _Dispõe sobre o registro de fiscalização de estabelecimento de hospedagem_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
