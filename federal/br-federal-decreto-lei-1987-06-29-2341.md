@@ -124,6 +124,8 @@ IV - as florestas destinadas à proteção do solo e a preservação do meio amb
 
 § 3º Em qualquer hipótese, para efeito de aplicação dos coeficientes de correção monetária, o ano de aquisição ou incorporação da floresta será posterior ao período coberto pela correção automática dos custos de implantação de projetos aprovados pelo IBDF.
 
+Art. 14. (Revogado)
+
 Seção II
 
 Procedimentos para a Correção

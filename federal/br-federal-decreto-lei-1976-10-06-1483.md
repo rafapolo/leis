@@ -16,6 +16,8 @@ Art. 2º Para os fins do artigo anterior, consideram-se valor original das flore
 
 Parágrafo único. São custos dos projetos beneficiários de incentivos fiscais os admitidos pelo Instituto Brasileiro de Desenvolvimento Florestal - IBDF.
 
+Art. 3º (Revogado)
+
 Art. 4º Na apuração do lucro sujeito ao imposto de renda, as empresas que explorem, através de corte, recursos florestais, poderão deduzir, como custo ou encargo, cota de exaustão determinada de acordo com o disposto neste artigo.
 
 § 1º A cota de exaustão terá como base de cálculo o valor original das florestas, corrigido monetariamente.
