@@ -16,6 +16,12 @@ Art. 4º O INPS será dirigido por um presidente, nomeado em comissão pelo Pres
 
 Art. 5º Ao presidente do INPS são conferidas atribuições gerais de gestão do Instituto, na forma que o regulamento dispuser.
 
+a)
+
+b)
+
+Parágrafo único.
+
 Art. 7º O DNPS será dirigido por um Conselho Diretor, compôsto de 8 (oito) membros, sendo 4 (quatro) representantes do Govêrno, nomeados pelo Presidente da República por indicação do Ministro de Estado, 2 (dois) representantes dos segurados e 2 (dois) representantes das emprêsas.
 
 § 1º O Conselho-Diretor será presidido por um dos representantes do Govêrno, designado pelo Ministro de Estado, com direito aos votos de qualidade e de desempate, cabendo-lhe outrossim, dirigir os serviços administrativos do DNPS.
@@ -100,6 +106,16 @@ X - Organizar os seus serviços administrativos;
 
 XI - Rever as próprias decisões.
 
+§ 3.º
+
+§ 4.º
+
+§ 5º
+
+§ 1º
+
+§ 2º
+
 Art. 16. As Turmas do CRPS não conhecerão de recurso sôbre matéria definida como prejulgado pelo Conselho Pleno ou pelo Ministro de Estado.
 
 Art. 17. CRPS será assessorado por procuradores do INPS, legalmente requisitados e em número fixado pelo Ministro de Estado, com a atribuição de opinar nos recursos, sempre que houver matéria jurídica relevante a apreciar, e de dar assistência às sessões das Turmas e do Conselho Pleno.
@@ -125,6 +141,8 @@ Art. 23 [redação anterior não preservada na fonte]
 Art. 24. O Serviço Atuarial, com a organização e as atribuições que lhe são conferidas pela legislação vigente, terá a assistência de um Conselho Atuarial, órgão de deliberação coletiva, presidido pelo Diretor do Serviço, e constituído de 4 (quatro) chefes do mesmo Serviço e de 4 (quatro) atuários, designados pelo Ministro de Estado.
 
 Art. 25 [redação anterior não preservada na fonte]
+
+§1º
 
 §2º [(Parágrafo único transformado em §2º pela Lei nº 5.890, de 8/6/1973,](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-5890-8-junho-1973-357986-publicacaooriginal-1-pl.html) [e revogado pela Lei nº 15.257, de 12/11/2025)](https://www2.camara.leg.br/legin/fed/lei/2025/lei-15257-12-novembro-2025-798278-publicacaooriginal-176980-pl.html)
 
