@@ -28,6 +28,8 @@ III - Fixar, em caráter excepcional, alíquotas, exclusivamente para efeito do 
 
 IV - Alterar as bases de cálculo indicadas no artigo 2º e seu parágrafo 1º.
 
+Art. 4º (Revogado)
+
 Art. 5º É assegurada a manutenção e utilização do crédito do IPI relativo às matérias-primas, produtos intermediários e material de embalagem efetivamente utilizados na industrialização dos produtos exportados.
 
 Art. 6º No caso de vendas de produtos nacionais destinados à Zona Franca de Manaus, o disposto no "caput" e no § 1º do artigo 5º, da Lei nº 4.663, de 3 de junho de 1965, e os benefícios referidos nos artigos anteriores do presente decreto-lei sòmente se aplicam às mercadorias:
