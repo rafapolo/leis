@@ -166,6 +166,8 @@ Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29
 
 § 1º No caso de microempresa ou de empresa de pequeno porte, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado prejudicado.
 
+Art. 35. (Revogado)
+
 ### Seção V
 
 ### Das Reclamações por Falta ou Recusa de Anotação
@@ -2378,7 +2380,11 @@ Art. 506. No contrato de trabalho agrícola é lícito o acordo que estabelecer 
 
 Art. 507. As disposições do Capítulo VII do presente Título não serão aplicáveis aos empregados em consultórios ou escritórios de profissionais liberais.
 
+Parágrafo único. (Revogado)
+
 Art. 507-B. É facultado a empregados e empregadores, na vigência ou não do contrato de emprego, firmar o termo de quitação anual de obrigações trabalhistas, perante o sindicato dos empregados da categoria.
+
+Art. 509. (Revogado)
 
 Art. 510. Pela infração das proibições constantes deste Título, será imposta à empresa a multa de valor igual a 1 (um) salário-mínimo regional elevada ao dobro, no caso de reincidência, sem prejuízo das demais cominações legais.
 
