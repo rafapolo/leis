@@ -6314,6 +6314,7 @@ responsabilizando o usuário da terra por suas consequências; (Redação retorn
 n.º 70005054010/TJ, DJE de 15/04/03)
 
 XIV - promover a adoção de formas
+alternativas renováveis de energia;
 
 XV - estimular a criação de
 Reservas Particulares do Patrimônio Natural (RPPNs); (Incluído
