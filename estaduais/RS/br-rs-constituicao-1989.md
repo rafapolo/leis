@@ -816,7 +816,6 @@ Art. 33. Os vencimentos dos cargos do Poder
 Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo
 Poder Executivo.
 
-§ 1.º A revisão
 geral da remuneração dos servidores públicos, civis e militares, ativos e
 inativos, e dos pensionistas far-se-á
 sempre na mesma data e nos mesmos índices. (Vide ADI n.º 70020452413/TJ, DJE de 15/07/08, que declarou
@@ -837,11 +836,9 @@ remuneração de todos os agentes públicos, civis e militares, ativos, inativos
 reajuste dos vencimentos dos servidores não poderá ser inferior ao necessário
 para repor seu poder aquisitivo.
 
-§ 3.º As
 gratificações e adicionais por tempo de serviço serão assegurados a todos os
 servidores estaduais e reger-se-ão por critérios uniformes quanto à incidência,
 
-§
 4.º A lei assegurará ao servidor que,
 por um quinquênio completo, não houver interrompido a prestação de serviço ao
 Estado e revelar assiduidade, licença-prêmio de três meses, que pode ser
@@ -858,7 +855,6 @@ por até 3 (três) meses, não acumuláveis, conforme disciplina legal, vedada a
 Administração terá o prazo de 3 (três) anos, contado da data de requerimento do
 pedido pelo servidor, para a concessão da licença capacitação, sendo que, em
 
-§ 5.º Fica
 vedado atribuir aos servidores da administração pública qualquer gratificação
 de equivalência superior à remuneração fixada para os cargos ou funções de
 confiança criados em lei.
@@ -867,21 +863,19 @@ confiança criados em lei.
 vedado atribuir aos servidores da administração pública qualquer gratificação
 de equivalência superior à remuneração fixada para os cargos ou funções de
 
-§ 6.º É vedada
 a participação dos servidores públicos no produto da arrecadação de multas,
 inclusive da dívida ativa.
 
 § 7.º É vedada
 a participação dos servidores públicos no produto da arrecadação de multas,
 
-§ 7.º Fica
 fixado como limite único, no âmbito de qualquer dos Poderes, do Tribunal de
 Contas e do Ministério Público do Estado, para fins do disposto no art. 37, XI,
 da Constituição Federal, o subsídio mensal, em espécie, dos Desembargadores do
 Tribunal de Justiça do Estado, limitado a noventa inteiros e vinte e cinco
 centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo
+Tribunal Federal.
 
-§ 7.º Para fins
 do disposto no art. 37, § 12, da Constituição Federal, fica fixado como limite
 único, no âmbito de qualquer dos Poderes, do Ministério Público e do Tribunal
 de Contas, o subsídio mensal, em espécie, dos Desembargadores do Tribunal de
