@@ -168,6 +168,8 @@ VIII - Às sementes, espécies vegetais para plantio e animais reprodutores;
 
 IX - Aos aparelhos, motores, reatores, peças e acessórios de aeronaves importados por estabelecimento com oficina especializada, comprovadamente destinados à manutenção, revisão e reparo de aeronaves ou de seus componentes, bem como aos equipamentos, aparelhos, instrumentos, máquinas, ferramentas e materiais específicos indispensáveis à execução dos respectivos serviços;
 
+X – (Revogado)
+
 XI - Às aeronaves, suas partes, peças e demais materiais de manutenção e reparo, aparelhos e materiais de radiocomunicação, equipamentos de terra e equipamentos para treinamento de pessoal e segurança de vôo, materiais destinados às oficinas de manutenção e de reparo de aeronave nos aeroportos, bases e hangares, importados por empresas nacionais concessionárias de linhas regulares de transporte aéreo, por aeroclubes, considerados de utilidade pública, com funcionamento regular, e por empresas que explorem serviços de táxis-aéreos.
 
 XII - Às aeronaves, equipamentos e material técnico, destinados a operações de aerolevantamento e importados por empresas de capital exclusivamente nacional que explorem atividades pertinentes, conforme previstas na legislação específica sobre aerolevantamento.
