@@ -1018,7 +1018,7 @@ I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, 
 
 II - não forem prestadas contas devidas, na forma da lei;
 
-III - [redação anterior não preservada na fonte]
+III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
 IV - o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição estadual, ou para prover a execução de lei, de ordem ou de decisão judicial.
 
@@ -3242,7 +3242,11 @@ III **-** serviços de qualquer natureza, não compreendidos no art. 155, II, de
 
 IV **-** [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354966&PalavrasDestaque=) (Revogado)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+I - ser progressivo em razão do valor do imóvel; e [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
 § 2º O imposto previsto no inciso II:
 
@@ -3516,7 +3520,11 @@ II - coeficiente individual de participação do Estado ou do Distrito Federal n
 
 Art. 160. É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta Seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+I - ao pagamento de seus créditos, inclusive de suas autarquias; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+II - ao cumprimento do disposto no art. 198, § 2º, incisos II e III. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
 Art. 161. Cabe à lei complementar:
 
@@ -4139,6 +4147,24 @@ II - atendimento integral, com prioridade para as atividades preventivas, sem pr
 III - participação da comunidade.
 
 § 1º O sistema único de saúde será financiado, nos termos do art. 195, com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes. [_(Parágrafo único transformado em § 1º pela Emenda Constitucional nº 29, de 2000)_](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
+
+§ 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre: [__](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
+
+I - no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% (quinze por cento); __ [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-86-17-marco-2015-780276-publicacaooriginal-146355-pl.html)
+
+II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 155 e 156-A e dos recursos de que tratam os arts. 157 e 159, I, "a", e II, deduzidas as parcelas que forem transferidas aos respectivos Municípios; __
+
+III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, "b", e § 3º. __
+
+§ 3º Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá: [__](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
+
+I - os percentuais de que tratam os incisos II e III do § 2º; __
+
+II - os critérios de rateio dos recursos da União vinculados à saúde destinados aos Estados, ao Distrito Federal e aos Municípios, e dos Estados destinados a seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais; [__](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
+
+III - as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas federal, estadual, distrital e municipal; [__](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
+
+IV - __
 
 Art. 199. A assistência à saúde é livre à iniciativa privada.
 
@@ -5413,6 +5439,8 @@ III - no caso dos Municípios e do Distrito Federal, quinze por cento do produto
 § 2º Dos recursos da União apurados nos termos deste artigo, quinze por cento, no mínimo, serão aplicados nos Municípios, segundo o critério populacional, em ações e serviços básicos de saúde, na forma da lei.
 
 § 3º Os recursos dos Estados, do Distrito Federal e dos Municípios destinados às ações e serviços públicos de saúde e os transferidos pela União para a mesma finalidade serão aplicados por meio de Fundo de Saúde que será acompanhado e fiscalizado por Conselho de Saúde, sem prejuízo do disposto no art. 74 da Constituição Federal.
+
+§ 4º Na ausência da lei complementar a que se refere o art. 198, § 3º, a partir do exercício financeiro de 2005, aplicar-se-á à União, aos Estados, ao Distrito Federal e aos Municípios o disposto neste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
 
 Art. 78. Ressalvados os créditos definidos em lei como de pequeno valor, os de natureza alimentícia, os de que trata o art. 33 deste Ato das Disposições Constitucionais Transitórias e suas complementações e os que já tiverem os seus respectivos recursos liberados ou depositados em juízo, os precatórios pendentes na data de promulgação desta Emenda e os que decorram de ações iniciais ajuizadas até 31 de dezembro de 1999 serão liquidados pelo seu valor real, em moeda corrente, acrescido de juros legais, em prestações anuais, iguais e sucessivas, no prazo máximo de dez anos, permitida a cessão dos créditos.
 
