@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 640, DE 05 DE DEZEMBRO DE 1989
 
-### _Dispõe sobre a concessão de gratificação aos integrantes do Quadro do Magistério e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO;
+### _Dispõe sobre a concessão de gratificação aos integrantes do Quadro do Magistério e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
