@@ -990,4 +990,6 @@ Art. 55. O atual Corpo de Bombeiros passa a denominar-se Corpo de Bombeiros Mili
 
 Art. 56. Até a implantação definitiva do Corpo de Bombeiros Militar, as despesas inerentes às suas atividades, correrão à conta da unidade orçamentária da Polícia Militar.
 
+Art. 57. Os incentivos extrafiscais e sociais a que se refere o § 1º do artigo 151 da Constituição Estadual poderão também, excepcionalmente, no período de dezembro de 1998 a janeiro de ser aplicado especificamente para pagamento de pessoal dos Poderes Executivo, Legislativo, Judiciário e do Ministério Público Estadual.
+
 Art. 64. Excepcionalmente, em virtude da calamidade pública, devidamente reconhecida pela Assembleia Legislativa do Estado do Amazonas, em razão da grave crise de saúde pública decorrente da pandemia de COVID-19 (novo coronavirus) e suas repercussões nas finanças públicas do Estado do Amazonas, fica o Poder Executivo autorizado, no exercício de 2020, a utilizar nas Ações de Serviços Públicos de Saúde e
