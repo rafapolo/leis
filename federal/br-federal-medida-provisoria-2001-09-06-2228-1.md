@@ -678,9 +678,9 @@ Art. 64. Durante os primeiros vinte e quatro meses subseqüentes à sua instala�
 
 § 2º Durante os primeiros vinte e quatro meses subseqüentes à sua instalação, a ANCINE poderá complementar a remuneração do servidor ou empregado público requisitado, até o limite da remuneração do cargo efetivo ou emprego permanente ocupado no órgão ou na entidade de origem, quando a requisição implicar em redução dessa remuneração.
 
-Art. 65 [redação anterior não preservada na fonte]
+Art. 65. A ANCINE poderá efetuar, nos termos do art. 37, IX, da Constituição, e observado o disposto na Lei no 8.745, de 9 de dezembro de 1993, contratação por tempo determinado, pelo prazo de doze meses, do pessoal técnico imprescindível ao exercício de suas competências institucionais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As contratações referidas no caput poderão ser prorrogadas, desde que sua duração total não ultrapasse o prazo de vinte e quatro meses, ficando limitada sua vigência, em qualquer caso, a 5 de setembro de 2005.
 
 § 2º A remuneração do pessoal contratado temporariamente, terá como referência os valores definidos em ato conjunto da Agência e do órgão central do Sistema de Pessoal Civil da Administração Federal - SIPEC.
 
