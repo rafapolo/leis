@@ -732,7 +732,7 @@ a) conhecer de suas renúncias;
 
 b) conceder-lhes ou recusar-lhes licença para interromper o exercício das funções;
 
-c) conceder-lhes ou recusar-lhes licença para se ausentarem do País ou do Estado, quando a ausência exceder a quinze dias, no ultimo caso;
+c) autorizar o Governador e o Vice-Governador do Estado a se ausentarem do País ou do Estado, quando a ausência exceder a quinze dias..
 
 V – aprovar ou suspender a intervenção nos Municípios;
 
