@@ -3839,7 +3839,7 @@ Parágrafo único. As leis locais de Organização Judiciária não influirão s
 
 Art. 651. A competência das Juntas de Conciliação e Julgamento é determinada pela localidade onde o empregado, reclamante ou reclamado, prestar serviços ao empregador, ainda que tenha sido contratado noutro local ou no estrangeiro.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Quando for parte de dissídio agente ou viajante comercial, a competência será da Junta da localidade em que a empresa tenha agência ou filial e a esta o empregado esteja subordinado e, na falta, será competente a Junta da localização em que o empregado tenha domicílio ou a localidade mais próxima.
 
 § 2º A competência das Juntas de Conciliação e Julgamento, estabelecida neste artigo, estende-se aos dissídios ocorridos em agência ou filial no estrangeiro, desde que o empregado seja brasileiro e não haja convenção internacional dispondo em contrário.
 
