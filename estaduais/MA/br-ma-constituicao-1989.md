@@ -254,6 +254,8 @@ I - de requisição do Tribunal de Justiça, no caso de desobe- diência à orde
 
 II - de provimento, pelo Tribunal de Justiça, de representação do Procurador-Geral de Justiça, no caso de assegurar a observân- cia de princípios indicados nesta Constituição ou para prover a execução da lei;
 
+III - (Revogado)
+
 § 1° O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e que nomeará o interventor, se couber, será submetido à apreciação da Assembleia Legislativa,
 
 22 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
@@ -600,7 +602,7 @@ IX - destituir do cargo o Governador e o Vice-Governador do Estado, após conden
 
 X - proceder à tomada de contas do Governador do Estado, quando não apresentadas dentro de sessenta dias após a abertura da sessão legislativa;
 
-XI - [redação anterior não preservada na fonte]
+XI - julgar, anualmente, as contas do Governador do Estado e do Tribunal de Contas do Estado;
 
 XII - [redação anterior não preservada na fonte]
 
@@ -1051,6 +1053,8 @@ VII - remeter mensagem e plano de governo à Assembleia Legislativa, por ocasiã
 VIII - [redação anterior não preservada na fonte]
 
 IX - nomear, observado o disposto no art. 52, § 1° desta Constituição, os Conselheiros do Tribunal de Contas do Estado;
+
+X - (Revogado)
 
 XI - exercer o comando superior da Polícia Militar, promover
 
@@ -2158,7 +2162,7 @@ II - acompanhar a execução do orçamento e dos programas de trabalho;
 
 III - avaliar os resultados alcançados pelos administradores e verificar a execução dos contratos.
 
-Art. 166 [redação anterior não preservada na fonte]
+Art. 166. Sempre que se verificar a ilegalidade de qualquer despesa, inclusive a decorrente de contrato, o Tribunal de Contas do Estado, de ofício ou mediante provocação do Ministério Público ou de qualquer Vereador; deverá, na forma da lei:
 
 I - assinar prazo razoável para que o órgão ou entidade da administração pública adote medidas necessárias ao exato cum- primento da lei;
 
@@ -2194,11 +2198,29 @@ II - tratar-se de entidade componente da administração direta ou indireta do M
 
 § 3° É vedada, a qualquer título, alienação ou cessão de bens pertencentes ao patrimônio municipal, no período de seis meses anteriores à eleição até o término do mandato do Prefeito.
 
-Seção VII [redação anterior não preservada na fonte]
+Seção VII Da Fiscalização Contábil, Financeira e Orçamentária do Município
 
 Art. 171 [redação anterior não preservada na fonte]
 
 132 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+§ 1º: (Revogado)
+
+I -; (Revogado)
+
+II -; (Revogado)
+
+III -; (Revogado)
+
+IV -. (Revogado)
+
+§ 2º: (Revogado)
+
+I -; (Revogado)
+
+II -. (Revogado)
+
+§ 3°. (Revogado)
 
 § 3° As contas dos Municípios ficarão, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame
 
@@ -2235,6 +2257,8 @@ X - sustar, se não atendido, a execução do ato impugnado, comunicando a decis
 § 3° [redação anterior não preservada na fonte]
 
 136 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+Art. 173.. (Revogado)
 
 TÍTULO VIII DA ORDEM ECONÔMICA E SOCIAL
 
@@ -2959,6 +2983,8 @@ Parágrafo único. Os Municípios beneficiados terão o prazo de dois anos para 
 Art. 28. O Estado desenvolverá, através da Universidade Estadual do Maranhão, atividades de museologia e turismo, com vistas à valorização do patrimônio cultural de São Luís e Alcântara.
 
 Art. 29. Até promulgação da lei complementar referida no art. 140, desta Constituição, o município não poderá dispender com pessoal, inclusive os membros do Legislativo, mais de sessenta e cinco por cento do valor de suas receitas correntes.
+
+Parágrafo único.. (Revogado)
 
 Art. 32. O Poder Judiciário, no prazo de seis meses, remeterá à Assembleia Legislativa o projeto de Lei de Organização Judiciária do Estado.
 
