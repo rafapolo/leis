@@ -2476,6 +2476,8 @@ I - o Tribunal Superior do Trabalho;
 
 II - os Tribunais Regionais do Trabalho;
 
+III **-** Juizes do Trabalho. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372519&PalavrasDestaque=)
+
 Art. 111-A. O Tribunal Superior do Trabalho compõe-se de vinte e sete Ministros, escolhidos dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, nomeados pelo Presidente da República após aprovação pela maioria absoluta do Senado Federal, sendo: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 45, de 2004,_](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 122, de 2022)_](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-122-17-maio-2022-792638-publicacaooriginal-165273-pl.html)
 
 § 2º Funcionarão junto ao Tribunal Superior do Trabalho:
@@ -2484,7 +2486,7 @@ I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalh
 
 Art. 112 [redação anterior não preservada na fonte]
 
-Art. 113 [redação anterior não preservada na fonte]
+Art. 113. A lei disporá sobre a constituição, investidura, jurisdição, competência, garantias e condições de exercício dos órgãos da Justiça do Trabalho. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372519&PalavrasDestaque=)
 
 Art. 114. Compete à Justiça do Trabalho processar e julgar: [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 45, de 2004)_](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
@@ -2501,6 +2503,10 @@ I - [redação anterior não preservada na fonte]
 II - [redação anterior não preservada na fonte]
 
 Art. 116**.** Nas Varas do Trabalho, a jurisdição será exercida por um juiz singular. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 24, de 1999)_](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372519&PalavrasDestaque=)
+
+Parágrafo único. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372519&PalavrasDestaque=) (Revogado)
+
+Art. 117. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372519&PalavrasDestaque=) (Revogado)
 
 **Seção VI**
 
