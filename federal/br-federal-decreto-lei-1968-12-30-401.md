@@ -26,6 +26,8 @@ Art. 6º O abatimento anual por dependente é de NCr$ 1.560,00 (mil quinhentos e
 
 § 2º Contribuinte que crie ou eduque menor pobre tem direito ao abatimento anual relativo a dependente.
 
+§ 3º O contribuinte que eduque menor pobre, sem atender simultâneamente às outras despesas com a sua manutenção, abaterá o efetivamente despendido, até o limite anual para dependente.
+
 Art. 7º A partir do exercício financeiro de 1969, aos rendimentos do trabalho assalariado, sujeitos ao desconto do impôsto na fonte, aplicar-se-ão alíquotas progressivas de acôrdo com a seguinte tabela:
 
 <table cellspacing="0" cellpadding="0"><tbody><tr><td colspan="2"> Classe de Renda Liqüida Mensal </td><td> Alíquota </td></tr><tr><td> Até NCr$ 580.000 </td><td>.................................................. </td><td> Isento </td></tr><tr><td> Entre NCr$ 581,00 e NCr$ 700,00 </td><td>.................................................. </td><td> 3% </td></tr><tr><td> Entre NCr$ 701,00 e NCr$ 870,00 </td><td>.................................................. </td><td> 5% </td></tr><tr><td> Entre NCr$ 871,00 e NCr$ 1.130,00 </td><td>.................................................. </td><td> 8% </td></tr><tr><td> Entre NCr$ 1.131,00 e NCr$ 1.530,00 </td><td>.................................................. </td><td> 10% </td></tr><tr><td> Entre NCr$ 1.531,00 e NCr$ 2.140,00 </td><td>.................................................. </td><td> 12% </td></tr><tr><td> Acima de NCr$ 2.140,00 </td><td>.................................................. </td><td> 15% </td></tr></tbody></table>
@@ -41,6 +43,10 @@ Art. 8º O artigo 12 da Lei número 4.506, de 30 de novembro de 1964, passa a te
 Art. 9º [redação anterior não preservada na fonte]
 
 Parágrafo único [redação anterior não preservada na fonte]
+
+§ 3º
+
+§ 4º
 
 Art. 11 [redação anterior não preservada na fonte]
 
@@ -61,6 +67,10 @@ Ações das demais sociedades anônimas - 25% (vinte e cinco por cento).
 § 1º Nos demais casos - ações nominativas, ou ações ao portador, quando êste se identificar - não haverá desconto na fonte, sendo obrigatória a inclusão do rendimento na declaração do respectivo beneficiário.
 
 § 2º [redação anterior não preservada na fonte]
+
+§ 3º O depósito a que se refere o parágrafo anterior será efetuado dentro de 15 (quinze) dias contados da data de vencimento do prazo nêle mencionado.
+
+§ 4º O não cumprimento do disposto no § 2º deste artigo, implicará no desconto do impôsto na fonte como rendimento de beneficiário não identificado.
 
 Art. 14. A partir do exercício de 1971, ano-base de 1970, os rendimentos decorrentes da exploração, por pessoas físicas, das atividades rurais enumeradas no artigo 9º do Decreto-Iei número 5.844, de 23 de setembro de 1943, inclusive as componentes de parcerias rurais contratadas por escrito, ficarão sujeitas ao impôsto de renda de acôrdo com o disposto neste artigo.
 
