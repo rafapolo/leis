@@ -1290,6 +1290,8 @@ Art. 136. Expor a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda
 
 § 2º Se resulta a morte:
 
+§ 3º Aumenta-se a pena de um terço, se o crime é praticado contra pessoa menor de catorze anos.
+
 CAPÍTULO IV
 
 DA RIXA
