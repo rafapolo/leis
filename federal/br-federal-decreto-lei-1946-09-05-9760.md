@@ -646,6 +646,8 @@ Art. 101. Os terrenos aforados pela União ficam sujeitos ao foro de 0,6% (seis 
 
 Parágrafo único. O não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, importará a caducidade do aforamento. [(Primitivo § 2º transformado em Parágrafo único pela Lei nº 9.636, de 15/5/1998)](http://www2.camara.leg.br/legin/fed/lei/1998/lei-9636-15-maio-1998-367785-norma-pl.html)
 
+Art. 102. (Revogado)
+
 Art. 103 [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
@@ -678,11 +680,15 @@ Art. 105. Tem preferência ao aforamento:
 
 Art. 106. Os pedidos de aforamento serão dirigidos ao Chefe do órgáo local do S.P.U., acompanhados dos documentos comprobatorios dos direitos alegados pelo interessado e de planta ou croquis que identifique o terreno.
 
+Art. 107. (Revogado)
+
 Art. 108 [redação anterior não preservada na fonte]
 
 Art. 109 [redação anterior não preservada na fonte]
 
 Art. 110 [redação anterior não preservada na fonte]
+
+Art. 111. (Revogado)
 
 Seção III
 
@@ -695,6 +701,8 @@ Art. 116. Efetuada a transação e transcrito o título no Registro de imóveis,
 § 1º A transferência das obrigações será feita mediante averbação, no órgão local do S.P.U., do título de aquisição devidamente transcrito no Registro de Imóveis, ou, em caso de transmissão parcial do terreno mediante têrmo.
 
 § 2º [redação anterior não preservada na fonte]
+
+Art. 117. (Revogado)
 
 Seção IV
 
@@ -732,7 +740,15 @@ DA OCUPAÇÃO
 
 Art. 127. Os atuais ocupantes de terrenos da União, sem título outorgado por esta, ficam obrigados ao pagamento anual da taxa de ocupação.
 
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
 Art. 128 [redação anterior não preservada na fonte]
+
+Art. 129. (Revogado)
+
+Art. 130. (Revogado)
 
 Art. 131. A inscrição e o pagamento da taxa de ocupação, não importam, em absoluto, no reconhecimento, pela União, de qualquer direito de propriedade do ocupante sôbre o terreno ou ao seu aforamento, salvo no caso previsto no item 4 do artigo 105
 
