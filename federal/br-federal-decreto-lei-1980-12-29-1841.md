@@ -14,6 +14,8 @@ I - depósitos em cadernetas de poupança do Sistema Financeiro de Habitação:
 
 a) 4% do saldo médio anual de valor não superior a mil Unidades Padrão de Capital do mês de dezembro do ano-base;
 
+b) (Revogado)
+
 II - subscrição de ações do Banco do Nordeste do Brasil S.A., do Banco da Amazônia S.A. e de companhias industriais ou agrícolas consideradas de interesse para o desenvolvimento econômico do Nordeste ou da Amazônia, nos termos da legislação específica: 45%;
 
 III - subscrição de ações emitidas por companhias abertas, controladas por capitais privados nacionais, conforme definido pelo Conselho Monetário Nacional:
