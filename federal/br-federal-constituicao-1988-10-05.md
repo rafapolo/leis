@@ -1096,6 +1096,8 @@ XX - depende de autorização legislativa, em cada caso, a criação de subsidi�
 
 XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.
 
+XXII - as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio. [__](http://intranet2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=497205&PalavrasDestaque=)
+
 § 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
 § 2º A não-observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.
@@ -1463,6 +1465,8 @@ XII - elaborar seu regimento interno;
 XIII **-** dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; __
 
 XIV - eleger membros do Conselho da República, nos termos do art. 89, VII.
+
+XV - avaliar periodicamente a funcionalidade do Sistema Tributário Nacional, em sua estrutura e seus componentes, e o desempenho das administrações tributárias da União, dos Estados e do Distrito Federal e dos Municípios. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 Parágrafo único_._ Nos casos previstos nos incisos I e II, funcionará como Presidente o do Supremo Tribunal Federal, limitando-se a condenação, que somente será proferida por dois terços dos votos do Senado Federal, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
 
@@ -3002,6 +3006,8 @@ b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
 c) [redação anterior não preservada na fonte]
 
+d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. [_ _](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
 § 1º A lei complementar de que trata o inciso III, _d_, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: [_(Parágrafo único transformado em § 1º pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 I - será opcional para o contribuinte;
@@ -3010,9 +3016,13 @@ II - poderão ser estabelecidas condições de enquadramento diferenciadas por E
 
 III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento;
 
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
 § 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção:
 
 I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e
+
+Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
 
@@ -3080,6 +3090,8 @@ a) em relação a fatos geradores ocorridos antes do início da vigência da lei
 
 b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;
 
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea _b_; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
 IV - utilizar tributo com efeito de confisco;
 
 V - estabelecer limitações ao tráfego de pessoas ou bens por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo poder público;
@@ -3094,7 +3106,7 @@ c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas funda
 
 d) livros, jornais, periódicos e o papel destinado a sua impressão;
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A vedação do inciso III, _b,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, _c,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -3154,7 +3166,15 @@ II - será não cumulativo, compensando-se o que for devido em cada operação c
 
 III - não incidirá sobre produtos industrializados destinados ao exterior.
 
-§ 4º [redação anterior não preservada na fonte]
+IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
+§ 4º O imposto previsto no inciso VI do _caput_: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
+I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do _caput_ deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
 
@@ -3242,11 +3262,13 @@ b) sobre o valor total da operação, quando mercadorias forem fornecidas com se
 
 X - não incidirá:
 
-a) [redação anterior não preservada na fonte]
+a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
 
 c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;
+
+d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;
 
@@ -3289,6 +3311,12 @@ b) poderão ser específicas, por unidade de medida adotada, ou _ad valorem_, in
 c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, _b_. /wfrmVisualizarNorma.aspx?ideNorma=426596)
 
 § 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, _g_. __ [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 6º O imposto previsto no inciso III: [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
+I - terá alíquotas mínimas fixadas pelo Senado Federal; [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
+II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental; _
 
 ####
 
@@ -3524,7 +3552,7 @@ Art. 158. Pertencem aos Municípios:
 
 I - o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;
 
-II - [redação anterior não preservada na fonte]
+II - cinqüenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 III - [redação anterior não preservada na fonte]
 
@@ -3563,6 +3591,8 @@ III - [redação anterior não preservada na fonte]
 § 2º A nenhuma unidade federada poderá ser destinada parcela superior a vinte por cento do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.
 
 § 3º [redação anterior não preservada na fonte]
+
+§ 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, vinte e cinco por cento serão destinados aos seus Municípios, na forma da lei a que se refere o mencionado inciso. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 Art. 159-A. Fica instituído o Fundo Nacional de Desenvolvimento Regional, com o objetivo de reduzir as desigualdades regionais e sociais, nos termos do art. 3º, III, mediante a entrega de recursos da União aos Estados e ao Distrito Federal para:
 
@@ -3770,7 +3800,7 @@ II - a realização de despesas ou a assunção de obrigações diretas que exce
 
 III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta;
 
-IV - [redação anterior não preservada na fonte]
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;
 
@@ -3916,7 +3946,7 @@ IV - livre concorrência;
 
 V - defesa do consumidor;
 
-VI - [redação anterior não preservada na fonte]
+VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 VII - redução das desigualdades regionais e sociais;
 
@@ -4216,6 +4246,8 @@ II - [redação anterior não preservada na fonte]
 
 III - sobre a receita de concursos de prognósticos;
 
+IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar; __ [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 § 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
 
 § 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
@@ -4237,6 +4269,10 @@ III - sobre a receita de concursos de prognósticos;
 § 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. [__](https://www2.camara.leg.br/legin/fed/emecon/1998/emendaconstitucional-20-15-dezembro-1998-356870-publicacaooriginal-1-pl.html)
 
 § 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea “a” do inciso I e o inciso II do _caput_. _
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, _b_; e IV do _caput_, serão não-cumulativas. __ [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 13. __
 
 **Seção II**
 
@@ -4387,6 +4423,8 @@ Parágrafo único. É facultado aos Estados e ao Distrito Federal vincular a pro
 I - despesas com pessoal e encargos sociais;
 
 II - serviço da dívida;
+
+III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 CAPÍTULO III
 
@@ -4567,6 +4605,8 @@ V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístic
 I - despesas com pessoal e encargos sociais;
 
 II - serviço da dívida;
+
+III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=497205&PalavrasDestaque=)
 
 Art. 216-A. O Sistema Nacional de Cultura, organizado em regime de colaboração, de forma descentralizada e participativa, institui um processo de gestão e promoção conjunta de políticas públicas de cultura, democráticas e permanentes, pactuadas entre os entes da Federação e a sociedade, tendo por objetivo promover o desenvolvimento humano, social e econômico com pleno exercício dos direitos culturais.
 
@@ -5684,6 +5724,12 @@ Art. 90. O prazo previsto no _caput_ do art. 84 deste Ato das Disposições Cons
 
 § 1º Fica prorrogada, até a data referida no _caput_ deste artigo, a vigência da Lei nº 9.311, de 24 de outubro de 1996, e suas alterações.
 
+§ 2º Até a data referida no _caput_ deste artigo, a alíquota da contribuição de que trata o art. 84 deste Ato das Disposições Constitucionais Transitórias será de trinta e oito centésimos por cento. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
+Art. 91. __
+
+Art. 92. São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
 Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.
 
 § 1º Para assegurar o disposto no _caput_, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.
@@ -5701,6 +5747,10 @@ II - preverá a possibilidade de utilização dos recursos do Fundo para compens
 § 5º Não se aplica aos mecanismos previstos no _caput_ o disposto nos incisos III e IV do _caput_ do art. 149-B da Constituição Federal.
 
 § 6º Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.
+
+Art. 93. A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
+Art. 94. Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
 
 Art. 97. Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indireta, inclusive os emitidos durante o período de vigência do regime especial instituído por este artigo, farão esses pagamentos de acordo com as normas a seguir estabelecidas, sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14, e sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação desta Emenda Constitucional. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 62, de 2009)_](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
 
