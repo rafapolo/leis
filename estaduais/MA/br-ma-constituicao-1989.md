@@ -2146,6 +2146,8 @@ Art. 149. Além das hipóteses previstas no art. 143, inciso III desta Constitui
 
 § 2° A convocação do suplente somente se dará nos casos de vaga, de investidura nas funções estabelecidas no parágrafo anterior ou de licença superior a cento e vinte dias.
 
+Parágrafo único. (Revogado)
+
 Art.151. A fiscalização do Município será exercida pela Câ- mara Municipal, mediante controle externo, e pelos sistemas de controle interno do Executivo Municipal, na forma da Lei.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 121
