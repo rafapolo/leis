@@ -1,10 +1,10 @@
 # LEI Nº 3.807, DE 22 DE AGOSTO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 227, de 1983, do Deputado Hélio César Rosas)
 
 ### _Dá denominação de "Prof. Pascoal Maimoni Filho" à EEPG do Bairro Sadokin, em Guarulhos._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
