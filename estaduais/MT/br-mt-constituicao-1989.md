@@ -262,9 +262,11 @@ Art. 75 O Estado assegurará a defesa da sociedade e do cidadão, pautando a aç
 
 Art. 76 A ação policial organiza-se de forma sistêmica e realiza-se sob direção operacional unificada. Parágrafo único (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
 
-Art. 77 [redação anterior não preservada na fonte]
+Art. 77 A defesa da ordem jurídica, da ordem pública, dos direitos e das garantias constitucionais e a segurança no Estado de Mato Grosso constituem área de competência da Secretaria de Estado de Justiça e Defesa da Cidadania e da Secretaria de Estado de Segurança Pública.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
+
+Parágrafo único A organização, a competência e as atribuições das Secretarias de Estado aludidas no caput deste artigo serão definidas em lei.
 
 Subseção II Da Polícia Civil
 
