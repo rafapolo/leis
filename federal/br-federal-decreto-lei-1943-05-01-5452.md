@@ -418,6 +418,8 @@ Parágrafo único. Quando o salário mínimo mensal do empregado à comissão ou
 
 Art. 79. (Revogado)
 
+Art. 80. (Revogado)
+
 Art. 81. O salário mínimo será determinado pela fórmula Sm = a+b+c+d+e, em que a, b, c, d, e e representam, respectivamente, o valor das despesas diárias com alimentação, habitação, vestuário, higiene e transporte necessários à vida de um trabalhador adulto.
 
 § 1º A parcela correspondente à alimentação terá um valor mínimo igual aos valores da lista de provisões, constantes dos quadros devidamente aprovados e necessários à alimentação diária do trabalhador adulto.
@@ -1876,13 +1878,17 @@ DA PROTEÇÃO DO TRABALHO DO MENOR
 
 Disposições Gerais
 
-Art. 402 [redação anterior não preservada na fonte]
+Art. 402. Considera-se menor para os efeitos desta Consolidação o trabalhador de quatorze até dezoito anos.
 
 Parágrafo único. O trabalho do menor reger-se-á pelas disposições do presente Capítulo, exceto no serviço em oficinas em que trabalhem exclusivamente pessoas da família do menor e esteja este sob a direção do pai, mãe ou tutor, observado, entretanto, o disposto nos arts. 404, 405 e na Seção II.
 
-Art. 403 [redação anterior não preservada na fonte]
+Art. 403. É proibido qualquer trabalho a menores de dezesseis anos de idade, salvo na condição de aprendiz, a partir dos quatorze anos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O trabalho do menor não poderá ser realizado em locais prejudiciais à sua formação, ao seu desenvolvimento físico, psíquico, moral e social e em horários e locais que não permitam a freqüência à escola.
+
+a) (Revogado)
+
+b) (Revogado)
 
 Art. 404. Ao menor de 18 (dezoito) anos é vedado o trabalho noturno, considerado este o que for executado no período compreendido entre as 22 (vinte e duas) horas e as 5 (cinco) horas.
 
@@ -1891,6 +1897,8 @@ Art. 405. Ao menor não será permitido o trabalho:
 I - nos locais e serviços perigosos ou insalubres, constantes de quadro para esse fim aprovado pelo Diretor Geral do Departamento de Segurança e Higiene do Trabalho;
 
 II - em locais ou serviços prejudiciais à sua moralidade.
+
+§ 1º (Revogado)
 
 § 2º O trabalho exercido nas ruas, praças e outros logradouros dependerá de prévia autorização do Juiz de Menores, ao qual cabe verificar se a ocupação é indispensável à sua própria subsistência ou à de seus pais, avós ou irmãos e se dessa ocupação não poderá advir prejuízo à sua formação moral.
 
@@ -1974,25 +1982,73 @@ Parágrafo único. Os estabelecimentos situados em lugar onde a escola estiver a
 
 Art. 428 [redação anterior não preservada na fonte]
 
-Art. 429 [redação anterior não preservada na fonte]
+§ 1º A validade do contrato de aprendizagem pressupõe anotação na Carteira de Trabalho e Previdência Social, matrícula e freqüência do aprendiz na escola, caso não haja concluído o ensino médio, e inscrição em programa de aprendizagem desenvolvido sob orientação de entidade qualificada em formação técnico-profissional metódica.
+
+§ 2º Ao aprendiz, salvo condição mais favorável, será garantido o salário mínimo hora.
+
+§ 3º O contrato de aprendizagem não poderá ser estipulado por mais de 2 (dois) anos, exceto quando se tratar de aprendiz portador de deficiência.
+
+§ 4º A formação técnico-profissional a que se refere o caput deste artigo caracteriza-se por atividades teóricas e práticas, metodicamente organizadas em tarefas de complexidade progressiva desenvolvidas no ambiente de trabalho.
+
+Art. 429. Os estabelecimentos de qualquer natureza são obrigados a empregar e matricular nos cursos dos Serviços Nacionais de Aprendizagem número de aprendizes equivalente a cinco por cento, no mínimo, e quinze por cento, no máximo, dos trabalhadores existentes em cada estabelecimento, cujas funções demandem formação profissional.
+
+a) (Revogado)
+
+b) (Revogado)
 
 § 1º As frações de unidade, no cálculo da percentagem de que trata o caput, darão lugar à admissão de um aprendiz. [(Parágrafo único transformado em § 1º, com redação dada pela Lei nº 10.097, de 19/12/2000)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-10097-19-dezembro-2000-365495-publicacaooriginal-1-pl.html)
+
+§ 1º-A. O limite fixado neste artigo não se aplica quando o empregador for entidade sem fins lucrativos, que tenha por objetivo a educação profissional.
 
 § 1º-B. Os estabelecimentos a que se refere o caput poderão destinar o equivalente a até 10% (dez por cento) de sua cota de aprendizes à formação técnico-profissional metódica em áreas relacionadas a práticas de atividades desportivas, à prestação de serviços relacionados à infraestrutura, incluindo as atividades de construção, ampliação, recuperação e manutenção de instalações esportivas e à organização e promoção de eventos esportivos. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.420, de 13/3/2017, mantido pelo Congresso Nacional e publicado no DOU de 1/9/2017)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13420-13-marco-2017-784447-promulgacaodevetos-153683-pl.html)
 
 § 2º Os estabelecimentos de que trata o caput ofertarão vagas de aprendizes a adolescentes usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os estabelecimentos e os gestores dos Sistemas de Atendimento Socioeducativo locais.
 
-Art. 430 [redação anterior não preservada na fonte]
+Art. 430. Na hipótese de os Serviços Nacionais de Aprendizagem não oferecerem cursos ou vagas suficientes para atender à demanda dos estabelecimentos, esta poderá ser suprida por outras entidades qualificadas em formação técnico-profissional metódica, a saber:
+
+I - Escolas Técnicas de Educação;
+
+II - entidades sem fins lucrativos, que tenham por objetivo a assistência ao adolescente e à educação profissional, registradas no Conselho Municipal dos Direitos da Criança e do Adolescente;
+
+§ 1º As entidades mencionadas neste artigo deverão contar com estrutura adequada ao desenvolvimento dos programas de aprendizagem, de forma a manter a qualidade do processo de ensino, bem como acompanhar e avaliar os resultados.
+
+§ 2º Aos aprendizes que concluírem os cursos de aprendizagem, com aproveitamento, será concedido certificado de qualificação profissional.
+
+§ 3º O Ministério do Trabalho fixará normas para avaliação da competência das entidades mencionadas nos incisos II e III deste artigo.
 
 Art. 431 [redação anterior não preservada na fonte]
 
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
 Parágrafo único. [(VETADO na Lei nº 10.097, de 19/12/2000)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-10097-19-dezembro-2000-365495-veto-18940-pl.html)
 
-Art. 432 [redação anterior não preservada na fonte]
+Art. 432. A duração do trabalho do aprendiz não excederá de seis horas diárias, sendo vedadas a prorrogação e a compensação de jornada.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O limite previsto neste artigo poderá ser de até oito horas diárias para os aprendizes que já tiverem completado o ensino fundamental, se nelas forem computadas as horas destinadas à aprendizagem teórica.
+
+§ 2º (Revogado)
 
 Art. 433 [redação anterior não preservada na fonte]
+
+a) (Revogado)
+
+b) (Revogado)
+
+I - desempenho insuficiente ou inadaptação do aprendiz, salvo para o aprendiz com deficiência quando desprovido de recursos de acessibilidade, de tecnologias assistivas e de apoio necessário ao desempenho de suas atividades;
+
+II - falta disciplinar grave;
+
+III - ausência injustificada à escola que implique perda do ano letivo; ou
+
+IV - a pedido do aprendiz.
+
+Parágrafo único. (Revogado)
+
+§ 2º Não se aplica o disposto nos arts. 479 e 480 desta Consolidação às hipóteses de extinção do contrato mencionadas neste artigo.
 
 ### Seção V
 
@@ -2001,6 +2057,10 @@ Art. 433 [redação anterior não preservada na fonte]
 Art. 434. Os infratores das disposições deste Capítulo ficam sujeitos à multa de valor igual a 1 (um) salário mínimo regional, aplicada tantas vezes quantos forem os menores empregados em desacordo com a lei, não podendo, todavia, a soma das multas exceder a 5 (cinco) vezes o salário-mínimo, salvo no caso de reincidência, em que esse total poderá ser elevado ao dobro.
 
 Art. 435. Fica sujeita à multa de valor igual a 1 (um) salário-mínimo regional e ao pagamento da emissão de nova via a empresa que fizer na Carteira de Trabalho e Previdência social, anotação não prevista em lei.
+
+Art. 436. (Revogado)
+
+Art. 437. (Revogado)
 
 Art. 438. São competentes para impor as penalidades previstas neste capítulo:
 
