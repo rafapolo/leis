@@ -2370,6 +2370,8 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Art. 10.** Os membros de quaisquer Conselhos Estaduais e Municipais exercerão seus mandatos em caráter honorífico.
 
+**Art. 10.** Os membros de quaisquer Conselhos Estaduais e Municipais exercerão seus mandatos em caráter honorífico, exceto o Conselho Estadual de Educação.
+
 **Art. 11.** O Conselho do Estado a que se refere o art. 89 deverá ser organizado, implantado e regulamentado no prazo de cento e vinte dias, contados da data de promulgação desta Constituição.
 
 **Parágrafo único.** A Mesa Diretora da Assembleia Legislativa do Estado baixará ato regulamentando a organização e funcionamento do referido Conselho.
