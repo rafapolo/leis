@@ -1,10 +1,10 @@
 # LEI Nº 11.123, DE 09 DE ABRIL DE 2002
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 124, de 2001, do Deputado Caldini Crespo - PFL)
 
 ### _Dá denominação de "Coronel Pedro Jannini Filho" ao viaduto localizado no km 112,5 da Rodovia Raposo Tavares - SP 270, no Município de Araçoiaba da Serra_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
