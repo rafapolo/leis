@@ -134,6 +134,8 @@ Art. 27. Cabe à Assembleia Legislativa, com a sanção do Governador do Estado,
 
 Art. 28. É da competência exclusiva da Assembleia Legislativa: I – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; II – eleger sua Mesa e constituir suas Comissões; III – autorizar o Governador e o Vice-Governador a se ausentarem do Estado e do País, quando o afastamento exceder a 15 (quinze) dias; IV – receber o compromisso do Governador e do Vice- Governador; V – elaborar sua proposta orçamentária, dentro dos limites estabelecidos, conjuntamente com os demais Poderes, na forma da Lei de Diretrizes Orçamentárias; VI – aprovar ou suspender a intervenção nos Municípios;
 
+VII – [redação anterior não preservada na fonte]
+
 Seção III Das Reuniões
 
 Art. 29 [redação anterior não preservada na fonte]
