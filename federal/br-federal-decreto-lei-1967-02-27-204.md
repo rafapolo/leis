@@ -136,15 +136,19 @@ Art. 27. A renda líquida da Administração do Serviço de Loteria Federal, apu
 
 Parágrafo único. Para os efeitos do disposto neste artigo, considera-se renda líquida a que resultar da renda bruta deduzidas as despesas de custeio e manutenção do Conselho Superior das Caixas Econômicas Federais e da Administração do Serviço de Loteria Federal. [(Parágrafo único retificado no DOU de 8/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-204-27-fevereiro-1967-373407-retificacao-37004-pe.html)
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. O Fundo Especial da Loteria Federal, previsto no artigo anterior, terá seus recursos aplicados nas seguintes finalidades:
 
-I - [redação anterior não preservada na fonte]
+I - 30% destinados à constituição de um "Fundo Especial de Financiamento da Assistência Médica".
 
-II - [redação anterior não preservada na fonte]
+II - 20% destinados à constituição de um "Fundo Especial de Desenvolvimento das Operações das Caixas Econômicas Federais".
 
-III - [redação anterior não preservada na fonte]
+III - 20% destinados a constituição de um "Fundo Especial de Serviços Públicos e Investimentos Municipais".
 
-IV - [redação anterior não preservada na fonte]
+IV - 20% destinados à constituição de um "Fundo Especial de Manutenção e Investimentos”.
+
+V - 20% destinados ao "Fundo Nacional de Desenvolvimento da Educação".
+
+VI - 20% destinados à constituição de um "Fundo Especial de Alimentação Escolar (FEAE)”.
 
 § 1º Sob a supervisão e gerência do Ministério da Saúde e na forma do Regulamento a ser baixado pelo Poder Executivo, o "FEFAM" será aplicado em instituições hospitalares e para-hospitalares, mantidas por pessoas jurídicas de Direito Público ou Privado, ou em sociedades médico-científicas, e movimentado pelo Ministro da Saúde, que prestará contas da gestão financeira, relativa a cada exercício, ao Tribunal de Contas da União.
 
