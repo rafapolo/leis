@@ -2478,7 +2478,11 @@ Entrega de filho menor a pessoa inidônea
 
 Art. 245. Entregar filho menor de dezoito anos a pessoa em cuja companhia saiba ou deva saber que o menor fica moral ou materialmente em perigo.
 
+Pena - detenção de 1 (um) a 2 (dois) anos.
+
 § 1º A pena é de 1 (um) a 4 (quatro) anos de reclusão, se o agente pratica delito para obter lucro, ou se o menor é enviado para o exterior. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 7.251, de 19/11/1984)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7251-19-novembro-1984-356983-norma-pl.html)
+
+§ 2º Incorre, também, na pena do parágrafo anterior quem, embora excluído o perigo moral ou material, auxilia a efetivação de ato destinado ao envio de menor para o exterior, com o fito de obter lucro.
 
 Abandono intelectual
 
