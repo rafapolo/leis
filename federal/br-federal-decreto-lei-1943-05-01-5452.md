@@ -1698,7 +1698,7 @@ Art. 456-A. Cabe ao empregador definir o padrão de vestimenta no meio ambiente 
 
 # DA REMUNERAÇÃO
 
-Art. 457 [redação anterior não preservada na fonte]
+Art. 457. Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador como contraprestação do serviço, as gorjetas que receber.
 
 § 1º [redação anterior não preservada na fonte]
 
