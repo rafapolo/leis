@@ -2104,6 +2104,10 @@
 
 **VI -** obrigatoriedade, no ensino de primeiro grau, em todas as escolas públicas e privadas, dentro da área de educação para a saúde, de ensinamento de primeiros socorros e prevenção de acidentes e doenças ocupacionais, que deverão ser regulamentados pelo Conselho Estadual de Educação.
 
+**VII -** O Estado implantará em todos os municípios acreanos, onde houver escola de 2º grau, dentro das possibilidades financeiras do Tesouro Estadual, o ensino profissional em nível técnico.
+
+**Parágrafo único.** O Conselho Estadual de Educação realizará pesquisas junto à rede de ensino público e privado com o apoio da Secretaria de Educação a fim de apurar em quais áreas serão implementados os ensinamentos de nível técnico-profissional, desde que condizentes com o mercado local.
+
 **Art. 195.** A prestação de assistência financeira da União ao desenvolvimento do sistema estadual de ensino poderá ser regulada em convênio ou acordo.
 
 **Art. 196.** O Estado fomentará a educação física com, a construção de praças de esportes adequadas às necessidades locais e regionais.
