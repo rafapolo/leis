@@ -320,6 +320,8 @@ c) o condenado não reincidente, cuja pena seja igual ou inferior a quatro anos,
 
 § 3º A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios previstos no art. 59 deste Código.
 
+§ 4º O condenado por crime contra a administração pública terá a progressão de regime do cumprimento da pena condicionada à reparação do dano que causou, ou à devolução do produto do ilícito praticado, com os acréscimos legais.
+
 Regras do regime fechado
 
 Art. 34. O condenado será submetido, no início do cumprimento da pena, a exame criminológico de classificação para individualização da execução.
@@ -3434,6 +3436,8 @@ Corrupção passiva
 
 Art. 317. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
 
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+
 § 1º A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
 
 § 2º Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:
@@ -3577,6 +3581,8 @@ Parágrafo único. A pena é aumentada da metade, se o agente alega ou insinua q
 Corrupção ativa
 
 Art. 333. Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
 
 Parágrafo único. A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
 
