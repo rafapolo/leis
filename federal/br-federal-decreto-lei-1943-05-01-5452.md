@@ -1430,7 +1430,9 @@ Das Disposições Especiais sobre a Nacionalização da Marinha Mercante
 
 Art. 368. O comando de navio mercante nacional só poderá ser exercido por brasileiro nato.
 
-Art. 369 [redação anterior não preservada na fonte]
+Art. 369. A tripulação de navio ou embarcação nacional será constituída, pelo menos, de 2/3 (dois terços) de brasileiros natos.
+
+Parágrafo único. O disposto neste artigo não se aplica aos navios nacionais de pesca, sujeitos a legislação específica.
 
 Art. 370. As empresas de navegação organizarão as relações dos tripulantes das respectivas embarcações, enviando-as no prazo a que se refere a Seção II deste Capítulo à Delegacia do Trabalho Marítimo onde as mesmas tiverem sede.
 
