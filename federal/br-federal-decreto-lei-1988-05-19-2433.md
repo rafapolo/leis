@@ -10,6 +10,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º (Revogado)
+
 CAPÍTULO II
 
 DOS PROGRAMAS SETORIAIS INTEGRADOS
@@ -37,6 +39,8 @@ Arts. 13 a 15 [(Revogados pela Lei nº 8.661, de 2/6/1993)](http://www2.camara.l
 CAPÍTULO VI
 
 DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
+
+Art. 16. (Revogado)
 
 Art. 17. e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
