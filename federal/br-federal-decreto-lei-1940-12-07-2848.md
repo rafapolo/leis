@@ -2454,6 +2454,8 @@ Pena - reclusão, de dois a seis anos.
 
 Parágrafo único. Se o crime é praticado por motivo de reconhecida nobreza:
 
+Pena - detenção, de um a dois anos, podendo o juiz deixar de aplicar a pena.
+
 Sonegação de estado de filiação
 
 Art. 243. Deixar em asilo de expostos ou outra instituição de assistência filho próprio ou alheio, ocultando-lhe a filiação ou atribuindo-lhe outra, com o fim de prejudicar direito inerente ao estado civil:
