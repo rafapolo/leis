@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 528, DE 14 DE DEZEMBRO DE 1987
 
-### _Disciplina o ingresso na série de classes de Agente de Segurança Penitenciária_
+# __ (Revogado)
 
-O VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Disciplina o ingresso na série de classes de Agente de Segurança Penitenciária_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -126,10 +126,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 #### Disposições Transitórias
 
-Artigo 1º - O disposto no artigo 7º desta lei complementar não se aplica:
-
-**I -** ao funcionário que, na data da publicação desta lei complementar, seja titular efetivo de cargo da série de classes de Agente de Segurança Penitenciária;
-
 **II -** a servidor que, na data da publicação desta lei complementar, ocupe função-atividade de Agente de Segurança Penitenciária, enquanto permanecer na condição de servidor.
 
 **§ 1º -** Além do interstício mínimo fixado pelo § 2º do artigo 4º da [Lei Complementar nº 498, de 29 de dezembro de 1986](http://www.al.sp.gov.br/norma?id=26438), e de outros requisitos que vierem a ser fixados em regulamento, para que os funcionários e servidores abrangidos por este artigo possam concorrer ao acesso na série de classes será exigido certificado de freqüência e aproveitamento em curso específico promovido pelo Centro de Recursos Humanos da Administração Penitenciária.
@@ -182,23 +178,13 @@ ALMINO AFFONSO
 
 Mário Sérgio Duarte Garcia
 
-Secretário da Justiça
-
 Luís César Amad Costa
-
-respondendo pelo expediente da Secretaria da Fazenda
 
 José de Castro Coimbra
 
-Secretário da Administração
-
 Frederico Mathias Mazzucchelli
 
-Secretário de Economia e Planejamento
-
 Antonio Carlos Mesquita
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 14 de dezembro de 1987.
 
