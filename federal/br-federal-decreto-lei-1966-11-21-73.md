@@ -106,7 +106,7 @@ g) edifícios divididos em unidades autônomas;
 
 h) incêndio e transporte de bens pertencentes a pessoas jurídicas, situados no País ou nele transportados;
 
-j) [redação anterior não preservada na fonte]
+j) crédito à exportação, quando julgado conveniente pelo CNSP, ouvido o Conselho Nacional do Comércio Exterior (CONCEX).
 
 Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-se ao segurado para os eleitos de contratação e manutenção do seguro.
 
