@@ -6327,7 +6327,6 @@ FINANCEIRO ESTADUAL**
 **DO
 SISTEMA DE FOMENTO ESTADUAL**
 
-Art. 155. O
 Sistema Financeiro Estadual, estruturado de forma a promover o desenvolvimento
 equilibrado do Estado e servir à coletividade, proporcionando adequada
 assistência creditícia aos sistemas produtivos público e privado, é constituído
@@ -6342,23 +6341,22 @@ integrado pelas entidades estaduais de planejamento, fazenda e fomento
 econômico, que devem atuar em regime de cooperação com as instituições
 financeiras e com as agências de crédito, fomento e desenvolvimento.
 
-§ 1º A
 instituição controladora do Sistema Financeiro Estadual será o Banco do Estado
 de Pernambuco S/A - BANDEPE, sociedade de economia mista organizada sob a forma
 múltipla, cujas ações com direito a voto serão, obrigatoriamente e em sua
 totalidade, ordinárias e nominativas.
 
 § 1º
+(SUPRIMIDO) (Revogado)
 
-§ 2º O
 controle acionário do Banco do Estado de Pernambuco S/A - BANDEPE - será
 exercido diretamente pelo Governo do Estado, que deterá sempre o mínimo de
 cinqüenta e um por cento das ações com direito a voto, sendo, a qualquer
 título, vedada a alienação que implique sua privatização.
 
 § 2º
+(SUPRIMIDO) (Revogado)
 
-Art. 156. O
 Banco do Estado de Pernambuco S/A - BANDEPE - constituir-se-á em instrumento de
 execução de políticas de desenvolvimento e elevação do nível de vida da
 população, devendo o Estado dotá-lo, a cada exercício, de recursos estáveis
@@ -6371,27 +6369,26 @@ econômica deverão direcionar o mínimo de 75% dos recursos disponíveis para e
 área de atuação exclusivamente para os micros, pequenos e médios produtores
 rurais e urbanos, assegurando-se a igualdade de tratamento e oportunidade de
 acesso ao crédito aos setores primário, secundário e terciário da economia
+estadual, assim considerados na forma da legislação em vigor. (Revogado)
 
-Parágrafo
 único. Para atingir seus objetivos o Banco
 do Estado de Pernambuco S/A - BANDEPE deverá:
 
 Parágrafo
+único. (SUPRIMIDO) (Revogado)
 
-I - atuar
 como agente financeiro do Estado de Pernambuco, fomentando-lhe o desenvolvimento;
 
 I - (SUPRIMIDO)
 
-II -
 direcionar, prioritariamente, o apoio creditício a programas e projetos que
 contribuam para o fortalecimento da infra-estrutura urbana e rural dos
 Municípios, bem como para a manutenção e geração de empregos e da renda
 regionais com ênfase aos micro, pequeno e médio produtores rurais e urbanos;
 
 II -
+(SUPRIMIDO) (Revogado)
 
-III -
 priorizar, de forma racional, a interiorização da Assistência creditícia no
 território estadual.
 
@@ -8316,11 +8313,10 @@ e ainda disponíveis;
 e)
 outros recursos eventuais.
 
-§ 2˚ Os
 recursos a que se referem o parágrafo anterior serão depositados em conta
 especial, no Banco do Estado de Pernambuco S/A - BANDEPE.
 
-§ 2º
+(SUPRIMIDO) (Revogado)
 
 § 2º
 (REVOGADO)
