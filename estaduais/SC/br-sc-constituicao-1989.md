@@ -748,8 +748,6 @@ I – emendar a Constituição;
 
 II- autorizar referendo e convocar plebiscito, mediante solicitação subscrita por no mínimo dois terços de seus membros;
 
-III – resolver definitivamente sobre acordos ou atos interestaduais que acarretem encargos ou compromissos gravosos ao patrimônio estadual;
-
 ADI STF 1857, de 1998 (inciso III, do art. 40) Decisão Final procedente. DJ. 07.03.2003.
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga o inciso III, do art. 40.
@@ -768,11 +766,7 @@ VI – sustar os atos normativos do Poder Executivo que exorbitem do poder regul
 
 VII – mudar temporariamente sua sede;
 
-VIII – fixar a remuneração do Deputado, em cada legislatura, para a subsequente, não podendo exceder a estabelecida, a qualquer título, para o Deputado Federal; (Redação do inciso VIII, revogada pela EC/38, de 2004).
-
 IX – julgar anualmente as contas prestadas pelo Governador e apreciar os relatórios sobre a execução dos planos de governo;
-
-X – fixar para cada exercício financeiro a remuneração do Governador, do Vice-Governador e dos Secretários de Estado; (Redação do inciso X, revogada pela EC/38, de 2004).
 
 XI – fiscalizar e controlar diretamente os atos administrativos dos órgãos dos Poderes Executivo e Judiciário, incluídos os das entidades da administração indireta e do Tribunal de Contas;
 
@@ -784,8 +778,6 @@ XIV – solicitar, quando couber, intervenção federal no Estado;
 
 XV – pronunciar-se sobre incorporação, subdivisão ou desmembramento de áreas do território estadual, quando solicitada pelo Congresso Nacional;
 
-XVI – autorizar, por deliberação de dois terços de seus membros, a instauração de processo contra o Governador, Vice-Governador e Secretários de Estado;
-
 ADI STF 4386, de 2010 (inciso XVI, art. 40). Decisão Monocrática – Procedente. 24/10/2018.
 
 XVII – proceder a tomada de contas do Governador do Estado, quando não apresentadas dentro de sessenta dias após a abertura da sessão legislativa;
@@ -794,7 +786,7 @@ XVIII – elaborar seu regimento interno;
 
 XIX – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
-XX – processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade e os Secretários de Estado nos crimes da mesma natureza conexos com aqueles;
+XX – processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade, bem como os Secretários de Estado nos crimes da mesma natureza conexos com aqueles;.
 
 ADI STF 1628, de 1997 (execução da expressão "e julgar", do inciso XX, do art. 40). Decisão Final pela inconstitucionalidade da expressão. DJ. 24.11.2006.
 
@@ -811,8 +803,6 @@ b) titulares de outros cargos ou funções que a lei determinar;
 XXIV – destituir, por deliberação da maioria absoluta e por voto secreto, na forma da lei complementar, o Procurador – Geral de Justiça;
 
 XXV – aprovar, previamente, por maioria absoluta dos Deputados, proposta de empréstimo externo.
-
-Parágrafo único. Nos casos previstos nos incisos XX e XXI, funcionará como presidente o do Tribunal de Justiça, limitando-se a condenação, que somente será proferida por dois terços dos votos de seus membros, a perda do cargo, com inabilitação por oito anos para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis.
 
 § 1º Nos casos previstos nos incisos XX e XXI, funcionará como presidente o do Tribunal de Justiça, limitando-se a condenação, que somente será proferida por dois terços dos votos de seus membros, à perda do cargo, com inabilitação por oito anos para o exercício de função pública, sem prejuízo das demais sanções judiciais cabíveis. (Redação do § 1º, renumerada do Parágrafo único, pela EC/52, de 2010).
 
