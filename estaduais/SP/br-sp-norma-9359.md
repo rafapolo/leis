@@ -1,8 +1,8 @@
 # LEI Nº 9.513, DE 11 DE ABRIL DE 1997
 
-### _Autoriza a Fazenda a receber, mediante doação, imóvel pertencente ao Município de Marília._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza a Fazenda a receber, mediante doação, imóvel pertencente ao Município de Marília._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
