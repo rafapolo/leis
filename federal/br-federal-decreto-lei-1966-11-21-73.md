@@ -18,6 +18,8 @@ Parágrafo único. Ficam excluídos das disposições deste Decreto-lei os segur
 
 Art. 4º Integra-se nas operações de seguros privados o sistema de cosseguro, resseguro e retrocessão, por forma a pulverizar os riscos e fortalecer as relações econômicas do mercado.
 
+Parágrafo único. Aplicam-se aos estabelecimentos autorizados a operar em resseguro e retrocessão, no que couber, as regras estabelecidas para as sociedades seguradoras.
+
 Art. 5º [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
@@ -77,6 +79,8 @@ Parágrafo único. Qualquer indenização decorrente do contrato de seguros depe
 Art. 13. As apólices não poderão conter cláusula que permita rescisão unilateral dos contratos de seguro ou por qualquer modo subtraia sua eficácia e validade além das situações previstas em Lei.
 
 Art. 14. Fica autorizada a contratação de seguros com a cláusula de correção monetária para capitais e valores, observadas equivalência atuarial dos compromissos futuros assumidos pelas partes contratantes, na forma das instruções do Conselho Nacional de Seguros Privados.
+
+Art. 15. (Revogado)
 
 Art. 16. É criado o Fundo de Estabilidade do Seguro Rural, com a finalidade de garantir a estabilidade dessas operações e atender à cobertura suplementar dos riscos de catástrofe.
 
@@ -298,6 +302,8 @@ Art. 43. O capital social do IRB é representado por ações escriturais, ordin�
 
 Parágrafo único. As ações ordinárias, com direito a voto, representam, no mínimo, cinqüenta por cento do capital social.
 
+Art. 45. (Revogado)
+
 Seção II
 
 ### Da Administração e do Conselho Fiscal
@@ -354,13 +360,19 @@ Seção IV
 
 Das operações
 
+Art. 56 a 64. (Revogado)
+
 Seção V
 
 Das liquidações de sinistros
 
+Art. 65 a 69 (Revogado)
+
 Seção VI
 
 Do balanço e distribuição de lucros
+
+Art. 70 a 71. (Revogado)
 
 CAPÍTULO VII
 
@@ -403,6 +415,8 @@ b) as condições técnicas das respectivas carteiras;
 § 2º Não haverá cobertura de resseguro para as responsabilidades assumidas pelas Sociedades Seguradoras em desacordo com as normas e instruções em vigor.
 
 Art. 80. As operações de cosseguro obedecerão a critérios fixados pelo CNSP, quanto à obrigatoriedade e normas técnicas.
+
+Art. 81. (Revogado)
 
 Art. 83. As apólices, certificados e bilhetes de seguro mencionarão a responsabilidade máxima da Sociedade Seguradora, expressa em moeda nacional, para cobertura dos riscos neles descritos e caracterizados.
 
@@ -712,6 +726,8 @@ c) [redação anterior não preservada na fonte]
 
 d) a relação dos demais credores, com indicação das importâncias e procedência dos créditos, bem como sua classificação, de acordo com a legislação de falências.
 
+Parágrafo único. (Revogado)
+
 Art. 101. Os interessados poderão impugnar o quadro geral de credores, mas decairão desse direito se não o exercerem no prazo de quinze dias.
 
 Art. 103. Depois da decisão relativa a seus créditos ou aos créditos contra os quais tenham reclamado, os credores não incluídos nas relações a que se refere o art. 100, os delas excluídos, os incluídos sem os privilégios a que se julguem com direito, inclusive por atribuição de importância inferior à reclamada, poderão prosseguir na ação já iniciada ou propor a que lhes competir.
@@ -764,6 +780,8 @@ Art. 110. Constitui crime contra a economia popular, punível de acordo com a le
 
 Art. 111. Serão aplicadas multas de até Cr$ 50.000.000 (cinqüenta milhões de cruzeiros) às Sociedades Seguradoras que:
 
+f) (Revogado)
+
 Art. 112 [redação anterior não preservada na fonte]
 
 Art. 113 [redação anterior não preservada na fonte]
@@ -777,6 +795,8 @@ II -
 III -
 
 IV -
+
+Art. 116. (Revogado)
 
 Art. 117. A cassação da carta patente se fará nas hipóteses de infringência dos artigos 81 e 82, nos casos previstos no artigo 96 ou de reincidência na proibição estabelecida nas letras " c " e " i " do artigo 111, todos do presente Decreto-lei.
 
