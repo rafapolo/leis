@@ -1350,6 +1350,10 @@ VII - o Centro de Informática.
 
 § 1º - O Gabinete do Procurador-Geral de Justiça terá como Chefe de Gabinete, Procurador ou Promotor de Justiça da mais elevada entrância, de livre escolha do Procurador-Geral de Justiça, incumbindo-lhe o exercício das atribuições que lhe forem delegadas.
 
+§ 2º - A Assessoria Jurídico-Legislativa será exercida por Procurador ou Promotor de Justiça da mais elevada entrância, de livre escolha do Procurador-Geral de Justiça, incumbindo-lhe, dentre outras atribuições, substituir e auxiliar o Chefe de Gabinete. (Revogado)
+
+§ 3º - À Assessoria Jurídico-Legislativa competirá, ainda, atividade de Centro de Apoio Operacional às Procuradorias de Justiça, aplicando-se, no que couber, o disposto no artigo 46 desta Lei Complementar. (Revogado)
+
 **Art. 55** - A Assessoria Especial do Procurador-Geral de Justiça será constituída de Procuradores e Promotores de Justiça da mais elevada entrância ou com mais de 10 (dez) anos na carreira, em número definido no Anexo II desta Lei Complementar, todos de livre escolha do Procurador-Geral de Justiça, compreendendo as Assessorias Jurídico-Administrativa e Judiciária.
 
 Redação de acordo com a Lei Complementar nº 56 de 08 de março de 2024
