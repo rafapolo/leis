@@ -40,6 +40,8 @@ Art. 4º Com vigência até o exercício de 1979, ano base de 1978, o Imposto de
 
 § 1º Sobre o imposto referido neste artigo é vedada qualquer dedução a título de incentivo fiscal, enquanto vigorar a aplicação da alíquota ora estabelecida.
 
+§ 2º (Revogado)
+
 Art. 5º Este Decreto-Lei entra em vigor na data de sua publicação, revogado o artigo 3º e seu parágrafo único da Lei nº 5.655, de 20 de maio de 1971, o Decreto-Lei nº 1.443, de 11 de dezembro de 1955, e demais disposições em contrário.
 
 Brasília, 23 de dezembro de 1976; 155º da Independência e 88º da República.
