@@ -6,6 +6,12 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
+Art. 3º (Revogado)
+
 Art. 4º O atraso no recolhimento mensal de quotas anuais de reversão e compensação, das quotas mensais de rateio de ônus e vantagens decorrentes de consumo de combustíveis fósseis a que se refere o § 9° do art. 1° deste Decreto-Lei e pagamento de conta relativa à compra-e-venda de energia elétrica entre concessionárias de serviços públicos de energia elétrica implicará, além da atualização monetária do montante a pagar, com base na variação das Obrigações do Tesouro Nacional - OTN, na incidência de juros de mora de um por cento ao mês sobre o valor corrigido do débito, calculado pro rata tempore e multa de dez por cento sobre o montante final, que terão a mesma destinação do principal.
 
 Parágrafo único. O atraso no pagamento de faturas de fornecimento de energia elétrica implicará, sem prejuízo de outras penalidades previstas na legislação vigente, em multa cujo percentual máximo, a ser fixado pelo DNAEE, não poderá exceder ao somatório dos percentuais correspondentes aos acréscimos de que trata o caput deste artigo, utilizando-se, para efeito do referido cálculo, as variações das Obrigações do Tesouro Nacional - OTN, no período de inadimplência.
@@ -37,6 +43,8 @@ Art. 10. A execução do disposto neste Decreto-Lei far-se-á sem prejuízo da a
 Art. 11. Os lançamentos efetuados com valores da Conta de Resultados a Compensar, decorrentes da aplicação do parágrafo único do art. 7° e do art. 8° deste Decreto-Lei, não serão considerados para efeito de tributação pelo imposto de renda da pessoa jurídica titular da conta e demais tributos e contribuições.
 
 Art. 12. A tarifa fiscal, que serve de base para o cálculo do Imposto Único sobre Energia Elétrica e Empréstimo Compulsório, será estabelecida simultaneamente com os reajustes tarifários e de acordo com a legislação em vigor, sendo igual à razão entre a receita e o consumo nacionais relativos aos serviços públicos de energia elétrica, referidos ao último mês cujos dados sejam os mais atualizados disponíveis.
+
+Art. 13. (Revogado)
 
 Art. 14. Fica criada a tarifa de transporte de potência elétrica oriunda de ITAIPU BINACIONAL, a ser paga pelas concessionárias de serviços públicos de energia elétrica recebedoras das quotas de seu rateio.
 

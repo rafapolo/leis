@@ -46,6 +46,8 @@ b) aumento da produtividade, pela gradual redução das despesas de exploração
 
 c) estabilidade financeira dos concessionários;
 
+d) (Revogado)
+
 Art. 5º A remuneração legal do investimento dos concessionários integrados nos planos de aplicação dos recursos da Reserva Global de Garantia será de até 10% (dez por cento) ao ano, a critério do Ministério das Minas e Energia.
 
 Art. 6º Este Decreto-lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
