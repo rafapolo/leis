@@ -12,6 +12,8 @@ Art. 2º A inscrição no Cadastro de Pessoas Físicas (CPF), a critério do Min
 
 Art. 3º O Ministro da Fazenda determinará os casos em que deverá ser exibido ou mencionado o documento comprobatório de inscrição no Cadastro de Pessoas Físicas (CPF).
 
+Art. 4º (Revogado)
+
 Art. 5º O impôsto progressivo, devido anualmente pelas pessoas físicas residentes ou domiciliadas no Brasil, será cobrado de acôrdo com a seguinte tabela, a partir do exercício de 1969:
 
 <table cellspacing="0" cellpadding="0"><tbody><tr><td colspan="2"> Classes de Renda Líquida (NCr$) </td><td> Alíquota (%) </td></tr><tr><td> Até 3.500 </td><td>............................................................................. </td><td> Isento </td></tr><tr><td> 3.501 a 3.750 </td><td>............................................................................. </td><td> 3 </td></tr><tr><td> 3.751 a 5.000 </td><td>............................................................................. </td><td> 5 </td></tr><tr><td> 5.001 a 7.000 </td><td>............................................................................. </td><td> 8 </td></tr><tr><td> 7.001 a 10.000 </td><td>............................................................................. </td><td> 12 </td></tr><tr><td> 10.001 a 13.750 </td><td>............................................................................. </td><td> 16 </td></tr><tr><td> 13.751 a 18.750 </td><td>............................................................................. </td><td> 20 </td></tr><tr><td> 18.751 a 25.000 </td><td>............................................................................. </td><td> 25 </td></tr><tr><td> 25.001 a 37.500 </td><td>............................................................................. </td><td> 30 </td></tr><tr><td> 37.501 a 50.000 </td><td>............................................................................. </td><td> 35 </td></tr><tr><td> 50.001 a 75.000 </td><td>............................................................................. </td><td> 40 </td></tr><tr><td> 75.001 a 100.000 </td><td>............................................................................. </td><td> 45 </td></tr><tr><td colspan="2"> <a href="https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-401-30-dezembro-1968-376454-retificacao-30051-pe.html">(Valor retificado no DOU de 8/1/1969)</a> </td><td> &nbsp; </td></tr><tr><td> acima de 100.000 </td><td>............................................................................. </td><td> 50 </td></tr></tbody></table>
@@ -173,6 +175,8 @@ Art. 20. Até 30 de abril de 1969 ficam as pessoas jurídicas autorizadas a reti
 § 3º As disposições dêste artigo aplicam-se, igualmente, às emprêsas imobiliárias ou de construção, com referências aos imóveis de sua propriedade que se destinem ao comércio ou edificação.
 
 Art. 21. Nos casos de lançamento "ex officio" do impôsto de renda, serão aplicadas as seguintes multas:
+
+a) (Revogado)
 
 b) de 50% (cinqüenta por cento) sôbre a totalidade ou diferença de impôsto devido, nos casos de falta de declaração e nos de declaração inexata, excetuada a hipótese da alínea seguinte;
 

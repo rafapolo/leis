@@ -201,6 +201,8 @@ Parágrafo único. Os rendimentos previstos neste artigo, quando distribuídos e
 
 Art. 12. (Revogado)
 
+Art. 13. (Revogado)
+
 Art. 14. A partir do exercício financeiro de 1975, não se excluirão do lucro real das pessoas jurídicas, para apuração do lucro tributável, as receitas havidas de correções monetárias, ainda que sejam capitalizadas pela beneficiária.
 
 § 1º O disposto neste artigo aplica-se também às receitas provenientes de descontos obtidos na subscrição e nas negociações de Letras do Tesouro Nacional emitidas a partir da vigência do presente Decreto-lei.

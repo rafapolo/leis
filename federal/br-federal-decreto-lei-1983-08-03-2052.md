@@ -20,6 +20,8 @@ Parágrafo único. Quando as contribuições tiverem por base de cálculo o impo
 
 Art. 2º Observada a legislação específica, as receitas mencionadas no art. 1º do presente Decreto-lei serão arrecadadas pelo Banco do Brasil S.A., pela Caixa Econômica Federal e pelos agentes credenciados, para crédito do Fundo de Participação PIS-PASEP, e repassadas ao Banco Nacional de Desenvolvimento Econômico e Social para aplicação.
 
+Parágrafo único. (Revogado)
+
 Art. 3º Os contribuintes que não conservarem, pelo prazo de dez anos a partir da data fixada para o recolhimento, os documentos comprobatórios dos pagamentos efetuados e da base de cálculo das contribuições, ficam sujeitos ao pagamento das parcelas devidas, calculadas sobre a receita média mensal do ano anterior, deflacionada com base nos índices de variação das Obrigações Reajustáveis do Tesouro Nacional, sem prejuízo dos acréscimos e demais cominações previstos neste Decreto-lei.
 
 Art. 4º Nos casos de declaração inexata ou omissão no dever de declarar, aplicar-se-á multa de cinqüenta por cento sobre a valor originário da contribuição devida, excluída, nesse caso, a multa de mora de que trata o item III do art. 1º.
@@ -28,7 +30,9 @@ Art. 5º  A omissão do nome do empregado ou a declaração inexata ou falsa so
 
 I - ressarcimento dos prejuízos causados aos participantes, por não terem sido creditadas, nas respectivas contas individuais, as importâncias de que tratam o artigo 7º da Lei Complementar nº 7, de 7 de setembro de 1970, e o artigo 4º da Lei Complementar nº 8, de 3 de dezembro de 1970, bem como as parcelas referidas no artigo 3º da Lei Complementar nº 26, de 11 de setembro de 1975; e
 
-II - [redação anterior não preservada na fonte]
+II - multa de 15% (quinze por cento) em favor do Fundo de Participação PIS-PASEP, calculada sobre o valor apurado na forma do inciso anterior.
+
+Parágrafo único. O depósito do ressarcimento de que trata o inciso I deste artigo será efetuado na conta individual do participante prejudicado, a partir do efetivo recolhimento da receita correspondente.
 
 Art. 6º Compete à Secretaria da Receita Federal a fiscalização do recolhimento das contribuições e seus acréscimos para o PIS e o PASEP.
 
