@@ -1850,7 +1850,7 @@ Art. 448-A. Caracterizada a sucessão empresarial ou de empregadores prevista no
 
 Art. 449. Os direitos oriundos da existência do contrato de trabalho subsistirão em caso de falência, concordata ou dissolução da empresa.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na falência, constituirão créditos privilegiados a totalidade dos salários devidos ao empregado e a totalidade das indenizações a que tiver direito.
 
 § 2º Havendo concordata na falência, será facultado aos contratantes tornar sem efeito a rescisão do contrato de trabalho e conseqüente indenização, desde que o empregador pague, no mínimo, a metade dos salários que seriam devidos ao empregado durante o interregno.
 
