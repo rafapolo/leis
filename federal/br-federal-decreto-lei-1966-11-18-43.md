@@ -194,13 +194,15 @@ Art. 23. Poderão ser projetados, nos cinemas do País, mensagens publicitárias
 
 § 4º (Revogado)
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. Nenhum filme cinematográfico poderá ser exibido comercialmente se não constar da programação visada pelo Instituto Nacional do Cinema.
 
 § 1º Nenhum certificado de censura para filmes será concedido sem a prova do recolhimento da contribuição a que se refere o inciso II do art. 11, ou a prova de sua dispensa, de acordo com o § 2º do art. 14.
 
 § 2º Independentemente do disposto no parágrafo anterior, os filmes só poderão ser censurados quando forem encaminhados pelo Instituto Nacional do Cinema com a respectiva guia.
 
 § 3º Tratando-se de filmes nacionais de longa metragem, a guia deverá referir-se ao certificado indispensável ao cumprimento do disposto no art. 19.
+
+§ 4º Só serão visados pelo Instituto Nacional do Cinema os programas cinematográficos dos exibidores que tenham cumprido as normas de proteção ao cinema brasileiro fixadas pelo Conselho Deliberativo do Instituto.
 
 CAPÍTULO VI
 
@@ -278,9 +280,11 @@ X - dificultar ou impedir a observância das resoluções que forem baixadas em 
 
 XI - sonegar documentos ou comprovantes exigidos pelo Instituto Nacional do Cinema ou impedir ou dificultar exames contábeis ou deixar de fornecer esclarecimentos que forem exigidos, nos prazos assinalados;
 
-XII - [redação anterior não preservada na fonte]
+XII - vedar ou dificultar a entrada, nas salas exibidoras, de funcionários a serviço do Instituto Nacional do Cinema.
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. Em caso de reincidência, dentro do período de 3 (três) meses, em infração da mesma natureza, o Instituto Nacional do Cinema poderá determinar a interdição do estabelecimento por um prazo de 5 (cinco) a 90 (noventa) dias, sem prejuízo da multa que couber.
+
+Parágrafo único. Poderá também ser interditado, independentemente de reincidência, pelo prazo de 5 (cinco) a 90 (noventa) dias, sem prejuízo da multa que couber, o cinema ou sala exibidora que infringir o disposto no art. 24 deste decreto-lei.
 
 Art. 38. A imposição, autuação e processamento da multa, e a sua cobrança, os prazos e condições para o recurso e as normas de interdição dos estabelecimentos, constarão de regulamento.
 
