@@ -296,13 +296,21 @@ Art. 58. A duração normal do trabalho, para os empregados em qualquer atividad
 
 § 2º O tempo despendido pelo empregado desde a sua residência até a efetiva ocupação do posto de trabalho e para o seu retorno, caminhando ou por qualquer meio de transporte, inclusive o fornecido pelo empregador, não será computado na jornada de trabalho, por não ser tempo à disposição do empregador.
 
+Art. 58-A. Considera-se trabalho em regime de tempo parcial aquele cuja duração não exceda a trinta horas semanais, sem a possibilidade de horas suplementares semanais, ou, ainda, aquele cuja duração não exceda a vinte e seis horas semanais, com a possibilidade de acréscimo de até seis horas suplementares semanais.
+
+§ 1º O salário a ser pago aos empregados sob o regime de tempo parcial será proporcional à sua jornada, em relação aos empregados que cumprem, nas mesmas funções, tempo integral.
+
+§ 2º Para os atuais empregados, a adoção do regime de tempo parcial será feita mediante opção manifestada perante a empresa, na forma prevista em instrumento decorrente de negociação coletiva.
+
 Art. 59 [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Poderá ser dispensado o acréscimo de salário se, por força de acordo ou convenção coletiva de trabalho, o excesso de horas em um dia for compensado pela correspondente diminuição em outro dia, de maneira que não exceda, no período máximo de um ano, à soma das jornadas semanais de trabalho previstas, nem seja ultrapassado o limite máximo de dez horas diárias.
 
 § 3º Na hipótese de rescisão do contrato de trabalho sem que tenha havido a compensação integral da jornada extraordinária, na forma dos §§ 2º e 5º deste artigo, o trabalhador terá direito ao pagamento das horas extras não compensadas, calculadas sobre o valor da remuneração na data da rescisão.
+
+§ 4º
 
 Art. 59-A. Em exceção ao disposto no art. 59 desta Consolidação, é facultado às partes, mediante acordo individual escrito, convenção coletiva ou acordo coletivo de trabalho, estabelecer horário de trabalho de doze horas seguidas por trinta e seis horas ininterruptas de descanso, observados ou indenizados os intervalos para repouso e alimentação.
 
@@ -516,6 +524,8 @@ IV - 12 (doze) dias corridos, quando houver tido de 24 (vinte e quatro) a 32 (tr
 
 § 2º O período das férias será computado, para todos os efeitos, como tempo de serviço.
 
+Art. 130-A.
+
 Art. 131. Não será considerada falta ao serviço, para os efeitos do artigo anterior, a ausência do empregado:
 
 I - nos casos referidos no art. 473;
@@ -623,6 +633,8 @@ Art. 143. É facultado ao empregado converter 1/3 (um terço) do período de fé
 § 1º O abono de férias deverá ser requerido até 15 (quinze) dias antes do término do período aquisitivo. [(Parágrafo único transformado em § 1º e com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
 
 § 2º Tratando-se de férias coletivas, a conversão a que se refere este artigo deverá ser objeto de acordo coletivo entre o empregador e o sindicato representativo da respectiva categoria profissional, independendo de requerimento individual a concessão do abono.
+
+§ 3º
 
 Art. 144. O abono de férias de que trata o artigo anterior, bem como o concedido em virtude de cláusula do contrato de trabalho, do regulamento da empresa, da convenção ou acordo coletivo, desde que não excedente de vinte dias do salário, não integrarão a remuneração do empregado para os efeitos da legislação do trabalho.
 
@@ -2350,6 +2362,8 @@ Art. 476-A. O contrato de trabalho poderá ser suspenso, por um período de dois
 
 § 6º Se durante a suspensão do contrato não for ministrado o curso ou programa de qualificação profissional, ou o empregado permanecer trabalhando para o empregador, ficará descaracterizada a suspensão, sujeitando o empregador ao pagamento imediato dos salários e dos encargos sociais referentes ao período, às penalidades cabíveis previstas na legislação em vigor, bem como às sanções previstas em convenção ou acordo coletivo.
 
+§ 7º O prazo limite fixado no caput poderá ser prorrogado mediante convenção ou acordo coletivo de trabalho e aquiescência formal do empregado, desde que o empregador arque com o ônus correspondente ao valor da bolsa de qualificação profissional, no respectivo período.
+
 # CAPÍTULO V
 
 # DA RESCISÃO
@@ -3765,7 +3779,9 @@ a) quando ocorrer promulgação ou expedição de novas leis, regulamentos ou in
 
 b) em se realizando a primeira inspeção dos estabelecimentos ou dos locais de trabalho, recentemente inaugurados ou empreendidos.
 
-Art. 628 [redação anterior não preservada na fonte]
+Art. 627-A. Poderá ser instaurado procedimento especial para a ação fiscal, objetivando a orientação sobre o cumprimento das leis de proteção ao trabalho, bem como a prevenção e o saneamento de infrações à legislação mediante Termo de Compromisso, na forma a ser disciplinada no Regulamento da Inspeção do Trabalho.
+
+Art. 628. Salvo o disposto nos arts. 627 e 627-A, a toda verificação em que o Auditor-Fiscal do Trabalho concluir pela existência de violação de preceito legal deve corresponder, sob pena de responsabilidade administrativa, a lavratura de auto de infração.
 
 § 1º Ficam as empresas obrigadas a possuir o livro intitulado "Inspeção do Trabalho", cujo modelo será aprovado por portaria ministerial.
 
@@ -3893,6 +3909,8 @@ Art. 643. Os dissídios, oriundos das relações entre empregados e empregadores
 
 § 2º As questões referentes a acidentes do trabalho continuam sujeitas à justiça ordinária, na forma do Decreto nº 24.637, de 10 de julho de 1934, e legislação subseqüente.
 
+§ 3º A Justiça do Trabalho é competente, ainda, para processar e julgar as ações entre trabalhadores portuários e os operadores portuários ou o Órgão Gestor de Mão-de-Obra - OGMO decorrentes da relação de trabalho.
+
 Art. 644. São órgãos da Justiça do Trabalho:
 
 a) o Tribunal Superior do Trabalho;
@@ -3958,6 +3976,8 @@ II - os dissídios concernentes a remuneração, férias e indenizações por mo
 III - os dissídios resultantes de contratos de empreitadas em que o empreiteiro seja operário ou artífice;
 
 IV - os demais dissídios concernentes ao contrato individual de trabalho;
+
+V - as ações entre trabalhadores portuários e os operadores portuários ou o Órgão Gestor de Mão-de-Obra - OGMO decorrentes da relação de trabalho;
 
 b) processar e julgar os inquéritos para apuração de falta grave;
 
