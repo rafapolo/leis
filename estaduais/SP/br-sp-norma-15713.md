@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 721, DE 22 DE JUNHO DE 1993
 
-### _Dispõe sobre a concessão da Gratificação de Função, aos integrantes da classe de Secretário de Escola e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SAO PAULO:
+### _Dispõe sobre a concessão da Gratificação de Função, aos integrantes da classe de Secretário de Escola e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -10,19 +10,11 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **Artigo 2º -** O valor da Gratificação de Função referida no artigo anterior será calculado sobre o padrão do cargo ou função-atividade do servidor, mediante a aplicação dos índices previstos nos incisos I, II e III do artigo 3º da [Lei Complementar nº 670, de 20 de dezembro de 1991](http://www.al.sp.gov.br/norma?id=18938).
 
-Artigo 2°- O valor da Gratificação de Função re ferido no artigo anterior será calculado sobre o padrão do cargo ou função-atividade do servidor, acrescido de Gratificação Especial instituída pela Lei n.° 7.795, de abril de 1992, mediante aplicação dos índices previstos nos incisos I, II e III do artigo 3° da [Lei Complementar n.° 670, de 20 de dezembro de 1991](http://www.al.sp.gov.br/norma?id=18938). (NR)
-
-_\- Artigo 2º com redação dada pela [Lei Complementar nº 749, de 19/04/1994](http://www.al.sp.gov.br/norma?id=13512), retroagindo seus efeitos a 01/11/1993._
-
-Artigo 2º - A Gratificação de Função referida no artigo anterior será calculada sobre o valor do padrão do cargo ou função-atividade do servidor, mediante a aplicação dos seguintes percentuais: (NR)
-
 **I -** 29,63% (vinte e nove inteiros e sessenta  e três centésimos por  cento), quando o número de alunos for igual ou superior a 1.500 (um mil e quinhentos); (NR)
 
 **II -** 22,23% (vinte e dois inteiros e vinte e três centésimos por cento), quando o número de alunos for superior a 700 (setecentos) e inferior a 1.500 (um mil e quinhentos); (NR)
 
 **III -** 14,82% (quatorze inteiros e oitenta e dois centésimos por cento), quando o número de alunos for igual ou inferior a 700 (setecentos). (NR)
-
-_\- Artigo 2º com redação dada pela [Lei Complementar nº 808, de 28/03/1996](http://www.al.sp.gov.br/norma?id=10595), entrando em vigor no primeiro dia do mês subsequente ao de sua publicação._
 
 **Artigo 3º -** Os termos e condições constantes da [Lei Complementar nº 670, de 20 de dezembro de 1991](http://www.al.sp.gov.br/norma?id=18938), e alterações posteriores, aplicam-se aos servidores abrangidos por esta lei complementar.
 

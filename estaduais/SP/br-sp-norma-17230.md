@@ -1,8 +1,8 @@
 # LEI Nº 8.034, DE 01 DE OUTUBRO DE 1992
 
-### _Acrescenta dispositivos à Lei nº 7.698, de 10 de janeiro de 1992, que cria o Quadro de Apoio Escolar e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Acrescenta dispositivos à Lei nº 7.698, de 10 de janeiro de 1992, que cria o Quadro de Apoio Escolar e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
