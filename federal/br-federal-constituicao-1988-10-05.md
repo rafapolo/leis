@@ -3614,7 +3614,7 @@ III - concessão de garantias pelas entidades públicas;
 
 IV - emissão e resgate de títulos da dívida pública;
 
-V - [redação anterior não preservada na fonte]
+V - fiscalização financeira da administração pública direta e indireta; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=)
 
 VI - operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios;
 
@@ -4128,7 +4128,33 @@ CAPÍTULO IV
 
 DO SISTEMA FINANCEIRO NACIONAL
 
-Art. 192 [redação anterior não preservada na fonte]
+Art. 192. O sistema financeiro nacional, estruturado de forma a promover o desenvolvimento equilibrado do País e a servir aos interesses da coletividade, em todas as partes que o compõem, abrangendo as cooperativas de crédito, será regulado por leis complementares que disporão, inclusive, sobre a participação do capital estrangeiro nas instituições que o integram. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=)
+
+I - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+II - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+III - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+a) [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+b) __ (Revogado)
+
+IV - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+V - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+VI - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+VII - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+VIII - [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+§ 1º [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+§ 2º [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
+
+§ 3º [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=496812&PalavrasDestaque=) (Revogado)
 
 TÍTULO VIII
 
