@@ -166,7 +166,7 @@ a) ao valor dos materiais fornecidos pelo prestador dos serviços;
 
 b) ao valor das subempreitadas já tributadas pelo impôsto.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Quando os serviços a que se referem os itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista anexa forem prestados por sociedades, estas ficarão sujeitas ao imposto na forma do § 1°, calculado em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviços em nome da sociedade, embora assumindo responsabilidade pessoal, nos termos da lei aplicável..
 
 § 5º A base de cálculo apurado nos termos do parágrafo anterior:
 
