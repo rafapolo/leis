@@ -66,6 +66,10 @@ b) os 50% (cinqüenta por cento) restantes serão divididos em partes proporcion
 
 § 3º Igual penalidade será aplicada em caso de declaração falsa sobre o valor do salário e do tempo de serviço do empregado na empresa.
 
+Art. 8º (Revogado)
+
+Art. 9º (Revogado)
+
 Art. 10. As obrigações das empresas, decorrentes desta Lei, são de caráter exclusivamente fiscal, não gerando direitos de natureza trabalhista nem incidência de qualquer contribuição previdenciária em relação a quaisquer prestações devidas, por lei ou por sentença judicial, ao empregado.
 
 Parágrafo único. As importâncias incorporadas ao Fundo não se classificam como rendimento do trabalho, para qualquer efeito da Legislação Trabalhista, de Previdência Social ou Fiscal e não se incorporam aos salários ou gratificações, nem estão sujeitas ao imposto sobre a renda e proventos de qualquer natureza.

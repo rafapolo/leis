@@ -34,6 +34,14 @@ Art. 5º O Banco do Brasil S.A., ao qual competirá a administração do Program
 
 § 1º Os depósitos a que se refere este artigo não estão sujeitos a imposto de renda ou contribuição previdenciária, nem se incorporam, para qualquer fim, à remuneração do cargo, função ou emprego.
 
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
+
+§ 5º (Revogado)
+
 § 6º O Banco do Brasil S.A. organizará o cadastro geral dos beneficiários desta Lei Complementar.
 
 Art. 6º (Revogado)
