@@ -96,7 +96,7 @@ X - aprovar previamente o Plano Anual de Aplicação dos recursos do FUNDER e ap
 
 XI - determinar, em grau de recurso, a perda ou restrição de benefícios fiscais concedidos pelo Poder Público estadual ou municipal, em caráter geral ou condicional, e a perda ou suspensão de participação em linhas de financiamentos em estabelecimentos oficiais de crédito estaduais, devendo solicitar ao Conselho Nacional do Meio Ambiente - CONAMA idênticas providências junto aos órgãos e entidades federais, quando comprovadamente se verificarem transgressões das normas legais vigentes;
 
-XII - [redação anterior não preservada na fonte]
+XII - opinar sobre o licenciamento ambiental das usinas termelétricas ou hidrelétricas com capacidade acima de 30MW, para o que, obrigatóriamente, será exigida a prévia elaboração de Estudo de Impacto Ambiental-EIA e apresentação do respectivo Relatório de Impacto Ambiental-RIMA, dependendo a validade da licença de aprovação pela Assembléia Legislativa; **__**
 
 **Redação original.**
 
@@ -680,7 +680,7 @@ III - superveniência de graves riscos ambientais e à saúde.
 
 **Art. 24** Dependerá de elaboração do EIA e respectivo RIMA, a serem submetidos à aprovação da SEMA, o licenciamento da implantação das seguintes atividades modificadoras do meio ambiente:
 
-I - [redação anterior não preservada na fonte]
+I - abertura de estradas de rodagem com duas ou mais faixas de rolagem; **__**
 
 **Redação original.**
 
@@ -712,7 +712,7 @@ IX - extração de minério, inclusive os de classe II, definidas no Código de 
 
 X - aterros sanitários, processamento e destino final de resíduos tóxicos ou perigosos;
 
-XI - [redação anterior não preservada na fonte]
+XI - usinas de geração de eletricidade, qualquer que seja a fonte de energia primária acima de 30 (trinta) MW; **__**
 
 **Redação original.**
 
