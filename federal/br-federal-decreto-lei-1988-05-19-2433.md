@@ -38,13 +38,25 @@ CAPÍTULO VI
 
 DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
-I - [redação anterior não preservada na fonte]
+I - e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
-II - [redação anterior não preservada na fonte]
+II - e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
-III - [redação anterior não preservada na fonte]
+III - e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+a) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+b) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+c) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+d) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+IV - e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
+
+V - [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html) e [revogado pela Lei nº 8.661, de 2/6/1993)](http://www2.camara.leg.br/legin/fed/lei/1993/lei-8661-2-junho-1993-374218-norma-pl.html)
 
 § 1º [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 2.451, de 29/7/1988](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2451-29-julho-1988-375194-norma-pe.html) [revogado pela Lei nº 7.988, de 28/12/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7988-28-dezembro-1989-366011-norma-pl.html) e [revogado pela Lei nº 8.191, de 11/6/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8191-11-junho-1991-365849-norma-pl.html)
 
