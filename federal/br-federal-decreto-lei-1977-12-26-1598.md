@@ -18,9 +18,15 @@ Contribuintes Tributados em Conjunto
 
 Requisitos
 
+Art. 2º (Revogado)
+
 Início e término da tributação em conjunto
 
+Art. 3º (Revogado)
+
 Responsabilidade e repartição do imposto
+
+Art. 4º (Revogado)
 
 Seção II
 
@@ -98,6 +104,8 @@ Art. 7º O lucro real será determinado com base na escrituração que o contrib
 
 § 4º Ao fim de cada período-base de incidência do imposto o contribuinte deverá apurar o lucro líquido do exercício mediante a elaboração, com observância das disposições da lei comercial, do balanço patrimonial, da demonstração do resultado do exercício e da demonstração de lucros ou prejuízos acumulados.
 
+§ 5º (Revogado)
+
 Livros fiscais
 
 Art. 8º O contribuinte deverá escriturar, além dos demais registros requeridos pelas leis comerciais e pela legislação tributária, os seguintes livros:
@@ -156,7 +164,7 @@ b) com base em laudo técnico de profissional habilitado, segundo a natureza da 
 
 § 3º No caso de empreitada ou fornecimento contratado, nas condições deste artigo, ou do § 2º, com pessoa jurídica de direito público, ou empresa sob seu controle, empresa pública, sociedade de economia mista ou sua subsidiária, o contribuinte poderá diferir a tributação do lucro até sua realização, observadas as seguintes normas:
 
-a) [redação anterior não preservada na fonte]
+a) poderá ser excluída do lucro líquido do exercício, para efeito de determinar o lucro real, parcela do lucro da empreitada ou fornecimento computado no resultado do exercício, proporcional à receita dessas operações consideradas nesse resultado e não recebida até a data do balanço de encerramento do mesmo exercício social;
 
 b) a parcela excluída nos termos da letra a deverá ser computada na determinação do lucro real do exercício social em que a receita for recebida.
 
@@ -194,7 +202,7 @@ Art. 12 [redação anterior não preservada na fonte]
 
 § 2º O fato de a escrituração indicar saldo credor de caixa ou a manutenção, no passivo, de obrigações já pagas, autoriza presunção de omissão no registro de receita, ressalvada ao contribuinte a prova da improcedência da presunção.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.
 
 Custo dos bens ou serviços
 
@@ -310,6 +318,8 @@ II - [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
 
+§ 4º (Revogado)
+
 § 5º A aquisição de participação societária sujeita à avaliação pelo valor do patrimônio líquido exige o reconhecimento e a mensuração:
 
 I - primeiramente, dos ativos identificáveis adquiridos e dos passivos assumidos a valor justo; e
@@ -342,7 +352,7 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Contrapartida do ajuste no valor do investimento.
 
-Art. 23 [redação anterior não preservada na fonte]
+Art. 23. A contrapartida do ajuste de que trata o artigo 22, por aumento ou redução no valor de patrimônio líquido do investimento, não será computada na determinação do lucro real.
 
 Parágrafo único [redação anterior não preservada na fonte]
 
@@ -441,6 +451,8 @@ IV - se o custo efetivo foi inferior, em mais de 15%, ao custo orçado, aplicar-
 Subseção IV
 
 Sociedades Tributadas em Conjunto
+
+Art. 30. (Revogado)
 
 Seção III
 
@@ -776,9 +788,13 @@ Art. 53. Em cada período-base considerar-se-á realizada parte do lucro inflaci
 
 a) será determinada a relação percentual entre o lucro inflacionário acumulado e a soma dos seguintes valores:
 
+1 - O valor contábil do ativo permanente no início do exercício;
+
 2 - o saldo de abertura no exercício das contas de estoque de imóveis sujeitas a correção nos termos do artigo 27;
 
 b) o valor do ativo permanente e dos imóveis realizado no exercício será a soma dos seguintes valores:
+
+1 - valor contábil dos bens do ativo permanente existentes no início do exercício e baixados no curso deste;
 
 2 - custo contábil dos imóveis existentes no estaque no início do exercício e baixados no curso deste;
 
