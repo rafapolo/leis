@@ -414,6 +414,8 @@ Art. 66. Nos casos de transposição ou novo enquadramento, as diferenças remun
 
 Art. 67. Será de cento e vinte dias, contados a partir de 30 de junho de 2000, o prazo para encaminhamento pelo Ministério do Planejamento, Orçamento e Gestão à Casa Civil da Presidência da República das propostas de regulamentação das Gratificações de que trata o art. 59.
 
+Art. 68. (Revogado)
+
 Art. 69. Caso venha a ser extinta autarquia ou fundação em cujo Quadro de Lotação de Pessoal se incluam Procuradores Federais, estes serão redistribuídos para outras entidades.
 
 § 1º O disposto no caput deste artigo aplica-se, também, às extinções ocorridas no período compreendido entre a criação da Carreira de Procurador Federal e o início de vigência desta Medida Provisória.
