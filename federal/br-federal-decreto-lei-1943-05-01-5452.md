@@ -2547,6 +2547,12 @@ maior valor-de-referência
 
 0,02%
 
+§ 1º A contribuição sindical prevista na tabela constante do item III deste artigo corresponderá à soma da aplicação das alíquotas sobre a porção do capital distribuído em cada classe, observados os respectivos limites.
+
+§ 2º Para efeito do cálculo de que trata a tabela progressiva inserta no item III deste artigo, considerar-se-á o valor de referência fixado pelo Poder Executivo, vigente à data de competência da contribuição, arredondando-se para Cr$ 1,00 (um cruzeiro) a fração porventura existente.
+
+§ 3º É fixado em 60% (sessenta por cento) do maior valor-de-referência, a que alude o parágrafo anterior, a contribuição mínima devida pelos empregadores, independentemente do capital social da firma ou empresa, ficando, do mesmo modo, estabelecido o capital equivalente a 800.000 (oitocentas mil) vezes o maior valor-de-referência para efeito do cálculo da contribuição máxima, respeitada a tabela progressiva constante do item III.
+
 Art. 581. Para os fins do item III do artigo anterior, as empresas atribuirão parte do respectivo capital às suas sucursais, filiais ou agências, desde que localizadas fora da base territorial da entidade sindical representativa da atividade econômica do estabelecimento principal, na proporção das correspondentes operações econômicas, fazendo a devida comunicação às Delegacias Regionais do Trabalho, conforme a localidade da sede da empresa, sucursais, filiais ou agências.
 
 § 1º Quando a empresa realizar diversas atividades econômicas, sem que nenhuma delas seja preponderante, cada uma dessas atividades será incorporada à respectiva categoria econômica, sendo a contribuição sindical devida à entidade sindical representativa da mesma categoria, procedendo-se, em relação às correspondentes sucursais, agências ou filiais, na forma do presente artigo.
