@@ -700,7 +700,7 @@ V - oelodutos, gasodutos, minerodutos, troncos coletores e emissários de esgoto
 
 VI - linhas de transmissão de energia elétrica, acima de 230Kw;
 
-VII - [redação anterior não preservada na fonte]
+VII - as obras hidráulicas para exploração de recursos hídricos, com área de inundação acima de 13km2 (treze quilômetros quadrados), de saneamento ou de irrigação, abertura de canais para navegação, drenagem, retificação de cursos d’ água, abertura de barras e embocaduras, transposição de bacias e diques. **__**
 
 **Redação anterior** dada pela LC 70/00.
 
