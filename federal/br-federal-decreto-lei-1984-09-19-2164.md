@@ -58,6 +58,8 @@ II - as contribuições ao FUNDHAB, a partir do mês de fevereiro de 1984, dos v
 
 III - o valor equivalente a 30% (trinta por cento) do saldo eventualmente disponível do seguro de crédito, após a liquidação de todas as responsabilidades do referido seguro, mediante adiantamento de recursos, pelo BNH, ajustado em ato específico.
 
+Art. 8º (Revogado)
+
 Art. 9º As prestações mensais dos contratos de financiamento firmados no âmbito do SFH, vinculados ao Plano de Equivalência Salarial por Categoria Profissional (PES/CP) serão reajustadas no mês seguinte ao em que ocorrer a data-base da categoria profissional do mutuário, utilizando-se a variação do Índice de Preços ao Consumidor (IPC) apurada nas respectivas datas-base.
 
 § 1º Nas datas-base o reajuste das prestações contemplará também o percentual relativo ao ganho real de salário.
