@@ -194,6 +194,8 @@ Pena - prisão simples, de quinze dias a três meses, ou multa, de duzentos mil 
 
 Exploração da credulidade pública
 
+Art. 27. (Revogado)
+
 CAPÍTULO III
 
 DAS CONTRAVENÇÕES REFERENTES À INCOLUMIDADE PÚBLICA
