@@ -1836,13 +1836,13 @@ Art. 391. Não constitui justo motivo para a rescisão do contrato de trabalho d
 
 Parágrafo único. Não serão permitidos em regulamentos de qualquer natureza, contratos coletivos ou individuais de trabalho, restrições ao direito da mulher ao seu emprego, por motivo de casamento ou de gravidez.
 
-Art. 392 [redação anterior não preservada na fonte]
+Art. 392. A empregada gestante tem direito à licença-maternidade de 120 (cento e vinte) dias, sem prejuízo do emprego e do salário.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A empregada deve, mediante atestado médico, notificar o seu empregador da data do início do afastamento do emprego, que poderá ocorrer entre o 28º (vigésimo oitavo) dia antes do parto e ocorrência deste.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os períodos de repouso, antes e depois do parto, poderão ser aumentados de 2 (duas) semanas cada um, mediante atestado médico.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Em caso de parto antecipado, a mulher terá direito aos 120 (cento e vinte) dias previstos neste artigo.
 
 § 4º É garantido à empregada, durante a gravidez, sem prejuízo do salário e demais direitos:
 
@@ -1853,6 +1853,16 @@ II - dispensa do horário de trabalho pelo tempo necessário para a realização
 § 5º [(VETADO na Lei nº 10.421, de 15/4/2002)](http://www2.camara.leg.br/legin/fed/lei/2002/lei-10421-15-abril-2002-453383-veto-13926-pl.html)
 
 § 8º
+
+Art. 392-A. À empregada que adotar ou obtiver guarda judicial para fins de adoção de criança ou adolescente será concedida licença-maternidade nos termos do art. 392 desta Lei.
+
+§ 1º
+
+§ 2º
+
+§ 3º
+
+§ 4º A licença-maternidade só será concedida mediante apresentação do termo judicial de guarda à adotante ou guardiã.
 
 Art. 392-D.
 
