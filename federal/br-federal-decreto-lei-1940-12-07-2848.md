@@ -2050,7 +2050,11 @@ Art. 184. Violar direitos de autor e os que lhe são conexos:
 
 Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. [(Parágrafo único transformado em § 1º pela Lei nº 8.635, de 16/3/1993,](https://www2.camara.leg.br/legin/fed/lei/1993/lei-8635-16-marco-1993-363213-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 10.695, de 1º/7/2003, publicada no DOU de 2/7/2003, em vigor 30 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10695-1-julho-2003-329840-norma-pl.html)
 
+§ 2º Na mesma pena do § 1º incorre quem, com o intuito de lucro direto ou indireto, distribui, vende, expõe à venda, aluga, introduz no País, adquire, oculta, tem em depósito, original ou cópia de obra intelectual ou fonograma reproduzido com violação do direito de autor, do direito de artista intérprete ou executante ou do direito do produtor de fonograma, ou, ainda, aluga original ou cópia de obra intelectual ou fonograma, sem a expressa autorização dos titulares dos direitos ou de quem os represente.
+
 § 3º Se a violação consistir no oferecimento ao público, mediante cabo, fibra ótica, satélite, ondas ou qualquer outro sistema que permita ao usuário realizar a seleção da obra ou produção para recebê-la em um tempo e lugar previamente determinados por quem formula a demanda, com intuito de lucro, direto ou indireto, sem autorização expressa, conforme o caso, do autor, do artista intérprete ou executante, do produtor de fonograma, ou de quem os represente:
+
+Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
 
 Usurpação de nome ou pseudônimo alheio
 
