@@ -1,8 +1,8 @@
 # LEI Nº 9.334, DE 27 DE DEZEMBRO DE 1995
 
-### _Altera a Lei n. 906, de 18 de dezembro de 1975_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei n. 906, de 18 de dezembro de 1975_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
