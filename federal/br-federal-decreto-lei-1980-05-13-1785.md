@@ -46,7 +46,7 @@ b) uma parcela incidente sobre os preços dos combustíveis automotivos, que equ
 
 c) uma parcela equivalente a até 10% (dez por cento) sobre o preço de realização dos combustíveis e lubrificantes de aviação, destinada à execução do Plano Aeroviário Nacional, através do Fundo Aeroviário Nacional;
 
-d) [redação anterior não preservada na fonte]
+d) uma parcela incidente sobre os preços dos combustíveis automotivos derivados de petróleo, equivalente a até 24% (vinte e quatro por cento) do seu preço de realização vigente em 31 de janeiro de 1982.
 
 I - 81% (oitenta e um por cento) ao Programa de Mobilização Energética, para aplicação nas seguintes proporções:
 
