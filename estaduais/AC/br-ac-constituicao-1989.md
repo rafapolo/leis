@@ -1784,13 +1784,19 @@
 
 **Art. 158.** O Projeto de Lei Orçamentária anual será enviado pelo Poder Executivo à Assembleia Legislativa até o dia primeiro de setembro.
 
+**Art. 158.** O Projeto de Lei Orçamentária anual será enviado pelo Poder Executivo à Assembleia Legislativa até o dia 30 de setembro.
+
 **Parágrafo único.** A Assembleia Legislativa deverá devolver o Projeto de Lei Orçamentária para sanção governamental até o dia trinta de novembro e só entrará em recesso depois de concluídas as fases de apreciação e votação da matéria em pauta.
 
 **Art. 159.** A Assembleia Legislativa apreciará, na forma do Regimento Interno, os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais.
 
 **§ 1º** O plano plurianual, com suas modificações, para o exercício seguinte, deverá ser encaminhado, ao Poder Legislativo, para estudos, até o dia trinta de agosto, ficando este obrigado a devolvê-lo, no prazo máximo de sessenta dias, ao Poder Executivo, para sanção.
 
+**§ 1º** O plano plurianual, com suas modificações, para o exercício seguinte, deverá ser encaminhado ao Poder Legislativo, para estudos, até o dia 30 de setembro, ficando este obrigado a devolvê-lo, no prazo máximo de sessenta dias, ao Poder Executivo, para sanção
+
 **§ 2º** O Projeto de Lei de Diretrizes Orçamentárias deverá ser encaminhado ao Poder Legislativo, até o dia quinze de abril e sancionado pelo Poder Executivo, após sessenta dias do seu recebimento.
+
+**§ 2º** O Projeto de Lei de Diretrizes Orçamentárias deverá ser encaminhado ao Poder Legislativo até o dia quinze de maio e sancionado pelo Poder Executivo, após sessenta dias do seu recebimento.
 
 **Art. 160.** Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pela Comissão de Orçamento e Finanças da Assembleia Legislativa, na forma do Regimento Interno.
 
