@@ -1,8 +1,8 @@
 # LEI Nº 9.354, DE 30 DE MAIO DE 1996
 
-### _Fica o Poder Executivo autorizado a prestar garantia nos contratos de financiamento a serem celebrados com o Banco do Brasil S/A, na qualidade de agente financeiro do Tesouro Nacional, dos valores correspondentes_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Fica o Poder Executivo autorizado a prestar garantia nos contratos de financiamento a serem celebrados com o Banco do Brasil S/A, na qualidade de agente financeiro do Tesouro Nacional, dos valores correspondentes_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
