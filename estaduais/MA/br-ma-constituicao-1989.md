@@ -942,6 +942,8 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
+IV - (Revogado)
+
 IV - O sexto mediante escolha da Assembleia Legislativa; (In- cluído pela Emenda Constitucional n° 32, de 9 de janeiro de 2001)
 
 V - O sétimo por escolha do Governador, com a aprovação da Assembleia Legislativa, dentre os membros do Ministério Público junto ao Tribunal de Contas, por este indicado mediante uma lista tríplice segundo os critérios da antiguidade e merecimento. (In- cluído pela Emenda Constitucional n° 32, de 9 de janeiro de 2001)
