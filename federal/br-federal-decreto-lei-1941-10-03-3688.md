@@ -532,6 +532,8 @@ Parágrafo único. Incorre na pena de prisão simples, de um a seis meses, e mul
 
 Proibição de atividade remunerada a estrangeiro
 
+Art. 69. (Revogado)
+
 Violação do privilégio postal da União
 
 Art. 70. Praticar qualquer ato que importe violação do monopólio postal da União:
