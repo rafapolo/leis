@@ -1,18 +1,14 @@
 # LEI Nº 3.514, DE 17 DE SETEMBRO DE 1982
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 138, de 1982, do Deputado Sylvio Martini )
 
 ### _Dispõe sobre a colocação de anúncios em terrenos adjacentes às estradas de rodagem estaduais_
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO DECRETA E EU, JANUÁRIO MANTELLI NETTO, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado [(Emenda Constitucional n. 2, de 30 de outubro de 1969)](http://www.al.sp.gov.br/norma?id=154951), a seguinte lei:
-
 #### SEÇÃO I
 
 #### Disposições Preliminares
-
-Artigo 1º - A colocação de anúncios em terrenos adjacentes às estradas de rodagem estaduais dependerá de prévia licença do Departamento de Estradas de Rodagem - DER, observadas as disposições estabelecidas nesta lei.
-
-Artigo 2º - A licença será concedida sempre a título precário, por prazo certo, podendo, todavia, ser cancelada a qualquer tempo pelo Departemento de Estradas de Rodagem - DER, por motivo de interesse público, independentemente de compensação ou indenização de qualquer espécie.
 
 **Artigo 3º -** Para os fins desta Lei, consideram-se anúncios ou painéis de anúncios quaisquer formas de comunicação visual, constituídas por signos literais ou numéricos, imagens ou desenhos, colocados em qualquer ponto visível aos usuários da rodovia.
 
@@ -34,10 +30,6 @@ Artigo 2º - A licença será concedida sempre a título precário, por prazo ce
 
 #### Do Cadastramento
 
-Artigo 5º - O pedido de cadastramento, dirigido ao Superintendente do Departamento de Estradas de Rodagem - DER, deverá ser instruido com os seguintes documentos:
-
-**I -** cópia do ato constitutivo da empresa e comprovação do capital registrado no valor correspondente a 1.000 (mil) ORTNs - Obrigações Reajustáveis do Tesouro Nacional, no mínimo;
-
 **II -** prova de regularidade do recolhimento do F.G.T.S. - Fundo de Garantia por Tempo de Serviço e do PIS - Programa de Integração Social;
 
 **III -** prova de regularidade junto ao Instituto Nacional da Previdência Social - INPS;
@@ -57,10 +49,6 @@ Artigo 5º - O pedido de cadastramento, dirigido ao Superintendente do Departame
 #### SEÇÃO III
 
 #### Dos anúncios
-
-Artigo 8º - Em terrenos adjacentes às estradas de rodagem estaduais somente será autorizada a colocação de anúncios dos tipos previstos no artigo 3º cujas características, quanto aos materiais a serem empregados na sua confecção, serão especificadas nas "Normas Técnicas" a serem baixadas pelo Departamento de Estradas de Rodagem - DER, no prazo de 90 (noventa) dias a contar da data da publicação desta lei.
-
-Parágrafo único - As "Normas Técnicas" serão revistas anualmente pelo Departamento de Estradas de Rodagem - DER.
 
 **Artigo 9º -** Não será permitido anúncio mediante o emprego de balão.
 
@@ -100,10 +88,6 @@ Parágrafo 2º - Será inscrito diretamente sobre os anúncios, no seu ângulo i
 
 #### Das Condições de Localização
 
-Artigo 19 - É vedada a instalação, colocação e inscrição de anúncios de qualquer natureza dentro da faixa de domínio do Departamento de Estradas de Rodagem  - DER, salvo os necessários à sinalização rodoviária.
-
-Artigo 20 - A colocação de anúncios em terrenos adjacentes à faixa de domínio do Departamento de Estradas de Rodagem - DER, somente será permitida, quando não prejudique a estética, a visibilidade e a perspectiva panorâmicas.
-
 **§ 1º -** Os anúncios, sejam publicitários, indicativos ou provisórios, serão instalados a uma distância mínima de 15m (quinze metros) das cercas ou linhas delimitadoras da faixa de domínio do Departamento de Estradas de Rodagem - DER.
 
 **§ 2º -** A distância referida no parágrafo anterior será medida perpendicular e horizontalmente às cercas ou linhas delimitadoras da faixa de domínio do Departamento de Estradas de Rodagem - DER, a partir do ponto do anúncio mais próximo destas.
@@ -139,10 +123,6 @@ Artigo 20 - A colocação de anúncios em terrenos adjacentes à faixa de domín
 #### SEÇÃO V
 
 #### Da Licença
-
-Artigo 25 - O pedido de licença será protocolado na Divisão Regional do Departamento de Estradas de Rodagem - DER, a cuja área de atuação corresponder a localização do anúncio a ser instalado e deverá ser instruído com:
-
-**I -** modelo do anúncio, em cores, cotadas as dimensões naturais, assinado por profissional competente, desenhado em papel tamanho A-4, padronizado pela ABNT - Associação Brasileira de Normas Técnicas, excluída a estrutura do suporte;
 
 **II -** croquis cotado da situação do anúncio com as seguintes indicações: rodovia, trecho, quilômetro mais metro (km + m), lado e distância da cerca ou linha delimitadora da faixa de domínio do Departamento de Estradas de Rodagem - DER;
 
@@ -204,10 +184,6 @@ Artigo 25 - O pedido de licença será protocolado na Divisão Regional do Depar
 
 #### Da Fiscalização
 
-Artigo 33 - A fiscalização da instalação e da manutenção dos anúncios será da competência do Engenheiro Chefe da Residência de Conservação a cuja área de atuação corresponder sua localização.
-
-Artigo 34 - No caso de instalação de anúncio em desacordo com as condições da licença mas com possibilidade de ser regularizado no local, o interessado será notificado pelo Departamento de Estradas de Rodagem - DER, para que, no prazo de 30 (trinta) dias, contados da data do recebimento da notificação, atenda à determinação.
-
 **§ 1º -** Na impossibilidade de regularização do anúncio como previsto no "caput" deste artigo, será o interessado notificado, para que no prazo de 30 (trinta) dias, contados da data do recebimento da notificação, proceda à sua remoção.
 
 **§ 2º -** Findos os prazos acima referidos e não sanada a irregularidade ou não efetivada a remoção do anúncio, ficará o infrator sujeito à penalidade de multa prevista no inciso I do artigo 38.
@@ -225,10 +201,6 @@ Artigo 34 - No caso de instalação de anúncio em desacordo com as condições 
 #### SEÇÃO VII
 
 #### Das Penalidades
-
-Artigo 38 - Pela inobservância das normas desta lei, fica o responsável sujeito às seguintes penalidades:
-
-**I -** multa;
 
 **II -** remoção do anúncio;
 
@@ -257,10 +229,6 @@ Artigo 38 - Pela inobservância das normas desta lei, fica o responsável sujeit
 #### SEÇÃO VIII
 
 #### Das Disposições Finais
-
-Artigo 44 - Nos casos de implantação de trevos, construção de obras de arte, alargamento ou duplicação de rodovias e outras alterações técnicas necessárias à segurança do trânsito e do tráfego rodoviário, os anúncios instalados que vierem a ficar em desacordo com as disposições desta lei, deverão ser removidos pelos interessados, ficando canceladas as respectivas licenças.
-
-**§ 1º -** Ocorrendo qualquer das hipóteses acima, o Departamento de Estradas de Rodagem - DER, notificará o interessado para que, no prazo de 90 (noventa) dias, a contar da data do recebimento da notificação, proceda à remoção do anúncio.
 
 **§ 2º -** O anúncio será removido pelo Departamento de Estradas de Rodagem - DER, e e infrator ficará sujeito às penalidades previstas no artigo 38 se a remoção não for efetivada no prazo fixado no parágrafo anterior.
 
