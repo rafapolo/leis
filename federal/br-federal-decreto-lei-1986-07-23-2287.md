@@ -104,6 +104,8 @@ Art. 7º [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+Art. 8º (Revogado)
+
 Art. 9º Os limites de receita bruta previstos para tributação pelo lucro presumido (Lei nº 6.468/77, art.1º) e para isenção das Microempresas (Lei nº 7.256/84, art. 2º) passam a se expressar em cruzados, pelos valores de Cz$ 8.000.000,00 (oito milhões de cruzados) e Cz$ 800.000,00 (oitocentos mil cruzados), respectivamente.
 
 Art. 10. A isenção concedida às Microempresas (Lei nº 7.256/84, art. 2º), não se estende aos rendimentos auferidos pelas pessoas físicas, sócias da pessoa jurídica ou titulares da empresa individual, as quais serão tributadas de acordo com critérios fixados pelo Ministro da Fazenda. (Revogado)

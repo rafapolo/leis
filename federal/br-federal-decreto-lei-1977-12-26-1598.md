@@ -382,6 +382,8 @@ a) nos períodos-base em que a coligada ou controlada computar sua reserva de re
 
 b) no período-base em que a coligada ou controlada utilizar sua reserva de reavaliação para absorver prejuízos.
 
+§ 4º A reserva de reavaliação relativa a participações societárias vinculadas ao Fundo Nacional de Desestatização (art. 9º da Lei nº 8.031, de 12 de abril de 1990), poderá, quando da conclusão da operação de venda, ser estornada em contrapartida da conta de investimentos.
+
 Art. 24-A. A contrapartida do ajuste positivo, na participação societária, mensurada pelo patrimônio líquido, decorrente da avaliação pelo valor justo de ativo ou passivo da investida, deverá ser compensada pela baixa do respectivo saldo da mais-valia de que trata o inciso II do caput do art. 20.
 
 § 1º O ganho relativo à contrapartida de que trata o caput, no caso de bens diferentes dos que serviram de fundamento à mais-valia de que trata o inciso II do caput do art. 20, ou relativo à contrapartida superior ao saldo da mais-valia, deverá ser computado na determinação do lucro real, salvo se o ganho for evidenciado contabilmente em subconta vinculada à participação societária, com discriminação do bem, do direito ou da obrigação da investida objeto de avaliação com base no valor justo, em condições de permitir a determinação da parcela realizada, liquidada ou baixada em cada período.
