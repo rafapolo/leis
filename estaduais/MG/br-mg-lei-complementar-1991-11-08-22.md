@@ -56,6 +56,8 @@ i) nas Comarcas de Caratinga, Cataguases, Conselheiro Lafaiete, Coronel Fabricia
 
 n) 50 (cinquenta) cargos de Promotor de Justiça Substituto de Entrância Inicial, todos lotados na Procuradoria Geral de Justiça."
 
+Art. 3º - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º - Pelo exercício dos cargos de direção superior ou chefia de órgãos de apoio do Ministério Público, o membro do Ministério Público perceberá gratificação sobre os vencimentos do seu cargo, na seguinte ordem:
