@@ -338,7 +338,11 @@ XXVII - proteção em face da automação, na forma da lei;
 
 XXVIII - seguro contra acidentes de trabalho, a cargo do empregador, sem excluir a indenização a que este está obrigado, quando incorrer em dolo ou culpa;
 
-XXIX - [redação anterior não preservada na fonte]
+XXIX - ação, quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho; [__](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-28-25-maio-2000-367551-publicacaooriginal-1-pl.html)
+
+_a)_ [__](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-28-25-maio-2000-367551-publicacaooriginal-1-pl.html) (Revogado)
+
+_b)_ [__](https://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-28-25-maio-2000-367551-publicacaooriginal-1-pl.html) (Revogado)
 
 XXX - proibição de diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil;
 
@@ -4699,6 +4703,8 @@ Art. 232. Os índios, suas comunidades e organizações são partes legítimas p
 TÍTULO IX
 
 DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
+
+Art. 233. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=367551&PalavrasDestaque=) (Revogado)
 
 Art. 234. É vedado à União, direta ou indiretamente, assumir, em decorrência da criação de Estado, encargos referentes a despesas com pessoal inativo e com encargos e amortizações da dívida interna ou externa da administração pública, inclusive da indireta.
 
