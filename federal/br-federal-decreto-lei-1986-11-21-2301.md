@@ -16,6 +16,8 @@ I - as importâncias depositadas durante o ano-base poderão ser abatidas da ren
 
 II - os rendimentos produzidos pela caderneta ficarão isentos do imposto de renda;
 
+Parágrafo único. O Conselho Monetário Nacional poderá alterar o limite previsto no inciso I deste artigo.
+
 Art. 3º º Este decreto-lei entra em vigor na data de sua publicação.
 
 Art. 4º º Revogam-se as disposições em contrário.

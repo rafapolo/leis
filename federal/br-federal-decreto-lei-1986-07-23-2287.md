@@ -118,7 +118,7 @@ Art. 14. No exercício financeiro de 1987 o Imposto sobre a Renda progressivo da
 
 Parágrafo único. Os valores de abatimentos e deduções vigentes no exercício financeiro de 1986 serão multiplicados pelo coeficiente 2,1 (dois vírgula um).
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. Ressalvadas as disposições deste decreto-lei, as atualizações monetárias previstas na legislação tributária serão calculadas tendo por base a variação da OTN no período.
 
 Art. 16 a 17. [(Revogados pela Lei nº 7.714, de 29/12/1988)](http://www2.camara.leg.br/legin/fed/lei/1988/lei-7714-29-dezembro-1988-365441-norma-pl.html)
 
