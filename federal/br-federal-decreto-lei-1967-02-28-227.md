@@ -36,7 +36,7 @@ III - regime de licenciamento, quando depender de licença expedida em obediênc
 
 IV - regime de permissão de lavra garimpeira, quando depender de portaria de permissão do Diretor-Geral do Departamento Nacional de Produção Mineral - DNPM;
 
-V - [redação anterior não preservada na fonte]
+V - regime de monopolização, quando, em virtude de lei especial, depender de execução direta ou indireta do Governo Federal.
 
 Art. 3º Este Código regula:
 
@@ -46,15 +46,19 @@ II - o regime de seu aproveitamento; e
 
 III - a fiscalização pelo Governo Federal, da pesquisa, da lavra e de outros aspectos da indústria mineral.
 
+§ 1º Não estão sujeitos aos preceitos deste Código os trabalhos de movimentação de terras e de desmonte de materiais in natura, que se fizerem necessários à abertura de vias de transporte, obras gerais de terraplenagem e de edificações, desde que não haja comercialização das terras e dos materiais resultantes dos referidos trabalhos e ficando o seu aproveitamento restrito à utilização na própria obra.
+
 § 2º Compete ao Departamento Nacional de Produção Mineral - DNPM a execução deste Código e dos diplomas legais complementares. [(Parágrafo único transformado em § 2º  pela Lei nº 9.314, de 14/11/1996, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9314-14-novembro-1996-349073-norma-pl.html)
 
 Art. 4º Considera-se jazida toda massa individualizada de substância mineral ou fóssil, aflorando à superfície ou existente no interior da terra, e que tenha valor econômico; e mina, a jazida em lavra, ainda que suspensa.
+
+Art. 5º (Revogado)
 
 Art. 6º Classificam-se as minas, segundo a forma representativa do direito de lavra, em duas categorias:
 
 I - mina manifestada, a em lavra, ainda que transitoriamente suspensa a 16 de julho de 1934 e que tenha sido manifestada na conformidade do art. 10 do Decreto nº 24.642, de 10 de julho de 1934, e da Lei nº 94, de 10 de dezembro de 1935;
 
-II - [redação anterior não preservada na fonte]
+II - mina concedida, quando o direito de lavra é outorgado pelo Ministro de Estado de Minas e Energia.
 
 Parágrafo único. Consideram-se partes integrantes da mina:
 
@@ -80,7 +84,7 @@ III - a prevenção de desastres ambientais, incluindo a elaboração e a implan
 
 Art. 7º O aproveitamento das jazidas depende de alvará de autorização de pesquisa, do Diretor-Geral do DNPM, e de concessão de lavra, outorgada pelo Ministro de Estado de Minas e Energia.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Independe de concessão do Governo Federal o aproveitamento de minas manifestadas e registradas, as quais, no entanto, são sujeitas às condições que este Código estabelece para a lavra, tributação e fiscalização das minas concedidas.
 
 Art. 8º (Revogado)
 
@@ -142,7 +146,7 @@ Art. 14. Entende-se por pesquisa mineral a execução dos trabalhos necessários
 
 Art. 15. A autorização de pesquisa será outorgada pelo DNPM a brasileiros, pessoa natural, firma individual ou empresas legalmente habilitadas, mediante requerimento do interessado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os trabalhos necessários à pesquisa serão executados sob a responsabilidade profissional de engenheiro de minas, ou de geólogo, habilitado ao exercício da profissão.
 
 Art. 16. A autorização de pesquisa será pleiteada em requerimento dirigido ao Diretor-Geral do DNPM, entregue mediante recibo no protocolo do DNPM, onde será mecanicamente numerado e registrado, devendo ser apresentado em duas vias e conter os seguintes elementos de instrução:
 
@@ -164,13 +168,13 @@ VII - plano dos trabalhos de pesquisa, acompanhado do orçamento e cronograma pr
 
 § 2º Os trabalhos descritos no plano de pesquisa servirão de base para a avaliação judicial da renda pela ocupação do solo e da indenização devida ao proprietário ou posseiro do solo, não guardando nenhuma relação com o valor do orçamento apresentado pelo interessado no referido plano de pesquisa.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os documentos a que se referem os incisos V, VI e VII deste artigo deverão ser elaborados sob a responsabilidade técnica de profissional legalmente habilitado.
 
 Art. 17. Será indeferido de plano pelo Diretor-Geral do DNPM o requerimento desacompanhado de qualquer dos elementos de instrução referidos nos incisos I a VII do artigo anterior.
 
 § 1º Será de sessenta dias, a contar da data da publicação da respectiva intimação no Diário Oficial da União, o prazo para cumprimento de exigências formuladas pelo DNPM sobre dados complementares ou elementos necessários à melhor instrução do processo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Esgotado o prazo de que trata o parágrafo anterior, sem que haja o requerente cumprido a exigência, o requerimento será indeferido pelo Diretor-Geral do DNPM.
 
 Art. 18. A área objetivada em requerimento de autorização e pesquisa ou de registro de licença será considerada livre, desde que não se enquadre em quaisquer das seguintes hipóteses:
 
@@ -220,9 +224,11 @@ II - tratando-se de taxa:
 
 a) multa, no valor máximo previsto no art. 64;
 
-b) [redação anterior não preservada na fonte]
+b) nulidade ex officio do alvará de autorização de pesquisa, após imposição de multa.
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 21. (Revogado)
+
+Art. 22. A autorização de pesquisa será conferida nas seguintes condições, além das demais constantes deste Código:
 
 I - [redação anterior não preservada na fonte]
 
@@ -230,11 +236,17 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+a) o prazo de validade da autorização será prorrogável, por igual período, admitida mais de uma prorrogação exclusivamente nas hipóteses previstas em regulamento;
+
+b) a prorrogação deverá ser requerida até sessenta dias antes de expirar-se o prazo da autorização vigente, devendo o competente requerimento ser instruído com um relatório dos trabalhos efetuados e justificativa do prosseguimento da pesquisa;
+
+c) a prorrogação independe da expedição de novo alvará, contando-se o respectivo prazo a partir da data da publicação, no Diário Oficial da União, do despacho que a deferir;
+
+IV - o titular da autorização responde, com exclusividade, pelos danos causados a terceiros, direta ou indiretamente decorrentes dos trabalhos de pesquisa;
 
 V - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A não apresentação do relatório referido no inciso V deste artigo sujeita o titular à sanção de multa, calculada à razão de uma UFIR por hectare da área outorgada para pesquisa.
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -248,11 +260,13 @@ III - inexeqüibilidade técnico-econômica da lavra em face da presença de fat
 
 a) inexistência de tecnologia adequada ao aproveitamento econômico da substância mineral;
 
-b) [redação anterior não preservada na fonte]
+b) inexistência de mercado interno ou externo para a substância mineral.
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. A retificação de alvará de pesquisa, a ser efetivada mediante despacho publicado no Diário Oficial da União, não acarreta modificação no prazo original, salvo se, a juízo do DNPM, houver alteração significativa no polígono delimitador da área..
 
-Art. 25 [redação anterior não preservada na fonte]
+Parágrafo único. Na hipótese de que trata a parte final do caput deste artigo, será expedido alvará retificador, contando-se o prazo de validade da autorização a partir da data da publicação, no Diário Oficial da União, do novo título.
+
+Art. 25. As autorizações de pesquisa ficam adstritas às áreas máximas que forem fixadas em Portaria do Diretor-Geral do DNPM.
 
 Art. 26. A área desonerada por publicação de despacho no Diário Oficial da União ficará disponível pelo prazo de sessenta dias, para fins de pesquisa ou lavra, conforme dispuser portaria do Ministro de Estado de Minas e Energia.
 
@@ -262,7 +276,7 @@ Art. 26. A área desonerada por publicação de despacho no Diário Oficial da U
 
 § 3º Decorrido o prazo fixado neste artigo, sem que tenha havido pretendentes, a área estará livre para fins de aplicação do direito de prioridade de que trata a alínea a do art. 11.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º As vistorias realizadas pelo DNPM, no exercício da fiscalização dos trabalhos de pesquisa e lavra de que trata este Código, serão custeadas pelos respectivos interessados, na forma do que dispuser portaria do Diretor-Geral da referida autarquia.
 
 Art. 27. O titular de autorização de pesquisa poderá realizar os trabalhos respectivos, e também as obras e serviços auxiliares necessários, em terrenos de domínio público ou particular, abrangidos pelas áreas a pesquisar, desde que pague aos respectivos proprietários ou posseiros uma renda pela ocupação dos terrenos e uma indenização pelos danos e prejuízos que possam ser causados pelos trabalhos de pesquisa, observadas as seguintes regras:
 
@@ -326,9 +340,11 @@ IV - sobrestamento da decisão sobre o relatório, quando ficar caracterizada a 
 
 § 2º Se, no novo estudo apresentado, não ficar demonstrada a exeqüibilidade técnico-econômica da lavra, o DNPM poderá conceder ao interessado, sucessivamente, novos prazos, ou colocar a área em disponibilidade, na forma do art. 32, se entender que terceiro poderá viabilizar a eventual lavra.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Comprovada a exeqüibilidade técnico-econômica da lavra, o DNPM proferirá, ex officio ou mediante provocação do interessado, despacho de aprovação do relatório.
 
 Art. 31. O titular, uma vez aprovado o Relatório, terá 1 (um) ano para requerer a concessão de lavra, e, dentro deste prazo, poderá negociar seu direito a essa concessão, na forma deste Código.
+
+Parágrafo único. O DNPM poderá prorrogar o prazo referido no caput, por igual período, mediante solicitação justificada do titular, manifestada antes de findar-se o prazo inicial ou a prorrogação em curso.
 
 Art. 32. Findo o prazo do artigo anterior, sem que o titular, ou seu sucessor, haja requerido concessão da lavra, caducará seu direito, cabendo ao Diretor-Geral do Departamento Nacional da Produção Mineral - D.N.P.M. - mediante Edital publicado no Diário Oficial da União, declarar a disponibilidade da jazida pesquisada, para fins de requerimento da concessão da lavra.
 
@@ -354,11 +370,11 @@ I - a jazida deverá estar pesquisada, com o Relatório aprovado pelo D.N.P.M.;
 
 II - a área de lavra será a adequada à condução técnico-econômica dos trabalhos de extração e beneficiamento, respeitados os limites da área de pesquisa.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Não haverá restrições quanto ao número de concessões outorgadas a uma mesma empresa.
 
 Art. 38. O requerimento de autorização de lavra será dirigido ao Ministro das Minas e Energia, pelo titular da autorização de pesquisa, ou seu sucessor, e deverá ser instruído com os seguintes elementos de informação e prova:
 
-I - [redação anterior não preservada na fonte]
+I - certidão de registro, no Departamento Nacional de Registro do Comércio, da entidade constituída;
 
 II - designação das substâncias minerais a lavrar, com indicação do Alvará de Pesquisa outorgado, e de aprovação do respectivo Relatório;
 
@@ -372,7 +388,7 @@ VI - plano de aproveitamento econômico da jazida, com descrição das instalaç
 
 VII - [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Quando tiver por objeto área situada na faixa de fronteira, a concessão de lavra fica ainda sujeita aos critérios e condições estabelecidas em lei.
 
 Art. 39. O plano de aproveitamento econômico da jazida será apresentado em duas vias e constará de:
 
@@ -402,7 +418,9 @@ Art. 41. O requerimento será numerado e registrado, cronologicamente, no D.N.P.
 
 § 2º Quando necessário cumprimento de exigências para melhor instrução do processo, terá o requerente o prazo de 60 (sessenta) dias para satisfazê-las.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Poderá esse prazo ser prorrogado, até igual período, a juízo do Diretor-Geral do DNPM, desde que requerido dentro do prazo concedido para cumprimento das exigências.
+
+§ 4º Se o requerente deixar de atender, no prazo próprio, as exigências formuladas para melhor instrução do processo, o pedido será indeferido, devendo o DNPM declarar a disponibilidade da área, para fins de requerimento de concessão de lavra, na forma do art. 32.
 
 Art. 42. A autorização será recusada, se a lavra for considerada prejudicial ao bem público ou comprometer interesses que superem a utilidade da explorarão industrial, a juízo do Governo. Neste último caso, o pesquisador terá direito de receber do Governo a indenização das despesas feitas com os trabalhos de pesquisa, uma vez que haja sido aprovado o relatório.
 
@@ -410,7 +428,7 @@ Art. 43-A. O titular de concessão de lavra deverá cumprir as obrigações prev
 
 Art. 44. O titular da concessão de lavra requererá ao DNPM a Posse da Jazida, dentro de noventa dias a contar da data da publicação da respectiva portaria no Diário Oficial da União.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O titular pagará uma taxa de emolumentos correspondente a quinhentas UFIR.
 
 Art. 45. A Imissão de Posse processar-se-á de modo seguinte:
 
@@ -502,7 +520,7 @@ Parágrafo único. As disposições deste artigo aplicam-se também a áreas esp
 
 Art. 55. Subsistirá a Concessão quanto aos direitos, obrigações, limitações e efeitos dela decorrentes, quando o concessionário a alienar ou gravar, na forma da lei.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os atos de alienação ou oneração só terão validade depois de averbados no DNPM.
 
 § 2º A concessão de lavra somente é transmissível a quem for capaz de exercê-la de acordo com as disposições deste Código.
 
@@ -514,7 +532,7 @@ Art. 56. A concessão de lavra poderá ser desmembrada em duas ou mais concessõ
 
 Parágrafo único. O desmembramento será pleiteado pelo concessionário, conjuntamente com os pretendentes às novas concessões, se for o caso, em requerimento dirigido ao Ministro das Minas e Energia, entregue mediante recibo no Protocolo do D.N.P.M., onde será mecanicamente numerado e registrado, devendo conter, além de memorial justificativo, os elementos de instrução referidos no art. 38 deste Código, relativamente a cada uma das concessões propostas.
 
-Art. 58 [redação anterior não preservada na fonte]
+Art. 58. Poderá o titular da portaria de concessão de lavra, mediante requerimento justificado ao Ministro de Estado de Minas e Energia, obter a suspensão temporária da lavra, ou comunicar a renúncia ao seu título.
 
 § 1º Em ambos os casos, o requerimento será acompanhado de um relatório dos trabalhos efetuados e do estado da mina, e suas possibilidades futuras.
 
@@ -562,11 +580,11 @@ DAS SANÇÕES E DAS NULIDADES
 
 Art. 63 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - advertência;
 
-II - [redação anterior não preservada na fonte]
+II - multa; e
 
-III - [redação anterior não preservada na fonte]
+III - caducidade do título.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -708,7 +726,15 @@ Art. 83. Aplica-se à propriedade mineral o direito comum, salvo as restrições
 
 Art. 84. A Jazida é bem imóvel, distinto do solo onde se encontra, não abrangendo a propriedade deste o minério ou a substância mineral útil que a constitui. [(Primitivo art. 85 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html)
 
-Art. 85 [redação anterior não preservada na fonte]
+Art. 85. O limite subterrâneo da jazida ou mina é o plano vertical coincidente com o perímetro definidor da área titulada, admitida, em caráter excepcional, a fixação de limites em profundidade por superfície horizontal.
+
+§ 1º A iniciativa de propor a fixação de limites no plano horizontal da concessão poderá ser do titular dos direitos minerários preexistentes ou do DNPM, ex officio, cabendo sempre ao titular a apresentação do plano dos trabalhos de pesquisa, no prazo de noventa dias, contado da data de publicação da intimação no Diário Oficial da União, para fins de prioridade na obtenção do novo título.
+
+§ 2º Em caso de inobservância pelo titular de direitos minerários preexistentes no prazo a que se refere o parágrafo anterior, o DNPM poderá colocar em disponibilidade o título representativo do direito minerário decorrente do desmembramento.
+
+§ 3º Em caráter excepcional, ex officio ou por requerimento de parte interessada, poderá o DNPM, no interesse do setor mineral, efetuar a limitação de jazida por superfície horizontal, inclusive em áreas já tituladas.
+
+§ 4º O DNPM estabelecerá, em portaria, as condições mediante as quais os depósitos especificados no caput poderão ser aproveitados, bem como os procedimentos inerentes à outorga da respectiva titulação, respeitados os direitos preexistentes e as demais condições estabelecidas neste artigo. [(Primitivo art. 86 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html)
 
 Art. 86. Os titulares de concessões e minas próximas ou vizinhas, abertas situadas sobre o mesmo jazimento ou zona mineralizada, poderão obter permissão para a formação de um Consórcio de Mineração, mediante Decreto do Governo Federal, objetivando incrementar a produtividade da extração ou a sua capacidade.
 
