@@ -3353,7 +3353,9 @@ Art. 649. As Juntas poderão conciliar, instruir ou julgar com qualquer número,
 
 # Da Jurisdição e Competência das Juntas
 
-Art. 650 [redação anterior não preservada na fonte]
+Art. 650. A jurisdição de cada Junta de Conciliação e Julgamento abrange todo o território da Comarca em que tem sede, só podendo ser estendida ou restringida por lei federal.
+
+Parágrafo único. As leis locais de Organização Judiciária não influirão sobre a competência de Juntas de Conciliação e Julgamento já criadas, até que lei federal assim determine.
 
 Art. 651. A competência das Juntas de Conciliação e Julgamento é determinada pela localidade onde o empregado, reclamante ou reclamado, prestar serviços ao empregador, ainda que tenha sido contratado noutro local ou no estrangeiro.
 
@@ -3432,6 +3434,8 @@ Art. 655. Os presidentes e os presidentes substitutos tomarão posse do cargo pe
 § 2º Nos Territórios a posse dar-se-á perante o juiz de Direito da capital, que procederá na forma prevista no § 1º.
 
 Art. 656 [redação anterior não preservada na fonte]
+
+§ 1º Para o fim mencionado no caput deste artigo, o território da Região poderá ser dividido em zonas, compreendendo a jurisdição de uma ou mais Juntas, a juízo do Tribunal Regional do Trabalho respectivo.
 
 Art. 657. Os Presidentes de Juntas e os Presidentes Substitutos perceberão os vencimentos fixados em lei.
 
@@ -3549,17 +3553,31 @@ Art. 670. Os Tribunais Regionais compor-se-ão: 1ª Região, de 54 (cinqüenta e
 
 § 1º [(VETADO na Lei nº 5.442, de 24/5/1968)](http://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5442-24-maio-1968-359039-publicacaooriginal-1-pl.html)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nos Tribunais Regionais constituídos de seis ou mais juízes togados, e menos de onze, um deles será escolhido dentre advogados, um dentre membros do Ministério Público da União junto à Justiça do Trabalho e os demais dentre juízes do Trabalho Presidentes de Junta da respectiva Região, na forma prevista no parágrafo anterior.
 
 § 3º [(VETADO na Lei nº 5.442, de 24/5/1968)](http://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5442-24-maio-1968-359039-publicacaooriginal-1-pl.html)
 
+§ 4º Os juízes classistas referidos neste artigo representarão, paritariamente, empregadores e empregados.
+
+§ 5º Haverá um suplente para cada Juiz classista.
+
+§ 6º Os Tribunais Regionais, no respectivo regimento interno, disporão sobre a substituição de seus juízes, observados, na convocação de juízes inferiores, os critérios de livre escolha e antiguidade, alternadamente.
+
+§ 7º Dentre os seus juízes togados, os Tribunais Regionais elegerão os respectivos Presidente e Vice-Presidente, assim como os Presidentes de Turmas, onde as houver.
+
+§ 8º Os Tribunais Regionais da 1ª e 2ª Regiões dividir-se-ão em Turmas, facultada essa divisão aos constituídos de pelo menos, doze juízes. Cada turma se comporá de três juízes togados e dois classistas, um representante dos empregados e outro dos empregadores.
+
 Art. 671. Para os trabalhos dos Tribunais Regionais existe a mesma incompatibilidade prevista no art. 648, sendo idêntica a forma de sua resolução. [(Expressão “Conselhos Regionais” substituída por “Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-Art. 672 [redação anterior não preservada na fonte]
+Art. 672. Os Tribunais Regionais, em sua composição plena, deliberarão com a presença, além do Presidente, da metade e mais um do número de seus juízes, dos quais, no mínimo, 1 (um) representante dos empregados e outro dos empregadores.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As Turmas somente poderão deliberar presentes, pelo menos, 3 (três) dos seus juízes, entre eles os 2 (dois) classistas. Para a integração desse quorum, poderá o Presidente de uma Turma convocar Juízes de outra, da classe a que pertencer o ausente ou impedido.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nos Tribunais Regionais, as decisões tomar-se-ão pelo voto da maioria dos juízes presentes, ressalvada, no Tribunal Pleno, a hipótese de declaração de inconstitucionalidade de lei ou ato do poder público (art. 116 da Constituição).
+
+§ 3º O Presidente do Tribunal Regional, excetuada a hipótese de declaração de inconstitucionalidade de lei ou ato do poder público, somente terá voto de desempate. Nas sessões administrativas, o Presidente votará como os demais juízes, cabendo-lhe, ainda, o voto de qualidade.
+
+§ 4º No julgamento de recursos contra decisão ou despacho do Presidente, do Vice-Presidente ou do Relator, ocorrendo empate, prevalecerá a decisão ou despacho recorrido.
 
 Art. 673. A ordem das sessões dos Tribunais Regionais será estabelecida no respectivo Regimento Interno. [(Expressão “Conselhos Regionais” substituída por “Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
@@ -3619,11 +3637,13 @@ Art. 674. Para efeito da jurisdição dos Tribunais Regionais, o território nac
 
 Parágrafo único. Os tribunais têm sede nas cidades: Rio de Janeiro (1ª Região), São Paulo (2ª Região), Belo Horizonte (3ª Região), Porto Alegre (4ª Região), Salvador (5ª Região), Recife (6ª Região), Fortaleza (7ª Região), Belém (8ª Região), Curitiba (9ª Região), Brasília (10ª Região), Manaus (11ª Região), Florianópolis (12ª Região), João Pessoa (13ª Região), Porto Velho (14ª Região), Campinas (15ª Região), São Luís (16ª Região), Vitória (17ª Região), Goiânia (18ª Região), Maceió (19ª Região), Aracaju (20ª Região), Natal (21ª Região), Teresina (22ª Região), Cuiabá (23ª Região) e Campo Grande (24ª Região). (As sedes das Regiões foram estabelecidas nas respectivas leis de criação citadas no “caput”)
 
+Art. 675. (Revogado)
+
 Art. 676. O número de regiões, a jurisdição e a categoria dos Tribunais Regionais estabelecidos nos artigos anteriores, somente podem ser alterados pelo Presidente da República. [(Expressão “Conselhos Regionais” substituída por “Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
 Art. 677. A competência dos Tribunais Regionais determina-se pela forma indicada no art. 651 e seus parágrafos e, nos casos de dissídio coletivo, pelo local onde este ocorrer. [(Expressão “Conselhos Regionais” substituída por “Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-Art. 678 [redação anterior não preservada na fonte]
+Art. 678. Aos Tribunais Regionais, quando divididos em Turmas, compete:
 
 I - ao Tribunal Pleno, especialmente:
 
@@ -3651,13 +3671,19 @@ d) julgar em única ou última instâncias:
 
 1\) os processos e os recursos de natureza administrativa atinentes aos seus serviços auxiliares e respectivos servidores;
 
+2\) as reclamações contra atos administrativos de seu presidente ou de qualquer de seus membros, assim como dos juízes de primeira instância e de seus funcionários.
+
 II - às Turmas:
 
 a) julgar os recursos ordinários previstos no art. 895, alínea “a”;
 
 b) julgar os agravos de petição e de instrumento, estes de decisões denegatórias de recursos de sua alçada;
 
-Art. 679 [redação anterior não preservada na fonte]
+c) impor multas e demais penalidades relativas a atos de sua competência jurisdicional, e julgar os recursos interpostos das decisões das Juntas dos juízes de direito que as impuserem.
+
+Parágrafo único. Das decisões das Turmas não caberá recurso para o Tribunal Pleno, exceto no caso do item I, alínea “c”, inciso 1, deste artigo.
+
+Art. 679. Aos Tribunais Regionais não divididos em Turmas, compete o julgamento das matérias a que se refere o artigo anterior, exceto a de que trata o inciso I da alínea “c” do Item I, como os conflitos de jurisdição entre Turmas.
 
 Art. 680. Compete, ainda, aos Tribunais Regionais, ou suas Turmas:
 
@@ -3673,7 +3699,7 @@ e) julgar as exceções de incompetência que lhes forem opostas;
 
 f) requisitar às autoridades competentes as diligências necessárias ao esclarecimento dos feitos sob apreciação, representando contra aquelas que não atenderem a tais requisições;
 
-g) [redação anterior não preservada na fonte]
+g) exercer, em geral, no interesse da Justiça do Trabalho, as demais atribuições que decorram de sua Jurisdição.
 
 # Seção III
 
@@ -3682,6 +3708,8 @@ g) [redação anterior não preservada na fonte]
 Art. 681 [redação anterior não preservada na fonte]
 
 Art. 682. Competem privativamente aos presidentes dos Tribunais Regionais, além das que forem conferidas neste e no título e das decorrentes do seu cargo, as seguintes atribuições:
+
+I - (Revogado)
 
 II - designar os vogais das Juntas e seus suplentes;
 
@@ -3767,7 +3795,7 @@ Art. 692. (Revogado)
 
 # Da Composição e Funcionamento do Tribunal Superior do Trabalho
 
-Art. 693 [redação anterior não preservada na fonte]
+Art. 693. O Tribunal Superior do Trabalho compõe-se de dezessete juízes com a denominação de Ministros, sendo:
 
 a) onze togados e vitalícios, nomeados pelo Presidente da República, depois de aprovada a escolha pelo Senado Federal, dentre brasileiros natos, maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada;
 
@@ -3781,7 +3809,7 @@ b) seis classistas, com mandato de três anos em representação paritária dos 
 
 § 4º [(VETADO na Lei nº 2.244, de 23/6/1954)](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2244-23-junho-1954-372333-publicacaooriginal-1-pl.html)
 
-Art. 694 [redação anterior não preservada na fonte]
+Art. 694. Os juízes togados escolher-se-ão: sete, dentre magistrados da Justiça do Trabalho, dois, dentre advogados no efetivo exercício da profissão, e dois, dentre membros do Ministério Público da União junto à Justiça do Trabalho.
 
 Art. 695. (Revogado)
 
@@ -4013,15 +4041,15 @@ Art. 720. Competem aos secretários dos Tribunais Regionais as mesmas atribuiç�
 
 # Dos Oficiais de Justiça
 
-Art. 721 [redação anterior não preservada na fonte]
+Art. 721. Incumbe aos Oficiais de Justiça e Oficiais de Justiça Avaliadores da Justiça do Trabalho a realização dos atos decorrentes da execução aos julgados das Juntas de Conciliação e Julgamento e dos Tribunais Regionais do Trabalho, que lhes forem cometidos pelos respectivos Presidentes.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para efeito de distribuição dos referidos atos, cada Oficial de Justiça ou Oficial de Justiça Avaliador funcionará perante uma Junta de Conciliação e Julgamento, salvo quando da existência, nos Tribunais Regionais do Trabalho, de órgão específico, destinado à distribuição de mandados judiciais.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nas localidades onde houver mais de uma Junta, respeitado o disposto no parágrafo anterior, a atribuição para o cumprimento do ato deprecado ao Oficial de Justiça ou Oficial de Justiça Avaliador será transferida a outro Oficial, sempre que, após o decurso de 9 (nove) dias, sem razões que o justifiquem, não tiver sido cumprido o ato, sujeitando-se o serventuário às penalidades da lei.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º No caso de avaliação, terá o Oficial de Justiça Avaliador, para cumprimento do ato, o prazo previsto no art. 888.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º É facultado aos Presidentes dos Tribunais Regionais do Trabalho cometer a qualquer Oficial de Justiça ou Oficial de Justiça Avaliador a realização dos atos de execução das decisões desses Tribunais.
 
 § 5º Na falta ou impedimento do Oficial de Justiça ou Oficial de Justiça Avaliador, o Presidente da Junta poderá atribuir a realização do ato a qualquer serventuário.
 
@@ -5179,7 +5207,7 @@ b) [redação anterior não preservada na fonte]
 
 Art. 898. Das decisões proferidas em dissídio coletivo que afete empresa de serviço público, ou, em qualquer caso, das proferidas em revisão, poderão recorrer, além dos interessados, o Presidente do Tribunal e a Procuradoria da Justiça do Trabalho.
 
-Art. 899 [redação anterior não preservada na fonte]
+Art. 899. Os recursos serão interpostos por simples petição e terão efeito meramente devolutivo, salvo as exceções previstas neste Título, permitida a execução provisória até a penhora. e [art. 40 da Lei nº 8.177, de 1/3/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8177-1-marco-1991-365113-publicacaooriginal-1-pl.html)
 
 § 1º Sendo a condenação de valor até 10 (dez) vezes o salário-mínimo regional, nos dissídios individuais, só será admitido o recurso, inclusive o extraordinário, mediante prévio depósito da respectiva importância. Transitada em julgado a decisão recorrida, ordenar-se-á o levantamento imediato da importância de depósito, em favor da parte vencedora, por simples despacho do juiz. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 75, de 21/11/1966,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-75-21-novembro-1966-375935-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 5.442, de 24/5/1968)](http://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-5442-24-maio-1968-359039-publicacaooriginal-1-pl.html)
 
@@ -5190,6 +5218,8 @@ Art. 899 [redação anterior não preservada na fonte]
 § 4º O depósito recursal será feito em conta vinculada ao juízo e corrigido com os mesmos índices da poupança.
 
 § 5º
+
+§ 6º Quando o valor da condenação, ou o arbitrado para fins de custas, exceder o limite de 10 (dez) vezes o salário-mínimo da região, o depósito para fins de recursos será limitado a este valor.
 
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
