@@ -346,7 +346,13 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 56 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+I – mais de trinta e cinco e menos de sessenta e cinco anos de idade, e mais de dez pelo Tribunal, observando-se a alternância dos critérios de antiguidade e mere- anos de exercício de função ou de efetiva atividade que exija os conhecimentos cimento;. referidos no inciso III, deste artigo; e a) (revogado). I – (revogado)... b) na quarta vaga, a indicação será de livre escolha do Governo do Estado; II – idoneidade moral e reputação ilibada;.
+
 II – (revogado). b) (revogado).
+
+III – notórios conhecimentos jurídicos, contábeis, econômicos e financeiros e c) na falta de Procurador de Contas do Ministério Público Especial junto ao de administração pública. Tribunal de Contas do Municípios ou de auditor do tribunal, pela inexistência de cargo ou do provimento, o Governador do Estado indicará, também em livre III – (revogado). escolha, para o provimento da vaga correspondente, quem atenda os requisitos. estabelecidos no § 1º deste artigo..
+
+§ 2º [redação anterior não preservada na fonte]
 
 30 Ver ADI nº 3276, no Anexo II.
 
