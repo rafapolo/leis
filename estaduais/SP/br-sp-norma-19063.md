@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 668, DE 16 DE DEZEMBRO DE 1991
 
-### _Altera dispositivos do Código Judiciário do Estado de São Paulo._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera dispositivos do Código Judiciário do Estado de São Paulo._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -14,19 +14,11 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **Artigo 111 -** Durante as férias poderão ser praticados nos Tribunais os atos processuais que não implicarem fluência de prazo para recurso ou manifestação das partes ou do Ministério Público.
 
-Parágrafo único - A citação realizada em Segunda Instância, mo período de férias, considerar-se-á feita, para a fluência dos prazos dela decorrentes e para o efeito de comparecimento do citado, no primeiro dia útil imediato.
-
-Artigo 112 - Podem ser processados e julgados durante as férias de Segunda Instância, não se suspendendo pela sua superveniência:
-
 I - os recursos de todas as causas que a Lei Federal determinar;
 
 II - as exceções de suspeição, correições parciais, conflitos de jurisdição, "habeas corpus" e mandados de segurança originários, as revisões criminais em favor de réus presos, as fianças, os arrestos, sequestros medidas requeridas com fundamento no art. 798 do Código de Processo Civil.
 
 **Artigo 113 -** As férias coletivas na Justiça Estadual de Primeiro Grau passarão a ter um único período, de 21 de dezembro a 20 de janeiro.
-
-Parágrafo único - O período restante das férias dos magistrados será gozado de forma individual, segundo escala elaborada pela Presidência do Tribunal de Justiça.
-
-Artigo 114 - Não serão realizadas audiências de instrução e julgamento no período de 21 de dezembro a 20 de janeiro, inclusive, e nesse período somente poderão ser praticados os atos processuais previstos no artigo 111, com a ressalva de seu parágrafo único, excetuando-se:
 
 I - processos criminais de réus presos;
 
