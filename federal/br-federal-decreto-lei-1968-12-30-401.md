@@ -44,6 +44,12 @@ Art. 9º Ficam sujeitos ao desconto do impôsto de renda na fonte, à alíquota 
 
 Parágrafo único. O impôsto será descontado no ato do pagamento e recolhido no prazo de 5 (cinco) dias, sob pena de responsabilidade pessoal de quem efetua a retenção.
 
+Art. 10. (Revogado)
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
 § 3º
 
 § 4º

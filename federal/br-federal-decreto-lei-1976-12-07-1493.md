@@ -28,6 +28,8 @@ Art. 5º  O cônjuge viúvo poderá computar, como rendimentos não tributávei
 
 Parágrafo Único. Os filhos e outros beneficiários, menores ou incapazes, poderão, igualmente usufruir do disposto neste artigo com relação aos rendimentos nele enumerados, recebidos em conseqüência do falecimento de ascendente, descendente ou pessoa da qual eram dependentes e relativo ao mesmo período de 12 (doze) meses.
 
+Art. 6º (Revogado)
+
 Art. 7º  Os prêmios pagos aos proprietários e criadores de cavalo de corrida estarão sujeitos à retenção do imposto de renda na fonte, à alíquota de 5% (cinco por cento).
 
 § 1º O imposto de que trata este artigo poderá ser compensado com o devido na declaração pelas pessoas jurídicas.
