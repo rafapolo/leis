@@ -438,7 +438,7 @@ IV - Administração financeira.
 
 V - Contabilidade e auditoria.
 
-VI - [redação anterior não preservada na fonte]
+VI - Administração patrimonial.
 
 MINISTÉRIO DOS TRANSPORTES
 
