@@ -376,35 +376,61 @@ Das Penas Restritivas de Direitos
 
 Penas restritivas de direitos
 
-Art. 43 [redação anterior não preservada na fonte]
+Art. 43. As penas restritivas de direitos são:
 
-I - [redação anterior não preservada na fonte]
+I - prestação pecuniária;
 
-II - [redação anterior não preservada na fonte]
+II - perda de bens e valores;
 
 III - [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
 
-V - [redação anterior não preservada na fonte]
+IV - prestação de serviço à comunidade ou a entidades públicas;
 
-VI - [redação anterior não preservada na fonte]
+V - interdição temporária de direitos;
 
-Art. 44 [redação anterior não preservada na fonte]
+VI - limitação de fim de semana.
 
-I - [redação anterior não preservada na fonte]
+Art. 44. As penas restritivas de direitos são autônomas e substituem as privativas de liberdade, quando:
 
-II - [redação anterior não preservada na fonte]
+I - aplicada pena privativa de liberdade não superior a quatro anos e o crime não for cometido com violência ou grave ameaça à pessoa ou, qualquer que seja a pena aplicada, se o crime for culposo;
 
-III - [redação anterior não preservada na fonte]
+II - o réu não for reincidente em crime doloso;
+
+III - a culpabilidade, os antecedentes, a conduta social e a personalidade do condenado, bem como os motivos e as circunstâncias indicarem que essa substituição seja suficiente.
 
 § 1º [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
 
+§ 2º Na condenação igual ou inferior a um ano, a substituição pode ser feita por multa ou por uma pena restritiva de direitos; se superior a um ano, a pena privativa de liberdade pode ser substituída por uma pena restritiva de direitos e multa ou por duas restritivas de direitos.
+
+§ 3º Se o condenado for reincidente, o juiz poderá aplicar a substituição, desde que, em face de condenação anterior, a medida seja socialmente recomendável e a reincidência não se tenha operado em virtude da prática do mesmo crime.
+
+§ 4º A pena restritiva de direitos converte-se em privativa de liberdade quando ocorrer o descumprimento injustificado da restrição imposta. No cálculo da pena privativa de liberdade a executar será deduzido o tempo cumprido da pena restritiva de direitos, respeitado o saldo mínimo de trinta dias de detenção ou reclusão.
+
+§ 5º Sobrevindo condenação a pena privativa de liberdade, por outro crime, o juiz da execução penal decidirá sobre a conversão, podendo deixar de aplicá-la se for possível ao condenado cumprir a pena substitutiva anterior.
+
 Conversão das penas restritivas de direitos
 
-Art. 45 [redação anterior não preservada na fonte]
+Art. 45. Na aplicação da substituição prevista no artigo anterior, proceder-se-á na forma deste e dos arts. 46, 47 e 48.
+
+§ 1º A prestação pecuniária consiste no pagamento em dinheiro à vítima, a seus dependentes ou a entidade pública ou privada com destinação social, de importância fixada pelo juiz, não inferior a 1 (um) salário mínimo nem superior a 360 (trezentos e sessenta) salários mínimos. O valor pago será deduzido do montante de eventual condenação em ação de reparação civil, se coincidentes os beneficiários.
+
+§ 2º No caso do parágrafo anterior, se houver aceitação do beneficiário, a prestação pecuniária pode consistir em prestação de outra natureza.
+
+§ 3º A perda de bens e valores pertencentes aos condenados dar-se-á, ressalvada a legislação especial, em favor do Fundo Penitenciário Nacional, e seu valor terá como teto - o que for maior - o montante do prejuízo causado ou do provento obtido pelo agente ou por terceiro, em conseqüência da prática do crime.
 
 § 4º [(VETADO na Lei nº 9.714, de 25/11/1998)](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9714-25-novembro-1998-352670-veto-19131-pl.html)
 
-Art. 46 [redação anterior não preservada na fonte]
+Prestação de serviços à comunidade ou a entidades públicas
+
+Art. 46. A prestação de serviços à comunidade ou a entidades públicas é aplicável às condenações superiores a seis meses de privação da liberdade.
+
+§ 1º A prestação de serviços à comunidade ou a entidades públicas consiste na atribuição de tarefas gratuitas ao condenado.
+
+§ 2º A prestação de serviço à comunidade dar-se-á em entidades assistenciais, hospitais, escolas, orfanatos e outros estabelecimentos congêneres, em programas comunitários ou estatais.
+
+§ 3º As tarefas a que se refere o § 1º serão atribuídas conforme as aptidões do condenado, devendo ser cumpridas à razão de uma hora de tarefa por dia de condenação, fixadas de modo a não prejudicar a jornada normal de trabalho.
+
+§ 4º Se a pena substituída for superior a um ano, é facultado ao condenado cumprir a pena substitutiva em menor tempo (art. 55), nunca inferior à metade da pena privativa de liberdade fixada.
 
 Interdição temporária de direitos
 
@@ -415,6 +441,8 @@ I - proibição do exercício de cargo, função ou atividade pública, bem como
 II - proibição do exercício de profissão, atividade ou ofício que dependam de habilitação especial, de licença ou autorização do poder público;
 
 III - suspensão de autorização ou de habilitação para dirigir veículo;
+
+IV - proibição de freqüentar determinados lugares;
 
 Limitação de fim de semana
 
@@ -472,7 +500,7 @@ Penas restritivas de direitos
 
 Art. 54. As penas restritivas de direitos são aplicáveis, independentemente de cominação na parte especial, em substituição à pena privativa de liberdade, fixada em quantidade inferior a um ano, ou nos crimes culposos.
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. As penas restritivas de direitos referidas nos incisos III, IV, V e VI do art. 43 terão a mesma duração da pena privativa de liberdade substituída, ressalvado o disposto no § 4º do art. 46.
 
 Art. 56. As penas de interdição, previstas nos incisos I e II do art. 47 deste Código, aplicam-se para todo o crime cometido no exercício de profissão, atividade, ofício, cargo ou função, sempre que houver violação dos deveres que lhes são inerentes.
 
@@ -654,7 +682,7 @@ III - não seja indicada ou cabível a substituição prevista no art. 44 deste 
 
 § 1º A condenação anterior a pena de multa não impede a concessão do benefício.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A execução da pena privativa de liberdade, não superior a quatro anos, poderá ser suspensa, por quatro a seis anos, desde que o condenado seja maior de setenta anos de idade, ou razões de saúde justifiquem a suspensão.
 
 Art. 78. Durante o prazo da suspensão, o condenado ficará sujeito à observação e ao cumprimento das condições estabelecidas pelo juiz.
 
