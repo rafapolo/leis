@@ -12,7 +12,7 @@ Art. 1º O Poder Executivo é exercido pelo Presidente da República auxiliado p
 
 Art. 2º O Presidente da República e os Ministros de Estado exercem as atribuições de sua competência constitucional, legal e regulamentar com o auxílio dos órgãos que compõem a Administração Federal.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Respeitada a competência constitucional do Poder Legislativo estabelecida no artigo 46, inciso II e IV, da Constituição, o Poder Executivo regulará a estruturação, as atribuições e funcionamento do órgãos da Administração Federal.
 
 Art. 4° A Administração Federal compreende:
 
@@ -32,9 +32,9 @@ Art. 5º Para os fins desta lei, considera-se:
 
 I - Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.
 
-II - [redação anterior não preservada na fonte]
+II - Empresa Pública - a entidade dotada de personalidade jurídica de direito privado, com patrimônio próprio e capital exclusivo da União, criado por lei para a exploração de atividade econômica que o Governo seja levado a exercer por força de contingência ou de conveniência administrativa podendo revestir-se de qualquer das formas admitidas em direito.
 
-III - [redação anterior não preservada na fonte]
+III - Sociedade de Economia Mista - a entidade dotada de personalidade jurídica de direito privado, criada por lei para a exploração de atividade econômica, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria, à União ou a entidade da Administração Indireta.
 
 § 1º No caso do inciso III, quando a atividade for submetida a regime de monopólio estatal, a maioria acionária caberá apenas à União, em caráter permanente.
 
@@ -168,7 +168,9 @@ Art. 20. O Ministro de Estado é responsável, perante o Presidente da Repúblic
 
 Parágrafo único. A supervisão ministerial exercer-se-á através da orientação, coordenação e controle das atividades dos órgãos subordinados ou vinculados ao Ministério, nos têrmos desta lei.
 
-Art. 21 [redação anterior não preservada na fonte]
+Art. 21. O Ministro de Estado exercerá a supervisão de que trata este título com apoio nos Órgãos Centrais.
+
+Parágrafo único. No caso dos Ministros Militares a supervisão ministerial terá, também, como objetivo, colocar a administração, dentro dos princípios gerais estabelecidos nesta lei, em coerência com a destinação constitucional precípua das Forças Armadas, que constitui a atividade-fim dos respectivos Ministérios.
 
 Art. 22. Haverá na estrutura de cada Ministério Civil os seguintes Órgãos Centrais:
 
@@ -186,7 +188,7 @@ II - Uma Inspetoria Geral de Finanças.
 
 § 2º A Inspetoria Geral de Finanças, que será dirigida por um Inspetor-Geral, integra, como órgão setorial, os sistemas de administração financeira, contabilidade e auditoria, superintendendo o exercício dessas funções no âmbito do Ministério e cooperando com a Secretaria Geral no acompanhamento da execução do programa e do orçamento.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Além das funções previstas neste título, a Secretaria-Geral do Ministério do Planejamento e Coordenação Geral exercerá as atribuições de Órgão Central dos sistemas de planejamento e orçamento, e a Inspetoria-Geral de Finanças do Ministério da Fazenda, as de Órgãos Central do sistema de administração financeira, contabilidade e auditoria.
 
 Art. 24. Os Órgãos Centrais de direção superior (art. 22, item II) executam funções de administração das atividades específicas e auxiliares do Ministério e serão, preferentemente, organizados em base departamental, observados os princípios estabelecidos nesta lei.
 
@@ -286,7 +288,9 @@ Art. 30. Serão organizadas sob a forma de sistema as atividades de pessoal, or�
 
 § 4° Junto ao órgão central de cada sistema poderá funcionar uma Comissão de Coordenação, cujas atribuições e composição serão definidas em decreto.
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. Aestruturação dos sistemas de que trata o artigo 30 e a subordinação dos respectivos Órgãos Centrais serão estabelecidas em decreto.
+
+Parágrafo único. (Revogado)
 
 TíTULO VI
 
@@ -374,7 +378,9 @@ Art. 36. Para auxiliá-lo na coordenação de assuntos afins ou interdependentes
 
 § 2º [redação anterior não preservada na fonte]
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. O Presidente da República poderá prover até 4 (quatro) cargos de Ministro Extraordinário para o desempenho de encargos temporários de natureza relevante.
+
+Parágrafo único. (Revogado)
 
 Art. 38. O Ministro Extraordinário e o Ministro Coordenador disporão de assistência técnica e administrativa essencial para o desempenho das missões de que forem incumbidos pelo Presidente da República na forma por que se dispuser em decreto.
 
@@ -570,11 +576,11 @@ CAPÍTULO I
 
 DO CONSELHO DE SEGURANÇA NACIONAL
 
-Art. 40 [redação anterior não preservada na fonte]
+Art. 40. O Conselho de Segurança Nacional é o órgão de mais alto nível no assessoramento direto do Presidente da República, na formulação e na execução da Política de Segurança Nacional.
 
 § 1º A formulação da Política de Segurança Nacional far-se-á, basicamente, mediante o estabelecimento do Conceito Estratégico Nacional.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º No que se refere a execução da Política de Segurança Nacional, o Conselho apreciará os problemas que lhe forem propostos no quadro da conjuntura nacional ou internacional.
 
 Art. 41. Caberá, ainda, ao Conselho o cumprimento de outras tarefas específicas previstas na Constituição.
 
@@ -626,21 +632,23 @@ Seção II
 
 Do Estado-Maior das Forças Armadas
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. O Estado-Maior das Forças Armadas, órgãos de assessoramento do Presidente da República tem por atribuições:
 
-I - [redação anterior não preservada na fonte]
+I - Proceder aos estudos para a fixação da Política, da Estratégia e da Doutrina Militares, bem como elaborar e coordenar os planos e programas decorrentes;
 
-II - [redação anterior não preservada na fonte]
+II - Estabelecer os planos para emprego das Forças Combinadas ou Conjuntas e de forças singulares destacadas para participar de operações militares no exterior, levando em consideração os estudos e as sugestões dos Ministros Militares competentes;
 
-III - [redação anterior não preservada na fonte]
+III - Coordenar as informações estratégicas no Campo Militar;
 
-IV - [redação anterior não preservada na fonte]
+IV - Coordenar, no que transcenda os objetivos específicos e as disponibilidades previstas no Orçamento dos Ministérios Militares, os planos de pesquisas, de desenvolvimento e de mobilização das Forças Armadas e os programas de aplicação de recursos decorrentes.
 
-V - [redação anterior não preservada na fonte]
+V - Coordenar as representações das Forças Armadas no País e no exterior;
 
-VI - [redação anterior não preservada na fonte]
+VI - Proceder aos estudos e preparar as decisões sobre assuntos que lhe forem submetidos pelo Presidente da República.
 
-Art. 51 [redação anterior não preservada na fonte]
+Parágrafo único. (Revogado)
+
+Art. 51. A Chefia do Estado-Maior das Forças Amadas é exercida por um oficial-general do mais alto posto nomeado pelo Presidente da República, obedecido, em princípio, o critério de rodízio entre as Forças Armadas.
 
 Art. 52. As funções de Estado-Maior e Serviços no Estado-Maior das Forças Armadas são exercidas por oficiais das três Forças singulares.
 
@@ -670,9 +678,9 @@ I - Orientar e controlar a Marinha Mercante Nacional e demais atividades correla
 
 II - Exercer a polícia naval.
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. O Ministro da Marinha exerce a direção geral do Ministério da Marinha e é o Comandante Superior da Marinha de Guerra.
 
-Art. 56 [redação anterior não preservada na fonte]
+Art. 56. A Marinha de Guerra compreende suas organizações próprias, pessoal em serviço ativo e sua reserva, inclusive as formações auxiliares conforme fixado em lei.
 
 Art. 57. O Ministério da Marinha é constituído de:
 
@@ -703,6 +711,8 @@ V - Forças Navais e Aeronavais (elementos próprios - navios e helicópteros - 
 \- Corpo de Fuzileiros Navais.
 
 \- Distritos Navais.
+
+\- Comando do Controle Naval do Tráfego Marítimo.
 
 Seção II
 
@@ -862,7 +872,9 @@ Art. 74. Na realização da receita e da despesa pública será utilizada a via 
 
 § 3º Em casos excepcionais, quando houver despesa não atendível pela via bancária, as autoridades ordenadoras poderão autorizar suprimentos de fundos, de preferência a agentes afiançados, fazendo-se os lançamentos contábeis necessários e fixando-se prazo para comprovação dos gastos.
 
-Art. 75 [redação anterior não preservada na fonte]
+Art. 75. Os órgãos da Administração Federal prestarão ao Tribunal de Contas, ou suas delegações, os informes relativos à administração dos créditos orçamentários e facilitarão a realização das inspeções de controle externo dos órgãos de administração financeira, contabilidade e auditorias.
+
+Parágrafo único. As informações previstas neste artigo são as imprescindíveis ao exercício da auditoria financeira e orçamentária, realizada com base nos documentos enumerados nos itens I e II do artigo 36 do Decreto-Lei número 199, de 25 de fevereiro de 1967, vedada a requisição sistemática de documentos ou comprovantes arquivados nos órgãos da administração federal, cujo exame se possa realizar através das inspeções de controle externo.
 
 Art. 76. Caberá ao Inspetor Geral de Finanças ou autoridade delegada autorizar a inscrição de despesas na conta "Restos a Pagar" (Lei nº 4.320, de 17 de março de 1964), obedecendo-se na liquidação respectiva as mesmas formalidades fixadas para a administração dos créditos orçamentários.
 
@@ -972,7 +984,7 @@ Art. 95. O Poder Executivo promoverá as medidas necessárias à verificação d
 
 Art. 96. Nos termos da legislação trabalhista, poderão ser contratados especialistas para atender às exigências de trabalho técnico em institutos, órgãos de pesquisa e outras entidades especializadas da Administração Direta ou autarquia, segundo critérios que, para esse fim, serão estabelecidos em regulamento.
 
-Art. 97 [redação anterior não preservada na fonte]
+Art. 97. Os Ministros de Estado, mediante prévia e específica autorização do Presidente da República, poderão contratar os serviços de consultores técnicos e especialistas por determinado período, nos termos da legislação trabalhista.
 
 CAPÍTULO II
 
@@ -1000,7 +1012,13 @@ b) dispensa, com a conseqüente indenização legal, dos empregados sujeitos ao 
 
 Art. 100. Instaurar-se-á processo administrativo para a demissão ou dispensa de servidor efetivo ou estável, comprovadamente ineficiente no desempenho dos encargos que lhe competem ou desidioso no cumprimento de seus deveres.
 
-Art. 101 [redação anterior não preservada na fonte]
+Art. 101. O provimento em cargos em comissão e funções gratificadas obedecerá a critérios a serem fixados por ato do Poder Executivo que:
+
+a) definirá os cargos em comissão de livre escolha do Presidente da República;
+
+b) estabelecerá os processos de recrutamento com base no Sistema do Mérito; e
+
+c) fixará as demais condições necessárias ao seu exercício.
 
 Art. 102. É proibida a nomeação em caráter interino por incompatível com a exigência de prévia habilitação em concurso para provimento dos cargos públicos, revogadas todas as disposições em contrário.
 
@@ -1098,11 +1116,17 @@ CAPÍTULO IV
 
 DO ASSESSORAMENTO SUPERIOR DA ADMINISTRAÇÃO CIVIL
 
-Art. 122 [redação anterior não preservada na fonte]
+Art. 122. O Assessoramento Superior da Administração Civil compreenderá determinadas funções de assessoramento aos Ministros de Estado, definidas por decreto e fixadas em número limitado para cada Ministério civil, observadas as respectivas peculiariedades de organização e funcionamento.
+
+§ 1º As funções a que se refere este artigo, caracterizadas pelo alto nível de especificidade, complexidade e responsabilidade, serão objeto de rigorosa individualização e a designação para o seu exercício somente poderá recair em pessoas de comprovada idoneidade, cujas qualificações, capacidade e experiência específicas sejam examinadas, aferidas e certificadas por órgão próprio, na forma definida em regulamento.
+
+§ 2º O exercício das atividades de que trata este artigo revestirá a forma de locação de serviços regulada mediante contrato individual, em que se exigirá tempo integral e dedicação exclusiva, não se lhe aplicando o disposto no artigo 35 do Decreto-Lei número 81, de 21 de dezembro de 1966, na redação dada pelo artigo 1º do Decreto-Lei número 177, de 16 de fevereiro de 1967.
+
+§ 3º A prestação dos serviços a que alude este artigo será retribuída segundo critério fixado em regulamento, tendo em vista a avaliação de cada função em face das respectivas especificações, e as condições vigentes no mercado de trabalho.
 
 Art. 123. O servidor público designado para as funções de que trata o artigo anterior ficará afastado do respectivo cargo ou emprego enquanto perdurar a prestação de serviços, deixando de receber o vencimento ou salário correspondente ao cargo ou emprego público.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Poderá a designação para o exercício das funções referidas no artigo anterior recair em ocupante de função de confiança ou cargo em comissão diretamente subordinados ao Ministro de Estado, caso em que deixará de receber, durante o período de prestação das funções de assessoramento superior, o vencimento ou gratificação do cargo em comissão ou função de confiança.
 
 Art. 124 [redação anterior não preservada na fonte]
 
@@ -1122,11 +1146,13 @@ Parágrafo único. A aplicação da presente Lei deverá objetivar, prioritariam
 
 Art. 146. A Reforma Administrativa, iniciada com esta Lei, será realizada por etapas, à medida que se forem ultimando as providências necessárias à sua execução.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para os fins deste artigo, o Poder Executivo:
 
 a) promoverá o levantamento das leis, decretos e atos regulamentares que disponham sobre a estruturação, funcionamento e competência dos órgãos da Administração Federal, com o propósito de ajustá-los às disposições desta Lei;
 
-b) [redação anterior não preservada na fonte]
+b) obedecidas as diretrizes, princípios fundamentais e demais disposições da presente lei expedirá progressivamente os atos de reorganização, reestruturação lotação, definição de competência, revisão de funcionamento e outros necessários a efetiva implantação da reforma.
+
+c) (Revogado)
 
 Art. 147. A orientação, coordenação e supervisão das providências de que trata este Título ficarão a cargo do Ministério do Planejamento e Coordenação Geral, podendo, entretanto, ser atribuídas a um Ministro Extraordinário para a Reforma Administrativa, caso em que a este caberão os assuntos de organização administrativa.
 
@@ -1154,7 +1180,11 @@ CAPÍTULO I
 
 DA CIÊNCIA E TECNOLOGIA
 
-Art. 155 [redação anterior não preservada na fonte]
+Art. 155. As iniciativas e providências que contribuem para o estímulo e intensificação das atividades de ciência e tecnologia, serão objeto de coordenação com o propósito de acelerar o desenvolvimento nacional através da crescente participação do País no progresso científico e tecnológico.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
 
 CAPÍTULO II
 
@@ -1170,7 +1200,7 @@ CAPÍTULO III
 
 DO ABASTECIMENTO NACIONAL
 
-Art. 157 [redação anterior não preservada na fonte]
+Art. 157. As medidas relacionadas com a formulação e execução da política nacional do abastecimento serão objeto de coordenação na forma estabelecida em decreto.
 
 Art. 158. Se não considerar oportunas as medidas consubstanciadas no artigo anterior, o Governo poderá atribuir a formulação e coordenação da política nacional do abastecimento a uma Comissão Nacional de Abastecimento, órgão interministerial, cuja composição, atribuições e funcionamento serão fixados por decreto e que contará com o apoio da Superintendência Nacional do Abastecimento.
 
@@ -1182,7 +1212,7 @@ CAPÍTULO IV
 
 DA INTEGRAÇÃO DOS TRANSPORTES
 
-Art. 161 [redação anterior não preservada na fonte]
+Art. 161. Ficam extintos os Conselhos Setoriais de Transportes que atualmente funcionam junto às autarquias do Ministério da Viação e Obras Públicas, sendo as respectivas funções absorvidas pelo Conselho Nacional de Transportes, cujas atribuições, organização e funcionamento serão regulados em decreto.
 
 Art. 162. Tendo em vista a integração em geral dos transportes, a coordenação entre os Ministérios da Aeronáutica e dos Transportes será assegurada pelo Conselho Nacional de Transportes que se pronunciará obrigatoriamente quanto aos assuntos econômico-financeiros da aviação comercial e, em particular, sobre:
 
@@ -1246,6 +1276,10 @@ CAPÍTULO VI
 
 DA INTEGRAÇÃO DAS FORÇAS ARMADAS
 
+Art. 168. (Revogado)
+
+Art. 169. (Revogado)
+
 TíTULO XV
 
 DAS DISPOSIÇÕES GERAIS
@@ -1258,9 +1292,11 @@ Art. 170. O Presidente da República, por motivo relevante de interesse público
 
 Art. 171. A Administração dos Territórios Federais, vinculados ao Ministério do Interior, exercer-se-á através de programas plurianuais, concordantes em objetivos e etapas com os planos gerais do Governo Federal.
 
-Art. 172 [redação anterior não preservada na fonte]
+Art. 172. O Poder Executivo assegurará autonomia administrativa e financeira, no grau conveniente aos serviços, institutos e estabelecimentos incumbidos da execução de atividades de pesquisa ou ensino ou de caráter industrial, comercial ou agrícola, que por suas peculiaridades de organização e funcionamento, exijam tratamento diverso do aplicável aos demais órgãos da administração direta, observada sempre a supervisão ministerial.
 
 § 1º Os órgãos a que se refere este artigo terão a denominação genérica de Órgãos Autônomos. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 900, de 29/9/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-900-29-setembro-1969-375217-norma-pe.html)
+
+§ 2º Nos casos de concessão de autonomia financeira, fica o Poder Executivo autorizado a instituir fundos especiais de natureza contábil, a cujo crédito se levarão todos os recursos vinculados às atividades do órgão autônomo, orçamentários e extra-orçamentários, inclusive a receita própria.
 
 Art. 173. Os atos de provimento de cargos públicos ou que determinarem sua vacância assim como os referentes a pensões, aposentadorias e reformas, serão assinados pelo Presidente da República ou, mediante delegação deste, pelos Ministros de Estado, conforme se dispuser em regulamento.
 
@@ -1357,6 +1393,16 @@ Art. 191. Fica o Ministério do Planejamento e Coordenação Geral autorizado, s
 CAPÍTULO IV
 
 DOS SERVIÇOS GERAIS
+
+Art. 192. (Revogado)
+
+Art. 193. (Revogado)
+
+Art. 194. (Revogado)
+
+Art. 196. (Revogado)
+
+Art. 197. (Revogado)
 
 CAPÍTULO V
 
