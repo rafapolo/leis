@@ -1,10 +1,10 @@
 # LEI Nº 7.384, DE 24 DE JUNHO DE 1991
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 439, de 1988, do Deputado Walter Lazzarini)
 
 ### _Acrescenta dispositivo à Lei nº 898, de 18/12/1975._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
