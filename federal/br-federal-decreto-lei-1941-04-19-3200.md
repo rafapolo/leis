@@ -120,6 +120,8 @@ DA SUCESSÃO EM CASO DE REGIME MATRIMONIAL EXCLUSIVO DA COMUNHÃO
 
 Art. 17. À brasileira, casada com estrangeiro sob regime que, exclua a comunhão universal, caberá, por morte do marido, o usufruto vitalício de quarta parto dos bens deste, se houver filhos brasileiros do casal ou do marido, e de metade, se vão os houver.
 
+Art. 18. (Revogado)
+
 CAPÍTULO IX
 
 DO BEM DE FAMÍLIA
