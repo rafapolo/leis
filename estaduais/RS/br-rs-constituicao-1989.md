@@ -366,16 +366,15 @@ Seção I
 
 Disposições Gerais
 
-Art. 19. A administração pública direta e indireta de qualquer
 dos Poderes do Estado, visando à promoção do bem público e à prestação de
 serviços à comunidade e aos indivíduos que a compõem, observará os princípios
 da legalidade, da moralidade, da impessoalidade, da publicidade e o seguinte:
 
-Art. 19. A administração pública direta e indireta de
 qualquer dos Poderes do Estado e dos municípios, visando à promoção do bem
 público e à prestação de serviços à comunidade e aos indivíduos que a compõe,
 observará os princípios da legalidade, da moralidade, da impessoalidade, da
 publicidade, da legitimidade, da participação, da razoabilidade, da
+economicidade, da motivação e o seguinte:
 
 Art.
 19. A administração pública direta e
@@ -404,7 +403,6 @@ V - a lei reservará percentual de cargos e empregos
 públicos para as pessoas portadoras de deficiência e definirá os critérios de
 sua admissão.
 
-§ 1.º A publicidade dos atos, programas, obras e serviços, e
 as campanhas dos órgãos e entidades da administração pública, ainda que não
 custeadas diretamente por esta, deverão ter caráter educativo, informativo ou
 de orientação social, nelas não podendo constar símbolos, expressões, nomes ou
@@ -6950,7 +6948,6 @@ Art. 18. No prazo de noventa dias da promulgação da
 Constituição, a lei redefinirá e redimensionará as competências da Fundação de
 Atendimento ao Deficiente e ao Superdotado no Rio Grande do Sul.
 
-Art. 19. Lei Ordinária, a ser proposta pelo Poder
 Executivo até cento e vinte dias da promulgação da Constituição, criará loteria
 de números destinada a apoiar as entidades comunitárias e públicas dedicadas à
 educação, recuperação e integração social do deficiente e do menor carente. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
