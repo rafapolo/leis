@@ -592,7 +592,7 @@ Art. 176 A criação, a incorporação, a fusão e o desmembramento de Municípi
 
 Art. 177 Os requisitos indispensáveis para a criação, incorporação, fusão e desmembramento de Municípios, fixados em lei complementar, versarão, entre outros, sobre: I - número mínimo de habitantes; II - condições para instalação da Prefeitura, Câmara Municipal e funcionamento do Judiciário; (Expressão “e funcionamento do Judiciário” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) III - existência de centro urbano; IV - preservação da continuidade territorial; V - formas de representação à Assembleia Legislativa e aprovação da maioria absoluta dos votos dos respectivos eleitores.
 
-Art. 178 [redação anterior não preservada na fonte]
+Art. 178 A criação de Município e a incorporação ou extinção de Distrito ou Município, processado cada caso individualmente, somente poderão ocorrer até 06 (seis) meses antes da realização das eleições para os cargos de Prefeito, Vice-Prefeito e Vereador.
 
 Art. 179 O território dos Municípios poderá ser dividido para fins administrativos em Distritos, administrados por Sub-Prefeituras, e Regiões administrativas. § 1º A criação, organização e supressão de distritos, far-se-á por lei municipal, obedecidos os requisitos previstos na lei estadual e dependerá de consulta prévia às populações diretamente interessadas.
 
@@ -600,7 +600,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 § 2º Em cada Distrito será instituído um Conselho Distrital de Representantes da População, eleitos pelos moradores da localidade, o qual participará do planejamento, execução, fiscalização e controle dos serviços e atividades do Poder Executivo no âmbito do Distrito, assegurando-lhe pleno acesso a todas as informações que necessitar.
 
-Art. 180 [redação anterior não preservada na fonte]
+Art. 180 Os Municípios do Estado deverão organizar, junto com os proprietários e ocupantes de áreas rurais, a manutenção das reservas permanente e legal estabelecidas em lei.
 
 Seção II Da Lei Orgânica Municipal
 
