@@ -22,6 +22,10 @@ b) quem, proprietário ou não, e mesmo sem empregado, em regime de economia fam
 
 c) [redação anterior não preservada na fonte]
 
+Art. 2º (Revogado)
+
+Art. 3º (Revogado)
+
 Art. 4º Caberá ao Instituto Nacional de Colonização e Reforma Agrária (INCRA) proceder ao lançamento e cobrança da contribuição sindical devida pelos integrantes das categorias profissionais e econômicas da agricultura, na conformidade do disposto no presente decreto-lei.
 
 § 1º Para efeito de cobrança da contribuição sindical dos empregadores rurais organizados em empresas ou firmas, a contribuição sindical será lançada e cobrada proporcionalmente ao capital social, e para os não organizados dessa forma, entender-se-á como capital o valor adotado para o lançamento do impôsto territorial do imóvel explorado, fixado pelo INCRA, aplicando-se em ambos os casos as percentagens previstas no artigo 580, letra c, da Consolidação das Leis do Trabalho.
