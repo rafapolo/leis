@@ -42,6 +42,8 @@ a) à metade, caso a declaração seja apresentada antes de qualquer procediment
 
 b) a 75% (setenta e cinco por cento), caso a declaração seja apresentada no prazo fixado em intimação;
 
+Art. 4º (Revogado)
+
 Art. 5º [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
