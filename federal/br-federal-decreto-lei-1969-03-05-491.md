@@ -64,6 +64,8 @@ V - por quaisquer outros fatores alheios a vontade do exportador.
 
 Parágrafo único. o Poder Executivo disciplinará à matéria em regulamento inclusive os casos de eventual devolução dos beneficies fiscais recebidos.
 
+Art. 12. (Revogado)
+
 Art. 13. (Revogado)
 
 Art. 14. Não estão compreendidas na revogação mencionada no artigo 18 do Decreto-lei nº 400-68 as importações e exportações beneficiadas por isenção ou redução na forma da legislação específica.
