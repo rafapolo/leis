@@ -46,6 +46,8 @@ Art. 4º As mercadorias de procedência estrangeira apreendidas, conforme instru
 
 Parágrafo único. Sendo a sentença do feito favorável à Fazenda, converter-se-á o produto da venda das Obrigações aos títulos próprios, ou entregar-se-á à parte interessada, se vencedora esta.
 
+Art. 5º (Revogado)
+
 Art. 6º O disposto nos artigos 4º e 5º não se aplica aos metais e minerais de interêsse da União, constantes de lista a ser expedida pelo Ministro da Fazenda, os quais, após sua avaliação, serão adjudicados à Fazenda Nacional.
 
 Parágrafo único. Nos casos previstos neste artigo será paga a quem de direito, à conta da receita tributária, percentagem igual à que caberia ao apreensor, na forma da legislação específica vigente.
