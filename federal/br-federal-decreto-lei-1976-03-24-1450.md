@@ -16,6 +16,8 @@ Art. 3º É concedida isenção do imposto sobre produtos industrializados aos p
 
 Parágrafo único. Fica assegurada a manutenção e utilização do crédito do imposto sobre produtos industrializados relativo aos insumos empregados na fabricação dos produtos mencionados no "caput" deste artigo.
 
+Art. 4º (Revogado)
+
 Art. 5º Fica o Ministro da Fazenda autorizado a definir os termos, limites e condições em que serão concedidos os benefícios de que tratam os artigos 1º, 3º e 4º, deste Decreto-Lei.
 
 Art. 6º As isenções previstas neste Decreto-Lei são condicionadas à destinação dos produtos, para os efeitos do disposto no artigo 12 do Decreto-Lei nº 37, de 18 de novembro de 1966, e no artigo 9º, §§ 1º e 2º, da Lei número 4.502, de 30 de novembro de 1964.
