@@ -3010,6 +3010,8 @@ Art. 610. Nos recursos em sentido estrito, com exceção do de habeas corpus, e 
 
 Parágrafo único. Anunciado o julgamento pelo presidente, e apregoadas as partes, com a presença destas ou à sua revelia, o relator fará a exposição do feito, e, em seguida, o presidente concederá, pelo prazo de dez minutos, a palavra aos advogados ou às partes que a solicitarem e ao procurador-geral, quando o requerer, por igual prazo.
 
+Art. 611. (Revogado)
+
 Art. 612. Os recursos de habeas corpus, designado o relator, serão julgados na primeira sessão.
 
 Art. 613. As apelações interpostas das sentenças proferidas em processos por crime a que a lei comine pena de reclusão, deverão ser processadas e julgadas pela forma estabelecida no art. 610, com as seguintes modificações:
