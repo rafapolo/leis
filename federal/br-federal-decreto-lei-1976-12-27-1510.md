@@ -94,7 +94,7 @@ Art. 14. O lucro anualmente apurado pela pessoa física equiparada a empresa ind
 
 Art. 15. Os serventuários da Justiça responsáveis por Cartório de Notas ou de Registro de Imóveis, Títulos e Documentos, ficam obrigados a fazer comunicação à Secretaria da Receita Federal dos documentos lavrados, anotados, averbados ou registrados em seus Cartórios e que caracterizam aquisição ou alienação de imóveis por pessoas físicas, conforme definidos no art. 2º § 1º do Decreto-Lei nº 1.381, de 23 de dezembro de 1974.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O não cumprimento do disposto neste artigo sujeitará o infrator a multa correspondente a 1% (um por cento) do valor do ato.
 
 Art. 16. As disposições referentes à equiparação da pessoa física à pessoa jurídica introduzidas por este Decreto-Lei somente se aplicarão às alienações de imóveis havidos após 30 de junho de 1977.
 
