@@ -18,7 +18,9 @@ DECRETA:
 
 Art. 1º Aplicam-se aos infratores das disposições legais e regulamentares, e das Instruções baixadas pelas autoridades competentes do Ministério do Trabalho e Previdência Social, atinentes à contribuição sindical rural, as penalidades previstas no artigo 598 da Consolidação das Leis Trabalho, aprovado pelo Decreto-lei nº 5.452, de 1º de maio de 1943, atualizadas, em seu valor monetário, de acordo com o disposto no art. 9º da Lei 4.357, de 16 de julho de 1964 e no art. 1º do Decreto 57.146, de 1º de novembro de 1965.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Aplicam-se à contribuição sindical as mesmas normas e princípios estabelecidos no artigo 37 e seu parágrafo único, da lei nº 4.829 de 5 de novembro de 1965.
+
+Parágrafo único. (Revogado)
 
 Art. 3º Este decreto-lei entrará em vigor 30 (trinta) dias após a sua publicação, revogadas as disposições em contrário.
 
