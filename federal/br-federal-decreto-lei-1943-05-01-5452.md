@@ -274,11 +274,13 @@ Seção IV
 
 Do Trabalho Noturno
 
-Art. 73 [redação anterior não preservada na fonte]
+Art. 73. Salvo nos casos de revezamento semanal ou quinzenal, o trabalho noturno terá remuneração superior à do diurno e, para esse efeito, sua remuneração terá um acréscimo de 20% (vinte por cento), pelo menos, sobre a hora diurna.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A hora do trabalho noturno será computada como de 52 (cinqüenta e dois) minutos e 30 (trinta) segundos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Considera-se noturno, para os efeitos deste artigo, o trabalho executado entre as 22 (vinte duas) horas de um dia e as 5 (cinco) horas do dia seguinte.
+
+§ 3º O acréscimo, a que se refere o presente artigo, em se tratando de empresas que não mantêm, pela natureza de suas atividades, trabalho noturno habitual, será feito, tendo em vista os quantitativos pagos por trabalhos diurnos de natureza semelhante. Em relação às empresas cujo trabalho noturno decorra da natureza de suas atividades, o aumento será calculado sobre o salário mínimo geral vigente na região, não sendo devido quando exceder desse limite, já acrescido da percentagem.
 
 § 4º Nos horários mistos, assim entendidos os que abrangem períodos diurnos e noturnos, aplica-se às horas de trabalho noturno o disposto neste artigo e seus parágrafos. [(Primitivo § 3º renumerado e com redação dada pelo Decreto-Lei nº 9.666, de 28/8/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9666-28-agosto-1946-458541-publicacaooriginal-1-pe.html)
 
