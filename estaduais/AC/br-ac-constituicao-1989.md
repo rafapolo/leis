@@ -318,6 +318,8 @@
 
 **§ 3º** O tempo de serviço público federal, estadual ou municipal será computado integralmente para todos os efeitos legais, ressalvado o disposto no inciso IV, do art. 29.
 
+**§ 3º.** O tempo de serviço público federal, estadual ou municipal será computado integralmente para efeito de aposentadoria e disponibilidade, ressalvado o disposto no inciso IV, do art. 29.
+
 **§ 4º** O tempo de serviço prestado à iniciativa privada será computado única e exclusivamente para efeito de aposentadoria por tempo de serviço.
 
 **§ 5º** Os proventos da aposentadoria serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
@@ -345,6 +347,8 @@
 **§ 3º** A licença especial será contada em dobro, para efeito de aposentadoria, caso o servidor não a goze.
 
 **§ 4º** Ao servidor público estadual e municipal será concedida, após vinte e cinco anos de efetivo exercício, gratificação correspondente à sexta parte dos vencimentos integrais, que se incorporarão aos vencimentos para todos os efeitos.
+
+**§ 4º.** Ao servidor público estadual ou municipal será concedida, após vinte e cinco anos de efetivo exercício de serviço público estadual ou municipal, prestado exclusivamente no âmbito do Estado do Acre, gratificação correspondente à sexta-parte dos vencimentos integrais, que se incorporarão aos vencimentos para todos os efeitos.
 
 **§ 5º** Se a repartição pública, por qualquer razão, deixar de efetuar, no tempo hábil, o pagamento da gratificação a que se refere o parágrafo anterior, o servidor a requererá formalmente, e terá direito a receber, integralmente, toda a importância em atraso, com as devidas correções.
 
