@@ -6,9 +6,9 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º  O imposto de que trata o Decreto-Lei nº 284, de 28 de fevereiro de 1967, reger-se-á pelo presente decreto-Leiestendida a sua incidência ao transporte rodoviário de cargas sob a denominação de Imposto sobre os Serviços de Transporte Rodoviário Intermunicipal e Interestadual de Pessoas e Cargas (ISTR).
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º  Fato gerador do ISTR é a prestação ou execução dos serviços de transporte rodoviário de pessoas, bens, mercadorias ou valores entre Municípios, Estados, Territórios e Distrito Federal, mediante a utilização de veículos automotores.
 
 Art. 3º  São contribuintes do ISTR as pessoas físicas ou jurídicas que exerçam, com objetivo de lucro, remuneração ou interesse econômico, em veículos próprios ou operados em regime de locação ou forma similar, as atividades:
 
@@ -32,31 +32,69 @@ V - O consignatário, o comissário, o agenciador ou qualquer intermediário que
 
 VI - O subcontratante nos casos previstos no § 2º do artigo 3º deste Decreto-Lei.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º   O ISTR não incide sobre os serviços de transporte rodoviário:
 
-I - [redação anterior não preservada na fonte]
+I - de livros, jornais e periódicos, bem como do papel destinado à sua impressão;
 
-II - [redação anterior não preservada na fonte]
+II - realizado em veículos de propriedade da União, dos Estados, Distrito Federal e Municípios, bem como das respectivas autarquias, nos serviços vinculados as suas finalidades essenciais ou delas decorrentes;
 
-III - [redação anterior não preservada na fonte]
+III - de combustíveis, lubrificantes e substâncias minerais;
 
-IV - [redação anterior não preservada na fonte]
+IV - internacional de pessoas e cargas, na forma das convenções, tratados e acordos internacionais, e atendidas as instruções baixadas em ato conjunto dos Ministros da Fazenda e dos Transportes;
 
-Art. 6º [redação anterior não preservada na fonte]
+V - contratado ou executado por organismos internacionais dos quais o Brasil faça parte, bem como por órgãos diplomáticos ou consulares, observado, nesta última hipótese, o princípio da reciprocidade.
 
-I - [redação anterior não preservada na fonte]
+Art. 6º  São isentos do ISTR os serviços de:
 
-II - [redação anterior não preservada na fonte]
+I - transporte de pessoas, quando realizado entre municípios de uma mesma Região Metropolitana estabelecida em lei;
 
-III - [redação anterior não preservada na fonte]
+II - transporte de pessoas que, por realizar-se em área metropolitana constituída de dois ou mais municípios, apresenta características de transporte urbano ou suburbano, nos termos do regulamento;
+
+III - transporte de obras de arte e equipamentos científicos com destinação exclusivamente didática ou cultural;
+
+IV - transporte de numerário e valores mobiliários;
+
+V - transporte necessário à execução de obras públicas contratadas, por administração ou empreitada, pelos órgãos da Administração direta e autarquias da União, Estados, Territórios, Distrito Federal e Municípios;
+
+VI - transporte de produtos agrícolas ou hortifrutigranjeiros, contratado ou realizado pelo produtor, das zonas de produção diretamente para o primeiro local de comercialização ou beneficiamento;
+
+VII - transporte de leite in natura;
 
 VIII - transporte de gado em pé destinado a abate ou ao povoamento de pastagens;
 
-Art. 7º [redação anterior não preservada na fonte]
+IX - transporte de cana-de-açúcar em caule, realizado entre os locais de produção e os estabelecimentos de fabricação de derivados;
+
+X - transporte de mercadorias e produtos acabados, realizado em veículo próprio, entre dois municípios adjacentes ou entre municípios integrantes de uma mesma Região Metropolitana estabelecida em lei, para atendimento das necessidades de fluxo e regularização de estoques de estabelecimentos de uma mesma empresa;
+
+XI - transporte de vasilhame, recipientes e embalagens, inclusive sacaria, quando, em veículo próprio, retornarem vazios a estabelecimento do remetente, para nova utilização, ou forem remetidos vazios para o acondicionamento de mercadorias cujo destinatário é o próprio remetente;
+
+XII - transporte de amostras de mercadorias e produtos, remetidas a laboratórios para análise, bem como o respectivo transporte de retorno ao estabelecimento remetente;
+
+XIII - transporte, para entrega de mercadorias decorrente de vendas a varejo, realizado em veículo do vendedor, entre dois municípios adjacentes ou entre municípios integrantes de uma mesma Região Metropolitana estabelecida em lei;
+
+XIV - transporte, para venda ambulante de mercadorias, desde que estas e o veículo sejam de propriedade do vendedor;
+
+XV - transporte executado pela Empresa Brasileira de Correios e Telégrafos - ECT, em veículos próprios, necessário à realização de seus objetivos.
+
+XVI - reboque.
+
+Art. 7º  A base de cálculo do ISTR é o preço do serviço, que será declarado no documento que instrumentalizar a operação, observadas as normas regulamentares.:
+
+§ 1º  Se a contraprestação do serviço for ajustada em bens, a base de cálculo será o preço de custo, para o usuário, dos bens dados em pagamento.
+
+§ 2º  Quando se tratar de transporte de carga própria, em veículo próprio ou operado em regime de locação ou forma similar, o valor tributável do ISTR será estabelecido pelo Ministro da Fazenda com observância das tarifas básicas oficialmente autorizadas para o transporte de cargas de terceiros.
+
+§ 3º  Incluem-se na base de cálculo o preço do serviço de coleta e entrega de cargas, bem como os ônus decorrentes de financiamento, quando forem objeto do mesmo contrato de transporte.
+
+§ 4º  Excluem-se da base de cálculo do imposto as despesas de seguro e pedágio, bem como as taxas de administração cobradas pelas estações ou outros terminais rodoviários, desde que lançados em parcelas destacadas no documento fiscal respectivo.
 
 Art. 8º A alíquota do ISTR será de 5% (cinco por cento) sobre o serviço de transporte rodoviário de passageiros e sobre o serviço de transporte rodoviário de cargas, bens, mercadorias e valores.
 
 Art. 9º O Departamento Nacional de Estradas de Rodagem organizará e manterá registro e cadastro das pessoas físicas ou jurídicas que exerçam ou venham a exercer atividades de transporte rodoviário de que trata esta Lei.
+
+§ 1º  O ato que disciplinar o cadastro disporá, no que couber, sobre os assuntos indicados no artigo 1º da Lei nº 5.614, de 5 de outubro de 1970.
+
+§ 2º  As infrações às normas reguladoras do cadastro serão punidas, no que couber, com as penalidades previstas na lei a que se refere o parágrafo anterior.
 
 Art. 10. O Ministério da Fazenda e o Ministério dos Transportes, este através do Departamento Nacional de Estradas de Rodagem, promoverão, na forma do Regulamento, os procedimentos necessários ao cumprimento das disposições deste Decreto-Lei.
 
