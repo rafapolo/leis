@@ -390,6 +390,8 @@ LXVII - exercer outras atribuições compatíveis e necessárias ao desempenho d
 
 § 1º - As funções previstas nos incisos XI, XII, XVI, XVII, XXI, XXII, XXIX, XXXI, XXXII, XXXV, XXXVI, XXXVIII, XLI, XLII, XLIII, XLIV, XLV, XLVI e LII deste artigo poderão ser delegadas.
 
+.
+
 Dispositivo revogado:
 
 "§ 2º - Resolução do Procurador-Geral de Justiça disciplinará o pagamento da indenização decorrente da designação prevista no inciso XLIV do caput deste artigo."
@@ -974,6 +976,8 @@ IV - Promotoria de Justiça com atuação perante o Juízo de Sucessões;
 
 V - Promotoria de Justiça com atuação perante o Juízo de Registros Públicos.
 
+.
+
 Parágrafo único - As Promotorias de Justiça não incluídas no caput deste artigo exercerão as respectivas atribuições perante os juízos remanescentes."
 
 Dispositivo revogado:
@@ -991,6 +995,8 @@ IV - Promotoria de Justiça com atuação perante a Auditoria Militar;
 V - Promotoria de Justiça com atuação perante o Juízo de Execução Penal;
 
 VI - Promotoria de Justiça de Combate ao Crime Organizado.
+
+.
 
 Parágrafo único - As Promotorias de Justiça não incluídas no caput deste artigo exercerão as respectivas atribuições perante os juízos remanescentes."
 
@@ -1029,6 +1035,8 @@ XIII - Promotoria de Justiça de Combate à Violência Doméstica e Familiar con
 § 2º - Nas comarcas do interior do Estado, as atribuições previstas neste artigo serão disciplinadas na forma prevista no art. 57.
 
 § 3º - As Promotorias de Justiça da Promotoria de Justiça do Cidadão e seus respectivos órgãos de execução poderão estabelecer formas de atuação conjunta em matérias de interesse comum.
+
+.
 
 § 4º - As Promotorias de Justiça mencionadas no art. 59 e neste artigo serão exercidas por membro do Ministério Público pelo prazo de um ano, prorrogável uma vez por igual período, por determinação expressa do Procurador-Geral de Justiça, por meio de portaria publicada no órgão oficial do Estado.
 
@@ -1476,13 +1484,19 @@ IV - remeter, anualmente, ao Procurador-Geral de Justiça relatório das ativida
 
 V - coordenar e sistematizar as ações dos órgãos de execução, integrar e uniformizar sua atuação e exercer outras funções compatíveis com sua finalidade, vedados o exercício de atividade de órgão de execução e a expedição de atos normativos de caráter vinculativo.
 
+.
+
 § 1º - A direção dos Centros de Apoio Operacional estaduais será exercida por coordenador escolhido livremente pelo Procurador-Geral de Justiça entre Procuradores de Justiça e Promotores de Justiça com mais de cinco anos de carreira.
 
 § 2º - A direção dos Centros de Apoio Operacional regionais será exercida por coordenador escolhido livremente pelo Procurador-Geral de Justiça entre os membros do Ministério Público, preferencialmente os integrantes da base territorial de atuação do respectivo órgão.
 
 § 3º - Em cada comarca do interior e da Capital, funcionará uma Secretaria das Promotorias, cujas atribuições, de natureza administrativa, serão definidas por ato do Procurador-Geral de Justiça.
 
+.
+
 § 4º - A Secretaria das Promotorias será dirigida por um dos Promotores de Justiça da comarca, eleito por seus integrantes, para mandato de dois anos, permitida a recondução.
+
+.
 
 Seção II
 
@@ -2242,6 +2256,8 @@ Art. 127 - Após cada período de cinco anos de efetivo exercício de serviço p
 
 Art. 128 - O disposto no art. 123, § 1º, desta lei não se aplica às férias-prêmio.
 
+Art. 129 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 129 - As férias-prêmio poderão ser convertidas em espécie ou ter contados em dobro, para efeito de aposentadoria, os períodos não gozados."
@@ -2399,6 +2415,8 @@ Do Tempo de Serviço
 Art. 143 - A apuração do tempo de serviço para aposentadoria será feita em dias, convertidos em anos, estes considerados como de 365 (trezentos e sessenta e cinco) dias.
 
 § 1º - Realizada a conversão, os dias restantes, até 182 (cento e oitenta e dois), não serão computados, arredondando-se para 1 (um) ano quando excederem este número.
+
+§ 2º - (Revogado)
 
 Dispositivo revogado:
 
