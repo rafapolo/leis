@@ -42,6 +42,14 @@ Art. 7º [redação anterior não preservada na fonte]
 
 I - no dividendo, a soma dos valores de matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de produção nacional e da mão-de-obra empregada no processo produtivo;
 
+II - no divisor, a soma dos valores de matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de produção nacional e de origem estrangeira, e da mão-de-obra empregada no processo produtivo.
+
+§ 2º No prazo de até doze meses, contado da data de vigência desta lei, o Poder Executivo enviará ao Congresso Nacional projeto de lei estabelecendo os coeficientes diferenciados de redução das alíquotas do Imposto sobre Importação, em substituição à fórmula de que trata o parágrafo anterior.
+
+§ 3º Os projetos para produção de bens sem similares ou congêneres na Zona Franca de Manaus, que vierem a ser aprovados entre o início da vigência desta lei e o da lei a que se refere o § 2º, poderão optar pela fórmula prevista no § 1º.
+
+§ 4º Para os produtos industrializados na Zona Franca de Manaus, salvo os bens de informática e os veículos automóveis, tratores e outros veículos terrestres, suas partes e peças, excluídos os das posições 8711 a 8714 da Tarifa Aduaneira do Brasil (TAB), cujos projetos tenham sido aprovados pelo Conselho de Administração da Suframa até 31 de março de 1991 ou para seus congêneres ou similares, compreendidos na mesma posição e subposição da Tarifa Aduaneira do Brasil (TAB), constantes de projetos que venham a ser aprovados, no prazo de que trata o art. 40 do Ato das Disposições Constitucionais Transitórias, a redução de que trata o caput deste artigo será de oitenta e oito por cento.
+
 § 7º A redução do Imposto sobre Importação, de que trata este artigo, somente será deferida a produtos industrializados previstos em projeto aprovado pelo Conselho de Administração da Suframa que:
 
 I - se atenha aos limites anuais de importação de matérias-primas, produtos intermediários, materiais secundários e de embalagem, constantes da respectiva resolução aprobatória do projeto e suas alterações;
