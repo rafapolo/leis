@@ -14,21 +14,21 @@ DA APLICAÇÃO DA LEI PENAL
 
 ### Anterioridade da lei
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
 
 Lei penal no tempo
 
 Art. 2º Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.
 
 Lei excepcional ou temporária
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.
 
 Tempo do crime
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.
 
 Territorialidade
 
@@ -36,11 +36,11 @@ Art. 5º Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e r
 
 § 1º Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro, onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em vôo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil.
 
 Lugar do crime
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.
 
 Extraterritorialidade
 
@@ -82,11 +82,11 @@ e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não est
 
 a) não foi pedida ou foi negada a extradição;
 
-b) [redação anterior não preservada na fonte]
+b) houve requisição do Ministro da Justiça.
 
 ### Pena cumprida no estrangeiro
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.
 
 Eficácia de sentença estrangeira
 
@@ -100,19 +100,19 @@ Parágrafo único. A homologação depende:
 
 a) para os efeitos previstos no inciso I, de pedido da parte interessada;
 
-b) [redação anterior não preservada na fonte]
+b) para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça.
 
 Contagem de prazo
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum.
 
 Frações não computáveis da pena
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro.
 
 Legislação especial
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. As regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso.
 
 TÍTULO II
 
@@ -134,7 +134,7 @@ a) tenha por lei obrigação de cuidado, proteção ou vigilância;
 
 b) de outra forma, assumiu a responsabilidade de impedir o resultado;
 
-c) [redação anterior não preservada na fonte]
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado.
 
 Art. 14. Diz-se o crime:
 
@@ -148,19 +148,19 @@ II - tentado, quando, iniciada a execução, não se consuma por circunstâncias
 
 Pena da tentativa
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.
 
 Desistência voluntária e arrependimento eficaz
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.
 
 Arrependimento posterior
 
-Art. 16 [redação anterior não preservada na fonte]
+Art. 16. Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.
 
 Crime impossível
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.
 
 Art. 18. Diz-se o crime:
 
@@ -172,11 +172,11 @@ Crime culposo
 
 II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
 
 Agravação pelo resultado
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19. Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.
 
 Erro sobre elementos do tipo
 
@@ -192,17 +192,17 @@ Erro determinado por terceiro
 
 Erro sobre a pessoa
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime.
 
 Erro sobre a ilicitude do fato
 
 Art. 21. O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.
 
 Coação irresistível e obediência hierárquica
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.
 
 Exclusão de ilicitude
 
@@ -216,7 +216,7 @@ III - em estrito cumprimento de dever legal ou no exercício regular de direito.
 
 Excesso punível
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo.
 
 Estado de necessidade
 
@@ -224,11 +224,11 @@ Art. 24. Considera-se em estado de necessidade quem pratica o fato para salvar d
 
 § 1º Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.
 
 ### Legítima defesa
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.
 
 TÍTULO III
 
@@ -240,11 +240,11 @@ Art. 26. É isento de pena o agente que, por doença mental ou desenvolvimento m
 
 Redução de pena
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
 
 Menores de dezoito anos
 
-Art. 27 [redação anterior não preservada na fonte]
+Art. 27. Os menores de dezoito anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.
 
 Emoção e paixão
 
@@ -258,7 +258,7 @@ II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeito
 
 § 1º É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A pena pode ser reduzida de um a dois terços, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
 
 TÍTULO IV
 
@@ -268,15 +268,15 @@ Art. 29. Quem, de qualquer modo, concorre para o crime incide nas penas a este c
 
 § 1º Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave.
 
 Circunstâncias incomunicáveis
 
-Art. 30 [redação anterior não preservada na fonte]
+Art. 30. Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.
 
 Casos de impunibilidade
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis, se o crime não chega, pelo menos, a ser tentado.
 
 TÍTULO V
 
@@ -292,7 +292,7 @@ I - privativas de liberdade;
 
 II - restritivas de direitos;
 
-III - [redação anterior não preservada na fonte]
+III - de multa.
 
 Seção I
 
@@ -300,7 +300,7 @@ Das Penas Privativas de Liberdade
 
 ### Reclusão e detenção
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. A pena de reclusão deve ser cumprida em regime fechado, semi-aberto ou aberto. A de detenção em regime semi-aberto ou aberto, salvo necessidade de transferência a regime fechado.
 
 § 1º Considera-se:
 
@@ -308,7 +308,7 @@ a) regime fechado a execução da pena em estabelecimento de segurança máxima 
 
 b) regime semi-aberto a execução da pena em colônia agrícola, industrial ou estabelecimento similar;
 
-c) [redação anterior não preservada na fonte]
+c) regime aberto a execução da pena em casa de albergado ou estabelecimento adequado.
 
 § 2º As penas privativas de liberdade deverão ser executadas em forma progressiva, segundo o mérito do condenado, observados os seguintes critérios e ressalvadas as hipóteses de transferência a regime mais rigoroso:
 
@@ -316,9 +316,9 @@ a) o condenado a pena superior a oito anos deverá começar a cumpri-la em regim
 
 b) o condenado não reincidente, cuja pena seja superior a quatro anos e não exceda a oito, poderá, desde o princípio, cumpri-la em regime semi-aberto;
 
-c) [redação anterior não preservada na fonte]
+c) o condenado não reincidente, cuja pena seja igual ou inferior a quatro anos, poderá, desde o início, cumpri-la em regime aberto.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios previstos no art. 59 deste Código.
 
 Regras do regime fechado
 
@@ -328,7 +328,7 @@ Art. 34. O condenado será submetido, no início do cumprimento da pena, a exame
 
 § 2º O trabalho será em comum dentro do estabelecimento, na conformidade das aptidões ou ocupações anteriores do condenado, desde que compatíveis com a execução da pena.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O trabalho externo é admissível, no regime fechado, em serviços ou obras públicas.
 
 ### Regras do regime semi-aberto
 
@@ -336,7 +336,7 @@ Art. 35. Aplica-se a norma do art. 34 deste Código, caput, ao condenado que ini
 
 § 1º O condenado fica sujeito a trabalho em comum durante o período diurno, em colônia agrícola, industrial ou estabelecimento similar.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O trabalho externo é admissível, bem como a freqüência a cursos supletivos profissionalizantes, de instrução de segundo grau ou superior.
 
 ### Regras do regime aberto
 
@@ -344,31 +344,31 @@ Art. 36. O regime aberto baseia-se na autodisciplina e senso de responsabilidade
 
 § 1º O condenado deverá, fora do estabelecimento e sem vigilância, trabalhar, freqüentar curso ou exercer outra atividade autorizada, permanecendo recolhido durante o período noturno e nos dias de folga.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O condenado será transferido do regime aberto, se praticar fato definido como crime doloso, se frustrar os fins da execução ou se, podendo, não pagar a multa cumulativamente aplicada.
 
 Regime especial
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. As mulheres cumprem pena em estabelecimento próprio, observando-se os deveres e direitos inerentes à sua condição pessoal, bem como, no que couber, o disposto neste Capítulo.
 
 Direitos do preso
 
-Art. 38 [redação anterior não preservada na fonte]
+Art. 38. O preso conserva todos os direitos não atingidos pela perda da liberdade, impondo-se a todas as autoridades o respeito à sua integridade física e moral.
 
 Trabalho do preso
 
-Art. 39 [redação anterior não preservada na fonte]
+Art. 39. O trabalho do preso será sempre remunerado, sendo-lhe garantidos os benefícios da Previdência Social.
 
 Legislação especial
 
-Art. 40 [redação anterior não preservada na fonte]
+Art. 40. A legislação especial regulará a matéria prevista nos arts. 38 e 39 deste Código, bem como especificará os deveres e direitos do preso, os critérios para revogação e transferência dos regimes e estabelecerá as infrações disciplinares e correspondentes sanções.
 
 Superveniência de doença mental
 
-Art. 41 [redação anterior não preservada na fonte]
+Art. 41. O condenado a quem sobrevém doença mental deve ser recolhido a hospital de custódia e tratamento psiquiátrico ou, à falta, a outro estabelecimento adequado.
 
 Detração
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. Computam-se, na pena privativa de liberdade e na medida de segurança, o tempo de prisão provisória, no Brasil ou no estrangeiro, o de prisão administrativa e o de internação em qualquer dos estabelecimentos referidos no artigo anterior.
 
 Seção II
 
@@ -408,19 +408,19 @@ Art. 46 [redação anterior não preservada na fonte]
 
 Interdição temporária de direitos
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. As penas de interdição temporária de direitos são:
 
-I - [redação anterior não preservada na fonte]
+I - proibição do exercício de cargo, função ou atividade pública, bem como de mandato eletivo;
 
-II - [redação anterior não preservada na fonte]
+II - proibição do exercício de profissão, atividade ou ofício que dependam de habilitação especial, de licença ou autorização do poder público;
 
-III - [redação anterior não preservada na fonte]
+III - suspensão de autorização ou de habilitação para dirigir veículo;
 
 Limitação de fim de semana
 
 Art. 48. A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, por cinco horas diárias, em casa de albergado ou outro estabelecimento adequado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Durante a permanência poderão ser ministrados ao condenado cursos e palestras ou atribuídas atividades educativas.
 
 Seção III
 
@@ -432,7 +432,7 @@ Art. 49. A pena de multa consiste no pagamento ao fundo penitenciário da quanti
 
 § 1º O valor do dia-multa será fixado pelo juiz não podendo ser inferior a um trigésimo do maior salário mínimo mensal vigente ao tempo do fato, nem superior a cinco vezes esse salário.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O valor da multa será atualizado, quando da execução, pelos índices de correção monetária.
 
 Pagamento da multa
 
@@ -446,7 +446,7 @@ b) aplicada cumulativamente com pena restritiva de direitos;
 
 c) concedida a suspensão condicional da pena.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O desconto não deve incidir sobre os recursos indispensáveis ao sustento do condenado e de sua família.
 
 Conversão da multa e revogação
 
@@ -454,7 +454,7 @@ Art. 51 [redação anterior não preservada na fonte]
 
 Suspensão da execução da multa
 
-Art. 52 [redação anterior não preservada na fonte]
+Art. 52. É suspensa a execução da pena de multa, se sobrevém ao condenado doença mental.
 
 CAPÍTULO II
 
@@ -462,23 +462,23 @@ DA COMINAÇÃO DAS PENAS
 
 Penas privativas de liberdade
 
-Art. 53 [redação anterior não preservada na fonte]
+Art. 53. As penas privativas de liberdade têm seus limites estabelecidos na sanção correspondente a cada tipo legal de crime.
 
 Penas restritivas de direitos
 
-Art. 54 [redação anterior não preservada na fonte]
+Art. 54. As penas restritivas de direitos são aplicáveis, independentemente de cominação na parte especial, em substituição à pena privativa de liberdade, fixada em quantidade inferior a um ano, ou nos crimes culposos.
 
 Art. 55 [redação anterior não preservada na fonte]
 
-Art. 56 [redação anterior não preservada na fonte]
+Art. 56. As penas de interdição, previstas nos incisos I e II do art. 47 deste Código, aplicam-se para todo o crime cometido no exercício de profissão, atividade, ofício, cargo ou função, sempre que houver violação dos deveres que lhes são inerentes.
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 57. A pena de interdição, prevista no inciso III do art. 47 deste Código, aplica-se aos crimes culposos de trânsito.
 
 Pena de multa
 
 Art. 58. A multa, prevista em cada tipo legal de crime, tem os limites fixados no art. 49 e seus parágrafos deste Código.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A multa prevista no parágrafo único do art. 44 e no § 2º do art. 60 deste Código aplica-se independentemente de cominação na parte especial.
 
 CAPÍTULO III
 
@@ -494,7 +494,7 @@ II - a quantidade de pena aplicável, dentro dos limites previstos;
 
 III - o regime inicial de cumprimento da pena privativa de liberdade;
 
-IV - [redação anterior não preservada na fonte]
+IV - a substituição da pena privativa da liberdade aplicada, por outra espécie de pena, se cabível.
 
 Critérios especiais da pena de multa
 
@@ -504,37 +504,37 @@ Art. 60. Na fixação da pena de multa o juiz deve atender, principalmente, à s
 
 Multa substitutiva
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A pena privativa de liberdade aplicada, não superior a seis meses, pode ser substituída pela de multa, observados os critérios dos incisos II e III do art. 44 deste Código.
 
 Circunstâncias agravantes
 
-Art. 61 [redação anterior não preservada na fonte]
+Art. 61. São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime:
 
-I - [redação anterior não preservada na fonte]
+I - a reincidência;
 
-II - [redação anterior não preservada na fonte]
+II - ter o agente cometido o crime:
 
-a) [redação anterior não preservada na fonte]
+a) por motivo fútil ou torpe;
 
-b) [redação anterior não preservada na fonte]
+b) para facilitar ou assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime;
 
-c) [redação anterior não preservada na fonte]
+c) à traição, de emboscada, ou mediante dissimulação, ou outro recurso que dificultou ou tornou impossível a defesa do ofendido;
 
-d) [redação anterior não preservada na fonte]
+d) com emprego de veneno, fogo, explosivo, tortura ou outro meio insidioso ou cruel, ou de que podia resultar perigo comum;
 
-e) [redação anterior não preservada na fonte]
+e) contra ascendente, descendente, irmão ou cônjuge;
 
 f) [redação anterior não preservada na fonte]
 
-g) [redação anterior não preservada na fonte]
+g) com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão;
 
 h) [redação anterior não preservada na fonte]
 
-i) [redação anterior não preservada na fonte]
+i) quando o ofendido estava sob a imediata proteção da autoridade;
 
-j) [redação anterior não preservada na fonte]
+j) em ocasião de incêndio, naufrágio, inundação ou qualquer calamidade pública, ou de desgraça particular do ofendido;
 
-l) [redação anterior não preservada na fonte]
+l) em estado de embriaguez preordenada.
 
 Agravantes no caso de concurso de pessoas
 
@@ -546,25 +546,25 @@ II - coage ou induz outrem à execução material do crime;
 
 III - instiga ou determina a cometer o crime alguém sujeito à sua autoridade ou não-punível em virtude de condição ou qualidade pessoal;
 
-IV - [redação anterior não preservada na fonte]
+IV - executa o crime, ou nele participa, mediante paga ou promessa de recompensa.
 
 Reincidência
 
-Art. 63 [redação anterior não preservada na fonte]
+Art. 63. Verifica-se a reincidência quando o agente comete novo crime, depois de transitar em julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.
 
 Art. 64. Para efeito de reincidência:
 
 I - não prevalece a condenação anterior, se entre a data do cumprimento ou extinção da pena e a infração posterior tiver decorrido período de tempo superior a cinco anos, computado o período de prova da suspensão ou do livramento condicional, se não ocorrer revogação;
 
-II - [redação anterior não preservada na fonte]
+II - não se consideram os crimes militares próprios e políticos.
 
 Circunstâncias atenuantes
 
-Art. 65 [redação anterior não preservada na fonte]
+Art. 65. São circunstâncias que sempre atenuam a pena:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - o desconhecimento da lei;
 
 III - ter o agente:
 
@@ -576,19 +576,19 @@ c) cometido o crime sob coação a que podia resistir, ou em cumprimento de orde
 
 d) confessado espontaneamente, perante a autoridade, a autoria do crime;
 
-e) [redação anterior não preservada na fonte]
+e) cometido o crime sob a influência de multidão em tumulto, se não o provocou.
 
-Art. 66 [redação anterior não preservada na fonte]
+Art. 66. A pena poderá ser ainda atenuada em razão de circunstância relevante, anterior ou posterior ao crime, embora não prevista expressamente em lei.
 
 Concurso de circunstâncias agravantes e atenuantes
 
-Art. 67 [redação anterior não preservada na fonte]
+Art. 67. No concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias preponderantes, entendendo-se como tais as que resultam dos motivos determinantes do crime, da personalidade do agente e da reincidência.
 
 Cálculo da pena
 
 Art. 68. A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No concurso de causas de aumento ou de diminuição previstas na parte especial, pode o juiz limitar-se a um só aumento ou a uma só diminuição, prevalecendo, todavia, a causa que mais aumente ou diminua.
 
 Concurso material
 
@@ -596,31 +596,31 @@ Art. 69. Quando o agente, mediante mais de uma ação ou omissão, pratica dois 
 
 § 1º Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de liberdade, não suspensa, por um dos crimes, para os demais será incabível a substituição de que trata o art. 44 deste Código.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Quando forem aplicadas penas restritivas de direitos, o condenado cumprirá simultaneamente as que forem compatíveis entre si e sucessivamente as demais.
 
 Concurso formal
 
 Art. 70. Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código.
 
 Crime continuado
 
 Art. 71. Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Nos crimes dolosos, contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa, poderá o juiz, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo, observadas as regras do parágrafo único do art. 70 e do art. 75 deste Código.
 
 Multas no concurso de crimes
 
-Art. 72 [redação anterior não preservada na fonte]
+Art. 72. No concurso de crimes, as penas de multa são aplicadas distinta e integralmente.
 
 Erro na execução
 
-Art. 73 [redação anterior não preservada na fonte]
+Art. 73. Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código.
 
 Resultado diverso do pretendido
 
-Art. 74 [redação anterior não preservada na fonte]
+Art. 74. Fora dos casos do artigo anterior, quando, por acidente ou erro na execução do crime, sobrevém resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo; se ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código.
 
 Limite das penas
 
@@ -628,11 +628,11 @@ Art. 75 [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Sobrevindo condenação por fato posterior ao início do cumprimento da pena, far-se-á nova unificação, desprezando-se, para esse fim, o período de pena já cumprido.
 
 Concurso de infrações
 
-Art. 76 [redação anterior não preservada na fonte]
+Art. 76. No concurso de infrações, executar-se-á primeiramente a pena mais grave.
 
 CAPÍTULO IV
 
@@ -640,33 +640,33 @@ DA SUSPENSÃO CONDICIONAL DA PENA
 
 Requisitos da suspensão da pena
 
-Art. 77 [redação anterior não preservada na fonte]
+Art. 77. A execução da pena privativa de liberdade, não superior a dois anos, poderá ser suspensa, por dois a quatro anos, desde que:
 
-I - [redação anterior não preservada na fonte]
+I - o condenado não seja reincidente em crime doloso;
 
-II - [redação anterior não preservada na fonte]
+II - a culpabilidade, os antecedentes, a conduta social e personalidade do agente, bem como os motivos e as circunstâncias autorizem a concessão do benefício;
 
-III - [redação anterior não preservada na fonte]
+III - não seja indicada ou cabível a substituição prevista no art. 44 deste Código.
 
-§ 1º [redação anterior não preservada na fonte]
-
-§ 2º [redação anterior não preservada na fonte]
-
-Art. 78 [redação anterior não preservada na fonte]
-
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A condenação anterior a pena de multa não impede a concessão do benefício.
 
 § 2º [redação anterior não preservada na fonte]
 
-a) [redação anterior não preservada na fonte]
+Art. 78. Durante o prazo da suspensão, o condenado ficará sujeito à observação e ao cumprimento das condições estabelecidas pelo juiz.
 
-b) [redação anterior não preservada na fonte]
+§ 1º No primeiro ano do prazo, deverá o condenado prestar serviços à comunidade (art. 46) ou submeter-se à limitação de fim de semana (art. 48).
 
-c) [redação anterior não preservada na fonte]
+§ 2º [redação anterior não preservada na fonte]
 
-Art. 79 [redação anterior não preservada na fonte]
+a) proibição de freqüentar determinados lugares;
 
-Art. 80 [redação anterior não preservada na fonte]
+b) proibição de ausentar-se da comarca onde reside, sem autorização do juiz;
+
+c) comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades.
+
+Art. 79. A sentença poderá especificar outras condições a que fica subordinada a suspensão, desde que adequadas ao fato e à situação pessoal do condenado.
+
+Art. 80. A suspensão não se estende às penas restritivas de direitos nem à multa.
 
 Revogação obrigatória
 
@@ -686,11 +686,11 @@ Prorrogação do período de prova
 
 § 2º Se o beneficiário está sendo processado por outro crime ou contravenção, considera-se prorrogado o prazo da suspensão até o julgamento definitivo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Quando facultativa a revogação, o juiz pode, ao invés de decretá-la, prorrogar o período de prova até o máximo, se este não foi o fixado.
 
 Cumprimento das condições
 
-Art. 82 [redação anterior não preservada na fonte]
+Art. 82. Expirado o prazo sem que tenha havido revogação, considera-se extinta a pena privativa de liberdade.
 
 CAPÍTULO V
 
@@ -698,25 +698,25 @@ DO LIVRAMENTO CONDICIONAL
 
 Requisitos do livramento condicional
 
-Art. 83 [redação anterior não preservada na fonte]
+Art. 83. O juiz poderá conceder livramento condicional ao condenado a pena privativa de liberdade igual ou superior a dois anos, desde que:
 
-I - [redação anterior não preservada na fonte]
+I - cumprida mais de um terço da pena se o condenado não for reincidente em crime doloso e tiver bons antecedentes;
 
-II - [redação anterior não preservada na fonte]
+II - cumprida mais da metade se o condenado for reincidente em crime doloso;
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - tenha reparado, salvo efetiva impossibilidade de fazê-lo, o dano causado pela infração;
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para o condenado por crime doloso, cometido com violência ou grave ameaça à pessoa, a concessão do livramento ficará também subordinada à constatação de condições pessoais que façam presumir que o liberado não voltará a delinqüir.
 
 Soma de penas
 
-Art. 84 [redação anterior não preservada na fonte]
+Art. 84. As penas que correspondem a infrações diversas devem somar-se para efeito do livramento.
 
 Especificações das condições
 
-Art. 85 [redação anterior não preservada na fonte]
+Art. 85. A sentença especificará as condições a que fica subordinado o livramento.
 
 Revogação do livramento
 
@@ -724,21 +724,21 @@ Art. 86. Revoga-se o livramento, se o liberado vem a ser condenado a pena privat
 
 I - por crime cometido durante a vigência do benefício;
 
-II - [redação anterior não preservada na fonte]
+II - por crime anterior, observado o disposto no art. 84 deste Código.
 
 Revogação facultativa
 
-Art. 87 [redação anterior não preservada na fonte]
+Art. 87. O juiz poderá, também, revogar o livramento, se o liberado deixar de cumprir qualquer das obrigações constantes da sentença, ou for irrecorrivelmente condenado, por crime ou contravenção, a pena que não seja privativa de liberdade.
 
 Efeitos da revogação
 
-Art. 88 [redação anterior não preservada na fonte]
+Art. 88. Revogado o livramento, não poderá ser novamente concedido, e, salvo quando a revogação resulta de condenação por outro crime anterior àquele benefício, não se desconta na pena o tempo em que esteve solto o condenado.
 
 Extinção
 
-Art. 89 [redação anterior não preservada na fonte]
+Art. 89. O juiz não poderá declarar extinta a pena, enquanto não passar em julgado a sentença em processo a que responde o liberado, por crime cometido na vigência do livramento.
 
-Art. 90 [redação anterior não preservada na fonte]
+Art. 90. Se até o seu término o livramento não é revogado, considera-se extinta a pena privativa de liberdade.
 
 CAPÍTULO VI
 
@@ -746,27 +746,27 @@ DOS EFEITOS DA CONDENAÇÃO
 
 Efeitos genéricos e específicos
 
-Art. 91 [redação anterior não preservada na fonte]
+Art. 91. São efeitos da condenação:
 
-I - [redação anterior não preservada na fonte]
+I - tornar certa a obrigação de indenizar o dano causado pelo crime;
 
 II - a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé:
 
 a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito;
 
-b) [redação anterior não preservada na fonte]
+b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso.
 
 § 1º Para efeito da perda prevista no caput deste artigo, entende-se por patrimônio do condenado todos os bens:
 
 I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente; e
 
-Art. 92 [redação anterior não preservada na fonte]
+Art. 92. São também efeitos da condenação:
 
 I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-III - [redação anterior não preservada na fonte]
+III - a inabilitação para dirigir veículo, quando utilizado como meio para a prática de crime doloso.
 
 § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo. [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
 
@@ -784,7 +784,7 @@ Reabilitação
 
 Art. 93. A reabilitação alcança quaisquer penas aplicadas em sentença definitiva, assegurando ao condenado o sigilo dos registros sobre seu processo e condenação.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A reabilitação poderá, também, atingir os efeitos da condenação, previstos no art. 92 deste Código, vedada reintegração na situação anterior, nos casos dos incisos I e II do mesmo artigo.
 
 Art. 94. A reabilitação poderá ser requerida, decorridos dois anos do dia em que for extinta, de qualquer modo, a pena ou terminar sua execução, computando-se o período de prova da suspensão e o do livramento condicional, se não sobrevier revogação, desde que o condenado:
 
@@ -794,9 +794,9 @@ II - tenha dado, durante esse tempo, demonstração efetiva e constante de bom c
 
 III - tenha ressarcido o dano causado pelo crime ou demonstre a absoluta impossibilidade de o fazer, até o dia do pedido, ou exiba documento que comprove a renúncia da vítima ou novação da dívida.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Negada a reabilitação, poderá ser requerida, a qualquer tempo, desde que o pedido seja instruído com novos elementos comprobatórios dos requisitos necessários.
 
-Art. 95 [redação anterior não preservada na fonte]
+Art. 95. A reabilitação será revogada, de ofício ou a requerimento do Ministério Público, se o reabilitado for condenado, como reincidente, por decisão definitiva, a pena que não seja de multa.
 
 TÍTULO VI
 
@@ -810,7 +810,7 @@ I - internação em hospital de custódia e tratamento psiquiátrico ou, à falt
 
 II - sujeição a tratamento ambulatorial.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Extinta a punibilidade, não se impõe medida de segurança nem subsiste a que tenha sido imposta.
 
 Imposição da medida de segurança para inimputável
 
@@ -828,15 +828,15 @@ Desinternação ou liberação condicional
 
 § 3º A desinternação, ou a liberação, será sempre condicional devendo ser restabelecida a situação anterior se o agente, antes do decurso de um ano, pratica fato indicativo de persistência de sua periculosidade.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Em qualquer fase do tratamento ambulatorial, poderá o juiz determinar a internação do agente, se essa providência for necessária para fins curativos.
 
 Substituição da pena por medida de segurança para o semi-imputável
 
-Art. 98 [redação anterior não preservada na fonte]
+Art. 98. Na hipótese do parágrafo único do art. 26 deste Código e necessitando o condenado de especial tratamento curativo, a pena privativa de liberdade pode ser substituída pela internação, ou tratamento ambulatorial, pelo prazo mínimo de um a três anos, nos termos do artigo anterior e respectivos §§ 1º a 4º.
 
 Direitos do internado
 
-Art. 99 [redação anterior não preservada na fonte]
+Art. 99. O internado será recolhido a estabelecimento dotado de características hospitalares e será submetido a tratamento.
 
 TÍTULO VII
 
@@ -852,29 +852,29 @@ Art. 100. A ação penal é pública, salvo quando a lei expressamente a declara
 
 § 3º A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
 
 A ação penal no crime complexo
 
-Art. 101 [redação anterior não preservada na fonte]
+Art. 101. Quando a lei considera como elemento ou circunstâncias do tipo legal fatos que, por si mesmos, constituem crimes, cabe ação pública em relação àquele, desde que, em relação a qualquer destes, se deva proceder por iniciativa do Ministério Público.
 
 Irretratabilidade da representação
 
-Art. 102 [redação anterior não preservada na fonte]
+Art. 102. A representação será irretratável depois de oferecida a denúncia.
 
 Decadência do direito de queixa ou de representação
 
-Art. 103 [redação anterior não preservada na fonte]
+Art. 103. Salvo disposição expressa em contrário, o ofendido decai do direito de queixa ou de representação se não o exerce dentro do prazo de seis meses, contado do dia em que veio a saber quem é o autor do crime, ou, no caso do § 3º do art. 100 deste Código, do dia em que se esgota o prazo para oferecimento da denúncia.
 
 Renúncia expressa ou tácita do direito de queixa
 
 Art. 104. O direito de queixa não pode ser exercido quando renunciado expressa ou tacitamente.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Importa renúncia tácita ao direito de queixa a prática de ato incompatível com a vontade de exercê-lo; não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime.
 
 Perdão do ofendido
 
-Art. 105 [redação anterior não preservada na fonte]
+Art. 105. O perdão do ofendido, nos crimes em que somente se procede mediante queixa, obsta ao prosseguimento da ação.
 
 Art. 106. O perdão, no processo ou fora dele, expresso ou tácito:
 
@@ -886,7 +886,7 @@ III - se o querelado o recusa, não produz efeito.
 
 § 1º Perdão tácito é o que resulta da prática de ato incompatível com a vontade de prosseguir na ação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Não é admissível o perdão depois que passa em julgado a sentença condenatória.
 
 TÍTULO VIII
 
@@ -894,61 +894,61 @@ DA EXTINÇÃO DA PUNIBILIDADE
 
 Extinção da punibilidade
 
-Art. 107 [redação anterior não preservada na fonte]
+Art. 107. Extingue-se a punibilidade:
 
-I - [redação anterior não preservada na fonte]
+I - pela morte do agente;
 
-II - [redação anterior não preservada na fonte]
+II - pela anistia, graça ou indulto;
 
-III - [redação anterior não preservada na fonte]
+III - pela retroatividade de lei que não mais considera o fato como criminoso;
 
-IV - [redação anterior não preservada na fonte]
+IV - pela prescrição, decadência ou perempção;
 
-V - [redação anterior não preservada na fonte]
+V - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada;
 
-VI - [redação anterior não preservada na fonte]
+VI - pela retratação do agente, nos casos em que a lei a admite;
 
-IX - [redação anterior não preservada na fonte]
+IX - pelo perdão judicial, nos casos previstos em lei.
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. A extinção da punibilidade de crime que é pressuposto, elemento constitutivo ou circunstância agravante de outro não se estende a este. Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão.
 
 Prescrição antes de transitar em julgado a sentença
 
 Art. 109 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - em vinte anos, se o máximo da pena é superior a doze;
 
-II - [redação anterior não preservada na fonte]
+II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze;
 
-III - [redação anterior não preservada na fonte]
+III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;
 
-IV - [redação anterior não preservada na fonte]
+IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro;
 
-V - [redação anterior não preservada na fonte]
+V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
 
 VI - [redação anterior não preservada na fonte]
 
 Prescrição das penas restritivas de direito
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Aplicam-se às penas restritivas de direito os mesmos prazos previstos para as privativas de liberdade.
 
 Prescrição depois de transitar em julgado sentença final condenatória
 
-Art. 110 [redação anterior não preservada na fonte]
+Art. 110. A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente.
 
 § 1º [redação anterior não preservada na fonte]
 
 Termo inicial da prescrição antes de transitar em julgado a sentença final
 
-Art. 111 [redação anterior não preservada na fonte]
+Art. 111. A prescrição, antes de transitar em julgado a sentença final, começa a correr:
 
-I - [redação anterior não preservada na fonte]
+I - do dia em que o crime se consumou;
 
-II - [redação anterior não preservada na fonte]
+II - no caso de tentativa, do dia em que cessou a atividade criminosa;
 
-III - [redação anterior não preservada na fonte]
+III - nos crimes permanentes, do dia em que cessou a permanência;
 
-IV - [redação anterior não preservada na fonte]
+IV - nos de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato se tornou conhecido;
 
 Termo inicial da prescrição após a sentença condenatória irrecorrível
 
@@ -956,11 +956,11 @@ Art. 112. No caso do art. 110 deste Código, a prescrição começa a correr:
 
 I - do dia em que transita em julgado a sentença condenatória, para a acusação, ou a que revoga a suspensão condicional da pena ou o livramento condicional;
 
-II - [redação anterior não preservada na fonte]
+II - do dia em que se interrompe a execução, salvo quando o tempo da interrupção deva computar-se na pena.
 
 Prescrição no caso de evasão do condenado ou de revogação do livramento condicional
 
-Art. 113 [redação anterior não preservada na fonte]
+Art. 113. No caso de evadir-se o condenado ou de revogar-se o livramento condicional, a prescrição é regulada pelo tempo que resta da pena.
 
 Prescrição da multa
 
@@ -978,17 +978,17 @@ I - enquanto não resolvida, em outro processo, questão de que dependa o reconh
 
 II - [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo.
 
 Causas interruptivas da prescrição
 
-Art. 117 [redação anterior não preservada na fonte]
+Art. 117. O curso da prescrição interrompe-se:
 
-I - [redação anterior não preservada na fonte]
+I - pelo recebimento da denúncia ou da queixa;
 
-II - [redação anterior não preservada na fonte]
+II - pela pronúncia;
 
-III - [redação anterior não preservada na fonte]
+III - pela decisão confirmatória da pronúncia;
 
 IV - [redação anterior não preservada na fonte]
 
@@ -996,17 +996,17 @@ V - [redação anterior não preservada na fonte]
 
 VI - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz efeitos relativamente a todos os autores do crime. Nos crimes conexos, que sejam objeto do mesmo processo, estende-se aos demais a interrupção relativa a qualquer deles.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Interrompida a prescrição, salvo a hipótese do inciso V deste artigo, todo o prazo começa a correr, novamente, do dia da interrupção.
 
-Art. 118 [redação anterior não preservada na fonte]
+Art. 118. As penas mais leves prescrevem com as mais graves.
 
-Art. 119 [redação anterior não preservada na fonte]
+Art. 119. No caso de concurso de crimes, a extinção da punibilidade incidirá sobre a pena de cada um, isoladamente.
 
 Perdão judicial
 
-Art. 120 [redação anterior não preservada na fonte]
+Art. 120. A sentença que conceder perdão judicial não será considerada para efeitos de reincidência.
 
 PARTE ESPECIAL
 
