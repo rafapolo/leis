@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 655, DE 11 DE JUNHO DE 1991
 
-### _Dispõe sobre concessão do Adicional de Local de Exercício aos integrantes da classe de Cirurgião-Dentista e dá outras providências._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre concessão do Adicional de Local de Exercício aos integrantes da classe de Cirurgião-Dentista e dá outras providências._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,10 +22,6 @@ I - a gratificação "pro labore" de que trata o artigo 17 desta lei complementa
 
 II - o Adicional de Local de Exercício de que trata o artigo 19 desta lei complementar.
 
-Parágrafo único - O adicional de local de exercício a que se refere este artigo será devido na seguinte conformidade:
-
-1\. quando se tratar de cargo, função-atividade ou função de serviço público pertencente a unidade classificada nos termos do artigo 19, o valor do Adicional de Local de Exercício correspondente àquele fixado para a Unidade;
-
 2\. quando se tratar de cargo, função-atividade ou função de serviço público pertencente a unidade não classificada nos termos do artigo 19, o valor do Adicional de Local de Exercício correspondente ao Local I."
 
 **Artigo 6º -** Até que seja expedido o decreto a que se refere o § 2º do artigo 19 da [Lei Complementar nº 556, de 15 de julho de 1988](http://www.al.sp.gov.br/norma?id=25456), será atribuído ao integrante da classe de Cirurgião-Dentista do Quadro da Secretaria da Saúde, o Adicional de Local de Exercício I.
@@ -44,19 +40,9 @@ Parágrafo único - O adicional de local de exercício a que se refere este arti
 
 #### Disposição Transitória
 
-**Artigo único -** O atual integrante da classe de Cirurgião-Dentista terá assegurado o direito de, por ocasião da aposentadoria e em substituição a aplicação do artigo 23 da [Lei Complementar nº 556, de 15 de julho de 1988](http://www.al.sp.gov.br/norma?id=25456), optar pelo cômputo no cálculo dos proventos do Adicional de Local de Exercício a que tiver feito jus no período constituído pelos meses decorridos a partir da vigência desta Lei complementar e até aquele em que for protocolado o respectivo pedido, na seguinte conformidade:
-
-**I -** 1/x (um xis avos) do Adicional de Local de Exercício correspondente ao Local I para cada mês em que no período mencionado no "caput", tiver prestado serviço em unidade de saúde assim classificada;
-
 **II -** 1/x (um xis avos) do Adicional de Local de Exercício correspondente ao Local II para cada mês em que, no período mencionado no "caput", tiver prestado serviço em unidade de saúde assim classificada:
 
 **III -** 1/x (um xis avos) do Adicional de Local de Exercício correspondente ao Local III para cada mês em que, no período mencionado no "caput", tiver prestado serviço em unidade de saúde assim classificada.
-
-**§ 1º -** Para os cálculos de que trata este artigo, a quantidade de "xis" corresponde às dos meses referidos no "caput".
-
-**§ 2º -** Nos casos de aposentadoria compulsória considerar-se-ão, para os efeitos deste artigo, os meses compreendidos entre o da vigência desta lei complementar e aquele em que se der o evento.
-
-**§ 3º -** Para os fins previstos neste artigo, não se computará o mês em que for protocolado o pedido de aposentadoria nem aquele em que se der a aposentadoria compulsória.
 
 Palácio dos Bandeirantes, 11 de junho de 1991.
 
@@ -64,19 +50,11 @@ LUIZ ANTONIO FLEURY FILHO
 
 Frederico Mathias Mazzucchelli
 
-Secretário da Fazenda
-
 Miguel Tebar Barrionuevo
-
-Secretário da Administração e Modernização do Serviço Público
 
 Eduardo Maia de Castro Ferraz
 
-Secretário de Planejamento e Gestão
-
 Cláudio Ferraz de Alvarenga
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 11 de junho de 1991.
 
