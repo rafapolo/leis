@@ -1,10 +1,10 @@
 # LEI Nº 5.650, DE 28 DE ABRIL DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 841, de 1984, do Deputado Vanderlei Macris)
 
 ### _Restringe as atividades industriais nas áreas de drenagem da Bacia do Rio Moji-Guaçu_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -51,8 +51,6 @@ Antônio Carlos Mesquita
 Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 28 de abril de 1987.
-
-QUADRO I
 
 \- Fabricação de celulose.
 

@@ -1,10 +1,10 @@
 # LEI Nº 5.599, DE 06 DE FEVEREIRO DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 245, de 1985, do Deputado Waldyr Trigo)
 
 ### _Restringe as atividades industriais nas áreas de drenagem da Bacia do Rio Pardo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -34,21 +34,11 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
 **Artigo 9º  -** Esta lei entrará em vigor na data de sua publicação.
 
-**Anexos**
-
-Quadro I
-
-\- Fabricação de celulose
-
 \- Curtimento e outras preparações de couros e peles
 
 \- Fabricação de solventes
 
 \- Fabricão de tintas, vernizes, lacas e outros impermeabilizantes e secantes.
-
-QUADRO II
-
-\- Fabricação de cal virgem, hidratada ou extinta
 
 \- Britamento de pedras
 
