@@ -1,0 +1,35 @@
+# LEI Nº 7.384, DE 24 DE JUNHO DE 1991
+
+## (Projeto de Lei nº 439, de 1988, do Deputado Walter Lazzarini)
+
+### _Acrescenta dispositivo à Lei nº 898, de 18/12/1975._
+
+O GOVERNADOR DO ESTADO DE SÃO PAULO:
+
+Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
+
+**Artigo 1º -** É incluído no artigo 2º, da [Lei n. 898, de 18 de dezembro de 1975](http://www.al.sp.gov.br/norma?id=44829), o seguinte inciso:
+
+"XIX - Córrego Vermelho ou Ribeirão Vargem Grande, até a sua foz."
+
+**Artigo 2º -** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio dos Bandeirantes, 24 de junho de 1991.
+
+LUIZ ANTONIO FLEURY FILHO
+
+José Machado de Campos Filho
+
+Secretário da Habitação
+
+Alaor Caffé Alves
+
+Secretário do Meio Ambiente
+
+Cláudio Ferraz de Alvarenga
+
+Secretário do Governo
+
+Publicada na Assessoria Técnico-Legislativa, aos 24 de junho de 1991.
+
+_\- Revogada pela Lei nº_ _9.808, de 16/10/1997._
