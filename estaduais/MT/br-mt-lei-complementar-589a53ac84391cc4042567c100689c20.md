@@ -910,6 +910,8 @@ Art. 50 O uso do fogo para limpeza e manejo de áreas somente será permitido ap
 
 Parágrafo único A SEMA poderá suspender o uso dofogo para limpeza, por período determinado, com o fim de resguardar a qualidade do ar, punindo os infratores com multas proporcionais à dimensão da área queimada, na forma do regulamento.
 
+**Art. 51** Cabe ao Poder Público, ao proprietário ou ocupante de imóvel rural, pessoa física ou jurídica, e à coletividade, implementar ações efetivas de combate ao fogo e a incêndios florestais e demais formas ou espécies de vegetação. **__**
+
 **Redação original.**
 
 Art. 51 Cabe ao Poder Público e à coletividade o combate a incêndios florestais.
