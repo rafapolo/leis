@@ -3302,6 +3302,8 @@ Art. 327. Considera-se funcionário público, para os efeitos penais, quem, embo
 
 § 1º Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública. [(Parágrafo único transformado em § 1º pela Lei nº 6.799, de 23/6/1980,](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-6799-23-junho-1980-366100-norma-pl.html) e [com nova redação dada pela Lei nº 9.983, de 14/7/2000, publicada no DOU de 17/7/2000, em vigor 90 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2000/lei-9983-14-julho-2000-344443-norma-pl.html)
 
+§ 2º A pena será aumentada da terça parte quando os autores dos crimes previstos neste capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.
+
 CAPÍTULO II
 
 DOS CRIMES PRATICADOS POR PARTICULAR
