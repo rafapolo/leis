@@ -448,17 +448,51 @@ Seção I
 
 ###### Do Direito a Férias e da sua Duração
 
-Art. 129 [redação anterior não preservada na fonte]
+Art. 129. Todo empregado terá direito anualmente ao gozo de um período de férias, sem prejuízo da remuneração.
 
-Art. 130 [redação anterior não preservada na fonte]
+Art. 130. Após cada período de 12 (doze) meses de vigência do contrato de trabalho, o empregado terá direito a férias, na seguinte proporção:
 
-Art. 131 [redação anterior não preservada na fonte]
+I - 30 (trinta) dias corridos, quando não houver faltado ao serviço mais de 5 (cinco) vezes;
 
-Art. 132 [redação anterior não preservada na fonte]
+II - 24 (vinte e quatro) dias corridos, quando houver tido 6 (seis) a 14 (quatorze) faltas;
 
-Art. 133 [redação anterior não preservada na fonte]
+III - 18 (dezoito) dias corridos, quando houver tido de 15 (quinze) a 23 (vinte e três) faltas;
+
+IV - 12 (doze) dias corridos, quando houver tido de 24 (vinte e quatro) a 32 (trinta e duas) faltas.
+
+§ 1º É vedado descontar, do período de férias, as faltas do empregado ao serviço.
+
+§ 2º O período das férias será computado, para todos os efeitos, como tempo de serviço.
+
+Art. 131. Não será considerada falta ao serviço, para os efeitos do artigo anterior, a ausência do empregado:
+
+I - nos casos referidos no art. 473;
+
+II - durante o licenciamento compulsório da empregada por motivo de maternidade ou aborto, observados os requisitos para percepção do salário-maternidade custeado pela Previdência Social.
+
+III - por motivo de acidente do trabalho ou enfermidade atestada pelo Instituto Nacional do Seguro Social (INSS), excetuada a hipótese do inciso IV do art. 133;
+
+IV - justificada pela empresa entendendo-se como tal a que não tiver determinado o desconto do correspondente salário;
+
+V - durante a suspensão preventiva para responder a inquérito administrativo ou de prisão preventiva, quando for impronunciado ou absolvido; e
+
+VI - nos dias em que não tenha havido serviço salvo na hipótese do inciso III do art. 133.
+
+Art. 132. O tempo de trabalho anterior a apresentação do empregado para serviço militar obrigatório será computado no período aquisitivo, desde que ele compareça ao estabelecimento dentro de 90 (noventa) dias da data em que se verificar a respectiva baixa.
+
+Art. 133. Não terá direito a férias o empregado que, no curso do período aquisitivo:
+
+I - deixar o emprego e não for readmitido dentro dos 60 (sessenta) dias subseqüentes à sua saída;
+
+II - permanecer em gozo de licença, com percepção de salários, por mais de 30 (trinta) dias;
+
+III - deixar de trabalhar, com percepção do salário, por mais de 30 (trinta) dias, em virtude de paralisação parcial ou total dos serviços da empresa; e
+
+IV - tiver percebido da Previdência Social prestações de acidente de trabalho ou de auxílio-doença por mais de 6 (seis) meses, embora descontínuos.
 
 § 1º A interrupção da prestação de serviços deverá ser anotada na Carteira de Trabalho e Previdência Social. [(Parágrafo único transformado em § 1º, com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
+
+§ 2º Iniciar-se-á o decurso de novo período aquisitivo quando o empregado, após o implemento de qualquer das condições previstas neste artigo, retornar ao serviço.
 
 § 4º [(VETADO na Lei nº 9.016, de 30/3/1995)](http://www2.camara.leg.br/legin/fed/lei/1995/lei-9016-30-marco-1995-348752-veto-21344-pl.html)
 
@@ -466,7 +500,11 @@ Art. 133 [redação anterior não preservada na fonte]
 
 # Da Concessão e da Época das Férias
 
-Art. 134 [redação anterior não preservada na fonte]
+Art. 134. As férias serão concedidas por ato do empregador, em um só período, nos 12 (doze) meses subseqüentes à data em que o empregado tiver adquirido o direito.
+
+§ 1º Desde que haja concordância do empregado, as férias poderão ser usufruídas em até três períodos, sendo que um deles não poderá ser inferior a quatorze dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um.
+
+§ 2º
 
 § 4º
 
@@ -474,43 +512,69 @@ Art. 134 [redação anterior não preservada na fonte]
 
 Art. 135 [redação anterior não preservada na fonte]
 
+§ 1º O empregado não poderá entrar no gozo das férias sem que apresente ao empregador sua Carteira de Trabalho e Previdência Social, para que nela seja anotada a respectiva concessão.
+
+§ 2º A concessão das férias será, igualmente, anotada no livro ou nas fichas de registro dos empregados.
+
 Art. 136. A época da concessão das férias será a que melhor consulte os interesses do empregador.
 
 § 1º Os membros de uma família, que trabalharem no mesmo estabelecimento ou empresa, terão direito a gozar férias no mesmo período, se assim o desejarem e se disto não resultar prejuízo para o serviço.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O empregado estudante, menor de 18 (dezoito) anos, terá direito a fazer coincidir suas férias com as férias escolares.
 
-Art. 137 [redação anterior não preservada na fonte]
+Art. 137. Sempre que as férias forem concedidas após o prazo de que trata o art. 134, o empregador pagará em dobro a respectiva remuneração.
 
-Art. 138 [redação anterior não preservada na fonte]
+§ 1º Vencido o mencionado prazo sem que o empregador tenha concedido as férias, o empregado poderá ajuizar reclamação pedindo a fixação, por sentença, da época de gozo das mesmas.
+
+§ 2º A sentença cominará pena diária de 5% (cinco por cento) do salário mínimo da região, devida ao empregado até que seja cumprida.
+
+§ 3º Cópia da decisão judicial transitada em julgado será remetida ao órgão local do Ministério do Trabalho, para fins de aplicação da multa de caráter administrativo.
+
+Art. 138. Durante as férias, o empregado não poderá prestar serviços a outro empregador, salvo se estiver obrigado a fazê-lo em virtude de contrato de trabalho regularmente mantido com aquele.
 
 # Seção III
 
 # Das Férias Coletivas
 
-Art. 139 [redação anterior não preservada na fonte]
+Art. 139. Poderão ser concedidas férias coletivas a todos os empregados de uma empresa ou de determinados estabelecimentos ou setores da empresa.
 
 § 1º As férias poderão ser gozadas em dois períodos anuais, desde que nenhum deles seja inferior a 10 (dez) dias corridos. [(Parágrafo único transformado em § 1º pela Lei nº 6.211, de 18/6/1975,](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6211-18-junho-1975-357582-publicacaooriginal-1-pl.html) [com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
 
 § 2º Para os fins previstos neste artigo, o empregador comunicará ao órgão local do Ministério do Trabalho com a antecedência mínima de 15 (quinze) dias, as datas de início e fim das férias, precisando quais os estabelecimentos ou setores abrangidos pela medida.
 
-Art. 140 [redação anterior não preservada na fonte]
+§ 3º Em igual prazo o empregador enviará cópia da aludida comunicação aos sindicatos representativos da respectiva categoria profissional, e providenciará a afixação de aviso nos locais de trabalho.
+
+Art. 140. Os empregados contratados há menos de 12 (doze) meses gozarão, na oportunidade, férias proporcionais, iniciando-se, então, novo período aquisitivo.
 
 # Seção IV
 
 # Da Remuneração e do Abono de Férias
 
-Art. 142 [redação anterior não preservada na fonte]
+Art. 142. O empregado perceberá, durante as férias, a remuneração que lhe for devida na data da sua concessão.
 
 § 1º Quando o salário for pago por hora com jornadas variáveis, apurar-se-á a média do período aquisitivo, aplicando-se o valor do salário na data da concessão das férias. [(Parágrafo único transformado em § 1º e com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
 
-Art. 143 [redação anterior não preservada na fonte]
+§ 2º Quando o salário for pago por tarefa, tomar-se-á por base a média da produção no período aquisitivo do direito a férias, aplicando-se o valor da remuneração da tarefa na data da concessão das férias.
+
+§ 3º Quando o salário for pago por percentagem, comissão ou viagem, apurar-se-á a média percebida pelo empregado nos 12 (doze) meses que precederem à concessão das férias.
+
+§ 4º A parte do salário paga em utilidades será computada de acordo com a anotação na Carteira de Trabalho e Previdência Social.
+
+§ 5º Os adicionais por trabalho extraordinário, noturno, insalubre ou perigoso serão computados no salário que servirá de base ao cálculo da remuneração das férias.
+
+§ 6º Se, no momento das férias, o empregado não estiver percebendo o mesmo adicional do período aquisitivo, ou quando o valor deste não tiver sido uniforme, será computada a média duodecimal recebida naquele período, após a atualização das importâncias pagas, mediante incidência dos percentuais dos reajustamentos salariais supervenientes.
+
+Art. 143. É facultado ao empregado converter 1/3 (um terço) do período de férias a que tiver direito em abono pecuniário, no valor da remuneração que lhe seria devida nos dias correspondentes.
 
 § 1º O abono de férias deverá ser requerido até 15 (quinze) dias antes do término do período aquisitivo. [(Parágrafo único transformado em § 1º e com redação dada pelo Decreto-Lei nº 1.535, de 13/4/1977)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1535-13-abril-1977-378249-publicacaooriginal-1-pe.html)
 
+§ 2º Tratando-se de férias coletivas, a conversão a que se refere este artigo deverá ser objeto de acordo coletivo entre o empregador e o sindicato representativo da respectiva categoria profissional, independendo de requerimento individual a concessão do abono.
+
 Art. 144 [redação anterior não preservada na fonte]
 
-Art. 145 [redação anterior não preservada na fonte]
+Art. 145. O pagamento da remuneração das férias e, se for o caso, o do abono referido no art.143 serão efetuados até 2 (dois) dias antes do início do respectivo período.
+
+Parágrafo único. O empregado dará quitação do pagamento, com indicação do início e do termo das férias.
 
 # Seção V
 
@@ -518,37 +582,51 @@ Art. 145 [redação anterior não preservada na fonte]
 
 Art. 146. Na cessação do contrato de trabalho, qualquer que seja a sua causa, será devida ao empregado a remuneração simples ou em dobro, conforme o caso, correspondente ao período de férias cujo direito tenha adquirido.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na cessação do contrato de trabalho, após 12 (doze) meses de serviço, o empregado, desde que não haja sido demitido por justa causa, terá direito à remuneração relativa ao período incompleto de férias, de acordo com o art. 130, na proporção de 1/12 (um doze avos) por mês de serviço ou fração superior a 14 (quatorze) dias.
 
-Art. 147 [redação anterior não preservada na fonte]
+Art. 147. O empregado que for despedido sem justa causa, ou cujo contrato de trabalho se extinguir em prazo predeterminado antes de completar 12 (doze) meses de serviço terá direito à remuneração relativa ao período incompleto de férias, de conformidade com o disposto no artigo anterior.
 
-Art. 148 [redação anterior não preservada na fonte]
+Art. 148. A remuneração das férias, ainda quando devida após a cessação do contrato de trabalho, terá natureza salarial, para os efeitos do art. 449.
 
 # Seção VI
 
 # Do Início da Prescrição
 
-Art. 149 [redação anterior não preservada na fonte]
+Art. 149. A prescrição do direito de reclamar a concessão das férias ou o pagamento da respectiva remuneração é contada do término do prazo mencionado no art. 134 ou, se for o caso, da cessação do contrato de trabalho.
 
 # Seção VII
 
 # Disposições Especiais
 
-Art. 150 [redação anterior não preservada na fonte]
+Art. 150. O tripulante que, por determinação do armador, for transferido para o serviço de outro, terá computado, para o efeito de gozo de férias, o tempo de serviço prestado ao primeiro, ficando obrigado a concedê-las o armador em cujo serviço ele se encontra na época de gozá-las.
+
+§ 1º As férias poderão ser concedidas a pedido dos interessados e com aquiescência do armador, parceladamente, nos portos de escala de grande estadia do navio, aos tripulantes ali residentes.
+
+§ 2º Será considerada grande estadia a permanência no porto por prazo excedente de seis dias.
+
+§ 3º Os embarcadiços, para gozarem férias nas condições deste artigo, deverão pedi-las, por escrito, ao armador antes do início da viagem, no porto de registro ou armação.
+
+§ 4º O tripulante, ao terminar as férias, apresentar-se-á ao armador, que deverá designá-lo para qualquer de suas embarcações ou o adir a algum dos seus serviços terrestres, respeitadas a condição pessoal e a remuneração.
+
+§ 5º Em caso de necessidade, determinada pelo interesse público, e comprovada pela autoridade competente, poderá o armador ordenar a suspensão das férias já iniciadas ou a iniciar-se, ressalvado ao tripulante o direito ao respectivo gozo posteriormente.
 
 § 6º O Delegado do Trabalho Marítimo poderá autorizar a acumulação de 2 (dois) períodos de férias do marítimo mediante requerimento justificado:
 
 I - do sindicato, quando se tratar de sindicalizado; e
 
-Art. 151 [redação anterior não preservada na fonte]
+II - da empresa, quando o empregado não for sindicalizado.
 
-Art. 152 [redação anterior não preservada na fonte]
+Art. 151. Enquanto não se criar um tipo especial de caderneta profissional para os marítimos, as férias serão anotadas pela Capitania do Porto na caderneta-matrícula do tripulante, na página das observações.
+
+Art. 152. A remuneração do tripulante, no gozo de férias, será acrescida da importância correspondente à etapa que estiver vencendo.
 
 # Seção VIII
 
 # Das Penalidades
 
 Art. 153 [redação anterior não preservada na fonte]
+
+Parágrafo único. Em caso de reincidência, embaraço ou resistência à fiscalização, emprego de artifício ou simulação com o objetivo de fraudar a lei, a multa será aplicada em dobro.
 
 CAPÍTULO V
 
