@@ -6,6 +6,8 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que Ihe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º O Ministro da Fazenda poderá estabelecer outras modalidades de aproveitamento, inclusive através de compensação ou ressarcimento, dos créditos do Imposto sobre Produtos Industrializados assegurados aos estabelecimentos industriais, quando for impossível sua recuperação normal pela sistemática de dedução do valor do imposto devido nas operações internas.
 
 Art. 3º Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
