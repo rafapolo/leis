@@ -44,7 +44,7 @@ b) das pessoas referidas nas alíneas f e g, do inciso III do artigo 13 do Decre
 
 § 3º Na transferência de propriedade ou uso, a qualquer título, de automóveis desembaraçados com isenção, quando exigível o pagamento de tributos, a depreciação do valor obedecerá aos seguintes percentuais: mais de doze até vinte e quatro meses, 25%; mais de vinte e quatro até trinta e seis meses, 50%; mais de trinta e seis até quarenta e oito meses, 75%; mais de quarenta e oito e menos de sessenta meses, 90%.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Serão desembaraçadas ainda com a qualificação de bagagem, porém mediante o pagamento de tributos, outros bens de passageiro procedente do exterior os quais, pelas suas características e quantidade, não revelem destinação comercial, e até o limite global de US$ 100,00 (cem dólares) ou o equivalente em outras moedas, sem prejuízo da isenção de que tratam os incisos I, II e III e o 3º do artigo 1º.
 
 Art. 4º Os bens referidos no artigo anterior ficam isentos do imposto sobre produtos industrializados, adotando-se para a cobrança do imposto de importação a classificação genérica e as alíquotas a seguir indicadas:
 
