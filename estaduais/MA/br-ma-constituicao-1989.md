@@ -938,7 +938,7 @@ II - quatro pela Assembleia Legislativa.
 
 I - O primeiro por livre escolha do Governador, com apro- vação da Assembleia Legislativa:
 
-II - [redação anterior não preservada na fonte]
+II - O segundo, o terceiro e o quarto mediante escolha da Assembleia Legislativa;
 
 III - O quinto por escolha do Governador, com a aprovação da Assembleia Legislativa, dentre os Auditores do quadro de pessoal do Tribunal de Contas do Estado, por este indicado mediante uma lista tríplice segundo os critérios de antiguidade e merecimento;
 
