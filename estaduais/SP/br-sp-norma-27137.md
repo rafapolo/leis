@@ -1,8 +1,8 @@
 # LEI Nº 4.934, DE 20 DE DEZEMBRO DE 1985
 
-### _Altera a destinação do imóvel a que se refere a Lei n. 2.468, de 8 de outubro de 1980, que autorizou o Departamento de Estradas de Rodagem a alienar, por doação, a mencionada área ao Município de Araras_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a destinação do imóvel a que se refere a Lei n. 2.468, de 8 de outubro de 1980, que autorizou o Departamento de Estradas de Rodagem a alienar, por doação, a mencionada área ao Município de Araras_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
