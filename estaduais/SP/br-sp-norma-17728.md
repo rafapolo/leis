@@ -1,8 +1,8 @@
 # LEI Nº 7.969, DE 23 DE JULHO DE 1992
 
-### _Autoriza o Poder Executivo a realizar operações de crédito e a prestar garantia nos contratos que especifica e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a realizar operações de crédito e a prestar garantia nos contratos que especifica e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
