@@ -2206,7 +2206,7 @@ Art. 528 [redação anterior não preservada na fonte]
 
 Art. 529. São condições para o exercício do direito do voto como para a investidura em cargo de administração ou representação econômica ou profissional:
 
-a) [redação anterior não preservada na fonte]
+a) ter o associado mais de 6 (seis) meses de inscrição no Quadro Social e mais de 2 (dois) anos de exercício da atividade ou da profissão;
 
 b) ser maior de 18 (dezoito) anos;
 
@@ -2220,11 +2220,19 @@ Art. 531. Nas eleições para cargos de Diretoria e do Conselho Fiscal serão co
 
 § 2º Havendo somente uma chapa registrada para as eleições, poderá a Assembléia, em última convocação, ser realizada 2 (duas) horas após a primeira convocação, desde que do edital respectivo conste essa advertência.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Concorrendo mais de uma chapa, poderá o Ministério do Trabalho, Indústria e Comércio, designar o Presidente da sessão eleitoral, desde que o requeiram os associados que encabeçarem as respectivas chapas.
 
 § 4º O Ministro do Trabalho, Indústria e Comércio expedirá instruções regulando o processo das eleições.
 
-Art. 532 [redação anterior não preservada na fonte]
+Art. 532. As eleições para a renovação da Diretoria e do Conselho Fiscal deverão ser procedidas dentro do prazo máximo de 60 (sessenta) dias e mínimo de 30 (trinta) dias, antes do término do mandato dos dirigentes em exercício.
+
+§ 1º Não havendo protesto na ata da Assembléia Eleitoral ou recurso interposto por algum dos candidatos, dentro de 15 (quinze) dias, a contar da data das eleições, a posse da Diretoria eleita independerá da aprovação das eleições pelo Ministério do Trabalho, Indústria e Comércio.
+
+§ 2º Competirá à Diretoria em exercício, dentro de 30 (trinta) dias da realização das eleições e não tendo havido recurso, dar publicidade ao resultado do pleito, fazendo comunicação ao órgão local do Ministério do Trabalho, Indústria e Comércio da relação dos eleitos, com os dados pessoais de cada um e a designação da função que vai exercer.
+
+§ 3º Havendo protesto na ata da Assembléia Eleitoral ou recurso interposto dentro de 15 dias da realização das eleições, competirá a diretoria em exercício encaminhar, devidamente instruído, o processo eleitoral ao órgão local do Ministério do Trabalho, Indústria e Comércio, que o encaminhará para decisão do Ministro de Estado. Nesta hipótese, permanecerão na administração até despacho final do processo a Diretoria e o Conselho Fiscal que se encontrarem em exercício.
+
+§ 4º Não se verificando as hipóteses previstas no parágrafo anterior, a posse da nova Diretoria deverá se verificar dentro de 30 (trinta) dias subseqüentes ao término do mandato da anterior.
 
 # Seção V
 
@@ -2372,7 +2380,7 @@ a) que deixar de satisfazer as condições de constituição e funcionamento est
 
 b) que se recusar ao cumprimento de ato do Presidente da República, no uso da faculdade conferida pelo art. 536;
 
-c) [redação anterior não preservada na fonte]
+c) que criar obstáculos à execução da política econômica adotada pelo Governo.
 
 Art. 556. A cassação da carta de reconhecimento da entidade sindical não importará no cancelamento de seu registro, nem, conseqüentemente, a sua dissolução, que se processará de acordo com as disposições da lei que regulam a dissolução das associações civis.
 
