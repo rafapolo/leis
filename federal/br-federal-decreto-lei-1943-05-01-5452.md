@@ -2154,11 +2154,15 @@ Parágrafo único. O reconhecimento investe a associação nas prerrogativas do 
 
 Art. 521. São condições para o funcionamento do Sindicato:
 
-a) [redação anterior não preservada na fonte]
+a) proibição de qualquer propaganda de doutrinas incompatíveis com as instituições e os interesses da Nação, bem como de candidaturas a cargos eletivos estranhos ao Sindicato;
 
 b) proibição de exercício de cargo eletivo cumulativamente com o de emprego remunerado pelo Sindicato ou por entidade sindical de grau superior;
 
 c) gratuidade do exercício dos cargos eletivos;
+
+d) proibição de quaisquer atividades não compreendidas nas finalidades mencionadas no art. 511, inclusive as de caráter político-partidário;
+
+e) proibição de cessão gratuita ou remunerada da respectiva sede a entidade de índole político-partidária.
 
 Parágrafo único. Quando, para o exercício de mandato, tiver o associado de sindicato de empregados, de trabalhadores autônomos ou de profissionais liberais de se afastar do seu trabalho, poderá ser-lhe arbitrada pela Assembléia Geral uma gratificação nunca excedente da importância de sua remuneração na profissão respectiva.
 
@@ -2172,19 +2176,31 @@ Art. 522. A administração do sindicato será exercida por uma diretoria consti
 
 § 2º A competência do Conselho Fiscal é limitada à fiscalização da gestão financeira do sindicato.
 
+§ 3º Constituirá atribuição exclusiva da Diretoria do Sindicato e dos Delegados Sindicais, a que se refere o [art. 523](file:///C:/Meus%20documentos/clt-10.htm#Artigo513), a representação e a defesa dos interesses da entidade perante os poderes públicos e as empresas, salvo mandatário com poderes outorgados por procuração da Diretoria, ou associado investido em representação prevista em lei.
+
 Art. 523. Os Delegados Sindicais destinados à direção das delegacias ou seções instituídas na forma estabelecida no § 2º do art. 517 serão designados pela diretoria dentre os associados radicados no território da correspondente delegacia.
 
 Art. 524 [redação anterior não preservada na fonte]
 
-a) [redação anterior não preservada na fonte]
+a) eleição de associado para representação da respectiva categoria, prevista em lei;
 
-b) [redação anterior não preservada na fonte]
+b) tomada e aprovação de contas da diretoria;
 
-c) [redação anterior não preservada na fonte]
+c) aplicação do patrimônio;
 
-d) [redação anterior não preservada na fonte]
+d) julgamento dos atos da diretoria, relativos a penalidades impostas a associados;
 
-Art. 525 [redação anterior não preservada na fonte]
+§ 1º A eleição para cargos de diretoria e Conselho Fiscal será realizada por escrutínio secreto, durante 6 (seis) horas contínuas, pelo menos, na sede do sindicato, na de suas delegacias e seções e nos principais locais de trabalho, onde funcionarão as mesas coletoras designadas pelos Delegados Regionais do Trabalho.
+
+§ 2º Concomitantemente ao término do prazo estipulado para a votação, instalar-se-á, em assembléia eleitoral pública e permanente, na sede do sindicato, a mesa apuradora para a qual serão enviadas, imediatamente pelos presidentes das mesas coletoras, as urnas receptoras e as atas respectivas. Será facultada a designação de mesa apuradora supletiva sempre que as peculiaridades ou conveniências do pleito exigirem.
+
+§ 3º A mesa apuradora será presidida por membro do Ministério Público do Trabalho, ou pessoa de notória idoneidade, designada pelo Procurador-Geral da Justiça do Trabalho ou Procuradores Regionais.
+
+§ 4º O pleito só será válido na hipótese de participarem da votação mais de 2/3 (dois terços) dos associados com capacidade para votar. Não obtido esse coeficiente, será realizada nova eleição dentro de 15 (quinze) dias, a qual terá validade se nela tomarem parte mais de 50% (cinqüenta por cento) dos referidos associados. Na hipótese de não ter sido alcançado, na segunda votação, o coeficiente exigido, será realizado o terceiro e último pleito, cuja validade dependerá do voto de mais de 40% (quarenta por cento) dos aludidos associados, proclamando o Presidente da Mesa apuradora em qualquer dessas hipóteses os eleitos, os quais serão empossados automaticamente na data do término do mandato expirante, não tendo efeito suspensivo os protestos ou recursos oferecidos na conformidade da lei.
+
+§ 5º Não sendo atingido o coeficiente legal para a eleição, o Ministério do Trabalho, Indústria e Comércio declarará a vacância da administração, a partir do término do mandato dos membros em exercício, e designará administrador para o Sindicato, realizando-se novas eleições dentro de 6 (seis) meses.
+
+Art. 525. É vedada a pessoas físicas ou jurídicas, estranhas ao Sindicato, qualquer interferência na sua administração ou nos seus serviços.
 
 Parágrafo único. Estão excluídos dessa proibição:
 
