@@ -1984,6 +1984,8 @@ Art. 180 [redação anterior não preservada na fonte]
 
 § 3º Adquirir ou receber coisa que, por sua natureza ou pela desproporção entre o valor e o preço, ou pela condição de quem a oferece, deve presumir-se obtida por meio criminoso:
 
+§ 4º A receptação é punível, ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.
+
 Art. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:
 
 CAPÍTULO VIII
@@ -2707,6 +2709,8 @@ Atentado contra a segurança de serviço de utilidade pública
 Art. 265. Atentar contra a segurança ou o funcionamento de serviço de água, luz, força ou calor, ou qualquer outro de utilidade pública:
 
 Pena - reclusão, de um a cinco anos, e multa.
+
+Parágrafo único. Aumentar-se-á a pena de 1/3 (um terço) até a metade, se o dano ocorrer em virtude de subtração de material essencial ao funcionamento dos serviços.
 
 Art. 266. Interromper ou perturbar serviço telegráfico, radio-telegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:
 
