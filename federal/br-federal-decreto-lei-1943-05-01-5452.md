@@ -1900,6 +1900,8 @@ g) o empregador reduzir o seu trabalho, sendo este por peça ou tarefa, de forma
 
 § 2º No caso de morte do empregador constituído em empresa individual, é facultado ao empregado rescindir o contrato de trabalho.
 
+§ 3º Nas hipóteses das letras d e g, poderá o empregado pleitear a rescisão de seu contrato de trabalho e o pagamento das respectivas indenizações, permanecendo ou não no serviço até final decisão do processo.
+
 Art. 484. Havendo culpa recíproca no ato que determinou a rescisão do contrato de trabalho, o tribunal de trabalho reduzirá a indenização à que seria devida em caso de culpa exclusiva do empregador, por metade.
 
 Art. 484-A. O contrato de trabalho poderá ser extinto por acordo entre empregado e empregador, caso em que serão devidas as seguintes verbas trabalhistas:
