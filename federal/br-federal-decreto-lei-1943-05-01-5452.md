@@ -2752,7 +2752,7 @@ Art. 543. O empregado eleito para cargo de administração sindical ou represent
 
 § 2º Considera-se de licença não remunerada, salvo assentimento da empresa ou cláusula contratual, o tempo em que o empregado se ausentar do trabalho no desempenho das funções a que se refere este artigo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Fica vedada a dispensa do empregado sindicalizado ou associado, a partir do momento do registro de sua candidatura a cargo de direção ou representação de entidade sindical ou de associação profissional, até 1 (um) ano após o final do seu mandato, caso seja eleito, inclusive como suplente, salvo se cometer falta grave devidamente apurada nos termos desta Consolidação.
 
 § 4º Considera-se cargo de direção ou de representação sindical aquele cujo exercício ou indicação decorre de eleição prevista em lei.
 
