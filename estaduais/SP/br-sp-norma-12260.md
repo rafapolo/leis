@@ -1,8 +1,8 @@
 # LEI Nº 8.974, DE 24 DE NOVEMBRO DE 1994
 
-### _Autoriza o Poder Executivo a alienar ações de propriedade da Fazenda do Estado, representativas do Capital Social da Eletropaulo e dá outras providências_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a alienar ações de propriedade da Fazenda do Estado, representativas do Capital Social da Eletropaulo e dá outras providências_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
