@@ -1808,7 +1808,7 @@ V - adicionais legais.
 
 § 8º O empregador efetuará o recolhimento da contribuição previdenciária e o depósito do Fundo de Garantia do Tempo de Serviço, na forma da lei, com base nos valores pagos no período mensal e fornecerá ao empregado comprovante do cumprimento dessas obrigações.
 
-Art. 453 [redação anterior não preservada na fonte]
+Art. 453. No tempo de serviço do empregado, quando readmitido, serão computados os períodos, ainda que não contínuos, em que tiver trabalhado anteriormente na empresa, salvo se houver sido despedido por falta grave, recebido indenização legal ou se aposentado espontaneamente.
 
 § 1º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADIN N.º 1.770-4, publicada no DO de 20/10/2006)
 
