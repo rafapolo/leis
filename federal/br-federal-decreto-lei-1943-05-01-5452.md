@@ -340,6 +340,8 @@ Art. 71. Em qualquer trabalho contínuo, cuja duração exceda de 6 (seis) horas
 
 § 3º O limite mínimo de 1 (uma) hora para repouso ou refeição poderá ser reduzido por ato do Ministro do Trabalho, Indústria e Comércio, quando ouvida o Serviço de Alimentação de Previdência Social, se verificar que o estabelecimento atende integralmente às exigências concernentes à organização dos refeitórios, e quando os respectivos empregados não estiverem sob regime de trabalho prorrogado a horas suplementares.
 
+§ 4º A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho.
+
 Art. 72. Nos serviços permanentes de mecanografia (datilografia, escrituração ou cálculo), a cada período de 90 (noventa) minutos de trabalho consecutivo corresponderá um repouso de 10 (dez) minutos não deduzidos da duração normal de trabalho.
 
 Seção IV
