@@ -468,6 +468,8 @@ Art. 141. O Estado, mediante lei complementar, no que se refere ao art. 140 e se
 
 TÍTULO IV DA TRIBUTAÇÃO E DO ORÇAMENTO CAPÍTULO I
 
+DO SISTEMA TRIBUTÁRIO ESTADUAL Seção I Disposições Gerais Art. 142. O Estado e os Municípios poderão instituir: I – impostos de sua competência; II – taxas, em razão do exercício regular do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou posto à sua disposição; III – contribuição de melhoria, em decorrência de obras públicas; IV – contribuição cobrada de seus servidores ativos, inativos e de pensionistas, para o custeio, em benefício destes, de sistema de previdência e assistência social. § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte. § 2º As taxas não poderão ter base de cálculo própria de impostos.
+
 Art. 143. Compete ao Estado, respeitada a legislação federal, estabelecer normas gerais em matéria tributária, especialmente sobre: I – definição de tributos, dos respectivos fatos geradores, alíquotas, bases de cálculo e contribuintes; II – obrigação, lançamento, crédito, prescrição e decadência tributários; III – adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas.
 
 Seção II Das Limitações do Poder de Tributar
@@ -628,7 +630,7 @@ Art. 191. A pessoa jurídica em débito com o sistema de seguridade social, como
 
 Seção III Da Previdência Social
 
-Art. 192 [redação anterior não preservada na fonte]
+Art. 192. O Estado e os Municípios deverão instituir planos e programas de previdência social para os seus servidores ativos e inativos, mediante contribuição de todos os beneficiários. Parágrafo único. O Estado assegurará atendimento digno e de qualidade aos seus servidores contribuintes da
 
 previdência social e aos aposentados, bem como participação de entidades representativas dos usuários, a nível de informações ou sugestões, dos serviços prestados pela previdência.
 
