@@ -416,6 +416,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
+Art. 30 [redação anterior não preservada na fonte]
+
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
 VI - [redação anterior não preservada na fonte]
@@ -429,6 +431,8 @@ Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 19
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
+
+V - [redação anterior não preservada na fonte]
 
 CAPÍTULO II
 
@@ -961,6 +965,8 @@ Art. 196. A saúde é direito de todos e dever do Estado, garantida mediante pol
 SEÇÃO III
 
 DA PREVIDÊNCIA SOCIAL
+
+Art. 201 [redação anterior não preservada na fonte]
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
