@@ -212,6 +212,8 @@
 
 **X -** Lei Complementar estabelecerá os casos de contratação de pessoal, mediante concurso, por tempo limitado, para atender à necessidade temporária de excepcional interesse público;
 
+**X -** Lei Complementar estabelecerá os casos de contratação de pessoal, por tempo limitado para atender à necessidade temporária de excepcional interesse público
+
 **XI -** a revisão geral da remuneração dos servidores públicos civis e militares far-se-á sempre na mesma época e com os mesmos índices;
 
 **XII -** a lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração dos servidores públicos, observados, como limites máximos e no âmbito, dos respectivos Poderes, os valores percebidos como, remuneração, em espécie, a qualquer título, por membro da Assembleia Legislativa, Desembargadores, Secretários de Estado e, nos Municípios, os valores percebidos como remuneração pelo Prefeito;
