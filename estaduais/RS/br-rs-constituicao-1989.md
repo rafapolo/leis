@@ -5577,11 +5577,11 @@ O Estado e os Municípios manterão, sob orientação técnica do primeiro,
 cadastro atualizado do patrimônio histórico e do acervo cultural, público e
 privado.
 
-Parágrafo único. Os planos diretores municipais disporão,
 necessariamente, sobre a proteção do patrimônio histórico e cultural.
 
 Parágrafo único. Os planos diretores e as diretrizes gerais de
 ocupação dos territórios municipais disporão, necessariamente, sobre a proteção
+do patrimônio histórico e cultural.
 
 Art. 224.
 A lei disporá sobre o sistema estadual de museus, que abrangerá as
