@@ -948,17 +948,11 @@ Art. 46. A Assembleia Legislativa se reunirá anualmente na Capital do Estado, d
 
 § 3º No primeiro ano da legislatura, a Assembleia se reunirá em sessão preparatória, a partir de primeiro de fevereiro, para a posse de seus membros e eleição da Mesa, com mandato de dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
 
-§ 4º A convocação extraordinária da Assembleia Legislativa se fará:
-
 § 4º A convocação extraordinária da Assembleia Legislativa, que requer a exigência de motivo urgente e a demonstração de interesse público relevante, far-se-á: (Redação do § 4º, dada pela EC/44, de 2006).
 
 I – pelo Presidente da Assembleia, para o compromisso e posse do Governador e do Vice-Governador e no caso de intervenção em Município ou edição de medida provisória;
 
 II – pelo Governador do Estado, pelo Presidente da Assembleia ou a requerimento da maioria de seus membros, em caso de urgência ou interesse público relevante.
-
-§ 5º Na sessão legislativa extraordinária a Assembleia somente deliberará sobre a matéria para a qual foi convocada.
-
-§ 5° Na sessão legislativa extraordinária a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada, ressalvada a hipótese do § 6°, vedado o pagamento de parcela indenizatória em valor superior ao subsídio mensal. (Redação do § 5º, dada pela EC/38, de 2004)
 
 § 5º Na sessão legislativa extraordinária a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada, ressalvada a hipótese do § 6º, vedado o pagamento de parcela indenizatória, em razão da convocação. (Redação do § 5º, dada pela EC/44, de 2006).
 
@@ -4700,18 +4694,14 @@ autonomia didático-científica, administrativa e de gestão financeira e
 patrimonial, sendo-lhes facultado o disposto no parágrafo anterior.
 (NR) (Redação dos §§ 1º e 2º, incluída pela EC/38, de 2004).
 
-Art.
 170. O Estado prestará, anualmente, assistência financeira às fundações
 educacionais de ensino superior instituídas por lei municipal.
 
-Parágrafo único. Os recursos relativos à
 assistência financeira:
 
-I – não serão inferiores a cinco por cento do mínimo constitucional que o
 Estado tem o dever de aplicar na manutenção e no desenvolvimento do
 ensino;
 
-II – serão repartidos entre as fundações de
 acordo com os critérios fixados na lei de diretrizes orçamentárias.
 
 Art.
@@ -4723,6 +4713,7 @@ Catarina.
 § 1º Os recursos
 relativos à assistência financeira não serão inferiores a cinco por
 cento do mínimo constitucional que o Estado tem o dever de aplicar na
+manutenção e no desenvolvimento do ensino..
 
 Art.
 171. A lei disciplinará as formas de apoio a manutenção e ao
@@ -5976,19 +5967,19 @@ vírgula cinco por cento e um vírgula cinco por cento, respectivamente,
 do mínimo constitucional que tem o dever de aplicar na manutenção e
 desenvolvimento do ensino, para a prestação de auxílio financeiro aos
 alunos das Fundações Educacionais de Ensino Superior, instituídas por
+lei municipal, na forma da Lei..
 
-Art.
 47. Do montante de recursos devido pelo Estado de Santa Catarina às
 Fundações Educacionais de Ensino Superior, instituídas por lei
 municipal, até a data de promulgação desta Emenda, no mínimo cinqüenta
 por cento será aplicado, na forma da Lei, na concessão de bolsas de
+estudo para o pagamento de mensalidades.
 
-Art.
 48. As Instituições de Ensino Superior, referidas nos arts. 46 e 47,
 concederão as bolsas segundo critérios objetivos de carência e mérito,
 condicionando a obtenção do benefício à prestação de serviço voluntário
+à comunidade pelo aluno beneficiado.
 
-Art.
 49. A partir do exercício fiscal de 2002, do percentual de recursos de
 que trata o parágrafo único, do art. 170, da Constituição do Estado de
 Santa Catarina, no mínimo noventa por cento serão destinados, na forma
@@ -5996,6 +5987,7 @@ da Lei, aos alunos matriculados nas Fundações Educacionais de Ensino
 Superior instituídas por lei municipal, devendo do montante de recursos
 acima estipulado, cinqüenta por cento ser aplicado na concessão de
 bolsas de estudo e dez por cento na concessão de bolsas de pesquisa
+para pagamento de mensalidades.
 
 Art. 50. Até o exercício financeiro de 2004, os recursos mínimos aplicados nas ações e serviços públicos de saúde serão equivalentes:
 
