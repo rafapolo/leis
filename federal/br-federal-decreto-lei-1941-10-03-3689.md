@@ -1552,7 +1552,7 @@ III - os membros do Parlamento Nacional, do Conselho de Economia Nacional e das 
 
 IV - os cidadãos inscritos no "Livro de Mérito";
 
-V - [redação anterior não preservada na fonte]
+V - os oficiais das Forças Armadas e os militares dos Estados, do Distrito Federal e dos Territórios;
 
 VI - os magistrados;
 
@@ -1565,6 +1565,16 @@ IX - os ministros do Tribunal de Contas;
 X - os cidadãos que já tiverem exercido efetivamente a função de jurado, salvo quando excluídos da lista por motivo de incapacidade para o exercício daquela função;
 
 XI - os delegados de polícia e os guardas-civis dos Estados e Territórios, ativos ou inativos.
+
+§ 1º A prisão especial, prevista neste Código ou em outras leis, consiste exclusivamente no recolhimento em local distinto da prisão comum.
+
+§ 2º Não havendo estabelecimento específico para o preso especial, este será recolhido em cela distinta do mesmo estabelecimento.
+
+§ 3º A cela especial poderá consistir em alojamento coletivo, atendidos os requisitos de salubridade do ambiente, pela concorrência dos fatores de aeração, insolação e condicionamento térmico adequados à existência humana.
+
+§ 4º O preso especial não será transportado juntamente com o preso comum.
+
+§ 5º Os demais direitos e deveres do preso especial serão os mesmos do preso comum.
 
 Art. 296. Os inferiores e praças de pré, onde for possível, serão recolhidos à prisão, em estabelecimentos militares, de acordo com os respectivos regulamentos.
 
