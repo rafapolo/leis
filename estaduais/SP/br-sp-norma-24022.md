@@ -1,8 +1,8 @@
 # LEI Nº 6.535, DE 13 DE NOVEMBRO DE 1989
 
-### _Autoriza o poder Executivo a alienar ações de propriedade da Fazenda do Estado, representativas do capital social do Banco do Estado de São Paulo S.A. - BANESPA._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o poder Executivo a alienar ações de propriedade da Fazenda do Estado, representativas do capital social do Banco do Estado de São Paulo S.A. - BANESPA._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
