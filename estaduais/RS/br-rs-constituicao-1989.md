@@ -483,8 +483,6 @@ públicas aplicam-se as normas pertinentes às sociedades de economia mista.
 públicas ou de direito público instituídas pelo Estado são equiparadas às
 autarquias, regendo-se por todas as normas a estas aplicáveis.
 
-Art 22. Dependem de lei específica:
-
 Art. 22. Dependem de lei específica, mediante aprovação
 
 I - a criação, extinção, fusão, incorporação ou cisão
@@ -665,7 +663,6 @@ remuneração do cargo, vedado o pagamento de vantagens de caráter temporário 
 vinculadas ao exercício de função de confiança ou de cargo em comissão. (Incluído
 pela Emenda Constitucional n.º 78, de 03/02/20 )
 
-Art. 28. Aos
 servidores das fundações instituídas e mantidas pelo Estado são assegurados os
 mesmos direitos daqueles das fundações públicas, observado o respectivo regime
 jurídico. (Declarada
@@ -933,14 +930,12 @@ dia do mês da aquisição do direito deverão ser liquidadas com valores
 atualizados pelos índices aplicados para a revisão geral da remuneração dos
 servidores públicos do Estado.
 
-Art.
 37. O tempo de serviço público federal,
 estadual e municipal prestado à administração pública direta e indireta,
 inclusive fundações públicas, será computado integralmente para fins de
 gratificações e adicionais por tempo de serviço, aposentadoria e
 disponibilidade.
 
-Parágrafo único.
 O tempo em que o servidor houver exercido atividade em serviços
 transferidos para o Estado será computado como de serviço público estadual.
 
@@ -1813,20 +1808,18 @@ votação.
 § 3.º O prazo
 de que trata este artigo será suspenso durante o recesso parlamentar.
 
-Art. 63. Transcorridos trinta dias do recebimento de qualquer
 proposição em tramitação na Assembleia Legislativa, seu Presidente, a
 requerimento de qualquer Deputado, mandará incluí-la na ordem do dia, para ser
 discutida e votada, independentemente de parecer.
 
-Parágrafo único. A proposição somente será
 retirada da ordem do dia se o autor desistir do requerimento.
 
 Art. 63. Transcorridos trinta dias do recebimento de
 qualquer proposição em tramitação na Assembleia Legislativa, seu Presidente, a
 requerimento de qualquer dos Deputados, mandará incluí-la na ordem do dia, para
 ser discutida e votada, desde que com parecer da Comissão de Constituição e
+Justiça.
 
-§ 1.º A Comissão de
 Constituição e Justiça, no caso de ainda não se ter manifestado quanto à
 proposição, terá prazo de três dias úteis, contados da data de entrada do
 requerimento de que trata este artigo, para apresentar parecer. (Redação dada
@@ -2250,7 +2243,6 @@ n.º 4674/STF, DJE de 15/08/17)
 § 1.º O
 Governador ficará suspenso de suas funções:
 
-I - nas infrações penais comuns, se recebida a
 denúncia ou queixa-crime pelo Superior Tribunal de Justiça; (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 4674/STF, DJE de 15/08/17)
 
@@ -2262,13 +2254,11 @@ dentro de cento e oitenta dias contados do recebimento da denúncia, o
 julgamento não estiver concluído, cessará o afastamento do Governador, sem
 prejuízo do regular prosseguimento do processo.
 
-§ 3.º Enquanto não
 sobrevier a sentença condenatória, nas infrações penais comuns, o Governador do
 Estado não estará sujeito a prisão. (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 1027/STF, DJEs de 17/11/95 e
 24/11/95)
 
-§ 4.º O Governador do
 Estado, na vigência de seu mandato, não pode ser responsabilizado por atos
 estranhos ao exercício de suas funções. (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 1027/STF, DJEs de 17/11/95 e
@@ -2877,22 +2867,18 @@ Art. 105. Compete à Justiça Militar Estadual
 processar e julgar os servidores militares estaduais nos crimes militares
 definidos em lei.
 
-Art. 106. Compete ao Tribunal
 Militar do Estado, além das matérias definidas nesta Constituição, julgar os
 recursos dos Conselhos de Justiça Militar e ainda: (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
-I - prover, na
 forma da lei, por ato do Presidente, os cargos de Juiz-Auditor e os dos
 servidores vinculados à Justiça Militar; (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
-II - decidir sobre
 a perda do posto e da patente dos oficiais e da graduação das praças, na forma
 da lei; (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
-III - exercer
 outras atribuições definidas em lei. (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
@@ -3600,10 +3586,8 @@ possibilidades, a pessoa presa ressarcirá ao Estado as despesas decorrentes da
 execução da pena e da medida de segurança. (Redação
 dada pela Emenda Constitucional n.º 82, de 10/08/22 )
 
-Art. 138. A direção dos estabelecimentos penais cabe aos
 integrantes do quadro dos servidores penitenciários.
 
-Parágrafo único.
 A lei complementar que dispuser sobre o respectivo quadro especial
 definirá as demais atribuições.
 
@@ -3695,7 +3679,6 @@ inaplicáveis quaisquer disposições legais excludentes ou limitativas do direi
 de fiscalizar pessoas ou entidades vinculadas, direta ou indiretamente, ao fato
 gerador dos tributos estaduais.
 
-Parágrafo único.
 O Estado poderá firmar convênios com os Municípios, incumbindo estes de
 prestar informações e coligir dados, em especial os relacionados com o trânsito
 de mercadorias ou produtos, com vista a resguardar o efetivo ingresso de
@@ -4287,7 +4270,6 @@ subvenções e auxílios destinadas a Municípios ou regiões terão por finalid
 reduzir desigualdades regionais e serão definidas com base em critérios
 demográficos, territoriais, econômicos e sociais, nos termos da lei.
 
-Art. 156. Os recursos correspondentes às dotações orçamentárias destinados aos
 órgãos dos Poderes Legislativo e Judiciário e ao Ministério Público, incluídos
 os créditos suplementares e especiais, ser-lhes-ão entregues até o dia 20 de
 cada mês.
@@ -4506,7 +4488,6 @@ Capítulo II
 
 Da Política de Desenvolvimento Estadual e Regional
 
-Art.
 166. A política de desenvolvimento
 estadual e regional, em consonância com os princípios da ordem econômica, tem
 por objetivo promover a melhoria da qualidade de vida da população, a
@@ -5349,13 +5330,11 @@ III
 IV
 - a prioridade aos Municípios que possuam menor arrecadação tributária.
 
-Art.
 206. O sistema estadual de ensino compreende as
 instituições de educação pré-escolar e de ensino fundamental e médio, da rede
 pública e privada, e os órgãos do Poder Executivo responsáveis pela formulação
 das políticas educacionais e sua administração.
 
-Parágrafo único. Os Municípios organizarão seus sistemas de
 ensino em regime de colaboração com os sistemas federal e estadual.
 
 Art. 206 [redação anterior não preservada na fonte]
@@ -5391,7 +5370,6 @@ consultivo, normativo, fiscalizador e deliberativo do sistema estadual de
 ensino, terá autonomia administrativa e dotação orçamentária própria, com as
 demais atribuições, composição e funcionamento regulados por lei.
 
-§ 1.º Na composição do Conselho Estadual de
 Educação, um terço dos membros será de livre escolha do Governador do Estado,
 cabendo às entidades da comunidade escolar indicar os demais. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 854/STF, DJE
@@ -5865,7 +5843,6 @@ artística.
 § 3.º A publicação de veículo impresso de
 comunicação independe de licença de autoridade.
 
-Art. 238.
 Os órgãos de comunicação social pertencentes ao Estado, às fundações
 instituídas pelo Poder Público ou a quaisquer entidades sujeitas, direta ou
 indiretamente, ao controle econômico estatal serão utilizados de modo a
@@ -5875,7 +5852,6 @@ correntes de opinião.
 (Declarada a inconstitucionalidade do dispositivo na
 ADI n.º 821/STF, DJE de 26/11/15)
 
-Parágrafo
 único. Para os efeitos do disposto neste
 artigo, cada órgão de comunicação social do Estado será orientado pelo Conselho
 de Comunicação Social, composto por representantes da Assembleia Legislativa,
@@ -6453,7 +6429,6 @@ Parágrafo único. O disposto neste artigo aplica-se também nos
 casos em que o Estado encaminhar solicitações de financiamento, interno ou
 externo.
 
-Art. 255. A implantação de distritos ou pólos
 industriais, de indústrias carbo ou petroquímicas, bem como de empreendimentos,
 definidos em lei, que possam alterar significativa ou irreversivelmente uma
 região ou a vida de uma comunidade, dependerá de aprovação da Assembleia
@@ -6467,7 +6442,6 @@ aprovação da Assembleia Legislativa. (Redação dada
 pela Emenda Constitucional n.º 3,
 de 15/12/92 )
 
-Art. 256.
 A implantação, no Estado, de instalações
 industriais para a produção de energia nuclear dependerá de consulta
 plebiscitária, bem como do atendimento às condições ambientais e urbanísticas
@@ -6475,7 +6449,6 @@ exigidas em lei estadual. (Declarada a
 inconstitucionalidade do dispositivo na
 ADI n.º 330/STF, DJE de 10/12/20)
 
-Art. 257.
 É vedado, em todo o território estadual,
 o transporte e o depósito ou qualquer outra forma de disposição de resíduos que
 tenham sua origem na utilização de energia nuclear e de resíduos tóxicos ou
@@ -6544,7 +6517,6 @@ I - aplicação, na assistência
 materno-infantil, de percentual mínimo, fixado em lei, dos recursos públicos
 destinados à saúde;
 
-II - criação de programas de
 prevenção e atendimento especializado à criança e ao adolescente dependentes de
 entorpecentes e drogas afins;
 
@@ -6553,7 +6525,6 @@ prevenção e atendimento especializado à criança, ao adolescente e aos jovens
 dependentes de entorpecentes e drogas afins; (Redação
 dada pela Emenda Constitucional n.º 61, de 1.º/09/11 )
 
-III - criação de programas de
 prevenção, de integração social, de preparo para o trabalho, e de acesso
 facilitado aos bens e serviços e à escola, e de atendimento especializado para
 crianças e adolescentes portadores de deficiência física, sensorial, mental ou
@@ -6595,7 +6566,6 @@ comunitários, cuja organização, composição, funcionamento e atribuições s
 disciplinados em lei, assegurada a participação de representantes de órgãos
 públicos e de segmentos da sociedade civil organizada.
 
-§
 2. º Ficam instituídos o Conselho Estadual do
 Idoso e o Conselho Estadual da Criança e do Adolescente.
 
@@ -6807,13 +6777,11 @@ sessenta dias da promulgação da Constituição, o Poder Executivo providenciar
 convocação das assembleias gerais extraordinárias para adequar ao art. 25 desta
 Constituição os estatutos das entidades nele previstas.
 
-Art. 4.º No prazo de seis meses da promulgação da
 Constituição, o Poder Executivo encaminhará ao Poder Legislativo projeto de Lei
 Orgânica da Administração Pública. (Declarada a
 inconstitucionalidade do dispositivo na
 ADI n.º 179/STF, DJE de 28/03/14)
 
-Art.
 5.º É assegurada aos
 servidores públicos civis estabilizados nos termos do art. 19 do Ato das
 Disposições Constitucionais Transitórias da Constituição Federal a organização
@@ -6823,7 +6791,6 @@ estatutários, na forma da lei.
 (Declarada a inconstitucionalidade do dispositivo na ADI n.º 180/STF, DJE de
 27/06/03)
 
-Parágrafo único. No prazo de cento e oitenta dias da
 promulgação da Constituição, será editada a lei complementar que disporá sobre
 o estabelecido neste artigo. (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 180/STF, DJE de 27/06/03)
@@ -6906,7 +6873,6 @@ VII - gratuidade
 de ingresso nos locais e espetáculos culturais, esportivos e de diversões
 patrocinados pelo Estado.
 
-Art. 11. No prazo de cento e oitenta dias da
 promulgação da Constituição, o Poder Executivo submeterá ao Poder Legislativo
 projeto de lei propondo a reestruturação dos órgãos e empresas de economia
 mista responsáveis pela exploração, transporte e distribuição de energéticos,
@@ -6921,14 +6887,12 @@ providências: (Declarada a inconstitucionalidade
 do dispositivo na ADI n.º 179/STF, DJE
 de 28/03/14)
 
-I - submeterá
 ao Poder Legislativo projeto de lei atualizando e racionalizando os serviços de
 assistência previdenciária, médico-hospitalar e social destinados aos
 servidores da administração direta, autárquica e fundacional do Estado,
 observando critérios uniformes de atendimento e concessão de benefícios;
 (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-II - realizará
 as eleições a que se refere o § 1.º do art. 41. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
 Parágrafo único. No prazo de noventa dias da promulgação da
@@ -7064,12 +7028,10 @@ será facultada a opção, de forma irretratável, entre as carreiras de igual
 padrão e nível desses Institutos e da Coordenadoria-Geral de Perícias, nos
 termos da lei complementar.
 
-Art. 26. O Governador do Estado, no prazo de cento e
 oitenta dias da promulgação da Constituição, encaminhará à Assembleia
 Legislativa projeto de lei complementar dispondo sobre o Quadro Especial de
 Servidores Penitenciários, conforme prevê o art. 138. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-Parágrafo único. Será implementado no prazo máximo de dezoito
 meses da promulgação da Constituição o disposto no art. 138 relativamente à
 direção dos estabelecimentos penais. (Declarada a
 inconstitucionalidade do dispositivo na
@@ -7086,7 +7048,6 @@ administração direta e indireta, preferencialmente para utilização em progra
 habitacionais para famílias de baixa renda que não sejam proprietárias de
 imóvel.
 
-Art. 28. Dentro de noventa dias da promulgação da
 Constituição, o Poder Executivo formará grupo de trabalho, com participação
 igualitária de representantes da Comissão Regional dos Atingidos pelas
 Barragens, para, junto com a sociedade em geral e com a comunidade científica,
@@ -7097,7 +7058,6 @@ Art. 29. No prazo de cento e oitenta dias da
 promulgação da Constituição, o Poder Executivo elaborará e a Assembleia
 Legislativa apreciará projeto de implantação do seguro rural no Estado. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-Art. 30. No prazo de cento e oitenta dias da
 promulgação da Constituição, o Poder Executivo elaborará e a Assembleia
 Legislativa apreciará programa especial de recuperação da capacidade produtiva
 dos pequenos estabelecimentos agrícolas no Estado, privilegiando a recuperação
@@ -7105,7 +7065,6 @@ e conservação do solo. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 179/STF, DJE
 de 28/03/14)
 
-Art. 31. O Poder Executivo, ouvido o Conselho de
 Desenvolvimento Agrícola, apresentará, no prazo de noventa dias da promulgação
 da Constituição, plano para o assentamento dos agricultores sem terra
 remanescentes dos acampamentos da Fazenda Anoni e do Salto do Jacuí. (Declarada
@@ -7254,13 +7213,11 @@ Estadual de Defesa do Consumidor, estabelecendo sua composição mediante
 consulta às entidades representativas da sociedade civil, conforme previsto no
 “caput” e inciso I do art. 267.
 
-Art. 45. É criado o
 Município de ANA RECH, nos termos de consulta plebiscitária realizada em 24 de
 abril de 1988, pelo desmembramento, do Município de Caxias do Sul, da área
 descrita a seguir, instalando-se no dia 1.º de março de 1990. ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-§ 1.º A área do
 Município de ANA RECH é assim delimitada: ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
@@ -7310,56 +7267,46 @@ travessão oeste da Linha Porto; daí inflete, direção geral norte, seguindo o
 citado travessão até interceptar o rio São Marcos. ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-§ 2.º Será sede do
 Município a localidade de ANA RECH, transformada em cidade. ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-§ 3.º O Prefeito,
 Vice-Prefeito e Vereadores serão eleitos até cento e vinte dias da promulgação
 da Constituição, mas não antes de 15 de fevereiro de 1990, a critério do
 Tribunal Regional Eleitoral, observado o seguinte: ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-I - o prazo de
 filiação partidária dos candidatos será encerrado setenta e cinco dias antes da
 data da eleição; ( Declarada a inconstitucionalidade do dispositivo na ADI n.º
 192/STF, DJE de 06/09/01)
 
-II - a Justiça Eleitoral organizará calendário
 especial sobre propaganda, convenção municipal, deliberação quanto a
 coligações, registros de candidatos e demais procedimentos legais necessários à
 realização da eleição; ( Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-III - a comissão executiva regional de cada partido
 designará comissão provisória para o novo Município, à qual caberão as tarefas
 atribuídas à convenção municipal, até a instalação do Município; ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-IV - são inelegíveis os ocupantes de cargos
 municipais que não se tenham afastado até setenta e cinco dias antes da data da
 eleição; ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-V - os mandatos do Prefeito, Vice-Prefeito e dos Vereadores eleitos
 conforme o disposto neste parágrafo extinguir-se-ão na mesma data dos mandatos
 dos eleitos nas eleições municipais realizadas no dia 15 de novembro de 1988; ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-VI - na data de instalação do Município, os
 Vereadores eleitos reunir-se-ão, sob a presidência do mais velho, e elegerão a
 Mesa, que se empossará imediatamente; a seguir serão tomados os compromissos do
 Prefeito e do Vice-Prefeito, seguindo-se sua posse perante a Câmara de
 Vereadores. ( Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 192, DJE, 06/09/01)
 
-§ 4.º Fica o Município
 de Caxias do Sul liberado do pagamento de débitos e encargos decorrentes de
 empreendimentos realizados no território do novo Município, e autorizado o
 Estado, a seu critério, a assumi-los. ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 192/STF, DJE de 06/09/01)
 
-§ 5.º A manutenção
 normal do abastecimento d'água e a preservação do manancial da bacia de
 captação do Arroio Faxinal serão reguladas em convênio a ser celebrado entre
 Ana Rech e Caxias do Sul, no prazo máximo de sessenta dias após a instalação do
@@ -7526,7 +7473,6 @@ Militar quadro de servidores civis. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 179/STF, DJE
 de 28/03/14)
 
-Art. 61. No prazo de
 cento e vinte dias da promulgação da Constituição, lei ordinária criará e
 disciplinará o sistema estadual de ciência e tecnologia para integrar os órgãos
 do setor, visando à eficácia da produção científica e tecnológica. (Declarada
@@ -7537,7 +7483,6 @@ Art. 62. No prazo de
 cento e vinte dias da promulgação da Constituição, será editada a lei
 complementar de que trata o art. 236.
 
-Art. 63. No
 prazo de noventa dias da promulgação da Constituição, o Poder Executivo
 submeterá ao Poder Legislativo projeto de lei autorizando o Instituto
 Rio-Grandense do Arroz a vender, sem licitação, derrogado, no particular, o
@@ -7548,7 +7493,6 @@ superior a dois mil metros quadrados, situados na vila. (Declarada a
 inconstitucionalidade do dispositivo na
 ADI n.º 179/STF, DJE de 28/03/14)
 
-Parágrafo único.
 A partir da vigência da lei prevista no “caput”, o perímetro urbano do
 distrito de CR-1, criado pela Lei municipal n.º 079-85, passará à administração
 do Município de Palmares do Sul. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
@@ -8212,7 +8156,6 @@ estaduais.”
 Art. 3.º São
 revogados os parágrafos 3.º, 4.º e 5.º do artigo 32 da Constituição do Estado.
 
-Art. 4.º Ficam extintos os
 cargos em comissão que não atendam às disposições do parágrafo 4.º do artigo 20
 e do artigo 32, “caput”, da Constituição do Estado. (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 1521/STF, DJE de 06/09/13)
@@ -8640,46 +8583,30 @@ GRANDE DO SUL, nos termos do inciso X do artigo 53 da Constituição do Estado e
 parágrafo único do artigo 203 do Regimento Interno, promulga a seguinte Emenda
 Constitucional:
 
-Art. 1.º Ficam
 introduzidas as seguintes alterações no Título IV da Constituição do Estado:
 
-I - O inciso III do artigo 124 passa a vigorar com a
 seguinte redação:
 
-“Art. 124.............................
-
-III - Instituto-Geral de Perícias.”
-
-II - A Seção IV passa a ter o seguinte título:
-
-“Seção
 IV
 
-DO INSTITUTO-GERAL DE
 PERÍCIAS”
 
-III - O artigo 136 e seus parágrafos passam a vigorar
 com a seguinte redação:
 
-“Art. 136. Ao
 Instituto-Geral de Perícias incumbem as perícias médico-legais e
 criminalísticas, os serviços de identificação e o desenvolvimento de estudos e
 pesquisas em sua área de atuação.
 
-§ 1.º O
 Instituto-Geral de Perícias, dirigido por Perito, com notório conhecimento
 científico e experiência funcional, de livre escolha, nomeação e exoneração
 pelo Governador do Estado, tem seu pessoal organizado em carreira, através de
 estatuto próprio.
 
-§ 2.º Os
 integrantes das carreiras do quadro de pessoal do Instituto-Geral de Perícias
 terão regime de trabalho de tempo integral e dedicação exclusiva.
 
-§ 3.º Lei
 Complementar organizará o Instituto-Geral de Perícias."
 
-Art. 2.º Esta
 Emenda Constitucional entra em vigor na data de sua publicação.
 
 Art. 3.º
@@ -9314,21 +9241,17 @@ GRANDE DO SUL, nos termos do inciso X do art. 53 da Constituição do Estado e
 parágrafo único do art. 203 do Regimento Interno, promulga a seguinte Emenda
 Constitucional:
 
-Art. 1.º O §
 4.º do art. 149 da Constituição Estadual passa a vigorar com a seguinte
 redação:
 
-“§ 4.º Os
 orçamentos anuais, de execução obrigatória, compatibilizados com o plano
 plurianual, elaborados com participação popular na forma da lei, e em
 conformidade com a lei de diretrizes orçamentárias, serão os seguintes:”. (NR) (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
-Art. 2.º Ficam
 acrescentados os §§ 11 e 12 ao art. 149 da Constituição Estadual, com a
 seguinte redação:
 
-“§ 11. Na impossibilidade ou inconveniência da
 execução integral dos orçamentos previstos no § 4.º, o Poder Executivo enviará,
 até 31 de outubro de cada ano, projeto de lei à Assembleia Legislativa, que
 será apreciado de acordo com o disposto no art. 62, solicitando autorização
@@ -9336,7 +9259,6 @@ para cancelamento das respectivas dotações, contendo justificativa das razões
 de natureza técnica, econômico-financeira, operacional ou jurídica que
 impossibilitem a execução.
 
-§ 12. No caso
 de existência de eventuais saldos de dotações orçamentárias não executadas até
 o final do exercício, o Poder Executivo apresentará, juntamente com a mensagem
 prevista no inciso IX do art. 82, relatório por função e grupo de despesa,
@@ -9348,7 +9270,6 @@ Art. 3.º Esta
 emenda constitucional entra em vigor na data de sua publicação. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
-Art. 4.º Revogam-se as disposições em contrário. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
 Assembleia Legislativa, em Porto Alegre, 28 de
@@ -9455,10 +9376,8 @@ agropastoris ou florestais, ocorra permissão estabelecida em ato do poder
 público municipal, estadual ou federal circunscrevendo as áreas e estabelecendo
 normas de precaução.”
 
-Art. 2.º Esta
 Emenda Constitucional entra em vigor na data de sua publicação.
 
-Assembleia Legislativa do Estado, em Porto Alegre, 26 de
 junho de 2002.
 
 Deputado Valdir Andres, 1.º Vice-Presidente, no
@@ -10401,7 +10320,6 @@ Deputado Paulo Brum, 4.º Secretário.
 
 __________________________________________________
 
-EMENDA CONSTITUCIONAL N.º
 51
 
 (Declarada a
@@ -10410,20 +10328,13 @@ inconstitucionalidade desta Emenda Constitucional
 na ADI n.º 6472/STF,
 DJE de 17/05/23)
 
-A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO
 GRANDE DO SUL, nos termos do inciso X do art. 53 da Constituição do Estado e
 parágrafo único do art. 203 do Regimento Interno, promulga a seguinte Emenda
 Constitucional:
 
-Art. 1.º O §
 2.º do art. 74 da Constituição do Estado do Rio Grande do Sul passa a vigorar
 com a seguinte redação:
 
-“Art. 74..............................
-
-.............................................
-
-§ 2.º Os
 Auditores Substitutos de Conselheiro, em número de sete, nomeados pelo
 Governador do Estado após aprovação em concurso público de provas e títulos
 realizado pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão as
@@ -10431,10 +10342,8 @@ mesmas garantias e impedimentos dos Conselheiros, e subsídios que
 corresponderão a noventa e cinco por cento dos subsídios de Conselheiros, e
 quando em substituição a esses, também os mesmos vencimentos do titular.”
 
-Art. 2.º Esta
 Emenda Constitucional entra em vigor na data de sua publicação.
 
-Assembleia Legislativa do Estado, em Porto Alegre, 30 de
 novembro de 2005.
 
 Deputado Iradir Pietroski, Presidente.
@@ -15577,7 +15486,6 @@ Seção I - Disposições Gerais
 Seção II - Do Tribunal de
 Justiça (arts. 94 e 95)
 
-Seção III -
 Do Tribunal de Alçada (Suprimida
 pela EC n.º 22, de 11/12/97) (arts. 96 e 97)
 
