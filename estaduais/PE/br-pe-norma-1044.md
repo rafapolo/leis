@@ -18,11 +18,31 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º Ficam criados o Sistema de Previdência Social dos Servidores do Estado de Pernambuco e a Fundação de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco - FUNAPE.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Sistema de Previdência Social dos Servidores do Estado de Pernambuco compreenderá o programa de previdência de que são beneficiários:
 
-I - [redação anterior não preservada na fonte]
+I - os seguintes segurados, ativos, inativos, reformados ou na reserva remunerada:
 
-II - [redação anterior não preservada na fonte]
+a) os servidores públicos do Estado titulares de cargos efetivos;
+
+b) os servidores das autarquias do Estado titulares de cargos efetivos;
+
+c) os servidores das fundações públicas do Estado titulares de cargos efetivos;
+
+d) os membros de Poder do Estado;
+
+e) os servidores de órgãos autônomos do Estado titulares de cargos efetivos; e
+
+f) os Militares do Estado;
+
+II - os dependentes e os pensionistas dos segurados.
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+V - (SUPRIMIDO) (Revogado)
+
+VI - (SUPRIMIDO) (Revogado)
 
 § 2º Não estão abrangidos pelo Sistema de Previdência Social dos Servidores Públicos do Estado de Pernambuco, os ocupantes, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de cargos eletivos, de outros cargos temporários, de emprego público, bem como os que, a qualquer título, exerçam, em caráter privado, serviços públicos delegados.
 
@@ -498,9 +518,9 @@ a) [redação anterior não preservada na fonte]
 
 b) [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para efeito do disposto no inciso I, deste artigo, é reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Equiparar-se-ão ao cônjuge ou ao companheiro de união estável o cônjuge separado judicialmente ou de fato, o divorciado e o ex-companheiro de união estável que recebiam pensão de alimentos.
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -680,7 +700,7 @@ Art. 44 [redação anterior não preservada na fonte]
 
 Art. 45. Será computado, integralmente, o tempo de contribuição no serviço público federal, estadual, distrital e municipal, prestado sob a égide de qualquer regime jurídico, bem como as contribuições feitas para instituições oficiais de previdência social brasileira na forma da lei.
 
-Art. 46 [redação anterior não preservada na fonte]
+Art. 46. Concedida a aposentadoria, transferência para a inatividade, reforma ou pensão, pela FUNAPE, na forma da lei, será o ato publicado e encaminhado à apreciação do Tribunal de Contas do Estado.
 
 Parágrafo único. Caso o ato de concessão não seja aprovado pelo Tribunal de Contas, o processo do benefício será imediatamente revisto, sendo promovidas pela FUNAPE as medidas administrativas pertinentes, inclusive, se couber, recurso junto ao órgão de controle externo, sem prejuízo do disposto no art. 17 desta Lei Complementar.
 
@@ -696,15 +716,15 @@ Art. 48. A pensão por morte consistirá na importância mensal conferida aos de
 
 Parágrafo único. O benefício do _caput_ será devido em caráter provisório, quando houver morte presumida do segurado.
 
-Art. 49 [redação anterior não preservada na fonte]
+Art. 49. A pensão por morte será devida aos dependentes a contar:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - da data da decisão judicial, no caso de declaração de ausência; e
 
-III - [redação anterior não preservada na fonte]
+III - da data da ocorrência do desaparecimento do segurado por motivo de catástrofe, acidente ou desastre, mediante prova idônea.
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. O valor da pensão por morte será igual:
 
 I - [redação anterior não preservada na fonte]
 
@@ -715,6 +735,10 @@ II - [redação anterior não preservada na fonte]
 § 2º [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -862,7 +886,7 @@ Art. 62. Constituirão receita ou patrimônio do FUNAFIN:
 
 I - as contribuições sociais do Estado, bem como das autarquias e fundações públicas estaduais, na forma desta Lei Complementar;
 
-II - [redação anterior não preservada na fonte]
+II - as contribuições sociais dos servidores públicos estaduais, dos servidores das autarquias e das fundações públicas estaduais, titulares de cargo efetivo, dos membros de Poder, dos membros do Ministério Público e do Tribunal de Contas do Estado, e dos Militares do Estado, em atividade ou inativos, bem como dos respectivos pensionistas, considerados inelegíveis na forma definida nesta Lei Complementar;
 
 III - o produto da alienação dos bens do seu patrimônio;
 
@@ -948,7 +972,7 @@ Art. 66 [redação anterior não preservada na fonte]
 
 (Redação e posição alteradas pelo art. 1º da [Lei Complementar nº 56, de 30 de dezembro de 2003](https://legis.alepe.pe.gov.br/).)
 
-Art. 67 [redação anterior não preservada na fonte]
+Art. 67. Cada um dos Poderes do Estado, bem como o Tribunal de Contas do Estado, o Ministério Público Estadual, as autarquias e fundações públicas estaduais ficam também diretamente responsáveis pela retenção e recolhimento das contribuições devidas pelos seus servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder e militares do Estado, ativos, inativos e dos pensionistas, aos respectivos Fundos credores daquelas contribuições, sem prejuízo das obrigações acessórias previstas nesta Lei Complementar para os diversos órgãos, Poderes e autarquias e fundações públicas estaduais.
 
 Art. 68. Atuando por delegação da FUNAPE, que o contratará, em nome e por conta de cada um dos Fundos de que trata o art. 2º, desta Lei Complementar, o gestor financeiro de cada um deles, praticará, sempre de acordo com o plano de aplicações e investimentos de que trata o art. 12, inciso I, letra "d", _in fine_, desta Lei Complementar, os seguintes atos:
 
@@ -982,7 +1006,7 @@ I - a aplicação de recursos em títulos da Dívida Pública dos Estados e dos 
 
 II - a concessão de empréstimos ou financiamentos de qualquer natureza aos respectivos segurados e ao Poder Público, inclusive quaisquer entidades por ele controladas ou mantidas, ressalvada, tão somente a aplicação em títulos da Dívida Pública Federal, desde que remunerados segundo as mesmas condições e taxas dos demais títulos da Dívida Pública Federal colocados no mercado financeiro.
 
-Art. 69 [redação anterior não preservada na fonte]
+Art. 69. Constituirá fato gerador das contribuições dos segurados e dos pensionistas para os fundos criados nesta Lei Complementar a percepção efetiva ou a aquisição por estes da disponibilidade econômica ou jurídica:
 
 I - [redação anterior não preservada na fonte]
 
@@ -990,9 +1014,15 @@ II - [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O encarregado de ordenar ou de supervisionar a retenção e o recolhimento das contribuições dos segurados e pensionistas devidas aos Fundos criados por esta Lei Complementar que deixar de as reter ou de as recolher, no prazo legal, será objetiva e pessoalmente responsável, na forma prevista no art. 135, incisos II e III, do Código Tributário Nacional, pelo pagamento dessas contribuições e das penalidades cabíveis, sem prejuízo da sua responsabilidade administrativa, civil e penal, pelo ilícito que eventualmente tiver praticado e da responsabilidade do Poder, órgão autônomo, autarquias ou fundações públicas estaduais a que for vinculados por essas mesmas contribuições e penalidades.
 
-Art. 70 [redação anterior não preservada na fonte]
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+Art. 70. A base de cálculo das contribuições dos segurados e pensionistas para os fundos criados por esta Lei Complementar será:
 
 I - [redação anterior não preservada na fonte]
 
@@ -1024,7 +1054,7 @@ VII - às verbas de natureza meramente indenizatória;
 
 § 5º [redação anterior não preservada na fonte]
 
-Art. 71 [redação anterior não preservada na fonte]
+Art. 71. As alíquotas das contribuições mensais dos segurados e pensionistas para os Fundos criados por esta Lei Complementar serão, excludentemente, conforme o caso, em função da vinculação do segurado e do pensionista a cada um dos Fundos criados por esta Lei Complementar, as seguintes:
 
 I - [redação anterior não preservada na fonte]
 
@@ -1032,9 +1062,13 @@ II - [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 72 [redação anterior não preservada na fonte]
+Art. 72. Os contribuintes das contribuições dos segurados e dos pensionistas para os fundos, criados por esta Lei Complementar, serão os titulares da percepção efetiva ou da disponibilidade econômica ou jurídica:
 
 I - [redação anterior não preservada na fonte]
+
+a) contribuirão para o FUNAPREV: as pessoas naturais mencionadas no inciso II, do art. 61, desta Lei Complementar; e
+
+b) contribuirão para o FUNAFIN: as pessoas naturais mencionadas no inciso II, do art. 62, desta Lei Complementar;
 
 II - [redação anterior não preservada na fonte]
 
@@ -1086,9 +1120,9 @@ Parágrafo único. Excluem a aplicação das penalidades de que trata o _caput_ 
 
 **E DA FORMA E PRAZOS DE RECOLHIMENTO**
 
-Art. 79 [redação anterior não preservada na fonte]
+Art. 79. Cada um dos Poderes do Estado, os órgãos autônomos, as autarquias e fundações públicas estaduais, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, os órgãos e entidades cessionários, ficam diretamente responsáveis, relativamente a seus segurados e pensionistas:
 
-I - [redação anterior não preservada na fonte]
+I - pela retenção na fonte, na forma prevista no § 1º do art. 69 desta Lei Complementar, na qualidade de responsável tributário e contribuinte substituto do segurado e pensionista, por ocasião da ocorrência do seu fato gerador, da parcela, em espécie, da remuneração, proventos e pensões, a qualquer título, inclusive dos subsídios, oriunda dos cofres públicos estaduais, das autarquias e das fundações públicas, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, oriunda dos órgãos e entidades cessionários, correspondente à contribuição do segurado ativo por este devidas, na forma desta Lei Complementar, aos fundos por ela criados;
 
 II - [redação anterior não preservada na fonte]
 
@@ -1102,11 +1136,11 @@ III - [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
 
-Art. 80 [redação anterior não preservada na fonte]
+Art. 80. Ficam, também, diretamente responsáveis pelo cumprimento das obrigações acessórias, na forma prevista em lei, cada um dos Poderes do Estado, os órgãos autônomos, as autarquias e fundações públicas estaduais, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, os órgãos e entidades cessionários, relativamente a seus segurados e pensionistas:
 
-I - [redação anterior não preservada na fonte]
+I - pela entrega mensal, até o último dia útil do mês de ocorrência do fato gerador das contribuições previdenciárias previstas nesta Lei Complementar, de arquivo digital contendo o registro individualizado por segurado ou pensionista, com os elementos definidos em decreto, que possibilitem, por parte da FUNAPE, a execução das atividades de gestão, controle e fiscalização; e
 
-II - [redação anterior não preservada na fonte]
+II - pela entrega, em caráter extraordinário, no prazo e forma definidos em documento formal de solicitação expedido pela FUNAPE, de elementos que se fizerem necessários à consecução das atividades da fundação.
 
 a) (SUPRIMIDA) (Revogado)
 
