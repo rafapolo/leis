@@ -68,6 +68,8 @@ Art. 7º - A Região Metropolitana de Belo Horizonte é integrada pelos Municíp
 
 .
 
+.
+
 SEÇÃO II
 
 Das Funções Públicas de Interesse Comum na Região Metropolitana de Belo Horizonte
@@ -287,6 +289,8 @@ SEÇÃO VI
 Do Colar Metropolitano
 
 Art. 21 - O Colar Metropolitano da Região Metropolitana de Belo Horizonte é constituído pelos municípios de Barão de Cocais, Belo Vale, Bonfim, Fortuna de Minas, Funilândia, Inhaúma, Itabirito, Itaúna, Moeda, Pará de Minas, Prudente de Morais, Santa Bárbara, São José da Varginha e Sete Lagoas.
+
+.
 
 Art. 22 - Os municípios do entorno da Região Metropolitana de Belo Horizonte atingidos pelo processo de metropolização integrarão o planejamento, a organização e a execução de funções públicas de interesse comum.
 
