@@ -108,6 +108,8 @@ h) incêndio e transporte de bens pertencentes a pessoas jurídicas, situados no
 
 j) crédito à exportação, quando julgado conveniente pelo CNSP, ouvido o Conselho Nacional do Comércio Exterior (CONCEX).
 
+l) danos pessoais causados por embarcações, ou por sua carga, a pessoas transportadas ou não;
+
 Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-se ao segurado para os eleitos de contratação e manutenção do seguro.
 
 § 1º Para os efeitos deste decreto-lei, estipulante é a pessoa que contrata seguro por conta de terceiros, podendo acumular a condição de beneficiário.
