@@ -32,6 +32,14 @@ e) por outros fatores alheios à vontade do exportador.
 
 § 3º Para fins de aplicação do disposto no § 2º deste artigo, o regulamento poderá estabelecer percentuais de tolerância para a falta apurada na importação de granéis que, por sua natureza ou condições de manuseio na descarga, estejam sujeitos à quebra ou decréscimo de quantidade ou peso.
 
+§ 4º O imposto não incide sobre mercadoria estrangeira:
+
+I - destruída sob controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada;
+
+II - em trânsito aduaneiro de passagem, acidentalmente destruída; ou
+
+III - que tenha sido objeto de pena de perdimento, exceto na hipótese em que não seja localizada, tenha sido consumida ou revendida.
+
 CAPÍTULO II
 
 BASE DE CÁLCULO
@@ -210,6 +218,8 @@ III - Os casos de importações resultando de concorrência com financiamento in
 
 IV -
 
+V - bens doados, destinados a fins culturais, científicos e assistenciais, desde que os beneficiários sejam entidades sem fins lucrativos.
+
 Art. 18. O Conselho de Política Aduaneira formulará critérios, gerais ou específicos, para julgamento da similaridade, à vista das condições de oferta do produto nacional, e observada as seguintes normas básicas:
 
 I - Preço não superior ao custo de importação em cruzeiros do similar estrangeiro, calculado com base no preço normal, acrescido dos tributos que incidem sobre a importação, e de outros encargos de efeito equivalente;
@@ -330,7 +340,7 @@ IV - Apuração de infrações por descumprimento de medidas de controle estabel
 
 Art. 35. Em tudo o que interessar à fiscalização aduaneira, na zona primária, a autoridade aduaneira tem precedência sobre as demais que ali exercem suas atribuições.
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 36. A fiscalização aduaneira poderá ser ininterrupta, em horários determinados, ou eventual, nos portos, aeroportos, pontos de fronteira e recintos alfandegados.
 
 § 1º A administração aduaneira determinará os horários e as condições de realização dos serviços aduaneiros, nos locais referidos no caput.
 
@@ -340,7 +350,13 @@ CAPÍTULO II
 
 NORMAS GERAIS DO CONTROLE ADUAREIRO DOS VEÍCULOS
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. O transportador deve prestar à Secretaria da Receita Federal, na forma e no prazo por ela estabelecidos, as informações sobre as cargas transportadas, bem como sobre a chegada de veículo procedente do exterior ou a ele destinado.
+
+§ 1º O agente de carga, assim considerada qualquer pessoa que, em nome do importador ou do exportador, contrate o transporte de mercadoria, consolide ou desconsolide cargas e preste serviços conexos, e o operador portuário, também devem prestar as informações sobre as operações que executem e respectivas cargas.
+
+§ 2º Não poderá ser efetuada qualquer operação de carga ou descarga, em embarcações, enquanto não forem prestadas as informações referidas neste artigo.
+
+§ 3º A Secretaria da Receita Federal fica dispensada de participar da visita a embarcações prevista no art. 32 da Lei nº 5.025, de 10 de junho de 1966.
 
 § 4º A autoridade aduaneira poderá proceder às buscas em veículos necessárias para prevenir e reprimir a ocorrência de infração à legislação, inclusive em momento anterior à prestação das informações referidas no caput. [(Parágrafo único transformado em § 4º com redação dada pela Medida Provisória nº 135, de 30/10/2003,](http://www2.camara.leg.br/legin/fed/medpro/2003/medidaprovisoria-135-30-outubro-2003-497307-publicacaooriginal-1-pe.html) [convertida na Lei nº 10.833, de 29/12/2003)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10833-29-dezembro-2003-497045-publicacaooriginal-1-pl.html)
 
@@ -399,6 +415,10 @@ Art. 49. O despacho aduaneiro poderá ser efetuado em zona primária ou em outro
 Art. 50 [redação anterior não preservada na fonte]
 
 § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador ou do exportador. [(Parágrafo único transformado em § 1º com redação dada pela Medida Provisória nº 135, de 30/10/2003,](http://www2.camara.leg.br/legin/fed/medpro/2003/medidaprovisoria-135-30-outubro-2003-497307-publicacaooriginal-1-pe.html) [convertida na Lei nº 10.833, de 29/12/2003)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10833-29-dezembro-2003-497045-publicacaooriginal-1-pl.html)
+
+§ 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante, do importador ou do exportador.
+
+§ 3º Nas hipóteses dos §§ 1º e 2º, o depositário e o transportador, ou seus prepostos, representam o viajante, o importador ou o exportador, para efeitos de identificação, quantificação e descrição da mercadoria verificada.
 
 Art. 51. Concluída a conferência aduaneira, sem exigência fiscal relativamente a valor aduaneiro, classificação ou outros elementos do despacho, a mercadoria será desembaraçada e posta à disposição do importador.
 
@@ -740,7 +760,7 @@ Parágrafo único. Aplicam-se cumulativamente:
 
 I - no caso do inciso II do caput, a pena de perdimento da mercadoria;
 
-II - [redação anterior não preservada na fonte]
+II - no caso do inciso III do caput, a multa de R$ 200,00 (duzentos reais) por passageiro ou tripulante conduzido pelo veículo que efetuar a operação proibida, além do perdimento da mercadoria que transportar.
 
 Seção IV
 
@@ -814,13 +834,19 @@ d) pelo extravio ou falta de mercadoria, inclusive apurado em ato de vistoria ad
 
 III - De 20% (vinte por cento):
 
+a) (Revogado)
+
 b) pela chegada ao país de bagagem e bens de passageiro fora dos prazos regulamentares, quando se tratar de mercadoria sujeita a tributação.
 
 IV - De 10% (dez por cento):
 
+a) (Revogado)
+
 b) pela apresentação de fatura comercial sem o visto consular, quando exigida essa formalidade;
 
 c) pela comprovação, fora do prazo, da chegada da mercadoria no destino, nos casos de reexportação e trânsito.
+
+V - (Revogado)
 
 § 1º No caso de papel com linhas ou marcas d'água, as multas previstas nos incisos I e II serão de 150% e 75%, respectivamente, adotando-se, para calculá-las, a maior alíquota do imposto taxada para papel, similar, destinado a impressão, sem aquelas características. [(Parágrafo único transformado em § 1º com redação dada pelo Decreto-Lei nº 751, de 8/8/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-751-8-agosto-1969-362729-publicacaooriginal-1-pe.html)
 
@@ -830,13 +856,13 @@ a) venda não faturada de sobra de papel não impresso (mantas, aparas de bobina
 
 b) venda de sobra de papel não impresso, mantas, aparas de bobinas e restos de bobinas, salva a editoras ou, como matéria-prima a fábricas.
 
-Art. 107 [redação anterior não preservada na fonte]
+Art. 107. Aplicam-se ainda as seguintes multas:
 
-I - [redação anterior não preservada na fonte]
+I - de R$ 50.000,00 (cinqüenta mil reais), por contêiner ou qualquer veículo contendo mercadoria, inclusive a granel, ingressado em local ou recinto sob controle aduaneiro, que não seja localizado;
 
-II - [redação anterior não preservada na fonte]
+II - de R$ 15.000,00 (quinze mil reais), por contêiner ou veículo contendo mercadoria, inclusive a granel, no regime de trânsito aduaneiro, que não seja localizado;
 
-III - [redação anterior não preservada na fonte]
+III - de R$ 10.000,00 (dez mil reais), por desacato à autoridade aduaneira;
 
 IV - de R$ 5.000,00 (cinco mil reais):
 
@@ -850,13 +876,27 @@ d) a quem promover a saída de veículo de local ou recinto sob controle aduanei
 
 e) por deixar de prestar informação sobre veículo ou carga nele transportada, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada à empresa de transporte internacional, inclusive a prestadora de serviços de transporte internacional expresso porta-a-porta, ou ao agente de carga; e
 
-f) [redação anterior não preservada na fonte]
+f) por deixar de prestar informação sobre carga armazenada, ou sob sua responsabilidade, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada ao depositário ou ao operador portuário;
 
 V - de R$ 3.000,00 (três mil reais), ao transportador de carga ou de passageiro, pelo descumprimento de exigência estabelecida para a circulação de veículos e mercadorias em zona de vigilância aduaneira;
 
 VI - de R$ 2.000,00 (dois mil reais), no caso de violação de volume ou unidade de carga que contenha mercadoria sob controle aduaneiro, ou de dispositivo de segurança;
 
 VII - de R$ 1.000,00 (mil reais):
+
+a) por volume depositado em local ou recinto sob controle aduaneiro, que não seja localizado;
+
+b) pela importação de mercadoria estrangeira atentatória à moral, aos bons costumes, à saúde ou à ordem pública, sem prejuízo da aplicação da pena prevista no inciso XIX do art. 105;
+
+c) pela substituição do veículo transportador, em operação de trânsito aduaneiro, sem autorização prévia da autoridade aduaneira;
+
+d) por dia, pelo descumprimento de condição estabelecida pela administração aduaneira para a prestação de serviços relacionados com o despacho aduaneiro;
+
+e) por dia, pelo descumprimento de requisito, condição ou norma operacional para habilitar-se ou utilizar regime aduaneiro especial ou aplicado em áreas especiais, ou para habilitar-se ou manter recintos nos quais tais regimes sejam aplicados;
+
+f) por dia, pelo descumprimento de requisito, condição ou norma operacional para executar atividades de movimentação e armazenagem de mercadorias sob controle aduaneiro, e serviços conexos; e
+
+g) por dia, pelo descumprimento de condição estabelecida para utilização de procedimento aduaneiro simplificado;
 
 VIII - de R$ 500,00 (quinhentos reais):
 
@@ -868,19 +908,33 @@ c) por dia de atraso ou fração, no caso de veículo que, em operação de trâ
 
 d) por erro ou omissão de informação em declaração relativa ao controle de papel imune; e
 
+e) pela não-apresentação do romaneio de carga (packing-list) nos documentos de instrução da declaração aduaneira;
+
+IX - de R$ 300,00 (trezentos reais), por volume de mercadoria, em regime de trânsito aduaneiro, que não seja localizado no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
+
 X - de R$ 200,00 (duzentos reais):
 
 a) por tonelada de carga a granel em regime de trânsito aduaneiro que não seja localizada no veículo transportador, limitada ao valor de R$ 15.000,00 (quinze mil reais);
 
 b) para a pessoa que ingressar em local ou recinto sob controle aduaneiro sem a regular autorização; e
 
+c) pela apresentação de fatura comercial em desacordo com uma ou mais de uma das indicações estabelecidas no regulamento; e
+
 XI - de R$ 100,00 (cem reais):
 
 a) por volume de carga não manifestada pelo transportador, sem prejuízo da aplicação da pena prevista no inciso IV do art. 105; e
 
+b) por ponto percentual que ultrapasse a margem de 5% (cinco por cento), na diferença de peso apurada em relação ao manifesto de carga a granel apresentado pelo transportador rodoviário ou ferroviário.
+
+§ 1º O recolhimento das multas previstas nas alíneas e, f e g do inciso VII não garante o direito a regular operação do regime ou do recinto, nem a execução da atividade, do serviço ou do procedimento concedidos a título precário.
+
+§ 2º As multas previstas neste artigo não prejudicam a exigência dos impostos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso.
+
 Art. 108. Aplica-se a multa de 50% (cinqüenta por cento) da diferença de imposto apurada em razão de declaração indevida de mercadoria, ou atribuição de valor ou quantidade diferente do real, quando a diferença do imposto for superior a 10% (dez por cento) quanto ao preço e a 5% (cinco por cento) quanto a quantidade ou peso em relação ao declarado pelo importador.
 
 Parágrafo único. Será de 100% (cem por cento) a multa relativa a falsa declaração correspondente ao valor, à natureza e a quantidade.
+
+Art. 109. (Revogado)
 
 Art. 110. Todos os valores expressos em cruzeiros, nesta lei, serão atualizados anualmente segundo, os índices de correção monetária fixados pelo Conselho Nacional de Economia.
 
@@ -1033,6 +1087,8 @@ DECADÊNCIA E PRESCRIÇÃO
 CAPÍTULO ÚNICO
 
 DISPOSIÇÕES GERAIS
+
+Art. 137. (Revogado)
 
 Art. 138. O direito de exigir o tributo extingue-se em 5 (cinco) anos, a contar do primeiro dia do exercício seguinte àquele em que poderia ter sido lançado.
 
@@ -1253,6 +1309,10 @@ Pena: multa de 20% (vinte por cento) do valor da mercadoria.
 § 1º Após o vencimento dos prazos indicados no inciso III, alínea a, do caput deste artigo, a importação será considerada como tendo sido realizada sem guia de importação ou documento equivalente.
 
 § 2º As multas previstas neste artigo não poderão ser:
+
+I - inferiores a R$ 500,00 (quinhentos reais);
+
+II - superiores a R$ 5.000,00 (cinco mil reais) nas hipóteses previstas nas alíneas a, b e c, item 2, do inciso III do caput deste artigo.
 
 § 3º Os limites de valor, a que se refere o parágrafo anterior, serão atualizados anualmente pelo Secretário da Receita Federal, de acordo com o índice de correção das Obrigações Reajustáveis do Tesouro Nacional, desprezadas, para o limite mínimo, as frações de Cr$ 100,00 (cem cruzeiros) e, para o limite máximo as frações de Cr$ 1.000,00 (hum mil cruzeiros).
 

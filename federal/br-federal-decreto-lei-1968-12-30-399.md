@@ -42,6 +42,8 @@ Art. 2º O Ministro da Fazenda estabelecerá medidas especiais de contrôle fisc
 
 Art. 3º Ficam incursos nas penas previstas no artigo 334 do Código Penal os que, em infração às medidas a serem baixadas na forma do artigo anterior adquirirem, transportarem, venderem, expuserem à venda, tiverem em depósito, possuirem ou consumirem qualquer dos produtos nêle mencionados.
 
+Parágrafo único. Sem prejuízo da sanção penal referida neste artigo, será aplicada, além da pena de perdimento da respectiva mercadoria, a multa de R$ 2,00 (dois reais) por maço de cigarro ou por unidade dos demais produtos apreendidos.
+
 Art. 4º As mercadorias de procedência estrangeira apreendidas, conforme instruções baixadas pelo Ministro da Fazenda, serão levadas a leilão ou vendidas em concorrência pública, independentemente de qualquer decisão judicial, convertendo-se o produto em Obrigações Reajustáveis do Tesouro Nacional, as quais ficarão caucionadas até a decisão final do litígio.
 
 Parágrafo único. Sendo a sentença do feito favorável à Fazenda, converter-se-á o produto da venda das Obrigações aos títulos próprios, ou entregar-se-á à parte interessada, se vencedora esta.
