@@ -144,7 +144,7 @@ d) o saldo não integralizado do capital social.
 
 e)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A correção será procedida por ocasião do encerramento do balanço de cada exercício, e os lançamentos consequentes registrados no próprio exercício social a que se refere, em conta apropriada do passivo não exigível e a débito da conta de lucros e perdas, e, vedada a sua utilização para qualquer outro fim, deverá ser incorporada no capital social, a critério da emprêsa, de acordo com a legislação especifica.
 
 § 4º Nos exercícios financeiros de 1969 e 1970, as pessoas jurídicas adquirirão obrigatòriamente, Obrigações Reajustáveis do Tesouro Nacional, intransferíveis por dois anos, em montante equivalente a 15% (quinze por cento) em cada exercício do total da reserva contabilizada nos têrmos dêste artigo.
 
