@@ -3164,7 +3164,7 @@ Falsificação de papéis públicos
 
 Art. 293. Falsificar, fabricando-os ou alterando-os:
 
-I - [redação anterior não preservada na fonte]
+I - selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;
 
 II - papel de crédito público que não seja moeda de curso legal;
 
@@ -3178,11 +3178,17 @@ VI - bilhete, passe ou conhecimento de empresa de transporte administrada pela U
 
 Pena - reclusão, de dois a oito anos, e multa.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Incorre na mesma pena quem:
+
+I - usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;
+
+II - importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;
 
 III - importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:
 
 a) em que tenha sido aplicado selo que se destine a controle tributário, falsificado;
+
+b) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.
 
 § 2º Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:
 
@@ -3191,6 +3197,8 @@ Pena - reclusão, de um a quatro anos, e multa.
 § 3º Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.
 
 § 4º Quem usa ou restitui à circulação, embora recebido de boa fé, qualquer dos papeis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.
+
+§ 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.
 
 Petrechos de falsificação
 
