@@ -410,19 +410,31 @@
 
 **Art. 40.** Os Deputados Estaduais são invioláveis no exercício do mandato, por suas opiniões, palavras e votos.
 
+**Art. 40.** Os Deputados Estaduais são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
+
 **§ 1º** Desde a expedição do diploma, os Deputados Estaduais não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença da Assembleia Legislativa.
+
+**§ 1º** Desde a expedição do diploma, os Deputados Estaduais não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Assembléia Legislativa para que, pelo voto da maioria de seus membros, resolva sobre a prisão.
 
 **§ 2º** O indeferimento do pedido de licença ou a ausência da deliberação suspende a prescrição, enquanto durar o mandato.
 
+**§ 2º** Recebida a denúncia contra o Deputado, por crime ocorrido após a diplomação, o Tribunal de Justiça dará ciência à Assembléia Legislativa, que por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até decisão final, sustar o andamento da ação.
+
 **§ 3º** No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, à Assembleia Legislativa, para que, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa.
 
+**§ 3º** O pedido de sustação será apreciado pela Assembléia Legislativa do prazo improrrogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora.
+
 **§ 4º** Os Deputados Estaduais serão submetidos a processo e julgamento nos crimes comuns pelo Tribunal de Justiça do Estado.
+
+**§ 4º** A sustação do processo suspende a prescrição, enquanto durar o mandato.
 
 **§ 5º** Os Deputados Estaduais não serão obrigados a testemunhar sobre informações, recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
 
 **§ 6º** Nos demais casos, as prerrogativas processuais dos Deputados Estaduais arrolados como testemunhas não subsistirão, se deixarem de atender, sem justa causa, no prazo de trinta dias, o convite judicial.
 
 **§ 7º** A incorporação de Deputados Estaduais às Forças Armadas, em tempo de guerra, ainda que militares, dependerá de prévia licença da Assembleia Legislativa, que deliberará em votação secreta e pela maioria absoluta de seus membros.
+
+**§ 8º** As imunidades dos Deputados Estaduais subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa, nos casos de atos praticados fora do recinto da Assembléia Legislativa, que sejam incompatíveis com a execução da medida.
 
 **Art. 41.** O Deputado Estadual não poderá:
 
