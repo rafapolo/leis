@@ -6,6 +6,10 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Art. 3º   A alínea b do item IV do artigo 4º do Decreto-Lei nº 651, de 26 de agosto de 1938, alterado pelo artigo 1º do Decreto-Lei nº 1.505, de 23 de dezembro de 1976, passa a ter a seguinte redação:
 
 “Art. 4º..................................................................................................................
