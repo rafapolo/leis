@@ -6,6 +6,8 @@ Art. 1º – Fica o Governo do Estado autorizado a doar por escritura pública, 
 
 Parágrafo único – O imóvel de que trata este artigo confronta com propriedades da Prefeitura de Caxambu e com a rua João Pessoa.
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – O imóvel doado reverterá ao Patrimônio do Estado, se por qualquer motivo não for cumprida a finalidade da doação.”
