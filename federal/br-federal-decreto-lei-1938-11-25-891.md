@@ -84,6 +84,8 @@ Para extrair, produzir, fabricar, transformar, preparar, possuir, importar, expo
 
 Artigo 4º
 
+A Seção de Fiscalização do Exercício Profissional do Departamento Nacional de Saúde é a única repartição autorizada a conceder certificados e autorizações de importação, exportação e reexportação de substâncias entorpecentes a drogarias, laboratórios, farmácias e estabelecimentos fabris quites dos impôstos respectivos, que depositarem, na Caixa Econômica Federal, a importância que lhes fôr arbitrada com caução de Cr$ 30.000,00 a Cr$ 50.000,00 para responder por eventuais multas e custas processuais, bem como por outras cominações.
+
 § 1º Não será concedido certificado de importação de entorpecente a quem haja sofrido condenação em processo que tiver por causa a infração prevista nesta lei, nem à sociedade comercial de que faça parte.
 
 § 2º Os importadores que na data da publicação da presente lei tiverem caução inferior à quantia mínima estabelecida neste artigo, terão o prazo de três meses para elevá-la ao que for arbitrado pela autoridade sanitária; findo este prazo, sem satisfazer tal determinação, cessarão os seus direitos como importadores de entorpecentes.
