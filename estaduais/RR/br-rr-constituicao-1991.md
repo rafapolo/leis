@@ -102,6 +102,8 @@ Art. 64. São crimes de responsabilidade os atos ou omissões do Governador do E
 
 II - [redação anterior não preservada na fonte]
 
+II - em crimes de responsabilidade, após a instauração do processo pela Assembleia Legislativa; (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 4805, a expressão ‘’após a instauração do processo pela Assembleia Legislativa˜, Publicação DJE 01/12/2017 - com o trânsito em julgado em 14/11/2017) § 2º Se, decorrido o prazo de 180 (cento e oitenta) dias,o julgamento não estiver concluído, cessará o afastamento, sem prejuízo do regular prosseguimento do processo; (ADI 5895 - Concedida medida cautelar para suspender a eficácia do inciso deste parágrafo. Decisão de 16/02/2018, DJE nº 31, divulgado em 20/02/2018, fl. 30). § 3º Enquanto não sobrevier sentença condenatória nas infrações penais comuns o Governador não estará sujeito à prisão.. (O STF na ADI 1019, declarou este parágrafo inconstitucional). § 4º O Governador, na vigência do seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.. (O STF na ADI 1019, declarou este parágrafo inconstitucional). (Revogado)
+
 Seção VI Dos Secretários de Estado
 
 Art. 66. Os Secretários de Estado serão escolhidos entre brasileiros maiores de 21 (vinte e um) anos e no exercício dos direitos políticos. Art. 67. Os Secretários de Estado, auxiliares diretos e da confiança do Governador, serão responsáveis pelos atos que praticarem ou referendarem no exercício do cargo.
