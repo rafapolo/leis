@@ -68,6 +68,8 @@ Art. 3º Todo alimento somente será exposto ao consumo ou entregue à venda dep
 
 § 4º Para a concessão do registro a autoridade competente obedecerá às normas e padrões fixados pela Comissão Nacional de Normas e Padrões para Alimentos.
 
+Art. 4º (Revogado)
+
 Art. 5º Estão, igualmente, obrigados a registro no órgão competente do Ministério da Saúde:
 
 I - Os aditivos intencionais;
