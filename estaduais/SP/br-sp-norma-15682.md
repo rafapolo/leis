@@ -1,8 +1,8 @@
 # LEI Nº 8.318, DE 17 DE JUNHO DE 1993
 
-### _Altera dispositivos da Lei nº 7818, de 23 de abril de 1992, que institui o Curso de Preparação à Carreira de Juiz da Escola Paulista da Magistratura._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera dispositivos da Lei nº 7818, de 23 de abril de 1992, que institui o Curso de Preparação à Carreira de Juiz da Escola Paulista da Magistratura._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

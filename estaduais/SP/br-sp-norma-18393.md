@@ -1,24 +1,16 @@
 # LEI Nº 7.818, DE 23 DE ABRIL DE 1992
 
-### _Dispõe sobre o curso de preparação à carreira de Juiz, da Escola Paulista da Magistratura, e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre o curso de preparação à carreira de Juiz, da Escola Paulista da Magistratura, e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
 **Artigo 1º -** Os candidatos aprovados em prova inicial de concurso de ingresso na Magistratura, em número não superior à metade dos cargos de Juiz Substituto, serão matriculados ex-officio no Curso de Preparação à Carreira de Juiz, ministrado pela Escola Paulista da Magistratura.
 
-Artigo 1.º - Os candidatos aprovados em prova inicial de concurso de ingresso na Magistratura, em número não superior ao dos cargos de Juiz Substituto, serão matriculados "ex officio" no Curso de Preparação à Carreira de Juiz, ministrado pela Escola Paulista da Magistratura. (NR)
-
-\- _Artigo 1º, "caput", com redação dada pela [Lei nº 8.318, de 17/06/1993](http://www.al.sp.gov.br/norma?id=15682)._
-
 **Parágrafo único -** O Curso de Preparação à Carreira de Juiz terá duração máxima de seis meses.
 
 **Artigo 2º -** Para ser admitido às demais provas do concurso de ingresso na Magistratura, o candidato deverá apresentar certificado de conclusão do Curso de Preparação à Carreira de Juiz, com aproveitamento.
-
-Artigo 2.º - Para prosseguir no concurso de ingresso na Magistratura, o candidato deverá apresentar certificado de conclusão do Curso de Preparação à Carreira de Juiz, com aproveitamento. (NR)
-
-_\- Artigo 2º, "caput", com redação dada pela [Lei nº 8.318, de 17/06/1993](http://www.al.sp.gov.br/norma?id=15682)._
 
 **Parágrafo único -** O certificado a que se refere este artigo será válido por 2 (dois) anos.
 
