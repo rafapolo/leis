@@ -22,6 +22,8 @@ Art. 3º – Ficam mantidas as atribuições das classes do Grupo de Consultoria
 
 .
 
+Art. 4º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – Os cargos das classes de Consultor II e III, resultantes da transformação prevista no artigo 1º, ficam automaticamente extintos com a vacância.”
