@@ -5101,23 +5101,25 @@ Art. 788. Feita a distribuição, a reclamação será remetida pelo distribuido
 
 # Das Custas e Emolumentos
 
+#
+
 Art. 789 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - quando houver acordo ou condenação, sobre o respectivo valor;
 
-II - [redação anterior não preservada na fonte]
+II - quando houver extinção do processo, sem julgamento do mérito, ou julgado totalmente improcedente o pedido, sobre o valor da causa;
 
-III - [redação anterior não preservada na fonte]
+III - no caso de procedência do pedido formulado em ação declaratória e em ação constitutiva, sobre o valor da causa;
 
-IV - [redação anterior não preservada na fonte]
+IV - quando o valor for indeterminado, sobre o que o juiz fixar.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As custas serão pagas pelo vencido, após o trânsito em julgado da decisão. No caso de recurso, as custas serão pagas e comprovado o recolhimento dentro do prazo recursal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Não sendo líquida a condenação, o juízo arbitrar-lhe-á o valor e fixará o montante das custas processuais.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Sempre que houver acordo, se de outra forma não for convencionado, o pagamento das custas caberá em partes iguais aos litigantes.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Nos dissídios coletivos, as partes vencidas responderão solidariamente pelo pagamento das custas, calculadas sobre o valor arbitrado na decisão, ou pelo Presidente do Tribunal.
 
 Art. 789-A. No processo de execução são devidas custas, sempre de responsabilidade do executado e pagas ao final, de conformidade com a seguinte tabela:
 
@@ -5141,6 +5143,8 @@ VII - impugnação à sentença de liquidação: R$ 55,35 (cinqüenta e cinco re
 
 VIII - despesa de armazenagem em depósito judicial - por dia: 0,1% (um décimo por cento) do valor da avaliação;
 
+IX - cálculos de liquidação realizados pelo contador do juízo - sobre o valor liquidado: 0,5% (cinco décimos por cento) até o limite de R$ 638,46 (seiscentos e trinta e oito reais e quarenta e seis centavos).
+
 Art. 789-B. Os emolumentos serão suportados pelo Requerente, nos valores fixados na seguinte tabela:
 
 I - autenticação de traslado de peças mediante cópia reprográfica apresentada pelas partes - por folha: R$ 0,55 (cinqüenta e cinco centavos de real);
@@ -5151,13 +5155,25 @@ III - autenticação de peças - por folha: R$ 0,55 (cinqüenta e cinco centavos
 
 IV - cartas de sentença, de adjudicação, de remição e de arrematação - por folha: R$ 0,55 (cinqüenta e cinco centavos de real);
 
-Art. 790 [redação anterior não preservada na fonte]
+V - certidões - por folha: R$ 5,53 (cinco reais e cinqüenta e três centavos).
+
+Art. 790. Nas Varas do Trabalho, nos Juízos de Direito, nos Tribunais e no Tribunal Superior do Trabalho, a forma de pagamento das custas e emolumentos obedecerá às instruções que serão expedidas pelo Tribunal Superior do Trabalho.
+
+§ 1º Tratando-se de empregado que não tenha obtido o benefício da justiça gratuita, ou isenção de custas, o sindicato que houver intervindo no processo responderá solidariamente pelo pagamento das custas devidas.
+
+§ 2º No caso de não-pagamento das custas, far-se-á execução da respectiva importância, segundo o procedimento estabelecido no Capítulo V deste Título.
+
+§ 3º É facultado aos juízes, órgãos julgadores e presidentes dos tribunais do trabalho de qualquer instância conceder, a requerimento ou de ofício, o benefício da justiça gratuita, inclusive quanto a traslados e instrumentos, àqueles que perceberem salário igual ou inferior a 40% (quarenta por cento) do limite máximo dos benefícios do Regime Geral de Previdência Social.
 
 Art. 790-A. São isentos do pagamento de custas, além dos beneficiários de justiça gratuita:
 
 I - a União, os Estados, o Distrito Federal, os Municípios e respectivas autarquias e fundações públicas federais, estaduais ou municipais que não explorem atividade econômica;
 
 II - o Ministério Público do Trabalho.
+
+Parágrafo único. A isenção prevista neste artigo não alcança as entidades fiscalizadoras do exercício profissional, nem exime as pessoas jurídicas referidas no inciso I da obrigação de reembolsar as despesas judiciais realizadas pela parte vencedora.
+
+Art. 790-B. A responsabilidade pelo pagamento dos honorários periciais é da parte sucumbente na pretensão objeto da perícia, ainda que beneficiária da justiça gratuita.
 
 # Seção IV
 
