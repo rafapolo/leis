@@ -4381,13 +4381,10 @@ Art. 163. Incumbe ao Estado a prestação de serviços
 públicos, diretamente ou, através de licitação, sob regime de concessão ou
 permissão, devendo garantir-lhes a qualidade.
 
-§ 1.º Na hipótese de privatização das empresas
 públicas e sociedades de economia mista, os empregados terão preferência em
 
-§
 2.º Os serviços públicos considerados
 
-§
 3.º A distribuição e comercialização do
 
 §
@@ -4395,6 +4392,7 @@ públicas e sociedades de economia mista, os empregados terão preferência em
 econômico-financeiro dos contratos de concessão e permissão, vedada a
 estipulação de quaisquer benefícios tarifários a uma classe ou coletividade de
 usuários, sem a correspondente e imediata readequação do valor das tarifas,
+resultante da repercussão financeira dos benefícios concedidos.
 
 Art.
 163-A. Compete ao Estado explorar, na
