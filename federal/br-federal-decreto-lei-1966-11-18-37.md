@@ -96,6 +96,8 @@ f) [redação anterior não preservada na fonte]
 
 g) [redação anterior não preservada na fonte]
 
+h) cientistas, engenheiros e técnicos brasileiros e estrangeiros, radicados no exterior.
+
 § 1º [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
