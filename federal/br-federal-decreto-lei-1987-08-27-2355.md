@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 55, it
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A nenhum servidor civil ou militar do Poder Executivo da União e dos Territórios será paga, no País, retribuição mensal superior ao valor percebido, como remuneração, a qualquer título, por Ministro de Estado.
 
 §1º Para os efeitos deste Decreto-Lei, considera-se:
 
