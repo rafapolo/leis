@@ -5601,6 +5601,8 @@ Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as su
 
 Art. 901. Sem prejuízo dos prazos previstos neste Capítulo, terão as partes vistas dos autos em cartório ou na secretaria.
 
+Art. 902. (Revogado)
+
 # CAPÍTULO VII
 
 # DA APLICAÇÃO DAS PENALIDADES
