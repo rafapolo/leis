@@ -88,7 +88,7 @@ Um representante da Assessoria Especial de Relações Públicas da Presidência 
 
 § 3º As decisões do Conselho Deliberativo serão tomadas com base nos trabalhos e pareceres elaborados pelas Secretarias de Planejamento e de Coordenação.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Das decisões do Conselho Deliberativo caberá recurso para o Ministro da Educação e Cultura.
 
 Art. 8º O Conselho Consultivo, do qual o Secretário-Executivo é membro nato e seu Presidente, é constituído dos seguintes membros:
 
