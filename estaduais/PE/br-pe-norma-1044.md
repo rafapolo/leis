@@ -190,7 +190,7 @@ Art. 9º Os Presidentes dos Conselhos da FUNAPE e seus membros serão nomeados p
 
 **Do Conselho de Administração**
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. O Conselho de Administração será integrado por seu Presidente e por (oito) Conselheiros efetivos e 8 (oito) suplentes, todos escolhidos dentre pessoas com reconhecida capacidade e, preferencialmente, formação superior.
 
 § 1º Serão de livre escolha do Governador do Estado:
 
@@ -200,9 +200,9 @@ II - 04 (quatro) Conselheiros efetivos, representantes institucionais, e seus re
 
 § 2º [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - 03 (três) vagas reservadas aos segurados em atividade e seus respectivos suplentes, de acordo com o estipulado no inciso I, do § 3º, deste artigo; e
 
-II - [redação anterior não preservada na fonte]
+II - 01 (uma) vaga reservada aos segurados em inatividade, reformados ou pensionistas e seu respectivo suplente, de acordo com o estipulado nos incisos II e III, do § 3º, deste artigo.
 
 § 3º Os membros do Conselho deverão preencher, alternativamente, ainda uma das seguintes condições:
 
@@ -297,6 +297,8 @@ Art. 13 [redação anterior não preservada na fonte]
 § 4º A deliberação do Conselho de Administração acerca da indicação dos Diretores será objeto de sessão convocada especialmente para este fim pelo Governador do Estado, na qual as indicações serão examinadas pelo Conselho, na presença dos indicados, aos quais os membros do Conselho de Administração formularão as questões que julgarem necessárias para sua avaliação.
 
 § 5º Serão vedados aos diretores da FUNAPE o exercício de qualquer outra atividade ou função remuneradas ou não, bem como a participação acionária ou societária maior que 10% do capital de pessoa jurídica, qualquer que seja o objeto desta.
+
+§ 6º A apreciação pelo Conselho de Administração dos indicados pelo Governador do Estado para compor a Diretoria Executiva Colegiada da FUNAPE, prevista no _caput_ deste artigo, não se aplicará aos Diretores nomeados antes da efetiva implantação do Conselho de Administração da Fundação.
 
 Art. 14. A diretoria reunir-se-á pelo menos uma vez por mês, competindo-lhe:
 
@@ -486,11 +488,11 @@ Art. 25-B [redação anterior não preservada na fonte]
 
 # Dos Dependentes
 
-Art. 27 [redação anterior não preservada na fonte]
+Art. 27. Serão dependentes dos segurados:
 
 I - o cônjuge ou o companheiro na constância, respectivamente, do casamento ou da união estável;
 
-II - [redação anterior não preservada na fonte]
+II - os filhos, desde que:
 
 a) [redação anterior não preservada na fonte]
 
