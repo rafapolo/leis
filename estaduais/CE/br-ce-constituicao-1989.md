@@ -884,7 +884,7 @@ social, mantido por contribuição dos segurados e pensionistas e por recursos �
 
 134 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
-c) [redação anterior não preservada na fonte]
+c) dos filhos inválidos e dos tutelados, exigida, quanto a estes últimos, a com- independentemente do número de dependentes inscritos, res- provação da dependência econômica em relação ao segurado; (Redação dada peitado, em qualquer caso, o teto remuneratório aplicável, e pela Emenda Constitucional n° 55 de 22 de dezembro de 2003). observado o disposto no § 7º do art 40, da Constituição Federal. c) o filho inválido e o tutelado;. § 4° O benefício da pensão por morte corresponderá à totalidade dos c) (revogado). vencimentos ou proventos do servidor falecido, independentemente do número. de dependentes e até o limite de setenta por cento do teto remuneratório atribuído aos servidores. II – pensão por morte do segurado, na forma definida em lei; § 4º A pensão por morte, prevista no parágrafo anterior, será devida a partir:. § 4º. A pensão por morte, prevista no parágrafo anterior, será devida a partir: III – auxílio reclusão, no limite definido em Lei.. § 4° A pensão por morte, prevista no parágrafo anterior, será devida a partir: III – salário-família, na forma definida em lei.. § 4° (Revogado). III – (revogado)... I – do óbito, quando requerida até noventa dias depois deste;. I – do óbito;.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 135
 
