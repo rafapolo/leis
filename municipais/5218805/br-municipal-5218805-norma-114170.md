@@ -1268,19 +1268,41 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 **DAS FÉRIAS**
 
-Art. 163. O funcionário fará jus anualmente a 30 (trinta) dias consecutivos de férias, que poderão ser acumuladas em até dois períodos, no caso de haver extrema necessidade de serviço.
+Art. 163. O servidor fará jus a férias anuais remuneradas, com adicional de 1/3 (um terço) sobre o vencimento, na seguinte proporção:
 
-§ 1º Para o primeiro período aquisitivo serão exigidos 12 (doze) meses de exercício.
+I - 30 (trinta) dias corridos, quando não houver faltado ao serviço mais de 05 (cinco) vezes;
 
-§ 2º De acordo com a necessidade do serviço e interesse do bem-estar público, os órgãos da Prefeitura poderão estabelecer períodos de férias coletivas que serão deduzidas das férias normais.
+II - 24 (vinte e quatro) dias corridos quando houver tido de 06 (seis) a 14 (quatorze) faltas;
 
-§ 3º A remuneração das férias será acrescida de 1/3 (um terço).
+III - 18 (dezoito) dias corridos, quando houver tido 15 (quinze) a 23 (vinte e três) faltas;
 
-§ 4º As férias não gozadas no prazo de 24 (vinte e quatro) meses, serão pagas em dobro ao servidor público, que as requererá junto ao departamento próprio do Município.
+IV - 12 (doze) dias corridos, quando houver tido de 24 (vinte quatro) a 32 (trinta e duas) faltas;
 
-Art. 164 - É vedado levar a conta de férias qualquer falta ao serviço.
+§ 1º Para cada período de férias são necessários 12 (doze) meses de exercício e as faltas mencionadas nos incisos deste artigo referem-se a esse período.
 
-Art. 165. As férias não gozadas e excedidas nos termos do art. 163, serão automaticamente prescritas, vedado qualquer outro procedimento, não gerando qualquer direito.
+§ 2º As férias serão gozadas pelo servidor dentro dos 12 (doze) meses subsequentes ao período aquisitivo de que trata o Parágrafo anterior.
+
+§ 3º A administração não permitirá que as férias sejam acumuladas por mais de um período, sob pena de responsabilidade da autoridade competente, salvo comprovada necessidade pública.
+
+§ 4º De acordo com a necessidade do serviço, os órgãos da Prefeitura poderão estabelecer período de férias coletivas.
+
+§ 5º Na hipótese do Parágrafo anterior, caso o servidor não tenha completado um período aquisitivo, poderá ser incluído nas férias coletivas, mas perceberá o adicional de férias proporcionalmente, reiniciando novo período aquisitivo a partir do término das férias.
+
+§ 6º Só se considera falta para efeitos dos incisos deste artigo, aquelas sem motivo justificado.
+
+Art. 164 – Não terá direito a férias o servidor que, no curso do período aquisitivo:
+
+I - Permanecer em gozo de licença por mais de 30 (trinta) dias consecutivos ou 60 (sessenta) intercalados, salvo nos casos de licença para aprimoramento profissional, licença para tratamento de saúde do próprio servidor ou de pessoa da família, licença prêmio e licença gestante;
+
+II - Permanecer em disponibilidade por mais de 90 (noventa) dias consecutivos ou 120 (cento e vinte) dias intercalados;
+
+Parágrafo único. Nos casos de licença por mais de 30 (tinta) dias consecutivos e disponibilidade por mais de 60 (sessenta) dias consecutivos, iniciar-se-á novo período aquisitivo, após o retorno ao serviço.
+
+Art. 165. Nos casos de aposentadoria, falecimento, demissão e exoneração de ofício ou a pedido, é devido o valor das férias vencidas.
+
+§ 1º As férias proporcionais são devidas nos casos de aposentadoria compulsória ou por invalidez, falecimento e exoneração de ofício. No caso de exoneração a pedido, o servidor só terá direito a férias proporcionais se já tiver completado 12 (doze) meses de exercício no serviço público.
+
+§ 2º O valor das férias incompletas será calculado na proporção de 1/12 (um doze avos) por mês de serviço ou fração superior a quatorze dias.
 
 **CAPÍTULO III**
 
