@@ -4713,15 +4713,15 @@ Art. 892. Tratando-se de prestações sucessivas por tempo indeterminado, a exec
 
 # DOS RECURSOS
 
-Art. 893 [redação anterior não preservada na fonte]
+Art. 893. Das decisões são admissíveis os seguintes recursos:
 
-I - [redação anterior não preservada na fonte]
+I - embargos;
 
-II - [redação anterior não preservada na fonte]
+II - recurso ordinário;
 
-III - [redação anterior não preservada na fonte]
+III - recurso de revista;
 
-IV - [redação anterior não preservada na fonte]
+IV - agravo.
 
 § 1º Os incidentes do processo são resolvidos pelo próprio juízo ou tribunal, admitindo-se a apreciação do merecimento das decisões interlocutórias somente em recursos da decisão definitiva. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 8.737, de 19/1/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8737-19-janeiro-1946-416811-publicacaooriginal-1-pe.html)
 
