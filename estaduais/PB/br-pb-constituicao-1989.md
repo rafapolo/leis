@@ -364,9 +364,11 @@ SEÇÃO IV
 
 DA INTERVENÇÃO DO ESTADO NOS MUNICÍPIOS
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. O Estado não intervirá nos Municípios, exceto quando: I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada; II - não forem prestadas as contas devidas, na forma da lei; III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino; IV - o Tribunal de Justiça der provimento à representação para assegurar a observância de princípios indicados nesta Constituição, ou para prover a execução de lei, de ordem ou de decisão judicial; V - confirmada prática de atos de corrupção e/ou improbidade no Município, nos termos da lei; VI - para garantir o livre exercício de qualquer dos poderes. § 1º O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e que, se couber, nomeará o interventor, será submetido à apreciação da Assembleia Legislativa, no prazo de vinte e quatro horas. § 2º Se não estiver funcionando a Assembleia Legislativa, far-se-á convocação extraordinária, no mesmo prazo de vinte e quatro horas. § 3º No caso do item IV deste artigo, o Governador do Estado decretará a intervenção mediante solicitação do Tribunal de Justiça do Estado, limitando-se o decreto a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da moralidade. § 4º Poderá ainda ser iniciado processo de intervenção em Município, mediante solicitação da Câmara Municipal aprovada pelo voto da maioria absoluta de seus membros, ou do Tribunal de Contas dos Municípios ao Governador, que procederá na forma estabelecida no § 1º deste artigo. § 5º O interventor nomeado assumirá o cargo perante a autoridade judiciária competente, mediante a prestação do compromisso de cumprir as Constituições Federal e Estadual, observadas as leis e os limites do decreto interventivo, para bem e fielmente desempenhar as funções de seu encargo extraordinário. 11
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
+
+§ 6º O interventor apresentará contas de sua administração à Câmara Municipal e ao Tribunal de Contas dos Municípios, sob as mesmas condições estabelecidas para o Prefeito Municipal. § 7º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes retornarão, salvo impedimento legal. § 8º A renúncia, morte ou afastamento voluntário das autoridades responsáveis pelo Município não fazem cessar os motivos da intervenção.
 
 SEÇÃO V
 
