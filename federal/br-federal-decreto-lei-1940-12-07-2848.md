@@ -452,6 +452,10 @@ Conversão da multa e revogação
 
 Art. 51 [redação anterior não preservada na fonte]
 
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
 Suspensão da execução da multa
 
 Art. 52. É suspensa a execução da pena de multa, se sobrevém ao condenado doença mental.
@@ -656,7 +660,7 @@ Art. 78. Durante o prazo da suspensão, o condenado ficará sujeito à observaç
 
 § 1º No primeiro ano do prazo, deverá o condenado prestar serviços à comunidade (art. 46) ou submeter-se à limitação de fim de semana (art. 48).
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se o condenado houver reparado o dano, salvo impossibilidade de fazê-lo, e se as circunstâncias do art. 59 deste Código lhe forem inteiramente favoráveis, o juiz poderá substituir a exigência do parágrafo anterior pelas seguintes condições, aplicadas cumulativamente:
 
 a) proibição de freqüentar determinados lugares;
 
@@ -764,7 +768,11 @@ I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o bene
 
 Art. 92. São também efeitos da condenação:
 
-I - [redação anterior não preservada na fonte]
+I - a perda de cargo, função pública ou mandato eletivo:
+
+a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública;
+
+b) quando for aplicada pena privativa de liberdade por tempo superior a quatro anos nos demais casos.
 
 II - [redação anterior não preservada na fonte]
 
@@ -966,7 +974,11 @@ Art. 113. No caso de evadir-se o condenado ou de revogar-se o livramento condici
 
 Prescrição da multa
 
-Art. 114 [redação anterior não preservada na fonte]
+Art. 114. A prescrição da pena de multa ocorrerá:
+
+I - em dois anos, quando a multa for a única cominada ou aplicada;
+
+II - no mesmo prazo estabelecido para prescrição da pena privativa de liberdade, quando a multa for alternativa ou cumulativamente cominada ou cumulativamente aplicada.
 
 Redução dos prazos de prescrição
 
@@ -994,9 +1006,9 @@ III - pela decisão confirmatória da pronúncia;
 
 IV - [redação anterior não preservada na fonte]
 
-V - [redação anterior não preservada na fonte]
+V - pelo início ou continuação do cumprimento da pena;
 
-VI - [redação anterior não preservada na fonte]
+VI - pela reincidência.
 
 § 1º Excetuados os casos dos incisos V e VI deste artigo, a interrupção da prescrição produz efeitos relativamente a todos os autores do crime. Nos crimes conexos, que sejam objeto do mesmo processo, estende-se aos demais a interrupção relativa a qualquer deles.
 
