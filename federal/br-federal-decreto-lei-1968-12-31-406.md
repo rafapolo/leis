@@ -26,7 +26,7 @@ I - Sôbre a saída de produtos industrializados destinados ao exterior;
 
 II - Sôbre a alienação fiduciária em garantia;
 
-III - [redação anterior não preservada na fonte]
+III - Sôbre a saída, de estabelecimento prestador dos serviços a que se refere o artigo 8º, de mercadorias a serem ou que tenham sido utilizadas na prestação de tais serviços, ressalvados os casos de incidência previstos na lista de serviços tributados.
 
 IV - A saída de estabelecimento de emprêsa de transporte ou de depósito por conta e ordem desta, de mercadorias de terceiros.
 
@@ -46,7 +46,7 @@ VI - A entrada de mercadorias cuja importação estiver isenta do impôsto, de c
 
 VII - A entrada, em estabelecimento do importador, de mercadorias importadas do exterior sob o regime de "draw back";
 
-VIII - [redação anterior não preservada na fonte]
+VIII - A saída, de estabelecimento de empreiteiro de construção civil, obras hidráulicas e outras obras semelhantes, inclusive serviços auxiliares ou complementares, de mercadorias adquiridas de terceiras e destinadas às construções, obras ou serviços referidos a cargo do remetente;
 
 IX - As saídas de mercadorias de estabelecimento de produtor para estabelecimento de cooperativa de que faça parte, situado no mesmo Estados;
 
@@ -112,6 +112,8 @@ Art. 3º O impôsto sôbre circulação de mercadorias é não cumulativo, abate
 
 § 5º Para efeito de cálculo a que se refere o § 1º dêste artigo, os Estados podem determinar a exclusão de impôsto referente a mercadorias entradas no estabelecimento quando êste impôsto tiver sido devolvido, no todo ou em parte, ao próprio ou a outros contribuintes, por qualquer entidade tributante mesmo sob forma de prêmio ou estímulo.
 
+§ 6º O disposto no parágrafo anterior não se aplica a mercadorias cuja industrialização fôr objeto de incentivo fiscal, prêmio ou estímulo, resultante de reconhecimento ou concessão por ato administrativo anterior a 31 de dezembro de 1968 e baseada em Lei Estadual promulgada até a mesma data.
+
 Art. 4º Em substituição ao sistema de que trata o artigo anterior, os Estados poderão dispor que o impôsto devido resulte da diferença a maior entre o montante do impôsto relativo à operação a tributar e o pago na incidência anterior sôbre a mesma mercadoria, nas seguintes hipóteses:
 
 I - Saída, de estabelecimentos comerciais atacadistas ou de cooperativas de beneficiamento e venda em comum, de produtos agrícolas "in natura" ou simplesmente beneficiados;
@@ -142,6 +144,8 @@ b) ao produtor, industrial ou comerciante atacadista, quanto ao imposto devido p
 
 c) ao produtor ou industrial, quanto ao imposto devido pelo comerciante atacadista e pelo comerciante varejista;
 
+d) aos transportadores, depositários e demais encarregados da guarda ou comercialização de mercadorias. (Revogado)
+
 Art. 7º Nas remessas de mercadoria para fora do Estado será obrigatória a emissão de documento fiscal segundo, môdelo estabelecido em decreto do Poder Executivo federal.
 
 Art. 9º A base de cálculo do impôsto é o preço do serviço.
@@ -152,7 +156,7 @@ Art. 9º A base de cálculo do impôsto é o preço do serviço.
 
 a) ao valor dos materiais fornecidos pelo prestador dos serviços;
 
-b) [redação anterior não preservada na fonte]
+b) ao valor das subempreitadas já tributadas pelo impôsto.
 
 § 3º [redação anterior não preservada na fonte]
 
