@@ -10,17 +10,19 @@ Art. 1º As emprêsas fabricantes e exportadoras de produtos manufaturados gozar
 
 Art. 2º O crédito tributário a que se refere o artigo anterior será calculado sôbre o valor FOB, em moeda nacional, das vendas para o exterior, mediante a aplicação das alíquotas especificadas na Tabela anexa à Lei número 4.502, de 30 de novembro de 1964, ressalvado o disposto no § 1º dêste artigo. [(“Caput” do artigo retificado no DOU de 12/3/1969)](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-491-5-marco-1969-376824-retificacao-29782-pe.html)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O cálculo previsto neste artigo poderá também ser efetuado sôbre o valor CIF, C & F e C & I das vendas para o exterior, conforme definido em regulamento.
 
 § 2º Para os produtos manufaturados cujo impôsto tenha alíquota superior a 15% (quinze por cento), será êste o nível máximo sôbre o qual recairá o cálculo do estímulo fiscal de que trata êste artigo.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Fica o Poder Executivo autorizado a:
 
-I - [redação anterior não preservada na fonte]
+I - Fixar alíquotas, para efeito de crédito a que se refere o artigo anterior, para os produtos manufaturados que, no mercado interno, sejam não tributados ou isentos do impôsto sôbre produtos industrializados por qualificação de essencialidade.
 
-II - [redação anterior não preservada na fonte]
+II - Elevar ou reduzir, genericamente ou para determinados produtos, o nível máximo a que se refere o § 2º do artigo 2º.
 
-III - [redação anterior não preservada na fonte]
+III - Fixar, em caráter excepcional, alíquotas, exclusivamente para efeito do estímulo fiscal à exportação, superiores ou inferiores às indicadas na tabela anexa ao Regulamento aprovado pelo Decreto 61.514, de 12 de outubro de 1967.
+
+IV - Alterar as bases de cálculo indicadas no artigo 2º e seu parágrafo 1º.
 
 Art. 5º É assegurada a manutenção e utilização do crédito do IPI relativo às matérias-primas, produtos intermediários e material de embalagem efetivamente utilizados na industrialização dos produtos exportados.
 
