@@ -3382,11 +3382,13 @@ Art. 331. Desacatar funcionário público no exercício da função ou em razão
 
 Pena - detenção, de seis meses a dois anos, ou multa.
 
+Tráfico de influência
+
 Art. 332. Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função.
 
 Pena - Reclusão, de dois a cinco anos, e multa.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada ao funcionário.
 
 Corrupção ativa
 
