@@ -34,7 +34,7 @@ VII - manter um registro de produtores, distribuidores e exibidores, com dados s
 
 VIII - aprovar, para a concessão de estímulos pelo Poder Público, projetos de desenvolvimento da indústria cinematográfica;
 
-IX - [redação anterior não preservada na fonte]
+IX - Produzir e adquirir filmes e diafilmes educativos ou culturais, bem como adquirir equipamentos audiovisuais, para fornecimento ou distribuição a estabelecimentos de ensino e entidades congêneres;
 
 X - selecionar filmes para participar em certames internacionais e orientar a representação brasileira nessas reuniões;
 
@@ -45,6 +45,8 @@ XII - fiscalizar, em todo o território nacional, o cumprimento das leis e regul
 XIII - arrecadar as suas rendas e estabelecer prazos para o seu recolhimento;
 
 XIV - aplicar multas e demais penalidades previstas nesta Lei;
+
+XV - Formular normas destinadas a tornar obrigatório o uso do idioma nacional em filmes estrangeiros que forem exibidos nos cinemas existentes no território brasileiro.
 
 CAPÍTULO II
 
@@ -134,6 +136,8 @@ VI - O produto das multas;
 
 VII - As rendas eventuais.
 
+VIII - O produto da venda do ingresso padronizado e do “bordereau”\-padrão, a que se refere o artigo 35 deste Decreto-lei.
+
 Art. 12. A contribuição a que se refere o inciso II do art. 11 é fixada em Cr$ 200 (duzentos cruzeiros) e será atualizada em dezembro de cada ano, de acordo com os índices de correção monetária, aprovados pelo Conselho Nacional de Economia, para vigorar no exercício seguinte.
 
 Art. 13. São extintas a “taxa cinematográfica para educação popular” criada pelo art. 42 do Decreto-lei nº 1.949, de 30 de dezembro de 1939, e o imposto de importação e taxa de despacho aduaneiro sobre filmes cinematográficos compreendidos nos itens 37-06, 37-07-001, 37-07-003, 37-07-004, 37-07-005 e 37-07-006, da Tarifa das Alfândegas.
@@ -188,7 +192,15 @@ Art. 23. Poderão ser projetados, nos cinemas do País, mensagens publicitárias
 
 § 3º A duração máxima do conjunto de mensagens publicitárias em cada intervalo, será de três (3) minutos.
 
+§ 4º (Revogado)
+
 Art. 24 [redação anterior não preservada na fonte]
+
+§ 1º Nenhum certificado de censura para filmes será concedido sem a prova do recolhimento da contribuição a que se refere o inciso II do art. 11, ou a prova de sua dispensa, de acordo com o § 2º do art. 14.
+
+§ 2º Independentemente do disposto no parágrafo anterior, os filmes só poderão ser censurados quando forem encaminhados pelo Instituto Nacional do Cinema com a respectiva guia.
+
+§ 3º Tratando-se de filmes nacionais de longa metragem, a guia deverá referir-se ao certificado indispensável ao cumprimento do disposto no art. 19.
 
 CAPÍTULO VI
 
@@ -232,7 +244,9 @@ Art. 34. É assegurado ao INC, por intermédio de seus funcionários especialmen
 
 Parágrafo único. É assegurado aos funcionários do INC, especialmente designados, o livre ingresso nos cinemas, em todo o território nacional, na forma que dispuser o regulamento.
 
-Art. 35 [redação anterior não preservada na fonte]
+Art. 35. O INC poderá estabelecer a obrigatoriedade do uso do "bordereau"-padrão, emitir e vender, para uso compulsório pelas salas exibidoras nacionais, ingresso padronizado, ou obrigar o uso de máquinas registradoras para venda de ingressos.
+
+§ 1º Cabe exclusivamente ao INC a elaboração, aprovação e aplicação do sistema a ser adotado para os fins deste artigo, vedado o emprego de qualquer plano ou sistema que não tenha sido aprovado pelo Conselho Deliberativo desse órgão.
 
 § 2º Para facilitar a fiscalização do uso do ingresso padronizado, o INC poderá criar prêmios periódicos entre os usuários dos cinemas, na forma que vier a ser estabelecida em decreto. [(Parágrafo único transformado em § 2º, com redação dada pelo Decreto-Lei nº 603, de 30/5/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-603-30-maio-1969-374567-publicacaooriginal-1-pe.html)
 
