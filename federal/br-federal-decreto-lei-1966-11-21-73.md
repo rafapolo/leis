@@ -596,6 +596,8 @@ Art. 89. Em caso de insuficiência de cobertura das reservas técnicas ou de má
 
 § 1º Sempre que julgar necessário ou conveniente à defesa dos interesses dos segurados, a SUSEP verificará, nas indenizações, o fiel cumprimento do contrato, inclusive a exatidão do cálculo da reserva técnica e se as causas protelatórias do pagamento, porventura existentes, decorrem de dificuldades econômico-financeira da empresa. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 1.115, de 24/7/1970)](http://www2.camara.leg.br/legin/fed/declei/1970-1979/decreto-lei-1115-24-julho-1970-375481-norma-pe.html)
 
+§ 2º. [
+
 Art. 90. Não surtindo efeito as medidas especiais ou a intervenção, a SUSEP encaminhará ao CNSP proposta de cassação da autorização para funcionamento da Sociedade Seguradora.
 
 Art. 91. O descumprimento de qualquer determinação do Diretor-Fiscal por Diretores, administradores, gerentes, fiscais ou funcionários da Sociedade Seguradora em regime especial de fiscalização acarretará o afastamento do infrator, sem prejuízo das sanções penais cabíveis.
