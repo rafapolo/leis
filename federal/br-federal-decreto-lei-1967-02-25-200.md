@@ -784,13 +784,13 @@ IV - Estabelecer, equipar e operar, diretamente ou mediante autorização ou con
 
 V - Orientar, incentivar e realizar pesquisas e desenvolvimento de interesse da Aeronáutica, obedecido, quanto às de interesse militar, ao prescrito no item IV do art. 50 da presente lei.
 
-VI - [redação anterior não preservada na fonte]
+VI - Operar o Correio Aéreo Nacional.
 
-Art. 64 [redação anterior não preservada na fonte]
+Art. 64. O Ministro da Aeronáutica exerce a direção geral das atividades do Ministério e é o Comandante-em-Chefe da Força Aérea Brasileira.
 
 Art. 65. A Força Aérea Brasileira é a parte da Aeronáutica organizada e aparelhada para o cumprimento de sua destinação constitucional.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Constitui a reserva da Aeronáutica todo o pessoal sujeito à incorporação na Força Aérea Brasileira, mediante mobilização ou convocação, e as organizações auxiliares, conforme fixado em lei.
 
 Art. 66. O Ministério da Aeronáutica compreende:
 
@@ -823,6 +823,8 @@ IV - Órgãos de Apoio:
 V - Força Aérea Brasileira:
 
 \- Comandos Aéreos (inclusive elementos para integrar Forças Combinadas ou Conjuntas)
+
+\- Comandos Territoriais.
 
 CAPÍTULO IV
 
