@@ -80,6 +80,8 @@ b) 3 OTNs - para pescador desembarcado § 2º O amador de pesca só poderá util
 
 § 3º  Ficam dispensados da licença de que trata este artigo os pescadores amadores que utilizem linha na mão e que não sejam filiados aos clubes ou associações referidos no art. 31, desde que, em nenhuma hipótese, venha a importar em atividade comercial.
 
+§ 4º Ficam dispensados do pagamento da taxa de que trata o § 1º deste artigo, os aposentados e os maiores de sessenta e cinco anos, se do sexo masculino, e de sessenta anos, se do sexo feminino, que utilizem, para o exercício da pesca, linha de mão, caniço simples, caniço com molinete, empregados com anzóis simples ou múltiplos, e que não sejam filiados aos clubes ou associações referidos no art. 31, e desde que o exercício da pesca não importe em atividade comercial.
+
 Art. 30 a 32. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
 CAPÍTULO IV
