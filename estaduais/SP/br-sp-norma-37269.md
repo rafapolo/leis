@@ -1,8 +1,8 @@
 # LEI Nº 3.640, DE 16 DE DEZEMBRO DE 1982
 
-### _Autoriza o Fomento de Urbanização e Melhoria das Estâncias - FUMEST a ceder, em comodato, ao Serviço Nacional de Aprendizagem Comercial - SENAC, o conjunto patrimonial denominado Grande Hotel de Campos do Jordão_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Fomento de Urbanização e Melhoria das Estâncias - FUMEST a ceder, em comodato, ao Serviço Nacional de Aprendizagem Comercial - SENAC, o conjunto patrimonial denominado Grande Hotel de Campos do Jordão_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
