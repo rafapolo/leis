@@ -1,8 +1,8 @@
 # LEI Nº 2.984, DE 02 DE SETEMBRO DE 1981
 
-### _Autoriza a Fazenda do Estado a alienar, por doação ao Município de Auriflama área de imóvel nele situado_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza a Fazenda do Estado a alienar, por doação ao Município de Auriflama área de imóvel nele situado_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
