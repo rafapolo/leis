@@ -288,6 +288,8 @@ Art. 111 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 49
 
+XVII - [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 51
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 52
@@ -409,6 +411,8 @@ SEÇÃO I Do Ministério Público
 Art. 144. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. Parágrafo único. São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcionais.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 71
+
+Art. 145 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 72
 
