@@ -20,7 +20,9 @@ CAPÍTULO II
 
 MODIFICAÇÕES NA LEGISLAÇÃO DO IMPOSTO DE RENDA
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Ficam isentos do imposto de renda os juros, dividendos e rendimentos de cadernetas de poupança e de letras hipotecárias, pagos ou creditados a pessoa física, até 31 de dezembro de 1988, por instituições financeiras autorizadas a receber depósitos em poupança ou a emitir letra hipotecária.
+
+Parágrafo único. O Conselho Monetário Nacional fixará as condições de emissão e circulação de letras hipotecárias para os efeitos da isenção de que trata este artigo.
 
 Art. 4º  Fica sujeito à incidência do imposto de renda na fonte, à alíquota de 40% (quarenta por cento), o rendimento real produzido por títulos, obrigações ou aplicações financeiras.
 
