@@ -30,6 +30,8 @@ III - Os processos de aglomeração realizados por briquetagem, nodulação, sin
 
 § 5º A incidência do impôsto único é restrita à fase anterior à industrialização e não exclui a dos impostos sôbre a produção e a circulação de produtos industrializados, inclusive serrados, polidos ou lapidados, obtidos de substâncias minerais.
 
+Art. 3º (Revogado)
+
 CAPÍTULO II
 
 Dos Contribuintes
@@ -54,7 +56,9 @@ I - A saída de mineral enumerado na lista anexa da área titulada da jazida ou 
 
 II - A primeira aquisição ao produtor, quando se tratar de mineral enumerado na lista anexa obtido por faiscação, garimpagem, cata ou extraído por trabalhos rudimentares.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º Na hipótese prevista no artigo 8º o fato gerador ocorrerá no momento em que a substância mineral for consumida, ou utilizada economicamente.
+
+§ 2º Quando o mineral fôr consumido dentro da área titulada da jazida ou destinado a instalações nela situadas, em que se realizem processos de aglomeração ou transformação, considera-se ocorrido o fato gerador antes de realizadas essas operações.
 
 Art. 7º Constituí valor tributável:
 
@@ -94,7 +98,7 @@ c) a partir de 1974 - 15% (quinze por cento);
 
 III - Demais substâncias minerais - 15% (quinze por cento).
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º No caso de substâncias minerais destinadas ao exterior, o impôsto único será calculado mediante aplicação das seguintes alíquotas sôbre o valor tributário:
 
 I - Metais nobres, pedras preciosas, carbonados e semipreciosas lapidáveis - 1% (um por cento);
 
@@ -102,13 +106,21 @@ II - Minério de ferro e de manganês - 7,5% (sete e meio por cento);
 
 III - Demais substâncias minerais - 4% (quatro por cento).
 
+§ 2º O Ministro da Fazenda poderá autorizar a saída de substâncias, minerais, com suspensão total ou parcial do imposto, até que a venda para o mercado interno ou a exportação se efetive ou seja comprovada nos prazos fixados por essa autoridade.
+
+§ 3º Não atendidos os requisitos a que se refere o parágrafo anterior, a obrigação tributária suspensa será imediatamente exigível do contribuinte originário ou do adquirente, conforme o caso.
+
 Art. 11. As indústrias consumidoras de minerais do país poderão abater o impôsto único pago relativamente aos minerais do País entrados em seus estabelecimentos do impôsto sôbre a circulação de mercadorias e do impôsto sôbre produtos industrializados devidos por êsses estabelecimentos, na proporção noventa por cento e dez por cento, respectivamente.
 
 CAPÍTULO IV
 
 Das Isenções
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. São isentas do imposto único:
+
+I - As substâncias minerais extraídas por titular de autorização de pesquisa, de concessão de lavra ou de manifesto de mina, para análise ou ensaio industrial, declarada a isenção, em cada caso, pelo Ministério da Fazenda, de acordo com parecer conclusivo do Departamento Nacional da Produção Mineral, do Ministério das Minas e Energia;
+
+II - A extração de substâncias minerais destinadas a emprego efetivo na construção e conservação de estradas de rodagem e de ferro, de aeroportos, túneis, barragens e outras obras semelhantes, ainda que submetidas às operações referidas nos incisos I e II do § 1º do artigo 2º deste Decreto-lei.
 
 CAPÍTULO V
 
@@ -167,6 +179,8 @@ II - No 1º semestre de cada exercício a prova da aplicação dos recursos oriu
 § 4º As cotas dos Municípios, retidas durante 2 (dois) anos após exercício a que corresponderem, terão os seus valores transferidos pelo Banco do Brasil S.A., à Companhia de Pesquisa de Recursos Minerais C.P.R.M. que, em contrapartida, emitirá ações preferencias em favor dos Municípios, correspondentes aos valores recebidos.
 
 § 5º Antes da transferência pelo Banco do Brasil à Companhia de Recursos Minerais - C.P.R.M., das cotas retidas, na conformidade do disposto no parágrafo anterior, o Ministério das Minas e Energia concederá à Administração Municipal um prazo extraordinário de reabilitação de noventa dias.
+
+§ 6º O Departamento Nacional da Produção Mineral - DNPM baixará instruções quanto às formas de liberação e de aplicação das cotas.
 
 CAPÍTULO VI
 
