@@ -1036,6 +1036,10 @@
 
 **XXII -** delegar, na forma da lei, aos Secretários de Estado, ao Procurador-Geral da Justiça e ao Procurador-Geral do Estado atribuições de sua competência previstas nos incisos VI e XIX deste artigo.
 
+**XXII -** decretar os atos de vacância do cargo público;
+
+**Parágrafo único.** O Governador do Estado poderá delegar as atribuições mencionadas nos incisos, VI, XI, XIX e XXII, aos Secretários de Estado, Procurador-Geral do Estado e Procurador-Geral de Justiça, que observarão os limites traçados nas respectivas delegações.
+
 **Art. 79.** Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de Lei, devendo submetê-las de imediato à Assembleia Legislativa que, se estiver em recesso, será convocada extraordinariamente para se reunir no prazo de cinco dias.
 
 **§ 1º** As medidas provisórias perderão a eficácia desde sua edição, se não forem convertidas em lei no prazo de trinta dias, a partir de sua publicação, devendo a Assembleia Legislativa disciplinar, obrigatoriamente, as relações jurídicas delas decorrentes.
