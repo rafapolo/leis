@@ -896,6 +896,8 @@
 
 **Art. 69.** Substituirá o Governador do Estado, no caso de impedimento, ausência e suceder-lhe-á, no de vaga, o Vice-Governador do Estado.
 
+**§ 1º -** Somente quando a ausência do Estado depender de Licença da Assembléia Legislativa, ou quando atender a motivos particulares, será necessário a transmissão de cargo pelo Governador ao Vice-Governador; ou, por este, quando no exercício de Governador, aos que lhe seguirem na sucessão, nos termos do Art. 71 da Constituição Estadual.
+
 **Art. 70.** O Governador e o Vice-Governador, no ato da posse e no término do mandato, deverão fazer declaração pública de bens e nas mesmas condições exigidas para os Deputados Estaduais.
 
 **Art. 71.** Em caso de impedimento do Governador e do Vice-Governador do Estado ou vacância dos respectivos cargos, serão, sucessivamente, chamados ao exercício da Governadoria, o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça do Estado.
