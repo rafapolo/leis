@@ -60,6 +60,8 @@ Art. 7º  O produto da arrecadação do Imposto sobre a Propriedade Territorial
 
 Art. 8º  As parcelas de receita decorrentes do Salário-Educação, de que trata a alínea a do artigo 2º do Decreto-lei nº 1.422, de 23 de outubro de 1975, serão entregues às entidades credoras da mesma forma e nos prazos previstos nos artigos 1º e 2º deste Decreto-lei independentemente de qualquer formalidade.
 
+Art. 9º (Revogado)
+
 Art. 10. Os saldos das contas mantidas no Banco do Brasil S.A. pelos Estados, Distrito Federal, Territórios e Municípios, provenientes de recursos arrecadados pela União e a eles transferidos, poderão ser livremente movimentados independentemente de autorização de qualquer órgão federal.
 
 Art. 11. Ficam revogadas as disposições legais e regulamentares que atribuam competência a órgãos da Administração Federal para orientar ou fiscalizar a aplicação dos recursos transferidos de que tratam os artigos anteriores, e, conseqüentemente, abolidas as exigências de planos de aplicação, programas de trabalho e outros instrumentos de controle, passando a matéria a ser regulada exclusivamente pelo disposto neste Decreto-lei.
