@@ -126,6 +126,8 @@ Art. 11. A receita do INC será constituída por:
 
 I - Dotações orçamentárias ou extra-orçamentárias que lhe forem consignadas pela União;
 
+II \- (Revogado)
+
 III - O produto de operações de crédito;
 
 IV - Os juros de depósitos bancários;
