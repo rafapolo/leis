@@ -47,14 +47,12 @@ instituído pela Lei nº 75, de 21 de maio de 1895.
 § 3º O hino é o
 guardado pela tradição.
 
-Art. 4˚
 Incluem-se entre os bens do Estado os que atualmente lhe pertencem e aqueles
 que lhe vierem a ser atribuídos.
 
 Art. 4º
 Incluem-se entre os bens do Estado:
 
-Parágrafo único. Os
 bens móveis e imóveis do Estado não poderão ser objeto de alienação, aforamento
 ou cessão de uso, senão em virtude da lei, que disciplinará o seu procedimento.
 
@@ -467,14 +465,12 @@ o titular licenciado do mandato não terá direito à percepção da remuneraç�
 § 3º O Deputado investido em qualquer dos cargos previstos
 neste artigo poderá optar pela remuneração do mandato.
 
-Art. 12. Os
 Deputados perceberão remuneração fixada pela Assembléia Legislativa em cada
 legislatura para a subseqüente, atualizada na mesma época e nos mesmos
 percentuais em que for reajustado o funcionalismo público estadual, sujeita aos
 impostos gerais, incluindo o de renda, observado o disposto na Constituição da
 República.
 
-Art. 12. A
 remuneração do Deputado será constituída de subsídio, dividida em parte fixa e
 variável, e ajuda de custo, observadas as disposições da Constituição da
 República Federativa do Brasil, até o limite de setenta e cinco por cento do
@@ -488,19 +484,17 @@ daqueles estabelecidos em espécie para os Deputados Federais, observado o que
 dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I, todos
 da Constituição da República Federativa do Brasil.
 
-§ 1º A
 remuneração do deputado será constituída de subsídio e de representação.
 
 § 1º
+(SUPRIMIDO) (Revogado)
 
-§ 2º A
 ajuda de custo atribuída aos Deputados, no valor do subsídio, será paga no
 início e no fim de cada sessão legislativa, cabendo ao Suplente recebê-la, uma
 única vez, se acaso reconvocado.
 
 § 2º (SUPRIMIDO)
 
-§ 3º O
 Deputado que não comparecer, sem justificativa, à reunião diária, deixará de
 perceber um trinta avos do subsídio e da representação.
 
@@ -513,8 +507,8 @@ exigência.
 
 § 4º (SUPRIMIDO)
 
-Parágrafo
 único. O Deputado que não comparecer, sem justificativa, à reunião diária,
+deixará de perceber um trinta avos do subsídio e da representação. (Revogado)
 
 Parágrafo
 único. O Deputado que não comparecer, sem justificativa, à reunião diária
@@ -809,7 +803,6 @@ bens imóveis do Estado e recebimento de doações com encargos;
 V - a criação, transformação e extinção de cargos, empregos
 e funções, na administração pública, fixando-lhes a remuneração;
 
-VI - a criação, incorporação, fusão e
 desmembramento de Municípios, ou alteração de seus limites, preservando a
 continuidade e a unidade histórico-cultural do ambiente urbano, obedecidos os
 requisitos previstos em lei complementar estadual, dependendo do resultado da
@@ -1187,7 +1180,6 @@ Governador importará sanção.
 § 4º O veto e os seus motivos serão publicados no órgão
 oficial, no prazo previsto no § 1º deste artigo.
 
-§ 5° O
 veto será apreciado em reunião da Assembléia Legislativa, dentro de trinta dias
 a contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria
 absoluta dos Deputados, em escrutínio secreto, não correndo o prazo durante o
@@ -1214,7 +1206,6 @@ Presidente da Assembléia Legislativa fará sua promulgação.
 Legislativa introduzir qualquer modificação no texto vetado e nem cabe ao
 Governador do Estado retirá-lo.
 
-Art. 24.
 As votações de leis ordinárias que envolvem propostas dos Poderes do Estado,
 exceto do Poder Legislativo, referentes a aumentos de vencimentos de membros do
 Poder e servidores públicos estaduais serão, sempre, por escrutínio secreto.
@@ -1226,7 +1217,6 @@ Estaduais serão, sempre, por votação nominal. (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 21, de 28 de junho de 2001.)
 
-Parágrafo
 único. A votação de Lei Ordinária que tenha por objeto a criação de município,
 obedecerá ao mesmo processo de votação previsto no *caput* deste artigo.
 
@@ -1255,7 +1245,6 @@ Assembléia Legislativa, esta será feita em único turno, vedada qualquer emend
 Art. 26. O projeto de lei
 orçamentária terá preferência absoluta para discussão e votação.
 
-Art. 27. A
 remuneração dos membros do Poder Legislativo Estadual e Municipal será fixada
 por resolução nos sessenta dias que antecederem a data das respectivas eleições.
 
@@ -1331,7 +1320,6 @@ interno dos Poderes Legislativo, Executivo e Judiciário.
 os aspectos da legalidade, legitimidade, eficácia, eficiência, economicidade,
 aplicação das subvenções e renúncia de receitas.
 
-§ 2º É obrigatória a prestação de contas por
 qualquer pessoa física ou jurídica que utilize, arrecade, guarde, gerencie, ou
 que, por qualquer forma, administre dinheiros, bens e valores públicos, pelos
 quais o Estado responda, ou, em nome deste, assuma obrigações de natureza
@@ -1458,7 +1446,6 @@ Território do Estado, disporá de quadro próprio para o seu pessoal.
 de Contas compõe-se de sete Conselheiros, escolhidos dentre brasileiros que
 satisfaçam os seguintes requisitos:
 
-I - mais de trinta e cinco e menos de sessenta e
 cinco anos de idade;
 
 I - com mais de
@@ -1476,13 +1463,11 @@ IV - mais de dez anos de exercício de função ou de efetiva
 atividade profissional que exija os conhecimentos mencionados no inciso
 anterior.
 
-§ 2˚ Os Conselheiros do Tribunal de Contas do Estado
 serão escolhidos:
 
 § 2º Os Conselheiros do Tribunal de Contas do Estado serão
 escolhidos:
 
-I - dois
 pelo Governador do Estado, designados alternadamente dentre auditores e membros
 do Ministério Público junto ao Tribunal, indicados por este em lista tríplice
 segundo os critérios de antigüidade e merecimento e sob aprovação da Assembléia
@@ -1493,11 +1478,8 @@ Assembléia Legislativa, sendo dois (02), alternadamente, dentre Auditores e
 Membros do Ministério Público junto ao Tribunal, indicados em lista Tríplice
 pelo Tribunal, segundo os critérios de antigüidade e merecimento.
 
-II - cinco pela Assembléia Legislativa.
-
 II - quatro (04) pela Assembléia Legislativa.
 
-§ 3º Os
 Conselheiros do Tribunal de Contas terão as mesmas prerrogativas, garantias,
 impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de
 Justiça do Estado, somente podendo aposentar-se com as vantagens do cargo
@@ -1539,7 +1521,6 @@ partes, dispondo sobre a competência e o funcionamento dos respectivos órgãos
 III - conceder licença, férias e outros afastamentos a seus
 membros e aos servidores que lhe forem imediatamente subordinados;
 
-IV - prover, por concurso público de provas, ou de
 provas e títulos, obedecido o disposto no parágrafo único do art. 169 da
 Constituição da República, os cargos necessários à realização de suas
 atividades, exceto os de confiança assim definidos por lei.
@@ -1565,7 +1546,6 @@ exercido pelo Governador, auxiliado pelos Secretários de Estado.
 § 1º Na eleição e posse do Governador e do Vice-Governador
 será observada a legislação federal.
 
-§ 2º O
 mandato do Governador é de quatro anos, sendo irreelegível para o período imediatamente
 seguinte.
 
@@ -1583,7 +1563,6 @@ O Governador e o Vice-Governador não poderão, sem licença da Assembléia
 Legislativa, ausentar-se do Estado por período superior a quinze dias, sob pena
 de perda do cargo.
 
-§ 1º Perderá
 o mandato o Governador que assumir outro cargo ou função na administração
 direta, indireta ou fundacional, ressalvada a hipótese de posse em virtude de
 concurso público.
@@ -1831,7 +1810,6 @@ poderá desempenhar missões especiais de interesse do Estado, assim como
 participar das reuniões do secretariado, cabendo-lhe, neste caso, a
 presidência, quando ausente o Governador.
 
-§ 2º O
 Vice-Governador terá subsídio e verba de representação fixados pela Assembléia
 Legislativa, na forma prevista nesta Constituição.
 
@@ -2058,7 +2036,6 @@ II - recolhimento à
 repartição competente, até o dia vinte de cada mês, das dotações orçamentárias
 destinadas ao Poder Judiciário;
 
-III - pagamento pela Fazenda Estadual ou Municipal,
 em virtude de condenação, exclusivamente, na ordem cronológica da apresentação
 dos precatórios e à conta dos respectivos créditos, proibida a designação de
 casos ou de pessoas nas dotações orçamentárias e nos adicionais abertos para
@@ -2075,7 +2052,6 @@ julgado; (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
-IV - inclusão obrigatória, no orçamento das
 entidades de direito público, de verba necessária ao pagamento dos seus débitos
 constantes de precatórios judiciais apresentados até 1º de julho, data em que
 serão atualizados os seus valores, fazendo-se o pagamento, obrigatoriamente,
@@ -2139,7 +2115,6 @@ inamovibilidade, salvo por motivo de interesse público, assim reconhecido pelo
 Tribunal de Justiça, em decisão proferida pelo voto de dois terços de seus
 membros, assegurada ampla defesa;
 
-III - irredutibilidade de vencimentos, observado o
 disposto no inciso III do art. 95 da Constituição da República.
 
 III** -**
@@ -2184,7 +2159,6 @@ STF, proferida na ADI nº 3358/2004, no dia 25 de outubro de 2021, publicada no
 dia 5 de novembro de 2021, no DJE, com trânsito em julgado, no dia 14 de
 novembro de 2021.)
 
-Art. 53. A
 aposentadoria com vencimentos integrais é compulsória por invalidez ou aos
 setenta anos de idade, e facultativa aos trinta anos de serviço, após cinco
 anos de exercício efetivo na judicatura.
@@ -2209,7 +2183,6 @@ qualquer título ou pretexto, percentagens ou custas processuais;
 
 III - dedicar-se à atividade político-partidária.
 
-Art. 56. Os
 vencimentos dos Magistrados serão fixados com diferença não superior a dez por
 cento de uma para outra das categorias da carreira, não podendo, a título
 nenhum, excederem os dos Ministros do Supremo Tribunal Federal.
@@ -2716,7 +2689,6 @@ art. 135 da Constituição da República;
 II - promoção na carreira, por antiguidade e merecimento, nos
 termos do art. 129, § 4º, da Constituição da República;
 
-III - aposentadoria com proventos integrais,
 compulsória por invalidez ou aos setenta anos de idade, voluntária aos trinta
 anos de serviço, após cinco anos de efetivo exercício no Ministério Público.
 
@@ -2883,7 +2855,6 @@ V - a atividade
 da Defensoria Pública do Estado será ininterrupta, funcionando, nos dias em que
 não houver expediente forense normal, defensores públicos em plantão
 
-Art. 74. Às
 carreiras disciplinadas neste Titulo aplicam-se os princípios do art. 37, XII,
 e do art. 39, § 1º da Constituição da República.
 
@@ -3370,7 +3341,6 @@ Municipal o Presidente da Câmara Municipal.
 desincompatibilizados no ato de posse e fazer declaração pública de bens no
 início e no término do mandato.
 
-§ 3º A
 remuneração do Prefeito, do Vice-Prefeito e dos Vereadores será fixada no
 último ano de cada legislatura para a subseqüente, observados os critérios
 estabelecidos na Constituição da República e nesta Constituição.
@@ -3470,7 +3440,6 @@ autorizada, representando a Câmara Municipal;
 j) proibição de
 realização de mais de uma reunião remunerada da Câmara Municipal, por dia;
 
-l)
 mandato de dois anos dos membros da Mesa da Câmara Municipal, vedada a
 recondução para o mesmo cargo na eleição imediatamente subseqüente;
 
@@ -4715,7 +4684,6 @@ funcionamento da Polícia Penal serão definidas em Lei. (Acrescido
 pelo art. 1º da Emenda Constitucional nº 53, de 3
 de setembro de 2020.)
 
-Art. 105. A
 Polícia Militar, força auxiliar e reserva do Exército, cabem com exclusividade
 a polícia ostensiva e a preservação da ordem pública e, através do Corpo de
 Bombeiros, a execução das atividades da defesa civil, além de outras
@@ -4727,14 +4695,12 @@ polícia ostensiva e a preservação da ordem pública; e ao Corpo de Bombeiros
 Militar, também força auxiliar e reserva do Exército, cabe a execução das
 atividades da defesa civil, além de outras atribuições definidas em Lei.
 
-§ 1º O
 Comandante Geral da Polícia Militar será nomeado em comissão, pelo Governador
 do Estado, entre oficiais da ativa da Corporação, do último posto.
 
 § 1º
 (SUPRIMIDO)
 
-§ 2º O Corpo de Bombeiros será diretamente
 subordinado ao Comando Geral da Polícia Militar, constituindo seus integrantes,
 quadro específico de servidores militares.
 
@@ -4924,7 +4890,6 @@ o Poder Executivo encaminhará, devidamente justificado, o instrumento de
 deliberação à Assembléia Legislativa, que deverá pronunciar-se no prazo máximo
 de dez dias.
 
-Art. 110. A
 concessão de isenção fiscal ou qualquer outro benefício por dispositivo legal,
 ressalvada a concedida por prazo certo e sob condição, terá os seus efeitos
 avaliados durante o primeiro ano de cada legislatura pela Assembléia
@@ -5577,7 +5542,6 @@ das autarquias e das fundações mantidas e instituídas pelo Poder Público, al
 de empresas Públicas e sociedades de economia mista que recebam transferências
 à conta do Tesouro.
 
-§ 2º O orçamento de que trata o inciso II deste
 artigo contemplará o reinvestimento automático do valor distribuído ao Estado,
 a título de dividendos, na própria companhia que os gerar, observado o disposto
 em lei complementar.
@@ -5701,7 +5665,6 @@ programas ou projetos não incluídos na lei orçamentária anual;
 VI - a realização de despesa ou a assunção de obrigações
 diretas que excedam os créditos orçamentários ou adicionais;
 
-VII - a vinculação da receita de impostos a órgão,
 fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos
 impostos a que se referem os arts. 158 e 159 da Constituição da República, a
 destinação de recursos para a manutenção de desenvolvimento de ensino, como
@@ -5911,7 +5874,6 @@ Art. 132. As operações de
 câmbio realizadas por órgãos e por entidades do Estado e dos Municípios
 obedecerão ao disposto em lei complementar federal.
 
-Art. 133.
 Serão depositadas no Banco do Estado de Pernambuco S/A - BANDEPE, as
 disponibilidades de caixa do Estado, abrangendo inclusive as entidades da
 administração indireta e fundações mantidas pelo Poder Público, e ainda os
@@ -5922,7 +5884,6 @@ Art. 133.
 pelo art. 2º da Emenda Constitucional n˚ 12,
 de 27 de junho de 1997.)
 
-Parágrafo
 único. Nos Municípios onde não houver agência do Banco do Estado de Pernambuco
 S/A - BANDEPE, os depósitos deverão ser mantidos em outras instituições
 financeiras oficiais ou, na inexistência destas, em banco privado, observadas
@@ -6483,7 +6444,6 @@ III - (SUPRIMIDO) (Suprimido
 pelo art. 1º da Emenda Constitucional nº 12, de 27
 de junho de 1997.)
 
-Art. 157. Somente
 poderão exercer cargos de administração do Banco do Estado de Pernambuco S/A -
 BANDEPE e demais instituições financeiras sob controle indireto do Estado
 pessoas físicas que, alem de satisfazerem as condições estabelecidas na
@@ -6590,7 +6550,6 @@ Art. 163.
 O Sistema Único de Saúde compreenderá os seguintes mecanismos de controle
 social da gestão de saúde no Estado de Pernambuco:
 
-I **-**
 realização bianual de conferência estadual de saúde, com participação das
 entidades representativas da sociedade civil, das instituições oficiais e dos
 partidos políticos;
@@ -7178,7 +7137,6 @@ proventos e pensões do mês de dezembro de cada ano.
 
 § 4º
 
-Art. 173. O Estado
 de Pernambuco, seus Municípios e respectivas autarquias e fundações,
 contribuirão mensalmente mediante o recolhimento de, no mínimo, dois por cento
 do seu dispêndio com pessoal, para o custeio de despesas previdenciárias e
@@ -7331,7 +7289,6 @@ partir de zero ano, em todos os níveis;
 III - educação de zero a
 seis anos, em tempo integral, através de creche e pré-escola;
 
-IV garantia,
 na forma da lei, de plano de carreira, piso salarial profissional, ingresso
 exclusivamente por concurso público de provas e títulos e direito à
 capacitação, assegurando regime jurídico único e direito para todas as
@@ -7534,7 +7491,6 @@ Parágrafo
 Os Planos Estaduais de Educação serão submetidos à aprovação pela Assembléia
 Legislativa.
 
-Art. 196.
 Deverão constar das atividades curriculares, a serem vivenciadas nas redes
 oficial e particular, educação ambiental, direitos humanos, trânsito, educação
 sexual, direitos e deveres do consumidor, e prevenção ao uso de tóxicos.
@@ -7763,7 +7719,6 @@ de Ciência e Tecnologia, uma Fundação de Amparo à Ciência e Tecnologia.
 Lei nº 10.401, de 26 de dezembro de 1989 - criação da Fundação de Amparo à Ciência e Tecnologia
 do Estado de Pernambuco - FACEPE.)
 
-§ 4º Com a
 finalidade de prover os meios necessários ao fomento de atividades científicas
 e tecnológicas, o Governo do Estado manterá um fundo de desenvolvimento
 científico e tecnológico, consignando-lhe, anualmente, uma dotação de, no
@@ -8165,7 +8120,6 @@ de propiciar às pessoas portadoras de deficiências e às pessoas idosas,
 segurança econômica, condições de habitação e convívio familiar e comunitário
 que evitem o isolamento ou marginalização social, conforme dispõe Lei Federal.
 
-Art. 231.
 O Estado desenvolverá programas destinados aos meninos de rua, visando a sua
 reinserção no processo social, garantindo-lhes educação, saúde e formação
 adequada para sua recuperação.
@@ -8270,7 +8224,6 @@ públicos, no âmbito do Estado.
 (Vide Lei nº 14.111, de 9 de julho de 2010 revogada pelo art. 10 da Lei
 nº 15.124, de 11 de outubro de 2013.)
 
-Art. 240. As
 férias dos membros do Poder Judiciário, do Tribunal de Contas do Estado, do
 Ministério Público Estadual, da Procuradoria-Geral do Estado e da Defensoria
 Pública serão individuais, porem disciplinadas pelas leis que dispuserem sobre
@@ -8282,7 +8235,6 @@ Público Estadual, da Procuradoria Geral do Estado e da Defensoria Pública ser�
 coletivas ou individuais, porém disciplinadas pelas Leis que dispuserem sobre
 seus funcionamentos.
 
-Parágrafo
 único. Não haverá férias forenses coletivas.
 
 Parágrafo
@@ -8290,7 +8242,6 @@ Parágrafo
 31 de julho; no primeiro grau, de 2 a 31 de janeiro, sendo o outro período
 gozado individualmente.
 
-Art. 241.
 Aos médicos-legistas e peritos-criminais aplica-se o disposto no art. 39, § 1º
 da Constituição da República.
 
@@ -8335,7 +8286,6 @@ público de provas e títulos, não se permitindo que qualquer serventia fique
 vaga por mais de seis meses, sem abertura de concurso de provimento ou de
 remoção.
 
-§ 3º A
 remoção de que trata o parágrafo anterior far-se-á, somente, quando houver
 interesse público, e entre oficiais de serviços notariais ou de registro
 público de idêntica natureza, vedados aproveitamentos, transferências ou permutas,
@@ -8355,7 +8305,6 @@ disciplinados em lei, serão integrados por titulares de cargos de provimento
 efetivo, estruturados em carreira, nomeados entre bacharéis em direito,
 aprovados em concurso público de provas e títulos.
 
-Parágrafo
 único. Nos órgãos julgadores constituídos sob a forma
 colegiada é assegurada a participação de representação classista, nos termos
 previstos na lei.
@@ -8531,7 +8480,6 @@ FRANCISCO CINTRA GALVÃO, IVO TINÔ DO AMARAL
 **ATO DAS
 DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS**
 
-Art. 1º O
 Governador do Estado, o Presidente do Tribunal de Justiça e os membros da
 Assembléia Legislativa prestarão o compromisso de manter, defender e cumprir a
 Constituição no ato de sua promulgação.
@@ -8541,7 +8489,6 @@ Art. 1º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 2º É criada
 uma Comissão de Sistematização Legislativa com a finalidade de propor à
 Assembléia Legislativa e ao Governador as medidas legislativas e
 administrativas necessárias à organização do Estado, estabelecidas na
@@ -8553,7 +8500,6 @@ Art. 2º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. A Comissão de Sistematização Legislativa
 compor-se-á de onze membros, três indicados pelo Governador, seis pela
 Assembléia Legislativa e dois pelo Poder Judiciário, elegendo o seu Presidente,
@@ -8562,7 +8508,6 @@ que exercerá o direito de voto e desempate.
 Parágrafo único.
 (REVOGADO)
 
-Art. 3º Será
 facultado às Câmaras Municipais requisitar até três servidores da Administração
 direta, indireta ou fundacional do Estado, por prazo não superior a cento e
 oitenta dias, para fins de apoio técnico na elaboração da respectiva lei
@@ -8573,7 +8518,6 @@ Art. 3º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 4º As leis
 complementares previstas na Constituição e as leis que a ela deverão adaptar-se
 serão votadas até o final da atual legislatura.
 
@@ -8592,7 +8536,6 @@ Art. 5º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 6º
 O atual mandato do Governador e do Vice-Governador terminarão em 15 de março de
 1991, ocorrendo, nessa data, a posse dos eleitos em 1990, que exercerão seus
 mandatos até 1º de janeiro de 1995.
@@ -8611,7 +8554,6 @@ Art. 7º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 8º Enquanto
 não forem providos os cargos isolados de Juiz de Direito Agrário, o Presidente
 do Tribunal de Justiça designará Juízes de Direito Substitutos da Capital para
 exercerem a competência jurisdicional no todo ou em parte do território
@@ -8622,7 +8564,6 @@ Art. 8º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 9º Decorridos
 sessenta dias da promulgação da Constituição, o Tribunal de Justiça proporá à
 Assembléia Legislativa a criação de mais duas Varas na Comarca da Capital,
 sendo uma de execuções penais e outra privativa de menores, podendo
@@ -8653,7 +8594,6 @@ Art. 11.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 12. Poderão
 ser habilitados ao exercício das profissões de Arquivista e de Técnico de
 Arquivo os funcionários públicos do Estado que contem, pelo menos, cinco anos
 de atividades nos campos profissionais da Arquivologia ou da Técnica de Arquivo
@@ -8684,7 +8624,6 @@ Art. 14.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 15.
 A Procuradoria do Poder Legislativo, com atribuições pertinentes inclusive de
 representá-lo judicial e extrajudicialmente, bem como de Consultoria Jurídica
 do Poder Legislativo, será integrada pelos atuais titulares dos cargos do Grupo
@@ -8695,7 +8634,6 @@ Art. 15.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 16.
 Os funcionários públicos efetivos, portadores de diplomas de bacharel em
 Direito, que, na data de instalação da Assembléia Estadual Constituinte,
 exerciam as funções de consultoria jurídica na Procuradoria Geral dos Feitos da
@@ -8709,7 +8647,6 @@ Art. 16.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 17. O Poder
 Executivo encaminhará à Assembléia Legislativa projeto de lei complementar
 dispondo sobre a Defensoria Pública do Estado.
 
@@ -8718,13 +8655,11 @@ Art. 17.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-§ 1º
 O cargo de Procurador da Assistência Judiciária passará a denominar-se
 Procurador-Geral da Defensoria Pública.
 
 § 1º (REVOGADO)
 
-§ 2º
 O patrimônio e as dotações orçamentárias da Assistência Judiciária do Estado
 serão alocados na Procuradoria Geral da Defensoria Pública do Estado de
 Pernambuco.
@@ -8778,7 +8713,6 @@ Art. 19.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 20.
 Os funcionários públicos civis com trinta ou mais anos de serviço público e que
 no último decênio tenham exercido, sem interrupção e de forma oficialmente
 comprovada, função diferente daquela estabelecida para o cargo de que são
@@ -8791,7 +8725,6 @@ Art. 20.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 21.
 Os servidores estaduais e municipais, ocupantes de cargos na administração
 direta, indireta, das autarquias e fundações públicas, portadores de
 deficiências, são estáveis, desde que contem cinco anos na data da promulgação
@@ -8802,7 +8735,6 @@ Art. 21
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 22. Ao
 servidor público, inclusive de fundação mantida pelo Poder Público e autarquia,
 que esteja à disposição dos demais Poderes, órgãos e entidades públicas do
 Estado por doze meses ou mais e, neste período, tenha sido extinto o seu órgão
@@ -8814,7 +8746,6 @@ Art. 22.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 23. O
 regime jurídico único dos servidores da administração direta, das autarquias e
 das fundações públicas do Estado e dos Municípios, a ser instituído na
 conformidade do disposto no art. 98 da Constituição do Estado, assegurará a
@@ -8826,7 +8757,6 @@ Art. 23.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 24.
 Ficam canceladas as rescisões e anulações dos contratos de trabalho promovidas,
 a partir de 15 de março de 1987, pelos órgãos e entidades da administração
 direta e indireta, inclusive fundações instituídas ou mantidas pelo Estado e
@@ -8837,13 +8767,11 @@ Art. 24.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-I *-*
 Não serão canceladas as rescisões decorrentes da iniciativa dos servidores ou
 resultantes de justa causa devidamente comprovada;
 
 I - (REVOGADO)
 
-II -
 o cancelamento não implicará, por parte do órgão ou entidade, o pagamento de
 quaisquer valores a título de remuneração, salários, gratificações ou vantagens
 referentes ao período de afastamento do servidor, compreendido entre a data da
@@ -8851,7 +8779,6 @@ rescisão ou da anulação e da sua reintegração;
 
 II - (REVOGADO)
 
-III *-*
 observado o disposto no item anterior, o período correspondente ao afastamento
 será contado para todos os efeitos legais, inclusive férias e aposentadoria;
 
@@ -8860,7 +8787,6 @@ III -
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-IV -
 a partir da promulgação da Constituição do Estado, os servidores que pretendam
 reintegrar-se ao serviço, com base neste artigo, terão o prazo máximo de doze
 meses para ingressar com o requerimento cabível junto ao órgão ou entidade,
@@ -8870,7 +8796,6 @@ no prazo de trinta dias, observadas as normas deste artigo;
 
 IV - (REVOGADO)
 
-V *-* os
 servidores readmitidos deverão, o quanto possível, desempenhar suas funções no
 mesmo local e exercer suas atividades com idênticas atribuições que tinham à
 época da rescisão ou anulação de seus contratos, sendo-lhes paga a remuneração
@@ -8881,14 +8806,12 @@ servidor readmitido;
 
 V - (REVOGADO)
 
-VI -
 durante o prazo de dois anos, contados a partir da data da readmissão, os
 servidores não poderão ser demitidos, salvo a pedido ou por justa causa,
 devidamente comprovada judicialmente;
 
 VI - (REVOGADO)
 
-VII *-* na
 hipótese de a função que era exercida pelo servidor ter sido extinta ou
 modificada por qualquer motivo, o servidor será readmitido em função
 equivalente e compatível às suas aptidões e nível de instrução, observando-se,
@@ -8899,7 +8822,6 @@ VII -
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-VIII -
 o ato de readmissão perderá sua eficácia na hipótese de o servidor não
 apresentar, no prazo de noventa dias, prova de que desistiu de qualquer medida
 judicial que tenha intentado contra o órgão ou entidade, objetivando,
@@ -8911,7 +8833,6 @@ VIII -
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 25. Dentro do
 prazo máximo de cento e oitenta dias, a contar da promulgação da Constituição,
 proceder-se-á à reintegração dos servidores estaduais demitidos coletivamente
 por motivos ideológicos, em cumprimento do art. 8º do Ato das Disposições
@@ -8922,7 +8843,6 @@ Art. 25.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 26. Até a promulgação
 da lei complementar reguladora e limitativa das despesas com pessoal, ativo e
 inativo, o Estado e os Municípios não poderão despender mais do que sessenta e
 cinco por cento do valor das respectivas receitas correntes.
@@ -8932,7 +8852,6 @@ Art. 26.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único*.*
 O Estado e os Municípios, quando a respectiva despesa de pessoal exceder o
 limite previsto neste artigo, deverão retornar àquele limite, reduzindo o
@@ -8941,7 +8860,6 @@ percentual excedente à razão de um quinto por ano.
 Parágrafo
 único. (REVOGADO)
 
-Art. 27.
 Dentro de cento e oitenta dias proceder-se-á à revisão dos direitos dos
 servidores públicos inativos e pensionistas, e à atualização dos proventos e
 pensões a eles devidos, a fim de ajustá-los ao disposto na Constituição da
@@ -8952,7 +8870,6 @@ Art. 27.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 28. Aos
 servidores do Estado atualmente regidos pelo regime da Consolidação das Leis do
 Trabalho e que, por força do art. 98 da Constituição do Estado, passarem a ser
 regidos pelo regime jurídico único, são assegurados todos os direitos de que
@@ -8963,7 +8880,6 @@ Art. 28.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 29.
 Dentro do prazo de cento e vinte dias, contados da data da promulgação da
 Constituição do Estado, o Poder Executivo encaminhará à Assembléia Legislativa
 projeto de lei dispondo sobre a participação de representantes dos servidores
@@ -8982,7 +8898,6 @@ de seis meses.
 
 Art. 30. (REVOGADO)
 
-Art. 31. Respeitada
 a lei complementar federal que dispuser sobre o exercício da profissão de
 radialista, a este fica assegurado o direito de exercer o cargo de assessor de
 comunicação social da administração direta, indireta, e fundacional do Estado.
@@ -8992,7 +8907,6 @@ Art. 31.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 32.
 Aos policiais militares anistiados pela Emenda nº 26 de 27.11.1985 e pela
 Constituição da República de 5 de outubro de 1988, são asseguradas as
 promoções, na inatividade, independentemente dos critérios de merecimento e de
@@ -9007,7 +8921,6 @@ Art. 32.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-§ 1º É
 computado como efetivo serviço o tempo decorrido desde o afastamento do serviço
 ativo até a data da promulgação da Constituição da República, sendo contadas,
 em dobro, as férias e as licenças especiais não-gozadas, com o ressarcimento
@@ -9015,7 +8928,6 @@ pecuniário calculado sobre o último valor recebido.
 
 § 1º (REVOGADO)
 
-§ 2º Fica
 assegurada aos oficiais superiores anistiados a gratificação por habilitação
 profissional concernente ao Curso de Aperfeiçoamento de Oficiais, o qual, em
 face da compulsoriedade do afastamento de serviço ativo, é considerado
@@ -9023,7 +8935,6 @@ concluído.
 
 § 2º (REVOGADO)
 
-Art. 33. A
 Justiça Militar Estadual, com competência para processar e julgar os policiais
 militares e bombeiros militares nos crimes militares definidos em lei, será
 constituída, em primeiro grau, pelos Conselhos de Justiça e, em segundo, pelo
@@ -9031,7 +8942,6 @@ Tribunal de Justiça do Estado ou por Tribunal de Justiça Militar que, por
 proposta do Tribunal de Justiça, venha a ser criado tão logo o efetivo da
 Polícia Militar seja superior a vinte mil homens.
 
-Art. 33. A Justiça
 Militar Estadual, com competência para processar e julgar os policiais
 militares e bombeiros militares nos crimes militares definidos em Lei, será
 constituída, em primeiro grau, pelos Conselhos de Justiça e, em segundo, pelo
@@ -9045,12 +8955,10 @@ Art. 33.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. Caberá ao órgão do segundo grau da Justiça Militar decidir sobre a perda
 do posto e da patente dos oficiais e da graduação dos praças, de conformidade
 com o § 4º do art. 125 da Constituição da República.
 
-Parágrafo
 único. - Até a publicação das leis que disporão sobre a organização básica,
 estatuto e regulamentos do Corpo de Bombeiros Militar, inclusive direitos,
 vencimentos, vantagens e deveres de seus integrantes, aplicar-se-á a legislação
@@ -9059,7 +8967,6 @@ vigente na Polícia Militar, naquilo que não conflitar com a Constituição.
 Parágrafo
 único. (REVOGADO)
 
-Art. 34. Os
 oficiais do Corpo de Bombeiros constituirão quadro específico da Polícia
 Militar, integrado pelos que, até 19 de marco de 1986, pertenciam ao extinto
 Quadro de Oficiais de Bombeiros Militares e ainda por oficiais que, desde
@@ -9077,7 +8984,6 @@ Art. 34.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 35. Os cargos
 de classe inicial de série de classes do Quadro de Pessoal Policial Civil,
 vagos à data da promulgação da Constituição, serão providos:
 
@@ -9086,14 +8992,12 @@ Art. 35.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-I *-*
 pela nomeação dos aprovados em concurso público de provas e títulos e curso de
 formação profissional para cinqüenta por cento das vagas, obedecidos os demais
 requisitos legais;
 
 I - (REVOGADO)
 
-II *-*
 para as vagas remanescentes, pelo acesso dos ocupantes dos cargos finais da
 série de classe imediatamente inferior, aprovados em curso de formação
 profissional, obedecida a ordem de classificação dos aprovados e os demais
@@ -9137,7 +9041,6 @@ Psicopatologista Forense.
 Parágrafo
 único. (REVOGADO)
 
-Art. 38. Ao
 ex-combatente que tenha efetivamente participado de operações bélicas durante a
 Segunda Guerra Mundial, nos termos da Lei Federal nº 5.315, de 12 de setembro
 de 1967, serão assegurados pelo Estado os direitos previstos nos incisos I, IV,
@@ -9156,7 +9059,6 @@ com, no mínimo, quatro horas de duração.
 
 Art. 39. (REVOGADO)
 
-Art. 40. Dentro de
 cento e oitenta dias, proceder-se-á à revisão dos direitos dos antigos
 catedráticos dos estabelecimentos oficiais de ensino médio (Cursos Secundários
 e Normal) do Estado, inativos, e à atualização dos proventos a ele devidos a
@@ -9168,14 +9070,12 @@ Art. 40.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 41. O Estado
 editará, até o fim desta legislatura, Lei Estadual de incentivo à Cultura, de
 caráter abrangente, considerando os aspectos fiscais e creditícios, o
 cadastramento, a formação e a difusão cultural.
 
 Art. 41. (REVOGADO)
 
-Art. 42.
 A Assembléia Legislativa Estadual, dentro de cento e oitenta dias da
 promulgação da Constituição do Estado, elaborará projeto de lei fixando prazo
 para inclusão nas vivências curriculares do ensino de primeiro e segundo graus,
@@ -9196,7 +9096,6 @@ Art. 43.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 44.
 Após três meses, contados da data da promulgação da Constituição do Estado,
 será feito um levantamento da situação carcerária do Estado, que não
 ultrapassará sessenta dias, devendo o Poder Público promover as providências
@@ -9207,7 +9106,6 @@ Art. 44.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 45. A
 lei que trata da organização, composição e funcionamento do Conselho Estadual
 de Defesa dos Direitos da Criança e do Adolescente deverá ser editada dentro de
 cento e oitenta dias após a promulgação da Constituição do Estado, sendo
@@ -9219,7 +9117,6 @@ Art. 45.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 46. A
 Assembléia Legislativa, dentro de cento e oitenta dias após a promulgação das
 Normas Gerais de Proteção a Infância e a Juventude, elaborará Código Estadual
 de Defesa dos Direitos da Criança e do Adolescente.
@@ -9229,7 +9126,6 @@ Art. 46.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 47. Decorridos
 noventa dias da promulgação da Constituição, o Estado iniciará processo de
 criação e instalação de Delegacia da Mulher nas microrregiões de Pernambuco,
 sediando-as nas cidades-pólo.
@@ -9249,7 +9145,6 @@ Art. 48
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 49. O
 cargo de Conselheiro do Tribunal de Contas que vier a vagar a partir da
 promulgação da Constituição do Estado será provido por indicação da Assembléia
 Legislativa, que promoverá eleição interna para a escolha, com observância das
@@ -9260,7 +9155,6 @@ Art. 49.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 50. A política
 agrícola e fundiária será regulamentada por lei dentro do prazo nunca superior
 a seis meses da vigência da lei de que trata o art. 50 do Ato das Disposições
 Constitucionais Transitórias da Constituição da República.
@@ -9270,7 +9164,6 @@ Art. 50.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 51. O Estado
 cuidará da preservação do seu direito ao Território que correspondia, em 1824,
 à Comarca do São Francisco, valendo-se, se necessário, da ação cabível perante
 o Supremo Tribunal Federal..
@@ -9280,7 +9173,6 @@ Art. 51.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 52. O
 Governo Estadual organizará um grupo de trabalho para, no prazo de três anos
 contados de 5 de outubro de 1988, promover a demarcação de linhas divisórias,
 atualmente litigiosas entre os Municípios, podendo para isso fazer alterações e
@@ -9294,20 +9186,17 @@ Art. 52.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-§ 1º
 Representantes dos Municípios, cujas linhas divisórias serão demarcadas,
 participarão como integrantes do grupo de trabalho, referido no *caput*
 deste artigo.
 
 § 1º (REVOGADO)
 
-§ 2º Os
 Municípios poderão, também através de acordo, promover a demarcação de suas
 linhas divisórias.
 
 § 2º (REVOGADO)
 
-§ 3º Nos
 Municípios em que a divisão territorial seja estabelecida por águas fluviais,
 dever-se-á obedecer, para efeito de estabelecimento das linhas divisórias, ao
 leito principal dos rios, não se considerando os barcos e afluentes que
@@ -9315,7 +9204,6 @@ porventura existam.
 
 § 3º (REVOGADO)
 
-§ 4º Fica
 reconhecido e homologado o limite entre Recife e Jaboatão dos Guararapes, na
 sua parte sul, o estabelecido em acordo entre seus respectivos governos
 municipais, que é o Riacho Três Carneiros, onde existe vila do mesmo nome,
@@ -9323,13 +9211,11 @@ devendo esta ficar integrada na área do Município do Recife.
 
 § 4º (REVOGADO)
 
-§ 5º Fica
 anexado ao Município de Olinda todo o Conjunto Habitacional Rio Doce, bem como
 a totalidade das quadras da Cidade Tabajara.
 
 § 5º (REVOGADO)
 
-Art. 53. O
 Governo do Estado, dentro de sessenta dias da promulgação da Constituição,
 elaborará projeto de lei, estabelecendo uma sistemática de métodos e variáveis
 que propiciem uma melhor distribuição da parcela de vinte e cinco por cento do
@@ -9340,7 +9226,6 @@ Art. 53.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 54.
 Fica autorizado o Poder Executivo a conceder pelo prazo de dez anos
 financiamentos, incentivos fiscais e isenção, às indústrias de corretivos de
 solo e de fertilizantes localizadas no Estado, cujas matérias-primas utilizadas
@@ -9351,14 +9236,12 @@ Art. 54.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. As indústrias a se instalarem ou as que tenham
 projetos de ampliação serão beneficiadas com o que determina este artigo.
 
 Parágrafo
 único. (REVOGADO)
 
-Art. 55. Até
 a entrada em vigor da lei complementar a que se refere o art. 165, § 9º, I e
 II, da Constituição da República, o Estado e os Municípios obedecerão às
 seguintes normas:
@@ -9368,7 +9251,6 @@ Art. 55.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-I - o
 projeto de lei do plano plurianual, para vigência até o final do primeiro
 exercício financeiro do mandato governamental subseqüente, será encaminhado até
 o dia trinta de setembro do primeiro exercício financeiro e devolvido para
@@ -9376,14 +9258,12 @@ sanção até trinta de novembro do mesmo ano;
 
 I - (REVOGADO)
 
-II *-* o
 projeto de lei de diretrizes orçamentárias será encaminhado até o dia trinta de
 abril de cada ano e devolvido para sanção até o dia quinze de junho, não sendo
 interrompida a sessão legislativa sem a sua aprovação;*. *
 
 II - (REVOGADO)
 
-III* -* o
 projeto de lei orçamentária do Estado e dos Municípios será encaminhado até o
 dia trinta de setembro de cada ano e devolvido para sanção até o dia trinta de
 novembro*. *
@@ -9393,7 +9273,6 @@ III -
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. As propostas orçamentárias parciais dos Poderes
 Legislativo e Judiciário e do Ministério Público serão entregues ao Poder
 Executivo até sessenta dias antes do prazo previsto neste artigo, para efeito
@@ -9402,7 +9281,6 @@ de compatibilização das despesas do Estado.
 Parágrafo
 único. (REVOGADO)
 
-Art. 56. A Lei
 instituirá no prazo de um ano, contado da data da promulgação da Constituição,
 o Sistema Estadual de Meio Ambiente, compatível com o Sistema Nacional, tendo
 como instância máxima o Conselho Estadual de Meio Ambiente.
@@ -9412,7 +9290,6 @@ Art. 56.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 57. Na
 liquidação dos débitos, inclusive suas renegociações e composições posteriores,
 ainda que ajuizados, decorrentes de quaisquer empréstimos concedidos pelo Banco
 do Estado de Pernambuco S/A - BANDEPE e instituições financeiras a ele vinculadas,
@@ -9426,14 +9303,12 @@ Art. 57.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-§ 1º
 Consideram-se mini e pequenos empresários ou produtores rurais, os assim definidos
 nos §§ 1º e 2º, do art. 47, do Ato das Disposições Constitucionais
 Transitórias, da Constituição da República.
 
 § 1º (REVOGADO)
 
-§ 2º Para
 que seja concedido o benefício de que trata o *caput* se faz necessário
 que os recursos obtidos tenham sido efetivamente aplicados nas atividades
 indicadas no contrato e sua liquidação venha a ser feita dentro do prazo máximo
@@ -9471,7 +9346,6 @@ Art. 59.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 60. Enquanto
 não aprovadas as leis que regulamentarão o Sistema de Segurança Pública,
 continuará em vigor a atual legislação referente à Polícia Civil e Militar com
 as atribuições dos órgãos policiais do Estado.
@@ -9490,7 +9364,6 @@ Art. 61.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 62. A
 Companhia Editora de Pernambuco CEPE, promoverá edição popular do texto
 integral da Constituição do Estado, que será posta à disposição das escolas,
 dos cartórios, sindicatos, quartéis, igrejas e outras instituições
