@@ -3832,7 +3832,6 @@ O plano plurianual será elaborado em consonância com o plano global de
 desenvolvimento econômico e social do Estado, podendo ser revisto quando
 necessário.
 
-§ 3.º A lei de
 diretrizes orçamentárias compreenderá as metas e prioridades da administração
 pública estadual, contidas no plano plurianual, para o exercício financeiro
 subsequente, orientará a elaboração dos orçamentos anuais, disporá sobre as
@@ -3849,13 +3848,12 @@ empresas da Administração Indireta e a de aplicação das agências financeira
 oficiais de fomento, sendo que, no primeiro ano do mandato do Governador, as
 metas e as prioridades para o exercício subsequente integrarão o Projeto de Lei
 
-§ 4.º Os orçamentos anuais, compatibilizados com o plano plurianual e
 elaborados em conformidade com a lei de diretrizes orçamentárias, serão os
 seguintes:
 
-§ 4.º Os orçamentos
 anuais, de execução obrigatória, compatibilizados com o plano plurianual,
 elaborados com participação popular na forma da lei, e em conformidade com a
+lei de diretrizes orçamentárias, serão os seguintes: (Declarada a inconstitucionalidade do dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
 § 4.º Os orçamentos anuais, compatibilizados
 com o plano plurianual e elaborados em conformidade com a lei de diretrizes
@@ -3931,17 +3929,17 @@ oriundas das transferências, e será elaborada com base nos programas de
 trabalho dos órgãos incumbidos de tais serviços, integrantes da administração
 direta e indireta.
 
-§ 11. Na
 impossibilidade ou inconveniência da execução integral dos orçamentos previstos
 no § 4.º, o Poder Executivo enviará, até 31 de outubro de cada ano, projeto de
 lei à Assembleia Legislativa, que será apreciado de acordo com o disposto no
 art. 62, solicitando autorização para cancelamento das respectivas dotações,
 contendo justificativa das razões de natureza técnica, econômico-financeira,
+operacional ou jurídica que impossibilitem a execução. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
-§ 12. No caso
 de existência de eventuais saldos de dotações orçamentárias não executadas até
 o final do exercício, o Poder Executivo apresentará, juntamente com a mensagem
 prevista no inciso IX do art. 82, relatório por função e grupo de despesa,
+acompanhado de justificativa com as razões que impossibilitaram a sua execução. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 2680/STF, DJE de 24/06/20)
 
 § 13. As leis orçamentárias, incluindo o Plano
 Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual,
