@@ -1740,6 +1740,8 @@ Art. 374. (Revogado)
 
 Art. 375. (Revogado)
 
+Art. 376. (Revogado)
+
 Art. 377. A adoção de medidas de proteção ao trabalho das mulheres é considerada de ordem pública, não justificando, em hipótese alguma, a redução de salário.
 
 Art. 378. (Revogado)
