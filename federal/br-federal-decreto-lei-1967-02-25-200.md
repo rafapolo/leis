@@ -590,7 +590,7 @@ Art. 42. O Conselho de Segurança Nacional é convocado e presidido pelo Preside
 
 § 2° O Presidente da República pode ouvir o Conselho de Segurança Nacional, mediante consulta a cada um dos seus membros em expediente remetido por intermédio da Secretaria-Geral.
 
-Art. 43 [redação anterior não preservada na fonte]
+Art. 43. O Conselho dispõe de uma Secretaria-Geral, como órgão de estudo, planejamento e coordenação no campo da segurança nacional e poderá contar com a colaboração de órgãos complementares, necessários ao cumprimento de sua finalidade constitucional.
 
 CAPÍTULO II
 
