@@ -940,7 +940,17 @@
 
 **Art. 77.** Cessada a investidura no cargo de Governador, quem o tiver exercido, em caráter permanente, fará jus a um subsídio mensal e vitalício correspondente aos vencimentos e representação do cargo.
 
+**Art. 77.** Cessada a Investidura no cargo de Governador, em decorrência de morte ou invalidez permanente do titular, quem o tiver exercido, em caráter efetivo, fará jús a um subsídio mensal e vitalício correspondente ao vencimento e representação do cargo.
+
 **Parágrafo único.** O subsídio de que trata este artigo reverterá em benefício do cônjuge supérstite e dos filhos, enquanto menores, sendo reversível entre os beneficiários em caso de morte de qualquer deles.
+
+**§ 1º** O subsídio de que trata o "**caput"** deste artigo só será concedido quando comprovado que a família não possui recursos financeiros suficientes para sua subsistência.
+
+**§ 2º** A comprovação da real necessidade de que dispõe o parágrafo anterior será feita através de requerimento ao Gabinete Civil do Governador, a ser submetido à aprovação por 2/3 (dois terços) dos membros da Assembléia Legislativa.
+
+**§ 3º** Na primeira hipótese de vacância de que dispõe o "**caput**" deste artigo, o subsídio será revertido em benefício do cônjuge supérstite e dos filhos, enquanto menores, sendo reversível entre os beneficiários em caso de morte de qualquer um deles.
+
+**§ 4º** A segunda hipótese de vacância, ou seja, invalidez permanente para função, configurar-se-á ocorrendo esta no exercício do mandato. Cessada a mesma, cessará o benefício.
 
 **Seção II**
 
