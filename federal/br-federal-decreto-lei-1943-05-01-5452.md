@@ -5155,7 +5155,7 @@ Art. 888. Concluída a avaliação, dentro de 10 (dez) dias, contados da data da
 
 § 3º Não havendo licitante, e não requerendo o exeqüente a adjudicação dos bens penhorados, poderão os mesmos ser vendidos por leiloeiro nomeado pelo juiz ou presidente.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Se o arrematante, ou seu fiador, não pagar dentro de 24 (vinte e quatro) horas o preço da arrematação, perderá, em benefício da execução, o sinal de que trata o § 2º deste artigo, voltando à praça os bens executados.
 
 Art. 889. Aos trâmites e incidentes do processo da execução são aplicáveis, naquilo em que não contravierem ao presente Título, os preceitos que regem o processo dos executivos fiscais para a cobrança judicial da dívida ativa da Fazenda Pública Federal.
 
