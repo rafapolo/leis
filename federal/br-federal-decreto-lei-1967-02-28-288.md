@@ -236,6 +236,8 @@ Art. 36. O Plano Diretor da Zona Franca e o orçamento-programa da SUFRAMA serã
 
 Art. 37 [redação anterior não preservada na fonte]
 
+Art. 38. (Revogado)
+
 Art. 39. Será considerado contrabando a saída de mercadorias da Zona Franca sem a autorização legal expedida pelas autoridades competentes.
 
 Art. 40. Compete ao Govêrno Federal a vigilância das áreas limites da Zona Franca e a repressão ao contrabando.
