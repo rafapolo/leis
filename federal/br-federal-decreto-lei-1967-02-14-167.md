@@ -110,6 +110,8 @@ IX - [redação anterior não preservada na fonte]
 
 Art. 15\. Podem ser objeto, do penhor cedular, nas condições deste Decreto-lei, os bens suscetíveis de penhor rural e de penhôr mercantil.
 
+Art. 16\. (Revogado)
+
 Art. 17\. Os bens apenhados continuam na posse imediata do emitente ou do terceiro prestante da garantia real, que responde por sua guarda e conservação como fiel depositário, seja pessoa física ou jurídica. Cuidando-se do penhor constituído por terceiro, o emitente da cédula responderá solidàriamente com o empenhador pela guarda e conservação dos bens apenhados.
 
 Art. 18\. Antes da liquidação da cédula, não poderão os bens apenhados ser removidos das propriedades nela mencionadas, sob qualquer pretexto e para onde quer que seja, sem prévio consentimento escrito do credor.
@@ -211,6 +213,8 @@ VII - Data e lugar da emissão.
 VIII - [redação anterior não preservada na fonte]
 
 Art. 28\. O crédito pela nota de crédito rural tem privilégio especial sobre os bens discriminados no artigo 1.563 do Código Civil.
+
+Art. 29\. (Revogado)
 
 ## CAPÍTULO III
 
