@@ -732,6 +732,8 @@ Da Eleição dos Deputados
 
 Art. 92 – Para a eleição de deputados será o território do Estado dividido em circunscrições eleitorais, compreendendo população tão igualmente numérica, quanto possível.
 
+Art. 93 - (Revogado)
+
 Dispositivo suprimido:
 
 “Art. 93 – A eleição de deputados se fará por estas circunscrições e garantida a representação da minoria, nos termos da lei eleitoral.”
