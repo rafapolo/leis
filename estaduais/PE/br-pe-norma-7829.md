@@ -178,9 +178,9 @@ XX - Gabinete Civil: promover a articulação direta do Executivo com os demais 
 
 Parágrafo único. Para fins de remuneração de seus dirigentes, em função da complexidade e gestão operacional, financeira e de pessoal, as autarquias e fundações são assim classificadas:
 
-I - [redação anterior não preservada na fonte]
+I - Grupo I:
 
-a) [redação anterior não preservada na fonte]
+a) Autarquias:
 
 1\) Agência de Regulação dos Serviços Públicos Delegados do Estado de Pernambuco - ARPE;
 
@@ -196,6 +196,8 @@ a) [redação anterior não preservada na fonte]
 
 7\) Instituto de Recursos Humanos do Estado de Pernambuco - IRH-PE; e
 
+8\) Agência Estadual de Meio Ambiente e Recursos Hídricos - CPRH.
+
 b) Fundações:
 
 1\) Centro de Hematologia e Hemoterapia de Pernambuco - HEMOPE;
@@ -204,9 +206,13 @@ b) Fundações:
 
 3\) Fundação de Aposentadoria e Pensões do Estado de Pernambuco - FUNAPE.
 
-II - [redação anterior não preservada na fonte]
+II - Grupo II:
 
-a) [redação anterior não preservada na fonte]
+a) Autarquias:
+
+1\) Junta Comercial do Estado de Pernambuco - JUCEPE;
+
+2\) Instituto de Pesos e Medidas do Estado de Pernambuco - IPEM;
 
 b) Fundações:
 
