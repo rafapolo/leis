@@ -166,13 +166,15 @@ XII - Às aeronaves, equipamentos e material técnico, destinados a operações 
 
 Art. 16. Somente podem importar papel com isenção de tributos as pessoas naturais ou jurídicas responsáveis pela exploração da indústria de livro ou de jornal, ou de outra publicação periódica que não contenha, exclusivamente, matéria de propaganda comercial, na forma e mediante o preenchimento dos requisitos indicados no regulamento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As empresas estabelecido no país, como representantes de papel com sede no exterior, dependerão de autorização do Ministro da Fazenda, renovável em cada exercício e seu juízo, para também realizarem a importação, deste que o papel se destina ao uso exclusivo das pessoas a que se refere este artigo.
 
 § 2º As gráficas que imprimirem publicações das pessoas de que trata este artigo estão igualmente obrigadas ao cumprimento das exigências do regulamento.
 
 § 3º Não se incluem nas disposições deste artigo catálogos, listas de preços e publicações semelhantes, jornais ou revistas de propaganda de sociedades, comerciais ou não.
 
 § 4º Poderá ser autorizada a venda de aparas e de bobinas impróprias para impressão, quando destinadas à utilização como matéria-prima.
+
+§ 5º A Secretaria da Receita Federal baixará as normas da escrituração especial a que ficam obrigadas as empresas mencionadas neste artigo, registrando quantidade, origem e destino do papel adquirido ou importado.
 
 Seção V
 
@@ -756,6 +758,8 @@ c) pela comprovação, fora do prazo, da chegada da mercadoria no destino, nos c
 
 a) venda não faturada de sobra de papel não impresso (mantas, aparas de bobinas e restos de bobinas);
 
+b) venda de sobra de papel não impresso, mantas, aparas de bobinas e restos de bobinas, salva a editoras ou, como matéria-prima a fábricas.
+
 Art. 107 [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
@@ -777,6 +781,12 @@ d) a quem promover a saída de veículo de local ou recinto sob controle aduanei
 e) por deixar de prestar informação sobre veículo ou carga nele transportada, ou sobre as operações que execute, na forma e no prazo estabelecidos pela Secretaria da Receita Federal, aplicada à empresa de transporte internacional, inclusive a prestadora de serviços de transporte internacional expresso porta-a-porta, ou ao agente de carga; e
 
 f) [redação anterior não preservada na fonte]
+
+V - de R$ 3.000,00 (três mil reais), ao transportador de carga ou de passageiro, pelo descumprimento de exigência estabelecida para a circulação de veículos e mercadorias em zona de vigilância aduaneira;
+
+VI - de R$ 2.000,00 (dois mil reais), no caso de violação de volume ou unidade de carga que contenha mercadoria sob controle aduaneiro, ou de dispositivo de segurança;
+
+VII - de R$ 1.000,00 (mil reais):
 
 VIII - de R$ 500,00 (quinhentos reais):
 
