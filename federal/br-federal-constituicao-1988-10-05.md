@@ -1464,19 +1464,21 @@ Parágrafo único_._ Nos casos previstos nos incisos I e II, funcionará como Pr
 
 Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 35, de 2001)_](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Deputados e Senadores, desde a expedição do diploma, serão submetidos a julgamento perante o Supremo Tribunal Federal. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O pedido de sustação será apreciado pela Casa respectiva no prazo improrrogável de quarenta e cinco dias do seu recebimento pela Mesa Diretora. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A sustação do processo suspende a prescrição, enquanto durar o mandato. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Os Deputados e Senadores não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
+
+§ 8º As imunidades de Deputados ou Senadores subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa respectiva, nos casos de atos praticados fora do recinto do Congresso Nacional, que sejam incompatíveis com a execução da medida. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=429311&PalavrasDestaque=)
 
 Art. 54. Os Deputados e Senadores não poderão:
 
