@@ -1,10 +1,10 @@
 # LEI Nº 6.516, DE 07 DE NOVEMBRO DE 1989
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 599, de 1987, do Deputado Mauro Bragato)
 
 ### _Dá denominação de "Prefeito Jorge Bassil Dower" ao trecho da Rodovia SP-421, que liga Paraguaçu Paulista ao Município de Iepê._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
