@@ -20,7 +20,7 @@ a) a pessoa física ou jurídica que, tendo empregado, empreende, a qualquer tí
 
 b) quem, proprietário ou não, e mesmo sem empregado, em regime de economia familiar, explore imóvel rural que lhe absorva toda a força de trabalho e lhe garanta a subsistência e progresso social e econômico em área superior a dois módulos rurais da respectiva região;
 
-c) [redação anterior não preservada na fonte]
+c) os proprietários de mais de um imóvel rural, desde que a soma de suas áreas seja superior a dois módulos rurais da respectiva região.
 
 Art. 2º (Revogado)
 
