@@ -1422,6 +1422,8 @@ Art. 193. (Revogado)
 
 Art. 194. (Revogado)
 
+Art. 195. (Revogado)
+
 Art. 196. (Revogado)
 
 Art. 197. (Revogado)

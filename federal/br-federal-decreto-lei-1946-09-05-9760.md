@@ -398,6 +398,10 @@ Art. 64. Os bens imóveis da União não utilizados em serviço público poderã
 
 § 3º A cessão se fara quando interessar à União Concientizar, com a permissão da utilização gratuita de imóvel seu, auxílio ou colaboração que entenda prestar.
 
+Art. 65. (Revogado)
+
+Art. 66. (Revogado)
+
 Art. 67. Cabe privativamente ao S.P.U. a fixação do valor locativo e venal das imóveis de que trata êste Decreto-Lei.
 
 Art. 68. Os foros, laudêmios, taxas, cotas, aluguéis e multas serão recolhidos na estação arrecadadora da Fazenda Nacional com jurisdição na localidade do imóvel.
@@ -462,11 +466,13 @@ Seção II
 
 Da Aplicação em Serviço Federal
 
-Art. 79 [redação anterior não preservada na fonte]
+Art. 79. A entrega de imóvel para uso da Administração Pública Federal direta compete privativamente à Secretaria do Patrimônio da União - SPU.
 
 § 1º A entrega, que se fará mediante têrmo, ficará sujeita a confirmação 2 (dois) anos após a assinatura do mesmo, cabendo ao S.P.U. ratificá-la, desde que, nêsse período tenha o imóvel sido devidamente utilizado no fim para que fôra entregue.
 
 § 2º O chefe de repartição, estabelecimento ou serviço federal que tenha a seu cargo próprio nacional, não poderá permitir, sob pena de responsabilidade, sua invasão, cessão, locação ou utilização em fim diferente do que lhe tenha sido prescrito.
+
+§ 3º Havendo necessidade de destinar imóvel ao uso de entidade da Administração Pública Federal indireta, a aplicação se fará sob o regime da cessão de uso.
 
 Seção III
 
@@ -490,9 +496,11 @@ III - Alojamentos militares ou instalações semelhantes.
 
 § 4º O servidor que ocupar próprio nacional ou outro imóvel utilizado em serviço público da União, situado na zona rural, pagará apenas a taxa anual de 0,50, sôbre o valor atualizado do imóvel, ou da parte nêle ocupada.
 
+§ 5º A taxa de uso dos imóveis ocupados por servidores militares continuará a ser regida pela legislação específica que dispõe sobre a remuneração dos militares, resguardado o disposto no § 3º em se tratando de residência em alojamentos militares ou em instalações semelhantes.
+
 Art. 82. A obrigatoriedade da residência será determinada expressamente por ato do ministro de Estado, sob a jurisdição de cujo Ministério se encontrar o imóvel, ouvido previamente o SPU.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os imóveis residenciais administrados pelos órgãos militares e destinados a ocupação por servidor militar, enquanto utilizados nesta finalidade, serão considerados de caráter obrigatório, independentemente dos procedimentos previstos neste artigo.
 
 Art. 83. O ocupante, em caráter obrigatório, de próprio nacional, não poderá no todo ou em parte, cedê-lo, alugá-lo ou dar-lhe destino diferente do residencial.
 
@@ -650,17 +658,17 @@ Art. 102. (Revogado)
 
 Art. 103 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Consistindo o inadimplemento de cláusula contratual no não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, é facultado ao foreiro, sem prejuízo do disposto no art. 120, revigorar o aforamento mediante as condições que lhe forem impostas.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Na consolidação pela União do domínio pleno de terreno que haja concedido em aforamento, deduzir-se-á do valor do mesmo domínio a importância equivalente a 17% (dezessete por cento), correspondente ao valor do domínio direto.
 
 Seção II
 
 ### Da Constituição
 
-Art. 104 [redação anterior não preservada na fonte]
+Art. 104. Decidida a aplicação do regime enfitêutico a terrenos compreendidos em determinada zona, a SPU notificará os interessados com preferência ao aforamento nos termos dos arts. 105 e 215, para que o requeiram dentro do prazo de cento e oitenta dias, sob pena de perda dos direitos que porventura lhes assistam.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A notificação será feita por edital afixado na repartição arrecadadora da Fazenda Nacional com jurisdição na localidade do imóvel, e publicado no Diário Oficial da União, mediante aviso publicado três vezes, durante o período de convocação, nos dois jornais de maior veiculação local e, sempre que houver interessados conhecidos, por carta registrada.
 
 Art. 105. Tem preferência ao aforamento:
 
@@ -672,9 +680,17 @@ Art. 105. Tem preferência ao aforamento:
 
 4º - os ocupantes inscritos até o ano de 1940, e que estejam quites com o pagamento das devidas taxas, quanto aos terrenos de marinha e seus acréscidos;
 
+5º - (Revogado)
+
 6º - os concessionários de terrenos de marinha, quanto aos seus acréscidos desde que êstes não possam constituir unidades autônomas;
 
 7º - os que no terreno possuam benfeitoriais, anteriores ao ano de 1940, do valor apreciável em relação ao daquele;
+
+8º - (Revogado)
+
+9º - (Revogado)
+
+10º - (Revogado)
 
 § 1º As divergências sobre propriedade, servidão ou posse devem ser decididas pelo Poder Judiciário. [(Parágrafo único renumerado § 1º e com redação dada pela Lei nº 13.139, de 26/6/2015, publicada no DOU de 29/6/2015, em vigor 120 dias após sua publicação)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13139-26-junho-2015-781099-publicacaooriginal-147364-pl.html)
 
@@ -686,7 +702,7 @@ Art. 108 [redação anterior não preservada na fonte]
 
 Art. 109 [redação anterior não preservada na fonte]
 
-Art. 110 [redação anterior não preservada na fonte]
+Art. 110. Expirado o prazo de que trata o art. 104 e não havendo interesse do serviço público na manutenção do imóvel no domínio pleno da União, a SPU promoverá a venda do domínio útil dos terrenos sem posse, ou daqueles que se encontrem na posse de quem não tenha atendido à notificação a que se refere o mesmo artigo ou de quem, tendo requerido, não tenha preenchido as condições necessárias para obter a concessão do aforamento.
 
 Art. 111. (Revogado)
 
@@ -708,7 +724,7 @@ Seção IV
 
 Da Caducidade e Revigorição
 
-Art. 118 [redação anterior não preservada na fonte]
+Art. 118. Caduco o aforamento na forma do parágrafo único do art. 101, o órgão local da SPU notificará o foreiro, por edital, ou quando possível por carta registrada, marcando-lhe o prazo de noventa dias para apresentar qualquer reclamação ou solicitar a revigoração do aforamento.
 
 Parágrafo único. Em caso de apresentação de reclamação, o prazo para o pedido de revigoração será contado da data da notificação ao foreiro da decisão final proferida.
 
@@ -733,6 +749,10 @@ Art. 124. Efetuado o resgate, o órgão local do S.P.U. expedirá certificado de
 #### CAPÍTULO V
 
 DA CESSÃO
+
+Art. 125. (Revogado)
+
+Art. 126. (Revogado)
 
 #### CAPÍTULO VI
 
@@ -759,6 +779,8 @@ Art. 132. A União poderá, em qualquer tempo que necessitar do terreno, imitir-
 § 2º Do julgamento proferido na forma do parágrafo anterior, cabe recurso para o C.T.U., no prazo de 30 (trinta) dias da ciência dada ao ocupante.
 
 § 3º O preço das benfeitorias serão, depositado em Juizo pelo S.P.U., desde que a parte interessada não se proponha a recebê-lo.
+
+Art. 133. (Revogado)
 
 TÍTULO III
 
