@@ -80,15 +80,27 @@ Art. 8º Não são tributáveis, enquanto não aproveitadas econômicamente, as 
 
 Art. 9º Para atender a programas específicos de estimulo à indústria extrativa mineral, ou em casos de interêsse nacional, o Ministério da Fazenda, ouvido o Ministério das Minas e Energia, poderá fixar o valor tributável de qualquer substância mineral.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. O impôsto único será calculado mediante aplicação das seguinte alíquotas sôbre o valor tributável das substâncias minerais:
 
-I - [redação anterior não preservada na fonte]
+I - Metais nobres, pedras preciosas, carbonados e semipreciosas lapidáveis - 1% (um por cento);
 
-II - [redação anterior não preservada na fonte]
+II - Sal-gema e sal-marinho:
 
-III - [redação anterior não preservada na fonte]
+a) no exercício de 1972 - 16% (dezesseis por cento);
+
+b) no exercício de 1973 - 15,5% (quinze e meio por cento);
+
+c) a partir de 1974 - 15% (quinze por cento);
+
+III - Demais substâncias minerais - 15% (quinze por cento).
 
 § 1º [redação anterior não preservada na fonte]
+
+I - Metais nobres, pedras preciosas, carbonados e semipreciosas lapidáveis - 1% (um por cento);
+
+II - Minério de ferro e de manganês - 7,5% (sete e meio por cento);
+
+III - Demais substâncias minerais - 4% (quatro por cento).
 
 Art. 11. As indústrias consumidoras de minerais do país poderão abater o impôsto único pago relativamente aos minerais do País entrados em seus estabelecimentos do impôsto sôbre a circulação de mercadorias e do impôsto sôbre produtos industrializados devidos por êsses estabelecimentos, na proporção noventa por cento e dez por cento, respectivamente.
 
