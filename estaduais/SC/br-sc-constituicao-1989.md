@@ -826,22 +826,6 @@ Seção III
 
 Dos Deputados
 
-Art. 42. Os Deputados são invioláveis por suas opiniões, palavras e votos.
-
-§ 1º Desde a expedição do diploma, os membros da Assembleia Legislativa não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente, sem prévia licença do Plenário.
-
-§ 2º O indeferimento do pedido de licença ou a ausência de deliberação suspende a prescrição enquanto durar o mandato.
-
-§ 3º No caso de flagrante de crime inafiançável, os autos serão remetidos, dentro de vinte e quatro horas, a Assembleia Legislativa, para que, pelo voto secreto da maioria de seus membros, resolva sobre a prisão e autorize, ou não, a formação de culpa.
-
-§4º Os Deputados serão submetidos a julgamento perante o Tribunal de Justiça do Estado.
-
-§5º Os Deputados não serão obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
-
-§6º As imunidades dos Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Casa, que sejam incompatíveis com a execução da medida.
-
-§7º A incorporação as Forças Armadas de Deputados, embora militares e ainda que em tempo de guerra, dependerá de previa licença da Assembleia Legislativa.
-
 Art. 42. Os Deputados são invioláveis civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
 
 § 1º Os Deputados, desde a expedição do diploma, serão submetidos a julgamentos perante o Tribunal de Justiça do Estado.
@@ -858,7 +842,7 @@ Art. 42. Os Deputados são invioláveis civil e penalmente, por quaisquer de sua
 
 § 7º A incorporação às Forças Armadas de Deputados, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa.
 
-§ 8º [redação anterior não preservada na fonte]
+§ 8º As imunidades de Deputados subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto do Poder Legislativo Estadual, que sejam incomparáveis com a execução da medida..
 
 Art. 43. Os Deputados não poderão:
 
