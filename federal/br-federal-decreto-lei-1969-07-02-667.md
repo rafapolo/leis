@@ -10,13 +10,13 @@ CAPÍTULO I
 
 DEFINIÇÃO E COMPETÊNCIA
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Instituídas para a manutenção da ordem pública e segurança interna nos Estados, nos Territórios e no Distrito Federal, compete às Polícias Militares, no âmbito de suas respectivas jurisdições:
 
-a) [redação anterior não preservada na fonte]
+a) executar com exclusividade, ressalvas as missões peculiares das Forças Armadas, o policiamento ostensivo, fardado, planejado pela autoridade competente, a fim de assegurar o cumprimento da lei, a manutenção da ordem pública e o exercício dos poderes constituídos;
 
-b) [redação anterior não preservada na fonte]
+b) atuar de maneira preventiva, como força de dissuasão, em locais ou áreas específicas, onde se presuma ser possível a perturbação da ordem;
 
-c) [redação anterior não preservada na fonte]
+c) atuar de maneira repressiva, em caso de perturbação da ordem, precedendo o eventual emprego das Forças Armadas;
 
 CAPÍTULO II
 
