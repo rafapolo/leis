@@ -282,6 +282,8 @@ II - os rendimentos e prejuízos das participações societárias; e
 
 III - [redação anterior não preservada na fonte]
 
+IV -
+
 § 1º Aplicam-se ao lucro da exploração:
 
 a) as isenções de que tratam os artigos 13 da Lei nº 4.239, de 27 de junho de 1963; 34 da Lei nº 5.508, de 11 de outubro de 1968; 23 do Decreto-Lei nº 756, de 11 de agosto de 1969; 1º do Decreto-Lei nº 1.328, de 20 de maio de 1974; e 1º e 2º do Decreto-Lei nº 1.564, de 29 de julho de 1977;
@@ -968,15 +970,19 @@ V - empresta dinheiro a pessoa ligada se, na data do empréstimo, possui lucros 
 
 VI - paga a pessoa ligada aluguéis, royalties ou assistência técnica em montante que excede notoriamente do valor de mercado.
 
-§ 1º [redação anterior não preservada na fonte]
+VII - realiza com pessoa ligada qualquer outro negócio em condições de favorecimento, assim entendidas condições mais vantajosas para a pessoa ligada do que as que prevaleçam no mercado ou em que a pessoa jurídica contrataria com terceiros.
+
+§ 1º O disposto no item V não se aplica às operações de instituições financeiras, companhias de seguro e capitalização e outras pessoas jurídicas, cujo objeto sejam atividades que compreendam operações de mútuo, adiantamento ou concessão de crédito, desde que realizadas nas condições que prevaleçam no mercado, ou em que a pessoa jurídica contrataria com terceiros.
 
 § 2º A prova de que o negócio foi realizado no interesse da pessoa jurídica e em condições estritamente comutativas, ou em que a pessoa jurídica contrataria com terceiros, exclui a presunção de distribuição disfarçada de lucros.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Considera-se pessoa ligada à pessoa jurídica:
 
-a) [redação anterior não preservada na fonte]
+a) o sócio desta, mesmo quando outra pessoa jurídica;
 
-b) [redação anterior não preservada na fonte]
+b) o administrador ou o titular da pessoa jurídica;
+
+c) o cônjuge e os parentes até terceiro grau, inclusive os afins, do sócio pessoa física de que trata a letra a e das demais pessoas mencionadas na letra b.
 
 § 4º Valor de mercado é a importância em dinheiro que o vendedor pode obter mediante negociação do bem no mercado.
 
@@ -986,11 +992,13 @@ b) [redação anterior não preservada na fonte]
 
 § 7º Se o valor do bem não puder ser determinado nos termos dos §§ 5º e 6º e o valor negociado pela pessoa jurídica basear-se em laudo de avaliação de perito ou empresa especializada, caberá à autoridade tributária a prova de que o negócio serviu de instrumento à distribuição disfarçada de lucros.
 
+§ 8º No caso de lucros ou reservas acumulados após a concessão do empréstimo a disposto no item V aplicar-se-á a partir da formação do lucro ou da reserva, até o montante do empréstimo.
+
 Distribuição disfarçada a acionista controlador
 
 Art. 61. Se a pessoa ligada for sócio controlador da pessoa jurídica, presumir-se-á distribuição disfarçada de lucros ainda que os negócios de que tratam os itens I a VII do artigo 60 sejam realizados com a pessoa ligada por intermédio de outrem, ou com sociedade na qual a pessoa ligada tenha, direta ou indiretamente, interesse.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para os efeitos deste artigo, sócio ou acionista controlador é a pessoa física ou jurídica que diretamente, ou através de sociedade ou sociedades sob seu controle, seja titular de direitos de sócio que lhe assegurem, de modo permanente, a maioria de votos nas deliberações da sociedade.
 
 Responsabilidade tributária
 
@@ -1002,15 +1010,19 @@ II - no caso do item II do artigo 60, a diferença entre o custo de aquisição 
 
 III - no caso do item III do artigo 60, a importância perdida não será dedutível;
 
-IV - [redação anterior não preservada na fonte]
+IV - no caso do item V do artigo 60, a importância mutuada em negócio que não satisfaça às condições do § 1º do mesmo artigo será, para efeito de correção monetária do patrimônio líquido, deduzida dos lucros acumulados ou reservas de lucros, exceto a legal.
 
 V - no caso do item VI do artigo 60, o montante dos rendimentos que exceder do valor de mercado não será dedutível;
 
-VI - [redação anterior não preservada na fonte]
+VI - no caso do item VII do artigo 60, as importâncias pagas ou creditadas à pessoa ligada, que caracterizarem as condições de favorecimento, não serão dedutíveis.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O lucro distribuído disfarçadamente será tributado como rendimento classificado na cédula H da declaração de rendimentos do administrador, sócio ou titular que contratou o negócio com a pessoa jurídica e auferiu os benefícios econômicos da distribuição, ou cujo cônjuge ou parente até o 3º grau, inclusive os afins, auferiu esses benefícios.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O imposto e multa de que trata o parágrafo anterior somente poderão ser lançados de ofício após o término da ocorrência do fato gerador do imposto da pessoa jurídica ou da pessoa física beneficiária dos lucros distribuídos disfarçadamente.
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
 
 Subseção IV
 

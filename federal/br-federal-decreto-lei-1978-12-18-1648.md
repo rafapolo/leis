@@ -38,6 +38,8 @@ VII - Número 1 da letra b do § 1º do artigo 53:
 
 "1 - valor contábil dos bens do ativo permanente existentes no início do exercício e baixados no curso deste;"
 
+Art. 2º (Revogado)
+
 Art. 3º  Nos casos de que trata o § 2º do artigo 29 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, a contrapartida da correção monetária das prestações a receber existentes no balanço de abertura do exercício social iniciado em 1978 e das prestações decorrentes de venda de terrenos e outros imóveis existentes em estoque no balanço de abertura do exercício social iniciado em 1978, inclusive em relação aos loteamentos e incorporações que constituam aproveitamento de referidos terrenos, poderá ser levada a conta de resultados de exercícios futuros, hipótese em que deverá ser computada no resultado do exercício à medida do recebimento das prestações respectivas.
 
 Art. 4º  As pessoas jurídicas que se utilizarem da permissão contida no § 5º do artigo 10 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, poderão deduzir, na determinação dolucro real, a correção monetária de cinquenta por cento dos resultados positivos, realizados, de exercícios futuros, correspondentes a obras em andamento.
