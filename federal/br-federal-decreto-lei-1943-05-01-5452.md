@@ -2278,6 +2278,8 @@ Art. 466. O pagamento de comissões e percentagens só é exigível depois de ul
 
 Art. 467 [redação anterior não preservada na fonte]
 
+Parágrafo único. O disposto no caput não se aplica à União, aos Estados, ao Distrito Federal, aos Municípios e às suas autarquias e fundações públicas.
+
 # CAPÍTULO III
 
 # DA ALTERAÇÃO
@@ -5399,6 +5401,8 @@ Art. 835. O cumprimento do acordo ou da decisão far-se-á no prazo e condiçõe
 
 Art. 836 [redação anterior não preservada na fonte]
 
+Parágrafo único. A execução da decisão proferida em ação rescisória far-se-á nos próprios autos da ação que lhe deu origem, e será instruída com o acórdão da rescisória e a respectiva certidão de trânsito em julgado.
+
 # CAPÍTULO III
 
 DOS DISSÍDIOS INDIVIDUAIS
@@ -5738,6 +5742,8 @@ Art. 884. Garantida a execução ou penhorados os bens, terá o executado 5 (cin
 § 3º Somente nos embargos à penhora poderá o executado impugnar a sentença de liquidação, cabendo ao exeqüente igual direito e no mesmo prazo.
 
 § 4º Julgar-se-ão na mesma sentença os embargos e as impugnações à liquidação apresentadas pelos credores trabalhista e previdenciário.
+
+§ 5º Considera-se inexigível o título judicial fundado em lei ou ato normativo declarados inconstitucionais pelo Supremo Tribunal Federal ou em aplicação ou interpretação tidas por incompatíveis com a Constituição Federal.
 
 # Seção IV
 
