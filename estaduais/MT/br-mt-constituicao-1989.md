@@ -1090,7 +1090,7 @@ Art. 6º O Estado, no prazo de seis meses, a partir da promulgação desta Const
 
 Art. 7º É assegurado aos atuais Procuradores do Estado, no prazo de cento e vinte dias, contados da instalação da Defensoria Pública no Estado, o direito de opção pela carreira de Defensor Público, na categoria equivalente, formando-se, assim, o primeiro núcleo da Instituição no Estado, com observância das garantias e vedações previstas em lei complementar. Parágrafo único Até a efetiva instalação da Defensoria Pública no Estado de Mato Grosso, as suas atribuições continuarão sendo de competência da Procuradoria Geral do Estado, através da Procuradoria de Assistência Judiciária.
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º Serão revistos pela Assembleia Legislativa e pelas Câmaras Municipais, através de Comissão Especial, nos cinco anos a contar da data da promulgação desta Constituição, todas as doações, vendas, concessões e permutas de terras públicas com áreas superiores a quinhentos hectares na zona rural e duzentos e cinquenta metros quadrados na zona urbana, realizadas no período de primeiro de janeiro de 1962 a 31 de dezembro de 1988. § 1º No tocante à revisão, far-se-á com base, exclusivamente, no critério de legalidade da operação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
