@@ -356,6 +356,14 @@ Art. 59\. A venda dos bens apenhados ou hipotecados pela cédula de crédito rur
 
 Art. 60\. Aplicam-se à cédula de crédito rural, à nota promissória rural e à duplicata rural, no que forem cabíveis, as normas de direito cambial, inclusive quanto a aval, dispensado porém o protesto para assegurar o direito de regresso contra endossantes e seus avalistas.
 
+§ 1º O endossatário ou o portador de Nota Promissória Rural ou Duplicata Rural não tem direito de regresso contra o primeiro endossante e seus avalistas.
+
+§ 2º É nulo o aval dado em Nota Promissória Rural ou Duplicata Rural, salvo quando dado pelas pessoas físicas participantes da empresa emitente ou por outras pessoas jurídicas.
+
+§ 3º Também são nulas quaisquer outras garantias, reais ou pessoais, salvo quando prestadas pelas pessoas físicas participantes da empresa emitente, por esta ou por outras pessoas jurídicas.
+
+§ 4º Às transações realizadas entre produtores rurais e entre estes e suas cooperativas não se aplicam as disposições dos parágrafos anteriores.
+
 Seção II
 
 Dos Prazos e Prorrogações da Cédula de Crédito Rural
