@@ -1,10 +1,10 @@
 # LEI Nº 5.021, DE 14 DE ABRIL DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 460, de 1985, do Deputado Dalla Pria )
 
 ### _Dá denominação de "Padre Nunes" à EEPG de Engenheiro Balduíno, em Monte Aprazível._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
