@@ -338,6 +338,8 @@ II – julgar as contas dos administradores e demais responsáveis por § 2º Se
 
 54 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+Art. 78 [redação anterior não preservada na fonte]
+
 29 Nesta redação havia a ADI n° 1.780, a qual foi julgada extinta sem julgamento do mérito pelo STF. Ver ADI 1.780 no Anexo II.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 55
@@ -578,7 +580,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 98 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
-Art. 185 [redação anterior não preservada na fonte]
+Art. 185. Para garantia do direito constitucional de atendimento á mulher, § 2º O Comando da Polícia Militar é privativo de coronel da corpo- vítima de qualquer forma de violência, deve o Estado instituir delegacias ração, em serviço ativo, observadas as condições indicadas em Lei, especializadas de atendimentos à mulher, em todos os Municípios com mais de livre escolha do Governador do Estado. de oitenta mil habitantes.. Art. 185. Para garantia do direito constitucional de atendimento a mulher, vítima de qualquer forma de violência, deve o Estado Art. 188. Incumbe à Polícia Militar a atividade da preservação da instituir delegacias especializadas de atendimento à mulher em ordem pública em todas as suas modalidades e proteção indivi- todos os municípios com mais de sessenta mil habitantes. dual, com desempenhos ostensivos para inibir os atos atentatórios a pessoas e bens..
 
 Parágrafo único. O corpo funcional das delegacias especializadas Parágrafo único. A lei disciplinará o efetivo da Polícia Militar, de atendimento à mulher será composto, preferencialmente, por dispondo sobre sua organização, funcionamento e medidas apli- servidores do sexo feminino. cáveis, para garantir a sua eficiência operacional, distribuindo as responsabilidades em consonância com os graus hierárquicos. Art. 186. O delegado titular residirá na respectiva circunscrição policial.
 
