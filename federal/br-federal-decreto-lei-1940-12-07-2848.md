@@ -1254,6 +1254,14 @@ Aumento de pena
 
 § 8º Aplica-se à lesão culposa o disposto no § 5º do art. 121. [
 
+Violência Doméstica
+
+§ 9º Se a lesão for praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido, ou, ainda, prevalecendo-se o agente das relações domésticas, de trabalho doméstico, de coabitação ou de hospitalidade:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
+
+§ 10. Nos casos previstos nos §§ 1º a 3º deste artigo, se as circunstâncias são as indicadas no § 9º deste artigo, aumenta-se a pena em 1/3 (um terço).
+
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
 CAPÍTULO III
