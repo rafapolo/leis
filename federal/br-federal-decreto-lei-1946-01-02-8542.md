@@ -20,7 +20,7 @@ Art. 4º Os funcionários em exercício na Delegacia do Tesouro Brasileiro no ex
 
 Art. 5º A gratificação de representação deverá ser fixada na moeda do país em que forem servir.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Em qualquer hipótese, os funcionários que servirem na Delegacia do Tesouro no Exterior não poderão perceber remuneração superior à que fôr paga ao Delegado.
 
 Art. 6º. Os funcionários atualmente em exercício na Delegacia do Tesouro Brasileiro no exterior e na Contadoria Secional junto à, mesma continuarão a perceber as vantagens que ora lhes são atribuídas, quando superiores às que forem arbitradas de acôrdo com o disposto neste decreto-lei.
 
