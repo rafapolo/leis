@@ -238,7 +238,7 @@ II - [redação anterior não preservada na fonte]
 
 § 3º Não poderão ter concessão ou permissão as entidades das quais faça parte acionista ou cotista que integre o quadro social de outras empresas executantes do serviço de radiodifusão, além dos limites fixados neste artigo.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os atuais concessionários e permissionários de serviços de radiodifusão, bem como os cotistas e acionistas dessas empresas, que não atendem às limitações estipuladas neste artigo, deverão a ele ir-se adaptando, na razão de vinte e cinco por cento (25%) do excesso ao ano, a contar de um ano da data da publicação desta lei.
 
 § 5º Nenhuma pessoa poderá participar da direção de mais de uma empresa de radiodifusão, em localidades diversas, em excesso aos limites estabelecidos neste artigo.
 
