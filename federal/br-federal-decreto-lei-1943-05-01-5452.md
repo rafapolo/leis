@@ -92,6 +92,12 @@ III - os sócios retirantes.
 
 Art. 11 [redação anterior não preservada na fonte]
 
+I -
+
+II -
+
+§ 1º O disposto neste artigo não se aplica às ações que tenham por objeto anotações para fins de prova junto à Previdência Social.
+
 Art. 11-A. Ocorre a prescrição intercorrente no processo do trabalho no prazo de dois anos.
 
 § 1º A fluência do prazo prescricional intercorrente inicia-se quando o exequente deixa de cumprir determinação judicial no curso da execução.
