@@ -576,7 +576,7 @@ V - organização administrativa, judiciária, do Ministério Pú- blico, da Pro
 
 VI - criação, transformação e extinção de cargos, empregos e funções públicas;
 
-VII - [redação anterior não preservada na fonte]
+VII - criação, estruturação e atribuição das Secretarias de Estado ou órgãos equivalentes e outros da administração pública estadual;
 
 VIII - matéria financeira;
 
@@ -596,7 +596,7 @@ III - dispor sobre sua organização, funcionamento, polícia, criação, transf
 
 IV - fixar, em cada legislatura, para ter vigência na subse- quente, a remuneração dos Deputados, obedecidos os limites da Constituição Federal;
 
-V - [redação anterior não preservada na fonte]
+V - fixar, em cada exercício financeiro, a remuneração do Governador e do Vice-Governador do Estado e dos Secretários de Estado ou ocupante de cargo equivalente, observado o disposto na Constituição Federal;
 
 VI - dar posse ao Governador e ao Vice-Governador do Es- tado e conhecer de suas renúncias;
 
@@ -668,7 +668,7 @@ Art. 33 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 43
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° A Mesa Diretora poderá encaminhar pedidos escritos de informação aos Secretários de Estado ou ocupante de cargo equiva- lente, importando crime de responsabilidade a recusa ou o não-a- tendimento no prazo de 30 (trinta) dias, bem como a prestação de informações falsas. (Conferida interpretação conforme à Constituição, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade n° 6.638, DJe de 17 de dezembro de 2024)
 
 Art. 34. Salvo disposição constitucional em contrário, as delibe- rações da Assembleia serão tomadas por maioria simples, presente a maioria absoluta de seus membros.
 
@@ -814,7 +814,7 @@ III - [redação anterior não preservada na fonte]
 
 IV - servidores públicos do Estado, seu regime jurídico, pro- vimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a inatividade;
 
-V - [redação anterior não preservada na fonte]
+V - criação, estruturação e atribuições das Secretarias de Estado ou órgãos equivalentes e outros órgãos da administração pública estadual.
 
 Art. 44 [redação anterior não preservada na fonte]
 
@@ -972,6 +972,8 @@ Art. 54. O Poder Executivo é exercido pelo Governador do Estado, auxiliado pelo
 
 62 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+equivalente.
+
 Parágrafo único. Os cargos equivalentes ao de Secretário de Estado são os definidos em lei.
 
 Art. 55 [redação anterior não preservada na fonte]
@@ -1008,13 +1010,13 @@ Parágrafo único. Se, decorridos dez dias da data fixada para a posse, o Govern
 
 Art. 59. Substituirá o Governador, no caso de impedimento, e suceder-lhe-á no de vaga, o Vice-Governador.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° O Vice-Governador, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Governador, sempre que por ele for convocado para missões especiais, inclusive para o exercício da função de Secretário de Estado ou de cargo equivalente.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° Não perderá o mandato o Vice-Governador investido no cargo de Secretário de Estado ou equivalente.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° Fica ressalvado da vedação expressa no art. 37, inciso I, alínea “b”, o Vice-Governador, quando no exercício do cargo de Secretário de Estado ou equivalente.
 
-§ 4° [redação anterior não preservada na fonte]
+§ 4° Na hipótese de substituição do Governador, o Vice-Go- vernador investido em cargo de Secretário ou equivalente deverá dele se afastar.
 
 Art. 60. Em casos de impedimento do Governador e do Vi- ce-Governador do Estado, ou de vacância dos respectivos cargos, serão sucessivamente chamados ao exercício do Poder Executivo o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça.
 
@@ -1114,11 +1116,11 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 69
 
 mento não estiver concluído, cessará o afastamento do Governa- dor, sem prejuízo do regular prosseguimento do processo.
 
-Seção IV [redação anterior não preservada na fonte]
+Seção IV Dos Secretários de Estado ou Ocupantes de Cargos Equivalentes
 
 Art. 68 [redação anterior não preservada na fonte]
 
-Art. 69 [redação anterior não preservada na fonte]
+Art. 69. Compete aos Secretários de Estado ou ocupante de cargo equivalente, além de outras atribuições estabelecidas nesta Constituição e na lei:
 
 I - exercer a orientação, coordenação e supervisão dos ór- gãos e entidades da administração estadual na área de sua compe- tência e referendar os atos e decretos assinados pelo Governador;
 
@@ -1134,7 +1136,7 @@ V - propor ao Governador, anualmente, o orçamento de sua pasta;
 
 VI - delegar suas próprias atribuições, por ato expresso, aos seus subordinados.
 
-Art. 70 [redação anterior não preservada na fonte]
+Art. 70. Os Secretários de Estado ou ocupantes de cargo equivalente, nos crimes comuns e nos crimes de responsabilida- de, serão julgados pelo Tribunal de Justiça.
 
 CAPÍTULO III DO PODER JUDICIÁRIO
 
@@ -1490,7 +1492,7 @@ Art. 107. O Procurador-Geral e os Procuradores do Estado poderão requisitar a q
 
 Parágrafo único. Sem prévia autorização do Governador do Estado, na forma da lei, o Procurador-Geral e os Procuradores do Estado não poderão praticar atos de processo que importem confissão, reconhecimento de procedência de pedido, transação, desistência, renúncia ao direito sobre o qual se funda a ação, recebimento de valores e compromisso.
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. A remuneração do Procurador-Geral do Estado não poderá ser inferior à que percebe o Secretário de Estado ou ocupante de cargo equivalente asseguradas, em relação a estes, as mesmas prerrogativas.
 
 Seção III Da Defensora Pública
 
@@ -2669,6 +2671,10 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 155
 CAPÍTULO VII DA CIÊNCIA E TECNOLOGIA
 
 Art. 234. O Estado promoverá e incentivará o desenvolvi- mento científico, a pesquisa e a capacitação tecnológica.
+
+§ 1°. (Revogado)
+
+§ 2°. (Revogado)
 
 § 3° O Estado elaborará diretrizes nos órgãos de ciência e tecnologia, apoiando a formação de recursos humanos para valorizá-las.
 
