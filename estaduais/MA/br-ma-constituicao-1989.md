@@ -1526,6 +1526,12 @@ Art. 115. A Polícia Civil, dirigida por Delegado de Polícia de carreira, incum
 
 Parágrafo único. O cargo de Delegado de Polícia Civil integra as carreiras jurídicas do Estado
 
+Art. 116.: (Revogado)
+
+I -; (Revogado)
+
+II -. (Revogado)
+
 Art. 116 [redação anterior não preservada na fonte]
 
 I - estabelecer e executar a política estadual de defesa civil,
