@@ -608,7 +608,7 @@ X - proceder à tomada de contas do Governador do Estado, quando não apresentad
 
 XI - julgar, anualmente, as contas do Governador do Estado e do Tribunal de Contas do Estado;
 
-XII - [redação anterior não preservada na fonte]
+XII - escolher quatro membros do Tribunal de Contas do Estado.
 
 XIII - [redação anterior não preservada na fonte]
 
@@ -930,9 +930,9 @@ IV - mais de dez anos de exercício de função ou de efetiva atividade profissi
 
 § 2° Os Conselheiros do Tribunal de Contas do Estado serão escolhidos:
 
-I - [redação anterior não preservada na fonte]
+I - três pelo Governador, com aprovação da Assembleia Legislativa, o primeiro deles de livre escolha e os outros dois, alternadamente entre Auditores e membros do Ministério Públi- co junto ao Tribunal, por este indicado em lista tríplice segundo os critérios de antiguidade e merecimento.
 
-II - [redação anterior não preservada na fonte]
+II - quatro pela Assembleia Legislativa.
 
 § 3° [redação anterior não preservada na fonte]
 
@@ -3013,6 +3013,8 @@ Parágrafo único. Os Municípios beneficiados terão o prazo de dois anos para 
 Art. 28. O Estado desenvolverá, através da Universidade Estadual do Maranhão, atividades de museologia e turismo, com vistas à valorização do patrimônio cultural de São Luís e Alcântara.
 
 Art. 29. Até promulgação da lei complementar referida no art. 140, desta Constituição, o município não poderá dispender com pessoal, inclusive os membros do Legislativo, mais de sessenta e cinco por cento do valor de suas receitas correntes.
+
+Art. 30.. (Revogado)
 
 Parágrafo único.. (Revogado)
 
