@@ -1374,11 +1374,13 @@ Art. 320. A remuneração dos professores será fixada pelo número de aulas sem
 
 Art. 321. Sempre que o estabelecimento de ensino tiver necessidade de aumentar o número de aulas marcado nos horários, remunerará o professor, findo cada mês, com uma importância correspondente ao número de aulas excedentes.
 
-Art. 322 [redação anterior não preservada na fonte]
+Art. 322. No período de exames e no de férias escolares, é assegurado aos professores o pagamento, na mesma periodicidade contratual, da remuneração por eles percebida, na conformidade dos horários, durante o período de aulas.
 
 § 1º Não se exigirá dos professores, no período de exames, a prestação de mais de 8 (oito) horas de trabalho diário, salvo mediante o pagamento complementar de cada hora excedente pelo preço correspondente ao de uma aula.
 
 § 2º No período de férias, não se poderá exigir dos professores outro serviço senão o relacionado com a realização de exames.
+
+§ 3º Na hipótese de dispensa sem justa causa, ao término do ano letivo ou no curso das férias escolares, é assegurado ao professor o pagamento a que se refere o caput deste artigo.
 
 Art. 323. Não será permitido o funcionamento do estabelecimento particular de ensino que não remunere condignamente os seus professores, ou não lhes pague pontualmente a remuneração de cada mês.
 
