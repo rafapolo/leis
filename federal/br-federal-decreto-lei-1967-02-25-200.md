@@ -26,6 +26,8 @@ b) Empresas Públicas;
 
 c) Sociedades de Economia Mista.
 
+d) Fundações Públicas.
+
 Parágrafo único. As entidades compreendidas na Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade. [(Primitivo § 1º transformado em parágrafo único pela Lei nº 7.596, de 10/4/1987)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7596-10-abril-1987-368125-norma-pl.html)
 
 § 2º
@@ -40,9 +42,13 @@ II - Empresa Pública - a entidade dotada de personalidade jurídica de direito 
 
 III - Sociedade de Economia Mista - a entidade dotada de personalidade jurídica de direito privado, criada por lei para a exploração de atividade econômica, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam em sua maioria, à União ou a entidade da Administração Indireta.
 
+IV - Fundação Pública - a entidade dotada de personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entidades de direito público, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direção, e funcionamento custeado por recursos da União e de outras fontes.
+
 § 1º No caso do inciso III, quando a atividade for submetida a regime de monopólio estatal, a maioria acionária caberá apenas à União, em caráter permanente.
 
 § 2º O Poder Executivo enquadrará as entidades da Administração Indireta existentes nas categorias constantes deste artigo.
+
+§ 3º As entidades de que trata o inciso IV deste artigo adquirem personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas, não se lhes aplicando as demais disposições do Código Civil concernentes às fundações.
 
 TíTULO II
 
