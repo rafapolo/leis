@@ -990,6 +990,8 @@ a) prova de nacionalidade brasileira;
 
 b) folha corrida;
 
+c) (Revogado)
+
 d) Carteira de Trabalho e Previdência Social.
 
 § 1º Aos profissionais devidamente registrados será feita a necessária declaração na Carteira de Trabalho e Previdência Social.
