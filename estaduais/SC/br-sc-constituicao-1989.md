@@ -696,7 +696,7 @@ Art. 34. A eleição para Deputado se fará simultaneamente com as eleições ge
 
 Art. 35. O número de Deputados a Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 36. Salvo disposição constitucional em contrário, todas as deliberações da Assembleia Legislativa e de suas comissões, presente a maioria absoluta dos seus membros, serão tomadas através do voto aberto, exigida a maioria simples..
 
 Art. 37. O Poder Legislativo será representado judicial e extrajudicialmente por seu Presidente, através da Procuradoria da Assembleia Legislativa.
 
