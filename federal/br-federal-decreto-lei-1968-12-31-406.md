@@ -100,6 +100,10 @@ II - Em relação a mercadorias sujeitas ao impôsto sôbre produtos industriali
 
 a) o valor da operação promovida pelo responsável, acrescido da margem estimada de lucro do comerciante varejista obtida mediante aplicação de percentual fixado em lei sobre aquele valor;
 
+b) o valor da operação promovida pelo responsável, acrescido da margem de lucro atribuída ao revendedor, no caso de mercadorias com preço de venda, máximo ou único, marcado pelo fabricante ou fixado pela autoridade competente.
+
+§ 10. Caso a margem de lucro efetiva seja normalmente superior à estimada na forma da alínea a do parágrafo anterior, o percentual ali estabelecido será substituído pelo que for determinado em convênio celebrado na forma do disposto no § 6º do art. 23 da Constituição Federal.
+
 Art. 3º O impôsto sôbre circulação de mercadorias é não cumulativo, abatendo-se, em cada operação o montante cobrado nas anteriores, pelo mesmo ou outro Estado.
 
 § 1º A lei estadual disporá de forma que o montante devido resulte da diferença a maior, em determinado período, entre o impôsto referente às mercadorias saídas do estabelecimento e o pago relativamente às mercadorias nêle entradas. O saldo verificado em determinado período a favor do contribuinte transfere-se para o período ou períodos seguintes.
@@ -113,6 +117,8 @@ Art. 3º O impôsto sôbre circulação de mercadorias é não cumulativo, abate
 § 5º Para efeito de cálculo a que se refere o § 1º dêste artigo, os Estados podem determinar a exclusão de impôsto referente a mercadorias entradas no estabelecimento quando êste impôsto tiver sido devolvido, no todo ou em parte, ao próprio ou a outros contribuintes, por qualquer entidade tributante mesmo sob forma de prêmio ou estímulo.
 
 § 6º O disposto no parágrafo anterior não se aplica a mercadorias cuja industrialização fôr objeto de incentivo fiscal, prêmio ou estímulo, resultante de reconhecimento ou concessão por ato administrativo anterior a 31 de dezembro de 1968 e baseada em Lei Estadual promulgada até a mesma data.
+
+§ 7º A lei estadual poderá estabelecer que o montante devido pelo contribuinte, em determinado período, seja calculado com base em valor fixado por estimativa, garantida, ao final do período, a complementação ou a restituição em moeda ou sob a forma de utilização como crédito fiscal, em relação, respectivamente, às quantias pagas com insuficiência ou em excesso.
 
 Art. 4º Em substituição ao sistema de que trata o artigo anterior, os Estados poderão dispor que o impôsto devido resulte da diferença a maior entre o montante do impôsto relativo à operação a tributar e o pago na incidência anterior sôbre a mesma mercadoria, nas seguintes hipóteses:
 
@@ -145,6 +151,8 @@ b) ao produtor, industrial ou comerciante atacadista, quanto ao imposto devido p
 c) ao produtor ou industrial, quanto ao imposto devido pelo comerciante atacadista e pelo comerciante varejista;
 
 d) aos transportadores, depositários e demais encarregados da guarda ou comercialização de mercadorias. (Revogado)
+
+§ 4º Caso o responsável e o contribuinte substituído estejam estabelecidos em Estados diversos, a substituição dependerá de convênio entre os Estados interessados.
 
 Art. 7º Nas remessas de mercadoria para fora do Estado será obrigatória a emissão de documento fiscal segundo, môdelo estabelecido em decreto do Poder Executivo federal.
 

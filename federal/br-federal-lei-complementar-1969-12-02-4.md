@@ -16,6 +16,8 @@ III - as saídas de mercadorias destinadas ao mercado interno e produzidas em es
 
 IV - as entradas de mercadorias em estabelecimento do importador, quando importadas do exterior e destinadas à fabricação de peças, máquinas e equipamentos para o mercado interno, como resultado de concorrência internacional com participação da indústria do País, contra pagamento com recursos provenientes de divisas conversíveis, provenientes de financiamento a longo prazo de instituições financeiras internacionais ou entidades governamentais estrangeiras;
 
+V – (Revogado)
+
 VI - as entradas de mercadorias cuja importação estiver isenta do imposto, de competência da União, sobre a importação de produtos estrangeiros;
 
 VII - as entradas, em estabelecimento do importador, de mercadorias importadas do exterior sob o regime de draw back;
