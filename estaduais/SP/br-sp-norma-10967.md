@@ -1,10 +1,10 @@
 # LEI Nº 9.200, DE 30 DE NOVEMBRO DE 1995
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 432, de 1995, do Deputado Milton Flávio)
 
 ### _Altera dispositivo da Lei 6.144/88, que dispõe sobre a inserção do nome do Deputado, em publicação de leis_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
