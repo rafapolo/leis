@@ -2956,7 +2956,7 @@ d) for a decisão dos jurados manifestamente contrária à prova dos autos.
 
 Art. 596. A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A apelação não suspenderá a execução da medida de segurança aplicada provisoriamente
 
 Art. 597. A apelação de sentença condenatória terá efeito suspensivo, salvo o disposto no art. 393, a aplicação provisória de interdições de direitos e de medidas de segurança (arts. 374 e 378), e o caso de suspensão condicional de pena.
 
