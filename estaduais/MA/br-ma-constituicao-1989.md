@@ -934,13 +934,13 @@ I - três pelo Governador, com aprovação da Assembleia Legislativa, o primeiro
 
 II - quatro pela Assembleia Legislativa.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° Os membros do Tribunal de Contas do Estado serão nomeados:
 
-I - [redação anterior não preservada na fonte]
+I - O primeiro por livre escolha do Governador, com apro- vação da Assembleia Legislativa:
 
 II - [redação anterior não preservada na fonte]
 
-III - [redação anterior não preservada na fonte]
+III - O quinto por escolha do Governador, com a aprovação da Assembleia Legislativa, dentre os Auditores do quadro de pessoal do Tribunal de Contas do Estado, por este indicado mediante uma lista tríplice segundo os critérios de antiguidade e merecimento;
 
 IV - (Revogado)
 
