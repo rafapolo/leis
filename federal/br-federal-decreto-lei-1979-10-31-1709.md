@@ -34,6 +34,10 @@ Art. 2º A gratificação a que se refere o artigo 1º será atribuída em funç
 
 § 1º A gratificação individual corresponderá a percentuais de 40% (quarenta por cento), 60% (sessenta por cento) ou 80% (oitenta por cento) do vencimento ou salário fixado para o cargo efetivo ou emprego permanente, ocupado pelo servidor.
 
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
 Art. 3º Os critérios e bases para a concessão da Gratificação de Produtividade e os correspondentes percentuais, observadas as normas constantes deste Decreto-Lei, serão fixados pelo Ministro de Estado ou autoridade de nível hierárquico equivalente ao qual se vincular cada órgão ou autarquia.
 
 Art. 4º O total percebido pelos servidores a que se refere o artigo 1º, a título de vencimento, salário, representação mensal, gratificação de função e gratificação de produtividade, não poderá ultrapassar o valor do limite a que se refere o art. 3º do Decreto-Lei  nº 1.698, de 3 de outubro de 1979.
