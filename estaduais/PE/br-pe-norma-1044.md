@@ -490,7 +490,11 @@ Art. 25-B [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
 
+§ 2º (REVOGADO)
+
 § 3º [redação anterior não preservada na fonte]
+
+§ 5º Até 31 de agosto de 2005, o prêmio de produtividade a que se refere o _caput_ será devido, também, aos ocupantes de cargos de provimento em comissão.
 
 **TÍTULO III**
 
@@ -948,9 +952,9 @@ Art. 60. Constituirão receita ou patrimônio da FUNAPE:
 
 I - os Fundos de que trata o art. 2º desta Lei Complementar;
 
-II - [redação anterior não preservada na fonte]
+II - os recursos recebidos do FUNAFIN, para cobertura das despesas administrativas da FUNAPE, na condição de gestor dos Fundos de que trata o art. 2º, desta Lei Complementar, cujo montante deverá ser limitado ao Orçamento aprovado para cada exercício, respeitados os limites estabelecidos no decreto anual de Programação Financeira do Estado;
 
-III - [redação anterior não preservada na fonte]
+III - o produto das aplicações financeiras;
 
 IV - o produto da alienação dos bens não financeiros do seu patrimônio;
 
@@ -960,7 +964,9 @@ VI - outros bens não financeiros cuja propriedade lhe for transferida pelo Esta
 
 VII - receitas administrativas oriundas de contratos firmados, com a anuência dos segurados, entre a FUNAPE e entidades credoras de valores consignados; e
 
-VIII - [redação anterior não preservada na fonte]
+VIII - dotações orçamentárias, doações e outras receitas.
+
+Parágrafo único. O repasse dos recursos previsto no inciso II, do _caput_, será efetuado pelo Tesouro Estadual.
 
 Art. 61. Constituirão receita ou patrimônio do FUNAPREV:
 
