@@ -1415,7 +1415,7 @@ ADI STF 4626, de 2011 – Decisão Monocrática – Extinto o Processo. 7/8/2019
 
 Art. 78. A Lei de organização Judiciária, de iniciativa do Tribunal de Justiça, disporá sobre a estrutura e funcionamento do Poder Judiciário e a carreira da magistratura, observados os seguintes princípios:
 
-I – ingresso na carreira, cujo cargo inicial será o de juiz substituto, através de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, Seção de Santa Catarina, em todas as suas fases, obedecendo-se nas nomeações a ordem de classificação;
+I – ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso de provas e títulos, com a participação da seccional catarinense da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e obedecendo-se, nas nomeações, à ordem de classificação; (NR)..
 
 II – promoção de entrância para entrância, alternadamente, por antigüidade e merecimento, atendidas as seguintes normas:
 
@@ -1423,17 +1423,17 @@ a) é obrigatória a promoção do juiz que figure por três vezes consecutivas 
 
 b) a promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e integrar o juiz a primeira quinta parte da lista de antigüidade desta, salvo se não houver com tais requisitos quem aceite o lugar vago;
 
-c) aferição do merecimento pelos critérios de presteza e segurança no exercício da jurisdição e pela freqüência e aproveitamento em cursos reconhecidos de aperfeiçoamento;
+c) aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade e presteza no exercício da jurisdição e pela freqüência e aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento; (NR).
 
-d) na apuração da antigüidade, o Tribunal de Justiça poderá recusar, motivadamente, o juiz mais antigo pelo voto de dois terços de seus membros, conforme procedimento próprio, repetindo-se a votação até fixar-se a indicação;
+d) na apuração por antigüidade, o Tribunal de Justiça somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação; (NR).
 
 e) não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão. (NR) (Redação da alínea e, incluída pela EC/42, de 2005).
 
 III – o acesso ao Tribunal de Justiça se fará alternadamente por antigüidade e merecimento, apurados na última entrância, observados os critérios do inciso II;
 
-IV – previsão de cursos oficiais de preparação e aperfeiçoamento de magistrados como requisitos para ingresso e promoção na carreira;
+IV – previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamento a participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados; (NR).
 
-V – o subsídio dos magistrados será fixado em lei, com diferença não superior a dez nem inferior a cinco por cento, de uma para outra das categorias da carreira, não podendo exceder a nove inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos ministros do Supremo Tribunal Federal; (NR).
+V – os subsídio mensal dos Desembargadores do Tribunal de Justiça corresponderá a noventa inteiros e vinte e cinco centésimos por cento do estabelecido para os Ministros do Supremo Tribunal Federal. Os demais subsídios mensais da magistratura serão fixados com diferença não superior a dez, nem inferior a cinco por cento de uma para outra categoria da carreira, não podendo, a qualquer título, exceder aos dos Ministros do Supremo Tribunal Federal (art. 37, XI, da CF); (NR)..
 
 VI – a aposentadoria dos magistrados e a pensão de seus dependentes observarão o disposto no art. 40, da Constituição Federal; (NR)
 
@@ -1489,13 +1489,13 @@ Art. 81. Ao Poder Judiciário é assegurada autonomia administrativa e financeir
 
 § 3° É obrigatória a inclusão, no orçamento das entidades de direito público, de dotação orçamentária necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado, constantes de precatórios judiciais apresentados até 1° de julho, para pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente..
 
-§ 4º As dotações orçamentárias e os créditos abertos serão consignados ao Poder Judiciário, recolhendo-se as importâncias a repartição competente, cabendo ao Presidente do Tribunal de Justiça determinar o pagamento, segundo as possibilidades do depósito, e autorizar, a requerimento do credor, e exclusivamente para o caso de preterimento de seu direito de precedência, o seqüestro da quantia necessária a satisfação do débito.
+§ 4º Os débitos de natureza alimentícia compreendem aqueles decorrentes de salários, vencimentos, proventos, pensões e suas complementações, benefícios previdenciários e indenizações por morte ou invalidez, fundadas na responsabilidade civil, em virtude de sentença transitada em julgado. (NR)..
 
-§ 5º O disposto no § 2°, relativamente à expedição de precatório judicial, não se aplica ao pagamento de obrigações definidas em lei como de pequeno valor, que a fazenda estadual ou municipal devam fazer em virtude de sentença judicial transitada em julgado..
+§ 5º As dotações orçamentárias e os créditos abertos serão consignados ao Poder Judiciário, recolhendo-se as importâncias à repartição competente, cabendo ao Presidente do Tribunal de Justiça determinar o pagamento, segundo as possibilidades do depósito, e autorizar, a requerimento do credor, e exclusivamente para o caso de preterimento de seu direito de precedência, o seqüestro da quantia necessária à satisfação do débito. (NR)
 
-§ 6º São vedadas as expedições de precatório judiciais complementar ou suplementares de valor pago, bem como o fracionamento, a repartição ou a quebra do valor da execução, com o fim de que seu pagamento não se faça, em parte, na forma estabelecida no § 5° e, em parte, mediante expedição de precatório..
+§ 6° As custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça. (NR)
 
-§ 7° O Presidente do Tribunal de Justiça que, por ato comissivo ou omissivo, retardar ou tentar frustrar a regular liquidação de precatório, incorrerá em crime de responsabilidade. (NR).
+§ 7º Se o Presidente do Tribunal de Justiça não encaminhar a proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1°. (NR);
 
 § 8º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 1°, o Poder Executivo procederá ao ajuste necessário para fins de consolidação da proposta orçamentária anual. (NR) (Redação do § 8º, incluída pela EC/42, de 2005).
 
@@ -1527,7 +1527,7 @@ c) a criação e a extinção de cargos e a fixação dos vencimentos dos magist
 
 c) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes; e (NR).
 
-c) [redação anterior não preservada na fonte]
+c) a criação e a extinção de cargos e a fixação dos subsídios dos magistrados e dos juízes de paz do Estado, e os vencimentos integrantes dos serviços auxiliares e dos juízos que lhes forem vinculados; e (NR)..
 
 d) a alteração da organização e da divisão judiciárias;
 
@@ -1549,7 +1549,7 @@ a) nos crimes comuns, o Vice-Governador do Estado, os Deputados e o Procurador-G
 
 b) nos crimes comuns e de responsabilidade, os Secretários de Estado, salvo a hipótese prevista no art. 75, os juizes, os membros do Ministério Público e os Prefeitos, ressalvada a competência da Justiça Eleitoral;
 
-b) nos crimes comuns e de responsabilidade, os Secretários de Estado, salvo a hipótese prevista no art. 75, os juízes, os membros do Ministério Público, os Prefeitos, bem como os titulares de Fundações, Autarquias e Empresas Públicas, nos crimes de responsabilidade, ressalvada a competência da Justiça Eleitoral;.
+b) nos crimes comuns e de responsabilidade, os secretários de Estado, salvo a hipótese prevista no art. 75, os juízes e os membros do Ministério Público, os prefeitos, bem como os titulares de fundações, autarquias e empresas públicas, nos crimes de responsabilidade, ressalvada a competência da Justiça Eleitoral; (NR).
 
 (ADI STF 3279, de 2004 - Decisão Final: julgada procedente para declarar a inconstitucionalidade, com efeitos ex-tunc, da da expressão “bem como os titulares de Fundações, Autarquias e Empresas Públicas, nos crimes de responsabilidade” do art. 83, XI, b; 16.11.2011.)
 
@@ -1569,9 +1569,11 @@ i) a reclamação para a preservação de sua competência e garantia da autorid
 
 j) o pedido de medida cautelar das ações diretas de inconstitucionalidade;
 
-XII – julgar, em grau de recurso, as causas decididas em primeira instância;
+XII – julgar, em grau de recurso, as causas decididas em primeira instância, bem como a validade de lei local contestada em face de lei estadual ou desta Constituição. (NR).
 
 XIII – exercer as demais funções que lhe forem atribuídas por lei.
+
+Parágrafo único. Caberá à Academia Judicial a preparação de cursos oficiais de aperfeiçoamento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamento, e à Escola Superior da Magistratura a preparação para o ingresso na carreira. (NR).
 
 Seção III
 
@@ -1651,7 +1653,7 @@ Seção VII
 
 Dos Juizados Especiais e da Justiça de Paz
 
-Art. 91. A competência, a composição e o funcionamento dos juizados especiais, de causas cíveis de menor complexidade e de infrações penais de menor potencial ofensivo, serão determinados na lei de organização judiciária.
+Art. 91. A organização e distribuição da competência, a composição e o funcionamento dos Juizados Especiais de causas cíveis de menor complexidade e de infrações penais de menor potencial ofensivo, bem como das respectivas Turmas de Recursos, serão determinados na lei de organização judiciária. (NR).
 
 Art. 92. A justiça de paz, remunerada, será composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para celebrar casamentos, verificar de ofício, ou em face de impugnação apresentada, o processo de habilitação, exercer atribuições conciliatórias e outras, sem caráter jurisdicional, conforme dispuser a lei de organização judiciária.
 
@@ -1711,11 +1713,11 @@ Art. 99. Os membros do Ministério Público tem as seguintes garantias:
 
 I – vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado;
 
-II – inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente, integrante de sua estrutura, por voto de dois terços de seus membros, assegurada ampla defesa;
+II – inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente, integrante de sua estrutura, por voto da maioria absoluta de seus membros, assegurada ampla defesa; e (NR).
 
 ADI STF 431, de 1991 (parte final do inciso III, do art. 99). Decisão final: prejudicado. Brasília, 11.4.2002.
 
-III – irredutibilidade de subsídio, ressalvado o disposto nos arts. 23, I a III, 23-A e 128, II, desta Constituição e 153, III e § 2°, I, da Constituição Federal.” (NR).
+III – irredutibilidade de subsídio, fixado na forma do art. 23, III, desta Constituição e ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III e § 2º, I, da Constituição Federal. (NR).
 
 Art. 100. Os membros do Ministério Público sujeitam-se as seguintes vedações:
 
