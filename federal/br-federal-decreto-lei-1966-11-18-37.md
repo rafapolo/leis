@@ -40,6 +40,8 @@ II - [redação anterior não preservada na fonte]
 
 Arts. 3º a 6º [(Revogados pelo Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/1988/decreto-lei-2472-1-setembro-1988-366954-publicacaooriginal-1-pe.html)
 
+Art. 7º (Revogado)
+
 CAPÍTULO III
 
 ISENÇÕES E REDUÇÕES
