@@ -16,7 +16,7 @@ DISPOSIÇÕES PRELIMINARES
 
 Art. 1º O Adicional ao Frete para Renovação da Marinha Mercante - AFRMM destina-se a atender aos encargos da intervenção da União nas atividades de navegação mercante nos termos deste Decreto-Lei.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A intervenção de que trata este artigo consiste no apoio ao desenvolvimento da marinha mercante e da indústria de construção e reparação naval brasileiras.
 
 Seção I
 
