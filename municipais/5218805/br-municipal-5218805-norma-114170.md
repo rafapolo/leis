@@ -128,6 +128,16 @@ Art. 5º O concurso público será de provas, ou de provas e títulos e com edit
 
 § 3º Não será aberto novo concurso enquanto houver candidato aprovado em concurso anterior.
 
+§ 4º Para as pessoas deficientes, candidatas a cargo público municipal cujas atribuições sejam compatíveis com a deficiência de que são portadoras, será reservado um percentual de 5% (cinco por cento) das vagas oferecidas no concurso público municipal.
+
+§ 5º Na hipótese de não comparecer candidato às vagas reservadas aos portadores de deficiência ou não havendo aprovação destes no concurso, as vagas destinadas às pessoas com deficiência poderão ser preenchidas por outros candidatos aprovados no concurso.
+
+§ 6º Sem embargos da reserva de vagas de que trata o § 4º deste artigo, as pessoas portadoras de deficiência poderão concorrer às outras vagas em igualdade de condições com os demais candidatos.
+
+§ 7º Em caso de aplicação do percentual estabelecido no § 4º deste artigo não resultar em número inteiro, far-se-á o arredondamento para menor.
+
+§ 8º Os casos omissos, relativos aos portadores de deficiência, serão resolvidos no regulamento do concurso correspondente.
+
 Art. 6º O concurso para provimento de cargos será realizado pela Secretaria de Administração e Finanças, através do Departamento de Recursos Humanos.
 
 § 1º Para efeito deste artigo, a Secretaria de Administração e Finanças procederá:
