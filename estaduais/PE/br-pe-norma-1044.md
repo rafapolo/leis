@@ -1118,6 +1118,10 @@ Art. 99. Salvo quando expressamente posto de maneira diversa nesta Lei Complemen
 
 Art. 100. Fica criada a Comissão de Estudos do Novo Sistema de Saúde dos Servidores do Estado de Pernambuco, a ser implantada na forma prevista em portaria do Secretário de Administração e Reforma do Estado, a qual competirá:
 
+I - (REVOGADO)
+
+II - (REVOGADO)
+
 § 1º A comissão de que trata o _caput_, deste artigo, indicada na forma prevista em regulamentação a ser expedida pelo Secretário de Administração e Reforma do Estado, será composta de 8 (oito) membros, presidida pelo Secretário de Administração e Reforma do Estado, da seguinte forma:
 
 I - 2 (dois) representantes do Poder Executivo;
@@ -1132,7 +1136,7 @@ V - 1 (um) representante do Tribunal de Contas do Estado; e
 
 VI - 2 (dois) representantes dos servidores.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A assistência à saúde dos servidores públicos estaduais, membros de Poder, servidores das autarquias e fundações públicas estaduais, militares do Estado reformados, seus pensionistas e dependentes, continuará sendo a eles prestada na forma prevista pela [Lei Estadual nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/), e suas alterações posteriores, até a promulgação de lei estadual criando o novo Sistema de Saúde dos Servidores do Estado de Pernambuco.
 
 Art. 101. Integra esta Lei Complementar, para todos os seus efeitos, o Anexo Único, denominado "Das Referências Legislativas".
 
