@@ -1187,8 +1187,6 @@ Parágrafo único. Não será permitida a publicidade volante, com a utilizaçã
 
 Art. 124. O horário para funcionamento dos serviços de publicidade volante nas vias públicas será das 08:00 às 18:00 horas.
 
-Art.  124. O horário para funcionamento dos serviços de publicidade volante nas vias públicas será das 9:00 às 18:00 horas.
-
 § 1º Será permitida a propaganda volante aos sábados, das 9:00 às 16:00 horas e aos domingos e feriados somente nos casos de utilidade inadiável ou promoção esportiva.
 
 § 2º Incorrerá o concessionário do serviço publicitário utilizando amplificadores de som, numa multa correspondente a um salário mínimo vigente no País, pela infração das normas constantes deste Código e a reincidência implicará no cancelamento sumário da licença.
