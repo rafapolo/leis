@@ -1822,6 +1822,8 @@ Art. 480. Havendo termo estipulado, o empregado não se poderá desligar do cont
 
 § 1º A indenização, porém, não poderá exceder àquela a que teria direito o empregado em idênticas condições. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 6.353, de 20/3/1944)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-6353-20-marco-1944-386469-publicacaooriginal-1-pe.html)
 
+§ 2º
+
 Art. 481. Aos contratos por prazo determinado, que contiverem cláusula assecuratória do direito recíproco de rescisão antes de expirado o termo ajustado, aplicam-se, caso seja exercido tal direito por qualquer das partes, os princípios que regem a rescisão dos contratos por prazo indeterminado.
 
 Art. 482. Constituem justa causa para rescisão do contrato de trabalho pelo empregador:
@@ -3009,7 +3011,9 @@ b) processar e julgar os inquéritos para apuração de falta grave;
 
 c) julgar os embargos opostos às suas próprias decisões;
 
-d) [redação anterior não preservada na fonte]
+d) impor multas e demais penalidades relativas aos atos de sua competência;
+
+e) (Revogado)
 
 Parágrafo único. Terão preferência para julgamento os dissídios sobre pagamento de salário e aqueles que derivarem da falência do empregador, podendo o Presidente da Junta, a pedido do interessado, constituir processo em separado, sempre que a reclamação também versar sobre outros assuntos.
 
@@ -4751,7 +4755,7 @@ Art. 917. O Ministro do Trabalho, Indústria e Comércio marcará prazo para ada
 
 Parágrafo único. O Ministro do Trabalho, Indústria e Comércio fixará, para cada Estado e quando julgar conveniente, o início da vigência de parte ou de todos os dispositivos contidos no capítulo "Da Segurança e da Medicina do Trabalho”. [(Expressão "Higiene e Segurança do Trabalho" substituída por “Da Segurança e da Medicina do Trabalho” pela Lei nº 6.514, de 22/12/1977)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6514-22-dezembro-1977-366528-publicacaooriginal-1-pl.html)
 
-Art. 918 [redação anterior não preservada na fonte]
+Art. 918. Enquanto não for expedida a Lei Orgânica da Previdência Social, competirá ao presidente do Tribunal Superior do Trabalho julgar os recursos interpostos com apoio no art. 1º, alínea “c”, do Decreto-Lei nº 3.710, de 14 de outubro de 1941, cabendo recurso de suas decisões, nos termos do disposto no art. 734 alínea “b”, desta Consolidação.
 
 Parágrafo único. Ao diretor do Departamento de Previdência Social incumbirá presidir as eleições para a constituição dos Conselhos Fiscais dos Institutos e Caixas de Aposentadoria e Pensões e julgar, com recurso para a instância superior, os recursos sobre matéria técnico-administrativa dessas instituições.
 
@@ -4760,6 +4764,8 @@ Art. 919. Ao empregado bancário, admitido até a data da vigência da presente 
 Art. 920. Enquanto não forem constituídas as confederações, ou na falta destas, a representação de classes, econômicas ou profissionais, que derivar da indicação desses órgãos ou dos respectivos presidentes, será suprida por equivalente designação ou eleição realizada pelas correspondentes federações.
 
 Art. 921. As empresas que não estiverem incluídas no enquadramento sindical de que trata o art. 577 poderão firmar contratos coletivos de trabalho com os sindicatos representativos da respectiva categoria profissional.
+
+Art. 922. O disposto no art. 301 regerá somente as relações de emprego iniciadas depois da vigência desta Consolidação.
 
 Rio de Janeiro, 1º de maio de 1943; 122º da Independência e 55º da República.
 
