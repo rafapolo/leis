@@ -1,8 +1,8 @@
 # LEI Nº 5.814, DE 19 DE OUTUBRO DE 1987
 
-### _Autoriza a Fazenda do Estado a contratar, com o município de Populina, a concessão de uso de imóvel destinado à implantação de horta municipal_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza a Fazenda do Estado a contratar, com o município de Populina, a concessão de uso de imóvel destinado à implantação de horta municipal_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
