@@ -2942,7 +2942,7 @@ Art. 565. As entidades sindicais reconhecidas nos termos desta Lei não poderão
 
 Art. 566. Não podem sindicalizar-se os servidores do Estado e os das instituições paraestatais.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Excluem-se da proibição constante deste artigo os empregados das sociedades de economia mista, da Caixa Econômica Federal e das fundações criadas ou mantidas pelo Poder Público da União, dos Estados e Municípios.
 
 Arts. 567 a 569. [(Revogados pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
