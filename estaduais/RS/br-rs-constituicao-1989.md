@@ -6133,7 +6133,6 @@ disporá sobre a organização, financiamento, controle e gestão do Sistema Ún
 de Saúde no âmbito do Estado, bem como do Sistema Estadual de Informações em
 Saúde.
 
-Art. 244. O Sistema Único de Saúde no âmbito do Estado
 será financiado, dentre outros, com recursos da seguridade social da União, do
 Estado e dos Municípios.
 
@@ -6153,6 +6152,7 @@ Estado, observadas as diretrizes estaduais.
 § 3.º O Estado deverá aplicar em ações e serviços
 de saúde, no mínimo 10% (dez por cento) da sua Receita Tributária Líquida,
 excluídos os repasses federais oriundos do Sistema Único de Saúde, considerando
+ações e serviços de saúde os Programas Saúde no Orçamento do Estado.
 
 Art. 245.
 O Poder Público transferirá aos Municípios, na forma da lei, recursos
