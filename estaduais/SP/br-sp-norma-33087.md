@@ -1,10 +1,10 @@
 # LEI Nº 2.716, DE 02 DE ABRIL DE 1981
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 185, de 1980, do Deputado Sylvio Martini)
 
 ### _Autoriza o Poder Executivo a ceder, em comodato, as áreas de domínio do Estado, que margeiam as Rodovias Estaduais, a particulares que desejem explorá-las com o plantio de culturas baixas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -23,8 +23,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 Palácio dos Bandeirantes, 2 de abril de 1981.
 
 PAULO SALIM MALUF
-
-José Carlos Ferreira de Oliveira
 
 Secretário da Justiça
 
