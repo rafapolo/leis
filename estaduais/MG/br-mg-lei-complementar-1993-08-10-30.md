@@ -250,6 +250,8 @@ Seção III
 
 Do Conselho da Procuradoria-Geral do Estado
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – Ao Conselho da Procuradoria-Geral do Estado, constituído do Procurador-Geral do Estado, seu Presidente, do Procurador-Geral Adjunto do Estado, dos Procuradores-Chefes das Procuradorias e da Consultoria Jurídica, do Consultor-Chefe da Assessoria Técnico-Legislativa, de 6 (seis) Procuradores do Estado, sendo 2 (dois) de cada classe, e de 1 (um) Consultor-Técnico, eleitos por seus pares, em escrutínio secreto, compete, além de outras atribuições previstas nesta lei:
@@ -281,6 +283,8 @@ VII – elaborar e votar seu regimento interno.
 § 6º – Cada Conselheiro representante de classe terá o respectivo suplente.
 
 § 7º – Perderá o mandato o Conselheiro que deixar de comparecer a 4 (quatro) reuniões do conselho, salvo por doença comprovada, atividade autorizada pelo órgão ou justificativa por ele aceita.”
+
+Art. 10 – (Revogado)
 
 Dispositivo revogado:
 
@@ -656,6 +660,8 @@ Art. 55 – A responsabilidade penal abrange os crimes e as contravenções impu
 
 Art. 56 – A apuração da responsabilidade administrativa do Procurador do Estado dar-se-á através de procedimento determinado pelo Procurador-Geral do Estado.
 
+Art. 57 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 57 – A atividade funcional do Procurador do Estado estará sujeita à inspeção permanente através de correição ordinária ou extraordinária.
@@ -664,6 +670,8 @@ Dispositivo revogado:
 
 § 2º – A correição extraordinária será determinada pelo Procurador-Geral do Estado, visando a fim específico de interesse do serviço.”
 
+Art. 58 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 58 – Concluída a correição, ouvido o Conselho da Procuradoria-Geral do Estado, o Procurador-Geral do Estado adotará as medidas cabíveis.”
@@ -671,6 +679,8 @@ Dispositivo revogado:
 CAPÍTULO II
 
 Das Infrações, das Penalidades e da Prescrição
+
+Art. 59 – (Revogado)
 
 Dispositivo revogado:
 
@@ -685,6 +695,8 @@ III – suspensão;
 IV – demissão;
 
 V – cassação de aposentadoria.”
+
+Art. 60 – (Revogado)
 
 Dispositivo revogado:
 
@@ -724,13 +736,19 @@ VI – cassação de aposentadoria, nos casos de falta punível com demissão, p
 
 § 3º – Considera-se abandono do cargo a ausência do Procurador do Estado aos serviços, sem causa justificada por mais de 30 (trinta) dias consecutivos ou 90 (noventa) dias intercalados, no período de 12 (doze) meses.”
 
+Art. 61 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 61- Na aplicação das penas disciplinares, considerar-se-ão os antecedentes do infrator, a natureza e a gravidade da infração, as circunstâncias em que foi praticada e os danos que dela resultaram ao serviço ou à dignidade da instituição.”
 
+Art. 62 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 62 – As penas de demissão, de cassação de aposentadoria e de suspensão superior a 45 (quarenta e cinco) dias serão impostas pelo Governador do Estado, mediante processo administrativo; as de suspensão inferior a 45 (quarenta e cinco) dias, de advertência e de censura serão impostas pelo Procurador-Geral do Estado, segundo procedimentos estabelecidos no Regimento Interno do Conselho da Procuradoria-Geral do Estado.”
+
+Art. 63 – (Revogado)
 
 Dispositivo revogado:
 
@@ -743,6 +761,8 @@ II – em 2 (dois) anos, no caso de falta punível com suspensão;
 III – em 4 (quatro)anos, no caso de falta punível com demissão e cassação de aposentadoria.
 
 Parágrafo único – A falta também prevista na Lei penal como crime prescreverá juntamente com este.”
+
+Art. 64 – (Revogado)
 
 Dispositivo revogado:
 
@@ -758,9 +778,13 @@ CAPÍTULO III
 
 Da Sindicância e do Processo Disciplinar
 
+Art. 65 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 65 – A sindicância, sempre de caráter sigiloso, será determinada pelo Procurador-Geral do Estado para apuração de falta funcional.”
+
+Art. 66 – (Revogado)
 
 Dispositivo revogado:
 
@@ -768,13 +792,19 @@ Dispositivo revogado:
 
 disciplinar.”
 
+Art. 67 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 67 – Na sindicância será obrigatoriamente ouvido o sindicado, sob pena de nulidade.”
 
+Art. 68 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 68 – Encerrada a sindicância, o sindicante encaminhará os autos ao Procurador-Geral do Estado, propondo as medidas cabíveis.”
+
+Art. 69 – (Revogado)
 
 Dispositivo revogado:
 

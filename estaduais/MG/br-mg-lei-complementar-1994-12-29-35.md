@@ -196,6 +196,8 @@ Seção IV
 
 Do Conselho da Procuradoria-Geral da Fazenda Estadual
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – Compõem o Conselho da Procuradoria-Geral da Fazenda Estadual:
@@ -215,6 +217,8 @@ V – 3 (três) Procuradores da Fazenda Estadual, um de cada classe.
 § 2º – Cada Conselheiro eleito terá o respectivo suplente.
 
 § 3º – No caso de vacância do titular e do suplente, haverá eleição para completar o mandato.”
+
+Art. 13 – (Revogado)
 
 Dispositivo revogado:
 
@@ -239,6 +243,8 @@ V – indicar candidatos a promoção por antiguidade e organizar lista tríplic
 § 4º – O Presidente do Conselho da Procuradoria-Geral da Fazenda Estadual votará apenas para efeito de desempate.
 
 § 5º – O Procurador-Geral da Fazenda Estadual será substituído, na Presidência, pelo Subprocurador-Geral da Fazenda Estadual, pelo Subprocurador-Geral de Defesa Contenciosa ou pelo Conselheiro mais antigo na carreira de Procurador da Fazenda Estadual.”
+
+Art. 14 – (Revogado)
 
 Dispositivo revogado:
 
