@@ -443,9 +443,11 @@ punição da autoridade responsável.
 
 § 4.º Os cargos
 em comissão destinam-se à transmissão das diretrizes políticas para a execução
+administrativa e ao assessoramento.
 
 § 5.º Os cargos
 em comissão não podem ser ocupados por cônjuges ou companheiros e parentes,
+consanguíneos, afins ou por adoção, até o segundo grau:
 
 I - do Governador, do Vice-Governador, do
 Procurador-Geral do Estado, do Defensor Público-Geral do Estado e dos
@@ -455,12 +457,16 @@ pela Emenda Constitucional n.º 12, de
 14/12/95 )
 
 II - dos Desembargadores e Juízes de 2.º grau, no
+âmbito do Poder Judiciário;
 
 III - dos Deputados Estaduais, no âmbito da Assembleia
+Legislativa;
 
 IV - dos Procuradores de Justiça, no âmbito da
+Procuradoria-Geral de Justiça;
 
 V - dos Conselheiros e Auditores Substitutos de
+Conselheiros, no âmbito do Tribunal de Contas do Estado;
 
 VI - dos Presidentes, Diretores-Gerais, ou titulares
 de cargos equivalentes, e dos Vice-Presidentes, ou equivalentes, no âmbito da
@@ -770,7 +776,6 @@ classe da carreira ocorrerão em momento definido mediante juízo de conveniênc
 e oportunidade da Administração Pública, ressalvadas aquelas decorrentes de
 critérios exclusivamente objetivos, na forma da lei.
 
-Art. 32. Os cargos em comissão, criados por lei em número e com
 remuneração certos e com atribuições definidas de chefia, assistência ou
 assessoramento, são de livre nomeação e exoneração, observados os requisitos
 gerais de provimento em cargos estaduais.
@@ -790,19 +795,18 @@ poderá estabelecer, a par dos gerais, requisitos específicos de escolaridade,
 habilitação profissional, saúde e outros para investidura em cargos em
 comissão.
 
-§ 3.º Aos
 ocupantes de cargos de que trata este artigo será assegurado, quando
 exonerados, o direito a um vencimento integral por ano continuado na função,
+desde que não titulem outro cargo ou função pública. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 182/STF, DJE de 05/12/97) (Revogado)
 
-§ 4.º Não terão direito às vantagens do parágrafo anterior os Secretários de
 Estado, Presidentes, Diretores e Superintendentes da administração direta,
 autárquica e de fundações públicas. (REVOGADO
 pela Emenda Constitucional n.º 12, de 14/12/95 ) (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 182/STF, DJE de 05/12/97)
 
-§ 5.º O servidor público que se beneficiar das vantagens do § 3.º deste
 artigo e, num prazo inferior a dois anos, for reconduzido a cargo de provimento
 em comissão não terá direito ao benefício.
+(Declarada a inconstitucionalidade do dispositivo na ADI n.º 182/STF, DJE de 05/12/97) (Revogado)
 
 Art. 33. Os vencimentos dos cargos do Poder
 Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo
