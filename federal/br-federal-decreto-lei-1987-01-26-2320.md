@@ -50,7 +50,7 @@ VI - ([Revogado pela Medida Provisória nº 650, de 30/6/2014,](http://www2.cama
 
 VII - possuir diploma de Bacharel em Direito, para a categoria funcional de Delegado de Polícia Federal;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - para a categoria funcional de Perito Criminal Federal, possuir diploma de curso superior específico para a área de formação, com a respectiva especialidade, capaz de atender às necessidades da Perícia Criminal Federal, a serem definidas no edital do concurso.
 
 IX - ([Revogado pela Medida Provisória nº 650, de 30/6/2014,](http://www2.camara.leg.br/legin/fed/medpro/2014/medidaprovisoria-650-30-junho-2014-778973-publicacaooriginal-144474-pe.html) [convertida na Lei nº 13.034, de 28/10/2014)](http://www2.camara.leg.br/legin/fed/lei/2014/lei-13034-28-outubro-2014-779471-publicacaooriginal-145241-pl.html)
 
@@ -74,13 +74,15 @@ Art. 9º A matrícula em curso de treinamento profissional obedecerá a rigorosa
 
 Parágrafo único. Para matrícula nos cursos de treinamento profissional são exigidos, ainda, os requisitos constantes dos incisos I e II, do artigo 8°, desta lei.
 
+Art. 10. (Revogado)
+
 Art. 11. Prescreve em 1 (um) ano o direito de ação contra qualquer ato relativo aos processos seletivos, realizados pela Academia Nacional de Polícia, para matrícula em curso de formação ou de treinamento profissional, a contar da data de sua publicação.
 
 Parágrafo único. Decorrido esse prazo e inexistindo ação pendente, as provas, os exames e o material inservível poderão ser incinerados.
 
 Art. 12. A matrícula em curso de formação ou de treinamento profissional será feita dentro do número de vagas estabelecido e obedecerá a rigorosa ordem de classificação dos candidatos habilitados no concurso em que tiverem concorrido.
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. A nomeação dos candidatos habilitados no curso de formação profissional obedecerá à ordem de classificação prevista no art. 12.
 
 Art. 14. O regime escolar da Academia Nacional de Polícia definirá os critérios para verificação de aprendizagem e para desligamento de alunos, seus direitos e deveres, bem como outras normas relativas à disciplina, conceito, freqüência e encerramento dos cursos.
 
