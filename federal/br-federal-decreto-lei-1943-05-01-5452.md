@@ -2454,7 +2454,7 @@ Art. 562. As expressões "federação" e "confederação", seguidas da designaç
 
 Art. 564. Às entidades sindicais, sendo-lhes peculiar e essencial a atribuição representativa e coordenadora das correspondentes categorias ou profissões, é vedado, direta ou indiretamente, o exercício de atividade econômica.
 
-Art. 565 [redação anterior não preservada na fonte]
+Art. 565. As entidades sindicais reconhecidas nos termos desta Lei não poderão filiar-se a organizações internacionais, nem com elas manter relações, sem prévia licença concedida por decreto do Presidente da República.
 
 Art. 566. Não podem sindicalizar-se os servidores do Estado e os das instituições paraestatais.
 
