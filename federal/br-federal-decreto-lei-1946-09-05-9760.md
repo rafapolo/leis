@@ -488,7 +488,9 @@ II - próprio nacional ou prédio utilizado por serviço público federal, em mi
 
 III - Alojamentos militares ou instalações semelhantes.
 
-Art. 82 [redação anterior não preservada na fonte]
+§ 4º O servidor que ocupar próprio nacional ou outro imóvel utilizado em serviço público da União, situado na zona rural, pagará apenas a taxa anual de 0,50, sôbre o valor atualizado do imóvel, ou da parte nêle ocupada.
+
+Art. 82. A obrigatoriedade da residência será determinada expressamente por ato do ministro de Estado, sob a jurisdição de cujo Ministério se encontrar o imóvel, ouvido previamente o SPU.
 
 Parágrafo único [redação anterior não preservada na fonte]
 
