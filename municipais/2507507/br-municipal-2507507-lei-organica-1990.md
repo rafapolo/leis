@@ -3090,6 +3090,7 @@ Art. 22 Enquanto não for publicada a lei de que trata o inciso XV do Art. 70, o
 seguintes preceitos:
 I - contrato por tempo determinado com prazo máximo de um ano, renovável de acordo com as
 necessidades do Município;
+
 II - prestação de serviços eventuais ou técnicos nas áreas de saúde, educação e limpeza pública ou
 de atividades que por sua natureza e relevância justifiquem a excepcionalidade;
 III - a remuneração ocorrerá à conta de dotação “serviços de terceiros “, não constituindo a
