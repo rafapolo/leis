@@ -2,6 +2,8 @@ Dispõe sobre o ajustamento da remuneração e dos proventos dos servidores da a
 
 O Governador do Estado de Minas Gerais, no uso da delegação de poderes que lhe foi atribuída pela Resolução nº 5.173, de 20 de junho de 1997, da Assembléia Legislativa do Estado, decreta a seguinte Lei:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Os valores percentuais da gratificação de habilitação profissional de que trata o artigo 11 da Lei Delegada nº 37, de 13 de janeiro de 1989, alterado pelo artigo 6º da Lei nº 10.745, de 25 de maio de 1992, a que se refere o artigo 1º do Decreto nº 38.818, de 3 de junho de 1997, observado o disposto no seu § 1º, são os seguintes a partir de 1º de julho de 1997:
@@ -26,9 +28,13 @@ Art. 2º – No mês de junho de 1997 é devida ao servidor militar, inclusive i
 
 § 2º – Exclui-se do disposto no parágrafo anterior o militar, da ativa ou inativo, que não tem assegurado em sua remuneração ou proventos o direito à percepção de vantagens, fazendo jus à parcela fixa de R$ 102,00 (cento e dois reais) somente no mês de junho de 1997.
 
+Art. 3º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º – A vantagem prevista no artigo 31, observado o disposto no artigo 30, ambos da Lei Delegada nº 37, de 13 de janeiro de 1989, é devida ao servidor militar da ativa, mensalmente, a partir de 1º de julho de 1997, no valor de R$ 115,00 (cento e quinze reais).”
+
+Art. 4º – (Revogado)
 
 Dispositivo revogado:
 
