@@ -768,21 +768,9 @@ Receber, conferir entregar e acompanhar remessas de materiais, atualizar fichas 
 
 **Requisitos:**
 
-• Conhecimentos em entrada, estocagem e saída de material;
-
 • Ensino Médio;
 
-• 2º grau incompleto;
-
-• Ensino Fundamental;
-
 • Concurso público;
-
-• Curriculum vitae;
-
-• Comprovante de experiência (mínimo de 6 meses);
-
-• Prova prática de datilografia
 
 **Cargo: Apontador**
 
@@ -821,10 +809,6 @@ Registrar a frequência da mão-de-obra, vistoriando os cartões de ponto, livro
 • Concurso público;
 
 • Ensino Fundamental completo;
-
-• 1º grau completo;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínimo de 1 ano).
 
@@ -870,8 +854,6 @@ Executar as políticas sociais do município, visando assegurar aos segmentos so
 
 • Registro profissional;
 
-• Curriculum vitae;
-
 • Concurso público;
 
 • Entrevista.
@@ -913,8 +895,6 @@ Realizar trabalhos de auditoria contábil efetuando investigações em documento
 • Bacharelado em contabilidade;
 
 • Registro profissional;
-
-• Curriculum vitae;
 
 • Entrevista.
 
@@ -994,13 +974,7 @@ Executar atividades de apoio administrativo, técnico e operacional de nível m�
 
 • Ensino Médio;
 
-• 2º grau completo;
-
-• Curriculum vitae;
-
 • Concurso público;
-
-• Comprovante de experiência (mínimo de 3 meses).
 
 **Cargo: Auxiliar Contabilidade**
 
@@ -1054,8 +1028,6 @@ Executar os trabalhos datilografados em geral, reproduzindo textos manuscritos, 
 
 • Concurso público;
 
-• Curriculum vitae;
-
 • Comprovante de experiência (mínima de 3 meses);
 
 • Comprovante de datilografia.
@@ -1106,10 +1078,6 @@ Executar trabalhos técnicos relativos às atividades biblioteconômicas, desenv
 
 • Ensino Médio completo;
 
-• 2º grau completo;
-
-• Curriculum vitae;
-
 • Concurso público;
 
 • Experiência mínima de 6 meses.
@@ -1159,8 +1127,6 @@ Ordenar e executar as atividades contábeis nos órgãos e entidades do Municíp
 • Bacharelado em Ciências Contábeis;
 
 • Registro profissional;
-
-• Curriculum vitae;
 
 • Concurso público;
 
@@ -1220,10 +1186,6 @@ Desenvolver atividades de desenhos técnicos, artísticos e especializados, dese
 
 • Ensino Fundamental;
 
-• Comprovante de 1º grau;
-
-• Curriculum vitae;
-
 • Concurso público;
 
 • Comprovante de experiência (mínima de 6 anos).
@@ -1279,8 +1241,6 @@ Executar, sob supervisão imediata, trabalhos datilografados em máquinas de esc
 • Conhecimento em datilografia em máquina eletrônica e computador;
 
 • Ensino Médio completo;
-
-• 2º grau completo;
 
 • Concurso público; Curriculum vitae;
 
@@ -1338,123 +1298,13 @@ Redigir, interpretar e organizar notícias a serem divulgadas, expondo e comenta
 
 • Registro profissional;
 
-• Curriculum vitae;
-
 • Concurso público;
 
 • Entrevista.
 
-**Cargo: Operador de Computador**
-
-**Categoria:** Administrativa
-
-**Classe de Vencimento:** VI a IX
-
-**Código: AD - 012**
-
-**Série de Classe:** Única-Op. de Comput.
-
-**Função:** Operador de Computador
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Operar aparelhos de computação eletrônica de dados, regulando seus mecanismos, acionando dispositivos de comando, observando e controlando seu funcionamento para processar programas pré-elaborados, bem como tomar conhecimento dos programas a serem executados para os usuários e examinar as instalações do sistema determinado, visando assegurar a correta execução dos serviços.
-
-**Tarefas:**
-
-• Regular os mecanismos de controle do computador e dos equipamentos complementares, antes de acionar o sistema, a fim de garantir seu perfeito funcionamento;
-
-• Selecionar e montar, nas unidades correspondentes, fitas e discos necessários à execução do programa, guiando-se pelo fluxograma de sistemas fornecidos e por outras indicações complementares;
-
-• Acompanhar as operações em execução, interpretando as mensagens dadas pelo computador e procurando detectar erros e falhas de funcionamento, a fim de providenciar sua pronta correção;
-
-• Preparar, de acordo com as instruções de operação, o computador, seguido a rotina de início para cada programa;
-
-• Manter o computador em funcionamento, procurando obter o máximo rendimento do equipamento;
-
-• Responsabilizar-se pela conservação e armazenamento de informações;
-
-• Verificar se o material adequado e necessário está sendo usado;
-
-• Manter-se em dia com o desenvolvimento de novas máquinas e/ou sistemas e aplicações técnicas;
-
-• Responsabilizar-se pela manutenção de cópias diárias de arquivo de dados, arquivos programas e demais informações;
-
-• Operar e realizar manutenção e manipulação de arquivos existentes (cópias de segurança);
-
-• Analisar, antes do processamento, o programa a ser executado, estudando as indicações e instalações do sistema determinado, para assegurar-se da correta definição de todas as informações necessárias às operações;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Conhecimentos em habilitação em curso sobre operação de computadores;
-
-• Conhecimentos em curso de operação Software e Equipamentos;
-
-• Comprovante de 2º grau;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 6 meses);
-
-• Comprovante do curso de operação de computador.
-
 [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266)
 
-Cargo: Advogado
-
 (Transposto para a Lei Complementar nº. 5.564, de 24 de março de 2009)
-
-Categoria: Administrativa
-
-Classe de Vencimento: X a XII
-
-Código: AD – 013
-
-Série de Classe: Única
-
-Função: Advogado
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atuar perante qualquer juízo ou tribunal e assistindo juridicamente p/ defender os interesses municipais.
-
-**Tarefas:**
-
-• Prestar assistência aos órgãos da Prefeitura em assuntos de natureza jurídica como emissão de pareceres nos processos administrativos;
-
-• Elaborar de contratos, acordos e ajustes;
-
-• Representação em escrituras e outros documentos baseando-se nos preceitos e normas dos direitos vigentes a fim de contribuir para a correta solução dos assuntos em pauta;
-
-• Examina documentos destinados a instrução de processos ajuizando sobre sua validade e determinando ou não a sua juntada;
-
-• Examina anteprojetos de lei e outros atos normativos de interesse da Prefeitura estudando sua respectiva aplicação para atender os casos em andamentos;
-
-• Promove executivos fiscais a cargo da Prefeitura atuando diretamente ou em convênios com órgãos públicos ou advogados especialmente credenciados p/ assegurar rapidez e bom êxito da cobrança judicial;
-
-• Requerer instalação de inquéritos observando requisitos legais e colaborando com autoridade policial por ação de fatos;
-
-• Acompanha ações penais apresentando alegações finais e interpondo recursos para assegurar seu trâmite legal do processo até decisão final;
-
-• Outras tarefas correlatas.
-
-**Requisitos:**
-
-• Graduação em direito;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 01 ano).
 
 **Cargo: Programador**
 
@@ -1505,8 +1355,6 @@ Elaborar e implantar programas de computação para permitir o trabalho automát
 • Conhecimentos na área de computação: linguagem e programas, etc;
 
 • Ensino Médio completo;
-
-• Comprovante de escolaridade (2º grau completo);
 
 • Curriculum vitae;
 
@@ -1567,10 +1415,6 @@ Executar serviços de atendimentos ao público em geral, recepcionar visitantes,
 • Conhecimentos em relações humanas, etiqueta social e etiqueta profissional;
 
 • Ensino Fundamental completo;
-
-• Comprovante de escolaridade; 1º grau completo;
-
-• Curriculum vitae;
 
 • Concurso público;
 
@@ -1638,11 +1482,7 @@ Desenvolver atividades de recreação, terapia ocupacional e reforço escolar; o
 
 • Comprovante de escolaridade;
 
-• 2º grau completo;
-
 • Ensino Médio completo;
-
-• Curriculum vitae;
 
 • Concurso público;
 
@@ -1699,8 +1539,6 @@ Promover relacionamento entre órgãos públicos e terceiros, executar e realiza
 • Bacharelado em Relações Públicas;
 
 • Registro profissional;
-
-• Curriculum vitae;
 
 • Concurso público;
 
@@ -1761,10 +1599,6 @@ Realizar atividades de apoio à direção superior com grau de responsabilidade,
 • Conhecimentos em Redação, datilografia, relações humanas e curso de secretária executiva;
 
 • Ensino Fundamental completo;
-
-• Comprovante de escolaridade de 1º grau completo;
-
-• Curriculum vitae;
 
 • Concurso público;
 
@@ -1828,8 +1662,6 @@ Realizar atividades de apoio à direção superior com grau de responsabilidade,
 
 • Registro profissional;
 
-• Curriculum vitae;
-
 • Concurso público;
 
 Comprovante de experiência (acima de 6 meses).
@@ -1881,8 +1713,6 @@ Executar atividades de apoio, técnico e operacional de nível médio, compreend
 **Requisitos:**
 
 • Ensino Fundamental completo;
-
-• 1º Grau completo;
 
 • Concurso público;
 
@@ -2016,8 +1846,6 @@ Executar atividades especializadas de projeto, regulação, inspeção, fiscaliz
 
 Executar atividades especializadas de projeto, regulação, inspeção, fiscalização e controle de programas, ações e projetos relacionados ao planejamento, desenvolvimento rural e urbano, incluindo licenciamento urbanístico, regularização fundiária, ocupação do solo e elaboração de estudos e pesquisas correlatas. Também atuar na análise e acompanhamento de projetos físicos e funcionais voltados a estabelecimentos de saúde, abrangendo instalações, fluxos de trabalho, produção e comercialização de alimentos, medicamentos e insumos sanitários, de modo a assegurar o cumprimento das normas técnicas, sanitárias e de vigilância.
 
-Executar atividades especializadas de projeto, regulação, inspeção, fiscalização e controle de programas, ações, projetos e demais atividades intervenientes no planejamento, desenvolvimento rural e urbano, bem como a realização de estudos e pesquisas respectivas a essas atividades.
-
 **Tarefas:**
 
 • Analisar documentos e projetos integrantes de processos de licenciamento de construções, reformas e ampliações residenciais, comerciais, industriais e de saúde, conforme determina a legislação federal, estadual e municipal aplicável;
@@ -2044,22 +1872,6 @@ Executar atividades especializadas de projeto, regulação, inspeção, fiscaliz
 
 • Desenvolver outras atividades pertinentes ao desempenho do cargo, determinadas pelo superior hierárquico ou previstas em regulamento.
 
-• Analisar documentos e projetos integrantes de processos de licenciamento de construções, reformas, ampliações residenciais, comerciais e industriais conforme determina as leis federais, estaduais e municipais;
-
-• Analisar documentos e projetos integrantes de processos de desmembramento/remembramento de lotes e glebas conforme determinam as leis federais, estaduais e municipais;
-
-• Analisar documentos e projetos integrantes de processos de licenciamento de projetos urbanísticos de loteamentos, conforme determinam as leis federais, estaduais e municipais;
-
-• Analisar documentos e projetos de processos de regularização de construções conforme determinam as leis e decretos municipais;
-
-• Emitir certidão de ocupação do solo;
-
-• Emitir laudos, relatórios, pareceres técnicos e declarações conforme competências do cargo;
-
-• Elaborar projetos de arquitetura em AutoCad ou outro software relacionado ao exercício das funções do cargo;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
-
 **Requisitos:**
 
 • Diploma devidamente registrado de conclusão de curso de graduação em Engenharia Civil ou Arquitetura, fornecido por instituição credenciada pelo MEC;
@@ -2071,102 +1883,6 @@ Executar atividades especializadas de projeto, regulação, inspeção, fiscaliz
 • Domínio de Word, Excel, AutoCad.
 
 **Carga horária:** 200 horas mensais.
-
-**Cargo: Analista de Tecnologia da Informação**
-
-**Categoria:** Administrativa
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Desenvolver e implantar sistemas informatizados dimensionando requisitos e funcionalidade dos sistemas, especificando sua arquitetura, ferramentas de desenvolvimento, programas e codificando aplicativos. Administrar ambiente informatizado, prestar suporte técnico e elaborar documentação técnica. Estabelecer padrões, coordenar projetos, propor soluções para ambientes informatizados e pesquisar tecnologias em informática.
-
-**Tarefas:**
-
-• Desenvolver atividades de nível superior relacionadas com desenvolvimento, implantação e manutenção de sistemas informatizados;
-
-• Administrar rede e servidores, desenvolvimento de sistemas, segurança da informação e administração de dados;
-
-• Administrar redes locais e remotas de computadores;
-
-• Verificar e validar a política de redes, objetivando um processo de melhoria contínua;
-
-• Elaboração de diagnósticos de ambientes servidores sob os sistemas operacionais com plataformas Windows e Linux ou qualquer outro adotado pela Administração;
-
-• Elaborar estudos para implementação de serviços de rede (EMAIL, SMTP, DNS, WINS, DHCP, FTP, HTTP/S, SSH, entre outros);
-
-• Elaborar diagnósticos de servidores web, banco de dados e de aplicação;
-
-• Utilizar ferramentas para administração, análise de performance, inventário e tunning de sistemas e aplicativos, nos ambientes de sistemas operacionais com plataformas Windows, Linux e Unix, entre outros;
-
-• Elaborar estudos e pesquisas para implementação de serviços de backup e restore;
-
-• Prestar serviços de suporte técnico à usuário e para os demais membros da equipe, assim como treinamentos;
-
-• Desenvolver e realizar manutenção de sistemas do tipo web, em linguagens de programação PHP, Node.js, React Native, entre outras;
-
-• Trabalhar com metodologia de desenvolvimento ágil; Participar do controle e criação de APIs e webservices;
-
-• Participar de desenvolvimento mobile Android/IOS, entre outros;
-
-• Administrar estruturas de banco de dados;
-
-• Desenvolver atividades relacionadas à elaboração de diagnósticos de sistemas de Firewall, VPN, VLAN, IDS (Sistema de Detecção de Intrusos) e IPS (Sistema de Prevenção de Intrusos),
-
-• Filtros de conteúdo (web e Mensagens), antivírus e perfis de segurança;
-
-• Elaborar estudos e pesquisas para execução de técnicas e mecanismos de análise e investigação de incidentes e vulnerabilidades;
-
-• Trabalhar com segurança em cloud e dispositivos wireless;
-
-• Elaborar diagnóstico de ameaças;
-
-• Leitura e atualização diária dos procedimentos de segurança constando os eventos ocorridos, avisos e fatos relevantes;
-
-• Definir políticas de segurança da informação;
-
-• Trabalhar com gestão de identidades;
-
-• Participar de auditorias;
-
-• Executar a administração de banco de dados relacional e técnicas de desenvolvimento de projetos de sistemas utilizando modelagem de dados, modelo relacional de dados e modelagem orientada a objetos;
-
-• Exercer atividades em ambiente de banco de dados relacional;
-
-• Realizar estudos e diagnósticos em dicionário de dados corporativo, de forma a permitir o compartilhamento de dados;
-
-• Especificar projeto físico de banco de dados;
-
-• Elaborar estudos para manutenção de projetos de sistemas de banco de dados;
-
-• Administrar bases de dados MySQL, PostgreSQL, etc.;
-
-• Delegar tarefas e responsabilidades ao pessoal apropriado;
-
-• Manter atualizados o conhecimento de equipamentos e elementos de Data Center: Racks, Servers, SAN, Switches de SAN, Storage, Load Balance;
-
-• Executar os Sistemas Operacionais MS Windows Server, Linux: CentOS, Red Hat, Ubuntu, Debian, entre outros;
-
-• Dar suporte em equipamentos e estruturas de Networking: DNS, Firewall, Proxy, Switches, Routers, SRouters, Balanceadores de Tráfego, Balanceadores de Provedores, Fibra Ótica, GPON;
-
-• Contribuir com as boas práticas de Segurança da Informação, tanto para desenvolvimento de sistemas quanto para infraestrutura de TI;
-
-• Contribuir com as práticas de ITIL para gerenciamento de serviços de TI;
-
-• Contribuir com projetos de virtualização de processos e workflow;
-
-• Contribuir com projetos de rede ótica GPON, metro Ethernet (MAN) e Data Center Centralizado, entre outros;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
-
-**Requisitos:**
-
-• Diploma devidamente registrado de conclusão de curso de graduação em Análise e Desenvolvimento de Sistemas, Informática, Ciências da Computação, Análise de Sistemas, Sistemas da Informação ou Engenharia de Software ou Engenharia da Computação fornecido por instituição credenciada pelo MEC.
-
-• Experiência de no mínimo 01 (um) ano com desenvolvimento de sistemas informatizados.
-
-**Carga horária:**  200 horas mensais.
 
 [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266)
 
@@ -2308,8 +2024,6 @@ Atuar em regime de plantão (horários diurnos, noturnos e escalas de trabalho q
 
 Planejar, organizar, controlar e auxiliar o Município na área de patrimônio, materiais, informações, entre outras. Auxiliar no recebimento e estocagem de compras dos fornecedores, organizando e controlando a estocagem dos materiais, de forma a preservar sua integridade física e condições de uso. Auxiliar no controle patrimonial e conservação dos bens móveis do Município. Realizar o carregamento e descarregamento de materiais, movimentar e fixar mercadorias e executar outras tarefas correlatas a função.
 
-Planejar, organizar, controlar e auxiliar o Município na área de patrimônio, materiais, informações, entre outras. Auxiliar no recebimento e estocagem de compras dos fornecedores, organizando e controlando a estocagem dos materiais, de forma a preservar sua integridade física e condições de uso. Auxiliar no controle patrimonial e conservação dos bens móveis do Município.
-
 **Tarefas:**
 
 • Controlar bens patrimoniais (móveis e equipamentos) e zelar pela sua identificação, conservação e localização, realizando inventários anuais ou periódicos, expedindo relatórios e providenciando a sua baixa, na forma definida em lei ou regulamento;
@@ -2337,46 +2051,6 @@ Planejar, organizar, controlar e auxiliar o Município na área de patrimônio, 
 • Diploma devidamente registrado de conclusão do Ensino Médio completo, fornecido por instituição credenciada pelo MEC;
 
 **Carga horária:**  200 horas mensais.
-
-**Cargo: Auxiliar de Suporte em Tecnologia da Informação**
-
-**Categoria:** Administrativa
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atender chamados para resolução de dúvidas sobre o uso de aplicativos, recuperação de senhas de acesso aos sistemas, suporte a computadores e pacote office. Responsabilizar-se pelo suporte de primeiro nível a aplicativos, computadores e impressoras.
-
-**Tarefas:**
-
-• Elaboração e digitação de Documentos;
-
-• Suporte presencial e/ou remotos aos usuários de sistemas e computadores;
-
-• Orientação aos usuários para utilização de software e hardware;
-
-• Apoio nos sistemas informatizados da área de contabilidade, finanças, administração, etc.;
-
-• Instalar e configurar impressoras e troca de suprimentos;
-
-• Instalar e configurar computadores;
-
-• Instalação de plugins e softwares;
-
-• Suporte a Pacote Office e Libre Office, entre outros;
-
-• Executar tarefas de mesma natureza ou nível de complexidade, associadas à sua especialidade e ambiente organizacional;
-
-• Executar as atividades necessárias ao cumprimento das atribuições das secretarias municipais e cumprir determinações do seu superior hierárquico;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
-
-**Requisitos:**
-
-• Diploma devidamente registrado de conclusão do Ensino médio completo, fornecido por instituição credenciada pelo MEC.
-
-• Domínio de informática, pacote Office e sistemas operacionais Windows e Linux. Carga horária: 200 horas mensais.
 
 [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266)
 
@@ -2428,8 +2102,6 @@ Auxiliar no trabalho da Agência Municipal de Defesa do Consumidor, exercendo a 
 
 Executar atividades de recepção, distribuição de correspondências e encomendas; diligenciar documentos, análises e fiscalizações de programas geridos pelo Município, efetuando notificações e demais atividades correlatas; transportar documentos e servidores, conforme as orientações do superior hierárquico, inclusive fora do horário regular de expediente, sempre que necessário.
 
-Executar atividades de recepção, distribuição de correspondências e encomendas, diligenciar documentos, análises e fiscalizações de programas geridos pelo Município, efetuando notificações e demais atividades correlatas.
-
 Tarefas:
 
 • Atender o público, tanto pessoalmente quanto por telefone ou e-mail;
@@ -2458,271 +2130,17 @@ Tarefas:
 
 **Carga horária:** 200 horas mensais.
 
-**Cargo: Técnico de Suporte em Tecnologia da Informação**
-
-**Categoria:** Administrativa
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atuar na administração da rede de computadores, na montagem, reparos, configuração e na e manutenção geral dos hardwares e equipamentos, e na infraestrutura de redes lógicas. Operar sistemas de computadores e microcomputadores, monitorando o desempenho dos aplicativos, recursos de entrada e saída de dados, recursos de armazenamento de dados, registros de erros, consumo da unidade central de processamento (CPU), recursos de rede e disponibilidade dos aplicativos. Assegurar o funcionamento do hardware e do software. Verificar o acesso lógico de usuário e destruir informações sigilosas descartadas. Atender clientes e usuários, orientar a utilização de hardware e software. Inspecionar o ambiente físico para segurança no trabalho.
-
-**Tarefas:**
-
-• Elaborar e digitar documentos;
-
-• Dar suporte presencial e/ou remotos aos usuários de sistemas e computadores;
-
-• Orientar usuários para utilização de software e hardware;
-
-• Prestar apoio nos serviços da área de contabilidade, finanças, administração, etc.;
-
-• Manutenir, instalar e configurar computadores e seus periféricos;
-
-• Promover reparos em computadores e equipamentos da área da tecnologia da informação;
-
-• Instalar e configurar impressoras e troca de suprimentos;
-
-• Manutenir, instalar e configurar sistemas operacionais (Linux e Windows), aplicativos, executáveis, plugins e programas;
-
-• Executar tarefas com Shell Scripts GNU/Linux;
-
-• Conhecer o Pacote Office e Libre Office;
-
-• Definir e manutenir o controle de acesso aos recursos do sistema de Gestão Pública;
-
-• Prestar serviços burocráticos relacionados a área de informática como: controlar estoques afetos ao seu trabalho e levantamentos patrimoniais;
-
-• Distribuir material quando solicitado e providenciando sua reposição de acordo com normas preestabelecidas pelo gestor;
-
-• Receber material de fornecedores afeto ao seu trabalho, conferindo as especificações com os documentos de entrega;
-
-• Elaborar e acompanhar relatórios gerenciais;
-
-• Desenvolver configuração de ambientes de rede (topologia de redes);
-
-• Operar aparelhos multimídia, instalação e configuração de equipamentos e ativos de rede (Switches, roteadores, etc.);
-
-• Confeccionar cabos de rede (par trançado ou cabo UTP), com padrões T-568A, T-568B e crossover;
-
-• Executar tarefas de mesma natureza ou nível de complexidade, associadas à sua especialidade e ambiente organizacional;
-
-• Executar as atividades necessárias ao cumprimento das atribuições das secretarias municipais e cumprir determinações do seu superior hierárquico;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
-
-**Requisitos:**
-
-• Diploma devidamente registrado de conclusão de curso de Técnico em Informática ou diploma de curso de graduação em Análise e Desenvolvimento de Sistemas, Informática, Ciências da Computação, Análise de Sistemas, Engenharia da Computação, Sistemas da Informação ou Engenharia de Software, fornecido por instituição credenciada pelo MEC;
-
-• Domínio em Informática avançada, Linux/Windows e rede de computadores; Domínio avançado em hardware e redes lógica; Experiência de no mínimo 01 (um) ano como Técnico em Informática.
-
-**Carga horária:**  200 horas mensais.
-
 [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266)
 
 **CATEGORIA - OPERACIONAL**
 
-**Cargo: Agrimensor**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP - 001**
-
-**Função:** Agrimensor
-
-**Série de Classe:** Agrimensor
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Planejar, dirigir e executar trabalhos técnicos de agrimensura; delimitar áreas, proceder ao levantamento de estradas e retirada de rumo para instalação de linhas de eletricidade e telefone; cuidar da regularização fundiária, definir áreas de expansão, fazer levantamentos topográficos, definindo a área de expansão.
-
-Tarefas:
-
-• Executar levantamentos topográficos e cálculos de agrimensura para elaboração de croquis e mapas;
-
-• Elaborar memorial descritivo para formalização de processos de ação discriminatória;
-
-• Dar parecer em processos judiciais de Demarcação, Divisão, Registros Torrens e Usucapião;
-
-• Fazer vistoria, perícia e avaliação de imóveis de interesse do Município;
-
-• Realizar levantamentos de bacias hidrográficas;
-
-• Participar da execução de levantamentos topográficos, tomando e anotando as medidas fornecidas por instrumentos de agrimensura, para fornecer dados necessários à construção de obras ou à exploração de minas;
-
-• Efetuar cálculos de agrimensura, utilizando dados coligados em levantamentos topográficos, para operar na elaboração de mapas topográficos, cartográficos ou em trabalhos afins;
-
-• Anotar observações e dados de interesse verificados no decorrer do trabalho, registrando-os em cadernos apropriados, para fornecer dados topográficos;
-
-• Fazer demarcações de áreas, obras civis, adutoras, emissários, lagoas de tratamento de esgoto sanitário e outros;
-
-• Fazer interpolações gráficas de curva de nível;
-
-• Realizar levantamentos batimétricos de pequenos mananciais;
-
-• Realizar cálculos analíticos de coordenadas, rumos, distâncias, áreas, volumes de terras, nivelamentos trigonométricos, geométricos e outros;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Conhecimentos específicos em agrimensura; 2º grau profissionalizante;
-
-• Concurso público;
-
-• Curriculum vitae;
-
-• Comprovante de estágio;
-
-• Experiência mínima de 03 meses.
-
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
-**Cargo: Arquiteto**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP - 002**
-
-**Série de Classe:** Arquiteto
-
-**Função:** Arquiteto
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Realizar diagnóstico com subsídio para elaboração de projetos de arquitetura e urbanismo; participar da elaboração de mecanismos para execução de projetos arquitetônicos e urbanísticos; participar do mapeamento e de levantamentos feitos em áreas operacionais, elaborar letreiros, placas e sinalizações no campo das comunicações visuais; acompanhar a execução de obras.
-
-**Tarefas:**
-
-• Elaborar diagnóstico para fornecer dados subsidiários à elaboração de projetos arquitetônicos e urbanísticos;
-
-• Acompanhar equipes de instalação, montagem, operação, reparo ou manutenção;
-
-• Participar da elaboração de especificações, cadernos de encargos e cronogramas de obras programadas;
-
-• Vistoriar, fazer perícias, avaliar, arbitrar laudos e pareceres técnicos relativos a obras edificações e urbanismos;
-
-• Participar de mapeamento e cartografia de levantamentos feitos para áreas operacionais;
-
-• Executar trabalhos relacionados com a construção e restauração de edifícios;
-
-• Emitir pareceres sobre assuntos de sua especialidade;
-
-• Aplicar seus conhecimentos sobre construção, urbanismo, desenho industrial e paisagismo no planejamento de pequeno objeto ou de regiões inteiras;
-
-• Acompanhar a execução da obra através de visitas periódicas, dando, inclusive orientação ao mestre de obra;
-
-• Recorrer ao Engenheiro para obtenção de cálculos complementares ou ao sociólogo, para conhecer as características culturais, econômicas e sociais da população à qual se destinará a construção;
-
-• Elaborar letreiros, placas de sinalização, cartazes, logotipos, no campo das comunicações visuais;
-
-• Consultar os clientes, trocando impressões acerca do tipo, dimensões, estilo de edificação, bem como sobre custos, materiais, duração e outros detalhes do empreendimento, para determinar as características essenciais à elaboração do projeto.
-
-**Requisitos:**
-
-•  Bacharelado em Arquitetura e Urbanismo;
-
-• Curriculum vitae;
-
-• Concurso público; Entrevista;
-
-• Registro profissional.
-
 [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316)
-
-**Cargo: Auxiliar de Agrimensura**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** VI a IX
-
-**Código: OP - 003**
-
-**Série de Classe:** Auxiliar Agrimensura
-
-**Função:** Auxiliar Agrimensura
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Auxiliar técnicas na execução de tarefas típicas de agrimensura.
-
-**Tarefas:**
-
-• Conduzir instrumentais e equipamentos de serviços técnicos referentes a agrimensura
-
-• Auxiliar no registro de dados técnicos no decorrer dos trabalhos.
-
-**Requisitos:**
-
-•1º grau completo;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência mínima de 01 ano.
 
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
 (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012)
-
-**Cargo: Auxiliar de Dentista**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** VI a IX
-
-**Código: OP – 004**
-
-**Série de Classe:** Auxiliar de Dentista
-
-**Função:** Auxiliar de Dentista
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atender às necessidades do dentista quando do atendimento aos pacientes.
-
-**Tarefas:**
-
-• Preparar e esterilizar material, instrumental e equipamentos de acordo com as prescrições do dentista;
-
-• Proceder à higiene e conservação dos equipamentos utilizados;
-
-• Preparar, identificar e esterilizar material e instrumental;
-
-• Prestar cuidados diretos e simples à pacientes proporcionando-lhes conforto e bem-estar;
-
-• Executar atividades de apoio, como lavagem e preparo de material;
-
-• Arrumar e manter em ordem e limpeza o ambiente de trabalho, seguindo processos rotineiros de saúde;
-
-• Auxiliar diretamente o dentista nas tarefas que lhe são pertinentes.
-
-**Requisitos:**
-
-• 2º grau completo;
-
-• Concurso público;
-
-• Curriculum vitae;
-
-• Comprovante de experiência (mínima de 06 meses);
-
-• Registro profissional no órgão fiscalizador da profissão.
 
 (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012)
 
@@ -2776,203 +2194,11 @@ Atender às necessidades dos enfermos portadores de doenças de pouca gravidade,
 
 (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012)
 
-**Cargo: Auxiliar de Farmácia**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** VI a IX
-
-**Código: OP – 006**
-
-**Série de Classe:** Auxiliar de Farmácia
-
-**Função:** Auxiliar de Farmácia
-
-**Descrição de Função:**
-
-**Sumário:**
-
-Realizar tarefas simples em farmácias, estocando e manipulando produtos já preparados, para atender ao público e auxiliar o farmacêutico.
-
-**Tarefas:**
-
-• Colocar etiquetas nos remédios, produtos químicos e outros preparos farmacêuticos, pregando-as com cola ou fita adesiva, para possibilitar melhor identificação;
-
-• Armazenar os produtos, desempacotando-os e dispondo-os ordenadamente, para facilitar a manipulação e controle dos mesmos;
-
-• Abastecer as prateleiras com os produtos, repondo o estoque quando necessários, para permitir rápido e permanente atendimento ao público;
-
-• Zelar pela limpeza das prateleiras, balcões e outras áreas de trabalho, tirando o pó, varrendo-as e conservando-as, para mantê-las em boas condições de aparência e uso;
-
-• Limpar frascos, provetas e outros instrumentos, esterilizando-os antes e depois do manuseio, para assegurar a pureza dos produtos e evitar a mistura de substâncias;
-
-• Atender, verificar receitas, embrulhar e entregar os produtos, para satisfazer os pedidos;
-
-• Registrar os produtos fornecidos, servindo-se de talão apropriado, afim de possibilitar controle de estoque.
-
-**Requisitos:**
-
-• 2º grau completo;
-
-• Ensino médio completo
-
-• Concurso público;
-
-• Curriculum vitae;
-
-• Conhecimentos básicos de farmácia;
-
-• Comprovação de experiência (mínima de 06 meses).
-
 (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012)
 
-**Cargo: Auxiliar de Serviço de Saúde**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** I a V
-
-**Código: OP – 007**
-
-**Série de Classe:** Auxiliar de Serviço Saúde
-
-**Função:** Auxiliar Serviço de Saúde
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Participar de atividades operacionais de apoio ao tratamento clínico, ambulatorial e cirúrgico e odontológico sob a orientação e supervisão do médico, odontólogo e enfermeiro. Participar em nível de execução simples em programas de assistência a pacientes e comunidade em unidades de saúde pública. Auxiliar nos serviços de enfermagem.
-
-**Tarefas:**
-
-• Auxiliar no atendimento a pacientes nas unidades de saúde pública sob a supervisão e orientação do médico, odontólogo e enfermeiro;
-
-**•** Cumprir ou fazer cumprir prescrições médicas ou odontológicas e auxiliar em intervenções cirúrgicas;
-
-• Esterilizar e conservar o instrumental médico e odontológico;
-
-• Observar e registrar sintomas e sinais vitais apresentados pelos pacientes para conhecimento de autoridade superior;
-
-• Participar da preparação e assistência a pacientes no período pré e pós-operatório, nos trabalhos de obstetrícia e ainda em exames especializados;
-
-• Participar de programas comunitários de saúde preventiva e curativa;
-
-• Participar de programas de aprimoramento profissional;
-
-• Organizar e controlar o arquivo médico e odontológico;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Conhecimentos em serviços auxiliares de higiene bucal, enfermagem, atendimento ambulatorial;
-
-• 1º grau completo;
-
-• Concurso público;
-
-• Curriculum vitae;
-
-• Comprovante de experiência (acima de 6 meses a 2 anos).
-
 (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012)
-
-**Cargo: Biomédico**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP – 008**
-
-**Série de Classe:** Biomédico
-
-**Função:** Biomédico
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Exercer as análises clínico laboratoriais nas diversas áreas do laboratório clínico, microbiologia, parasitologias, imunologia, hematologia, bioquímica, uranálise, controle de qualidade, gasometria, radio imunoensaio, bem como provas de incompatibilidade e pesquisas parasitárias de interesse para o saneamento do meio ambiente e realizar pesquisas científicas na área de sua especialidade profissional.
-
-**Tarefas:**
-
-• Executar pesquisas científicas em instituições públicas e privadas na área de sua especialidade profissional;
-
-• Atuar, sob supervisão médica, em serviços de hemoterapia, de radiodiagnóstico e de outros para os quais esteja legalmente habilitado;
-
-• Exercer as análises clínico-laboratoriais nas diversas áreas do laboratório clínico, assinando seus respectivos laudos;
-
-• Efetuar análises clínico-laboratoriais nas áreas de microbiologia (bacteriologia, micologia e virologia), parasitologia, imunologia, hematologia, bioquímica, uranálise, controle de qualidade, gasometria, radioimunoensaio e áreas similares;
-
-• Participar de pesquisas de infecções hospitalares, como forma de prevenção nos surtos e endemias, no serviço de vigilância sanitária, realizando levantamentos epidemiológicos de vetores e parasitas;
-
-• Colecionar diferenças de espécimes, conservando-os identificando-os, para permitir o estudo da evolução e das doenças das espécies e outras questões;
-
-• Atuar em equipes de saúde, nas atividades complementares de diagnósticos;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em Ciências Biológicas, modalidade Médica;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Bioquímico**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP – 009**
-
-**Série de Classe:** Bioquímico
-
-**Função:** Bioquímico
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Exercer as análises clínico-laboratoriais nas diversas áreas do laboratório clínico, microbiologia, parasitologia, imunologia, hematologia, bioquímica, uranálise, controle de qualidade, gasometria, radioimunoensaio, bem como provas de incompatibilidade e pesquisas parasitárias de interesse para saneamento do meio ambiente e realizar pesquisas científicas na área de sua especialidade profissional.
-
-**Tarefas:**
-
-• Executar pesquisas científicas em instituições públicas e privadas na área de sua especialidade profissional;
-
-• Atuar, sob supervisão médica, em serviços de hemoterapia, de radiodiagnóstico e de outros para os quais esteja legalmente habilitado;
-
-• Exercer as análises clínico-laboratoriais nas áreas de microbiologia (bacteriologia, micologia e virologia), parasitologia, imunologia, hematologia, bioquímica, uranálise, controle de qualidade, gasometria, radioimunoensaio e áreas similares;
-
-• Participar de pesquisas de infecções hospitalares, como forma de prevenção nos surtos e endemias, no serviço de vigilância sanitária, realizando levantamentos epidemiológicos de vetores e parasitas;
-
-• Colecionar diferenças de espécimes, conservando-os identificando-os, para permitir o estudo da evolução e das doenças das espécies e outras questões;
-
-• Atuar em equipes de saúde, nas atividades complementares de diagnósticos;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em Ciências Biológicas, modalidade Médica;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
 
 **Cargo: Auxiliar de Cuidados com Animais**
 
@@ -3062,165 +2288,13 @@ Colocar e detonar, nos locais determinados das minas ou pedreiras, as cargas exp
 
 • Ensino Médio completo;
 
-• 2º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínima de 05 meses).
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Cirurgião Dentista**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP – 011**
-
-**Série de Classe:** Cirurgião Dentista
-
-**Função:** Cirurgião Dentista
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar atividades de assistência buco-dentária, participar de estudos e pesquisas de assuntos de Odontologia; promover programas de educação da clientela e de implantação de normas técnicas e equipamentos; emitir pareceres e relatórios sobre questões da área de atuação, propor medidas que possam melhorar o nível oral da comunidade.
-
-**Tarefas:**
-
-• Prestar serviços odontológicos, realizando exames de cavidade oral, efetuando restaurações, extrações, limpezas dentárias e demais procedimentos necessários ao tratamento, prevenção e promoção da saúde oral;
-
-• Prescrever e aplicar especialidades farmacêuticas de uso interno e externo indicadas em odontologia;
-
-• Atestar, no setor de sua atividade profissional, estados mórbidos e outros;
-
-• Proceder a perícia Odonto-legal em foro cível, trabalhista e em sede administrativa;
-
-• Aplicar anestesia local gengival e/ou troncular, utilizando medicamentos anestésicos, para dar conforto ao cliente e facilitar o tratamento;
-
-• Empregar analgesia e hipnose, desde que comprovadamente habilitado, quando constituírem meios eficazes de trabalho;
-
-• Prescrever e aplicar medicação de urgência no caso de acidentes graves, que comprometam a vida e a saúde do paciente;
-
-• Participar de estudos e pesquisas, tendo em vista uma padronização tanto no material e equipamento, como das técnicas e métodos usados nos serviços Odonto-Sanitários;
-
-• Promover programas de prevenção de cáries dentárias, principalmente na infância, propondo medidas que venham proporcionar um melhor nível de saúde oral da comunidade;
-
-• Participar de programas de implantação de normas técnicas e equipamentos no campo de odontologia;
-
-• Elaborar relatórios questionário para levantamento do nível de saúde oral da comunidade;
-
-• Promover a educação da clientela: gestantes, nutrizes e escolares, principalmente no que diz respeito à profilaxia dentária e higiene oral; Emitir parecer sobre assuntos de sua especialidade;
-
-• Apresentar relatórios periódicos, fornecendo dados estatísticos;
-
-• Ministrar treinamento, quando necessário, na sua área específica;
-
-• Promover estudos sobre a frequência e características de infecções orais em portadores de moléstias que são objeto de controle e de campanhas nacionais, profilaxia e assistência;
-
-• Diagnosticar e tratar afecções da boca, dentes e região maxiolofacial, utilizando processos clínicos ou cirúrgicos, para promover e recuperar a saúde bucal e geral;
-
-• Examinar os dentes e a cavidade bucal, utilizando aparelhos ou por via direta, para verificar a presença de cáries e outras afecções;
-
-• Prescrever ou administrar medicamentos, determinando via oral ou parenteral, para prevenir hemorragia pós-cirúrgica ou avulsão, ou tratar de infecções da boca e dentes;
-
-• Diagnosticar a má oclusão dos dentes, examinando-os por ocasião da consulta ou tratamento, para encaminhar o caso ao especialista em ortodontia;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Graduação em Odontologia;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Enfermeiro**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII
-
-**Código: OP – 012**
-
-**Série de Classe:** Enfermeiro
-
-**Função:** Enfermeiro
-
-**Descrição de Função:**
-
-**Sumário:**
-
-Executar serviços de cuidados de enfermagem, através de técnicas usuais ou específicas; efetuar atividades de educação sanitária, observação, cuidado, visitas diárias e tratamento dos doentes, gestantes e acidentados, bem como de aplicação de medidas destinadas à prevenção de doenças, possibilitando a proteção e a recuperação da saúde individual e coletiva.
-
-**Tarefas:**
-
-•Executar as tarefas de observação, cuidados e educação sanitária do doente, da gestante ou do acidentado;
-
-• Prestar cuidados de enfermagem a pacientes graves com risco de vida;
-
-• Identificar as necessidades de enfermagem, realizando entrevistas, participando de reuniões e através de observações sistematizadas, para preservar e recuperar a saúde;
-
-• Executar tarefas de administração de sangue plasma, controle de pressão venosa, monitorando e aplicação de respiradores artificiais, prestação de cuidados de conforto, movimentação ativa e passiva e de higiene pessoal;
-
-• Aplicar diálise peritoneal, gasoterapia, cateterismo, instilações, lavagens de estômago, vesicais e outros tratamentos;
-
-• Executar tarefas complementares ao tratamento médico especializado, em casos de cateterismos cardíacos, transplante de órgãos, hemodiálise e outros, preparando o paciente, o material e o ambiente, para assegurar maior eficiência na realização dos exames e tratamentos;
-
-• Efetuar testes de sensibilidade, aplicando substâncias alergênicas e fazendo leitura das reações, para obter subsídios diagnósticos;
-
-• Fazer curativos, imobilizações especiais e ministrar medicamentos e tratamentos em situações de emergência, empregando técnicas usuais ou específicas, para atenuar as consequências dessas situações;
-
-• Adaptar o paciente ao ambiente hospitalar e aos métodos terapêuticos que lhe são aplicados, realizando entrevistas, visitas diárias e orientando-o, para reduzir sua sensação de insegurança e sofrimento e obter sua colaboração no tratamento;
-
-• Registrar as observações, tratamentos executados e ocorrências verificadas em relação ao paciente, anotando-as no prontuário hospitalar, ficha de ambulatório, relatório de enfermagem da unidade ou relatório geral, para documentar a evolução da doença, possibilitar o controle da saúde, a orientação terapêutica e a pesquisa;
-
-• Executar a seleção, recrutamento e preparo de grupos para exames, com a finalidade de promover o diagnóstico precoce de casos e estabelecer programas de Educação Sanitária;
-
-• Efetuar a simplificação de trabalhos nas unidades hospitalares e redução dos custos de operações;
-
-• Aprazar exames de laboratório, raio-x, eletrocardiogramas e outros, controlando o comparecimento dos pacientes;
-
-• Prestar os primeiros socorros e programar os cuidados de enfermagem necessários a cada caso;
-
-• Manter permanente contato com os médicos chefes de clínicas e enfermarias, para promover integral colaboração dos serviços de enfermagem com os de assistência médica e cirúrgica;
-
-• Realizar visitas domiciliares, para orientação de trabalhos de pessoal auxiliar;
-
-• Participar de programas para atendimento às comunidades atingidas por situações de emergência ou calamidade pública e de inquéritos epidemiológicos;
-
-• Prestar assistência de enfermagem ao indivíduo, à família e à comunidade, em situações que requerem medidas relacionadas com a promoção, proteção e recuperação da saúde, de ambiente terapêutico, levando em consideração os diagnósticos e os planos de tratamento médico e de enfermagem;
-
-• Efetuar pesquisas relacionadas com a área de enfermagem, visando contribuir para o aprimoramento da prestação dos serviços de saúde;
-
-• Participar de programas para atendimento às comunidades atingidas por situações de emergência ou de calamidade pública e de inquéritos epidemiológicos;
-
-• Zelar pela provisão e manutenção adequada na assistência de enfermagem ao cliente;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Curso de graduação em enfermagem;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
 
 **Cargo: Engenheiro Agrônomo**
 
@@ -3239,8 +2313,6 @@ Executar serviços de cuidados de enfermagem, através de técnicas usuais ou es
 **Sumário:**
 
 Executar atividades que visem o incremento quantitativo e qualitativo da produção agrícola; estudar as técnicas de utilização de terras e produtos agrícolas, realizando experiências para possibilitar maior rendimento aos produtos agrícolas, assessorar viveiros municipais e planejar, executar e supervisionar projetos de parques, praças, canteiros e jardins.
-
-Executar atividades que visem o incremento quantitativo e qualitativo da produção agrícola; estudar as técnicas de utilização de terras e produtos agrícolas, realizando experiências para possibilitar maior rendimento aos produtos agrícolas.
 
 **Tarefas:**
 
@@ -3274,26 +2346,6 @@ Executar atividades que visem o incremento quantitativo e qualitativo da produç
 
 • Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
 
-• Executar os efeitos da rotatividade, drenagem, adubagem e condições climáticas sobre culturas agrícolas, realizando experiências, para determinar as técnicas de tratamento de solo e a exploração agrícola mais adequada a cada tipo de solo e clima;
-
-• Estudar e propor medidas para melhoria das condições do homem do campo e elevação do nível quantitativo e qualitativo da produção;
-
-• Prestar assistência _“in loco”_ à agricultura;
-
-• Realizar aproveitamento e utilização de recursos naturais;
-
-• Executar serviços de desinfetação fitossanitária;
-
-• Emitir laudos de adubação e outros;
-
-• Executar trabalhos sobre engenharia rural (irrigação, conservação de solo e água, drenagem e outros);
-
-• Promover produção técnica especializada, industrial ou agropecuária;
-
-• Efetuar pesquisas e experiências de técnicas de utilização de terras e produtos agrícolas;
-
-• Desempenhar outras tarefas semelhantes.
-
 **Requisitos:**
 
 • Diploma devidamente registrado de conclusão de curso de graduação em Engenharia Agronômica, com diploma fornecido por instituição oficial ou reconhecida pelo MEC;
@@ -3304,219 +2356,11 @@ Executar atividades que visem o incremento quantitativo e qualitativo da produç
 
 • Certidão de regularidade do órgão de classe.
 
-• Bacharelado em Engenharia Agronômica;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 **Carga horária:** 200 horas mensais.
-
-**Cargo: Engenheiro Civil**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP - 014**
-
-**Série de Classe:** Engenheiro Civil
-
-**Função:** Engenheiro Civil
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Fazer pesquisas e executar projetos na área de engenharia civil, operação, mecânica, química, metalúrgica, minas, elétrica, eletrônica, organização e métodos e outras.
-
-**Tarefas:**
-
-• Estudar, pesquisar e executar projetos;
-
-• Estudar a viabilidade técnica e econômica;
-
-• Fazer vistoria, perícia, avaliação, arbitramento, laudo e parecer técnico;
-
-• Desempenhar função técnica;
-
-• Elaborar orçamento;
-
-• Fazer padronização, mensuração e controle de qualidade;
-
-• Executar obra e serviço técnico;
-
-• Conduzir trabalho técnico;
-
-• Conduzir equipe de instalação, montagem, operação, reparo ou manutenção;
-
-• Executar instalação, montagem e reparos;
-
-• Executar operação, manutenção e instalação;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Curso de graduação em engenharia;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
 
 [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316)
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Farmacêutico**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 015**
-
-**Série de Classe:** Farmacêutico
-
-**Função:** Farmacêutico
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar tarefas diversas relacionadas com a posição e fornecimento de medicamentos e outros preparados semelhantes, de substâncias de origem animal e vegetal, de matérias primas e de produtos acabados, valendo-se de técnicas e aparelhos especiais e baseando-se em fórmulas estabelecidas, para atender a receitas médicas, odontológicas e veterinárias, a dispositivos legais, a finalidades industriais e outros propósitos.
-
-**Tarefas:**
-
-• Executar manipulação farmacêutica e o aviamento de receitas médicas;
-
-• Colaborar nos estudos e pesquisas microbióticas e imunológicas químicas ou físicas relativas a produtos que sejam de interesse da saúde pública;
-
-• Manter coleções de culturas microbióticas padrão;
-
-• Estudar e pesquisar, em colaboração com órgãos específicos, substâncias e produtos sobre a matéria;
-
-• Emitir laudos e pareceres sobre a matéria de sua especialidade;
-
-• Colaborar na realização de estudos e pesquisas farmacodinâmicas de estudos toxicológicos;
-
-• Preparar, sob orientação superior, padrões de toxinas e antitoxinas e quaisquer outras substâncias ou produtos cuja atividade seja controlada para o processo imunológico e microbiótico;
-
-• Fazer a manipulação dos insumos farmacêuticos, como medição, pesagem e mistura, utilizando instrumentos especiais e fórmulas químicas, para atender à produção de remédios e outros preparados;
-
-• Misturar produtos médicos e cirúrgicos, seguindo o receituário médico, para recuperar ou melhorar o estado de saúde de pacientes;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em farmácia;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
-**Cargo: Fiscal de Serviços**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP - 016**
-
-**Série de Classe:** Fiscal de Serviço
-
-**Função:** Fiscal de Serviço
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Exercer trabalhos de fiscalização e inspeção, orientação e fiscalizando os serviços gerais, instituindo os propostos para orientar o perfeito andamento das posturas.
-
-**Tarefas:**
-
-• Fiscalizar, de forma geral, os serviços gerais;
-
-• Fazer autuações de irregularidades verificadas;
-
-• Fiscalizar de forma geral, pontos onde concentra o maior fluxo de serviços;
-
-• Orientar os servidores, pela condição mínima necessária para o cumprimento de tal tarefa;
-
-• Fazer apontamentos sobre os serviços dirigidos;
-
-• Desempenhar tarefas semelhantes.
-
-**Requisitos:**
-
-• Comprovante de escolaridade (2º grau);
-
-• Currículo vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 3 meses).
-
-**Cargo: Fiscal de Posturas**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP 016**
-
-**Série de Classe:** Fiscal de Posturas
-
-**Função:** Fiscal de Serviço
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executa atividades de fiscalização relativas a ordem, a disciplina da produção e do mercado, aos direitos individuais e coletivos, ao exercício de atividades econômicas, inclusive ambulantes, a uso do solo urbano e outras atividades compreendidas no Código de Posturas.
-
-**Tarefas:**
-
-• Exerce a fiscalização sobre o cumprimento das normas do poder de polícia nas áreas de segurança, disciplina de mercado e de exercício de atividades econômicas e ambulantes;
-
-• Efetua apreensão de móveis, mercadorias, placas de publicidade e faixas que não estejam devidamente licenciadas;
-
-• Fiscaliza os aparelhos e equipamentos de atividades que os colocam para uso público, no que concerne ao licenciamento;
-
-• Atende queixas e denúncias sobre fossas, esgotos, infiltrações, escoamento de água pluviais, inclusive as servidas, formigueiros, sons, ruídos e outras questões ligadas ao sossego público;
-
-• Exerce a fiscalização dos feirantes, pit dogs, banca de mercado, banca de jornais, revistas e outras, barracas, localização, horário de funcionamento;
-
-• Vistoria e fiscaliza todos os meios de publicidade, anúncios, avisos, exercidas no Município, relativamente ao licenciamento a conservação dos painéis, placas e outros engenhos publicitários;
-
-• Promove a interdição de estabelecimentos de atividades econômicas não licenciados, na forma da lei;
-
-• Lavra notificação, intimação, auto de infração, termo de apreensão e de interdição;
-
-• Institui processos fiscais administrativos na área das posturas municipais;
-
-• Orienta os municípios sobre a legislação de posturas, com ênfase para o Código de Posturas;
-
-• Executa outras tarefas correlatas.
-
-**Requisitos:**
-
-• Escolaridade: 2º grau completo;
-
-• Aprovação em concurso público.
 
 **Cargo: Fiscal de Posturas I**
 
@@ -3542,81 +2386,7 @@ Subclasse I
 
 • Ensino Médio completo, ou habilitação em curso de 3º grau, de qualquer área.
 
-• 2º grau completo, ou habilitação em curso de 3º grau, de qualquer área.
-
 • Aprovação em concurso público, conforme dispuser o Edital.
-
-**Cargo: Fiscal de Edificações e Loteamentos**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX;
-
-**Código: OP – 016-A**
-
-**Série de Classe:** Fiscal de Edificações e Loteamentos;
-
-**Função:** Fiscal de Edificações e Loteamentos.
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Exercer atividades relacionadas com a fiscalização de edificações em geral de loteamentos, desde a fase de identificação de pré-requisitos necessários à aprovação de projetos, o acompanhamento de execução das obras e dos serviços pertinentes, até o fornecimento do Habite-se e quando for o caso registro do loteamento, de acordo com normas e regulamentos do Município, principalmente quanto às disposições do Código de Obras – Lei nº. 3.636 de 04/03/98 e Lei nº. 3.633 de 04/03/98.
-
-**Tarefas:**
-
-• Fiscaliza o cumprimento de leis, normas e regulamentos referentes a edificações e loteamentos;
-
-• Orienta às pessoas quanto Ao Código de Obras e Legislação sobre loteamento e outras correlatas;
-
-• Procede vistorias e informações em processos para a concessão de Alvará de Licença de acréscimo, de construção, de reforma, de demolição, para aprovação de projeto de edificação e loteamento, planta popular, remanejamento, remembramento e desmembramento de lotes;
-
-• Visita periodicamente as obras em construção e loteamentos em execução, verificando se estão sendo executas de conformidade com os projetos aprovados ou para fins de embargos;
-
-• Lavra termos de embargos, autos de infrações, notificações e intimações;
-
-• Apresenta relatórios periódicos dos serviços desenvolvidos;
-
-• Participa de equipe de trabalho, acompanhado da autoridade policial no desempenho de tarefas especiais de demolições de obras que invadem o patrimônio ou logradouro público ou caracterizem ocupação indevida ou execução de loteamento irregulares;
-
-• Efetua vistorias para fornecer subsídios à concessão de termo de Habite-se em área edificada inferior a 750 m² ou em edifícios com no máximo 02 (dois) pavimentos;
-
-• Verifica ocorrência de ocupação de prédios construídos, reconstruídos ou que tenham sofrido obras de vulto sem concessão de habite-se;
-
-• Participa de vistorias realizadas por técnicos municipais, lavrando auto de infração e fazendo intimação e notificação, quando necessário; Inspeciona construções e loteamentos embargados, certificando-se quanto a sua não continuação ou ao cumprimento de exigências;
-
-• Procede a levantamentos básicos em construções e loteamentos, quando surgem dúvidas na execução, passando, quando comprovadas, a instância superior, para decisão; Integra comissão para proceder vistorias em geral e fornecer subsídios à concessão de Termo de Habite-se de qualquer construção, conjunto habitacional ou loteamentos;
-
-• Executa outras correlatas.
-
-Requisitos:
-
-•Habilitação de Nível Superior:
-
-a) Tecnólogo na área de construção civil;
-
-b) Tecnólogo na área de agrimensura;
-
-c) Tecnólogo na área de estradas;
-
-d) Arquitetura e urbanismo;
-
-e) Engenharia civil;
-
-f) Engenharia de agrimensura;
-
-g) Engenharia de Agronomia.
-
-• Habilitação de Nível Técnico:
-
-a) Técnico de Edificações;
-
-b) Técnico de Estradas;
-
-c) Técnico em Agrimensura.
-
-• Aprovação em concurso público.
 
 Cargo: Fiscal de Posturas II
 
@@ -3654,423 +2424,15 @@ Quando se tratar de acesso da Subclasse I para a Subclasse II, além da habilita
 
 • Haver participado em Curso de Treinamento e Aperfeiçoamento, com carga horária mínima de 60 (sessenta) horas.
 
-**Cargo: Fiscal de Tributos**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP - 017**
-
-**Série de Classe:** Fiscal de Tributos
-
-**Função:** Fiscal de Tributos
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Proceder à avaliação de todos os imóveis urbanos e rurais e dos direitos a eles relativos, para efeito do pagamento do Imposto de Transmissão de Bens Imóveis, ITBI, e de Direitos a eles relativos.
-
-**Tarefas:**
-
-• Pesquisar os preços do mercado imobiliário;
-
-• Proceder a vistoria, em imóveis para efeitos fiscais;
-
-• Manter atualizados registros de preços de materiais empregados na construção civil e do custo da mão de obra;
-
-• Aplicar processos e formulários relativos à avaliação de imóveis;
-
-• Efetuar pesquisas _“in-loco”_ para verificar a exigência de serviços de infraestrutura;
-
-• Participar na elaboração da tabela anual de valores prediais, territoriais e urbanos;
-
-• Revisar e executar trabalhos relacionados com coleta de dados e avaliação de imóveis, para efeitos tributários;
-
-• Determinar os índices de variação dos valores do mercado imobiliário;
-
-• Colaborar na fixação ou adaptação de critérios de avaliação de imóveis;
-
-• Auxiliar a fiscalização tributária, com relação aos impostos predial e territorial urbano, imposto de transmissão e contribuição de melhoria;
-
-• Executar atividades relativas à coleta de informes que possam orientar ou determinar o perfil dos bens imóveis, verificando características e qualidades de acordo com padrões estabelecidos para apuração do valor a fim de orientar as transações imobiliárias;
-
-• Estudar, planejar e estabelecer padrões para apuração de valores imobiliários, efetuando cálculos, elaborando planilhas, supervisionando equipes e grupos de trabalho, de avaliação e orientação sobre a legislação e técnicas operativas correspondentes;
-
-• Prestar informações em processos de avaliação, emitindo relatórios técnicos;
-
-• Organizar normas de serviço para determinar os procedimentos dos trabalhos de avaliação e orientar os usuários dos serviços, estudar e emitir pareceres técnicos em processos de revisão e avaliação;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Comprovante de 2º grau;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista;
-
-• Comprovante de experiência (mínima de 3 meses).
-
-**Cargo: Fiscal de Tributos I**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 017**
-
-**Série de Classe:** Fiscal de Tributos I
-
-**Função:** Fiscal de Tributos I
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Desenvolve atividades de fiscalização tributária e orientação de contribuintes em geral principalmente quanto às disposições do Código Tributário Municipal – Lei 1895 de 11.12.84, bem como realiza serviços pertinentes à administração tributária.
-
-**Tarefas:**
-
-• Executa atividades e externas, relacionadas à tributação arrecadação e fiscalização do cumprimento de obrigações tributárias principais e acessórias pelos contribuintes, compreendendo: execução, organização, orientação e controle de tarefa especiais e serviços lhes sejam cometidos;
-
-• Efetua levantamentos fiscais em empresas, Entidades, profissionais autônomos e liberais, visando a verificar a exatidão dos recolhimentos dos tributos municipais;
-
-• Orienta os contribuintes quanto ao cumprimento da legislação tributária;
-
-• Lavra Guia de Fiscalização, notificação, intimação e Auto de Infração;
-
-• Promove estimativa e arbitramento de impostos municipais nos termos da legislação específica;
-
-• Procede lançamento de oficio por meio de auto de infração, constituindo crédito tributário relativo ao levantamento realizado;
-
-• Presta informações em processos, por solicitação dos julgadores do feito;
-
-• Realiza fiscalização junto a cartório, sobre o recolhimento do imposto de transmissão inter vivos e quanto as alterações cadastrais;
-
-• Efetua homologação dos recolhimentos dos tributos realizados pelo contribuinte, que estejam corretos;
-
-• Elabora relatórios e dados estatísticos sobre suas atividades;
-
-• Integra comissão de trabalho relacionados com os tributos municipais;
-
-• Procede a estudos sobre evasão fiscal;
-
-• Dimensiona a capacidade da absorção do dever tributário pelos contribuintes;
-
-• Institui e do parecer nos processos relacionados com o contencioso fiscal, fazendo quando necessário, perícias fiscais e contábeis e diligências no sentido de coligir os elementos para a formação de convicção no julgamento;
-
-• Colabora na elaboração de manuais de orientação aos contribuintes;
-
-• Estuda processo tributário fiscal, analisando-o à luz da legislação emitindo parecer e informação;
-
-• Apresenta relatório das atividades desenvolvidas;
-
-• Executa outras tarefas correlatas;
-
-**Requisitos:**
-
-• Habilitação de Nível Técnico nas áreas de
-
-a) Contabilidade;
-
-b) Administração;
-
-• Aprovação em concurso público.
-
-**NOTA:** Os atuais Fiscais de Tributos que não possuem habilitação profissional nas áreas acima, por direito adquirido ficam mantidos no cargo com a nova nomenclatura de Fiscal de Tributos (I), se habilitarem em Direito, Administração, Economia e Ciências Contábeis, poderão ser promovidos para Fiscal de Tributos (II)
+[(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319)
 
 [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319)
 
-**Cargo: Fiscal de Tributos II**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX;
-
-**Código: OP – 017-A**
-
-**Série de Classe:** Fiscal de Tributos – (II)
-
-**Função:** Fiscal de Tributos - (II)
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Desenvolve atividades de fiscalização tributária e orientação de contribuintes em geral principalmente quanto às disposições do Código Tributário Municipal – Lei 1895 de 11.12.84, bem como realiza serviços pertinentes à administração tributária, desenvolve estudos, programas e projetos referentes à política tributário-fiscal do Município.
-
-**Tarefas:**
-
-• Executa atividades e externas, relacionadas à tributação arrecadação e fiscalização do cumprimento de obrigações tributárias principais e acessórias pelos contribuintes, compreendendo: assessoramento, planejamento, organização, coordenação, orientação, avaliação, controle, inspeção, execução de tarefas especiais e serviços que lhe sejam cometidas;
-
-• Efetua levantamentos fiscais em empresas, entidades, profissionais autônomos e liberais, visando a verificar a exatidão dos recolhimentos dos impostos e das taxas municipais;
-
-• Orienta os contribuintes quanto ao cumprimento da legislação tributária;
-
-• Lavra Guia de Fiscalização, notificação, intimação e Auto de Infração;
-
-• Promove estimativa e arbitramento de impostos municipais nos termos da legislação específica;
-
-• Procede lançamento de oficio por meio de auto de infração, constituindo crédito tributário relativo ao levantamento realizado;
-
-• Presta informações em processos, por solicitação dos julgadores do feito;
-
-• Realiza fiscalização junto a cartório, sobre o recolhimento do imposto de transmissão inter vivos e quanto as alterações cadastrais;
-
-• Efetua homologação dos recolhimentos dos tributos realizados pelo contribuinte, que estejam corretos;
-
-• Realiza análises e estudos econômicos financeiros e contábeis relativos aos tributos municipais, ou atinentes ao cálculo, controle e acompanhamento das transferências;
-
-• Colabora na programação e execução de treinamento nas áreas de tributação, arrecadação e fiscalização, quando solicitado;
-
-• Elabora relatórios e dados estatísticos sobre suas atividades;
-
-• Integra comissão de trabalho relacionados com os tributos municipais;
-
-• Estuda a adequação e a compatibilização da política tributária, face ao desenvolvimento municipal;
-
-• Emite parecer em estudo tributário, elaborando no âmbito do Município;
-
-• Procede a estudo e opina à concessão ou extinção de incentivo fiscal e regimes especial de tributação;
-
-• Estuda e analisa solicitação apresentada por entidades empresariais e de classes, bem como os orienta quanto à interpretação da legislação tributária;
-
-• Procede a estudos sobre evasão fiscal;
-
-• Dimensiona a capacidade da absorção do dever tributário pelos contribuintes;
-
-• Institui e do parecer nos processos relacionados com o contencioso fiscal, fazendo quando necessárias perícias fiscais e contábeis e diligências no sentido de coligir os elementos para a formação de convicção no julgamento;
-
-• Colabora na elaboração de manuais de orientação aos contribuintes;
-
-• Estuda processo tributário fiscal, analisando-o à luz da legislação emitindo parecer e informação;
-
-• Apresenta relatório das atividades desenvolvidas;
-
-• Executa outras tarefas correlatas;
-
-**Requisitos:**
-
-• Habilitação de Nível Técnico nas áreas de
-
-a) Direito;
-
-b) Economia;
-
-c) Administração;
-
-d) Ciências Contábeis.
-
-•  02 (dois) anos de efetivo serviço como Fiscal de Tributos (I);
-
-• Aprovação em concurso público;
-
-[(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319)
-
-**Cargo: Fiscal de Vigilância Sanitária**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP - 018**
-
-**Série de Classe:** Fiscal de Vigilância Sanitária
-
-**Função:** Fiscal de Vigilância Sanitária
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atividade de fiscalização, controle e orientação dos estabelecimentos: comerciais e industriais, farmacêuticos, químicos, biológicos, veterinários, médicos, de toucador, cosméticos, de higiene pessoal, ambiental e similares. Emitir pareceres e sugerir soluções para os problemas de saneamento ambiental e de higiene alimentar.
-
-**Tarefas:**
-
-• Exercer fiscalização do exercício profissional da medicina, farmácia, odontologia, veterinária, enfermagem e outros afins;
-
-• Efetuar a apreensão e interdição de medicamentos, produtos químicos de higiene, cosméticos e outros, em desacordo com as normas da DIMED;
-
-• Exercer a fiscalização da aquisição, venda, consumo e do receituário de produtos entorpecentes e equipamentos, nos hospitais, drogarias, farmácias e similares;
-
-• Exercer a fiscalização e o controle da distribuição de “Amostras Grátis” de produtos controlados;
-
-• Exercer a fiscalização sanitária dos seguintes estabelecimentos: comerciais e industriais de produtos farmacêuticos químicos, biológicos, aparelhos acessórios para uso odontológico, aparelho ortopédicos, aparelhos acessórios e produtos analíticos para uso médico cirúrgico, hospitalar ou para fins de diagnósticos, produtos veterinários, de toucador, cosméticos, de higiene pessoal ou ambiental e similares;
-
-• Emitir pareceres e sugerir soluções para os problemas de saneamento ambiental e de higiene alimentar;
-
-• Atender às reclamações do público consumidor sobre suspeitas de adulteração, alteração, deterioração e envenenamento de gêneros e produtos alimentícios;
-
-• Orientar quanto à apresentação de relatórios solicitados pela Secretaria Nacional de Vigilância Sanitária, para fins de registro de empresas junto à DIMED, DICOP e DISAD;
-
-• Desempenhar outras tarefas semelhantes;
-
-• Efetuar a apreensão de medicamentos, produtos químicos de higiene, cosméticos e outros em desacordo com as normas da DIMED, DICOP, DISAD;
-
-• Estudar os problemas específicos ao seu campo de ação, propondo medidas solucionadoras, bem como emitir pareceres ou expedientes.
-
-**Requisitos:**
-
-• Possuir diploma em um destes cursos: Enfermagem, Farmácia, Medicina Veterinária, Agronomia, Nutrição e Tecnólogo em Saneamento Ambiental, Odontologia e Medicina, Física, Química;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Fiscal de Vigilância Sanitária I**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 018**
-
-**Série de Classe:** Fiscal de Vigilância Sanitária I
-
-**Função:** Fiscal de Vigilância Sanitária- I
-
-**Descrição Sumária Da Função:**
-
-**Subclasse I**
-
-O ocupante do cargo de Fiscal de Vigilância Sanitária I desenvolve atividades de fiscalização e orientação dos estabelecimentos de atividades econômicas em geral, de ambulantes, de feirantes assemelhados, e de pessoas sujeitas às ações da Vigilância Sanitária de baixa e média complexidade, principalmente quanto às disposições da legislação de Saúde pública, sanitária e ambiental relacionadas com a saúde, emite relatórios, laudos, termos, pareceres, lavra peças fiscais próprias do ato fiscalizador, realiza serviços internos e externos, inclusive informatizados, relacionados com a Administração Sanitária em geral.
-
-**Pré-Requisitos:**
-
-**Subclasse I**
-
-1\. Habilitação em curso nível superior em qualquer área, e habilitação em curso técnico de 2º grau, nas seguintes áreas: Técnico em enfermagem; Auxiliar de enfermagem; Técnico em Laboratório; Técnico em Radiologia; Técnico Ambiental; Técnico de Higiene Dental; Técnico em Inseminação Artificial; Técnico de Segurança do Trabalho; Técnico Agrícola; Técnico em Próteses; Técnico em Química; Técnico em Alimentos; Técnico em Bioquímica; Técnico em Saneamento; Técnico Têxtil; Técnico e, Farmácia; Técnico em Estética; Técnico em Nutrição e Dietética; Técnico em Patologia Clínica; Técnico em Radiologia Médica e Radiodiagnóstico; Técnico em Hemoterapia; Técnico em Análise Clínicas; Técnico em Biodiagnóstico; Técnico em Massoterapia; Técnico em Podologia; Técnico em Quiropraxia; Técnico em Óptica e Técnico em Zootecnia;
-
-2\. Aprovação em concurso público, conforme dispuser o Edital;
-
-3\. Registro profissional no órgão fiscalizador da profissão.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Fiscal de Vigilância Sanitária II**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos: X a XII**
-
-**Código: OP – 018-A**
-
-**Série de Classe:** Fiscal de Vigilância Sanitária II
-
-**Função:** Fiscal de Vigilância Sanitária II
-
-**Descrição Sumário da Função:**
-
-**Subclasse II**
-
-O ocupante do cargo de Fiscal de Vigilância Sanitária II desenvolve todas as atividades típicas e próprias da subclasse I e ainda realiza estudos, análises, avaliações, monitoramento, perícias sanitárias e em saúde ambiental, faz avaliação de passivos sanitários, analise e avaliação de risco a saúde pública e ambiental, apresenta proposta técnica, faz supervisão, controle e execução de ações fiscais complexas, apresenta propostas para modificações na legislação sanitária embasadas nos estudos realizados, faz levantamento estatísticos das ações sanitárias e de saúde pública, participa da elaboração de programas e projetos relacionados como a política e estratégias da Administração Sanitária do Município, principalmente no que se refere à saúde pública.
-
-O ocupante do cargo de Fiscal de Vigilância Sanitária II desenvolve todas as atividades típicas e próprias da subclasse I e ainda realiza estudos, análises, avaliações, monitoramento, perícias sanitárias e em saúde ambiental, faz avaliação de passivos sanitários, analise e avaliação de risco a saúde pública e ambiental, apresenta proposta técnica, faz supervisão, controle e execução de ações fiscais complexas, apresenta propostas para modificações na legislação sanitária embasadas nos estudos realizados, faz levantamentos estatísticos das ações sanitárias e de saúde pública, participa da elaboração de programas e projetos relacionados como a política e estratégias da Administração Sanitária do Município, principalmente no que se refere à saúde pública e a melhoria da qualidade de vida.
-
-**Tarefas:**
-
-As tarefas analíticas das funções típicas do cargo serão descritas em regulamento a ser baixado por ato de Chefe do Poder Executivo.
-
-**Pré-Requisitos:**
-
-**Subclasse II**
-
-1\. Habilitação em curso de nível superior de: nas áreas de Medicina, Medicina Veterinária, Farmácia, Farmácia Bioquímica, Ciências Biológicas, Enfermagem, Fisioterapia, Odontologia, Psicologia, Nutrição, Engenharia de Alimentos, Química, Engenharia Química, Engenharia Florestal, Engenharia Ambiental, Física, Agronomia, Biomédica, Zootecnia e outros cursos de nível superior na área da saúde, em que o interessado tenha o respectivo registro no CRM.
-
-1.- Habilitação em cursos de nível superior nas áreas de Medicina, Medicina Veterinária, Engenharia Agronômica, Engenharia de Alimentos, Farmácia, Farmácia-Bioquímica, Ciências Biológicas, Enfermagem, Fisioterapia, Odontologia e Nutrição, assim reconhecidos pelo MEC;
-
-1.- Habilitação em cursos de nível superior nas áreas de Medicina, Medicina Veterinária, Engenharia Agronômica, Engenharia de Alimentos, Farmácia, Farmácia-Bioquímica, Ciências Biológicas, Enfermagem, Fisioterapia, Odontologia, Nutrição e Zootecnia, assim reconhecidos pelo MEC;
-
-2\. Aprovação em concurso público, conforme dispuser o Edital;
-
-3\. Registro profissional no órgão fiscalizador da profissão.
-
-Quando se tratar de acesso da Subclasse I para a Subclasse II, além da habilitação profissional exigida, o servidor deverá:
-
-1\. Contar com três anos, no mínimo, como Fiscal de Vigilância Sanitária I;
-
-2\. Ter resultado favorável nas duas últimas Avaliações de Desempenho;
-
-3\. Haver participado em Curso de Treinamento e Aperfeiçoamento, com carga horária mínima de 60 (sessenta) horas.
-
-**NOTA:** Serão enquadrados na Subclasse II, os atuais Fiscais de Inspeção Sanitária e os Inspetores de Vigilância Sanitária, concursados que possuem habilitação de nível superior exigido como pré-requisito para exercício das funções da subclasse II.
-
-**Cargo: Fiscal de Meio Ambiente I**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 018-B**
-
-**Série de Classe:** Fiscal de Meio Ambiente I
-
-**Função:** Fiscal de Meio Ambiente I
-
-**Descrição Sumária Da Função:**
-
-**Subclasse I**
-
-O ocupante do cargo de Fiscal de Meio Ambiente I desenvolve atividade de fiscalização e orientação dos estabelecimentos de atividades econômicas em geral, e das pessoas sujeitas às ações do Poder Público relacionadas com o Meio Ambiente, principalmente quanto às disposições da Legislação Ambiental, emite relatórios, laudos, termos, pareceres, lavra peças fiscais próprias do ato fiscalizador, realiza serviços internos e externos, inclusive informatizados, relacionados com a Administração de Meio Ambiente em geral.
-
-**Pré Requisitos:**
-
-**Subclasse I**
-
-1\. Habilitação em curso de nível superior em quaisquer áreas, e habilitação em curso técnico de 2º grau, nas seguintes áreas; Técnico em Monitoramento e Controle Ambiental; Técnico em Meio Ambiente, Técnico em Saneamento, Técnico Ambiental, Técnico em Ciências Ambientais, Técnico em Gestão Ambiental, Técnico em Gestão de Unidade de Conservação, Técnico em Meio Ambiente, Técnico em Saneamento Ambiental, Técnico em Agricultura, Técnico em Agroindústria, Técnico em Agropecuária, Técnico em Pecuária, Técnico em Horticultura, Técnico Florestal e outros cursos técnicos da área de meio ambiente, assim reconhecido pelo MEC.
-
-2\. Aprovação em concurso público, conforme dispuser o Edital;
-
-3\. Registro profissional no órgão fiscalizador da profissão.
 
 [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)
-
-**Cargo: Fiscal de Meio Ambiente II**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 018-C**
-
-**Série de Classe:** Fiscal de Meio Ambiente II
-
-**Função:** Fiscal de Meio Ambiente II
-
-**Descrição Sumária da Função:**
-
-**Subclasse II**
-
-O ocupante do cargo de Fiscal de Meio Ambiente II desenvolve todas as atividades típicas e próprias do fiscal da subclasse I e ainda realiza estudos, faz supervisão, controle e execução de fiscalização mais complexa, apresenta propostas para modificações na Legislação de Meio Ambiente, embasadas nos estudos realizados, faz levantamentos estatísticos das ações ambientais, participa da elaboração de programas e projetos relacionados com a política e estratégias da Administração de Meio Ambiente do Município, principalmente no que se refere à proteção ambiental e ao plano Diretor do Município.
-
-**Pré-Requisitos:**
-
-**Subclasse II**
-
-1\. Habilitação em curso de nível superior nas áreas de Engenharia em Geral, Física, Química, Ciências Biológicas, Medicina, Medicina Veterinária, Farmácia, Farmácia Bioquímica, Enfermagem, Odontologia, Direito, Nutrição e outros cursos de nível superior da área ambiental, assim reconhecido pelo MEC.
-
-2\. Aprovação em concurso público, conforme dispuser o Edital;
-
-3\. Registro profissional no órgão fiscalizador da profissão.
-
-Quando se tratar de acesso da Subclasse I para a Subclasse II, além da habilitação profissional exigida, o servidor deverá:
-
-1\. Contar com três anos, no mínimo, como Fiscal de Meio Ambiente I;
-
-2\. Ter resultado favorável nas duas últimas Avaliações de Desempenho;
-
-3\. Haver participado em Curso de Treinamento e Aperfeiçoamento, com carga horária mínima de 60 (sessenta) horas.
 
 [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)
 
@@ -4094,8 +2456,6 @@ O ocupante do cargo de Fiscal Ambiental desenvolve as atividades de fiscalizaç�
 
 1\. Habilitação em curso de nível superior de uma das seguintes áreas, observando-se o disposto no item 04: Engenharia Agronômicas, Engenharia Florestal, Engenharia Ambiental, Engenharia Sanitária, Engenharia Química, Ciências Biológicas, Geografia, Gestão Ambiental e Geologia e Tecnologia em Saneamento Ambiental, reconhecidos pelo MEC;
 
-1\. Habilitação em cursos de nível superior nas áreas de Engenharia Agronômicas, Engenharia Florestal, Engenharia Ambiental, Engenharia Sanitária, Engenharia Química, Ciências Biológicas, Geografia, Gestão Ambiental e Geologia, reconhecidos pelo MEC;
-
 2\. Aprovação em concurso público municipal;
 
 3\. Registro profissional ao órgão fiscalizador da profissão.
@@ -4104,81 +2464,11 @@ O ocupante do cargo de Fiscal Ambiental desenvolve as atividades de fiscalizaç�
 
 [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242)
 
-**Cargo: Auditor Fiscal Ambiental**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 018-C**
-
-**Série de Classe:** Auditor Fiscal Ambiental
-
-**Função:** Auditor Fiscal Ambiental
-
-**Descrição Sumária da Função:**
-
-O ocupante do cargo de Auditor Fiscal Ambiental desenvolve as atividades típicas e próprias do cargo de Fiscal Ambiental e ainda realiza auditórias à certificação ambiental, análise processual de instrumentos de gestão ambiental, aprova o licenciamento ambiental de empreendimentos e atividades, emite certidões, autorizações, permissões e licenças relacionados com a política e estratégicas da administração do Meio Ambiente do Município
-
-**Pré-Requisitos:**
-
-1\. Habilitação em cargos de nível superior em bacharelado nas áreas de Engenharia agronômica e Engenharia Ambiental, reconhecidos pela MEC;
-
-2\. Ter cursado pós-graduação “Lato-Sensu” Especialização em Gestão e Manejo Ambiental, com ênfase em sistemas naturais ou artificiais;
-
-3\. Aprovação em concurso público municipal;
-
-4\. Registro profissional no órgão fiscalizador da profissão;
-
-5\. Registro de Auditor Ambiental no Cadastro Técnico Federal do Ministério do Meio Ambiente (CTF/MMA).
-
-**OBS.:** Demais de curso de pós-graduação na área, faz jus ao benefício do Título III, Capitulo I, Seção V, Subseção II, quanto a Gratificação de Incentivo Funcional, nos termos da Lei nº 3.968/2000.
-
 [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242)
-
-**Cargo: Fiscal de Edificações e Loteamentos I**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 018-D**
-
-**Série de Classe:** Fiscal de Edificações e Loteamentos I
-
-**Função:** Fiscal de Edificações e Loteamentos I
-
-**Descrição Sumária da Função:**
-
-**Subclasse I**
-
-O ocupante do cargo de Fiscal de Edificações e Loteamento I desenvolve atividades de fiscalização e orientação dos estabelecimentos de atividades econômicas em geral, principalmente, de empresas construtoras, incorporadores, imobiliárias, de executores de loteamentos e das pessoas sujeitas às ações do Poder Público relacionadas com Edificações e Loteamentos, informando-as sobre as disposições da Legislação de obras, Zoneamento, Parcelamento e Uso do Solo Urbano, emite relatórios, laudos, termos, pareceres, lavra peças fiscais próprias do ato fiscalizador, realiza serviços internos e externos, inclusive informatizados, relacionados com a Administração de Edificações e Loteamentos em geral e ao Plano Diretor de Município.
-
-**Tarefas:**
-
-As tarefas analíticas das funções típicas do cargo serão descritas em regulamento a ser baixado por ato de Chefe do Poder Executivo.
-
-**Pré-Requisitos:**
-
-**Subclasse I**
-
-1\. Habilitação de nível superior em qualquer área, e habilitação em curso técnico de 2º grau nas seguintes áreas: Técnico em Edificações, Técnico em Construção Civil, Técnico em Gerenciamento de Construção de Obras, Técnico em Planejamento e Projeto de Construção Civil, Técnico em Desenho de Construção Civil, Técnico em Edificações, Técnico em Execução de Obras Civis, Técnico em Manutenção e Reforma de Obras Civis, Técnico em Agrimensura, Técnico em Saneamento Básico e outros cursos técnicos da área de serviços de engenharia, assim reconhecido pelo MEC.
-
-1.1 – Habilitação em curso de graduação em Engenharia Civil e/ou Arquitetura, hipótese em que estará suprido o pré-requisito de habilitação em curso técnico de 2º grau, previsto no item 01, anterior.
-
-1\. Habilitação em curso de graduação em Engenharia Civil, Arquitetura ou em curso técnico de 2º grau nas seguintes áreas: Técnico em Edificações, Técnico em Construção Civil, Técnico em Gerenciamento de Construção de Obras, Técnico em Planejamento e Projeto de Construção Civil, Técnico em Desenho de Construção Civil, Técnico em Edificações, Técnico em Execução de Obras Civis, Técnico em Manutenção e Reforma de Obras Civis, Técnico em Agrimensura, Técnico em Saneamento Básico e outros cursos técnicos da área de serviços de engenharia, assim reconhecido pelo MEC.
-
-1\. Habilitação em curso de graduação em Engenharia Civil, Arquitetura ou em curso técnico de Ensino Médio nas seguintes áreas: Técnico em Edificações, Técnico em Construção Civil, Técnico em Gerenciamento de Construção de Obras, Técnico em Planejamento e Projeto de Construção Civil, Técnico em Desenho de Construção Civil, Técnico em Edificações, Técnico em Execução de Obras Civis, Técnico em Manutenção e Reforma de Obras Civis, Técnico em Agrimensura, Técnico em Saneamento Básico e outros cursos técnicos da área de serviços de engenharia, assim reconhecido pelo MEC.
-
-2\. Aprovação em concurso público, conforme dispuser o Edital.
-
-3\. Registro profissional no órgão fiscalizador da profissão.
 
 [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368)
 
 **Cargo: Fiscal de Edificações e Loteamentos**
-
-Fiscal de Edificações e Loteamentos II
 
 **Categoria:** Operacional
 
@@ -4188,19 +2478,13 @@ Fiscal de Edificações e Loteamentos II
 
 **Série de Classe:** Fiscal de Edificações e Loteamentos
 
-Fiscal de Edificações e Loteamentos II
-
 **Função:** Fiscal de Edificações e Loteamentos
-
-Fiscal de Edificações e Loteamentos II
 
 **Descrição Sumária da Função:**
 
 **Subclasse II**
 
 Desenvolver atividades de fiscalização e orientação em estabelecimentos de atividades econômicas, especialmente em empresas construtoras, incorporadoras, imobiliárias, executores de loteamentos e pessoas sujeitas às ações do Poder Público nas áreas de Edificações e Loteamentos. Informar sobre disposições da Legislação de Obras, Zoneamento, Parcelamento e Uso do Solo Urbano, além de emitir relatórios, laudos, termos, pareceres e lavrar peças fiscais próprias do ato fiscalizador. Realizar tanto serviços internos quanto externos, incluindo informatizados, relacionados à Administração de Edificações e Loteamentos e ao Plano Diretor do Município. Supervisionar e executar fiscalizações mais complexas, realizar estudos e propor modificações nas legislações municipais referentes à sua área de atuação, como Edificações e Loteamentos, Zoneamento, Parcelamento e Uso do Solo Urbano, com base nos estudos realizados. Fazer levantamentos estatísticos relacionados às atividades do cargo, participar da elaboração de programas e projetos específicos vinculados à política e estratégias de execução de obras e loteamentos e ao Plano Diretor do Município.
-
-O ocupante do cargo de Fiscal de Edificações e Loteamentos II desenvolve todas as atividades típicas e próprias do fiscal da subclasse I e ainda faz supervisão, controle e execução de fiscalização mais complexa, realiza estudos, apresenta propostas para modificações na Legislação de Edificações e Loteamentos, de Zoneamento, de Parcelamento e Uso do Solo Urbano e de outras Leis do Plano Diretor do Município embasadas nos estudos realizados, faz levantamentos estatísticos correlacionados com as ações do cargo, participa da elaboração programas e projetos específicos vinculados à política e estratégias da Administração de Execução de Obras e Loteamentos e ao Plano Diretor do Município.
 
 **Tarefas:**
 
@@ -4226,31 +2510,13 @@ O ocupante do cargo de Fiscal de Edificações e Loteamentos II desenvolve todas
 
 **Requisitos:**
 
-**Pré-Requisitos:**
-
 **Subclasse II**
 
 1\. Diploma devidamente registrado de conclusão de curso de graduação de nível superior em Engenharia Civil ou Arquitetura e Urbanismo, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação;
 
-1.– Habilitação em curso de nível superior na área de engenharia em geral.
-
-1\. Habilitação em curso de nível superior na área de engenharia em geral e/ou no curso de nível superior em arquitetura e urbanismo.
-
 2\. Aprovação em concurso público;
 
-2\. Aprovação em concurso público, conforme dispuser o Edital.
-
 3\. Registro no órgão fiscalizador da profissão.
-
-3\. Registro profissional no órgão fiscalizador da profissão.
-
-Quando se tratar de acesso da Subclasse I para a Subclasse II, além da habilitação profissional exigida, o servidor deverá:
-
-1\. Contar com três anos, no mínimo, como Fiscal de Edificações e Loteamentos I;
-
-2\. Ter resultado favorável nas duas últimas Avaliações de Desempenho;
-
-3\. Haver participado em Curso de treinamento e Aperfeiçoamento, com carga horária mínima de 60 (sessenta) horas.
 
 **Carga Horária:** 160 horas mensais
 
@@ -4273,10 +2539,6 @@ O ocupante do cargo de Fiscal Agropecuário desenvolve as atividades de fiscaliz
 **Pré-Requisitos:**
 
 1\. Habilitação em curso de nível superior de uma das seguintes áreas, observando-se o disposto no item, 04: Medicina Veterinária, Zootecnia e Engenharia Agronômica, reconhecidos pelo MEC;
-
-1\. Habilitação em cursos de nível superior nas áreas de Medicina Veterinária e Engenharia Agronômica, assim reconhecidos pelo MEC;
-
-1\. Habilitação em cursos de nível superior nas áreas de Medicina Veterinária, Zootecnia e Engenharia Agronômica, assim reconhecidos pelo MEC;
 
 2\. Aprovação em concurso público municipal;
 
@@ -4305,8 +2567,6 @@ O ocupante do cargo de Auditor Fiscal Agropecuário desenvolve as atividades tí
 **Pré-Requisitos:**
 
 1\. Habilitação em cursos de nível superior em bacharelado nas áreas de Medicina Veterinária, Zootecnia e Engenharia Agronômica, assim reconhecidos pelo MEC;
-
-1\. Habilitação em cursos de nível superior em bacharelado nas áreas de Medicina Veterinária e Engenharia Agronômica, assim reconhecidos pelo MEC;
 
 2\. Ter cursado pós-graduação “Lato-Sensu” Especialização em Qualidade Total, ou área similar ou correlata à garantia da qualidade;
 
@@ -4356,13 +2616,9 @@ Fotografar, em preto e branco ou colorido, paisagens, pessoas, objetivos e outro
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
 
 • Comprovante de experiência (mínima de 01 ano);
-
-• Curriculum vitae.
 
 **Cargo: Impressor gráfico**
 
@@ -4402,10 +2658,6 @@ Executar tarefas de composição, impressão e tipográfica, utilizando componed
 
 • Ensino Médio completo;
 
-• 2º grau completo;
-
-• Curriculum vitae;
-
 • Concurso público;
 
 • Comprovante de experiência (mínima de 01 ano).
@@ -4444,57 +2696,9 @@ Executar instrumentos musicais em ensaios e apresentações, seguindo instruçõ
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
-• Curriculum vitae;
-
 • Experiência mínima de 12 meses.
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Laboratorista**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 022**
-
-**Série de Classe:** Laboratorista
-
-**Função:** Laboratorista
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Desempenhar atividades de laboratório relacionadas a análises clínicas e que não exigem tecnologia especial, realizando exames simples, auxiliando nas análises mais complexas, e realizando os trabalhos de apoio a estas tarefas, para possibilitar o diagnóstico, tratamento ou prevenção de doenças.
-
-**Tarefas:**
-
-• Proceder à coleta de material, empregando os meios e instrumentos recomendados, para possibilitar os exames requeridos;
-
-• Executar exames e outros trabalhos de natureza simples, que não exigem interpretação técnica dos resultados como exames de exsudação das amígdalas, e isolamento de germes, utilizando aparelhagem, agentes e outros elementos, a fim de obter subsídios para diagnósticos clínicos;
-
-• Auxiliar nas análises de urina, fezes, escarro, sangue, secreções e outros, e na inocirculação, sangria necropsia de animais de laboratório, valendo-se dos seus conhecimentos e seguindo orientação superior, e utilizando aparelhagem e reagentes adequados, para assegurar a obtenção mais rápida dos resultados e aliviar o responsável de algumas tarefas mais simples;
-
-• Registrar e arquivar cópias dos resultados dos exames, utilizando formulários comuns ou padronizados, e arquivos especiais, para possibilitar consultas posteriores;
-
-• Zelar pela assepsia, conservação e recolhimento do material, utilizando autoclaves, estufas, armários e mantendo o equipamento em estado funcional, para assegurar os padrões de qualidade e funcionabilidade requeridos;
-
-• Orientar e fiscalizar a limpeza das dependências do laboratório, do biotério e a alimentação dos animais, especificando tarefas e observando o desempenho das mesmas, para garantir a higiene do ambiente, saúde dos animais e demais fatores requeridos;
-
-• Auxiliar, em caso de necessidade, professores em aulas práticas, colaborando nas demonstrações de laboratório, fornecendo instrumentos ou indicando a localização de aparelhos.
-
-**Requisitos:**
-
-• 2º grau completo;
-
-• Curriculum Vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 01 ano).
 
 **Cargo: Locutor**
 
@@ -4530,243 +2734,15 @@ Divulgar notícias, anúncios, textos publicitários e acontecimentos em geral, 
 
 • Ensino Médio completo;
 
-• 2º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (no mínimo de 01 ano).
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Médico**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 024**
-
-**Série de Classe:** Médico
-
-**Função:** Médico
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Efetuar exames médicos, emitir diagnósticos, prescrever medicamentos e realizar outras formas de tratamento para diversos tipos de enfermidades, aplicando recursos de medicina preventiva ou terapêutica, para promover a saúde e bem-estar do paciente.
-
-**Tarefas:**
-
-• Prestar atendimento médico, ambulatorial e hospitalar, examinando pacientes, solicitando e interpretando exames complementares, prescrevendo e orientando tratamento, acompanhando a evolução, registrando a consulta em documentos próprios e encaminhando-os aos serviços de maior complexidade, quando necessário;
-
-• Participar de equipes encarregadas da análise de problemas médicos específicos;
-
-• Executar intervenções cirúrgicas;
-
-• Efetuar anestesia geral ou condutiva;
-
-• Proceder a exames gerais e inspeções médicas para admissão de funcionários e concessão de licenças;
-
-• Proceder a exames médicos para fornecimento de carteiras de saúde para os funcionários;
-
-• Realizar estudos e pesquisas que orientam a prescrição e aquisição de aparelhos e equipamentos médicos;
-
-• Participar de equipe de trabalho de pesquisa e apoio, a fim de possibilitar a prestação de melhor orientação na assistência médico-hospitalar;
-
-• Participar de estudos e projetos sobre organização e administração hospitalar;
-
-• Participar de equipes de pesquisa e apoio, a fim de possibilitar meios para prestar uma melhor orientação na assistência médico-hospitalar;
-
-• Participar de investigações epidemiológicas;
-
-• Realizar levantamento da situação de saneamento ambiental;
-
-• Pesquisar doenças profissionais;
-
-• Emitir pareceres sobre assuntos de sua competência;
-
-• Participar das atividades de prevenção de doenças;
-
-• Participar da programação de atividades de sua unidade de trabalho;
-
-• Efetuar exames médicos, emitir diagnósticos, prescrever medicamentos e realizar outras formas de tratamento para diversos tipos de enfermidades, aplicar recursos de medicina preventiva ou terapêutica, para promover a saúde e bem-estar do cliente;
-
-• Examinar o paciente, auscultando, palpando ou utilizando instrumentos especiais, para determinar diagnóstico ou, se necessário, requisitar exames complementares e encaminhá-lo ao especialista;
-
-• Prescrever medicamentos, indicando dosagem e respectiva via de administração, assim como, cuidados a serem observados, para conservar ou restabelecer a saúde do paciente;
-
-• Manter registro dos pacientes examinados, anotando a conclusão diagnóstica, tratamento, evolução da doença, para efetuar orientação terapêutica adequada;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Graduação em Medicina;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Médico veterinário**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 025**
-
-**Série de Classe:** Médico veterinário
-
-**Função:** Médico veterinário
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar atividades relativas a higiene de alimentos, profilaxia e controle de zoonoses, bem como de programas de defesa sanitária, projeção, aprimoramento e de desenvolvimento de pecuária, realizando estudos e pesquisas aplicando conhecimentos; fazer atendimentos, exercer fiscalização, empregando outros métodos, assegurando a sanidade dos animais, a produção racional e econômica e a saúde da comunidade.
-
-**Tarefas:**
-
-• Fazer exames periciais, tecnológico e sanitários dos subprodutos da indústria animal;
-
-• Realizar pesquisas e trabalhos relacionados à bromatologia alimentar;
-
-• Elaborar e organizar estudos estatísticos ligados à pecuária;
-
-• Diagnosticar laboratorialmente a raiva;
-
-• Fiscalizar o exercício profissional;
-
-• Fazer profilaxia, diagnóstico e tratamento de animais, realizando exames clínicos e de laboratório, para assegurar a sanidade individual e coletiva dos animais;
-
-• Efetuar o controle sanitário da produção animal destinado à indústria, realizando exames ante e post-mortem, para proteger a saúde individual e coletiva da população;
-
-• Fazer autópsia, aplicando técnicas científicas na abertura do corpo, para estudar as causas da morte, a natureza da doença e o tipo de tratamento a ser recomendado;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em Medicina Veterinária;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Nutricionista**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 026**
-
-**Série de Classe:** Nutricionista
-
-**Função:** Nutricionista
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar atividades de serviços ou programas de nutrição nos campos hospitalares, de saúde pública educação e de outras similares, identificando as carências alimentares e o conveniente aproveitamento dos recursos dietéticos, e controlando a estocagem, preparação, conservação e distribuição dos alimentos, a fim de contribuir para a melhoria proteica, racionalidade e economicidade dos regimes alimentares da população ou de grupos desta.
-
-**Tarefas:**
-
-• Preparar relatórios sobre pesquisas e experiências e promover a divulgação dos resultados;
-
-• Participar de programas de saúde pública, propondo realização de inquéritos clínicos nutricionais, bioquímicos e somatométricos;
-
-• Pesquisar informações técnicas sobre noções de higiene da alimentação e orientar a população para melhor aquisição de alimentos;
-
-• Opinar sobre a qualidade dos gêneros alimentícios adquiridos nos hospitais;
-
-• Participar do planejamento e execução de programas de treinamento para nutricionistas, pessoal auxiliar e estagiários;
-
-• Participar dos grupos de trabalhos, para elaboração de programas de assistência às populações atingidas por calamidades públicas e a grupos vulneráveis da população;
-
-• Participar de equipe multiprofissional, no controle de qualidade de alimentos utilizados na rede de saúde pública;
-
-• Efetuar o registro das despesas e das pessoas que receberam refeições fazendo anotações em formulários apropriados, para estimar o custo médio da alimentação;
-
-• Zelar pela ordem e manutenção de boas condições higiênicas, incluindo a extinção de moscas e insetos em todas as áreas instalações relacionadas com o serviço de alimentação, orientando e supervisionando os funcionários e providenciando recursos adequados, para assegurar a confecção de alimentos sadios;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em Nutrição;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
-**Cargo: Orientador Esportivo**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP - 027**
-
-**Série de Classe:** Orientador Esportivo
-
-**Função:** Orientador Esportivo
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar e colaborar nas tarefas relacionadas com a educação física, desportiva, esporte não formal, e outras, junto às crianças e adolescentes portadores de deficiência física ou não, sob supervisão de técnico especializado.
-
-**Tarefas:**
-
-• Executar e elaborar nas tarefas relacionadas com o ensino da educação física e práticas desportivas em geral, sob supervisão de técnico especializado;
-
-• Auxiliar nas atividades de recreação e lazer junto à comunidade, e pessoas portadoras de deficiência;
-
-• Desenvolver atividades de terapia ocupacional com idosos;
-
-• Colaborar na realização de exames de suficiência física;
-
-• Auxiliar nas promoções de atividades esportivas;
-
-• Atender aos professores em quadra e eventos diversos, colaborando no desenvolvimento das atividades programadas;
-
-• Auxiliar na execução dos exercícios definidos por fisioterapeuta, utilizando a reabilitação de indivíduos.
-
-**Requisitos:**
-
-• Conhecimentos em atividades psicopedagógicas, motricidade, terapia ocupacional, educação física, recreação em esporte não formal;
-
-• Curso de educação física;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 06 meses);
-
-• Entrevista.
 
 **Cargo: Orientador Esportivo**
 
@@ -4812,171 +2788,9 @@ Promover a prática de atividades e exercícios físicos em geral, atendendo cid
 
 (Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010)
 
-**Cargo: Professor de Educação Física**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Código: OP – 028**
-
-**Série de Classe:** Professor de Educação Física
-
-**Função:** Professor de Educação Física
-
-**Descrição da Função:**
-
-**Sumário:**
-
-• Elaborar, executar e avaliar planos de aula, com vistas ao fornecimento de dados subsidiários à programação do Plano Curricular;
-
-• Ministrar aulas em sua turma, utilizando métodos e técnicas de ensino adequados com o conteúdo e a clientela;
-
-• Avaliar o rendimento escolar dos alunos e participar do processo de recuperação de aprendizagem;
-
-• Manter atualizado o seu diário de classe como fonte de informações, acerca das atividades desenvolvidas, da frequência e do aproveitamento;
-
-• Participar de encontros, reuniões, treinamentos, simpósios e seminários, com fins educacionais, promovidos pela Pasta e por outros órgãos;
-
-• Exercer funções de coordenação e direção a nível de Unidade Escolar;
-
-• Elaborar e divulgar relatório anual das atividades desenvolvidas;
-
-• Participar de atividades pedagógicas e administrativas promovidas pela Unidade Escolar;
-
-• Desenvolver outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Curso de nível superior em Educação Física;
-
-• Concurso público;
-
-• Curriculum Vitae;
-
-• Comprovar experiência (mínima de 03 meses).
-
 (Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010)
 
-**Cargo: Professor de Ed. Física “L”**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 029**
-
-**Série de Classe:** Prof. Ed. Física “L”
-
-**Função:** Professor de Ed. Física “L”
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Participar do processo ensino-aprendizagem a nível municipal e de unidade escolar em ação integrada escola/comunidade. Participar de elaboração dos planos curriculares e de ensino. Ministrar aulas no ensino de 1º grau de 1ª a 6ª série, quando portadores de estudos adicionais ou equivalentes.
-
-**Tarefas:**
-
-• Elaborar, executar e avaliar planos de aula, com vistas ao fornecimento de dados subsidiários à programação do Plano Curricular;
-
-• Ministrar aulas em sua turma, utilizando métodos e técnicas de ensino adequados com o conteúdo e a clientela;
-
-• Avaliar o rendimento escolar dos alunos e participar do progresso de recuperação de aprendizagem;
-
-• Manter atualizado o seu diário de classe como fonte de informações, acerca das atividades desenvolvidas, da frequência e do aproveitamento;
-
-• Participar de encontros, reuniões, treinamentos, simpósios e seminários, com fins educacionais, promovidos pela Pasta e por outros órgãos;
-
-• Exercer funções de coordenação e direção a nível de unidade escolar;
-
-• Elaborar e divulgar relatório anual das atividades desenvolvidas;
-
-• Participar de atividades pedagógicas e administrativas promovidas pela unidade escolar;
-
-• Desenvolver outras tarefas semelhantes.
-
-**Requisitos:**
-
-• 2º grau completo (normal);
-
-• Concurso público;
-
-• Curriculum Vitae;
-
-• Comprovar estágio prático (mínimo de 06 meses)
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Psicólogo**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a X II
-
-**Código: OP – 030**
-
-**Série de Classe:** Psicólogo
-
-**Função:** Psicólogo
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Proceder ao estudo e avaliação dos mecanismos de comportamento humano elaborando técnicas psicológicas para determinação de características afetivas, intelectuais, sensoriais ou motoras e da dinâmica da personalidade com vistas à orientação psicopedagógica, psicoterapeuta ocupacional e ao ajustamento do indivíduo ao meio.
-
-**Tarefas:**
-
-• Observar clientes, utilizando métodos e técnicas próprios, analisando, diagnosticando e emitindo pareceres técnicos, para acompanhamento, atendimento ou encaminhamento do cliente a outros serviços especializados;
-
-• Participar de equipes multiprofissional, em atividades de pesquisa, de acordo com padrões técnicos propostos, visando incremento e aprimoramento humano e ao mecanismo psíquico;
-
-• Realizar entrevistas, verificando os antecedentes educacionais, familiares e profissionais do entrevistado, sua atitude de comportamento e reações ambientais.
-
-• Aplicar e interpretar testes individuais e coletivos para avaliação do nível mental, personalidade, aptidões específicas, grau de escolaridade, motricidade e outros requisitos com vistas à orientação e/ou seleção profissional e ajustamento ao trabalho;
-
-• Prestar atendimento psicológico de ordem psicoterápica e/ou de cunho preventivo, através de sessões individuais e grupais, para orientar o cliente na resolução de problemas psíquicos e promover a saúde mental;
-
-• Realizar o processo de recrutamento e seleção de pessoal, com fins de provimento de cargos existentes no órgão, utilizando instrumento de maior adequação;
-
-• Elaborar profissiografia dos cargos existentes no órgão, bem como de novos cargos;
-
-• Participar de análise do comportamento do indivíduo, estudando fatores psicológicos que intervém no diagnóstico, tratamento e prevenção das enfermidades mentais e dos transtornos emocionais da personalidade;
-
-• Realizar avaliações de desempenho, atitudes, opinião moral e satisfação das pessoas nas funções e cargos em que trabalham;
-
-• Promover interação entre os vários setores do órgão, procurando obter maior produtividade e maior satisfação do indivíduo no trabalho;
-
-• Proceder a processos de reeducação e ajustamento do indivíduo através de psicodiagnóstico;
-
-• Estudar sistemas de motivação da aprendizagem, novos métodos de treinamento e de ensino;
-
-• Identificar características e necessidades de ajustamento de indivíduos supra e infradotadas, através de vários métodos de observação, recomendando programas especiais de ensino;
-
-• Participar de programas de orientação profissional e educacional;
-
-• Participar na elaboração de normas programáticas de materiais e instrumentos, necessários à realização de atividades da área, visando dinamizar e padronizar serviços, para atingir objetivos estabelecidos;
-
-• Promover estimulação precoce com criança, acompanhando as atividades lúdico-recreativas como meio de detectar dificuldades existentes na aprendizagem, sociabilidade e coordenação psicomotoras;
-
-• Realizar sessões terapêuticas;
-
-• Colaborar com equipes multiprofissionais e aplicar métodos e técnicas de psicologia organizacional para possibilitar o ajustamento do indivíduo aos requisitos do mercado de trabalho e promover a auto-realização do funcionário;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Bacharelado em Psicologia;
-
-• Registro Profissional;
-
-• Curriculum Vitae;
-
-• Concurso público;
-
-• Entrevista.
 
 **Cargo: Técnico Agrícola**
 
@@ -5052,8 +2866,6 @@ Executar trabalhos técnicos relativos a programação, assistência técnica e 
 
 • Concurso público;
 
-• Curriculum Vitae;
-
 • Comprovante de experiência (acima de 06 meses).
 
 **Cargo: Técnico em Edificações**
@@ -5104,173 +2916,11 @@ Executar tarefas de caráter técnico relativas à execução de projetos de edi
 
 • Registro profissional;
 
-• Curriculum Vitae;
-
 • Concurso público; Comprovante de experiência (mínima de 03 anos).
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Técnico Em Raio X**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 034**
-
-**Série de Classe:** Técnico Em Raio X
-
-**Função:** Técnico Em Raio X
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar exames radiológicos sob a supervisão do médico radiologista em aparelhos de raios - x realizando radio gnóstico e radioterapia para fins médicos e odontológicos, compreendendo a revelação de filmes e chapas radiográficas e trabalhos auxiliares de radioproteção.
-
-**Tarefas:**
-
-• Radiografar e manipular substâncias de revelação, ampliação e fixação de filmes e chapas radiológicas;
-
-• Auxiliar a realização de exames posicionando o paciente e controlando o tempo de exposição;
-
-• Orientar a anotação de dados relativos a radio gnóstico e radioterapia, dando a ciência ao radiologista das anormalidades encontradas e reações durante o trabalho;
-
-• Observar as normas de segurança dos pacientes e do pessoal de exercício no setor;
-
-• Trabalhar nas câmaras clara e escura, identificando os exames;
-
-• Manipular e manter agulhas e tubos de rádio em aparelhos especiais;
-
-• Registrar os tratamentos radioterápicos aplicados, elaborando demonstrativos diários dos trabalhos executados;
-
-• Preparar banhos para revelação e fixação de filmes e chapas radiográficas;
-
-• Manipular substância de revelação e fixação de filmes e chapas radiográficas;
-
-• Anotar em ficha própria os dados referentes a cada exame e encaminhá-los ao médico ou cirurgião dentista;
-
-• Registrar, através de relatório, qualquer estrago ou alteração porventura ocorrida no equipamento, vindo a acatar danos pessoais ou materiais a si próprio ou a terceiros e encaminhá-los aos órgãos competentes;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Conhecimentos em manipulação de aparelhos de Raio - X e revelações de filmes radiográficos;
-
-• Comprovante de escolaridade de 2º grau completo;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 06 meses);
-
-• Registro profissional no órgão fiscalizador da profissão.
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Técnico em Enfermagem**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 033**
-
-**Série de Classe:** Técnico Em Enfermagem
-
-**Função:** Técnico Em Enfermagem
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Dispensar cuidados de enfermagem em clínicas, hospitais e estabelecimentos de assistência médica em geral.
-
-**Tarefas:**
-
-• Identificar necessidades de enfermagem através de observações sistematizadas;
-
-• Administrar medicamentos, sangue e plasma sob orientação médica;
-
-• Controlar pressão venosa, monitoração e serviço de conforto ao paciente, e de higiene pessoal;
-
-• Executar tarefas complementares ao tratamento de acordo com prescrição médica;
-
-• Preparar o paciente, o material e o ambiente para assegurar maior eficiência na realização de exames e tratamentos;
-
-• Realizar entrevistas com pacientes visando assegurar controles e orientação no ambiente médico - hospitalar;
-
-• Atuar em situações determinadas pelo médico.
-
-**Requisitos:**
-
-• Curso técnico em enfermagem;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 01 ano).
-
-**Cargo: Topógrafo**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Código: OP – 035**
-
-**Série de Classe:** Única - Topógrafo
-
-**Função:** Topógrafo
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Efetuar levantamento da superfície e subsolo da terra, descrendo minuciosamente a localidade, objeto de seu trabalho; determinar o perfil, as dimensões exatas e a configuração de terrenos, campos e estradas; desenvolver técnica de representação gráfica de terreno ou coisas; auxiliar o agrimensor, fornecendo dados básicos necessários aos trabalhos de constituição, exploração e elaboração de mapas.
-
-**Tarefas:**
-
-• Proceder ao levantamento de terrenos ou bacias hidrográficas;
-
-• Auxiliar no levantamento de dados técnicos e pesquisa;
-
-• Realizar serviços topográficos;
-
-• Elaborar caderneta de campo;
-
-• Esboçar projetos provisórios, demarcação e curvas de níveis;
-
-• Fazer locação e nivelamento e eixo de estrado e notas de serviços de terraplenagem;
-
-• Analisar mapas, plantas, títulos de propriedades, registros e especificações, estudando-os e calculando as medições a serem efetuadas, para preparar esquemas de levantamentos topográficos, planimétricos e altimétricos;
-
-• Efetuar o reconhecimento básico da área programada, analisando as características do terreno, para decidir os pontos da partida, vias de melhor acesso e selecionar materiais e instrumentos;
-
-• Realizar levantamentos na área demarcada, posicionando e manejando teodolitos, níveis, trenas, bússolas, telêmetros e outros aparelhos de medição, para determinada altitudes, distâncias, ângulos, coordenadas, referências de nível e outras características da superfície terrestre, de área subterrânea e edifícios;
-
-• Avaliar as diferenças entre pontos, altitudes e distâncias, aplicando fórmulas, consultando tabelas e efetuando cálculos baseados nos elementos coligidos, para completar as informações registradas e verificar a precisão das mesmas;
-
-• Elaborar esboços, plantas e relatórios técnicos sobre os traçados a serem feitos, indicando pontos e convenções, para desenvolvê-los sob a forma de mapas, cartas e projetos;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Conhecimentos de serviços topográficos, mapas, cálculos e medições;
-
-• Comprovante de conclusão de 2º grau;
-
-• Registro Profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Comprovante de experiência (mínima de 06 meses).
 
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
@@ -5314,537 +2964,29 @@ Realizar pesquisas sobre a genética animal, métodos aperfeiçoados de criaçã
 
 • Bacharelado em Zootecnia; Registro profissional;
 
-• Curriculum vitae;
-
 • Concurso público;
 
 • Entrevista;
 
-**Cargo: Inspetor de Vigilância Sanitária**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII - R$ 800,00
-
-**Código: OP-037**
-
-**Série de Classe:** Inspetor Vigilância Sanitária
-
-**Função:** Inspetor de Vigilância Sanitária
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar as ações de média e alta complexidade em Vigilância Sanitária, conforme definição em legislação própria.
-
-**Tarefas:**
-
-• Exercer a fiscalização da aquisição, venda, consumo e do receituário de produtos entorpecentes e equipamentos, nos hospitais, drogarias, farmácias e similares;
-
-• Exercer a fiscalização sanitária dos seguintes estabelecimentos: comerciais e industriais de produtos farmacêuticos químicos, biológicos, aparelhos acessórios para uso odontológico, aparelhos ortopédicos, aparelhos acessórios e produtos analíticos para uso médico cirúrgico, hospitalar ou para fins de diagnósticos, produtos veterinários, de toucador, cosméticos, de higiene pessoal ou ambiental e similares;
-
-• Orientar quanto à apresentação de relatórios solicitados para fins de registro de empresas junto ao Ministério da Saúde (Agência Nacional de Vigilância Sanitária), ANVISA e demais órgãos afins;
-
-• Efetuar a apreensão de medicamentos, produtos químicos de higiene, cosméticos e outros em desacordo com as normas do Ministério da Saúde, ANVISA e Superintendência Estadual de Vigilância Sanitária;
-
-• Estudar os problemas específicos ao seu campo de ação, propondo medidas solucionadoras, bem como emitir pareceres ou expedientes;
-
-• Emitir pareceres e sugerir soluções para os problemas de saneamento ambiental e de higiene alimentar;
-
-• Realizar ações educativas em escolas, creches, associações e entidades similares;
-
-• Promover a reciclagem de conhecimentos técnicos dos Fiscais de Vigilância Sanitária;
-
-• Exercer a fiscalização em:
-
-a) Consultórios médicos, odontológicos e similares;
-
-b) Clínicas, hospitais, laboratórios e similares;
-
-• Exercer atividade fiscalizadora e educativa junto a empresas no que se refere à saúde do trabalhador.
-
-**Requisitos:**
-
-• Possuir diploma em um destes cursos: Agronomia, Biomedicina, Biologia, Enfermagem, Farmácia, Bioquímica, Medicina, Medicina-Veterinária, Nutrição, Odontologia, Zootecnia, Engenharia Química ou Engenharia de Alimentos;
-
-• Registro profissional;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-• Entrevista.
-
 [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711)
 
-**Cargo: Fiscal de Vigilância Sanitária**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** VI a IX -R$500,00
-
-**Código: OP-038**
-
-**Série de Classe:** Fiscal Inspeção Sanitária
-
-**Função:** Fiscal de Inspeção Sanitária
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atividade de fiscalização, controle e orientação de estabelecimentos e locais passíveis de atuação da vigilância sanitária.
-
-**Tarefas:**
-
-• Realizar o censo e mapeamento de todos os estabelecimentos e locais passíveis de atuação da vigilância sanitária;
-
-• Realizar atendimento ao público, orientando e informando quanto a documentação, andamento de processos administrativos, dentre outros;
-
-• Recebimento, triagem e encaminhamento de denúncias relativas à área de vigilância sanitária;
-
-• Inspeção sanitária em:
-
-a) Estabelecimentos que comercializem gêneros alimentícios e que manipulem alimentos; mercados, feiras-livres e ambulantes;
-
-b) Estabelecimentos de serviços, tais como: barbearia, salões de beleza, casas de banho e saunas, pedicuro, manicure e congêneres, estabelecimentos esportivos e de recreação (ginástica, cultura física e natação);
-
-c) Criadouros de animais na zona urbana;
-
-d) Locais individuais de abastecimento de água, disposição de esgotos e resíduos sólidos;
-
-e) Habitações unifamiliares e multifamiliares, isoladas agrupadas e geminadas, quando solicitado;
-
-• Realização de provas rápidas físico-químicas, quando em atendimento à denúncia ou decorrentes de inspeções;
-
-• Coleta de amostras de água e produtos sujeitos à ação da vigilância sanitária;
-
-• Ação educativa em vigilância sanitária, voltada para o público externo, no que se refere a saneamento básico, alimentos e saúde do trabalhador;
-
-• Efetuar a apreensão e interdição de alimentos industrializados ou não, medicamentos, produtos químicos de higiene, cosméticos e outros, em desacordo com as normas que versam sobre a matéria;
-
-• Atender as reclamações do público consumidor sobre suspeitas de adulteração, alteração, deterioração e envenenamento de gêneros e produtos alimentícios;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Comprovante de 2º Grau completo;
-
-• Curriculum vitae;
-
-• Concurso público;
-
-•  Entrevista.
-
 [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711)
-
-**Cargo: Coordenador de Vigilância Sanitária**
-
-**Categoria:** Operacional
-
-**Classe de Vencimento:** X a XII - R$ 1.000,00
-
-**Série de Classe:** Coord. de Vigilância Sanitária
-
-**Função:** Coordenador de Vigilância Sanitária
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atividades de coordenação, de ação sistemática, tendo como objetivo a verificação das condições sanitárias relativas a edificação, equipamentos, procedimentos e a correlação com o meio ambiente, nele inserido o de trabalho, referentes às atividades desenvolvidas.
-
-**Tarefas:**
-
-• Formar e coordenar equipe mínima de apoio, para execução das ações de baixa, média e alta complexidade;
-
-• Cadastrar todos os estabelecimentos sujeitos à fiscalização da Vigilância Sanitária;
-
-• Levantar a atual situação de cadastro de todos os estabelecimentos mencionados no item anterior;
-
-• Estabelecer, juntamente com a equipe de nível central, o fluxo de informações entre os Municípios, a Regional e a Superintendência de Vigilância Sanitária/SUSE;
-
-• Assumir o papel de multiplicador junto à equipe municipal dos processos de capacitação dos quais participar.
-
-**Requisitos:**
-
-• Possuir diploma em um destes cursos: Agronomia, Biomedicina, Enfermagem, Farmácia, Farmácia Bioquímica, Medicina, Medicina Veterinária, Odontologia, Nutrição, Biologia, Zootecnia, Engenharia de Alimentos ou Engenheiro Químico.
-
-• Registro profissional;
-
-• Curriculum vitae.
-
-**OBS.:** Cargo de livre nomeação e exoneração.
-
-**Cargo: Agente Municipal de Trânsito**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX (R$360,00)
-
-**Código: OP – 039**
-
-**Série de Classe:** Agente Munic. de Trânsito
-
-**Função:** Agente Municipal de Trânsito
-
-**Tarefas:**
-
-• Fiscalização do trânsito urbano no Município de Rio Verde, de acordo com as determinações do Código de Trânsito Brasileiro, instituído pela Lei nº 9.053/97;
-
-• Fiscalização do trânsito e transporte urbano e rural no Município de Rio Verde, de acordo com as determinações do Código de Trânsito Brasileiro, instituído pela Lei n° 9.503/97, sob a orientação da Agência Municipal de Mobilidade e Trânsito;
-
-• Atendimento as ocorrências de sinistro de trânsito, conforme especificações do art. 24, inciso IV, do CTB;
-
-• Fiscalização de áreas de estacionamento controlado;
-
-• Auxílio na coleta de dados estatísticos, promovendo o monitoramento do tráfego de veículos e participando de estudos e operações especiais, sob a orientação da Superintendência Municipal de Trânsito.
-
-**Requisitos:**
-
-• 2º grau completo;
-
-• Ensino Superior completo;
-
-• Curriculum vitae;
-
-• Concurso público; Habilitação para conduzir veículos categoria “AB”;
-
-• Conhecimentos básicos em microinformático.
-
-• Conhecimento básico de informática;
-
-• Conhecimento do Código de Trânsito Brasileiro e suas regulamentações;
-
-• Teste de aptidão física – TAF
-
-OBS.: Carga Horária Mensal de: 135 (cento e trinta e cinco) horas, conforme escala a ser definida pela Superintendência Municipal de Trânsito.
-
-OBS.: Carga Horária Mensal de: 160 (cento e sessenta) horas, conforme escala a ser definida pela Superintendência Municipal de Trânsito.
-
-OBS.: O servidor que o ocupar terá, no efetivo exercício da função, direito à percepção de adicional de periculosidade, cujo valor corresponderá a 30% (trinta por cento) do vencimento inicial, que é de R$360,00(trezentos e sessenta reais).
 
 (Transposto para a Lei nº 4.223, de 14 de dezembro de 2001)
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Agente de Combate às Endemias**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** I a V
-
-**Série de Classe:** Agente de Combate às Endemias
-
-**Função:** Agente de Combate às Endemias
-
-**Descrição da Função:**
-
-**Sumário:**
-
-O Agente de Combate às Endemias tem como atribuição o exercício de atividades de vigilância, prevenção e controle de doenças e promoção da saúde, desenvolvidas em conformidade com as diretrizes do SUS e sob supervisão do gestor municipal.
-
-**Tarefas:**
-
-• Levantamento de índice amostral e tratamento focal em ciclos bimestrais e, vigilância em localidades não infestados;
-
-• Pesquisa entomológica nos pontos estratégicos em ciclos quinzenais com tratamento químico mensal, ou quando necessário;
-
-• Atividades de informação, educação e comunicação em saúde (IEC), buscando a conscientização e participação comunitária na promoção do saneamento domiciliar;
-
-• Delimitação de foco;
-
-• Bloqueio de transmissão de dengue;
-
-• Pesquisa, vetorial especial e serviços complementares;
-
-• Participação efetiva no manejo ambiental no município visando a eliminação ou remoção dos depósitos predominantes;
-
-• Pesquisa combate e controle do transmissor da doença de chagas, malária, leishmaniose e outras;
-
-• Cumprir ou fazer cumprir metas e técnicas pré-estabelecidas, pactuadas na PPI-VS, preconizadas entre o Ministério da Saúde e Prefeitura Municipal.
-
-**Requisitos:**
-
-• Haver concluído, com aproveitamento, curso introdutório de formação inicial e continuada (para o exercício da atividade);
-
-• Haver concluído o ensino fundamental;
-
-• Concurso público.
-
-• Processo Seletivo Público.
-
-**Carga Horária Semanal:** 40 horas
+(Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Agente Comunitário de Saúde**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** I a V
-
-**Série de Classe:** Agente de Comunitário de Saúde
-
-**Função:** Agente de Comunitário de Saúde
-
-**Descrição da Função:**
-
-**Sumário:**
-
-O Agente Comunitário de Saúde tem como atribuição o exercício de atividades de prevenção de doenças e promoção da saúde, mediante ações domiciliares ou comunitárias, individuais ou coletivas, desenvolvidas em conformidade com as diretrizes do SUS e sob supervisão do gestor municipal Agente de Comunitário de Saúde, na sua área de atuação: a utilização de instrumentos para diagnóstico demográfico e sócio cultural da comunidade; a promoção de ações de educação para a saúde individual e coletiva; o registro, para fins exclusivos de controle e planejamento das ações de saúde, de nascimentos, óbitos, doenças e outras agravos à saúde; o estímulo à participação da comunidade nas políticas públicas voltadas para a área da saúde; a realização de visitas domiciliares periódicas para monitoramento de situações de risco à família; e a participação em ações que fortaleçam os elos entre o setor saúde e outras políticas que promovam a qualidade de vida.
-
-**Tarefas:**
-
-• Desenvolver ações que busquem a integração entre a equipe de saúde e a população adscrita à UBS, considerando as características e as finalidades do trabalho de acompanhamento de indivíduos e grupos sociais ou coletividade;
-
-• Trabalhar com adscrição de famílias em base geográfica definida, a área;
-
-• Estar em contato permanente com os familiares desenvolvendo ações educativas, visando à promoção da saúde e a prevenção das doenças, de acordo com o planejamento da equipe;
-
-• Cadastrar todas as pessoas de sua área e manter os cadastros atualizados;
-
-• Orientar famílias quanto à utilização dos serviços de saúde disponíveis;
-
-• Desenvolver atividades de promoção da saúde, de prevenção das doenças e de agravos, e de vigilância à saúde, por meio de visitas domiciliares e de ações educativas individuais e coletivas nos domicílios e na comunidade, mantendo a equipe informada, principalmente a respeito daquelas em situação de risco;
-
-• Acompanhar, por meio de visita domiciliar, todas as famílias e indivíduos sob sua responsabilidade, de acordo com as necessidades definidas pela equipe; e
-
-• Cumprir com as atribuições atualmente definidas para os ACS em relação à prevenção e ao controle da malária e da dengue, conforme a Portaria nº 44/GM, de 3 de janeiro de 2002
-
-**Requisitos:**
-
-• Residir na área da comunidade em que atuar, desde a data da publicação do edital.
-
-• Haver concluído, com aproveitamento, curso introdutório de formação inicial e continuada (para o exercício da atividade);
-
-• Haver concluído o ensino fundamental;
-
-• Concurso público por área (definida através de Decreto Municipal).
-
-• Processo seletivo público por área.
-
-**Carga Horária Semanal:** 40 horas
+(Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Fisioterapeuta**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Série de Classe:** Fisioterapeuta
-
-**Função:** Fisioterapeuta
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar serviços de cuidados de fisioterapia, de técnicas usuais ou específicas, previne e trata os distúrbios cinéticos funcionais intercorrentes em órgãos e sistemas do corpo humano, gerado por alterações genéticas, por traumas e por doenças adquiridas. Fundamenta suas ações em mecanismos terapêuticos próprios, sistematizados pelos estudos da biologia, das ciências morfológicas, das ciências fisiológicas, das patologias, bioquímicas, da biofísica, da biomecânica, da cinesia, da sinergia funcional, e da cinesia patologia de órgão e sistemas do corpo humano e as disciplinas comportamentais e sociais.
-
-**Tarefas:**
-
-• Prestar atendimento fisioterapeuta aos pacientes e clientes para prevenção, habitação e reabilitação de pessoas utilizando protocolos e procedimentos específicos de fisioterapia ocupacional e ortopedia.
-
-• Orientam pacientes, clientes familiares, cuidadores e responsáveis;
-
-• Avaliam baixa visão;
-
-• Efetuar testes e tratamento no paciente;
-
-• Participar das atividades de programa de prevenção, promoção de saúde e qualidade de vida;
-
-• Efetuar pesquisas relacionadas à fisioterapia, visando contribuir para o aprimoramento para o serviço da saúde;
-
-• Executar atividades técnicas – cientificas;
-
-• Zelar pela provisão e manutenção adequada na assistência de fisioterapeuta ao cliente;
-
-• Desempenar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Graduação em Fisioterapia;
-
-• Registro profissional;
-
-• Concurso público;
-
-• Curriculum vitae;
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
 
-**Cargo: Fonoaudiólogo**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** X a XII
-
-**Série de Classe:** Fonoaudiólogo
-
-**Função:** Fonoaudiólogo
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Atendem pacientes e clientes para prevenção, habitação e reabilitação de pessoas utilizando protocolos e procedimentos específicos de fonoaudióloga.
-
-**Tarefas:**
-
-• Tratam de pacientes e clientes;
-
-• Efetuam avaliação e diagnósticos fonoaudiológicos;
-
-• Orientam pacientes, clientes familiares, cuidadores e responsáveis;
-
-• Desenvolvem programas de prevenção, promoção de saúde e qualidade de vida;
-
-• Exercem atividades administrativas, de ensino e pesquisa;
-
-• Administram recursos humanos, materiais e financeiros.
-
-**Requisitos:**
-
-• Graduação em Fonoaudiologia;
-
-• Registro profissional;
-
-• Concurso público;
-
-• Curriculum vitae;
-
 (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Laçador**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** I a V
-
-**Série de Classe:** Laçador
-
-**Função:** Laçador
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Responder pela execução das atividades de captura e apreensão de animais errantes em vias públicas, colocando-os no veículo. Transportar e acomodar os animais no Centro de Controle de Zoonoses do Município de acordo com determinação do Gestor.
-
-**Tarefas:**
-
-• Capturar e apreender animais errantes em vias públicas;
-
-• Transportar e acomodar os animais no Centro de Controle de Zoonoses;
-
-• Zelar pela segurança dos animais capturados ou apreendidos;
-
-• Receber animais entregue por seus proprietários com fins de eutanásia;
-
-• Retirar animais dos veículos alojando os nos canis ou curral;
-
-• Zelar pela guarda dos instrumentos de trabalho, sob sua responsabilidade;
-
-• Coleta de material para análise laboratorial;
-
-• Executam a eutanásia dos animais conforme normas estabelecidas;
-
-• Manter a ordem, higiene e segurança do ambiente de trabalho, observando as normas e instruções para prevenir acidentes.
-
-**Requisitos:**
-
-• Ensino Fundamental incompleto;
-
-• Conhecimento de laçar animais;
-
-• Concurso público;
-
-(Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Protético dentário**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Série de Classe:** Protético dentário
-
-**Função:** Protético dentário
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Planejam o trabalho técnico – odontológico, de nível médio, em consultórios, clinicas, laboratórios de prótese e em órgãos públicos de saúde. Previnem doença bucal, participando de projetos educativos e de orientações de higiene bucal.
-
-**Tarefas:**
-
-• Confeccionam e preparam próteses dentarias humanas, animais e artísticas;
-
-• Executa procedimentos odontológicos sob supervisão do cirurgião dentista;
-
-• Administram pessoas recursos financeiros e materiais;
-
-• Mobilizam capacidades de comunicação em palestras, orientações e discussões técnicas;
-
-• As atividades são exercidas conforme normas e procedimentos técnicos e de biossegurança.
-
-**Requisitos:**
-
-• Carteira profissional de protético dentário;
-
-• Ensino Fundamental Completo;
-
-• Ensino Médio Completo;
-
-• Concurso público;
-
-(Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012)
-
-**Cargo: Auxiliar de Radiologia**
-
-**Categoria:** Operacional
-
-**Classe de Vencimentos:** VI a IX
-
-**Série de Classe:** Auxiliar de Radiologia
-
-**Função:** Auxiliar de Radiologia
-
-**Descrição de Função:**
-
-**Sumário:**
-
-Preparam materiais e equipamentos para revelação de filmes radiológicos e radiográficos, compreendendo a revelação de filmes e chapas radiológicas e trabalhos auxiliares de radioproteção, produzirem imagens com o recurso auxiliar ao diagnóstico e terapia.
-
-**Tarefas:**
-
-• Revelar filmes, preto em branco, dispositivos e negativos;
-
-• Preparar equipamentos e soluções químicas de reforço;
-
-• Manipular filmes radiológicos e revelam filmes radiográficos;
-
-• Trabalhar seguindo normas de qualidade, segurança, higiene, saúde e proteção ao meio ambiente;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• Registro Profissional no órgão fiscalizador da profissão Ensino Médio Completo;
-
-• Concurso público.
-
-**Carga Horária:** 30 horas semanais
-
-**Remuneração Base:** R$ 440,00
-
-**Quantitativo:** 10 Vagas
 
 **Cargo: Analista Ambiental**
 
@@ -5982,51 +3124,7 @@ Executar tarefas internas e externas auxiliares às exercidas por profissionais 
 
 O Técnico em Segurança do Trabalho atua diretamente na execução das atividades de segurança do trabalho, realizando inspeções nos locais de trabalho, identificando condições inseguras e tomando providências para controlar os riscos. O profissional também é responsável por conscientizar os funcionários sobre atitudes seguras, investigar acidentes e propor melhorias no sistema de segurança, dentre outras atividades inerentes ao cargo.
 
-Orientar e coordenar o sistema de segurança do trabalho, promovendo inspeções nos locais de trabalho identificando condições perigosas, tomando todas as providências necessárias para eliminar as situações de riscos, bem como treinar e conscientizar os funcionários quanto a atitudes de segurança no trabalho, dentre outras atividades inerentes ao cargo.
-
 **Tarefas:**
-
-• Orientar e coordenar o sistema de segurança do trabalho, investigando riscos e causas de acidentes e analisando esquemas de prevenção para garantir a integridade do servidor;
-
-• Instruir os servidores do Município sobre normas de segurança e demais medidas para prevenção de acidentes;
-
-• Inspecionar locais, instalações e equipamentos, observando as condições de trabalho para determinar fatores de risco de acidentes e indicar as adequações necessárias;
-
-• Delimitar áreas de risco, de acordo com a legislação vigente;
-
-• Orientar quanto às ações e medidas necessárias para garantir a segurança em obras e atividades de risco nas fases de planejamento, projeto e execução;
-
-• Acompanhar a execução de atividades atípicas realizadas pelo Município e que representem riscos de acidentes;
-
-• Acompanhar a execução de obras realizadas por empresas contratadas, no tocante às normas de segurança;
-
-• Analisar e acompanhar a implantação de sistemas de proteção contra incêndios e elaborar planos de controle dos efeitos de catástrofes;
-
-• Inspecionar postos de combate a incêndio, examinando mangueiras, hidrantes, extintores e outros equipamentos de proteção contra incêndios;
-
-• Comunicar ou elaborar relatórios sobre as inspeções realizadas;
-
-• Enviar relatórios aos diversos setores, quando necessário, comunicando da existência de riscos e a ocorrência de acidentes de trabalho;
-
-• Investigar acidentes ocorridos para identificar as causas e propor as providências necessárias para aperfeiçoar o sistema existente;
-
-• Registrar as irregularidades ocorridas, anotando-as em formulários próprios e elaborando estatísticas de acidentes;
-
-• Especificar os equipamentos de proteção individual e coletiva para aquisição pelo Município e supervisionar, em conjunto com o órgão de suprimento, os níveis de estoques, distribuição e manutenção destes equipamentos;
-
-• Indicar os equipamentos de segurança específicos para cada tipo de atividade, fornecendo instruções aos servidores usuários destes;
-
-• Participar e ministrar palestras ou treinamentos sobre medidas de prevenção de acidentes;
-
-• Promover campanhas internas de prevenção de acidentes do trabalho;
-
-• Organizar e orientar, tecnicamente, a Comissão Interna de Prevenção de Acidentes - CIPA;
-
-• Coordenar a publicação de matérias sobre segurança no trabalho, preparando instruções e orientando a confecção de cartazes e avisos sobre prevenção de acidentes;
-
-• Cumprir as instruções de trabalho;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
 
 • Orientar e coordenar o sistema de segurança do trabalho, investigando riscos e causas de acidentes e analisando esquemas de prevenção para garantir a integridade do servidor;
 
@@ -6069,16 +3167,6 @@ Orientar e coordenar o sistema de segurança do trabalho, promovendo inspeções
 • Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo chefe imediato ou previstas em regulamento.
 
 **Requisitos:**
-
-• Diploma devidamente registrado de conclusão de curso do Ensino Médio Completo;
-
-• Curso Técnico de Segurança do Trabalho ou curso de graduação ou pós-graduação em Engenharia de Segurança do Trabalho, fornecido por instituição credenciada pelo MEC;
-
-• Registro Profissional no MTE, conforme Lei Federal nº 7.410/1985;
-
-• CNH - Carteira Nacional de Habilitação, no mínimo Categoria “AB”;
-
-• Experiência de 01 (um) ano, devidamente comprovada.
 
 • Curso Técnico de Segurança do Trabalho ou especialização em Segurança do Trabalho, fornecido por instituição credenciada pelo MEC;
 
@@ -6132,11 +3220,7 @@ Auxiliar os alunos com deficiências em suas Atividades de Vida Diária (AVD´s)
 
 • Experiência comprovada mínima de 06 meses em Educação Especial;
 
-• Teste de aptidão física.
-
 Carga horária: 150 horas mensais.
-
-200 horas mensais.
 
 **Cargo: Agente de Suporte e Higienização**
 
@@ -7514,8 +4598,6 @@ Realizar medições e levantamentos de áreas rurais e urbanas, utilizando equip
 
 Executar atividades e serviços gerais, e apoio escolar relativo à manutenção de nível primário, envolvendo orientação e execução de serviços operacionais semiqualificados de infraestrutura, conservação de limpeza, confecção de merenda escolar, jardinagem e outros serviços afins.
 
-Executar atividades e serviços gerais, de nível primário, envolvendo orientação e execução de serviços operacionais semiqualificados de infraestrutura, conservação de limpeza, jardinagem e outros serviços afins.
-
 **Tarefas:**
 
 • Executar serviços auxiliares de comunicação e administrativos em geral;
@@ -7523,8 +4605,6 @@ Executar atividades e serviços gerais, de nível primário, envolvendo orienta�
 • Desempenhar tarefas de conservação e limpeza em geral;
 
 • Executar serviços na área de jardinagem, horticultura e outros;
-
-• Executar serviços na área de jardinagem, horticultura e avicultura em geral;
 
 • Desempenhar tarefas de segurança e portaria; Preparar merenda escolar;
 
@@ -7538,19 +4618,7 @@ Executar atividades e serviços gerais, de nível primário, envolvendo orienta�
 
 **Requisitos:**
 
-• 1º grau completo;
-
-• Ensino fundamental incompleto
-
 • Alfabetizado
-
-• Concurso interno
-
-• Curriculum vitae
-
-• Comprovante de experiência mínima de 03 meses nas tarefas a serem executadas.
-
-• Conhecimentos gerais quanto aos serviços de manutenção, limpeza e confecção de merenda escolar;
 
 • Concurso público.
 
@@ -7590,8 +4658,6 @@ Auxiliar o mecânico na manutenção e reparo de automóveis e veículos similar
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
 
 • Experiência de 02 meses.
@@ -7628,11 +4694,7 @@ Executar atividades e serviços gerais, de nível primário, envolvendo execuç�
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Conhecimento na área de borracharia em geral;
 
@@ -7675,10 +4737,6 @@ Fabricar bolos, doces, biscoitos e outras guloseimas, misturando ingredientes em
 **Requisitos:**
 
 • Ensino Fundamental completo;
-
-• 1º grau completo;
-
-• Curriculum vitae;
 
 • Experiência mínima de 01 ano;
 
@@ -7740,11 +4798,7 @@ Executar atividades de manutenção, de nível primário, envolvendo orientaçã
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Experiência mínima de 03 meses.
 
@@ -7796,13 +4850,9 @@ Atender adequadamente assistida, aos programas das entidades operacionais;
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Conhecimentos em corte, costura e acabamento de roupas de vestuário, cama, mesa e banho;
 
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (acima de 06 meses).
 
@@ -7868,17 +4918,9 @@ Preparar sepulturas, abrindo e fechando covas, para permitir o sepultamento de c
 
 • Ensino Fundamental incompleto;
 
-• 1º grau completo;
-
-• Alfabetizado;
-
-• Ensino Fundamental;
-
 • Capacidade física;
 
 • Concurso público;
-
-• Experiência mínima de 03 meses.
 
 [(Em extinção pela Lei Complementar nº 425, de 17 de novembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114120/lei-complementar-425)
 
@@ -7928,15 +4970,7 @@ Preparar refeições em restaurantes, hotéis, clubes, hospitais, indústrias, d
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
-• Ensino Fundamental;
-
 • Provas, títulos e curso interno;
-
-• Curriculum vitae;
-
-• Comprovante de experiência (mínima de 01 ano).
 
 **Cargo: Eletricista**
 
@@ -7986,11 +5020,7 @@ Montar e reparar instalações de baixa e alta tensão, em edifícios e outros l
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínima de 02 anos).
 
@@ -8102,46 +5132,6 @@ Instalar e dar manutenção, recuperar, inspecionar, testar e regular sistemas m
 
 • Comprovante de experiência (mínima de 06 meses).
 
-**Cargo: Encanador**
-
-**Categoria:** Manutenção
-
-**Classe de Vencimentos:** I a V
-
-**Código: MA - 011**
-
-**Série de Classe:** Encanador
-
-**Função:** Encanador
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar tarefas nas áreas de instalações hidráulicas e hidro sanitárias em geral.
-
-**Tarefas:**
-
-• Fazer ligações de bombas, caixas d’água, reservatórios e serviços de soldagens;
-
-• Realizar e recuperar a canalização de água e esgoto e instalar seus equipamentos;
-
-• Interpretar plantas e projeção de instalações hidráulicas;
-
-• Desempenhar outras tarefas semelhantes.
-
-**Requisitos:**
-
-• 1º grau completo;
-
-• Concurso público;
-
-•Curriculum vitae;
-
-• Comprovante de experiência (mínimo de 03 meses);
-
-•Conhecimentos específicos de encanamento em geral.
-
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
 **Cargo: Gari**
@@ -8190,11 +5180,7 @@ Executar atividades e serviços gerais, de nível primário, envolvendo orienta�
 
 •Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae.
 
 **Cargo: Guarda**
 
@@ -8234,11 +5220,7 @@ Executar atividades e serviços gerais, de nível primário, envolvendo orienta�
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínima de 03 meses).
 
@@ -8292,8 +5274,6 @@ Construir, transformar ou reparar carrocerias metálicas de automóveis e outros
 
 •Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
 
 • Comprovante de experiência (mínima de 06 meses).
@@ -8336,11 +5316,7 @@ Fazer a limpeza de veículos automotores, lavando-os externamente, à mão ou po
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae.
 
 **Cargo: Marceneiro**
 
@@ -8386,11 +5362,7 @@ Confeccionar e reparar móveis e peças de madeira de alta qualidade e dar-lhes 
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínima de 01 ano).
 
@@ -8428,11 +5400,7 @@ Operar uma perfuratriz portátil a ar comprimido, acionando-a controlando-lhe os
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (no mínimo de 06 meses).
 
@@ -8494,13 +5462,9 @@ Prestar assistência aos veículos dos órgãos públicos municipais, revisar, t
 
 • Conhecimentos em mecânica de veículos em geral;
 
-• 1º grau completo;
-
 • Ensino Fundamental completo;
 
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínimo de 06 meses).
 
@@ -8552,11 +5516,7 @@ Manter e reparar a parte mecânica e elétrica de veículos automotores e máqui
 
 • Ensino Médio incompleto
 
-• 2º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínimo de 06 meses).
 
@@ -8612,11 +5572,7 @@ Executar a manutenção de motocicletas e veículos de pedal equipados com motor
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Conhecimentos específicos em mecânica de motocicletas;
 
@@ -8666,15 +5622,7 @@ Executar tarefas inerentes ao preparo e distribuição de merendas, selecionando
 
 **Requisitos:**
 
-• Conhecimento no preparo e distribuição de merendas;
-
 • Ensino Fundamental Incompleto;
-
-• 1º grau incompleto;
-
-• Alfabetizado;
-
-• Curriculum vitae.
 
 • Concurso público;
 
@@ -8730,17 +5678,7 @@ Dirigir automóvel de passeio, furgão ou similar, acionando os comandos de marc
 
 • Ensino Fundamental;
 
-• 1º grau incompleto;
-
-• Alfabetizado
-
-(Redação da pela Lei Complementar nº 62, de 12 de abril de 2016)
-
 • Concurso público;
-
-• Curriculum vitae;
-
-• Carteira de habilitação nível “B” Comprovante de experiência (mínima de 6 meses).
 
 **Cargo: Motorista de Veículos Pesados**
 
@@ -8786,17 +5724,11 @@ Dirigir veículos pesados, tais como caminhões, carretas e ônibus, acionando o
 
 • Conhecimentos em condução de veículos pesados, como ônibus, caminhões ou carretas, para transporte de passageiros e cargas;
 
-• 1º grau incompleto;
-
 • Alfabetizado;
 
 • Concurso público;
 
-• Curriculum vitae;
-
 • Carteira de habilitação nível “C ” ou “D”;
-
-•  Comprovante de experiência (mínima de 2 anos);
 
 [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
@@ -8898,11 +5830,7 @@ Operar máquinas, implementos agrícolas e rodoviários, como tratores, colhedei
 
 • Ensino Fundamental completo
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Experiência comprovada (mínima de 2 anos).
 
@@ -8952,17 +5880,9 @@ Operar máquinas, implementos agrícolas e rodoviários, como tratores, colhedei
 
 **Requisitos:**
 
-• Conhecimentos em operação e manutenção de máquinas e implementos agrícolas, operação e manutenção de máquinas rodoviárias;
-
 • Alfabetizado;
 
-• 1º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
-
-•  Experiência comprovada (mínima de 2 anos).
 
 [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192)
 
@@ -9001,8 +5921,6 @@ Executar trabalhos de fabricação de pães, preparando e cozinhando e massas di
 **Requisitos:**
 
 • Ensino Fundamental incompleto;
-
-• 1º grau incompleto;
 
 • Curriculum vitae;
 
@@ -9058,61 +5976,11 @@ Executar tarefas nas áreas de marcenaria, alvenaria, pintura, pisos, forros, re
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (mínima de 02 anos).
 
 [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
-
-**Cargo: Pintor**
-
-**Categoria:** Manutenção
-
-**Classe de Vencimentos:** I a V
-
-**Código: MA - 028**
-
-**Série de Classe:** Pintor
-
-**Função:** Pintor
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Preparar e pintar as superfícies externas e internas de edifícios e outras obras civis, raspando-as, limpando-as, emassando-as e cobrindo-as com uma ou várias camadas de tinta, para protegê-las e/ou decorá-las.
-
-**Tarefas:**
-
-• Verificar o trabalho a ser executado, observando as medidas, a posição e o estado da superfície a ser pintada, para determinar os procedimentos e materiais a serem utilizados;
-
-• Limpar as superfícies, escovando-as, lixando-as ou retirando a pintura velha ou das partes danificadas com raspadeiras, solventes e jatos de ar, para eliminar resíduos;
-
-• Preparar as superfícies, emassando-as lixando-as e retocando falhas e emendas, para corrigir defeitos e facilitar a aderência da tinta;
-
-• Preparar o material de pintura, misturando tintas, pigmentos, óleos e substâncias diluentes e secantes em proporções adequadas, para obter a cor e a qualidade especificadas;
-
-• Pintar as superfícies, aplicando sobre elas uma ou várias camadas de tinta ou produto similar, utilizando pincéis, rolos ou pistola, para protegê-las e dar-lhes o aspecto desejado;
-
-• Decorar, caso seja necessário, as superfícies com picados, imitações de madeira, mármore ou tijolo, ou com dourados e prateados;
-
-• Pintar ornatos, acessórios e outros elementos das construções, caso seja necessário.
-
-**Requisitos:**
-
-• Conhecimentos em pintura de superfícies externas e internas de edifícios e outras obras civis;
-
-• 1º grau incompleto;
-
-• Concurso público;
-
-• Curriculum vitae;
-
-• Comprovante de experiência (mínima de 06 meses).
 
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
@@ -9158,11 +6026,7 @@ Pintar carrocerias de automóveis, caminhões, ônibus e outros veículos automo
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 • Comprovante de experiência (no mínimo de 01 ano).
 
@@ -9198,49 +6062,9 @@ Identificar e proceder levantamentos de possíveis defeitos e/ou locais para ser
 
 • Ensino Fundamental completo;
 
-• 1º grau completo;
-
 • Concurso público;
-
-• Curriculum vitae;
 
 [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
-
-**Cargo: Servente de Pedreiro**
-
-**Categoria:** Manutenção
-
-**Classe de Vencimentos:** I a V
-
-**Código: MA - 031**
-
-**Série de Classe:** Servente de Pedreiro
-
-**Função:** Servente de Pedreiro
-
-**Descrição da Função:**
-
-**Sumário:**
-
-Executar tarefas manuais simples, na construção civil, escavando valas, transportando e misturando materiais e trabalhando na montagem e desmontagem de armações, para auxiliar a edificação ou reforma de prédios, estradas, pontes e outras obras.
-
-**Tarefas:**
-
-• Efetuar a carga, transporte e descarga de materiais, servindo-se das próprias mãos ou utilizando carrinho de mão e ferramentas manuais, para possibilitar a utilização ou remoção daqueles materiais;
-
-• Escavar valas e fossas, extraindo terra e pedras, utilizando pás, picaretas e outras ferramentas manuais, para permitir a execução de fundações, o assentamento de canalizações ou obras similares;
-
-• Preparar materiais, misturando componentes ou limpando e arrumando peças, para permitir sua aplicação;
-
-• Auxiliar a montar e desmontar andaimes e outras armações, levantando e descendo peças com cordas e segurando as partes que estão sendo fixadas, para facilitar a execução das estruturas de apoio.
-
-**Requisitos:**
-
-• 1º grau completo;
-
-• Concurso público;
-
-• Experiência mínima de 03 meses.
 
 [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160)
 
@@ -9289,8 +6113,6 @@ Cortar e unir peças de metal, fundindo-as e soldando-as com chama de gás, arco
 • Conhecimentos em solda e oxigás, solda elétrica, solda forte e solda fraca, máquinas e equipamentos para soldar;
 
 • Ensino Fundamental incompleto;
-
-• 1º grau incompleto;
 
 • Concurso público;
 
@@ -9350,8 +6172,6 @@ Operar aparelhos eletrônicos de telefonia, fazendo trabalhos de transmissão e 
 
 • Ensino Fundamental;
 
-• 1º grau completo;
-
 • Concurso público;
 
 • Conhecimentos básicos em informática;
@@ -9410,11 +6230,7 @@ Executar atividades e serviços gerais, de nível primário, envolvendo orienta�
 
 • Ensino Fundamental incompleto;
 
-• 1º grau incompleto;
-
 • Provas, testes e curso interno;
-
-• Curriculum vitae.
 
 **Cargo: Auxiliar de Copa e Cozinha**
 
@@ -9560,8 +6376,6 @@ Executar atividades de carregador de cargas e descargas de mobiliários e de man
 
 **Cargo: Guarda Patrimonial Municipal**
 
-Cargo: Vigia
-
 **Categoria:** Manutenção
 
 **Descrição da Função:**
@@ -9569,8 +6383,6 @@ Cargo: Vigia
 **Sumário:**
 
 Zelar pela integridade dos bens, instalações e equipamentos públicos, bem como pela movimentação de pessoas nas dependências internas e externas dos prédios públicos do Município; exercer a vigilância patrimonial preventiva dos bens públicos, por meio de rondas, inspeções e controle de acesso de pessoal; a critério da Administração, exercer as atribuições do cargo em escala ininterrupta de revezamento, em regime de plantão, compreendendo horários diurnos, noturnos, inclusive feriados e finais de semana.
-
-Executar atividades de inspeção, vistoria e ronda de prédios públicos, preservando a integridade do patrimônio público e demais atividades afins. Podendo atuar em regime de plantão compreendendo horários diurnos e noturnos.
 
 **Tarefas:**
 
@@ -9606,45 +6418,9 @@ Executar atividades de inspeção, vistoria e ronda de prédios públicos, prese
 
 • Executar outras atividades correlatas, pertinentes ou compatíveis com a natureza do cargo, determinadas pelo superior hierárquico ou previstas em decreto regulamentar.
 
-• Vigiar, zelar e guardar um patrimônio, com o objetivo de inibir ou detectar tentativas de crimes contra o patrimônio (furto, dano e etc.);
-
-•  Observar e fiscalizar o local;
-
-• Atuar de forma preventiva solicitando atuação dos agentes de Segurança Pública, quando necessário;
-
-• Controlar acesso de visitantes, colaboradores, prestadores de serviços, veículos e equipamentos, bem como realizar vistorias e rondas;
-
-• Orientar pessoas que eventualmente circulam em locais inadequados;
-
-• Trabalhar em regime de turnos e escala de rodízios e revezamento, atendendo as escalas previamente definidas, para manter a segurança das dependências e patrimônio da instituição;
-
-• Percorrer sistematicamente e inspecionar seus locais de trabalho, evitando incêndios, roubos, entrada de pessoas estranhas e outras anormalidades;
-
-• Fazer manutenção simples de seus locais de trabalho;
-
-• Executar tratamento e descarte de resíduos de materiais do seu local de trabalho;
-
-• Fiscalizar as entradas e saídas dos edifícios e estacionamentos, tomando as providências necessárias para quaisquer fatos anormais verificados;
-
-• Informar o supervisor ou outra autoridade sobre a ocorrência de fatos anormais;
-
-• Monitorar espaço, através de circuito fechado de TV (quando for o caso);
-
-• Operar equipamentos de comunicação;
-
-• Atender ao público orientando e encaminhando aos locais solicitados;
-
-• Manter-se em seu posto de serviço até sua rendição;
-
-• Zelar pela guarda, conservação, manutenção e limpeza dos equipamentos, instrumentos e materiais utilizados, bem como do local de trabalho;
-
-• Desenvolver outras atividades pertinentes e necessárias ao desempenho das funções do cargo determinadas pelo superior hierárquico ou previstas em regulamento.
-
 Requisitos:
 
 • Ensino médio completo;
-
-• Ensino Fundamental Incompleto.
 
 • CNH – Carteira Nacional de Habilitação, no mínimo Categoria “A”, “B” ou “AB”.
 
@@ -9829,18 +6605,22 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | --- | --- |
 | Advogado (Transposto para a Lei Complementar nº. 5.564, de 24 de março de 2009) | 06 |
 | Agrimensor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 03 |
+| Agente Comunitário | 90 |
 | Apontador | 15 |
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
 | Assistente Social | 05 |
+| Assistente Social de Família | 05 |
 | Auditor | 01 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
 | Auxiliar de Contabilidade | 10 |
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
+| Auxiliar de Enfermagem de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Auxiliar Mecânico | 08 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
 | Bibliotecário | 05 |
 | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Cabo de Fogo | 02 |
+| Cirurgião Dentista de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Confeiteiro | 02 |
 | Contador | 02 |
 | Copeira | 06 |
@@ -9867,6 +6647,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Mecânico I [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Mecânico II [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 10 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
+| Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
 | Operador de Computador [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 10 |
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
 | Operador de Máquinas Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 30 |
@@ -9877,6 +6658,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Professor de Educação Física (Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) | 10 |
 | Professor de Educação Física “L” Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) | 05 |
 | Programador [(Em extinção pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 05 |
+| Psicólogo de Família | 05 |
 | Recepcionista | 10 |
 | Recuperador de Pontes [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
 | Relações Públicas | 03 |
@@ -9886,6 +6668,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico Agrícola | 05 |
 | Técnico em Contabilidade | 04 |
 | Técnico em Edificações | 03 |
+| Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 
@@ -10320,10 +7103,6 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | Técnico em Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | \- | Operacional |
 | Topógrafo | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | \- | Operacional |
 | Zootenista | Zootecnista | \- | Operacional |
-
-**ANEXO VIII**
-
-**ENQUADRAMENTO**
 
 | **ART. 16** | **PELA NOVA LEI** |
 | --- | --- |
