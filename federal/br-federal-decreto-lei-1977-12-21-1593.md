@@ -28,11 +28,17 @@ Art. 2º [redação anterior não preservada na fonte]
 
 I - desatendimento dos requisitos que condicionaram a concessão do registro;
 
-II - [redação anterior não preservada na fonte]
+II - não-cumprimento de obrigação tributária principal ou acessória, relativa a tributo ou contribuição administrado pela Secretaria da Receita Federal;
 
 III - [redação anterior não preservada na fonte]
 
 § 1º [redação anterior não preservada na fonte]
+
+§ 2º Na ocorrência das hipóteses mencionadas nos incisos I e II do caput  deste artigo, a empresa será intimada a regularizar sua situação fiscal ou a apresentar os esclarecimentos e provas cabíveis, no prazo de dez dias.
+
+§ 3º A autoridade concedente do registro decidirá sobre a procedência dos esclarecimentos e das provas apresentadas, expedindo ato declaratório cancelando o registro especial, no caso de improcedência ou falta de regularização da situação fiscal, dando ciência de sua decisão à empresa.
+
+§ 4º Será igualmente expedido ato declaratório cancelando o registro especial se decorrido o prazo previsto no § 2º sem qualquer manifestação da parte interessada.
 
 Art. 2º-B. Fica vedada a concessão de novo registro especial, pelo prazo de 5 (cinco) anos-calendário, à pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º.
 
@@ -96,7 +102,11 @@ II - o importador no exterior seja pessoa jurídica vinculada ao estabelecimento
 
 Art. 13. É vedada aos fabricantes dos cigarros do código 24.02.02.99 da TIPI a coleta, para qualquer fim de carteiras de cigarros vazias, ou de selos de controle já utilizados.
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. Os cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, serão destruídos após a formalização do procedimento administrativo-fiscal pertinente, antes mesmo do término do prazo definido no § 1º do art. 27 do Decreto-Lei nº 1.455, de 7 de abril de 1976.
+
+§ 1º Julgado procedente o Recurso Administrativo ou Judicial, será o contribuinte indenizado pelo valor arbitrado no procedimento administrativo-fiscal, atualizado de acordo com os critérios aplicáveis para correção dos débitos fiscais.
+
+§ 2º A Secretaria da Receita Federal regulamentará as formas de destruição dos produtos de que trata este artigo, observando a legislação ambiental.
 
 Art. 15. Apuradas operações com cigarros, tabaco em folha ou papel para cigarros em bobinas, praticadas em desacordo com as exigências referidas neste Decreto-Lei ou nos atos administrativos destinados a complementá-lo, aplicar-se-ão aos infratores as seguintes penalidades:
 
