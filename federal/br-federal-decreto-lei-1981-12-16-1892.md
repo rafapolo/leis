@@ -62,6 +62,8 @@ Art. 4º  Observado o disposto no § 6º do artigo 1º, a exclusão de que trat
 
 Art. 5º  A infringência de qualquer das disposições deste Decreto-Lei implicará perda do direito à exclusão e conseqüente cobrança do respectivo imposto, corrigido monetariamente, calculado como devido no exercício ou exercícios financeiros em que tiver sido efetuada a exclusão do lucro, acrescido de juros de mora e multa de lançamento de ofício, na forma da legislação em vigor.
 
+Art. 6º (Revogado)
+
 Art. 7º  O Ministro da Fazenda poderá baixar normas complementares necessárias à aplicação do disposto neste Decreto-Lei.
 
 Art. 8º  Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.

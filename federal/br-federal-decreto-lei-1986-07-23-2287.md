@@ -136,6 +136,8 @@ Art. 22. Fica revogado o regime de correção monetária das demonstrações fin
 
 § 3º O Ministro da Fazenda poderá expedir os atos necessários à aplicação do disposto neste artigo.
 
+Art. 23. (Revogado)
+
 Art. 24. O § 4º, do art. 50, da Lei nº 4.728, de 14 de julho de 1965 passa a ter a seguinte redação:
 
 "Art. 50.........................................................................................................
