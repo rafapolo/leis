@@ -2993,7 +2993,7 @@ Art. 649. As Juntas poderão conciliar, instruir ou julgar com qualquer número,
 
 § 1º No julgamento de embargos deverão estar presentes todos os membros da Junta.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Na execução e na liquidação das decisões funciona apenas o Presidente.
 
 # Seção II
 
@@ -3059,19 +3059,21 @@ Art. 655. Os presidentes e os presidentes substitutos tomarão posse do cargo pe
 
 § 1º Nos Estados em que não houver sede de Tribunais a posse dar-se-á perante o presidente do Tribunal de Apelação, que remeterá o respectivo termo ao presidente do Tribunal Regional da jurisdição do empossado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nos Territórios a posse dar-se-á perante o juiz de Direito da capital, que procederá na forma prevista no § 1º.
 
 Art. 656 [redação anterior não preservada na fonte]
 
-Art. 657 [redação anterior não preservada na fonte]
+Art. 657. Os Presidentes de Juntas e os Presidentes Substitutos perceberão os vencimentos fixados em lei.
 
-Art. 658 [redação anterior não preservada na fonte]
+Art. 658. São deveres precípuos dos presidentes das Juntas, além dos que decorram do exercício de sua função:
 
-a) [redação anterior não preservada na fonte]
+a) manter perfeita conduta pública e privada;
 
-b) [redação anterior não preservada na fonte]
+b) abster-se de atender a solicitações ou recomendações relativamente aos feitos que hajam sido ou tenham de ser submetidos à sua apreciação;
 
-c) [redação anterior não preservada na fonte]
+c) residir dentro dos limites de sua jurisdição, não podendo ausentar-se sem licença do Presidente do Tribunal Regional.
+
+d) despachar e praticar todos os atos decorrentes de suas funções, dentro dos prazos estabelecidos, sujeitando-se ao desconto correspondente a um dia de vencimento para cada dia de retardamento.
 
 Art. 659. Competem privativamente aos Presidentes das Juntas, além das que lhes forem conferidas neste Título e das decorrentes de seu cargo, as seguintes atribuições:
 
@@ -3307,41 +3309,43 @@ g) [redação anterior não preservada na fonte]
 
 Art. 681 [redação anterior não preservada na fonte]
 
-Art. 682 [redação anterior não preservada na fonte]
+Art. 682. Competem privativamente aos presidentes dos Tribunais Regionais, além das que forem conferidas neste e no título e das decorrentes do seu cargo, as seguintes atribuições:
 
-II - [redação anterior não preservada na fonte]
+II - designar os vogais das Juntas e seus suplentes;
 
-III - [redação anterior não preservada na fonte]
+III - dar posse aos presidentes de Juntas e presidentes substitutos, aos vogais e suplentes e funcionários do próprio Tribunal e conceder férias e licenças aos mesmos e aos vogais e suplentes das Juntas;
 
-IV - [redação anterior não preservada na fonte]
+IV - presidir as sessões do Tribunal;
 
-V - [redação anterior não preservada na fonte]
+V - presidir às audiências de conciliação nos dissídios coletivos;
 
-VI - [redação anterior não preservada na fonte]
+VI - executar suas próprias decisões e as proferidas pelo Tribunal;
 
-VII - [redação anterior não preservada na fonte]
+VII - convocar suplentes dos vogais do Conselho, nos impedimentos destes;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - representar ao presidente do Tribunal Superior do Trabalho contra os presidentes e os vogais, nos casos previstos no art. 727 e seu parágrafo único;
 
-IX - [redação anterior não preservada na fonte]
+IX - despachar os recursos interpostos pelas partes;
 
-X - [redação anterior não preservada na fonte]
+X - requisitar às autoridades competentes, nos casos de dissídio coletivo, a força necessária, sempre que houver ameaça de perturbação da ordem;
 
-XI - [redação anterior não preservada na fonte]
+XI - exercer correição, pelo menos uma vez por ano, sobre as Juntas, ou parcialmente, sempre que se fizer necessário, e solicitá-la, quando julgar conveniente, ao Presidente do Tribunal de Apelação relativamente aos juízes de Direito investidos na administração da Justiça do Trabalho;
 
-XII - [redação anterior não preservada na fonte]
+XII - distribuir os feitos, designando os vogais que os devem relatar;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - designar, dentre os funcionários do Tribunal e das Juntas existentes em uma mesma localidade, o que deve exercer a função de distribuidor;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - assinar as folhas de pagamento dos vogais e servidores do Tribunal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ lº Na falta ou impedimento do presidente da Junta e do substituto da mesma localidade, é facultado ao presidente do Tribunal Regional designar substituto de outra localidade, observada a ordem de antiguidade entre os substitutos desimpedidos.
 
-Art. 683 [redação anterior não preservada na fonte]
+§ 2º Na falta ou impedimento do vogal da Junta e do respectivo suplente, é facultado ao presidente do Tribunal Regional designar suplente de outra Junta, respeitada a categoria profissional ou econômica do representante e a ordem de antiguidade dos suplentes desimpedidos.
 
-§ 1º [redação anterior não preservada na fonte]
+Art. 683. Na falta ou impedimento dos presidentes dos Tribunais Regionais, e como auxiliares destes, sempre que necessário, funcionarão seus substitutos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º Nos casos de férias, por trinta dias, licença, morte ou renúncia, a convocação competirá diretamente ao presidente do Tribunal Superior do Trabalho.
+
+§ 2º Nos demais casos, mediante convocação do próprio presidente do Tribunal ou comunicação do Secretário deste, o presidente substituto assumirá imediatamente o exercício, ciente o presidente do Tribunal Superior do Trabalho.
 
 # Seção IV
 
@@ -3363,7 +3367,9 @@ Art. 687. Os juízes representantes classistas dos Tribunais Regionais tomam pos
 
 Art. 688. Aos juízes representantes classistas dos Tribunais Regionais aplicam-se as disposições do art. 663, sendo a nova escolha feita dentre os nomes constantes das listas a que se refere art. 685, ou na forma indicada no art. 686 e, bem assim, as dos artigos 665 e 667. [(Expressão “vogais dos Conselhos Regionais” substituída por “juízes representantes classistas dos Tribunais Regionais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-Art. 689 [redação anterior não preservada na fonte]
+Art. 689. Por sessão a que comparecerem, até o máximo de quinze por mês, perceberão os Juízes representantes classistas e suplentes dos Tribunais Regionais a gratificação fixada em lei.
+
+Parágrafo único. Os Juízes representantes classistas que retiverem processos além dos prazos estabelecidos no Regimento Interno dos Tribunais Regionais, sofrerão, automaticamente, na gratificação mensal a que teriam direito, desconto equivalente a 1/30 (um trinta avos) por processo retido.
 
 # CAPÍTULO V
 
@@ -3375,6 +3381,10 @@ Disposições Preliminares
 
 Art. 690 [redação anterior não preservada na fonte]
 
+Art. 691. (Revogado)
+
+Art. 692. (Revogado)
+
 # Seção II
 
 # Da Composição e Funcionamento do Tribunal Superior do Trabalho
@@ -3385,7 +3395,7 @@ Art. 693 [redação anterior não preservada na fonte]
 
 Art. 694 [redação anterior não preservada na fonte]
 
-Art. 696 [redação anterior não preservada na fonte]
+Art. 696. Importará em renúncia o não comparecimento do membro do Tribunal, sem motivo justificado, a mais de três sessões ordinárias consecutivas.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -3393,21 +3403,49 @@ Art. 696 [redação anterior não preservada na fonte]
 
 Art. 697 [redação anterior não preservada na fonte]
 
+Art. 698. (Revogado)
+
 Art. 699 [redação anterior não preservada na fonte]
 
-Art. 700 [redação anterior não preservada na fonte]
+Art. 700. O Tribunal reunir-se-á, em dias previamente fixados pelo presidente, o qual poderá, sempre que for necessário, convocar sessões extraordinárias.
 
 Art. 701. As sessões do Tribunal serão públicas e começarão às 14 (quatorze) horas, terminando às 17 (dezessete) horas; mas poderão ser prorrogadas pelo presidente, em caso de manifesta necessidade.
 
 § 1º As sessões extraordinárias do Tribunal só se realizarão quando forem comunicadas aos seus membros com 24 (vinte e quatro) horas, no mínimo, de antecedência.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nas sessões do Tribunal os debates poderão tornar-se secretos, desde que, por motivo de interesse público, assim resolva a maioria de seus membros.
 
 # Seção III
 
 # Da Competência do Tribunal Pleno
 
 Art. 702 [redação anterior não preservada na fonte]
+
+I - em única instância:
+
+a) decidir sobre matéria constitucional, quando argüido, para invalidar lei ou ato do poder público;
+
+b) conciliar e julgar os dissídios coletivos que excedam a jurisdição dos Tribunais Regionais do Trabalho, bem como estender ou rever suas próprias decisões normativas, nos casos previstos em lei;
+
+c) homologar os acordos celebrados em dissídios de que trata a alínea anterior;
+
+d) julgar os agravos dos despachos do presidente, nos casos previstos em lei;
+
+e) julgar as suspeições argüidas contra o presidente e demais juízes do Tribunal, nos feitos pendentes de sua decisão;
+
+f) estabelecer ou alterar súmulas e outros enunciados de jurisprudência uniforme, pelo voto de pelo menos dois terços de seus membros, caso a mesma matéria já tenha sido decidida de forma idêntica por unanimidade em, no mínimo, dois terços das turmas em pelo menos dez sessões diferentes em cada uma delas, podendo, ainda, por maioria de dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de sua publicação no Diário Oficial; [(Alínea declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 6.188, publicada no DOU de 4/9/2023)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5731024)
+
+g) aprovar tabelas de custas emolumentos, nos termos da lei;
+
+h) elaborar o Regimento Interno do Tribunal e exercer as atribuições administrativas previstas em lei, ou decorrentes da Constituição Federal.
+
+II - em última instância:
+
+a) julgar os recursos ordinários das decisões proferidas pelos Tribunais Regionais em processos de sua competência originária;
+
+b) julgar os embargos opostos às decisões de que tratam as alíneas “b” e “c” do inciso I deste artigo;
+
+§ 1º Quando adotada pela maioria de dois terços dos juízes do Tribunal Pleno, a decisão proferida nos embargos de que trata o inciso II, alínea “c” deste artigo, terá força de prejulgado, nos termos dos §§ 2º e 3º, do art. 902.
 
 § 2º É da competência de cada uma das turmas do Tribunal:
 
@@ -3428,6 +3466,8 @@ Arts. 703 a 705. [(Suprimidos pelo Decreto-Lei nº 8.737, de 19/1/1946)](http://
 # Seção V
 
 # Da Competência da Câmara de Previdência Social
+
+Art. 706. (Revogado)
 
 # Seção VI
 
@@ -3455,13 +3495,15 @@ i) dar posse e conceder licença aos membros do Tribunal, bem como conceder lice
 
 j) apresentar ao Ministro do Trabalho, Indústria e Comércio, até 31 de março de cada ano, o relatório das atividades do Tribunal e dos demais órgãos da Justiça do Trabalho.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Presidente terá um Secretário, por ele designado dentre os funcionários lotados no Tribunal, e será auxiliado por servidores designados nas mesmas condições.
 
 # Seção VII
 
 # Das Atribuições do Vice-Presidente
 
 Art. 708 [redação anterior não preservada na fonte]
+
+Parágrafo único. Na ausência do Presidente e do Vice-Presidente, será o Tribunal presidido pelo juiz togado mais antigo, ou pelo mais idoso quando igual a antigüidade.
 
 # Seção VIII
 
@@ -3473,7 +3515,7 @@ Art. 708 [redação anterior não preservada na fonte]
 
 # Da Secretaria das Juntas de Conciliação e Julgamento
 
-Art. 710 [redação anterior não preservada na fonte]
+Art. 710. Cada Junta terá 1 (uma) secretaria, sob a direção de funcionário que o Presidente designar, para exercer a função de secretário, e que receberá, além dos vencimentos correspondentes ao seu padrão, a gratificação de função fixada em lei.
 
 Art. 711. Compete à secretaria das Juntas:
 
@@ -3495,27 +3537,29 @@ h) a realização das penhoras e demais diligências processuais;
 
 i) o desempenho dos demais trabalhos que lhe forem cometidos pelo Presidente da Junta, para melhor execução dos serviços que lhe estão afetos.
 
-Art. 712 [redação anterior não preservada na fonte]
+Art. 712. Compete especialmente aos secretários das Juntas de Conciliação e Julgamento:
 
-a) [redação anterior não preservada na fonte]
+a) superintender os trabalhos da Secretaria, velando pela boa ordem de serviço;
 
-b) [redação anterior não preservada na fonte]
+b) cumprir e fazer cumprir as ordens emanadas do presidente e das autoridades superiores;
 
-c) [redação anterior não preservada na fonte]
+c) submeter a despacho e assinatura do presidente o expediente e os papéis que devam ser por ele despachados e assinados;
 
-d) [redação anterior não preservada na fonte]
+d) abrir a correspondência oficial dirigida à Junta e ao seu presidente, a cuja deliberação será submetida;
 
-e) [redação anterior não preservada na fonte]
+e) tomar por termo as reclamações verbais nos casos de dissídios individuais;
 
-f) [redação anterior não preservada na fonte]
+f) promover o rápido andamento dos processos, especialmente na fase de execução, e a pronta realização dos atos e diligências deprecadas pelas autoridades superiores;
 
-g) [redação anterior não preservada na fonte]
+g) secretariar as audiências da Junta, lavrando as respectivas atas;
 
-h) [redação anterior não preservada na fonte]
+h) subscrever as certidões e os termos processuais;
 
-i) [redação anterior não preservada na fonte]
+i) dar aos litigantes ciência das reclamações e demais atos processuais de que devam ter conhecimento, assinando as respectivas notificações;
 
-j) [redação anterior não preservada na fonte]
+j) executar os demais trabalhos que lhe forem atribuídos pelo Presidente da Junta.
+
+Parágrafo único. Os serventuários que, sem motivo justificado, não realizarem os atos, dentro dos prazos fixados, serão descontados em seus vencimentos, em tantos dias quantos os do excesso.
 
 # Seção II
 
@@ -3551,7 +3595,7 @@ Art. 717. Aos escrivães dos Juízos de Direito, investidos na administração d
 
 # Das Secretarias dos Tribunais Regionais
 
-Art. 718 [redação anterior não preservada na fonte]
+Art. 718. Cada Tribunal Regional tem uma Secretaria, sob a direção do funcionário designado para exercer a função de Secretário, com a gratificação de função fixada em lei.
 
 Art. 719. Competem à secretaria dos Tribunais, além das atribuições estabelecidas no art. 711, para a secretaria das Juntas, mais as seguintes: [(Expressão “Conselhos” substituída por “Tribunais” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
@@ -3576,6 +3620,8 @@ Art. 721 [redação anterior não preservada na fonte]
 § 3º [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
+
+§ 5º Na falta ou impedimento do Oficial de Justiça ou Oficial de Justiça Avaliador, o Presidente da Junta poderá atribuir a realização do ato a qualquer serventuário.
 
 # CAPÍTULO VII
 
@@ -3663,7 +3709,7 @@ Art. 736. O Ministério Público do Trabalho é constituído por agentes diretos
 
 Parágrafo único. Para o exercício de suas funções, o Ministério Público do Trabalho reger-se-á pelo que estatui esta Consolidação e, na falta de disposição expressa, pelas normas que regem o Ministério Público Federal.
 
-Art. 737 [redação anterior não preservada na fonte]
+Art. 737. O Ministério Público do Trabalho compõe-se da Procuradoria da Justiça do Trabalho e da Procuradoria da Previdência Social, aquela funcionando como órgão de coordenação entre a Justiça do Trabalho e o Ministério do Trabalho, Indústria e Comércio ambas diretamente subordinadas ao Ministro de Estado.
 
 Art. 738. Os procuradores, além dos vencimentos fixados na tabela constante do Decreto-Lei nº 2.874, de 16 de dezembro de 1940, continuarão a perceber a percentagem de 8%, por motivo de cobrança da dívida ativa da União ou de multas impostas pelas autoridades administrativas e judiciárias do trabalho e da previdência social.
 
@@ -3711,27 +3757,31 @@ Art. 745. Para a nomeação dos demais procuradores, atender-se-á aos mesmos re
 
 # Da Competência da Procuradoria-Geral
 
-Art. 746 [redação anterior não preservada na fonte]
+Art. 746. Compete à Procuradoria-Geral da Justiça do Trabalho:
 
-a) [redação anterior não preservada na fonte]
+a) oficiar, por escrito, em todos os processos e questões de trabalho de competência do Tribunal Superior do Trabalho;
 
-b) [redação anterior não preservada na fonte]
+b) funcionar nas sessões do mesmo Tribunal, opinando verbalmente sobre a matéria em debate e solicitando as requisições e diligências que julgar convenientes, sendo-lhe assegurado o direito de vista do processo em julgamento sempre que for suscitada questão nova, não examinada no parecer exarado;
 
-c) [redação anterior não preservada na fonte]
+c) requerer prorrogação das sessões do Tribunal, quando essa medida for necessária para que se ultime o julgamento;
 
-d) [redação anterior não preservada na fonte]
+d) exarar, por intermédio do Procurador Geral, o seu "ciente" nos acórdãos do Tribunal;
 
-e) [redação anterior não preservada na fonte]
+e) proceder às diligências e inquéritos solicitados pelo Tribunal;
 
-f) [redação anterior não preservada na fonte]
+f) recorrer das decisões do Tribunal, nos casos previstos em lei;
 
-g) [redação anterior não preservada na fonte]
+g) promover, perante o Juízo competente, a cobrança executiva das multas impostas pelas autoridades administrativas e judiciárias do trabalho;
 
-h) [redação anterior não preservada na fonte]
+h) representar às autoridades competentes contra os que não cumprirem as decisões do Tribunal;
 
-i) [redação anterior não preservada na fonte]
+i) prestar às autoridades do Ministério do Trabalho, Indústria e Comércio as informações que lhe forem solicitadas sobre os dissídios submetidos à apreciação do Tribunal e encaminhar aos órgãos competentes cópia autenticada das decisões que por eles devam ser atendidas ou cumpridas;
 
-j) [redação anterior não preservada na fonte]
+j) requisitar de quaisquer autoridades, inquéritos, exames periciais, diligências, certidões e esclarecimentos que se tornem necessários no desempenho de suas atribuições;
+
+l) defender a jurisdição dos órgãos da Justiça do Trabalho;
+
+m) suscitar conflitos de jurisdição.
 
 Seção III
 
@@ -3759,7 +3809,7 @@ f) conceder férias aos procuradores e demais funcionários que sirvam na Procur
 
 g) funcionar em Juízo, em primeira instância, ou designar os procuradores que o devam fazer;
 
-h) [redação anterior não preservada na fonte]
+h) admitir e dispensar o pessoal extranumerário da Secretaria e prorrogar o expediente remunerado dos funcionários e extranumerários.
 
 # Seção V
 
@@ -3771,39 +3821,41 @@ a) funcionar, por designação do procurador-geral, nas sessões do Tribunal Sup
 
 b) desempenhar os demais encargos que lhes forem atribuídos pelo Procurador-Geral.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Aos procuradores é facultado, nos processos em que oficiarem, requerer ao procurador-geral as diligências e investigações necessárias.
 
 # Seção VI
 
 # Das Atribuições dos Procuradores Regionais
 
-Art. 750 [redação anterior não preservada na fonte]
+Art. 750. Incumbe aos procuradores regionais:
 
-a) [redação anterior não preservada na fonte]
+a) dirigir os serviços da respectiva Procuradoria;
 
-b) [redação anterior não preservada na fonte]
+b) funcionar nas sessões do Tribunal Regional, pessoalmente ou por intermédio do procurador adjunto que designar;
 
-c) [redação anterior não preservada na fonte]
+c) apresentar, semestralmente, ao procurador geral um relatório das atividades da respectiva Procuradoria, bem como dados e informações sobre a administração da Justiça do Trabalho na respectiva região;
 
-d) [redação anterior não preservada na fonte]
+d) requerer e acompanhar perante as autoridades administrativas ou judiciárias as diligências necessárias à execução das medidas e providências ordenadas pelo procurador-geral;
 
-e) [redação anterior não preservada na fonte]
+e) prestar ao procurador-geral as informações necessárias sobre os feitos em andamento e consultá-lo nos casos de dúvidas;
 
-f) [redação anterior não preservada na fonte]
+f) funcionar em Juízo, na sede do respectivo Tribunal Regional;
 
-g) [redação anterior não preservada na fonte]
+g) exarar o seu “ciente” nos acórdãos do Tribunal;
+
+h) designar o procurador que o substitua nas faltas e impedimentos e o Secretário da Procuradoria.
 
 Art. 751. Incumbe aos procuradores adjuntos das Procuradorias Regionais:
 
 a) funcionar, por designação do procurador regional, nas sessões do Tribunal Regional;
 
-b) [redação anterior não preservada na fonte]
+b) desempenhar os demais encargos que lhes forem atribuídos pelo procurador regional.
 
 # Seção VII
 
 # Da Secretaria
 
-Art. 752 [redação anterior não preservada na fonte]
+Art. 752. A Secretaria da Procuradoria-Geral funcionará sob a direção de um chefe designado pelo procurador-geral e terá o pessoal designado pelo Ministro do Trabalho, Indústria e Comércio.
 
 Art. 753. Compete à Secretaria:
 
@@ -3837,21 +3889,23 @@ Seção II
 
 Da Competência de Procuradoria
 
-Art. 757 [redação anterior não preservada na fonte]
+Art. 757. Compete à Procuradoria da Previdência Social:
 
-a) [redação anterior não preservada na fonte]
+a) oficiar, por escrito, nos processos que tenham de ser sujeitos à decisão do Conselho Superior de Previdência Social;
 
-b) [redação anterior não preservada na fonte]
+b) oficiar, por escrito, nos pedidos de revisão das decisões do mesmo Conselho;
 
-c) [redação anterior não preservada na fonte]
+c) funcionar nas sessões do mesmo Conselho, opinando verbalmente sobre a matéria em debate e solicitando as requisições e diligências que julgar convenientes, sendo-lhe assegurado o direito de vista do processo em julgamento, sempre que for suscitada questão nova, não examinada no parecer exarado;
 
-d) [redação anterior não preservada na fonte]
+d) opinar, quando solicitada, nos processos sujeitos à deliberação do Ministro de Estado, do Conselho Técnico do Departamento Nacional de Previdência Social ou do Diretor do mesmo Departamento, em que houver matéria jurídica a examinar;
 
-e) [redação anterior não preservada na fonte]
+e) funcionar, em primeira instância, nas ações propostas contra a União, no Distrito Federal, para anulação de atos e decisões do Conselho Superior de Previdência Social ou do Departamento Nacional de Previdência Social, bem como do Ministro do Trabalho, Indústria e Comércio, em matéria de previdência social;
 
-f) [redação anterior não preservada na fonte]
+f) fornecer ao Ministério Público as informações por este solicitadas em virtude de ações propostas nos Estados e Territórios para execução ou anulação de atos e decisões dos órgãos ou da autoridade a que se refere a alínea anterior;
 
-g) [redação anterior não preservada na fonte]
+g) promover em juízo, no Distrito Federal, qualquer procedimento necessário ao cumprimento das decisões do Conselho Superior de Previdência Social e do Departamento Nacional de Previdência Social, bem como do Ministro do Trabalho, Indústria e Comércio, em matéria de previdência social;
+
+h) recorrer das decisões dos órgãos e autoridades competentes em matéria de previdência social e requerer revisão das decisões do Conselho Superior de Previdência Social, que lhe pareçam contrárias à lei.
 
 # Seção III
 
@@ -3871,7 +3925,7 @@ e) funcionar em juízo, em primeira instância, ou designar os procuradores que 
 
 f) admitir e dispensar o pessoal extranumerário da Secretaria e prorrogar o expediente remunerado dos funcionários e extranumerários;
 
-g) [redação anterior não preservada na fonte]
+g) apresentar, até 31 de março de cada ano, ao Ministro do Trabalho, Indústria e Comércio, o relatório dos trabalhos da Procuradoria no ano anterior, com as observações e sugestões que julgar convenientes.
 
 # Seção IV
 
@@ -3885,9 +3939,9 @@ Parágrafo único. Aos procuradores é facultado, nos processos em que oficiarem
 
 # Da Secretaria
 
-Art. 760 [redação anterior não preservada na fonte]
+Art. 760. A Procuradoria da Previdência Social terá um Secretaria dirigida por um chefe designado pelo Procurador Geral.
 
-Art. 761 [redação anterior não preservada na fonte]
+Art. 761. A Secretaria terá o pessoal designado pelo Ministro do Trabalho, Indústria e Comércio.
 
 Art. 762. À Secretaria da Procuradoria de Previdência Social compete executar serviços idênticos aos referidos no art. 753.
 
@@ -3938,6 +3992,8 @@ Art. 772. Os atos e termos processuais, que devam ser assinados pelas partes int
 Art. 773. Os termos relativos ao movimento dos processos constarão de simples notas, datadas e rubricadas pelos secretários ou escrivães.
 
 Art. 774 [redação anterior não preservada na fonte]
+
+Parágrafo único. Tratando-se de notificação postal, no caso de não ser encontrado o destinatário, ou no de recusa de recebimento, o Correio ficará obrigado, pena de responsabilidade do servidor, a devolvê-la, no prazo de 48 horas, ao tribunal de origem.
 
 Art. 775 [redação anterior não preservada na fonte]
 
@@ -4131,7 +4187,7 @@ Art. 799. Nas causas de jurisdição da Justiça do Trabalho, somente podem ser 
 
 § 1º As demais exceções serão alegadas como matéria de defesa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Das decisões sobre exceções de suspeição e incompetência, salvo, quanto a estas, se terminativas do feito, não caberá recurso, podendo, no entanto, as partes alegá-las novamente no recurso que couber da decisão final.
 
 Art. 800 [redação anterior não preservada na fonte]
 
@@ -4245,7 +4301,7 @@ Art. 819. O depoimento das partes e testemunhas que não souberem falar a língu
 
 Art. 820. As partes e testemunhas serão inquiridas pelo juiz ou presidente, podendo ser reinquiridas, por seu intermédio, a requerimento dos vogais, das partes, seus representantes ou advogados.
 
-Art. 821 [redação anterior não preservada na fonte]
+Art. 821. Cada uma das partes não poderá indicar mais de três testemunhas, salvo quando se tratar de inquérito, caso em que esse número poderá ser elevado a seis.
 
 Art. 822. As testemunhas não poderão sofrer qualquer desconto pelas faltas ao serviço, ocasionadas pelo seu comparecimento para depor, quando devidamente arroladas ou convocadas.
 
@@ -4367,7 +4423,9 @@ Art. 850. Terminada a instrução, poderão as partes aduzir razões finais, em 
 
 Parágrafo único. O Presidente da Junta, após propor a solução do dissídio, tomará os votos dos vogais, e havendo divergência entre estes, poderá desempatar ou proferir decisão que melhor atenda ao cumprimento da lei e ao justo equilíbrio entre os votos divergentes e ao interesse social.
 
-Art. 851 [redação anterior não preservada na fonte]
+Art. 851. Os trâmites de instrução e julgamento da reclamação serão resumidos em ata, de que constará, na íntegra, a decisão.
+
+§ 1º Nos processos de exclusiva alçada das Juntas, será dispensável, a juízo do presidente, o resumo dos depoimentos, devendo constar da ata a conclusão do Tribunal quanto à matéria de fato.
 
 § 2º A ata será, pelo presidente ou juiz, junta ao processo, devidamente assinada, no prazo improrrogável de 48 horas, contado da audiência de julgamento, e assinada pelos vogais presentes à mesma audiência. [(Parágrafo único transformado em § 2º e com redação dada pelo Decreto-Lei nº 8.737, de 19/1/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8737-19-janeiro-1946-416811-publicacaooriginal-1-pe.html)
 
@@ -4465,7 +4523,7 @@ Art. 862. Na audiência designada, comparecendo ambas as partes ou seus represen
 
 Art. 863. Havendo acordo, o Presidente o submeterá à homologação do Tribunal na primeira sessão.
 
-Art. 864 [redação anterior não preservada na fonte]
+Art. 864. Não havendo acordo, ou não comparecendo ambas as partes ou uma delas, o presidente submeterá o processo a julgamento, depois de realizadas as diligências que entender necessárias e ouvida a Procuradoria.
 
 Art. 865. Sempre que, no decorrer do dissídio, houver ameaça de perturbação da ordem, o presidente requisitará à autoridade competente as providências que se tornarem necessárias.
 
@@ -4627,6 +4685,8 @@ IV - [redação anterior não preservada na fonte]
 
 § 1º Os incidentes do processo são resolvidos pelo próprio juízo ou tribunal, admitindo-se a apreciação do merecimento das decisões interlocutórias somente em recursos da decisão definitiva. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 8.737, de 19/1/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8737-19-janeiro-1946-416811-publicacaooriginal-1-pe.html)
 
+§ 2º A interposição de recurso para o Supremo Tribunal Federal não prejudicará a execução do julgado.
+
 Art. 894 [redação anterior não preservada na fonte]
 
 b) [(VETADA na Lei nº 11.496, de 22/6/2007)](http://www2.camara.leg.br/legin/fed/lei/2007/lei-11496-22-junho-2007-555749-veto-75121-pl.html)
@@ -4707,6 +4767,8 @@ b) [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 3º Na hipótese da alínea “a” deste artigo, o agravo será julgado pelo próprio tribunal, presidido pela autoridade recorrida, salvo se se tratar de decisão de Juiz do Trabalho de 1ª Instância ou de Juiz de Direito, quando o julgamento competirá a uma das Turmas do Tribunal Regional a que estiver subordinado o prolator da sentença, observado o disposto no art. 679, a quem este remeterá as peças necessárias para o exame da matéria controvertida, em autos apartados, ou nos próprios autos, se tiver sido determinada a extração de carta de sentença.
+
 Art. 898. Das decisões proferidas em dissídio coletivo que afete empresa de serviço público, ou, em qualquer caso, das proferidas em revisão, poderão recorrer, além dos interessados, o Presidente do Tribunal e a Procuradoria da Justiça do Trabalho.
 
 Art. 899 [redação anterior não preservada na fonte]
@@ -4721,9 +4783,9 @@ Art. 901. Sem prejuízo dos prazos previstos neste Capítulo, terão as partes v
 
 # DA APLICAÇÃO DAS PENALIDADES
 
-Art. 903 [redação anterior não preservada na fonte]
+Art. 903. As penalidades estabelecidas no Título anterior serão aplicadas pelo Juiz, ou Tribunal, que tiver de conhecer da desobediência, violação, recusa, falta ou coação, ex officio, ou mediante representação de qualquer interessado ou da Procuradoria da Justiça do Trabalho.
 
-Art. 904 [redação anterior não preservada na fonte]
+Art. 904. As sanções em que incorrerem as autoridades da Justiça Trabalho serão aplicadas pela autoridade ou Tribunal imediatamente superior, conforme o caso, ex officio, ou mediante representação de qualquer interessado ou da Procuradoria.
 
 Parágrafo único. Tratando-se de membro do Tribunal Superior do Trabalho será competente para a imposição de sanções o Senado Federal. [(Primitivo § 1º transformado em parágrafo único pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
