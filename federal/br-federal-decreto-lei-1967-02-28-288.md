@@ -36,7 +36,7 @@ Art. 5º A exportação de mercadorias da Zona Franca para o estrangeiro, qualqu
 
 Art. 6º As mercadorias de origem estrangeira estocadas na Zona Franca, quando saírem desta para comercialização em qualquer ponto do território nacional, ficam sujeitas ao pagamento de todos os impostos de uma importação do exterior, a não ser nos casos de isenção prevista em legislação específica. [(Retificado no DOU de 10/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-288-28-fevereiro-1967-376805-retificacao-37157-pe.html)
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º Os produtos industrializados na Zona Franca de Manaus, salvo os bens de informática e os veículos automóveis, tratores e outros veículos terrestres, suas partes e peças, excluídos os das posições 8711 a 8714 da Tarifa Aduaneira do Brasil (TAB), e respectivas partes e peças, quando dela saírem para qualquer ponto do Território Nacional, estarão sujeitos à exigibilidade do Imposto sobre Importação relativo a matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos de origem estrangeira neles empregados, calculado o tributo mediante coeficiente de redução de sua alíquota ad valorem, na conformidade do § 1º deste artigo, desde que atendam nível de industrialização local compatível com processo produtivo básico para produtos compreendidos na mesma posição e subposição da Tarifa Aduaneira do Brasil (TAB).
 
 § 1º O coeficiente de redução do imposto será obtido mediante a aplicação da fórmula que tenha:
 
@@ -49,6 +49,10 @@ II - no divisor, a soma dos valores de matérias-primas, produtos intermediário
 § 3º Os projetos para produção de bens sem similares ou congêneres na Zona Franca de Manaus, que vierem a ser aprovados entre o início da vigência desta lei e o da lei a que se refere o § 2º, poderão optar pela fórmula prevista no § 1º.
 
 § 4º Para os produtos industrializados na Zona Franca de Manaus, salvo os bens de informática e os veículos automóveis, tratores e outros veículos terrestres, suas partes e peças, excluídos os das posições 8711 a 8714 da Tarifa Aduaneira do Brasil (TAB), cujos projetos tenham sido aprovados pelo Conselho de Administração da Suframa até 31 de março de 1991 ou para seus congêneres ou similares, compreendidos na mesma posição e subposição da Tarifa Aduaneira do Brasil (TAB), constantes de projetos que venham a ser aprovados, no prazo de que trata o art. 40 do Ato das Disposições Constitucionais Transitórias, a redução de que trata o caput deste artigo será de oitenta e oito por cento.
+
+§ 5º A exigibilidade do Imposto sobre Importação, de que trata o caput deste artigo, abrange as matérias-primas, produtos intermediários, materiais secundários e de embalagem empregados no processo produtivo industrial do produto final, exceto quando empregados por estabelecimento industrial localizado na Zona Franca de Manaus, de acordo com projeto aprovado com processo produtivo básico, na fabricação de produto que, por sua vez tenha sido utilizado como insumo por outra empresa, não coligada à empresa fornecedora do referido insumo, estabelecida na mencionada Região, na industrialização dos produtos de que trata o parágrafo anterior.
+
+§ 6º O Poder Executivo fixará os processos produtivos básicos, com base em proposta conjunta dos órgãos competentes do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, do Ministério da Ciência, Tecnologia e Inovação e da Superintendência da Zona Franca de Manaus (Suframa), no prazo máximo de 120 (cento e vinte) dias, contado da data de protocolização junto ao Grupo Técnico Interministerial de Análise de Processos Produtivos Básicos (GT-PPB).
 
 § 7º A redução do Imposto sobre Importação, de que trata este artigo, somente será deferida a produtos industrializados previstos em projeto aprovado pelo Conselho de Administração da Suframa que:
 
@@ -66,15 +70,27 @@ d) níveis crescentes de produtividade e de competitividade;
 
 e) reinvestimento de lucros na região; e
 
+f) investimento na formação e capacitação de recursos humanos para o desenvolvimento científico e tecnológico.
+
 § 8º Para os efeitos deste artigo, consideram-se:
 
 a) produtos industrializados os resultantes das operações de transformação, beneficiamento, montagem e recondicionamento, como definidas na legislação de regência do Imposto sobre Produtos Industrializados;
+
+b) processo produtivo básico é o conjunto mínimo de operações, no estabelecimento fabril, que caracteriza a efetiva industrialização de determinado produto.
+
+§ 9º Os veículos automóveis, tratores e outros veículos terrestres, suas partes e peças, excluídos os das posições e subposições 8711 a 8714 da Tabela Aduaneira do Brasil (TAB) e respectivas partes e peças, industrializados na Zona Franca de Manaus, quando dela saírem para qualquer ponto do Território Nacional, estarão sujeitos à exigibilidade do Imposto sobre Importação relativo a matérias-primas, produtos intermediários, materiais secundários e de embalagem, componentes e outros insumos, de origem estrangeira e neles empregados, conforme coeficiente de redução estabelecido neste artigo, ao qual serão acrescidos cinco pontos percentuais.
+
+§ 10. Em nenhum caso o percentual previsto no parágrafo anterior poderá ser superior a cem.
 
 § 14. [(VETADO na Lei nº 13.755, de 10/12/2018)](http://www2.camara.leg.br/legin/fed/lei/2018/lei-13755-10-dezembro-2018-787430-veto-156921-pl.html)
 
 Art. 8º As mercadorias de origem nacional destinadas à Zona Franca com a finalidade de serem reexportadas para outros pontos do território nacional serão estocadas em armazéns, ou embarcações, sob controle da Superintendência e pagarão todos os impostos em vigor para a produção e circulação de mercadorias no país.
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º Estão isentas do Imposto sobre Produtos Industrializados (IPI) todas as mercadorias produzidas na Zona Franca de Manaus, quer se destinem ao seu consumo interno, quer à comercialização em qualquer ponto do Território Nacional.
+
+§ 1º A isenção de que trata este artigo, no que respeita aos produtos industrializados na Zona Franca de Manaus que devam ser internados em outras regiões do País, ficará condicionada à observância dos requisitos estabelecidos no art. 7º deste decreto-lei.
+
+§ 2º A isenção de que trata este artigo não se aplica às mercadorias referidas no § 1º do art. 3º deste Decreto-Lei, excetuados os quadriciclos e triciclos e as respectivas partes e peças.
 
 CAPÍTULO III
 

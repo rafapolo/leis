@@ -250,7 +250,7 @@ Art. 35. O Ministro da Fazenda disporá quanto à exigência de guia de importa�
 
 Art. 36. O Poder Executivo poderá fixar limites máximos globais das importações a serem realizadas anualmente pela Zona Franca de Manaus.
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. As mercadorias estrangeiras importadas para a Zona Franca de Manaus, quando desta saírem para outros pontos do Território Nacional, ficam sujeitas ao pagamento de todos os impostos exigíveis sobre importações do exterior.
 
 Parágrafo único. Excetuam-se do disposto neste artigo as hipóteses de:
 
