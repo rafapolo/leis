@@ -196,6 +196,8 @@ CAPÍTULO IV
 
 Das Disposições Finais
 
+Art. 42. (Revogado)
+
 Art. 43. Os empréstimos destinados ao financiamento da construção ou da venda de unidades mobiliárias Poderão ser garantidos pela caução, cessão parcial ou cessão fiduciária dos direitos decorrentes de alienação de imóveis, aplicando-se, no que couber, o disposto nos parágrafos primeiro e segundo do artigo 22 da Lei número 4.864, de 29 de novembro de 1965.
 
 Parágrafo único. As garantias a que se refere êste artigo constituem direitos reais sôbre os respectivos imóveis.

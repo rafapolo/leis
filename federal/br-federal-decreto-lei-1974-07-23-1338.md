@@ -10,21 +10,31 @@ Art. 1º A partir do exercício financeiro de 1975, ano-base de 1974, os benefí
 
 Art. 2º As pessoas físicas poderão reduzir o imposto sobre a renda devido de acordo com a sua declaração em cada exercício, em montante equivalente aos valores que resultarem da aplicação dos percentuais abaixo especificados sobre as quantias que voluntária e efetivamente aplicarem, no ano-base, diretamente ou por intermédio de instituições financeiras autorizadas, em quaisquer dos investimentos de interesse econômico ou social enumerados a seguir, observadas as limitações respectivas e a de que trata o § 1º:
 
+a) (Revogado)
+
 b) aquisição de quotas de fundos em condomínio ou subscrição de ações de sociedades de investimentos autorizadas a funcionar pelo Banco Central do Brasil e que tenham por objeto a administração de carteira diversificada de títulos e valores mobiliários: 9% (nove por cento);
+
+c) (Revogado)
 
 d) aquisição de debêntures, com prazo de vencimento não inferior a 2 (dois) anos e cláusula de correção monetária aos mesmos índices das Obrigações Reajustáveis do Tesouro Nacional, colocadas no mercado com autorização do Banco Central do Brasil, através de instituições financeiras: 5% (cinco por cento);
 
 e) aquisição de debêntures conversíveis em ações, com prazo de vencimento não inferior a 2 (dois) anos e cláusula de correção monetária aos mesmos índices das Obrigações Reajustáveis do Tesouro Nacional, colocadas no mercado com autorização do Banco Central do Brasil, através de instituições financeiras: 6% (seis por certo);
 
+f) (Revogado)
+
+g) (Revogado)
+
+h) (Revogado)
+
 i) [redação anterior não preservada na fonte]
 
 j) [redação anterior não preservada na fonte]
 
-l) [redação anterior não preservada na fonte]
+l) subscrição de ações de sociedades anônimas de capital aberto, integralizadas mediante a conversão de debêntures, sem prejuízo da redução do imposto que tenha sido utilizada em consequência da aquisição das debêntures convertidas, desde que satisfeitas as condições enumeradas no § 4º do artigo 4º, no caso de levantamento da indisponibilidade ou da custódia, antes do término do prazo ali previsto: 25% (vinte e cinco por cento);
 
-m) [redação anterior não preservada na fonte]
+m) subscrição de ações de sociedades anônimas de capital aberto, dedicadas a empreendimentos turísticos aprovados pelo Conselho Nacional de Turismo: 25% (vinte e cinco por cento);
 
-o) [redação anterior não preservada na fonte]
+o) depósitos em cadernetas de poupança do Sistema Financeiro da Habitação: 4% (quatro por cento) do saldo médio anual de valor não superior a 400 (quatrocentas) Unidades Padrão de Capital, aprovadas pelo Banco Nacional da Habitação para o mês de dezembro do ano-base.
 
 p) importâncias comprovadamente aplicadas, no transcurso do ano-base, em florestamento ou reflorestamento realizado de acordo com projeto aprovado pelo Instituto Brasileiro de Desenvolvimento Florestal: 20% (vinte por cento).
 
@@ -48,7 +58,7 @@ p) importâncias comprovadamente aplicadas, no transcurso do ano-base, em flores
 
 § 6º Desde que seja devidamente atualizado o registro da emissão, inclusive no que diz respeito a preço de lançamento, se for o caso, o prazo estabelecido no parágrafo anterior poderá ser prorrogado, a critério do Banco Central do Brasil, por até 5 (cinco) anos.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Vencido o período de indisponibilidade para qualquer dos benefícios mencionados nas alíneas "i", "j", "l", "m" e "n", poderá a pessoa física utilizar-se, uma única vez de nova redução do imposto, em percentual igual ao previsto na alínea "n", obrigando-se, todavia, a manter indisponíveis ou custodiadas as mesmas ações por um período de 2 (dois) anos, observado o disposto neste Decreto lei.
 
 § 8º No exercício financeiro de 1975, ano-base de 1974, se a pessoa física houver realizado investimentos compreendidos nas alíneas c e o deste artigo, poderá reduzir, do imposto devido de acordo com a declaração de rendimentos, até 6% (seis por cento) das importâncias efetivamente aplicadas, ou do saldo médio apurado, observada a limitação a que se refere o § 1º.
 
@@ -174,6 +184,14 @@ b) 25% (vinte e cinco por cento), quando distribuídos pelas demais sociedades a
 § 4º Excluem-se do disposto no parágrafo anterior os dividendos e bonificações em dinheiro recebidos de sociedades anônimas de capital aberto que tenham seus lucros tributados em razão de alíquotas reduzidas.
 
 Art. 11. Os rendimentos de bonificações e outros interesses, distribuídos, sob a forma de reinvestimento ou valorização de quotas, a pessoas físicas e jurídicas pelas sociedades de investimento e pelos fundos em condomínio de que trata o artigo 18 deste Decreto-lei, estão isentos de tributação na fonte ou na declaração.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+Parágrafo único. Os rendimentos previstos neste artigo, quando distribuídos em dinheiro a pessoas físicas, também estarão isentos de tributação na fonte ou na declaração.
 
 Art. 14. A partir do exercício financeiro de 1975, não se excluirão do lucro real das pessoas jurídicas, para apuração do lucro tributável, as receitas havidas de correções monetárias, ainda que sejam capitalizadas pela beneficiária.
 
