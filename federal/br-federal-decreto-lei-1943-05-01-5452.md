@@ -2280,7 +2280,7 @@ Art. 466. O pagamento de comissões e percentagens só é exigível depois de ul
 
 § 2º A cessação das relações de trabalho não prejudica a percepção das comissões e percentagens devidas na forma estabelecida por este artigo.
 
-Art. 467 [redação anterior não preservada na fonte]
+Art. 467. Em caso de rescisão de contrato de trabalho, havendo controvérsia sobre o montante das verbas rescisórias, o empregador é obrigado a pagar ao trabalhador, à data do comparecimento à Justiça do Trabalho, a parte incontroversa dessas verbas, sob pena de pagá-las acrescidas de cinqüenta por cento.
 
 Parágrafo único. O disposto no caput não se aplica à União, aos Estados, ao Distrito Federal, aos Municípios e às suas autarquias e fundações públicas.
 
