@@ -116,6 +116,8 @@ f) concessão, permissão e autorização de serviços públicos; e,
 
 g) credenciamento de pessoas físicas e jurídicas para fins determinados;
 
+h) contratos de parceria com entes privados.
+
 Art. 9º Para os fins da presente Lei, são consideradas:
 
 I - atividades públicas exclusivas, aquelas que só podem ser exercidas diretamente pelo Poder Público; e
@@ -148,13 +150,13 @@ V - Consultoria Técnica: apoiar tecnicamente a presidência e os demais membros
 
 VI - Casa Militar: promover contatos e efetuar providências no sentido de prestar apoio de natureza militar e de segurança ao Governador e ao Vice-Governador do Estado e às autoridades do Governo; resolver problemas técnicos-administrativos relacionados ao transporte de autoridades; prestar apoio à administração, manutenção e segurança dos prédios da Governadoria; executar as funções de segurança ostensiva e preventiva do Governador e do Vice-Governador do Estado; e participar de ações de desenvolvimento de sistemas de comunicações, segurança e apoio logístico;
 
-VII - [redação anterior não preservada na fonte]
+VII - Secretaria de Administração e Reforma do Estado: planejar, desenvolver e coordenar os sistemas administrativos de gestão de pessoal, patrimônio, materiais, transportes e comunicações internas, no âmbito da Administração Pública Estadual; coordenar a aplicação das políticas de pessoal e da remuneração do funcionalismo; representar o Poder Executivo nas relações e negociações com os servidores públicos estaduais; promover, supervisionar e avaliar a execução de planos e projetos de tecnologia da informação; modernização e reforma administrativa do Estado e desenvolvimento organizacional aplicados à Administração Pública Estadual, servindo como órgão disciplinador dos Sistemas de Compras, Licitações e Contratos e executor da publicação dos atos, despachos e expedientes do Governo na Imprensa Oficial, inclusive em meio digital;
 
 VIII - Secretaria de Ciência, Tecnologia e Meio Ambiente: formular, fomentar e executar as ações de política estadual de desenvolvimento científico, tecnológico e de inovação; planejar, coordenar e implementar a política estadual de proteção do meio ambiente e dos recursos hídricos; promover e apoiar ações e atividades de incentivo à ciência, as ações de ensino superior, pesquisa científica e extensão, bem como apoiar as ações de polícia científica e medicina legal; além de instituir e gerir centros tecnológicos;
 
 IX - Secretaria de Desenvolvimento Econômico, Turismo e Esportes: planejar, fomentar e executar a política de desenvolvimento econômico nos setores industrial, comercial e de serviços; identificar, atrair e apoiar investimentos voltados à expansão das atividades produtivas no Estado; estimular, apoiar e orientar as atividades de turismo e de expansão dos investimentos no setor; planejar e incentivar as parcerias com a iniciativa privada, ações e programas de implantação de empreendimentos estruturadores e fomentadores da economia estadual; promover ações voltadas à prática de atividades desportivas; e executar as atribuições do Estado no Sistema Nacional de Metrologia;
 
-X - [redação anterior não preservada na fonte]
+X - Secretaria de Defesa Social: promover a defesa dos direitos do cidadão e da normalidade social, através dos órgãos e mecanismos de segurança pública, integrar as ações do Governo com vistas à preservação da ordem pública e da incolumidade das pessoas e do patrimônio no âmbito do Estado; planejar, coordenar e controlar as atividades de polícia ostensiva, de polícia judiciária e a apuração de infrações penais, e de defesa civil, prevenção e combate a sinistro; prover a execução das ações de polícia técnica e científica e de medicina legal; exercer as atribuições de polícia administrativa e de fiscalização de atividades potencialmente danosas; manter-se articulada com órgãos competentes para a execução da polícia ostensiva de guarda, de trânsito e do meio ambiente; realizar serviços de resgate, busca e salvamento, socorro e atendimento pré-hospitalar emergencial às vítimas de acidentes e calamidades; e assegurar, por atuação conjunta dos seus órgãos de segurança, a execução das políticas públicas de prevenção e repressão à criminalidade e de prevenção e controle de sinistro; controlar e manter em funcionamento o sistema penitenciário do Estado, mediante a guarda e administração dos estabelecimentos prisionais, buscando a ressocialização do apenado;
 
 XI - Secretaria de Educação e Cultura: garantir o acesso da população ao ensino no nível básico; manter a rede pública de ensino; promover ações articuladas com a rede pública municipal de ensino; supervisionar instituições públicas e privadas de ensino do Sistema Estadual de Educação; desenvolver programas permanentes de melhoria da qualidade de ensino e da capacitação do quadro da educação do Estado; formular e executar a política cultural do Estado; promover ações e atividades de incentivo à cultura em todas as suas manifestações e formas; promover ações para viabilizar o apoio técnico e financeiro necessário à produção cultural no Estado; executar a política de preservação e conservação da memória do patrimônio histórico, arqueológico, artístico, documental e cultural do Estado; e promover a transformação da produção cultural em atividade econômica capaz de gerar empregos e renda;
 
@@ -164,7 +166,7 @@ XIII - Secretaria de Infra-Estrutura: coordenar a formulação e a execução da
 
 XIV - Secretaria de Planejamento: planejar, desenvolver e acompanhar ações que visem o desenvolvimento territorial, econômico e social do Estado de Pernambuco; coordenar o processo de planejamento governamental, inclusive o plano plurianual; coordenar a descentralização das ações governamentais; coordenar o planejamento regional e metropolitano; normatizar os procedimentos relativos ao processo de elaboração, execução e acompanhamento da legislação orçamentária do Estado; e coordenar o processo de elaboração das diretrizes orçamentárias e os orçamentos estaduais;
 
-XV - [redação anterior não preservada na fonte]
+XV - Secretaria de Desenvolvimento Social e Cidadania: Planejar, coordenar e executar, no âmbito de sua competência, políticas sociais integradas de cidadania, assistência social e de desenvolvimento local, com vistas a superação dos indicadores de pobreza no campo e na cidade a partir da implementação de programas que possibilitem a inclusão social através de ações destinadas à melhoria das relações de trabalho, criação de oportunidades de emprego e geração de renda, ampliação da política estadual de amparo e assistência às crianças, aos adolescentes, aos idosos e às pessoas deficientes; prestação de assessoria, assistência judiciária, defesa da cidadania à população, proteção ao consumidor e da promoção da política de atendimento à criança e ao adolescente, autores ou envolvidos em ato infracional, visando a sua proteção e a garantia de seus direitos fundamentais.
 
 XVI - Secretaria de Saúde: planejar, desenvolver e executar a política sanitária do Estado, orientar e controlar as ações que visem ao atendimento integral e equânime das necessidades de saúde da população; exercer as atividades de fiscalização e poder de polícia de vigilância sanitária; e coordenar e acompanhar o processo de municipalização do Sistema Único de Saúde;
 
@@ -234,17 +236,17 @@ b) Fundações:
 
 Art. 14. A estrutura funcional das Secretarias de Estado será integrada pelos seguintes órgãos:
 
-I - [redação anterior não preservada na fonte]
+I - Secretarias Executivas;
 
-II - [redação anterior não preservada na fonte]
+II - Gerências Gerais, Gerências de Programas;
 
-III - [redação anterior não preservada na fonte]
+III - Superintendências;
 
-IV - [redação anterior não preservada na fonte]
+IV - Chefias de Gabinete/Gestores Regionais/Gestores de Áreas e Gerências;
 
-V - [redação anterior não preservada na fonte]
+V - Gestores de Projetos/Gestores de Unidades; e
 
-VI - [redação anterior não preservada na fonte]
+VI - Assessoria.
 
 Parágrafo único. As atribuições e funcionamento dos órgãos integrantes da estrutura do Poder Executivo serão definidos em regulamento.
 
@@ -334,6 +336,10 @@ Art. 25. O Servidor Público, salvo se exercente de cargo comissionado sem outro
 
 Art. 26 [redação anterior não preservada na fonte]
 
+I - o exercício de cargo em comissão, ou função gratificada, de direção e assessoramento superior, constante dos quadros funcionais do órgão ou entidade interessada, a critério do Governador do Estado;
+
+II - o desempenho de atividades correlatas às funções do cargo que ocupa.
+
 **Subseção II**
 
 **Militares**
@@ -343,6 +349,10 @@ Art. 27. O exercício das funções públicas exclusivas, de natureza policial m
 Art. 28. O Militar do Estado afastado pela prática de falta grave, nos termos da legislação que lhe for aplicável, não poderá participar de concurso público para provimento de cargo, emprego ou função na administração pública estadual, direta ou indireta. (Declarado inconstitucional por decisão do STF, proferida na ADI nº 2893/2003, no dia 17 de junho de 2024, publicada no dia 3 de julho de 2024, no DJE, com trânsito em julgado, no dia 9 de agosto de 2024.)
 
 Art. 29 [redação anterior não preservada na fonte]
+
+I - o exercício de cargo em comissão, ou função gratificada, de direção e assessoramento superior, constante dos quadros funcionais do órgão ou entidade interessada, a critério do Governador do Estado;
+
+II - o desempenho de atividades correlatas às funções que lhe são próprias, respeitadas, quando houver, as condições e quantitativos fixados em lei.
 
 Art. 30. O Militar do Estado é contribuinte obrigatório do sistema próprio de previdência estadual.
 
@@ -388,7 +398,9 @@ Parágrafo único. A descentralização controlada operar-se-á na forma e condi
 
 Art. 42. O Estado poderá repassar as atividades públicas não-exclusivas que desempenha às entidades privadas que prestam serviços similares, credenciadas junto ao Sistema Integrado de Prestação de Serviços Públicos Não Exclusivos, mediante credenciamento ou convênio, em atendimento ao interesse público.
 
-Art. 43 [redação anterior não preservada na fonte]
+Parágrafo único. O Estado poderá contratar, mediante prévia licitação, a gestão de equipamentos públicos voltados ao abastecimento alimentar, a realização de feiras e eventos, a guarda e exibição de bens integrantes do patrimônio histórico, cultural e arqueológico, e aqueles destinados a servir de terminais de transportes públicos de passageiros.
+
+Art. 43. O Estado poderá firmar, na forma estabelecida em lei, termo de parceria com entes privados para a prestação de serviços públicos, precedidos ou não de obras e serviços.
 
 **TITULO V**
 
@@ -428,7 +440,7 @@ Art. 48. O Poder Executivo emprestará atenção especial às ações de saúde 
 
 Art. 49. Os atuais cargos comissionados e funções gratificadas dos quadros da administração direta, autárquica e fundacional do Poder Executivo serão considerados automaticamente extintos a partir da aprovação, por decreto, dos regulamentos dos respectivos órgãos e entidades e da vigência da lei que aprovar as respectivas programações orçamentárias.
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. O valor da hora-aula, para fins de ensino, nos órgãos e entidades da administração direta e indireta do Poder Executivo será classificado e definido mediante decreto, vedada sua concessão ou utilização para remunerar grupos de trabalhos, comissões ou qualquer outra atividade.
 
 Art. 51. Fica o Poder Executivo autorizado a promover a cisão, transformação, fusão e a extinção, por incorporação à Pernambuco Participações e Investimentos S/A - PERPART, das entidades abaixo discriminadas:
 
@@ -478,7 +490,7 @@ Art. 58. As Secretarias de Estado passam a ser as seguintes:
 
 I - Secretaria de Administração e Reforma do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Secretaria de Desenvolvimento Social e Cidadania;
 
 III - Secretária de Ciência, Tecnologia e Meio Ambiente;
 
@@ -574,7 +586,7 @@ II - pelas carreiras não exclusivas de Estado, integradas por empregos público
 
 § 1º Para o exercício de suas competências, e até criação dos empregos públicos necessários, as autarquias criadas por esta Lei contarão com pessoal oriundo dos órgãos e entidades integrantes da estrutura administrativa do Poder Executivo, em especial da Pernambuco Participações e Investimentos S/A-PERPART e Instituto de Recursos Humanos de Pernambuco - IRH-PE, que lhes sejam cedidos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Quando da criação dos empregos públicos para cada uma das autarquias criadas, a Lei disporá sobre a transferência do pessoal que lhes for cedido, mantida a mesma natureza jurídica dos respectivos contratos, dos que venham a optar pela permanência em cada uma das entidades, os quais comporão quadro suplementar em extinção.
 
 Art. 64. Permanecem em vigor a estrutura organizacional básica das autarquias e fundações.
 
@@ -598,7 +610,7 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 69. Ficam criados nos quadros de empregos públicos da administração direta do Poder Executivo os empregos públicos de Gestor Público I, II, III e IV, constantes dos anexos desta Lei, nos quantitativos, nomenclatura, nível salarial e atribuições ali indicados.
 
-Art. 71 [redação anterior não preservada na fonte]
+Art. 71. A jornada especial de trabalho, em regime de plantão, aplicável às atividades de segurança, custódia, saúde e arrecadação e fiscalização de tributos, será fixada em razão das necessidades dos serviços, respeitada a proporcionalidade de uma hora de trabalho para três de repouso, observado o disposto no parágrafo único do artigo 8º da [Lei n° 9.627, de 11 de dezembro de 1984](https://legis.alepe.pe.gov.br/?lo96271984) e as situações especiais definidas em regulamento.
 
 (Regulamentado pelo [Decreto nº 44.128, de 20 de fevereiro de 2017.)](https://legis.alepe.pe.gov.br/?lo441282017)
 
