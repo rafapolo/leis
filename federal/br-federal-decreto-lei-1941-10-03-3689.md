@@ -1554,6 +1554,8 @@ IX - os ministros do Tribunal de Contas;
 
 X - os cidadãos que já tiverem exercido efetivamente a função de jurado, salvo quando excluídos da lista por motivo de incapacidade para o exercício daquela função;
 
+XI - os delegados de polícia e os guardas-civis dos Estados e Territórios, ativos ou inativos.
+
 Art. 296. Os inferiores e praças de pré, onde for possível, serão recolhidos à prisão, em estabelecimentos militares, de acordo com os respectivos regulamentos.
 
 Art. 297. Para o cumprimento de mandado expedido pela autoridade judiciária, a autoridade policial poderá expedir tantos outros quantos necessários às diligências, devendo neles ser fielmente reproduzido o teor do mandado original.
