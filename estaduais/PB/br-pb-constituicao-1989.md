@@ -560,6 +560,8 @@ SUBSEÇÃO II
 
 DA EMENDA À CONSTITUIÇÃO
 
+Art. 62. A Constituição poderá ser emendada mediante proposta: I - de um terço, no mínimo, dos membros da Casa; II - do Governador do Estado; III - de mais de um terço das Câmaras Municipais manifestando-se, cada uma delas, pela maioria relativa de seus membros; IV - de cidadãos, mediante iniciativa popular assinada manual ou digitalmente, desde que, contida devida certificação, por no mínimo, um por cento dos eleitores estaduais, distribuídos, no mínimo, em um décimo dos Municípios, com não menos de um por cento dos eleitores de cada um deles. §1º A Constituição não poderá ser emendada em qualquer dos casos previstos no art. 60, § 1º da Constituição Federal. §2º A proposta será discutida e votada na Assembleia Legislativa, em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos de seus membros. §3º A emenda à Constituição será promulgada pela Mesa da Assembleia Legislativa, com número de ordem. §4º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa.
+
 38
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
