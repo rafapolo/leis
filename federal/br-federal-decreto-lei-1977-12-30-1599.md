@@ -56,6 +56,8 @@ Grupo IV - No segundo semestre de cada ano proporcionalmente a variação nomina
 
 § 7º  Para os produtos não tabelados definidos no caput do artigo 1º, quando importados, os seus preços às companhias distribuidoras serão formados pela soma dos custos de importação e do imposto único respectivos."
 
+§ 8º  O valor da correção do custo CIF do petróleo bruto, considerado na forma e para os efeitos do § 3º deste artigo, aplicado sobre as quantidades de petróleo bruto e derivados existentes na Petróleo Brasileiro S/A - PETROBRÁS, na data de cada correção, será, a partir do exercício social a ser encerrado em 31 de dezembro de 1980, inclusive, registrado em conta especial na PETROBRÁS, para atender a despesas com prospecção e extração de petróleo em território nacional".
+
 Art. 2º (Revogado)
 
 Art. 3º  Este Decreto-Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
