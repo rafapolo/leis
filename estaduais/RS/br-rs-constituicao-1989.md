@@ -936,77 +936,61 @@ dada pela Emenda Constitucional n.º 76, de 01/03/19 )
 Parágrafo único. A lei não poderá estabelecer qualquer
 forma de contagem de tempo de contribuição fictício, ressalvado o direito
 
-Art. 38. O servidor público será aposentado:
-
-I - por invalidez
 permanente, sendo os proventos integrais quando decorrente de acidente em
 serviço, moléstia profissional ou doença grave, contagiosa ou incurável,
 especificadas em lei, e proporcionais nos demais casos;
 
-II -
 compulsoriamente, aos setenta anos de idade, com proventos proporcionais ao
 tempo de serviço;
 
-III -
 voluntariamente:
 
-a) aos trinta e cinco
 anos de serviço, se homem, e aos trinta, se mulher, com proventos integrais;
 
-b) aos trinta anos de
 efetivo exercício em funções de magistério, se professor, e vinte e cinco, se
 professora, com proventos integrais;
 
-c) aos trinta anos de
 serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionais
 a esse tempo;
 
-d) aos sessenta e
 cinco anos de idade, se homem, e aos sessenta, se mulher, com proventos
 proporcionais ao tempo de serviço.
 
-§ 1.º
 Lei complementar poderá estabelecer exceções ao disposto no inciso III,
 alíneas a e c, no caso de exercício de atividades consideradas penosas,
 insalubres ou perigosas.
 
-§ 2.º A lei disporá sobre a aposentadoria em cargos
 ou empregos temporários.
 
-§ 3.º Os proventos da aposentadoria serão revistos,
 na mesma proporção e na mesma data, sempre que se modificar a remuneração dos
 servidores em atividade, sendo também estendidos aos inativos quaisquer
 benefícios ou vantagens posteriormente concedidos aos servidores em atividade,
 inclusive quando decorrentes da transformação ou reclassificação do cargo ou
 função em que se deu a aposentadoria.
 
-§ 4.º Na contagem do tempo para a aposentadoria do servidor aos trinta e
 cinco anos de serviço, e da servidora aos trinta, o período de exercício de
 atividades que assegurem direito a aposentadoria especial será acrescido de um
 sexto e de um quinto, respectivamente. (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 178/STF, DJE de 26/04/96)
 
-§
 5.º As aposentadorias dos servidores
 públicos estaduais, inclusive membros do Poder Judiciário, do Ministério
 Público e do Tribunal de Contas do Estado serão custeados com recursos
 provenientes do Tesouro do Estado e das contribuições dos servidores, na forma
+da lei complementar.
 
-§
 6.º As aposentadorias dos servidores das
 autarquias estaduais e das fundações públicas serão custeados com recursos
 provenientes da instituição correspondente e das contribuições de seus
 servidores, na forma da lei complementar. (Incluído
 pela Emenda Constitucional n.º 9, de 12/07/95 )
 
-§
 7.º Na hipótese do parágrafo anterior,
 caso a entidade não possua fonte própria de receita, ou esta seja insuficiente,
 os recursos necessários serão complementados pelo Tesouro do Estado, na forma
 da lei complementar. (Incluído
 pela Emenda Constitucional n.º 9, de 12/07/95 )
 
-§
 8.º Os recursos provenientes das
 contribuições de que tratam os parágrafos anteriores serão destinados
 exclusivamente a integralizar os proventos de aposentadoria, tendo o
@@ -7082,7 +7066,6 @@ Art. 37. O Estado implementará, a partir de 1990, o
 plano emergencial de erradicação do analfabetismo, valendo-se de meios
 existentes no sistema estadual de ensino e de recursos comunitários.
 
-Art. 38. O Poder Executivo, dentro de cento e oitenta
 dias contados da promulgação da Constituição, encaminhará projetos da Lei
 Orgânica da Saúde e do Código Sanitário do Estado, com natureza de lei
 complementar. (Declarada a
