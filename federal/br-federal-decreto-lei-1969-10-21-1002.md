@@ -4536,7 +4536,7 @@ Art. 498. O Superior Tribunal Militar poderá proceder à correição parcial:
 
 a) a requerimento das partes, para o fim de ser corrigido erro ou omissão inescusáveis, abuso ou ato tumultuário, em processo, cometido ou consentido por juiz, desde que, para obviar tais fatos, não haja recurso previsto neste Código;
 
-b) [redação anterior não preservada na fonte]
+b) mediante representação do Ministro Corregedor-Geral, para corrigir arquivamento irregular em inquérito ou processo.
 
 § 1º É de cinco dias o prazo para o requerimento ou a representação, devidamente fundamentados, contados da data do ato que os motivar.
 
