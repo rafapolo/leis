@@ -2680,6 +2680,7 @@ Constituição da República Federativa do Brasil, a do Estado de Pernambuco, a
 Lei Orgânica do Município do Recife, observar as demais Leis, promover o bem
 coletivo, a igualdade social e exercer o meu (mandato ou cargo) sob a inspiração
 das tradições democráticas, históricas, libertárias e heróicas do bravo povo
+recifense”.
 Art. 163 - A família, base da sociedade, tem proteção especial do Município, a
 quem competirá assisti-la de todas as formas, criando mecanismos para coibir a
 violência no âmbito de suas relações.
