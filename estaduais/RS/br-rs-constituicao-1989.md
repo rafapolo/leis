@@ -4682,8 +4682,8 @@ de vinte mil habitantes e para todos os Municípios integrantes da região
 metropolitana e das aglomerações urbanas, além de contemplar os aspectos de
 interesse local, de respeitar a vocação ecológica, o meio ambiente e o
 patrimônio cultural, serão compatibilizados com as diretrizes do planejamento
+do desenvolvimento regional.
 
-§
 1.º Os demais Municípios deverão
 elaborar diretrizes gerais de ocupação do território que garantam, através de
 lei, as funções sociais da cidade e da propriedade.
