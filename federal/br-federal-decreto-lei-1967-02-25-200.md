@@ -28,6 +28,10 @@ c) Sociedades de Economia Mista.
 
 Parágrafo único. As entidades compreendidas na Administração Indireta vinculam-se ao Ministério em cuja área de competência estiver enquadrada sua principal atividade. [(Primitivo § 1º transformado em parágrafo único pela Lei nº 7.596, de 10/4/1987)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7596-10-abril-1987-368125-norma-pl.html)
 
+§ 2º
+
+§ 3º
+
 Art. 5º Para os fins desta lei, considera-se:
 
 I - Autarquia - o serviço autônomo, criado por lei, com personalidade jurídica, patrimônio e receita próprios, para executar atividades típicas da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada.
@@ -1328,7 +1332,7 @@ Art. 177. Os conselhos, comissões e outros órgãos colegiados que contarem com
 
 Parágrafo único. Excetuam-se do disposto neste artigo os órgãos incumbidos do julgamento de litígios fiscais e os legalmente competentes para exercer atribuições normativas e decisórias relacionadas com os impostos de importação e exportação, e medidas cambiais correlatas.
 
-Art. 178 [redação anterior não preservada na fonte]
+Art. 178. As autarquias, as empresas públicas e as sociedades de economia mista, integrantes da Administração Federal Indireta, bem assim as fundações criadas pela União ou mantidas com recursos federais, sob supervisão ministerial, e as demais sociedades sob o controle direto ou indireto da União, que acusem a ocorrência de prejuízos, estejam inativas, desenvolvam atividades já atendidas satisfatoriamente pela iniciativa privada ou não previstas no objeto social, poderão ser dissolvidas ou incorporadas a outras entidades, a critério e por ato do Poder Executivo, resguardados os direitos assegurados, aos eventuais acionistas minoritários, nas leis e atos constitutivos de cada entidade.
 
 Art. 179. Observado o disposto no art. 13 da Lei n° 4.320, de 17 de março de 1964, o Ministério do Planejamento e Coordenação Geral atualizará, sempre que se fizer necessário, o esquema de discriminação ou especificação dos elementos da despesa orçamentária.
 
