@@ -120,7 +120,7 @@ I - Ocorrer falecimento, renúncia por escrito, cassação dos direitos polític
 
 II - Deixar de tomar posse, sem motivo justo aceito pela Câmara, dentro do prazo estabelecido em lei;
 
-III - [redação anterior não preservada na fonte]
+III - deixar de comparecer, em cada sessão legislativa anual, à terça parte das sessões ordinárias da Câmara Municipal, salvo por motivo de doença comprovada, licença ou missão autorizada pela edilidade; ou, ainda, deixar de comparecer a cinco sessões extraordinárias convocadas pelo prefeito, por escrito e mediante recibo de recebimento, para apreciação de matéria urgente, assegurada ampla defesa, em ambos os casos.
 
 IV - Incidir nos impedimentos para o exercício do mandato, estabelecidos em lei e não se desincompatibilizar até a posse, e, nos casos supervenientes, no prazo fixado em lei ou pela Câmara.
 
