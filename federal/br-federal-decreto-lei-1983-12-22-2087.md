@@ -14,6 +14,8 @@ Art. 1º A empresa deve recolher as contribuições descontadas da remuneração
 
 § 3º A inobservância do disposto neste artigo sujeitará o responsável, além da correção monetária, às sanções previstas nos artigos 82 e 86 da Lei nº 3.807, de 26 de agosto de 1960.
 
+Art. 2º (Revogado)
+
 Art. 3º Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Brasília, 22 de dezembro de 1983; 162º da Independência e 95º da República.
