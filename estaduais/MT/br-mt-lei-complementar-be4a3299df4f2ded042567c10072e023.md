@@ -16,6 +16,8 @@ Parágrafo único. V E T A D O.
 
 **Art. 2º** Após cada qüinqüênio ininterrupto de efetivo exercício no serviço público estadual, o servidor civil e militar fará jús a 03 (três) meses de licença, a título de prêmio por assiduidade, com remuneração do cargo efetivo, não permitida sua conversão em pecúnia, ou contagem de tempo em dobro para fins de aposentadoria.
 
+**Art. 3º** _(__revogado)_ **__**
+
 **Redação original.**
 
 Art. 3º O auxílio funeral, devido aos servidores públicos civis e militares. corresponderá ao valor equivalente às despesas desta natureza, devidamente comprovadas, no limite máximo de 10 (dez) vezes a menor remuneração paga no serviço público estadual, sendo concedido apenas uma vez, no caso de acúmulo legal de cargos.

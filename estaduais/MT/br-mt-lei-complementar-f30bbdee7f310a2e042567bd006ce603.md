@@ -2192,6 +2192,8 @@ Parágrafo único. Quando o exercício da função ou cargo em comissão de maio
 
 **Do Auxílio-Natalidade**
 
+**Art. 223** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 223. O auxílio-natalidade é devido à servidora, por motivo de nascimento de filho, em valor equivalente, a um vencimento mínimo do plano de carreira do órgão ou entidade, inclusive no caso de nati-morto.
@@ -2206,13 +2208,13 @@ Art. 223. O auxílio-natalidade é devido à servidora, por motivo de nascimento
 
 **Art. 224**. O salário-familia, definido na legislação específica, é devido ao servidor ativo ou ao inativo, por dependente econômico.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Consideram.se dependentes para efeito de percepção do salário-família: **__**
 
 I - o filho, até quatorze anos de idade ou inválido.
 
 II - o enteado e o menor que esteja sob sua tutela, comprovada a dependência econômica, e desde que não possua bens suficientes para o próprio sustento e educação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O salário-família somente será devido ao servidor que perceber remuneração, vencimento ou subsídio igual ou interior ao teto fixado para esse fim pelo Regime Geral de Previdência Socia. **__**
 
 **Redação original.**
 
@@ -2356,9 +2358,13 @@ Art. 238 À servidora que adotar ou obtiver guarda Judicial para fins de adoçã
 
 Art. 238. A servidora que adotar ou obtiver guarda judicial de criança de até 01 (um) ano de idade serão concedidos 90 (noventa) dias de licença remunerada, para ajustamento do adotado ao novo lar.
 
+§ 1º _(revogado)_ **_
+
 **Redação original.**
 
 § 1º No caso de adoção ou guarda judicial de criança com mais de 01 (um) ano de idade, o prazo de que trata este artigo será de 30 (trinta) dias.
+
+§ 2º _(revogado)_ **_
 
 **Redação original.**
 
@@ -2428,6 +2434,8 @@ d) [redação anterior não preservada na fonte]
 
 d) A mãe e o pai que comprovam dependência econômica do servidor;
 
+e) _(revogado_) **__**
+
 **Redação original.**
 
 e) A pessoa designada, maior de 60 (sessenta) anos e pessoa portadora de dificiência, que viva sob a dependência econômica do servidor.
@@ -2453,6 +2461,8 @@ c) [redação anterior não preservada na fonte]
 **Redação original.**
 
 c) O irmão órfão de pai e sem padrasto, até 21 (vinte e um) anos e o inválido, enquanto durar a invalidez, que comprovem dependência econômica do servidor;
+
+d) _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2603,6 +2613,8 @@ II - metade da remuneração, durante o afastamento em virtude de condenação, 
 § 1º Nos casos previstos no inciso I deste artigo, o servidor terá direito à integralização da remuneração, desde que absolvido.
 
 § 2º O pagamento do auxílio-reclusão cessará a partir do dia imediato àquele em que a servidor for posto em liberdade, ainda que condicional.
+
+§ 3º O auxilio reclusão somente será devido à família do servidor que perceber remuneração, vencimento ou subsídio igual ou inferior ao teto fixado para esse fim pelo Regime Geral de Previdência Sócial. **__**
 
 **CAPÍTULO III**
 
