@@ -620,7 +620,7 @@ Art. 184 Constituem patrimônio do Município seus bens móveis, os imóveis de 
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
-Art. 185 [redação anterior não preservada na fonte]
+Art. 185 Os bens imóveis do Município não podem ser objeto de doação, salvo mediante ato do Prefeito, autorizado pela Câmara Municipal.
 
 Art. 186 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
 
