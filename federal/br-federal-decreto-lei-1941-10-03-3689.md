@@ -1934,13 +1934,17 @@ V - prazo, que será contado do dia da publicação do edital na imprensa, se ho
 
 Parágrafo único. O edital será afixado à porta do edifício onde funcionar o juízo e será publicado pela imprensa, onde houver, devendo a afixação ser certificada pelo oficial que a tiver feito e a publicação provada por exemplar do jornal ou certidão do escrivão, da qual conste a página do jornal com a data da publicação.
 
-Art. 366 [redação anterior não preservada na fonte]
+Art. 366. Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas urgentes e, se for o caso, decretar prisão preventiva nos termos do disposto no art. 312.
 
-Art. 367 [redação anterior não preservada na fonte]
+§ 1º
 
-Art. 368 [redação anterior não preservada na fonte]
+§ 2º
 
-Art. 369 [redação anterior não preservada na fonte]
+Art. 367. O processo seguirá sem a presença do acusado que, citado ou intimado pessoalmente para qualquer ato, deixar de comparecer sem motivo justificado, ou, no caso de mudança de residência, não comunicar o novo endereço ao juízo.
+
+Art. 368. Estando o acusado no estrangeiro, em lugar sabido, será citado mediante carta rogatória, suspendendo-se o curso do prazo de prescrição até o seu cumprimento.
+
+Art. 369. As citações que houverem de ser feitas em legações estrangeiras serão efetuadas mediante carta rogatória.
 
 CAPÍTULO II
 
@@ -1951,6 +1955,10 @@ Art. 370. Nas intimações dos acusados, das testemunhas e demais pessoas que de
 § 1º A intimação do defensor constituído, do advogado do querelante e do assistente far-se-á por publicação no órgão incumbido da publicidade dos atos judiciais da comarca, incluindo, sob pena de nulidade, o nome do acusado. [(Parágrafo único transformado em § 1º pela Lei nº 8.701, de 1º/9/1993,](https://www2.camara.leg.br/legin/fed/lei/1993/lei-8701-1-setembro-1993-363202-publicacaooriginal-1-pl.html) e [com nova redação dada pela Lei nº 9.271, de 17/4/1996, publicada no DOU de 18/4/1996, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9271-17-abril-1996-374640-norma-pl.html)
 
 § 2º Caso não haja órgão de publicação dos atos judiciais na comarca, a intimação far-se-á diretamente pelo escrivão, por mandado, ou via postal com comprovante de recebimento, ou por qualquer outro meio idôneo.
+
+§ 3º A intimação pessoal, feita pelo escrivão, dispensará a aplicação a que alude o § 1º.
+
+§ 4º A intimação do Ministério Público e do defensor nomeado será pessoal.
 
 Art. 371. Será admissível a intimação por despacho na petição em que for requerida, observado o disposto no art. 357.
 
