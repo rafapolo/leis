@@ -254,6 +254,12 @@ Da Defensoria Pública da União nos Estados, no Distrito Federal e nos Territó
 
 Art. 14. A Defensoria Pública da União atuará nos Estados, no Distrito Federal e nos Territórios, junto às Justiças Federal, do Trabalho, Eleitoral, Militar, Tribunais Superiores e instâncias administrativas da União.
 
+§ 1° A Defensoria Pública da União deverá firmar convênios com as Defensorias Públicas dos Estados e do Distrito Federal, para que estas, em seu nome, atuem junto aos órgãos de primeiro e segundo graus de jurisdição referidos no caput, no desempenho das funções que lhe são cometidas por esta Lei Complementar.
+
+§ 2º Não havendo na unidade federada Defensoria Pública constituída nos moldes desta Lei Complementar, é autorizado o convênio com a entidade pública que desempenhar essa função, até que seja criado o órgão próprio.
+
+§ 3º A prestação de assistência judiciária pelos órgãos próprios da Defensoria Pública da União dar-se-á, preferencialmente, perante o Supremo Tribunal Federal e os Tribunais superiores.
+
 Art. 15. Os órgãos de atuação da Defensoria Pública da União em cada Estado, no Distrito Federal e nos Territórios serão dirigidos por Defensor Público-Chefe, designado pelo Defensor Público-Geral, dentre os integrantes da carreira.
 
 Parágrafo único. Ao Defensor Público-Chefe, sem prejuízo de suas funções institucionais, compete, especialmente:
@@ -406,15 +412,29 @@ Art. 39. À lei cabe fixar a remuneração dos cargos da carreira da Defensoria 
 
 § 1º (VETADO)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os membros da Defensoria Pública da União têm os direitos assegurados pela Lei no 8.112, de 11 de dezembro de 1990, e nesta Lei Complementar.
+
+I - (Revogado)
 
 II - (VETADO)
 
+III - (Revogado)
+
+IV - (Revogado)
+
+V - (Revogado)
+
+VI - (Revogado)
+
 VII - (VETADO)
+
+VIII - (Revogado)
 
 ## Seção II
 
 Das Férias e do Afastamento
+
+Art. 40. (Revogado)
 
 Art. 41. As férias dos membros da Defensoria Pública da União serão concedidas pelas chefias a que estiverem subordinados.
 
@@ -896,15 +916,29 @@ Art. 84. À lei cabe fixar a remuneração dos cargos da carreira da Defensoria 
 
 § 1º (VETADO)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os membros da Defensoria Pública do Distrito Federal e dos Territórios têm os direitos assegurados pela Lei no 8.112, de 1990, e nesta Lei Complementar.
+
+I - (Revogado)
 
 II - (VETADO)
 
+III - (Revogado)
+
+IV - (Revogado)
+
+V - (Revogado)
+
+VI - (Revogado)
+
 VII - (VETADO)
+
+VIII - (Revogado)
 
 Seção II
 
 Das Férias e do Afastamento
+
+Art. 85. (Revogado)
 
 Art. 86. As férias dos membros da Defensoria Pública do Distrito Federal e dos Territórios serão concedidas pelas chefias a que estiverem subordinados.
 
@@ -1304,11 +1338,23 @@ Art. 124. À lei estadual cabe fixar a remuneração dos cargos da carreira do r
 
 § 1º (VETADO)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os membros das Defensorias Públicas dos Estados têm os direitos assegurados pela legislação da respectiva unidade da Federação e nesta Lei Complementar.
+
+I - (Revogado)
 
 II - (VETADO)
 
+III - (Revogado)
+
+IV - (Revogado)
+
+V - (Revogado)
+
+VI - (Revogado)
+
 VII - (VETADO)
+
+VIII - (Revogado)
 
 Seção II
 
