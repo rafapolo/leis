@@ -716,6 +716,8 @@ Art. 339 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 130
 
+§ 1º [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 131
 
 TÍTULO X Ato das Disposições Constitucionais Transitórias
