@@ -3012,6 +3012,12 @@ Art. 47. A imprensa Oficial do Estado promoverá edição popular do texto desta
 
 tamente, de modo que cada cidadão maranhense possa receber do Estado um exemplar.
 
+Art. 48.. (Revogado)
+
+Art. 49.. (Revogado)
+
+Parágrafo único.. (Revogado)
+
 Art. 49-A [redação anterior não preservada na fonte]
 
 § 1° [redação anterior não preservada na fonte]
@@ -3021,6 +3027,20 @@ Art. 49-A [redação anterior não preservada na fonte]
 § 3° [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 177
+
+Art. 50.: (Revogado)
+
+I -; (Revogado)
+
+II -. (Revogado)
+
+§ 1°. (Revogado)
+
+§ 2°. (Revogado)
+
+§ 3°. (Revogado)
+
+§ 4°. (Revogado)
 
 Art. 51 [redação anterior não preservada na fonte]
 
