@@ -64,6 +64,8 @@ VIII - outros recursos que lhe forem especificamente destinados.
 
 § 4º Do produto da arrecadação de que trata o inciso VI deste artigo, será descontado o valor efetivamente despendido com o reajustamento dos Anexos I, II e III da Lei Complementar nº 79, de 13 de dezembro de 2000, determinado para 1º de maio de 2004, em conformidade com lei complementar especifica.”
 
+**Art. 4º** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 4º O saldo resultante da subtração dos valores de que trata o § 4º do art. 3º da Lei nº 7.365, de 20 de dezembro de 2000, sobre a transferência de que trata o inciso VI do mesmo preceito, será utilizado para cálculo e pagamento da verba indenizatória de que trata o art. 2º da Lei Complementar nº 79, de 13 de dezembro de 2000, alterado pelo art. 1º desta lei complementar.
@@ -109,6 +111,8 @@ VII - Sindicato dos Profissionais de Tributação, Fiscalização e Arrecadaçã
 Parágrafo único. Fica a Secretaria de Estado de Planejamento e Coordenação Geral-SEPLAN autorizada a criar, na Unidade Orçamentária 16.601-FUNGEFAZ, o elemento de despesa 93 - Indenizações e Restituições.
 
 **Art. 9°** Esta lei complementar entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a 1º de janeiro de 2004.
+
+Parágrafo único. _(revogado)_ **__**
 
 **Redação original.**
 
