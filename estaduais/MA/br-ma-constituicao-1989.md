@@ -1004,7 +1004,7 @@ Art. 58. O Governador e Vice-Governador do Estado tomarão posse em sessão sole
 
 Parágrafo único. Se, decorridos dez dias da data fixada para a posse, o Governador ou Vice-Governador do Estado, sal- vo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
 
-Art. 59 [redação anterior não preservada na fonte]
+Art. 59. Substituirá o Governador, no caso de impedimento, e suceder-lhe-á no de vaga, o Vice-Governador.
 
 § 1° [redação anterior não preservada na fonte]
 
