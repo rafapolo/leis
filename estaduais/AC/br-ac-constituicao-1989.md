@@ -2,6 +2,8 @@
 
 **PREÂMBULO**
 
+**A ASSEMBLEIA ESTADUAL CONSTITUINTE**, usando dos poderes que lhe foram outorgados pela CONSTITUIÇÃO FEDERAL, obedecendo o ideário democrático, com o pensamento voltado para o povo, inspirada nos HEROIS DA REVOLUÇÃO ACREANA e SOB A PROTEÇÃO DE DEUS, promulga a seguinte CONSTITUIÇÃO DO ESTADO DO ACRE:
+
 **TÍTULO I**
 
 **O ESTADO DO ACRE E SEU TERRITÓRIO**
