@@ -502,10 +502,12 @@ dependerão de autorização legislativa.
 
 § 1.º A criação
 de subsidiárias das entidades mencionadas neste artigo assim como a
+participação delas em empresa privada dependerão de autorização legislativa.
 
 Especialmente no caso das Sociedades de Economia Mista Banco do Estado
 do Rio Grande do Sul S.A. e Companhia Riograndense de Saneamento a alienação ou
 transferência do seu controle acionário, bem como a sua extinção, fusão,
+incorporação ou cisão dependerá de consulta popular, sob a forma de plebiscito.
 
 § 3.º Nas
 sociedades de economia mista, em que possuir o controle acionário, o Estado
