@@ -1012,7 +1012,7 @@ Art. 224 [redação anterior não preservada na fonte]
 
 § 2º As disposições deste artigo não se aplicam aos que exercem funções de direção, gerência, fiscalização, chefia e equivalentes ou que desempenhem outros cargos de confiança, desde que o valor da gratificação não seja inferior a um terço do salário do cargo efetivo.
 
-Art. 225 [redação anterior não preservada na fonte]
+Art. 225. A duração normal de trabalho dos bancários poderá ser excepcionalmente prorrogada até 8 (oito) horas diárias, não excedendo de 40 (quarenta) horas semanais, observados os preceitos gerais sobre a duração do trabalho.
 
 Art. 226. O regime especial de 6 (seis) horas de trabalho também se aplica aos empregados de portaria e de limpeza, tais como porteiros, telefonistas de mesa, contínuos e serventes, empregados em bancos e casas bancárias.
 
