@@ -608,7 +608,7 @@ Art. 143. É facultado ao empregado converter 1/3 (um terço) do período de fé
 
 § 2º Tratando-se de férias coletivas, a conversão a que se refere este artigo deverá ser objeto de acordo coletivo entre o empregador e o sindicato representativo da respectiva categoria profissional, independendo de requerimento individual a concessão do abono.
 
-Art. 144 [redação anterior não preservada na fonte]
+Art. 144. O abono de férias de que trata o artigo anterior, bem como o concedido em virtude de cláusula do contrato de trabalho, do regulamento da empresa, da convenção ou acordo coletivo, desde que não excedente de vinte dias do salário, não integrarão a remuneração do empregado para os efeitos da legislação do trabalho.
 
 Art. 145. O pagamento da remuneração das férias e, se for o caso, o do abono referido no art.143 serão efetuados até 2 (dois) dias antes do início do respectivo período.
 
@@ -2154,7 +2154,9 @@ Parágrafo único. O pagamento do salário realizado com inobservância deste ar
 
 Art. 464. O pagamento do salário deverá ser efetuado contra recibo, assinado pelo empregado; em se tratando de analfabeto, mediante sua impressão digital, ou, não sendo esta possível, a seu rogo.
 
-Art. 465 [redação anterior não preservada na fonte]
+Parágrafo único. Terá força de recibo o comprovante de depósito em conta bancária, aberta para esse fim em nome de cada empregado, com o consentimento deste, em estabelecimento de crédito próximo ao local de trabalho.
+
+Art. 465. O pagamento dos salários será efetuado em dia útil e no local do trabalho, dentro do horário do serviço ou imediatamente após o encerramento deste, salvo quando efetuado por depósito em conta bancária, observado o disposto no artigo anterior.
 
 Art. 466. O pagamento de comissões e percentagens só é exigível depois de ultimada a transação a que se referem.
 
