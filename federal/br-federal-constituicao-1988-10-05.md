@@ -1342,9 +1342,9 @@ VIII - concessão de anistia;
 
 IX - [redação anterior não preservada na fonte]
 
-X - [redação anterior não preservada na fonte]
+X - criação, transformação e extinção de cargos, empregos e funções públicas, observado o que estabelece o art. 84, VI, _b_; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
-XI - [redação anterior não preservada na fonte]
+XI - criação e extinção de Ministérios e órgãos da administração pública; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 XII - telecomunicações e radiodifusão;
 
@@ -1562,6 +1562,8 @@ II - [redação anterior não preservada na fonte]
 
 § 7º [redação anterior não preservada na fonte]
 
+§ 8º Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
 **Seção VII**
 
 ##### Das Comissões
@@ -1664,7 +1666,7 @@ c) servidores públicos da União e Territórios, seu regime jurídico, provimen
 
 d) organização do Ministério Público e da Defensoria Pública da União, bem como normas gerais para a organização do Ministério Público e da Defensoria Pública dos Estados, do Distrito Federal e dos Territórios;
 
-e) [redação anterior não preservada na fonte]
+e) criação e extinção de Ministérios e órgãos da administração pública, observado o disposto no art. 84, VI_;_ [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 f) militares das Forças Armadas, seu regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=366984&PalavrasDestaque=)
 
@@ -1688,6 +1690,30 @@ II - que vise a detenção ou seqüestro de bens, de poupança popular ou qualqu
 
 III - reservada a lei complementar;
 
+IV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 4º O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso do Congresso Nacional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 5º A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 6º Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação, entrará em regime de urgência, subseqüentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 8º As medidas provisórias terão sua votação iniciada na Câmara dos Deputados. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 9º Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 10. É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 11. Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+§ 12. Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
 Art. 63. Não será admitido aumento da despesa prevista:
 
 I - nos projetos de iniciativa exclusiva do Presidente da República, ressalvado o disposto no art. 166, §§ 3º e 4º;
@@ -1698,7 +1724,7 @@ Art. 64. A discussão e votação dos projetos de lei de iniciativa do President
 
 § 1º O Presidente da República poderá solicitar urgência para apreciação de projetos de sua iniciativa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se, no caso do § 1º, a Câmara dos Deputados e o Senado Federal não se manifestarem sobre a proposição, cada qual sucessivamente, em até quarenta e cinco dias, sobrestar-se-ão todas as demais deliberações legislativas da respectiva Casa, com exceção das que tenham prazo constitucional determinado, até que se ultime a votação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 § 3º A apreciação das emendas do Senado Federal pela Câmara dos Deputados far-se-á no prazo de dez dias, observado quanto ao mais o disposto no parágrafo anterior.
 
@@ -1720,7 +1746,7 @@ Art. 66. A Casa na qual tenha sido concluída a votação enviará o projeto de 
 
 § 5º Se o veto não for mantido, será o projeto enviado, para promulgação, ao Presidente da República.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Esgotado sem deliberação o prazo estabelecido no § 4º, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais proposições, até sua votação final. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 § 7º Se a lei não for promulgada dentro de quarenta e oito horas pelo Presidente da República, nos casos dos §§ 3º e 5º, o Presidente do Senado a promulgará, e, se este não o fizer em igual prazo, caberá ao Vice-Presidente do Senado fazê-lo.
 
@@ -1886,7 +1912,11 @@ IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e 
 
 V - vetar projetos de lei, total ou parcialmente;
 
-VI - [redação anterior não preservada na fonte]
+VI - dispor, mediante decreto, sobre: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
+
+b) extinção de funções ou cargos públicos, quando vagos; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 VII - manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;
 
@@ -1984,7 +2014,7 @@ III - apresentar ao Presidente da República relatório anual de sua gestão no 
 
 IV - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Presidente da República.
 
-Art. 88 [redação anterior não preservada na fonte]
+Art. 88. A lei disporá sobre a criação e extinção de Ministérios e órgãos da administração pública. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
 **Seção V**
 
