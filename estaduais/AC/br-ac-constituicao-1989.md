@@ -2488,6 +2488,8 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Art. 35.** Na elaboração da lei complementar a que se refere o § 4º do art. 18 da Constituição Federal, o Estado considerará, de modo especial, a situação dos Municípios criados pelo art. 55 da Constituição Estadual de 1963 e que não foram instalados.
 
+**Art. 36.** No período de 1º de maio a 6 de outubro de 2002, a regra estabelecida no "**caput**" do art. 69 da Constituição Estadual será aplicada somente quando o impedimento ou ausência do Governador exceder a quinze dias.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
