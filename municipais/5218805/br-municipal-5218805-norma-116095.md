@@ -6635,6 +6635,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Bibliotecário | 05 |
 | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Cabo de Fogo | 02 |
+| Coordenador de Projeto | 13 |
 | Cirurgião Dentista de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Confeiteiro | 02 |
 | Contador | 02 |
