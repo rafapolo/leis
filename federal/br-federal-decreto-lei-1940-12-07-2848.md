@@ -1368,6 +1368,10 @@ II - no caso de retorsão imediata, que consista em outra injúria.
 
 Pena - detenção, de três meses a um ano, e multa, além da pena correspondente à violência.
 
+§ 3º Se a injúria consiste na utilização de elementos referentes a religião ou à condição de pessoa idosa ou com deficiência:
+
+Pena: reclusão, de 1 (um) a 3 (três) anos, e multa.
+
 Disposições comuns
 
 Art. 141. As penas cominadas neste capítulo aumentam-se de um terço, se qualquer dos crimes é cometido:
