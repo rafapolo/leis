@@ -398,7 +398,11 @@ V - atuar, além das hipóteses do inciso anterior, em qualquer caso em que seja
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 75
 
+SUBSEÇÃO I Do Ministério Público Junto ao Tribunal de Contas
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 76
+
+§ 2º Aos membros do Ministério Público junto ao Tribunal de Contas, aplicam-se as disposições desta Seção, no que se refere a direitos, vedações e formas de investidura.
 
 SEÇÃO II Da Procuradoria-Geral do Estado
 
