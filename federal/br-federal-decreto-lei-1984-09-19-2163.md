@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe são conferidos pel
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Os débitos para com a Fazenda Nacional, de natureza tributária, cujos fatos geradores tenham ocorrido até 31 de dezembro de 1982, inscritos, ou não, como Dívida Ativa da União, ajuizados ou não, poderão ser pagos, de uma só vez, com dispensa das multas e dos juros de mora, até 28 de dezembro de 1984.
 
 § 1º Os débitos decorrentes tão somente do valor de multas ou penalidades, de qualquer origem ou natureza, poderão ser pagos, no prazo previsto neste artigo, com o valor reduzido em 75% (setenta e cinco por cento).
 
@@ -17,6 +17,8 @@ Art. 1º [redação anterior não preservada na fonte]
 § 4º O disposto neste artigo aplicar-se-á aos débitos espontaneamente declarados pelo sujeito passivo da obrigação tributária.
 
 § 5º O disposto neste artigo aplica-se ao encargo de que trata o artigo 1º do Decreto-Lei nº 1.025, de 21 de outubro de 1969, artigo 3º de Decreto-Lei nº 1.569, de 8 de agosto de 1977, na redação dada pelo artigo 12 deste Decreto-Lei, e artigo 3º do Decreto-Lei nº 1.645, de 11 de dezembro de 1978.
+
+§ 6º Os débitos para com a Fazenda Nacional, de caráter não tributário, vencidos até 31 de dezembro de 1982, inscritos como Dívida Ativa da União, ressalvada a hipótese prevista no § 1º, poderão ser pagos de uma só vez, no prazo previsto neste artigo, com a dispensa de juros de mora e do encargo de que trata o art. 1º do Decreto-Lei nº 1.025, de 21 de outubro de 1969, artigo 3º do Decreto-Lei nº 1.569, de 8 de agosto de 1977, na redação dada pelo artigo 12 deste Decreto-Lei e artigo 3º do Decreto-Lei nº 1.645, de 11 de dezembro de 1978.
 
 Art. 2º Os contribuintes com débitos em regime de parcelamento poderão usufruir dos benefícios do artigo anterior, em relação ao saldo remanescente, desde que paguem, no prazo nele previsto e de uma só vez, o restante da dívida.
 
