@@ -1,10 +1,10 @@
 # LEI Nº 5.641, DE 27 DE ABRIL DE 1987
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 606, de 1984, do Deputado Vicente Botta)
 
 ### _Dá a denominação de "Prof. Zeferino Vaz" à Faculdade de Medicina de Ribeirão Preto, da Universidade de São Paulo, em Ribeirão Preto._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
