@@ -632,6 +632,8 @@
 
 **§ 1º** Na constituição da Mesa Diretora e de cada Comissão é assegurada a representação proporcional dos partidos ou dos blocos parlamentares nelas representados.
 
+**§ 1º -** Na constituição da Mesa e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares nelas representados.
+
 **§ 2º** As Comissões, em razão de matéria de sua competência, cabe:
 
 **I -** discutir e votar parecer sobre Projeto de Lei;
