@@ -4975,6 +4975,8 @@ Parágrafo único. A sentença normativa vigorará:
 
 a) a partir da data de sua publicação, quando ajuizado o dissídio após o prazo do art. 616, § 3º, ou quando não existir acordo, convenção ou sentença normativa em vigor, da data do ajuizamento;
 
+b) a partir do dia imediato ao termo final de vigência do acordo, convenção ou sentença normativa, quando ajuizado o dissídio no prazo do art. 616, § 3º.
+
 # Seção III
 
 # Da Extensão das Decisões
