@@ -94,7 +94,7 @@ V - efetivadas em cumprimento ao disposto no art. 6º da [Lei nº 10.568, de 4 d
 
 Art. 11. Fica suspensa a vigência, não produzindo quaisquer efeitos, de todas as disposições legais referentes à promoção, progressão horizontal ou vertical, acesso, enquadramento e reclassificação constantes de leis extravagantes e de planos de cargos e carreiras de servidores públicos da administração direta, autárquica e fundacional, notadamente, os arts. 14 a 27 e 30 a 48, da [Lei nº 11.559 de 10 de junho de 1998](https://legis.alepe.pe.gov.br/?lo115591998), e os arts. de 15 a 21, da [Lei nº 11.562, de 30 de junho de 1998](https://legis.alepe.pe.gov.br/?lo115621998), com as modificações introduzidas pela [Lei nº 11.618, de 29 de dezembro de 1998](https://legis.alepe.pe.gov.br/?lo116181998).
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A suspensão da vigência e dos efeitos jurídicos de que trata o caput deste artigo, exclusivamente quanto à [Lei nº 11.559, de 10 de junho de 1998](https://legis.alepe.pe.gov.br/?lo115591998), cessará em 1º de janeiro de 2003; quanto às demais disposições legais, a suspensão de que trata este artigo durará até o advento da vigência de novos disciplinamentos jurídicos específicos sobre o desenvolvimento das carreiras dos servidores estaduais, ficando vedada, em qualquer hipótese, a exigibilidade e fruição retroativa dos direitos das normas suspensas, e proibida a repristinação quanto a seus efeitos.
 
 Art. 12. O art. 7º da [Lei Complementar nº 20, de 9 de junho de 1998](https://legis.alepe.pe.gov.br/?lc201998), passa a vigorar com a seguinte redação:
 
