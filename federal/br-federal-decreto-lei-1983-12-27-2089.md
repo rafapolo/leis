@@ -6,6 +6,8 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º Fica prorrogado, até o exercício financeiro de 1989, o prazo para fruição do incentivo fiscal previsto no artigo 1º do Decreto-Lei nº 1.370, de 9 de dezembro de 1974.
 
 Art. 3º Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.

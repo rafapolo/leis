@@ -58,6 +58,8 @@ I - ficará reduzido para 10% (dez por cento) o limite para aplicação de parce
 
 II - cessará a faculdade de a pessoa jurídica optar pela aplicação de parcela do imposto devido no Fundo de Investimento Setorial - Turismo, prevista no item II do art. 11 do Decreto-lei n° 1.376, de 12 de dezembro de 1974;
 
+III – (Revogado)
+
 IV - o limite global das aplicações, previsto no § 3° do art. 11 do Decreto-lei n° 1.376, de 12 de dezembro de 1974, passará a ser de 40% (quarenta por cento);
 
 V - a dedução do imposto devido, prevista no art. 21 da Lei n° 7.232, de 29 de outubro de 1984, passará a ser de 0,5% (meio por cento);

@@ -6,7 +6,11 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º  Fica revogado o artigo 3º e suprimida a alínea a do art. 1º do Decreto-Lei nº 880, de 18 de setembro de 1969.
+
+Art. 3º (Revogado)
 
 Art. 4º  O Grupo Executivo para a Recuperação Econômica do Estado do Espírito Santo (GERES), submeterá ao Ministro-Chefe da Secretaria de Planejamento da Presidência da República, no prazo de 3 (três) meses, contados da vigência deste Decreto-Lei, a regulamentação dos critérios programáticos e das normas operacionais de aplicação dos recursos decorrentes do incentivo fiscal de que trata o artigo 1º.
 
