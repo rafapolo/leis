@@ -884,6 +884,8 @@ Parágrafo único – Os recursos provenientes de contribuições para o Regime 
 
 Art. 67 – Ao segurado ou dependente que estiver em gozo de benefício de caráter continuado, será devida a gratificação natalina, a ser paga até o mês de dezembro de cada ano, de valor igual a tantos doze avos quantos forem os meses de vigência do benefício no ano, calculado sobre o valor do benefício de dezembro.
 
+Art. 68 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 68 – Ao servidor que ingressar no serviço público estadual após a publicação desta lei complementar não se aplica o disposto nos arts. 204 e 286 da Lei nº 869, de 5 de julho de 1952.”
@@ -903,6 +905,8 @@ III – trinta dias, se a criança tiver de quatro a oito anos de idade.
 Parágrafo único – O benefício de que trata o caput será concedido uma única vez, quando da formalização da guarda judicial ou da adoção.”
 
 Art. 71 – Ressalvadas as aposentadorias decorrentes do exercício de cargos acumuláveis na forma do inciso XVI do art. 37 da Constituição da República, é vedada a percepção de mais de uma aposentadoria à conta do Regime Próprio de Previdência Social de que trata esta lei complementar.
+
+Art. 72 – (Revogado)
 
 Dispositivo revogado:
 
@@ -952,6 +956,8 @@ II – um período adicional de contribuição equivalente a 40% (quarenta por c
 
 Art. 76 – Observado o disposto no § 10 do art. 40 da Constituição da República, o tempo de serviço considerado para efeito de aposentadoria nos termos da legislação vigente e cumprido até a data da publicação desta lei complementar será contado como tempo de contribuição.
 
+Art. 77 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 77 – Ficam mantidos todos os direitos e garantias assegurados, na legislação vigente na data de publicação desta lei complementar, ao servidor público titular de cargo efetivo, ao inativo e ao pensionista cuja vinculação ao serviço público estadual se tenha dado até 31 de dezembro de 2001, observado o disposto na Emenda à Constituição da República nº 20, de 15 de dezembro de 1998, aplicando-se-lhe em qualquer caso o disposto nos arts. 9º, 14, 31 e 47 desta lei complementar.
@@ -1000,9 +1006,13 @@ Parágrafo único – O Tesouro do Estado, por intermédio da Funfip, repassará
 
 (Sigla Confip substituída por Funfip pelo art. 4º da Lei Complementar nº 77, de 13/01/2004.)
 
+§ 1º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 1º – O Tesouro do Estado, por intermédio da Confip, repassará mensalmente ao Ipsemg o custo dos benefícios de que trata o “caput”, observado o disposto nesta lei complementar.”
+
+§ 2º – (Revogado)
 
 Dispositivo revogado:
 
@@ -1016,9 +1026,13 @@ Parágrafo único – O Tesouro do Estado, por intermédio da Funfip, repassará
 
 (Sigla Confip substituída por Funfip pelo art. 4º da Lei Complementar nº 77, de 13/01/2004.)
 
+§ 1º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 1º – O Tesouro do Estado, por intermédio da Confip, repassará, mensalmente, ao Ipsemg o custo dos benefícios de que trata o “caput”.”
+
+§ 2º – (Revogado)
 
 Dispositivo revogado:
 
@@ -1083,6 +1097,8 @@ Dispositivo revogado:
 “Art. 88 – O Poder Executivo encaminhará à Assembléia Legislativa, no prazo de sessenta dias a contar da vigência desta lei complementar, projeto de lei dispondo sobre a seguinte estrutura básica do Ipsemg, na qual seja assegurada paridade no número de representantes dos servidores nos conselhos previstos nessa lei:
 
 I – Conselho Deliberativo;
+
+II – (Revogado)
 
 Dispositivo revogado:
 
