@@ -1,10 +1,10 @@
 # LEI Nº 6.720, DE 15 DE FEVEREIRO DE 1990
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 206, de 1989, do Deputado Ivan Espíndola de Ávila)
 
 ### _Dá denominação de "Dr. Lauro Monteiro da Cruz" à EEPG do Jardim Magdalena, Subdistrito de Campo Limpo, na Capital._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

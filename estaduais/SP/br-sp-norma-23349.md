@@ -1,10 +1,10 @@
 # LEI Nº 6.711, DE 15 DE FEVEREIRO DE 1990
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 168, de 1989, do Deputado Wadih Helú)
 
 ### _Dá denominação de "Prof. Walter Silveira da Mota" à EEPG Conjunto Residencial Cruzeiro do Sul, em Campo Limpo, na Capital._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
