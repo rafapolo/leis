@@ -26,7 +26,9 @@ a) o fator representativo da população corresponderá à participação relati
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Ficam mantidos os atuais critérios de distribuição dos recursos do Fundo de Participação dos Municípios até que lei específica sobre eles disponha, com base no resultado do Censo de 1991, realizado pela Fundação IBGE.
+
+Parágrafo único. (Revogado)
 
 Art. 4º A União observará, a partir de março de 1990, os seguintes prazos máximos na entrega, através de créditos em contas individuais dos Estados e Municípios, dos recursos do Fundo de Participação:
 
