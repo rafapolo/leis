@@ -34,6 +34,8 @@ Art. 13. Somente os Bancos autorizados a operar em câmbio poderão manter conta
 
 Parágrafo único. Excetuam-se da exclusividade mencionada neste artigo as contas de registro transitório de valores a transferir, que o titular tenha confiado a residentes no País.
 
+Art. 14. (Revogado)
+
 Art. 15. Fica abolido o imposto de 5% criado pelo Decreto-lei nº 97, de 23 de Dezembro de 1937, posteriormente modificado pelos Decretos-leis números 485, 1.170 e 1.349, respectivamente de 9 de Julho de 1938, 23 de Março de 1939 e 29 de Junho de 1939.
 
 Art. 16. As importâncias provenientes da cota referida no art. 14, bem como as decorrentes de operações feitas com base no disposto nos artigos 1º e 2º deste Decreto-lei, serão destinadas, a critério da Superintendência da Moeda e do Crédito, parte ao resgate da Dívida Flutuante e parte à constituição de reservas para o pagamento de juros e amortizações de títulos de prazos médio e longo, cuja emissão se destinará à compra de letras de exportação, ao financiamento do Plano de Obras e Equipamentos e ao de outros empreendimentos de interesse econômico relevante.
