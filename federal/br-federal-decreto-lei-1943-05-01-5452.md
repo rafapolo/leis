@@ -1952,6 +1952,12 @@ Art. 476-A. O contrato de trabalho poderá ser suspenso, por um período de dois
 
 Art. 477 [redação anterior não preservada na fonte]
 
+§ 1º
+
+§ 2º O instrumento de rescisão ou recibo de quitação, qualquer que seja a causa ou forma de dissolução do contrato, deve ter especificada a natureza de cada parcela paga ao empregado e discriminado o seu valor, sendo válida a quitação, apenas, relativamente às mesmas parcelas.
+
+§ 3º
+
 § 9º [(VETADO na Lei nº 7.855, de 24/10/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7855-24-outubro-1989-372158-veto-27420-pl.html)
 
 Art. 478. A indenização devida pela rescisão de contrato por prazo indeterminado será de 1 (um) mês de remuneração por ano de serviço efetivo, ou por ano e fração igual ou superior a 6 (seis) meses.
@@ -2108,6 +2114,8 @@ Art. 499. Não haverá estabilidade no exercício dos cargos de diretoria, gerê
 
 § 3º A despedida que se verificar com o fim de obstar ao empregado a aquisição de estabilidade sujeitará o empregador a pagamento em dobro da indenização prescrita nos artigos 477 e 478.
 
+Art. 500. O pedido de demissão do empregado estável só será válido quando feito com a assistência do respectivo Sindicato e, se não o houver, perante autoridade local competente do Ministério do Trabalho e Previdência Social ou da Justiça do Trabalho. (Revogado)
+
 # CAPÍTULO VIII
 
 # DA FORÇA MAIOR
@@ -2144,7 +2152,7 @@ Art. 507. As disposições do Capítulo VII do presente Título não serão apli
 
 Art. 507-B. É facultado a empregados e empregadores, na vigência ou não do contrato de emprego, firmar o termo de quitação anual de obrigações trabalhistas, perante o sindicato dos empregados da categoria.
 
-Art. 510 [redação anterior não preservada na fonte]
+Art. 510. Pela infração das proibições constantes deste Título, será imposta à empresa a multa de valor igual a 1 (um) salário-mínimo regional elevada ao dobro, no caso de reincidência, sem prejuízo das demais cominações legais.
 
 TÍTULO IV-A
 
