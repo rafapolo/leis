@@ -1850,9 +1850,11 @@ salvo se, para tanto, estabelecerem outro prazo.
 que alteram normas para a apuração dos índices de participação dos municípios
 na arrecadação de impostos estaduais, que produzirão efeitos a razão de 1/5 (um
 quinto) das alterações instituídas, a cada ano, durante cinco anos, a partir de
+1.º de janeiro do ano subsequente ao da aprovação da respectiva lei.
 
 § 2.º O disposto no parágrafo anterior não se aplica
 às leis que tratam de criação, incorporação, fusão, desmembramento, anexação e
+extinção de municípios.
 
 Subseção IV
 
