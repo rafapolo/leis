@@ -498,11 +498,15 @@ Art. 55. Subsistirá a Concessão quanto aos direitos, obrigações, limitaçõe
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A concessão de lavra somente é transmissível a quem for capaz de exercê-la de acordo com as disposições deste Código.
+
+§ 3º As dívidas e gravames constituídos sobre a concessão resolvem-se com extinção desta, ressalvada a ação pessoal contra o devedor.
+
+§ 4º Os credores não têm ação alguma contra o novo titular da concessão extinta, salvo se esta, por qualquer motivo, voltar ao domínio do primitivo concessionário devedor.
 
 Art. 56. A concessão de lavra poderá ser desmembrada em duas ou mais concessões distintas, a juízo do Departamento Nacional da Produção Mineral - D.N.P.M., se o fracionamento não comprometer o racional aproveitamento da jazida e desde que evidenciadas a viabilidade técnica, a economicidade do aproveitamento autônomo das unidades mineiras resultantes e o incremento da produção da jazida.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O desmembramento será pleiteado pelo concessionário, conjuntamente com os pretendentes às novas concessões, se for o caso, em requerimento dirigido ao Ministro das Minas e Energia, entregue mediante recibo no Protocolo do D.N.P.M., onde será mecanicamente numerado e registrado, devendo conter, além de memorial justificativo, os elementos de instrução referidos no art. 38 deste Código, relativamente a cada uma das concessões propostas.
 
 Art. 58 [redação anterior não preservada na fonte]
 
