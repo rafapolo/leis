@@ -10,6 +10,8 @@ Art. 1º  A partir de 1 de janeiro de 1976, fica:
 
 I - Reduzido para 40% (quarenta por cento) da receita bruta o limite fixado pelo artigo 12 do Decreto-Lei nº 1.089, de 2 de março de 1970.
 
+II – (Revogado)
+
 Art. 2º  O Ministro da Fazenda poderá:
 
 I - Reajustar o limite e a percentagem de tratam os incisos I e II do artigo anterior, desde que:
