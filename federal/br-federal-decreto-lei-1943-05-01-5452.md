@@ -5425,7 +5425,7 @@ Art. 880 [redação anterior não preservada na fonte]
 
 Art. 881. No caso de pagamento da importância reclamada, será este feito perante o escrivão ou secretário, lavrando-se termo de quitação, em 2 (duas) vias, assinadas pelo exeqüente, pelo executado e pelo mesmo escrivão ou secretário, entregando-se a segunda via ao executado e juntando-se a outra ao processo.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Não estando presente o exeqüente, será depositada a importância, mediante guia, em estabelecimento oficial de crédito ou, em falta deste, em estabelecimento bancário idôneo.
 
 Art. 882 [redação anterior não preservada na fonte]
 
