@@ -464,23 +464,23 @@ Art. 29. (VETADO)
 
 Art. 30. (VETADO)
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. Nos exercícios financeiros de 2003 a 2006, a União entregará mensalmente recursos aos Estados e seus Municípios, obedecidos os montantes, os critérios, os prazos e as demais condições fixadas no Anexo desta Lei Complementar.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Do montante de recursos que couber a cada Estado, a União entregará, diretamente:
 
 ## I - setenta e cinco por cento ao próprio Estado; e
 
 II - vinte e cinco por cento aos respectivos Municípios, de acordo com os critérios previstos no parágrafo único do art. 158 da Constituição Federal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para atender ao disposto no caput, os recursos do Tesouro Nacional serão provenientes:
 
 I - da emissão de títulos de sua responsabilidade, ficando autorizada, desde já, a inclusão nas leis orçamentárias anuais de estimativa de receita decorrente dessas emissões, bem como de dotação até os montantes anuais previstos no Anexo, não se aplicando neste caso, desde que atendidas as condições e os limites globais fixados pelo Senado Federal, quaisquer restrições ao acréscimo que acarretará no endividamento da União;
 
 II - de outras fontes de recursos.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A entrega dos recursos a cada unidade federada, na forma e condições detalhadas no Anexo, especialmente no seu item 3, será satisfeita, primeiro, para efeito de pagamento ou compensação da dívida da respectiva unidade, inclusive de sua administração indireta, vencida e não paga junto à União, bem como para o ressarcimento à União de despesas decorrentes de eventuais garantias honradas de operações de crédito externas. O saldo remanescente, se houver, será creditado em moeda corrente.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A entrega dos recursos a cada unidade federada, na forma e condições detalhadas no Anexo, subordina-se à existência de disponibilidades orçamentárias consignadas a essa finalidade na respectiva Lei Orçamentária Anual da União, inclusive eventuais créditos adicionais.
 
 § 4º-A
 
