@@ -58,7 +58,7 @@ a) colaborador, assim entendido aquele que, mediante remuneração e sem relaç�
 
 b) funcionário público titular de cargo cujas atribuições legais coincidam com as do artigo 2º;
 
-c) [redação anterior não preservada na fonte]
+c) provisionados na forma do art. 12, aos quais será assegurado o direito de transformar seu registro em profissional, desde que comprovem o exercício de atividade jornalística nos dois últimos anos anteriores à data do Regulamento.
 
 § 2º O registro de que tratam as alíneas a e b do parágrafo anterior não implica o reconhecimento de quaisquer direitos que decorram da condição de empregado, nem, no caso da alínea b, os resultantes do exercício privado e autônomo da profissão. [(Primitivo § 4º renumerado pela Lei nº 7.360, de 10/9/1985)](http://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7360-10-setembro-1985-356982-norma-pl.html)
 
