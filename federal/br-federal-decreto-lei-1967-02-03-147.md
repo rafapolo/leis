@@ -308,7 +308,7 @@ Seção III
 
 Da Dívida Ativa da União
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. Dentro de noventa dias da data em que se tornarem findos os processos ou outros expedientes administrativos, pelo transcurso do prazo fixado em lei, regulamento, portaria, intimação ou notificação, para o recolhimento do débito para com a União, de natureza tributária ou não tributária, as repartições públicas competentes, sob pena de responsabilidade dos seus dirigentes, são obrigadas a encaminhá-los à Procuradoria da Fazenda Nacional da respectiva unidade federativa, para efeito de inscrição e cobrança amigável ou judicial das dívidas deles originadas, após a apuração de sua liquidez e certeza.  [(“Caput” do artigo com aplicação suspensa até 31/12/1999 pela Lei nº 10.522, de 19/7/2002)](http://www2.camara.leg.br/legin/fed/lei/2002/lei-10522-19-julho-2002-471180-publicacaooriginal-1-pl.html)
 
 § 1º Recebendo o processo, por distribuição, o Procurador da Fazenda Nacional examinará detidamente a parte formal e, verificada a inexistência de falhas ou irregularidades que possam infirmar o executivo fiscal, mandará proceder à inscrição da dívida ativa nos registros próprios, observadas as normas regimentais e as instruções que venham a ser expedidas pelo Procurador-Geral, extraindo-se, ato contínuo, a certidão que, por êle subscrita, será encaminhada ao competente órgão do Ministério Público, para início da execução judicial. [(Parágrafo retificado no DOU de 24/10/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-147-3-fevereiro-1967-376175-retificacao-33120-pe.html)
 
