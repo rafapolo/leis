@@ -6624,6 +6624,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Confeiteiro | 02 |
 | Contador | 02 |
 | Copeira | 06 |
+| Coordenador de Vigilância Sanitária | 1 |
 | Desenhista | 10 |
 | Digitador | 10 |
 | Eletricista [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
@@ -6633,9 +6634,11 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
 | Fotógrafo | 02 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
+| Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Gari | 115 |
 | Impressor Gráfico | 01 |
 | Instrumentista | 50 |
+| Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Jornalista | 02 |
 | Laboratorista | 06 |
 | Lanterneiro | 03 |
@@ -6835,6 +6838,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Técnico em Raio - X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 034 |
 | Operacional | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | OP - 035 |
 | Operacional | Zootecnista | OP - 036 |
+| Operacional | Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | OP - 037 |
+| Operacional | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | OP - 038 |
 
 TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 
