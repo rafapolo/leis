@@ -3910,12 +3910,10 @@ PÚBLICOS CIVIS**
 **DOS SERVIDORES
 PÚBLICOS**
 
-Art. 98. O
 Estado e os Municípios instituirão, no âmbito de sua competência, regime
 jurídico único e planos de carreiras para os servidores da administração
 direta, das autarquias e das fundações públicas.
 
-Art. 98. O
 estado e os Municípios instituirão no âmbito de sua competência, regime
 jurídico único e planos de cargos e carreiras para os servidores da
 administração direta, das autarquias e das fundações públicas.
@@ -3925,7 +3923,6 @@ direitos dos servidores públicos da administração direta, autárquica e
 fundacional, ocupantes de cargo público, aqueles assegurados no § 3º, do art.
 39 da Constituição da República Federativa do Brasil, além de outros
 
-§ 1º A lei
 assegurará aos servidores da administração direta isonomia de vencimentos para
 cargos de atribuições iguais ou assemelhadas do mesmo Poder ou entre os
 servidores dos Poderes Executivo, Legislativo e Judiciário, ressalvadas as
@@ -3933,21 +3930,20 @@ vantagens de caráter individual e as relativas à natureza ou ao local de
 trabalho.
 
 § 1º
+(SUPRIMIDO) (Revogado)
 
-§ 2º São
 direitos desses servidores, além dos assegurados pelo § 2º do art. 39 da
 Constituição da República:
 
 § 2º
+(SUPRIMIDO) (Revogado)
 
-Parágrafo
 único. São direitos dos servidores públicos estaduais e municipais aqueles
 assegurados nos termos do art. 39 da Constituição Federal, além de outros
 instituídos nas normas específicas do Estatuto dos Servidores Públicos Civis:
 
 Parágrafo
 
-I - gozo de
 férias anuais remuneradas com, pelo menos, um terço a mais do que a remuneração
 integral de trinta dias corridos, adquiridos após um ano efetivo exercício de
 serviço público estadual, podendo ser gozada em dois períodos iguais de quinze
@@ -3960,20 +3956,16 @@ do STF, proferida na ADI nº 199/1990, no dia 22 de abril de 1998, publicada no
 dia 7 de agosto de 1998, no DJ, com trânsito em julgado, no dia 19 de agosto de
 1998.)
 
-I - garantia
 de percepção do salário mínimo fixado em Lei, nacionalmente unificado;
 
 I **- **garantia
 
-II - licença
 de sessenta dias, quando adotar e mantiver sob sua guarda criança até dois anos
 de idade na forma da lei;
 
-(Vide
 Lei nº 10.930, de 2 de agosto de 1993 revogada pelo art. 35 da Lei
 nº 11.261, de 20 de junho de 1995.)
 
-II -
 irredutibilidade de vencimentos e salários, salvo o disposto em acordo ou
 convenção coletiva; (Redação
 alterada pelo art. 2º da Emenda
@@ -3983,10 +3975,8 @@ II** - **irredutibilidade
 de vencimento e subsídios, salvo o disposto nos arts. 37, XI e XIV; 39, § 4º;
 150, II; 153, III e 153, § 2º, I, da Constituição da República Federativa do
 
-III **-**
 adicionais de cinco por cento por qüinqüênio de tempo de serviço;
 
-III **-**
 garantia de salário nunca inferior ao mínimo, para os que percebem remuneração
 variável; (Redação
 alterada pelo art. 2º da Emenda
@@ -3998,27 +3988,22 @@ mínimo; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-IV - licença
 prêmio de seis meses por decênio de serviço prestado ao Estado ou ao município,
 na forma da lei;
 
-IV - décimo
 terceiro salário com base na remuneração integral ou no valor da aposentadoria;
 
 IV **- **décimo
 
-V - recebimento
 do valor das licenças-prêmio não-gozadas, correspondente cada uma a seis meses
 da remuneração integral do funcionário à época do pagamento, em caso de
 falecimento ou ao se aposentar, quando a contagem do aludido tempo não se torne
 necessária para efeito de aposentadoria;
 
-V -
 remuneração do trabalho noturno superior ao diurno;
 
 V - remuneração
 
-VI **-** conversão,
 em dinheiro, ao tempo da concessão de férias, de metade de licença-prêmio
 adquirida, vedado o pagamento cumulativo de mais de um destes períodos: (Execução suspensa por
 decisão liminar do STF, proferida na ADI nº 199/1990, no dia 21 de fevereiro de
@@ -4026,17 +4011,14 @@ decisão liminar do STF, proferida na ADI nº 199/1990, no dia 21 de fevereiro d
 ADI nº 199/1990, no dia 22 de abril de 1998, publicada no dia 7 de agosto de
 1998, no DJ, com trânsito em julgado, no dia 19 de agosto de 1998.)
 
-VI **-**
 salário-família para os seus dependentes;
 
 VI - salário-família,
 observado o disposto no inciso XII do art. 7º da Constituição da República
 
-VII - promoção
 por merecimento e antiguidade, alternadamente, nos cargos organizados em
 carreira e a intervalos não superiores a dez anos;
 
-VII - duração
 do trabalho normal não superior a oito horas diárias e quarenta e quatro horas
 semanais, facultada a compensação de horário e a redução da jornada, mediante
 acordo ou convenção coletiva de trabalho;
@@ -4045,11 +4027,9 @@ VII **- **duração
 do trabalho normal não superior a oito horas diárias e quarenta e quatro horas
 semanais, facultada a compensação de horários e a redução da jornada por interesse
 
-VIII - aposentadoria
 voluntária, compulsória ou por invalidez, na forma e condições previstas na
 Constituição da República e na legislação complementar;
 
-VIII - repouso
 semanal remunerado, preferencialmente aos domingos; (Redação
 alterada pelo art. 2º da Emenda Constitucional
 n˚ 7, de 28 de dezembro de 1995.)
@@ -4057,7 +4037,6 @@ n˚ 7, de 28 de dezembro de 1995.)
 VIII - repouso
 semanal remunerado, preferencialmente aos domingos;
 
-IX - revisão
 dos proventos da aposentadoria na mesma proporção e na mesma data, sempre que
 se modificar a remuneração dos servidores em atividade, sendo também estendidos
 aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos
@@ -4065,7 +4044,6 @@ servidores em atividade, inclusive quando decorrentes da transformação ou
 reclassificação do cargo ou função em que se deu a aposentadoria na forma da
 lei;
 
-IX - remuneração
 do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do
 normal; (Redação
 alterada pelo art. 2º da Emenda
@@ -4077,12 +4055,10 @@ normal; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-X -
 incorporação aos proventos do valor das gratificações de qualquer natureza que
 o mesmo estiver percebendo há mais de vinte e quatro meses consecutivos, na
 data do pedido de aposentadoria;
 
-X - gozo de
 férias anuais remuneradas com, pelo menos, um terço a mais do que o salário
 normal;
 
@@ -4092,11 +4068,9 @@ remuneração normal; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-XI - valor
 de proventos, pensão ou benefício de prestação continuada, nunca inferior ao
 salário mínimo vigente, quando de sua percepção;
 
-XI - licença
 à gestante, sem prejuízo do emprego e do salário, com a duração de cento e
 vinte dias; (Redação
 alterada pelo art. 2º da Emenda
@@ -4108,7 +4082,6 @@ vinte dias; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-XII -
 indenização equivalente ao valor da última remuneração mensal percebida, por
 cada ano de serviço prestado em cargo em comissão, quando dele exonerado, a
 pedido ou de ofício, desde que não tenha vínculo com o serviço público; (Execução suspensa por decisão liminar do STF, proferida na
@@ -4118,16 +4091,13 @@ por decisão do STF, proferida na ADI nº 199/1990, no dia 22 de abril de 1998,
 publicada no dia 7 de agosto de 1998, no DJ, com trânsito em julgado, no dia 19
 de agosto de 1998.)
 
-XII -
 licença paternidade, nos termos fixados em Lei;
 
 XII **- **licença
 
-XIII -
 pensão especial, na forma que a lei estiver, à sua família, se vier a falecer
 em conseqüência de acidente em serviço ou de moléstia dele decorrente;
 
-XIII -
 proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos
 termos da Lei; (Redação
 alterada pelo art. 2º da Emenda Constitucional
@@ -4139,11 +4109,9 @@ da lei; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-XIV - participação
 de seus representantes sindicais nos órgãos normativos e deliberativos de
 previdência social;
 
-XIV - redução
 dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e
 segurança; (Redação
 alterada pelo art. 2º da Emenda
@@ -4155,28 +4123,23 @@ segurança; (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-XV - contagem,
 para efeito de aposentadoria, do tempo de serviço público federal, estadual,
 municipal e o prestado a empresa privada;
 
-XV -
 adicional de remuneração para as atividades penosas, insalubres ou perigosas,
 nos termos da Lei;
 
 XV - proibição
 de diferença de salários, de exercício de funções e de critério de admissão por
 
-XVI - contagem
 para todos os efeitos legais, do período em que o servidor estiver de licença
 médica;
 
-XVI -
 proibição de diferença de salários, de exercício de funções e de critério de
 admissão por motivo de sexo, idade, cor ou estado civil;
 
 XVI** - **reversão
 
-XVII -
 estabilidade financeira, quanto à gratificação ou comissão percebida a qualquer
 título, por mais de cinco anos ininterruptos, ou sete intercalados, facultada a
 opção de incorporar a de maior tempo exercido, ou a última de valor superior,
@@ -4188,6 +4151,7 @@ ADI nº 199/1990, no dia 22 de abril de 1998, publicada no dia 7 de agosto de
 1998, no DJ, com trânsito em julgado, no dia 19 de agosto de 1998.)
 
 XVII –
+(SUPRIMIDO). (Revogado)
 
 § 1º Serão
 estáveis após três anos de efetivo exercício os servidores nomeados para cargo
@@ -4223,12 +4187,10 @@ servidor público quando investido no mandato de vereador ou vice-prefeito é
 assegurado o exercício funcional em órgãos e entidades da administração direta
 e indireta situados no município do seu domicílio eleitoral, observada a
 
-Art. 99.
 Será ainda assegurado aos servidores públicos civis e aos empregados nas
 empresas públicas e sociedades de economia mista, integrantes da administração
 indireta estadual:
 
-Art. 99. Será
 ainda assegurado aos servidores públicos civis e aos empregados nas empresas
 públicas e sociedades de economia mista, integrantes da administração indireta
 estadual: (Redação
@@ -4242,13 +4204,11 @@ Poderes. (Redação
 alterada pelo art. 1º da Emenda Constitucional nº
 16, de 4 de junho de 1999.)
 
-I - proteção
 ao mercado de trabalho das diversas categorias profissionais, mediante
 exigência de habilitação específica em cursos compatíveis com as atividades a
 serem desempenhadas, oferecidos pelas diversas instituições de ensino, na forma
 da lei;
 
-I - proteção
 ao mercado de trabalho das diversas categorias profissionais, mediante
 exigência de habilitação específica em cursos compatíveis com as atividades a
 serem desempenhadas, oferecidas pelas diversas instituições de ensino, na forma
@@ -4258,7 +4218,6 @@ Constitucional n˚ 7, de 28 de dezembro de 1995.)
 
 I - (SUPRIMIDO)
 
-II -
 percepção de todos os direitos e vantagens que lhes são assegurados, no seu
 órgão de origem, inclusive promoção por merecimento ou antiguidade, quando
 posto à disposição dos demais Poderes, órgãos ou entidades públicas do Estado,
@@ -4267,7 +4226,6 @@ na forma que a lei estabelecer;
 (Vide Lei nº 10.939, de 2 de agosto de 1993 revogada pelo art. 35 da Lei
 nº 11.216, de 20 de junho de 1995.)
 
-II - direito,
 quanto investido no mandato de vereador, ou vice-prefeito, ao exercício
 funcional nos órgãos e entidades da administração direta, indireta ou
 fundacional situados no município do seu domicílio eleitoral, observada a
@@ -4275,13 +4233,12 @@ compatibilidade de horários”.
 
 II -
 
-III -
 repouso semanal remunerado, preferencialmente aos domingos, ou concedido aos
 sábados, ao requerimento ao servidor, por motivo de crença religiosa;
 
 III -
+(SUPRIMIDO) (Revogado)
 
-IV -
 direito, quando investido de mandato de vereador, ou de Vice-Prefeito, ao
 exercício funcional nos órgãos e entidades da administração direta, indireta e
 fundacional situados no Município do seu domicílio eleitoral. (Execução suspensa por decisão liminar do STF, proferida na
@@ -4295,7 +4252,6 @@ IV -
 pelo art. 3º da Emenda Constitucional n° 7, de 28
 de dezembro de 1995.)
 
-Parágrafo
 único. O direito assegurado no inciso IV deste artigo estende-se aos Suplentes,
 em número não superior ao dos Vereadores eleitos, por legenda. (Execução suspensa por decisão liminar do STF, proferida na
 ADI nº 199/1990, no dia 21 de fevereiro de 1990, publicada no dia 29 de março
@@ -4304,6 +4260,7 @@ ADI nº 199/1990, no dia 22 de abril de 1998, publicada no dia 7 de agosto de
 1998, no DJ, com trânsito em julgado, no dia 19 de agosto de 1998.)
 
 Parágrafo
+único. (SUPRIMIDO) (Revogado)
 
 § 1º A fixação
 dos padrões de vencimento e dos demais componentes do sistema remuneratório
@@ -4334,13 +4291,11 @@ cargo. (Acrescido
 pelo art. 1º da Emenda Constitucional nº 16, de 4
 de junho de 1999.)
 
-§ 4º O
 membro de Poder, o detentor de mandato eletivo, os secretários estaduais e
 municipais serão remunerados exclusivamente por subsídio fixado em parcela
 única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio,
 verba de representação ou outra espécie remuneratória, obedecido, em qualquer
 
-§ 4º O
 membro de Poder, o detentor de mandato eletivo, os secretários estaduais e
 municipais serão remunerados exclusivamente por subsídio fixado em parcela
 única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio,
