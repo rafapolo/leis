@@ -32,7 +32,7 @@ Art. 5º Os débitos fiscais, decorrentes de tributos ou penalidades, não liqui
 
 § 3º O disposto no parágrafo anterior aplica-se aos casos de lançamento decorrente de pedido de retificação de declaração, de cobrança suplementar e de lançamento de ofício.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º As multas pecuniárias proporcionais ao valor do tributo ou de contribuições, prevista, respectivamente, na legislação tributária, na do Fundo de Investimento Social - FINSOCIAL, na do fundo de participação PIS-PASEP, bem como na das demais contribuições administradas pela Secretaria da Receita Federal, terão como base de cálculo o valor originário do tributo ou da contribuição.
 
 § 5º As multas devidas, não proporcionais ao valor do tributo, serão também corrigidas monetariamente mediante aplicação do disposto no § 1º deste artigo.
 
@@ -41,6 +41,8 @@ Art. 5º Os débitos fiscais, decorrentes de tributos ou penalidades, não liqui
 § 7º Os débitos fiscais, cujo termo inicial de atualização anteceder a 1º de janeiro de 1980, serão corrigidos até essa data segundo as normas então vigentes.
 
 § 8º O Ministro da Fazenda poderá baixar normas para aplicação do disposto neste artigo.
+
+§ 9º O valor das multas de que trata o § 4º será corrigido monetariamente, por ocasião do seu pagamento, mediante multiplicação pelo coeficiente obtido com a divisão do valor de uma Obrigação de Tesouro Nacional - OTN no mês em que se efetivar o pagamento, pelo valor da OTN no mês de vencimento do tributo ou da contribuição.
 
 Art. 6º Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
