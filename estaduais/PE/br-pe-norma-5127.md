@@ -66,27 +66,29 @@ IV - os Procuradores do Estado;
 
 V - o Corregedor Geral.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º São órgãos da Procuradoria Geral do Estado:
 
-I - [redação anterior não preservada na fonte]
+I - de atividades fins:
 
-a) [redação anterior não preservada na fonte]
+a) o Gabinete do Procurador Geral do Estado;
 
-b) [redação anterior não preservada na fonte]
+b) a Corregedoria Geral;
 
-c) [redação anterior não preservada na fonte]
+c) o Conselho Superior da Procuradoria Geral do Estado;
 
-d) [redação anterior não preservada na fonte]
+d) a Procuradoria do Contencioso;
 
-e) [redação anterior não preservada na fonte]
+e) a Procuradoria de Apoio Jurídico-Legislativo ao Governador;
 
-f) [redação anterior não preservada na fonte]
+f) a Procuradoria Consultiva;
 
-g) [redação anterior não preservada na fonte]
+g) a Procuradoria da Fazenda Estadual;
 
 h) (REVOGADA)
 
-II - [redação anterior não preservada na fonte]
+h) as Procuradorias Regionais;
+
+II - de atividades meios:
 
 a) a Diretoria de Administração, compreendendo:
 
@@ -118,13 +120,15 @@ Art. 6º A Procuradoria Geral do Estado será chefiada e dirigida pelo Procurado
 
 § 5º Compete, ainda, privativamente, ao Procurador Geral do Estado, defender o Estado nas ações diretas de inconstitucionalidade, ajuizadas perante o Supremo Tribunal Federal ou Tribunal de Justiça do Estado, exceto quando a ação for promovida por iniciativa do Governador do Estado.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º O Procurador Geral Adjunto, nomeado em comissão pelo Governador do Estado dentre Procuradores do Estado, por indicação do Procurador Geral do Estado, é o seu substituto legal nas ausências e impedimentos e dirigirá o respectivo gabinete.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Procurador Geral Adjunto terá todas as prerrogativas de Secretário Adjunto de Estado, merecendo o tratamento a este concedido.
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º Os Procuradores  Chefes, nomeados pelo Governador do Estado, por indicação do Procurador Geral do Estado, dentre Procuradores do Estado, dirigirão as Procuradorias de que trata o art. 5º, inciso I, alíneas “d”, “e”, “f”, “g” e “h”.
 
 Parágrafo único. Os Procuradores Chefes serão auxiliados e substituídos pelos Procuradores Chefes Adjuntos, nomeados, obedecendo os mesmos critérios daqueles, e designados para ter exercício nas Procuradorias referidas neste artigo, por portaria do Procurador Geral do Estado. (§ 1º renumerado como parágrafo único pelo art. 6º da [Lei Complementar nº 11, de 22 de julho de 1994](https://legis.alepe.pe.gov.br/?lc111994).)
+
+§ 2º (REVOGADO)
 
 Art. 9º A Procuradoria Geral do Estado será integrada pelos Procuradores do Estado, organizados em carreira, por nomeação dos aprovados em concurso público de provas e títulos.
 
@@ -182,6 +186,8 @@ Art. 12. Os cargos iniciais da carreira de Procurador do Estado serão providos 
 
 § 2º O nomeado que não atender à convocação a que se refere este artigo, perderá o direito à escolha de vaga.
 
+§ 3º As Procuradorias Regionais serão ocupadas por candidatos recém aprovados em concurso público para provimento de cargos iniciais da carreira na razão inversa da ordem de classificação no concurso, ressalvada a hipótese de preferência manifestada por Procurador do Estado já integrante da carreira ou por candidato melhor classificado.
+
 Art. 13. Os Procuradores do Estado serão empossados pelo Procurador Geral, em sessão solene do Conselho Superior, mediante assinatura do termo de compromisso em que o empossado prometa cumprir fielmente os deveres do cargo.
 
 § 1º É de 30 (trinta) dias, contados da publicação do ato de nomeação, o prazo para a posse do Procurador do Estado, prorrogável por igual período, a critério do Procurador Geral, sob pena de ineficácia do ato de provimento.
@@ -192,7 +198,7 @@ I - ter aptidão física e psíquica, comprovada por laudo médico;
 
 II - ter comprovada idoneidade moral;
 
-II - [redação anterior não preservada na fonte]
+II - ter idoneidade moral comprovada por atestado expedido por integrante da carreira e por certidões negativas expedidas por todos os distribuidores da Comarca onde é domiciliado.
 
 III - estar quite com o serviço militar;
 
@@ -200,7 +206,7 @@ IV - estar em gozo dos direitos políticos;
 
 V - satisfazer as demais formalidades legais.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Procurador Geral do Estado promoverá a distribuição dos candidatos pelos órgãos e entidades referidos no art. 5º, segundo escolha efetuada nos termos do § 1º do art. 12, respeitado o disposto no seu § 3º, ou ex-officio na hipótese prevista em seu § 2º.
 
 Art. 14. Os Procuradores do Estado, uma vez empossados, deverão entrar em exercício no prazo de 30 (trinta) dias, sob pena de perda do cargo.
 
@@ -228,9 +234,9 @@ Art. 18. As promoções dos Procuradores do Estado, de uma categoria para a outr
 
 § 1º Consideram-se vagas, para efeito deste artigo, também as decorrentes das promoções nele previstas e abertas sucessivamente nas respectivas categorias.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Não pode concorrer à promoção por merecimento:
 
-I - [redação anterior não preservada na fonte]
+I - quem tenha ingressado na carreira há menos de 02 (dois) anos, salvo se não houver quem preencha tal requisito.
 
 II - quem tenha reingressado na carreira há menos de 06 (seis) meses, exceto no caso de reintegração;
 
@@ -240,13 +246,15 @@ III - quem tenha sofrido pena disciplinar no período de 12 (doze) meses anterio
 
 § 5º A antiguidade será apurada pelo tempo de efetivo exercício na categoria, resolvendo-se o empate de classificação em favor do candidato que tiver:
 
-I - [redação anterior não preservada na fonte]
+I - maior tempo de serviço na carreira;
 
-II - [redação anterior não preservada na fonte]
+II - melhor colocação no respectivo concurso;
 
-III - [redação anterior não preservada na fonte]
+III - maior tempo de serviço estadual;
 
-IV - [redação anterior não preservada na fonte]
+IV - maior tempo de serviço público;
+
+V - maior idade;
 
 § 6º Será publicada no Diário Oficial do Estado, em janeiro e julho de cada ano, a lista de antiguidade dos Procuradores do Estado, de cada categoria, contado em dias o tempo de serviço na categoria, na carreira, no serviço público estadual e no serviço público.
 
@@ -304,9 +312,11 @@ Parágrafo único. O Procurador Geral do Estado arbitrará os valores das vantag
 
 Art. 27. Os Procuradores do Estado terão direito a férias de sessenta dias por ano, contínuos ou divididos em dois períodos iguais, salvo acúmulo por necessidade de serviço e pelo máximo de dois anos, na forma prevista no inciso XVII, do art. 7º, da Constituição da República, contadas em dobro para todos os fins de direito, quando não gozadas.
 
+Parágrafo único. O tempo de serviço de que trata o caput do presente artigo na sua parte final não será computado para o fim de promoção por antiguidade.
+
 Art. 28. As licenças e afastamentos dos Procuradores do Estado reger-se-ão pelas normas aplicáveis aos funcionários públicos civis do Estado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os afastamentos para exercício em entidades públicas, missão ou estudo serão autorizados por ato do Governador do Estado.
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -482,7 +492,7 @@ III - realizar correição nos órgãos da Procuradoria Geral do Estado, sugerin
 
 IV - instaurar, de ofício ou por determinação do Governador do Estado ou do Procurador Geral do Estado, sindicância e inquéritos administrativos contra os agentes da Procuradoria Geral do Estado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A Corregedoria Geral será dirigida pelo Corregedor Geral, nomeado em comissão, por livre escolha do Governador do Estado, dentre Procuradores do Estado, por indicação do Procurador Geral do Estado.
 
 Art. 44.  Ao Conselho Superior da Procuradoria Geral do Estado compete:
 
@@ -499,6 +509,14 @@ V - processar as promoções, julgando as reclamações e recursos contra a clas
 VI - selecionar candidatos a estágio na Procuradoria Geral do Estado;
 
 VII - deliberar sobre medidas propostas pela Corregedoria-Geral.
+
+IX - deliberar quanto à destinação dos recursos do Fundo Especial de Sucumbência Processual do Estado de Pernambuco;
+
+X - aprovar o entendimento jurídico que, na forma de parecer normativo, deverá uniformizar a jurisprudência administrativa objetivando a uniforme aplicação das normas jurídicas no âmbito da administração estadual evitando controvérsias entre os seus órgãos e entidades;
+
+XI - editar as súmulas fixadoras da interpretação de normas constitucionais, legais e administrativas a ser uniformemente seguidas pelos órgãos e entidades da administração estadual;
+
+XII - dirimir conflitos e divergências de natureza jurídica existentes entre os órgãos e entidades da administração estadual;
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -556,7 +574,9 @@ IV - realizar trabalhos concernentes ao estudo e à divulgação da legislação
 
 Art. 49. (REVOGADO)
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 50. (REVOGADO)
+
+Art. 51. As Procuradorias Regionais, em número de 05 (cinco), instaladas por decreto do Governador do Estado que definirá a referida jurisdição, ouvido o Procurador Geral do Estado, compete exercer, no interior do Estado ou do Distrito Federal e dentro dos limites territoriais fixados, as funções da Procuradoria Geral do Estado quanto a representação judicial.
 
 Art. 52. A Diretoria de Administração tem por finalidade o planejamento, a coordenação, o controle, a fiscalização e a execução das atividades de pessoal, preparação de pagamento, material, patrimônio e de apoio administrativo.
 
@@ -592,11 +612,13 @@ III - nas pessoas do Procurador Geral do Estado, do Procurador Geral Adjunto e d
 
 IV - nas pessoas do Procurador Geral do Estado, do Procurador Geral Adjunto e do Procurador Chefe da Procuradoria do Contencioso nas causas de interesses de todas as autarquias estaduais e em todos os demais casos.
 
-Art. 57 [redação anterior não preservada na fonte]
+Parágrafo único. (REVOGADO).
 
-I - [redação anterior não preservada na fonte]
+Art. 57. Passam a denominar-se:
 
-II - [redação anterior não preservada na fonte]
+I - Procurador Geral do Estado, símbolo PE IV, o atual cargo em comissão de Procurador Geral do Estado;
+
+II - Procurador Geral Adjunto, símbolo PE III, o atual cargo em comissão de Procurador Geral Adjunto.
 
 Art. 58. A Procuradoria Geral do Estado será composta de:
 
