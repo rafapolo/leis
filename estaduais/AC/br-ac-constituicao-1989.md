@@ -1424,6 +1424,8 @@
 
 **Art. 128.** O ingresso no quadro da Defensoria Pública far-se-á na entrância inicial, mediante concurso público específico de provas e títulos, devendo o candidato ser bacharel em direito, inscrito na Ordem dos Advogados do Brasil, seção do Acre, com pelo menos dois anos de prática forense, observando-se nas nomeações a ordem de classificação do concursado.
 
+**Art. 128 -** O ingresso no quadro da Defensoria Pública far-se-á na entrância inicial, mediante concurso público específico de provas e títulos, devendo o candidato ser bacharel em direito, inscrito na Ordem dos Advogados do Brasil, seção do Acre, observando-se nas nomeações a ordem de classificação do concursado.
+
 **Parágrafo único.** Aplicam-se a carreira de Defensor Público os princípios dos arts. 37, XII e 3 9, § 1º, combinados com o art. 135, da Constituição Federal.
 
 **TÍTULO IV**
