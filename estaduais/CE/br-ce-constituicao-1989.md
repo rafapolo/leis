@@ -318,6 +318,8 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 § 6º Os Deputados Estaduais não serão obrigados a testemunhar Art. 53. Perderá o mandato o Deputado: sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles I – que infringir qualquer das proibições estabelecidas no artigo receberam informações. anterior;. II – cujo procedimento for declarado incompatível com o decoro § 7º A incorporação às Forças Armadas de Deputados Estaduais, parlamentar; embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Assembleia Legislativa. III – que deixar de comparecer, em cada sessão legislativa, a terça parte das sessões ordinárias da Assembleia, salvo licença ou mis-. são, por esta autorizada; § 8º As imunidades dos Deputados Estaduais subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois IV – que perder ou tiver suspensos seus direitos políticos; terços dos membros da Assembleia Legislativa, nos casos de atos, praticados fora do recinto da Assembleia, que sejam incompatíveis V – que, por decisão da Justiça Eleitoral, for condenado por abuso com a execução da medida. do poder econômico ou do poder político;. VI – que sofrer condenação criminal em sentença transitada em Art. 52. Os Deputados não poderão: julgado.
 
+I – [redação anterior não preservada na fonte]
+
 46 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
 § 1º [redação anterior não preservada na fonte]
