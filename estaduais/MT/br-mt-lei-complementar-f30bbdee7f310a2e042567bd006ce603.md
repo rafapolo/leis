@@ -2208,6 +2208,8 @@ Parágrafo único. Ao pai e à mãe equiparam-se o padrasto, a madrasta e, na fa
 
 **Art. 229**. Será concedida ao servidor licença para tratamento de saúde, a pedido ou de ofício, com base em perícia médica, sem prejuízo da remuneração a que fizer jus.
 
+**Art. 230**. A Inspeção para fins de licença para Tratamento de Saúde será feita pelo Médico Assistente do órgão da Previdência Estadual ou por Junta Médica Oficial, conforme se dispuser em regulamento. **__**
+
 **Redação original.**
 
 Art. 230 Para licença até 15 (quinze) dias, a inspeção será feita pelo médico assistente do órgão da previdência estadual, se por prazo superior, por junta médica oficial.
