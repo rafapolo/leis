@@ -362,7 +362,9 @@ Art. 55. Aplica-se o disposto neste Decreto-lei às bebidas de qualquer tipo ou 
 
 Art. 56. Excluem-se do disposto neste Decreto-lei os produtos com finalidade medicamentosa ou terapêutica, qualquer que seja a forma como se apresentem ou o modo como são ministrados.
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 57. A importação de alimentos, de aditivos para alimentos e de substâncias destinadas a serem empregadas no fabrico de artigos, utensílios e equipamentos destinados a entrar em contato com alimentos, fica sujeita ao disposto neste Decreto-Lei e em seus Regulamentos sendo a análise de controle efetuada por amostragem, a critério da autoridade sanitária, no momento de seu desembarque no país.
+
+Art. 58. (Revogado)
 
 Art. 59. O Poder Executivo baixará os regulamentos necessários ao cumprimento deste Decreto-lei.
 
