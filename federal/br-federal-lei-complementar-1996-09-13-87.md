@@ -66,7 +66,7 @@ II - seja destinatária de serviço prestado no exterior ou cuja prestação se 
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
 
 § 2º É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro Estado, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual:
 
@@ -164,6 +164,8 @@ b) o do estabelecimento da concessionária ou da permissionária que forneça fi
 
 c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do art. 12;
 
+c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite;
+
 d) onde seja cobrado o serviço, nos demais casos;
 
 IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
@@ -189,6 +191,8 @@ a) o do estabelecimento do destinatário, quando o destinatário ou o tomador fo
 § 4º (VETADO)
 
 § 5º Quando a mercadoria for remetida para armazém geral ou para depósito fechado do próprio contribuinte, no mesmo Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.
+
+§ 6º Na hipótese do inciso III do caput deste artigo, tratando-se de serviços não medidos, que envolvam localidades situadas em diferentes unidades da Federação e cujo preço seja cobrado por períodos definidos, o imposto devido será recolhido em partes iguais para as unidades da Federação onde estiverem localizados o prestador e o tomador.
 
 § 8º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto:
 
@@ -222,7 +226,7 @@ X - do recebimento, pelo destinatário, de serviço prestado no exterior;
 
 XI - [redação anterior não preservada na fonte]
 
-XII - [redação anterior não preservada na fonte]
+XII - da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização;
 
 XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subseqüente.
 
@@ -344,7 +348,21 @@ II - para comercialização ou prestação de serviço, quando a saída ou a pre
 
 § 4º Deliberação dos Estados, na forma do art. 28, poderá dispor que não se aplique, no todo ou em parte, a vedação prevista no parágrafo anterior.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Para efeito do disposto no caput deste artigo, relativamente aos créditos decorrentes de entrada de mercadorias no estabelecimento destinadas ao ativo permanente, deverá ser observado:
+
+I - a apropriação será feita à razão de um quarenta e oito avos por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento;
+
+II - em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações de saídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período;
+
+III - para aplicação do disposto nos incisos I e II deste parágrafo, o montante do crédito a ser apropriado será obtido multiplicando-se o valor total do respectivo crédito pelo fator igual a 1/48 (um quarenta e oito avos) da relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para fins deste inciso, as saídas e prestações com destino ao exterior ou as saídas de papel destinado à impressão de livros, jornais e periódicos;
+
+IV - o quociente de um quarenta e oito avos será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração seja superior ou inferior a um mês;
+
+V - na hipótese de alienação dos bens do ativo permanente, antes de decorrido o prazo de quatro anos contado da data de sua aquisição, não será admitido, a partir da data da alienação, o creditamento de que trata este parágrafo em relação à fração que corresponderia ao restante do quadriênio;
+
+VI - serão objeto de outro lançamento, além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no art. 19, em livro próprio ou de outra forma que a legislação determinar, para aplicação do disposto nos incisos I a V deste parágrafo; e
+
+VII - ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado.
 
 § 6º Operações tributadas, posteriores a saídas de que trata o § 3º, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a:
 
@@ -362,9 +380,21 @@ III - vier a ser utilizada em fim alheio à atividade do estabelecimento;
 
 IV - vier a perecer, deteriorar-se ou extraviar-se.
 
+§ 1º (Revogado)
+
 § 2º [redação anterior não preservada na fonte]
 
 § 3º O não creditamento ou o estorno a que se referem o § 3º do art. 20 e o caput deste artigo, não impedem a utilização dos mesmos créditos em operações posteriores, sujeitas ao imposto, com a mesma mercadoria.
+
+§ 4º (Revogado)
+
+§ 5º (Revogado)
+
+§ 6º (Revogado)
+
+§ 7º (Revogado)
+
+§ 8º (Revogado)
 
 Art. 22. (VETADO)
 
@@ -398,7 +428,7 @@ IV - as obrigações acessórias a serem cumpridas em razão da operação ou pr
 
 § 4º Para a adaptação tecnológica do contribuinte, o inciso II do § 2º do art. 4º, a alínea "b" do inciso V do caput do art. 11 e o inciso XVI do caput do art. 12 desta Lei Complementar somente produzirão efeito no primeiro dia útil do terceiro mês subsequente ao da disponibilização do portal de que trata o caput deste artigo.
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
 
 § 1º Saldos credores acumulados a partir da data de publicação desta Lei Complementar por estabelecimentos que realizem operações e prestações de que tratam o inciso II do art. 3º e seu parágrafo único podem ser, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento:
 
@@ -450,7 +480,9 @@ II - de outras fontes de recursos.
 
 § 4º [redação anterior não preservada na fonte]
 
-§ 5º [redação anterior não preservada na fonte]
+§ 4º-A
+
+§ 5º Para efeito da apuração de que trata o art. 4º da Lei Complementar nº 65, de 15 de abril de 1991, será considerado o valor das respectivas exportações de produtos industrializados, inclusive de semi-elaborados, não submetidas à incidência do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, em 31 de julho de 1996.
 
 Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028:
 
@@ -490,9 +522,23 @@ Art. 33. Na aplicação do art. 20 observar-se-á o seguinte:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - somente dará direito a crédito a entrada de energia elétrica no estabelecimento:
+
+a) quando for objeto de operação de saída de energia elétrica;
+
+b) quando consumida no processo de industrialização;
+
+c) quando seu consumo resultar em operação de saída ou prestação para o exterior, na proporção destas sobre as saídas ou prestações totais; e
+
+d) a partir de 1º de janeiro de 2033, nas demais hipóteses;
 
 III - somente darão direito de crédito as mercadorias destinadas ao ativo permanente do estabelecimento, nele entradas a partir da data da entrada desta Lei Complementar em vigor.
+
+IV - somente dará direito a crédito o recebimento de serviços de comunicação utilizados pelo estabelecimento:
+
+a) ao qual tenham sido prestados na execução de serviços da mesma natureza;
+
+b) quando sua utilização resultar em operação de saída ou prestação para o exterior, na proporção desta sobre as saídas ou prestações totais; e
 
 c) [redação anterior não preservada na fonte]
 
