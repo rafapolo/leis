@@ -218,7 +218,7 @@ I – deixar de ser paga, sem motivo de força maior, por dois anos consecutivos
 
 II – não forem prestadas contas devidas, na forma da lei;
 
-III – não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e no desenvolvimento do ensino;
+III – não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e no desenvolvimento do ensino e nas ações e serviços públicos de saúde;.
 
 IV – o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados nesta Constituição ou para prover a execução de lei, ordem ou decisão judicial.
 
@@ -1053,8 +1053,6 @@ I – a organização, o regime jurídico dos servidores militares e a fixação
 II – a criação de cargos e funções públicas na administração direta, autárquica e fundacional ou o aumento de sua remuneração;
 
 III – o plano Plurianual, diretrizes orçamentárias e orçamento anual;
-
-IV – os servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade, aposentadoria de civis, reforma e transferência de militares para a inatividade;
 
 IV – os servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria;
 
@@ -3096,6 +3094,7 @@ as parcelas pertencentes aos Municípios, a destinação de recursos para
 as ações e serviços públicos de saúde e para manutenção e o
 desenvolvimento do ensino como determinado pelos arts. 155, §2º, e 167,
 e a prestação de garantias as operações de credito por antecipação de
+receita..
 
 VI – abrir crédito suplementar ou especial sem
 prévia autorização legislativa e sem indicação dos recursos
@@ -4303,18 +4302,15 @@ VI – participação da comunidade.
 § 1º As ações e serviços de saúde serão planejados,
 executados e avaliados através de equipes interdisciplinares,
 
-§
 2º O Estado e os municípios aplicarão, anualmente, em ações e serviços
 públicos de saúde recursos mínimos derivados da aplicação de
 percentuais calculados sobre:
 
-I –
 no caso do Estado, o produto da arrecadação dos impostos a que se
 refere o art. 155 e dos recursos de que tratam os arts. 157 e 159,
 inciso I, alínea “a” e inciso II, da Constituição Federal, reduzidas as
 parcelas que forem transferidas aos municípios;
 
-II
 – no caso dos municípios, o produto da arrecadação dos impostos a que
 se refere o art. 156 e dos recursos de que tratam os arts. 158 e 159,
 inciso I, alínea “b” e § 3º, da Constituição Federal.
@@ -4330,16 +4326,14 @@ parcelas que forem transferidas aos municípios;
 
 II – no caso dos municípios, o produto da arrecadação dos impostos a que
 se refere o art. 156 e dos recursos de que tratam os arts. 158 e 159,
+inciso I, alínea “b” e § 3º da Constituição Federal..
 
-§ 2º O Estado e os Municípios anualmente aplicarão em ações
 e serviços de saúde, no mínimo, 15% (quinze por cento), calculados:
 
-I
 – no caso dos Municípios, sobre o produto da arrecadação dos impostos a
 que se refere o art. 156 e dos recursos de que tratam os arts. 158 e
 159, inciso I, alínea “b” e § 3º, todos da Constituição Federal; e
 
-II
 – no caso do Estado, sobre o produto da arrecadação dos impostos a que
 se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159,
 inciso I, alínea “a’” e inciso II, todos da Constituição Federal,
@@ -4354,11 +4348,9 @@ II – os critérios de rateio dos recursos do Estado vinculados à saúde desti
 
 III – as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas estadual e municipal. (Redação do § 3º, incluída pela EC/20, de 1999).
 
-§ 3º Lei Complementar
 federal estabelecerá as normas de fiscalização, avaliação e controle
 das despesas com saúde nas esferas estadual e municipal. (Redação do § 3º, dada pela EC/72, de 2016).
 
-§
 4º Os montantes a que se referem os incisos I e II do § 2º, serão
 aplicados por meio do Fundo Estadual de Saúde, sob acompanhamento e
 fiscalização do Conselho Estadual de Saúde, sem prejuízo do disposto no
@@ -5961,25 +5953,13 @@ acima estipulado, cinqüenta por cento ser aplicado na concessão de
 bolsas de estudo e dez por cento na concessão de bolsas de pesquisa
 para pagamento de mensalidades.
 
-Art. 50. Até o exercício financeiro de 2004, os recursos mínimos aplicados nas ações e serviços públicos de saúde serão equivalentes:
+§ 4º Na ausência da lei complementar a que se refere o art. 155, § 3º, a partir do exercício financeiro de 2005, aplicar-se-á ao Estado e aos municípios o disposto neste artigo..
 
-I – no caso do Estado, doze por cento do produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea “a”, inciso II, da Constituição Federal, deduzidas as parcelas que forem transferidas aos municípios; e
-
-II – no caso dos municípios, quinze por cento da arrecadação dos impostos a que se refere o art. 156 e dos recursos de que tratam os arts. 158 e 159, inciso I, alínea “b” e § 3º, da Constituição Federal.
-
-§ 1º O Estado aplicará a partir de 2000, pelo menos sete por cento do produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea “a”, e inciso II, da Constituição Federal, deduzidas as parcelas que forem transferidas aos municípios, elevando esse percentual a razão de, pelo menos, um quinto por ano, até o exercício de 2004.
-
-§ 2º Os municípios que apliquem percentual inferior ao fixado no inciso II, deverão elevá-lo gradualmente, até o exercício de 2004, reduzida a diferença à razão de, pelo menos, um quinto por ano, sendo que, a partir de 2000, a aplicação será de pelo menos sete por cento.
-
-§ 3º Os recursos do Estado e dos municípios destinados às ações e serviços públicos de saúde serão aplicados por meio do Fundo Estadual de Saúde que será acompanhado e fiscalizado pelo Conselho Estadual de Saúde, sem prejuízo do disposto no art. 62 da Constituição do Estado.
-
-§ 5º
 Até a edição da lei complementar a que se refere o art. 155, § 3º, da
 Constituição Estadual, é vedada a inclusão de gastos com inativos da
 área da saúde na apuração do percentual a que se refere o inciso I
 deste artigo. (Redação do § 5º, incluída pela EC/55, de 2010).
 
-Art.
 50. A aplicação mínima a que se refere o art. 155, § 2º, inciso II, da
 Constituição do Estado, em ações e serviços públicos de saúde, será
 gradativamente implementada até o exercício fiscal de 2019, observado
@@ -5991,7 +5971,6 @@ por cento);
 II – no exercício fiscal de 2018 serão aplicados 14%
 (quatorze por cento);
 
-III – no exercício fiscal de 2019 serão aplicados 15%
 (quinze por cento). (NR) (Redação do art. 50, dada pela EC/72, de 2016).
 
 ADI STF 5897 - por unanimidade julgada procedente no *caput* e inciso III. 24/04/2019.
@@ -6033,7 +6012,6 @@ Art.
 operacional do Corpo de Bombeiros Militar, no prazo de 180 (cento e
 oitenta) dias, contados da publicação da emenda que institui este
 
-Art.
 56. Enquanto não regulado em legislação complementar específica para o
 pessoal do Instituto Geral de Perícia, adotar-se-á a legislação
 
