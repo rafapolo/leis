@@ -252,6 +252,8 @@ Art. 67. Ao Poder Judiciário é assegurada autonomia administrativa e financeir
 
 Art. 68 [redação anterior não preservada na fonte]
 
+Art. 69. (REVOGADO) Seção II Do Tribunal de Justiça
+
 Art. 70 [redação anterior não preservada na fonte]
 
 anos de carreira, e de advogado de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista sêxtupla, pelo Órgão oficial de representação das respectivas classes. § 2º Recebidas as indicações, o Tribunal de Justiça formará lista tríplice, enviando-se ao Chefe do Poder Executivo, que, nos vinte dias subsequentes, escolherá um dos integrantes para nomeação.
