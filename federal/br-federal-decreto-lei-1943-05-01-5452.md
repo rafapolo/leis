@@ -1554,7 +1554,7 @@ o) nas empresas de mineração.
 
 § 2º Não se acham sujeitas às obrigações da proporcionalidade as indústrias rurais, as que, em zona agrícola, se destinem ao beneficiamento ou transformação de produtos da região e as atividades industriais de natureza extrativa, salvo a mineração.
 
-Art. 353 [redação anterior não preservada na fonte]
+Art. 353. Equiparam-se aos brasileiros, para os fins deste Capítulo, ressalvado o exercício de profissões reservadas aos brasileiros natos ou aos brasileiros em geral, os estrangeiros que, residindo no País há mais de 10 (dez) anos, tenham cônjuge ou filho brasileiro, e os portugueses.
 
 Art. 354. A proporcionalidade será de dois terços de empregados brasileiros, podendo, entretanto, ser fixada proporcionalidade inferior, em atenção às circunstâncias especiais de cada atividade, mediante ato do Poder Executivo, e depois de devidamente apurada pelo Departamento Nacional do Trabalho e pelo Serviço de Estatística de Previdência e Trabalho a insuficiência do número de brasileiros na atividade de que se tratar.
 
