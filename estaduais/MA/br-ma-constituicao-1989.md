@@ -86,6 +86,14 @@ Art. 1° O Estado do Maranhão e os Municípios integram, com autonomia polític
 
 § 2° O Estado organiza-se e rege-se por esta Constituição e as leis que adotar, observados os princípios constitucionais da República.
 
+§ 3° A soberania popular é exercida por sufrágio universal e pelo voto direto secreto, com igual valor para todos e, nos termos da lei, mediante:
+
+I - plebiscito;
+
+II - referendo;
+
+III - iniciativa popular.
+
 Art. 2° São fundamentos do Estado:
 
 I - a autonomia;
@@ -852,9 +860,27 @@ Art. 44 [redação anterior não preservada na fonte]
 
 § 1° [redação anterior não preservada na fonte]
 
+§ 2° A Assembleia Legislativa e as Câmaras Municipais, no âmbito de suas competências, poderão promover consultas refe- rendarias e plebiscitarias sobre atos, autorizações ou concessões do Poder Executivo e sobre matéria legislativa.
+
+I - As consultas referendárias e plebiscitárias serão formu- ladas em termos de aprovação ou rejeição dos atos, autorizações ou concessões do Poder Executivo, bem como do teor da maté- ria legislativa, ficando a respectiva tramitação sustada até que o resultado das urnas seja proclamado.
+
 II - O plebiscito e o referendo serão convocados mediante Decreto Legislativo editado através:
 
+a) de proposta de um terço, no mínimo, dos membros que compõem a Assembleia Legislativa ou as Câmaras Municipais; ou
+
+b) de iniciativa popular, sendo obrigatória, neste caso, a convocação do plebiscito ou referendo sempre que preenchido os requisitos constantes no § 1° deste artigo.
+
+III - Aprovado o ato convocatório, o Presidente da Assembleia Legislativa ou da Câmara Municipal dará ciência à Justiça Eleitoral, a quem incumbirá, nos limites de sua circunscrição:
+
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 53
+
+a) fixar a data da consulta popular que não poderá ser su- perior a sessenta dias da proclamação do ato convocatório, salvo se houver coincidência com o período de propaganda eleitoral até a data das eleições que se realizarem;
+
+b) expedir instruções para a realização do plebiscito ou referendo;
+
+c) assegurar a gratuidade nos meios de comunicação de massa concessionários de serviços públicos, em âmbito local, aos partidos políticos e às frentes suprapartidárias organizadas pela sociedade civil em torno da matéria em questão, para divulgação de seus postulados referentes ao tema sob consulta.
+
+IV - O plebiscito ou referendo, convocado nos termos desta Constituição, será considerado aprovado ou rejeitado por maioria simples, com caráter vinculante em relação à matéria consultada, de acordo com o resultado homologado pela Justiça Eleitoral.
 
 Art. 45. Não será admitido aumento da despesa prevista:
 
