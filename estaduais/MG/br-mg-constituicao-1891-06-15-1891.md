@@ -888,6 +888,8 @@ Art. 106 – Será criado por lei o pecúlio obrigatório ou montepio dos funcio
 
 Essa parte suplementar da pensão cessará com o falecimento do instituidor.
 
+Art. 107 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 107 – É expressamente proibida a concessão e venda de loterias no Estado.”
