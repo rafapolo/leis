@@ -701,8 +701,6 @@ III - registrar loteamento ou desmembramento não aprovado pelos órgãos compet
 
 § 1º A multa a que se refere este artigo corresponderá:
 
-§1º A multa a que se refere este artigo corresponderá ao valor de 1.200 (um mil e duzentos) a 12.000 (doze mil) UFIR (Unidade Fiscal de Referência).
-
 a) na hipótese do inciso I (um) R$ 15.000,00 (quinze mil reais);
 
 b) na hipótese do inciso II (dois) R$ 12.000,00 (doze mil reais);
@@ -736,6 +734,8 @@ e) R$ 2.000,00 (dois mil reais) por infração ao artigo 17, I a VI, §§ 1º e 
 § 9º Na lavratura o Auto de Infração será observada as exigências contidas no Código de Obras, inclusive quanto à denúncia, recusa de assinatura, intimação, local de protocola-lo, a autoridade julgadora, requisitos essenciais que dele devem conter, julgamento, prazos, fundamentação da exigência, anexação de documentos e rito do processo.
 
 § 10. As multas estabelecidas neste artigo serão corrigidas anualmente com base no índice de correção adotado pelo Município e passarão a integrar a Lei Complementar n. 5.727, de 11.12.2009, Código Tributário Municipal.
+
+§ 10 Os valores das multas estabelecidas neste artigo serão corrigidos no início do mês de janeiro e de julho de cada ano, por ato do Prefeito com base no índice de correção monetária adotado pelo Município, entretanto, se no decurso do semestre a inflação for superior a 5% a atualização deverá ser feita no mês seguinte ao da ocorrência do fato.
 
 Art. 26. Tão logo chegue ao conhecimento da Prefeitura Municipal, após a publicação desta Lei, a existência de arruamento, loteamento ou desmembramento de terreno, construídos sem autorização municipal, o responsável pela irregularidade será notificado pela Prefeitura Municipal para pagamento da multa prevista e terá o prazo de 90 (noventa) dias para regularizar a situação do imóvel, ficando proibida a continuação dos trabalhos.
 
