@@ -466,8 +466,6 @@
 
 **§ 1º** Dar-se-á a convocação de suplente somente nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a 120 (cento e vinte) dias.
 
-**§ 1º** Dar-se-á a convocação de suplente somente nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a sessenta dias.
-
 **§ 2º** Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la, se faltarem mais de quinze meses para o término do mandato.
 
 **§ 3º** Na hipótese do inciso I deste artigo, o Deputado poderá optar pela remuneração do mandato.
@@ -916,7 +914,11 @@
 
 **Art. 69.** Substituirá o Governador do Estado, no caso de impedimento, ausência e suceder-lhe-á, no de vaga, o Vice-Governador do Estado.
 
+**Art. 69.** Substituirá o Governador do Estado, imediatamente, no caso de impedimento, licença, ausência e suceder-lhe-á, no de vaga, o Vice-Governador do Estado.
+
 **§ 1º -** Somente quando a ausência do Estado depender de Licença da Assembléia Legislativa, ou quando atender a motivos particulares, será necessário a transmissão de cargo pelo Governador ao Vice-Governador; ou, por este, quando no exercício de Governador, aos que lhe seguirem na sucessão, nos termos do Art. 71 da Constituição Estadual.
+
+**Parágrafo Único -** O Vice-Governador do Estado, além de outras atribuições que lhes forem conferidas por lei, auxiliará o Governador do Estado sempre que por ele for convocado para missões especiais.
 
 **Art. 70.** O Governador e o Vice-Governador, no ato da posse e no término do mandato, deverão fazer declaração pública de bens e nas mesmas condições exigidas para os Deputados Estaduais.
 
