@@ -1,8 +1,8 @@
 # LEI Nº 4.440, DE 11 DE DEZEMBRO DE 1984
 
-### _Cria o "Fundo de Financiamento e Investimento Social"_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria o "Fundo de Financiamento e Investimento Social"_
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -19,8 +19,6 @@ Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 **c)** aos órgãos públicos e fundações estaduais, na qualidade de consumidores de bens e serviços produzidos e oferecidos pelas associações comunitárias;
 
 **II -** apoiar técnica e financeiramente as entidades sociais privadas, de caráter assistencial, sem fins lucrativos, na produção ou consumo de bens e serviços, destinados:
-
-**a)** ao próprio uso, manutenção e subsistência das entidades;
 
 **b)** às associações comunitárias de produção e consumo de bens e serviços, na qualidade de consumidoras de bens e serviços;
 

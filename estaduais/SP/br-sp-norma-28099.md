@@ -1,10 +1,10 @@
 # LEI Nº 4.187, DE 31 DE JULHO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 413, de 1983, do Deputado Fernando Mauro)
 
 ### _Acrescenta dispositivo ao Decreto-lei n. 62, de 15 de maio de 1969_
-
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Néfi Tales, na qualidade de seu Presidente, promulgo, nos termos do § 2º do Artigo 26 da Constituição do Estado [(Emenda Constitucional n. 2, de 30 de outubro de 1969)](http://www.al.sp.gov.br/norma?id=154951) a seguinte lei:
 
 **Artigo 1º -** São acrescentados ao artigo 1º do [Decreto-lei n. 62, de 15 de maio de 1969](http://www.al.sp.gov.br/norma?id=48550), os seguintes dispositivos, com a seguinte redação:
 
