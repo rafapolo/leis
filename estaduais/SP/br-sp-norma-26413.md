@@ -1,8 +1,8 @@
 # LEI Nº 5.506, DE 05 DE JANEIRO DE 1987
 
-### _Altera destinação do imóvel a que se refere a Lei n. 10.314, de 11/12/1968, que autorizou a Fazenda do Estado a alienar, por doação, imóvel de sua propriedade, ao Município de Monte Alto_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera destinação do imóvel a que se refere a Lei n. 10.314, de 11/12/1968, que autorizou a Fazenda do Estado a alienar, por doação, imóvel de sua propriedade, ao Município de Monte Alto_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
