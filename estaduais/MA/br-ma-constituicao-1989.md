@@ -2114,6 +2114,14 @@ Art. 156. O Prefeito e o Vice-Prefeito, eleitos para um manda- to de quatro anos
 
 I - relação das dívidas do Município por credor, com as datas dos respectivos vencimentos;
 
+II - medidas necessárias à regularização das contas munici- pais junto ao Tribunal de Contas do Estado e da União, referentes a processos que se encontram pendentes, se for o caso;
+
+III - situação dos contratos com empresas concessionárias de serviços públicos;
+
+IV - relação dos contratos para execução de obras já em andamento ou apenas formalizados, informando o que foi reali- zado e pago, bem como o que há para realizar e pagar referente aos mesmos.
+
+V - transferências a serem recebidas da União e do Estado, referentes a convênios;
+
 VI - [redação anterior não preservada na fonte]
 
 VIII - Lei de Diretrizes Orçamentárias - LDO, para o exercício seguinte, contendo, se for o caso, os Anexos de Metas Fiscais e de
