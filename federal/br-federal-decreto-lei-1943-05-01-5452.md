@@ -118,6 +118,8 @@ I - proprietário rural ou não, trabalhe individualmente ou em regime de econom
 
 II - em regime de economia familiar e sem empregado, explore área não excedente do módulo rural ou de outro limite que venha a ser fixado, para cada região, pelo Ministério do Trabalho e Previdência Social. [(Inciso acrescido Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
+§ 2º A Carteira de Trabalho e Previdência Social (CTPS) obedecerá aos modelos que o Ministério da Economia adotar.
+
 Seção II
 
 Da Emissão da Carteira de Trabalho e Previdência Social
@@ -142,9 +144,11 @@ Arts. 22 a 24. [(Revogados pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2
 
 Art. 29 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As anotações concernentes à remuneração devem especificar o salário, qualquer que seja sua forma de pagamento, seja ele em dinheiro ou em utilidades, bem como a estimativa da gorjeta.
 
 § 2º [redação anterior não preservada na fonte]
+
+§ 3º A falta de cumprimento pelo empregador do disposto neste artigo acarretará a lavratura do auto de infração, pelo Fiscal do Trabalho, que deverá, de ofício, comunicar a falta de anotação ao órgão competente, para o fim de instaurar o processo de anotação.
 
 Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29 desta Consolidação ficará sujeito a multa no valor de R$ 3.000,00 (três mil reais) por empregado prejudicado, acrescido de igual valor em cada reincidência.
 
@@ -154,23 +158,33 @@ Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29
 
 ### Das Reclamações por Falta ou Recusa de Anotação
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 36. Recusando-se a empresa a fazer as anotações a que se refere o art. 29 ou a devolver a Carteira de Trabalho e Previdência Social recebida, poderá o empregado comparecer, pessoalmente ou por intermédio de seu sindicato, perante a Delegacia Regional ou órgão autorizado, para apresentar reclamação.
 
 Art. 37. No caso do art. 36, lavrado o termo de reclamação, determinar-se-á a realização de diligência para instrução do feito, observado, se for o caso, o disposto no § 2º do art. 29, notificando-se posteriormente o reclamado por carta registrada, caso persista a recusa, para que, em dia e hora previamente designados, venha prestar esclarecimentos ou efetuar as devidas anotações na Carteira de Trabalho e Previdência Social ou sua entrega.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Não comparecendo o reclamado, lavrar-se-á termo de ausência, sendo considerado revel e confesso sobre os termos da reclamação feita, devendo as anotações serem efetuadas por despacho da autoridade que tenha processado a reclamação.
 
 Art. 38. Comparecendo o empregador e recusando-se a fazer as anotações reclamadas, será lavrado um termo de comparecimento, que deverá conter, entre outras indicações, o lugar, o dia e hora de sua lavratura, o nome e a residência do empregador, assegurando-se-lhe o prazo de 48 (quarenta e oito) horas, a contar do termo, para apresentar defesa.
 
 Parágrafo único. Findo o prazo para a defesa, subirá o processo à autoridade administrativa de primeira instância, para se ordenarem diligências, que completem a instrução do feito, ou para julgamento, se o caso estiver suficientemente esclarecido.
 
-Art. 39 [redação anterior não preservada na fonte]
+Art. 39. Verificando-se que as alegações feitas pelo reclamado versam sobre a não existência de relação de emprego, ou sendo impossível verificar essa condição pelos meios administrativos, será o processo encaminhado à Justiça do Trabalho, ficando, nesse caso, sobrestado o julgamento do auto de infração que houver sido lavrado.
+
+§ 1º Se não houver acordo, a Junta de Conciliação e Julgamento, em sua sentença ordenará que a Secretaria efetue as devidas anotações uma vez transitada em julgado, e faça a comunicação à autoridade competente para o fim de aplicar a multa cabível.
+
+§ 2º Igual procedimento observar-se-á no caso de processo trabalhista de qualquer natureza, quando for verificada a falta de anotações na Carteira de Trabalho e Previdência Social, devendo o Juiz, nesta hipótese, mandar proceder, desde logo, àquelas sobre as quais não houver controvérsia.
 
 ### Seção VI
 
 ### Do Valor das Anotações
 
 Art. 40 [redação anterior não preservada na fonte]
+
+I - nos casos de dissídio na Justiça do Trabalho entre a empresa e o empregado por motivo de salário, férias, ou tempo de serviço;
+
+II -
+
+III - para cálculo de indenização por acidente do trabalho ou moléstia profissional.
 
 # Seção VII
 
@@ -180,7 +194,13 @@ Art. 41. Em todas as atividades será obrigatório para o empregador o registro 
 
 Parágrafo único [redação anterior não preservada na fonte]
 
+Art. 45. (Revogado)
+
+Art. 46. (Revogado)
+
 Art. 47 [redação anterior não preservada na fonte]
+
+§ 1º Especificamente quanto à infração a que se refere o caput deste artigo, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado não registrado, quando se tratar de microempresa ou empresa de pequeno porte.
 
 Art. 48. As multas previstas nesta Seção serão aplicadas pela autoridade de primeira instância no Distrito Federal, e pelas autoridades regionais do Ministério do Trabalho, Indústria e Comércio, nos Estados e no Território do Acre.
 
@@ -188,15 +208,25 @@ Art. 48. As multas previstas nesta Seção serão aplicadas pela autoridade de p
 
 # Das Penalidades
 
-Art. 49 [redação anterior não preservada na fonte]
+Art. 49. Para os efeitos da emissão, substituição ou anotação de Carteiras de Trabalho e Previdência Social, considerar-se-á crime de falsidade, com as penalidades previstas no art. 299 do Código Penal:
+
+I - fazer, no todo ou em parte, qualquer documento falso ou alterar o verdadeiro;
+
+II - afirmar, falsamente a sua própria identidade, filiação, lugar de nascimento, residência, profissão ou estado civil e beneficiários, ou atestar os de outra pessoa;
+
+III - servir-se de documentos, por qualquer forma falsificados;
+
+IV - falsificar, fabricando ou alterando, ou vender, usar ou possuir Carteiras de Trabalho e Previdência Social assim alteradas;
+
+V - anotar dolosamente em Carteira de Trabalho e Previdência Social ou registro de empregado, ou confessar ou declarar em juízo ou fora dele, data de admissão em emprego diversa da verdadeira.
 
 Art. 50. Comprovando-se falsidade, quer nas declarações para emissão de Carteira de Trabalho e Previdência Social, quer nas respectivas anotações, o fato será levado ao conhecimento da autoridade que houver emitido a carteira, para fins de direito. [(Expressão “carteira profissional” substituída por “Carteira de Trabalho e Previdência Social” pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. Incorrerá em multa de valor igual a 3 (três) vezes o salário-mínimo regional aquele que, comerciante ou não, vender ou expuser à venda qualquer tipo de carteira igual ou semelhante ao tipo oficialmente adotado.
 
 Art. 52 [redação anterior não preservada na fonte]
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. Incorrerá na multa de valor igual a 1 (um) salário-mínimo regional a empresa que infringir o art. 13 e seus parágrafos.
 
 ### CAPÍTULO II
 
@@ -260,7 +290,7 @@ Parágrafo único. A permissão será concedida a título permanente nas ativida
 
 Art. 69. Na regulamentação do funcionamento de atividades sujeitas ao regime deste Capítulo, os municípios atenderão aos preceitos nele estabelecidos, e as regras que venham a fixar não poderão contrariar tais preceitos nem as instruções que, para seu cumprimento, forem expedidas pelas autoridades competentes em matéria de trabalho.
 
-Art. 70 [redação anterior não preservada na fonte]
+Art. 70. Salvo o disposto nos artigos 68 e 69, é vedado o trabalho em dias feriados nacionais e feriados religiosos, nos termos da legislação própria.
 
 Art. 71. Em qualquer trabalho contínuo, cuja duração exceda de 6 (seis) horas, é obrigatória a concessão de um intervalo para repouso ou alimentação, o qual será, no mínimo, de 1 (uma) hora e, salvo acordo escrito ou contrato coletivo em contrário, não poderá exceder de 2 (duas) horas.
 
@@ -328,6 +358,8 @@ Art. 77. (Revogado)
 
 Art. 78. Quando o salário for ajustado por empreitada, ou convencionado por tarefa ou peça, será garantida ao trabalhador uma remuneração diária nunca inferior à do salário mínimo por dia normal.
 
+Parágrafo único. Quando o salário mínimo mensal do empregado à comissão ou que tenha direito à percentagem for integrado por parte fixa e parte variável, ser-lhe-á sempre garantido o salário mínimo, vedado qualquer desconto em mês subseqüente a título de compensação.
+
 Art. 79. (Revogado)
 
 Art. 81. O salário mínimo será determinado pela fórmula Sm = a+b+c+d+e, em que a, b, c, d, e e representam, respectivamente, o valor das despesas diárias com alimentação, habitação, vestuário, higiene e transporte necessários à vida de um trabalhador adulto.
@@ -380,6 +412,8 @@ Art. 119. Prescreve em 2 (dois) anos a ação para reaver a diferença, contados
 
 Art. 120. Aquele que infringir qualquer dispositivo concernente ao salário mínimo será passível de multa de cinqüenta a dois mil cruzeiros, elevada ao dobro na reincidência.
 
+Art. 121. (Revogado)
+
 Art. 122. (Revogado)
 
 Art. 123. (Revogado)
@@ -389,6 +423,10 @@ Art. 124. A aplicação dos preceitos deste Capítulo não poderá, em caso algu
 Art. 125. (Revogado)
 
 Art. 126. O Ministro do Trabalho, Indústria e Comércio expedirá as instruções necessárias à fiscalização do salário mínimo, podendo cometer essa fiscalização a qualquer dos órgãos componentes do respectivo Ministério, e, bem assim, aos fiscais do Institutos de Aposentadoria e Pensões, na forma da legislação em vigor.
+
+Art. 127. (Revogado)
+
+Art. 128. (Revogado)
 
 ### CAPÍTULO IV
 
@@ -516,6 +554,10 @@ Art. 157 [redação anterior não preservada na fonte]
 
 Art. 158 [redação anterior não preservada na fonte]
 
+I - observar as normas de segurança e medicina do trabalho, inclusive as instruções de que trata o item II do artigo anterior;
+
+II - colaborar com a empresa na aplicação dos dispositivos deste Capítulo.
+
 Parágrafo único. Constitui ato faltoso do empregado a recusa injustificada:
 
 a) à observância das instruções expedidas pelo empregador na forma do item II do artigo anterior;
@@ -540,9 +582,13 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 163 [redação anterior não preservada na fonte]
 
+Parágrafo único. O Ministério do Trabalho regulamentará as atribuições, a composição e o funcionamento das CIPAs.
+
 Art. 164 [redação anterior não preservada na fonte]
 
 § 1º Os representantes dos empregadores, titulares e suplentes, serão por eles designados. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 6.514, de 22/12/1977)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6514-22-dezembro-1977-366528-publicacaooriginal-1-pl.html)
+
+§ 2º Os representantes dos empregados, titulares e suplentes, serão eleitos em escrutínio secreto, do qual participem, independentemente de filiação sindical, exclusivamente os empregados interessados.
 
 Art. 165 [redação anterior não preservada na fonte]
 
@@ -571,6 +617,8 @@ Art. 169-A. É obrigação das empresas disponibilizar a seus empregados informa
 Art. 170 [redação anterior não preservada na fonte]
 
 Art. 171 [redação anterior não preservada na fonte]
+
+Parágrafo único. Poderá ser reduzido esse mínimo desde que atendidas as condições de iluminação e conforto térmico compatíveis com a natureza do trabalho, sujeitando-se tal redução ao controle do órgão competente em matéria de segurança e medicina do trabalho.
 
 Art. 172 [redação anterior não preservada na fonte]
 
@@ -651,6 +699,12 @@ Art. 193 [redação anterior não preservada na fonte]
 Art. 194 [redação anterior não preservada na fonte]
 
 Art. 195 [redação anterior não preservada na fonte]
+
+§ 1º É facultado às empresas e aos sindicatos das categorias profissionais interessadas requererem ao Ministério do Trabalho a realização de perícia em estabelecimento ou setor deste, com o objetivo de caracterizar ou delimitar as atividades insalubres ou perigosas.
+
+§ 2º Argüida em juízo insalubridade ou periculosidade, seja por empregado, seja por Sindicato em favor de grupo de associados, o juiz designará perito habilitado na forma deste artigo, e, onde não houver, requisitará perícia ao órgão competente do Ministério do Trabalho.
+
+§ 3º O disposto nos parágrafos anteriores não prejudica a ação fiscalizadora do Ministério do Trabalho, nem a realização ex officio da perícia.
 
 Art. 196 [redação anterior não preservada na fonte]
 
@@ -1324,9 +1378,11 @@ Art. 360. Toda empresa compreendida na enumeração do art. 352, § 1º, deste C
 
 Art. 361. Apurando-se, das relações apresentadas, qualquer infração, será concedido ao infrator o prazo de 10 (dez) dias para defesa, seguindo-se o despacho pela autoridade competente.
 
-Art. 362 [redação anterior não preservada na fonte]
+Art. 362. As repartições às quais competir a fiscalização do disposto no presente Capítulo manterão fichário especial de empresas, do qual constem as anotações referentes ao respectivo cumprimento, e fornecerão aos interessados as certidões de quitação que se tornarem necessárias, no prazo de 30 (trinta) dias, contados da data do pedido.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As certidões de quitação farão prova até 30 de setembro do ano seguinte àquele a que se referirem e estarão sujeitas à taxa correspondente a 1/10 (um décimo) do salário-mínimo regional. Sem elas nenhum fornecimento ou contrato poderá ser feito com o Governo da União, dos Estados ou Municípios, ou com as instituições paraestatais a eles subordinadas, nem será renovada autorização à empresa estrangeira para funcionar no País.
+
+§ 2º A primeira via da relação, depois de considerada pela repartição fiscalizadora, será remetida, anualmente, ao Departamento Nacional de Mão-de-Obra (DNMO), como subsídio ao estudo das condições de mercado de trabalho, de um modo geral, e, em particular, no que se refere à mão-de-obra qualificada.
 
 § 3º A segunda via da relação será remetida pela repartição competente ao Serviço de Estatística da Previdência e Trabalho e a terceira via devolvida à empresa, devidamente autenticada. [(Primitivo § 2º renumerado e com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
@@ -1424,9 +1480,19 @@ Art. 386. Havendo trabalho aos domingos, será organizada uma escala de revezame
 
 Art. 388. Em virtude de exame e parecer da autoridade competente, o Ministro do Trabalho, Indústria e Comércio poderá estabelecer derrogações totais ou parciais às proibições a que alude o artigo anterior, quando tiver desaparecido, nos serviços considerados perigosos ou insalubres, todo e qualquer caráter perigoso ou prejudicial mediante a aplicação de novos métodos de trabalho ou pelo emprego de medidas de ordem preventiva.
 
-Art. 389 [redação anterior não preservada na fonte]
+Art. 389. Toda empresa é obrigada:
+
+I - a prover os estabelecimentos de medidas concernentes à higienização dos métodos e locais de trabalho, tais como ventilação e iluminação e outros que se fizerem necessários à segurança e ao conforto das mulheres, a critério da autoridade competente;
+
+II - a instalar bebedouros, lavatórios, aparelhos sanitários; dispor de cadeiras ou bancos, em número suficiente, que permitam às mulheres trabalhar sem grande esgotamento físico;
+
+III - a instalar vestiários com armários individuais privativos das mulheres, exceto os estabelecimentos comerciais, escritórios, bancos e atividades afins, em que não seja exigida a troca de roupa, e outros, a critério da autoridade competente em matéria de segurança e higiene do trabalho, admitindo-se como suficientes as gavetas ou escaninhos, onde possam as empregadas guardar seus pertences;
+
+IV - a fornecer, gratuitamente, a juízo da autoridade competente, os recursos de proteção individual, tais como óculos, máscaras, luvas e roupas especiais, para a defesa dos olhos, do aparelho respiratório e da pele, de acordo com a natureza do trabalho.
 
 § 1º Os estabelecimentos em que trabalharem pelo menos 30 (trinta) mulheres, com mais de 16 (dezesseis) anos de idade, terão local apropriado onde seja permitido às empregadas guardar sob vigilância e assistência os seus filhos no período da amamentação. [(Parágrafo único transformado em § 1º com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+§ 2º A exigência do § 1º poderá ser suprida por meio de creches distritais mantidas, diretamente ou mediante convênios, com outras entidades públicas ou privadas, pelas próprias empresas, em regime comunitário, ou a cargo do SESI, do SESC, da LBA, ou de entidades sindicais.
 
 Art. 390. Ao empregador é vedado empregar a mulher em serviço que demande o emprego de força muscular superior a 20 (vinte) quilos para o trabalho contínuo, ou 25 (vinte e cinco) quilos para o trabalho ocasional.
 
@@ -1462,7 +1528,7 @@ Art. 392 [redação anterior não preservada na fonte]
 
 Art. 392-D.
 
-Art. 393 [redação anterior não preservada na fonte]
+Art. 393. Durante o período a que se refere o art. 392, a mulher terá direito ao salário integral e, quando variável, calculado de acordo com a média dos 6 (seis) últimos meses de trabalho, bem como aos direitos e vantagens adquiridos, sendo-lhe ainda facultado reverter à função que anteriormente ocupava.
 
 Art. 394. Mediante atestado médico, à mulher grávida é facultado romper o compromisso resultante de qualquer contrato de trabalho, desde que este seja prejudicial à gestação.
 
@@ -1474,7 +1540,9 @@ Art. 396 [redação anterior não preservada na fonte]
 
 §1º Quando o exigir a saúde do filho, o período de 6 (seis) meses poderá ser dilatado, a critério de autoridade competente. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada  no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
 
-Art. 397 [redação anterior não preservada na fonte]
+Art. 397. O SESI, o SESC, a LBA, e outras entidades públicas destinadas à assistência à infância manterão ou subvencionarão, de acordo com suas possibilidades financeiras, escolas maternais e jardins de infância, distribuídos nas zonas de maior densidade de trabalhadores, destinados especialmente aos filhos das mulheres empregadas.
+
+Art. 398. (Revogado)
 
 Art. 399. O Ministro do Trabalho, Indústria e Comércio conferirá diploma de benemerência aos empregadores que se distinguirem pela organização e manutenção de creches e de instituições de proteção aos menores em idade pré-escolar, desde que tais serviços se recomendem por sua generosidade e pela eficiência das respectivas instalações.
 
@@ -1508,7 +1576,7 @@ Disposições Gerais
 
 Art. 402 [redação anterior não preservada na fonte]
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O trabalho do menor reger-se-á pelas disposições do presente Capítulo, exceto no serviço em oficinas em que trabalhem exclusivamente pessoas da família do menor e esteja este sob a direção do pai, mãe ou tutor, observado, entretanto, o disposto nos arts. 404, 405 e na Seção II.
 
 Art. 403 [redação anterior não preservada na fonte]
 
@@ -1516,17 +1584,39 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 404. Ao menor de 18 (dezoito) anos é vedado o trabalho noturno, considerado este o que for executado no período compreendido entre as 22 (vinte e duas) horas e as 5 (cinco) horas.
 
-Art. 405 [redação anterior não preservada na fonte]
+Art. 405. Ao menor não será permitido o trabalho:
 
-§ 2º [redação anterior não preservada na fonte]
+I - nos locais e serviços perigosos ou insalubres, constantes de quadro para esse fim aprovado pelo Diretor Geral do Departamento de Segurança e Higiene do Trabalho;
 
-§ 3º [redação anterior não preservada na fonte]
+II - em locais ou serviços prejudiciais à sua moralidade.
 
-Art. 406 [redação anterior não preservada na fonte]
+§ 2º O trabalho exercido nas ruas, praças e outros logradouros dependerá de prévia autorização do Juiz de Menores, ao qual cabe verificar se a ocupação é indispensável à sua própria subsistência ou à de seus pais, avós ou irmãos e se dessa ocupação não poderá advir prejuízo à sua formação moral.
 
-Art. 407 [redação anterior não preservada na fonte]
+§ 3º Considera-se prejudicial à moralidade do menor o trabalho:
 
-Art. 408 [redação anterior não preservada na fonte]
+a) prestado de qualquer modo em teatros de revista, cinemas, boates, cassinos, cabarés, dancings e estabelecimentos análogos;
+
+b) em empresas circenses, em funções de acrobata, saltimbanco, ginasta e outras semelhantes;
+
+c) de produção, composição, entrega ou venda de escritos, impressos, cartazes, desenhos, gravuras, pinturas, emblemas, imagens e quaisquer outros objetos que possam, a juízo da autoridade competente, prejudicar sua formação moral;
+
+d) consistente na venda, a varejo, de bebidas alcoólicas.
+
+§ 4º Nas localidades em que existirem, oficialmente reconhecidas, instituições destinadas ao amparo dos menores jornaleiros, só aos que se encontrem sob o patrocínio dessas entidades será outorgada a autorização do trabalho a que alude o § 2º.
+
+§ 5º Aplica-se ao menor o disposto no art. 390 e seu parágrafo único.
+
+Art. 406. O Juiz de Menores poderá autorizar ao menor o trabalho a que se referem as letras a e b do § 3º do art. 405:
+
+I - desde que a representação tenha fim educativo ou a peça de que participe não possa ser prejudicial à sua formação moral;
+
+II - desde que se certifique ser a ocupação do menor indispensável à própria subsistência ou à de seus pais, avós ou irmãos e não advir nenhum prejuízo à sua formação moral.
+
+Art. 407. Verificado pela autoridade competente que o trabalho executado pelo menor é prejudicial à sua saúde, ao seu desenvolvimento físico ou à sua moralidade, poderá ela obrigá-lo a abandonar o serviço, devendo a respectiva empresa, quando for o caso, proporcionar ao menor todas as facilidades para mudar de funções.
+
+Parágrafo único. Quando a empresa tomar as medidas possíveis e recomendadas pela autoridade competente para que o menor mude de função, configurar-se-á a rescisão do contrato de trabalho, na forma do art. 483.
+
+Art. 408. Ao responsável legal do menor é facultado pleitear a extinção do contrato de trabalho, desde que o serviço possa acarretar para ele prejuízos de ordem física ou moral.
 
 Art. 409. Para maior segurança do trabalho e garantia da saúde dos menores, a autoridade fiscalizadora poderá proibir-lhes o gozo dos períodos de repouso nos locais de trabalho.
 
@@ -1540,7 +1630,13 @@ Art. 411. A duração do trabalho do menor regular-se-á pelas disposições leg
 
 Art. 412. Após cada período de trabalho efetivo, quer contínuo, quer dividido em 2 (dois) turnos, haverá um intervalo de repouso, não inferior a 11 (onze) horas.
 
-Art. 413 [redação anterior não preservada na fonte]
+Art. 413. É vedado prorrogar a duração normal diária do trabalho do menor, salvo:
+
+I - até mais 2 (duas) horas, independentemente de acréscimo salarial, mediante convenção ou acordo coletivo nos termos do Título VI desta Consolidação, desde que o excesso de horas em um dia seja compensado pela diminuição em outro, de modo a ser observado o limite máximo de 48 (quarenta e oito) horas semanais ou outro inferior legalmente fixado;
+
+II - excepcionalmente, por motivo de força maior, até o máximo de 12 (doze) horas, com acréscimo salarial de pelo menos 25% (vinte e cinco por cento) sobre a hora normal e desde que o trabalho do menor seja imprescindível ao funcionamento do estabelecimento.
+
+Parágrafo único. Aplica-se à prorrogação do trabalho do menor o disposto no art. 375, no parágrafo único do art. 376, no art. 378 e no art. 384 desta Consolidação.
 
 Art. 414. Quando o menor de 18 (dezoito) anos for empregado em mais de um estabelecimento, as horas de trabalho em cada um serão totalizadas.
 
@@ -1598,9 +1694,9 @@ Art. 433 [redação anterior não preservada na fonte]
 
 ### Das Penalidades
 
-Art. 434 [redação anterior não preservada na fonte]
+Art. 434. Os infratores das disposições deste Capítulo ficam sujeitos à multa de valor igual a 1 (um) salário mínimo regional, aplicada tantas vezes quantos forem os menores empregados em desacordo com a lei, não podendo, todavia, a soma das multas exceder a 5 (cinco) vezes o salário-mínimo, salvo no caso de reincidência, em que esse total poderá ser elevado ao dobro.
 
-Art. 435 [redação anterior não preservada na fonte]
+Art. 435. Fica sujeita à multa de valor igual a 1 (um) salário-mínimo regional e ao pagamento da emissão de nova via a empresa que fizer na Carteira de Trabalho e Previdência social, anotação não prevista em lei.
 
 Art. 438. São competentes para impor as penalidades previstas neste capítulo:
 
@@ -1618,7 +1714,7 @@ Art. 439. É lícito ao menor firmar recibo pelo pagamento dos salários. Tratan
 
 Art. 440. Contra os menores de 18 (dezoito) anos não corre nenhum prazo de prescrição.
 
-Art. 441 [redação anterior não preservada na fonte]
+Art. 441. O quadro a que se refere o item I do artigo 405 será revisto bienalmente.
 
 # TÍTULO IV
 
@@ -1640,9 +1736,13 @@ a) de serviço cuja natureza ou transitoriedade justifique a predeterminação d
 
 b) de atividades empresariais de caráter transitório;
 
+c) de contrato de experiência.
+
 Art. 444. As relações contratuais de trabalho podem ser objeto de livre estipulação das partes interessadas em tudo quanto não contravenha às disposições de proteção ao trabalho, aos contratos coletivos que lhes sejam aplicáveis e às decisões das autoridades competentes.
 
-Art. 445 [redação anterior não preservada na fonte]
+Art. 445. O contrato de trabalho por prazo determinado não poderá ser estipulado por mais de 2 (dois) anos, observada a regra do art. 451.
+
+Parágrafo único. O contrato de experiência não poderá exceder de 90 (noventa) dias.
 
 Art. 447. Na falta de acordo ou prova sobre condição essencial ao contrato verbal, esta se presume existente, como se a tivessem estatuído os interessados, na conformidade dos preceitos jurídicos adequados à sua legitimidade.
 
@@ -1722,7 +1822,9 @@ Art. 457. Compreendem-se na remuneração do empregado, para todos os efeitos le
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 458 [redação anterior não preservada na fonte]
+Art. 458. Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações in natura que a empresa, por força do contrato ou do costume, fornecer habitualmente ao empregado. Em caso algum será permitido o pagamento com bebidas alcoólicas ou drogas nocivas.
+
+§ 1º Os valores atribuídos às prestações in natura deverão ser justos e razoáveis, não podendo exceder, em cada caso, os dos percentuais das parcelas componentes do salário mínimo (artigos 81 e 82).
 
 § 2º Para os efeitos previstos neste artigo, não serão consideradas como salário as seguintes utilidades concedidas pelo empregador: [(Parágrafo único transformado em § 2º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin/fed/lei/2001/lei-10243-19-junho-2001-329744-publicacaooriginal-1-pl.html)
 
@@ -1745,6 +1847,12 @@ Art. 461 [redação anterior não preservada na fonte]
 Art. 462. Ao empregador é vedado efetuar qualquer desconto nos salários do empregado, salvo quando este resultar de adiantamentos, de dispositivos de lei ou de contrato coletivo.
 
 § 1º Em caso de dano causado pelo empregado, o desconto será lícito, desde que esta possibilidade tenha sido acordada ou na ocorrência de dolo do empregado. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+§ 2º É vedado à empresa que mantiver armazém para venda de mercadorias aos empregados ou serviços destinados a proporcionar-lhes prestações in natura exercer qualquer coação ou induzimento no sentido de que os empregados se utilizem do armazém ou dos serviços.
+
+§ 3º Sempre que não for possível o acesso dos empregados a armazéns ou serviços não mantidos pela empresa, é lícito à autoridade competente determinar a adoção de medidas adequadas, visando a que as mercadorias sejam vendidas e os serviços prestados a preços razoáveis, sem intuito de lucro e sempre em benefício dos empregados.
+
+§ 4º Observado o disposto neste Capítulo, é vedado às empresas limitar, por qualquer forma, a liberdade dos empregados de dispor do seu salário.
 
 Art. 463. A prestação, em espécie, do salário será paga em moeda corrente do País.
 
@@ -1802,7 +1910,17 @@ Art. 472. O afastamento do empregado em virtude das exigências do serviço mili
 
 § 5º Durante os primeiros 90 (noventa) dias desse afastamento, o empregado continuará percebendo sua remuneração.
 
-Art. 473 [redação anterior não preservada na fonte]
+Art. 473. O empregado poderá deixar de comparecer ao serviço sem prejuízo do salário:
+
+I - até 2 (dois) dias consecutivos, em caso de falecimento do cônjuge, ascendente, descendente, irmão ou pessoa que, declarada em sua Carteira de Trabalho e Previdência Social, viva sob sua dependência econômica;
+
+II - até 3 (três) dias consecutivos, em virtude de casamento;
+
+III -  por 5 (cinco) dias consecutivos, em caso de nascimento de filho, de adoção ou de guarda compartilhada;
+
+IV - por um dia, em cada 12 (doze) meses de trabalho, em caso de doação voluntária de sangue devidamente comprovada;
+
+V - até 2 (dois) dias consecutivos ou não, para o fim de se alistar eleitor, nos termos da lei respectiva;
 
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
@@ -1844,7 +1962,7 @@ Art. 478. A indenização devida pela rescisão de contrato por prazo indetermin
 
 § 3º Se pago por hora, a indenização apurar-se-á na base de 200 (duzentas) horas por mês. e [Lei nº 605, de 5/1/1949)](http://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-605-5-janeiro-1949-367115-publicacaooriginal-1-pl.html)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Para os empregados que trabalhem à comissão ou que tenham direito a percentagens, a indenização será calculada pela média das comissões ou percentagens percebidas nos últimos 12 (doze) meses de serviço.
 
 § 5º Para os empregados que trabalhem por tarefa ou serviço feito, a indenização será calculada na base média do tempo costumeiramente gasto pelo interessado para realização de seu serviço, calculando-se o valor do que seria feito durante 30 (trinta) dias.
 
@@ -2266,7 +2384,21 @@ b) ser maior de 18 (dezoito) anos;
 
 c) estar no gozo dos direitos sindicais.
 
-Art. 530 [redação anterior não preservada na fonte]
+Parágrafo único. É obrigatório aos associados o voto nas eleições sindicais.
+
+Art. 530. Não podem ser eleitos para cargos administrativos ou de representação econômica ou profissional, nem permanecer no exercício desses cargos:
+
+I - os que não tiverem definitivamente aprovadas as suas contas de exercício em cargos de administração;
+
+II - os que houverem lesado o patrimônio de qualquer entidade sindical;
+
+III - os que não estiverem, desde dois (2) anos antes, pelo menos, no exercício efetivo da atividade ou da profissão dentro da base territorial do sindicato, ou no desempenho de representação econômica ou profissional;
+
+IV - os que tiverem sido condenados por crime doloso enquanto persistirem os efeitos da pena;
+
+V - os que não estiverem no gozo de seus direitos políticos;
+
+VI -
 
 Parágrafo único. (Revogado)
 
@@ -2289,6 +2421,8 @@ Art. 532. As eleições para a renovação da Diretoria e do Conselho Fiscal dev
 § 3º Havendo protesto na ata da Assembléia Eleitoral ou recurso interposto dentro de 15 dias da realização das eleições, competirá a diretoria em exercício encaminhar, devidamente instruído, o processo eleitoral ao órgão local do Ministério do Trabalho, Indústria e Comércio, que o encaminhará para decisão do Ministro de Estado. Nesta hipótese, permanecerão na administração até despacho final do processo a Diretoria e o Conselho Fiscal que se encontrarem em exercício.
 
 § 4º Não se verificando as hipóteses previstas no parágrafo anterior, a posse da nova Diretoria deverá se verificar dentro de 30 (trinta) dias subseqüentes ao término do mandato da anterior.
+
+§ 5º Ao assumir o cargo, o eleito prestará, por escrito e solenemente, o compromisso de respeitar, no exercício do mandato, a Constituição, as leis vigentes e os estatutos da entidade.
 
 # Seção V
 
@@ -2313,6 +2447,8 @@ Art. 535. As Confederações organizar-se-ão com o mínimo de 3 (três) federa�
 § 3º Denominar-se-á Confederação Nacional das Profissões Liberais a reunião das respectivas federações.
 
 § 4º As associações sindicais de grau superior da Agricultura e Pecuária serão organizadas na conformidade do que dispuser a lei que regular a sindicalização dessas atividades ou profissões.
+
+Art. 536. (Revogado)
 
 Art. 537. O pedido de reconhecimento de uma federação será dirigido ao Ministro do Trabalho, Indústria e Comércio acompanhado de um exemplar dos respectivos estatutos e das cópias autenticadas das atas da Assembléia de cada Sindicato ou federação que autorizar a filiação.
 
@@ -2358,15 +2494,39 @@ Parágrafo único. O disposto neste artigo se aplica aos Sindicatos em relação
 
 Art. 542. De todo o ato lesivo de direitos ou contrário a esta lei, emanado da Diretoria, do Conselho ou da Assembléia Geral da entidade sindical, poderá qualquer exercente de atividade ou profissão recorrer, dentro de 30 (trinta) dias, para autoridade competente do Ministério do Trabalho, Indústria e Comércio.
 
-Art. 543 [redação anterior não preservada na fonte]
+Art. 543. O empregado eleito para cargo de administração sindical ou representação profissional, inclusive junto a órgão de deliberação coletiva, não poderá ser impedido do exercício de suas funções, nem transferido para lugar ou mister que lhe dificulte ou torne impossível o desempenho das suas atribuições sindicais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O empregado perderá o mandato se a transferência for por ele solicitada, ou voluntariamente aceita.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Considera-se de licença não remunerada, salvo assentimento da empresa ou cláusula contratual, o tempo em que o empregado se ausentar do trabalho no desempenho das funções a que se refere este artigo.
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 544 [redação anterior não preservada na fonte]
+§ 4º Considera-se cargo de direção ou de representação sindical aquele cujo exercício ou indicação decorre de eleição prevista em lei.
+
+§ 5º Para os fins deste artigo, a entidade sindical comunicará por escrito à empresa, dentro de 24 (vinte e quatro) horas, o dia e a hora do registro da candidatura do seu empregado e, em igual prazo, sua eleição e posse, fornecendo, outrossim, a este, comprovante no mesmo sentido. O Ministério do Trabalho e Previdência Social fará no mesmo prazo a comunicação no caso da designação referida no final do § 4º.
+
+§ 6º A empresa que, por qualquer modo, procurar impedir que o empregado se associe a sindicato, organize associação profissional ou sindical ou exerça os direitos inerentes à condição de sindicalizado fica sujeita à penalidade prevista na letra a do art. 553, sem prejuízo da reparação a que tiver direito o empregado.
+
+Art. 544. É livre a associação profissional ou sindical, mas ao empregado sindicalizado é assegurada, em igualdade de condições, preferência:
+
+I - para a admissão nos trabalhos de empresa que explore serviços públicos ou mantenha contrato com os poderes públicos;
+
+II - para ingresso em funções públicas ou assemelhadas, em caso de cessação coletiva de trabalho, por motivo de fechamento de estabelecimento;
+
+III - nas concorrências para aquisição de casa própria, pelo Plano Nacional de Habitação ou por intermédio de quaisquer instituições públicas;
+
+IV - nos loteamentos urbanos ou rurais, promovidos pela União, por seus órgãos de administração direta ou indireta ou sociedades de economia mista;
+
+V - na locação ou compra de imóveis, de propriedade de pessoa de direito público ou sociedade de economia mista, quando sob ação de despejo em tramitação judicial;
+
+VI - na concessão de empréstimos simples concedidos pelas agências financeiras do Governo ou a ele vinculadas;
+
+VII - na aquisição de automóveis, outros veículos e instrumentos relativos ao exercício da profissão, quando financiados pelas autarquias, sociedades de economia mista ou agências financeiras do Governo;
+
+VIII -
+
+IX - na concessão de bolsas de estudos para si ou para seus filhos, obedecida a legislação que regule a matéria.
 
 Art. 545 [redação anterior não preservada na fonte]
 
@@ -2433,6 +2593,8 @@ c) destituição de diretores ou de membros de conselho;
 d) fechamento de sindicato, federação ou confederação por prazo nunca superior a seis meses;
 
 e) cassação da carta de reconhecimento;
+
+f) multa de 1/30 (um trinta avos) do salário-mínimo regional, aplicável ao associado que deixar de cumprir, sem causa justificada, o disposto no parágrafo único do artigo 529.
 
 § 1º A imposição de penalidades aos administradores não exclui a aplicação das que este artigo prevê para a associação. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 925, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-925-10-outubro-1969-375283-publicacaooriginal-1-pe.html)
 
@@ -2508,6 +2670,8 @@ Art. 573. O agrupamento dos Sindicatos em Federações obedecerá às mesmas reg
 
 Parágrafo único. As Federações de Sindicatos de profissões liberais poderão ser organizadas independentemente do grupo básico da Confederação, sempre que as respectivas profissões se acharem submetidas, por disposições de lei, a um único regulamento. [(Primitivo § 1º transformado em parágrafo único pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
+§ 2º (Revogado)
+
 Art. 574. Dentro da mesma base territorial, as empresas industriais do tipo artesanal poderão constituir entidades sindicais, de primeiro e segundo graus, distintas das associações sindicais das empresas congêneres, de tipo diferente.
 
 Parágrafo único. Compete à Comissão do Enquadramento Sindical definir, de modo genérico, com a aprovação do Ministro do Trabalho, Indústria e Comércio, a dimensão e os demais característicos das empresas industriais de tipo artesanal.
@@ -2520,11 +2684,35 @@ Art. 575. O Quadro de Atividades e Profissões será revisto de dois em dois ano
 
 Art. 576 [redação anterior não preservada na fonte]
 
+I - 2 (dois) representantes do Departamento Nacional do Trabalho;
+
+II - 1 (um) representante do Deparatamento Nacional de Mão-de-Obra;
+
+III - 1 (um) representante do Instituto Nacional de Tecnologia do Ministério da Indústria e do Comércio;
+
+IV - 1 (um) representante do Instituto Nacional de Colonização e Reforma Agrária, do Ministério da Agricultura;
+
+V - 1 (um) representante do Ministério dos Transportes;
+
+VI - 2 (dois) representantes das categorias econômicas; e
+
 § 1º Os membros da CES serão designados pelo Ministro do Trabalho e Previdência Social, mediante:
 
 a) indicação dos titulares das Pastas, quanto aos representantes dos outros Ministérios;
 
 b) indicação do respectivo Diretor-Geral, quanto ao do DNMO;
+
+c) eleição pelas respectivas Confederações, em conjunto, quanto aos representantes das Categorias econômicas e profissionais, de acordo com as instruções que forem expedidas pelo Ministro do Trabalho e Previdência Social.
+
+§ 2º Cada Membro terá um suplente designado juntamente com o titular.
+
+§ 3º Será de 3 (três) anos o mandato dos representantes das categorias econômica e profissional.
+
+§ 4º Os integrantes da Comissão perceberão a gratificação de presença que for estabelecida por decreto executivo.
+
+§ 5º Em suas faltas ou impedimentos o Diretor-Geral do DNT será substituído na presidência pelo Diretor substituto do Departamento ou pelo representante deste na Comissão, nesta ordem.
+
+§ 6º Além das atribuições fixadas no presente Capítulo e concernentes ao enquadramento sindical, individual ou coletivo, e à classificação das atividades e profissões, competirá também à CES resolver, com recurso para o Ministro do Trabalho e Previdência Social, todas as dúvidas e controvérsias concernentes à organização sindical.
 
 Art. 577. O Quadro de Atividades e Profissões em vigor fixará o plano básico do enquadramento sindical.
 
@@ -2705,6 +2893,8 @@ i) [redação anterior não preservada na fonte]
 
 § 1º A aplicação, prevista neste artigo ficará a critério de cada entidade, que, para tal fim, obedecerá, sempre, às peculiaridades do respectivo grupo ou categoria, facultado ao Ministro do Trabalho permitir a inclusão de novos programas, desde que assegurados os serviços assistenciais fundamentais da entidade. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 6.386, de 9/12/1976)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6386-9-dezembro-1976-357245-publicacaooriginal-1-pl.html)
 
+§ 2º Os sindicatos poderão destacar, em seus orçamentos anuais até 20% (vinte por cento) dos recursos da contribuição sindical, para o custeio das suas atividades administrativas, independentemente de autorização ministerial.
+
 Art. 593 [redação anterior não preservada na fonte]
 
 Art. 594. (Revogado)
@@ -2763,7 +2953,9 @@ Art. 610. As dúvidas no cumprimento deste Capítulo serão resolvidas pelo Dire
 
 # DAS CONVENÇÕES COLETIVAS DE TRABALHO
 
-Art. 611 [redação anterior não preservada na fonte]
+#
+
+Art. 611. Convenção Coletiva de Trabalho é o acordo de caráter normativo, pelo qual dois ou mais Sindicatos representativos de categorias econômicas e profissionais estipulam condições de trabalho aplicáveis, no âmbito das respectivas representações, às relações individuais do trabalho.
 
 § 1º É facultado aos Sindicatos representativos de categorias profissionais celebrar Acordos Coletivos com uma ou mais empresas da correspondente categoria econômica, que estipulem condições de trabalho, aplicáveis no âmbito da empresa ou das empresas acordantes às respectivas relações de trabalho. [(Parágrafo único transformado em § 1º pela Lei nº 2.693, de 23/12/1955,](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2693-23-dezembro-1955-361257-publicacaooriginal-1-pl.html) [com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
@@ -2871,33 +3063,79 @@ XXIX - tributos e outros créditos de terceiros;
 
 XXX - as disposições previstas nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 desta Consolidação.
 
-Art. 612 [redação anterior não preservada na fonte]
+Art. 612. Os Sindicatos só poderão celebrar Convenções ou Acordos Coletivos de Trabalho, por deliberação de Assembléia Geral especialmente convocada para esse fim, consoante o disposto nos respectivos Estatutos, dependendo a validade da mesma do comparecimento e votação, em primeira convocação, de 2/3 (dois terços) dos associados da entidade, se se tratar de Convenção, e dos interessados, no caso de Acordo e, em segunda, de 1/3 (um terço) dos membros.
 
-Art. 613 [redação anterior não preservada na fonte]
+Parágrafo único. O quorum de comparecimento e votação será de 1/8 (um oitavo) dos associados em segunda convocação, nas entidades sindicais que tenham mais de 5.000 (cinco mil) associados.
 
-Art. 614 [redação anterior não preservada na fonte]
+Art. 613. As Convenções e os Acordos deverão conter obrigatoriamente:
 
-Art. 615 [redação anterior não preservada na fonte]
+I - designação dos Sindicatos convenentes ou dos Sindicatos e empresas acordantes;
 
-Art. 616 [redação anterior não preservada na fonte]
+II - prazo de vigência;
 
-Art. 617 [redação anterior não preservada na fonte]
+III - categorias ou classes de trabalhadores abrangidas pelos respectivos dispositivos;
 
-Art. 618 [redação anterior não preservada na fonte]
+IV - condições ajustadas para reger as relações individuais de trabalho durante sua vigência;
 
-Art. 619 [redação anterior não preservada na fonte]
+V - normas para a conciliação das divergências surgidas entre os convenentes por motivos da aplicação de seus dispositivos;
+
+VI - disposições sobre o processo de sua prorrogação e de revisão total ou parcial de seus dispositivos;
+
+VII - direitos e deveres dos empregados e empresas;
+
+VIII - penalidades para os Sindicatos convenentes, os empregados e as empresas em caso de violação de seus dispositivos.
+
+Parágrafo único. As Convenções e os Acordos serão celebrados por escrito, sem emendas nem rasuras, em tantas vias quantos forem os Sindicatos convenentes ou as empresas acordantes, além de uma destinada a registro.
+
+Art. 614. Os Sindicatos convenentes ou as empresas acordantes promoverão, conjunta ou separadamente, dentro de 8 (oito) dias da assinatura da Convenção ou Acordo, o depósito de uma via do mesmo, para fins de registro e arquivo, no Departamento Nacional do Trabalho, em se tratando de instrumento de caráter nacional ou interestadual, ou nos órgãos regionais do Ministério do Trabalho e Previdência Social, nos demais casos.
+
+§ 1º As Convenções e os Acordos entrarão em vigor 3 (três) dias após a data da entrega dos mesmos no órgão referido neste artigo.
+
+§ 2º Cópias autênticas das Convenções e dos Acordos deverão ser afixadas de modo visível, pelos Sindicatos convenentes, nas respectivas sedes e nos estabelecimentos das empresas compreendidas no seu campo de aplicação, dentro de 5 (cinco) dias da data do depósito previsto neste artigo.
+
+§ 3º Não será permitido estipular duração de convenção coletiva ou acordo coletivo de trabalho superior a dois anos, sendo vedada a ultratividade.
+
+Art. 615. O processo de prorrogação, revisão, denúncia ou revogação total ou parcial de Convenção ou Acordo ficará subordinado, em qualquer caso, à aprovação de Assembléia Geral dos Sindicatos Convenentes ou partes acordantes com observância do disposto no art. 612.
+
+§ 1º O instrumento de prorrogação, revisão, denúncia ou revogação de Convenção ou Acordo será depositado, para fins de registro e arquivamento, na repartição em que o mesmo originariamente foi depositado, observado o disposto no art. 614.
+
+§ 2º As modificações introduzidas em Convenção ou Acordo, por força de revisão ou de revogação parcial de suas cláusulas, passarão a vigorar 3 (três) dias após a realização do depósito previsto no § 1º.
+
+Art. 616. Os Sindicatos representativos de categorias econômicas ou profissionais e as empresas, inclusive as que não tenham representação sindical, quando provocados, não podem recusar-se à negociação coletiva.
+
+§ 1º Verificando-se recusa à negociação coletiva, cabe aos Sindicatos ou empresas interessadas dar ciência do fato, conforme o caso, ao Departamento Nacional do Trabalho ou aos órgãos regionais do Ministério do Trabalho e Previdência Social para convocação compulsória dos Sindicatos ou empresas recalcitrantes.
+
+§ 2º No caso de persistir a recusa à negociação coletiva, pelo desatendimento às convocações feitas pelo Departamento Nacional do Trabalho ou órgãos regionais do Ministério do Trabalho e Previdência Social ou se malograr a negociação entabulada, é facultada aos Sindicatos ou empresas interessadas a instauração de dissídio coletivo. e [art. 3º da Lei nº 7.783, de 28/6/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7783-28-junho-1989-372139-publicacaooriginal-1-pl.html)
+
+§ 3º Havendo convenção, acordo ou sentença normativa em vigor, o dissídio coletivo deverá ser instaurado dentro dos 60 (sessenta) dias anteriores ao respectivo termo final, para que o novo instrumento possa ter vigência no dia imediato a esse termo.
+
+§ 4º Nenhum processo de dissídio coletivo de natureza econômica será admitido sem antes se esgotarem as medidas relativas à formalização da Convenção ou Acordo correspondente.
+
+Art. 617. Os empregados de uma ou mais empresas que decidirem celebrar Acordo Coletivo de Trabalho com as respectivas empresas darão ciência de sua resolução, por escrito ao Sindicato representativo da categoria profissional, que terá o prazo de 8 (oito) dias para assumir a direção dos entendimentos entre os interessados, devendo igual procedimento ser observado pelas empresas interessadas com relação ao Sindicato da respectiva categoria econômica.
+
+§ 1º Expirado o prazo de 8 (oito) dias sem que o Sindicato tenha se desincumbido do encargo recebido, poderão os interessados dar conhecimento do fato à Federação a que estiver vinculado o Sindicato e, em falta dessa, à correspondente Confederação, para que, no mesmo prazo, assuma a direção dos entendimentos. Esgotado esse prazo, poderão os interessados prosseguir diretamente na negociação coletiva até final.
+
+§ 2º Para o fim de deliberar sobre o Acordo, a entidade sindical convocará Assembléia Geral dos diretamente interessados, sindicalizados ou não, nos termos do art. 612.
+
+Art. 618. As empresas e instituições que não estiverem acrescidas no enquadramento sindical a que se refere o art. 577 desta Consolidação poderão celebrar Acordos Coletivos de Trabalho com os Sindicatos representativos dos empregados, nos termos deste Título.
+
+Art. 619. Nenhuma disposição de contrato individual de trabalho que contrarie normas de Convenção ou Acordo Coletivo de Trabalho poderá prevalecer na execução do mesmo, sendo considerada nula de pleno direito.
 
 Art. 620 [redação anterior não preservada na fonte]
 
-Art. 621 [redação anterior não preservada na fonte]
+Art. 621. As Convenções e os Acordos poderão incluir, entre suas cláusulas, disposição sobre a constituição e funcionamento de comissões mistas de consulta e colaboração, no plano da empresa e sobre participação nos lucros. Estas disposições mencionarão a forma de constituição, o modo de funcionamento e as atribuições das comissões, assim como plano de participação, quando for o caso.
 
-Art. 622 [redação anterior não preservada na fonte]
+Art. 622. Os empregados e as empresas que celebrarem contratos individuais de trabalho, estabelecendo condições contrárias ao que tiver sido ajustado em Convenção ou Acordo que lhes for aplicável, serão passíveis da multa neles fixada.
 
-Art. 623 [redação anterior não preservada na fonte]
+Parágrafo único. A multa a ser imposta ao empregado não poderá exceder da metade daquela que, nas mesmas condições, seja estipulada para a empresa.
 
-Art. 624 [redação anterior não preservada na fonte]
+Art. 623. Será nula de pleno direito disposição de Convenção ou Acordo que, direta ou indiretamente, contrarie proibição ou norma disciplinadora da política econômico-financeira do Governo ou concernente à política salarial vigente, não produzindo quaisquer efeitos perante autoridades e repartições públicas, inclusive para fins de revisão de preços e tarifas de mercadorias e serviços.
 
-Art. 625 [redação anterior não preservada na fonte]
+Parágrafo único. Na hipótese deste artigo, a nulidade será declarada, de ofício ou mediante representação, pelo Ministro do Trabalho e Previdência Social ou pela Justiça do Trabalho, em processo submetido ao seu julgamento.
+
+Art. 624. A vigência de cláusula de aumento ou reajuste salarial, que implique elevação de tarifas ou de preços sujeitos à fixação por autoridade pública ou repartição governamental, dependerá de prévia audiência dessa autoridade ou repartição e sua expressa declaração no tocante à possibilidade de elevação da tarifa ou do preço e quanto ao valor dessa elevação.
+
+Art. 625. As controvérsias resultantes da aplicação de Convenção ou de Acordo celebrado nos termos deste Título serão dirimidas pela Justiça do Trabalho.
 
 TÍTULO VI-A
 
@@ -2947,6 +3185,14 @@ b) em se realizando a primeira inspeção dos estabelecimentos ou dos locais de 
 
 Art. 628 [redação anterior não preservada na fonte]
 
+§ 1º Ficam as empresas obrigadas a possuir o livro intitulado "Inspeção do Trabalho", cujo modelo será aprovado por portaria ministerial.
+
+§ 2º Nesse livro, registrará o agente da inspeção sua vista ao estabelecimento, declarando a data e a hora do início e término da mesma, bem como o resultado da inspeção, nele consignando, se for o caso, todas as irregularidades verificadas e as exigências feitas, com os respectivos prazos para seu atendimento, e, ainda, de modo legível, os elementos de sua identificação funcional.
+
+§ 3º Comprovada a má-fé do agente da inspeção, quanto à omissão ou lançamento de qualquer elemento no livro, responderá ele por falta grave no cumprimento do dever, ficando passível, desde logo, da pena de suspensão até 30 (trinta) dias, instaurando-se, obrigatoriamente, em caso de reincidência, inquérito administrativo.
+
+§ 4º A lavratura de autos contra empresas fictícias e de endereços inexistentes, assim como a apresentação de falsos relatórios, constituem falta grave, punível na forma do § 3º.
+
 Art. 628-A. Fica instituído o Domicílio Eletrônico Trabalhista, regulamentado pelo Ministério do Trabalho e Previdência, destinado a:
 
 I - cientificar o empregador de quaisquer atos administrativos, ações fiscais, intimações e avisos em geral; e
@@ -2955,17 +3201,33 @@ II - receber, por parte do empregador, documentação eletrônica exigida no cur
 
 § 1º As comunicações eletrônicas realizadas pelo Domicílio Eletrônico Trabalhista dispensam a sua publicação no Diário Oficial da União e o envio por via postal e são consideradas pessoais para todos os efeitos legais.
 
-Art. 629 [redação anterior não preservada na fonte]
+Art. 629. O auto de infração será lavrado em duplicata, nos termos dos modelos e instruções expedidos, sendo uma via entregue ao infrator, contra recibo, ou ao mesmo enviada, dentro de 10 (dez) dias da lavratura, sob pena de responsabilidade, em registro postal, com franquia e recibo de volta.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O auto não terá o seu valor probante condicionado à assinatura do infrator ou de testemunhas, e será lavrado no local da inspeção, salvo havendo motivo justificado que será declarado no próprio auto, quando então deverá ser lavrado no prazo de 24 (vinte e quatro) horas, sob pena de responsabilidade.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Lavrado o auto de infração, não poderá ele ser inutilizado, nem sustado o curso do respectivo processo, devendo o agente da inspeção apresentá-lo à autoridade competente, mesmo se incidir em erro.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O infrator terá, para apresentar defesa, o prazo de 10 (dez) dias contados do recebimento do auto.
 
-Art. 630 [redação anterior não preservada na fonte]
+§ 4º O auto de infração será registrado com a indicação sumária de seus elementos característicos, em livro próprio que deverá existir em cada órgão fiscalizador, de modo a assegurar o controle do seu processamento.
+
+Art. 630. Nenhum agente da inspeção poderá exercer as atribuições do seu cargo sem exibir a carteira de identidade fiscal, devidamente autenticada fornecida pela autoridade competente.
 
 § 1º É proibida a outorga de identidade fiscal a quem não esteja autorizado, em razão do cargo ou função, a exercer ou praticar, no âmbito da legislação trabalhista, atos de fiscalização. [(Parágrafo único transformado em § 1º, com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+§ 2º A credencial a que se refere este artigo deverá ser devolvida para inutilização, sob as penas da lei, em casos de provimento em outro cargo público, exoneração ou demissão, bem como nos de licenciamento por prazo superior a 60 (sessenta) dias e de suspensão do exercício do cargo.
+
+§ 3º O agente da inspeção terá livre acesso a todas as dependências dos estabelecimentos sujeitos ao regime da legislação, sendo as empresas, por seus dirigentes ou prepostos, obrigadas a prestar-lhes os esclarecimentos necessários ao desempenho de suas atribuições legais e a exibir-lhes, quando exigidos, quaisquer documentos que digam respeito ao fiel cumprimento das normas de proteção ao trabalho.
+
+§ 4º Os documentos sujeitos à inspeção deverão permanecer, sob as penas da lei nos locais de trabalho, somente se admitindo, por exceção, a critério da autoridade competente, sejam os mesmos apresentados em dia e hora previamente fixados pelo agente da inspeção.
+
+§ 5º No território do exercício de sua função, o agente da inspeção gozará de passe livre nas empresas de transportes, públicas ou privadas, mediante a apresentação da carteira de identidade fiscal.
+
+§ 6º A inobservância do disposto nos §§ 3º, 4º e 5º configurará resistência ou embaraço à fiscalização e justificará a lavratura do respectivo auto de infração, cominada a multa de valor igual a ½ salário mínimo regional até 5 (cinco) vezes esse salário, levando-se em conta, além das circunstâncias atenuantes ou agravantes, a situação econômico-financeira do infrator e os meios a seu alcance para cumprir a lei.
+
+§ 7º Para o efeito do disposto no § 5º, a autoridade competente divulgará em janeiro e julho, de cada ano, a relação dos agentes da inspeção titulares da carteira de identidade fiscal.
+
+§ 8º As autoridades policiais, quando solicitadas, deverão prestar aos agentes da inspeção a assistência de que necessitarem para o fiel cumprimento de suas atribuições legais.
 
 Art. 631. Qualquer funcionário público federal, estadual ou municipal, ou representante legal de associação sindical, poderá comunicar à autoridade competente do Ministério do Trabalho, Indústria e Comércio as infrações que verificar.
 
@@ -2981,11 +3243,27 @@ Art. 634. Na falta de disposição especial, a imposição das multas incumbe à
 
 # DOS RECURSOS
 
-Art. 635 [redação anterior não preservada na fonte]
+Art. 635. De toda decisão que impuser multa por infração das leis e disposições reguladoras do trabalho, e não havendo forma especial de processo, caberá recurso para Diretor-Geral do Departamento ou Serviço do Ministério do Trabalho e Previdência Social que for competente na matéria.
 
-Art. 636 [redação anterior não preservada na fonte]
+Parágrafo único. As decisões serão sempre fundamentadas.
 
-Art. 637 [redação anterior não preservada na fonte]
+Art. 636. Os recursos devem ser interpostos no prazo de 10 (dez) dias, contados do recebimento da notificação, perante autoridade que houver imposto a multa, a qual, depois de os informar, encaminhá-los-á à autoridade de instância superior.
+
+§ 1º
+
+§ 2º A notificação somente será realizada por meio de edital, publicado no órgão oficial, quando o infrator estiver em lugar incerto e não sabido.
+
+§ 3º A notificação de que trata este artigo fixará igualmente o prazo de 10 (dez) dias para que o infrator recolha o valor da multa, sob pena de cobrança executiva.
+
+§ 4º As guias de depósito ou recolhimento serão emitidas em 3 (três) vias e o recolhimento da multa deverá proceder-se dentro de 5 (cinco) dias às repartições federais competentes, que escriturarão a receita a crédito do Ministério do Trabalho e Previdência Social.
+
+§ 5º A segunda via da guia do recolhimento será devolvida pelo infrator à repartição que a emitiu, até o sexto dia depois de sua expedição, para a averbação no processo.
+
+§ 6º A multa será reduzida de 50% (cinqüenta por cento) se o infrator, renunciando ao recurso a recolher ao Tesouro Nacional dentro do prazo de 10 (dez) dias, contados do recebimento da notificação ou da publicação do edital.
+
+§ 7º Para a expedição da guia, no caso do § 6º, deverá o infrator juntar a notificação com a prova da data do seu recebimento, ou a folha do órgão oficial que publicou o edital.
+
+Art. 637. De todas as decisões que proferirem em processos de infração das leis de proteção ao trabalho e que impliquem arquivamento destes, observado o disposto no parágrafo único do art. 635, deverão as autoridades prolatoras recorrer de ofício para a autoridade competente de instância superior.
 
 Art. 638. Ao Ministro do Trabalho, Indústria e Comércio é facultado avocar ao seu exame e decisão, dentro de 90 (noventa) dias do despacho final do assunto, ou no curso do processo, as questões referentes à fiscalização dos preceitos estabelecidos nesta Consolidação.
 
@@ -2995,7 +3273,7 @@ Art. 638. Ao Ministro do Trabalho, Indústria e Comércio é facultado avocar ao
 
 Art. 639. Não sendo provido o recurso, o depósito se converterá em pagamento.
 
-Art. 640 [redação anterior não preservada na fonte]
+Art. 640. É facultado às Delegacias Regionais do Trabalho, na conformidade de instruções expedidas pelo Ministro de Estado, promover a cobrança amigável das multas antes do encaminhamento dos processos à cobrança executiva.
 
 Art. 641. Não comparecendo o infrator, ou não depositando a importância da multa ou penalidade, far-se-á a competente inscrição em livro especial, existente nas repartições das quais se tiver originado a multa ou penalidade, ou de onde tenha provindo a reclamação que a determinou, sendo extraída cópia autêntica dessa inscrição e enviada às autoridades competentes para a respectiva cobrança judicial, valendo tal instrumento como título de dívida líquida e certa.
 
@@ -3125,17 +3403,25 @@ f) exercer, em geral, no interesse da Justiça do Trabalho, quaisquer outras atr
 
 # Dos Presidentes das Juntas
 
-Art. 654 [redação anterior não preservada na fonte]
+Art. 654. O ingresso na magistratura do trabalho far-se-á para o cargo de Juiz do Trabalho Substituto. As nomeações subseqüentes por promoção, alternadamente, por antigüidade e merecimento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Nas 7ª e 8ª Regiões da Justiça do Trabalho, nas localidades fora das respectivas sedes, haverá suplentes de juiz do trabalho presidente de Junta sem direito a acesso, nomeados pelo Presidente da República, dentre brasileiros, bacharéis em direito, de reconhecida idoneidade moral, especializados em direito do trabalho, pelo período de 2 (dois) anos, podendo ser reconduzidos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os suplentes de juiz do trabalho receberão, quando em exercício, vencimentos iguais aos dos juízes que substituírem.
 
 § 3º Os Juízes Substitutos serão nomeados após aprovação em concurso público de provas e títulos realizado perante o Tribunal Regional do Trabalho da Região, válido por dois anos e prorrogável, a critério do mesmo órgão, por igual período, uma só vez, e organizado de acordo com as instruções expedidas pelo Tribunal Superior do Trabalho.
 
 § 4º Os candidatos inscritos só serão admitidos ao concurso após apreciação prévia, pelo Tribunal Regional do Trabalho da respectiva Região, dos seguintes requisitos:
 
+a) idade maior de 25 (vinte e cinco) anos e menor de 45 (quarenta e cinco) anos;
+
+b) idoneidade para o exercício das funções.
+
 § 5º O preenchimento dos cargos de Presidente de Junta, vagos ou criados por lei, será feito dentro de cada Região:
+
+a) pela remoção de outro presidente, prevalecendo a antigüidade no cargo, caso haja mais de um pedido, desde que a remoção tenha sido requerida, dentro de quinze dias, contados da abertura da vaga, ao Presidente do Tribunal Regional, a quem caberá expedir o respectivo ato;
+
+b) pela promoção de substituto, cuja aceitação será facultativa, obedecido o critério alternado de antigüidade e merecimento.
 
 § 6º Os juízes do trabalho, presidentes de Junta, juízes substitutos e suplentes de juiz tomarão posse perante o Presidente do Tribunal da respectiva Região. Nos Estados que não forem sede de Tribunal Regional do Trabalho, a posse dar-se-á perante o presidente do Tribunal de Justiça, que remeterá o termo ao presidente do Tribunal Regional da jurisdição do empossado. Nos Territórios, a posse dar-se-á perante o presidente do Tribunal Regional do Trabalho da respectiva Região.
 
@@ -3185,11 +3471,11 @@ Art. 660. Os vogais das Juntas são designados pelo Presidente do Tribunal Regio
 
 Art. 661. Para o exercício da função de vogal da Junta ou suplente deste são exigidos os seguintes requisitos:
 
-a) [redação anterior não preservada na fonte]
+a) ser brasileiro;
 
 b) ter reconhecida idoneidade moral;
 
-c) [redação anterior não preservada na fonte]
+c) ser maior de 25 (vinte e cinco) anos e ter menos de 70 (setenta) anos;
 
 d) estar no gozo dos direitos civis e políticos;
 
@@ -3209,7 +3495,9 @@ Art. 662. A escolha dos vogais das Juntas e seus suplentes far-se-á dentre os n
 
 § 4º Recebida a contestação, o Presidente do Tribunal designará imediatamente relator, o qual, se houver necessidade de ouvir testemunhas ou de proceder a quaisquer diligências, providenciará para que tudo se realize com a maior brevidade, submetendo, por fim, a contestação ao parecer do Tribunal, na primeira sessão.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Se o Tribunal julgar procedente a contestação, o presidente providenciará a designação de novo vogal ou suplente.
+
+§ 6º Em falta de indicação, pelos sindicatos, de nomes para representantes das respectivas categorias profissionais e econômicas nas Juntas de Conciliação e Julgamento, ou nas localidades onde não existirem sindicatos, serão esses representantes livremente designados pelo presidente do Tribunal Regional do Trabalho, observados os requisitos exigidos para o exercício da função.
 
 Art. 663. A investidura dos vogais das Juntas e seus suplentes é de 3 (três) anos, podendo, entretanto, ser dispensado, a pedido, aquele que tiver servido, sem interrupção, durante metade desse período.
 
@@ -3548,6 +3836,8 @@ II - em última instância:
 a) julgar os recursos ordinários das decisões proferidas pelos Tribunais Regionais em processos de sua competência originária;
 
 b) julgar os embargos opostos às decisões de que tratam as alíneas “b” e “c” do inciso I deste artigo;
+
+c) julgar embargos das decisões das Turmas, quando estas divirjam entre si ou de decisão proferida pelo próprio Tribunal Pleno, ou que forem contrárias à letra de lei federal;
 
 d) julgar os agravos de despachos denegatórios dos presidentes de turmas, em matéria de embargos, na forma estabelecida no regimento interno;
 
@@ -4899,6 +5189,8 @@ Art. 899 [redação anterior não preservada na fonte]
 
 § 4º O depósito recursal será feito em conta vinculada ao juízo e corrigido com os mesmos índices da poupança.
 
+§ 5º
+
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
 Art. 901. Sem prejuízo dos prazos previstos neste Capítulo, terão as partes vistas dos autos em cartório ou na secretaria.
@@ -4912,6 +5204,8 @@ Art. 903. As penalidades estabelecidas no Título anterior serão aplicadas pelo
 Art. 904. As sanções em que incorrerem as autoridades da Justiça Trabalho serão aplicadas pela autoridade ou Tribunal imediatamente superior, conforme o caso, ex officio, ou mediante representação de qualquer interessado ou da Procuradoria.
 
 Parágrafo único. Tratando-se de membro do Tribunal Superior do Trabalho será competente para a imposição de sanções o Senado Federal. [(Primitivo § 1º transformado em parágrafo único pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+§ 2º (Revogado)
 
 Art. 905. Tomando conhecimento do fato imputado, o juiz, ou Tribunal, competente mandará notificar o acusado, para apresentar, no prazo de quinze dias, defesa por escrito.
 
