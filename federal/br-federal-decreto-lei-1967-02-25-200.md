@@ -942,7 +942,7 @@ Art. 89. Todo aquele que, a qualquer título, tenha a seu cargo serviço de cont
 
 Art. 90. Responderão pelos prejuízos que causarem à Fazenda Pública o ordenador de despesas e o responsável pela guarda de dinheiros, valores e bens.
 
-Art. 91 [redação anterior não preservada na fonte]
+Art. 91. Sob a denominação de Reserva de Contingência, o orçamento anual poderá conter dotação global não especificamente destinada a determinado órgão, unidade orçamentária, programa ou categoria econômica, cujos recursos serão utilizados para abertura de créditos adicionais.
 
 Art. 92. Com o objetivo de obter maior economia operacional e racionalizar a execução da programação financeira de desembolso, o Ministério da Fazenda promoverá a unificação de recursos movimentados pelo Tesouro Nacional através de sua Caixa junto ao agente financeiro da União.
 
