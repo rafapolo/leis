@@ -11,9 +11,11 @@ Art. 1º - São desafetadas do uso comum do povo e transformadas em áreas patri
 | I- | APM-01 | 2.948,94 | Residencial Maria Luiza | Av. Versalles c/ Rua 14 |
 | II | APM-02 | 17.000,04 | Residencial Maria Luiza | Rua Tancredo Neves c/ Av. Versalles |
 
+. (Revogado)
+
 Art. 2º - Fica o Executivo Municipal autorizado a doar os imóveis desafetados no art. 1º, desta Lei, para as seguintes instituições:
 
-a) o imóvel do item I, com 2.948,94m² para a Procuradoria Geral de Justiça do Estado de Goiás;
+. (Revogado)
 
 b) o imóvel descrito no item II, com 17.000,04m², para o Tribunal de Justiça do Estado de Goiás.
 
