@@ -2386,19 +2386,23 @@ Art. 178. O Estado favorecerá a organização da atividade garimpeira em cooper
 
 CAPÍTULO II DA POLÍTICA URBANA
 
-Art. 179 [redação anterior não preservada na fonte]
+Art. 179. A política de desenvolvimento urbano, executada pelo poder público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habi- tantes.
+
+§ 1° A propriedade urbana cumpre a sua função social quan- do atende às exigências fundamentais de ordenação da cidade expressas no Plano Diretor.
+
+§ 2° As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em moeda corrente.
 
 § 3° O disposto neste Capítulo será regido, no que couber, pela legislação federal em vigor.
 
 138 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-Art. 180 [redação anterior não preservada na fonte]
+Art. 180. O Plano Diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana, e disporá:
 
 I - sobre o macrozoneamento, o parcelamento do solo, seu uso e sua ocupação, as construções, as edificações e suas alturas, a proteção ao meio ambiente, o licenciamento e a fiscalização, bem assim sobre os parâmetros urbanísticos básicos;
 
 II - criação de áreas de especial interesse urbanístico, social, ambiental, turístico e de utilização pública.
 
-Art. 181 [redação anterior não preservada na fonte]
+Art. 181. É facultado ao poder público municipal, mediante lei específica para a área incluída no Plano Diretor, exigir, nos ter- mos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado que promova seu adequado apro- veitamento, sob pena, sucessivamente, de:
 
 I - parcelamento ou edificações compulsórias;
 
@@ -2413,6 +2417,10 @@ Art. 182. Aquele que possuir como sua área urbana até duzentos e cinquenta met
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 139
 
 ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+
+§ 1° Esse domínio não será reconhecido ao mesmo possuidor mais de uma vez.
+
+§ 2° Os imóveis públicos não serão adquiridos por usucapião.
 
 Art. 183. Incumbe ao Estado e aos Municípios promover e executar programas de construção de moradias populares e garantir condições habitacionais e infraestruturais urbanas, em especial as de saneamento básico e de transporte, assegurando-se sempre um nível compatível com a dignidade da pessoa humana.
 
