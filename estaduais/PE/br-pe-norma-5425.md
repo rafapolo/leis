@@ -1,0 +1,615 @@
+**LEI COMPLEMENTAR Nº 30 DE 2 DE JANEIRO DE 2001.**
+
+(Regulamentada pelo [Decreto nº 23.137,de 21 de março de 2001](https://legis.alepe.pe.gov.br/?de231372001).)
+
+(Regulamentada pelo [Decreto nº 29.299, de 12 de junho de 2006](https://legis.alepe.pe.gov.br/?de292992006).)
+
+Cria o Sistema de Assistência à Saúde dos Servidores do Estado de Pernambuco - SASSEPE e dá outras providências.
+
+O GOVERNADOR DO ESTADO DE PERNAMBUCO:
+
+Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
+
+**CAPÍTULO I**
+
+**DAS DISPOSIÇÕES INTRODUTÓRIAS**
+
+Art. 1º [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+VII - [redação anterior não preservada na fonte]
+
+VIII - [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+Art. 2º O SASSEPE será destinado à realização de ações da medicina preventiva e curativa e será desenvolvido mediante aplicação de um programa de assistência ambulatorial e hospitalar específico, por meio de entidades, profissionais ou hospitais credenciados e, em especial, através do Hospital de Servidores do Estado de Pernambuco - HSE e suas unidades locais e regionais.
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+**CAPÍTULO II**
+
+**DA ESTRUTURA DOS ÓRGÃOS INTEGRANTES DO SISTEMA DE ASSISTÊNCIA À SAÚDE DOS SERVIDORES DO ESTADO DE PERNAMBUCO - SASSEPE**
+
+Art. 3º São órgãos superiores do SASSEPE:
+
+I - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º O CONDASPE expedirá, através de resolução, as normas necessárias para a viabilização da transição do antigo Sistema de Saúde para o novo, criado por esta Lei Complementar, podendo, para tanto, alterar a atual estrutura do Hospital de Servidores do Estado - HSE e suas unidades locais e regionais, no que pertence a número de servidores lotados em cada unidade, atribuições das funções gerenciais, e outras pertinentes.
+
+Art. 5º [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º Serão de livre escolha do Governador do Estado 04 (quatro) Conselheiros efetivos, representantes institucionais, e seus respectivos suplentes, de acordo com o estipulado no § 4º, deste artigo.
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 5º O Presidente do CONDASPE poderá ser, a critério do Governador, dispensado do cumprimento dos requisitos de que trata o parágrafo anterior.
+
+§ 6º [redação anterior não preservada na fonte]
+
+Art. 6º [redação anterior não preservada na fonte]
+
+Art. 7º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+Art. 8º [redação anterior não preservada na fonte]
+
+§ 1º Serão de livre escolha do Governador do Estado 02 (dois) Conselheiros Fiscais efetivos, representantes institucionais, e seus respectivos suplentes.
+
+§ 2º O Secretário de Administração e Reforma do Estado, ouvidas as entidades representativas dos servidores, disciplinará, mediante portaria, a forma pela qual os beneficiários inscritos no SASSEPE indicarão, para nomeação pelo Governador do Estado, dentre si, seus representantes no Conselho Fiscal do SASSEPE, observado o disposto no § 4°, deste artigo.
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 5º O Conselho Fiscal do SASSEPE poderá ser auxiliado em seus trabalhos por terceiros - pessoas físicas ou jurídicas, na qualidade de auxiliares técnicos, contratados na forma do regulamento desta Lei Complementar.
+
+Art. 9° O Conselho Fiscal do SASSEPE reunir-se-á, ordinariamente, uma vez por mês, e extraordinariamente, com a presença da maioria absoluta dos Conselheiros Fiscais, deliberando por maioria simples dos presentes, observando-se o disposto nos §§ 1° a 3° do artigo 6° desta Lei Complementar.
+
+Art. 10 [redação anterior não preservada na fonte]
+
+I - fiscalizar a administração e a gestão do SASSEPE, e, em especial, a administração e a gestão do Hospital de Servidores do Estado - HSE e suas unidades locais e regionais;
+
+II - supervisionar o gerenciamento da conta vinculada para depósito das contribuições destinadas ao custeio do SASSEPE, na forma desta Lei Complementar;
+
+III - acompanhar, através de relatórios periódicos, a execução dos planos, programas e orçamentos do SASSEPE, na forma desta Lei Complementar; e,
+
+IV - [redação anterior não preservada na fonte]
+
+**CAPÍTULO III**
+
+**DOS BENEFICIÁRIOS TITULARES E DOS BENEFICIÁRIOS**
+
+**DEPENDENTES DO SASSEPE**
+
+Art. 11. Considerar-se-ão beneficiários do SASSEPE:
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+Art. 12 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 4º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+§ 7º [redação anterior não preservada na fonte]
+
+V - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
+Art. 13 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+c) [redação anterior não preservada na fonte]
+
+§ 1º Para os efeitos desta Lei, equiparar-se-ão aos filhos:
+
+I - os enteados do beneficiário titular que estiverem com ele residindo sob a dependência econômica e sustento alimentar deste, não sendo credores de alimentos nem recebendo benefícios do Estado de Pernambuco ou de outro Sistema de Seguridade Previdenciária, inclusive privado e, caso venha a perceber renda dos seus bens, desde que esta não for superior ao valor correspondente a duas vezes a menor remuneração paga pelo Estado de Pernambuco aos seus servidores; e
+
+II - [redação anterior não preservada na fonte]
+
+§ 2º Para efeito do disposto no inciso I, deste artigo, quanto à união estável, será considerada a dependência econômica permanente entre o beneficiário titular e a pessoa a ele ligada.
+
+§ 3º [redação anterior não preservada na fonte]
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º A inscrição de beneficiários dependentes, previstos nos incisos I e II, do § 4º, dar-se-á somente em uma das categorias nelas previstas, sendo tais categorias mutuamente excludentes.
+
+§ 7º A dependência do menor que, por determinação judicial, estiver sob tutela ou guarda do beneficiário titular, somente será caracterizada, quando o menor cumulativamente:
+
+I - não seja credor de alimentos;
+
+II - não receba benefícios previdenciários do Estado ou de outro Sistema de Seguridade Previdenciária, inclusive privado;
+
+III - não receba renda de bens de sua propriedade, inclusive havidas em condomínio, em valor igual ou superior a duas vezes a menor remuneração paga pelo Estado de Pernambuco aos seus servidores;
+
+IV - coabite com o beneficiário titular, no caso de guarda judicial, na forma da lei; e
+
+V - a doença não seja preexistente, na forma definida em regulamento.
+
+§ 8º A dependência prevista no inciso I, do § 4º, deste artigo, será caracterizada quando a renda bruta do casal não for superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+
+§ 9º A dependência dos irmãos referidos no inciso II, do § 4º, deste artigo, será caracterizada quando a renda bruta dos pais não for superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores;
+
+§ 10 [redação anterior não preservada na fonte]
+
+§ 11 [redação anterior não preservada na fonte]
+
+§ 12 [redação anterior não preservada na fonte]
+
+**CAPÍTULO IV**
+
+**DOS BENEFÍCIOS**
+
+Art. 14 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º Observado o disposto no _caput_ deste artigo, a cobertura permitida para os programas de assistência à saúde do SASSEPE será aquela constante do rol de procedimentos definidos em resolução do CONDASPE.
+
+§ 3º Os programas de assistência à saúde do SASSEPE serão periodicamente revistos pelo CONDASPE, devendo, respeitado sempre o equilíbrio atuarial, computar a co-participação contraprestacional de seus beneficiários.
+
+**CAPÍTULO V**
+
+**DO CUSTEIO DO SASSEPE**
+
+Art. 15. O SASSEPE será custeado pelas seguintes fontes de receita:
+
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+IV - recursos provenientes da renda de aplicações no mercado financeiro efetuada com recursos do SASSEPE, na forma da legislação vigente;
+
+V - os valores relativos ao pagamento dos débitos remanescentes de prefeituras municipais, decorrentes de convênios firmados com o antigo IPSEP, na parte relativa à assistência à saúde; e,
+
+VI - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 1º-A. Para fins de determinação da base de cálculo da contribuição mensal referida no inciso I, considerar-se-á como remuneração o conceito definido na alínea “a” do § 2º do art. 1º da [Lei Complementar nº 13, de 30 de janeiro 1995](https://legis.alepe.pe.gov.br/?lc131995), bem como as gratificações a título de incentivo, produtividade ou condição de exercício, excluído o adicional de férias previsto no inciso XVII do art. 7º da Constituição Federal, o vale-refeição e a diária, sendo ainda considerado, para essa finalidade, a incidência sobre a remuneração de mais de um vínculo funcional, nas hipóteses de acumulação legal de mais de um cargo público. (Acrescdo pelo art. 4° da [Lei Complementar 570, de 23 de dezembro de 2025](https://legis.alepe.pe.gov.br/?lc570).)
+
+§ 3° As contribuições mensais de que tratam os inciso II e III, do _caput_ deste artigo serão oriundas dos recursos orçamentários próprios de cada órgão, entidade ou Poder, observado, para o Poder Executivo, o valor previsto no inciso III, do _caput_ deste artigo.
+
+§ 4º O SASSEPE terá, na estrutura contábil do IRH-PE, conta específica para movimentação dos recursos para pagamento das despesas de pessoal, custeio e investimento na área da saúde, vedada a transferência e a utilização dos recursos dessa conta para outras finalidades.
+
+§ 5º [redação anterior não preservada na fonte]
+
+§ 6º [redação anterior não preservada na fonte]
+
+§ 7º [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+§ 10 [redação anterior não preservada na fonte]
+
+§ 12 [redação anterior não preservada na fonte]
+
+§ 14. Excepcionalmente para o exercício de 2024, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 150.000.000,00 (cento e cinquenta milhões de reais). Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+§ 15. Excepcionalmente para o exercício de 2025, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 70.000.000,00 (setenta milhões de reais). Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+**CAPÍTULO VI**
+
+**DISPOSIÇÕES FINAIS E DISPOSIÇÕES TRANSITÓRIAS**
+
+Art. 16 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+II - com ônus para o Estado e pelo prazo máximo de 3 (três) anos, servidores públicos para a prestação de serviços à entidade a que se refere o inciso anterior.
+
+III - instituir e normatizar o Comitê Gestor do Hospital dos Servidores do Estado - HSE. Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+Art. 17 [redação anterior não preservada na fonte]
+
+Art. 18 [redação anterior não preservada na fonte]
+
+Parágrafo único. O segurado do IASSEPE definido no _caput_ deste artigo, habilitado para receber a prestação de assistência à saúde, que desejar não ser beneficiário titular do SASSEPE deverá manifestar sua opção pela não adesão ao SASSEPE, mediante requerimento específico àquele instituto, apresentado no prazo máximo de 60 (sessenta) dias, contados da entrada em vigor desta Lei Complementar. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+Art. 19. Os servidores vinculados aos Poderes Legislativo ou Judiciário, bem como ao Ministério Público e Tribunal de Contas, que, na data da vigência desta Lei Complementar, estiverem inscritos no cadastro dos segurados e dependentes do IASSEPE, habilitados, assim, a receberem a prestação de assistência à saúde, considerar-se-ão automaticamente excluídos do cadastro de segurados do SASSEPE, salvo se manifestarem o seu desejo de não desligamento no prazo máximo de 60 (sessenta) dias contados da entrada em vigor desta Lei Complementar, mediante requerimento específico ao IASSEPE. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 20. O beneficiário titular do SASSEPE, servidor ou membro de Poder Estadual em atividade, que auferir mensalmente vencimentos, subsídios ou remuneração a qualquer título no montante bruto total inferior ou igual à R$ 700,00 (setecentos reais), deste cálculo excluída a gratificação natalina (décimo terceiro salário), fica, pelo prazo de 01 (um) ano, contado da data da vigência da presente Lei, prorrogável uma vez por igual período por resolução do CONDASPE, dispensado do pagamento da contribuição mensal de que trata o inciso I, do art. 14, desta Lei Complementar.
+
+Art. 21. A assistência à Saúde dos servidores públicos estaduais da Administração Direta e Indireta, Militares do Estado, Reformados, membros de Poder e pensionistas, continuará sendo prestada nos termos legais, até o início dos efeitos da presente Lei Complementar.
+
+Art. 22. A letra "b", do inciso I, do art. 84 da [Lei Complementar Estadual n° 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), passa a vigorar com a seguinte redação:
+
+"Art.84.............................................................................................................
+
+I -......................................................................................................................
+
+a)......................................................................................................................
+
+b) da dotação orçamentária específica do Estado, de que trata o artigo 62, inciso VII, desta Lei Complementar, para a constituição da reserva técnica extraordinária de amortização do passivo atuarial existente na data de inscrição do segurado no FUNAFIN, calculada atuarialmente pela técnica do Modelo Dinâmico de Solvência, no início de cada exercício, correspondente à anuidade atuarial, a ser constituída em prazo não superior a 35 (trinta e cinco) anos;"
+
+Art. 23. Ficam dispensados, tão somente durante o Exercício Financeiro de 2000, exclusivamente das penalidades previstas no arts. 81 e 82, da [Lei Complementar Estadual nº 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), os órgãos, entidades e Poderes Estaduais, bem como seus respectivos ordenadores de despesas que deixaram de recolher, no prazo devido, as contribuições de que trata o art. 74, daquela Lei Complementar.
+
+§ 2º Os servidores que desenvolverem as atividades específicas de auditoria e controle poderão perceber a GAC, mediante Portaria do Diretor Presidente do IASSEPE. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+Art. 24. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir do primeiro dia do segundo mês subseqüente ao da sua vigência.
+
+Art. 25. Revogam-se as disposições em contrário, em especial a [Lei nº 7.551, de 27 de dezembro de 1977](https://legis.alepe.pe.gov.br/?lo75511977), e o § 1º do artigo 61, da [Lei nº 10.426, de 27 de abril de 1990](https://legis.alepe.pe.gov.br/?lo104261990).
+
+Palácio do Campo das Princesas, em 2 de janeiro de 2001.
+
+# JARBAS DE ANDRADE VASCONCELOS
+
+Governador do Estado
+
+MAURÍCIO ELISEU COSTA ROMÃO
+
+DORANY DE SÁ BARRETO SAMPAIO
+
+HUMBERTO CABRAL VIEIRA DE MELO
+
+SEBASTIÃO JORGE JATOBÁ BEZERRA DOS SANTOS
+
+EDGAR MOURY FERNANDES SOBRINHO
+
+GUILHERME JOSÉ ROBALINHO DE OLIVEIRA CAVALCANTI
+
+ÉFREM DE AGUIAR MARANHÃO
+
+JOSÉ ARLINDO SOARES
+
+CLÁUDIO JOSÉ MARINHO LÚCIO
+
+IRAN PEREIRA DOS SANTOS
+
+TEREZINHA NUNES DA COSTA
+
+FERNANDO ANTÔNIO CAMINHA DUEIRE
+
+CARLOS EDUARDO CINTRA DA COSTA PEREIRA
+
+ANDRÉ CARLOS ALVES DE PAULA FILHO
+
+CARLOS JOSÉ GARCIA DA SILVA
+
+CYRO EUGÊNIO VIANA COÊLHO
+
+SÍLVIO PESSOA DE CARVALHO
+
+**ANEXO I**
+
+**Contribuição dos Titulares (Art. 15, I)**
+
+Redação alterada pelo art. 3° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+FAIXA ETÁRIA
+
+ALÍQUOTA
+
+0 - 18 anos
+
+6,40%
+
+19 - 23 anos
+
+6,50%
+
+24 - 28 anos
+
+6,60%
+
+29 - 33 anos
+
+6,70%
+
+34 – 38 anos
+
+6,80%
+
+39 – 43 anos
+
+6,90%
+
+44 - 48 anos
+
+7,00%
+
+49 - 53 anos
+
+7,10%
+
+54 – 58 anos
+
+7,20%
+
+59 anos ou mais*
+
+7,30%
+
+\* Aos beneficiários que, até a data de 1º de janeiro de 2024, se encontrem na faixa etária de 59 anos, aplica-se a alíquota de 6,4%, conforme previsto na alínea “d” do § 5º do art. 15.”
+
+**ANEXO II**
+
+**Contribuição dos Dependentes (Arts. 13, § 11 e 15, VI)**
+
+Redação alterada pelo art. 3° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+FAIXA ETÁRIA
+
+ALÍQUOTA
+
+0 - 18 anos
+
+2,40%
+
+19 - 23 anos
+
+2,80%
+
+24 - 28 anos
+
+2,80%
+
+29 - 33 anos
+
+2,80%
+
+34 – 38 anos
+
+2,80%
+
+39 – 43 anos
+
+3,00%
+
+44 - 48 anos
+
+3,00%
+
+49 - 53 anos
+
+3,00%
+
+54 – 58 anos
+
+3,00%
+
+59 anos ou mais
+
+4,00%
+
+**ANEXO III**
+
+**Contribuição dos Beneficiários Suplementares (valor nominal)**
+
+**(Arts. 13, § 11 e 15, VI)**
+
+FAIXA ETÁRIA
+
+VALOR R$
+
+0 a 17 anos
+
+80,00
+
+18 a 29 anos
+
+110,00
+
+30 a 39 anos
+
+150,00
+
+40 a 49 anos
+
+250,00
+
+50 a 59 anos
+
+350,00
+
+Mais de 60 anos
+
+480,00
+
+**ANEXO IV**
+
+FUNÇÃO
+
+VALOR DA GRATIFICAÇÃO
+
+MÉDICO AUDITOR
+
+R$ 2.900,00
+
+ODONTÓLOGO AUDITOR, BUCO-MAXILO AUDITOR
+
+R$ 2.900,00
+
+ASSITENTE SOCIAL AUDITOR
+
+R$ 1.500,00
+
+ENFERMEIRO AUDITOR
+
+R$ 1.500,00
+
+FARMACÊUTICO AUDITOR
+
+R$ 1.500,00
+
+FISIOTERAPEUTA AUDITOR
+
+R$ 1.500,00
+
+FONOAUDIÓLOGO AUDITOR
+
+R$ 1.500,00
+
+NUTRICIONISTA AUDITOR
+
+R$ 1.500,00
+
+**ANEXO V**
+
+<table cellspacing="0" cellpadding="0"><tbody><tr><td> FUNÇÃO </td><td> QUANTITATIVO </td></tr><tr><td nowrap="" colspan="2" valign="bottom"> RECIFE </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 13 </td></tr><tr><td nowrap=""> BUCO-MAXILO AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap=""> ODONTOLÓGO AUDITOR </td><td nowrap="" valign="bottom"> 05 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 26 </td></tr><tr><td nowrap=""> FARMACÊUTICO AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap=""> FONOAUDIÓLOGO AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap=""> FISIOTERAPEUTA AUDITOR </td><td nowrap="" valign="bottom"> 06 </td></tr><tr><td nowrap=""> NUTRICIONISTA AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap=""> ASSISTENTE SOCIAL / AUDITOR </td><td nowrap="" valign="bottom"> 06 </td></tr><tr><td nowrap="" colspan="2" valign="bottom"> ARCOVERDE </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap="" colspan="2" valign="bottom"> CARUARU </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 02 </td></tr><tr><td nowrap="" colspan="2"> GARANHUNS </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap="" colspan="2"> SERRA TALHADA </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap="" colspan="2"> PETROLINA </td></tr><tr><td nowrap=""> MÉDICO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr><tr><td nowrap=""> ENFERMEIRO AUDITOR </td><td nowrap="" valign="bottom"> 01 </td></tr></tbody></table>
+
+**ANEXO VI**
+
+Acrescido pelo art. 4° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+FAIXA ETÁRIA
+
+TITULAR
+
+DEPENDENTE
+
+SUPLEMENTARES
+
+0 - 18 anos
+
+R$ 141,96
+
+R$ 101,40
+
+R$ 202,80
+
+19 - 23 anos
+
+R$ 204,07
+
+R$ 145,76
+
+R$ 291,53
+
+24 - 28 anos
+
+R$ 214,31
+
+R$ 153,08
+
+R$ 306,15
+
+29 - 33 anos
+
+R$ 243,65
+
+R$ 174,04
+
+R$ 348,08
+
+34 - 38 anos
+
+R$ 256,62
+
+R$ 183,30
+
+R$ 366,60
+
+39 - 43 anos
+
+R$ 333,06
+
+R$ 237,90
+
+R$ 475,80
+
+44 - 48 anos
+
+R$ 350,12
+
+R$ 250,09
+
+R$ 500,18
+
+49 - 53 anos
+
+R$ 457,28
+
+R$ 326,63
+
+R$ 653,25
+
+54 - 58 anos
+
+R$ 481,16
+
+R$ 343,69
+
+R$ 687,38
+
+59 anos ou mais
+
+R$ 521,43
+
+R$ 372,45
+
+R$ 744,90
