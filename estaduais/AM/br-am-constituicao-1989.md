@@ -900,7 +900,11 @@ Art. 16. Os Poderes Executivos do Estado e dos Municípios reavaliarão todos os
 
 partir da promulgação da Constituição da República, os incentivos que não forem confirmados por lei. § 2º A revogação não prejudicará os direitos que já tiverem sido adquiridos àquela data, em relação a incentivos concedidos sob condição e com prazo certo.
 
+Art. 17 [redação anterior não preservada na fonte]
+
 3 Produção de efeitos: EC 25, de 1997 – Art. 2° A revalidação referida no § 2° do art. 17 do ADCT, terá vigência a partir da data da publicação desta Emenda, não abrangendo o período em que as empresas industriais deixaram de usufruir dos incentivos fiscais.
+
+recolher o valor decorrente da consignação ao Fundo de Apoio às Micro e Pequenas Empresas e ao Desenvolvimento Social do Estado do Amazonas prevista no art. 151, § 2º, inciso I, da Constituição Estadual, anterior à data da opção, em até 10 (dez) parcelas mensais, iguais e sucessivas. § 5º É vedado as empresas incentivadas efetuarem opção em data posterior à estabelecida pelo § 2º deste artigo. § 6º Os recursos provenientes do recolhimento a que se refere o § 3º deste artigo, serão destinados integralmente para aplicação em investimentos na área social, nos termos do § 5º do art. 151, desta Constituição.
 
 Art. 18. A lei orçamentária de 1990 poderá ser revista por lei, para compatibilizar-se com as variações de receita e da despesa do Estado, em razão do cumprimento de disposições constitucionais.
 
