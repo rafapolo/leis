@@ -518,17 +518,9 @@ DAS DECISÕES
 
 Art. 48 Os processos especiais a serem decididos em instância única pelo Secretário da Fazenda após manifestação do órgão competente da Secretaria ao qual for dirigido o processo, na forma desta Lei, compreendem:
 
-Art. 48 - Os processos especiais, a serem decididos em instancia única pelo secretario de finanças, após manifestação do Colegiado de Recursos Tributários ou de outro órgão competente da Secretaria ao qual for dirigido o processo, na forma desta Lei, compreendem:
-
-Art. 48 – Os processos especiais, a serem decididos em instância única pelo Colegiado de Recursos Tributários – CRT, compreendem:
-
 I – os pedidos de equidade;
 
-I - os pedido de equidade;
-
 II – os de pedidos de revisão de lançamentos do créditos tributários;
-
-II – os não previstos nesta lei, mas que pela sua natureza comportem decisão do Colegiado de Recursos Tributários – CRT.
 
 III - os de consultas;
 
@@ -536,27 +528,23 @@ IV – os não previstos nesta Lei, mas que, pela sua natureza, comportem decis�
 
 V – os pedidos de reconsideração.
 
-V – Os pedidos de revisão das decisões proferidas pelas Câmaras Julgadoras do Colegiado de Recursos Tributários – CRT.
-
-V – Os pedidos de revisão de decisões do CRT.
-
 § 1º - É de competência privativa do Secretário de Finanças, as decisões de equidade, referentes a multas moratórias cujo valor não ultrapasse o montante de 2.808 UVFA, as demais decisões restritas à dispensa de penalidade, serão proferidas mediante proposta de acordão do Colegiado de Recursos Tributários.
 
-§ 1º - São de competência privativa do Secretário de Finanças, as decisões de equidade, que se restringirão à dispensa de penalidade e serão proferidas mediante proposta de acórdão do Colegiado de Recursos Tributários.
+.
 
 § 2º - A proposta da aplicação da equidade se dará em casos especiais e será acompanhada das informações sobre os antecedentes do contribuinte relativos à observânci de suas obrigações.
 
+.
+
 § 3º - O benefício da equidade não será concedido nos casos de reincidência dolosa, fraude ou conluio.
+
+.
 
 § 4º. É competência do Colegiado Pleno a apreciação:
 
 I - dos pedidos de revisão das decisões das Câmaras Julgadoras, deste que fundamentado pelo sujeito passivo e que a decisão anterior não tenha sido unânime;
 
 II – dos casos em que houver decisões divergentes entre as Câmeras Julgadoras sobre idêntico tema.
-
-§ 4º - É competência do Colegiado Pleno, a apreciação dos pedidos de revisão das decisões das Câmaras Julgadoras, desde que fundamentado pelo sujeito passivo e que a decisão anterior não tenha sido unanime.
-
-§ 4º - É de competência do Colegiado de Recursos Tributários, a apreciação de pedido de revisão de suas decisões, desde que fundamentado pelo sujeito passivo e que a decisão anterior não tenha sido unânime.
 
 SEÇÃO II
 
