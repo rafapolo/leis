@@ -58,21 +58,25 @@ II - as contribuições ao FUNDHAB, a partir do mês de fevereiro de 1984, dos v
 
 III - o valor equivalente a 30% (trinta por cento) do saldo eventualmente disponível do seguro de crédito, após a liquidação de todas as responsabilidades do referido seguro, mediante adiantamento de recursos, pelo BNH, ajustado em ato específico.
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º As prestações mensais dos contratos de financiamento firmados no âmbito do SFH, vinculados ao Plano de Equivalência Salarial por Categoria Profissional (PES/CP) serão reajustadas no mês seguinte ao em que ocorrer a data-base da categoria profissional do mutuário, utilizando-se a variação do Índice de Preços ao Consumidor (IPC) apurada nas respectivas datas-base.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Nas datas-base o reajuste das prestações contemplará também o percentual relativo ao ganho real de salário.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As prestações relativas a contratos vinculados ao Plano de Equivalência Salarial Plena serão reajustadas no mês seguinte ao dos reajustes salariais, inclusive os de caráter automático, complementar e compensatórios, e as antecipações a qualquer título.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Fica assegurado ao mutuário o direito de, a qualquer tempo, solicitar alteração da data-base, nos casos de mudança de categoria profissional, sendo que a nova situação prevalecerá a partir do reajuste anual seguinte.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O reajuste da prestação em função da primeira data-base ou após a opção pelo PES/CP terá como limite o índice de reajuste aplicado ao saldo devedor relativo ao período decorrido desde a data do evento até o mês do reajuste a ser aplicado à prestação, deduzidas as antecipações já repassadas às prestações.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A prestação mensal não excederá a relação prestação/salário verificada na data da assinatura do contrato, podendo ser solicitada a sua revisão a qualquer tempo.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Não se aplica o disposto no § 5º às hipóteses de redução de renda por mudança de emprego ou por alteração na composição da renda familiar em decorrência da exclusão de um ou mais co-adquirentes, assegurado ao mutuário nesses casos o direito à renegociação da dívida junto ao agente financeiro, visando a restabelecer o comprometimento inicial da renda.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Sempre que em virtude da aplicação do PES a prestação for reajustada em percentagem inferior ao da variação integral do IPC acrescida do índice relativo ao ganho real de salário, a diferença será incorporada em futuros reajustes de prestações até o limite de que trata o § 5º.
+
+§ 8º Os mutuários cujos contratos, firmados até 28 de fevereiro de 1986, ainda não assegurem o direito de reajustamento das prestações pelo PES/CP, poderão optar por este plano no mês seguinte ao do reajuste contratual da prestação.
+
+§ 9º No caso de opção (§ 8º), o mutuário não terá direito a cobertura pelo Fundo de Compensação de Variações Salariais (FCVS) de eventual saldo devedor residual ao final do contrato, o qual deverá ser renegociado com o agente financeiro.
 
 Art. 10. O critério de obtenção dos índices de aumento das prestações previsto no artigo anterior aplica-se, também, mediante a celebração de Termo Aditivo, aos contratos firmados até a data da publicação deste Decreto-Lei, mantida, a critério do adquirente, a periodicidade de reajustamento das prestações estabelecida em seu contrato.
 
