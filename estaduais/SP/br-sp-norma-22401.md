@@ -1,10 +1,10 @@
 # LEI Nº 6.952, DE 16 DE JULHO DE 1990
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 614, de 1989, do Deputado Luiz Máximo)
 
 ### _Dá denominação de "Antonio Genaro Rodrigues" à EEPG(R) no Bairro Boa Vista, em Igaratá_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
