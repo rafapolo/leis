@@ -2057,6 +2057,7 @@ Parágrafo único. Os responsáveis pelo controle interno, ao
 tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão
 ciência, sob pena de responsabilidade, ao Tribunal de Contas do Estado, o qual
 comunicará a ocorrência, em caráter reservado, à Mesa da Assembleia
+Legislativa.
 
 Art. 77. O Ministério Público junto ao Tribunal de
 Contas, instituído na forma do art. 130 da Constituição Federal, será
