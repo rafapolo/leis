@@ -532,6 +532,8 @@ a) a seu pedido, em requerimento com firma reconhecida;
 
 b) por conveniência do serviço, mediante representação motivada do Procurador Geral do Estado.
 
+Art. 73 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 73 - Poder-se-á remover o Promotor para comarca de entrância inferior, desde que se prove contra ele falta grave, em processo administrativo, no qual se lhe facultará ampla defesa."
@@ -1568,6 +1570,8 @@ Parágrafo único - O magistrado, quando completar setenta anos de idade, perde 
 
 Art. 225 - A aposentadoria em qualquer caso, será decretada com vencimentos integrais.
 
+Art. 226 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 226 - O magistrado aposentado, por motivo de invalidez comprovada, terá direito a vencimentos integrais nos seguintes casos:
@@ -1626,6 +1630,8 @@ Art. 232 - Ocorrendo a hipótese do número 1 do artigo anterior, o afastamento 
 
 (Expressão "no caso do número 3, automaticamente, a partir da data em que o funcionário assumir o cargo para o qual tenha sido nomeado em comissão, no caso do nº 4, automaticamente, a partir da data da expedição do diploma pela Justiça Eleitoral" acrescentada pelo art. 3º da Lei nº 23, de 3/11/1947.)
 
+Art. 233 - (Revogado)
+
 Dispositivo Revogado:
 
 "Art. 233 - Nas hipóteses dos números 5 e 6 do artigo 231, o afastamento poderá ser requerido pelo próprio funcionário ou determinado ex-officio e terá duração:
@@ -1634,9 +1640,13 @@ a) até de um ano, quando a moléstia for facilmente curável;
 
 b) até três anos, nos demais casos."
 
+Art. 234 - (Revogado)
+
 Dispositivo Revogado:
 
 "Art. 234 - O funcionário que durante o afastamento, não se curar, poderá ser aposentado com vencimentos integrais ou proporcionais ao tempo de serviço, tendo-se em vista o que dispõem os artigos 242 e 243."
+
+Art. 235 - (Revogado)
 
 Dispositivo Revogado:
 
@@ -1648,13 +1658,19 @@ b) se é facilmente contagiosa;
 
 c) se é susceptível ou não de cura."
 
+Art. 236 - (Revogado)
+
 Dispositivo Revogado:
 
 "Art. 236 - Ocorrendo a primeira hipótese da letra "c" do artigo anterior, deverá o laudo assinalar o tempo julgado necessário para a cura."
 
+Art. 237 - (Revogado)
+
 Dispositivo Revogado:
 
 "Art. 237 - O prazo do afastamento será determinado pelo Governador do Estado, à vista da conclusão do laudo a que se refere o artigo anterior."
+
+Art. 238 - (Revogado)
 
 Dispositivo Revogado:
 
@@ -1721,6 +1737,8 @@ Parágrafo único - Não será recebida petição de aposentadoria sem o imediat
 Art. 249 - O tempo de serviço será provado por certidão fornecida pela Secretaria das Finanças, quando o funcionário tiver assentamento em folha.
 
 Parágrafo único - Caso não exista, na Secretaria das Finanças, assentamento do funcionário, o tempo de serviço poderá ser provado por certidão fornecida pela repartição a que estiver subordinado.
+
+Art. 250 - (Revogado)
 
 Dispositivo Revogado:
 
