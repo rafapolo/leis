@@ -1,10 +1,10 @@
 # LEI Nº 3.226, DE 05 DE JANEIRO DE 1982
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 421, de 1981, do Deputado Málek Assad)
 
 ### _Dá denominação de "Deputado Antonio Moreira Coelho" à EEPG do Bairro Aparecida, em Santos_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
