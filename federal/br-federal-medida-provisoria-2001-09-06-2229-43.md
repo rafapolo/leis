@@ -86,6 +86,10 @@ CARREIRA DE FISCAL FEDERAL AGROPECUÁRIO
 
 Art. 25. Fica criada a Carreira de Fiscal Federal Agropecuário, composta de cargos de igual denominação, no Quadro Geral de Pessoal do Ministério da Agricultura, Pecuária e Abastecimento, regidos pela Lei nº 8.112, de 11 de dezembro de 1990.
 
+Art. 26. (Revogado)
+
+Art. 27. (Revogado)
+
 Art. 28. São transformados em cargos de Fiscal Federal Agropecuário, os atuais cargos efetivos da Carreira de Fiscal de Defesa Agropecuária e de Médico Veterinário - NS 910, cujos ocupantes estejam em efetivo exercício nas atividades de controle, inspeção, fiscalização e defesa agropecuária, do Quadro de Pessoal do Ministério da Agricultura, Pecuária e Abastecimento, na forma do Anexo IV.
 
 § 1º Serão enquadrados na Carreira de Fiscal Federal Agropecuário os atuais ocupantes dos cargos mencionados no caput deste artigo, desde que sua investidura haja observado as pertinentes normas constitucionais e ordinárias anteriores a 5 de outubro de 1988, e, se posterior a esta data, tenha decorrido de aprovação em concurso público.
@@ -97,6 +101,8 @@ Art. 28. São transformados em cargos de Fiscal Federal Agropecuário, os atuais
 Art. 29. Aos ocupantes do cargo de Fiscal Federal Agropecuário, não se aplica a jornada de trabalho a que se refere o § 2º e o caput do art. 1º da Lei nº 9.436, de 5 de fevereiro de 1997, não mais se admitindo a percepção de dois vencimentos básicos.
 
 Art. 30. [(Revogado a partir de 14/5/2008 pela Medida Provisória nº 431, de 14/5/2008,](http://www2.camara.leg.br/legin/fed/medpro/2008/medidaprovisoria-431-14-maio-2008-575279-publicacaooriginal-98403-pe.html) [convertida na Lei nº 11.784 de 22/9/2008)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11784-22-setembro-2008-581033-publicacaooriginal-103882-pl.html)
+
+Art. 31. (Revogado)
 
 Art. 32. O titular de cargo efetivo da carreira de que trata o art. 25 desta Medida Provisória, quando investido em cargo de Natureza Especial ou DAS 6 e DAS 5, ou equivalentes, em órgãos ou entidades do Governo Federal, fará jus à respectiva gratificação calculada com base no limite máximo.
 
