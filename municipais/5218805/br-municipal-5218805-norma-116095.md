@@ -689,7 +689,9 @@ Secretário de Administração e Finanças
 | VI a IX | Cabo de Fogo | Digitador |   |
 | VI a IX | Fiscal de Serviços(Alterado para Fiscal de Posturas pela Lei nº. 4.183, de 24 de outubro de 2001) | Oper. de Comput. |   |
 | VI a IX | Fiscal de Posturas |   |   |
+| VI a IX | Fiscal de Posturas I |   |   |
 | VI a IX | Fiscal de Edificações e Loteamentos |   |   |
+| VI a IX | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) |   |   |
 | VI a IX | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) |   |   |
 | VI a IX | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Programador [(Em extinção pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) |   |
 | VI a IX | Fotógrafo | Secretária (o) Executiva |   |
@@ -701,6 +703,8 @@ Secretário de Administração e Finanças
 | VI a IX | Técnico Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | VI a IX | Técnico Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | VI a IX | Agente Municipal de Trânsito (Transposto para a Lei 4.223, de 14 de dezembro de 2001) |   |   |
+| VI a IX | Fiscal de Vigilância Sanitária (I) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| VI a IX | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
 | VI a IX | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |   |   |
 | X a XII | Arquiteto [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | Assistente Social |   |
 | X a XII | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Auditor |   |
@@ -711,6 +715,7 @@ Secretário de Administração e Finanças
 | X a XII | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) |   |   |
 | X a XII | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) |   |   |
+| X a XII | Fiscal Vig. Sanitária |   |   | (Revogado)
 | X a XII | Médico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Médico Veterinário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
@@ -718,6 +723,9 @@ Secretário de Administração e Finanças
 | X a XII | Prof. Edu. Física (Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) |   |   |
 | X a XII | Psicólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Zootecnista |   |   |
+| X a XII | Fiscal Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| X a XII | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
+| X a XII | Fiscal de Posturas (II) |   |   |
 
 **ANEXO II**
 
@@ -6784,6 +6792,13 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Edificações e Loteamentos | \- |   |
 | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos |   |
 | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos |   |
+| Fiscal de Vigilância Sanitária I (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Fiscal de Inspeção Sanitária |   |
+| Fiscal de Vigilância Sanitária II (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Inspetor de Vigilância Sanitária (Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003) |   |
+| Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | \- |   |
+| Fiscal de Meio Ambiente II [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | \- |   |
+| Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |   |
+| Fiscal de Posturas I | Fiscal de Posturas |   |
+| Fiscal de Posturas II | Fiscal de Posturas |   |
 
 **ANEXO VI**
 
@@ -6833,11 +6848,18 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 015 |
 | Operacional | Fiscal de Serviços [(Alterado para Fiscal de Posturas pela Lei nº. 4.183, de 24 de outubro de 2001)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116302/lei-ordinaria-4183) | OP - 016 |
 | Operacional | Fiscal de Posturas | OP - 016 |
+| Operacional | Fiscal de Posturas I | OP – 016 |
 | Operacional | Fiscal de Edificações e Loteamentos | OP - 016-A |
+| Operacional | Fiscal de Posturas II | OP – 016-A |
 | Operacional | Fiscal de Tributos (Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017 |
 | Operacional | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017 |
 | Operacional | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | OP - 017-A |
 | Operacional | Fiscal de Vigilância Sanitária | OP - 018 |
+| Operacional | Fiscal de Vigilância Sanitária I (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 018 |
+| Operacional | Fiscal de Vigilância Sanitária II (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 018-A |
+| Operacional | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](http://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | OP - 018-B |
+| Operacional | Fiscal de Meio Ambiente II (Modificado para Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | OP - 018-C |
+| Operacional | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | OP - 018-D |
 | Operacional | Fotógrafo | OP - 019 |
 | Operacional | Impressor Gráfico | OP - 020 |
 | Operacional | Instrumentista (Músico) | OP - 021 |
@@ -7010,6 +7032,13 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Zootecnista | Zootenista | \- |
 | Fiscal de Serviço | Fiscal de Posturas | Fiscal de Serviço |
 | Fiscal de Tributos | Fiscal de Tributos (I) Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | Fiscal de Tributos Fiscal de Tributos |
+| Fiscal de Vigilância Sanitária | Fiscal de Vigilância Sanitária I (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Fiscal de Inspeção Sanitária |
+| Fiscal de Vigilância Sanitária | Fiscal de Vigilância Sanitária II (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Inspetor de Vigilância Sanitária |
+| \- | Fiscal de Meio Ambiente I | \- |
+| \- | Fiscal de Meio Ambiente II | \-  |
+| Fiscal de Edificações e Loteamentos | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |
+| Fiscal de Posturas | Fiscal de Posturas I | Fiscal de Posturas |
+| Fiscal de Posturas | Fiscal de Posturas II | Fiscal de Posturas |
 
 **QUADRO COMPARATIVO DA SITUAÇÃO ATUAL COM A SITUAÇÃO PROPOSTA E CARGOS ABSORVIDOS**
 
