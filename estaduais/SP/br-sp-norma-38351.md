@@ -1,8 +1,8 @@
 # LEI Nº 4.091, DE 08 DE JUNHO DE 1984
 
-### _Estabelece penalidade administrativa para arremesso, descarregamento ou abandono de lixo, entulho, sucata ou outro material nas vias terrestres e faixas de domínio sob jurisdição estadual_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Estabelece penalidade administrativa para arremesso, descarregamento ou abandono de lixo, entulho, sucata ou outro material nas vias terrestres e faixas de domínio sob jurisdição estadual_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
