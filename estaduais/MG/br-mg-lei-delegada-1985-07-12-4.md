@@ -40,6 +40,8 @@ Art. 5º – Ao ocupante de cargo da Classe de Assistente Técnico Fazendário d
 
 Parágrafo único – Enquanto não for baixado o regulamento de que trata este artigo, permanecem em vigor os critérios atuais de pagamento do adicional.
 
+.
+
 Art. 6º – O servidor aprovado e classificado em seleção competitiva interna para provimento em cargos da classe de Agente Fiscal de Tributos Estaduais e Assistente de Tributação e Arrecadação, de que tratam os Editais nºs 01/81, de 28/02/81 e 01/81, de 22/07/82, poderá optar, no prazo de 60 (sessenta) dias, a contar da publicação desta Lei, pelo provimento no cargo a que concorreu.
 
 Dispositivo revogado:
