@@ -5527,6 +5527,8 @@ c) [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 5º
+
 § 1º São indicadores de transcendência, entre outros:
 
 I – econômica, o elevado valor da causa;
