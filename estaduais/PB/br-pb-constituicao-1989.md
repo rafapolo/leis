@@ -358,7 +358,7 @@ SEÇÃO III
 
 DA CRIAÇÃO, INCORPORAÇÃO, FUSÃO E DESMEMBRAMENTO DE MUNICÍPIOS
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei.
 
 SEÇÃO IV
 
