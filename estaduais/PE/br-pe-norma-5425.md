@@ -196,7 +196,7 @@ II - os menores que, por determinação judicial, estejam sob tutela do benefici
 
 § 2º Para efeito do disposto no inciso I, deste artigo, quanto à união estável, será considerada a dependência econômica permanente entre o beneficiário titular e a pessoa a ele ligada.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Equiparar-se-ão ao cônjuge ou ao companheiro de união estável o cônjuge separado, judicialmente ou de fato, e o divorciado, bem como o ex-companheiro de união estável aos quais tenha sido assegurada pensão alimentícia por decisão judicial.
 
 § 5º [redação anterior não preservada na fonte]
 

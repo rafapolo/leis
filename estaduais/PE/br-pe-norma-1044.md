@@ -172,7 +172,7 @@ IV- (SUPRIMIDO) (Revogado)
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º Os Presidentes dos Conselhos da FUNAPE e seus membros serão nomeados pelo Governador do Estado, para um mandato de 4 (quatro) anos, de acordo com os arts. 10 e 21 desta Lei Complementar, respeitadas as indicações feitas pelos órgãos e entidades competentes quanto às nomeações dos membros representativos.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -238,9 +238,11 @@ V - do Diretor-Presidente da FUNAPE.
 
 § 6º Os membros do Conselho serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho, sem prejuízo da remuneração a que fizerem jus.
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. Competirá ao Conselho de Administração:
 
-I - [redação anterior não preservada na fonte]
+I - aprovar por maioria simples, presente a maioria absoluta de seus membros:
+
+a) (REVOGADA)
 
 b) as diretrizes gerais de atuação da instituição;
 
@@ -268,13 +270,13 @@ m) o edital de licitação para a escolha dos gestores financeiros externos, ins
 
 n) o modelo de avaliação dos gestores financeiros de que trata a alínea anterior.
 
-II - [redação anterior não preservada na fonte]
+II - decidir, em reunião ordinária e por maioria simples, presente a maioria absoluta de seus membros, recursos interpostos de despachos proferidos pelas diretorias;
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - autorizar, por maioria qualificada de 2/3 (dois terços) de seus membros, a aquisição, alienação ou oneração de bens imóveis, bem como a aceitação de doações com ou sem encargo;
 
-V - [redação anterior não preservada na fonte]
+V - aprovar, por maioria qualificada de 2/3 (dois terços) de seus membros, alterações do Estatuto da FUNAPE, o Regimento Interno da FUNAPE, o regulamento dos fundos criados por esta Lei Complementar, bem como as alterações do regimento interno e do regulamento dos fundos;
 
 VI - pronunciar-se sobre qualquer outro assunto, de interesse da FUNAPE, e que lhe seja submetido pelo Secretário de Administração e Reforma do Estado, pelo Diretor - Presidente, por, pelo menos, dois membros deste conselho ou pelo Conselho Fiscal; e
 
@@ -720,7 +722,7 @@ II - [redação anterior não preservada na fonte]
 
 § 9º [redação anterior não preservada na fonte]
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. A cota da pensão será extinta, dentre outros motivos:
 
 I - pela morte do dependente;
 
