@@ -18,6 +18,8 @@ II - dez por cento sobre a parcela do lucro real ou arbitrado que exceder a quar
 
 § 3º Os limites de que trata este artigo serão reduzidos proporcionalmente, quando o número de meses do período-base for inferior a doze.
 
+Art. 2º (Revogado)
+
 Art. 3º O desconto do imposto de renda na fonte de que trata o art. 2º do Decreto-Lei nº 2.030, de 9 de junho de 1983, com as alterações contidas nos arts. 1º, III, do Decreto-Lei nº 2.065, de 26 de outubro de 1983, e 52 da Lei nº 7.450, de 23 de dezembro de 1985, passa a ser aplicável, também, à alíquota de três por cento, às importâncias pagas ou creditadas, a partir do mês de janeiro de 1989, a pessoas jurídicas, civis ou mercantis, pela prestação de serviços de limpeza, conservação, segurança, vigilância e por locação de mão-de-obra.
 
 Art. 4º O depósito para reinvestimento, de que tratam os arts. 23 da Lei nº 5.508, de 11 de outubro de 1968, e 29 do Decreto-Lei nº 756, de 11 de agosto de 1969, com a redação dada pelo art. 4º do Decreto-Lei nº 1.564, de 29 de julho de 1977, é de quarenta por cento do imposto devido, acrescidos de quarenta por cento de recursos próprios, mantidas as demais condições estabelecidas na legislação de regência.
