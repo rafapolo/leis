@@ -2110,6 +2110,8 @@
 
 **Art. 197.** O Estado e os Municípios aplicarão, anualmente, nunca menos de vinte e cinco por cento da receita resultante de impostos, inclusive a proveniente de transferência, na manutenção e desenvolvimento do ensino.
 
+**Art. 197** O Estado do Acre, a partir do ano 2001 (dois mil e um), aplicará anualmente, no mínimo, trinta por cento da receita resultante de impostos, inclusive transferências constitucionais da União, na manutenção e desenvolvimento do ensino.
+
 **Art. 198.** Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos às escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 
 **I -** comprovem finalidade não lucrativas e apliquem seus excedentes financeiros em educação;
