@@ -116,17 +116,11 @@ V – elaborar e executar planos metropolitanos, regionais e microrregionais de 
 
 VI – explorar diretamente ou mediante concessão a empresa estatal, com exclusividade de distribuição, os serviços locais de gás canalizado;
 
-VI – [redação anterior não preservada na fonte]
+VI – explorar, diretamente ou mediante concessão, os serviços de gás canalizado, na forma da lei, vedada a edição de medida provisória para a sua regulamentação; (NR)..
 
 VII – explorar, em articulação com a União e com a colaboração do setor privado, mediante autorização, concessão ou permissão, serviços e instalações de energia elétrica e aproveitamento energético de cursos d’água, bem como o carvão mineral;
 
 VIII – explorar, diretamente ou mediante concessão ou permissão:
-
-a) os serviços de transporte rodoviário intermunicipal de passageiros;
-
-b) os recursos hídricos de seu domínio;
-
-IX – celebrar e firmar ajustes, convênios e acordos com a União, outros Estados, Distrito Federal e Municípios, para a execução de suas leis, serviços ou decisões, por servidores federais, estaduais, distritais ou municipais;
 
 IX – celebrar e firmar contratos, convênios, acordos e ajustes; (NR)..
 
@@ -446,9 +440,9 @@ II – a de um cargo de professor com outro técnico ou científico;
 
 III – a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas..
 
-Parágrafo único. A proibição de acumular cargos estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações instituídas e mantidas pelo Poder Público.
+Parágrafo único. A proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades controladas direta ou indiretamente pelo Poder Público. (NR)..
 
-Art. 25. Ao servidor público em exercício de mandato eletivo aplicam-se as seguintes disposições:
+Art. 25. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições: (NR)..
 
 I – tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função, sendo-lhe facultado optar pela remuneração da carreira funcional como se estivesse em pleno exercício, adicionado o valor da representação do mandato parlamentar;.
 
@@ -470,16 +464,6 @@ Seção II
 
 Dos Servidores Públicos Civis da Administração Direta, Autarquia e Fundacional
 
-Art. 26. O Estado instituirá para os servidores públicos da administração direta, autarquias e fundações públicas:
-
-I – regime jurídico único;
-
-II – planos de carreira voltados a profissionalização.
-
-§ 1° É assegurada aos servidores da administração direta isonomia de vencimentos para cargos de atribuições iguais ou assemelhados do mesmo Poder ou entre servidores dos Poderes Executivo, Legislativo e Judiciário, ressalvadas as vantagens de caráter individual e as relativas a natureza ou ao local de trabalho.
-
-§ 2° Para aplicação do disposto no parágrafo anterior, lei complementar estabelecerá os cargos de atribuições iguais ou assemelhados.
-
 Art. 26. O Estado instituirá conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes.
 
 § 1° A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará:
@@ -492,9 +476,9 @@ III – as peculiaridades dos cargos.
 
 § 2° O Estado manterá escola de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° A lei disciplinará a aplicação dos recursos orçamentários provenientes da economia com despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou prêmio de produtividade. (NR)..
 
-Art. 27. São direitos dos servidores públicos sujeitos ao regime jurídico único, além de outros estabelecidos em lei:
+Art. 27. São direitos dos servidores públicos, além de outros estabelecidos em lei:.
 
 I – piso de vencimento não inferior ao salário mínimo nacionalmente unificado;
 
@@ -540,7 +524,7 @@ XIX – vale-transporte, nos casos previstos em lei;
 
 XX – a livre associação sindical;
 
-XXI – a greve, nos termos e nos limites definidos em lei complementar federal;
+XXI – a greve, nos termos e limites definidos em lei específica federal; e (NR).
 
 XXII – participação nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de decisão e deliberação.
 
@@ -551,14 +535,6 @@ I – reciclagem e atualização permanentes com afastamento das atividades sem 
 II – progressão funcional na carreira, baseada na titulação;
 
 III – cômputo, para todos os efeitos legais, incluída a concessão de adicional e licença-prêmio, do tempo de serviço prestado a instituição educacional privada incorporada pelo Poder Público.
-
-Art. 29. São estáveis, após dois anos de efetivo exercício, os servidores nomeados em virtude de concurso público.
-
-§ 1º O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa.
-
-§ 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade.
-
-§ 3º Extinto o cargo ou declarada sua desnecessidade, o servidor estável, inclusive o de autarquia interestadual, lotado no Estado, ficará em disponibilidade remunerada até seu adequado aproveitamento em outro cargo.
 
 Art. 29. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
@@ -574,7 +550,7 @@ III – mediante procedimento de avaliação periódica de desempenho, na forma 
 
 § 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até o seu adequado aproveitamento em outro cargo.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Como condição para a aquisição da estabilidade é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (NR).
 
 Art. 30. O servidor será aposentado:
 
@@ -626,8 +602,6 @@ Seção III
 
 Dos Servidores Públicos Militares
 
-Art. 31. São servidores públicos militares os integrantes militares da Polícia Militar.
-
 Seção III
 
 Dos Militares Estaduais
@@ -666,7 +640,7 @@ II – [redação anterior não preservada na fonte]
 
 § 12. O Estado prestará assistência jurídica integral e gratuita ao servidor militar indiciado ou processado em decorrência do serviço.
 
-§ 13. Aplica-se ao servidor militar o disposto nos incisos IV, VII, VIII, X, XI, XII, XIII, XIV e XIX do art. 27 e no § 32 do art. 30.
+§ 13. Aplica-se aos militares estaduais o disposto no art. 27, IV, VII, VIII, IX, XI a XIV e XIX, no art. 30, § 3°, no art. 23, II, V, VI e VII, desta Constituição, e no art. 30, §§ 4°, 5° e 6°, da Constituição Federal..
 
 TÍTULO IV
 
@@ -724,11 +698,7 @@ V – transferência temporária da sede do Governo Estadual;
 
 VI – organização administrativa, judiciária, do Ministério Público e da Defensoria Pública;
 
-VII – criação, transformação e extinção de cargos, empregos e funções públicas;
-
 VII – criação, transformação e extinção de cargos, empregos e funções públicas, observado o disposto no art.71, IV, *b*; (Redação do inciso VII, dada pela EC/38, de 2004).
-
-VIII – criação, estruturação e atribuições das Secretarias de Estado;
 
 VIII – criação e extinção das Secretarias de Estado e órgãos da administração pública; (Redação do inciso VIII, dada pela EC/38, de 2004).
 
@@ -741,6 +711,10 @@ XI – criação, incorporação, fusão e desmembramento de Municípios;
 XII – procedimentos em matéria processual;
 
 XIII – proteção, recuperação e incentivo a preservação do meio ambiente.
+
+XIV – fixar, por lei, o subsídio do Deputado em cada Legislatura, para a subseqüente, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para o Deputado Federal; e.
+
+XV – fixar, por lei, os subsídios do Governador, do Vice-Governador e dos Secretários de Estado, observado o que dispõe o art. 28, § 2°, da Constituição Federal..
 
 Art. 40. É da competência exclusiva da Assembleia Legislativa:
 
@@ -784,7 +758,7 @@ XVII – proceder a tomada de contas do Governador do Estado, quando não aprese
 
 XVIII – elaborar seu regimento interno;
 
-XIX – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
+XIX – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para a fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; (NR).
 
 XX – processar e julgar o Governador e o Vice-Governador do Estado nos crimes de responsabilidade, bem como os Secretários de Estado nos crimes da mesma natureza conexos com aqueles;.
 
@@ -1012,17 +986,18 @@ Art. 50. A iniciativa das leis complementares e ordinárias cabe a qualquer memb
 
 § 2º São de iniciativa privativa do Governador do Estado as leis que disponham sobre:
 
-I – a organização, o regime jurídico e a fixação ou modificação do efetivo dos militares estaduais;.
+I – a organização, o regime jurídico, a fixação ou modificação do efetivo da Polícia Militar e do Corpo de Bombeiros, o provimento de seus cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva;.
 
 II – a criação de cargos e funções públicas na administração direta, autárquica e fundacional ou o aumento de sua remuneração;
 
 III – o plano Plurianual, diretrizes orçamentárias e orçamento anual;
 
 IV – os servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria;
+.
 
 V – a organização da Procuradoria-Geral do Estado e da Defensoria Pública;
 
-VI – a criação, estruturação e atribuições das Secretarias de Estado e órgãos da administração pública.
+VI – a criação e extinção das Secretarias de Estado e órgãos da administração pública, observado o disposto no art. 71, IV. (NR).
 
 Art. 51. Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de lei, devendo submete-las de imediato a Assembleia Legislativa, que, estando em recesso, será convocada extraordinariamente no prazo de cinco dias.
 
@@ -1112,7 +1087,7 @@ Da Fiscalização Contábil, Financeira e Orçamentária
 
 Art. 58. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e dos órgãos e entidades da administração pública, quanto a legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembleia Legislativa, mediante controle externo, e pelo sistema de controle interno de cada Poder.
 
-Parágrafo único. Prestará contas qualquer pessoa física ou entidade pública ou privada que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária. (NR)
 
 Art. 59. O controle externo, a cargo da Assembleia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:
 
@@ -1458,23 +1433,7 @@ III – o acesso ao Tribunal de Justiça se fará alternadamente por antigüidad
 
 IV – previsão de cursos oficiais de preparação e aperfeiçoamento de magistrados como requisitos para ingresso e promoção na carreira;
 
-V – os vencimentos dos magistrados serão fixados com diferença não superior a dez por cento de uma para outra das categorias da carreira, não podendo, a titulo nenhum, exceder os dos Ministros do Supremo Tribunal Federal;
-
-VI – a aposentadoria com proventos integrais:
-
-a) e compulsória por invalidez ou aos setenta anos de idade;
-
-b) e facultativa aos trinta anos de serviço, após cinco anos de exercício efetivo na judicatura;
-
-VII – o juiz titular residirá na respectiva comarca;
-
-VIII – o ato de remoção, disponibilidade e aposentadoria do magistrado, por interesse público, fundar-se-á em decisão por voto de dois terços do Tribunal de Justiça, assegurada ampla defesa;
-
-IX – todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei, se o interesse público o exigir, limitar a presença, em determinados atos, as próprias partes e a seus advogados, ou somente a estes;
-
-X – as decisões administrativas do Tribunal de Justiça serão motivadas, sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros;
-
-XI – no Tribunal de Justiça, a seu critério, poderá ser constituído órgão especial, com o mínimo de onze e o máximo de vinte e cinco membros, para o exercício das atribuições administrativas e jurisdicionais da competência do Tribunal Pleno.
+V – o subsídio dos magistrados será fixado em lei, com diferença não superior a dez nem inferior a cinco por cento, de uma para outra das categorias da carreira, não podendo exceder a nove inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos ministros do Supremo Tribunal Federal; (NR).
 
 VI – a aposentadoria dos magistrados e a pensão de seus dependentes observarão o disposto no art. 40, da Constituição Federal; (NR)
 
@@ -1508,7 +1467,7 @@ I – vitaliciedade, que, no primeiro grau, só será adquirida após dois anos 
 
 II – inamovibilidade, salvo por motivo de interesse público, na forma do art. 78, VIII;
 
-III – irredutibilidade de vencimentos.
+III – irredutibilidade de subsídio, ressalvado o disposto nos arts. 23, I a III, 23-A e 128, II, desta Constituição e art. 153, III e § 2º, I, da Constituição Federal. (NR).
 
 Parágrafo único. Aos juizes é vedado:
 
@@ -1528,9 +1487,15 @@ Art. 81. Ao Poder Judiciário é assegurada autonomia administrativa e financeir
 
 § 2° A exceção dos créditos de natureza alimentícia, os pagamentos devidos pela Fazenda Estadual ou Municipal, em virtude de condenação judicial, serão feitos exclusivamente na ordem cronológica da apresentação dos precatórios e a conta dos respectivos créditos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
 
-§ 3° É obrigatória a inclusão, no orçamento das entidades de direito público, de verba necessária ao pagamento de seus débitos constantes de precatórios judiciais apresentados até 12 de julho, data em que seus valores serão atualizados, fazendo-se o pagamento até o final do exercício seguinte.
+§ 3° É obrigatória a inclusão, no orçamento das entidades de direito público, de dotação orçamentária necessária ao pagamento de seus débitos oriundos de sentenças transitadas em julgado, constantes de precatórios judiciais apresentados até 1° de julho, para pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente..
 
 § 4º As dotações orçamentárias e os créditos abertos serão consignados ao Poder Judiciário, recolhendo-se as importâncias a repartição competente, cabendo ao Presidente do Tribunal de Justiça determinar o pagamento, segundo as possibilidades do depósito, e autorizar, a requerimento do credor, e exclusivamente para o caso de preterimento de seu direito de precedência, o seqüestro da quantia necessária a satisfação do débito.
+
+§ 5º O disposto no § 2°, relativamente à expedição de precatório judicial, não se aplica ao pagamento de obrigações definidas em lei como de pequeno valor, que a fazenda estadual ou municipal devam fazer em virtude de sentença judicial transitada em julgado..
+
+§ 6º São vedadas as expedições de precatório judiciais complementar ou suplementares de valor pago, bem como o fracionamento, a repartição ou a quebra do valor da execução, com o fim de que seu pagamento não se faça, em parte, na forma estabelecida no § 5° e, em parte, mediante expedição de precatório..
+
+§ 7° O Presidente do Tribunal de Justiça que, por ato comissivo ou omissivo, retardar ou tentar frustrar a regular liquidação de precatório, incorrerá em crime de responsabilidade. (NR).
 
 § 8º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 1°, o Poder Executivo procederá ao ajuste necessário para fins de consolidação da proposta orçamentária anual. (NR) (Redação do § 8º, incluída pela EC/42, de 2005).
 
@@ -1560,7 +1525,7 @@ b) a alteração do número de membros dos tribunais inferiores;
 
 c) a criação e a extinção de cargos e a fixação dos vencimentos dos magistrados do Estado, dos juizes de paz, dos serviços auxiliares e os dos juízos que lhe forem vinculados;
 
-c) [redação anterior não preservada na fonte]
+c) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos juízes; e (NR).
 
 c) [redação anterior não preservada na fonte]
 
@@ -1750,7 +1715,7 @@ II – inamovibilidade, salvo por motivo de interesse público, mediante decisã
 
 ADI STF 431, de 1991 (parte final do inciso III, do art. 99). Decisão final: prejudicado. Brasília, 11.4.2002.
 
-III – Irredutibilidade de vencimentos;.
+III – irredutibilidade de subsídio, ressalvado o disposto nos arts. 23, I a III, 23-A e 128, II, desta Constituição e 153, III e § 2°, I, da Constituição Federal.” (NR).
 
 Art. 100. Os membros do Ministério Público sujeitam-se as seguintes vedações:
 
@@ -2236,7 +2201,6 @@ Art. 110. O Município é parte integrante do Estado, com autonomia política,
 administrativa e financeira, nos termos da Constituição Federal e desta
 Constituição.
 
-§ 1º A criação, a
 incorporação, a fusão e desmembramento de Municípios, preservadas a
 continuidade e a unidade histórico cultural do ambiente urbano,
 far-se-ão por lei estadual, obedecidos os requisitos previstos em lei
@@ -2249,6 +2213,7 @@ far-se-ão por lei estadual, dentro do período determinado por lei
 complementar federal, e dependerão de consulta prévia, mediante
 plebiscito, às populações dos Municípios envolvidos, após divulgação
 dos estudos de viabilidade municipal, apresentados e publicados na
+forma da lei. (NR).
 
 § 2º Os Municípios podem ter símbolos próprios.
 
