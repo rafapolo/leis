@@ -932,6 +932,8 @@ Art. 36. Fica restabelecida a cadeira dos antigos professores do ensino médio, 
 
 Art. 37. O valor das aulas suplementares que compõem o provento dos professores aposentados antes da vigência da Lei nº 1.114/74, será calculado à razão de três por cento do salário de professor com licenciatura plena.
 
+Art. 38. (Revogado)
+
 Art. 39. O processo de interiorização do ensino de terceiro grau deverá ser equacionado com a dinamização dos campi avançados.
 
 Art. 41. Ao ex-combatente, que tenha efetivamente
