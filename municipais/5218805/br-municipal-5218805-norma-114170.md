@@ -1142,8 +1142,6 @@ II - por entidade de ensino superior, respeitando o item I.
 
 III - por instituição de ensino mantido pelo Poder Público e destinada a treinamento de funcionários.
 
-§1º Os cursos de que trará este artigo deverão obrigatoriamente versar sobre disciplinas relacionadas com as atribuições do cargo ocupado pelo funcionário.
-
 § 1º [redação anterior não preservada na fonte]
 
 § 2º Será garantida a todos os funcionários igualdade de condições para ingresso nos cursos a que se referem os incisos I e III deste artigo.
@@ -1151,6 +1149,8 @@ III - por instituição de ensino mantido pelo Poder Público e destinada a trei
 § 3º Caso o número de pretendentes a determinado curso supere o número de vagas, serão eles selecionados à base de 50% (cinquenta por cento) mediante provas, e 50% (cinquenta por cento) por merecimento, nos termos do Art. 61 deste Estatuto.
 
 § 4º A gratificação de que trata este artigo, será concedida sempre se procedendo os cálculos somente sobre o vencimento base, sendo vedada qualquer acumulação.
+
+§ 5º Para efeito deste artigo, considera-se vencimento-base o vencimento do cargo efetivo do servidor, sem quaisquer acréscimos.
 
 Art. 144. Compete ao titular do órgão de lotação do funcionário o pedido da gratificação disciplinada nesta subseção, observados os seguintes critérios.
 
