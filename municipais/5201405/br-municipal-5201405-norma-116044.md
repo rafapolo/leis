@@ -36,9 +36,7 @@ DAS INFRAÇÕES E RESPONSABILIDADES
 
 Art. 4º - Constitui infração toda ação ou omissão, voluntária ou involuntária, que importe em inobservância às normas estabelecidas na legislação tributária, de postura, de meio ambiente, de obras/edificações, do consumidor e de vigilância sanitária.
 
-Art. 4º - Constitui infração toda ação ou omissão, voluntária ou involuntária, que importe em inobservância as normas estabelecidas na legislação tributaria, posturas, obras e vigilância sanitária.
-
-Art. 4º - Constitui infração toda ação ou omissão, voluntária ou involuntária, que importe em inobservância às normas estabelecidas na legislação tributária.
+.
 
 § 1º - Respondem pela infração, conjunta ou isoladamente, todos os que, de qualquer forma, concorram para sua prática ou dela se beneficiem.
 
@@ -50,9 +48,7 @@ Art. 6º - A autoridade administrativa que tiver conhecimento de fato que config
 
 Art. 7º - O agente do fisco que, em função do cargo ou função, tendo conhecimento de infração à legislação tributária, de posturas, de meio ambiente, do consumidor, de obras/edificações e de vigilância Sanitária, sem prejuízo de outras sanções legais, será responsabilizado pecuniariamente pelo prejuízo causado ao Município.
 
-Art. 7º - O agente do fisco que em função do cargo exercido, tendo conhecimento de infração á legislação tributaria, posturas, obras e vigilância sanitária, sem prejuízos de outras sanções legais, será responsabilizado percuniariamente pelo prejuízo causado ao município.
-
-Art. 7º - O agente do Fisco que, em função do cargo exercido, tendo conhecimento de infração à legislação tributária, deixar de proceder a lavratura e/ou o encaminhamento do documento de formalização do crédito tributário, sem prejuízo de outras sanções legais, será responsabilizado pecuniariamente pelo prejuízo causado à Fazenda Pública Municipal.
+.
 
 Art. 8º - Será responsabilizada a autoridade ou o funcionário que deixar de dar andamento aos processos administrativos tributários, quando o fizer fora dos prazos estabelecidos ou, ainda, mandar arquivá-los antes de findos e sem causa justificada.
 
@@ -60,7 +56,7 @@ Art. 8º - Será responsabilizada a autoridade ou o funcionário que deixar de d
 
 I – a falta devera ser comunidade, sob pena de responsabilidade funcional, ao Secretario ou autoridade administrativa a que estiver subordinado o servidor fiscal.
 
-I – a falta deverá ser comunicada, sob pena de responsabilidade funcional, ao Secretário de Finanças, pelo primeiro servidor que constatar que falta;
+.
 
 II – ao responsável ou responsáveis, independentemente uns dos outros, sem prejuízo de outras sanções administrativas, caberá indenizar o Município pelos prejuízos causados.
 
@@ -82,13 +78,15 @@ Art. 10 – O processo administrativo tributário é caracterizado pelo contradi
 
 § Único - O sujeito passivo ou responsável pela obrigação tributária, ou infração às normas tributárias, de postura, de meio ambiente, de obras/edificações, do consumidor e de vigilância sanitária, devidamente identificado no processo, tem capacidade de postular em causa própria, em qualquer das suas fases de tramitação nas instâncias administrativas do Município.
 
-Parágrafo único – O sujeito passivo ou responsável pela obrigação tributaria ou infrator as normas de posturas, obras e vigilância sanitária, devidamente identificado no processo, tem capacidade de postular em causa própria em qualquer de suas fases de tramitação, nas instancias administrativas.
-
-§ Único – O sujeito passivo ou responsável pela obrigação tributária, devidamente identificado no processo, tem capacidade de postular em causa própria em qualquer das suas fases de tramitação, nas instâncias administrativas.
+.
 
 Art. 11 – A Fazenda Publica Municipal será representada no Processo administrativo e fiscal, por um Procurador indicado pela Procuradoria Geral do Município.
 
+.
+
 § 1º A representação aque se refere este artigo far-se á mediante manifestação por escrito e ou oral, no processo ou nas sessões de julgamento do Colegiado, podendo, quando necessário, converte-lo em diligencia.
+
+.
 
 § 2º - Quando das diligências efetuadas resultarem fatos novos, deverá ser concedida vista do processo ao sujeito passivo para sua manifestação, na forma prevista no § 2º do art. 28 desta lei.
 
@@ -130,6 +128,8 @@ II - em dependência, franqueada ao público, do órgão encarregado da intimaç
 
 III - uma única vez, em órgão da imprensa oficial local.
 
+.
+
 § 2° Considera-se feita a intimação:
 
 I - na data da ciência do intimado ou da declaração de quem fizer a intimação, se pessoal;
@@ -147,6 +147,8 @@ c) na data registrada no meio magnético ou equivalente utilizado pelo sujeito p
 IV - 15 (quinze) dias após a publicação do edital, se este for o meio utilizado.
 
 V – na data da leitura do acórdão proferido pelo Colegiado de Recursos Tributários – CRT, para a parte que se encontrar presente.
+
+.
 
 § 3º. Os meios de intimação previstos nos incisos do caput deste artigo não estão sujeitos a ordem de preferência.
 
@@ -180,6 +182,8 @@ I – de 3 (três) dias, para:
 
 a)    - entrega do documento de formalização de crédito tributário ou aplicação da penalidade (Auto de Infração), expedido pelo órgão competente da Secretaria da Fazenda, juntamente com o seu protocolo para formação de processo administrativo;
 
+.
+
 b)    - abrir vistas ao(s) autuante(s);
 
 c)    - expedir despachos, termos e certidões, nos processos;
@@ -200,6 +204,8 @@ III – de 20 (vinte) dias, para:
 
 a)    pagamento da importância exigida ou apresentação de impugnação em contencioso administrativo fiscal, contados da data de intimação do documento de formalização de credito tributário ou aplicação de penalidade.
 
+.
+
 b)    - pagamento da importância exigida ou apresentação de recurso voluntário de decisão da Primeira Instância, contados da data de intimação desta;
 
 c)    - o julgador de Primeira Instância proferir decisão em Contencioso Administrativo Fiscal, contados da data do recebimento deste;
@@ -215,6 +221,8 @@ f)    - cobrança amigável de dívida ativa, pelo órgão competente da Secr
 g)    - remessa de certidões de dívida ativa para execução judicial, após o prazo para cobrança amigável;
 
 h) o Secretario de finanças proferir decissão nos processos de consulta e de equidade.
+
+.
 
 i)    - o Colegiado de Recursos Tributários  - CRT, proceder julgamento de Contencioso Administrativo Fiscal e outros processos de sua competência.
 
@@ -276,7 +284,7 @@ Art. 24 – O inicio do procedimento fiscal exclui a espontaneidade do sujeito p
 
 Art. 25 – Os créditos tributários e não tributários, decorrentes de procedimento fiscal, serão formalizados através de Auto de Infração, que conterá, no mínimo:
 
-Art. 25 – O crédito tributário decorrente de procedimento fiscal será formalizado através de Auto de Infração que, no mínimo, conterá:
+.
 
 I – identificação inequívoca do sujeito passivo;
 
@@ -284,13 +292,9 @@ II – local, hora e data de sua lavratura;
 
 III – descrição do fato e indicação do período de sua ocorrência, quando for o caso;
 
-III – descrição do fato e indicação do período de sua ocorrência;
-
 IV – indicação da disposição legal infringida e da penalidade aplicável;
 
 V – indicação do valor originário da obrigação e da base de cálculo e da alíquota, quando for o caso;
-
-V – indicação da base de cálculo, da alíquota e do valor originário da obrigação;
 
 VI – intimação para cumprimento ou impugnação da exigência;
 
@@ -298,17 +302,15 @@ VII – assinatura do sujeito passivo ou seu preposto e do responsável pela sua
 
 Parágrafo único – A assinatura do contribuinte ou infrator, exigida no inciso VIII deste artigo, não implica em confissão da falta questionada, nem a sua recusa, certificada na forma do inciso I do artigo 13, desta Lei, constitui circustancia agravante.
 
-§ Único – A assinatura do contribuinte, exigida no inciso VII deste artigo, não implica em confissão da falta questionada, nem a sua recusa, certificada na forma do inciso I do artigo 13 desta lei, constitui circunstância agravante.
+.
 
 Art. 26 - O Auto de Infração será expedido para apuração de infrações às legislações tributária, de postura, de meio ambiente, de obras, do consumidor e de vigilância Sanitária bem como o lançamento de créditos delas decorrentes.
 
-Art 26 – O Auto de infração será expedido para apuração de infração as legislações tributaria, posturas, obras e vigilância sanitária, bem como ainda o lançamento de credito delas decorrentes, podendo ser inteira ou parcialmente datilografadas ou impresso, em relação às palavras usuais, devendo os claros serem inutilizados pelo seu expedidor.
-
-Art. 26 – O Auto de Infração será expedido para apuração de infrações à legislação tributária e lançamento do crédito delas decorrentes, podendo ser inteira ou parcialmente datilografado ou impresso, em relação às palavras usuais, devendo os claros serem inutilizados pelo seu expedidor.
+.
 
 §1º - O Auto de infração, expedido na forma deste artigo, será encaminhado pelo seu expedidor ao órgão da Secretaria responsável pela preparação do processo.
 
-§ 1º - O Auto de Infração, expedido na forma deste artigo, será encaminhado pelo seu expedidor ao órgão preparador do processo, da Secretaria de Finanças.
+.
 
 § 2º - As incorreções ou omissões verificadas no Auto de Infração, poderão ser sanadas e não incorrerão em sua nulidade, desde que o seu expedidor haja determinado com segurança a infração e identificado o infrator.
 
@@ -318,7 +320,7 @@ Art. 26 – O Auto de Infração será expedido para apuração de infrações �
 
 Art. 27 – o órgão prepador do processo ligado a Secretaria a que pertencer o servidor auto do procedimento fiscal, ao receber o Auto de infração formalizara o processo e procedera o seu encaminhamento, ao julgamento de primeira Instancia, na forma e prazos previstos nesta Lei.
 
-Art. 27 – O órgão preparador do processo, da Secretaria de Finanças, ao receber o Auto de Infração formalizará o processo e procederá o seu encaminhamento, na forma e prazos previstos nesta lei.
+.
 
 Art. 28 – Verificada, por qualquer circunstância, outra infração, após o início do processo e antes da decisão de Primeira Instância, será ela consignada em termo e a ele anexado, procedendo-se da mesma forma quando forem constatados outros responsáveis além do já identificado.
 
@@ -330,11 +332,11 @@ Art. 28 – Verificada, por qualquer circunstância, outra infração, após o i
 
 Art. 29 – O Auto de infração, cujo modelo será aprovado em ato do Secretario a que pertence o servidor fiscal, será expedido em 3 (três) vias, que terão os seguintes destinos:
 
-Art. 29 – O Auto de Infração, cujo modelo será aprovado em ato do Secretário de Finanças, será expedido em 3 (três) vias, que terão os seguintes destinos:
+.
 
 I – a 1º (primeira), será encaminhada ao órgão competente da Secretaria, para formalização do processo.
 
-I – a 1ª (primeira), será encaminhada ao órgão competente da Secretaria de Finanças, para formalização do processo;
+.
 
 II – a 2ª (segunda), será entregue ao contribuinte;
 
@@ -352,19 +354,15 @@ DA IMPUGNAÇÃO/DEFESA
 
 Art. 31 A impugnação/defesa, instruída com os documentos em que se fundamentar, deverá ser protocolada em qualquer unidade do Serviço de Atendimento ao Cidadão - SAC da Prefeitura de Aparecida de Goiânia, que a encaminhará ao Órgão preparador do processo da Secretaria a que estiver jurisdicionado.
 
-Art. 31 – A impugnação/desta, instruída com os documentos em que se fundamenta, será apresentada ao órgão preparador do processo da Secretaria a que estiver jurisdicionando.
-
-Art. 31 – A impugnação/defesa, instruída com os documentos em que se fundamentar, será apresentada ao órgão da Secretaria de Finanças, preparador do processo.
+.
 
 § 1º - Ao contribuinte infrator ou seu representante legal, é facultada vista ao processo no órgão preparador.
 
-§ 1º - Ao contribuinte infrator ou seu representante legal, é facultada vista ao processo no órgão preparador.
+.
 
 § 2º Será considerado revel o contribuinte ou infrator que apresentar defesa fora do prazo legal.
 
-§ 2º - Será considerado revel o contribuinte ou infrator que apresentar defesa fora do prazo legal ou do órgão encarregado do preparo do processo.
-
-§ 2º - Será considerado revel o contribuinte que apresentar impugnação fora do órgão encarregado do preparo do processo.
+.
 
 Art. 32 – A impugnação/defesa mencionará:
 
@@ -388,7 +386,7 @@ DO PREPARO DO PROCESSO
 
 Art. 35 – O preparo e saneamento do processo compete aos órgãos das Secretarias que deram origem ao processo, e suplementarmente, á coordenadoria do Contencioso Fiscal e divida Ativa.
 
-Art. 35 – O preparo e o saneamento do processo compete à Coordenadoria do Contencioso Fiscal e Dívida Ativa da Secretaria de Finanças.
+.
 
 § Único – A Coordenadoria, através de seu setor próprio, registrará o Auto de Infração que lhe for entregue, em livro próprio, no qual se fará constar o nome do contribuinte, data de sua lavratura e fases de tramitação.
 
@@ -414,6 +412,8 @@ DA REVELIA
 
 Art.37 – Não sendo cumprida nem impugnada a exigência, no prazo estabelecido, o titular da Coordenadoria do Contenciosos Fiscal e Divida Ativa, lavrara termo de revelia e julgara o processo em primeira instancia.
 
+.
+
 § 1º - Declarada a revelia, o processo será devolvido à Coordenadoria do Contencioso Fiscal para sua inscrição na Dívida Ativa e, conseqüentemente, a cobrança amigável.
 
 § 2º - Na hipótese do parágrafo anterior, não sendo efetuado o pagamento da importância exigida o processo será encaminhado para execução judicial.
@@ -432,11 +432,15 @@ DO JULGAMENTO
 
 Art. 40º - o julgamento do contencioso administrativo fiscal, compete:
 
+.
+
 I – em primeira Instancia, ao titular da Coordenadoria do Contencioso Fiscal e Divida Ativa, relativamente aos processos de Auto de Infração em que haja impugnação/defesa;
 
 .
 
 II - Em Segunda Instância, às Câmaras Julgadoras do Colegiado de Recursos Tributários;
+
+.
 
 III - Em última Instância Administrativa, ao Conselho Pleno, nos casos previstos no § 4º, exceto o inciso V, do artigo 48 desta Lei.
 
@@ -518,19 +522,27 @@ DAS DECISÕES
 
 Art. 48 Os processos especiais a serem decididos em instância única pelo Secretário da Fazenda após manifestação do órgão competente da Secretaria ao qual for dirigido o processo, na forma desta Lei, compreendem:
 
+.
+
 I – os pedidos de equidade;
+
+.
 
 II – os de pedidos de revisão de lançamentos do créditos tributários;
 
+.
+
 III - os de consultas;
 
+.
+
 IV – os não previstos nesta Lei, mas que, pela sua natureza, comportem decisão da Secretaria de Finanças.
+
+.
 
 V – os pedidos de reconsideração.
 
 § 1º - É de competência privativa do Secretário de Finanças, as decisões de equidade, referentes a multas moratórias cujo valor não ultrapasse o montante de 2.808 UVFA, as demais decisões restritas à dispensa de penalidade, serão proferidas mediante proposta de acordão do Colegiado de Recursos Tributários.
-
-.
 
 § 2º - A proposta da aplicação da equidade se dará em casos especiais e será acompanhada das informações sobre os antecedentes do contribuinte relativos à observânci de suas obrigações.
 
@@ -554,7 +566,7 @@ Art. 49 – O Processo de Revisão de Lançamento Direto do Crédito Tributário
 
 Art. 50 – Compete á Secretaria de Finanças, após parecer da Coordenadoria de Arrecadação, o processamento e julgamento do pedido de revisão do lançamento de credito tributário.
 
-Art. 50 – Compete à Coordenadoria do Contencioso Fiscal e Dívida Ativa, da Secretaria de Finanças, o processamento do pedido de revisão do lançamento.
+.
 
 § 1º - O pedido de revisão de lançamento será instruído com o comprovante de pagamento do crédito tributário e com outras provas de que dispuser o contribuinte.
 
@@ -566,13 +578,15 @@ Art. 51 – Ao processo de revisão de lançamento serão anexados os contencios
 
 Art. 52 – Os autos de infração emitidos pelos órgãos de fiscalização de outras Secretarias do Município, serão julgados em Primeira Instancia pela Coordenadoria do Contencioso Fiscal e Divida Ativa e em Segunda Instancia, Pelo Colegiado de Recursos Tributários.
 
-Art. 52 – Serão julgados em instância única os processos especiais, compreendidos aqueles de lavraturas de Autos de Infração por competência de outras Secretarias do Município, não previstos nesta lei, que pela sua natureza comportem decisão do Colegiado de Recursos Tributários – CRT.
+.
 
 Parágrafo único – Os processos previstos na forma deste artigo, devidamente instruído e obedecido o rito processual previsto nesta Lei, serão encaminhados pela Secretaria de origem á Coordenadoria do Contencioso fiscal e Divida Ativa, para sua apreciação e julgamento.
 
-§ Único – Os processos previstos na forma deste artigo, devidamente instruído e obedecido o rito processual previsto neste Código, serão encaminhados pela Secretaria de origem, através do Protocolo Geral do Município, ao Colegiado de Recursos Tributários – CRT, para sua apreciação.
+.
 
 Art. 53 – D a decisão proferida nos processos julgados na forma do artigo anterior, será o contribuinte ou infrator notificado para pagamento da importância do credito nela fixado, dentro do prazo de 20 (vinte) dias, contados a partir do “ ciente”, salvo recursos ao colegiado de Recursos Tributários, em idêntico prazo.
+
+.
 
 Parágrafo único – Os processos não quitados, nos prazos previstos neste Código, serão encaminhados à Coordenadoria de Contencioso Fiscal da Secretaria de Finanças, para sua inscrição na Divida Ativa e, consequentimente, proceder, proceder sua execução judicial.
 
