@@ -52,11 +52,19 @@ Art. 11 [redação anterior não preservada na fonte]
 
 Parágrafo único [redação anterior não preservada na fonte]
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. Os aumentos de capital das pessoas jurídicas em geral, com recursos provenientes de reservas ou lucros em suspenso, realizados até 30 de junho de 1969, ficam isentos do impôsto de renda.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para os efeitos dêste artigo serão computados os lucros em suspenso ou reservas oriundos de lucros apurados em balanço mesmo quando ainda não tributados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As disposições dêste artigo não serão aplicadas:
+
+a)  às pessoas jurídicas que estiverem em débito com o imposto de renda, na data da realização do aumento de capital;
+
+b)  às pessoas jurídicas que tenham diminuído seu capital a partir de 30 de dezembro de 1968, inclusive;
+
+c)  às pessoas jurídicas que se extinguirem ou reduzirem seu capital antes de 5 (cinco) anos, contados da data em que tenha sido realizado o aumento de capital.
+
+§ 3º Não sofrerão tributação do impôsto de renda, os aumentos de capital das pessoas jurídicas, mediante utilização do acréscimo de seu ativo quando decorrente de aumentos de capital realizados por pessoas jurídicas, das quais sejam, acionistas ou sócias, bem como as ações novas ou cotas distribuídas em virtude daqueles aumentos.
 
 Art. 13. O impôsto de renda sôbre bonificações em dinheiro e dividendos de ações ao portador, quando êste não se identificar, será devido exclusivamente na fonte, devendo ser retido no ato do seu pagamento, mediante aplicação das seguintes alíquotas:
 
