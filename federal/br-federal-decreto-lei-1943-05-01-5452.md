@@ -3553,7 +3553,7 @@ Parágrafo único. A prova da qualidade profissional a que se refere a alínea �
 
 Art. 662. A escolha dos vogais das Juntas e seus suplentes far-se-á dentre os nomes constantes das listas que, para esse efeito, forem encaminhadas pelas associações sindicais de primeiro grau ao presidente do Tribunal Regional. [(Expressão “Conselho Regional” substituída por “Tribunal Regional” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para esse fim, cada sindicato de empregadores e de empregados, com base territorial extensiva à área de jurisdição da Junta, no todo ou em parte, procederá na ocasião determinada pela Presidente do Tribunal Regional, à escolha de três nomes que comporão a lista, aplicando-se à eleição o disposto no art. 524 e seus §§ 1º a 3º.
 
 § 2º Recebidas as listas pelo presidente do Tribunal Regional, designará este, dentro de cinco dias, os nomes dos vogais e dos respectivos suplentes, expedindo para cada um deles um título, mediante a apresentação do qual será empossado. [(Expressão “Conselho Regional” substituída por “Tribunal Regional” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
 
