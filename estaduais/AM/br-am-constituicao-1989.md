@@ -208,6 +208,8 @@ preservar a cultura e os valores amazônicos e promover o bem geral do povo amaz
 
 Art. 51. Substituirá o Governador, em caso de impedimentos, e suceder-lhe-á, no de vaga, o Vice-Governador. Parágrafo único. Em caso de impedimento do Governador do Estado e do Vice-Governador, ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Chefia do Poder Executivo, o Presidente da Assembleia Legislativa e o do Tribunal de Justiça.
 
+Art. 52 [redação anterior não preservada na fonte]
+
 Art. 53. O Governador do Estado residirá na capital do Estado. § 1º Sem licença da Assembleia Legislativa do Estado, o Governador e o Vice-Governador não poderão ausentar-se do Estado e do País, quando o afastamento exceder a quinze dias. § 2º Quando de viagem oficial ao exterior, o Governador, no prazo de dez dias a partir da data do retorno,
 
 deverá enviar à Assembleia Legislativa relatório circunstanciado sobre o resultado da mesma.
