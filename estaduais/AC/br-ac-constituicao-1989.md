@@ -96,6 +96,8 @@
 
 **Art. 17.** O número de Vereadores de cada Município será no mínimo de nove e, no máximo, de vinte e um, ressalvados os limites contidos na Constituição Federal e respeitados os de proporcionalidade com o número de eleitores.
 
+**Art. 17.** O número de vereadores será no mínimo de nove e, no máximo, de vinte e um, respeitados os limites contidos na Constituição Federal e a proporcionalidade com o número de habitantes.
+
 **Art. 18.** O Prefeito e o Vice-Prefeito serão eleitos até noventa dias antes do término do mandato de seu antecessor, para mandato de quatro, anos e tomarão posse no dia primeiro de janeiro do ano subsequente ao da eleição.
 
 **Art. 19.** O Prefeito não poderá, desde a posse:
@@ -1039,8 +1041,6 @@
 **XXII -** delegar, na forma da lei, aos Secretários de Estado, ao Procurador-Geral da Justiça e ao Procurador-Geral do Estado atribuições de sua competência previstas nos incisos VI e XIX deste artigo.
 
 **XXII -** decretar os atos de vacância do cargo público;
-
-**Parágrafo único.** O Governador do Estado poderá delegar as atribuições mencionadas nos incisos, VI, XI, XIX e XXII, aos Secretários de Estado, Procurador-Geral do Estado e Procurador-Geral de Justiça, que observarão os limites traçados nas respectivas delegações.
 
 **Art. 79.** Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de Lei, devendo submetê-las de imediato à Assembleia Legislativa que, se estiver em recesso, será convocada extraordinariamente para se reunir no prazo de cinco dias.
 
