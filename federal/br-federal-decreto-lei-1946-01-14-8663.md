@@ -12,6 +12,8 @@ Art. 2º Será também considerado serviço extraordinário a comprovação do e
 
 Art. 3º A importância recolhida será escriturada em depósito no nome do funcionário designado, que só a receberá, após a prestação do serviço, mediante processo regular.
 
+Art. 5º (Revogado)
+
 Art. 6º As visitas de emergência, especial e especial de emergência de que trata o Decreto-lei nº 3.761, de 25 de outubro de 1941, serão feitas, mediante o pagamento, pelas empresas de navegação, das importâncias de Cr$ 1.800,00, Cr$ 3.000,00 e Cr$ 4.000,00, respectivamente.
 
 Parágrafo único. As importâncias serão recolhidas às Tesourarias das Alfândegas e escrituradas em depósito e serão destinadas aos funcionários da Alfândega, Imigração, Polícia Marítima e Saúde do Porto que tiverem participado da visita.
