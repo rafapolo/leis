@@ -1,10 +1,10 @@
 # LEI Nº 2.981, DE 02 DE SETEMBRO DE 1981
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 88, de 1981, do Deputado Francisco Dias)
 
 ### _Dá denominação de "Pastor Antonio Grotkowsky" à EEPG do Jardim Portugal, em Guarulhos_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
