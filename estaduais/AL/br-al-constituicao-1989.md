@@ -344,6 +344,8 @@ fundações públicas. Parágrafo único. Constatada irregularidade nos atos de 
 
 Subseção II Do Tribunal de Contas
 
+Art. 95 [redação anterior não preservada na fonte]
+
 67
 
 68
