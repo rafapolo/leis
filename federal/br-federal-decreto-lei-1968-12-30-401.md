@@ -74,11 +74,13 @@ Ações das demais sociedades anônimas - 25% (vinte e cinco por cento).
 
 § 1º Nos demais casos - ações nominativas, ou ações ao portador, quando êste se identificar - não haverá desconto na fonte, sendo obrigatória a inclusão do rendimento na declaração do respectivo beneficiário.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Será depositado no Banco do Brasil S.A, em conta vinculada o saldo dos dividendos e bonificações em dinheiro não reclamados pelos acionistas dentro de 120 (cento e vinte) dias, contados da data da publicação da Ata da Assembléia-Geral que autorizou a distribuição, respeitado o disposto no art. 103 do Decreto-lei nº 2.627, de 26 de setembro de 1940.
 
 § 3º O depósito a que se refere o parágrafo anterior será efetuado dentro de 15 (quinze) dias contados da data de vencimento do prazo nêle mencionado.
 
 § 4º O não cumprimento do disposto no § 2º deste artigo, implicará no desconto do impôsto na fonte como rendimento de beneficiário não identificado.
+
+§ 5º No caso de a Assembléia-Geral de acionistas fixar parcelamento para o pagamento de dividendos ou bonificações em dinheiro, o prazo a que se refere o § 2º deste artigo será contado a partir da data estabelecida para o início de cada pagamento parcial, considerando-se o dividendo ou bonificação não reclamados, também proporcionalmente.
 
 Art. 14. A partir do exercício de 1971, ano-base de 1970, os rendimentos decorrentes da exploração, por pessoas físicas, das atividades rurais enumeradas no artigo 9º do Decreto-Iei número 5.844, de 23 de setembro de 1943, inclusive as componentes de parcerias rurais contratadas por escrito, ficarão sujeitas ao impôsto de renda de acôrdo com o disposto neste artigo.
 
