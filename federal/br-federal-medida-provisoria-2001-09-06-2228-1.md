@@ -340,6 +340,8 @@ Parágrafo único. As obras cinematográficas e videofonográficas estrangeiras 
 
 Art. 25 [redação anterior não preservada na fonte]
 
+Parágrafo único. A adaptação de obra cinematográfica ou videofonográfica publicitária deverá ser realizada por empresa produtora brasileira registrada na Ancine, conforme normas por ela expedidas.
+
 Art. 26. A empresa produtora de obra cinematográfica ou videofonográfica com recursos públicos ou provenientes de renúncia fiscal deverá depositar na Cinemateca Brasileira ou entidade credenciada pela ANCINE uma cópia de baixo contraste, interpositivo ou matriz digital da obra, para sua devida preservação.
 
 Art. 27. As obras cinematográficas e videofonográficas produzidas com recursos públicos ou renúncia fiscal, após decorridos dez anos de sua primeira exibição comercial, poderão ser exibidas em canais educativos mantidos com recursos públicos nos serviços de radiodifusão de sons e imagens e nos canais referidos nas alíneas "b" a "g" do inciso I do art. 23 da Lei nº 8.977, de 6 de janeiro de 1995, e em estabelecimentos públicos de ensino, na forma definida em regulamento, respeitados os contratos existentes.
