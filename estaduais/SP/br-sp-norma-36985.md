@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 352, DE 26 DE JUNHO DE 1984
 
-### _Altera disposições da Lei Complementar n. 112, de 15 de outubro de 1974, e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera disposições da Lei Complementar n. 112, de 15 de outubro de 1974, e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -116,10 +116,6 @@ II - nos demais casos, mediante a aplicação do percentual de elevação do lim
 
 **§ 4º -** Aplicam-se ao Agente Fiscal de Rendas as disposições do título XII da [Lei Complementar nº 180, de 12 de maio de 1978](http://www.al.sp.gov.br/norma?id=30762), que não conflitem com o estatuído neste artigo.
 
-Artigo 3º - Revogado.
-
-_\- Artigo 3º revogado pela [Lei Complementar nº 500, de 29/12/1986](http://www.al.sp.gov.br/norma?id=26440), retroagindo seus efeitos a 01/07/1986._
-
 **Artigo 4º -** Vetado.
 
 **Artigo 5º -** Vetado.
@@ -138,10 +134,6 @@ _\- Artigo 3º revogado pela [Lei Complementar nº 500, de 29/12/1986](http://ww
 
 #### Disposições Transitórias
 
-**Artigo 1º -** O disposto no artigo 1º das Disposições Transitórias da [Lei Complementar nº 260, de 30 de junho de 1981](http://www.al.sp.gov.br/norma?id=32798), aplica-se ao Agente Fiscal de Rendas ocupante de cargo na data da vigência desta lei complementar, inclusive quanto ao direito de opção previsto no § 2º do mesmo artigo, cujo prazo de 13 (treze) meses será contado da data da publicação desta lei complementar.
-
-**Parágrafo único -** Quando o interstício legal previsto para a aposentadoria depender do cômputo de tempo de serviço, de qualquer natureza, prestado fora do cargo de Agente Fiscal de Rendas, o prazo previsto na alínea "b" do inciso 11 do § 1º do artigo 1º das Disposições Transitórias da [Lei Complementar nº 260, de 30 de junho de 1981](http://www.al.sp.gov.br/norma?id=32798), será contado da data em que for publicada, na Imprensa Oficial do Estado, a ratificação pelo órgão estadual competente a certidão de liquidação de tempo de serviço.
-
 **Artigo 2º -** Fica reaberto por 90 (noventa) dias o prazo de opção estabelecido no § 6º do artigo 44 das Disposições Transitórias da [Lei Complementar nº 180, de 12 de maio de 1978](http://www.al.sp.gov.br/norma?id=30762).
 
 **Parágrafo único -** A opção por parte do Agente Fiscal de Rendas implica renúncia as quotas incorporadas a sua remuneração com fundamento em qualquer disposição legal, decorrentes das extintas funções gratificada e gratificação "pro labore" ou do prêmio de produtividade surtindo efeitos a partir do mês seguinte aquele em que for protocolado o pedido.
@@ -150,21 +142,13 @@ _\- Artigo 3º revogado pela [Lei Complementar nº 500, de 29/12/1986](http://ww
 
 **Parágrafo único -** O disposto neste artigo aplica-se, também, àqueles aos quais tenham sido atribuídas as quotas previstas no artigo 190 da [Lei Complementar nº 180, de 12 de maio de 1978](http://www.al.sp.gov.br/norma?id=30762).
 
-Artigo 3º - Será de, no mínimo, 850 (oitocentos e cinquenta) a quantidade de quotas incorporadas ou integradas aos proventos dos atuais Agentes Fiscais de Rendas em inatividade e dos que vierem a se aposentar nesses cargos. (NR)
-
-_\- Artigo 3º das Disposições Transitórias com redação dada pela [Lei Complementar nº 428, de 09/12/1985](http://www.al.sp.gov.br/norma?id=27213)._
-
 Palácio dos Bandeirantes, 26 de junho de 1984.
 
 FRANCO MONTORO
 
 João Sayad
 
-Secretário da Fazenda
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1984.
 

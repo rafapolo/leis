@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 500, DE 29 DE DEZEMBRO DE 1986
 
-### _Dispõe sobre a prestação, pelo Agente Fiscal de Rendas, de serviços junto às divisas interestaduais e dá outras providências_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a prestação, pelo Agente Fiscal de Rendas, de serviços junto às divisas interestaduais e dá outras providências_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -106,8 +106,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 #### Disposições Transitórias
 
-Artigo 1º - O período mínimo de 2 (dois) anos previstos no artigo 1º desta lei complementar poderá ser abreviado, a critério do Secretário da Fazenda, nos 3 (três) primeiros anos de sua vigência.
-
 **Artigo 2º -** Aos proventos do Agente Fiscal de Rendas, aposentado antes da vigência desta lei complementar, ficam integradas tantas quotas quantas tinha incorporadas à sua remuneração no ato de sua aposentadoria.
 
 **§ 1º -** Para os efeitos do "caput" considerar-se-ão os reajustes das mencionadas quotas incorporadas determinados por legislação posterior à aposentadoria do Agente Fiscal de Rendas.
@@ -146,19 +144,11 @@ FRANCO MONTORO
 
 Marcos Giannetti da Fonseca
 
-Secretário da Fazenda
-
 Antônio Carlos Mesquita
-
-Secretário da Administração
 
 Clóvis de Barros Carvalho
 
-Secretário de Economia e Planejamento
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 29 de dezembro de 1986.
 
