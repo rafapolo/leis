@@ -3036,6 +3036,8 @@ b) específica, tendo por base a unidade de medida adotada. [__](http://www2.cam
 
 Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 39, de 2002,_](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=473574&PalavrasDestaque=) _e_ [_com nova redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
+Parágrafo único. É facultada a cobrança da contribuição a que se refere o _caput_, na fatura de consumo de energia elétrica. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=473574&PalavrasDestaque=)
+
 Art. 149-B. Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a:
 
 I - fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos;
