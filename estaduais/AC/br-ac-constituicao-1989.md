@@ -710,6 +710,8 @@
 
 **III -** de iniciativa popular, na forma desta Constituição;
 
+**IV -** de mais de metade das Câmaras Municipais, manifestando-se, cada uma delas, pela maioria absoluta de seus membros.
+
 **§ 1º** A Constituição Estadual não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou estado de sítio que abranja seu território.
 
 **§ 2º** A proposta será discutida e votada em dois turnos, dentro de sessenta dias, a contar do seu recebimento, considerando-se aprovada, quando obtiver, em ambos, três quintos dos votos dos membros da Assembleia Legislativa.
