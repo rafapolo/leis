@@ -1064,6 +1064,8 @@ Aumento de pena
 
 § 4º [redação anterior não preservada na fonte]
 
+§ 5º Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingiram o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
+
 § 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:
 
 I - violência doméstica e familiar;
@@ -1205,6 +1207,8 @@ Pena - detenção, de dois meses a um ano.
 Aumento de pena
 
 § 7º [redação anterior não preservada na fonte]
+
+§ 8º Aplica-se à lesão culposa o disposto no § 5º do art. 121. [
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 

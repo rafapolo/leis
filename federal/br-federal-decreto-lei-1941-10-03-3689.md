@@ -1160,15 +1160,17 @@ Art. 217 [redação anterior não preservada na fonte]
 
 Art. 218. Se, regularmente intimada, a testemunha deixar de comparecer sem motivo justificado, o juiz poderá requisitar à autoridade policial a sua apresentação ou determinar seja conduzida por oficial de justiça, que poderá solicitar o auxílio da força pública.
 
-Art. 219 [redação anterior não preservada na fonte]
+Art. 219. O juiz poderá aplicar à testemunha faltosa a multa prevista no artigo 453, sem prejuízo do processo penal por crime de desobediência, e condená-la ao pagamento das custas da diligência.
 
 Art. 220. As pessoas impossibilitadas, por enfermidade ou por velhice, de comparecer para depor, serão inquiridas onde estiverem.
 
 Art. 221. O Presidente e o Vice-Presidente da República, os Senadores e Deputados Federais, os Ministros de Estado, os Governadores de Estado e Territórios, os Secretários de Estado, os Prefeitos do Distrito Federal e dos Municípios, os Deputados às Assembléias Legislativas Estaduais, os membros do Poder Judiciário, os Ministros e Juízes dos Tribunais de Contas da União, dos Estados, do Distrito Federal, bem como os do Tribunal Marítimo serão inquiridos em local, dia e hora previamente ajustados entre eles e o Juiz.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Presidente e o Vice-Presidente da República, os Presidentes do Senado Federal, da Câmara dos Deputados e do Supremo Tribunal Federal poderão optar pela prestação de depoimento por escrito, caso em que as perguntas, formuladas pelas partes e deferidas pelo juiz, lhes serão transmitidas por ofício.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os militares deverão ser requisitados à autoridade superior.
+
+§ 3º Aos funcionários públicos aplicar-se-á o disposto no artigo 218, devendo, porém, a expedição do mandado ser imediatamente comunicada ao chefe da repartição em que servirem, com indicação do dia e da hora marcados.
 
 Art. 222. A testemunha que morar fora da jurisdição do juiz, será inquirida pelo juiz do lugar de sua residência, expedindo-se, para esse fim, carta precatória, com prazo razoável, intimadas as partes.
 
@@ -1604,6 +1606,8 @@ Art. 309. Se o réu se livrar solto, deverá ser posto em liberdade, depois de l
 
 Art. 310 [redação anterior não preservada na fonte]
 
+§ 1º Se o juiz verificar, pelo auto de prisão em flagrante, que o agente praticou o fato em qualquer das condições constantes dos incisos I, II ou III do caput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), poderá, fundamentadamente, conceder ao acusado liberdade provisória, mediante termo de comparecimento obrigatório a todos os atos processuais, sob pena de revogação.
+
 § 5º São circunstâncias que, sem prejuízo de outras, recomendam a conversão da prisão em flagrante em preventiva:
 
 I - haver provas que indiquem a prática reiterada de infrações penais pelo agente;
@@ -1698,6 +1702,8 @@ Art. 321 [redação anterior não preservada na fonte]
 
 Art. 322 [redação anterior não preservada na fonte]
 
+Parágrafo único. Nos demais casos, a fiança será requerida ao juiz, que decidirá em 48 (quarenta e oito) horas.
+
 Art. 323 [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
@@ -1706,11 +1712,15 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
+V -
+
 Art. 324 [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
+
+IV - quando presentes os motivos que autorizam a decretação da prisão preventiva (art. 312).
 
 Art. 325 [redação anterior não preservada na fonte]
 
@@ -3352,11 +3362,11 @@ Art. 687. O juiz poderá, desde que o condenado o requeira:
 
 I - prorrogar o prazo do pagamento da multa até três meses, se as circunstâncias justificarem essa prorrogação;
 
-II - [redação anterior não preservada na fonte]
+II - permitir, nas mesmas circunstâncias, que o pagamento se faça em parcelas mensais, no prazo que fixar, mediante caução real ou fidejussória, quando necessário.
 
 § 1º O requerimento, tanto no caso do nº I, como no do nº II, será feito dentro do decêndio concedido para o pagamento da multa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A permissão para o pagamento em parcelas será revogada, se o juiz verificar que o condenado dela se vale para fraudar a execução da pena. Nesse caso, a caução resolver-se-á em valor monetário, devolvendo-se ao condenado o que exceder à satisfação da multa e das custas processuais.
 
 Art. 688. Findo o decêndio ou a prorrogação sem que o condenado efetue o pagamento, ou ocorrendo a hipótese prevista no § 2º do artigo anterior, observar-se-á o seguinte:
 
@@ -3382,11 +3392,13 @@ Art. 689. A multa será convertida, à razão de dez mil-réis por dia, em deten
 
 I - se o condenado solvente frustrar o pagamento da multa;
 
-II - [redação anterior não preservada na fonte]
+II - se não forem pagas pelo condenado solvente as parcelas mensais autorizadas sem garantia.
 
 § 1º Se o juiz reconhecer desde logo a existência de causa para a conversão, a ela procederá de ofício ou a requerimento do Ministério Público, independentemente de audiência do condenado; caso contrário, depois de ouvir o condenado, se encontrado no lugar da sede do juízo, poderá admitir a apresentação de prova pelas partes, inclusive testemunhal, no prazo de três dias.
 
 § 2º O juiz, desde que transite em julgado a decisão, ordenará a expedição de mandado de prisão ou aditamento à carta de guia, conforme esteja o condenado solto ou em cumprimento de pena privativa da liberdade.
+
+§ 3º Na hipótese do inciso II deste artigo, a conversão será feita pelo valor das parcelas não pagas.
 
 Art. 690. O juiz tornará sem efeito a conversão, expedindo alvará de soltura ou cassando a ordem de prisão, se o condenado, em qualquer tempo:
 
@@ -3418,17 +3430,19 @@ CAPÍTULO I
 
 DA SUSPENSÃO CONDICIONAL DA PENA
 
-Art. 696 [redação anterior não preservada na fonte]
+Art. 696. O juiz poderá suspender, por tempo não inferior a dois nem superior a seis anos, a execução das penas de reclusão e de detenção que não excedam a dois anos, ou, por tempo não inferior a um nem superior a três anos, a execução da pena de prisão simples, desde que o sentenciado:
 
-I - [redação anterior não preservada na fonte]
+I - não haja sofrido, no País ou no estrangeiro, condenação irrecorrível por outro crime a pena privativa da liberdade, salvo o disposto no parágrafo único do artigo 46 do Código Penal;
 
 II - os antecedentes e a personalidade do sentenciado, os motivos e as circunstâncias do crime autorizem a presunção de que não tornará a delinqüir.
 
 Parágrafo único. Processado o beneficiário por outro crime ou contravenção, considerar-se-á prorrogado o prazo da suspensão da pena até o julgamento definitivo.
 
-Art. 697 [redação anterior não preservada na fonte]
+Art. 697. O Juiz ou tribunal, na decisão que aplicar pena privativa da liberdade não superior a dois anos, deverá pronunciar-se, motivadamente, sobre a suspensão condicional, quer a conceda quer a denegue.
 
-Art. 698 [redação anterior não preservada na fonte]
+Art. 698. Concedida a suspensão, o juiz especificará as condições a que fica sujeito o condenado, pelo prazo previsto, começando este a correr da audiência em que se der conhecimento da sentença ao beneficiário e lhe for entregue documento similar ao descrito no artigo 724.
+
+§ 1º As condições serão adequadas ao delito e à personalidade do condenado.
 
 § 2º Poderão ser impostas, além das estabelecidas no artigo 767, como normas de conduta e obrigações, as seguintes condições:
 
@@ -3437,6 +3451,18 @@ I - freqüentar curso de habilitação profissional ou de instrução escolar;
 II - prestar serviços em favor da comunidade;
 
 III - atender aos encargos de família;
+
+IV - submeter-se a tratamento de desintoxicação.
+
+§ 3º O juiz poderá fixar, a qualquer tempo, de ofício ou a requerimento do Ministério Público, outras condições além das especificadas na sentença e das referidas no parágrafo anterior, desde que as circunstâncias o aconselhem.
+
+§ 4º A fiscalização do cumprimento das condições deverá ser regulada, nos Estados, Territórios e Distrito Federal, por normas supletivas e atribuída a serviço social penitenciário, patronato, conselho de comunidade ou entidades similares, inspecionadas pelo Conselho Penitenciário, pelo Ministério Público ou ambos, devendo o juiz da execução na comarca suprir, por ato, a falta das normas supletivas.
+
+§ 5º O beneficiário deverá comparecer periodicamente à entidade fiscalizadora, para comprovar a observância das condições a que está sujeito, comunicando, também, a sua ocupação, os salários ou proventos de que vive, as economias que conseguiu realizar e as dificuldades materiais ou sociais que enfrenta.
+
+§ 6º A entidade fiscalizadora deverá comunicar imediatamente ao órgão de inspeção, para os fins legais (arts. 730 e 731), qualquer fato capaz de acarretar a revogação do benefício, a prorrogação do prazo ou a modificação das condições.
+
+§ 7º Se for permitido ao beneficiário mudar-se, será feita comunicação ao juiz e à entidade fiscalizadora do local da nova residência, aos quais deverá apresentar-se imediatamente.
 
 Art. 699. No caso de condenação pelo tribunal do júri, a suspensão condicional da pena competirá ao seu presidente.
 
@@ -3452,7 +3478,7 @@ Art. 704. Quando for concedida a suspensão pela superior instância, a esta cab
 
 Art. 705. Se, intimado pessoalmente ou por edital com prazo de 20 dias, o réu não comparecer à audiência a que se refere o art. 703, a suspensão ficará sem efeito e será executada imediatamente a pena, salvo prova de justo impedimento, caso em que será marcada nova audiência.
 
-Art. 706 [redação anterior não preservada na fonte]
+Art. 706. A suspensão também ficará sem efeito se, em virtude de recurso, for aumentada a pena de modo que exclua a concessão do benefício.
 
 Art. 707. A suspensão será revogada se o beneficiário:
 
@@ -3460,7 +3486,7 @@ I - é condenado, por sentença irrecorrível, a pena privativa da liberdade;
 
 II - frustra, embora solvente, o pagamento da multa, ou não efetua, sem motivo justificado, a reparação do dano.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O juiz poderá revogar a suspensão, se o beneficiário deixa de cumprir qualquer das obrigações constantes da sentença, de observar proibições inerentes à pena acessória, ou é irrecorrivelmente condenado a pena que não seja privativa da liberdade; se não a revogar, deverá advertir o beneficiário, ou exacerbar as condições ou, ainda, prorrogar o período da suspensão até no máximo, se esse limite não foi o fixado.
 
 Art. 708. Expirado o prazo de suspensão ou a prorrogação, sem que tenha ocorrido motivo de revogação, a pena privativa de liberdade será declarada extinta.
 
@@ -3478,9 +3504,9 @@ CAPÍTULO II
 
 DO LIVRAMENTO CONDICIONAL
 
-Art. 710 [redação anterior não preservada na fonte]
+Art. 710. O livramento condicional poderá ser concedido ao condenado a pena privativa da liberdade igual ou superior a dois anos, desde que se verifiquem as condições seguintes:
 
-I - [redação anterior não preservada na fonte]
+I - cumprimento de mais da metade da pena, ou mais de três quartos, se reincidente o sentenciado;
 
 II - ausência ou cessação de periculosidade;
 
@@ -3488,9 +3514,9 @@ III - bom comportamento durante a vida carcerária;
 
 IV - aptidão para prover à própria subsistência mediante trabalho honesto;
 
-V - [redação anterior não preservada na fonte]
+V - reparação do dano causado pela infração, salvo impossibilidade de fazê-lo.
 
-Art. 711 [redação anterior não preservada na fonte]
+Art. 711. As penas que correspondem a infrações diversas, podem somar-se, para efeito do livramento.
 
 Art. 712. O livramento condicional poderá ser concedido mediante requerimento do sentenciado, de seu cônjuge ou de parente em linha reta, ou por proposta do diretor do estabelecimento penal, ou por iniciativa do Conselho Penitenciário.
 
@@ -3522,13 +3548,13 @@ Art. 716. A petição ou a proposta de livramento será remetida ao juiz ou ao t
 
 § 2º O juiz ou o tribunal mandará juntar a petição ou a proposta, com o ofício ou documento que a acompanharem, aos autos do processo, e proferirá sua decisão, previamente ouvido o Ministério Público.
 
-Art. 717 [redação anterior não preservada na fonte]
+Art. 717. Na ausência da condição prevista no art. 710, inciso I, o requerimento será liminarmente indeferido.
 
 Art. 718. Deferido o pedido, o juiz ao especificar as condições a que ficará subordinado o livramento, atenderá ao disposto no art. 698, parágrafos 1º, 2º e 5º.
 
 § 1º Se for permitido ao liberado residir fora da jurisdição do juiz da execução, remeter-se-á cópia da sentença do livramento à autoridade judiciária do lugar para onde ele se houver transferido, e à entidade de observação cautelar e proteção.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O liberado será advertido da obrigação de apresentar-se imediatamente a autoridade judiciária e à entidade de observação cautelar e proteção.
 
 Art. 719. O livramento ficará também subordinado à obrigação de pagamento das custas do processo e da taxa penitenciária, salvo caso de insolvência comprovada.
 
@@ -3560,7 +3586,11 @@ II - o texto impresso dos artigos do presente capítulo;
 
 III - as condições impostas ao liberado;
 
+IV - a pena acessória a que esteja sujeito.
+
 § 1º Na falta de caderneta, será entregue ao liberado um salvo-conduto, em que constem as condições do livramento e a pena acessória, podendo substituir-se a ficha de identidade ou o retrato do liberado pela descrição dos sinais que possam identificá-lo. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 6.416, de 24/5/1977)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6416-24-maio-1977-366407-norma-pl.html)
+
+§ 2º Na caderneta e no salvo-conduto deve haver espaço para consignar o cumprimento das condições referidas no art. 718.
 
 Art. 725. A observação cautelar e proteção realizadas por serviço social penitenciário, patronato, conselho de comunidade ou entidades similares, terá a finalidade de:
 
@@ -3568,19 +3598,21 @@ I - fazer observar o cumprimento da pena acessória, bem como das condições es
 
 II - proteger o beneficiário, orientando-o na execução de suas obrigações e auxiliando-o na obtenção de atividade laborativa.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. As entidades encarregadas de observação cautelar e proteção do liberado apresentarão relatório ao Conselho Penitenciário, para efeito da representação prevista nos artigos 730 e 731.
 
 Art. 726. Revogar-se-á o livramento condicional, se o liberado vier, por crime ou contravenção, a ser condenado por sentença irrecorrível a pena privativa de liberdade.
 
-Art. 727 [redação anterior não preservada na fonte]
+Art. 727. O juiz pode, também, revogar o livramento, se o liberado deixar de cumprir qualquer das obrigações constantes da sentença, de observar proibições inerentes a pena acessória ou for irrecorrivelmente condenado, por crime, a pena que não seja privativa da liberdade.
+
+Parágrafo único. Se o juiz não revogar o livramento, deverá advertir o liberado ou exacerbar as condições.
 
 Art. 728. Se a revogação for motivada por infração penal anterior à vigência do livramento, computar-se-á no tempo da pena o período em que esteve solto o liberado, sendo permitida, para a concessão de novo livramento, a soma do tempo das duas penas.
 
 Art. 729. No caso de revogação por outro motivo, não se computará na pena o tempo em que esteve solto o liberado, e tampouco se concederá, em relação à mesma pena, novo livramento.
 
-Art. 730 [redação anterior não preservada na fonte]
+Art. 730. A revogação do livramento será decretada mediante representação do Conselho Penitenciário, ou a requerimento do Ministério Público, ou de ofício, pelo juiz, que, antes, ouvirá o liberado, podendo ordenar diligências e permitir a produção de prova, no prazo de cinco dias.
 
-Art. 731 [redação anterior não preservada na fonte]
+Art. 731. O juiz, de ofício, a requerimento do Ministério Público, ou mediante representação do Conselho Penitenciário, poderá modificar as condições ou normas de conduta especificadas na sentença, devendo a respectiva decisão ser lida ao liberado por uma das autoridades ou por um dos funcionários indicados no inciso I do artigo 723, observado o disposto nos incisos II e III, e parágrafos 1º e 2º do mesmo artigo.
 
 Art. 732. Praticada pelo liberado nova infração, o juiz ou o tribunal poderá ordenar a sua prisão, ouvido o Conselho Penitenciário, suspendendo o curso do livramento condicional, cuja revogação ficará, entretanto, dependendo da decisão final no novo processo.
 

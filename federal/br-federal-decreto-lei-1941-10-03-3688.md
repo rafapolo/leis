@@ -36,7 +36,7 @@ II - multa.
 
 Prisão simples
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º A pena de prisão simples deve ser cumprida, sem rigor penitenciário, em estabelecimento especial ou seção especial de prisão comum, em regime semi-aberto ou aberto.
 
 § 1º O condenado a pena de prisão simples fica sempre separado dos condenados a pena de reclusão ou de detenção.
 
@@ -62,7 +62,7 @@ Art. 10. A duração da pena de prisão simples não pode, em caso algum, ser su
 
 Suspensão condicional da pena de prisão simples
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Desde que reunidas as condições legais, o juiz pode suspender por tempo não inferior a um ano nem superior a três, a execução da pena de prisão simples, bem como conceder livramento condicional.
 
 Penas acessórias
 
@@ -90,6 +90,10 @@ I - o condenado por motivo de contravenção cometida em estado de embriaguez pe
 
 II - o condenado por vadiagem ou mendicância;
 
+III - (Revogado)
+
+IV - (Revogado)
+
 Internação em colônia agrícola ou em instituto de trabalho, de reeducação ou de ensino profissional
 
 Art. 15. São internados em colônia agrícola ou em instituto de trabalho, de reeducação ou de ensino profissional, pelo prazo mínimo de um ano:
@@ -97,6 +101,8 @@ Art. 15. São internados em colônia agrícola ou em instituto de trabalho, de r
 I - o condenado por vadiagem (art. 59);
 
 II - o condenado por mendicância (art. 60 e seu parágrafo);
+
+III - (Revogado)
 
 Internação em manicômio judiciário ou em casa de custódia e tratamento
 
