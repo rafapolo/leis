@@ -2998,7 +2998,9 @@ DO PROCESSO E DO JULGAMENTO DOS RECURSOS EM SENTIDO ESTRITO
 
 E DAS APELAÇÕES, NOS TRIBUNAIS DE APELAÇÃO
 
-Art. 609 [redação anterior não preservada na fonte]
+Art. 609. Os recursos, apelações e embargos serão julgados pelos Tribunais de Justiça, Câmaras ou Turmas criminais, de acordo com a competência estabelecida nas leis de organização judiciária.
+
+Parágrafo único. Quando não for unânime a decisão de segunda instância, desfavorável ao réu, admitem-se embargos infringentes e de nulidade, que poderão ser apostos dentro de 10 (dez) dias, a contar da publicação de acórdão, na forma do artigo 613. Se o desacordo for parcial, os embargos serão restritos à matéria objeto de divergência.
 
 Art. 610. Nos recursos em sentido estrito, com exceção do de habeas corpus, e nas apelações interpostas das sentenças em processo de contravenção ou de crime a que a lei comine pena de detenção, os autos irão imediatamente com vista ao procurador-geral pelo prazo de cinco dias, e, em seguida, passarão, por igual prazo, ao relator, que pedirá designação de dia para o julgamento.
 
