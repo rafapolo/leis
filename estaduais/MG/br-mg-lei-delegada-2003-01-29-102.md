@@ -90,6 +90,8 @@ CAPÍTULO V
 
 Disposições Finais
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – Fica transferido para a Secretaria de Estado de Desenvolvimento Social e Esporte o Centro Mineiro de Toxicomania.
