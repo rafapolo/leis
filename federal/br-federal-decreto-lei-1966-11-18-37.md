@@ -722,7 +722,7 @@ XIV - Encontrada em poder de pessoa natural ou jurídica não habilitada, tratan
 
 XV - Constante de remessa postal internacional com falsa declaração de conteúdo;
 
-XVI - [redação anterior não preservada na fonte]
+XVI - Fracionada em duas ou mais remessas postais ou encomendas aéreas internacionais visando a iludir, no todo ou em parte, o pagamento dos tributos aduaneiros ou quaisquer normas estabelecidas para o controle das importações ou, ainda, a beneficiar-se de regime de tributação simplificada;
 
 XVII - Estrangeira, em trânsito no território aduaneiro, quando o veículo terrestre que a conduzir, desviar-se de sua rota legal, sem motivo justificado;
 
