@@ -224,7 +224,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 37
 
 SEÇÃO II Das Atribuições da Assembleia Legislativa
 
-Art. 94 [redação anterior não preservada na fonte]
+Art. 94. Compete à Assembleia Legislativa, com sanção do Governador do Estado, não exigida esta para o especificado no art. 95 desta Constituição, dispor sobre todas as matérias de competência do Estado, especialmente sobre: I - sistema tributário estadual, instituição de impostos, taxas, contribuição de melhoria e contribuição social; II - plano plurianual, diretrizes orçamentárias, orçamento anual, operações de crédito a qualquer título e dívida pública; III - planos e programas estaduais, regionais e setoriais de desenvolvimento; IV - criação, transformação e extinção de cargos, empregos e funções públicas e fixação de alteração dos respectivos vencimentos, salários ou vantagens; V - fixação e modificação do efetivo da Polícia Militar; VI - criação, estruturação e atribuições das Secretárias e órgãos da administração pública estadual, direta e indireta, autárquica e fundacional; VII - criação, incorporação, fusão e desmembramento de Municípios; VIII - bens de domínio do Estado e normas gerais sobre alienação, concessão, cessão, permuta, arrendamento e aquisição dos mesmos; IX - organização administrativa e judiciária do Ministério Público, da Procuradoria-Geral do Estado, da Defensoria Pública e do Tribunal de Contas; IX - organização administrativa e judiciária do Ministério Público, da Procuradoria-Geral do Estado, e da Defensoria Pública; X - proteção, recuperação e incentivo à preservação do meio ambiente; XI - limites do território estadual, bens do domínio do Estado e proteção do patrimônio público; XII - matéria de legislação concorrente, na forma do art. 24 da Constituição Federal; XIII - fixação e alteração da remuneração dos membros do Poder Judiciário, do Ministério Público e dos servidores auxiliares, respeitados os princípios de isonomia previstos na Constituição Federal e nesta Constituição;
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 38
 
@@ -278,6 +278,8 @@ ao Tribunal de Justiça, ao Procurador-Geral de Justiça e aos cidadãos nos cas
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 47
 
+§ 6º [redação anterior não preservada na fonte]
+
 SUBSEÇÃO IV Da Iniciativa Popular
 
 Art. 110. A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei ou proposta de emenda à Constituição, devidamente articulados e subscritos por, no mínimo, um por cento do eleitorado estadual, distribuídos em, pelo menos, cinco Municípios, com um mínimo de dois por cento dos eleitores de cada um dos Municípios. Art. 110. A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei, subscrito por, no mínimo, um por cento do CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 48
@@ -293,6 +295,8 @@ XVII - [redação anterior não preservada na fonte]
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 51
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 52
+
+§ 4º [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 53
 
@@ -427,6 +431,8 @@ V - atuar, além das hipóteses do inciso anterior, em qualquer caso em que seja
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 75
 
 SUBSEÇÃO I Do Ministério Público Junto ao Tribunal de Contas
+
+Art. 152 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 76
 
