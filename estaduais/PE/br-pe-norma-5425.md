@@ -312,6 +312,8 @@ III - instituir e normatizar o Comitê Gestor do Hospital dos Servidores do Esta
 
 Art. 17. Poderão oferecer, até 31 de dezembro de 2003, assistência à saúde de caráter privado a seus servidores as autarquias e fundações públicas do Estado que não recebam recursos oriundos de transferências ou de repasses financeiros do Tesouro Estadual para pagamento de despesa com pessoal ou de custeio, bem como aquelas que na data da publicação desta Lei Complementar já a ofereçam.
 
+Parágrafo único. A proibição, de que trata o _caput_ deste artigo, não se aplica aos órgãos e entidades do Poder Executivo que possuam recursos próprios para suas despesas de custeio, pessoal, encargos e demais obrigações, bem como aqueles que, na data da vigência da presente Lei, concedam aos seus servidores o benefício referido, custeado com recursos dos próprios beneficiários e provenientes de receitas pela prestação de serviços técnicos relacionados às suas respectivas atividades finalísticas.
+
 Art. 18 [redação anterior não preservada na fonte]
 
 Parágrafo único. O segurado do IASSEPE definido no _caput_ deste artigo, habilitado para receber a prestação de assistência à saúde, que desejar não ser beneficiário titular do SASSEPE deverá manifestar sua opção pela não adesão ao SASSEPE, mediante requerimento específico àquele instituto, apresentado no prazo máximo de 60 (sessenta) dias, contados da entrada em vigor desta Lei Complementar. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)

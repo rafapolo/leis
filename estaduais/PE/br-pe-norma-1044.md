@@ -580,6 +580,8 @@ VIII - (SUPRIMIDO) (Revogado)
 
 § 2º A lei poderá instituir benefícios adicionais, desde que previstos no Regime Geral da Previdência Social e com a correspondente fonte de custeio total.
 
+§ 3º Os benefícios previdenciários, concedidos na forma e condições definidas nesta Lei, estão sujeitos ao controle interno e externo quanto a sua legalidade, através da análise dos respectivos atos concessivos, competindo privativamente ao controle interno determinar eventual majoração de seus valores, ressalvada a hipótese de controle pelo Poder Judiciário.
+
 **Seção II**
 
 **Das Aposentadorias**
