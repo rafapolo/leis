@@ -1908,7 +1908,9 @@ Art. 171-A. Organizar, gerir, ofertar ou distribuir carteiras ou intermediar ope
 
 Duplicata simulada
 
-Art. 172 [redação anterior não preservada na fonte]
+Art. 172. Emitir fatura, duplicata ou nota de venda que não corresponda à mercadoria vendida, em quantidade ou qualidade, ou ao serviço prestado.
+
+Pena - detenção, de 2 (dois) a 4 (quatro) anos, e multa.
 
 Parágrafo único. Nas mesmas penas incorrerá aquele que falsificar ou adulterar a escrituração do Livro de Registro de Duplicatas.
 
@@ -2858,6 +2860,8 @@ Pena - detenção, de dois meses a um ano.
 
 Substância avariada
 
+Art. 279. (Revogado)
+
 Medicamento em desacordo com receita médica
 
 Art. 280. Fornecer substância medicinal em desacordo com receita médica:
@@ -3234,6 +3238,8 @@ Excesso de exação
 
 § 1º Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza:
 
+Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
+
 § 2º Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:
 
 Pena - reclusão, de dois a doze anos, e multa.
@@ -3251,6 +3257,8 @@ Pena - detenção, de três meses a um ano, ou multa.
 Facilitação de contrabando ou descaminho
 
 Art. 318. Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334):
+
+Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
 
 Prevaricação
 
