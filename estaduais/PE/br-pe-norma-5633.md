@@ -66,7 +66,7 @@ Art. 5º Para criação de município que resulte de fusão de área territorial
 
 Parágrafo único. No caso deste artigo, o plebiscito consistirá na consulta, às populações interessadas, votando o eleitor "SIM", caso concorde com a fusão e a definição da sede de município a ser criado, ou com a incorporação e "NÃO", caso rejeite a proposta.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Projeto de Lei que crie município, somente poderá ser aprovado pela Assembléia Legislativa se o resultado do plebiscito tiver sido favorável pelo voto da maioria dos eleitores, de cada um dos distritos abrangidos, em votação na qual comparecerem, pelo menos, cinqüenta por cento dos eleitores inscritos mais um, em cada um dos distritos a constituir novo município.
 
 § 1º Os municípios criados somente serão instalados com a posse do Prefeito, do Vice-Prefeito e dos Vereadores cujas eleições serão simultâneas com as dos demais municípios do Estado.
 
