@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 737, DE 21 DE DEZEMBRO DE 1993
 
-### _Institui vantagens pecuniárias para os integrantes da classe de Delegado de Ensino, do Quadro do Magistério, e dá outras providências._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui vantagens pecuniárias para os integrantes da classe de Delegado de Ensino, do Quadro do Magistério, e dá outras providências._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -12,17 +12,9 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **Artigo 3º -** Os integrantes da classe de Delegado de Ensino que, no desempenho de suas atribuições, exercerem atividades vinculadas à Escola Padrão, poderão ser incluídos, mediante opção, no Regime de Dedicação Plena e Exclusiva - RDPE, de que trata a [Lei Complementar nº 671, de 20 de dezembro de 1991](http://www.al.sp.gov.br/norma?id=18939), alterada pela [Lei Complementar nº 702, de 4 de janeiro de 1993](http://www.al.sp.gov.br/norma?id=16349), fazendo jus à gratificação correspondente.
 
-Artigo 3º - Revogado.
-
-_\- Artigo 3º revogado pela [Lei Complementar nº 796, de 25/10/1995](http://www.al.sp.gov.br/norma?id=11104), retroagindo seus efeitos a 16/10/1995._
-
 **Artigo 4º -** O Delegado de Ensino perderá o direito a Gratificação de Função instituída pelo artigo 1º desta lei complementar, quando ocorrer afastamento, licença ou ausência de qualquer natureza, salvo nas hipóteses de falta abonada, férias, licença-prêmio, licença a gestante, licença adoção, gala, nojo, júri, serviço obrigatório por lei, afastamento para participar de treinamento, orientação técnica ou curso, promovidos pela Secretaria da Educação, e de licença para tratamento de saúde, neste último caso até o limite de 45 (quarenta e cinco) dias.
 
 **Artigo 5º -** A gratificação a que se refere o artigo 1º desta lei complementar não se incorpora aos vencimentos para nenhum efeito e sobre ela não incide vantagem de qualquer natureza.
-
-Parágrafo único - A gratificação será computada no calculo do décimo terceiro salário e das férias.
-
-Artigo 6º - Caberá ao Secretário da Educação conceder a gratificação de que trata esta lei complementar.
 
 **Artigo 7º -** Aplicam-se as disposições desta lei complementar ao servidor:
 
@@ -41,10 +33,6 @@ Artigo 6º - Caberá ao Secretário da Educação conceder a gratificação de q
 **Artigo 11 -** Esta lei complementar entrará em vigor na data de sua publicação.
 
 #### Disposição transitória
-
-Artigo único - Para os atuais integrantes da classe de Delegado de Ensino que exerçam atividades vinculadas a Escola Padrão, os efeitos da opção de que trata o artigo 3º desta lei complementar retroagirão a 1º de fevereiro de 1993.
-
-Palácio dos Bandeirantes, 21 de dezembro de 1993.
 
 LUIZ ANTONIO FLEURY FILHO
 

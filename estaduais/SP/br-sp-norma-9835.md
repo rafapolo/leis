@@ -1,14 +1,10 @@
 # LEI COMPLEMENTAR Nº 820, DE 18 DE NOVEMBRO DE 1996
 
+# __ (Revogado)
+
 ### _Institui Gratificação para os integrantes do Quadro do Magistério da Secretaria da Educação e dá providências correlatas._
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
-
-Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
-
 **Artigo 1º -** Fica instituída Gratificação de Magistério aos integrantes do Quadro do Magistério da Secretaria da Educação, na seguinte conformidade:
-
-**I -** aos integrantes da série de classes de docentes:
 
 **a)** R$ 56,00 (cinqüenta e seis reais) quando em Jornada Integral de Trabalho Docente;
 
@@ -21,8 +17,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **a)** R$ 70,00 (setenta reais) quando em jornada de 40 (quarenta) horas semanais;
 
 **b)** R$ 52,50 (cinquenta e dois reais e cinquenta centavos) quando em jornada de 30 (trinta) horas semanais.
-
-**I -** aos integrantes da série de classes de docentes: (NR)
 
 **a)** R$ 116,00 (cento e dezesseis reais) para o Professor I e o Professor II, quando em Jornada Integral de Trabalho Docente; (NR)
 
@@ -45,12 +39,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **c)** R$ 190,00 (cento e noventa reais) para o Diretor de Escola, o Supervisor de Ensino e o Delegado de Ensino, quando em jornada de 40 (quarenta) horas semanais; (NR)
 
 **d)** R$ 142,50 (cento e quarenta e dois reais e cinqüenta centavos) para o Diretor de Escola, o Supervisor de Ensino e o Delegado de Ensino, quando em Jornada de 30 (trinta) horas semanais. (NR)
-
-_\- Incisos I e II com redação dada pela [Lei Complementar nº 834, de 04/11/1997](http://www.al.sp.gov.br/norma?id=5693), retroagindo seus efeitos a 01/10/1997._
-
-Parágrafo único - O valor da hora-aula devido aos docentes, para os fins de que trata esta lei complementar, será de 1/200 (um duzentos avos) sobre o valor da gratificação fixada para a Jornada Integral de Trabalho Docente.
-
-Artigo 2º - A Gratificação de Magistério não será considerada para efeito de cálculo de quaisquer vantagens pecuniárias, exceto no cômputo do décimo terceiro salário, nos termos do § 1º do artigo 1º da [Lei Complementar nº 644, de 26 de dezembro de 1989](http://www.al.sp.gov.br/norma?id=23602), das férias e licença-prêmio.
 
 **Artigo 3º -** O valor da Gratificação de Magistério não será computado para fins da apuração da retribuição global mensal a que se refere o artigo 1º da [Lei Complementar nº 799, de 7 de novembro de 1995](http://www.al.sp.gov.br/norma?id=11069).
 

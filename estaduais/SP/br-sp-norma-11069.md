@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 799, DE 07 DE NOVEMBRO DE 1995
 
-### _Concede complementação de piso aos docentes integrantes do Quadro do Magistério e dá outras providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Concede complementação de piso aos docentes integrantes do Quadro do Magistério e dá outras providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -93,12 +93,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **I)** referência 73- R$ 558,01;
 
 **m)** referência 74 - R$ 566,38;
-
-**§ 1º -** Para fins do disposto neste artigo. os valores correspondentes á Jornada Completa de Trabalho Docente e á Jornada Parcial de Trabalho Docente serão calculados mediante aplicação dos percentuais de 75% (setenta e cinco por cento) e 50% (cinquenta por cento), respectivamente.
-
-**§ 2º -** O valor mínimo da hora-aula será 1 /200 (um duzentos avos) sobre o valor do piso fixado, respectivamente, para os ocupantes de cargos e funções - atividades de Professor I, Professor II e Professor III, em Jornada Integral de Trabalho Docente.
-
-Artigo 2º - A complementação de piso a que se refere o artigo 1º fica estendida aos aposentados e pensionistas.
 
 **Artigo 3º -** A complementação de piso não será considerada para efeito de cálculo de qualquer vantagem pecuniária exceto no computo do décimo terceiro salário, nos termos do § 1º do artigo 1º da [Lei Complementar n.º 644. de 26 de dezembro de 1989](http://www.al.sp.gov.br/norma?id=23602).
 
