@@ -82,6 +82,8 @@ Parágrafo único. Fazem jus à gratificação de que trata o caput os empregado
 
 Art. 20-A.
 
+Art. 24. (Revogado)
+
 CARREIRA DE FISCAL FEDERAL AGROPECUÁRIO
 
 Art. 25. Fica criada a Carreira de Fiscal Federal Agropecuário, composta de cargos de igual denominação, no Quadro Geral de Pessoal do Ministério da Agricultura, Pecuária e Abastecimento, regidos pela Lei nº 8.112, de 11 de dezembro de 1990.
