@@ -86,6 +86,8 @@ I - da remuneração assegurada pelos arts. 3º e 4º do Decreto-Lei nº 1.971, 
 
 II - da retribuição pelo desempenho de função de confiança, reclassificada de acordo com o art. 3º da Lei nº 7.596, de 1987.
 
+Art. 10. (Revogado)
+
 Art. 11. O art. 1º do Decreto-Lei nº 2.357, de 28 de agosto de 1987, passa a vigorar acrescido do seguinte parágrafo, revogados os arts. 2º e 3º e seus parágrafos do mesmo decreto-lei:
 
 "§ 3º A gratificação de que trata o parágrafo anterior será atribuída até o máximo de 1.800 (mil e oitocentos) pontos, por servidor, correspondendo cada ponto a 0,095% (noventa e cinco milésimos por cento) do respectivo vencimento básico, na forma estabelecida pelo Ministro da Fazenda."
