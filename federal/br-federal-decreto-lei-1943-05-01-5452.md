@@ -5179,7 +5179,7 @@ IV - o trabalho realizado pelo advogado e o tempo exigido para o seu serviço.
 
 § 4º Vencido o beneficiário da justiça gratuita, desde que não tenha obtido em juízo, ainda que em outro processo, créditos capazes de suportar a despesa, as obrigações decorrentes de sua sucumbência ficarão sob condição suspensiva de exigibilidade e somente poderão ser executadas se, nos dois anos subsequentes ao trânsito em julgado da decisão que as certificou, o credor demonstrar que deixou de existir a situação de insuficiência de recursos que justificou a concessão de gratuidade, extinguindo-se, passado esse prazo, tais obrigações do beneficiário. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.766, publicada no DOU de 5/11/2021)](http://portal.stf.jus.br/processos/detalhe.asp?incidente=5250582)
 
-Art. 793 [redação anterior não preservada na fonte]
+Art. 793. A reclamação trabalhista do menor de 18 anos será feita por seus representantes legais e, na falta destes, pela Procuradoria da Justiça do Trabalho, pelo sindicato, pelo Ministério Público estadual ou curador nomeado em juízo.
 
 Seção IV-A
 
