@@ -36,6 +36,8 @@ Art. 7º É permitido às empresas exportadoras, dê que tratam os artigos 1º e
 
 Parágrafo único. Aplica-se também o disposto neste artigo ás indústrias fabricantes de produtos manufaturados, cooperativas, consórcios de produtores, consórcios de exportadores e entidades semelhantes.
 
+Art. 8º (Revogado)
+
 Art. 9º O Ministro da Fazenda baixará os atos necessários para regular disciplinar a aplicação do artigo anterior.
 
 Art. 10. Fica acrescido o seguinte parágrafo único ao artigo 58, da Lei nº 5.025, de 10 de junho ele 1966:
