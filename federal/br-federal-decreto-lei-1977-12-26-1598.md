@@ -908,7 +908,7 @@ Controlada por Capital Estrangeiro
 
 Art. 59. A companhia, cujo capital com direito a voto pertença, em sua maioria, a pessoas residentes ou domiciliadas no exterior, poderá deduzir, para efeito de determinar o lucro real, os dividendos fixos de ações preferenciais de sua emissão, de que sejam titulares pessoas residentes ou domiciliadas no exterior, desde que:
 
-I - [redação anterior não preservada na fonte]
+I - as ações tenham sido criadas mediante capitalização de financiamento ou empréstimo externo registrado, até 31 de dezembro de 1978, pelo Banco Central do Brasil, e o requerimento de conversão seja apresentado a esse órgão até 31 de dezembro de 1979.
 
 II - tenham sido previamente aprovados pelo Banco Central do Brasil:
 
