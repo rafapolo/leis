@@ -708,6 +708,8 @@ III - [redação anterior não preservada na fonte]
 
 IV - tenha reparado, salvo efetiva impossibilidade de fazê-lo, o dano causado pela infração;
 
+V - cumpridos mais de dois terços da pena, nos casos de condenação por crime hediondo, prática de tortura, tráfico ilícito de entorpecentes e drogas afins, tráfico de pessoas e terrorismo, se o apenado não for reincidente específico em crimes dessa natureza.
+
 Parágrafo único. Para o condenado por crime doloso, cometido com violência ou grave ameaça à pessoa, a concessão do livramento ficará também subordinada à constatação de condições pessoais que façam presumir que o liberado não voltará a delinqüir.
 
 Soma de penas
@@ -1716,11 +1718,21 @@ Extorsão mediante seqüestro
 
 Art. 159. Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:
 
+Pena - reclusão, de oito a quinze anos.
+
 § 1º [redação anterior não preservada na fonte]
+
+Pena - reclusão, de doze a vinte anos.
 
 § 2º Se do fato resulta lesão corporal de natureza grave:
 
+Pena - reclusão, de dezesseis a vinte e quatro anos.
+
 § 3º Se resulta a morte:
+
+Pena - reclusão, de vinte e quatro a trinta anos.
+
+§ 4º Se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do seqüestrado, terá sua pena reduzida de um a dois terços.
 
 Extorsão indireta
 
@@ -2742,6 +2754,8 @@ Epidemia
 
 Art. 267. Causar epidemia, mediante a propagação de germes patogênicos:
 
+Pena - reclusão, de dez a quinze anos.
+
 § 1º Se do fato resulta morte, a pena é aplicada em dobro.
 
 § 2º No caso de culpa, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos.
@@ -2763,6 +2777,8 @@ Pena - detenção, de seis meses a dois anos, e multa.
 Envenenamento de água potável ou de substância alimentícia ou medicinal
 
 Art. 270. Envenenar água potável, de uso comum ou particular, ou substância alimentícia ou medicinal destinada a consumo:
+
+Pena - reclusão, de dez a quinze anos.
 
 § 1º Está sujeito à mesma pena quem entrega a consumo ou tem em depósito, para o fim de ser distribuída, a água ou a substância envenenada.
 
