@@ -264,7 +264,13 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 § 10 [redação anterior não preservada na fonte]
 
+I – pela descentralização, afirma-se a individualidade política do Município, I – (revogado). compreendendo a auto-organização e autogoverno; I – (revogado). a) manifestar-se nos assuntos de interesse dos Municípios integrantes do. complexo microrregional ou metropolitano; II – pela integração regional, realiza-se a aglutinação de Municípios limítrofes, a) (revogado). identificados por afinidades geoeconômicas, socioeconômicas e socioculturais, para superar os desequilíbrios internos e os efeitos inibitórios do desenvolvi-. mento harmônico em todo o espaço territorial cearense, com as discriminações b) formular proposições sobre os planejamentos, programas e definições de seguintes: prioridades nos escalões intermunicipais e estaduais;
+
+II – (revogado). b) (revogado)...
+
 40 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
+
+c) transmitir indicações à Assembleia Legislativa sobre os planos plurianuais, f) (revogado). diretrizes orçamentárias e orçamentos anuais;. c) (revogado). g) representante da área discente, de preferência da área universitária, quando. existente no complexo regional; d) indicar medidas que abstêm o comprometimento da integridade de espaços g) (revogado). territoriais que exijam proteção especial do Estado;. d) (revogado). h) representante escolhido pelos advogados em reunião conjunta de sua. categoria profissional; e) formular representações sobre os atentados perpetrados aos ecossistemas h) (revogado). naturais;. e) (revogado). i) deputados que tiverem os mais elevados índices de votação no contexto regional.. i) (revogado). f) decidir a realização de empreendimentos comuns sobre questões educacio-. nais, saúde, defesa ecológica, utilização de recursos hídricos, abastecimento, transportes, saneamento básico, observadas as formalizações compatíveis. III – função do Conselho Diretor: acompanhar a execução das medidas de interesse comum dos Municípios regionalmente interligados. f) (revogado).. III – (revogado). II – composição do Conselho Deliberativo:.
 
 II – [redação anterior não preservada na fonte]
 
