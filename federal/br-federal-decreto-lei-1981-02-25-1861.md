@@ -18,11 +18,11 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 \* Texto compilado a partir da renumeração de dispositivos decorrente do Decreto-Lei nº 1.867, de 2/3/1981.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º  O reajustamento do preço dos serviços comprados pelas entidades integrantes do Sistema Nacional de Previdência e Assistência Social - SINPAS, ou conveniados com entes públicos e privados, realizar-se-á, no decorrer do exercício de 1981, nos meses de junho e dezembro, em percentual não excedente ao fator médio de reajuste de vencimentos e salários concedido pelo Decreto-Lei nº 1.820, de 11 de dezembro de 1980.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º  Fica o Ministério da Previdência e Assistência Social - MPAS autorizado a expedir as normas necessárias ao cumprimento do disposto no artigo 5º.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º  O Poder Executivo estabelecerá, por decreto, novo calendário de recebimento das contribuições previdenciárias, a vigorar a partir de 120 (cento e vinte) dias contados do início de vigência deste Decreto-Lei.
 
 Brasília, em 25 de fevereiro de 1981; 160º da Independência e 93º da República
 
