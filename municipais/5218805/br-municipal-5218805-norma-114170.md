@@ -1462,7 +1462,7 @@ Art. 189. O disposto nesta seção aplica-se aos funcionários que vivam marital
 
 Art. 190. Ao funcionário poderá ser concedida licença sem remuneração durante o período que mediar entre a sua escolha, em convenção partidária, como candidato a cargo eletivo, e a véspera do registro de sua candidatura perante a Justiça Eleitoral.
 
-Parágrafo único. A partir do registro de candidatura até o 10º (décimo) dia seguinte ao da eleição, o funcionário terá à licença sem remuneração.
+Parágrafo único. A partir do registro de candidatura até o 10º (décimo) dia seguinte ao da eleição, o funcionário terá à licença com remuneração.
 
 **SEÇÃO VII**
 
