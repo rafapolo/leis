@@ -1,0 +1,27 @@
+# LEI Nº 3.668, DE 27 DE DEZEMBRO DE 1982
+
+## (Projeto de Lei nº 402, de 1982, do Deputado Archimedes Lammoglia )
+
+### _Dá denominação de "Prefeito Lauro de Almeida" ao acesso que liga a SP-143 ao Município de Pereiras._
+
+O GOVERNADOR DO ESTADO DE SÃO PAULO:
+
+Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
+
+**Artigo 1º -** Passa a denominar-se "Prefeito Lauro de Almeida" o acesso que liga a SP-143 ao Município de Pereiras.
+
+**Artigo 2º -** Esta lei entrará em vigor na data de sua publicação.
+
+Palácio dos Bandeirantes, 27 de dezembro de 1982.
+
+JOSÉ MARIA MARIN
+
+José Maria Siqueira de Barros
+
+Secretário dos Transportes
+
+Publicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1982.
+
+Ilka Maria da Costa Aguiar, Diretor (Divisão - Nível II) Substituta.
+
+_\- Revogada pela [Lei nº 4.074, de 07/06/1984](http://www.al.sp.gov.br/norma?id=38311)._
