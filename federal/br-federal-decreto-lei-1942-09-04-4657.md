@@ -42,7 +42,7 @@ Art. 7º A lei do país em que domiciliada a pessoa determina as regras sobre o 
 
 § 4º O regime de bens, legal ou convencional, obedece à lei do país em que tiverem os nubentes domicílio, e, se este for diverso, à do primeiro domicílio conjugal.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro.
 
 § 6º [redação anterior não preservada na fonte]
 
