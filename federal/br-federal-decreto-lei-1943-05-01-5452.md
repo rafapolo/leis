@@ -2985,9 +2985,15 @@ Parágrafo único. A gradação da multa atenderá à natureza da infração e �
 
 Art. 599. Para os profissionais liberais, a penalidade consistirá na suspensão do exercício profissional, até a necessária quitação, e será aplicada pelos órgãos públicos ou autárquicos disciplinadores das respectivas profissões mediante comunicação das autoridades fiscalizadoras.
 
-Art. 600 [redação anterior não preservada na fonte]
+Art. 600. O recolhimento da contribuição sindical efetuado fora do prazo referido neste Capítulo, quando espontâneo será acrescido da multa de 10% (dez por cento), nos trinta primeiros dias, com o adicional de 2% (dois por cento) por mês subseqüente de atraso, além de juros de mora de 1% (um por cento) ao mês e correção monetária, ficando, nesse caso, o infrator, isento de outra penalidade.
 
 § 1º O montante das cominações previstas neste artigo reverterá sucessivamente:
+
+a) ao sindicato respectivo;
+
+b) à federação respectiva, na ausência de sindicato;
+
+c) à confederação respectiva, inexistindo federação.
 
 § 2º Na falta de sindicato ou entidade de grau superior, o montante a que alude o parágrafo precedente reverterá à conta "Emprego e Salário".
 
