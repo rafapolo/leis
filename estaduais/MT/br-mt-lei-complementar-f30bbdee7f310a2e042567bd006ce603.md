@@ -2456,7 +2456,7 @@ e) A pessoa designada, maior de 60 (sessenta) anos e pessoa portadora de difici�
 
 II - temporária:
 
-a) [redação anterior não preservada na fonte]
+a) os filhos até que atinjam a maioridade civil ou, se inválidos, enquanto durar a invalidez; **__**
 
 **Redação anterior** dada pela LC 124/03.
 
@@ -2465,6 +2465,8 @@ a) os filhos ou enteados até 21 (vinte e um) anos de idade ou se inválidos, en
 **Redação original.**
 
 a) Os filhos, ou entendos, até 24 (vinte e quatro) anos de idade, se estudante de curso superior ou se inválidos, enquanto durar a invalidez.
+
+b) _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/266930b398b3435b04256f6c004515aa?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20197%2C%20DE%2014%20DE)
 
 **Redação original.**
 
@@ -2520,7 +2522,7 @@ II - a anulação do casamento, quando a decisão ocorrer após a concessão da 
 
 III - a cessação da invalidez, em se tratando de beneficiãrio inválido;
 
-IV - [redação anterior não preservada na fonte]
+IV - a cessação da menoridade civil por qualquer das causas previstas na legislação em vigor, bem como a da invalidez. **__**
 
 **Redação anterior** dada pela LC 124/03.
 
@@ -2533,6 +2535,8 @@ IV - A maioridade de filho, irmão órfão ou pessoa designada, aos 21 (vinte e 
 V - a acumulação de pensão na forma do artigo 249;
 
 VI - a renúncia expressa.
+
+VII - a constituição de nova união estável ou a celebração de novo casamento para os que recebem o benefício com fundamento nas alíneas “a”, “b” ou “c” do inciso I do art. 245.”VII - a constituição de nova união estável ou a celebração de novo casamento para os que recebem o benefício com fundamento nas alíneas “a”, “b” ou “c” do inciso I do art. 245. **__**
 
 **Art. 251**. Por morte ou perda da qualidade de beneficiário a respectiva cota reverterá:
 
