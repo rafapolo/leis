@@ -2188,7 +2188,7 @@ Art. 522. A administração do sindicato será exercida por uma diretoria consti
 
 Art. 523. Os Delegados Sindicais destinados à direção das delegacias ou seções instituídas na forma estabelecida no § 2º do art. 517 serão designados pela diretoria dentre os associados radicados no território da correspondente delegacia.
 
-Art. 524 [redação anterior não preservada na fonte]
+Art. 524. Serão sempre tomadas por escrutínio secreto na forma estatutária as deliberações da assembléia geral concernentes aos seguintes assuntos:
 
 a) eleição de associado para representação da respectiva categoria, prevista em lei;
 
@@ -2197,6 +2197,8 @@ b) tomada e aprovação de contas da diretoria;
 c) aplicação do patrimônio;
 
 d) julgamento dos atos da diretoria, relativos a penalidades impostas a associados;
+
+e) pronunciamento sobre relações ou dissídio de trabalho. Neste caso, as deliberações da assembléia geral só serão consideradas válidas quando ela tiver sido especialmente convocada para esse fim, de acordo com as disposições dos estatutos da entidade sindical. O "quorum" para validade da assembléia será de metade mais um dos associados quites; não obtido esse "quorum" em primeira convocação reunir-se-á a assembléia em segunda convocação com os presentes, considerando-se aprovadas as deliberações que obtiverem 2/3 (dois terços) dos votos.
 
 § 1º A eleição para cargos de diretoria e Conselho Fiscal será realizada por escrutínio secreto, durante 6 (seis) horas contínuas, pelo menos, na sede do sindicato, na de suas delegacias e seções e nos principais locais de trabalho, onde funcionarão as mesas coletoras designadas pelos Delegados Regionais do Trabalho.
 
@@ -2239,6 +2241,8 @@ b) ser maior de 18 (dezoito) anos;
 c) estar no gozo dos direitos sindicais.
 
 Art. 530 [redação anterior não preservada na fonte]
+
+Parágrafo único. (Revogado)
 
 Art. 531. Nas eleições para cargos de Diretoria e do Conselho Fiscal serão considerados eleitos os candidatos que obtiverem maioria absoluta de votos em relação ao total dos associados eleitores.
 
@@ -2290,17 +2294,23 @@ Art. 537. O pedido de reconhecimento de uma federação será dirigido ao Minist
 
 § 3º O reconhecimento das confederações será feito por decreto do Presidente da República.
 
-Art. 538 [redação anterior não preservada na fonte]
+Art. 538. A administração das federações e confederações será exercida pelos seguintes orgãos:
 
-a) [redação anterior não preservada na fonte]
+a) Diretoria;
 
-b) [redação anterior não preservada na fonte]
+b) Conselho de Representantes.
+
+c) Conselho Fiscal.
 
 § 1º [redação anterior não preservada na fonte]
+
+§ 2º Só poderão ser eleitos os integrantes dos grupos das federações ou dos planos das confederações, respectivamente.
 
 § 3º O presidente da federação ou confederação será escolhido, dentre os seus membros, pela Diretoria. [(Primitivo § 2º renumerado pela Lei nº 2.693, de 23/12/1955)](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2693-23-dezembro-1955-361257-publicacaooriginal-1-pl.html)
 
 § 4º O Conselho de Representantes será formado pelas delegações dos sindicatos ou das federações filiadas, constituída cada delegação de 2 (dois) membros com mandato por 3 (três) anos, cabendo um voto a cada delegação. [(Primitivo § 3º renumerado pela Lei nº 2.693, de 23/12/1955,](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2693-23-dezembro-1955-361257-publicacaooriginal-1-pl.html) [com redação dada pelo Decreto-Lei nº 771, de 19/8/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-771-19-agosto-1969-374727-publicacaooriginal-1-pe.html)
+
+§ 5º A competência do Conselho Fiscal é limitada à fiscalização da gestão financeira.
 
 Art. 539. Para a constituição e administração das Federações serão observadas, no que for aplicável, as disposições das Seções II e III do presente Capítulo.
 
@@ -2716,6 +2726,8 @@ Art. 610 [redação anterior não preservada na fonte]
 Art. 611 [redação anterior não preservada na fonte]
 
 § 1º É facultado aos Sindicatos representativos de categorias profissionais celebrar Acordos Coletivos com uma ou mais empresas da correspondente categoria econômica, que estipulem condições de trabalho, aplicáveis no âmbito da empresa ou das empresas acordantes às respectivas relações de trabalho. [(Parágrafo único transformado em § 1º pela Lei nº 2.693, de 23/12/1955,](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-2693-23-dezembro-1955-361257-publicacaooriginal-1-pl.html) [com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+§ 2º As Federações e, na falta destas, as Confederações representativas de categorias econômicas ou profissionais poderão celebrar convenções coletivas de trabalho para reger as relações das categorias a elas vinculadas, inorganizadas em Sindicatos, no âmbito de suas representações.
 
 Art. 611-A. A convenção coletiva e o acordo coletivo de trabalho têm prevalência sobre a lei quando, entre outros, dispuserem sobre:
 
@@ -4556,6 +4568,8 @@ Da Instauração da Instância
 Art. 856. A instância será instaurada mediante representação escrita ao Presidente do Tribunal. Poderá ser também instaurada por iniciativa do presidente, ou ainda, a requerimento da Procuradoria da Justiça do Trabalho, sempre que ocorrer suspensão do trabalho.
 
 Art. 857. A representação para instaurar a instância em dissídio coletivo constitui prerrogativa das associações sindicais, excluídas as hipóteses aludidas no art. 856, quando ocorrer suspensão do trabalho.
+
+Parágrafo único. Quando não houver sindicato representativo da categoria econômica ou profissional, poderá a representação ser instaurada pelas federações correspondentes e, na falta destas, pelas confederações respectivas, no âmbito de sua representação.
 
 Art. 858. A representação será apresentada em tantas vias quantos forem os reclamados e deverá conter:
 
