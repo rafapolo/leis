@@ -5899,7 +5899,6 @@ direta ou indireta.
 Art. 43. O disposto no art. 111, IV, da Constituição
 aplica-se a próxima legislatura.
 
-Art.
 44. O Estado ofertará, enquanto perdurar a demanda, na rede estadual de
 ensino, cursos supletivos de primeiro grau, nas modalidades
 sistemáticas e assistemáticas, de modo a assegurar aos interessados,
@@ -5911,13 +5910,13 @@ Art.
 ensino, cursos supletivos de primeiro grau, nas modalidades
 sistemáticas e assistemáticas, de modo a assegurar aos interessados,
 com idade mínima de 14 (quatorze) anos para o ingresso, a conclusão do
+referido grau de escolaridade obrigatória..
 
 Art.
 45. Os ofícios de registros de imóveis criados pelo art. 455 da Lei n
 5.624, de 09 de novembro de 1979, serão instalados no prazo de cento e
 vinte dias a contar da data da promulgação da Constituição.
 
-Art.
 46. Nos exercícios fiscais de 1999, 2000 e 2001, os recursos relativos
 à assistência financeira que o Estado de Santa Catarina tem o dever de
 prestar na forma do art. 170 da Constituição do Estado, corresponderão
@@ -5925,13 +5924,11 @@ respectivamente a dois por cento, três por cento e quatro por cento do
 mínimo constitucional que o Estado tem o dever de aplicar na manutenção
 e desenvolvimento do ensino.
 
-Parágrafo
 único. Durante os períodos referidos neste artigo, os recursos
 relativos à assistência financeira que o Estado tem o dever de prestar
 na forma do art. 170, da Constituição do Estado, serão aplicados da
 seguinte forma:
 
-I – no exercício fiscal de
 1999, o Estado destinará dois por cento do mínimo constitucional que
 tem o dever de aplicar na manutenção e desenvolvimento do ensino, para
 a concessão de bolsas de estudo e bolsas de pesquisa destinadas ao
@@ -5939,7 +5936,6 @@ pagamento das mensalidades dos alunos economicamente carentes das
 Fundações Educacionais de Ensino Superior, instituídas por lei
 municipal;
 
-II – nos exercícios fiscais de
 2000 e 2001, o Estado destinará dois vírgula cinco por cento do mínimo
 constitucional que tem o dever de aplicar na manutenção e
 desenvolvimento do ensino, para a concessão de bolsas de estudo e
@@ -5947,7 +5943,6 @@ bolsas de pesquisa, destinadas ao pagamento das mensalidades dos alunos
 economicamente carentes das Fundações Educacionais de Ensino Superior,
 instituídas por lei municipal;
 
-III – nos exercícios fiscais de 2000 e 2001, o Estado destinará zero
 vírgula cinco por cento e um vírgula cinco por cento, respectivamente,
 do mínimo constitucional que tem o dever de aplicar na manutenção e
 desenvolvimento do ensino, para a prestação de auxílio financeiro aos
