@@ -38,11 +38,15 @@ b) relação das benfeitorias úteis, necessárias e voluptuárias, das culturas
 
 c) discriminadamente, os valores de avaliação da terra nua e das benfeitorias indenizáveis.
 
+V - comprovante de lançamento dos Títulos da Dívida Agrária correspondente ao valor ofertado para pagamento de terra nua;
+
+VI - comprovante de depósito em banco oficial, ou outro estabelecimento no caso de inexistência de agência na localidade, à disposição do juízo, correspondente ao valor ofertado para pagamento das benfeitorias úteis e necessárias.
+
 Art. 6º O juiz, ao despachar a petição inicial, de plano ou no prazo máximo de quarenta e oito horas:
 
-I - [redação anterior não preservada na fonte]
+I - mandará emitir o autor na posse do imóvel;
 
-II - [redação anterior não preservada na fonte]
+II - determinará a citação do expropriando para contestar o pedido e indicar assistente técnico, se quiser;
 
 III - expedirá mandado ordenando a averbação do ajuizamento da ação no registro do imóvel expropriando, para conhecimento de terceiros.
 
@@ -50,7 +54,15 @@ III - expedirá mandado ordenando a averbação do ajuizamento da ação no regi
 
 § 2º O juiz poderá, para a efetivação da imissão na posse, requisitar força policial. [(Primitivo § 3º renumerado pela Lei Complementar nº 88, de 23/12/1996)](http://www2.camara.leg.br/legin/fed/leicom/1996/leicomplementar-88-23-dezembro-1996-363941-norma-pl.html)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º No curso da ação poderá o Juiz designar, com o objetivo de fixar a prévia e justa indenização, audiência de conciliação, que será realizada nos dez primeiros dias a contar da citação, e na qual deverão estar presentes o autor, o réu e o Ministério Público. As partes ou seus representantes legais serão intimadas via postal.
+
+§ 4º Aberta a audiência, o Juiz ouvirá as partes e o Ministério Público, propondo a conciliação.
+
+§ 5º Se houver acordo, lavrar-se-á o respectivo termo, que será assinado pelas partes e pelo Ministério Público ou seus representantes legais.
+
+§ 6º Integralizado o valor acordado, nos dez dias úteis subseqüentes ao pactuado, o Juiz expedirá mandado ao registro imobiliário, determinando a matrícula do bem expropriado em nome do expropriante.
+
+§ 7º A audiência de conciliação não suspende o curso da ação.
 
 Art. 7º A citação do expropriando será feita na pessoa do proprietário do bem, ou de seu representante legal, obedecido o disposto no art. 12 do Código de Processo Civil.
 
@@ -80,6 +92,8 @@ IV - intimará as partes para apresentar quesitos, no prazo de dez dias.
 
 Art. 10. Havendo acordo sobre o preço, este será homologado por sentença.
 
+Parágrafo único. Não havendo acordo, o valor que vier a ser acrescido ao depósito inicial por força de laudo pericial acolhido pelo Juiz será depositado em espécie para as benfeitorias, juntado aos autos o comprovante de lançamento de Títulos da Dívida Agrária para terra nua, como integralização dos valores ofertados.
+
 Art. 11. A audiência de instrução e julgamento será realizada em prazo não superior a quinze dias, a contar da conclusão da perícia. Art. 12. O juiz proferirá sentença na audiência de instrução e julgamento ou nos trinta dias subseqüentes, indicando os fatos que motivaram o seu convencimento.
 
 § 1º Ao fixar o valor da indenização, o juiz considerará, além dos laudos periciais, outros meios objetivos de convencimento, inclusive a pesquisa de mercado.
@@ -108,7 +122,9 @@ Art. 13. Da sentença que fixar o preço da indenização caberá apelação com
 
 Art. 16. A pedido do expropriado, após o trânsito em julgado da sentença, será levantada a indenização ou o depósito judicial, deduzidos o valor de tributos e multas incidentes sobre o imóvel, exigíveis até a data da imissão na posse pelo expropriante.
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. Efetuado ou não o levantamento, ainda que parcial, da indenização ou do depósito judicial, será expedido em favor do expropriante, no prazo de quarenta e oito horas, mandado translativo do domínio para o Cartório de Registro de Imóveis competente, sob a forma e para os efeitos da Lei de Registros Públicos.
+
+Parágrafo único. O registro da propriedade nos cartórios competentes far-se-á no prazo improrrogável de três dias, contado da data da apresentação do mandado.
 
 Art. 18. As ações concernentes à desapropriação de imóvel rural, por interesse social, para fins de reforma agrária, têm caráter preferencial e prejudicial em relação a outras ações referentes ao imóvel expropriando, e independem do pagamento de preparo ou de emolumentos.
 
