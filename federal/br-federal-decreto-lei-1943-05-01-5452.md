@@ -1960,6 +1960,10 @@ Art. 477 [redação anterior não preservada na fonte]
 
 § 3º
 
+§ 4º O pagamento a que fizer jus o empregado será efetuado:
+
+§ 5º Qualquer compensação no pagamento de que trata o parágrafo anterior não poderá exceder o equivalente a um mês de remuneração do empregado.
+
 § 9º [(VETADO na Lei nº 7.855, de 24/10/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7855-24-outubro-1989-372158-veto-27420-pl.html)
 
 Art. 478. A indenização devida pela rescisão de contrato por prazo indeterminado será de 1 (um) mês de remuneração por ano de serviço efetivo, ou por ano e fração igual ou superior a 6 (seis) meses.
