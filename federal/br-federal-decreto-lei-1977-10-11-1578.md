@@ -12,17 +12,23 @@ Art. 1º O imposto sobre a exportação, para o estrangeiro, de produto nacional
 
 § 2º (Revogado)
 
+§ 3º O Poder Executivo relacionará os produtos sujeitos ao imposto.
+
 Art. 2º A base de cálculo do imposto é o preço normal que o produto, ou seu similar, alcançaria, ao tempo da exportação, em uma venda em condições de livre concorrência no mercado internacional, observadas as normas expedidas pelo Poder Executivo, mediante ato do Conselho Monetário Nacional.
 
 § 1º O preço à vista do produto, FOB ou posto na fronteira, é indicativo do preço normal.
 
 § 2º Quando o preço do produto for de difícil apuração ou for susceptível de oscilações bruscas no mercado internacional, o Poder Executivo, mediante ato do Conselho Monetário Nacional, fixará critérios específicos ou estabelecerá pauta de valor mínimo, para apuração de base de cálculo.
 
+§ 3º Para efeito de determinação da base de cálculo do imposto, o preço de venda das mercadorias exportadas não poderá ser inferior ao seu custo de aquisição ou produção, acrescido dos impostos e das contribuições incidentes e de margem de lucro de quinze por cento sobre a soma dos custos, mais impostos e contribuições.
+
 Art. 3º A alíquota do imposto é de trinta por cento, facultado ao Poder Executivo reduzi-la ou aumentá-la, para atender aos objetivos da política cambial e do comércio exterior.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Em caso de elevação, a alíquota do imposto não poderá ser superior a cinco vezes o percentual fixado neste artigo.
 
 Art. 4º O pagamento do imposto será realizado na forma e no momento fixados pelo Ministro da Fazenda, que poderá determinar sua exigibilidade antes da efetiva saída do produto a ser exportado.
+
+Parágrafo único. Poderá ser dispensada a cobrança do imposto em função do destino da mercadoria exportada, observadas normas editadas pelo Ministro de Estado da Fazenda.
 
 Art. 5º O contribuinte do imposto é o exportador, assim considerado qualquer pessoa que promova a saída do produto do território nacional.
 
