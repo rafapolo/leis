@@ -6,6 +6,10 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Art. 3º Os combustíveis e lubrificantes de aviação ficam isentos do Imposto Único sobre Lubrificantes e Combustíveis Líquidos e Gasosos.
 
 Art. 4º Este Decreto-Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.

@@ -56,6 +56,8 @@ Grupo IV - No segundo semestre de cada ano proporcionalmente a variação nomina
 
 § 7º  Para os produtos não tabelados definidos no caput do artigo 1º, quando importados, os seus preços às companhias distribuidoras serão formados pela soma dos custos de importação e do imposto único respectivos."
 
+Art. 2º (Revogado)
+
 Art. 3º  Este Decreto-Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Brasília, 30 de dezembro de 1977; 156º da Independência e 89º da República.

@@ -6,7 +6,11 @@ O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º  Além dos percentuais a que se referem os artigos 3º e 4º da Lei nº 6.093, de 29 de agosto de 1974, da arrecadação do Imposto Único Sobre Lubrificantes e Combustíveis Líquidos e Gasosos correspondente à União serão transferidos mais 20% (vinte por cento) para o Fundo Nacional de Desenvolvimento (FND) a fim de serem aplicados prioritariamente no setor de transportes coletivos.
+
+Art. 3º (Revogado)
 
 Art. 4º  Os Estados aplicarão pelo menos 20% de sua quota no Imposto Único Sobre Lubrificantes e Combustíveis Líquidos e Gasosos em transportes coletivos.
 
