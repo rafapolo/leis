@@ -796,9 +796,9 @@ Art. 51. O saldo credor da conta de correção monetária de que trata o item II
 
 Lucro inflacionário
 
-Art. 52 [redação anterior não preservada na fonte]
+Art. 52. Considera-se lucro inflacionário, em cada exercício social, o saldo credor da conta de correção monetária ajustado pela diminuição das  variações monetárias e das correções monetárias prefixadas computadas no lucro líquido do exercício.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O ajuste será procedido mediante a dedução, do saldo credor da conta de correção monetária, de montante correspondente à soma do valor das variações monetárias passivas que exceder o das ativas com o valor das despesas de correção monetária prefixada que exceder o das receitas da mesma natureza.
 
 § 2º Lucro inflacionário acumulado é a soma do lucro inflacionário do exercício com o saldo de lucro inflacionário a tributar transferido do exercício anterior.
 
