@@ -4425,7 +4425,7 @@ Da Instauração da Instância
 
 Art. 856. A instância será instaurada mediante representação escrita ao Presidente do Tribunal. Poderá ser também instaurada por iniciativa do presidente, ou ainda, a requerimento da Procuradoria da Justiça do Trabalho, sempre que ocorrer suspensão do trabalho.
 
-Art. 857 [redação anterior não preservada na fonte]
+Art. 857. A representação para instaurar a instância em dissídio coletivo constitui prerrogativa das associações sindicais, excluídas as hipóteses aludidas no art. 856, quando ocorrer suspensão do trabalho.
 
 Art. 858. A representação será apresentada em tantas vias quantos forem os reclamados e deverá conter:
 
@@ -4433,7 +4433,9 @@ a) designação e qualificação dos reclamantes e dos reclamados e a natureza d
 
 b) os motivos do dissídio e as bases da conciliação.
 
-Art. 859 [redação anterior não preservada na fonte]
+Art. 859. A representação dos sindicatos para instauração da instância fica subordinada à aprovação de assembléia, da qual participem os associados interessados na solução do dissídio coletivo, em primeira convocação, por maioria de 2/3 (dois terços) dos mesmos, ou, em segunda convocação, por 2/3 (dois terços) dos presentes.
+
+Parágrafo único. (Revogado)
 
 # Seção II
 
