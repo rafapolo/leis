@@ -202,6 +202,8 @@ b) destinados, exclusivamente, na forma do regulamento, ao reparo ou manutençã
 
 III - Os casos de importações resultando de concorrência com financiamento internacional superior a 15 (quinze) anos, em que tiver sido assegurada a participação da indústria nacional com uma margem de proteção não inferior a 15% (quinze por cento) sobre o preço CIF, porto de desembarque brasileiro, de equipamento estrangeiro oferecido de acordo com as normas que regulam a matéria;
 
+IV -
+
 Art. 18. O Conselho de Política Aduaneira formulará critérios, gerais ou específicos, para julgamento da similaridade, à vista das condições de oferta do produto nacional, e observada as seguintes normas básicas:
 
 I - Preço não superior ao custo de importação em cruzeiros do similar estrangeiro, calculado com base no preço normal, acrescido dos tributos que incidem sobre a importação, e de outros encargos de efeito equivalente;
