@@ -1,10 +1,10 @@
 # LEI Nº 4.436, DE 07 DE DEZEMBRO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 576, de 1983, do Deputado Geraldo Alckmin)
 
 ### _Disciplina o fornecimento de atestado de óbito nos municípios que não dispõe de Serviço de Verificação de Óbitos_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
