@@ -3679,7 +3679,7 @@ CAPÍTULO I
 
 INTRODUÇÃO
 
-Art. 643 [redação anterior não preservada na fonte]
+Art. 643. Os dissídios, oriundos das relações entre empregados e empregadores, bem como de trabalhadores avulsos e seus tomadores de serviços, em atividades reguladas na legislação social, serão dirimidos pela Justiça do Trabalho, de acordo com o presente Título e na forma estabelecida pelo processo judiciário do trabalho.
 
 § 1º As questões concernentes à previdência social serão decididas pelos órgãos e autoridades previstos no Capítulo V deste Título e na legislação sobre seguro social.
 
