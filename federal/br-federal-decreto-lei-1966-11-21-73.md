@@ -880,9 +880,13 @@ Art. 145. Até a instalação do CNSP e da SUSEP, será mantida a jurisdição e
 
 Art. 146. O Poder Executivo fica autorizado a abrir o crédito especial de Cr$500.000.000 (quinhentos milhões de cruzeiros), no exercício de 1967, destinado à instalação do CNSP e da SUSEP.
 
+Art. 147. (Revogado)
+
 Art. 148. As resoluções do Conselho Nacional de Seguros Privados vigorarão imediatamente e serão publicadas no Diário Oficial da União.
 
 Art. 149. O Poder Executivo regulamentará este Decreto-lei no prazo de 120 (cento e vinte) dias, vigendo idêntico prazo para a aprovação dos Estatutos do IRB.
+
+Art. 150. (Revogado)
 
 Art. 151. Para eleito do artigo precedente ficam suprimidos os cargos e funções de Delegado do Governo Federal e de liquidante designado pela sociedade, a que se referem os artigos 24 e 25 do Decreto nº 22.456, de 10 de fevereiro de 1933, ressalvadas as liquidações decretadas até dezembro de 1965.
 
