@@ -1918,6 +1918,7 @@ composição paritária entre representantes do Município, da FIDEM (Fundação
 Desenvolvimento da Região Metropolitana do Recife), Caixa Econômica Federal,
 Universidade Federal de Pernambuco, através do Mestrado de Desenvolvimento
 Urbano e a sociedade civil, exercerá as funções de acompanhamento, avaliação e
+controle do Plano Diretor.
 § 1º - Integrará o Conselho de Desenvolvimento Urbano as Câmaras
 setoriais de desenvolvimento econômico e de desenvolvimento social.
 § 2º - A lei regulamentará o funcionamento do Conselho de
