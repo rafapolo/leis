@@ -388,9 +388,9 @@ prestação de serviços públicos, de forma indireta, serão sempre precedidas 
 
 Seção III Dos Servidores Públicos Subseção I Disposições Gerais
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. A Administração Pública direta, autárquica e fundacional do Estado e dos Municípios terá sua atividade exercida por servidores públicos, ocupantes de cargos ou empregos públicos, todos criados por lei, sendo que os primeiros para provimento em caráter efetivo ou em comissão e regidos por estatuto próprio aprovado por maioria absoluta dos membros do Poder Legislativo. I – (REVOGADO)
 
-II – [redação anterior não preservada na fonte]
+II – (REVOGADO) § 1º A lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público. § 2º A lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão. § 3º A Lei que autorizar a criação de empresas públicas preverá a forma da criação dos empregos e a fixação da remuneração de seu pessoal, prevalecendo, em caso de omissão, as regras constantes nas demais disposição deste artigo.
 
 Art. 109. A administração pública direta e indireta de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte: I – os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei; II – a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração; III – (REVOGADO) IV – o prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período; V – durante o prazo improrrogável previsto no edital de convocação, aquele aprovado em concurso público de provas ou provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego na carreira;
 
