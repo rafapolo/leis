@@ -396,9 +396,11 @@ desta Lei Orgânica, deliberada por maioria absoluta;
 b) suspensão temporária do mandato ou do exercício das funções, nos
 casos previstos nos incisos II, III IV e V do Artigo 59 desta Lei
 Orgânica, deliberada por 3/5 (três quintos) dos membros da Câmara
+Municipal;
 c) cassação de mandato, conforme o caso, nas hipóteses previstas nos
 incisos I, VI, VII, VIII do Artigo 59 desta Lei Orgânica, ou por infração
 político-administrativa, por 3/5 (três quintos) dos membros da Câmara
+Municipal;
 XIII - proceder à tomada de contas do Prefeito não apresentadas dentro
 de 60(sessenta) dias da sessão legislativa;
 XIV - julgar, anualmente, as contas prestadas pelo Prefeito, e apreciar os
