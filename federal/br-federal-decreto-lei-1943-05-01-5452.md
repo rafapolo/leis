@@ -2270,7 +2270,9 @@ Art. 532. As eleições para a renovação da Diretoria e do Conselho Fiscal dev
 
 Art. 533. Constituem associações sindicais de grau superior as federações e confederações organizadas nos termos desta Lei.
 
-Art. 534 [redação anterior não preservada na fonte]
+Art. 534. É facultado aos Sindicatos, quando em número não inferior a 5 (cinco), desde que representem a maioria absoluta de um grupo de atividades ou profissões idênticas, similares ou conexas, organizarem-se em federação.
+
+§ 1º Se já existir federação no grupo de atividades ou profissões em que deva ser constituída nova entidade, a criação desta não poderá reduzir a menos de 5 (cinco) o número de Sindicatos que àquela devam continuar filiados.
 
 § 2º As federações serão constituídas por Estados, podendo o Ministro do Trabalho, Indústria e Comércio autorizar a constituição de federações interestaduais ou nacionais. [(Primitivo § 1º renumerado pela Lei nº 3.265, de 22/9/1957)](http://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-3265-22-setembro-1957-354782-publicacaooriginal-1-pl.html)
 
