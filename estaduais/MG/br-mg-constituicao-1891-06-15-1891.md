@@ -900,6 +900,8 @@ Art. 109 – Criar-se-á, quando for conveniente, um Tribunal para liquidar as c
 
 § 1º - Este Tribunal será composto de três membros, um nomeado pela Câmara, outro pelo Senado e o terceiro pelo Presidente do Estado.
 
+§ 2º - (Revogado)
+
 Dispositivo suprimido:
 
 “§ 2º - Suas funções serão reguladas por lei.”
