@@ -874,7 +874,7 @@ DO FORO MILITAR
 
 Foro militar em tempo de paz
 
-Art. 82 [redação anterior não preservada na fonte]
+Art. 82. O foro militar é especial, e, exceto nos crimes dolosos contra a vida praticados contra civil, a ele estão sujeitos, em tempo de paz:
 
 Pessoas sujeitas ao foro militar
 
@@ -895,6 +895,8 @@ II - nos crimes funcionais contra a administração militar ou contra a administ
 Extensão do foro militar
 
 § 1º O foro militar se estenderá aos militares da reserva, aos reformados e aos civis, nos crimes contra a segurança nacional ou contra as instituições militares, como tais definidas em lei. [(Parágrafo único transformado em § 1º pela Lei nº 9.299, de 7/8/1996)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9299-7-agosto-1996-349052-norma-pl.html)
+
+§ 2º Nos crimes dolosos contra a vida, praticados contra civil, a Justiça Militar encaminhará os autos do inquérito policial militar à justiça comum.
 
 Foro militar em tempo de guerra
 
