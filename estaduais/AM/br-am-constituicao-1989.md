@@ -376,6 +376,10 @@ CAPÍTULO VIII DA SEGURANÇA PÚBLICA
 
 Art. 114. A Segurança Pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio público e privado, através de um Sistema Único de Segurança Pública (Susp) e segundo a Política Nacional de Segurança Pública e Defesa Social (PNSPDS), a fim de atender as especificidades do Estado, orientados em norma geral editada pela União Federal, pelos seguintes Órgãos de Segurança
 
+Art. 115 [redação anterior não preservada na fonte]
+
+Art. 117. (REVOGADO)
+
 CAPÍTULO IX DOS MUNICÍPIOS Seção I Disposições Gerais Art. 118. Os Municípios são unidades territoriais que integram a organização político-administrativa da República Federativa do Brasil, com autonomia política, administrativa e financeira, nos termos assegurados pela Constituição da República, pela Constituição Estadual e pela Lei Orgânica do Município. § 1º Ao candidato eleito para o cargo de Prefeito fica assegurado, 48 (quarenta e oito) horas após o resultado
 
 Art. 119 [redação anterior não preservada na fonte]
