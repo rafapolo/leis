@@ -1640,7 +1640,6 @@ VI - exercer o
 poder hierárquico e o disciplinar sobre todos os servidores do Executivo, nos
 termos da lei;
 
-VII - nomear e exonerar livremente os Secretários de
 Estado;
 
 VII - nomear e
@@ -1665,11 +1664,9 @@ Procurador-Geral da Justiça, observado o disposto nesta Constituição;
 XIII - nomear os
 Magistrados, nos casos previstos nesta Constituição;
 
-XIV - nomear
 e exonerar o Comandante da Polícia Militar e promover os seus Oficiais
 Superiores.
 
-XIV - nomear
 e exonerar os Comandantes da Polícia Militar e do Corpo de Bombeiros Militar
 além de promover os seus Oficiais Superior; (Redação
 alterada pelo art. 1º da Emenda Constitucional
@@ -3679,13 +3676,11 @@ PÚBLICA**
 **DOS PRINCÍPIOS DA
 ADMINISTRAÇÃO**
 
-Art. 97. A
 administração pública direta e indireta e fundacional de qualquer dos Poderes
 do Estado e dos Municípios obedecerá aos princípios de legalidade,
 impessoalidade, moralidade, publicidade, além dos relacionados nos arts. 37 e
 38 da Constituição da República e dos seguintes:
 
-Art. 97. A
 administração pública direta, indireta e fundacional de qualquer dos Poderes do
 Estado e dos municípios obedecerá aos princípios de legalidade, impessoalidade,
 finalidade, moralidade e publicidade, além dos relacionados nos arts. 37 e 38
@@ -3736,7 +3731,6 @@ VI - previsão, por lei, de cargos e empregos públicos civis
 para as pessoas portadoras de deficiências, mantidos os dispositivos contidos
 neste artigo e seus incisos, observadas as seguintes normas:
 
-a) será
 reservado por ocasião dos concursos públicos, de provas ou de provas e títulos,
 o percentual de três por cento e o mínimo de uma vaga, para provimento por
 pessoa portadora de deficiências, observando-se a habilitação técnica e outros
@@ -3757,7 +3751,6 @@ c) será garantida
 através da adaptação dos recursos materiais e ambientais e do provimento de
 recursos humanos de apoio;
 
-VII - contratação
 de pessoal por tempo determinado, na forma que a lei estabelecer, para
 atendimento à necessidade temporária, de excepcional interesse público, não
 podendo os contratos superarem o limite de um ano, vedada qualquer
@@ -3772,7 +3765,6 @@ VIII - extensão da proibição de acumular cargos, empregos e
 funções, abrangendo autarquias, empresas públicas, sociedades de economia mista
 e fundações instituídas ou mantidas pelo Poder Público;
 
-IX - vedação
 da participação de servidores públicos da administração pública direta ou
 indireta, inclusive de fundação, no produto da arrecadação de tributos e
 multas, inclusive dívida ativa, sob qualquer título, bem como nos lucros;
@@ -3787,7 +3779,6 @@ X - proibição de utilizar, na publicidade, nos comunicados e
 nos bens públicos, marcas, sinais, símbolos ou expressões de propaganda que não
 sejam os oficiais do Estado ou dos Municípios;
 
-XI - pagamento
 pelo Estado e Municípios, com juros e correção monetária, dos valores atrasados
 devidos, a qualquer título, aos seus servidores;
 
@@ -3808,7 +3799,6 @@ proibição de incorporar, a vencimentos ou proventos, gratificações de qualqu
 natureza percebidas em razão do exercício de cargos comissionados ou funções de
 confiança.
 
-§ 1º Somente
 por lei específica poderão ser criadas, fundidas, cindidas, incorporadas,
 transformada ou extintas empresa pública, sociedade de economia mista,
 autarquia ou fundação pública.
@@ -3818,7 +3808,6 @@ por lei específica poderá ser criada autarquia e autorizada a instituição de
 empresa pública, de sociedade de economia mista e de fundação, cabendo à lei
 complementar, neste último caso, definir as áreas de sua atuação.
 
-§ 2º Os
 concursos públicos realizar-se-ão exclusivamente no período de domingo a
 sexta-feira, das oito às dezoito horas.
 
@@ -3830,43 +3819,41 @@ essenciais à continuidade dos serviços transferidos. (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
-§ 3º A
 inobservância do disposto nos incisos II e III do art. 37 da Constituição da
 República implicará a nulidade do ato e a punição da autoridade prolatora e dos
 agentes solidariamente responsáveis, nos termos da lei.
 
 § 3º
+(SUPRIMIDO) (Revogado)
 
-§ 4º Os
 pontos correspondentes aos títulos, quando o concurso público for de provas e
 títulos, não poderão exceder a vinte e cinco por cento dos pontos
 correspondentes às provas.
 
 § 4º
+(SUPRIMIDO) (Revogado)
 
-§ 5º É
 vedada a utilização, sob qualquer forma, de recursos das entidades da
 administração pública indireta, autárquica e fundacional, no pagamento de
 despesas referentes a serviços não vinculados diretamente às atividades
 institucionais da entidade, devendo também ser observado o seguinte:
 
 § 5º
+(SUPRIMIDO) (Revogado)
 
-I - a
 vedação aplica-se, igualmente, às hipóteses de contratação de pessoal, mesmo
 sem vínculo empregatício, realização de obras e aquisição de materiais e
 equipamentos não destinados à utilização pela entidade respectiva;
 
 I – (SUPRIMIDO)
 
-II - sem
 prejuízo das sanções civis e penais cabíveis, os administradores das entidades
 ficarão pessoal e solidariamente responsáveis pelo ressarcimento financeiro, em
 valores atualizados, das quantias aplicadas indevidamente.
 
 II –
+(SUPRIMIDO) (Revogado)
 
-§ 6º Para
 efeito do disposto no inciso XI e no § 12 do art. 37 da Constituição da
 República, fica fixado como limite da remuneração, subsídio, proventos, pensões
 ou outra espécie remuneratória, no Estado de Pernambuco e municípios,
@@ -3922,6 +3909,7 @@ Art. 98. São
 direitos dos servidores públicos da administração direta, autárquica e
 fundacional, ocupantes de cargo público, aqueles assegurados no § 3º, do art.
 39 da Constituição da República Federativa do Brasil, além de outros
+instituídos nas normas específicas do Estatuto próprio:
 
 assegurará aos servidores da administração direta isonomia de vencimentos para
 cargos de atribuições iguais ou assemelhadas do mesmo Poder ou entre os
@@ -3943,6 +3931,7 @@ assegurados nos termos do art. 39 da Constituição Federal, além de outros
 instituídos nas normas específicas do Estatuto dos Servidores Públicos Civis:
 
 Parágrafo
+único. (SUPRIMIDO) (Revogado)
 
 férias anuais remuneradas com, pelo menos, um terço a mais do que a remuneração
 integral de trinta dias corridos, adquiridos após um ano efetivo exercício de
@@ -3959,6 +3948,7 @@ dia 7 de agosto de 1998, no DJ, com trânsito em julgado, no dia 19 de agosto de
 de percepção do salário mínimo fixado em Lei, nacionalmente unificado;
 
 I **- **garantia
+da percepção do salário mínimo fixado em lei, nacionalmente unificado;
 
 de sessenta dias, quando adotar e mantiver sob sua guarda criança até dois anos
 de idade na forma da lei;
@@ -3974,6 +3964,7 @@ Constitucional n˚ 7, de 28 de dezembro de 1995.)
 II** - **irredutibilidade
 de vencimento e subsídios, salvo o disposto nos arts. 37, XI e XIV; 39, § 4º;
 150, II; 153, III e 153, § 2º, I, da Constituição da República Federativa do
+Brasil e 131, § 3º, III desta Constituição;
 
 adicionais de cinco por cento por qüinqüênio de tempo de serviço;
 
@@ -3994,6 +3985,7 @@ na forma da lei;
 terceiro salário com base na remuneração integral ou no valor da aposentadoria;
 
 IV **- **décimo
+terceiro salário com base na remuneração integral ou no valor da aposentadoria;
 
 do valor das licenças-prêmio não-gozadas, correspondente cada uma a seis meses
 da remuneração integral do funcionário à época do pagamento, em caso de
@@ -4003,6 +3995,7 @@ necessária para efeito de aposentadoria;
 remuneração do trabalho noturno superior ao diurno;
 
 V - remuneração
+do trabalho noturno superior ao diurno;
 
 em dinheiro, ao tempo da concessão de férias, de metade de licença-prêmio
 adquirida, vedado o pagamento cumulativo de mais de um destes períodos: (Execução suspensa por
@@ -4015,6 +4008,7 @@ salário-família para os seus dependentes;
 
 VI - salário-família,
 observado o disposto no inciso XII do art. 7º da Constituição da República
+Federativa do Brasil;
 
 por merecimento e antiguidade, alternadamente, nos cargos organizados em
 carreira e a intervalos não superiores a dez anos;
@@ -4026,6 +4020,7 @@ acordo ou convenção coletiva de trabalho;
 VII **- **duração
 do trabalho normal não superior a oito horas diárias e quarenta e quatro horas
 semanais, facultada a compensação de horários e a redução da jornada por interesse
+público ou mediante acordo ou convenção coletiva de trabalho;
 
 voluntária, compulsória ou por invalidez, na forma e condições previstas na
 Constituição da República e na legislação complementar;
@@ -4094,6 +4089,7 @@ de agosto de 1998.)
 licença paternidade, nos termos fixados em Lei;
 
 XII **- **licença
+paternidade, nos termos fixados em lei;
 
 pensão especial, na forma que a lei estiver, à sua família, se vier a falecer
 em conseqüência de acidente em serviço ou de moléstia dele decorrente;
@@ -4131,6 +4127,7 @@ nos termos da Lei;
 
 XV - proibição
 de diferença de salários, de exercício de funções e de critério de admissão por
+motivo de sexo, idade, cor ou estado civil;
 
 para todos os efeitos legais, do período em que o servidor estiver de licença
 médica;
@@ -4139,6 +4136,7 @@ proibição de diferença de salários, de exercício de funções e de critéri
 admissão por motivo de sexo, idade, cor ou estado civil;
 
 XVI** - **reversão
+ao serviço ativo, na forma da lei;
 
 estabilidade financeira, quanto à gratificação ou comissão percebida a qualquer
 título, por mais de cinco anos ininterruptos, ou sete intercalados, facultada a
@@ -4157,6 +4155,7 @@ XVII –
 estáveis após três anos de efetivo exercício os servidores nomeados para cargo
 de provimento efetivo em virtude de concurso público, desde que aprovados em
 avaliação especial de desempenho, por comissão constituída para essa
+finalidade.
 
 § 2º O
 servidor público estável só perderá o cargo: (Acrescido
@@ -4164,16 +4163,20 @@ pelo art. 1º da Emenda Constitucional nº 16, de 4
 de junho de 1999.)
 
 I** - **em
+virtude de sentença transitada em julgado;
 
 II** - **mediante
+processo administrativo em que lhe seja assegurada ampla defesa;
 
 III - mediante
 procedimento de avaliação periódica de desempenho, na forma de lei
+complementar, assegurada ampla defesa.
 
 § 3º Invalidada
 por sentença judicial a demissão de servidor estável, será ele reintegrado e o
 eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem
 direito a indenização, aproveitado em outro cargo ou posto em disponibilidade
+com remuneração proporcional ao tempo de serviço.
 
 § 4º Extinto o
 cargo ou declarada a sua desnecessidade, o servidor estável ficará em
@@ -4186,6 +4189,7 @@ de junho de 1999.)
 servidor público quando investido no mandato de vereador ou vice-prefeito é
 assegurado o exercício funcional em órgãos e entidades da administração direta
 e indireta situados no município do seu domicílio eleitoral, observada a
+compatibilidade de horário.
 
 Será ainda assegurado aos servidores públicos civis e aos empregados nas
 empresas públicas e sociedades de economia mista, integrantes da administração
@@ -4232,6 +4236,7 @@ fundacional situados no município do seu domicílio eleitoral, observada a
 compatibilidade de horários”.
 
 II -
+(SUPRIMIDO) (Revogado)
 
 repouso semanal remunerado, preferencialmente aos domingos, ou concedido aos
 sábados, ao requerimento ao servidor, por motivo de crença religiosa;
@@ -4275,12 +4280,15 @@ pelo art. 1º da Emenda Constitucional nº 16, de 4
 de junho de 1999.)
 
 II - os
+requisitos para investidura;
 
 III - as
+peculiaridades dos cargos.
 
 § 2º A
 participação nos cursos de formação e aperfeiçoamento de servidores, em escolas
 de governo, constituirá um dos requisitos para promoção na carreira, facultada,
+para isso, a celebração de convênios entre os entes da federação.
 
 § 3º Aos
 servidores ocupantes de cargo publico se aplicam as disposições contidas nos
@@ -4295,6 +4303,7 @@ membro de Poder, o detentor de mandato eletivo, os secretários estaduais e
 municipais serão remunerados exclusivamente por subsídio fixado em parcela
 única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio,
 verba de representação ou outra espécie remuneratória, obedecido, em qualquer
+caso, o disposto no art. 37, X e XI da Constituição Federal.
 
 membro de Poder, o detentor de mandato eletivo, os secretários estaduais e
 municipais serão remunerados exclusivamente por subsídio fixado em parcela
@@ -4315,9 +4324,9 @@ art. 97, §§ 6º e 7º, desta Constituição. (Redação
 alterada pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-§ 5º Lei
 estadual ou municipal poderá estabelecer a relação entre a maior e a menor
 remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no
+art. 37, XI da Constituição da República Federativa do Brasil.
 
 § 5º Lei
 estadual ou municipal poderá estabelecer a relação entre a maior e a menor
@@ -4340,15 +4349,14 @@ PÚBLICOS MILITARES**
 **DOS MILITARES DO
 ESTADO**
 
-Art. 100.
 São servidores públicos militares os integrantes da Polícia Militar do Estado.
 
-Art. 100. São
 servidores públicos militares os integrantes da Polícia Militar e do Corpo de
 Bombeiros Militar do Estado.
 
 Art.
 100. São Militares do Estado os membros da Polícia Militar de Pernambuco e do
+Corpo de Bombeiros Militar.
 
 § 1º As patentes, com as prerrogativas, direitos e deveres a
 elas inerentes, são asseguradas em toda sua plenitude, aos oficiais da ativa,
@@ -4369,7 +4377,6 @@ antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e
 transferência para a reserva, sendo transferido para a inatividade, após dois
 anos de afastamento, contínuos ou não.
 
-§ 5˚ O
 oficial da Polícia Militar só perderá o posto e a patente se for julgado
 indigno do oficialato, ou com ele incompatível, por Decisão do Tribunal de
 Justiça Militar, quando este existir, ou do Tribunal de Justiça do Estado,
@@ -4393,7 +4400,6 @@ previsto no parágrafo anterior.
 militar são proibidas a sindicalização e a greve, não podendo, enquanto em
 efetivo exercício, estar filiado a partidos políticos.
 
-§ 8º O Estado promoverá *post mortem* o
 servidor militar que vier a falecer em conseqüência de ferimento recebido em
 luta contra malfeitores, em ações ou operações de manutenção da ordem pública
 ou de defesa civil, de acidentes de serviço ou de moléstia ou doença
@@ -4413,7 +4419,6 @@ cujo valor será igual à remuneração do posto ou graduação a que foi promov
 mortem*, reajustável na mesma época e nos mesmos índices da remuneração dos
 servidores militares em atividade.
 
-§ 10. As
 promoções dos servidores militares serão feitas por merecimento e antiguidade,
 alternadamente, de acordo com o estabelecido em legislação própria.
 
@@ -4427,29 +4432,25 @@ n˚ 8, de 28 de dezembro de 1995.)
 disporá sobre os limites de idade, estabilidade e outras condições de
 transferência do servidor militar para a inatividade.
 
-§ 12. Aplica-se
 aos servidores militares, e no que couber a seus pensionistas, o disposto no art.
 40, §§ 3º, 4º e 5º da Constituição da República e art. 98, § 2º, incisos X e XI
 desta Constituição.
 
-§ 12.
 Aplicam-se aos servidores militares, e no que couber aos seus pensionistas, o
 disposto no art. 40, §§ 3º, 4º e 5º da Constituição da República.
 
 § 12.
 Aplicam-se aos militares, e, no que couber, aos seus pensionistas, o disposto
+no art. 40, §§ 7º e 8º da Constituição da República Federativa do Brasil.
 
-§ 13.
 Aplica-se também aos servidores militares o disposto no § 2º, incisos I, II,
 III, IV, V, VI, e XIII do art. 98, incisos II e III do art. 99 desta
 Constituição, bem como o disposto no inciso XI do art. 37 e no § 11 do art. 42
 da Constituição da República.
 
-§ 13.
 Aplicam-se também aos servidores militares, o disposto no inciso XI do art. 37
 e no § 11 do art. 42 da Constituição da República, além dos seguintes direitos:
 
-§ 13. Aplicam-se,
 também, aos militares de que trata este artigo o disposto nos arts. 14, § 8º;
 37, XI; 40, § 9º; 42, §§ 1º e 2º; 142, §§ 2º e 3º da Constituição da República
 Federativa do Brasil e o art. 171 §§ 2º, 3º, 4º 6º, 7º, 8º, 9º, 10, 11, e 12
@@ -4463,20 +4464,22 @@ Aplica-se, também, aos militares de que trata este artigo o disposto nos arts.
 República Federativa do Brasil e o art. 171, §§ 4º, 6º, 7º, 8º, 9º, 10, 11 e 12
 desta Constituição.
 
-a) licença
 de sessenta dias quando adotar e mantiver sob sua guarda criança de até dois
 anos de idade, na forma da Lei;
 
-b)
+a) (SUPRIMIDA) (Revogado)
+
 disciplinamento idêntico ao aplicável aos servidores públicos civis no tocante
 à licença-prêmio;
 
-c) repouso
+b) (SUPRIMIDA) (Revogado)
+
 semanal remunerado, na forma da legislação própria; (Acrescida
 pelo art. 1º da Emenda Constitucional
 n˚ 8, de 28 de dezembro de 1995.)
 
-§ 14. Os
+c) (SUPRIMIDA) (Revogado)
+
 servidores militares designados para integrar Assistências Militares criadas
 por lei estadual ficarão vinculados ao efetivo da Casa Militar do Governo do
 Estado.
@@ -4488,19 +4491,16 @@ lei de natureza policial militar ou bombeiro militar. (Redação
 alterada pelo art. 2º da Emenda Constitucional
 n˚ 15, de 26 de janeiro de 1999.)
 
-§ 15. Os
 servidores militares serão considerados no exercício de função militar quando
 ocupando o cargo em comissão ou função de confiança declarados de natureza
 policial militar pelo Governador do Estado.
 
-§ 15. Os
 servidores militares serão considerados no exercício de função militar quando
 ocupando cargo em comissão ou função de confiança declarados de natureza
 policial militar ou bombeiro-militar pelo Governador do Estado.
 
 § 15. (REVOGADO)
 
-§ 16. Aos
 oficiais e praças que completarem sessenta anos de idade é dispensada a
 inspeção anual de junta médica para o fim de concessão do auxílio de invalidez.
 
@@ -5365,20 +5365,16 @@ Os projetos de lei relativos ao plano plurianual, as diretrizes orçamentárias,
 ao orçamento anual serão enviados à Assembléia Legislativa nos prazos fixados
 em lei complementar.
 
-Parágrafo
 único.
-A sessão legislativa não será interrompida sem a aprovação
 do projeto de lei de diretrizes orçamentárias.
 
 Parágrafo
 único. (SUPRIMIDO)
 
-§ 1º Até a
 entrada em vigor da lei complementar a que se refere o art. 165 §, 9º I e II,
 da Constituição da República Federativa do Brasil, e a partir do exercício do
 ano 2000 o Estado e os Municípios obedecerão as seguintes normas:
 
-§ 1º Até a
 entrada em vigor da lei complementar a que se refere o art. 165, § 9º, I e II
 da Constituição da República Federativa do Brasil, e a partir do exercício de
 2003, o Estado e os Municípios obedecerão às seguintes normas: (Redação alterada
@@ -5390,13 +5386,11 @@ do exercício de 2008, o Estado e os Municípios, até a vigência de Lei
 Complementar Federal, a que se refere o art. 165, § 9º, I e II, da Constituição
 da República Federativa do Brasil, observarão o seguinte:
 
-I - projeto
 de lei do Plano Plurianual, para vigência, até o final do primeiro exercício
 financeiro do mandato governamental, será encaminhado, até o dia primeiro de
 agosto do primeiro exercício financeiro e devolvido para a sanção até quinze de
 setembro do mesmo ano;
 
-I - o
 projeto de lei do Plano Plurianual, para vigência até o final do primeiro
 exercício financeiro do mandato governamental subseqüente, será encaminhado até
 o dia primeiro de agosto do primeiro exercício financeiro de cada mandato e
@@ -5411,11 +5405,9 @@ mesmo ano; (Redação
 alterada pelo art. 1º da Emenda
 Constitucional n˚ 31, de 27 de junho de 2008.)
 
-II - o
 projeto de lei de Diretrizes orçamentárias será encaminhado, até o dia quinze
 de maio de cada ano e devolvido para sanção até o dia trinta de junho;
 
-II - o
 projeto de lei de Diretrizes Orçamentárias será encaminhado até o dia primeiro
 de agosto de cada ano e devolvido para sanção até o dia quinze de setembro do
 mesmo ano;
@@ -5431,12 +5423,10 @@ devolvido para sanção, até o dia 5 de dezembro do mesmo ano. (Redação alter
 pelo art. 1º da Emenda Constitucional
 n˚ 31, de 27 de junho de 2008.)
 
-III - o
 Projeto de Lei Orçamentária do Estado e dos Municípios será encaminhada até o
 dia trinta de setembro de cada ano e devolvida para sanção até o dia trinta de
 novembro.
 
-III - o
 projeto de Lei Orçamentária Anual do Estado e dos Municípios será encaminhado
 até o dia quinze de outubro de cada ano e devolvido para sanção até o dia
 trinta de novembro do mesmo ano;
@@ -5447,12 +5437,10 @@ encaminhados ao Poder Legislativo e às Câmaras Municipais, respectivamente, at
 o dia 5 de outubro, de cada ano, e devolvido para sanção, até o dia 5 de
 dezembro do mesmo ano;
 
-IV - anualmente,
 até o dia quinze de maio, o Poder Executivo encaminhará ao Poder Legislativo o
 projeto de lei de revisão do Plano Plurianual, que será devolvido até o dia
 trinta de junho.
 
-IV -
 anualmente, a partir do segundo ano do mandato governamental, até o dia
 primeiro de agosto, o Poder Executivo encaminhará ao Poder Legislativo o
 projeto de lei de Revisão da Parcela Anual para o exercício seguinte do Plano
@@ -5690,7 +5678,6 @@ Art. 131.
 A despesa com o pessoal ativo e inativo do Estado e dos Municípios não poderá
 exercer os limites estabelecidos em lei complementar federal.
 
-Parágrafo
 único. A concessão de qualquer vantagem ou aumento de remuneração, a criação de
 cargos ou alteração da estrutura de carreiras, bem como admissão de pessoal, a
 qualquer título pelos órgãos e entidades da administração direta e indireta,
@@ -5700,17 +5687,17 @@ feitas:
 Parágrafo único
 (SUPRIMIDO)
 
-I - se
 houver prévia dotação orçamentária suficiente para atender às projeções de
 despesa de pessoal e aos acréscimos dela decorrentes;
 
 I -
+(SUPRIMIDO) (Revogado)
 
-II - se houver
 autorização específica na lei de diretrizes orçamentárias, ressalvadas as
 empresas públicas e as sociedades de economia mista;
 
 II -
+(SUPRIMIDO) (Revogado)
 
 § 1º A
 concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos,
@@ -5773,14 +5760,13 @@ objeto da redução previsto nos parágrafos antecedentes será considerado
 extinto, vedada a criação de cargo, emprego ou função com atribuições iguais ou
 assemelhadas pelo prazo de quatro anos.
 
-§ 7º É
 vedado o pagamento ao servidor público, ao militar do Estado e aos empregados
+das entidades da administração indireta que recebam transferência do tesouro:
 
 § 7º É vedado o
 pagamento ao servidor público e aos empregados das entidades da administração
 indireta que recebam transferência do tesouro:
 
-I - de
 qualquer adicional relativo a tempo de serviço; (Acrescido
 pelo art. 1º da Emenda Constitucional nº 16,
 de 4 de junho de 1999.)
@@ -5788,18 +5774,16 @@ de 4 de junho de 1999.)
 I - de qualquer
 adicional relativo a tempo de serviço;
 
-II - de
 adicional de inatividade que possibilite proventos superiores aos valores
+percebidos em atividade;
 
 II - de
 adicional de inatividade que possibilite proventos superiores aos valores
 percebidos em atividade;
 
-III - de
 férias e licença-prêmio não gozadas, salvo, quanto a esta última, por motivo de
 falecimento do servidor em atividade
 
-III - de
 férias e licença-prêmio não gozadas, salvo, quanto a esta última, por motivo de
 falecimento do servidor em atividade.
 
@@ -5811,7 +5795,6 @@ anterior. (Acrescido
 pelo art. 3º da Emenda Constitucional n˚ 24,
 de 19 de setembro de 2005.)
 
-§ 9º O
 limite da despesa de pessoal do Poder Legislativo estadual, estabelecido pela
 lei complementar federal de que trata o *caput*, será repartido, ficando o
 equivalente a 55% (cinquenta e cinco por cento) dele reservado à Assembleia
@@ -6679,13 +6662,11 @@ exercício de suas atividades e aos usuários desses serviços.
 **Da Previdência
 Social**
 
-Art. 171. A
 previdência social será prestada pelo Estado e pelos Municípios, aos seus
 servidores, familiares e dependentes, diretamente ou através de institutos de
 previdência ou, ainda, mediante convênios e acordos, e compreenderá, dentro
 outros, os seguintes benefícios, na forma da lei:
 
-Art. 171. Aos
 servidores públicos do Estado, inclusive de suas autarquias e fundações,
 titulares de cargos efetivos, é assegurado regime de previdência de caráter
 contributivo, observados critérios que preservem o equilíbrio financeiro e
@@ -6698,49 +6679,46 @@ regime próprio de previdência social dos servidores titulares de cargos
 efetivos terá caráter contributivo e solidário, mediante contribuição do Estado
 e dos Municípios, de servidores ativos, de aposentados e de pensionistas,
 
-I* -*
 aposentadoria compulsória, por invalidez permanente ou por tempo de serviço;
 
 I - (SUPRIMIDO)
 
-II *-* pensão por
 morte, ao cônjuge sobrevivente e a dependentes definidos em lei;
 
 II -
+(SUPRIMIDO) (Revogado)
 
-III* -*
 licença para tratamento de saúde;
 
 III -
+(SUPRIMIDO) (Revogado)
 
-IV *-*
 licença por motivo de doença em pessoa da família;
 
 IV -
+(SUPRIMIDO) (Revogado)
 
-V *-*
 licença por motivo de gestação;
 
 V - (SUPRIMIDO) (Suprimido
 pelo art. 1º da Emenda Constitucional nº 16, de 4
 de junho de 1999.)
 
-VI *-*
 auxílio-funeral;
 
 VI - (SUPRIMIDO)
 
-VII -
 auxílio-reclusão.
 
 VII -
+(SUPRIMIDO) (Revogado)
 
-Parágrafo
 único. São reconhecidos ao companheiro ou companheira os
 direitos aos benefícios da previdência decorrentes das contribuições
 respectivas.
 
-§ 1º Os
+Parágrafo único. (SUPRIMIDO) (Revogado)
+
 servidores abrangidos pelo regime de previdência de que trata este artigo serão
 aposentados, calculados os seus proventos a partir dos valores fixados na forma
 do § 3º: (Acrescido
@@ -6749,7 +6727,6 @@ de 4 de junho de 1999.)
 
 § 1º O servidor
 
-I - por
 invalidez permanente, sendo os proventos proporcionais ao tempo de
 contribuição, exceto se decorrente de acidente em serviço, moléstia
 profissional ou doença grave, contagiosa ou incurável, especificadas em lei;
@@ -6763,7 +6740,6 @@ realização de avaliações periódicas para verificação da continuidade das
 inciso I do § 1º do art. 40 da Constituição Federal com redação dada pela Emenda
 Constitucional nº 41, de 19 de dezembro de 2003.)
 
-II -
 compulsoriamente, aos setenta anos de idade, com proventos proporcionais ao
 tempo de contribuição;
 
@@ -6784,7 +6760,6 @@ b) sessenta e
 cinco anos de idade, se homem, e sessenta anos de idade, se mulher, com
 proventos proporcionais ao tempo de contribuição.
 
-§ 2º Os
 proventos de aposentadoria e as pensões, por ocasião de sua concessão, não
 poderão exceder a remuneração do respectivo servidor, no cargo efetivo em que
 se deu a aposentadoria ou que serviu de referência para a concessão da pensão.
@@ -6794,7 +6769,6 @@ proventos de aposentadoria não poderão ser inferiores ao valor mínimo a que s
 refere o § 2º do art. 201 da Constituição da República ou superiores ao limite
 máximo estabelecido para o Regime Geral de Previdência Social, observado o
 
-§ 3º Os
 proventos de aposentadoria, por ocasião de sua concessão, serão calculados com
 base na remuneração do servidor no cargo efetivo em que se der a aposentadoria
 e, na forma da lei, corresponderão à totalidade da remuneração.
@@ -6806,7 +6780,6 @@ para cálculo de proventos de aposentadoria serão disciplinadas em leis do
 do art. 40 da Constituição Federal com redação dada pela Emenda Constitucional
 nº 41, de 19 de dezembro de 2003.)
 
-§ 4º É
 vedada a adoção de requisitos e critérios diferenciados para a concessão de
 aposentadoria aos abrangidos pelo regime de que trata este artigo, ressalvados
 os casos de atividades exercidas exclusivamente sob condições especiais que
@@ -7050,7 +7023,6 @@ Municípios observarão o disposto na lei complementar federal de que trata o §
 pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-Art. 172. É
 assegurado o reajustamento dos benefícios para preservar-lhes, em caráter
 permanente, o valor real conforme critérios definidos em lei, obedecido o
 disposto no art. 40, §§ 4º e 5º da Constituição da República.
@@ -7062,32 +7034,31 @@ verificar o óbito. (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
-§ 1º É
 garantida, para efeito de aposentadoria, a contagem recíproca de tempo na
 administração pública e na atividade privada, rural ou urbana, hipótese em que
 os diversos sistemas de previdência social se compensarão financeiramente,
 segundo critérios estabelecidos em lei.
 
 § 1º
+(SUPRIMIDO) (Revogado)
 
-§ 2º Nenhum
 benefício de prestação continuada terá valor mensal inferior ao salário-mínimo.
 
 § 2º (SUPRIMIDO) (Suprimido
 pelo art. 1º da Emenda Constitucional nº 16, de 4 de
 junho de 1999.)
 
-§ 3º É
 vedada a subvenção do poder público estadual ou municipal às entidades de
 previdência privada com fins lucrativos*.*
 
 § 3º
+(SUPRIMIDO) (Revogado)
 
-§ 4º A
 gratificação natalina dos aposentados e pensionistas terá por base o valor dos
 proventos e pensões do mês de dezembro de cada ano.
 
 § 4º
+(SUPRIMIDO) (Revogado)
 
 de Pernambuco, seus Municípios e respectivas autarquias e fundações,
 contribuirão mensalmente mediante o recolhimento de, no mínimo, dois por cento
@@ -8972,7 +8943,6 @@ Art. 36.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 37. Lei
 Ordinária, dentro de cento e oitenta dias da promulgação da Constituição do
 Estado, organizará em carreira, o Serviço de Psicopatologia Forense criado com
 a finalidade de realizar perícia para apoio técnico-científico a órgãos da
@@ -8984,7 +8954,6 @@ Art. 37.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. Os atuais exercentes da atividade profissional da
 área específica de Psicopatologia Forense passarão a denominar-se Perito
 Psicopatologista Forense.
