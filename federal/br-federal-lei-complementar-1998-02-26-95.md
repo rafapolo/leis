@@ -58,7 +58,11 @@ IV - o mesmo assunto não poderá ser disciplinado por mais de uma lei, exceto q
 
 Art. 8º A vigência da lei será indicada de forma expressa e de modo a contemplar prazo razoável para que dela se tenha amplo conhecimento, reservada a cláusula "entra em vigor na data de sua publicação" para as leis de pequena repercussão.
 
-Art. 9º [redação anterior não preservada na fonte]
+§ 1º A contagem do prazo para entrada em vigor das leis que estabeleçam período de vacância far-se-á com a inclusão da data da publicação e do último dia do prazo, entrando em vigor no dia subseqüente à sua consumação integral.
+
+§ 2º As leis que estabeleçam período de vacância deverão utilizar a cláusula ‘esta lei entra em vigor após decorridos (o número de) dias de sua publicação oficial’ [.](http://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-107-26-abril-2001-350137-norma-pl.html)
+
+Art. 9º A cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas.
 
 Parágrafo único. [(VETADO na Lei Complementar nº 107, de 26/4/2001)](http://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-107-26-abril-2001-350137-norma-pl.html)
 
@@ -110,7 +114,9 @@ d) escolher termos que tenham o mesmo sentido e significado na maior parte do te
 
 e) usar apenas siglas consagradas pelo uso, observado o princípio de que a primeira referência no texto seja acompanhada de explicitação de seu significado;
 
-f) [redação anterior não preservada na fonte]
+f) grafar por extenso quaisquer referências a números e percentuais, exceto data, número de lei e nos casos em que houver prejuízo para a compreensão do texto;
+
+g) indicar, expressamente o dispositivo objeto de remissão, em vez de usar as expressões ‘anterior’, ‘seguinte’ ou equivalentes;
 
 III - para a obtenção de ordem lógica:
 
@@ -130,15 +136,19 @@ Art. 12. A alteração da lei será feita:
 
 I - mediante reprodução integral em novo texto, quando se tratar de alteração considerável;
 
-II – [redação anterior não preservada na fonte]
+II – mediante revogação parcial;
 
 III - nos demais casos, por meio de substituição, no próprio texto, do dispositivo alterado, ou acréscimo de dispositivo novo, observadas as seguintes regras:
 
-b) [redação anterior não preservada na fonte]
+a) (Revogado)
 
-c) [redação anterior não preservada na fonte]
+b) é vedada, mesmo quando recomendável, qualquer renumeração de artigos e de unidades superiores ao artigo, referidas no inciso V do art. 10, devendo ser utilizado o mesmo número do artigo ou unidade imediatamente anterior, seguido de letras maiúsculas, em ordem alfabética, tantas quantas forem suficientes para identificar os acréscimos;
 
-d) [redação anterior não preservada na fonte]
+c) é vedado o aproveitamento do número de dispositivo revogado, vetado, declarado inconstitucional pelo Supremo Tribunal Federal ou de execução suspensa pelo Senado Federal em face de decisão do Supremo Tribunal Federal, devendo a lei alterada manter essa indicação, seguida da expressão ‘revogado’, ‘vetado’, ‘declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal’, ou ‘execução suspensa pelo Senado Federal, na forma do art. 52, X, da Constituição Federal’;
+
+d) é admissível a reordenação interna das unidades em que se desdobra o artigo, identificando-se o artigo assim modificado por alteração de redação, supressão ou acréscimo com as letras ‘NR’ maiúsculas, entre parênteses, uma única vez ao seu final, obedecidas, quando for o caso, as prescrições da alínea "c".
+
+Parágrafo único. O termo ‘dispositivo’ mencionado nesta Lei refere-se a artigos, parágrafos, incisos, alíneas ou itens.
 
 CAPÍTULO III
 
@@ -148,7 +158,9 @@ Seção I
 
 Da Consolidação das Leis
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. As leis federais serão reunidas em codificações e consolidações, integradas por volumes contendo matérias conexas ou afins, constituindo em seu todo a Consolidação da Legislação Federal.
+
+§ 1º A consolidação consistirá na integração de todas as leis pertinentes a determinada matéria num único diploma legal, revogando-se formalmente as leis incorporadas à consolidação, sem modificação do alcance nem interrupção da força normativa dos dispositivos consolidados.
 
 § 2º Preservando-se o conteúdo normativo original dos dispositivos consolidados, poderão ser feitas as seguintes alterações nos projetos de lei de consolidação:
 
@@ -172,15 +184,27 @@ IX – supressão de dispositivos declarados inconstitucionais pelo Supremo Trib
 
 X – indicação de dispositivos não recepcionados pela Constituição Federal;
 
-Art. 14 [redação anterior não preservada na fonte]
+XI – declaração expressa de revogação de dispositivos implicitamente revogados por leis posteriores.
 
-I – [redação anterior não preservada na fonte]
+§ 3º As providências a que se referem os incisos IX, X e XI do § 2o deverão ser expressa e fundadamente justificadas, com indicação precisa das fontes de informação que lhes serviram de base.
 
-II – [redação anterior não preservada na fonte]
+Art. 14. Para a consolidação de que trata o art. 13 serão observados os seguintes procedimentos:
+
+I – O Poder Executivo ou o Poder Legislativo procederá ao levantamento da legislação federal em vigor e formulará projeto de lei de consolidação de normas que tratem da mesma matéria ou de assuntos a ela vinculados, com a indicação precisa dos diplomas legais expressa ou implicitamente revogados;
+
+II – a apreciação dos projetos de lei de consolidação pelo Poder Legislativo será feita na forma do Regimento Interno de cada uma de suas Casas, em procedimento simplificado, visando a dar celeridade aos trabalhos;
+
+III – (Revogado)
+
+§ 1º Não serão objeto de consolidação as medidas provisórias ainda não convertidas em lei.
+
+§ 2º A Mesa Diretora do Congresso Nacional, de qualquer de suas Casas e qualquer membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional poderá formular projeto de lei de consolidação.
 
 § 3º Observado o disposto no inciso II do caput, será também admitido projeto de lei de consolidação destinado exclusivamente à:
 
 I – declaração de revogação de leis e dispositivos implicitamente revogados ou cuja eficácia ou validade encontre-se completamente prejudicada;
+
+II – inclusão de dispositivos ou diplomas esparsos em leis preexistentes, revogando-se as disposições assim consolidadas nos mesmos termos do § 1o do art. 13.
 
 § 4º [(VETADO na Lei Complementar nº 107, de 26/4/2001)](http://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-107-26-abril-2001-350137-norma-pl.html)
 
