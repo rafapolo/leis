@@ -512,7 +512,7 @@ Art. 134. As férias serão concedidas por ato do empregador, em um só período
 
 § 5º
 
-Art. 135 [redação anterior não preservada na fonte]
+Art. 135. A concessão das férias será participada, por escrito, ao empregado, com antecedência de, no mínimo, 30 (trinta) dias. Dessa participação o interessado dará recibo.
 
 § 1º O empregado não poderá entrar no gozo das férias sem que apresente ao empregador sua Carteira de Trabalho e Previdência Social, para que nela seja anotada a respectiva concessão.
 
