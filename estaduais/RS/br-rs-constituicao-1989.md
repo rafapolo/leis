@@ -2324,29 +2324,14 @@ Seção I
 
 Disposições Gerais
 
-Art. 91. São órgãos do Poder Judiciário do Estado:
-
-I - o Tribunal de Justiça;
-
-II - o Tribunal de Alçada;
-
-III - o Tribunal Militar do Estado;
-
-IV - os Juízes de Direito;
-
-V - os Tribunais do Júri;
-
-VI - os Conselhos de Justiça Militar;
-
-VII - os Juizados Especiais e de Pequenas Causa s;
-
-VIII - os Juízes Togados com jurisdição limitada.
-
 Art. 91. São órgãos do
+Poder Judiciário do Estado:
 
 I - o Tribunal de Justiça; (Redação
 dada pela Emenda Constitucional n.º 22, de
 11/12/97 )
+
+II - o Tribunal Militar do Estado; (Declarada a constitucionalidade do dispositivo, aditando-lhe a expressão “instituído(s) por lei”, na ADI n.º 4360/STF, DJE de 08/01/24)
 
 III - os Juízes de Direito; (Redação
 dada pela Emenda Constitucional n.º 22, de
@@ -2356,11 +2341,16 @@ IV - os Tribunais do Júri; (Redação
 dada pela Emenda Constitucional n.º 22, de
 11/12/97 )
 
+V - os Conselhos de Justiça Militar; (Declarada a constitucionalidade do dispositivo, aditando-lhe a expressão “instituído(s) por lei”, na ADI n.º 4360/STF, DJE de 08/01/24)
+
+VI - os Juizados Especiais e de Pequenas Causas;
+
+VII - os Juízes Togados com Jurisdição limitada.
+
 Parágrafo único.
 Os Tribunais de segunda instância têm sede na Capital do Estado e
 jurisdição em todo o território estadual.
 
-Art. 92. No Tribunal de Justiça e no Tribunal de Alçada serão
 constituídos órgãos especiais, com o mínimo de onze e o máximo de vinte e cinco
 membros, para exercício das atribuições administrativas e jurisdicionais de
 competência do Tribunal Pleno, exceto a eleição dos órgãos dirigentes de cada
@@ -2369,6 +2359,7 @@ Tribunal.
 Art. 92. No Tribunal de Justiça será constituído órgão
 especial, com no mínimo de onze e o máximo de vinte e cinco membros, para
 exercício das atribuições administrativas e jurisdicionais de competência do
+Tribunal Pleno, exceto a eleição dos órgãos dirigentes do Tribunal.
 
 Parágrafo único.
 As decisões administrativas, bem como as de concurso em fase recursal
@@ -2489,6 +2480,7 @@ parâmetros constitucionais e legais, bem como as diretrizes orçamentárias:
 seus membros e dos Tribunais inferiores;
 
 a) a alteração do número de seus membros e do Tribunal
+Militar;
 
 b) a criação e a extinção de cargos nos órgãos do
 Poder Judiciário estadual e a fixação dos vencimentos de seus membros;
@@ -2509,6 +2501,7 @@ em especial as aplicáveis aos Juizados Especiais e de Pequenas Causas;
 
 g) normas de processo e de procedimento, cível e
 penal, de competência legislativa concorrente do Estado, em especial as
+aplicáveis aos Juizados Especiais;
 
 VI - estabelecer o sistema de controle orçamentário
 interno do Poder Judiciário, para os fins previstos no art. 74 da Constituição
@@ -2520,6 +2513,7 @@ na lei de diretrizes orçamentárias;
 
 Tribunal Militar do Estado, as propostas orçamentárias do Poder Judiciário,
 dentro dos limites estipulados conjuntamente com os demais Poderes, na lei de
+diretrizes orçamentárias; (Declarada a inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
 VIII - eleger dois Desembargadores e dois Juízes de
 Direito e elaborar a lista sêxtupla para o preenchimento da vaga destinada aos
@@ -2573,6 +2567,7 @@ XIII - julgar, em grau de
 recurso, matéria cível e penal não atribuída ao Tribunal de Alçada;
 
 XIII - julgar, em grau de recurso, matéria cível e
+penal de sua competência;
 
 através de seu Presidente, no prazo máximo de trinta dias, todas as informações
 que a Assembleia Legislativa solicitar a respeito dos serviços a cargo do Poder
@@ -2658,52 +2653,48 @@ Tribunal de Alçada
 (Vide Emenda Constitucional n.º 24, de
 08/12/98 )
 
-Art. 96. O Tribunal de Alçada é
 constituído de Juízes, cujo número será definido em lei, escolhidos nos termos
+da Constituição Federal. (Revogado)
 
-Art. 97. Compete ao Tribunal de
 Alçada, além do que lhe atribuem esta Constituição e a lei, julgar em grau de
+recurso: (Revogado)
 
-I - as ações de procedimento
+sumaríssimo em razão da matéria; (Revogado)
 
-II - as ações possessórias, de
+nunciação de obra nova e de usucapião; (Revogado)
 
-III - as ações relativas à compra
 e venda com reserva de domínio, à promessa de compra e venda, a consórcio de
 veículos, a locação, inclusive arrendamento mercantil, e a alienação fiduciária; (REVOGADO
 pela Emenda Constitucional n.º 22, de
 11/12/97 ) (Vide Emenda Constitucional n.º 24, de
 08/12/98 )
 
-IV - as ações de acidente do
 trabalho, qualquer que seja seu fundamento; (REVOGADO
 pela Emenda Constitucional n.º 22, de
 11/12/97 ) (Vide Emenda Constitucional n.º 24, de
 08/12/98 )
 
-V - as ações de execução e as
 relativas à existência, validade e eficácia de título executivo extrajudicial,
 exceto as pertinentes a matéria fiscal de competência do Estado; (REVOGADO
 pela Emenda Constitucional n.º 22, de
 11/12/97 ) (Vide Emenda Constitucional n.º 24, de
 08/12/98 )
 
-VI - as ações relativas à
+competência fiscal dos Municípios; (Revogado)
 
-VII - os processos cautelares, os
 embargos de terceiros e as suspeições e impedimentos de Juízes, nos feitos de
 sua competência; (REVOGADO
 pela Emenda Constitucional n.º 22, de
 11/12/97 ) (Vide Emenda Constitucional n.º 24, de
 08/12/98 )
 
-VIII - os crimes contra o
 patrimônio, seja qual for a natureza da pena cominada, excluído o de roubo
+qualificado por lesão corporal grave ou morte; (Revogado)
 
-IX - as demais infrações a que
 não seja cominada pena de reclusão superior a quatro anos, com exceção dos
 crimes e contravenções relativos a entorpecentes e drogas afins, a falências,
 contra os costumes, os dolosos contra a vida e os de responsabilidade dos servidores
+públicos estaduais. (Revogado)
 
 Seção IV
 
@@ -2754,10 +2745,10 @@ Art.
 cada Município que dispuser de serviços judiciários, haverá um ou mais
 Tribunais do Júri, com a organização e as atribuições estabelecidas em lei.
 
-Art. 102. Os Juizados Especiais e de Pequenas Causas terão
 composição e competência definidas em lei.
 
 Art. 102. Os Juizados
+Especiais terão composição e competência definidos em lei.
 
 § 1.º A lei
 disporá sobre a forma de eleição e de investidura dos juízes leigos.
@@ -2793,13 +2784,11 @@ Constituição Federal, terá como órgãos de primeiro grau os Conselhos de Jus
 e como órgão de segundo grau o Tribunal Militar do Estado. (Declarada a constitucionalidade do dispositivo,
 aditando-lhe a expressão “instituído(s) por lei”, na ADI n.º 4360/STF, DJE de 08/01/24)
 
-§ 1.º O
 Tribunal Militar do Estado compor-se-á de sete Juízes, sendo quatro militares e
 três civis, todos de investidura vitalícia, nomeados pelo Governador do Estado, depois de
 aprovada a escolha pela Assembleia Legislativa. (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 725/STF, DJE de 04/09/98)
 
-§ 2.º A escolha
 dos Juízes militares será feita dentre coronéis da ativa, pertencentes ao
 Quadro de Oficiais de Polícia Militar, da Brigada Militar. (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
@@ -2807,21 +2796,19 @@ inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 § 2.º A escolha dos Juízes militares será feita
 dentre coronéis da ativa pertencentes ao Quadro de Oficiais da Brigada Militar
 
-§ 3.º Os Juízes civis
 serão escolhidos dentre membros do Ministério Público, advogados de notório
 saber jurídico e ilibada conduta, com mais de dez anos de efetiva atividade
 profissional, e dentre Juízes-Auditores, assegurada a estes, obrigatoriamente,
 uma vaga. ( Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 725/STF, DJE de 04/09/98)
 
-§ 4.º A
 estrutura dos órgãos da Justiça Militar, as atribuições de seus membros e a
 carreira de Juiz-Auditor serão estabelecidas na Lei de Organização Judiciária, de
 iniciativa do Tribunal de Justiça. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 4360/STF,
 DJE de 08/01/24)
 
-§ 5.º Os Juízes do Tribunal Militar do Estado terão
 vencimento, vantagens, direitos, garantias, prerrogativas e impedimentos iguais
+aos Desembargadores do Tribunal de Justiça. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
 Art. 105. Compete à Justiça Militar Estadual
 processar e julgar os servidores militares estaduais nos crimes militares
