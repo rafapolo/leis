@@ -376,6 +376,8 @@ Art. 50 – O período presidencial durará quatro anos, não podendo ser reelei
 
 Art. 51 – O Presidente deixará o exercício de suas funções no mesmo dia em que expirar o período presidencial, sucedendo-lhe o recém-eleito, e na falta ou impedimento deste, o substituto legal, nos termos do art. 49.
 
+Parágrafo único - (Revogado)
+
 Dispositivo suprimido:
 
 “Parágrafo único – O primeiro período presidencial terminará no dia 7 de setembro de 1894.”
