@@ -2122,6 +2122,8 @@ Violação de direito autoral
 
 Art. 184. Violar direitos de autor e os que lhe são conexos:
 
+Pena - detenção, de 3 (três) meses a 1 (um) ano, ou multa.
+
 § 1º Se a violação consistir em reprodução total ou parcial, com intuito de lucro direto ou indireto, por qualquer meio ou processo, de obra intelectual, interpretação, execução ou fonograma, sem autorização expressa do autor, do artista intérprete ou executante, do produtor, conforme o caso, ou de quem os represente:
 
 Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. [(Parágrafo único transformado em § 1º pela Lei nº 8.635, de 16/3/1993,](https://www2.camara.leg.br/legin/fed/lei/1993/lei-8635-16-marco-1993-363213-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 10.695, de 1º/7/2003, publicada no DOU de 2/7/2003, em vigor 30 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10695-1-julho-2003-329840-norma-pl.html)
@@ -2132,9 +2134,21 @@ Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa. [(Parágrafo único tr
 
 Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
 
+§ 4º O disposto nos §§ 1º, 2º e 3º não se aplica quando se tratar de exceção ou limitação ao direito de autor ou os que lhe são conexos, em conformidade com o previsto na Lei nº 9.610, de 19 de fevereiro de 1998, nem a cópia de obra intelectual ou fonograma, em um só exemplar, para uso privado do copista, sem intuito de lucro direto ou indireto.
+
 Usurpação de nome ou pseudônimo alheio
 
-Art. 186 [redação anterior não preservada na fonte]
+Art. 185. (Revogado)
+
+Art. 186. Procede-se mediante:
+
+I - queixa, nos crimes previstos no caput do art. 184;
+
+II - ação penal pública incondicionada, nos crimes previstos nos §§ 1º e 2º do art. 184;
+
+III - ação penal pública incondicionada, nos crimes cometidos em desfavor de entidades de direito público, autarquia, empresa pública, sociedade de economia mista ou fundação instituída pelo Poder Público;
+
+IV - ação penal pública condicionada à representação, nos crimes previstos no § 3º do art. 184.
 
 CAPÍTULO II
 
