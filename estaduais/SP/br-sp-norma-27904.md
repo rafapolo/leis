@@ -1,16 +1,14 @@
 # LEI Nº 4.302, DE 15 DE OUTUBRO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 127, de 1984, do Deputado Luiz Máximo)
 
 ### _Dá denominação de "Prof. Elyseu Simões Machado" à EEPG Cidade A.E.Carvalho, no Distrito de São Miguel Paulista, na Capital._
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
-
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
 **Artigo 1º -** Passa a denominar-se "Prof. Elyseu Simões Machado" a Escola Estadual de 1º Grau Cidade A.E. Carvalho, no Distrito de São Miguel Paulista, na Capital.
-
-_\- Vide [Decreto nº 24.563, de 27/12/1985](http://www.al.sp.gov.br/norma?id=53175), que revogou a criação da EEPG Cidade A.E. Carvalho._
 
 **Artigo 2º -** Esta lei entrará em vigor na data de sua publicação.
 
