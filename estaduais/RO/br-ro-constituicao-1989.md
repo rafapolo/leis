@@ -346,7 +346,7 @@ Art. 127. O Estado e os Municípios poderão instituir os tributos previstos nos
 
 melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. (NR dada pela EC nº 153, de 29/06/2022 – DO-e-ALE. nº 115 - Suplemento, de 30/06/2022) Redação anterior: b) um quinto, de acordo com o que dispuser a lei estadual.
 
-Art.128 [redação anterior não preservada na fonte]
+Art.128. REVOGADO Dispositivo Revogado: Art. 128 Estado e os Municípios poderão instituir contribuições sociais cobradas de seus servidores civis e militares, ativos, inativos e pensionistas, para custeio, em benefícios destes, aplicando as regras estabelecidas quanto a base de cálculo e alíquotas de contribuições previdenciárias, previstas na Constituição Federal e legislação federal pertinente. (NR dada pela EC nº 40, 18/01/2006 – D.O.E. nº 439, de 20/01/2006) Redação anterior: Art. 128. O Estado e os Municípios poderão instituir contribuições cobradas de seus servidores civis e militares, ativos, para custeio, em benefício destes, limitados a até dez por cento dos ganhos habituais do servidor, a qualquer título, nos termos do § 11, do Art. 201, da Constituição Federal. Redação anterior: Art.128. O Estado e os Municípios poderão instituir contribuições cobradas de seus servidores para custeio, em benefício destes, de sistema de previdência e assistência social, mediante lei respectiva, limitados a até dez por cento do salário-base do servidor.
 
 SEÇÃO II DAS LIMITAÇÕES DO PODER DE TRIBUTAR
 
