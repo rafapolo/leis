@@ -840,6 +840,8 @@ Disposições Especiais
 
 Sociedades de Economia Mista e Empreendimentos Florestais
 
+Art. 54. (Revogado)
+
 Parágrafo único. A correção monetária das florestas obedecerá ao disposto neste Capítulo e nos artigos 1º a 7º do Decreto-Lei nº 1.483, de 6 de outubro de 1976, com exceção do § 1º, do artigo 3º, que passará a vigorar com a seguinte redação, observado, quanto ao aumento de capital, o disposto no artigo 63 e seus §§ 1º a 5º e 7º a 9º deste Decreto-Lei:
 
 "O acréscimo de valor previsto neste artigo não será computado na determinação do lucro real e sua contrapartida constituirá reserva de capital que somente poderá ser utilizada para absorção de prejuízos ou incorporação ao capital social".

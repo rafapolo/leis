@@ -245,6 +245,8 @@ Art. 21. A retenção do imposto na fonte sobre rendimentos de títulos de renda
 
 Parágrafo único. O disposto neste artigo aplica-se, inclusive, aos deságios percebidos por pessoas físicas quando da negociação de debêntures colocadas no mercado através de instituições financeiras autorizadas.
 
+Art. 22. (Revogado)
+
 Art. 23. Não estão sujeitos ao desconto do imposto de renda na fonte os lucros, os dividendos, as bonificações em dinheiro e quaisquer outros interesses distribuídos por pessoa jurídica a outra pessoa jurídica, em decorrência de participação societária ou acionária.
 
 Art. 24. Fica excluído da restrição contida no § 3º do artigo 3º do Decreto-lei nº 1.109, de 26 de junho de 1970, no caso de extinção da pessoa jurídica, o valor dos aumentos de capital que esta houver realizado com a incorporação de ações ou quotas bonificadas por sociedade de que seja sócia ou acionista, desde que essas bonificações derivem de aumentos de capital realizados com sujeição à norma restritiva mencionada.
