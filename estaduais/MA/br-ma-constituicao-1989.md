@@ -452,6 +452,8 @@ rentes de transformação ou reclassificação do cargo ou função em que se de
 
 § 5° No caso de extinção de cargo, emprego ou função, em que se deu a aposentadoria, será assegurado ao servidor apo- sentado a equiparação ao cargo de atividade correlata, também assegurado ao inativo quaisquer benefícios ou vantagens poste- riormente concedidas.
 
+§ 6° O servidor, após sessenta dias decorridos da apresentação do pedido de aposentadoria voluntária, instruído com prova de ter completado o tempo de serviço necessário à obtenção do direito, poderá cessar o exercício da função pública, independente de qual- quer formalidade e sem prejuízo de sua remuneração.
+
 Art. 23 [redação anterior não preservada na fonte]
 
 § 1° O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa.
