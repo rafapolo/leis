@@ -50,6 +50,8 @@ Dispositivo revogado:
 
 Parágrafo único – A exigência de classificação mínima para o exercício de cada cargo em comissão, prevista no artigo, não se aplica ao funcionário já integrante do Quadro Permanente de Tributação, Fiscalização e Arrecadação na data desta Lei.”
 
+Art. 4º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – O exercício das funções de Assistente- Administrativo Fiscal, de Coordenador de Grupo Fiscal ou de Fiscalização, de Funções Técnicas (FT-1 a FT-6) ou de Funções Especiais, equipara-se ao exercício de cargo em comissão para os efeitos do disposto no artigo 22 da Lei nº 5.945, de 11 de julho de 1972, com a redação do artigo 12, da Lei nº 8.019, de 23 de julho de 1981.
