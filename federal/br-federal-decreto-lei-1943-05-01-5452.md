@@ -2306,6 +2306,8 @@ II - trinta dias aos que perceberem por quinzena ou mês, ou que tenham mais de 
 
 Art. 488. O horário normal de trabalho do empregado, durante o prazo do aviso, e se a rescisão tiver sido promovida pelo empregador, será reduzido de 2 (duas) horas diárias, sem prejuízo do salário integral.
 
+Parágrafo único. É facultado ao empregado trabalhar sem a redução das 2 (duas) horas diárias previstas neste artigo, caso em que poderá faltar ao serviço, sem prejuízo do salário integral, por 1 (um) dia, na hipótese do inciso I, e por 7 (sete) dias corridos, na hipótese do inciso II do art. 487 desta Consolidação.
+
 Art. 489. Dado o aviso prévio, a rescisão torna-se efetiva depois de expirado o respectivo prazo, mas, se a parte notificante reconsiderar o ato, antes do seu termo, à outra parte é facultado aceitar ou não a reconsideração.
 
 Parágrafo único. Caso seja aceita a reconsideração ou continuando a prestação depois de expirado o prazo, o contrato continuará a vigorar, como se o aviso não tivesse sido dado.
