@@ -102,6 +102,8 @@ Parágrafo único. No caso de que trata este artigo, quando o débito for superi
 
 Art. 18. Fica o Poder Executivo autorizado a abrir, pelo Ministério da Fazenda, o crédito especial de Cr$5.000.000.000 (cinco bilhões de cruzeiros) para vigorar no período de 1º de janeiro de 1967 a 31 de dezembro de 1968, para atender à restituição do imposto de renda descontado ou recolhido a maior nos exercícios financeiros até o de 1967.
 
+Art. 19. (Revogado)
+
 Art. 20. Fica o Ministro da Fazenda autorizado a vender Obrigações do Tesouro para o efeito de cobrir aplicações do Banco Nacional do Desenvolvimento Econômico, previstas em orçamento de investimentos aprovado pelo Conselho Monetário Nacional, para cuja cobertura sejam necessários recursos adicionais aos provenientes da Reserva Monetária do Banco Central e por força do artigo 2º deste Decreto-lei.
 
 Art. 21. Os Estados, o Distrito Federal e os Municípios poderão incorporar diretamente à sua receita o produto de retenção na fonte do imposto de renda incidente sobre os proventos de seus servidores, ou sobre as obrigações de sua dívida pública, desde que se comprometam a comunicar, até 28 de fevereiro de cada ano, à repartição competente do Ministério da Fazenda, em relação nominal, os rendimentos pagos no ano anterior e o montante do imposto retido de cada beneficiário, na forma estabelecida no Regulamento.

@@ -16,6 +16,8 @@ Art. 1º O imposto de renda das pessoas jurídicas, seja comercial ou civil o se
 
 § 4º O disposto neste artigo não se aplica às pessoas jurídicas tributadas com alíquotas especiais outorgadas por prazo certo ou com as previstas no artigo 1º do Decreto-Lei nº 1.382, de 26 de dezembro de 1974, no artigo 4º do Decreto-Lei nº 1.682, de 7 de maio de 1979, e no artigo 1º do Decreto-Lei nº 1.662, de 2 de fevereiro de 1979, com a redação dada pelo artigo 3º do Decreto-Lei nº 1.682, de 7 de maio de 1979.
 
+Art. 2º (Revogado)
+
 Art. 3º Sendo o imposto calculado na declaração de rendimentos maior que o imposto pago como antecipação, o saldo poderá ser distribuído, dentro do exercício financeiro correspondente, em parcelas mensais de valor não inferior ao mínimo permitido na legislação.
 
 Parágrafo único. As quotas do imposto vencerão no dia 20 (vinte) de cada um dos meses subseqüentes ao da entrega da declaração de rendimentos.
@@ -24,7 +26,7 @@ Art. 4º O valor estabelecido no artigo 19 do Decreto-Lei nº 62, de 21 da novem
 
 Art. 5º Os débitos fiscais, decorrentes de tributos ou penalidades, não liquidados até o vencimento, serão atualizados monetariamente, na data do efetivo pagamento, observadas, no que não contrariem este artigo, as disposições da Lei nº 4.357, de 16 de julho de 1964, com as alterações posteriormente introduzidas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A atualização monetária será o resultado da multiplicação do débito pelo coeficiente obtido com a divisão do valor nominal reajustado de uma Obrigação Reajustável do Tesouro Nacional (ORTN) no mês em que se efetivar o pagamento, pelo valor da mesma Obrigação no mês em que o débito deveria ter sido pago.
 
 § 2º Para os efeitos deste artigo, no caso de declaração de rendimentos apresentada fora do prazo estabelecido, considerar-se-á vencido o debito dela decorrente a partir do terceiro mês seguinte ao vencimento do prazo para a entrega da mencionada declaração, salvo se a legislação fixar expressamente a data em que o tributo deveria ter sido pago.
 
