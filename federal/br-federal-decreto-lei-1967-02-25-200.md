@@ -144,7 +144,7 @@ DO PLANEJAMENTO, DO ORÇAMENTO-PROGRAMA E DA PROGRAMAÇÃO FINANCEIRA
 
 Art. 15. A ação administrativa do Poder Executivo obedecerá a programas gerais, setoriais e regionais de duração plurianual, elaborados através dos órgãos de planejamento, sob a orientação e a coordenação superiores do Presidente da República.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Cabe a cada Ministro de Estado orientar e dirigir a elaboração do programa setorial e regional correspondente a seu Ministério e ao Ministro de Estado, Chefe da Secretaria de Planejamento, auxiliar diretamente o Presidente da República na coordenação, revisão e consolidação dos programas setoriais e regionais e na elaboração da programação geral do Governo.
 
 § 2º Com relação à Administração Militar, observar-se-á a finalidade precípua que deve regê-la, tendo em vista a destinação constitucional das Forças Armadas, sob a responsabilidade dos respectivos Ministros, que são os seus Comandantes Superiores. ([Parágrafo com redação dada pelo Decreto-Lei nº 900, de 29/9/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-900-29-setembro-1969-375217-norma-pe.html)
 
@@ -372,11 +372,15 @@ Ministério da Marinha
 
 Ministério do Exército
 
+Ministério da Aeronáutica.
+
+Parágrafo único. Os titulares dos Ministérios são Ministros de Estado (Art. 20).
+
 Art. 36. Para auxiliá-lo na coordenação de assuntos afins ou interdependentes, que interessem a mais de um Ministério, o Presidente da República poderá incumbir de missão coordenadora um dos Ministros de Estado, cabendo essa missão, na ausência de designação específica ao Ministro de Estado Chefe da Secretaria de Planejamento.
 
 § 1º O Ministro Coordenador, sem prejuízo das atribuições da Pasta ou órgão de que for titular atuará em harmonia com as instruções emanadas do Presidente da República, buscando os elementos necessários ao cumprimento de sua missão mediante cooperação dos Ministros de Estado em cuja área de competência estejam compreendidos os assuntos objeto de coordenação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Ministro Coordenador formulará soluções para a decisão final do Presidente da República.
 
 Art. 37. O Presidente da República poderá prover até 4 (quatro) cargos de Ministro Extraordinário para o desempenho de encargos temporários de natureza relevante.
 
@@ -528,9 +532,9 @@ II - Mercado de trabalho; política de emprego.
 
 III - Política salarial.
 
-IV - [redação anterior não preservada na fonte]
+IV - Política de imigração.
 
-V - [redação anterior não preservada na fonte]
+V - Colaboração com o Ministério Público junto à Justiça do Trabalho.
 
 MINISTÉRIO DA PREVIDÊNCIA E ASSISTÊNCIA SOCIAL
 
@@ -1419,6 +1423,8 @@ CAPÍTULO VI
 DOS NOVOS MINISTÉRIOS E DOS CARGOS
 
 Art. 199. Ficam criados:
+
+I - (Revogado)
 
 II - O Ministério do Interior, com absorção dos órgãos subordinados ao Ministro Extraordinário para Coordenação dos Organismos Regionais.
 
