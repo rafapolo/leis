@@ -1,8 +1,8 @@
 # LEI Nº 4.575, DE 30 DE MAIO DE 1985
 
-### _Modifica os parágrafos 6 º e 7 º do Artigo 1.º da Lei n. 4.476, de 20 de dezembro de 1984_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Modifica os parágrafos 6 º e 7 º do Artigo 1.º da Lei n. 4.476, de 20 de dezembro de 1984_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

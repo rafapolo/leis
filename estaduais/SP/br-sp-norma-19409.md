@@ -1,8 +1,8 @@
 # LEI Nº 7.527, DE 30 DE OUTUBRO DE 1991
 
-### _Altera o § 2º do artigo 31 da Lei nº 4476, de 20/12/84, que dispõe sobre o Regimento de Custas e Emolumentos._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃ0 PAULO:
+### _Altera o § 2º do artigo 31 da Lei nº 4476, de 20/12/84, que dispõe sobre o Regimento de Custas e Emolumentos._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
