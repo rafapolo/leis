@@ -1,8 +1,8 @@
 # LEI Nº 9.035, DE 27 DE DEZEMBRO DE 1994
 
-### _Autoriza o IPESP a contratar com a União a concessão de direito real de uso de imóvel situado no município de Rio Claro_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o IPESP a contratar com a União a concessão de direito real de uso de imóvel situado no município de Rio Claro_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
