@@ -1468,11 +1468,11 @@ Parágrafo único. A partir do registro de candidatura até o 10º (décimo) dia
 
 **DA LICENÇA PARA TRATAR INTERESSES PARTICULARES**
 
-Art. 191. O funcionário poderá obter licença para tratar de assuntos particulares sem vencimentos, e no mínimo de 12 (doze) meses a juízo da Secretaria de Administração e Finanças, e que tenha, no mínimo, 5 (cinco) anos de estabilidade.
+Art. 191. O servidor estável poderá obter licença para tratar de assuntos particulares, sem vencimentos, a juízo do Secretário da pasta.
 
 § 1º O funcionário aguardará em exercício a concessão da licença.
 
-§ 2º A licença não perdurará por tempo superior a 12(doze) meses e só poderá ser concedida nova depois de decorridos 05 (cinco) anos da terminação da anterior.
+§ 2º A licença não perdurará por tempo superior a dois anos e só poderá ser concedida uma nova depois de decorrido um biênio do término do anterior, qualquer que seja o tempo da licença;
 
 § 3º O disposto nesta seção não se aplica ao funcionário em estágio probatório, e nem para cargos comissionados.
 
