@@ -168,9 +168,15 @@ b) ao valor das subempreitadas já tributadas pelo impôsto.
 
 § 3º Quando os serviços a que se referem os itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista anexa forem prestados por sociedades, estas ficarão sujeitas ao imposto na forma do § 1°, calculado em relação a cada profissional habilitado, sócio, empregado ou não, que preste serviços em nome da sociedade, embora assumindo responsabilidade pessoal, nos termos da lei aplicável..
 
+§ 4º Na prestação do serviço a que se refere o item 101 da Lista Anexa, o imposto é calculado sobre a parcela do preço correspondente à proporção direta da parcela da extensão da rodovia explorada, no território do Município, ou da metade da extensão de ponte que una dois Municípios.
+
 § 5º A base de cálculo apurado nos termos do parágrafo anterior:
 
 I - é reduzida, nos Municípios onde não haja posto de cobrança de pedágio, para sessenta por cento de seu valor;
+
+II - é acrescida, nos Municípios onde haja posto de cobrança de pedágio, do complemento necessário à sua integralidade em relação à rodovia explorada.
+
+§ 6º Para efeitos do disposto nos §§ 4º e 5º, considera-se rodovia explorada o trecho limitado pelos pontos eqüidistantes entre cada posto de cobrança de pedágio ou entre o mais próximo deles e o ponto inicial ou terminal da rodovia.
 
 Art. 13. Revogam-se os artigos 52, 53, 54, 55, 56, 57, 58, 71, 72 e 73 da Lei nº 5.172, de 25 de outubro de 1966, com suas modificações posteriores, bem como tôdas as demais disposições em contrário.
 
@@ -399,3 +405,5 @@ g) execução de música, individualmente ou por conjuntos (VETADO).
 99\. Hospedagem em hotéis, motéis, pensões e congêneres (o valor da alimentação, quando incluído no preço da diária, fica sujeito ao imposto sobre serviços);
 
 100\. Distribuição de bens de terceiros em representação de qualquer natureza;
+
+101 \- exploração de rodovia mediante cobrança de preço dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade e segurança de trânsito, operação, monitoração, assistência aos usuários e outros definidos em contratos, atos de concessão ou de permissão ou em normas oficiais.
