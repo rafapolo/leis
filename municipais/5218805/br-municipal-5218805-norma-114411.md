@@ -470,8 +470,6 @@ Parágrafo único. As máquinas e aparelhos que, a despeito da aplicação de di
 
 Art. 58. A produção de música ao vivo nos bares, choperias, casas noturnas e estabelecimentos similares será precedida da licença da Prefeitura e atenderá as seguintes diligências:
 
-Art. 58. Em circunstâncias que possam comprometer o sossego público não será permitida a produção de música ao vivo nos bares, choperias, casas noturnas e estabelecimentos similares que não estejam dotados do isolamento acústico de forma a impedir a propagação do som para o exterior.
-
 I - o estabelecimento deverá se adequar, dentro de suas possibilidades econômicas, de modo a evitar a propagação de som ao exterior em índices acima dos definidos nesta Lei, bem como a perturbação do sossego público;
 
 II - o horário de funcionamento do som ao vivo será das 21:00 às 03:00, de acordo com as condições e características do estabelecimento;
