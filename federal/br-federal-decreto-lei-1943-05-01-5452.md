@@ -1900,9 +1900,11 @@ Art. 468. Nos contratos individuais de trabalho só é lícita a alteração das
 
 Art. 469. Ao empregador é vedado transferir o empregado, sem a sua anuência, para localidade diversa da que resultar do contrato, não se considerando transferência a que não acarretar necessariamente a mudança do seu domicílio.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não estão compreendidos na proibição deste artigo os empregados que exerçam cargos de confiança e aqueles cujos contratos tenham como condição, implícita ou explícita, a transferência, quando esta decorra de real necessidade de serviço.
 
 § 2º É lícita a transferência quando ocorrer extinção do estabelecimento em que trabalhar o empregado.
+
+§ 3º Em caso de necessidade de serviço o empregador poderá transferir o empregado para localidade diversa da que resultar do contrato, não obstante as restrições do artigo anterior, mas, nesse caso, ficará obrigado a um pagamento suplementar, nunca inferior a 25% (vinte e cinco por cento) dos salários que o empregado percebia naquela localidade, enquanto durar essa situação.
 
 Art. 469-A. Os empregados da administração pública têm direito à transferência para acompanhar cônjuge ou companheiro servidor público, militar ou empregado público, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, que tenha sido deslocado no interesse da administração pública.
 
@@ -1910,7 +1912,7 @@ Art. 469-A. Os empregados da administração pública têm direito à transferê
 
 § 2º O deferimento do pedido referido no § 1º deste artigo dependerá da existência de filial ou de representação na localidade para a qual se pretende a transferência.
 
-Art. 470 [redação anterior não preservada na fonte]
+Art. 470. As despesas resultantes da transferência correrão por conta do empregador.
 
 # CAPÍTULO IV
 
@@ -3542,6 +3544,8 @@ VI - despachar os recursos interpostos pelas partes, fundamentando a decisão re
 VII - assinar as folhas de pagamento dos membros e funcionários da Junta;
 
 VIII - apresentar ao Presidente do Tribunal Regional, até 15 de fevereiro de cada ano, o relatório dos trabalhos do ano anterior; [(Expressão “Conselho Regional” substituída por “Tribunal Regional” pelo Decreto-Lei nº 9.797, de 9/9/1946)](http://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-9797-9-setembro-1946-417552-publicacaooriginal-1-pe.html)
+
+IX - conceder medida liminar, até decisão final do processo em reclamações trabalhistas que visem a tornar sem efeito transferência disciplinada pelos parágrafos do art. 469 desta Consolidação;
 
 # Seção IV
 
