@@ -84,6 +84,8 @@ Art. 22 Salvo disposição constitucional em contrário, as deliberações da As
 
 Art. 23 Ao Poder Legislativo fica assegurada autonomia funcional, administrativa e financeira.
 
+Art. 24 [redação anterior não preservada na fonte]
+
 Seção II Das Atribuições da Assembleia Legislativa
 
 Art. 25 Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, não exigida esta para o especificado no art. 26, dispor sobre todas as matérias de competência do Estado, especialmente: I - sistema tributário, arrecadação e distribuição de rendas estaduais, anistia ou remissão envolvendo matéria tributária;
