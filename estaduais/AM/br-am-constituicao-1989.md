@@ -232,6 +232,8 @@ que dispõem os arts. 37, XI, 39, § 4º, 150, II e 153, § 2º, I, da Constitui
 
 Seção IV Dos Secretários de Estado
 
+Art. 58. Os Secretários de Estado serão escolhidos dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos. § 1º Preenchidos os requisitos previstos no caput do presente artigo a escolha poderá recair sobre ocupantes do cargo de vice-prefeito de municípios integrantes do Estado do Amazonas. § 2º Sem prejuízo de outras atribuições estabelecidas nesta Constituição e na lei, cabe aos Secretários de Estado: (Renumerado de parágrafo único pela EC nº 38, de 13.12.2001) I – exercer a orientação, coordenação e supervisão dos Órgãos e entidades da administração estadual na área de sua competência e referendar os atos e decretos assinados pelo Governador do Estado relativos à respectiva Secretaria; II – expedir instruções para a execução das leis, decretos e regulamentos; III – apresentar ao Governador relatório anual, circunstanciado, dos serviços de sua Secretaria; IV – declarar seus bens, no ato de posse e no de exoneração; V – praticar os atos pertinentes às atribuições que lhe forem outorgadas e delegadas pelo Governador; VI – delegar atribuições, por ato expresso, aos seus subordinados.
+
 Art. 59. Os Secretários de Estado são obrigados a atender à convocação da Assembleia Legislativa ou de suas Comissões. Parágrafo único. Independentemente de convocação, os Secretários de Estado poderão comparecer à Assembleia
 
 Legislativa ou a qualquer de suas Comissões, para expor assunto de relevância da Secretaria.
