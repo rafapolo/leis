@@ -1168,6 +1168,8 @@ Art. 149. Na implantação da reforma programada, inicialmente, a organização 
 
 Art. 150. Até que os quadros de funcionários sejam ajustados à Reforma Administrativa, o pessoal que os integra, sem prejuízo de sua situação funcional para os efeitos legais, continuará a servir nos órgãos em que estiver lotado, podendo passar a ter exercício, mediante requisição, nos órgãos resultantes de desdobramento ou criados em virtude da presente lei.
 
+Art. 151. (Revogado)
+
 Art. 152. A finalidade e as atribuições dos órgãos da Administração Direta regularão o estabelecimento das respectivas estruturas e lotações de pessoal.
 
 Art. 153. Para implantação da Reforma Administrativa poderão ser ajustados estudos e trabalhos técnicos a serem realizados por pessoas físicas ou jurídicas, nos termos das normas que se estabelecerem em decreto.
