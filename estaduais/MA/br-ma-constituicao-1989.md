@@ -1232,7 +1232,7 @@ I - eleger os seus órgãos diretivos, elaborar o regimento in- terno e dispor s
 
 II - organizar as secretarias e serviços auxiliares do Tribunal e os dos juízos que lhe forem vinculados, velando pelo exercício da atividade correicional respectiva;
 
-III - [redação anterior não preservada na fonte]
+III - propor a criação de comarcas e varas judiciárias, a alteração do número de seus membros e dos magistrados de carreira, a fixação dos respectivos vencimentos e a criação e extinção de cargos;
 
 IV - prover, na forma desta Constituição:
 
