@@ -558,7 +558,7 @@ Art. 213. O Poder Público proporcionará formas adequadas de acompanhamento mé
 
 Art. 214. O Estado destinará recursos orçamentários, bem como pessoal e material, preferencialmente, às entidades desportivas, dirigentes e associações que: a) cumpram integralmente o calendário do ano imediatamente anterior; b) pratiquem desportos de maior abrangência populacional; c) possuam maior número de participantes; d) desenvolvam maior participação em eventos a nível estadual, nacional e internacional; e) prestem assistência médica aos atletas integrantes de seus quadros esportivos.
 
-Art. 215 [redação anterior não preservada na fonte]
+Art. 215. Os deficientes físicos e os idosos acima de 65 anos terão acesso gratuito a estádios, ginásios, quadras poliesportivas, bem como a todos os locais em que se realizem eventos esportivos e culturais oficiais. (NR dada pela EC nº 25, de 05/07/2002 – D.O.E. nº 5040, de 25/07/2002) Redação anterior: Art. 215. Os deficientes físicos terão acesso gratuito a estádios, ginásios, quadras, bem como a todos os locais em que se realizem eventos esportivos e culturais oficiais. Redação anterior: Art. 215. Os deficientes físicos terão acesso gratuito a estádios, ginásios, quadras, bem como a todos os locais em que se realizem eventos esportivos oficiais.
 
 Art. 216. O Estado e os Municípios, visando a estimular a prática do desporto escolar e do rendimento, deverão realizar, anualmente, pelo menos uma competição desportiva. Parágrafo único. A participação do servidor ou estudante na rede oficial de ensino, em competições oficiais, no âmbito estadual, nacional e internacional, será apoiada pelo Poder Público e considerada de relevante interesse público.
 
