@@ -482,6 +482,10 @@ Art. 71 [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 3º Quando o regime aduaneiro especial for aplicado a mercadoria vinculada a contrato de prestação de serviços por prazo certo, de relevante interesse nacional, nos termos e condições previstos em regulamento, o prazo de que trata este artigo será o previsto no contrato, prorrogável na mesma medida deste.
+
+§ 4º A autoridade aduaneira, na forma e nas condições prescritas em regulamento, poderá delimitar áreas destinadas a atividades econômicas vinculadas a regime aduaneiro especial, em que se suspendam os efeitos fiscais destas decorrentes, pendentes sobre as mercadorias de que forem objeto.
+
 Art. 72 [redação anterior não preservada na fonte]
 
 CAPÍTULO II
