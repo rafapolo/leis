@@ -130,6 +130,12 @@ Art. 22. O contribuinte, pessoa física, que não apresentou declaração no exe
 
 Art. 23. O tratamento fiscal instituído nos artigos anteriores não se aplica aos fatos geradores que já tenham sido objeto de processo fiscal administrativo ou judicial instaurado até a data de publicação deste Decreto-lei.
 
+Art. 24. (Revogado)
+
+Art. 25. (Revogado)
+
+Art. 26. (Revogado)
+
 Art. 27. O disposto nos artigos 24 a 26 e 29 a 30 não implicará restituição de quantias pagas, nem compensação de dívidas.
 
 Art. 28. As execuções judiciais para cobrança dos créditos referidos nos artigos 24 a 26 não se suspendem, nem se interrompem, em virtude do disposto neste decreto-lei.
