@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 472, DE 07 DE JULHO DE 1986
 
-### _Dá nova redação ao artigo 2º da Lei Complementar n. 418, de 24 de outubro de 1985, extinguindo o período de carência de 18 meses para que o Coronel PM com 30 anos de serviço possa fazer jus ao acréscimo de 20% do padrão de vencimentos_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dá nova redação ao artigo 2º da Lei Complementar n. 418, de 24 de outubro de 1985, extinguindo o período de carência de 18 meses para que o Coronel PM com 30 anos de serviço possa fazer jus ao acréscimo de 20% do padrão de vencimentos_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ FRANCO MONTORO
 
 Eduardo Augusto Muylaert Antunes
 
-Secretário da Segurança Pública
-
 Antônio Carlos Mesquita
 
-Secretário da Administração
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 7 de julho de 1986.
 
