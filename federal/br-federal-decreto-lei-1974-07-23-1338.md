@@ -44,9 +44,9 @@ p) importâncias comprovadamente aplicadas, no transcurso do ano-base, em flores
 
 § 4º Vencido cada período de indisponibilidade ou de custódia estabelecido neste Decreto-lei ou fixado pelo Conselho Monetário Nacional, poderá ser repetido o benefício fiscal, sobre o mesmo investimento incentivado, nos casos das alíneas a a h, observada a respectiva limitação para redução do imposto e das demais condicionantes vigentes para a renovação da indisponibilidade ou da custódia, respeitadas as determinações do artigo 4º.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Quando se tratar de ações adquiridas de instituições autorizadas que as tenham subscrito para posterior colocação junto ao público, o benefício fiscal previsto nas alíneas "i", "j" e "l" poderá ser concedido às pessoas físicas que as adquirirem dentro do prazo de 360 (trezentos e sessenta) dias, contados da data do registro de emissão no Banco Central do Brasil, devendo o benefício ser calculado sobre o valor efetivamente pago pelo investidor à instituição que proceder à colocação dos títulos no mercado, de acordo com o respectivo registro de emissão.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Desde que seja devidamente atualizado o registro da emissão, inclusive no que diz respeito a preço de lançamento, se for o caso, o prazo estabelecido no parágrafo anterior poderá ser prorrogado, a critério do Banco Central do Brasil, por até 5 (cinco) anos.
 
 § 7º [redação anterior não preservada na fonte]
 
