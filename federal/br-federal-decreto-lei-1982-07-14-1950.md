@@ -86,6 +86,10 @@ Art. 11. O caput do artigo 1º do Decreto-Lei nº 1.641, de 7 de dezembro de 197
 
 Parágrafo único. A alteração prevista neste artigo somente entrará em vigor a partir do ano-base de 1983, exercício financeiro de 1984.
 
+Art. 12. (Revogado)
+
+Art. 13. (Revogado)
+
 Art. 14. Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Brasília, em 14 de julho de 1982; 161º da Independência e 94º da República.

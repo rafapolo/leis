@@ -6,6 +6,14 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o artigo 55, 
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
+Art. 3º (Revogado)
+
+Art. 4º (Revogado)
+
 Art. 5º  Os abatimentos da renda bruta das contribuições e doações feitas a instituições filantrópicas, de educação, de pesquisas científicas ou de cultura, inclusive artísticas e a entidades esportivas ficam limitados ao total de 10% (dez por cento) da renda bruta, mantidas as demais condições previstas na legislação em vigor.
 
 Art. 6º   Poderão ser abatidos da renda bruta os pagamentos feitos a entidades que assegurem direitos de atendimento ou ressarcimento de despesas de natureza médica, odontológica ou hospitalar e que satisfaçam, cumulativamente, aos seguintes requisitos:

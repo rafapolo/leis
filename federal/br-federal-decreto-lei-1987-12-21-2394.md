@@ -48,6 +48,8 @@ I - os valores resgatados dos planos de poupança e investimento - PAIT, de que 
 
 II - o resgate previsto no parágrafo único do artigo 4° do Decreto-Lei n° 2.296, de 21 de novembro de 1986 (Previdência Privada) bem como as importâncias pagas ou creditadas como benefícios pecuniários, sob a forma de pecúlio, pelas entidades de previdência privada, a pessoas físicas participantes;
 
+III – (Revogado)
+
 Parágrafo único. O imposto será retido por ocasião do pagamento, crédito ou resgate: pelo administrador das carteiras, fundos ou clubes PAIT; pela entidade de previdência privada; ou pela instituição financeira que tiver acolhido o depósito de poupança.
 
 Art. 8º (Revogado)

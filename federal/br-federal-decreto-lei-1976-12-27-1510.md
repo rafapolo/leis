@@ -6,6 +6,24 @@ O PRESIDENTE DA REPÚBLICA, no uso das atribuições que lhe confere o artigo 55
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
+Art. 3º (Revogado)
+
+Art. 4º. (Revogado)
+
+Art. 5º. (Revogado)
+
+Art. 6º (Revogado)
+
+Art. 7º (Revogado)
+
+Art. 8º (Revogado)
+
+Art. 9º (Revogado)
+
 Art. 10. São procedidas as seguintes alterações no Decreto-Lei número 1.381, de 23 de dezembro de 1974:
 
 I - Nova redação ao artigo 3º:
