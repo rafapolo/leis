@@ -3052,7 +3052,7 @@ Art. 18. O Forte da Vera Cruz, na cidade de Rosário, e o Forte de Santo Antonio
 
 Art. 19. Fica criada a Região Metropolitana da Grande São Luís, com a abrangência, organização e funções definidas em lei complementar.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Lei Complementar criará Regiões Metro- politanas, nos termos do disposto neste artigo.
 
 Art. 20. O Estado assistirá às entidades mantenedoras de estabelecimentos destinados a moradia de estudantes carentes localizados na cidade de São Luís.
 
