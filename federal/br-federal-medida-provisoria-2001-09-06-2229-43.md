@@ -44,7 +44,7 @@ Art. 4º O desenvolvimento do servidor nas carreiras e nos cargos de que tratam 
 
 § 2º A progressão funcional e a promoção observarão os requisitos fixados em regulamento.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O servidor em estágio probatório será objeto de avaliação específica, sem prejuízo da progressão funcional durante esse período, observados o interstício mínimo de 1 (um) ano em cada padrão e o resultado de avaliação de desempenho efetuada para essa finalidade, na forma do regulamento.
 
 Art. 5º É de quarenta horas semanais a jornada de trabalho dos integrantes dos cargos e carreiras a que se refere esta Medida Provisória, ressalvados os casos amparados por legislação específica.
 
@@ -133,6 +133,8 @@ IV - a atividade de assistir a autoridade assessorada no controle interno da leg
 § 1º Os membros da Carreira de Procurador Federal são lotados e distribuídos pelo Advogado-Geral da União.
 
 § 2º A lotação de Procurador Federal nas autarquias e fundações públicas é proposta pelos titulares destas.
+
+§ 3º Para o desempenho de suas atribuições, aplica-se o disposto no art. 4º da Lei nº 9.028, de 12 de abril de 1995, aos membros das carreiras de Procurador Federal e de Procurador do Banco Central do Brasil.
 
 Art. 38. Os integrantes da Carreira de Procurador Federal têm os direitos e deveres que lhes prevê a Lei nº 8.112, de 1990, e sujeitam-se às proibições e aos impedimentos estabelecidos nesta Medida Provisória.
 
