@@ -24,7 +24,19 @@ Art. 4º Os órgãos federais, as Forças Armadas e as sociedades de economia mi
 
 Parágrafo único. As entidades mencionadas neste artigo são obrigadas a convidar a Companhia Brasileira de Alimentos a participar de suas concorrências e tomadas de preço.
 
-Art. 5º A Companhia Brasileira de Alimentos gozará de imunidade tributária federal, estadual e municipal, nos têrmos da [letra a, inciso V, do art. 31 da Constituição](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao46.htm#art31va), exceto quanto ao impôsto de vendas e consignações.
+Art. 5º A Companhia Brasileira de Alimentos gozará:
+
+I - De isenção tributária federal, relativamente:
+
+a) aos seus bens, rendas e serviços;
+
+b) à compra, venda, exportação e transportes dos gêneros alimentícios e bens necessários às atividades agropecuárias, inclusive pesca, e as indústrias de alimentos.
+
+II - De isenção do impôsto de importação e de consumo, bem como das taxas de despacho aduaneiro, de renovação da Marinha Mercante e de renovação dos portos, relativamente à importação:
+
+a) dos bens, materiais e equipamentos para seu uso e exploração;
+
+b) dos gêneros alimentícios e bens necessários às atividades agropecuárias, inclusive pesca, e as indústrias de alimentos, ainda que se destinem a revenda.
 
 Art. 6º O Superintendente da Superintendência Nacional do Abastecimento é o representante da União para praticar os atos construtivos da sociedade.
 
