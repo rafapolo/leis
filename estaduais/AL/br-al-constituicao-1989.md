@@ -354,6 +354,8 @@ X – aplicar aos responsáveis, no caso de comprovada ilegalidade de despesa ou
 
 70
 
+. REDAÇÃO ORIGINAL: “Parágrafo Único. É vedada a recondução, para o mandato subseqüente, do Presidente e do Vice-Presidente do Tribunal de Contas.”
+
 Subseção III Do Controle Interno
 
 Art. 100. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a ﬁnalidade de: I – avaliar a execução orçamentária e o cumprimento das metas previstas no plano plurianual e nos programas de governo; II – comprovar a legalidade e avaliar os resultados, quanto à eﬁciência e eﬁcácia, da gestão orçamentária, ﬁnanceira e patrimonial nos órgãos e entidades da administração estadual, bem como de aplicação de recursos públicos estaduais por entidades subvencionadas; III – exercer o controle das operações de crédito, avais e garantias, assim como dos direitos e haveres do Estado; IV – apoiar o controle externo no exercício de sua missão institucional. Parágrafo único. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência, de imediato, ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária.
