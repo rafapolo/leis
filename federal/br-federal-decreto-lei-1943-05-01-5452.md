@@ -2738,7 +2738,7 @@ Art. 575. O Quadro de Atividades e Profissões será revisto de dois em dois ano
 
 § 2º A proposta de revisão será submetida à aprovação do Ministro do Trabalho, Indústria e Comércio.
 
-Art. 576 [redação anterior não preservada na fonte]
+Art. 576. A Comissão do Enquadramento Sindical será constituída pelo Diretor-Geral do Departamento Nacional do Trabalho, que a presidirá, e pelos seguintes membros:
 
 I - 2 (dois) representantes do Departamento Nacional do Trabalho;
 
@@ -2751,6 +2751,8 @@ IV - 1 (um) representante do Instituto Nacional de Colonização e Reforma Agrá
 V - 1 (um) representante do Ministério dos Transportes;
 
 VI - 2 (dois) representantes das categorias econômicas; e
+
+VII - 2 (dois) representantes das categorias profissionais.
 
 § 1º Os membros da CES serão designados pelo Ministro do Trabalho e Previdência Social, mediante:
 
