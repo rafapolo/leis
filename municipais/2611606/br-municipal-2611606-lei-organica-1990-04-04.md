@@ -613,6 +613,7 @@ interesse do Município;
 III - para tratar, sem remuneração, de interesse particular, por prazo
 determinado que não ultrapasse a 120 (cento e vinte) dias por sessão
 legislativa, podendo reassumir o exercício e a titularidade do mandato do
+término da licença;
 IV - nos casos previstos no art. 43, incisos I e III, desta Lei Orgânica.
 § 1º - para fins de remuneração, considerar-se-á como em exercício, o
 Vereador licenciado nos termos dos incisos I e II.
