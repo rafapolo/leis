@@ -50,6 +50,8 @@ II - o resgate previsto no parágrafo único do artigo 4° do Decreto-Lei n° 2.
 
 Parágrafo único. O imposto será retido por ocasião do pagamento, crédito ou resgate: pelo administrador das carteiras, fundos ou clubes PAIT; pela entidade de previdência privada; ou pela instituição financeira que tiver acolhido o depósito de poupança.
 
+Art. 8º (Revogado)
+
 Art. 9º Fica sujeito a Imposto de Renda exclusivamente na fonte, à maior alíquota do imposto progressivo anual das pessoas físicas, todo rendimento pago a beneficiário não identificado.
 
 Art. 10. Este Decreto-Lei entrará em vigor na data de sua publicação; as incidências de fonte alcançarão as operações iniciadas a partir de 1° de janeiro de 1988.

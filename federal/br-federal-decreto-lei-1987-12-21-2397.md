@@ -10,11 +10,15 @@ Art. 3º As contribuições para o Programa de Integração Social - PIS e para 
 
 Art. 4º Não são dedutíveis, para efeito de determinar o lucro real, os pagamentos efetuados à sociedade civil de que trata o art. 1°, quando esta for controlada, direta ou indiretamente, por pessoas físicas que sejam diretores, gerentes ou controladores da pessoa jurídica que pagar ou creditar os rendimentos, bem como pelo cônjuge ou parente de primeiro grau das referidas pessoas.
 
+Art. 5º (Revogado)
+
 Art. 6º Serão computados na determinação do lucro real da pessoa jurídica os resultados líquidos obtidos em operações de cobertura realizadas nos mercados de futuros, em bolsas no exterior, iniciadas a partir de 1° de janeiro de 1988.
 
 § 1° No caso de operações que não se caracterizem como de cobertura, para efeito de apuração do lucro real os lucros obtidos serão computados e os prejuízos não serão dedutíveis.
 
 § 2° O Poder Executivo expedirá instruções para a apuração do resultado líquido, sobre a movimentação de divisas relacionadas com essas operações, e outras que se fizerem necessárias à execução do disposto neste artigo.
+
+Art. 7º (Revogado)
 
 Art. 8º A dedutibilidade da atualização monetária do Imposto de Renda, de que trata o art. 4° do Decreto-Lei n° 2.325, de 8 de abril de 1987, limita-se à atualização do imposto provisionado no balanço de encerramento do período-base correspondente.
 
@@ -41,6 +45,8 @@ VII - o valor de patrimônio líquido de investimento em coligada ou controlada 
 VIII - os lucros ou dividendos, recebidos durante o período-base, de participação societária avaliada pelo custo de aquisição, na hipótese a que se refere o artigo 2° do Decreto-Lei n° 2.072, de 20 de dezembro de 1983, serão convertidos para número de OTN pelo valor desta no mês da distribuição."
 
 Parágrafo único. As alterações procedidas por este artigo vigoram a partir do período-base a iniciar-se em 1° de janeiro de 1988.
+
+Art. 11. (Revogado)
 
 Art. 12. A partir do exercício financeiro de 1988:
 

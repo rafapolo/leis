@@ -48,6 +48,8 @@ Art. 4º O contribuinte do Imposto de Renda que tenha direito à restituição d
 
 § 2º A opção de que trata este artigo deverá ser manifestada pelo contribuinte na declaração de rendimentos do exercício financeiro de 1988.
 
+Art. 5º (Revogado)
+
 Art. 6º A tabela para o cálculo do Imposto de Renda na fonte, prevista no art. 4° da Lei n° 7.450, de 23 de dezembro de 1985, fica reajustada na forma abaixo, observada a dispensa da retenção do imposto no caso de rendimento bruto do trabalho assalariado de até cinco vezes o valor do Salário Mínimo de Referência:
 
 Classe de Renda
@@ -139,6 +141,8 @@ Art. 9º Ficam extintas as reduções do imposto progressivo por investimentos e
 I - caderneta de poupança (art. 2°, I, do Decreto-Lei n° 1.841, de 29 de dezembro de 1980);
 
 II - subscrição de ações de companhias abertas (art. 2°, III, do Decreto-Lei n° 1.841, de 29 de dezembro de 1980).
+
+Art. 10. (Revogado)
 
 Art. 11. A distribuição, pelos exercícios financeiros correspondentes, dos rendimentos referidos nos artigos 14 da Lei n° 154, de 25 de novembro de 1947, e 19 da Lei n° 4.506, de 30 de novembro de 1964, poderá ser efetuada com exclusão da parcela correspondente à correção monetária dos valores recebidos acumuladamente, desde que calculada segundo a variação da OTN. Nesse caso, o imposto apurado será considerado como devido no exercício de competência, devendo seu valor ser corrigido monetariamente, a partir do mês de janeiro do exercício financeiro a que corresponder, até o mês do efetivo pagamento.
 
