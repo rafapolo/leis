@@ -104,7 +104,7 @@ IV - (SUPRIMIDO) (Revogado)
 
 Art. 7º Competirá ao CONDASPE:
 
-I - [redação anterior não preservada na fonte]
+I - definir a cobertura da assistência à saúde dos beneficiários e seus dependentes e o financiamento do SASSEPE, através da implementação de novas formas de arrecadação, de forma a assegurar a manutenção do equilíbrio econômico-financeiro do Sistema, bem como dispor sobre as normas de administração do Conselho;
 
 II - definir o financiamento do SASSEPE, podendo apreciar propostas de alteração e incremento das verbas arrecadadas;
 
@@ -218,7 +218,7 @@ V - a doença não seja preexistente, na forma definida em regulamento.
 
 § 9º A dependência dos irmãos referidos no inciso II, do § 4º, deste artigo, será caracterizada quando a renda bruta dos pais não for superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores;
 
-§ 10 [redação anterior não preservada na fonte]
+§ 10. Cada beneficiário titular poderá inscrever, com ônus adicionais para sua contribuição mensal, dependentes no SASSEPE, desde que observado sempre o disposto no § 3º, I e § 4º do art. 1º, desta Lei Complementar.
 
 § 11 [redação anterior não preservada na fonte]
 
@@ -256,7 +256,7 @@ Art. 15. O SASSEPE será custeado pelas seguintes fontes de receita:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - contribuição mensal dos Poderes Legislativo e Judiciário, bem como do Ministério Público e do Tribunal de Contas, em percentual idêntico ao previsto no inciso I, incidente sobre o total da remuneração a qualquer título, inclusive a gratificação natalina (13º salário integral e /ou proporcional), subsídios, proventos ou pensão previdenciária, dos beneficiários titulares e dos seus dependentes que aderirem ao SASSPE, integrantes da folha de pagamento do órgão, entidade ou Poder;
 
 III - [redação anterior não preservada na fonte]
 
@@ -282,9 +282,11 @@ b)      este servidor, membro de Poder ou pensionista somente será benefic
 
 § 6º [redação anterior não preservada na fonte]
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º São os seguintes os termos ou prazos para recolhimento de contribuições e prestações ao SASSEPE:
 
 I - [redação anterior não preservada na fonte]
+
+II - para os valores descontados da folha de pagamento dos servidores incidentes sobre a gratificação natalina anual, até o 3º (terceiro) dia útil subsequente à data do pagamento da respectiva folha;
 
 III - [redação anterior não preservada na fonte]
 
@@ -300,9 +302,9 @@ III - [redação anterior não preservada na fonte]
 
 **DISPOSIÇÕES FINAIS E DISPOSIÇÕES TRANSITÓRIAS**
 
-Art. 16 [redação anterior não preservada na fonte]
+Art. 16. O Poder Executivo fica autorizado a, mediante decreto, ceder:
 
-I - [redação anterior não preservada na fonte]
+I - regulamentar o procedimento, prazo, forma de cessão e de gestão do Hospital dos Servidores do Estado – HSE, de seus dois ambulatórios localizados no Recife e de treze ambulatórios regionais integrantes da rede própria do SASSEPE, à entidade, cujas atribuições ou finalidades sejam compatíveis com a natureza dos serviços a que se destinam as referidas unidades de saúde;
 
 II - com ônus para o Estado e pelo prazo máximo de 3 (três) anos, servidores públicos para a prestação de serviços à entidade a que se refere o inciso anterior.
 
