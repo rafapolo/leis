@@ -276,9 +276,11 @@ Art. 80 A Polícia Militar, instituição permanente e regular, força auxiliar 
 
 Art. 81 À Polícia Militar incumbe o policiamento ostensivo, a preservação da ordem pública e a polícia judiciária militar, além de outras atribuições que a lei estabelecer.
 
-Art. 82 [redação anterior não preservada na fonte]
+Art. 82 Ao Corpo de Bombeiros Militar, instituição permanente e regular, força auxiliar e reserva do Exército, organizada com base na hierarquia e na disciplina, e dirigida pelo Comandante Geral, compete: I - realizar serviços de prevenção e extinção de incêndio; II - executar serviços de proteção, busca e salvamento; III - planejar, coordenar e executar as atividades de defesa civil, dentro de sua área de competência, no Sistema Estadual de Defesa Civil; IV - estudar, analisar, exercer e fiscalizar todo o serviço de segurança contra incêndio e pânico no Estado; V - realizar socorros de urgência; VI - executar perícia de incêndios relacionada com sua competência;
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
+
+VII - realizar pesquisa científica no seu campo de ação; VIII - desempenhar atividades educativas de prevenção de incêndios, pânicos coletivos e de proteção ao meio ambiente. Parágrafo único A escolha do Comandante Geral é da livre nomeação e exoneração pelo Governador do Estado, dentre os oficiais da ativa do Quadro de Oficiais Combatentes do último posto de carreira.
 
 Subseção IV [redação anterior não preservada na fonte]
 
