@@ -8,39 +8,43 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A sistemática de cálculo do montante mínimo do ICMS, para efeito de manutenção do nível de arrecadação a que se referem a [Lei nº 11.288, de 22 de dezembro de 1995](https://legis.alepe.pe.gov.br/?lo112881995), e a [Lei nº 11.675, de 11 de outubro de 1999](https://legis.alepe.pe.gov.br/?lo116751999), e respectivas alterações, passa a vigorar nos termos previstos na presente Lei.
+
+§ 1º (REVOGADO)
 
 § 2º Na hipótese do _caput_ deste artigo, aplicam-se, no que couber, as normas previstas na [Lei nº 11.675, de 1999](https://legis.alepe.pe.gov.br/?lo116751999), em especial quanto às hipóteses de impedimento, suspensão e perda de benefício.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º A sistemática de cálculo de que trata o _caput_ do art. 1º desta Lei será aplicada com observância às seguintes normas:
 
 I – somente será calculado o montante mínimo do ICMS para as hipóteses de projeto de ampliação do empreendimento, inclusive com implantação de novo produto;
 
-II – [redação anterior não preservada na fonte]
+II – para fins do valor do montante mínimo do ICMS, a utilização dos benefícios do PRODEPE não poderá resultar em recolhimento inferior à parcela equivalente ao ICMS, que corresponda à arrecadação nominal dos 12 (doze) meses imediatamente anteriores à data da publicação do primeiro decreto concessivo, para aplicação nos 12 (doze) meses subseqüentes;
 
-III – [redação anterior não preservada na fonte]
+III – o valor do montante mínimo do ICMS deverá ser atualizado, a partir de janeiro de 2005, nos termos previstos em decreto do Poder Executivo, e publicado a cada 12 (doze) meses, para aplicação nos 12 (doze) meses subseqüentes e, assim, sucessivamente;
 
-IV – [redação anterior não preservada na fonte]
+IV – na hipótese de período inferior a 12 (doze) meses, será efetuado o cálculo, referido no inciso III, de forma diretamente proporcional;
 
 V – na hipótese de não ser atingido o montante calculado nos termos dos incisos II a IV, o contribuinte deverá recolher a diferença entre o imposto pago e o valor do montante mínimo do ICMS, limitado ao total do incentivo utilizado no período, com os acréscimos legais cabíveis, ficando impedido de usufruir o benefício, enquanto não for regularizada a pendência;
 
 VI – o Poder Executivo, mediante decreto, poderá reduzir o período de apuração, fixado em 12 (doze) meses, nos termos dos incisos II a IV, para, no mínimo, 6 (seis) meses.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O disposto neste artigo poderá ser igualmente aplicado às hipóteses dos arts. 18, 19 e 20 da [Lei n° 11.675, de 1999](https://legis.alepe.pe.gov.br/?lo116751999), e do § 2º, do art. 2º, da [Lei nº 11.626, de 29 de dezembro de 1998](https://legis.alepe.pe.gov.br/?lo116261998), e posteriores alterações, conforme disposto em decreto do Poder Executivo.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Para fins do início da aplicação da nova sistemática, em relação aos beneficiários do PRODEPE, quando da publicação desta Lei, a Secretaria da Fazenda publicará, até 3 de janeiro de 2005, os novos valores do montante mínimo do IXMS, considerando a arrecadação nominal dos 12 (doze) meses imediatamente anteriores à data de publicação do primeiro decreto concessivo do benefício, para ampliação do empreendimento, inclusive com implantação de novo produto.
+
+Parágrafo único. O Poder Executivo, mediante decreto, poderá alterar o prazo previsto no _caput_.
 
 Art. 4º O artigo 19 da [Lei nº 11.675, de 1999](https://legis.alepe.pe.gov.br/?lo116751999), e alterações, passa a vigorar com a seguinte redação:
 
 "Art. 19. Fica o Poder Executivo autorizado a conceder, mediante decreto, à empresa que fabrique ou venha a fabricar bem similar ao incentivado, nos termos desta Lei, idêntico benefício, pelo prazo que restar à pioneira e respeitada a equivalência dos estímulos relativamente à capacidade instalada de produção."
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º Para o período de abril de 2002 a janeiro de 2005, relativamente às empresas beneficiárias do Prodepe, a manutenção do nível de arrecadação do ICMS, prevista na [Lei nº 11.288, de 1995](https://legis.alepe.pe.gov.br/?lo112881995), e na [Lei nº 11.675, de 1999](https://legis.alepe.pe.gov.br/?lo116751999), e respectivas alterações, será cumprida, de acordo com a nova sistemática de cálculo disciplinada nos termos desta Lei, da seguinte forma:
 
 I – o valor do montante mínimo do ICMS será exigido apenas para os fatos geradores ocorridos a partir de abril de 2002, sem a incidência de atualização monetária ou quaisquer outros acréscimos legais, e tão-somente na hipótese de projeto de ampliação do empreendimento, inclusive com implantação de novo produto;
 
-II – [redação anterior não preservada na fonte]
+II – o cálculo do montante mínimo do ICMS será efetuado de acordo com o que dispõe o art. 3º;
 
-III – [redação anterior não preservada na fonte]
+III – o contribuinte deverá, até 31 de março de 2005, efetuar o recolhimento integral do débito do imposto decorrente da não-observância do disposto no inciso I ou efetuar o respectivo parcelamento nos termos da legislação estadual pertinente.
 
 § 1º O disposto neste artigo poderá ser igualmente aplicado às hipóteses dos arts. 19 e 20 da [Lei nº 11.675, de 1999](https://legis.alepe.pe.gov.br/?lo116751999), conforme dispuser decreto do Poder Executivo.
 
