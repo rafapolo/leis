@@ -1970,6 +1970,7 @@ ou de utilidade pública, relativos ao transporte público e privado de passagei
 tráfego, trânsito e sistemas viários municipais.
 § 1º - Os serviços de transporte público de passageiros serão prestados
 necessariamente pelo Município, de forma direta e sob regime de
+concessão, permissão e autorização, nos termos da lei.
 § 2º - O Poder Público Municipal definirá, na forma da lei, mecanismos de
 avaliação e estudos periódicos, no que diz respeito à qualidade, ao
 desenvolvimento e à eficiência do transporte público de passageiros.
@@ -2007,6 +2008,7 @@ pela Emenda nº 06/97)
 § 1º - A competência para outorga de concessão é indelegável. (alterado
 pela Emenda nº 06/97)
 § 2º - O Município não poderá instituir novas gratuidades ou abatimentos
+no preço das tarifas de transporte coletivo de passageiros.
 Art. 122 - A implantação e conservação de infra-estrutura viária será de
 competência do Município, incumbindo-lhe a elaboração de programas gerencial
 das obras respectivas, bem como a participação no planejamento de programas
@@ -2728,7 +2730,7 @@ Art. 176 - É declarado o dia 12 de março de 1537 como data histórica da
 fundação do Recife.
 Art. 177 - Lei ordinária definirá os critérios para reconhecimento, como de
 utilidade pública, das entidades sem fins lucrativos, no âmbito do Município.
-Art. 178 [redação anterior não preservada na fonte]
+Art. 178 - revogado
 Art. 179 [redação anterior não preservada na fonte]
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
