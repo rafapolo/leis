@@ -5940,6 +5940,7 @@ artigo, visando o seu aprimoramento e atualização..
 
 56. Enquanto não regulado em legislação complementar específica para o
 pessoal do Instituto Geral de Perícia, adotar-se-á a legislação
+pertinente ao pessoal da Polícia Civil, no que lhe for aplicável. (NR)..
 
 Art. 56 [redação anterior não preservada na fonte]
 
