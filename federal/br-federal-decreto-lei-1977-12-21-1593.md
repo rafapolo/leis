@@ -118,6 +118,10 @@ VII - Aos que derem saída ao produto sem o seu enquadramento na classe de preç
 
 IX - Aos que derem saída a marca nova de cigarros sem prévia comunicação ao Secretário da Receita Federal de sua classe de preço de venda no varejo: multa de Cr$ 10,00 (dez cruzeiros) por unidade tributada saída do estabelecimento.
 
+Art. 20. (Revogado)
+
+Art. 21. (Revogado)
+
 Art. 22. O Ministro da Fazenda poderá exigir das empresas industriais, ou equiparadas a industrial, de produtos do capítulo 22 da tabela de incidência do Imposto sobre Produtos Industrializados (TIPI) o registro especial a que se refere o artigo 1º, estabelecendo os seus requisitos, notadamente quanto à constituição em sociedade, ao capital mínimo e às instalações.
 
 Art. 23. Equipara-se a estabelecimento industrial, para os eleitos do artigo 4º da Lei nº 4.502, de 30 de novembro de 1964, o comerciante de produtos do capítulo 22 da TIPI, cuja industrialização tenha encomendado a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiros ou do próprio executor da encomenda.
@@ -157,6 +161,10 @@ Art. 27. É acrescentado ao artigo 14 da Lei nº 4.502, de 30 de novembro de 196
 Art. 28. São acrescentados ao artigo 15 da Lei nº 4.502, de 30 de novembro de 1964, os seguintes inciso e parágrafos.
 
 "III - ao custo do produto, acrescido das margens de lucro normal da empresa fabricante e do revendedor e, ainda, das demais parcelas que deverão ser adicionadas ao preço da operação, no caso de produtos saídos do estabelecimento industrial, ou do que lhe seja equiparado, com destino a comerciante autônomo, ambulante ou não, para venda direta a consumidor.
+
+§ 1º (Revogado)
+
+§ 2º. (Revogado)
 
 Art. 29. O artigo 31 da Lei nº 4.864, de 29 de novembro de 1965, alterado pelo Decreto-Lei nº 400, de 30 de dezembro de 1968, passa a ter a seguinte redação:
 
