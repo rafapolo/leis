@@ -22,7 +22,7 @@ V - fornecimento de mercadorias com prestação de serviços sujeitos ao imposto
 
 § 1º O imposto incide também:
 
-I - [redação anterior não preservada na fonte]
+I - sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade;
 
 II - sobre o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
@@ -58,13 +58,13 @@ II - armazém alfandegado ou entreposto aduaneiro.
 
 Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial:
 
-I - [redação anterior não preservada na fonte]
+I - importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade;
 
 II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
-III - [redação anterior não preservada na fonte]
+III - adquira em licitação mercadorias ou bens apreendidos ou abandonados;
 
 IV - adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
 
@@ -74,11 +74,11 @@ I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte
 
 Art. 5º Lei poderá atribuir a terceiros a responsabilidade pelo pagamento do imposto e acréscimos devidos pelo contribuinte ou responsável, quando os atos ou omissões daqueles concorrerem para o não recolhimento do tributo.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Lei estadual poderá atribuir a contribuinte do imposto ou a depositário a qualquer título a responsabilidade pelo seu pagamento, hipótese em que assumirá a condição de substituto tributário.
 
 § 1º A responsabilidade poderá ser atribuída em relação ao imposto incidente sobre uma ou mais operações ou prestações, sejam antecedentes, concomitantes ou subseqüentes, inclusive ao valor decorrente da diferença entre alíquotas interna e interestadual nas operações e prestações que destinem bens e serviços a consumidor final localizado em outro Estado, que seja contribuinte do imposto.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A atribuição de responsabilidade dar-se-á em relação a mercadorias, bens ou serviços previstos em lei de cada Estado.
 
 Art. 7º Para efeito de exigência do imposto por substituição tributária, inclui-se, também como fato gerador do imposto, a entrada de mercadoria ou bem no estabelecimento do adquirente ou em outro por ele indicado.
 
@@ -96,7 +96,7 @@ c) a margem de valor agregado, inclusive lucro, relativa às operações ou pres
 
 § 1º Na hipótese de responsabilidade tributária em relação às operações ou prestações antecedentes, o imposto devido pelas referidas operações ou prestações será pago pelo responsável, quando:
 
-I - [redação anterior não preservada na fonte]
+I - da entrada ou recebimento da mercadoria, do bem ou do serviço;
 
 II - da saída subseqüente por ele promovida, ainda que isenta ou não tributada;
 
@@ -142,7 +142,7 @@ d) importado do exterior, o do estabelecimento onde ocorrer a entrada física;
 
 e) importado do exterior, o do domicílio do adquirente, quando não estabelecido;
 
-f) [redação anterior não preservada na fonte]
+f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria  ou bem importados do exterior e apreendidos ou abandonados;
 
 g) o do Estado onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização;
 
@@ -220,11 +220,11 @@ a) não compreendidos na competência tributária dos Municípios;
 
 b) compreendidos na competência tributária dos Municípios e com indicação expressa de incidência do imposto de competência estadual, como definido na lei complementar aplicável;
 
-IX - [redação anterior não preservada na fonte]
+IX - do desembaraço aduaneiro de mercadorias ou bens importados do exterior;
 
 X - do recebimento, pelo destinatário, de serviço prestado no exterior;
 
-XI - [redação anterior não preservada na fonte]
+XI - da aquisição em licitação pública de mercadorias ou bens importados do exterior e apreendidos ou abandonados;
 
 XII - da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização;
 
@@ -233,6 +233,8 @@ XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha 
 § 1º Na hipótese do inciso VII, quando o serviço for prestado mediante pagamento em ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador do imposto quando do fornecimento desses instrumentos ao usuário.
 
 § 2º Na hipótese do inciso IX, após o desembaraço aduaneiro, a entrega, pelo depositário, de mercadoria ou bem importados do exterior deverá ser autorizada pelo órgão responsável pelo seu desembaraço, que somente se fará mediante a exibição do comprovante de pagamento do imposto incidente no ato do despacho aduaneiro, salvo disposição em contrário.
+
+§ 3º Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto.
 
 § 4º Não se considera ocorrido o fato gerador do imposto na saída de mercadoria de estabelecimento para outro de mesma titularidade, mantendo-se o crédito relativo às operações e prestações anteriores em favor do contribuinte, inclusive nas hipóteses de transferências interestaduais em que os créditos serão assegurados:
 
@@ -268,7 +270,7 @@ c) imposto sobre produtos industrializados;
 
 d) imposto sobre operações de câmbio;
 
-e) [redação anterior não preservada na fonte]
+e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras;
 
 VI - na hipótese do inciso X do art. 12, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados com a sua utilização;
 
