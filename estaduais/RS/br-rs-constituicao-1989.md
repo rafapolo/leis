@@ -336,6 +336,7 @@ dada Emenda Constitucional n.º 28, de
 § 2.º Cada
 região metropolitana, aglomeração urbana, microrregião ou rede de Municípios
 disporá de órgão de caráter deliberativo, com atribuições e composição fixadas
+em lei complementar.
 
 § 3.º Para o
 atingimento dos objetivos de que tratam este artigo e seus parágrafos, serão
@@ -344,13 +345,13 @@ no orçamento do Estado e dos Municípios. (Redação dada
 pela Emenda Constitucional n.º 28, de
 13/12/01 )
 
-Art. 17. A região metropolitana, as aglomerações urbanas e as
 microrregiões disporão de órgão de caráter deliberativo, com atribuições
 fixadas em lei complementar, composto pelos Prefeitos e Presidentes das Câmaras
 de Vereadores dos Municípios que as integrarem.
 
 Art. 17. As leis complementares previstas no artigo
 anterior só terão efeitos após a edição da lei municipal que aprove a inclusão
+do Município na entidade criada.
 
 Art. 18. Poderão ser instituídos órgãos ou entidades de
 apoio técnico de âmbito regional para organizar, planejar e executar
@@ -4426,21 +4427,26 @@ no campo e o desenvolvimento social e econômico sustentável.
 
 Art. 166.
 A política de desenvolvimento estadual e regional, em consonância com os
+princípios da ordem econômica, tem por objetivo promover:
 
 I
 - a melhoria da qualidade de vida da população com desenvolvimento social e
+econômico sustentável;
 
 II
 - a distribuição equitativa da riqueza produzida com redução das desigualdades
+sociais e regionais;
 
 III
 - a proteção da natureza e a ordenação territorial, mediante o controle da
 implantação dos empreendimentos públicos e privados em cada região e o estímulo
+à permanência do homem no campo;
 
 IV
 - a integração da organização, do planejamento e da execução das funções
 públicas de interesse comum de uma mesma região, nos termos dos arts. 16,
 17 e 18
+desta Constituição;
 
 V
 - a integração e a descentralização das ações públicas setoriais em nível
@@ -6872,12 +6878,10 @@ públicas urbanas e rurais e das pertencentes a empresas sob controle do Estado,
 destinando as não-utilizadas ou subutilizadas a assentamentos de população de
 baixa renda;
 
-II - efetuar
 levantamento das áreas às margens dos rios e banhados adquiridas por
 particulares mediante usucapião, sugerindo as medidas administrativas e
 judiciais, se cabíveis, necessárias a sua preservação. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-Parágrafo único. Até a conclusão de seu trabalho, a comissão
 prestará contas semestralmente ao Governador do Estado, e este, à Assembleia
 Legislativa. (Declarada a
 inconstitucionalidade do dispositivo na
