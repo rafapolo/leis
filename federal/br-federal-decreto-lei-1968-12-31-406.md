@@ -156,6 +156,8 @@ d) aos transportadores, depositários e demais encarregados da guarda ou comerci
 
 Art. 7º Nas remessas de mercadoria para fora do Estado será obrigatória a emissão de documento fiscal segundo, môdelo estabelecido em decreto do Poder Executivo federal.
 
+Art. 8º (Revogado)
+
 Art. 9º A base de cálculo do impôsto é o preço do serviço.
 
 § 1º Quando se tratar de prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte, o impôsto será calculado, por meio de alíquotas fixas ou variáveis, em função da natureza do serviço ou de outros fatores pertinentes, nestes não compreendida a importância paga a título de remuneração do próprio trabalho.
@@ -177,6 +179,12 @@ I - é reduzida, nos Municípios onde não haja posto de cobrança de pedágio, 
 II - é acrescida, nos Municípios onde haja posto de cobrança de pedágio, do complemento necessário à sua integralidade em relação à rodovia explorada.
 
 § 6º Para efeitos do disposto nos §§ 4º e 5º, considera-se rodovia explorada o trecho limitado pelos pontos eqüidistantes entre cada posto de cobrança de pedágio ou entre o mais próximo deles e o ponto inicial ou terminal da rodovia.
+
+Art. 10. (Revogado)
+
+Art. 11. (Revogado)
+
+Art. 12. (Revogado)
 
 Art. 13. Revogam-se os artigos 52, 53, 54, 55, 56, 57, 58, 71, 72 e 73 da Lei nº 5.172, de 25 de outubro de 1966, com suas modificações posteriores, bem como tôdas as demais disposições em contrário.
 
