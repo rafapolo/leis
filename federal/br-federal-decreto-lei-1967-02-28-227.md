@@ -82,6 +82,8 @@ Art. 7º O aproveitamento das jazidas depende de alvará de autorização de pes
 
 Parágrafo único [redação anterior não preservada na fonte]
 
+Art. 8º (Revogado)
+
 Art. 9º Far-se-á pelo regime de Matrícula o aproveitamento definido e caracterizado como garimpagem, faiscação ou cata.
 
 Art. 10. Reger-se-ão por leis especiais:
