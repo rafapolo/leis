@@ -222,11 +222,15 @@ Art. 27. As remessas de filmes brasileiros para o exterior ficam sujeitas a “l
 
 Parágrafo único. A receita acima aludida será transferida para o País, obrigatoriamente, através de estabelecimento bancário autorizado a operar em câmbio, observadas as normas e critérios que regerem a espécie à data de cada operação.
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. O depósito a que se refere o art. 45, da Lei nº 4.131, de 3 de setembro de 1962, deverá ser, obrigatoriamente, recolhido ao Banco do Brasil S.A., em conta especial, para ser aplicado pela Empresa Brasileira de Filmes S.A., conforme dispõem o estatuto da Empresa e o Decreto autorizativo de sua criação.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
 
 Art. 29. Os pagamentos no exterior de filmes adquiridos a preço fixo, para exploração no País, ficarão igualmente sujeitos ao desconto do imposto, nos termos do art. 45, da Lei nº 4.131, de 3-9-62, e o artigo 28 da presente Lei.
 
-Art. 30 [redação anterior não preservada na fonte]
+Art. 30. Os depósitos, a que se referem os arts. 28 e 29, serão realizados pelo distribuidor ou importador do filme estrangeiro, em nome da Empresa Brasileira de Filmes S.A., como beneficiária do favor fiscal.
 
 Art. 31. São incorporados ao INC o Instituto Nacional de Cinema Educativo, do Ministério da Educação e Cultura e o Grupo Executivo da Indústria Cinematográfica, do Ministério da Indústria e do Comércio.
 
