@@ -1,10 +1,10 @@
 # LEI Nº 3.764, DE 28 DE JUNHO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 27, de 1980, do Deputado Fernando Morais)
 
 ### _Dispõe sobre a alienação de patrimônio da Universidade de São Paulo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
