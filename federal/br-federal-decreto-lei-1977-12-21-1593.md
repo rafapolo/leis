@@ -254,9 +254,17 @@ III - [redação anterior não preservada na fonte]
 
 IV - [redação anterior não preservada na fonte]
 
+V - transporte de produto sem o selo ou com emprego de selo já utilizado: multa igual a 50% (cinqüenta por cento) do valor comercial do produto, não inferior a R$ 1.000,00 (mil reais).
+
+§ 1º Aplicar-se-á a mesma pena cominada no inciso II àqueles que fornecerem a outro estabelecimento, da mesma pessoa jurídica ou de terceiros, selos de controle legítimos adquiridos diretamente da repartição fornecedora.
+
 § 2º Aplicar-se-á ainda a pena de perdimento aos produtos do código 24.02.20.00 da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi):
 
 I - na hipótese de que tratam os incisos I e V do caput;
+
+II - encontrados no estabelecimento industrial, acondicionados em embalagem destinada a comercialização, sem o selo de controle.
+
+§ 3º Para fins de aplicação das penalidades previstas neste artigo, havendo a constatação de produtos com selos de controle em desacordo com as normas estabelecidas pela Secretaria da Receita Federal, considerar-se-á irregular a totalidade do lote identificado onde os mesmos foram encontrados.
 
 Art. 34. São excluídos do benefício de que trata o artigo 6º do Decreto-Lei nº 1.435, de 16 de dezembro de 1975, os produtos constantes da TIPI a seguir relacionados:
 
