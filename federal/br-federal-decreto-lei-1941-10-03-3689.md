@@ -4022,7 +4022,7 @@ X - as concessões ou denegações de habeas corpus.
 
 § 1º Os dados acima enumerados constituem o mínimo exigível, podendo ser acrescidos de outros elementos úteis ao serviço da estatística criminal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Esses dados serão lançados semestralmente em mapa e remetidos ao Serviço Estatística Demográfica Moral e Política do Ministério da Justiça.
 
 § 3º O boletim individual a que se refere este artigo é dividido em três partes destacáveis, conforme modelo anexo a este Código, e será adotado nos Estados, no Distrito Federal e nos Territórios. A primeira parte ficará arquivada no cartório policial; a segunda será remetida ao Instituto de Identificação e Estatística, ou repartição congênere; e a terceira acompanhará o processo, e, depois de passar em julgado a sentença definitiva, lançados os dados finais, será enviada ao referido Instituto ou repartição congênere.
 
