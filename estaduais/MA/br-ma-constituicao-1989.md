@@ -1526,6 +1526,16 @@ Art. 114. A Polícia Militar, organizada com base na hierarquia e disciplina, fo
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 93
 
+relacionadas com a prevenção, preservação e restauração da or- dem pública:
+
+I -; (Revogado)
+
+II -; (Revogado)
+
+III -; (Revogado)
+
+IV -. (Revogado)
+
 Art. 115. A Polícia Civil, dirigida por Delegado de Polícia de carreira, incumbe as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
 Parágrafo único. O cargo de Delegado de Polícia Civil integra as carreiras jurídicas do Estado
