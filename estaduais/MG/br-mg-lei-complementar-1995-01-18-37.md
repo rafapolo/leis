@@ -44,11 +44,19 @@ III – a perda da continuidade e da unidade histórico-cultural do ambiente urb
 
 IV – a perda de distrito industrial;
 
+.
+
 V – a perda de mais de 80% (oitenta por cento) de sua área territorial, tomando-se como referência aquela existente em 1º de janeiro do segundo ano posterior ao das últimas eleições municipais;
+
+.
 
 VI – a perda, por emancipação, de mais de 3 (três) distritos no mesmo ano;
 
+.
+
 VII – a perda de mais de 70% (setenta por cento) de suas receitas correntes e de capital, tomando-se como referência a média da arrecadação dos 3 (três) exercícios financeiros anteriores ao início do processo, salvo acordo entre as partes.
+
+.
 
 § 1º – Consideram-se não preservadas a continuidade e a unidade histórico-cultural do ambiente urbano quando os novos limites intermunicipais importarem no desmembramento de área territorial situada dentro da zona urbana do município remanescente.
 
@@ -56,7 +64,13 @@ VII – a perda de mais de 70% (setenta por cento) de suas receitas correntes e 
 
 § 3º – Considera-se distrito industrial, para os fins desta Lei, aquele projetado e implantado pela Companhia de Distritos Industriais de Minas Gerais – CDI – MG – há pelo menos 2 (dois) anos, que esteja em pleno e ininterrupto funcionamento e cuja área efetivamente industrializada seja superior a 50% (cinqüenta por cento) de sua base territorial.
 
+.
+
+§ 4º – Admitir-se-á a perda, por emancipação, de até 4 (quatro) distritos de um mesmo município, desde que ocorra a fusão de pelo menos 2 (dois) deles para formação de um novo município..
+
 § 5º – No caso em que a emancipação pretendida por dois ou mais distritos de um mesmo município importe, em seu conjunto, no descumprimento de qualquer das condições previstas nos incisos V, VI e VII deste artigo, será dada preferência aos distritos cuja zona urbana esteja mais distante, em linha reta, da zona urbana da sede do município remanescente.
+
+.
 
 Art. 6º – Para a fusão e a incorporação de municípios, fica dispensado o cumprimento dos requisitos e das exigências de que trata esta seção.
 
@@ -68,6 +82,8 @@ Art. 7º – Os procedimentos para a criação de município por desmembramento 
 
 I – formação de uma comissão emancipacionista, que se responsabilizará pela organização dos documentos necessários, por seu encaminhamento à Assembléia Legislativa e pelo acompanhamento do processo em todas as fases;
 
+.
+
 II – encaminhamento à Assembléia Legislativa de representação assinada por, no mínimo, 7% (sete por cento) dos eleitores inscritos na área territorial a ser emancipada, identificados por meio do número do título de eleitor, da seção e da zona eleitoral, em lista organizada por entidade legalmente constituída, que se responsabilizará pela idoneidade das assinaturas, dispensado o reconhecimento de firmas, e instruída com:
 
 a) os documentos de que trata o parágrafo único do artigo;
@@ -77,6 +93,8 @@ b) cópia autenticada da ata de constituição da comissão emancipacionista, re
 c) cópia autenticada da ata da eleição da diretoria da entidade que se responsabilizar pelas assinaturas de representação, registrada em cartório de títulos e documentos;
 
 d) cópia autenticada do cartão de Cadastro Geral de Contribuintes – CGC -, cópia do estatuto registrado em cartório de títulos e documentos, da entidade mencionada na alínea anterior.
+
+.
 
 III – recebimento, mediante requerimento de Deputado, da representação, acompanhada da documentação mencionada no inciso anterior.
 
@@ -88,9 +106,15 @@ b) inventário patrimonial dos bens móveis municipais localizados na área eman
 
 c) relação discriminada dos servidores municipais lotados na área emancipanda.
 
+.
+
 V – elaboração, pela Comissão de Assuntos Municipais e Regionalização, comprovado o atendimento dos requisitos previstos nesta lei, de parecer concluindo pelo encaminhamento de requerimento ao Presidente da Assembléia, para que este solicite ao Tribunal Regional Eleitoral a realização do plebiscito;
 
+.
+
 VI – aprovação, pelo Plenário da Assembléia Legislativa, do requerimento da Comissão de Assuntos Municipais e Regionalização a que se refere o inciso anterior;
+
+.
 
 VII – solicitação da Assembléia Legislativa ao Tribunal Regional Eleitoral, para que se realize o plebiscito;
 
@@ -98,15 +122,27 @@ VIII – realização de plebiscito pelo Tribunal Regional Eleitoral, na forma p
 
 IX – elaboração e encaminhamento para tramitação, pela Comissão de Assuntos Municipais e Regionalização, do projeto de lei de criação de município, caso seja favorável a consulta plebiscitária.
 
+.
+
 § 1º – Considera-se iniciado o processo de criação de município com o protocolo do requerimento em conformidade com o disposto no inciso III
+
+.
 
 § 2º – Havendo mais de uma comissão emancipacionista na mesma área emancipada, terá precedência aquela cuja representação tenha sido recebida em primeiro lugar pela Assembléia Legislativa, nos termos do parágrafo anterior.
 
+.
+
 § 3º – Na ocorrência da hipótese prevista no § 2º, as representações que se seguirem à primeira serão a ela anexadas e, em caso de afastamento da comissão anterior, consideradas sucessivamente, segundo a ordem de sua apresentação.
+
+.
 
 § 4º – O fim da legislatura não ocasionará o arquivamento dos processos em tramitação.
 
+.
+
 § 5º – Na hipótese de não-atendimento dos requisitos previstos nesta lei, a Comissão de Assuntos Municipais e Regionalização concluirá pelo arquivamento do processo.
+
+.
 
 Art. 8º – O município a que pertencer a área emancipada poderá contestar, junto à Comissão de Assuntos Municipais e Regionalização da Assembléia Legislativa, os dados apresentados, até a aprovação, pelo Plenário da Assembléia Legislativa, do requerimento de que trata o inciso V do artigo 7º, cabendo-lhe o ônus da prova.
 
