@@ -178,6 +178,8 @@ Art. 42 [redação anterior não preservada na fonte]
 
 Art. 43. O Tribunal de Contas do Estado, integrado por sete Conselheiros, com quadro próprio de pessoal, instituído por lei, tem jurisdição em todo o território estadual e sede na Capital, exercendo, no que couber, as atribuições previstas no art. 71 desta Constituição. § 1º Os Conselheiros do Tribunal de Contas do Estado serão nomeados, observado o disposto no art. 28, XVII, XVIII, desta Constituição, dentre brasileiros que satisfaçam os seguintes requisitos:
 
+I – [redação anterior não preservada na fonte]
+
 Art. 44 [redação anterior não preservada na fonte]
 
 Parágrafo único [redação anterior não preservada na fonte]
