@@ -252,6 +252,10 @@ Da Autarquia Estadual de Planejamento Metropolitano
 
 Art. 19 - O assessoramento para o planejamento, a organização, a coordenação e o controle das atividades a cargo do Estado relativas às funções públicas de interesse comum da região metropolitana será prestado pela Secretaria de Estado do Planejamento e Coordenação Geral e pela Fundação João Pinheiro.
 
+.
+
+Art. 20 -. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20 - Para a consecução de seus objetivos, compete à autarquia Planejamento da Região Metropolitana de Belo Horizonte - PLAMBEL -, no que concerne ao Estado:
