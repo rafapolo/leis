@@ -696,6 +696,8 @@ Art. 271. A organização e a forma de seu funcionamento serão definidas em lei
 
 Art. 272. Os ex-Deputados da Assembleia Legislativa do Estado de Rondônia que forem servidores públicos, vencida a legislatura, optarão pelo seu retorno ao órgão de origem ou ficarão em disponibilidade. (ADI 119 Inconstitucional - Plenário 19.02.2014)
 
+Art. 273. No cumprimento do disposto no inciso XXXVI, artigo 29, desta Constituição, a Instituição que deixar de encaminhar às solicitações no prazo estabelecido, ou fornecer informações falsas, o seu responsável incorrerá em ato de improbidade administrativa.
+
 DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
 
 Art. 1° O Governador do Estado, o Presidente do Tribunal de Justiça e os membros da Assembleia Legislativa prestarão compromissos de manter, defender e cumprir esta Constituição, no ato e na data de sua promulgação.
