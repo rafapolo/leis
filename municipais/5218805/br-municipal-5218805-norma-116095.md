@@ -700,6 +700,7 @@ Secretário de Administração e Finanças
 | VI a IX | Técnico edificações |   |   |
 | VI a IX | Técnico Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | VI a IX | Técnico Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| VI a IX | Agente Municipal de Trânsito (Transposto para a Lei 4.223, de 14 de dezembro de 2001) |   |   |
 | VI a IX | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |   |   |
 | X a XII | Arquiteto [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | Assistente Social |   |
 | X a XII | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Auditor |   |
@@ -6853,6 +6854,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Zootecnista | OP - 036 |
 | Operacional | Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | OP - 037 |
 | Operacional | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | OP - 038 |
+| Operacional | Agente Municipal de Trânsito (Transposto para a Lei 4.223, de 14 de dezembro de 2001) | OP - 039 |
 
 TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 
