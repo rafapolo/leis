@@ -528,6 +528,8 @@ VII – [redação anterior não preservada na fonte]
 
 84 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+XVII – [redação anterior não preservada na fonte]
+
 84 Ver Lei Complementar nº 14, de 15 de setembro de 1999; e Lei Complementar n° 22, de 24 de julho de 2000, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 85 Ver Lei Complementar n° 31, de 05 de agosto 2002, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 85
