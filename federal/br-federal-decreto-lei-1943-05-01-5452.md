@@ -324,7 +324,11 @@ Do Conceito
 
 Art. 76. Salário mínimo é a contraprestação mínima devida e paga diretamente pelo empregador a todo trabalhador, inclusive ao trabalhador rural, sem distinção de sexo, por dia normal de serviço, e capaz de satisfazer, em determinada época e região do País, as suas necessidades normais de alimentação, habitação, vestuário, higiene e transporte.
 
+Art. 77. (Revogado)
+
 Art. 78. Quando o salário for ajustado por empreitada, ou convencionado por tarefa ou peça, será garantida ao trabalhador uma remuneração diária nunca inferior à do salário mínimo por dia normal.
+
+Art. 79. (Revogado)
 
 Art. 81. O salário mínimo será determinado pela fórmula Sm = a+b+c+d+e, em que a, b, c, d, e e representam, respectivamente, o valor das despesas diárias com alimentação, habitação, vestuário, higiene e transporte necessários à vida de um trabalhador adulto.
 
@@ -343,6 +347,8 @@ Art. 83. É devido o salário mínimo ao trabalhador em domicílio, considerado 
 # Seção II
 
 # Das Regiões e Sub-regiões
+
+Art. 85. (Revogado)
 
 # Seção III
 
@@ -374,7 +380,13 @@ Art. 119. Prescreve em 2 (dois) anos a ação para reaver a diferença, contados
 
 Art. 120. Aquele que infringir qualquer dispositivo concernente ao salário mínimo será passível de multa de cinqüenta a dois mil cruzeiros, elevada ao dobro na reincidência.
 
+Art. 122. (Revogado)
+
+Art. 123. (Revogado)
+
 Art. 124. A aplicação dos preceitos deste Capítulo não poderá, em caso algum, ser causa determinante da redução do salário.
+
+Art. 125. (Revogado)
 
 Art. 126. O Ministro do Trabalho, Indústria e Comércio expedirá as instruções necessárias à fiscalização do salário mínimo, podendo cometer essa fiscalização a qualquer dos órgãos componentes do respectivo Ministério, e, bem assim, aos fiscais do Institutos de Aposentadoria e Pensões, na forma da legislação em vigor.
 
@@ -2685,6 +2697,8 @@ i) [redação anterior não preservada na fonte]
 
 Art. 593 [redação anterior não preservada na fonte]
 
+Art. 594. (Revogado)
+
 # Seção III
 
 # Da Comissão da Contribuição Sindical
@@ -2704,6 +2718,10 @@ Parágrafo único. A gradação da multa atenderá à natureza da infração e �
 Art. 599. Para os profissionais liberais, a penalidade consistirá na suspensão do exercício profissional, até a necessária quitação, e será aplicada pelos órgãos públicos ou autárquicos disciplinadores das respectivas profissões mediante comunicação das autoridades fiscalizadoras.
 
 Art. 600 [redação anterior não preservada na fonte]
+
+§ 1º O montante das cominações previstas neste artigo reverterá sucessivamente:
+
+§ 2º Na falta de sindicato ou entidade de grau superior, o montante a que alude o parágrafo precedente reverterá à conta "Emprego e Salário".
 
 # Seção V
 
@@ -2729,7 +2747,7 @@ Art. 608. As repartições federais, estaduais ou municipais não concederão re
 
 Art. 609. O recolhimento da contribuição sindical e todos os lançamentos e movimentos nas contas respectivas são isentos de selos e taxas federais, estaduais ou municipais. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
-Art. 610 [redação anterior não preservada na fonte]
+Art. 610. As dúvidas no cumprimento deste Capítulo serão resolvidas pelo Diretor-Geral do Departamento Nacional do Trabalho, que expedirá as instruções que se tornarem necessárias à sua execução.
 
 # TÍTULO VI
 
