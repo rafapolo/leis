@@ -8,6 +8,8 @@ DECRETA:
 
 Art. 1º  Os rendimentos do trabalho assalariado, inclusive a remuneração mensal correspondente à prestação de serviços paga a titulares, administradores ou dirigentes de pessoas jurídicas, estão sujeitos, a partir de 1º de janeiro de 1981, à retenção do imposto de renda na fonte, como antecipação, mediante aplicação de alíquotas progressivas de acordo com a seguinte tabela:
 
+Rendimentos do trabalho assalariado:
+
 Classes de Renda
 
 Renda Líquida Mensal (Cr$)
@@ -69,6 +71,8 @@ Acima de 2.552.000
 45%
 
 Art. 2º  As importâncias pagas ou creditadas por pessoa jurídica a pessoa física a título de comissões, corretagens, gratificações, honorários, direitos autorais e de remuneração por quaisquer outros serviços prestados, bem como os rendimentos pagos ou creditados a vendedores, viajantes comerciais, corretores ou representantes comerciais autônomos, sem vínculo empregatício com a fonte pagadora, ficam sujeitos à retenção do imposto de renda na fonte, a partir de 1º de janeiro de 1981 como antecipação, mediante aplicação de alíquotas progressivas indicadas na seguinte tabela:
+
+Rendimentos do trabalho não assalariado:
 
 Classes de Renda
 
