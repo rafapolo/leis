@@ -50,19 +50,23 @@ Art. 5º É de quarenta horas semanais a jornada de trabalho dos integrantes dos
 
 CARREIRAS E CARGOS DO GRUPO GESTÃO
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Os cargos efetivos de que tratam os incisos I a VI do art. 1º da Lei nº 9.625, de 7 de abril de 1998, e o inciso II do art. 1º da Lei nº 9.620, de 2 de abril de 1998, reestruturados na forma do Anexo I, têm a sua correlação de cargos estabelecida nos Anexos XVII, XVII-A e XVII-B.
 
 Parágrafo único. Os cargos vagos de Técnico de Planejamento e Orçamento existentes em 30 de junho de 2000, e os que vagarem a partir dessa data, ficam automaticamente extintos.
 
 Art. 7º Incumbe aos ocupantes dos cargos de que trata o art. 6º o exercício das atribuições previstas em leis e regulamentos específicos, em especial o disposto nos arts. 21 a 24 da Lei nº 9.625, de 1998, e no inciso II do art. 1º da Lei nº 9.620, de 1998.
 
+Art. 8º\-A.
+
 CARREIRAS E CARGOS DA CVM E DA SUSEP
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Os cargos efetivos de Inspetor e Analista da Comissão de Valores Mobiliários - CVM e de Analista Técnico da Superintendência de Seguros Privados - SUSEP, de que tratam o Voto do Conselho Monetário Nacional - CMN nº 401, de 28 de janeiro de 1987, e a Resolução do Conselho Nacional de Seguros Privados - CNSP nº 7, de 3 de outubro de 1988, reestruturados na forma do Anexo I, têm sua correlação de cargos estabelecida no Anexo XVII e XVII-A.
 
 Parágrafo único. Ficam criados trinta cargos de Analista Técnico no Quadro Geral de Pessoal da SUSEP.
 
 Art. 12. Incumbe aos ocupantes dos cargos de que trata o art. 11 o exercício das atribuições previstas em leis e regulamentos específicos, em especial o disposto no art. 1° da Lei nº 9.015, de 30 de março de 1995.
+
+Art. 13\-A.
 
 Art. 14. Os ocupantes dos cargos de Inspetor e Analista da CVM e de Analista Técnico da SUSEP não fazem jus à percepção da Retribuição Variável da Comissão de Valores Mobiliários e da Retribuição Variável da Superintendência de Seguros Privados, respectivamente, de que trata a Lei nº 9.015, de 1995.
 
@@ -75,6 +79,8 @@ Art. 18. Ficam extintas a Gratificação de Atividades em Ciência e Tecnologia 
 Art. 19. Fica instituída a Gratificação de Desempenho de Atividade de Ciência e Tecnologia - GDACT, devida aos ocupantes dos cargos efetivos integrantes das carreiras de que trata o art. 17 desta Medida Provisória.
 
 Parágrafo único. Fazem jus à gratificação de que trata o caput os empregados de nível superior mencionados no art. 27 da Lei nº 8.691, de 28 de julho de 1993.
+
+Art. 20-A.
 
 CARREIRA DE FISCAL FEDERAL AGROPECUÁRIO
 
@@ -371,6 +377,8 @@ Parágrafo único. [(Revogado a partir de 1/1/2002 pela Lei nº 10.302, de 31/10
 Art. 60\-A. A partir de 1º de dezembro de 2003, as gratificações a que se referem os arts. 8º, 13 e 19 desta Medida Provisória aplicam-se às aposentadorias e às pensões concedidas ou instituídas até 29 de junho de 2000, no valor correspondente a trinta por cento do percentual máximo aplicado ao padrão da classe em que o servidor que lhes deu origem estivesse posicionado.
 
 § 1º A hipótese prevista no caput aplica-se igualmente às aposentadorias e pensões concedidas ou instituídas antes que o servidor que lhes deu origem completasse sessenta meses de percepção das gratificações.
+
+§ 2º As gratificações referidas no caput aplicam-se às aposentadorias e pensões concedidas ou instituídas após 29 de junho de 2000 e serão calculadas conforme o disposto no inciso II do art. 59 desta Medida Provisória, desde que transcorridos pelo menos sessenta meses de percepção das gratificações.
 
 Art. 60-B. A partir de 1º de julho de 2006, as gratificações a que se referem os arts. 8º, 13 e 19 desta Lei aplicam-se às aposentadorias e às pensões concedidas ou instituídas até 29 de junho de 2000, no valor correspondente a cinqüenta por cento do percentual máximo aplicado ao padrão da classe em que o servidor que lhes deu origem estivesse posicionado.
 
