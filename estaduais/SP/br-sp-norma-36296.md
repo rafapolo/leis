@@ -1,10 +1,10 @@
 # LEI Nº 3.266, DE 30 DE MARÇO DE 1982
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 495, de 1981, do Deputado Vicente Botta )
 
 ### _Dá denominação de "Professor Clodonil Cardoso" à EEPG do Bairro Icapara, em Iguape_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
