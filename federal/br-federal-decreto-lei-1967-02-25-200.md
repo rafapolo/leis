@@ -1206,6 +1206,8 @@ Art. 156. A formulação e coordenação da política nacional de saúde, em âm
 
 § 2º Na prestação da assistência médica dar-se-á preferência à celebração de convênios com entidades públicas e privadas, existentes na comunidade.
 
+§ 3º (Revogado)
+
 CAPÍTULO III
 
 DO ABASTECIMENTO NACIONAL
