@@ -484,9 +484,13 @@ Art. 63 – O poder judiciário será exercido por um ou mais tribunais, juízes
 
 Art. 64 – Os juízes da Relação, que continuarão a ter a denominação de desembargadores, e os de direito, serão vitalícios e só por sentença ou nos casos de incapacidade física ou moral, averiguados mediante processo, perderão seus cargos.
 
+Art. 65 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 65 – Os juízes substitutos e os de paz servirão o tempo marcado na lei e não poderão ser destituídos senão em virtude de sentença.”
+
+Art. 66 - (Revogado)
 
 Dispositivo revogado:
 
@@ -502,17 +506,23 @@ III – Os títulos de propriedade particular nunca poderão servir de base para
 
 IV – Somente os doutores e bacharéis em direito poderão ser nomeados promotores de justiça e juízes togados, precedidas sempre de noviciados as nomeações destes.
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 “V – A nomeação dos juízes de direito será precedida de noviciado e de concurso, e a dos substitutos de noviciado.”
 
 VI – A qualificação dos jurados será da exclusiva competência da autoridade judiciária.
 
+VII - (Revogado)
+
 Dispositivo revogado:
 
 “VII – O júri será o juízo comum para o julgamento dos réus de crimes sujeitos à jurisdição do Estado, salvas as exceções feitas na Constituição.”
 
 VIII – Os jurados conhecerão do fato e os juízes aplicarão o direito.
+
+IX - (Revogado)
 
 Dispositivo revogado:
 
@@ -570,11 +580,15 @@ III – O número de vereadores de vilas e cidades não será inferior a 7 nem s
 
 IV – O orçamento municipal, que será anual e votado em época prefixada, a polícia local, a divisão distrital, a criação de empregos municipais, a instrução primária e profissional, a desapropriação por necessidade ou utilidade do município e alienação de seus bens, nos casos e pela forma determinada em lei, são objeto de livre deliberação das câmaras municipais, sem dependência de aprovação de qualquer outro poder, guardadas as restrições feitas nesta Constituição.
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 “V – O exercício das funções de membros das câmaras municipais durará três anos, podendo os cidadãos eleitos renunciar ao mandato em qualquer tempo.”
 
 VI – O governo do Estado não poderá intervir em negócios peculiares do município, senão no caso de perturbação da ordem pública.
+
+VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -596,6 +610,8 @@ X – Serão publicados trimestralmente os balancetes e, no princípio de cada a
 
 XI – As câmaras municipais, nos termos da lei, prestarão auxílio umas às outras e todas ao governo do Estado, podendo associar-se para o estabelecimento de qualquer instituição ou empreendimento de utilidade comum.
 
+XII - (Revogado)
+
 Dispositivo revogado:
 
 “XII – Os municípios não poderão criar impostos de trânsito pelo seu território sobre produtos de outros municípios.”
@@ -611,6 +627,8 @@ XVI – As câmaras municipais não poderão conceder privilégio por prazo supe
 (Expressão “nem criar empregos vitalícios, nem conceder aposentadorias ou pensões” acrescentada pelo art. 7º da Lei Adicional nº 10, de 14/9/1920.)
 
 XV – Nenhum município poderá consignar em orçamento ou despender mais de 25% de sua renda ordinária com subsídio, porcentagens e vencimentos de pessoal, não incluídos os professores municipais, sob pena de ficarem os infratores pessoalmente responsáveis pelo excesso.
+
+Art. 76 - (Revogado)
 
 Dispositivo revogado:
 
@@ -644,11 +662,15 @@ DO REGIME ELEITORAL
 
 Art. 81 – O voto nas eleições de membros do Congresso, de Presidente e vice-Presidente do Estado, de membros das câmaras municipais e de juízes de paz, será dado em eleição direta, pelos cidadãos brasileiros que se alistarem eleitores na forma desta Constituição e lei regulamentar.
 
+Art. 82 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 82 – Terão voto nas eleições de membros do Congresso, de Presidente e vice-Presidente, de membros das câmaras municipais e de juízes de paz, os cidadãos maiores de 21 anos, que souberem ler e escrever.
 
 Parágrafo único – Serão também alistados, se o requererem, em qualificação especial, para as eleições municipais, os estrangeiros maiores de 21 anos, que souberem ler e escrever, sendo contribuintes e tendo mais de dois anos de residência no município.”
+
+Art. 83 - (Revogado)
 
 Dispositivo revogado:
 
@@ -662,13 +684,21 @@ III – as praças de prét. excetuados os alunos das escolas militares de ensin
 
 IV – os religiosos de ordens monásticas, companhias, congregações ou comunidades de qualquer denominação, sujeitos ao voto de obediência, regra ou estatuto que importe a renúncia da liberdade individual.”
 
+Art. 84 - (Revogado)
+
 Dispositivo revogado:
 
+“Art. 84 – São elegíveis todos os que podem ser eleitores, salvas as restrições estabelecidas nesta Constituição e na lei regulamentar.” (Revogado)
+
 Art. 85 – Nenhum eleitor poderá alistar-se senão no distrito de seu domicílio, tendo nele, pelo menos, seis meses de residência antes da qualificação, e só nos colégios desse distrito ser-lhe-á permitido votar.
+
+Parágrafo único - (Revogado)
 
 Dispositivo revogado:
 
 “Parágrafo único – Em todas as eleições, o voto será secreto, devendo elas ter lugar em dias fixados por lei ou pela autoridade competente.”
+
+Art. 86 - (Revogado)
 
 Dispositivo revogado:
 
@@ -767,6 +797,8 @@ II) estar na posse dos direitos políticos;
 III) ter mais de trinta e cinco anos de idade;
 
 IV) ter dez anos de domicílio e residência no Estado e nele ser domiciliado e residir na data da eleição.
+
+Art. 101 - (Revogado)
 
 Dispositivo revogado:
 
