@@ -8125,11 +8125,11 @@ Art. 7.º Esta
 emenda constitucional entra em vigor na data de sua publicação, com as
 seguintes ressalvas:
 
-a) o artigo 4.º entra em vigor cento e oitenta (180) dias após a data de
 sua publicação; (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 1521/STF, DJE de 06/09/13)
 
 a) o artigo 4.º entra em vigor vinte e quatro (24)
+meses após a data de sua publicação.
 
 b) o artigo 5.º entra em vigor trinta (30) dias após a
 data de sua publicação.
