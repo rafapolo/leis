@@ -110,7 +110,7 @@ Seção I
 
 Da Carteira de Trabalho e Previdência Social
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. A Carteira de Trabalho e Previdência Social é obrigatória para o exercício de qualquer emprego, inclusive de natureza rural, ainda que em caráter temporário, e para o exercício por conta própria de atividade profissional remunerada.
 
 § 1º O disposto neste artigo aplica-se, igualmente a quem: [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
@@ -119,6 +119,10 @@ I - proprietário rural ou não, trabalhe individualmente ou em regime de econom
 II - em regime de economia familiar e sem empregado, explore área não excedente do módulo rural ou de outro limite que venha a ser fixado, para cada região, pelo Ministério do Trabalho e Previdência Social. [(Inciso acrescido Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
 § 2º A Carteira de Trabalho e Previdência Social (CTPS) obedecerá aos modelos que o Ministério da Economia adotar.
+
+§ 3º
+
+§ 4º
 
 Seção II
 
@@ -131,6 +135,14 @@ Parágrafo único [redação anterior não preservada na fonte]
 Art. 15 [redação anterior não preservada na fonte]
 
 Art. 16 [redação anterior não preservada na fonte]
+
+I -
+
+II -
+
+III -
+
+IV -
 
 Arts. 22 a 24. [(Revogados pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
@@ -224,7 +236,7 @@ Art. 50. Comprovando-se falsidade, quer nas declarações para emissão de Carte
 
 Art. 51. Incorrerá em multa de valor igual a 3 (três) vezes o salário-mínimo regional aquele que, comerciante ou não, vender ou expuser à venda qualquer tipo de carteira igual ou semelhante ao tipo oficialmente adotado.
 
-Art. 52 [redação anterior não preservada na fonte]
+Art. 52. O extravio ou inutilização da Carteira de Trabalho e Previdência Social por culpa da empresa sujeitará esta à multa de valor igual à metade do salário-mínimo regional.
 
 Art. 55. Incorrerá na multa de valor igual a 1 (um) salário-mínimo regional a empresa que infringir o art. 13 e seus parágrafos.
 
