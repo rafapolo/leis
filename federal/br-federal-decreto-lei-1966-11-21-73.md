@@ -116,6 +116,8 @@ Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-s
 
 §3º O CNSP estabelecerá os direitos e obrigações do estipulante, quando for o caso, na regulamentação de cada ramo ou modalidade de seguro.
 
+§ 4º O não recolhimento dos prêmios recebidos de segurados, nos prazos devidos, sujeita o estipulante à multa, imposta pela SUSEP, de importância igual ao dobro do valor dos prêmios por ele retidos, sem prejuízo da ação penal que couber.
+
 Art. 22. As instituições financeiras públicas não poderão realizar operações ativas de crédito com as pessoas jurídicas e firmas individuais que não tenham em dia os seguros obrigatórios por lei, salvo mediante aplicação da parcela de crédito, que for concedido, no pagamento dos prêmios em atraso. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
 
 Parágrafo único. Para participar de concorrências abertas pelo Poder Público, é indispensável comprovar o pagamento dos prêmios dos seguros legalmente obrigatórios.
