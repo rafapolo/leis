@@ -1060,11 +1060,19 @@ CAPÍTULO III
 
 DO INTERROGATÓRIO DO ACUSADO
 
-Art. 185 [redação anterior não preservada na fonte]
+Art. 185. O acusado que comparecer perante a autoridade judiciária, no curso do processo penal, será qualificado e interrogado na presença de seu defensor, constituído ou nomeado.
 
-Art. 186 [redação anterior não preservada na fonte]
+§ 1º O interrogatório do réu preso será realizado, em sala própria, no estabelecimento em que estiver recolhido, desde que estejam garantidas a segurança do juiz, do membro do Ministério Público e dos auxiliares bem como a presença do defensor e a publicidade do ato.
 
-Art. 187 [redação anterior não preservada na fonte]
+§ 2º Excepcionalmente, o juiz, por decisão fundamentada, de ofício ou a requerimento das partes, poderá realizar o interrogatório do réu preso por sistema de videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real, desde que a medida seja necessária para atender a uma das seguintes finalidades:
+
+Art. 186. Depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo juiz, antes de iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que lhe forem formuladas.
+
+Parágrafo único. O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa.
+
+Art. 187. O interrogatório será constituído de duas partes: sobre a pessoa do acusado e sobre os fatos. [
+
+§ 1º Na primeira parte o interrogando será perguntado sobre a residência, meios de vida ou profissão, oportunidades sociais, lugar onde exerce a sua atividade, vida pregressa, notadamente se foi preso ou processado alguma vez e, em caso afirmativo, qual o juízo do processo, se houve suspensão condicional ou condenação, qual a pena imposta, se a cumpriu e outros dados familiares e sociais.
 
 § 2º Na segunda parte será perguntado sobre:
 
@@ -1082,13 +1090,15 @@ VI - se conhece o instrumento com que foi praticada a infração, ou qualquer ob
 
 VII - todos os demais fatos e pormenores que conduzam à elucidação dos antecedentes e circunstâncias da infração;
 
-Art. 188 [redação anterior não preservada na fonte]
+VIII - se tem algo mais a alegar em sua defesa.
 
-Art. 189 [redação anterior não preservada na fonte]
+Art. 188. Após proceder ao interrogatório, o juiz indagará das partes se restou algum fato para ser esclarecido, formulando as perguntas correspondentes se o entender pertinente e relevante.
 
-Art. 190 [redação anterior não preservada na fonte]
+Art. 189. Se o interrogando negar a acusação, no todo ou em parte, poderá prestar esclarecimentos e indicar provas.
 
-Art. 191 [redação anterior não preservada na fonte]
+Art. 190. Se confessar a autoria, será perguntado sobre os motivos e circunstâncias do fato e se outras pessoas concorreram para a infração, e quais sejam.
+
+Art. 191. Havendo mais de um acusado, serão interrogados separadamente.
 
 Art. 192. O interrogatório do mudo, do surdo ou do surdo-mudo será feito pela forma seguinte:
 
@@ -1098,13 +1108,15 @@ II - ao mudo as perguntas serão feitas oralmente, respondendo-as por escrito;
 
 III - ao surdo-mudo as perguntas serão formuladas por escrito e do mesmo modo dará as respostas.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Caso o interrogando não saiba ler ou escrever, intervirá no ato, como intérprete e sob compromisso, pessoa habilitada a entendê-lo.
 
-Art. 193 [redação anterior não preservada na fonte]
+Art. 193. Quando o interrogando não falar a língua nacional, o interrogatório será feito por meio de intérprete.
 
-Art. 195 [redação anterior não preservada na fonte]
+Art. 194. (Revogado)
 
-Art. 196 [redação anterior não preservada na fonte]
+Art. 195. Se o interrogado não souber escrever, não puder ou não quiser assinar, tal fato será consignado no termo.
+
+Art. 196. A todo tempo o juiz poderá proceder a novo interrogatório de ofício ou a pedido fundamentado de qualquer das partes. [
 
 CAPÍTULO IV
 
@@ -1399,6 +1411,8 @@ Art. 260. Se o acusado não atender à intimação para o interrogatório, recon
 Parágrafo único. O mandado conterá, além da ordem de condução, os requisitos mencionados no art. 352, no que lhe for aplicável.
 
 Art. 261. Nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor.
+
+Parágrafo único. A defesa técnica, quando realizada por defensor público ou dativo, será sempre exercida através de manifestação fundamentada.
 
 Art. 262. Ao acusado menor dar-se-á curador.
 
@@ -1922,7 +1936,7 @@ Art. 358. A citação do militar far-se-á por intermédio do chefe do respectiv
 
 Art. 359. O dia designado para funcionário público comparecer em juízo, como acusado, será notificado assim a ele como ao chefe de sua repartição.
 
-Art. 360 [redação anterior não preservada na fonte]
+Art. 360. Se o réu estiver preso, será pessoalmente citado.
 
 Art. 361. Se o réu não for encontrado, será citado por edital, com o prazo de quinze dias.
 
