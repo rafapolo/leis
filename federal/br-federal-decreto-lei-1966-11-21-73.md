@@ -116,6 +116,8 @@ l) danos pessoais causados por embarcações, ou por sua carga, a pessoas transp
 
 m) responsabilidade civil dos transportadores terrestres, marítimos, fluviais e lacustres, por danos à carga transportada.
 
+Parágrafo único. Não se aplica à União a obrigatoriedade estatuída na alínea h deste artigo.
+
 Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-se ao segurado para os eleitos de contratação e manutenção do seguro.
 
 § 1º Para os efeitos deste decreto-lei, estipulante é a pessoa que contrata seguro por conta de terceiros, podendo acumular a condição de beneficiário.
@@ -218,7 +220,7 @@ V - representante do Banco Central do Brasil;
 
 § 1º O CNSP será presidido pelo Ministro de Estado da Fazenda e, na sua ausência, pelo Superintendente da SUSEP.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O CNSP terá seu funcionamento regulado em regimento interno.
 
 CAPÍTULO V
 
@@ -421,6 +423,12 @@ Art. 81. (Revogado)
 Art. 83. As apólices, certificados e bilhetes de seguro mencionarão a responsabilidade máxima da Sociedade Seguradora, expressa em moeda nacional, para cobertura dos riscos neles descritos e caracterizados.
 
 Art. 84. Para garantia de Todas as suas obrigações, as Sociedades Seguradoras constituirão reservas técnicas, fundos especiais e provisões, de conformidade com os critérios fixados pelo CNSP, além das reservas e fundos determinados em leis especiais.
+
+§ 1º e [revogado pela Medida Provisória nº 449, de 3/12/2008](http://www2.camara.leg.br/legin/fed/medpro/2008/medidaprovisoria-449-3-dezembro-2008-584686-norma-pe.html) [convertida na Lei nº 11.941, de 27/5/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11941-27-maio-2009-588492-norma-pl.html)
+
+§ 2º e [revogado pela Medida Provisória nº 449, de 3/12/2008](http://www2.camara.leg.br/legin/fed/medpro/2008/medidaprovisoria-449-3-dezembro-2008-584686-norma-pe.html) [convertida na Lei nº 11.941, de 27/5/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11941-27-maio-2009-588492-norma-pl.html)
+
+§ 3º e [revogado pela Medida Provisória nº 449, de 3/12/2008](http://www2.camara.leg.br/legin/fed/medpro/2008/medidaprovisoria-449-3-dezembro-2008-584686-norma-pe.html) [convertida na Lei nº 11.941, de 27/5/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11941-27-maio-2009-588492-norma-pl.html)
 
 Art. 85. Os bens garantidores das reservas técnicas, fundos e previsões serão registrados na SUSEP e não poderão ser alienados, prometidos alienar ou de qualquer forma gravados em sua previa e expressa autorização, sendo nulas de pleno direito, as alienações realizadas ou os gravames constituídos com violação deste artigo. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
 
@@ -651,6 +659,8 @@ Art. 89. Em caso de insuficiência de cobertura das reservas técnicas ou de má
 § 2º. [
 
 Art. 90. Não surtindo efeito as medidas especiais ou a intervenção, a SUSEP encaminhará ao CNSP proposta de cassação da autorização para funcionamento da Sociedade Seguradora.
+
+Parágrafo único. Aplica-se à intervenção a que se refere este artigo o disposto nos arts. 55 a 62 da Lei nº 6.435, de 15 de julho de 1977.
 
 Art. 91. O descumprimento de qualquer determinação do Diretor-Fiscal por Diretores, administradores, gerentes, fiscais ou funcionários da Sociedade Seguradora em regime especial de fiscalização acarretará o afastamento do infrator, sem prejuízo das sanções penais cabíveis.
 
