@@ -2200,6 +2200,8 @@ II - acompanhar a execução do orçamento e dos programas de trabalho;
 
 III - avaliar os resultados alcançados pelos administradores e verificar a execução dos contratos.
 
+IV - Fica vedada a celebração de contrato ou convênio com o Município que estabeleça a vinculação de impostos ou multas à prestação de serviços ou obras.
+
 Art. 166. Sempre que se verificar a ilegalidade de qualquer despesa, inclusive a decorrente de contrato, o Tribunal de Contas do Estado, de ofício ou mediante provocação do Ministério Público ou de qualquer Vereador; deverá, na forma da lei:
 
 I - assinar prazo razoável para que o órgão ou entidade da administração pública adote medidas necessárias ao exato cum- primento da lei;
