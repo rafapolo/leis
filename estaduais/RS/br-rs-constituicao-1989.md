@@ -533,6 +533,7 @@ realizadas após manifestação favorável da população expressa em consulta
 alienação ou transferência do controle acionário, bem como a extinção, fusão,
 incorporação ou cisão da Companhia de Processamento de Dados do Estado do Rio
 Grande do Sul - PROCERGS -, dependerá de manifestação favorável da população,
+sob forma de plebiscito.
 
 disposto no § 4.º não será aplicável relativamente à reestruturação societária
 da Companhia Estadual de Energia Elétrica – CEEE –, que venha a ser procedida
