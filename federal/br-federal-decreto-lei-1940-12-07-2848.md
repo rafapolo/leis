@@ -2842,6 +2842,8 @@ Parágrafo único. Se o crime é culposo:
 
 Pena - detenção, de dois meses a um ano.
 
+Comércio, posse ou uso de entorpecente ou substância que determine dependência física ou psíquica
+
 Art. 282 [redação anterior não preservada na fonte]
 
 § 1º Se o crime é praticado com o fim de lucro, aplica-se também multa. [(Parágrafo único transformado em § 1º pela Lei nº 15.425, de 3/6/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15425-3-junho-2026-799215-publicacaooriginal-179690-pl.html)
