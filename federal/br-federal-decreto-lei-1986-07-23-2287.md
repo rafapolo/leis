@@ -130,9 +130,11 @@ Art. 21. O disposto no art. 34 da Lei nº 7.450/85, com a redação dada por est
 
 Art. 22. Fica revogado o regime de correção monetária das demonstrações financeiras, de que tratam os arts. 39 a 52 do Decreto-lei nº 1.598, de 26 de dezembro de 1977, ressalvado o disposto no § 1º.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º No período-base a ser encerrado em 31 de dezembro de 1986 a correção monetária das demonstrações financeiras deverá ser efetuada com base no valor da Obrigação do Tesouro Nacional calculado a partir de seu valor pro rata em 28 de fevereiro de 1986, de CZ$ 99,50 (noventa e nove cruzados e cinqüenta centavos), atualizado na forma prevista do art. 6º do Decreto-lei nº 2.284, de 10 de março de 1986, e alterações posteriores.
 
 § 2º O lucro inflacionário acumulado (Decreto-lei nº 1.598/77, art. 52, § 2º) existente no encerramento do último período-base em que tenha sido efetuada correção monetária, segundo o disposto no parágrafo anterior, será submetido à tributação de acordo com o art. 53 do Decreto-lei nº 1.598, de 1977, e alterações posteriores.
+
+§ 3º O Ministro da Fazenda poderá expedir os atos necessários à aplicação do disposto neste artigo.
 
 Art. 24. O § 4º, do art. 50, da Lei nº 4.728, de 14 de julho de 1965 passa a ter a seguinte redação:
 
