@@ -647,23 +647,11 @@ IV - doações, legados, subvenções e outras rendas eventuais;
 
 V - juros, multas e atualização monetária de pagamento de quantias devidas ao Instituto;
 
-V - reversão de IRRF;
-
 VI - taxas, contribuições, percentagens e outras importâncias devidas em decorrência de prestação de serviços;
-
-VI - juros, multas e atualização monetária de pagamento de quantias devidas ao Instituto;
 
 VII - rendas resultantes de operações diversas;
 
-VII - taxas, contribuições, percentagens e outras importâncias devidas em decorrência de prestação de serviços;
-
 VIII - rendas resultantes de operações financeiras e aplicações no mercado de capitais, conforme resolução do Conselho Monetário Nacional;
-
-VIII - rendas resultantes de operações diversas;
-
-IX - rendas resultantes de operações financeiras e aplicações no mercado de capitais, conforme resolução do Conselho Monetário Nacional;
-
-X - quantias oriundas de faltas ao serviço descontadas dos segurados.
 
 Art. 30. A Receita do IPARV será empregada exclusivamente na consecução das finalidades previstas nesta Lei e na legislação que dispõe sobre a previdência e assistência médica prestada pelo Instituto.
 
