@@ -1510,6 +1510,8 @@
 
 **Art. 132.** A Polícia Civil, Polícia Militar e o Corpo de Bombeiros Militar do Estado subordinam-se diretamente ao Governador do Estado.
 
+**Art. 132** A Polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao Governador do Estado, sob a orientação operacional da Secretaria de Estado responsável pela Segurança Pública.
+
 **Seção II**
 
 **SEÇÃO II**
