@@ -130,7 +130,7 @@ d) desemprego, apurado na forma da Lei nº 4.923, de 23 de dezembro de 1965.
 
 § 4º O exercício da atividade prevista no artigo 3º, § 3º, não constituirá prova suficiente de permanência na profissão se a publicação e seu responsável não tiverem registro legal.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O registro trancado suspende a titularidade e o exercício das prerrogativas profissionais, mas pode ser revalidado mediante a apresentação dos documentos previstos nos incisos II e III do artigo 4º.
 
 Art. 9º O salário de jornalista não poderá ser ajustado nos contratos individuais de trabalho, para a jornada normal de cinco horas, em base inferior à do salário estipulado, para a respectiva função em acôrdo ou convenção coletiva de trabalho, ou sentença normativa da Justiça do Trabalho.
 
