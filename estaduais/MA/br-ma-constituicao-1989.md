@@ -644,6 +644,8 @@ XXIII - aprovar, previamente, a alienação ou concessão de
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 41
 
+terras públicas com área superior a dois mil e quinhentos hectares, excetuadas as que se destinarem à reforma agrária.
+
 XXIV - mudar temporariamente sua sede;
 
 XXV - dispor sobre o sistema de previdência dos seus membros, autorizando convênios com outras entidades;
@@ -2486,9 +2488,9 @@ VI- projetos agropecuários e industriais.
 
 § 6° A alienação gratuita de terras públicas, na hipótese do inciso II do parágrafo anterior, não poderá ter como objeto áreas superiores a mil metros quadrados na zona urbana e cinco hectares na zona rural, subordinando-se ao regime do art. 194 desta Constituição a alienação ou concessão de terras públicas para além desse limite, ressalvadas as áreas definidas em lei com- plementar como produtivas, que serão alienadas gratuitamente independentemente de sua dimensão.
 
-Art. 194 [redação anterior não preservada na fonte]
+Art. 194. O Poder Executivo poderá alienar ou conceder terras públicas até o limite de dois mil e quinhentos hectares.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A alienação ou concessão, a qualquer títu- lo, de terras públicas com área superior a dois mil e quinhentos hectares dependerá de prévia aprovação da Assembleia Legisla- tiva.
 
 Art. 195. São inalienáveis os campos inundáveis das terras públicas e devolutas de domínio do Estado, sendo seu uso discipli- nado por lei, que assegurará as formas comunais de sua utilização e a preservação do meio ambiente.
 
