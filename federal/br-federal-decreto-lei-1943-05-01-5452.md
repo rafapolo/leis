@@ -3871,9 +3871,15 @@ Art. 655. Os presidentes e os presidentes substitutos tomarão posse do cargo pe
 
 § 2º Nos Territórios a posse dar-se-á perante o juiz de Direito da capital, que procederá na forma prevista no § 1º.
 
-Art. 656 [redação anterior não preservada na fonte]
+Art. 656. O Juiz do Trabalho Substituto, sempre que não estiver substituindo o Juiz-Presidente de Junta, poderá ser designado para atuar nas Juntas de Conciliação e Julgamento.
 
 § 1º Para o fim mencionado no caput deste artigo, o território da Região poderá ser dividido em zonas, compreendendo a jurisdição de uma ou mais Juntas, a juízo do Tribunal Regional do Trabalho respectivo.
+
+§ 2º A designação referida no caput deste artigo será de atribuição do Juiz-Presidente do Tribunal Regional do Trabalho ou, não havendo disposição regimental específica, de quem este indicar.
+
+§ 3º Os Juízes do Trabalho Substitutos, quando designados ou estiverem substituindo os Juízes-Presidentes de Juntas, perceberão os vencimentos destes.
+
+§ 4º O Juiz-Presidente do Tribunal Regional do Trabalho ou, não havendo disposição regimental específica, que este indicar, fará a lotação e a movimentação dos Juízes Substitutos entre as diferentes zonas da Região na hipótese de terem sido criadas na forma do § 1º deste artigo.
 
 Art. 657. Os Presidentes de Juntas e os Presidentes Substitutos perceberão os vencimentos fixados em lei.
 
@@ -5475,6 +5481,8 @@ Art. 879. Sendo ilíquida a sentença exeqüenda, ordenar-se-á, previamente, a 
 
 § 1º Na liquidação, não se poderá modificar ou inovar a sentença liquidanda, nem discutir matéria pertinente à causa principal. [(Parágrafo único transformado em § 1º pela Lei nº 8.432, de 11/6/1992)](http://www2.camara.leg.br/legin/fed/lei/1992/lei-8432-11-junho-1992-372555-publicacaooriginal-1-pl.html)
 
+§ 2º Elaborada a conta e tornada líquida, o juízo deverá abrir às partes prazo comum de oito dias para impugnação fundamentada com a indicação dos itens e valores objeto da discordância, sob pena de preclusão.
+
 # Seção II
 
 # Do Mandado e da Penhora
@@ -5639,17 +5647,19 @@ II - serão novamente examinados pelo Tribunal de origem na hipótese de o acór
 
 § 16. A decisão firmada em recurso repetitivo não será aplicada aos casos em que se demonstrar que a situação de fato ou de direito é distinta das presentes no processo julgado sob o rito dos recursos repetitivos.
 
-Art. 897 [redação anterior não preservada na fonte]
+Art. 897. Cabe agravo, no prazo de 8 (oito) dias:
 
-a) [redação anterior não preservada na fonte]
+a) de petição, das decisões do Juiz ou Presidente, nas execuções;
 
-b) [redação anterior não preservada na fonte]
+b) de instrumento, dos despachos que denegarem a interposição de recursos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O agravo de petição só será recebido quando o agravante delimitar, justificadamente, as matérias e os valores impugnados, permitida a execução imediata da parte remanescente até o final, nos próprios autos ou por carta de sentença.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O agravo de instrumento interposto contra o despacho que não receber agravo de petição não suspende a execução da sentença.
 
 § 3º Na hipótese da alínea “a” deste artigo, o agravo será julgado pelo próprio tribunal, presidido pela autoridade recorrida, salvo se se tratar de decisão de Juiz do Trabalho de 1ª Instância ou de Juiz de Direito, quando o julgamento competirá a uma das Turmas do Tribunal Regional a que estiver subordinado o prolator da sentença, observado o disposto no art. 679, a quem este remeterá as peças necessárias para o exame da matéria controvertida, em autos apartados, ou nos próprios autos, se tiver sido determinada a extração de carta de sentença.
+
+§ 4º Na hipótese da alínea “b” deste artigo, o agravo será julgado pelo Tribunal que seria competente para conhecer o recurso cuja interposição foi denegada.
 
 Art. 898. Das decisões proferidas em dissídio coletivo que afete empresa de serviço público, ou, em qualquer caso, das proferidas em revisão, poderão recorrer, além dos interessados, o Presidente do Tribunal e a Procuradoria da Justiça do Trabalho.
 
