@@ -92,7 +92,7 @@ Art. 54. O Poder Executivo é exercido pelo Governador do Estado com auxílio do
 
 Seção III Das Atribuições do Governador
 
-Art. 62 [redação anterior não preservada na fonte]
+Art. 62. São atribuições privativas do Governador do Estado: I - representar o Estado perante o Governo da União e as demais Unidades da Federação, bem como em suas relações jurídicas, políticas e administrativas, exercendo com auxílio dos Secretários de Estado a direção superior da Administração Estadual; II - nomear e exonerar os Secretários de Estado, dirigentes de empresas de economia mista, autarquias e fundações, o Comandante Geral da Polícia Militar, o Procurador Geral do Estado, o titular da Defensoria Pública e o Procurador Geral de Justiça, observado quanto a este o disposto nesta Constituição e na Lei Orgânica do Ministério Público estadual; II - nomear e exonerar os Secretários de Estado, dirigentes de empresas de economia mista, autarquias e fundações, os Comandantes-Gerais da Polícia Militar e do Corpo de Bombeiros Militar, o Procurador-Geral do Estado, o titular da Defensoria Pública e o Procurador-Geral da Justiça, observado quanto a este o disposto nesta Constituição e na Lei Orgânica do Ministério Público Estadual;. III - sancionar, promulgar e fazer publicar as Leis, bem como expedir decretos e regulamentos para a sua fiel execução; IV - dispor sobre a organização e funcionamento da Administração Estadual, na forma da Lei; V - vetar total ou parcialmente projetos de Leis; VI - decretar Intervenção em Municípios e nomear Interventor, nos casos e na forma desta Constituição; VII - nomear os Desembargadores e os Conselheiros do Tribunal de Contas do Estado, na forma desta Constituição; VIII - prestar anualmente à Assembleia Legislativa, dentro de 60 (sessenta) dias após a abertura da sessão legislativa, as contas relativas ao exercício anterior, constituindo-se crime de responsabilidade o seu descumprimento; IX - propor à Assembleia Legislativa a mudança temporária da sede do Governo; X - abrir crédito extraordinário, na forma da Lei;
 
 Seção IV Da Competência do Governador
 
@@ -134,7 +134,7 @@ Art. 81 [redação anterior não preservada na fonte]
 
 Seção VI Da Justiça Militar
 
-Art. 83 [redação anterior não preservada na fonte]
+Art. 83. A Justiça Militar, constituída na forma da Lei de Organização e Divisão Judiciárias, terá como Órgão de Primeira Instância os Conselhos de Justiça e Juízes auditores, e de Segunda Instancia, o Tribunal de Justiça. Art. 83. A Justiça Militar, constituída na forma da Lei de Organização e Divisão Judiciárias, tem como Órgão de Primeira Instância os Conselhos de Justiça Militar, constituídos paritariamente por Juízes Oficiais de cada Corporação e Juiz Auditor e, de Segunda Instância, o Tribunal de Justiça..
 
 § 1º Compete ao Conselho de Justiça Militar julgar os crimes militares definidos em Lei e ao Tribunal de Justiça do Estado, decidir sobre a perda do posto e da patente de oficial e da graduação e permanência na corporação militar. § 2º Os Juízes Auditores terão as mesmas garantias, prerrogativas, vencimentos e impedimentos dos magistrados estaduais da Última Entrância.
 
@@ -318,7 +318,7 @@ Art. 178. A Polícia Civil, órgão permanente do Poder Público, dirigida por D
 
 Seção II Da Polícia Militar
 
-Art. 179 [redação anterior não preservada na fonte]
+Art. 179. À Polícia Militar, instituição permanente e regular, baseada na hierarquia e disciplina militares, força auxiliar e reserva do Exército Brasileiro, subordinada diretamente ao Governador do Estado, incumbe, dentre outras competências definidas em Lei Federal pertinente: Art. 179. À Polícia Militar, instituição permanente e regular, baseada na hierarquia e disciplina militares, força auxiliar e reserva do Exército Brasileiro, incumbe, dentre outras competências definidas em Lei Federal pertinente:. I - a supervisão e o controle dos serviços de segurança privados; II - a proteção do meio ambiente; III - o controle, orientação e instrução das guardas municipais; IV - a garantia do exercício do poder de polícia dos poderes e órgãos públicos estaduais, especialmente os das áreas fazendárias, sanitárias, de uso e ocupação do solo e do patrimônio histórico, cultural, artístico e turístico; IV - a garantia do exercício do poder de polícia dos poderes e órgãos públicos estaduais, especialmente os das áreas fazendárias, de uso e ocupação do solo e do patrimônio histórico, cultural, artístico e turístico;. V - a seleção, o preparo, o aperfeiçoamento, o treinamento e a especialização dos policiais militares; VI - a polícia judiciária militar estadual, para apuração dos crimes militares e suas autorias definidos em lei, cabendo o seu processo e julgamento aos Conselhos de Justiça Militar Estaduais; VI - a polícia judiciária militar estadual, no âmbito da Polícia Militar do Estado de Roraima, para a apuração dos crimes militares e suas autorias, cabendo o seu processo e o seu julgamento aos Conselhos de Justiça Militar Estadual, formado por juízes militares da Corporação, na forma da lei;. VII - o policiamento ostensivo e a preservação da ordem pública; VIII - a guarda e fiscalização do trânsito urbano;
 
 VIII - [redação anterior não preservada na fonte]
 
