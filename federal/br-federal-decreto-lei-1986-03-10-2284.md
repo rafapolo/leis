@@ -38,9 +38,11 @@ Parágrafo único. A conversão para cruzados, de que trata este artigo, dos sal
 
 Art. 5º Serão aferidas pelo índice de Preços ao Consumidor - IPC as oscilações de nível geral de preços em cruzados, incumbida dos cálculos a Fundação Instituto Brasileiro de Geografia e Estatística e observada a mesma metodologia do Índice Nacional de Preços ao Consumidor.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º A Obrigação Reajustável do Tesouro Nacional - ORTN, de que trata a Lei nº 4.357, de 16 de julho de 1964, passa a denominar-se Obrigação do Tesouro Nacional - OTN e a emitida a partir de março de 1986 tem o valor de CZ$106,40 (cento e seis cruzados e quarenta centavos), inalterado até 28 de fevereiro de 1987. A partir de março de 1987, o critério de reajuste da OTN será fixado pelo Conselho Monetário Nacional.
 
 Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 7º (Revogado)
 
 # DA CONVERSÃO DAS OBRIGAÇÕES
 
@@ -65,6 +67,12 @@ Art. 10. As obrigações constituídas por aluguéis residenciais, prestação d
 Art 11. O Conselho Monetário Nacional, no uso das atribuições estatuídas pela Lei nº 4.595, de 31 de dezembro de 1964, baixará normas destinadas a adaptar o mercado de capitais ao disposto neste Decreto lei.
 
 Art. 12 [redação anterior não preservada na fonte]
+
+§ 1º Até o dia 30 de novembro de 1986 serão reajustados, pelo IPC, os saldos do FGTS, do Fundo de Participação PIS/PASEP, e das cadernetas de poupança.
+
+§ 2º Os saldos do FGTS, do Fundo de Participação PIS/PASEP e das cadernetas de poupança serão, a partir de 1º de dezembro de 1986 e até o dia 28 de fevereiro de 1987, corrigidos pelo índice de Preços ao Consumidor (IPC), ou pelos rendimentos das Letras do Banco Central, adotando-se, mês a mês, o índice que maior resultado obtiver.
+
+§ 3º A taxa de juros incidente sobre os depósitos de cadernetas de poupança será, no mínimo, de 6% (seis por cento) ao ano, podendo ser majorada pelo Conselho Monetário Nacional.
 
 Art. 13. Pode o Banco Central do Brasil fixar período mínimo dos depósitos a prazo em instituições financeiras e permitir que elas recebam depósitos a prazo de outras, ainda que sob o mesmo controle acionário ou coligadas.
 
