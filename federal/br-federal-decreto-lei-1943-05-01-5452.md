@@ -3387,6 +3387,8 @@ XIV - assinar as folhas de pagamento dos vogais e servidores do Tribunal.
 
 § 2º Na falta ou impedimento do vogal da Junta e do respectivo suplente, é facultado ao presidente do Tribunal Regional designar suplente de outra Junta, respeitada a categoria profissional ou econômica do representante e a ordem de antiguidade dos suplentes desimpedidos.
 
+§ 3º Na falta ou impedimento de qualquer Juiz representante classista e seu respectivo Suplente, é facultado ao Presidente do Tribunal Regional designar um dos Vogais de Junta de Conciliação e Julgamento para funcionar nas sessões do Tribunal, respeitada a categoria profissional ou econômica do representante.
+
 Art. 683. Na falta ou impedimento dos presidentes dos Tribunais Regionais, e como auxiliares destes, sempre que necessário, funcionarão seus substitutos.
 
 § 1º Nos casos de férias, por trinta dias, licença, morte ou renúncia, a convocação competirá diretamente ao presidente do Tribunal Superior do Trabalho.
