@@ -4792,7 +4792,7 @@ Parágrafo único. Quando cabível a apelação, não poderá ser usado o recurs
 
 Recolhimento à prisão
 
-Art. 527 [redação anterior não preservada na fonte]
+Art. 527. O réu não poderá apelar sem recolher-se à prisão, salvo se primário e de bons antecedentes, reconhecidas tais circunstâncias na sentença condenatória.
 
 Recurso sobrestado
 
@@ -4932,7 +4932,7 @@ Art. 548. O julgamento dos embargos obedecerá ao rito da apelação.
 
 Recolhimento à prisão
 
-Art. 549 [redação anterior não preservada na fonte]
+Art. 549 - O réu condenado a pena privativa da liberdade não poderá opor embargos infringentes ou de nulidade, sem se recolher à prisão, salvo se atendidos os pressupostos do art. 527.
 
 #### CAPÍTULO V
 
@@ -5294,11 +5294,11 @@ DA SUSPENSÃO CONDICIONAL DA PENA
 
 Competência e condições para a concessão do benefício
 
-Art. 606 [redação anterior não preservada na fonte]
+Art. 606. O Conselho de Justiça, o Auditor ou o Tribunal poderão suspender, por tempo não inferior a 2 (dois) anos nem superior a 6 (seis) anos, a execução da pena privativa da liberdade que não exceda a 2 (dois) anos, desde que:
 
-a) [redação anterior não preservada na fonte]
+a) não tenha o sentenciado sofrido, no País ou no estrangeiro, condenação irrecorrível por outro crime a pena privativa da liberdade, salvo o disposto no 1º do art. 71 do Código Penal Militar;
 
-b) [redação anterior não preservada na fonte]
+b) os antecedentes e a personalidade do sentenciado, os motivos e as circunstâncias do crime, bem como sua conduta posterior, autorizem a presunção de que não tornará a delinqüir.
 
 Restrições
 
@@ -5306,11 +5306,13 @@ Parágrafo único. A suspensão não se estende às penas de reforma, suspensão
 
 Pronunciamento
 
-Art. 607 [redação anterior não preservada na fonte]
+Art. 607. O Conselho de Justiça, o Auditor ou o Tribunal, na decisão que aplicar pena privativa da liberdade não superior a 2 (dois) anos, deverão pronunciar-se, motivadamente, sobre a suspensão condicional, quer a concedam, quer a deneguem.
 
 Condições e regras impostas ao beneficiário
 
 Art. 608. No caso de concessão do benefício, a sentença estabelecerá as condições e regras a que ficar sujeito o condenado durante o prazo fixado, começando este a correr da audiência em que for dado conhecimento da sentença ao beneficiário.
+
+§ 1º  As condições serão adequadas ao delito, ao meio social e à personalidade do condenado.
 
 § 2º  Poderão ser impostas, como normas de conduta e obrigações, além das previstas no art. 626 deste Código, as seguintes condições:
 
@@ -5319,6 +5321,18 @@ I - freqüentar curso de habilitação profissional ou de instrução escolar;
 II - prestar serviços em favor da comunidade;
 
 III - atender aos encargos de família;
+
+IV - submeter-se a tratamento médico.
+
+§ 3º  Concedida a suspensão, será entregue ao beneficiário um documento similar ao descrito no art. 641 ou no seu parágrafo único, deste Código, em que conste, também, o registro da pena acessória a que esteja sujeito, e haja espaço suficiente para consignar o cumprimento das condições e normas de conduta impostas.
+
+§ 4º  O Conselho de Justiça poderá fixar, a qualquer tempo, de ofício ou a requerimento do Ministério Público, outras condições além das especificadas na sentença e das referidas no parágrafo anterior, desde que as circunstâncias o aconselhem.
+
+§ 5º  A fiscalização do cumprimento das condições será feita pela entidade assistencial penal competente segundo a lei local, perante a qual o beneficiário deverá comparecer, periodicamente, para comprovar a observância das condições e normas de conduta a que esta sujeito, comunicando, também, a sua ocupação, os salários ou proventos de que vive, as economias que conseguiu realizar e as dificuldades materiais ou sociais que enfrenta.
+
+§ 6º  A entidade fiscalizadora deverá comunicar imediatamente ao Auditor ou ao representante do Ministério Público Militar, qualquer fato capaz de acarretar a revogação do benefício, a prorrogação do prazo ou a modificação das condições.
+
+§ 7º  Se for permitido ao beneficiário mudar-se, será feita comunicação à autoridade judiciária competente e à entidade fiscalizadora do local da nova residência, aos quais deverá apresentar-se imediatamente.
 
 Co-autoria
 
@@ -5330,7 +5344,7 @@ Art. 610. O auditor, em audiência prèviamente marcada, lerá ao réu a senten�
 
 Estabelecimento de condição pelo Tribunal
 
-Art. 611 [redação anterior não preservada na fonte]
+Art. 611. Quando for concedida a suspensão pela superior instância, a esta caberá estabelecer-lhe as condições, podendo a audiência ser presidida por qualquer membro do Tribunal ou por Auditor designado no acórdão.
 
 Suspensão sem efeito por ausência do réu
 
@@ -5348,7 +5362,7 @@ I - for condenado, na justiça militar ou na comum, por sentença irrecorrível,
 
 II - não efetuar, sem motivo justificado, a reparação do dano;
 
-III - [redação anterior não preservada na fonte]
+III - sendo militar, for punido por crime próprio ou por transgressão disciplinar considerada grave.
 
 Revogação facultativa
 
@@ -5358,7 +5372,7 @@ a) deixar de cumprir qualquer das obrigações constantes da sentença;
 
 b) deixar de observar obrigações inerentes à pena acessória;
 
-c) [redação anterior não preservada na fonte]
+c) for irrecorrivelmente condenado a pena que não seja privativa da liberdade.
 
 ## Declaração de prorrogação
 
@@ -5368,7 +5382,9 @@ a) advertir o beneficiário ou;
 
 b) exacerbar as condições ou, ainda;
 
-c) [redação anterior não preservada na fonte]
+c) prorrogar o período de suspensão até o máximo, se esse limite não foi o fixado.
+
+§ 3º  Se o beneficiário estiver respondendo a processo, que, no caso de condenação, poderá acarretar a revogação, o juiz declarará, por despacho, a prorrogação do prazo da suspensão até sentença passada em julgado, fazendo as comunicações necessárias nesse sentido.
 
 Extinção da pena
 

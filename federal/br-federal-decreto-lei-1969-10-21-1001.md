@@ -448,7 +448,7 @@ Art. 58. O mínimo da pena de reclusão é de um ano, e o máximo de trinta anos
 
 ### Pena até dois anos imposta a militar
 
-Art. 59 [redação anterior não preservada na fonte]
+Art. 59. A pena de reclusão ou de detenção até 2 (dois) anos, aplicada a militar, é convertida em pena de prisão e cumprida, quando não cabível a suspensão condicional:
 
 I - pelo oficial, em recinto de estabelecimento militar;
 
@@ -462,7 +462,7 @@ Parágrafo único. Para efeito de separação, no cumprimento da pena de prisão
 
 ### Pena superior a dois anos, imposta a militar
 
-Art. 61 [redação anterior não preservada na fonte]
+Art. 61. A pena privativa da liberdade por mais de 2 (dois) anos, aplicada a militar, é cumprida em penitenciária militar e, na falta dessa, em estabelecimento prisional civil, ficando o recluso ou detento sujeito ao regime conforme a legislação penal comum, de cujos benefícios e concessões, também, poderá gozar.
 
 ### Pena privativa da liberdade imposta a civil
 
@@ -470,7 +470,7 @@ Art. 62. O civil cumpre a pena aplicada pela Justiça Militar, em estabeleciment
 
 ### Cumprimento em penitenciária militar
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Por crime militar praticado em tempo de guerra poderá o civil ficar sujeito a cumprir a pena, no todo ou em parte em penitenciária militar, se, em benefício da segurança nacional, assim o determinar a sentença.
 
 ### Pena de impedimento
 
@@ -644,7 +644,7 @@ DA SUSPENSÃO CONDICIONAL DA PENA
 
 Art. 84 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - o sentenciado não haja sofrido no País ou no estrangeiro, condenação irrecorrível por outro crime a pena privativa da liberdade, salvo o disposto no 1º do art. 71;
 
 II - [redação anterior não preservada na fonte]
 
