@@ -2006,6 +2006,8 @@ por lei estadual, observando os seguintes requisitos prévios: (In- cluído pela
 
 II - aprovação da população interessada mediante plebiscito, solicitado pela Assembleia Legislativa ao Tribunal Regional Eleito- ral, com manifestação favorável de, no mínimo, mais da metade dos votos validos, dos eleitores que comparecerem à votação. (In- cluído pela Emenda Constitucional n° 72, de 30 de junho de 2015)
 
+Art. 145.. (Revogado)
+
 Art. 146. Os Municípios poderão associar-se mediante con- vênios para explorar, sob planejamento integrado e execução múltipla, os serviços de interesse comum, de forma permanente ou periódica.
 
 Seção II Da Competência do Município
