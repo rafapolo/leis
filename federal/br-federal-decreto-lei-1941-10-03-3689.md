@@ -102,7 +102,7 @@ TÍTULO II
 
 DO INQUÉRITO POLICIAL
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º A polícia judiciária será exercida pelas autoridades policiais no território de suas respectivas circunscrições e terá por fim a apuração das infrações penais e da sua autoria.
 
 Parágrafo único. A competência definida neste artigo não excluirá a de autoridades administrativas, a quem por lei seja cometida a mesma função.
 
