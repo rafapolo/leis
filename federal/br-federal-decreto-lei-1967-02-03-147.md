@@ -176,7 +176,7 @@ IV - Promover a inscrição da dívida ativa da União, para fins de cobrança j
 
 V - Manter atualizado o cadastro dos devedores à Fazenda Nacional e fornecer a quem requerer certidão de quitação quanto à dívida ativa da União inscrita;
 
-VI - [redação anterior não preservada na fonte]
+VI - Fazer lavrar, no livro próprio da repartição competente, os atos relativos à aquisição, alienação, cessão, aforamento, locação, entrega e outros concernentes a imóveis do patrimônio da União, que terão fôrça de escritura pública;
 
 VII - Cooperar com o Ministério Público, nos feitos judiciais em que fôr parte a União, em matéria relativa à Fazenda Nacional ou a ato emanado do Ministério da Fazenda, e solicitar, quando fôr o caso, a propositura dessas ações; [(Item retificado no DOU de 24/10/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-147-3-fevereiro-1967-376175-retificacao-33120-pe.html)
 

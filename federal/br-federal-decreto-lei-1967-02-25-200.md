@@ -1014,6 +1014,8 @@ II - O regime de remuneração, previsto na Lei n° 1.711, de 28 de outubro de 1
 
 III - A partir da data da presente lei, fica extinto o regime de remuneração instituído a favor dos Exatores Federais, Auxiliares de Exatorias e Fiéis do Tesouro.
 
+IV - (Revogado)
+
 V - A participação, através do Fundo de Estímulo, e bem assim as percentagens a que se referem o art. 64 da Lei n° 3.244, de 14 de agosto de 1957, o art. 109 da Lei nº 3.470, de 28 de novembro de 1958, os artgos 8º, § 2º e 9º da Lei nº 3.756, de 20 de abril de 1960, e o § 6º do art. 32 do Decreto-Lei nº 147, de 3 de fevereiro de 1967, ficam também extintos.
 
 Parágrafo único. Comprovada a adjudicação da cota-parte de multas com desobediência ao que dispõe o inciso I deste artigo, serão passíveis de demissão, tanto o responsável pela prática desse ato, quanto os servidores que se beneficiarem com as vantagens dele decorrentes.
