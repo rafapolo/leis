@@ -612,7 +612,7 @@ XII - escolher quatro membros do Tribunal de Contas do Estado.
 
 XIII - [redação anterior não preservada na fonte]
 
-XIV - [redação anterior não preservada na fonte]
+XIV - destituir do cargo de Procurador Geral de Justiça, por maioria absoluta e votação nominal, antes do término do mandato e em forma da Lei Complementar.
 
 XV - aprovar convênios intermunicipais para modificação de limites;
 
@@ -726,7 +726,7 @@ VI - que sofrer condenação criminal em sentença transitada em julgado.
 
 § 1° É incompatível com o decoro parlamentar, além dos casos definidos no Regimento Interno, o abuso das prerrogativas asseguradas ao Deputado ou a percepção de vantagens indevidas.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Assembleia Legislativa, por maioria absoluta e votação nominal, mediante provocação da Mesa ou de Partido Político representado na Assembleia Legislativa, assegurada ampla defesa.
 
 § 3° Nos casos dos incisos III, IV e V, a perda será declarada pela Mesa Diretora da Assembleia Legislativa de ofício, mediante provocação de qualquer de seus membros, ou de partido polí- tico com representação na Assembleia Legislativa, assegurada ampla defesa.
 
@@ -846,7 +846,7 @@ Art. 47. O projeto de lei aprovado pela Assembleia Legislativa será enviado à 
 
 § 2° Decorrido o prazo de quinze dias, o silêncio do Gover- nador do Estado importará sanção.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° O veto será apreciado dentro de trinta dias, a contar do seu recebimento, só podendo ser rejeitado pela maioria dos De- putados mediante votação nominal.
 
 § 4° Se o veto for mantido, será o projeto enviado ao Go- vernador do Estado, para promulgação.
 
@@ -1024,7 +1024,7 @@ Art. 60. Em casos de impedimento do Governador e do Vi- ce-Governador do Estado,
 
 Art. 61. Vagando os cargos de Governador e de Vice-Gover- nador do Estado, far-se-á eleição noventa dias depois de aberta a última vaga.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° Ocorrendo a vacância nos dois últimos anos do período governamental, a eleição para ambos será feita trinta dias depois da última vaga, pela Assembleia Legislativa, por voto nominal.
 
 § 2° Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
 
