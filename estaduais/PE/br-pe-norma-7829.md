@@ -402,7 +402,7 @@ II - Policia Militar; e
 
 III - [redação anterior não preservada na fonte]
 
-Art. 45 [redação anterior não preservada na fonte]
+Art. 45. Para possibilitar uma maior integração dos órgãos componentes do sistema de defesa social, será unificado o tratamento conferido aos processos de elaboração da folha de pagamento, de ensino, formação e aperfeiçoamento de seus membros.
 
 Art. 46. Para os fins de que trata o artigo anterior, ficam:
 
