@@ -1136,7 +1136,7 @@ Art. 123. O servidor público designado para as funções de que trata o artigo 
 
 Parágrafo único. Poderá a designação para o exercício das funções referidas no artigo anterior recair em ocupante de função de confiança ou cargo em comissão diretamente subordinados ao Ministro de Estado, caso em que deixará de receber, durante o período de prestação das funções de assessoramento superior, o vencimento ou gratificação do cargo em comissão ou função de confiança.
 
-Art. 124 [redação anterior não preservada na fonte]
+Art. 124. O disposto no presente Capítulo poderá ser estendido, por decreto, a funções da mesma natureza vinculadas aos Ministérios Militares e órgãos integrantes da Presidência da República.
 
 TíTULO XII
 
