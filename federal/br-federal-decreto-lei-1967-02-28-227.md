@@ -96,9 +96,9 @@ IV - as águas minerais em fase de lavra; e
 
 V - as jazidas de águas subterrâneas.
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Serão respeitados, na aplicação dos regimes de Autorização, Licenciamento e Concessão:
 
-a) [redação anterior não preservada na fonte]
+a) o direito de prioridade à obtenção da autorização de pesquisa ou do registro de licença, atribuído ao interessado cujo requerimento tenha por objeto área considerada livre, para a finalidade pretendida, à data da protocolização do pedido no Departamento Nacional da Produção Mineral (D.N.P.M.), atendidos os demais requisitos cabíveis, estabelecidos neste Código; e
 
 b) [redação anterior não preservada na fonte]
 
@@ -184,7 +184,7 @@ VI - se a área estiver vinculada a autorização de pesquisa, com relatório do
 
 § 1º Não estando livre a área pretendida, o requerimento será indeferido por despacho do Diretor-Geral do Departamento Nacional da Produção Mineral (D.N.P.M.), assegurada ao interessado a restituição de uma das vias das peças apresentadas em duplicata, bem como dos documentos públicos, integrantes da respectiva instrução.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Ocorrendo interferência parcial da área objetivada no requerimento, como área onerada nas circunstâncias referidas nos itens I a VI deste artigo, e desde que a realização da pesquisa, ou a execução do aproveitamento mineral por licenciamento, na parte remanescente, seja considerada técnica e economicamente viável, a juízo do Departamento Nacional da Produção Mineral - D.N.P.M. - será facultada ao requerente a modificação do pedido para retificação da área originalmente definida, procedendo-se, neste caso, de conformidade com o disposto nos §§ 1º e 2º do artigo anterior.
 
 Art. 19. Do despacho que indeferir o pedido de autorização de pesquisa ou de sua renovação, caberá pedido de reconsideração, no prazo de 60 (sessenta) dias, contados da publicação do despacho no Diário Oficial da União.
 
@@ -192,7 +192,7 @@ Art. 19. Do despacho que indeferir o pedido de autorização de pesquisa ou de s
 
 § 2º A interposição do pedido de reconsideração sustará a tramitação de requerimento de autorização de pesquisa que, objetivando área abrangida pelo requerimento concernente ao despacho recorrido, haja sido protocolizado após o indeferimento em causa, até que seja decidido o pedido de reconsideração ou o eventual recurso.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Provido o pedido de reconsideração ou o recurso, caberá o indeferimento do requerimento de autorização de pesquisa superveniente, de que trata o parágrafo anterior. [
 
 Art. 20. A autorização de pesquisa importa nos seguintes pagamentos:
 
@@ -326,7 +326,7 @@ Art. 32. Findo o prazo do artigo anterior, sem que o titular, ou seu sucessor, h
 
 § 1º O Edital estabelecerá os requisitos especiais a serem atendidos pelos requerentes da concessão de lavra, consoante as peculiaridades de cada caso.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para determinação da prioridade à outorga da concessão de lavra, serão, conjuntamente, apreciados os requerimentos protocolizados dentro do prazo que for convenientemente fixado no Edital, definindo-se, dentre estes, como prioritário, o pretendente que a juízo do Departamento Nacional da Produção Mineral - D.N.P.M. - melhor atender aos interesses específicos do setor minerário.
 
 Art. 33. Para um conjunto de autorizações de pesquisa da mesma substância mineral em áreas contíguas, ou próximas, o titular ou titulares, das autorizações, poderão, a critério do D.N.P.M., apresentar um plano único de pesquisa e também um só Relatório dos trabalhos executados, abrangendo todo o conjunto.
 
@@ -450,7 +450,7 @@ XIV - Não suspender os trabalhos de lavra, sem prévia comunicação ao D.N.P.M
 
 XV - Manter a mina em bom estado no caso de suspensão temporária dos trabalhos de lavra, de modo a permitir a retomada das operações.
 
-XVI - [redação anterior não preservada na fonte]
+XVI - Apresentar ao Departamento Nacional da Produção Mineral - D.N.P.M - até o dia 15 (quinze) de março de cada ano, relatório das atividades realizadas no ano anterior.
 
 Parágrafo único. Para o aproveitamento, pelo concessionário de lavra, de substâncias referidas no item IV, deste artigo, será necessário aditamento ao seu título de lavra.
 
@@ -577,6 +577,12 @@ c) prática deliberada dos trabalhos de pesquisa em desacordo com as condições
 d) prosseguimento de lavra ambiciosa ou de extração de substância não compreendida no Decreto de Lavra, apesar de advertência e multa; e,
 
 e) não atendimento de repetidas observações da fiscalização, caracterizado pela terceira reincidência, no intervalo de 1 (hum) ano, de infrações com multas.
+
+§ 1º Extinta a concessão de lavra, caberá ao Diretor-Geral do Departamento Nacional da Produção Mineral - D.N.P.M. - mediante Edital publicado no Diário Oficial da União, declarar a disponibilidade da respectiva área, para fins de requerimento de autorização de pesquisa ou de concessão de lavra.
+
+§ 2º O Edital estabelecerá os requisitos especiais a serem atendidos pelo requerente, consoante as peculariedades de cada caso.
+
+§ 3º Para determinação da prioridade à outorga da autorização de pesquisa, ou da concessão de lavra, conforme o caso, serão, conjuntamente, apreciados os requerimentos protocolizados, dentro do prazo que for conveniente fixado no Edital, definindo-se, dentre estes, como prioritário, o pretendente que, a juízo do Departamento Nacional da Produção Mineral - D.N.P.M. - melhor atender aos interesses específicos do setor minerário.
 
 Art. 66. São anuláveis os Alvarás de Pesquisa ou Decretos de Lavra quando outorgados com infringência de dispositivos deste Código.
 
