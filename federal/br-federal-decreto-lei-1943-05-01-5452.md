@@ -1070,6 +1070,8 @@ Art. 308. Em seguida a cada período diário de trabalho haverá um intervalo m�
 
 Art. 309. Será computado como de trabalho efetivo o tempo em que o empregado estiver à disposição do empregador.
 
+Art. 310. (Revogado)
+
 Art. 311. Para o registro de que trata o artigo anterior, deve o requerente exibir os seguintes documentos:
 
 a) prova de nacionalidade brasileira;
@@ -1097,6 +1099,8 @@ Art. 313. Aqueles que, sem caráter profissional, exercerem atividades jornalís
 § 2º O pedido de registro será submetido a despacho do ministro que, em cada caso, apreciará o valor da prova oferecida.
 
 § 3º O registro de que trata o presente artigo tem caráter puramente declaratório e não implica no reconhecimento de direitos que decorem do exercício remunerado e profissional do jornalismo.
+
+Art. 314. (Revogado)
 
 Art. 315. O Governo Federal, de acordo com os governos estaduais, promoverá a criação de escolas de preparação ao jornalismo, destinadas à formação dos profissionais da imprensa.
 
