@@ -2150,6 +2150,12 @@
 
 **Art. 197** O Estado do Acre, a partir do ano 2001 (dois mil e um), aplicará anualmente, no mínimo, trinta por cento da receita resultante de impostos, inclusive transferências constitucionais da União, na manutenção e desenvolvimento do ensino.
 
+**Art. 197** O Estado do Acre aplicará, anualmente, com a educação, nunca menos de trinta por cento da receita resultante de impostos, inclusive a proveniente de transferências constitucionais da União.
+
+**§ 1º** Oitenta e cinco por cento dos recursos de que trata este artigo serão destinados a manutenção e desenvolvimento do ensino.
+
+**§ 2º** A ampliação dos investimentos na educação, prevista no **caput** deste artigo, deverá ser alcançada no prazo de três anos, considerando o exercício de 2001, a razão de um por cento ao ano, observado o disposto no art. 205 da Constituição Federal.
+
 **Art. 198.** Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos às escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 
 **I -** comprovem finalidade não lucrativas e apliquem seus excedentes financeiros em educação;
