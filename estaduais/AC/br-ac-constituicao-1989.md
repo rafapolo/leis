@@ -2196,9 +2196,73 @@
 
 **Da Família, da Criança, do Adolescente e do Idoso**
 
+**Art. 209 –** O Estado promoverá o amparo à criança, ao adolescente e ao idoso, no limite de sua competência e em seu território, tendo como órgão gestor, executor e articulador a Fundação do Bem-Estar Social do Acre.
+
+**§ 1º** **-** Entende-se, também, como entidade familiar, a comunidade formada por qualquer dos pais e seus descendentes.
+
+**§ 2º** **-** O Estado assegurará assistência à família na pessoa dos membros que a integrem, criando mecanismo para coibir a violência no âmbito dessas relações.
+
+**Art. 210** **–** É dever da família, da sociedade e do Estado, assegurar à criança e ao adolescente, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
+
+**Parágrafo Único** **–** O direito à proteção especial, conforme a lei, abrangerá, dentre outros aspectos, a criação de programas de prevenção e atendimento especializado à criança e ao adolescente dependentes de entorpecentes e drogas afins.
+
+**Art. 211 –** O Estado e os municípios promoverão, conjuntamente com entidades não-governamentais, programas de assistência integral à saúde da criança e do adolescente, obedecendo aos seguintes princípios:
+
+**I** **–** aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
+
+**II** **–** estímulo do Poder Público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob forma de guarda, de criança ou adolescente órfão ou abandonado.
+
+**Art. 212 –** O Estado executará programas de amparo aos idosos carentes, preferencialmente em seus lares.
+
 **Seção II**
 
 **Da Pessoa Portadora de Deficiência**
+
+**Art. 213 -** É dever do Estado assegurar às pessoas portadoras de qualquer deficiência a plena inserção na vida econômica e social e o total desenvolvimento de suas potencialidades, obedecendo os seguintes princípios:
+
+**I -** garantir a adaptação de provas e critérios específicos para concursos, para ingresso nos serviços públicos;
+
+**II -** assegurar às pessoas portadoras de deficiência o direito à assistência desde o nascimento, incluindo a estimulação ao precoce, a educação de primeiro, segundo e terceiro graus e profissionalizante, obrigatórios e gratuitos, sem limite de idade;
+
+**III -** garantir às pessoas portadoras de deficiências o direito à habitação e reabilitação com todos os equipamentos necessários;
+
+**IV -** garantir à pessoa portadora de deficiência a realização de exames periódicos por médicos especialistas nas diversas deficiências;
+
+**V -** com a participação estimulada de entidades não-governamentais, prover à criação de programas de prevenção de doenças ou condições que levem à deficiência, e atendimento especializado para portadores de deficiência física, sensorial, mental, mpultipla e ao superdotado e de integração social do adolescente portador de deficiência mediante treinamento para o trabalho e a conveniência;
+
+**VI -** elaborar lei que disponha sobre normas de construção dos logradouros e dos edifícios de uso público, a fim de garantir acesso adequado as pessoas portadoras de deficiências;
+
+**VII -** garantir às pessoas portadoras de deficiência, pela forma que a lei estabelecer, a adoção de mecanismos capazes de assegurar o livre acesso aos veículos de transporte coletivo, bem assim aos cinemas, teatros e demais casas de espetáculos públicos;
+
+**VIII -** assegurar a formação de recursos humanos, em todos os níveis especializados no tratamento, na assistência e na educação dos portadores de deficiência;
+
+**IX -** garantir o direito à informação e à comunicação considerando-se as adaptações necessárias às pessoas portadoras de deficiências;
+
+**X -** adotar mecanismos, no setor de saúde, capazes de prestar informações às entidades ligadas às áreas de deficiências sobre a clientela deficiente que procura os serviços públicos de saúde;
+
+**XI -** incentivar a organização, construção e manutenção de oficinas pedagógicas para as pessoas portadoras de deficiências;
+
+**XII -** incentivar a pesquisa e o desenvolvimento tecnológico em todas as áreas do conhecimento acessível às pessoas portadoras de deficiências;
+
+**XIII -** estabelecer obrigatoriedade de utilização de tecnologia e normas de segurança destinadas à prevenção de doenças ou condições que levem à deficiências;
+
+**XIV -** adotar mecanismos capazes de conscientizar a sociedade sobre prevenção, imunização, diagnóstico e orientação genética.
+
+**Art. 214 -** O Estado promoverá, diretamente ou através de convênios, censos periódicos de sua população portadora de deficiências.
+
+**Art. 215 -** O Estado, na forma da lei, oferecerá subsídios e/ou incentivos fiscais às empresas privadas que manterem em seus quadros pessoas portadoras de deficiência.
+
+**Art. 216 -** O Estado incentivará o surgimento e a manutenção de empregos, inclusive com a redução da jornada de trabalho, destinado às pessoas portadoras de deficiências que não tenham acesso a empregos comuns.
+
+**Art. 217 -** O Poder Público garantirá a gratuidade nos transportes coletivos estaduais e municipais para pessoas portadoras de deficiências, e de seu acompanhante nos casos de reconhecida dificuldade de locomoção;
+
+**Parágrafo único -** A gratuidade dar-se-á à vista de passes especiais expedidos por autoridade competente.
+
+**Art. 218 -** O Poder Público, na forma da lei, repassará recursos financeiros às instituições públicas e filantrópicas que trabalham com pessoas portadoras de deficiências.
+
+**Art. 219 -** Leis municipais instituirão organismos deliberativos sobre a política municipal de apoio à pessoas portadora de deficiência, assegurando a participação de suas entidades representativas onde houver.
+
+**Art. 220 -** Cabe ao Poder Público celebrar os convênios necessários a garantir à pessoas portadora de deficiências as condições ideais para o convívio social, o estudo, o trabalho e a locomoção, com a participação de suas entidades representativas.
 
 **Seção III**
 
