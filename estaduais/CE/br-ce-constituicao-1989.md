@@ -642,6 +642,8 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 104 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+V – [redação anterior não preservada na fonte]
+
 121 Ver Lei Complementar nº 04, de 04 de outubro de 1995, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 105
