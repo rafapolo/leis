@@ -36,6 +36,8 @@ Art. 5º O Banco do Brasil S.A., ao qual competirá a administração do Program
 
 § 6º O Banco do Brasil S.A. organizará o cadastro geral dos beneficiários desta Lei Complementar.
 
+Art. 6º (Revogado)
+
 Art. 7º As importâncias creditadas nas contas do Programa de Formação do Patrimônio do Servidor Público e do Programa de Integração Social são inalienáveis e impenhoráveis, e serão obrigatoriamente transferidas de um para outro, no caso de passar o servidor, pela alteração da relação de emprego, do setor público para o privado, e vice-versa.
 
 Art. 8º A aplicação do disposto nesta Lei Complementar aos Estados e Municípios, às suas entidades da administração indireta e fundações, bem como aos seus servidores, dependerá de norma legislativa estadual ou municipal.
