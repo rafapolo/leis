@@ -1724,6 +1724,8 @@
 
 **Art. 149.** As disponibilidades de caixa do Estado e dos Municípios, dos órgãos ou entidades do Poder Público e das empresas por ele controladas, serão depositadas em instituições financeiras oficiais, ressalvadas as situações previstas em lei.
 
+**Art. 149 -** As disponibilidades de caixa do Estado e dos Municípios, dos órgãos ou entidades do Poder Público e das empresas por ele controladas, serão depositadas em instituições financeiras oficiais, ressalvadas as situações previstas em lei.
+
 **Seção II**
 
 **Dos Orçamentos**
