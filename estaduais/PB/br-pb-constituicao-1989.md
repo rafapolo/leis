@@ -590,7 +590,7 @@ SEÇÃO VII
 
 PROCURADORIA DA ASSEMBLEIA LEGISLATIVA
 
-Art. 69 [redação anterior não preservada na fonte]
+Art. 69. A Procuradoria da Assembleia Legislativa é o órgão superior de assessoramento e consultoria jurídica do Poder Legislativo, incumbindo-lhe ainda as atividades de assistência técnica legislativa à Mesa Diretora, às Comissões, aos Deputados e às suas secretarias. §1º Resolução de iniciativa da Mesa da Assembleia disporá sobre a organização e o funcionamento da Procuradoria, estendendo-se aos seus integrantes os direitos, deveres e vedações atinentes aos Procuradores do Estado. §2º A Procuradoria é dirigida por um Procurador-Chefe, com posicionamento hierárquico de Secretário do Poder Legislativo, nomeado em Comissão pela Mesa Diretora.
 
 41
 
