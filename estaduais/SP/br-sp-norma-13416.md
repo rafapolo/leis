@@ -1,8 +1,8 @@
 # LEI Nº 8.806, DE 10 DE MAIO DE 1994
 
-### _Altera a Lei n. 8.508 de 27/12/1993, que autoriza o Poder Executivo a alienar as ações de propriedade da Fazenda do Estado_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei n. 8.508 de 27/12/1993, que autoriza o Poder Executivo a alienar as ações de propriedade da Fazenda do Estado_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

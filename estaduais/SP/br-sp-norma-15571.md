@@ -1,8 +1,8 @@
 # LEI Nº 8.326, DE 01 DE JULHO DE 1993
 
-### _Autoriza o Poder Executivo a ceder ou deixar de exercer o direito de subscrição de ações decorrentes de aumento de capital das empresas sob seu controle acionário e dá outras providências._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a ceder ou deixar de exercer o direito de subscrição de ações decorrentes de aumento de capital das empresas sob seu controle acionário e dá outras providências._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

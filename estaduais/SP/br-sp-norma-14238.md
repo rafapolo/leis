@@ -1,8 +1,8 @@
 # LEI Nº 8.508, DE 27 DE DEZEMBRO DE 1993
 
-### _Autoriza o Poder Executivo a alienar ações de propriedade da Fazenda do Estado, que especifica, e dá outras providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a alienar ações de propriedade da Fazenda do Estado, que especifica, e dá outras providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -10,23 +10,9 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
 **Parágrafo único -** Vetado.
 
-Parágrafo único - A fim de assegurar, direta ou indiretamente, a condição de acionista controladora, deverá a Fazenda do Estado manter ações ordinárias do capital social da empresa referida neste artigo.
-
-Parágrafo único - A fim de assegurar, direta ou indiretamente, a condição de acionista controladora, deverá Fazenda do Estado manter, no mínimo, 55% (cinquenta e cinco por cento) das ações ordinárias do capital social da empresa referida neste artigo. (NR)
-
-_\- Parágrafo único com redação dada pela [Lei nº 8.806, de 10/05/1994](http://www.al.sp.gov.br/norma?id=13416)._
-
-Artigo 2º - Os empregados da empresa terão prioridade na aquisição de até 10% (dez por cento) das ações a serem vendidas, na forma a ser regulamentada pelo Poder Executivo.
-
 **Artigo 3º -** Dentro do prazo de 6 (seis) meses de cada da lançamento, a Secretaria da Fazenda enviará à Assembléia Legislativa demonstrativo das ações alienadas no período imediatamente anterior.
 
 **Artigo 4º -** Vetado.
-
-Artigo 4º - Nos futuros aumentos de capital da empresa, deverá a Fazenda do Estado subscrever e integralizar ações que assegurem a sua condição de acionista controladora.
-
-Artigo 4.º - Nos futuros aumentos de capital da empresa, deverá a Fazenda do Estado, direta ou indiretamente, subscrever e integralizar andes que assegurem sua condição de acionista controladora. (NR)
-
-_\- Artigo 4º com redação dada pela [Lei nº 8.806, de 10/05/1994](http://www.al.sp.gov.br/norma?id=13416)._
 
 **Artigo 5º -** Esta lei entrará em vigor na data de sua publicação.
 
