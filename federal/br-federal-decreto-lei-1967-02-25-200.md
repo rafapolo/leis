@@ -1408,7 +1408,7 @@ DA PESQUISA ECONÔMICO-SOCIAL APLICADA E DO FINANCIAMENTO DE PROJETOS
 
 Art. 190. É o Poder Executivo autorizado a instituir, sob a forma de fundação, o Instituto de Pesquisa Econômica Aplicada (IPEA), com a finalidade de auxiliar o Ministro de Estado da Economia, Fazenda e Planejamento na elaboração e no acompanhamento da política econômica e promover atividade de pesquisa econômica aplicada nas áreas fiscal, financeira, externa e de desenvolvimento setorial.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O instituto vincular-se-á ao Ministério da Economia, Fazenda e Planejamento.
 
 Art. 191. Fica o Ministério do Planejamento e Coordenação Geral autorizado, se o Governo julgar conveniente, a incorporar as funções de financiamento de estudo e elaboração de projetos e de programas do desenvolvimento econômico, presentemente afetos ao Fundo de Financiamento de Estudos e Projetos (FINEP), criado pelo Decreto nº 55.820, de 8 de março de 1965, constituindo para esse fim uma empresa pública, cujos estatutos serão aprovados por decreto, e que exercerá todas as atividades correlatadas de financiamento de projetos e programas e de prestação de assistência técnica essenciais ao planejamento econômico e social, podendo receber doações e contribuições e contrair empréstimos de fontes internas e externas.
 
