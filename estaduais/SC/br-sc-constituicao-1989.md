@@ -810,8 +810,6 @@ ADI STF 1628, de 1997 (expressão "por oito anos", inserida no parágrafo único
 
 § 2º O voto dos representantes do Estado nos conselhos administrativos das Sociedades de Economia Mista, que implique em alteração do estatuto social, será precedido de autorização do Poder Legislativo, pela maioria absoluta dos seus membros. (Redação do §2º, incluída pela EC/52, de 2010).
 
-§ 2º A Mesa da Assembleia Legislativa encaminhará, após deliberação do Plenário, pedidos de informação ao Governador, aos Secretários de Estado e aos titulares de Fundações, Autarquias e Empresas Públicas, importando em crime de responsabilidade a recusa ou não atendimento no prazo de trinta dias, bem como a prestação de informações falsas..
-
 Art. 41. A Assembleia Legislativa ou qualquer de suas comissões poderá convocar Secretário de Estado e titulares de Fundações, Autarquias, Empresas Públicas e Sociedades de Economia Mista para prestar, pessoalmente, informações sobre assuntos previamente determinados, importando a ausência injustificada em crime de responsabilidade.
 
 ADI STF 3279, de 2004 (expressões contidas no caput do art. 41). Decisão Final: julgada procedente para declarar a inconstitucionalidade, com efeitos *ex-tunc*, da expressão contida no *caput* do art. 41. 16.11.2011
@@ -1014,7 +1012,7 @@ Art. 50. A iniciativa das leis complementares e ordinárias cabe a qualquer memb
 
 § 2º São de iniciativa privativa do Governador do Estado as leis que disponham sobre:
 
-I – a organização, o regime jurídico dos servidores militares e a fixação ou modificação do efetivo da Polícia Militar;
+I – a organização, o regime jurídico e a fixação ou modificação do efetivo dos militares estaduais;.
 
 II – a criação de cargos e funções públicas na administração direta, autárquica e fundacional ou o aumento de sua remuneração;
 
@@ -1102,15 +1100,9 @@ II – organização do Ministério Público e da Procuradoria Geral do Estado;
 
 III – organização do Tribunal de Contas;
 
-IV – regime jurídico único dos servidores estaduais e diretrizes para a elaboração de planos de carreira;
-
-V – organização da Polícia Militar e regime jurídico de seus servidores;
+V – organização da Polícia Militar e do Corpo de Bombeiros Militar e o regime jurídico de seus servidores;.
 
 VI – atribuições do Vice-Governador do Estado;
-
-VII – organização do sistema estadual de educação;
-
-VIII – plebiscito e referendo.
 
 ADI STF 5003, de 2013 (incisos IV, V, VII e VIII) – Julga procedente o pedido para declarar a inconstitucionalidade do artigo 57, parágrafo único, incisos IV, V, VII e VIII. 19.12.2019.
 
@@ -1280,8 +1272,6 @@ II – iniciar o processo legislativo, na forma e nos casos previstos nesta Cons
 
 III – sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
 
-IV – dispor sobre a organização e o funcionamento da administração estadual, na forma da lei;
-
 IV – dispor, mediante decreto, sobre:
 
 a) organização e funcionamento da administração estadual, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; e
@@ -1312,7 +1302,7 @@ ADI STF 1857 (inciso XIV do art. 71) Decisão Final: julgada procedente na expre
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 5º da EC/38, revoga expressões integrantes do inciso XIV, do art. 71.
 
-XV – nomear e exonerar o Comandante-Geral da Polícia Militar e os policiais militares para o exercício de cargos de interesse policial-militar, assim definidos em lei, e promover os oficiais da corporação;
+XV – nomear e exonerar o Comandante-Geral da Polícia Militar e o Comandante-Geral do Corpo de Bombeiros Militar, bem como os militares estaduais, para o exercício de cargos de interesse policial militar e de bombeiro militar, respectivamente, assim definidos em Lei, e promover os oficiais das respectivas corporações..
 
 XVI – decretar, quando couber, intervenção nos Municípios;
 
@@ -1682,7 +1672,7 @@ Seção VI
 
 Da Justiça Militar
 
-Art. 90. Os Conselhos de Justiça funcionarão como órgãos de primeiro grau da Justiça Militar, constituídos na forma da lei de organização judiciária, com competência para processar e julgar, nos crimes militares definidos em lei, os integrantes da Polícia Militar.
+Art. 90. Os Conselhos de Justiça funcionarão como órgãos de Primeiro Grau da Justiça Militar, constituídos na forma da lei de organização judiciária, com competência para processar e julgar, nos crimes militares definidos em Lei, os militares estaduais..
 
 § 1º Como órgão de segundo grau funcionará o Tribunal de Justiça, cabendo-lhe decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.
 
@@ -5921,8 +5911,6 @@ acima estipulado, cinqüenta por cento ser aplicado na concessão de
 bolsas de estudo e dez por cento na concessão de bolsas de pesquisa
 para pagamento de mensalidades.
 
-§ 4º Na ausência da lei complementar a que se refere o art. 155, § 3º, a partir do exercício financeiro de 2005, aplicar-se-á ao Estado e aos municípios o disposto neste artigo..
-
 Até a edição da lei complementar a que se refere o art. 155, § 3º, da
 Constituição Estadual, é vedada a inclusão de gastos com inativos da
 área da saúde na apuração do percentual a que se refere o inciso I
@@ -5946,11 +5934,13 @@ ADI STF 5897 - por unanimidade julgada procedente no *caput* e inciso III. 24/04
 Art.
 51. Os militares estaduais e funcionários civis lotados funcionalmente
 nas unidades do Corpo de Bombeiros Militar, terão direito de optar pela
+permanência, conforme estabelecido em Lei..
 
 Art.
 52. Os militares estaduais, lotados funcionalmente nas unidades ou
 órgãos da Polícia Militar, poderão optar pelo Corpo de Bombeiros
 Militar, de acordo com os prazos e requisitos de qualificação
+estabelecidos em Lei..
 
 Art.
 53. Até que dispositivo legal regule sobre a organização básica,
@@ -5967,6 +5957,7 @@ aplicável aos militares estaduais.
 §
 2º A legislação que abordar assuntos como lei de organização básica,
 orçamento e fixação de efetivo, será especifica e aplicável a cada
+corporação..
 
 Art.
 54. A efetivação do desmembramento patrimonial da Polícia Militar para
@@ -5974,11 +5965,13 @@ o Corpo de Bombeiros Militar se dará na forma de lei.
 
 Parágrafo
 único. Será aproveitada pelo Corpo de Bombeiros Militar a estrutura
+administrativa existente, até que se promova a sua adequação..
 
 Art.
 55. O Poder Executivo regulamentará a emancipação administrativa e
 operacional do Corpo de Bombeiros Militar, no prazo de 180 (cento e
 oitenta) dias, contados da publicação da emenda que institui este
+artigo, visando o seu aprimoramento e atualização..
 
 56. Enquanto não regulado em legislação complementar específica para o
 pessoal do Instituto Geral de Perícia, adotar-se-á a legislação
