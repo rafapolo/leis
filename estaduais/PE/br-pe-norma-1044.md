@@ -654,21 +654,55 @@ Art. 40. Será assegurado ao Militar do Estado a reforma por incapacidade físic
 
 **Das Aposentadorias Calculadas Conforme as Regras de Transição da Emenda Constitucional nº 41, de 19 de dezembro de 2003, à Constituição Federal Vigente**
 
-Art. 41 [redação anterior não preservada na fonte]
+Art. 41. Observado o disposto no art. 4º da Emenda Constitucional nº 20, de 15 de dezembro de 1998, é assegurado o direito de opção pela aposentadoria voluntária com proventos calculados de acordo com o art. 40, §§ 3º e 17, da Constituição Federal, àquele que tenha ingressado regularmente em cargo efetivo na Administração Pública direta, autárquica e fundacional, até a data de publicação daquela Emenda à Constituição Federal, quando o servidor, cumulativamente:
 
-§ 1º [redação anterior não preservada na fonte]
+I - tiver 53 (cinqüenta e três) anos de idade, se homem, e 48 (quarenta e oito) anos de idade, se mulher;
 
-I - [redação anterior não preservada na fonte]
+II - tiver 05 (cinco) anos de efetivo exercício no cargo em que se der a aposentadoria;
 
-II - [redação anterior não preservada na fonte]
+III - contar tempo de contribuição igual, no mínimo, à soma de:
 
-§ 2º [redação anterior não preservada na fonte]
+a) 35 (trinta e cinco) anos, se homem, e 30 (trinta anos), se mulher; e
 
-§ 3º [redação anterior não preservada na fonte]
+b) um período adicional de contribuição equivalente a 20% (vinte por cento) do tempo que, na data de publicação daquela Emenda, faltaria para atingir o limite de tempo constante da alínea a deste inciso.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 1º O servidor de que trata este artigo que cumprir as exigências para aposentadoria na forma do _caput_ terá os seus proventos de inatividade reduzidos para cada ano antecipado em relação aos limites de idade estabelecidos pelo art. 40, § 1º, III, a, e § 5º da Constituição Federal, na seguinte proporção:
 
-§ 5º [redação anterior não preservada na fonte]
+I - 3,005% (três inteiros e cinco décimos por cento), para aquele que completar as exigências para aposentadoria na forma do _caput_ até 31 de dezembro de 2005;
+
+II - 5% (cinco por cento), para aquele que completar as exigências para aposentadoria na forma do _caput_ a partir de 1º de janeiro de 2006.
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+§ 2º Aplica-se ao magistrado e ao membro do Ministério Público e de Tribunal de Contas o disposto neste artigo.
+
+§ 3º Na aplicação do disposto no § 2º deste artigo, o magistrado ou o membro do Ministério Público ou de Tribunal de Contas, se homem, terá o tempo de serviço exercido até a data de publicação da Emenda Constitucional nº 20, de 15 de dezembro de 1998, contado com acréscimo de 17% (dezessete por cento), observado o disposto no §1º deste artigo.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+IV - (SUPRIMIDO) (Revogado)
+
+§ 4º O segurado professor, que, até a data de publicação da Emenda Constitucional nº 20, de 15 de dezembro de 1998, tenha ingressado, regularmente, em cargo efetivo de magistério e que opte por aposentar-se na forma do disposto no _caput_, terá o tempo de serviço exercido até a publicação daquela Emenda contado com o acréscimo de 17% (dezessete por cento), se homem, e de 20% (vinte por cento), se mulher, desde que se aposente, exclusivamente, com tempo de efetivo exercício nas funções de magistério, observado o disposto no § 1º.
+
+§ 5º Às aposentadorias concedidas de acordo com este artigo aplica-se o disposto no art. 40, § 8º, da Constituição Federal.
+
+Art. 41-A. Ressalvado o direito de opção à aposentadoria pelas normas estabelecidas pelo art. 40 da Constituição Federal ou pelas regras estabelecidas pelo art. 41 desta Lei, o segurado que tenha ingressado no serviço público até a data de publicação daquela Emenda à Constituição Federal poderá aposentar-se com proventos integrais, que corresponderão à totalidade da remuneração do servidor no cargo efetivo em que se der a aposentadoria, na forma da lei, quando, observadas as reduções de idade e tempo de contribuição contidas no § 5º do art. 40 da Constituição Federal, vier a preencher, cumulativamente, as seguintes condições:
+
+I - 60 (sessenta) anos de idade, se homem, e 55 (cinqüenta e cinco) anos de idade, se mulher;
+
+II - 35 (trinta e cinco) anos de contribuição, se homem, e 30 (trinta) anos de contribuição, se mulher;
+
+III - 20 (vinte) anos de efetivo exercício no serviço público; e
+
+IV - 10 (dez) anos de carreira e 05 (cinco) anos de efetivo exercício no cargo em que se der a aposentadoria.
+
+Parágrafo único. Os proventos das aposentadorias concedidas conforme este artigo serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, na forma da lei, observado o disposto no art. 37, XI, da Constituição Federal.
 
 **Subseção VIII**
 
@@ -682,11 +716,21 @@ Art. 43. Ressalvadas as aposentadorias decorrentes de cargos acumuláveis na for
 
 Parágrafo único. Verificada a inobservância do disposto no _caput_ deste artigo, competirá à FUNAPE decidir à qual aposentadoria fará jus o segurado, notificando o beneficiário para que devolva, sob pena de suspensão do pagamento, as importâncias indevidamente recebidas e tomando todas as demais providências cabíveis, sem prejuízo da responsabilização do segurado pelo ilícito cometido.
 
-Art. 44 [redação anterior não preservada na fonte]
+Art. 44. As aposentadorias previstas no art. 40, § 1º da Constituição Federal, serão calculadas considerando-se as remunerações utilizadas como base para as contribuições do servidor aos regimes de previdência de que trata o § 3° do mesmo artigo, na forma da Lei.
 
 § 1º [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Fica vedada, em qualquer caso, a inclusão, nos benefícios, para efeito de cálculo e percepção destes, do abono de permanência de que trata o art. 2º da Lei Complementar Estadual nº 56, de 30 dezembro de 2003.
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+§ 6º (REVOGADO)
+
+§ 7º (REVOGADO)
 
 § 8º (VETADO)
 
@@ -695,6 +739,8 @@ Art. 44 [redação anterior não preservada na fonte]
 § 10. (VETADO)
 
 § 11. (VETADO)
+
+§ 12\. (REVOGADO)
 
 § 13 [redação anterior não preservada na fonte]
 
@@ -726,9 +772,9 @@ III - da data da ocorrência do desaparecimento do segurado por motivo de catás
 
 Art. 50. O valor da pensão por morte será igual:
 
-I - [redação anterior não preservada na fonte]
+I - caso o segurado falecido estiver aposentado na data anterior a do óbito, ao valor da totalidade dos proventos deste, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal, acrescido de 70% (setenta por cento) da parcela excedente a este limite; ou
 
-II - [redação anterior não preservada na fonte]
+II - caso o segurado falecido estiver em atividade na data anterior a do óbito, ao valor da totalidade da remuneração do servidor no cargo efetivo em que se deu o falecimento, até o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal, acrescido de 70% (setenta por cento) da parcela excedente a este limite.
 
 § 1º A pensão será rateada em cotas-partes iguais entre os dependentes.
 
@@ -794,9 +840,9 @@ III - impossibilidade de locomoção.
 
 § 3º [redação anterior não preservada na fonte]
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O benefício devido ao segurado inativo e por ele não recebido em vida, inclusive a gratificação natalina na proporção do número de meses, será pago somente aos dependentes habilitados à pensão por morte, ou, na falta deles, aos seus sucessores, independentemente de inventário ou arrolamento, na forma da lei, mediante alvará judicial, dispensado este nos casos de pequeno valor.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O benefício devido ao pensionista e por ele não recebido em vida, inclusive a gratificação natalina na proporção do número de meses, será pago somente aos seus sucessores, independentemente de inventário ou arrolamento, na forma da lei, mediante alvará judicial, dispensado este nos casos de pequeno valor.
 
 § 6º [redação anterior não preservada na fonte]
 
@@ -820,19 +866,27 @@ VI - outros valores autorizados pelos segurados, na forma prevista em contrato c
 
 § 3º [redação anterior não preservada na fonte]
 
-Art. 58 [redação anterior não preservada na fonte]
+Art. 58. É assegurado aos segurados e aos pensionistas o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
+
+§ 1º (SUPRIMIDO) (Revogado)
+
+§ 2º (SUPRIMIDO) (Revogado)
+
+Parágrafo único. Salvo em caso de divisão entre aqueles que a ele fizerem jus, nenhum dos benefícios previstos nesta Lei Complementar terá valor inferior a 01 (um) salário mínimo.
 
 Art. 59 [redação anterior não preservada na fonte]
 
 Art. 59-A [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na tramitação do recurso de que trata este artigo observar-se-á o seguinte procedimento:
 
 I - [redação anterior não preservada na fonte]
 
+II - oferecido o recurso, este será encaminhado à autoridade prolatora da decisão para que se pronuncie mantendo sua decisão ou retratando-se, no todo ou em parte, ouvida a Diretoria de Apoio Jurídico-Previdenciário da FUNAPE;
+
 III - [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Até a efetiva implantação do Conselho de Administração da FUNAPE, as decisões definitivas sobre o recurso de que trata este artigo serão proferidas pelo Diretor-Presidente da FUNAPE.
 
 **TÍTULO IV**
 
@@ -1045,6 +1099,8 @@ V - ao ressarcimento de despesas de transporte;
 VI - ao ressarcimento de despesas de alimentação;
 
 VII - às verbas de natureza meramente indenizatória;
+
+VIII - ao abono de permanência de que trata o art. 2º da Lei Complementar Estadual n° 56, de 30 de dezembro de 2003;
 
 § 2º [redação anterior não preservada na fonte]
 
