@@ -1536,7 +1536,7 @@ Art. 295. Serão recolhidos a quartéis ou a prisão especial, à disposição d
 
 I - os ministros de Estado;
 
-II - [redação anterior não preservada na fonte]
+II - os governadores ou interventores de Estados e Territórios, o Prefeito do Distrito Federal, seus respectivos secretários, os prefeitos municipais, os vereadores e chefes de Polícia;
 
 III - os membros do Parlamento Nacional, do Conselho de Economia Nacional e das Assembléias Legislativas dos Estados;
 
