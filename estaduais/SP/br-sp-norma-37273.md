@@ -1,10 +1,10 @@
 # LEI Nº 3.642, DE 16 DE DEZEMBRO DE 1982
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 268, de 1980, do Deputado José Yunes)
 
 ### _Disciplina a atuação das Comissões Especiais de Inquérito e dá providências correlatas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
