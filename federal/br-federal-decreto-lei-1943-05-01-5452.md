@@ -1896,11 +1896,13 @@ II - na integralidade, as demais verbas trabalhistas.
 
 Art. 485. Quando cessar a atividade da empresa, por morte do empregador, os empregados terão direito, conforme o caso, à indenização a que se referem os artigos 477 e 497.
 
-Art. 486 [redação anterior não preservada na fonte]
+Art. 486. No caso de paralisação temporária ou definitiva do trabalho, motivada por ato de autoridade municipal, estadual ou federal, ou pela promulgação de lei ou resolução que impossibilite a continuação da atividade, prevalecerá o pagamento da indenização, que ficará a cargo do governo responsável.
 
 § 1º Sempre que o empregador invocar em sua defesa o preceito do presente artigo, o tribunal do trabalho competente notificará a pessoa de direito público apontada como responsável pela paralisação do trabalho, para que, no prazo de 30 (trinta) dias, alegue o que entender devido, passando a figurar no processo como chamada à autoria.
 
 § 2º Sempre que a parte interessada, firmada em documento hábil, invocar defesa baseada na disposição deste artigo e indicar qual o juiz competente, será ouvida a parte contrária, para, dentro de 3 (três) dias, falar sobre essa alegação.
+
+§ 3º Verificada qual a autoridade responsável, a Junta de Conciliação ou Juiz dar-se-á por incompetente, remetendo os autos ao Juiz Privativo da Fazenda, perante o qual correrá o feito nos termos previstos no processo comum.
 
 # CAPÍTULO VI
 
@@ -1908,9 +1910,9 @@ Art. 486 [redação anterior não preservada na fonte]
 
 Art. 487. Não havendo prazo estipulado, a parte que, sem justo motivo, quiser rescindir o contrato, deverá avisar a outra da sua resolução, com a antecedência mínima de:
 
-I - [redação anterior não preservada na fonte]
+I - oito dias, se o pagamento for efetuado por semana ou tempo inferior;
 
-II - [redação anterior não preservada na fonte]
+II - trinta dias aos que perceberem por quinzena ou mês, ou que tenham mais de doze meses de serviço na empresa.
 
 § 1º A falta do aviso prévio por parte do empregador dá ao empregado o direito aos salários correspondentes ao prazo do aviso, garantida, sempre, a integração desse período no seu tempo de serviço.
 
