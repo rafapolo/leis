@@ -1,0 +1,279 @@
+# DECRETO-LEI Nº 1.455, DE 7 DE ABRIL DE 1976
+
+Dispõe sobre bagagem de passageiro procedente do exterior, disciplina o regime de entreposto aduaneiro, estabelece normas sobre mercadorias estrangeiras apreendidas e dá outras providências.
+
+O PRESIDENTE DA REPÚBLICA, usando das atribuições que lhe confere o artigo 55, item II, da Constituição,
+
+DECRETA:
+
+Art. 1º A isenção de tributos para a bagagem, no caso de passageiro que ingressa no País, alcança apenas:
+
+I - roupas usadas, objetos e joias de uso estritamente pessoal do passageiro, de natureza e em quantidade compatíveis com a duração e finalidade de sua estada no exterior ou no País;
+
+II - livros e revistas do passageiro;
+
+III - lembranças de viagem e outros objetos de uso próprio, doméstico ou profissional do passageiro, desde que em unidade, assim também considerados os que formam jogo ou conjunto, e observado o limite de valor global de US$ 100.00 (cem dólares) ou o equivalente em outra moeda.
+
+§ 1º O disposto neste artigo não prejudica a isenção prevista no inciso III do artigo 13 do Decreto-Lei número 37, de 18 de novembro de 1966, com a redação do artigo 1º do Decreto-Lei número 1.123, de 3 de setembro de 1970, ressalvado o disposto no artigo 2º deste Decreto-Lei.
+
+§ 2º A isenção a que se refere o caput deste artigo não se aplica a máquinas ou aparelhos elétricos ou eletrônicos, nem a bebidas, comestíveis e fumo, salvo quando adquiridos nas condições previstas no parágrafo 4º.
+
+§ 3º Aos jornalistas, fotógrafos e cinegrafistas em missão profissional, bem como aos turistas estrangeiros que venham ao Brasil, além dos objetos enumerados nos incisos I, II e III do "caput" deste artigo, é concedida a isenção também a aparelho receptor de rádio, câmara fotográfica, filmador, máquina de escrever, gravador de som e binóculo, todos de tipo portátil, usados e em unidade.
+
+§ 4º A isenção de tributos prevista no inciso III deste artigo poderá abranger mercadorias que o passageiro, no momento de sua chegada ao País, adquirir em loja franca (free\-shop) instalada em porto ou aeroporto nacional desde que o respectivo pagamento seja feito em cheque de viagem (traveller check) ou moeda conversível.
+
+§ 5º A isenção de que trata o parágrafo precedente é condicionada a observância de limites de valor e especificações a serem estabelecidos pelo Ministro da Fazenda.
+
+§ 6º As mercadorias trazidas do exterior, no movimento característico das cidades situadas nas fronteiras terrestres, somente gozarão de isenção de tributos se atendidos os termos, limites e condições que forem fixados pelo Ministério da Fazenda, tendo em vista as peculiaridades de cada um daqueles locais.
+
+Art. 2º Ficam excluídos da isenção prevista no inciso III do artigo 13 do Decreto-Lei número 37, de 18 de novembro de 1966, com a redação do artigo 1º do Decreto-Lei número 1.123, de 3 de setembro de 1970, os automóveis, as aeronaves e as embarcações, para o transporte de pessoas, de carga, de pessoas e carga, ou destinados a recreio, esporte ou competição.
+
+§ 1º Não se aplica o disposto no caput deste artigo aos automóveis de propriedade das pessoas referidas nas alíneas a e b do inciso III do artigo 13 do Decreto-Lei nº 37, de 18 de novembro de 1966, com a redação do artigo 1º do Decreto-Lei nº 1.123, de 3 de setembro de 1970, quando dispensadas de função oficial exercida em País que proíba a venda dos veículos em condições de livre concorrência, atendidos, ainda, os seguintes requisitos:
+
+a) que o veículo tenha sido licenciado e usado no País em que servia o interessado;
+
+b) que o veículo pertença ao interessado há mais de 180 (cento e oitenta) dias na data da dispensa da função;
+
+c) que a dispensa da função tenha ocorrido ex officio.
+
+§ 2º Fica assegurado o tratamento previsto na legislação anterior aos automóveis:
+
+a) das pessoas referidas nas alíneas a, b, c, d e e do inciso III do artigo 13 do Decreto-Lei número 37, de 18 de novembro de 1966, com a redação do artigo 1º do Decreto-Lei número 1.123, de 3 de setembro de 1970, desde que, na data da vigência deste Decreto-Lei, já tenham sido adquiridos e licenciados no exterior, e tenham os interessados completado o prazo exigido para o gozo da isenção;
+
+b) das pessoas referidas nas alíneas f e g, do inciso III do artigo 13 do Decreto-Lei número 37, de 18 de novembro de 1966, com a redação do artigo 1º do Decreto-Lei número 1.123, de 3 de setembro de 1970, desde que incluídos em relação de bens legalizada peIa autoridade consular até a data da vigência deste Decreto-Lei.
+
+§ 3º Na transferência de propriedade ou uso, a qualquer título, de automóveis desembaraçados com isenção, quando exigível o pagamento de tributos, a depreciação do valor obedecerá aos seguintes percentuais: mais de doze até vinte e quatro meses, 25%; mais de vinte e quatro até trinta e seis meses, 50%; mais de trinta e seis até quarenta e oito meses, 75%; mais de quarenta e oito e menos de sessenta meses, 90%.
+
+Art. 3º [redação anterior não preservada na fonte]
+
+Art. 4º Os bens referidos no artigo anterior ficam isentos do imposto sobre produtos industrializados, adotando-se para a cobrança do imposto de importação a classificação genérica e as alíquotas a seguir indicadas:
+
+I - bebidas alcoólicas...............................................................................400%
+
+II - produtos de perfumaria ou de toucador e cosméticos; artigos de peleteria,
+
+cartas para jogar, despertadores e isqueiros...............................................................350%
+
+III outros.................................................................................................250%
+
+Parágrafo único. Não se aplica o disposto neste artigo aos produtos do Capítulo 24 da Tarifa Aduaneira do Brasil (TAB), que continuam com o seu regime próprio de tributação.
+
+Art. 5º Os bens trazidos em bagagem de passageiro para os quais não esteja prevista isenção ou que não se conformarem às limitações do artigo 3º, não se qualificam como bagagem, sujeitando-se ao regime de importação comum.
+
+Art. 6º O Ministro da Fazenda disporá aplicar as disposições deste Decreto-Lei à bagagem de passageiro procedente da Zona Franca de Manaus, podendo, no caso, alterar termos, limites e condições.
+
+)
+
+Art. 8º Os bens desembaraçados como bagagem, com isenção ou com o pagamento de tributos, não poderão ser depositados para fins comerciais ou expostos à venda nem vendidos, senão com o pagamento dos tributos dispensados, segundo as normas vigentes, e, no caso de que trata o artigo 3º deste Decreto-Lei, com o cumprimento das demais obrigações exigidas para o regime de importação comum.
+
+Art. 9º [redação anterior não preservada na fonte]
+
+Art. 10 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 14. A Secretaria da Receita Federal, a fim de possibilitar a simplificação e a descentralização do processamento do despacho aduaneiro, conforme previsto nos artigos 46 e 49 do Decreto-Lei nº 37, de 18 de novembro de 1966, poderá permitir, nos termos e condições fixados em regulamento, que a conferência e o desembaraço aduaneiro das mercadorias importadas sejam efetuados em terminais rodoviários e ferroviários, ou em outros locais que admitir.
+
+Parágrafo único. A Secretaria da Receita Federal poderá estabelecer prazos específicos de permanência nos locais alfandegados mencionados no caput deste artigo, quando se tratar de peças de reposição destinados a aeronaves, navios ou a outros bens relacionados pelo Ministro da Fazenda.
+
+Art. 15. Na zona primária de porto ou aeroporto poderá ser autorizado, nos termos e condições fixados pelo Ministro da Fazenda, o funcionamento de lojas francas para venda de mercadoria nacional ou estrangeira a passageiros de viagens internacionais, saindo do País ou em trânsito, contra pagamento em cheque de viagem ou moeda estrangeira conversível.
+
+§ 1º Somente poderão explorar as lojas de que trata este artigo as pessoas ou firmas habilitadas pela Secretaria da Receita Federal, através de um processo de pré-qualificação.
+
+§ 2º A mercadoria estrangeira importada diretamente pelos concessionários das referidas lojas permanecerá com suspensão do pagamento de tributos até a sua venda nas condições deste artigo.
+
+§ 3º Quando se tratar de aquisição de produtos nacionais, estes sairão do estabelecimento industrial ou equiparado com isenção de tributos.
+
+§ 4º Atendidas as condições estabelecidas pelo Ministro da Fazenda, as lojas a que se refere este artigo poderão fornecer produtos destinados ao uso ou consumo de bordo de embarcações ou aeronaves, de bandeira estrangeira, aportadas no País.
+
+Art. 15-A. Poderá ser autorizada a instalação de lojas francas para a venda de mercadoria nacional ou estrangeira contra pagamento em moeda nacional ou estrangeira.
+
+§ 1º A autorização mencionada no caput deste artigo poderá ser concedida às sedes de Municípios caracterizados como cidades gêmeas de cidades estrangeiras na linha de fronteira do Brasil, a critério da autoridade competente.
+
+Art. 16 [redação anterior não preservada na fonte]
+
+Art. 18 [redação anterior não preservada na fonte]
+
+Parágrafo único [redação anterior não preservada na fonte]
+
+Art. 19 [redação anterior não preservada na fonte]
+
+Parágrafo único. Somente poderão ser admitidas no regime de entreposto aduaneiro as mercadorias relacionadas pelo Ministro da Fazenda.
+
+Art. 20. Aplicam-se no regime de entreposto aduaneiro, no que couber, as disposições contidas no Decreto-Lei nº 37, de 18 de novembro de 1966.
+
+Art. 22. O regulamento fixará a forma de ressarcimento pelos permissionários beneficiários, concessionários ou usuários, das despesas administrativas decorrentes de atividades extraordinárias de fiscalização, nos casos de que tratam os artigos 9º a 21 deste Decreto-Lei, que constituirá receita do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, criado pelo Decreto-Lei número 1.437, de 17 de dezembro de 1975.
+
+Art. 23. Consideram-se dano ao Erário as infrações relativas às mercadorias:
+
+I - importadas, ao desamparo de guia de importação ou documento de efeito equivalente, quando a sua emissão estiver vedada ou suspensa na forma da legislação específica em vigor;
+
+II - importadas e que forem consideradas abandonadas pelo decurso do prazo de permanência em recintos alfandegados nas seguintes condições:
+
+a) 90 (noventa) dias após a descarga, sem que tenha sido iniciado o seu despacho; ou
+
+b) 60 (sessenta) dias da data da interrupção do despacho por ação ou omissão do importador ou seu representante; ou
+
+c) 60 (sessenta) dias da data da notificação a que se refere o artigo 56 do Decreto-Iei número 37, de 18 de novembro de 1966, nos casos previstos no artigo 55 do mesmo Decreto-Lei; ou
+
+d) 45 (quarenta e cinco) dias após esgotar-se o prazo fixado para permanência em entreposto aduaneiro ou recinto alfandegado situado na zona secundária.
+
+III - trazidas do exterior como bagagem, acompanhada ou desacompanhada e que permanecerem nos recintos alfandegados por prazo superior a 45 (quarenta e cinco) dias, sem que o passageiro inicie a promoção, do seu desembaraço;
+
+IV - enquadradas nas hipóteses previstas nas alíneas a e b do parágrafo único do artigo 104 e nos incisos I a XIX do artigo 105, do Decreto-Lei número 37, de 18 de novembro de 1966.
+
+V - estrangeiras ou nacionais, na importação ou na exportação, na hipótese de ocultação do sujeito passivo, do real vendedor, comprador ou de responsável pela operação, mediante fraude ou simulação, inclusive a interposição fraudulenta de terceiros.
+
+§ 1º O dano ao erário decorrente das infrações previstas no caput deste artigo será punido com a pena de perdimento das mercadorias.
+
+§ 2º Presume-se interposição fraudulenta na operação de comércio exterior a não-comprovação da origem, disponibilidade e transferência dos recursos empregados.
+
+§ 3º [redação anterior não preservada na fonte]
+
+Art. 24. Consideram-se igualmente dano ao Erário, punido com a pena prevista no parágrafo único do artigo 23, as infrações definidas nos incisos I a VI do artigo 104 do Decreto-Lei nº 37, de 18 de novembro de 1966.
+
+Art. 25. As mercadorias nas condições dos artigos 23 e 24 serão guardadas em nome e ordem do Ministro da Fazenda, como medida acautelatória dos interesses da Fazenda Nacional.
+
+Art. 26. As mercadorias de importação proibida na forma da legislação específica em vigor serão apreendidas, liminarmente, em nome e ordem do Ministro da Fazenda.
+
+Parágrafo único. Independentemente do curso de processo criminal, as mercadorias a que se refere este artigo poderão ser alienadas ou destinadas na forma deste Decreto-Lei.
+
+Art. 27 [redação anterior não preservada na fonte]
+
+§ 5º As infrações mencionadas nos incisos II e III do art. 23 deste Decreto-Lei, quando referentes a mercadorias de valor inferior a US$ 500.00 (quinhentos dólares dos Estados Unidos da América), e no inciso IX do art. 105 do Decreto-Lei nº 37, de 18 de novembro de 1966, serão apuradas em procedimento simplificado, no qual:
+
+I - as mercadorias serão relacionadas pela unidade da Secretaria da Receita Federal do Brasil com jurisdição sobre o local de depósito, devendo a relação ser afixada em edital na referida unidade por 20 (vinte) dias; e
+
+II - decorrido o prazo a que se refere o inciso I:
+
+a) sem manifestação por parte de qualquer interessado, serão declaradas abandonadas e estarão disponíveis para destinação, dispensada a formalidade a que se refere o caput, observado o disposto nos arts. 28 a 30 deste Decreto-Lei; ou
+
+Art. 27-A. Efetuada a intimação relativa à aplicação da penalidade de que trata o art. 27 deste Decreto-Lei, caberá impugnação no prazo de 20 (vinte) dias, contado da data da ciência do intimado.
+
+§ 1º A intimação será efetuada por meio das seguintes modalidades:
+
+I - pessoal: pelo autor do procedimento ou pelo agente do órgão preparador, na repartição ou fora dela, comprovada com a assinatura do autuado, do mandatário ou do preposto, ou, na hipótese de recusa, com declaração escrita de quem o intimar;
+
+II - via postal: com prova de recebimento no domicílio tributário eleito pelo autuado;
+
+III - meio eletrônico: com prova de recebimento, por meio de:
+
+a) envio da intimação ao endereço eletrônico do autuado; ou
+
+b) registro da intimação em meio magnético, ou equivalente, utilizado pelo autuado; ou
+
+IV - edital.
+
+§ 2º Não há ordem de preferência para as modalidades de intimação previstas no § 1º deste artigo.
+
+§ 3º Para fins de intimação por meio das modalidades de que tratam os incisos II e III do § 1º deste artigo, considera-se:
+
+I - domicílio tributário do autuado: o endereço postal por ele eleito para fins cadastrais; e
+
+Art. 27-B. Considera-se efetuada a intimação, de acordo com as seguintes modalidades:
+
+I - pessoal: na data da ciência do intimado ou na data da emissão da declaração de recusa, lavrada pelo servidor responsável pela intimação;
+
+II - via postal: na data do recebimento pelo intimado ou, se omitida, no prazo de 15 (quinze) dias, contado da data da expedição da intimação;
+
+III - meio eletrônico:
+
+a) no prazo de 15 (quinze) dias, contado da data registrada no comprovante de entrega no endereço eletrônico do intimado;
+
+b) na data em que o intimado efetuar consulta no endereço eletrônico a ele atribuído pela administração tributária, se ocorrer anteriormente ao prazo previsto na alínea "a" deste inciso; ou
+
+c) na data registrada em meio magnético, ou equivalente, utilizado pelo intimado; ou
+
+Art. 27-C. Apresentada a impugnação na forma prevista no art. 27-A deste Decreto-Lei, o processo será encaminhado para julgamento em primeira instância.
+
+§ 1º Se o autuado não apresentar impugnação no prazo previsto no art. 27-A deste Decreto-Lei, será considerado revel.
+
+Art. 27-D. Na hipótese de decisão de primeira instância desfavorável ao autuado, caberá interposição de recurso à segunda instância no prazo de 20 (vinte) dias, contado da data da ciência do autuado, sem prejuízo da destinação de mercadoria ou veículo de que trata o art. 28 deste Decreto-Lei.
+
+Parágrafo único. São definitivas as decisões:
+
+I - de primeira instância, quando decorrido o prazo previsto no caput sem que haja interposição de recurso; e
+
+Art. 28 [redação anterior não preservada na fonte]
+
+Art. 29 [redação anterior não preservada na fonte]
+
+I - [redação anterior não preservada na fonte]
+
+a) [redação anterior não preservada na fonte]
+
+b) [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 1º-A [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-publicacaooriginal-137602-pl.html)
+
+§ 1º-B [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-publicacaooriginal-137602-pl.html)
+
+§ 2º Fica o Poder Executivo autorizado a abrir um crédito especial de até Cr$ 200.000.000,00 (duzentos milhões de cruzeiros) em favor do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, para atendimento dos encargos de administração e alienação das mercadorias apreendidas.
+
+§ 3º Os recursos necessários à execução do disposto no parágrafo anterior decorrerão da anulação de dotações orçamentárias consignadas no vigente orçamento.
+
+§ 4º Caberá à Secretaria da Receita Federal a administração e alienação das mercadorias apreendidas.
+
+Art. 30 [redação anterior não preservada na fonte]
+
+§ 1º [redação anterior não preservada na fonte]
+
+§ 2º [redação anterior não preservada na fonte]
+
+Art. 31. Decorrido o prazo de que trata a letra a do inciso II do artigo 23, o depositário fará, em 5 (cinco) dias, comunicação ao órgão local da Secretaria da Receita Federal, relacionando as mercadorias e mencionando todos os elementos necessários à identificação dos volumes e do veículo transportador.
+
+§ 1º Feita a comunicação de que trata este artigo dentro do prazo previsto, a Secretaria da Receita Federal, com os recursos provenientes do FUNDAF, efetuará o pagamento, ao depositário da tarifa de armazenagem devida até a data em que retirar a mercadoria.
+
+§ 2º Caso a comunicação estabelecida neste artigo não seja efetuada no prazo estipulado, somente será paga pela Secretaria da Receita Federal a armazenagem devida até o término do referido prazo, ainda que a mercadoria venha a ser posteriormente alienada.
+
+Art. 32. Para os efeitos do disposto no inciso II do artigo 23, as mercadorias já entradas em recintos alfandegados contarão novo prazo a partir da data de vigência deste Decreto-lei.
+
+Art. 33. Na aquisição de mercadorias, as lojas francas darão obrigatoriamente preferência às disponibilidades do estoque da Secretaria da Receita Federal.
+
+Art. 34. Constitui falta grave praticada pelos chefes de órgãos da Administração Direta ou Indireta, proguia de importação ou documento de efeito equivalente, quando exigível na forma da legislação em vigor.
+
+§ 1º A apuração da irregularidade de que trata o caput deste artigo será efetuada mediante inquérito determinado pela autoridade competente.
+
+§ 2º O prosseguimento do despacho aduaneiro dos bens importados nas condições do caput deste artigo, ficará condicionado à conclusão do inquérito a que se refere o parágrafo anterior.
+
+§ 3º O Ministro da Fazenda disciplinará os procedimentos fiscais a serem adotados pelas repartições da Secretaria da Receita Federal, na ocorrência de infrações na importação que envolvam órgãos da Administração Pública.
+
+§ 4º [(VETADO na Lei nº 12.723, de 9/10/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12723-9-outubro-2012-774315-veto-137787-pl.html)
+
+Art. 35. O Ministro da Fazenda disporá quanto à exigência de guia de importação ou documento de efeito equivalente, previamente ao embarque no exterior, para a entrada de mercadorias estrangeiras na Zona Franca de Manaus.
+
+Art. 36. O Poder Executivo poderá fixar limites máximos globais das importações a serem realizadas anualmente pela Zona Franca de Manaus.
+
+Art. 37 [redação anterior não preservada na fonte]
+
+Parágrafo único. Excetuam-se do disposto neste artigo as hipóteses de:
+
+a) bagagem de passageiros;
+
+b) aplicação do disposto pelo artigo 7º do Decreto-Lei número 288, de 28 de fevereiro de 1967, com a redação do artigo 1º do Decreto-Lei número 1.435, de 16 de dezembro de 1975;
+
+c) aplicação das disposições do Decreto-Lei número 356, de 15 de agosto de 1968.
+
+Art. 38. As operações de reexportação de mercadorias somente serão autorizadas pelas repartições fiscais, após pronunciamento favorável da Carteira de Comércio Exterior do Banco do Brasil S.A. - CACEX.
+
+Art. 39. O Ministro da Fazenda definirá os casos em que poderá ser admitida, mediante as garantias que entender necessárias, a liberação de mercadorias importadas objeto de litígios fiscais, antes da decisão final.
+
+Art. 40. Aos processos de apreensão existentes na data de vigência deste Decreto-Lei aplicar-se-ão as disposições nele contidas, no que couber.
+
+Art. 41. Ficam revogados o parágrafo 2º do artigo 3º e o artigo 5º do Decreto-Lei número 399, de 30 de dezembro de 1968; os artigos 79 a 88 do Decreto-Lei nº 37, de 18 de novembro de 1966; o artigo 38 do Decreto-Lei nº 288 de 28 de fevereiro de 1967 e o Decreto-Lei nº 517, de 7 de abril de 1969.
+
+Art. 42. Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as demais disposições em contrário.
+
+Brasília, 7 de abril de 1976; 155º da Independência e 88º da República.
+
+ERNESTO GEISEL
+
+Mário Henrique Simonsen
+
+João Paulo dos Reis Velloso
