@@ -60,6 +60,8 @@ XI - patrocinar os direitos e interesses do consumidor necessitado lesado;
 
 § 2º As funções institucionais da Defensoria Pública serão exercitadas mesmo que contra as pessoas jurídicas de direito público e as demais pessoas jurídicas por aquelas criadas.
 
+**Art. 4º** À Defensoria Pública é assegurada autonomia funcional e administrativa, podendo, observado o disposto no art. 134, § 2º, da Constituição Federal, e arts. 116 e 117 da Constituição Estadual, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, bem como a respectiva política remuneratória. **__**
+
 **Redação original.**
 
 Art. 4º A Defensoria Pública é instituição com autonomia funcional, e terá dotação orçamentária própria.
@@ -3163,6 +3165,8 @@ BENEDITO PAULO DE CAMPOS
 FLÁVIA MARIA DE BARROS NOGUEIRA
 
 JOÃO BATISTA DE OLIVEIRA
+
+**ANEXO ÚNICO** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE)
 
 **Redação original.**
 
