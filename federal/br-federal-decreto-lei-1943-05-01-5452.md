@@ -956,7 +956,7 @@ Art. 299. Quando nos trabalhos de subsolo ocorrerem acontecimentos que possam co
 
 Art. 300. Sempre que, por motivo de saúde, for necessária a transferência do empregado, a juízo da autoridade competente em matéria de higiene e segurança do trabalho, dos serviços no subsolo para os de superfície, é a emprêsa obrigada a realizar essa transferência, assegurando ao transferido a remuneração atribuída ao trabalhador de superfície em serviço equivalente, respeitada a capacidade profissional do interessado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No caso de recusa do empregado em atender a essa transferência, será ouvida a autoridade competente em matéria de higiene e segurança do trabalho, que decidirá a respeito.
 
 Art. 301. O trabalho no subsolo somente será permitido a homens, com idade compreendida entre 21 (vinte e um) e 50 (cinqüenta) anos, assegurada a transferência para a superfície nos termos previstos no artigo anterior.
 
