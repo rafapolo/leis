@@ -114,6 +114,8 @@ III - Proceder de modo incompatível com a dignidade, da Câmara ou faltar com o
 
 § 1º O processo de cassação de mandato de Vereador é, no que couber, o estabelecido no art. 5º deste Decreto-Lei.
 
+§ 2º (Revogado)
+
 Art. 8º Extingue-se o mandato do Vereador e assim será declarado pelo Presidente da Câmara, quando:
 
 I - Ocorrer falecimento, renúncia por escrito, cassação dos direitos políticos ou condenação por crime funcional ou eleitoral;
