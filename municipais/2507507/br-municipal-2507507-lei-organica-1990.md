@@ -883,6 +883,7 @@ feita trinta (30) dias depois da última vaga, pela Câmara Municipal, na forma 
 Art. 56. O mandato do Prefeito é de 04 anos.
 Parágrafo único. O Prefeito e quem o houver sucedido ou substituído no curso do mandato,
 poderá ser reeleito para um único período subsequente.
+
 Art. 57 O Prefeito e o Vice-Prefeito, quando no exercício do cargo, não poderão, sem licença da
 Câmara Municipal, ausentar-se do Município por período superior a vinte dias, sob pena de perda
 do cargo ou de mandato.
