@@ -48,7 +48,11 @@ Art. 7º A ECT poderá contrair empréstimos no País ou no Exterior que objetiv
 
 Arts. 8º a 10 [(Revogados pela Medida Provisória nº 532, de 28/4/2011,](http://www2.camara.gov.br/legin/fed/medpro/2011/medidaprovisoria-532-28-abril-2011-610585-publicacaooriginal-132348-pe.html) [convertida na Lei nº 12.490, de 16/9/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12490-16-setembro-2011-611479-publicacaooriginal-133650-pl.html)
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. O regime jurídico do pessoal da ECT será o da Consolidação das Leis do Trabalho aprovado pelo Decreto-Lei número 5.452, de 1º de maio de 1943.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
 
 Art. 12. A ECT gozará de isenção de direitos de importação de materiais e equipamentos destinados aos seus serviços, dos privilégios concedidos à Fazenda Pública, quer era relação à imunidade tributária, direta ou indireta, impenhorabilidade, de seus bens, rendas e serviços, quer no concernente a foro, prazos e custas processuais.
 
