@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 338, DE 27 DE DEZEMBRO DE 1983
 
-### _Atribui caráter de indenização à gratificação ou verba de representação e à gratificação pelo Regime Especial de Trabalho Policial_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Atribui caráter de indenização à gratificação ou verba de representação e à gratificação pelo Regime Especial de Trabalho Policial_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -16,11 +16,7 @@ ANDRÉ FRANCO MONTORO
 
 Miguel Reale Júnior
 
-Secretário da Segurança Pública
-
 Antônio Carlos Mesquita
-
-Secretário da Administração
 
 Publicada na Assessoria Técnico-Legislativa, aos 27 de dezembro de 1983.
 
