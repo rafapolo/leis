@@ -2162,6 +2162,8 @@ I - juizados especiais, providos por juízes togados, ou togados e leigos, compe
 
 II - justiça de paz, remunerada, composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos e competência para, na forma da lei, celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de habilitação e exercer atribuições conciliatórias, sem caráter jurisdicional, além de outras previstas na legislação.
 
+§ 1º Lei federal disporá sobre a criação de juizados especiais no âmbito da Justiça Federal. __
+
 Art. 99. Ao Poder Judiciário é assegurada autonomia administrativa e financeira.
 
 § 1º Os tribunais elaborarão suas propostas orçamentárias dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias.
@@ -2256,7 +2258,7 @@ f) as causas e os conflitos entre a União e os Estados, a União e o Distrito F
 
 g) a extradição solicitada por Estado estrangeiro;
 
-i) [redação anterior não preservada na fonte]
+i) o _habeas corpus_, quando o coator for Tribunal Superior ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do Supremo Tribunal Federal, ou se trate de crime sujeito à mesma jurisdição em uma única instância; [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=371484&PalavrasDestaque=)
 
 j) a revisão criminal e a ação rescisória de seus julgados;
 
