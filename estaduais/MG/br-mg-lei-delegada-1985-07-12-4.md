@@ -44,6 +44,8 @@ Parágrafo único – Enquanto não for baixado o regulamento de que trata este 
 
 Art. 6º – O servidor aprovado e classificado em seleção competitiva interna para provimento em cargos da classe de Agente Fiscal de Tributos Estaduais e Assistente de Tributação e Arrecadação, de que tratam os Editais nºs 01/81, de 28/02/81 e 01/81, de 22/07/82, poderá optar, no prazo de 60 (sessenta) dias, a contar da publicação desta Lei, pelo provimento no cargo a que concorreu.
 
+Art. 7º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Fica assegurado ao ocupante do cargo de Fiscal de Tributos Estaduais, Agente Fiscal de Tributos Estaduais e Assistente de Tributação e Arrecadação que exerça ou tenha exercido, por mais de 4 (quatro) anos, funções de Coordenador de Grupo de Fiscalização, Função Técnica (FT-1 a FT-6) ou de Assistente-Administrativo Fiscal, o direito ao número de pontos de Gratificação de Estímulo à Produção Individual atribuídos para o exercício dessas funções, não podendo exceder a 75% (setenta e cinco por cento) do número de pontos fixados para o ocupante do cargo em comissão de Superintendente Regional da Fazenda, Símbolo F-8-B.”
