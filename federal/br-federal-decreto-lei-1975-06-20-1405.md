@@ -10,11 +10,11 @@ Art. 1º A renda líquida das Loterias Esportiva e Federal que for recolhida ao 
 
 § 1º A Caixa Econômica Federal procederá, a partir do exercício de 1975, semestralmente, à apuração da renda líquida das Loterias Esportiva e Federal, para efeito de recolhimento ao FAS.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Sem prejuízo da soma dos percentuais assegurados aos Ministérios setoriais contemplados, segundo o disposto nos parágrafos 1º e 2º do artigo 4º, da Lei nº 6.168, de 9 de dezembro de 1974, fica constituída, como fonte de recursos do FAS, na forma autorizada pelo item IV do artigo 2º, e para efeito das aplicações previstas no item II, do artigo 3º, do mesmo diploma legal, a parcela de 8,125% (oito inteiros e cento e vinte e cinco milésimos por cento) sobre a renda bruta de cada extração realizada pela Loteria Federal, conforme os planos de sorteio.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para os efeitos deste artigo, considera-se renda bruta de cada concurso de prognósticos, realizado pela Loteria Esportiva Federal, o valor global das apostas que forem computadas para a apuração dos resultados e proclamação dos vencedores.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A renda bruta de cada extração, realizada conforme os planos de sorteio da Loteria Federal, é constituída do valor global dos bilhete que, integrantes da emissão respectiva, forem efetivamente vendidos, a preço de plano.
 
 Art. 3º O presente Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
