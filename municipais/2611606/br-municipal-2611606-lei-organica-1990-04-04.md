@@ -2647,6 +2647,7 @@ RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 DAS DISPOSIÇÕES FINAIS
 Art. 158 - Os quadros de Assessor Jurídico do Município do Recife, no âmbito dos
 Poderes Executivo e Legislativo, serão reestruturados mediante diplomas
+normativos próprios.
 Art. 159 - Na hipótese de alienação de participação societária de sociedade de
 economia mista, pertencentes ao Município, que importe transferência do
 respectivo controle, assegurar-se-á a distribuição, aos empregados, a título de
