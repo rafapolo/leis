@@ -10,25 +10,51 @@ Art. 1º A criação, a incorporação, a fusão e o desmembramento de municípi
 
 Art. 2º O processo de criação de município terá início mediante representação dirigida à Presidência da Assembléia Legislativa, assinada, no mínimo por 300 (trezentos) eleitores residentes e domiciliados na área que se deseja desmembrar, com as respectivas firmas reconhecidas ou através de projeto de Lei de iniciativa do Governador do Estado, de qualquer membro ou Comissão da Assembléia Legislativa.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Fica vedada a criação de municípios sem a observância de preservação da continuidade e da unidade histórico-cultural do ambiente urbano, e comprovação da existência dos seguintes requisitos:
 
 I - população superior a 10.000 (dez mil) habitantes;
 
 II - eleitorado não inferior a 30% (trinta por cento) da população;
 
-III - [redação anterior não preservada na fonte]
+III - centro urbano constituído com um mínimo de seiscentas (600) casas em alvenaria, em sua sede, independentemente, da quantidade existente em seus distritos;
+
+IV - centro comercial composto de, no mínimo, quinze (15) estabelecimentos comerciais e industriais, inscritos há pelo menos um (01) ano da data da proposição legislativa na Secretaria da Fazenda, e regularizados na área territorial do município a ser criado;
+
+V - escola de primeiro (1º) grau maior;
+
+VI - posto policial;
+
+VII - posto de saúde e de telefonia, em funcionamento;
+
+VIII - sistema de abastecimento d’água regular;
+
+IX - pelo menos, 03 (três) próprios municipais.
 
 § 1º Não será permitida a criação de município, desde que esta medida importe, para o município ou municípios de origem na perda dos requisitos exigidos nesta Lei.
 
 § 2º Os requisitos de que trata este artigo serão comprovados:
 
-a) [redação anterior não preservada na fonte]
+a) a dos incisos I e IX mediante, certidão expedida pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE, com base no último censo efetuado, se ainda não forem decorridos vinte e quatro (24) meses de sua realização e, a partir deste prazo com fundamentação em cálculos procedidos, de acordo com a metodologia estabelecida pelo referido órgão para as estimativas oficiais de população e verificação "in loco" quanto aos próprios municipais;
 
 b) o do inciso II por documento oficial do Tribunal Regional Eleitoral;
 
 c) o do inciso III pela Prefeitura do Município cuja área pertença o município a ser criado, incorporado, fundido ou desmembrado.
 
-§ 3º [redação anterior não preservada na fonte]
+d) a dos incisos IV, V, VI e VII, respectivamente, pelas Secretarias da Fazenda, da Educação e Esportes, de Segurança Pública e da Saúde e pela Telecomunicações de Pernambuco S/A - TELPE;
+
+e) a do inciso VIII pela Companhia Pernambucana de Saneamento;
+
+§ 3º O Projeto de Lei de emancipação política será acompanhado de todas as certidões comprobatórias de atendimento aos requisitos desta Lei Complementar.
+
+§ 4º O Presidente da Comissão Técnica, da Assembléia Legislativa, competente para analisar a proposição emancipatória requisitará parecer técnico da Fundação de Desenvolvimento da Região Metropolitana do Recife - FIDEM, com verificação "in loco", da situação do distrito, ligado a sua área de atuação, no prazo de quarenta e cinco (45) dias da solicitação;
+
+§ 5º Rejeitada a emancipação política do distrito a constituir-se em município, mediante plebiscito, somente se admitirá nova proposição emancipatória na legislatura seguinte e não antes, que três (03) anos, da rejeição popular;
+
+§ 6º O distrito a ser emancipado deverá guardar a distância, mínima, de cinco (05) quilômetros da sede do município de origem;
+
+§ 7º O território do novo município emancipado será o mesmo do distrito ou distritos e que sua população tenha participado do plebiscito;
+
+§ 8º Os órgãos públicos estaduais e entidades da administração pública terão o prazo improrrogável de trinta (30) dias para a expedição dos documentos a que se reportam as alíneas "d" e "e" deste artigo, como previsto constitucionalmente, sob pena de sua responsabilidade administrativa e pessoal no tocante as solicitações com vistas aos projetos de emancipação de municípios.
 
 Art. 4º Cumpridas as exigências de que trata o artigo anterior, a Assembléia Legislativa do Estado solicitará do Tribunal Regional Eleitoral a realização do plebiscito, para consulta à população da área territorial a ser elevada a município.
 
