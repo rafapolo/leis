@@ -54,6 +54,8 @@ Art. 10. O § 2º do artigo 22 do Decreto-Lei nº 147, de 3 de fevereiro de 1967
 
 § 2º O exame do processo ou outro expediente administrativo, a inscrição da dívida, a extração da certidão e, se for o caso, sua remessa ao competente órgão do Ministério Público, federal ou estadual, deverão ser feitos no prazo máximo de cento e oitenta dias, contados da data do recebimento do processo ou expediente, pela Procuradoria, sob pena de responsabilidade de quem der causa à demora."
 
+Art. 11. (Revogado)
+
 Art. 12. O art. 3º do Decreto-Lei nº 1.569, de 8 de agosto de 1977, passa a vigorar com a seguinte redação:
 
 "Art. 3º O encargo previsto no art. 1º do Decreto-Lei nº 1.025, de 21 de outubro de 1969, calculado sobre montante do débito, inclusive multas, atualizado monetariamente e acrescido dos juros e multa de mora, será reduzida para 10% (dez por cento), caso o débito, inscrito como Dívida Ativada da União, seja pago antes da remessa da respectiva certidão ao competente órgão do Ministério Público, federal ou estadual, para o devido ajuizamento."
