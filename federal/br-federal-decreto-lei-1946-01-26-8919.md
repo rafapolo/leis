@@ -18,7 +18,9 @@ Art. 2º A partir de 1 de Janeiro de 1946, as contribuições para o montepio mi
 
 § 2º Para os herdeiros dos militares que faleceram ou venham a falecer a partir de 1 de Janeiro de 1946, a pensão de meio soldo continuará a ser calculada pela tabela da Lei nº 1.473, de 9 de Janeiro de 1906.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Os contribuintes do montepio militar, em inatividade, do Exército, da Marinha e da Aeronáutica, poderão descontar a cota mensal indicada na tabela que acompanha o presente Decreto-lei ou a equivalente a dois terços (2/3) de um dia de vencimentos, se forem civis e não tiverem graduações ou honras militares, assegurando aos seus herdeiros a pensão correspondente, desde que o requeiram, até 30 de novembro de 1946, ao Comandante, Diretor ou Chefe da unidade administrativa que os incluam em folha de pagamento.
+
+Parágrafo único. (Revogado)
 
 Art. 4º Os herdeiros dos militares falecidos a partir de 1 de janeiro de 1946 gozarão, da data do óbito do contribuinte, das vantagens estabelecidas no presente Decreto-lei.
 
