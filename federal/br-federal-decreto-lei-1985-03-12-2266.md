@@ -16,6 +16,8 @@ Art. 3º Os ocupantes dos cargos das atuais categorias funcionais do Grupo PC-20
 
 Parágrafo único. Ficam extintos os cargos das categorias designadas pelos Códigos PC-201, PC-202, PC-203, PC-204, PC-205, PC-206 e PC-207.
 
+Art. 4º (Revogado)
+
 Art. 5º A progressão funcional será feita na conformidade do que dispõem a Lei nº 5.920, de 19 de setembro de 1973, e o Decreto-Lei nº 1.462, de 29 de abril de 1976, e suas modificações subsequentes.
 
 Art. 6º Não haverá transferência nem ascensão funcional para a Carreira Policial Civil do Distrito Federal.
@@ -39,6 +41,12 @@ III - 20% (vinte por cento) - curso Superior de Polícia.
 § 2º A indenização de Habilitação Policial Civil será incorporada aos proventos da aposentadoria do servidor.
 
 § 3º O policial civil que já tiver concluído os Cursos de Formação Profissional e Curso Superior de Polícia, fará jus à indenização referida neste artigo.
+
+Art. 9º (Revogado)
+
+Art. 10. (Revogado)
+
+Art. 11. (Revogado)
 
 Art. 12. Considerado o interesse da Administração em aperfeiçoar o contingente de recursos humanos da Polícia Civil do Distrito Federal, o Governador do Distrito Federal poderá autorizar, assegurados todos os direitos e vantagens, inclusive o tempo de serviço, o afastamento de funcionários para cursos de pós-graduação, especialização e extensão, no País ou no exterior.
 
