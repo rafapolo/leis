@@ -560,7 +560,7 @@ f) [redação anterior não preservada na fonte]
 
 g) com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão;
 
-h) [redação anterior não preservada na fonte]
+h) contra criança, maior de 60 (sessenta) anos, enfermo ou mulher grávida;
 
 i) quando o ofendido estava sob a imediata proteção da autoridade;
 
@@ -1104,7 +1104,7 @@ Pena - detenção, de um a três anos.
 
 Aumento de pena
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º No homicídio culposo, a pena é aumentada de 1/3 (um terço), se o crime resulta de inobservância de regra técnica de profissão, arte ou ofício, ou se o agente deixa de prestar imediato socorro à vítima, não procura diminuir as conseqüências do seu ato, ou foge para evitar prisão em flagrante. Sendo doloso o homicídio, a pena é aumentada de 1/3 (um terço) se o crime é praticado contra pessoa menor de 14 (quatorze) ou maior de 60 (sessenta) anos.
 
 § 5º Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingiram o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
 
@@ -1299,6 +1299,8 @@ Aumento de pena
 I - se o abandono ocorre em lugar ermo;
 
 II - se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima;
+
+III - se a vítima é maior de 60 (sessenta) anos.
 
 Exposição ou abandono de recém-nascido
 
@@ -1776,7 +1778,7 @@ Art. 159. Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualque
 
 Pena - reclusão, de oito a quinze anos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Se o sequestro dura mais de 24 (vinte e quatro) horas, se o seqüestrado é menor de 18 (dezoito) ou maior de 60 (sessenta) anos, ou se o crime é cometido por bando ou quadrilha.
 
 Pena - reclusão, de doze a vinte anos.
 
@@ -2109,6 +2111,8 @@ Art. 183. Não se aplica o disposto nos dois artigos anteriores:
 I - se o crime é de roubo ou de extorsão, ou, em geral, quando haja emprego de grave ameaça ou violência a pessoa;
 
 II - ao estranho que participa do crime;
+
+III - se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos.
 
 TÍTULO III
 
@@ -2616,7 +2620,7 @@ DOS CRIMES CONTRA A ASSISTÊNCIA FAMILIAR
 
 Abandono material
 
-Art. 244 [redação anterior não preservada na fonte]
+Art. 244. Deixar, sem justa causa, de prover a subsistência do cônjuge, ou de filho menor de 18 (dezoito) anos ou inapto para o trabalho, ou de ascendente inválido ou maior de 60 (sessenta) anos, não lhes proporcionando os recursos necessários ou faltando ao pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada; deixar, sem justa causa, de socorrer descendente ou ascendente, gravemente enfermo:
 
 Pena - detenção de 1 (um) ano a 4 (quatro) anos e multa, de uma a dez vezes o maior salário-mínimo vigente no País.
 
