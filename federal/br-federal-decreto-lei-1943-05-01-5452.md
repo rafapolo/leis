@@ -2408,6 +2408,8 @@ V - os que não estiverem no gozo de seus direitos políticos;
 
 VI -
 
+VII - má conduta, devidamente comprovada;
+
 Parágrafo único. (Revogado)
 
 Art. 531. Nas eleições para cargos de Diretoria e do Conselho Fiscal serão considerados eleitos os candidatos que obtiverem maioria absoluta de votos em relação ao total dos associados eleitores.
