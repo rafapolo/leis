@@ -2482,7 +2482,6 @@ judiciais, atendido o disposto no art. 154, X, desta Constituição;
 V - propor à Assembleia Legislativa, observados os
 parâmetros constitucionais e legais, bem como as diretrizes orçamentárias:
 
-a) a alteração do número de
 seus membros e dos Tribunais inferiores;
 
 a) a alteração do número de seus membros e do Tribunal
@@ -2511,12 +2510,10 @@ VI - estabelecer o sistema de controle orçamentário
 interno do Poder Judiciário, para os fins previstos no art. 74 da Constituição
 Federal;
 
-VII - elaborar e encaminhar, depois de ouvir os
 Tribunais de Alçada e Militar do Estado, as propostas orçamentárias do Poder
 Judiciário, dentro dos limites estipulados conjuntamente com os demais Poderes
 na lei de diretrizes orçamentárias;
 
-VII - elaborar e encaminhar, depois de ouvir o
 Tribunal Militar do Estado, as propostas orçamentárias do Poder Judiciário,
 dentro dos limites estipulados conjuntamente com os demais Poderes, na lei de
 
@@ -2573,13 +2570,13 @@ recurso, matéria cível e penal não atribuída ao Tribunal de Alçada;
 
 XIII - julgar, em grau de recurso, matéria cível e
 
-XIV - prestar, por escrito,
 através de seu Presidente, no prazo máximo de trinta dias, todas as informações
 que a Assembleia Legislativa solicitar a respeito dos serviços a cargo do Poder
 Judiciário.
 
 XIV - prestar, por escrito, através de seu presidente,
 no prazo máximo de trinta dias, todas as informações que a Assembleia
+Legislativa solicitar a respeito da administração dos Tribunais.
 
 § 1.º Podem
 propor a ação de inconstitucionalidade de lei ou ato normativo estadual, ou por
@@ -2630,8 +2627,6 @@ VI - entidade sindical;
 VII - o Conselho Seccional da Ordem dos Advogados do
 Brasil;
 
-VIII - o Titular da Defensoria Pública;
-
 VIII - o Defensor Público-Geral
 
 IX - as entidades
@@ -2651,7 +2646,6 @@ inconstitucionalidade, em tese, de norma legal ou de ato normativo, citará
 previamente o Procurador-Geral do Estado, que defenderá o ato ou texto
 impugnado.
 
-Seção
 III
 
 Do
