@@ -152,6 +152,34 @@ CAPÍTULO XI
 
 DOS SERVIDORES DO ESTADO
 
+Art. 26. (Revogado)
+
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
+§ 1º (Revogado)
+
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
+d) (Revogado)
+
+e) (Revogado)
+
+f) (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
+
 Art. 27. A mulher de funcionário público, que também seja funcionária, sendo o marido outra localidade, será, sempre que possível, sem prejuízo, aí aproveitada em serviço.
 
 CAPÍTULO XII
