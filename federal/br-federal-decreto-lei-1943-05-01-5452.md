@@ -2598,21 +2598,37 @@ d) as doações e legados;
 
 e) as multas e outras rendas eventuais.
 
-Art. 549 [redação anterior não preservada na fonte]
+Art. 549. A receita dos sindicatos, federações e confederações só poderá ter aplicação na forma prevista nos respectivos orçamentos anuais, obedecidas as disposições estabelecidas na lei e nos seus estatutos.
 
 § 1º Para alienação, locação ou aquisição de bens imóveis, ficam as entidades sindicais obrigadas a realizar avaliação prévia pela Caixa Econômica Federal ou pelo Banco Nacional da Habitação ou, ainda, por qualquer outra organização legalmente habilitada a tal fim. [(Parágrafo único transformado em § 1º, com redação dada pela Lei nº 6.386, de 9/12/1976)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6386-9-dezembro-1976-357245-publicacaooriginal-1-pl.html)
 
-Art. 550 [redação anterior não preservada na fonte]
+§ 2º Os bens imóveis das entidades sindicais não serão alienados sem a prévia autorização das respectivas assembléias gerais, reunidas com a presença da maioria absoluta dos associados com direito a voto ou dos Conselhos de Representantes com a maioria absoluta dos seus membros.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 3º Caso não seja obtido o quorum estabelecido no parágrafo anterior, a matéria poderá ser decidida em nova assembléia geral, reunida com qualquer número de associados com direito a voto após o transcurso de 10 (dez) dias da primeira convocação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 4º Nas hipóteses previstas nos §§ 2º e 3º a decisão somente terá validade se adotada pelo mínimo de 2/3 (dois terços) dos presentes, em escrutínio secreto.
+
+§ 5º Da deliberação da assembléia geral, concernente à alienação de bens imóveis, caberá recurso voluntário, dentro do prazo de 15 (quinze) dias, ao Ministro do Trabalho, com efeito suspensivo.
+
+§ 6º A venda do imóvel será efetuada pela diretoria da entidade, após a decisão da Assembléia Geral ou do Conselho de Representantes, mediante concorrência pública, com edital publicado no Diário Oficial da União e na imprensa diária, com antecedência mínima de 30 (trinta) dias da data de sua realização.
+
+§ 7º Os recursos destinados ao pagamento total ou parcelado dos bens imóveis adquiridos serão consignados, obrigatoriamente, nos orçamentos anuais das entidades sindicais.
+
+Art. 550. Os orçamentos das entidades sindicais serão aprovados, em escrutínio secreto, pelas respectivas Assembléias Gerais ou Conselho de Representantes, até 30 (trinta) dias antes do inicio do exercício financeiro a que se referem, e conterão a discriminação da receita e da despesa, na forma das instruções e modelos expedidos pelo Ministério do Trabalho.
+
+§ 1º Os orçamentos, após a aprovação prevista no presente artigo, serão publicados, em resumo, no prazo de 30 (trinta) dias, contados da data da realização da respectiva Assembléia Geral ou da reunião do Conselho de Representantes, que os aprovou, observada a seguinte sistemática:
+
+a) no Diário Oficial da União \- Seção I - Parte II, os orçamentos das confederações, federações e sindicatos de base interestadual ou nacional;
+
+b) no órgão de imprensa oficial do Estado ou Território ou jornal de grande circulação local, os orçamentos das federações estaduais e sindicatos distritais, municipais, intermunicipais e estaduais.
+
+§ 2º As dotações orçamentárias que se apresentarem insuficientes para o atendimento das despesas ou não acrescidas nos orçamentos correntes, poderão ser ajustadas ao fluxo dos gastos, mediante a abertura de créditos adicionais solicitados pela Diretoria da entidade às respectivas Assembléias Gerais ou Conselhos de Representantes, cujos atos concessórios serão publicados até o último dia do exercício correspondente, obedecida a mesma sistemática prevista no parágrafo anterior.
 
 § 3º Os créditos adicionais classificam-se em:
 
 a) suplementares, os destinados a reforçar dotações alocadas no orçamento; e
 
-b) [redação anterior não preservada na fonte]
+b) especiais, os destinados a incluir dotações no orçamento, a fim de fazer face às despesas para as quais não se tenha consignado crédito específico.
 
 § 4º A abertura dos créditos adicionais depende da existência de receita para sua compensação, considerando-se, para esse efeito, desde que não comprometidos:
 
@@ -2620,7 +2636,11 @@ a) o superávit financeiro apurado em balanço do exercício anterior;
 
 b) o excesso de arrecadação, assim entendido o saldo positivo da diferença entre a renda prevista e a realizada, tendo-se em conta, ainda, a tendência do exercício; e
 
-Art. 551 [redação anterior não preservada na fonte]
+c) a resultante da anulação parcial ou total de dotações alocadas no orçamento ou de créditos adicionais abertos no exercício.
+
+§ 5º Para efeito orçamentário e contábil sindical, o exercício financeiro coincidirá com o ano civil, a ele pertencendo todas as receitas arrecadadas e as despesas compromissadas.
+
+Art. 551. Todas as operações de ordem financeira e patrimonial serão evidenciadas pelos registros contábeis das entidades sindicais, executados sob a responsabilidade de contabilista legalmente habilitado, em conformidade com o plano de contas e as instruções baixadas pelo Ministério do Trabalho.
 
 § 1º A escrituração contábil a que se refere este artigo será baseada em documentos de receita e despesa, que ficarão arquivados nos serviços de contabilidade, à disposição dos órgãos responsáveis pelo acompanhamento administrativo e da fiscalização financeira da própria entidade, ou do controle que poderá ser exercido pelos órgãos da União, em face da legislação específica.
 
@@ -2633,6 +2653,10 @@ Art. 551 [redação anterior não preservada na fonte]
 § 5º Na escrituração por processos de fichas ou formulários contínuos, a entidade adotará livro próprio para inscrição do balanço patrimonial e da demonstração do resultado do exercício o qual conterá os mesmos requisitos exigidos para os livros de escrituração.
 
 § 6º Os livros e fichas ou formulários contínuos serão obrigatoriamente submetidos a registro e autenticação das Delegacias Regionais do Trabalho localizadas na base territorial da entidade.
+
+§ 7º As entidades sindicais manterão registro específico dos bens de qualquer natureza, de sua propriedade, em livros ou fichas próprias, que atenderão às mesmas formalidades exigidas para o livro Diário, inclusive no que se refere ao registro e autenticação da Delegacia Regional do Trabalho local.
+
+§ 8º As contas dos administradores das entidades sindicais serão aprovadas, em escrutínio secreto, pelas respectivas Assembléias Gerais ou Conselhos de Representantes, com prévio parecer do Conselho Fiscal, cabendo ao Ministro do Trabalho estabelecer prazos e procedimentos para a sua elaboração e destinação.
 
 Art. 552. Os atos que importem em malversação ou dilapidação do patrimônio das associações ou entidades sindicais ficam equiparados ao crime de peculato julgado e punido na conformidade da legislação penal.
 
@@ -2794,7 +2818,11 @@ Art. 578 [redação anterior não preservada na fonte]
 
 Art. 579 [redação anterior não preservada na fonte]
 
-Art. 580 [redação anterior não preservada na fonte]
+Art. 580. A contribuição sindical será recolhida, de uma só vez, anualmente e consistirá:
+
+I - na importância correspondente à remuneração de um dia de trabalho, para os empregados, qualquer que seja a forma da referida remuneração;
+
+II - para os agentes ou trabalhadores autônomos e para os profissionais liberais, numa importância correspondente a 30% (trinta por cento) do maior valor-de-referência fixado pelo Poder Executivo, vigente à época em que é devida a contribuição sindical, arredondada para Cr$ 1,00 (um cruzeiro) a fração porventura existente;
 
 III - para os empregadores, numa importância proporcional ao capital social da firma ou empresa, registrado nas respectivas Juntas Comerciais ou órgãos equivalentes, mediante a aplicação de alíquotas, conforme a seguinte tabela progressiva:
 
@@ -2827,25 +2855,39 @@ maior valor-de-referência
 
 § 3º É fixado em 60% (sessenta por cento) do maior valor-de-referência, a que alude o parágrafo anterior, a contribuição mínima devida pelos empregadores, independentemente do capital social da firma ou empresa, ficando, do mesmo modo, estabelecido o capital equivalente a 800.000 (oitocentas mil) vezes o maior valor-de-referência para efeito do cálculo da contribuição máxima, respeitada a tabela progressiva constante do item III.
 
+§ 4º Os agentes ou trabalhadores autônomos e os profissionais liberais, organizados em firma ou empresa, com capital social registrado, recolherão a contribuição sindical de acordo com a tabela progressiva a que se refere o item III.
+
+§ 5º As entidades ou instituições que não estejam obrigadas ao registro de capital social, considerarão como capital, para efeito do cálculo de que trata a tabela progressiva constante do item III deste artigo, o valor resultante da aplicação do percentual de 40% (quarenta por cento) sobre o movimento econômico registrado no exercício imediatamente anterior, do que darão conhecimento à respectiva entidade sindical ou à Delegacia Regional do Trabalho, observados os limites estabelecidos no § 3º deste artigo.
+
+§ 6º Excluem-se da regra do § 5º as entidades ou instituições que comprovarem, através de requerimento dirigido ao Ministério do Trabalho, que não exercem atividade econômica com fins lucrativos.
+
 Art. 581. Para os fins do item III do artigo anterior, as empresas atribuirão parte do respectivo capital às suas sucursais, filiais ou agências, desde que localizadas fora da base territorial da entidade sindical representativa da atividade econômica do estabelecimento principal, na proporção das correspondentes operações econômicas, fazendo a devida comunicação às Delegacias Regionais do Trabalho, conforme a localidade da sede da empresa, sucursais, filiais ou agências.
 
 § 1º Quando a empresa realizar diversas atividades econômicas, sem que nenhuma delas seja preponderante, cada uma dessas atividades será incorporada à respectiva categoria econômica, sendo a contribuição sindical devida à entidade sindical representativa da mesma categoria, procedendo-se, em relação às correspondentes sucursais, agências ou filiais, na forma do presente artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Entende-se por atividade preponderante a que caracterizar a unidade de produto, operação ou objetivo final, para cuja obtenção todas as demais atividades convirjam, exclusivamente, em regime de conexão funcional.
 
 Art. 582 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Considera-se um dia de trabalho, para efeito de determinação da importância a que alude o item I do art. 580, o equivalente:
 
-§ 2º [redação anterior não preservada na fonte]
+a) a uma jornada normal de trabalho, se o pagamento ao empregado for feito por unidade de tempo;
+
+b) a 1/30 (um trinta avos) da quantia percebida no mês anterior, se a remuneração for paga por tarefa, empreitada ou comissão.
+
+§ 2º Quando o salário for pago em utilidades, ou nos casos em que o empregado receba, habitualmente, gorjetas, a contribuição sindical corresponderá a 1/30 (um trinta avos) da importância que tiver servido de base, no mês de janeiro, para a contribuição do empregado à Previdência Social.
 
 Art. 583 [redação anterior não preservada na fonte]
 
-Art. 584 [redação anterior não preservada na fonte]
+§ 1º O recolhimento obedecerá ao sistema de guias, de acordo com as instruções expedidas pelo Ministro do Trabalho.
+
+§ 2º O comprovante de depósito da contribuição sindical será remetido ao respectivo sindicato; na falta deste, à correspondente entidade sindical de grau superior, e, se for o caso, ao Ministério do Trabalho.
+
+Art. 584. Servirá de base para o pagamento da contribuição sindical, pelos agentes ou trabalhadores autônomos e profissionais liberais, a lista de contribuintes organizada pelos respectivos sindicatos e, na falta destes, pelas federações ou confederações coordenadoras da categoria.
 
 Art. 585. Os profissionais liberais poderão optar pelo pagamento da contribuição sindical unicamente à entidade sindical representativa da respectiva profissão, desde que a exerça, efetivamente, na firma ou empresa e como tal sejam nelas registrados.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na hipótese referida neste artigo, à vista da manifestação do contribuinte e da exibição da prova de quitação da contribuição, dada por Sindicato de profissionais liberais, o empregador deixará de efetuar, no salário do contribuinte, o desconto a que se refere o art. 582.
 
 Art. 586. A contribuição sindical será recolhida, nos meses fixados no presente Capítulo, à Caixa Econômica Federal, ao Banco do Brasil S.A. ou aos estabelecimentos bancários nacionais integrantes do Sistema de Arrecadação dos Tributos Federais, os quais, de acordo com instruções expedidas pelo Conselho Monetário Nacional, repassarão à Caixa Econômica Federal as importâncias arrecadadas.
 
@@ -2853,7 +2895,7 @@ Art. 586. A contribuição sindical será recolhida, nos meses fixados no presen
 
 § 2º Tratando-se de empregador, agentes ou trabalhadores autônomos ou profissionais liberais o recolhimento será efetuado pelos próprios, diretamente ao estabelecimento arrecadador.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A contribuição sindical devida pelos empregados e trabalhadores avulsos será recolhida pelo empregador e pelo sindicato, respectivamente.
 
 Art. 587 [redação anterior não preservada na fonte]
 
@@ -2861,11 +2903,25 @@ Art. 588. A Caixa Econômica Federal manterá conta corrente intitulada "Depósi
 
 § 1º Os saques na conta corrente referida no caput deste artigo far-se-ão mediante ordem bancária ou cheque com as assinaturas conjuntas do presidente e do tesoureiro da entidade sindical.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A Caixa Econômica Federal remeterá, mensalmente, a cada entidade sindical, um extrato da respectiva conta corrente, e, quando solicitado, aos órgãos do Ministério do Trabalho.
 
-Art. 589 [redação anterior não preservada na fonte]
+Art. 589. Da importância da arrecadação da contribuição sindical serão feitos os seguintes créditos pela Caixa Econômica Federal, na forma das instruções que forem expedidas pelo Ministro no Trabalho:
+
+I - para os empregadores:
+
+II - para os trabalhadores:
+
+III -
+
+IV -
 
 Art. 590 [redação anterior não preservada na fonte]
+
+§ 1º
+
+§ 2º
+
+§ 3º Não havendo sindicato, nem entidade sindical de grau superior ou central sindical, a contribuição sindical será creditada, integralmente, à 'Conta Especial Emprego e Salário'.
 
 Art. 591. Inexistindo sindicato, os percentuais previstos na alínea c do inciso I e na alínea d do inciso II do caput do art. 589 desta Consolidação serão creditados à federação correspondente à mesma categoria econômica ou profissional.
 
@@ -2877,63 +2933,85 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 [(Expressão “imposto sindical” substituída por “Contribuição Sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
-Art. 592 [redação anterior não preservada na fonte]
+Art. 592. A contribuição sindical, além das despesas vinculadas à sua arrecadação, recolhimento e controle, será aplicada pelos sindicatos, na conformidade dos respectivos estatutos, visando aos seguintes objetivos:
 
-I - [redação anterior não preservada na fonte]
+I - Sindicatos de empregadores e de agentes autônomos:
 
-a) [redação anterior não preservada na fonte]
+a) assistência técnica e jurídica;
 
-b) [redação anterior não preservada na fonte]
+b) assistência médica, dentária, hospitalar e farmacêutica;
 
-c) [redação anterior não preservada na fonte]
+c) realização de estudos econômicos e financeiros;
 
-d) [redação anterior não preservada na fonte]
+d) agências de colocação;
 
-e) [redação anterior não preservada na fonte]
+e) cooperativas;
 
-II - [redação anterior não preservada na fonte]
+f) bibliotecas;
 
-a) [redação anterior não preservada na fonte]
+g) creches;
 
-b) [redação anterior não preservada na fonte]
+h) congressos e conferências;
 
-c) [redação anterior não preservada na fonte]
+i) medidas de divulgação comercial e industrial no País, e no estrangeiro, bem como em outras tendentes a incentivar e aperfeiçoar a produção nacional;
 
-d) [redação anterior não preservada na fonte]
+j) feiras e exposições;
 
-e) [redação anterior não preservada na fonte]
+l) prevenção de acidentes do trabalho;
 
-f) [redação anterior não preservada na fonte]
+m) finalidades desportivas.
 
-g) [redação anterior não preservada na fonte]
+II - Sindicatos de empregados:
 
-h) [redação anterior não preservada na fonte]
+a) assistência jurídica;
 
-i) [redação anterior não preservada na fonte]
+b) assistência médica, dentária, hospitalar e farmacêutica;
 
-j) [redação anterior não preservada na fonte]
+c) assistência à maternidade;
 
-III - [redação anterior não preservada na fonte]
+d) agências de colocação;
 
-a) [redação anterior não preservada na fonte]
+e) cooperativas;
 
-b) [redação anterior não preservada na fonte]
+f) bibliotecas;
 
-c) [redação anterior não preservada na fonte]
+g) creches;
 
-d) [redação anterior não preservada na fonte]
+h) congressos e conferências;
 
-e) [redação anterior não preservada na fonte]
+i) auxílio-funeral;
 
-f) [redação anterior não preservada na fonte]
+j) colônias de férias e centros de recreação;
 
-g) [redação anterior não preservada na fonte]
+l) prevenção de acidentes ao trabalho;
 
-h) [redação anterior não preservada na fonte]
+m) finalidades desportivas e sociais;
 
-i) [redação anterior não preservada na fonte]
+n) educação e formação profissional;
 
-j) [redação anterior não preservada na fonte]
+o) bolsas de estudo.
+
+III - Sindicatos de profissionais liberais:
+
+a) assistência jurídica;
+
+b) assistência médica, dentária, hospitalar e farmacêutica;
+
+c) assistência à maternidade;
+
+d) bolsas de estudo;
+
+e) cooperativas;
+
+f) bibliotecas;
+
+g) creches;
+
+h) congressos e conferências;
+
+i) auxílio-funeral;
+
+j) colônias de férias e centros de recreação;
 
 l) estudos técnicos e científicos;
 
@@ -2941,27 +3019,33 @@ m) finalidades desportivas e sociais;
 
 n) educação e formação profissional;
 
-IV - [redação anterior não preservada na fonte]
+o) prêmios por trabalhos técnicos e científicos.
 
-a) [redação anterior não preservada na fonte]
+IV - Sindicatos de trabalhadores autônomos:
 
-b) [redação anterior não preservada na fonte]
+a) assistência técnica e jurídica;
 
-c) [redação anterior não preservada na fonte]
+b) assistência médica, dentária, hospitalar e farmacêutica;
 
-d) [redação anterior não preservada na fonte]
+c) assistência à maternidade;
 
-e) [redação anterior não preservada na fonte]
+d) bolsas de estudo;
 
-f) [redação anterior não preservada na fonte]
+e) cooperativas;
 
-g) [redação anterior não preservada na fonte]
+f) bibliotecas;
 
-h) [redação anterior não preservada na fonte]
+g) creches;
 
-i) [redação anterior não preservada na fonte]
+h) congressos e conferências;
+
+i) auxílio-funeral;
 
 j) colônias de férias e centros de recreação;
+
+l) educação e formação profissional;
+
+m) finalidades desportivas e sociais.
 
 § 1º A aplicação, prevista neste artigo ficará a critério de cada entidade, que, para tal fim, obedecerá, sempre, às peculiaridades do respectivo grupo ou categoria, facultado ao Ministro do Trabalho permitir a inclusão de novos programas, desde que assegurados os serviços assistenciais fundamentais da entidade. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967,](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html) [com redação dada pela Lei nº 6.386, de 9/12/1976)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6386-9-dezembro-1976-357245-publicacaooriginal-1-pl.html)
 
@@ -3024,6 +3108,8 @@ Art. 606. Às entidades sindicais cabe, em caso de falta de pagamento da contrib
 Art. 607. É considerado como documento essencial ao comparecimento às concorrências públicas ou administrativas e para o fornecimento às repartições paraestatais ou autárquicas a prova da quitação da respectiva contribuição sindical e a de recolhimento da contribuição sindical, descontada dos respectivos empregados. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
 Art. 608. As repartições federais, estaduais ou municipais não concederão registro ou licenças para funcionamento ou renovação de atividades aos estabelecimentos de empregadores e aos escritórios ou congêneres dos agentes ou trabalhadores autônomos e profissionais liberais, nem concederão alvarás de licença ou localização, sem que sejam exibidas as provas de quitação da contribuição sindical, na forma do artigo anterior. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
+
+Parágrafo único. A não-observância do disposto neste artigo acarretará, de pleno direito, a nulidade dos atos nele referidos, bem como dos mencionados no art. 607.
 
 Art. 609. O recolhimento da contribuição sindical e todos os lançamentos e movimentos nas contas respectivas são isentos de selos e taxas federais, estaduais ou municipais. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
