@@ -64,6 +64,8 @@ Art. 23. O servidor que contar três anos completos consecutivos ou cinco anos i
 
 SEÇÃO IV DOS SERVIDORES PÚBLICOS MILITARES
 
+Art. 24 [redação anterior não preservada na fonte]
+
 SEÇÃO V DAS REGIÕES ADMINISTRATIVAS
 
 Art. 25. Para efeitos administrativos, o Estado poderá articular sua ação em um mesmo complexo geoeconômico e social, visando seu desenvolvimento e à redução das desigualdades regionais. § 1° Lei complementar disporá sobre: I - as condições para integração de regiões em desenvolvimento; II - a composição dos organismos regionais que executarão, na forma da lei, planos regionais, integrantes dos planos nacionais de desenvolvimento econômico e social, aprovados juntamente com estes. § 2° Os incentivos regionais compreenderão, além de outros, na forma da lei: I - igualdade de tarifas, fretes, seguros e outros itens de custos e preços de responsabilidade do Poder Público; II - juros favorecidos para financiamento de atividades prioritárias; III - isenções, reduções ou diferimento temporário de tributos estaduais devidos por pessoa física ou jurídica.
@@ -116,7 +118,7 @@ Art. 38. A Constituição pode ser emendada mediante proposta: I - de um terço,
 
 SUBSEÇÃO II DAS LEIS
 
-Art. 39 [redação anterior não preservada na fonte]
+Art. 39. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Assembleia Legislativa, ao Governador do Estado, ao Tribunal de Justiça, ao Tribunal de Contas, ao Ministério Público, à Defensoria Pública e aos cidadãos, na forma prevista nesta Constituição. (NR dada pela EC nº 43, de 14/06/2006 – D.O.E. nº 562, de 25/07/2006) Redação anterior: Art. 39. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou Comissão da Assembleia Legislativa, ao Governador do Estado, ao Tribunal de Justiça, ao Ministério Público e aos cidadãos, na forma prevista nesta Constituição. § 1° São de iniciativa privativa do Governador do Estado as leis que: I - fixem, organizem ou alterem os efetivos da Polícia Militar e do Corpo de Bombeiros Militar, observadas as diretrizes estabelecidas na Legislação Federal. (NR dada pela EC nº 112, de 13/10/2016 – DO-e-ALE nº 174, de 13/10/2016) Redação anterior: I - fixem, organizem ou alterem os efetivos da Polícia Militar e do Corpo de Bombeiros Militar, observadas as diretrizes estabelecidas na legislação federal; Redação anterior: I - fixem, organizem ou alterem os efetivos da Polícia Militar, observadas as diretrizes estabelecidas na legislação federal; II - disponham sobre: a) criação de cargos, funções ou empregos públicos na administração direta e autárquica ou aumento de sua remuneração; b) servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a inatividade; c) organização do Ministério Público, sem prejuízo das atribuições contidas nesta Constituição, e da Defensoria Pública; d) criação, estruturação e atribuição das Secretarias de Estado e Órgãos do Poder Executivo. § 2° A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito por, no mínimo, três por cento do eleitorado do Estado, distribuído, no mínimo, em vinte e cinco por cento dos Municípios.
 
 Art. 40. Não é admitido aumento de despesa prevista:
 
@@ -175,6 +177,8 @@ Art. 62. Tratando-se de viagem oficial, o Governador, no prazo de quinze dias, a
 SEÇÃO II DAS ATRIBUIÇÕES DO GOVERNADOR DO ESTADO
 
 Art. 65. Compete privativamente ao Governador do Estado: I - representar o Estado perante o Governo da União e as Unidades da Federação, bem como em suas relações jurídicas, políticas e administrativas, exercendo com o auxílio dos Secretários de Estado a direção superior da administração estadual; II - nomear e exonerar:
+
+a) [redação anterior não preservada na fonte]
 
 Parágrafo único. O Governador do Estado poderá delegar as atribuições mencionadas nos incisos V e XIX, primeira parte, aos Secretários de Estado, ao Procurador-Geral do Estado, que observarão os limites definidos nas respectivas delegações.
 
