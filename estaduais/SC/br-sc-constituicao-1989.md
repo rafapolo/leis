@@ -2002,8 +2002,6 @@ militares;
 
 II – a polícia técnico-científica; (Redação do inciso II, revogada pelo art. 5º da EC/39,de 2005).
 
-III – a execução dos serviços administrativos de
-
 IV – a supervisão dos serviços de segurança privada;
 
 V – o controle da propriedade e uso de armas,
@@ -2013,17 +2011,15 @@ VI – a fiscalização de jogos e diversões públicas.
 
 ADI STF 4472, de 2010 (incisos III, IV, V e VI) – Extinto o processo. 19/06/2023.
 
-§ 1º O chefe da Polícia Civil, nomeado pelo
 Governador do Estado, será escolhido dentre os delegados de final de
 carreira.
 
-§1º O Chefe da Polícia Civil, nomeado pelo
+Governador, será escolhido dentre os delegados de polícia..
 
 ADI STF 3038, de 2003 (EC/18, de 1999, dando nova redação ao § 1º, do art. 106) – julgada procedente. 12/02/2015.
 
 ADI STF 952, de 1993 (§ 1º, do art. 106) – prejudicada. 08/05/2002.
 
-§
 2º Lei complementar disporá sobre o ingresso, garantias, remuneração,
 organização e estruturação das carreiras da Polícia Civil.
 
@@ -2038,12 +2034,10 @@ ADI STF 1037, de 1994 (§ 3º do art. 106) – não conheceu a Ação, por ilegi
 
 ADI STF 4009, 2008 (trecho final do § 3º do art. 106) – julgada procedente, com efeitos ex-nunc a partir da data da publicação do acórdão. 29/05/2009.
 
-§ 4º O cargo de Delegado de Polícia Civil, privativo de bacharel em
 Direito, exerce atribuição essencial à função jurisdicional do Estado e
 à defesa da ordem jurídica, vedada a vinculação a quaisquer espécies
 remuneratórias às demais carreiras jurídicas de Estado. (Redação do § 4º, incluída pela EC/61, de 2012).
 
-§
 5º Aos Delegados de Polícia Civil é assegurada independência funcional
 pela livre convicção nos atos de polícia judiciária. (NR) (Redação § 5º, incluída pela EC/61, de 2012).
 
@@ -2053,45 +2047,23 @@ CAPÍTULO III
 
 DA POLÍCIA MILITAR
 
-Art.
 107. A Policia Militar, órgão permanente, força auxiliar, reserva do
 Exército, organizada com base na hierarquia e na disciplina,
 subordinada ao Governador do Estado, cabe, nos limites de sua
 competência, além de outras atribuições estabelecidas em lei:
 
-I – exercer a polícia ostensiva relacionada com:
-
-a) a preservação da ordem e da segurança pública;
-
-b) o radiopatrulhamento terrestre, aéreo,
 lacustre e fluvial;
 
-c) o patrulhamento rodoviário;
-
-d) a guarda e a fiscalização do trânsito urbano;
-
-e) a guarda e a fiscalização das florestas e dos
 mananciais;
 
-f) a polícia judiciária militar;
-
-g) a proteção do meio ambiente;
-
-II – através do corpo de bombeiros:
-
-a) realizar os serviços de prevenção de
 sinistros, de combate a incêndio e de busca e salvamento de pessoas e
 bens;
 
-b)
 analisar, previamente, os projetos de segurança contra incêndio em
 edificações e contra sinistros em áreas de risco, acompanhar e
 fiscalizar sua execução e impor sanções administrativas estabelecidas
 em lei;
 
-III – cooperar com órgãos de defesa civil;
-
-IV – atuar preventivamente como força de
 dissuasão e repressivamente como de restauração da ordem pública.
 
 Art.
