@@ -242,6 +242,10 @@
 
 **XXI -** ficam obrigados a prestar, anualmente, declaração pública de bens, os Secretários de Estado, o Procurador-Geral do Estado, os Diretores de Departamentos, os Chefes de Serviços, os Presidentes, Superintendentes e Diretores de Autarquias, além dos servidores com atribuições fiscais;
 
+**XXII -** os concursos públicos realiza-se-ão exclusivamente no período de domingo a sexta-feira, das oito às dezoito horas;
+
+**XXIII -** é assegurado ao servidor público estadual e municipal repouso semanal remunerado, preferencialmente aos domingos, ou concedido aos sábados, a requerimento do servidor, por motivo de crença religiosa.
+
 **§ 1º** A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
 **§ 2º** A não observância do disposto nos incisos II, III, IV e V deste artigo implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.
@@ -363,6 +367,8 @@
 **§ 7º** Aplica-se aos servidores a que se refere este artigo o disposto no art. 7º, incisos VIII, XII, XVII, XVIII e XLX, da Constituição Federal.
 
 **§ 8º** Aplica-se, no que couber, aos servidores a que se refere este artigo e a seus pensionistas o disposto no art. art. 34, §§ 5º e 6º e art. 36, §§ 1º, 2º, 3º e 4º desta Constituição.
+
+**§ 8º -** Aplica-se, no que couber, aos servidores a que se refere este artigo e a seus pensionistas o disposto no Art. 27, incisos XXII e XXIII, Art. 34, §§ 5º e 6º e Art. 36, §§ 1º, 2º, 3º e 4º desta constituição.
 
 **§ 9º** A Polícia Militar e o Corpo de Bombeiros Militar do Estado do Acre terão por comandantes oficiais de carreira destas corporações, que gozarão das prerrogativas de Secretário de Estado.
 
