@@ -344,21 +344,27 @@ Art. 93. Aos membros da Procuradoria do Tribunal de Contas do Estado, órgão de
 
 junto ao mesmo Tribunal, organizados em quadro próprio com a denominação de Procuradores de Contas, aplicam-se as disposições desta seção pertinentes a direito, vedações e forma de investidura.
 
-Seção III [redação anterior não preservada na fonte]
+Seção III Da Procuradoria-Geral do Estado
 
-Art. 94 [redação anterior não preservada na fonte]
+Art. 94. A Procuradoria-Geral do Estado é instituição de natureza permanente, essencial à defesa dos interesses do Estado e à orientação jurídica da Administração Pública Estadual, como órgão superior de seu Sistema de Apoio Jurídico, vinculada direta e exclusivamente ao Governador, sendo orientada pelos princípios da legalidade e da indisponibilidade do interesse público. § 1º À Procuradoria-Geral do Estado é assegurada autonomia funcional e administrativa. § 2º Lei complementar disporá sobre a organização da Procuradoria-Geral do Estado, disciplinando sua competência e a dos órgãos que a compõem, e sobre o regime jurídico dos membros da carreira de Procurador do Estado.
 
-Art. 95 [redação anterior não preservada na fonte]
+Art. 95. São funções institucionais da Procuradoria- Geral do Estado, sem prejuízo de outras com estas compatíveis, na forma da Lei: I – representar judicial e extrajudicialmente o Estado; II – prestar assessoria e consultoria em matéria de alta indagação jurídica aos órgãos e entidades do Poder Executivo, bem como aos Poderes Legislativo e Judiciário; III – determinar a inscrição e promover o controle, a cobrança administrativa e judicial e o cancelamento da dívida ativa do Estado;
 
-Art. 96 [redação anterior não preservada na fonte]
+Art. 96. A direção superior da Procuradoria-Geral do Estado compete ao Procurador-Geral do Estado, responsável pela orientação jurídica e administrativa da instituição, auxiliado pelo SubProcurador-Geraldo Estado, pelo Corregedor e pelos Subprocuradores-Gerais Adjuntos do Estado. § 1º O Procurador-Geral do Estado será nomeado, em comissão, pelo Governador, dentre brasileiros maiores de 30 (trinta) anos, de notável saber jurídico e reputação ilibada, que sejam advogados, com pelo menos 8 (oito) anos de prática forense ou, em se tratando de Procuradores do Estado, observada a idade mínima, que tenham pelo menos 5 (cinco)
 
-Art. 97 [redação anterior não preservada na fonte]
+anos de carreira, tendo direitos, prerrogativas e garantias de Secretário de Estado. § 2º O SubProcurador-Geraldo Estado é o auxiliar direto e substituto, em suas faltas e impedimentos, do Procurador- Geral do Estado, sendo por este designado dentre os membros da carreira de Procurador do Estado. § 3º O Corregedor é nomeado pelo Governador para mandato de 2 (dois) anos, permitida uma recondução, dentre os integrantes de lista tríplice que o Conselho de Procuradores do Estado constituir, exclusivamente com Procuradores do Estado de Classe em atividade. § 4º Os Subprocuradores-Gerais-Adjuntos do Estado são auxiliares do Procurador-Geral do Estado, sendo por este designados dentre membros de carreira de Procurador do Estado, competindo-lhes o desempenho de atribuições expressamente especificadas e, mediante ato próprio, a substituição do SubProcurador-Geral do Estado em suas faltas e impedimentos.
 
-Art. 98 [redação anterior não preservada na fonte]
+Art. 97. O Conselho de Procuradores do Estado é o órgão de deliberação superior da Procuradoria-Geral do Estado em matéria de interesse da instituição ou dos membros da carreira de Procurador do Estado. Parágrafo único. Compõem o Conselho de Procuradores do Estado os titulares dos cargos mencionados no caput do artigo anterior e os Procuradores-Chefes, como membros natos, e um representante de cada classe da carreira, eleitos pelos respectivos integrantes, com mandato bienal, permitida uma recondução.
 
-Art. 99 [redação anterior não preservada na fonte]
+Art. 98. As funções da Procuradoria-Geral do Estado são exercidas, privativamente, pelo Procurador-Geral do Estado e pelos Procuradores do Estado, estes organizados em carreira regida por estatuto próprio.
+
+Art. 99. O cargo de Procurador do Estado, privativo de advogado, é provido, na classe inicial, mediante aprovação em concurso público de provas e títulos, organizado e realizado pela Procuradoria-Geral do Estado, com a participação da Ordem dos Advogados do Brasil em todas as suas fases.
+
+Art. 100 [redação anterior não preservada na fonte]
 
 Art. 101. Para fins de atuação uniforme e coordenada,
+
+vinculam-se à Procuradoria-Geral do Estado, constituindo o Sistema de Apoio Jurídico da Administração Pública Estadual, as consultorias e assessorias jurídicas das entidades autárquicas e das fundações mantidas pelo Estado, bem como, na forma da Lei, os serviços jurídicos de outros entes de que o Estado participe. Seção IV Da Defensoria Pública
 
 Art. 102 [redação anterior não preservada na fonte]
 
