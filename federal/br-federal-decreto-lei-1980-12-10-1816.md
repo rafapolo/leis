@@ -8,7 +8,7 @@ DECRETA:
 
 Art. 1º  As contribuições de previdência social não pagas até a data do vencimento serão atualizadas monetariamente na data do efetivo pagamento, observadas, no que não contrariem este Decreto-Lei, as disposições da Lei nº 4.357, de 16 de julho de 1964, com as alterações posteriormente introduzidas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º  A atualização monetária será o resultado da multiplicação do valor do débito previdenciário pelo coeficiente obtido com a divisão do valor nominal reajustado da Obrigação Reajustável do Tesouro Nacional (ORTN), no mês em que se efetivar o pagamento, pelo valor da mesma obrigação no mês em que o débito deveria ser solvido.
 
 § 2º  A sistemática de atualização monetária estabelecida neste artigo aplicar-se-á às contribuições previdenciárias cujo fatos geradores venham a ocorrer a partir de 1º de janeiro de 1981.
 
