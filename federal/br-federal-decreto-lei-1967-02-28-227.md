@@ -16,6 +16,8 @@ CONSIDERANDO que, na colimação desses objetivos, é oportuno adaptar o direito
 
 CONSIDERANDO, mais, quanto consta da Exposição de Motivos número 6-67-GB, de 20 de fevereiro de 1967, dos Senhores Ministros das Minas e Energia, Fazenda e Planejamento e Coordenação Econômica,
 
+DECRETA:
+
 # CÓDIGO DE MINERAÇÃO
 
 CAPÍTULO I
@@ -298,7 +300,7 @@ a) dentro de 60 (sessenta) dias da publicação do Alvará de Pesquisa no Diári
 
 b) dentro de 60 (sessenta) dias do ingresso judicial na área de pesquisa, quando a avaliação da indenização pela ocupação e danos causados processar-se em juízo.
 
-II - [redação anterior não preservada na fonte]
+II - A não interromper os trabalhos, sem justificativa, depois de iniciados, por mais de 3 (três) meses consecutivos, ou por 120 dias acumulados e não consecutivos.
 
 Parágrafo único. O início ou reinício, bem como as interrupções de trabalho, deverão ser prontamente comunicados ao D.N.P.M., bem como a ocorrência de outra substância mineral útil, não constante do alvará de autorização.
 
@@ -644,7 +646,7 @@ Art. 73. Dependem de permissão do Governo Federal, a garimpagem, a faiscação 
 
 § 1º Essa permissão constará de matrícula do garimpeiro, renovada anualmente nas Coletorias Federais dos Municípios onde forem realizados esses trabalhos, e será válida somente para a região jurisdicionada pela respectiva exatoria que a concedeu.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A matrícula, que é pessoal, será feita a requerimento verbal do interessado e registrada em livro próprio da Coletoria Federal, mediante a apresentação do comprovante de quitação do imposto sindical e o pagamento da mesma taxa remuneratória cobrada pela Coletoria.
 
 § 3º Ao garimpeiro matriculado será fornecido um Certificado de Matrícula, do qual constará seu retrato, nome, nacionalidade, endereço, e será o documento oficial para o exercício da atividade dentro da zona nele especificada.
 
@@ -735,6 +737,8 @@ Art. 93. Serão publicados no Diário Oficial da União os alvarás de pesquisa,
 Art. 94. Será sempre ouvido o D.N.P.M. quando o Governo Federal tratar de qualquer assunto referente à matéria-prima mineral ou ao seu produto. [(Primitivo  art. 95 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html)
 
 Art. 95. Continuam em vigor as autorizações de pesquisa e concessões de lavra outorgadas na vigência da legislação anterior, ficando, no entanto, sua execução sujeita a observância deste Código. [(Primitivo  art. 96 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html)
+
+Art. 96. A lavra de jazida ser organizada e conduzida na forma da Constituição.
 
 Art. 97. O Governo Federal expedirá os Regulamentos necessários à execução deste Código, inclusive fixando os prazos de tramitação dos processos.
 
