@@ -1,10 +1,10 @@
 # LEI Nº 4.587, DE 13 DE JUNHO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 587, de 1984, do Deputado Edinho Araújo)
 
 ### _Dá denominação de "Deputado Leonardo Barbieri" à EEPG(A) da Fazenda São Joaquim, em Araraquara._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
