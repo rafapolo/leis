@@ -2180,7 +2180,9 @@ Art. 162. A lei orçamentária não conterá normas alheias à previsão da rece
 
 Art. 163. A Lei Orgânica do Município estabelecerá o pro- cesso de elaboração da lei orçamentária, atendidos os preceitos específicos desta Constituição e da Constituição Federal.
 
-Art. 164 [redação anterior não preservada na fonte]
+Art. 164. É vedado aos Municípios realizarem operações de créditos cujos prazos de liquidação excedam o término do man- dato do Prefeito que as contraiu, exceto as operações de créditos, efetuadas para aplicação em Programas de Geração de Emprego e Renda e de Infra-Estrutura, e que não comprometam mais de 10% (dez por cento), da Receita Mensal do Município.
+
+Parágrafo único. Aplicam-se aos Municípios as demais ve- dações constantes do art. 138, desta Constituição.
 
 Art. 165. Os órgãos da administração municipal manterão sistemas de controle interno, a fim de:
 
