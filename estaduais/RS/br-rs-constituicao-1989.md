@@ -6276,7 +6276,6 @@ integridade do patrimônio genético contido em seu território, inclusive
 mantendo e ampliando bancos de germoplasma, e fiscalizar as entidades dedicadas
 à pesquisa e à manipulação de material genético;
 
-VII - proteger a flora, a fauna e a
 paisagem natural, vedadas as práticas que coloquem em risco sua função
 ecológica e paisagística, provoquem extinção de espécie ou submetam os animais
 a crueldade;
@@ -6307,13 +6306,12 @@ manter as florestas e as unidades públicas estaduais de conservação, fomentan
 o florestamento ecológico e conservando, na forma da lei, as florestas
 remanescentes do Estado;
 
-XIII - combater as queimadas,
 responsabilizando o usuário da terra por suas consequências;
 
-XIII - combater as queimadas,
 ressalvada a hipótese de que, se peculiaridades locais justificarem o emprego
 do fogo em práticas agropastoris ou florestais, ocorra permissão estabelecida
 em ato do poder público municipal, estadual ou federal circunscrevendo as áreas
+e estabelecendo normas de precaução; (Declarada a inconstitucionalidade da Emenda Constitucional n.º 32, de 26/06/02 na ADI n.º 70005054010/TJ, DJE de 15/04/03)
 
 XIII - combater as queimadas,
 responsabilizando o usuário da terra por suas consequências; (Redação retornou seus efeitos, nos termos da decisão na ADI
