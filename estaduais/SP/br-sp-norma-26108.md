@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 517, DE 20 DE JULHO DE 1987
 
-### _Institui Gratificação para funcionários e servidores integrantes das classes de Médico I a IV e de Médico Sanitarista I a IV e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação para funcionários e servidores integrantes das classes de Médico I a IV e de Médico Sanitarista I a IV e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -100,23 +100,13 @@ ORESTES QUÉRCIA
 
 Luís César Amad Costa
 
-respondendo pelo expediente da Secretaria da Fazenda
-
 José Enio Servilha Duarte
-
-respondendo pelo expediente da Secretaria da Saúde
 
 José de Castro Coimbra
 
-Secretário da Administração
-
 Frederico Mathias Mazzucchelli
 
-Secretário de Economia e Planejamento
-
 Antonio Carlos Mesquita
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 20 de julho de 1987.
 
