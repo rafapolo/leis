@@ -124,7 +124,7 @@ Art. 24. Perderá o mandato o Deputado: I – que infringir qualquer das proibi�
 
 VI – [redação anterior não preservada na fonte]
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Não perderá o mandato o Deputado: I – investido no cargo de Ministro de Estado, Secretário de Estado, Secretário do Distrito Federal, Secretário-Geral da Presidência da República, Secretário de Ministérios, Secretário Municipal da Capital, Reitor de Universidade, Superintendente de Órgão de Desenvolvimento Regional, Diretor-Presidente de Autarquia ou Chefe de Missão Diplomática Temporária; II – licenciado pela Assembleia Legislativa por motivo de doença, sua ou de seu dependente, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa. § 1º O Suplente será convocado nos casos de vaga, de investidura em funções previstas no inciso I, deste artigo, ou de licença superior a cento e vinte dias.
 
 Art. 26. Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa serão tomadas por maioria de voto, presente a maioria absoluta dos seus membros.
 
