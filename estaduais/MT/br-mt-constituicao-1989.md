@@ -290,11 +290,11 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 VII - realizar pesquisa científica no seu campo de ação; VIII - desempenhar atividades educativas de prevenção de incêndios, pânicos coletivos e de proteção ao meio ambiente. Parágrafo único A escolha do Comandante Geral é da livre nomeação e exoneração pelo Governador do Estado, dentre os oficiais da ativa do Quadro de Oficiais Combatentes do último posto de carreira.
 
-Subseção IV [redação anterior não preservada na fonte]
+Subseção IV Da Perícia Oficial e Identificação Técnica - POLITEC
 
-Art. 83 [redação anterior não preservada na fonte]
+Art. 83 A Perícia Oficial e Identificação Técnica - POLITEC, na forma da lei complementar, ressalvada a competência da União, é incumbida de: I - realizar as perícias de criminalística, de medicina legal e de odontologia legal; II - realizar os serviços de identificação civil e criminal; III - realizar perícias auxiliares à proposição de ações civis públicas, no âmbito de atuação da Perícia Oficial e Identificação Técnica; IV - realizar outras perícias ou serviços de que necessitar a Administração Pública Estadual, no âmbito de atuação da Perícia Oficial e Identificação Técnica; V - participar, no âmbito de sua competência, das ações estratégicas visando à segurança pública e à garantia da cidadania; VI - buscar a integração com os demais órgãos vinculados à Secretaria de Estado de Justiça e Segurança Pública; VII - organizar e manter, no âmbito de sua atuação, grupos de pesquisa científica, técnica e criminais, que visem à constante atualização e aperfeiçoamento de seus procedimentos. § 1º Os trabalhos de perícia e identificação serão prestados, e suas informações fornecidas, sempre que requisitados por Presidentes de Inquérito Policial, Civil ou Militar, pelo Ministério Público ou por determinação judicial, em qualquer fase da persecução penal. § 2º A Perícia Oficial e Identificação Técnica é incumbida de realizar, ressalvada a competência da União, as perícias de criminalística, de medicina legal, de odontologia legal e os serviços de identificação civil e criminal, em todo o Estado de Mato Grosso.
 
-Art. 84 [redação anterior não preservada na fonte]
+Art. 84 A Perícia Oficial e Identificação Técnica - POLITEC será dirigida por Perito Oficial, servidor de carreira, de livre nomeação e exoneração pelo Governador do Estado.
 
 Subseção V [redação anterior não preservada na fonte]
 
