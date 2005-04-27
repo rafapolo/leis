@@ -298,6 +298,8 @@ SEÇÃO II DA PROCURADORIA-GERAL DO ESTADO
 
 SEÇÃO III DA DEFENSORIA PÚBLICA
 
+Art. 105 [redação anterior não preservada na fonte]
+
 Art. 105-A. A Lei Complementar, de iniciativa do Defensor Público-Geral, conforme normas gerais e princípios institucionais estabelecidos em lei complementar federal, organizará e estruturará a Defensoria Pública do Estado
 
 Art. 106. Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do artigo 39, § 4º, da Constituição Federal. (NR dada pela EC nº 43, de 14/06/2006 – D.O.E. nº 562, de 25/07/2006) Redação anterior: Art. 106 - Às carreiras disciplinadas neste Capítulo aplicam-se os princípios dos artigos 37, inciso XII, e 39, § 1º da Constituição Federal.
