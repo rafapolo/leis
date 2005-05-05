@@ -590,7 +590,7 @@ II - as terras devolutas indispensáveis à defesa das fronteiras, das fortifica
 
 III - os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais;
 
-IV - [redação anterior não preservada na fonte]
+IV - as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II; [__](http://intranet2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=536797&PalavrasDestaque=)
 
 V - os recursos naturais da plataforma continental e da zona econômica exclusiva;
 
