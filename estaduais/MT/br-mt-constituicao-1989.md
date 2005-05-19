@@ -196,7 +196,7 @@ Art. 55 As declarações de bens que devem fazer o Governador, o Vice-Governador
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
-Art. 56 [redação anterior não preservada na fonte]
+Art. 56 As contas relativas a subvenções, financiamentos, empréstimos, auxílios, convênios e outros instrumentos congêneres, recebidos do Estado ou por seu intermédio, serão prestadas em separado, ao Tribunal de Contas do Estado, na forma e prazos estabelecidos. Parágrafo único As contas relativas a convênios de transferência voluntária de recursos do Estado, serão prestadas, pela convenente, ao órgão ou entidade concedente, no prazo máximo de 30 dias, devendo este encaminhá-las ao Tribunal de Contas do Estado no prazo de 60 dias, contados do término das respectivas vigências.
 
 CAPÍTULO III DO PODER EXECUTIVO ESTADUAL
 
@@ -710,7 +710,7 @@ Art. 212 O Tribunal de Contas julgará as contas das Mesas das Câmaras Municipa
 
 Art. 213 O Tribunal de Contas ao constatar que o Prefeito descumpriu as normas previstas no art. 35 da Constituição Federal, representará ao Governador pela intervenção no Município.
 
-Art. 214 [redação anterior não preservada na fonte]
+Art. 214 As contas relativas a subvenções, financiamentos, empréstimos, auxílios e convênios, recebidos do Estado ou por seu intermédio, deverão ser enviadas, em separado, ao Tribunal de Contas do Estado, na forma e prazos estabelecidos.
 
 Art. 215 Nenhum processo, documento ou informação poderá ser sonegada ao Tribunal de Contas em suas inspeções ou auditorias, sob qualquer pretexto, caracterizando-se a sonegação falta grave, passível de cominação de pena.
 
