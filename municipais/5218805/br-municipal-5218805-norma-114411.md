@@ -1865,21 +1865,19 @@ DOS PASSEIOS E MUROS**
 
 Art. 185. Nos terrenos, edificados ou não, localizados na zona urbana é obrigatória a construção de fechos divisórios com os logradouros públicos e de calçadas nos passeios, na forma estabelecida pela lei de edificações.
 
-Parágrafo único. Os fechos poderão ser construídos de gradis, alambrados, muros ou muretas, não podendo estas ter altura inferior a meio metro na parte frontal e superior a dois metros e vinte centímetros nas outras partes.
-
 § 1º Os fechos poderão ser construídos de gradis, alambrados, muros ou muretas, não podendo estas ter altura inferior a meio metro na parte frontal e superior a dois metros e vinte centímetros nas outras partes.
 
 § 2º Quando não houver no imóvel as benfeitorias previstas no caput deste artigo, o Município notificará o proprietário ou possuidor a qualquer título, inclusive quando pertencer ao Poder Público para, dentro de 90 (noventa dias), realizar as obras, renovando-se a aplicação da multa a cada 90 (noventa) dias com os acréscimos da reincidência.
 
 § 3º Se o sujeito passivo, depois de notificado, não construir a calçada ou o passeio, o Poder Público Municipal poderá realizar a obra e cobrará o valor de seu custo, calculado na forma do item 05.02 da Tabela XX da Lei n. 1.985, de 11.12.84, acrescido de 20% (vinte por cento), sem prejuízo da multa correspondente.
 
+§ 3º Se o sujeito passivo, depois de notificado, não construir a calçada ou o passeio, o Poder Público Municipal realizará a obra e cobrará o valor de seu custo, calculado na forma do item 05.02 da Tabela XX da Lei n. 1.985, de 11.12.84, acrescido de 20% (vinte por cento), sem prejuízo da multa correspondente.
+
 Art. 186. É permitido, temporariamente, o fechamento de área urbanas não edificadas, localizadas na zona de expansão urbana, por meio de cercas de arame liso, de tela, de madeira ou cerca viva, construída no alinhamento do logradouro.
 
 Parágrafo Único. No fechamento de terrenos é vedado o emprego de plantas venenosas ou que tenham espinhos.
 
 Art. 187. Os proprietários ou os possuidores a qualquer título de terrenos e edificações localizados na zona urbana, deverão mantê-los permanentemente conservados, limpos, sem vasilhames ou quaisquer outros objetos que possam se apresentar favoráveis à proliferação de vetores biológicos, e em perfeito   estado   de    uso   e habitabilidade, inclusive as calçadas e fechos divisórios e os equipamentos nele instalados, aplicando-se, no caso, as disposições do §§ 2º e 3º do art. 185 deste Código.
-
-Art. 187 Os fechos divisórios e as calçadas devem ser mantidos permanentemente conservados e limpos, ficando o proprietário obrigado a repará-los quando necessário.
 
 **CAPÍTULO II
 
