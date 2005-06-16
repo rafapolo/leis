@@ -392,9 +392,11 @@ Art. 115 Os servidores da Administração Pública atenderão às solicitações
 
 Seção IV Da Defensoria Pública
 
-Art. 116 [redação anterior não preservada na fonte]
+Art. 116 A Defensoria Pública do Estado é instituição essencial à função jurisdicional, atuando junto à sociedade civil, na orientação jurídica e na defesa, em todos os graus e instâncias, dos direitos e interesses dos necessitados, na forma da lei. Parágrafo único São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade, a autonomia funcional e administrativa, competindo-lhe: a) praticar atos próprios de gestão; b) praticar atos e decidir sobre a situação funcional do pessoal de carreira e dos serviços auxiliares organizados em quadros próprios; c) propor a criação e a extinção de seus cargos, nos termos desta Constituição; d) eleger os integrantes de sua Administração Superior, na forma da lei; e) elaborar seu Regimento Interno; f) exercer outras competências de sua autonomia.
 
-Art. 117 [redação anterior não preservada na fonte]
+Art. 116-A A Defensoria Pública elaborará sua proposta orçamentária dentro dos limites da Lei de Diretrizes Orçamentárias. Parágrafo único A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da Defensoria Pública, quanto à legalidade, legitimidade, economicidade, aplicação de dotações e recursos próprios e renúncias de receitas será exercida pelo Poder Legislativo, mediante controle externo, e pelo sistema de controle interno estabelecido na sua lei complementar.
+
+Art. 117 Lei Complementar, cuja iniciativa é facultada ao Defensor Público Geral, disporá sobre a organização e funcionamento da Defensoria Pública, observados os seguintes princípios: a) ingresso na carreira mediante concurso público e provas de títulos com exame oral e público dos candidatos, assegurada a participação da Ordem dos Advogados do Brasil em sua realização e observada, nas nomeações, a ordem de classificação; b) promoção voluntária de entrância para entrância, e da entrância mais elevada para o cargo de Procurador da Defensoria Pública, alternadamente, por antiguidade e merecimento, apurados na entrância imediatamente anterior; c) remuneração fixada com diferença não excedente a dez por cento de uma para outra entrância, e da entrância mais elevada para o cargo de Procurador da Defensoria Pública; d) destituição do Defensor Público-Geral por deliberação da maioria absoluta da Assembleia Legislativa através de voto secreto.
 
 Art. 118 À Defensoria Pública compete:
 
