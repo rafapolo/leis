@@ -376,6 +376,8 @@
 
 **b)** a estabilidade, os limites de permanência no serviço ativo e as condições de transferência do servidor militar para a inatividade, assegurando-se-lhes proventos não inferiores aos da atividade, aos trinta anos de serviço, e ao reformado por invalidez permanente.
 
+**b)** a transferência para a reserva remunerada, a pedido, será concedida, mediante requerimento, ao Policial Militar que conte, no mínimo, trinta anos de serviço, se homem, e aos vinte e cinco anos, se mulher, e ao reformado por invalidez permanente.
+
 **§ 7º** Aplica-se aos servidores a que se refere este artigo o disposto no art. 7º, incisos VIII, XII, XVII, XVIII e XLX, da Constituição Federal.
 
 **§ 8º** Aplica-se, no que couber, aos servidores a que se refere este artigo e a seus pensionistas o disposto no art. art. 34, §§ 5º e 6º e art. 36, §§ 1º, 2º, 3º e 4º desta Constituição.
