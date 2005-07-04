@@ -658,6 +658,8 @@ Art. 248. O Estado estimulará a criação e manutenção de instituições volt
 
 § 1° Para atender ao disposto neste artigo, faculta-se ao Poder Público valer-se da cooperação de entidades estaduais, nacionais, internacionais e privadas. § 2° O Estado e os Municípios observarão a idoneidade, a capacidade, as condições éticas e físicas de funcionamento das instituições para a prestação de serviços assistenciais. § 3° É vedada a concessão de auxílios ou subvenções, a qualquer título, a entidades de assistência social que tenham fins lucrativos.
 
+Art. 249. O Estado estimulará a construção de casas populares, através de agentes financeiros, especialmente para a população de baixa renda, assegurado o sistema de equivalência salarial. Parágrafo único. REVOGADO Dispositivo revogado: Parágrafo único. O Estado aplicará anualmente, no mínimo, 0,5% (meio por cento) do orçamento fiscal na construção de casas populares, destinadas exclusivamente à população de baixa renda.
+
 SEÇÃO IV DA PREVIDÊNCIA SOCIAL
 
 Art. 251. REVOGADO Dispositivo revogado: Art. 251. É assegurada a aposentadoria, nos termos dos arts. 201 e 202 da Constituição Federal. § 1º Fica o Instituto de Previdência do Estado de Rondônia - IPERON - autorizado a incluir nas suas atribuições e deveres para com os previdenciários a aposentadoria, na forma dos critérios e modalidades básicas aplicadas no caso pelo órgão nacional homólogo. § 2º Lei disporá sobre a previdência social rural a qual garantirá a seus segurados e dependentes os benefícios e serviços que são assegurados aos servidores públicos estaduais.
