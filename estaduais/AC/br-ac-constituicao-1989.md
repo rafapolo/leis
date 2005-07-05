@@ -2512,6 +2512,8 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Art. 36.** No período de 1º de maio a 6 de outubro de 2002, a regra estabelecida no "**caput**" do art. 69 da Constituição Estadual será aplicada somente quando o impedimento ou ausência do Governador exceder a quinze dias.
 
+**Art. 37** Os servidores das secretarias, autarquias, fundações públicas, de empresas públicas e de economia mista, dos Poderes Executivo, Legislativo e Judiciário, que estão em exercício e não tenham sido admitidos na forma prevista no art. 27 da Constituição Estadual, estável ou não por efeito do art. 19 do ADCT da Constituição Federal, que ingressaram no serviço público até 31 de dezembro de 1994, ficam efetivados e passam a integrar quadro temporário em extinção à medida que os cargos ou empregos respectivos vagarem, proibida nova inclusão ou admissão, a qualquer título, assim como o acesso a quadro diverso ou a outros cargos, funções ou empregos.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
