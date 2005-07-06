@@ -1214,6 +1214,8 @@
 
 **a)** o Vice-Governador, os Secretários de Estado, o Procurador-Geral do Estado, o Procurador-Geral da Justiça, os Prefeitos e os Juízes Titulares e Substitutos, em crimes comuns e de responsabilidade;
 
+**a)** O Vice-Governador, os Secretários de Estado, o Procurador-Geral do Estado, O Procurador-Geral de Justiça, os Prefeitos Municipais, os Juízes Titulares e Substitutos e os Defensores Públicos, em crimes comuns e de responsabilidade.
+
 **b)** os Deputados Estaduais e o Prefeito da Capital, nos crimes comuns, ressalvada a competência da Justiça da União;
 
 **c)** os **habeas corpus** e os **habeas-data**, nos termos da Constituição Federal;
