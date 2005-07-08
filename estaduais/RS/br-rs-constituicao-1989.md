@@ -4312,6 +4312,7 @@ IX
 - todas as formas de degradação da condição humana;
 
 X
+- a fome.
 
 Art. 160. A lei instituirá incentivos ao investimento e
 à fixação de atividades econômicas no território do Estado, objetivando
@@ -4979,7 +4980,6 @@ Art. 189. A Segurança Social, pela qual o Estado é
 responsável, tem como base o primado do trabalho e por objetivo o bem-estar e a
 justiça social.
 
-Art. 190. A Segurança Social é garantida por um
 conjunto de ações do Estado, dos Municípios e da sociedade, destinadas a tornar
 efetivos os direitos ao trabalho, à educação, à cultura, ao desporto, ao lazer,
 à saúde, à habitação e à assistência social, assegurados ao indivíduo pela
@@ -4989,6 +4989,7 @@ Art. 190. A Segurança Social é garantida por um
 conjunto de ações do Estado, dos Municípios e da sociedade, destinadas a tornar
 efetivos os direitos ao trabalho, à educação, à alimentação, à cultura, ao
 desporto, ao lazer, à saúde, à habitação e à assistência social, assegurados ao
+indivíduo pela Constituição Federal, guardadas as peculiaridades locais.
 
 § 1.º Será estimulada e valorizada a participação
 da população, através de organizações representativas, na integração e controle
