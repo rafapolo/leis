@@ -2,11 +2,15 @@ Dispõe sobre a criação de quadro suplementar no âmbito da Polícia Civil do 
 
 O Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, sanciono a seguinte Lei:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Fica criado o Quadro Suplementar ao Quadro Específico de Provimento Efetivo da Polícia Civil do Estado de Minas Gerais, a que se refere a Lei nº 6.499, de 4 de dezembro de 1974, o qual será integrado pelo servidor policial civil ocupante de cargo da classe final de sua respectiva carreira e que conte 35 (trinta e cinco) anos de serviço.
 
 Parágrafo único – O servidor que passar a integrar o Quadro Suplementar manterá a situação correspondente ao cargo ocupado na data da integração a que se refere o artigo, sem perda de vencimentos, direitos, vantagens e dos reajustamentos posteriores, abrindo-se a vaga na classe final da carreira respectiva.”
+
+Art. 2º – (Revogado)
 
 Dispositivo revogado:
 
