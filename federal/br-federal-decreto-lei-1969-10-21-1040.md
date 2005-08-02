@@ -6,7 +6,7 @@ OS MINISTROS DA MARINHA DE GUERRA, DO EXÉRCITO E DA AERONÁUTICA MILITAR, usand
 
 DECRETAM:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º O Conselho Federal de Contabilidade - CFC será constituído por 1 (um) representante efetivo de cada Conselho Regional de Contabilidade - CRC, e respectivo suplente, eleitos para mandatos de 4 (quatro) anos, com renovação a cada biênio, alternadamente, por 1/3 (um terço) e 2/3 (dois terços).
 
 § 1º Os Conselhos Federal e Regionais de Contabilidade serão compostos por contadores e, no mínimo, por um representante dos técnicos em contabilidade, que será eleito no pleito para a renovação de 2/3 (dois terços) do Plenário. [(Primitivo parágrafo único transformado em §1º e com redação dada pela Lei nº 12.932, de 26/12/2013)](http://www2.camara.leg.br/legin/fed/lei/2013/lei-12932-26-dezembro-2013-777775-publicacaooriginal-142524-pl.html)
 
