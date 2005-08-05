@@ -880,11 +880,13 @@ Art. 79 – Os Membros/Conselheiros do Colegiado de Recursos Tributários – CR
 
 § 2º O Presidente do CRT fará jus ao recebimento mensal de jetons no limite de sessões estabelecido no caput.
 
-.
-
 I - A 64 (sessenta e quatro) UVFA aos representantes dos contribuintes;
 
+.
+
 II - A 64 (sessenta e quatro) UVFA aos representantes da Fazendo Pública Municipal.
+
+.
 
 Art. 80 – Aplica-se aos processos contenciosos fiscais pendentes, as disposições desta lei, relativamente aos atos processuais subseqüentes a sua vigência.
 
