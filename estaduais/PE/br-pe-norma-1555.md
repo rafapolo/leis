@@ -18,6 +18,8 @@ II – Na Comarca de Escada, uma Vara, com competência distributiva em matéria
 
 III – Na Comarca de Santa Cruz do Capibaribe, uma Vara, com competência distributiva em matéria cível de modo geral.
 
+Parágrafo único. Ficam criados cinco cargos de Juiz de Direito de Segunda Entrância para provimento das Varas mencionadas neste artigo e para a 3ª Vara Criminal da Comarca de Caruaru.
+
 Art. 3º As instalações das Varas criadas por esta Lei Complementar ocorrerão, por Ato da Presidência do Tribunal de Justiça de Pernambuco, a partir de 1º de março de 2005.
 
 Art. 4º As despesas decorrentes da aplicação da presente Lei Complementar serão realizadas mediante dotação orçamentária própria.
