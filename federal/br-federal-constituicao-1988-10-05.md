@@ -4792,6 +4792,8 @@ III - formação de pessoal qualificado para a gestão da cultura em suas múlti
 
 IV - democratização do acesso aos bens de cultura;
 
+V - valorização da diversidade étnica e regional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=538120&seqTexto=31885&PalavrasDestaque=)
+
 Art. 216. Constituem patrimônio cultural brasileiro os bens de natureza material e imaterial, tomados individualmente ou em conjunto, portadores de referência à identidade, à ação, à memória dos diferentes grupos formadores da sociedade brasileira, nos quais se incluem:
 
 I - as formas de expressão;
