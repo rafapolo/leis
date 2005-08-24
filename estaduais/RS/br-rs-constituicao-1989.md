@@ -1384,7 +1384,6 @@ qualquer tempo; (Declarada
 a inconstitucionalidade da expressão “ou do País por qualquer tempo” na ADI n.º
 775/STF, DJE de 25/04/14)
 
-V - autorizar,
 por dois terços de seus membros, a instauração de processo contra o Governador,
 o Vice-Governador e os Secretários de Estado; (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 4674/STF, DJE de 15/08/17)
@@ -1394,12 +1393,12 @@ julgar o Governador e o Vice-Governador do Estado nos crimes de
 responsabilidade, e os Secretários de Estado nos crimes da mesma natureza
 conexos com aqueles;
 
-VII - processar e julgar o Procurador-Geral de Justiça, o
 Procurador-Geral do Estado e o Titular da Defensoria Pública nos crimes de
 responsabilidade;
 
 VII - processar e julgar o
 Procurador-Geral de Justiça, o Procurador-Geral do Estado e o Defensor
+Público-Geral do Estado nos crimes de responsabilidade;
 
 VIII - declarar a
 perda de mandato de Deputado, por maioria absoluta de seus membros;
@@ -1469,7 +1468,6 @@ se outro prazo for fixado por lei;
 XXV - apreciar
 as propostas de empréstimos, operações ou acordos externos do Estado;
 
-XXVI - autorizar dívidas
 da administração pública direta e indireta cujo prazo de resgate exceda ao
 término do mandato dos contratantes; (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 177/STF, DJE de 25/10/96)
@@ -1477,7 +1475,6 @@ término do mandato dos contratantes; (Declarada a inconstitucionalidade do disp
 XXVII -
 autorizar previamente a alienação de bens imóveis do Estado;
 
-XXVIII - aprovar previamente, por voto secreto, após arguição
 pública, a escolha de:
 
 XXVIII - aprovar
@@ -1496,14 +1493,12 @@ c) titulares de outros cargos que a lei determinar;
 XXIX - escolher cinco Conselheiros do Tribunal de
 Contas do Estado;
 
-XXX - destituir, por voto secreto e maioria absoluta,
 o Procurador-Geral de Justiça;
 
 XXX - destituir, por maioria
 absoluta, o Procurador-Geral de Justiça; (Redação dada
 pela Emenda Constitucional n.º 54, de 16/11/06 )
 
-XXXI - fixar a remuneração de seus membros, do Governador
 e do Vice-Governador, em data anterior às eleições para os respectivos cargos,
 bem como, na mesma época, a dos Secretários de Estado, observadas as regras da
 Constituição Federal e desta;
@@ -1518,7 +1513,6 @@ os critérios de representação pluripartidária e de proporcionalidade;
 
 XXXIV - determinar a prorrogação de suas sessões;
 
-XXXV - dispor, através de resolução, sobre sua
 organização, funcionamento, polícia, criação, transformação e extinção de
 cargos e funções de seus serviços, e fixação da respectiva remuneração,
 observados os parâmetros estabelecidos na lei de diretrizes orçamentárias, bem
@@ -2140,7 +2134,6 @@ Assembleia Legislativa, até 15 de abril de cada ano, as contas referentes ao
 exercício anterior e apresentar-lhe o relatório de atividades do Poder
 Executivo, em sessão pública;
 
-XIII - exercer o
 comando supremo da Brigada Militar, prover-lhe os postos e nomear os oficiais
 superiores para as respectivas funções;
 
@@ -2148,11 +2141,11 @@ XIII - exercer
 o comando supremo da Brigada Militar e do Corpo de Bombeiros Militar,
 prover-lhe os postos e nomear os oficiais superiores para as respectivas
 
-XIV - nomear o Procurador-Geral do Estado e o
 Procurador-Geral de Justiça, na forma prevista nesta Constituição;
 
 XIV - nomear o Procurador-Geral do Estado, o
 Procurador-Geral de Justiça e o Defensor Público-Geral do Estado, na forma
+prevista nesta Constituição;
 
 XV - atribuir caráter jurídico-normativo a pareceres
 da Procuradoria-Geral do Estado, que serão cogentes para a administração
@@ -2183,7 +2176,6 @@ do Estado poderá delegar ao Vice-Governador e a Secretários de Estado, bem com
 ao Procurador-Geral do Estado, as atribuições previstas nos incisos VII e XVIII
 deste artigo, e ainda, caso a caso, a prevista no inciso XXI.
 
-§ 2.º Os convênios de
 que trata o item XXI, qualquer que seja a denominação dada ao respectivo
 instrumento, somente poderão ser postos em execução após aprovados pela Assembleia
 Legislativa. ( Declarada
@@ -2419,12 +2411,12 @@ competência;
 
 VI - impor penas disciplinares;
 
-VII - representar, quando for o caso, aos Conselhos da
 Magistratura e do Ministério Público, à Seccional da Ordem dos Advogados do
 Brasil e à Procuradoria-Geral do Estado;
 
 VII - representar, quando for o caso, aos Conselhos da
 Magistratura, do Ministério Público e da Defensoria Pública do Estado, à
+Seccional da Ordem dos Advogados do Brasil e à Procuradoria-Geral do Estado;
 
 VIII - processar e julgar, nos feitos de sua
 competência recursal:
@@ -2586,7 +2578,7 @@ II - a Mesa da Assembleia Legislativa;
 
 III - o Procurador-Geral de Justiça;
 
-IV - o Titular da Defensoria Pública;
+IV - o Defensor Público-Geral do Estado;
 
 V - o Conselho Seccional da Ordem dos Advogados do
 Brasil;
@@ -2626,6 +2618,7 @@ VII - o Conselho Seccional da Ordem dos Advogados do
 Brasil;
 
 VIII - o Defensor Público-Geral
+do Estado;
 
 IX - as entidades
 de defesa do meio ambiente, dos direitos humanos e dos consumidores legalmente
@@ -3101,7 +3094,6 @@ Seção III
 
 Da Defensoria Pública
 
-Art. 120. A Defensoria Pública é instituição essencial à
 função jurisdicional do Estado, incumbindo-lhe a orientação jurídica e a
 defesa, em todos os graus, dos necessitados, na forma do art. 5.º, LXXIV, da
 Constituição Federal.
@@ -3111,6 +3103,7 @@ Defensoria Pública é instituição essencial à função jurisdicional do Esta
 incumbindo-lhe a orientação jurídica e a defesa, em todos os graus, dos
 necessitados, na forma do art. 5.º, LXXIV, da Constituição Federal,
 estendendo-se os seus serviços por todas as comarcas do Estado, de acordo com
+as necessidades e a forma prescrita em lei complementar estadual.
 
 § 1.º A
 Defensoria Pública tem como chefe o Defensor Público-Geral, nomeado pelo
@@ -3122,20 +3115,23 @@ secreto, para mandato de dois anos, permitida uma recondução por igual períod
 § 2.º Decorrido
 o prazo de 15 (quinze) dias do envio da lista tríplice ao Governador do Estado
 sem a nomeação do Defensor Público-Geral, será investido no cargo o integrante
+da lista tríplice mais votado.
 
 § 3.º O
 Defensor Público-Geral poderá ser destituído por deliberação da maioria
 absoluta da Assembleia Legislativa, nos casos e na forma de lei complementar
+estadual.
 
 § 4.º O
 Defensor Público-Geral do Estado comparecerá, anualmente, à Assembleia
 Legislativa para relatar, em sessão pública, as atividades e necessidades da
+Defensoria Pública.
 
-Parágrafo único. São princípios institucionais da Defensoria
 Pública a unidade, a indivisibilidade e a independência funcional.
 
 § 5.º São
 princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e
+a independência funcional.
 
 Art. 121.
 Lei complementar organizará a
@@ -3145,8 +3141,10 @@ previstas na legislação federal e nesta Constituição.
 
 § 1.º À Defensoria Pública é assegurada autonomia
 funcional, administrativa e orçamentária, cabendo-lhe, na forma de lei
+complementar:
 
 I - praticar atos
+próprios de gestão;
 
 II - praticar atos e
 decidir sobre a situação funcional do pessoal de carreira e dos serviços
@@ -3155,6 +3153,7 @@ pela Emenda Constitucional n.º 50, de 24/08/05 )
 
 III - propor à Assembleia
 Legislativa a criação e a extinção de seus cargos e serviços auxiliares, bem
+como a fixação dos vencimentos de seus membros e servidores;
 
 IV - prover os cargos
 iniciais da carreira e dos serviços auxiliares, bem como nos casos de promoção,
@@ -3163,11 +3162,14 @@ pela Emenda Constitucional n.º 50, de 24/08/05 )
 
 V - organizar suas
 secretarias, núcleos e coordenadorias e os serviços auxiliares das Defensorias
+Públicas.
 
 § 2.º O provimento, a aposentadoria e a concessão
 das vantagens inerentes aos cargos da carreira e dos serviços auxiliares,
+previstos em lei, dar-se-ão por ato do Defensor Público-Geral do Estado.
 
 § 3.º A Defensoria Pública elaborará sua proposta
+orçamentária dentro dos limites da Lei de Diretrizes Orçamentárias.
 
 Art. 122. Os serviços da Defensoria Pública
 estender-se-ão por todas as Comarcas do Estado, de acordo com as necessidades e
