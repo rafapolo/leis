@@ -1,10 +1,10 @@
 # LEI Nº 10.470, DE 20 DE DEZEMBRO DE 1999
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 635, de 1999, do Deputado Vitor Sapienza - PPS)
 
 ### _Altera a Lei n. 7.705, de 19 de fevereiro de 1992, que estabelece normas para o abate de animais destinados ao consumo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
