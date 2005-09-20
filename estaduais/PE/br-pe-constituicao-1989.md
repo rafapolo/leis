@@ -2756,14 +2756,13 @@ de 4 de junho de 1999.)
 **Da Defensoria
 Pública**
 
-Art. 73. A
 Defensoria Pública é instituição essencial à função jurisdicional do Estado,
 incumbindo-lhe a orientação jurídica e a defesa, em todos os graus, dos
 necessitados.
 
-Art.
 73. A Defensoria Pública é instituição essencial à função jurisdicional
 do Estado, incumbindo-lhe a orientação jurídica e a defesa, em todos os graus,
+dos necessitados, na forma do art. 5º, LXXIV, da Constituição Federal.
 
 Art. 73. A Defensoria Pública do Estado é
 instituição permanente, essencial à função jurisdicional do Estado,
@@ -2775,7 +2774,6 @@ LXXIV do art. 5º desta Constituição Federal. (Redação
 alterada pelo art. 1° da Emenda Constitucional n°
 41, de 21 de setembro de 2017.)
 
-Parágrafo único.
 Lei complementar estadual, conforme normas gerais e princípios institutivos
 estabelecidos em lei complementar federal, organizará a Defensoria Pública do
 Estado em cargos de carreira, providos na classe inicial, mediante concurso
@@ -2784,13 +2782,14 @@ inamovibilidade e vedado o exercício da advocacia fora das atribuições
 institucionais.
 
 Parágrafo
+único. (SUPRIMIDO) (Revogado)
 
-§ 1º Lei
 Complementar Estadual, conforme normas gerais e princípios institutivos
 estabelecidos em Lei Complementar Federal, organizará a Defensoria Pública do
 Estado em cargos de carreira, providos na classe inicial, mediante concurso
 público de provas e títulos, assegurada a seus integrantes a garantia da
 inamovibilidade e vedado o exercício da advocacia fora das atribuições
+institucionais.
 
 § 1° São
 princípios institucionais da Defensoria Pública do Estado a unidade, a
@@ -2801,6 +2800,7 @@ couber, o disposto no art. 93 e no inciso II do art. 96 da Constituição
 assegurada à Defensoria Pública do Estado autonomia funcional e administrativa
 e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na
 lei de diretrizes orçamentárias e subordinação ao disposto no art. 99, § 2º, da
+Constituição Federal.
 
 (Vide art.
 2˚ da Emenda Constitucional n˚ 25, de 20
