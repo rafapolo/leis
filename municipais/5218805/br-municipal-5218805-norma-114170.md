@@ -386,7 +386,7 @@ Art. 33. Sendo ambos os funcionários, a remoção de ofício de um dos cônjuge
 
 **DO REGIME DE TRABALHO**
 
-Art. 34 - O período normal de trabalho do funcionário é de 6 (seis) horas diárias, ou 40 (quarenta) horas semanais.
+Art. 34. O período normal de trabalho do funcionário é de 8 (oito) horas diárias, ou 44 (quarenta e quatro) horas semanais.
 
 Parágrafo único. Os chefes das repartições ou serviços, mediante aprovação do Secretário de Administração e Finanças, poderão alterar esse horário sempre que as necessidades do serviço assim o exigirem.
 
@@ -1158,9 +1158,9 @@ I - Para cursos de duração igual ou superior a 06 (seis) meses ou 260 (duzento
 
 II - Para cursos de duração igual ou superior a um ano letivo ou 600 (seiscentas) horas aula, 5% (cinco por cento).
 
-Parágrafo único. A gratificação de que trata este artigo, incorporar-se-á ao vencimento base para efeito de aposentadoria e disponibilidade.
+§ 1º A gratificação de que trata este artigo, incorporar-se-á ao vencimento base para efeito de aposentadoria e disponibilidade.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 2º O servidor não poderá perceber a título de gratificação de incentivo funcional, valor superior a 20% (vinte por cento) do seu vencimento base, respeitado o direito adquirido.
 
 Art. 145. Não se concederá a gratificação prevista nesta subseção quando o curso constituir requisito exigido para a nomeação, promoção ou acesso, bem como quando se tratar de curso vago ou de frequência não obrigatória.
 
