@@ -1,8 +1,8 @@
 # LEI Nº 7.058, DE 30 DE ABRIL DE 1991
 
-### _Autoriza a Fazenda do Estado a receber, por doação, imóvel situado em Várzea Paulista_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza a Fazenda do Estado a receber, por doação, imóvel situado em Várzea Paulista_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
