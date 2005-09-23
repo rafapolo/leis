@@ -2014,7 +2014,7 @@ Art. 427. O empregador, cuja empresa ou estabelecimento ocupar menores, será ob
 
 Parágrafo único. Os estabelecimentos situados em lugar onde a escola estiver a maior distância que 2 (dois) quilômetros, e que ocuparem, permanentemente, mais de 30 (trinta) menores analfabetos, de 14 (quatorze) a 18 (dezoito) anos, serão obrigados a manter local apropriado em que lhes seja ministrada a instrução primária.
 
-Art. 428 [redação anterior não preservada na fonte]
+Art. 428. Contrato de aprendizagem é o contrato de trabalho especial, ajustado por escrito e por prazo determinado, em que o empregador se compromete a assegurar ao maior de 14 (quatorze) e menor de 24 (vinte e quatro) anos inscrito em programa de aprendizagem formação técnico-profissional metódica, compatível com o seu desenvolvimento físico, moral e psicológico, e o aprendiz, a executar com zelo e diligência as tarefas necessárias a essa formação.
 
 § 1º A validade do contrato de aprendizagem pressupõe anotação na Carteira de Trabalho e Previdência Social, matrícula e freqüência do aprendiz na escola, caso não haja concluído o ensino médio, e inscrição em programa de aprendizagem desenvolvido sob orientação de entidade qualificada em formação técnico-profissional metódica.
 
@@ -2023,6 +2023,10 @@ Art. 428 [redação anterior não preservada na fonte]
 § 3º O contrato de aprendizagem não poderá ser estipulado por mais de 2 (dois) anos, exceto quando se tratar de aprendiz portador de deficiência.
 
 § 4º A formação técnico-profissional a que se refere o caput deste artigo caracteriza-se por atividades teóricas e práticas, metodicamente organizadas em tarefas de complexidade progressiva desenvolvidas no ambiente de trabalho.
+
+§ 5º A idade máxima prevista no caput deste artigo não se aplica a aprendizes portadores de deficiência.
+
+§ 6º Para os fins do contrato de aprendizagem, a comprovação da escolaridade de aprendiz com deficiência deve considerar, sobretudo, as habilidades e competências relacionadas com a profissionalização.
 
 Art. 429. Os estabelecimentos de qualquer natureza são obrigados a empregar e matricular nos cursos dos Serviços Nacionais de Aprendizagem número de aprendizes equivalente a cinco por cento, no mínimo, e quinze por cento, no máximo, dos trabalhadores existentes em cada estabelecimento, cujas funções demandem formação profissional.
 
@@ -2066,7 +2070,7 @@ Art. 432. A duração do trabalho do aprendiz não excederá de seis horas diár
 
 § 2º (Revogado)
 
-Art. 433 [redação anterior não preservada na fonte]
+Art. 433. O contrato de aprendizagem extinguir-se-á no seu termo ou quando o aprendiz completar 24 (vinte e quatro) anos, ressalvada a hipótese prevista no § 5º do art. 428 desta Consolidação, ou ainda antecipadamente nas seguintes hipóteses:
 
 a) (Revogado)
 
