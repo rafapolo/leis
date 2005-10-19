@@ -54,6 +54,8 @@ XII - publicações e programas de pesquisa científica na área penal, penitenc
 
 XIII - custos de sua própria gestão, excetuando-se despesas de pessoal relativas a servidores públicos já remunerados pelos cofres públicos;
 
+XIV - manutenção de casas de abrigo destinadas a acolher vítimas de violência doméstica;
+
 § 1º [redação anterior não preservada na fonte]
 
 § 3º Os saldos verificados no final de cada exercício serão obrigatoriamente transferidos para crédito do FUNPEN no exercício seguinte.
