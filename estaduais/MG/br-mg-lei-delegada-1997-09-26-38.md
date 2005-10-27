@@ -178,6 +178,8 @@ Parágrafo único – Fica assegurada a percepção das vantagens referidas, at�
 
 Art. 17 – A classe de cargos de Assistente de Atividade de Saúde, de provimento em comissão, a que se refere o artigo 3º da Lei nº 11.103, de 28 de maio de 1993, passa a ter o código MG-43 e símbolo SA-43, ficando incluída na categoria do Grupo de Execução, de que trata o Anexo do Decreto nº 37.711, de 29 de dezembro de 1995, atribuindo-se-lhe o fato de ajustamento de 0,6111, para efeito do disposto nos artigos 4º e 5º da Lei nº 11.728, de 30 de dezembro de 1994.
 
+Art. 18 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 18 – O servidor do Quadro Especial da Junta Comercial do Estado de Minas Gerais, previsto no Anexo III-L do Decreto nº 36.033, de 14 de setembro de 1994, que percebe vencimentos pela tabela correspondente à jornada de 30 (trinta) horas semanais de trabalho, constante do Anexo I, que alterou a tabela vigente em 31 de outubro de 1995, poderá manifestar opção expressa pelo regime de 40 (quarenta) horas semanais, passando a receber pela tabela prevista no Anexo II, desta Lei.”

@@ -6,6 +6,8 @@ O Governador do Estado de Minas Gerais, no uso de delegação de poderes que lhe
 
 Art. 1º - O ajustamento de fatores, de níveis, graus, e símbolos de vencimentos dos cargos de provimento em comissão, que compõem a estrutura básica, de chefia e assessoramento intermediários e de execução e de provimento efetivo, das entidades de que tratam os Anexos I a XXXVII, corresponde aos valores constantes das respectivas tabelas para as jornadas semanais de trabalho nelas indicadas.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - Os valores correspondentes aos símbolos das tabelas constantes dos Anexos II, IV e XXXII são devidos ao servidor mediante opção pela jornada de 40 (quarenta) horas semanais de trabalho, condicionada ao interesse da administração das entidades respectivas."
