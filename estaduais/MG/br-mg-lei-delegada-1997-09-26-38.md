@@ -90,6 +90,8 @@ Parágrafo único – Fica assegurada a percepção das vantagens referidas, at�
 
 Art. 9º – Fica atribuída ao servidor da classe de Perito Criminal a gratificação de risco de contágio na proporção fixada no artigo 1º do Decreto nº 19.287, de 4 de junho de 1978, observadas, no que couber, as demais disposições do mencionado Decreto.
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – Fica concedido abono de R$45,00 (quarenta e cinco reais) ao servidor civil, inclusive inativo, da administração direta, das autarquias e das fundações públicas do Poder Executivo, dos Quadros e das categorias seguintes, a partir de 1º de julho de 1997:

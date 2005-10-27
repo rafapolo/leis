@@ -4,6 +4,8 @@ Dispõe sobre a instituição da Parcela Remuneratória Complementar (PRC), devi
 
 O Governador do Estado de Minas Gerais, no uso da delegação de poderes que lhe foi atribuída pela Resolução nº 5.194, de 17 de maio de 2000, da Assembléia Legislativa do Estado, decreta a seguinte Lei:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Aos servidores da administração direta, das autarquias e fundações públicas do Poder Executivo ficam assegurados níveis remuneratórios mínimos correspondentes ao grau de escolaridade e à jornada semanal de trabalho do cargo que percebe, na forma do Anexo I desta Lei.
@@ -14,25 +16,37 @@ Dispositivo revogado:
 
 § 3º – O valor da Parcela Remuneratória Complementar (PRC) será calculado deduzindo-se do valor correspondente ao grau de escolaridade e à jornada de trabalho do cargo ocupado pelo servidor, conforme o Anexo I, a soma de todas parcelas remuneratórias a que fizer jus, na data da publicação desta Lei, inclusive os adicionais por tempo de serviço, excetuadas as relativas aos auxílios para transporte e refeição.”
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – O valor mínimo da Parcela Remuneratória Complementar (PRC) devida ao servidor é o indicado no Anexo II desta Lei, observada a faixa correspondente à sua remuneração.”
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
 “Art. 3º – O disposto nesta Lei aplica-se ao inativo, considerando-se para o cálculo da Parcela Remuneratória Complementar (PRC) o valor total das parcelas que compõem os seus proventos, o grau de escolaridade e a jornada semanal de trabalho correspondentes ao cargo com o qual passou à inatividade.”
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – O servidor perceberá apenas uma Parcela Remuneratória Complementar (PRC).”
+
+Art. 5º – (Revogado)
 
 Dispositivo revogado:
 
 “Art. 5º – A Parcela Remuneratória Complementar (PRC) do servidor ativo ou inativo que perceber por mais de um cargo será calculada tendo como base o que lhe for mais vantajoso desde que a soma da remuneração ou proventos não ultrapasse o limite de R$ 5.000,00 (cinco mil reais).”
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – Nos casos de jornada semanal de trabalho inferior às indicadas no Anexo I ou estabelecida para outros cargos de que trata esta Lei, a remuneração será calculada proporcionalmente.”
+
+Art. 7º – (Revogado)
 
 Dispositivo revogado:
 
@@ -46,23 +60,33 @@ Parágrafo único – O servidor que percebe a retribuição pecuniária tempor�
 
 IV – nível D, correspondente a 6 (seis) vezes o valor do nível A.”
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – Fica assegurada ao Analista de Saúde – Médico, a remuneração mínima diferenciada, constante do Anexo I, vigente para os ocupantes de cargo efetivo de 3º grau e jornada semanal de trabalho de 30 horas.”
 
 Art. 9º – O limite de remuneração fixado no artigo 13 da Lei Delegada nº 38, de 26 de setembro de 1997, para os cargos de Guarda Penitenciário I, II e III, passa a ser de R$ 694,00, R$ 714,00 e R$ 750,00, respectivamente.
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – O Guarda Penitenciário inclusive o inativo não faz jus à Parcela Remuneratória Complementar ou abono de que trata esta lei.”
+
+Art. 11 – (Revogado)
 
 Dispositivo revogado:
 
 “Art. 11 – Para efeito de cálculo do pagamento da Gratificação de Natal a Parcela Remuneratória Complementar e o abono serão considerados proporcionalmente, a partir da data de vigência desta Lei.”
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – Os valores constantes dos Anexos desta Lei serão revistos anualmente em função da evolução da receita do Estado e dos limites da despesa com pessoal, fixados nas leis específicas em vigor.”
+
+Art. 13 – (Revogado)
 
 Dispositivo revogado:
 
