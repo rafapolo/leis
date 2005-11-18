@@ -290,6 +290,8 @@ b) pelos cargos de provimento efetivo, integrantes de grupos ocupacionais previs
 
 Art. 19. As carreiras não-exclusivas de Estado, de interesse público, são as constantes dos atuais quadros de pessoal permanente da administração direta, autárquica e fundacional do Poder Executivo, não discriminadas no artigo anterior, cujos ocupantes não poderão ser cedidos com ônus para origem, mantido o respectivo regime jurídico.
 
+Parágrafo único. (REVOGADO)
+
 **Seção I**
 
 # Dos Servidores Públicos Estaduais
@@ -298,7 +300,7 @@ Art. 19. As carreiras não-exclusivas de Estado, de interesse público, são as 
 
 **Civis**
 
-Art. 20 [redação anterior não preservada na fonte]
+Art. 20. A [Lei nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/?lo61231968), passa a ter o art. 108-A, com a seguinte redação:
 
 “Art. 108-A. O servidor exonerado do cargo efetivo, ou em comissão, nos termos do art. 82, perceberá indenização relativa ao período das férias a que tiver direito e ao incompleto, na proporção de 1/12 (um doze avos) por mês de efetivo exercício, ou fração superior a 14 (quatorze) dias.
 
@@ -361,6 +363,38 @@ Art. 30. O Militar do Estado é contribuinte obrigatório do sistema próprio de
 **Seção II**
 
 **Dos Empregados Públicos**
+
+Art. 31. (REVOGADO)
+
+Art. 32. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+Art. 33. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 34. (REVOGADO)
+
+Art. 35. (REVOGADO)
+
+Art. 36. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 **Seção III**
 
@@ -617,6 +651,10 @@ Art. 69. Ficam criados nos quadros de empregos públicos da administração dire
 Art. 71. A jornada especial de trabalho, em regime de plantão, aplicável às atividades de segurança, custódia, saúde e arrecadação e fiscalização de tributos, será fixada em razão das necessidades dos serviços, respeitada a proporcionalidade de uma hora de trabalho para três de repouso, observado o disposto no parágrafo único do artigo 8º da [Lei n° 9.627, de 11 de dezembro de 1984](https://legis.alepe.pe.gov.br/?lo96271984) e as situações especiais definidas em regulamento.
 
 (Regulamentado pelo [Decreto nº 44.128, de 20 de fevereiro de 2017.)](https://legis.alepe.pe.gov.br/?lo441282017)
+
+Art. 72. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 Art. 73. Ficam revogadas as normas constantes dos Estatutos próprios e regulamentos de promoções que condicionem a efetivação ou acesso aos cargos, postos ou graduações superiores da carreira à realização, pelo servidor civil ou militar do Estado, de viagens de instrução ao exterior, à conta do Estado.
 
