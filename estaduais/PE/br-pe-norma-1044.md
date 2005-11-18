@@ -636,13 +636,17 @@ VIII - (SUPRIMIDO) (Revogado)
 
 **Da Aposentadoria por Invalidez**
 
-Art. 34 [redação anterior não preservada na fonte]
+Art. 34. Ao segurado será garantida aposentadoria por invalidez permanente, sendo os proventos proporcionais ao tempo de contribuição, exceto se decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, hipóteses em que os proventos serão integrais.
 
 § 1º A concessão de aposentadoria por invalidez permanente dependerá da verificação da condição de incapacidade, mediante exame médico-pericial a cargo do Departamento de Perícias Médicas e Segurança do Trabalho da Secretaria de Administração e Reforma do Estado, nos termos previstos em decreto do Poder Executivo.
 
 § 2º A aposentadoria por invalidez permanente será devida a partir do mês subseqüente ao da publicação do ato concessório.
 
 § 3º Em caso de doença que impuser afastamento compulsório, com base em laudo conclusivo da medicina especializada, ratificado pela junta médica, a aposentadoria por invalidez permanente independerá de licença para tratamento de saúde, e será devida a partir do mês subseqüente ao da publicação do ato de sua concessão.
+
+§ 4º Acidente em serviço é aquele ocorrido no exercício do cargo, que se relacione, direta ou indiretamente, com as atribuições deste, provocando lesão corporal ou perturbação funcional que cause a perda ou redução, permanente ou temporária, da capacidade para o trabalho.
+
+§ 5º Consideram-se doenças graves, contagiosas ou incuráveis, a que se refere o _caput_ deste artigo: tuberculose ativa, hanseníase, alienação mental, neoplasia maligna, cegueira posterior ao ingresso no serviço público, cardiopatia grave, paralisia irreversível e incapacitante, doença de Parkinson, AIDS, nefropatia grave, hepatopatia grave, doença pulmonar grave, doenças inflamatórias do tecido conjuntivo com lesões sistêmicas ou de musculatura esquelética, estados avançados da doença de Paget (osteíte deformante), pênfigo foliáceo e vulgar, contaminação por radiação com base em conclusões da medicina especializada.
 
 # Subseção II
 
