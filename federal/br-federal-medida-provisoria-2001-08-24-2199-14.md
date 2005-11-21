@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA, no uso do da atribuição que lhe confere o art. 62 
 
 Art. 1º [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A fruição do benefício fiscal referido no caput deste artigo dar-se-á a partir do ano-calendário subseqüente àquele em que o projeto de instalação, ampliação, modernização ou diversificação entrar em operação, segundo laudo expedido pelo Ministério da Integração Nacional até o último dia útil do mês de março do ano-calendário subsequente ao do início da operação.
 
 § 2º Na hipótese de expedição de laudo constitutivo após a data referida no § 1º, a fruição do benefício dar-se-á a partir do ano-calendário da expedição do laudo.
 

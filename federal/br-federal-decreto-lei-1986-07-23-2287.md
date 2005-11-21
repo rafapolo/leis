@@ -98,11 +98,13 @@ Art. 6º A partir do mês seguinte ao da publicação deste Decreto-lei, os rend
 
 Parágrafo único. O imposto de que trata este artigo será compensado com o apurado na declaração do beneficiário dos rendimentos.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º A Receita Federal do Brasil, antes de proceder à restituição ou ao ressarcimento de tributos, deverá verificar se o contribuinte é devedor à Fazenda Nacional.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Existindo débito em nome do contribuinte, o valor da restituição ou ressarcimento será compensado, total ou parcialmente, com o valor do débito.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Existindo, nos termos da Lei nº 5.172, de 25 de outubro de 1966, débito em nome do contribuinte, em relação às contribuições sociais previstas nas alíneas a, b e c do parágrafo único do art. 11 da Lei nº 8.212, de 24 de julho de 1991, ou às contribuições instituídas a título de substituição e em relação à Dívida Ativa do Instituto Nacional do Seguro Social - INSS, o valor da restituição ou ressarcimento será compensado, total ou parcialmente, com o valor do débito.
+
+§ 3º Ato conjunto dos Ministérios da Fazenda e da Previdência Social estabelecerá as normas e procedimentos necessários à aplicação do disposto neste artigo.
 
 Art. 8º (Revogado)
 

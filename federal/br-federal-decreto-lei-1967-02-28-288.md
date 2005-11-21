@@ -30,6 +30,10 @@ Art. 3º A entrada de mercadorias estrangeiras na Zona Franca, destinadas a seu 
 
 § 2º Com o objetivo de coibir práticas ilegais, ou anti-econômicas, e por proposta justificada da Superintendência, aprovada pelos Ministérios do Interior, Fazenda e Planejamento, a lista de mercadorias constante do parágrafo 1º pode ser alterada por decreto.
 
+§ 3º As mercadorias entradas na Zona Franca de Manaus nos termos do caput deste artigo poderão ser posteriormente destinadas à exportação para o exterior, ainda que usadas, com a manutenção da isenção dos tributos incidentes na importação.
+
+§ 4º O disposto no § 3º deste artigo aplica-se a procedimento idêntico que, eventualmente, tenha sido anteriormente adotado.
+
 Art. 4º [redação anterior não preservada na fonte]
 
 Art. 5º A exportação de mercadorias da Zona Franca para o estrangeiro, qualquer que seja sua origem, está isenta do impôsto de exportação.
