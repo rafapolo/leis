@@ -1963,11 +1963,9 @@ Tribunal de Contas do Estado serão escolhidos, satisfeitos os requisitos do
 art. 73, § 1.º, da Constituição Federal: ( Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 892/STF, DJE de 26/04/02)
 
-I - cinco pela Assembleia Legislativa, mediante proposta de um terço de
 seus Deputados, com aprovação por maioria absoluta; ( Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 892/STF, DJE de 26/04/02)
 
-II - dois pelo Governador, mediante aprovação por
 maioria absoluta dos membros da Assembleia Legislativa, alternadamente, dentre
 auditores e membros do Ministério Público junto ao Tribunal de Contas,
 indicados em lista tríplice elaborada pelo Tribunal, segundo os critérios de
@@ -1980,7 +1978,6 @@ impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de
 Justiça do Estado e somente poderão aposentar-se com as vantagens do cargo
 quando o tiverem exercido efetivamente por mais de cinco anos.
 
-§ 2.º Os
 auditores substitutos de Conselheiros, em número de sete, nomeados pelo
 Governador após aprovação em concurso público de provas e de títulos realizado
 pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão, quando em
@@ -1991,13 +1988,13 @@ inconstitucionalidade da expressão “e, quando no exercício das demais atribu
 da judicatura, os dos Juízes do Tribunal de Alçada” na ADI n.º 134, DJE de
 03/09/04)
 
-§ 2.º Os
 Auditores Substitutos de Conselheiro, em número de sete, nomeados pelo
 Governador do Estado após aprovação em concurso público de provas e títulos
 realizado pelo Tribunal de Contas, na forma de sua Lei Orgânica, terão as
 mesmas garantias e impedimentos dos Conselheiros, e subsídios que
 corresponderão a noventa e cinco por cento dos subsídios de Conselheiros, e
 quando em substituição a esses, também os mesmos vencimentos do titular.
+(Declarada a inconstitucionalidade da Emenda Constitucional n.º 51, de 30/11/05 na ADI n.º 6472/STF, DJE de 05/05/23)
 
 § 2.º Os auditores substitutos de Conselheiros, em
 número de sete, nomeados pelo Governador após aprovação em concurso público de
