@@ -32,19 +32,21 @@ V - membros de Poder Estadual;
 
 VI - os agentes políticos estaduais e os detentores de mandato eletivo estadual;
 
-VII - [redação anterior não preservada na fonte]
+VII - pensionistas dos servidores públicos estaduais, dos servidores das autarquias e fundações estaduais, de membros de Poder Estadual, bem como os beneficiários do auxílio-reclusão de que trata o art. 52 da [Lei Complementar nº 28/2000](https://legis.alepe.pe.gov.br/?lc282000); e
 
-VIII - [redação anterior não preservada na fonte]
+VIII - os empregados da administração pública regidos pela CLT.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Podem igualmente ser beneficiários do SASSEPE, na condição de beneficiários dependentes, aqueles que, nesta qualidade, forem vinculados aos beneficiários titulares, na forma prevista no art. 13 desta Lei Complementar, ressalvadas os que se enquadrem no disposto no § 2º, deste artigo.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Não serão abrangidos pelo SASSEPE, em nenhuma hipótese, os pensionistas de militares, os agentes públicos ou pensionistas vinculados a convênios de prefeituras municipais com o antigo IPSEP, bem como os dependentes dos beneficiários dependentes, de que trata o § 3º deste artigo.
+
+§ 5º Os agentes públicos mencionados no § 2º deste artigo, em nenhuma hipótese poderão figurar como beneficiários dependentes, qualquer que seja a relação de dependência eventualmente mantida com outro beneficiário titular do SASSEPE.
 
 Art. 2º O SASSEPE será destinado à realização de ações da medicina preventiva e curativa e será desenvolvido mediante aplicação de um programa de assistência ambulatorial e hospitalar específico, por meio de entidades, profissionais ou hospitais credenciados e, em especial, através do Hospital de Servidores do Estado de Pernambuco - HSE e suas unidades locais e regionais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A adesão ao SASSEPE será facultativa, e se dará nos moldes definidos nesta Lei Complementar e no regulamento contido em Decreto do Poder Executivo Estadual.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os beneficiários do SASSEPE farão jus à prestação dos serviços por ele cobertos, somente após a formalização da adesão e conclusão do ato de inscrição, na forma do art. 12 desta Lei Complementar, bem como do integral cumprimento dos prazos de carência definidos em regulamento contido em Decreto do Poder Executivo.
 
 **CAPÍTULO II**
 
@@ -52,11 +54,15 @@ Art. 2º O SASSEPE será destinado à realização de ações da medicina preven
 
 Art. 3º São órgãos superiores do SASSEPE:
 
-I - [redação anterior não preservada na fonte]
+I - na qualidade de órgãos superiores:
 
 a) [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+b) o Conselho Deliberativo do Sistema de Assistência à Saúde dos Servidores do Estado de Pernambuco - CONDASPE;
+
+II - na qualidade de órgão técnico de suporte aos órgãos superiores:
+
+a) o Conselho Fiscal do SASSEPE.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -74,15 +80,17 @@ Art. 5º [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - terem sido servidores públicos estaduais titulares de cargo efetivo, na Administração Direta, Autárquica ou Fundacional ou membros de Poder;
 
-III - [redação anterior não preservada na fonte]
+III - serem empregados da administração pública regidos pela CLT.
 
 § 5º O Presidente do CONDASPE poderá ser, a critério do Governador, dispensado do cumprimento dos requisitos de que trata o parágrafo anterior.
 
 § 6º [redação anterior não preservada na fonte]
 
 § 7º Os membros do CONDASPE serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho e preservação da remuneração correlata.
+
+§ 8º É permitida a recondução dos membros do Conselho, limitada a 03 (três) períodos consecutivos de mandato, desde que a sua composição seja renovada, a cada 02 (dois) anos, em pelo menos ¼ (um quarto), respeitada a paritariedade.
 
 Art. 6º O CONDASPE reunir-se-á, ordinariamente, duas vezes por mês, e extraordinariamente sempre que convocado, com a presença da maioria absoluta dos Conselheiros, deliberando por maioria simples dos presentes.
 
@@ -126,7 +134,7 @@ Art. 8º [redação anterior não preservada na fonte]
 
 § 2º O Secretário de Administração e Reforma do Estado, ouvidas as entidades representativas dos servidores, disciplinará, mediante portaria, a forma pela qual os beneficiários inscritos no SASSEPE indicarão, para nomeação pelo Governador do Estado, dentre si, seus representantes no Conselho Fiscal do SASSEPE, observado o disposto no § 4°, deste artigo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Aplica-se ao Conselho Fiscal do SASSEPE o disposto nos §§ 4º e 8º, do art. 5º desta Lei Complementar.
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -156,11 +164,13 @@ Art. 11. Considerar-se-ão beneficiários do SASSEPE:
 
 I - titulares: as pessoas naturais elencadas no § 2º, do artigo 1º, desta Lei Complementar; e
 
-II - [redação anterior não preservada na fonte]
+II - dependentes: aqueles que, nesta qualidade, forem vinculados aos beneficiários titulares, na forma prevista nesta Lei Complementar, observado sempre o disposto nos §§ 3º a 5º, do art. 1º, desta Lei Complementar;
+
+III - beneficiários especiais: aqueles previstos no art. 12 desta Lei Complementar.
 
 Art. 12 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A inscrição de beneficiário, titular ou dependente, é ato preliminar, constitutivo e indispensável ao exercício de quaisquer direitos perante o SASSEPE, decorrendo da efetivação da inscrição a assunção da qualidade de contribuinte-participante do SASSEPE.
 
 § 2º [redação anterior não preservada na fonte]
 
@@ -168,13 +178,37 @@ Art. 12 [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
 
+§ 5º A comunicação de que trata o parágrafo anterior deverá processar-se no prazo de 60 (sessenta) dias a contar da data da modificação e será, necessariamente, instruída com os documentos comprobatórios.
+
 § 6º [redação anterior não preservada na fonte]
 
 § 7º [redação anterior não preservada na fonte]
 
+§ 8º Constitui causa de perda da condição de beneficiário titular do SASSEPE:
+
+I - a morte;
+
+II - a perda do cargo, emprego ou função pública que habilitou o beneficiário titular a ingressar no SASSEPE;
+
+III - o desligamento voluntário;
+
+IV - o não pagamento das contribuições, nas hipóteses de pagamento por via avulsa, por 03 (três) meses, consecutivos;
+
 V - [redação anterior não preservada na fonte]
 
 VI - [redação anterior não preservada na fonte]
+
+VII - o descumprimento das normas contidas nesta Lei Complementar, apuradas em procedimento administrativo sumário.
+
+§ 9º Na hipótese prevista no inciso I, do § 8º deste artigo, o cônjuge ou companheiro(a) sobrevivente do beneficiário falecido, poderá permanecer inscrito no SASSEPE, desde que manifeste sua vontade por escrito, por ocasião de sua habilitação junto à FUNAPE, para fins de pensão.
+
+§ 10. Na hipótese prevista no inciso I do § 8º deste artigo, o cônjuge ou companheiro(a) sobrevivente contribuirá para si e para os dependentes já inscritos, com o mesmo percentual que o do ex-benefciário titular, vedada a inscrição de novos dependentes, exceto aqueles descritos no art. 13, inciso II, da presente Lei Complementar.
+
+§ 11. Na hipótese do beneficiário titular falecer sem ter sido providenciada a inscrição do cônjuge ou companheiro(a), aos demais dependentes referidos no inciso II do art. 13 desta Lei será assegurado o direito à inscrição, observadas as regras previstas nos §§ 1º e 2º deste artigo, os quais passarão, assim, a contribuir com o mesmo percentual aplicável ao ex-beneficiário titular.
+
+§ 12. Ocorrendo qualquer das hipóteses descritas nos §§ 9º a 11 deste artigo, os sucessores do ex-beneficiário titular serão inscritos no SASSEPE na condição de beneficiários especiais.
+
+§ 13. O SASSEPE garante a prestação dos serviços por ele cobertos aos beneficiários especiais acima descritos, respeitadas as carências porventura já cumprida, imediatamente após a FUNAPE fornecer os dados cadastrais do grupo familiar a que pertencem e a quem será designada a pensão.
 
 Art. 13 [redação anterior não preservada na fonte]
 
@@ -266,6 +300,8 @@ V - os valores relativos ao pagamento dos débitos remanescentes de prefeituras 
 
 VI - [redação anterior não preservada na fonte]
 
+VIII - outros recursos eventuais ou permanentes oriundos de fontes públicas ou privadas, inclusive aqueles advindos de contribuição voluntária por parte dos servidores do Estado, os quais serão destinados à reestruturação física do Hospital dos Servidores do Estado - HSE.
+
 § 1º [redação anterior não preservada na fonte]
 
 § 1º-A. Para fins de determinação da base de cálculo da contribuição mensal referida no inciso I, considerar-se-á como remuneração o conceito definido na alínea “a” do § 2º do art. 1º da [Lei Complementar nº 13, de 30 de janeiro 1995](https://legis.alepe.pe.gov.br/?lc131995), bem como as gratificações a título de incentivo, produtividade ou condição de exercício, excluído o adicional de férias previsto no inciso XVII do art. 7º da Constituição Federal, o vale-refeição e a diária, sendo ainda considerado, para essa finalidade, a incidência sobre a remuneração de mais de um vínculo funcional, nas hipóteses de acumulação legal de mais de um cargo público. (Acrescdo pelo art. 4° da [Lei Complementar 570, de 23 de dezembro de 2025](https://legis.alepe.pe.gov.br/?lc570).)
@@ -284,7 +320,7 @@ b)      este servidor, membro de Poder ou pensionista somente será benefic
 
 § 7º São os seguintes os termos ou prazos para recolhimento de contribuições e prestações ao SASSEPE:
 
-I - [redação anterior não preservada na fonte]
+I - para os valores descontados em folha de pagamento dos servidores, até o dia 20 do mês subseqüente ao mês de competência respectivo;
 
 II - para os valores descontados da folha de pagamento dos servidores incidentes sobre a gratificação natalina anual, até o 3º (terceiro) dia útil subsequente à data do pagamento da respectiva folha;
 
