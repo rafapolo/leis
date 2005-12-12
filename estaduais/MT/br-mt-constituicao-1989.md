@@ -186,6 +186,8 @@ Art. 50 [redação anterior não preservada na fonte]
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+§ 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 184-1, julgada em 25/06/1993, publicada no DJ em 27/08/1993) § 3º § 4º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 98-5, julgada em 07/08/1997, publicada no DJ em 31/10/1997) (Revogado)
+
 Art. 52 [redação anterior não preservada na fonte]
 
 Art. 53 O Tribunal de Contas prestará suas contas, anualmente, à Assembleia Legislativa, no prazo de sessenta dias da abertura da sessão legislativa.
