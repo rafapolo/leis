@@ -1212,6 +1212,8 @@ Art. 43 Lei Complementar criará Varas Especializadas em Delitos de Trânsito, p
 
 Art. 44 Lei Complementar criará Vara Especializada em Execução Penal para a Capital do Estado.
 
+Art. 46 [redação anterior não preservada na fonte]
+
 Art. 48 [redação anterior não preservada na fonte]
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
