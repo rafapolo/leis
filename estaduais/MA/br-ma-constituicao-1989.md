@@ -1090,7 +1090,7 @@ Art. 62. O Governador deve residir na Capital do Estado.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 65
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Governador e o Vice-Governador não po- derão, sem licença da Assembleia Legislativa, ausentar-se do País ou do Estado, por período superior a quinze dias.
 
 Art. 63. Aplicam-se ao Governador e ao Vice-Governador, no que couber, as proibições e impedimentos estabelecidos para os Deputados Estaduais.
 
