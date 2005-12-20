@@ -660,6 +660,8 @@ Art. 73. Ficam revogadas as normas constantes dos Estatutos próprios e regulame
 
 Art. 74. Em caso de impedimento ou afastamento do titular de cargo em comissão, por prazo superior a trinta dias, será designado substituto remunerado pelo prazo que durar o afastamento.
 
+Art. 75. (REVOGADO)
+
 Art. 76. (VETADO)
 
 Art. 77. Fica o Governador do Estado autorizado, mediante decreto e atendidas as diretrizes, princípios e disposições desta Lei, e mantidos os objetivos e finalidades atribuídas aos órgãos e entidades publicas:

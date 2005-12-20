@@ -1134,6 +1134,8 @@ II - de proventos ou de pensões, cujos montantes excedam o limite máximo estab
 
 § 5º (REVOGADO)
 
+§ 6º Com relação à gratificação natalina, independentemente de quaisquer antecipações de pagamento, o fato gerador das contribuições previstas no _caput_ deste artigo ocorrerá em 20 de dezembro de cada exercício.
+
 Art. 70. A base de cálculo das contribuições dos segurados e pensionistas para os fundos criados por esta Lei Complementar será:
 
 I - [redação anterior não preservada na fonte]
@@ -1203,6 +1205,8 @@ II - erro na identificação do sujeito passivo, na determinação da alíquota 
 # DAS CONTRIBUIÇÕES DO ESTADO
 
 Art. 74 [redação anterior não preservada na fonte]
+
+Parágrafo único. Para os efeitos deste artigo, com relação à gratificação natalina, será observado o disposto no § 6º, do art. 69.
 
 Art. 75 [redação anterior não preservada na fonte]
 
@@ -1303,6 +1307,14 @@ Art. 81-G. O servidor da FUNAPE designado para proceder ou presidir a quaisquer 
 Parágrafo único. O regimento interno da FUNAPE estabelecerá as demais normas de procedimento para a apuração, o lançamento, a inscrição em dívida ativa e para a cobrança administrativa e judicial de créditos tributários de titularidade dos fundos criados por esta Lei Complementar, assegurando-se, sempre ao contribuinte em instância única, o direito de impugnar previamente, no mesmo prazo previsto para seu pagamento, qualquer exigência tributária, suspendendo-se, enquanto pendente de apreciação a impugnação, a exigibilidade do crédito tributário correspondente.
 
 Art. 81-H. Constituirá dívida ativa tributária dos fundos criados por esta Lei Complementar aquela proveniente do crédito tributário regularmente inscrito relativo às contribuições previstas nesta Lei Complementar e a seus acessórios, depois de esgotado o prazo fixado para sua satisfação.
+
+Art. 82. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
 
 Art. 83. As penalidades previstas neste capítulo serão devidas aos Fundos criados por esta Lei Complementar credores das obrigações principais ou acessórias inadimplidas, cabendo à FUNAPE, em nome e por conta dos Fundos credores, tomar as providências necessárias, inclusive se for o caso na esfera judicial, para sua exigência.
 
