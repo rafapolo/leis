@@ -1,8 +1,8 @@
 # LEI Nº 6.375, DE 28 DE MARÇO DE 1989
 
-### _Disciplina concessão de gratificação aos Magistrados e membros do Ministério Público das Comarcas de difícil provimento._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Disciplina concessão de gratificação aos Magistrados e membros do Ministério Público das Comarcas de difícil provimento._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
