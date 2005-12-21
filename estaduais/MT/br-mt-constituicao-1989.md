@@ -988,7 +988,7 @@ a) discriminação de terras públicas; b) desapropriação, na forma da Constit
 
 Art. 306 No processo de uso e ocupação do território municipal serão reconhecidos os caminhos e servidões como logradouros de uso da população.
 
-Art. 307 [redação anterior não preservada na fonte]
+Art. 307 O Plano Diretor, aprovado pela Câmara Municipal, obrigatório para áreas urbanas de mais de vinte mil habitantes, é o instrumento básico da Política de Desenvolvimento e Expansão Urbana, bem como expressará as exigências de ordenação da cidade. § 1º O Plano Diretor é parte integrante de um processo contínuo de planejamento a ser conduzido pelos Municípios, abrangendo a totalidade de seu território e contendo diretrizes de uso e ocupação do solo, zoneamento, índices urbanísticos, áreas de interesse especial e social, diretrizes econômico-financeiras e administrativas, nos termos da lei. § 2º É atribuição exclusiva do Município, através de seu órgão técnico, a elaboração do Plano Diretor e a condução de sua posterior implementação. § 3º É garantida a participação popular através de entidades representativas da comunidade, nas fases de elaboração e implementação do Plano Diretor, em Conselhos Municipais Deliberativos, a serem definidos em lei, inclusive através da iniciativa popular de projetos de lei.
 
 Art. 308 As áreas urbanas com população inferior a vinte mil habitantes elaborarão, com a participação das comunidades, diretrizes gerais de ocupação do território que garantam, através de lei, as funções sociais da cidade e da propriedade, definindo áreas preferenciais de urbanização, regras de uso e ocupação do solo, estrutura e perímetro urbano.
 
