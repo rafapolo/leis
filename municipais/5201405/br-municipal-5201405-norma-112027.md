@@ -134,22 +134,6 @@ III - os irmãos não emancipados, menores de 18 (dezoito) anos ou inválidos.
 
 § 10 - São consideradas dependentes econômicas, para os fins desta lei, aquelas cujos rendimentos brutos mensais comprovados sejam inferiores ao salário mínimo vigente.
 
-Art. 10 - A perda da condição de dependente ocorre:
-
-I - para o cônjuge:
-
-a) pela separação judicial ou divórcio, enquanto não lhe for assegurada a prestação de alimentos; ou
-
-b) pela anulação do casamento.
-
-II - para a companheira ou companheiro, pela cessação da união estável com segurado ou segurada, enquanto não lhe for assegurada à prestação de alimentos;
-
-III - para o filho, enteado, menor tutelado, ao completarem 18 (dezoito) anos de idade, salvo se inválidos, ou pela emancipação, ainda que inválidos; e
-
-IV - para os dependentes em geral e irmão: pela cessação da invalidez ou da dependência econômica;
-
-V – pelo falecimento; ao completarem 18 (dezoito) anos de idade, salvo se inválidos, ou pela emancipação, ainda que inválidos.
-
 .
 
 Seção III
@@ -216,8 +200,6 @@ Das Regras para Aposentadoria
 
 Art. 14 As contribuições do patrocinador e do participante incidirão sobre a base de cálculo das contribuições ao RPPS estabelecidas na Lei Municipal que exceder o limite máximo dos benefícios pagos pelo Regime Geral de Previdência Social, observando o disposto no inciso XI do art. 37 da Constituição Federal.
 
-Art. 14 - A concessão de aposentadoria para os servidores efetivos deverá obedecer a três regras distintas:
-
 I - a geral ou permanente será concedida ao servidor efetivo, com ingresso regular no serviço público a qualquer tempo, que implementar todos os requisitos pessoais, temporais e funcionais aqui previstos;
 
 II - a de transição se divide em dois tipos:
@@ -228,6 +210,8 @@ b) o segundo tipo será concedido ao segurado que tenha ingressado regularmente 
 
 c) o terceiro tipo será concedido ao segurado que tenha ingressado regularmente no serviço público, até 16 de dezembro de 1998 e implementar todas as condições pessoais, temporais e funcionais previstas no art. 21-A, desta Lei;
 
+.
+
 III - a de direito adquirido será assegurada ao servidor efetivo, a qualquer tempo, para concessão de aposentadoria que, até a data de publicação da Emenda Constitucional nº 41, de 31 de dezembro de 2003, tenham cumprido todos os requisitos para obtenção de benefícios conforme os critérios da legislação então vigente.
 
 Parágrafo único - É assegurado ao servidor efetivo enquadrado na regra do direito adquirido ou na regra de transição o direito de opção pelo benefício concedido pela regra geral.
@@ -235,54 +219,6 @@ Parágrafo único - É assegurado ao servidor efetivo enquadrado na regra do dir
 CAPÍTULO II
 
 Da Aposentadoria por Invalidez
-
-Art. 15 - A aposentadoria por invalidez será devida ao segurado que for considerado incapaz, insusceptível de reabilitação para o exercício de atividade pública municipal ou de readaptação de função, enquanto permanecer nessa condição.
-
-§ 1º - A aposentadoria por invalidez será precedida de auxílio-doença.
-
-§ 2º - A aposentadoria por invalidez terá proventos proporcionais ao tempo de contribuição, calculados conforme o disposto no art. 25 da presente Lei, exceto se decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, sendo estas definidas no § 6º, deste artigo, que será calculado de acordo com o disposto no art. 24 da presente Lei.
-
-§ 3º - Considera-se acidente em serviço, para efeitos do parágrafo anterior, aquele ocorrido no exercício do cargo, que se relacione, direta ou indiretamente, com as atribuições deste, provocando lesão corporal ou perturbação funcional que cause a perda permanente ou temporária da capacidade para o trabalho.
-
-§ 4º - Equiparam-se ao acidente em serviço, para os efeitos desta lei:
-
-I - o acidente ligado ao serviço que, embora não tenha sido a causa única, haja contribuído diretamente para a redução ou perda da sua capacidade para o trabalho, ou produzido lesão que exija atenção médica para a sua recuperação;
-
-II - o acidente sofrido pelo segurado no local e no horário do trabalho, em conseqüência de:
-
-a) ato de agressão, sabotagem ou terrorismo praticado por terceiro ou companheiro de serviço;
-
-b) ofensa física intencional, inclusive de terceiro, por motivo de disputa relacionada ao serviço;
-
-c) ato de imprudência, de negligência ou de imperícia de terceiro ou de companheiro de serviço;
-
-d) ato de pessoa privada do uso da razão; e
-
-e) desabamento, inundação, incêndio e outros casos fortuitos ou decorrentes de força maior.
-
-III - a doença proveniente de contaminação acidental do segurado no exercício do cargo;
-
-IV - o acidente sofrido pelo segurado ainda que fora do local e horário de serviço:
-
-a) na execução de ordem ou na realização de serviço relacionado ao cargo;
-
-b) na prestação espontânea de qualquer serviço ao Município para lhe evitar prejuízo ou proporcionar proveito;
-
-c) em viagem a serviço, inclusive para estudo quando financiada pelo Município dentro de seus planos para melhor capacitação da mão-de-obra, independentemente do meio de locomoção utilizado, inclusive veículo de propriedade do segurado; e
-
-d) no percurso da residência para o local de trabalho ou deste para aquela, qualquer que seja o meio de locomoção, inclusive veículo de propriedade do segurado.
-
-§ 5º - Nos períodos destinados à refeição ou descanso, ou por ocasião da satisfação de outras necessidades fisiológicas, no local do trabalho ou durante este, o servidor é considerado no exercício do cargo.
-
-§ 6º - Consideram-se doenças graves, contagiosas ou incuráveis, a que se refere o §2º, deste artigo, tuberculose ativa; hanseníase; alienação mental; neoplasia maligna; cegueira; paralisia irreversível e incapacitante; cardiopatia grave; doença de Parkinson; espondiloartrose anquilosante; nefropatia grave; estado avançado da doença de Paget (osteíte deformante); síndrome da deficiência imunológica adquirida - AIDS; e contaminação por radiação, com base em conclusão da medicina especializada.
-
-§ 7º - A concessão de aposentadoria por invalidez dependerá da verificação da condição de incapacidade, mediante exame médico-pericial do órgão competente.
-
-§ 8º - Em caso de doença que impuser afastamento compulsório, com base em laudo conclusivo da medicina especializada, ratificado pela Perícia Médica do RPPS, a aposentadoria por invalidez independerá de auxílio-doença e será devida a partir da publicação do ato de sua concessão.
-
-§ 9º - É vedada a concessão da aposentadoria por invalidez, quando a incapacidade permanente for causada por doença pré-existente ao ingresso do segurado no serviço público efetivo.
-
-§ 10 - O segurado é obrigado a se submeter anualmente ao exame da Perícia do RPPS, sob pena de suspensão do pagamento do seu benefício, caso seja verificada a cessação da incapacidade o benefício será extinto ex-oficio.
 
 .
 
@@ -310,20 +246,6 @@ Seção I
 
 Da Aposentadoria Por Idade e Tempo De Contribuição
 
-Art. 18 - O Segurado Ativo fará jus à aposentadoria voluntária por idade e tempo de contribuição com proventos calculados segundo o disposto no art. 24, da presente Lei desde que preencha, cumulativamente, os seguintes requisitos:
-
-I - tempo mínimo de dez anos de efetivo exercício no serviço público;
-
-II - tempo mínimo de cinco anos de efetivo exercício no cargo em que se dará a aposentadoria; e
-
-III - sessenta anos de idade e trinta e cinco de contribuição, se homem, e cinqüenta e cinco anos de idade e trinta de contribuição, se mulher.
-
-§ 1º - Os requisitos de idade e tempo de contribuição previstos neste artigo serão reduzidos em cinco anos, para o professor que comprove exclusivamente tempo de efetivo exercício nas funções de magistério na educação infantil e no ensino fundamental e médio.
-
-§ 2º - Para fins do disposto no parágrafo anterior, consideram-se funções de magistério a atividade docente do professor exercida exclusivamente em sala de aula.
-
-§ 3º - O servidor que tenha completado as exigências para aposentadoria voluntária de que trata este artigo e que opte por permanecer em atividade fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória contidas no art. 16 desta Lei.
-
 .
 
 Seção II
@@ -344,65 +266,9 @@ Seção III
 
 Das Aposentadorias Pela Regra de Transição
 
-Art. 20 - Ao Segurado Ativo que tiver ingressado em cargo público efetivo na administração pública direta, autárquica e fundacional da União, Estados, Distrito Federal e Municípios, até 16 de dezembro de 1998, será facultada sua aposentadoria pelas regras estabelecidas neste artigo, quando cumprir cumulativamente:
-
-I - cinqüenta e três anos de idade, se homem, e quarenta e oito anos de idade, se mulher;
-
-II - tiver cinco anos de efetivo exercício no cargo em que se der a aposentadoria;
-
-III - contar tempo de contribuição igual, no mínimo, à soma de:
-
-a) trinta e cinco anos, se homem, e trinta anos, se mulher; e
-
-b) um período adicional de contribuição equivalente a vinte por cento do tempo que, na data de publicação da Emenda Constitucional n° 20, de 16 de dezembro de 1998, faltaria para atingir o limite mínimo de tempo de contribuição constante na alínea anterior.
-
-§ 1º - O servidor que cumprir as exigências para aposentadoria na forma do caput terá os seus proventos de inatividade calculados com base no art. 24, da presente Lei, reduzido para cada ano antecipado, em relação aos limites de idade estabelecidos pelo art. 18, III, e seu §1º da presente Lei, na seguinte proporção:
-
-I - três inteiros e cinco décimos por cento, para aquele que completar as exigências para aposentadoria na forma do caput até 31 de dezembro de 2005;
-
-II - cinco por cento, para aquele que completar as exigências para aposentadoria na forma do caput a partir de 1º de janeiro de 2006.
-
-§ 2º - O professor que até 16 de dezembro de 1998, tenha ingressado, regularmente, em cargo efetivo de magistério e que opte por aposentar-se na forma do disposto no caput, terá o tempo de serviço exercido até a publicação daquela Emenda contado com o acréscimo de dezessete por cento, se homem, e de vinte por cento, se mulher, desde que se aposente, exclusivamente, com tempo de efetivo exercício nas funções de magistério.
-
-§ 3º - O servidor de que trata este artigo, que tenha completado as exigências para aposentadoria voluntária estabelecidas no caput, e que opte por permanecer em atividade, fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória contidas no art. 16, da presente lei.
-
-§ 4º - Às aposentadorias concedidas de acordo com este artigo serão reajustados para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em Lei.
+.
 
 (R​evogado pela Lei Complementar nº 237, de 19 de fevereiro de 2025).
-
-Art. 21 - O Segurado Ativo que tenha ingressado no serviço público até 31 de dezembro 2003, poderá aposentar-se com proventos integrais, que corresponderão à totalidade da sua última remuneração no cargo efetivo em que se der a aposentadoria, quando observadas as reduções de idade e tempo de contribuição contidas no §1º do art. 18, da presente Lei, vier a preencher cumulativamente as seguintes condições:
-
-I - sessenta anos de idade, se homem, e cinqüenta e cinco anos de idade, se mulher;
-
-II - trinta e cinco anos de contribuição, se homem, e trinta anos de contribuição, se mulher;
-
-III - vinte anos de efetivo exercício no serviço público; e
-
-IV - dez anos de carreira e cinco anos de efetivo exercício no cargo em que se der a aposentadoria.
-
-§1°- Observado o disposto no art. 37, XI, da Constituição Federal, os proventos de aposentadoria serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos aposentados quaisquer beneficios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
-
-§ 1º - Os proventos das aposentadorias concedidas conforme este artigo serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, na forma da Lei, observado o disposto no art. 37, XI, da Constituição Federal.
-
-§ 2º - Entende-se por totalidade da remuneração o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei incorporadas ou incorporáveis à remuneração do servidor.
-
-§ 3º - Fica vedada à inclusão, para cálculo do provento, de qualquer espécie remuneratória paga em decorrência de função de confiança, de cargo em comissão ou do local de trabalho, assim como os adicionais de caráter individual, ou quaisquer outras vantagens pagas sobre o mesmo fundamento, ainda que sobre ela incida a contribuição previdenciária.
-
-(R​evogado pela Lei Complementar nº 237, de 19 de fevereiro de 2025).
-
-Art. 21-A - Ressalvado o direito de opção pelas demais aposentadorias voluntárias, o segurado, que tenha ingressado no serviço público até 16 de dezembro de 1998, poderá aposentar-se com proventos integrais, que corresponderão à totalidade da última remuneração do cargo efetivo em que se der a aposentadoria, desde que preencha, cumulativamente, as seguintes condições:
-
-I- 35 (trinta e cinco) anos de contribuição, se homem, e 30 (trinta) anos de contribuição, se mulher;
-
-II - 25 (vinte e cinco) anos de efetivo exercicio no serviço público, 15 (quinze) anos de carreira e 5 (cinco) anos no cargo em que se der a aposentadoria;
-
-III- idade mínima resultante da redução, relativamente aos limites do art. 18, inciso III, desta Lei, de 1 (um) ano de idade para cada ano de contribuição que exceder a condição prevista no inciso I, do caput deste artigo.
-
-§1°- Observado o disposto no art. 37, XI, da Constituição Federal, os proventos de aposentadoria serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos aposentados quaisquer beneficios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei, observando-se igual critério de revisão às pensões derivadas dos proventos de servidores falecidos, que tenham se aposentado em conformidade com este artigo.
-
-§2°- Entende-se por totalidade da remuneração o vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei, incorporadas ou incorporáveis à remuneração do servidor.
-
-§3°- Fica vedada à inclusão, para cálculo do provento, de qualquer espécie remuneratória paga em decorrência de função de confiança, de cargo em comissão ou do local de trabalho, assim como os adicionais de caráter individual, ou quaisquer outras vantagens pagas sobre o mesmo fundamento, ainda que sobre ela incida a contribuição previdenciária.
 
 CAPÍTULO V
 
@@ -417,10 +283,6 @@ Art. 23 - O servidor de que trata o artigo anterior, que opte por permanecer em 
 CAPÍTULO VI
 
 Das Disposições Gerais Da Aposentadoria
-
-Art. 24- Com exceção dos beneficios de aposentadoria previstos nos artigos 21, 21-A е 22, desta Lei, o cálculo dos proventos de aposentadoria aqui previstos considerará a média aritmética simples das maiores remunerações, utilizadas como base para as contribuições do servidor aos regimes de previdência a que esteve vinculado, correspondentes a 80% (oitenta por cento) de todo o periodo contributivo desde a competência julho de 1994, até a última competência percebida antes do requerimento do beneficio.
-
-Art. 24 - Com exceção dos benefícios de aposentadoria previstos nos artigos 21 e 22 desta Lei, o cálculo dos proventos de aposentadoria aqui previstos considerará a média aritmética simples das maiores remunerações, utilizadas como base para as contribuições do servidor aos regimes de previdência a que esteve vinculado, correspondentes a 80% (oitenta por cento) de todo o período contributivo desde a competência julho de 1994, até a última competência percebida antes do requerimento do benefício.
 
 § 1° - As remunerações consideradas no cálculo do valor inicial dos proventos terão os seus valores atualizados, mês a mês, de acordo com os fatores de atualização determinados pelo Ministério da Previdência Social.
 
@@ -487,8 +349,6 @@ Art. 35 - A remuneração e o subsídio dos ocupantes de cargos, funções e emp
 § 2º - As remunerações, os subsídios e os benefícios de que trata o caput que estejam sendo percebidos em desacordo do disposto neste artigo serão imediatamente reduzidos aos limites dele decorrentes, de forma proporcional, mediante desconto do valor excedente.
 
 Art. 36- Os beneficios de aposentadoria e pensão, de que tratam esta Lei com exceção dos artigos 21, 21-A e 22, serão reajustados para preservar-lhes, em caráter permanente, o valor real, na mesma data eт que se der o reajuste dos beneficios do RGPS, de acordo com a variação do indice definido em Lei própria.
-
-Art. 36 - Os benefícios de aposentadoria e pensão, de que tratam esta Lei com exceção dos artigos 21 e 22, serão reajustados para preservar-lhes, em caráter permanente, o valor real, na mesma data em que se der o reajuste dos benefícios do RGPS, de acordo com a variação do índice definido em Lei própria.
 
 Parágrafo único - Na ausência de definição do índice de reajustamento, os benefícios serão corrigidos pelos mesmos índices aplicados aos benefícios do RGPS.
 
@@ -568,16 +428,6 @@ CAPÍTULO X
 
 Da Pensão por Morte
 
-Art. 48 - A pensão por morte consistirá numa importância mensal conferida ao conjunto dos dependentes do segurado, quando do seu falecimento.
-
-§ 1º - Será concedida pensão provisória por morte presumida do segurado, nos seguintes casos:
-
-I - sentença declaratória de ausência, expedida por autoridade judiciária competente; e
-
-II - desaparecimento em acidente, desastre ou catástrofe.
-
-§ 2º - A pensão provisória será transformada em definitiva com o óbito do segurado ausente ou deve ser cancelada com reaparecimento do mesmo, ficando os dependentes desobrigados da reposição dos valores recebidos, salvo má-fé.
-
 .
 
 Art. 49 - A pensão por morte será devida aos dependentes a contar:
@@ -590,12 +440,6 @@ III - da data da ocorrência do desaparecimento do segurado por motivo de aciden
 
 IV - da data do requerimento de dependente devidamente inscrito, no caso deste ser protocolado com precedência de mais de 30 (trinta) dias.
 
-Art. 50 - O valor da pensão por morte será igual:
-
-I - à totalidade dos proventos percebidos pelo aposentado na data anterior à do óbito, até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de setenta por cento da parcela excedente a este limite; ou
-
-II - à totalidade da remuneração de contribuição percebida pelo servidor no cargo efetivo na data anterior à do óbito, até o limite máximo estabelecido para os benefícios do regime geral de previdência social, acrescido de setenta por cento da parcela excedente a este limite.
-
 .
 
 Art. 51 - A pensão será rateada entre todos os dependentes em partes iguais e não será protelada pela falta de habilitação de outro possível dependente.
@@ -607,16 +451,6 @@ Art. 51 - A pensão será rateada entre todos os dependentes em partes iguais e 
 § 3º - Serão revertidos em favor dos dependentes e rateados entre eles a parte do benefício daqueles cujo direito à pensão se extinguir.
 
 § 4º - O pensionista de que trata o §1º do art. 48 deverá anualmente declarar que o segurado permanece desaparecido, ficando obrigado a comunicar imediatamente ao órgão gestor do Regime Próprio de Previdência Social de Aparecida de Goiânia o reaparecimento deste, sob pena de ser responsabilizado civil e penalmente pelo ilícito.
-
-Art. 52 - A cota da pensão será extinta:
-
-I - pela morte;
-
-II - para o pensionista menor de idade, ao completar 18 (dezoito) anos, salvo, se inválido, ou pela emancipação, ainda que inválido, exceto, neste caso, se a emancipação for decorrente de colação de grau científico em curso de ensino superior.
-
-III - pela cessação da invalidez comprovada pela Perícia do RPPS.
-
-Parágrafo único - Com a extinção do direito do último pensionista extinguir-se-á a pensão.
 
 .
 
@@ -687,26 +521,6 @@ III - a pensão de alimentos prevista em decisão judicial; e
 IV - contribuição de inativos e pensionistas previstas nesta lei.
 
 Art. 62 - Os valores do benefício do salário-maternidade, serão calculados pela totalidade da última remuneração de contribuição do cargo efetivo em que se der a concessão do benefício, sendo esse valor fixado preservado do início ao término do direito, ser pago pelo órgão de origem do segurado.
-
-Art. 62- Os proventos dos beneficios de auxílio-doença e salário- maternidade, serão calculados pela totalidade da última remuneração do cargo efetivo em que se der a concessão do beneficio.
-
-§ 1°- Revogado.
-
-§2°- Entende-se por remuneração do cargo efetivo, para efeitos desta Lei, o valor constituido pelo vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em lei, dos adicionais de caráter indivicual, ou demais vantagens de qualquer natureza, desde que incorporadas pelo segurado.
-
-§3°- É permitida, por opção, formal do servidor, incluir na base de cálculo de seu beneficio o valor de vantagens pecuniárias percebidas por exercicio de cargo em comissão ou função gratificada. Crescendo e Mode
-
-§4°- O provento do Auxilio-Reclusão será calculado na forma do caput e será devido aos dependentes do segurado considerado de baixa renda, na forma da lei.
-
-(Redação alterada pelaLei Complementar nº 11, de 23 de dezembro de 2005)
-
-Art. 62 - Os proventos dos benefícios de auxílio-doença, salário-maternidade e auxílio-reclusão serão calculados pela média aritmética simples das doze últimas remunerações de contribuição.
-
-§ 1º - É vedada à inclusão nos benefícios, para efeito de cálculo e percepção destes, de parcelas remuneratórias pagas em decorrência de local de trabalho, do abono de permanência de que tratam o §19 do art. 40 da Constituição, o §5° do art. 2° e o §1° do art. 3° da Emenda Constitucional n° 41, de 19 de dezembro de 2003 e de demais vantagens pecuniárias previstas em Lei Municipal.
-
-§ 2º - Entende-se por remuneração de contribuição para efeitos desta Lei aquela que serviu de base de cálculo para a contribuição social descontada naquele mês de referência.
-
-§ 3º - É permitida, por opção, formal do servidor, incluir na base de cálculo de suas contribuições sociais o valor da vantagem pecuniária percebido por cargo em comissão ou função gratificada.
 
 Art. 63 - Salvo em caso de divisão do provento entre dependentes e na hipótese de salário-família, nenhum benefício previsto nesta Lei terá valor inferior a um salário-mínimo vigente em âmbito nacional.
 
@@ -784,10 +598,6 @@ Art. 68- Será devido o décimo terceiro salário aos beneficiários do Regime P
 
 § 2° - É de responsabilidade do APARECIDAPREV o pagamento do décimo terceiro salário proporcional aos meses de beneficio, sendo o restante de responsabilidade do órgão público a que o segurado estiver vinculado.
 
-Art. 68 - Será devido o décimo terceiro salário aos beneficiários do Regime Próprio de Previdência Social de Aparecida de Goiânia que, durante o ano, receberam aposentadoria ou pensão.
-
-Parágrafo único - O décimo terceiro salário tem por base de cálculo o valor da remuneração de contribuição do mês de novembro de cada ano, sendo pago proporcionalmente ao período em que o segurado percebeu proventos relativos aos benefícios previstos no caput.
-
 TITULO III
 
 DO CUSTEIO
@@ -796,15 +606,9 @@ CAPÍTULO I
 
 Da Entidade Gestora
 
-Art. 69 - Fica mantido o Fundo de Previdência do Município de Aparecida de Goiânia – APARECIDAPREV, que passa a ser uma autarquia municipal regida pelos dispositivos da presente Lei, com personalidade jurídica própria, como a entidade responsável pela gestão do Regime Próprio de Previdência Social de Aparecida de Goiânia.
-
 .
 
-Art. 70 - O APARECIDAPREV será a pessoa jurídica de direito público interno responsável pela gestão administrativa, jurídica e financeira do Regime Próprio de Previdência Social de Aparecida de Goiânia.
-
 .
-
-Parágrafo único - A organização administrativa do APARECIDAPREV obedecerá o organograma previsto no Anexo I desta Lei e ao estabelecido em regulamento próprio.
 
 Art. 71 - A Diretoria do APARECIDAPREV será composta por:
 
@@ -826,8 +630,6 @@ IV - Procurador Previdenciário.
 
 .
 
-Art. 72 - A remuneração da Diretoria do APARECIDAPREV será determinada pelo quadro que segue:
-
 | CARGO | VAGAS | PROVIMENTO | LOTAÇÃO | VENCIMENTO |
 | --- | --- | --- | --- | --- |
 | PRESIDENTE | 01 | COMISSÃO | APARECIDAPREV | SECRETÁRIO MUNICIPAL |
@@ -835,7 +637,6 @@ Art. 72 - A remuneração da Diretoria do APARECIDAPREV será determinada pelo q
 | DIRETOR DE BENEFÍCIOS | 01 | COMISSÃO | APARECIDAPREV | 40% DO SECRETÁRIO MUNICIPAL |
 | PROCURADOR PREVIDENCIÁRIO | 01 | COMISSÃO | APARECIDAPREV | 40% DO SECRETÁRIO MUNICIPAL |
 
-Parágrafo único -    As remunerações previstas neste artigo ficarão a cargo do APARECIDAPREV.
 .
 
 Art. 73 -    Compete ao APARECIDAPREV:
@@ -862,27 +663,9 @@ IX -    prestar contas perante os órgãos competentes e seus segurados.
 
 § 2º -    O APARECIDAPREV deverá receber o relatório completo da folha de pagamento dos segurados ativos dos órgãos de lotação, em até 5 (cinco) dias após o seu pagamento, devendo ser o responsável pelo órgão de lotação ser punido de acordo com o Estatuto dos Servidores Municipais no caso de descumprimento do aqui estabelecido.
 
-Art. 74 -    Ao Presidente cabe a gestão do APARECIDAPREV e os poderes aqui previstos, assim como o poder de representação, inclusive jurídica, do Regime Próprio de Previdência Social de Aparecida de Goiânia, além de:
-
-I -    organizar administrativa, contábil e financeiramente;
-
-II -    executar os expedientes administrativos exigidos pelo Ministério da Previdência e Assistência Social, para efeito de concessão do Certificado de Regularidade Previdenciária;
-
-III -    contratar, em conjunto com os Diretores serviços de assessoria e técnicos especializados necessários para dar suporte ao bom funcionamento do APARECIDAPREV;
-
-IV -    zelar pelo bom funcionamento do Regime Próprio de Previdência Social de Aparecida de Goiânia.
-
 .
 
-Art. 75 -    Cabe aos Diretores:
-
-I -    Financeiro, assessorar o Presidente nas competências elencadas nos incisos I, IV, V e IX, do art. 73;
-
-II -    Benefícios, cabe assessorar o Presidente nas competências elencadas nos incisos II, III, VI e VIII, do art. 73.
-
 .
-
-Art. 76 -     Ao Procurador de Previdência cabe assessorar o Presidente na competência prevista no inciso VII, do art. 73, além de assessorar os demais Diretores em suas competências especificas e a orientação jurídica em geral.
 
 .
 
