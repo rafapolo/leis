@@ -322,11 +322,15 @@ Art. 13 - São cargos de direção o de Presidente, os de Vice-Presidente e o de
 
 § 5º - Havendo renúncia de cargo ou assunção não eventual do titular a outro cargo de direção no curso do mandato, considerar-se-ão, para todos os efeitos, como completados os mandatos para os quais foi eleito o Desembargador.
 
+§ 6º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 6º - O 3º-Vice-Presidente, que terá atribuições de assessoramento da Presidência do Tribunal de Justiça, será escolhido pelo Presidente entre os Desembargadores que compõem o Corte Superior do Tribunal de Justiça."
 
 Art. 14 - O Presidente, os Vice-Presidentes e o Corregedor-Geral de Justiça afastar-se-ão das suas Câmaras durante o exercício do mandato, mas ficarão vinculados ao julgamento dos processos que lhes tenham sido distribuídos até o dia da eleição, participando, também, da votação nas questões administrativas.
+
+Parágrafo único - (Revogado)
 
 Dispositivo revogado:
 
@@ -378,6 +382,8 @@ Capítulo IV
 
 Do Tribunal Pleno
 
+Art. 17 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 17 - O Tribunal Pleno compõe-se da totalidade dos Desembargadores e tem as seguintes atribuições:
@@ -420,6 +426,8 @@ Art. 18 - O Órgão Especial do Tribunal de Justiça é composto de vinte e cinc
 
 § 2º - O disposto neste artigo não se aplica ao membro do Tribunal na qualidade de convocado por período igual ou inferior a seis meses.
 
+Art. 19 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 19 - A substituição de membro da Corte Superior será feita mediante convocação do Presidente, observada a ordem decrescente de antiguidade.
@@ -428,6 +436,8 @@ Dispositivo revogado:
 
 § 2º - O substituto em exercício terá competência plena e votará em seguida aos titulares."
 
+Art. 20 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 20 - O Presidente e o 1º-Vice-Presidente do Tribunal de Justiça serão, respectivamente, Presidente e Vice-Presidente da Corte Superior.
@@ -435,6 +445,8 @@ Dispositivo revogado:
 § 1º - Compete ao 1º-Vice-Presidente presidir a Corte Superior nos impedimentos e nos afastamentos do Presidente.
 
 § 2º - Na falta do 1º-Vice-Presidente, a substituição será feita pelo 2º-Vice-Presidente e, sucessivamente, pelo decano."
+
+Art. 21 - (Revogado)
 
 Dispositivo revogado:
 
@@ -483,6 +495,8 @@ IX - julgar embargos em feito de sua competência;
 X - decidir dúvidas de competência entre o Tribunal de Alçada e o Tribunal de Justiça;
 
 XI - julgar agravo contra decisão do Presidente que suspender medida liminar ou execução de sentença concessiva de mandado de segurança."
+
+Art. 22 - (Revogado)
 
 Dispositivo revogado:
 
@@ -562,9 +576,13 @@ Seção I
 
 Das Atribuições do Corregedor-Geral de Justiça
 
+Art. 27 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 27 - As atribuições do Corregedor-Geral de Justiça são as estabelecidas no Regimento Interno do Tribunal de Justiça."
+
+Art. 28 - (Revogado)
 
 Dispositivo revogado:
 
@@ -616,6 +634,8 @@ Capítulo VII
 
 Dos Grupos de Câmaras e das Câmaras Isoladas
 
+Art. 33 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 33 - O Regimento Interno do Tribunal estabelecerá a composição e a competência dos Grupos de Câmaras e das Câmaras Isoladas."
@@ -624,9 +644,13 @@ Capítulo VIII
 
 Da Câmara Especial de Férias
 
+Art. 34 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 34 - A Câmara Especial de Férias funcionará durante as férias coletivas e será constituída nos termos do Regimento Interno do Tribunal, de, pelo menos, três Desembargadores, escolhidos por ordem de antiguidade e sucessivamente substituídos, se necessário, na mesma ordem, por outro Desembargador convocado pelo Presidente do Tribunal."
+
+Art. 35 - (Revogado)
 
 Dispositivo revogado:
 
@@ -654,6 +678,8 @@ Dispositivo revogado:
 
 (Expressão "Corte Superior" substituída pela expressão "órgão competente do Tribunal de Justiça" pelo art. 111 da Lei Complementar nº 135, de 27/6/2014.)
 
+Art. 38 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 38 - As atividades do Conselho da Magistratura serão disciplinadas em regimento por ele elaborado e aprovado."
@@ -664,6 +690,8 @@ Dispositivo revogado:
 
 Parágrafo único - Os membros do Conselho da Magistratura permanecem vinculados aos processos que lhes tenham sido distribuídos, ainda quando deles se afastarem."
 
+Art. 40 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 40 - A Corte Superior estabelecerá, por meio de resolução, a competência do Conselho da Magistratura."
@@ -672,9 +700,13 @@ Capítulo X
 
 Das Comissões
 
+Art. 41 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 41 - As Comissões do Tribunal de Justiça são Permanentes e Temporárias, conforme o disposto nesta lei e no Regimento Interno."
+
+Art. 42 - (Revogado)
 
 Dispositivo revogado:
 
@@ -690,6 +722,8 @@ IV - a Comissão Administrativa, composta pelo Presidente do Tribunal, que a pre
 
 V - a Comissão Supervisora dos Juizados Especiais Cíveis e Criminais, composta de oito membros, escolhidos pela Corte Superior entre magistrados em atividade ou não, com a atribuição de supervisionar, orientar e dirigir os Juizados Especiais."
 
+Art. 43 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 43 - São Comissões Temporárias:
@@ -701,6 +735,8 @@ II - as de concurso.
 § 1º - As Comissões Temporárias são presididas pelo Desembargador mais antigo que a integrar, e seus membros serão escolhidos e nomeados pelo Presidente do Tribunal, que, no mesmo ato, definirá sua competência.
 
 § 2º - Excetua-se do disposto neste artigo a Comissão Examinadora do Concurso para Ingresso na Magistratura, prevista no art. 164 desta Lei."
+
+Art. 44 - (Revogado)
 
 Dispositivo revogado:
 
@@ -756,11 +792,15 @@ Título II
 
 Do Tribunal de Alçada
 
+Art. 47 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 47 - O Tribunal de Alçada terá Câmaras Regionais nas Comarcas de Almenara, Belo Horizonte, Governador Valadares, Januária, Juiz de Fora, Montes Claros, Muzambinho, Patos de Minas, Poços de Caldas, Pouso Alegre, São Sebastião do Paraíso, Uberaba e Uberlândia."
 
 (Artigo vetado pelo Governador. Veto rejeitado pela ALMG em 22/5/2001.)
+
+Art. 48 - (Revogado)
 
 Dispositivo revogado:
 
@@ -777,6 +817,8 @@ Dispositivo revogado:
 § 5º - O serviço administrativo das Câmaras Regionais será exercido, desde sua instalação, por servidores recrutados em concurso público de provas e títulos, na forma prevista em edital, sendo o efetivo provimento dos cargos requisito para a instalação dessas Câmaras."
 
 (Artigo vetado pelo Governador. Veto rejeitado pela ALMG em 22/5/2001.)
+
+Art. 49 - (Revogado)
 
 Dispositivo revogado:
 
@@ -812,9 +854,13 @@ II - quando for convocado, em caso de comemoração cívica ou visita oficial de
 
 § 5º - A composição e a competência dos demais órgãos do Tribunal de Alçada com sede na Capital serão estabelecidas no Regimento Interno, observado o disposto no § 4º - deste artigo.
 
+Art. 50 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 50 - O Presidente do Tribunal de Alçada será substituído pelo Vice-Presidente, e este, pelo Juiz que o seguir na ordem decrescente de antiguidade."
+
+Art. 51 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1366,11 +1412,15 @@ Da Justiça de Paz
 
 Art. 86 - Em cada distrito ou subdistrito judiciário, haverá um Juiz de Paz e dois suplentes.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - As eleições para Juiz de Paz serão realizadas simultaneamente com as eleições municipais, na forma da lei e mediante a aplicação subsidiária do Código Eleitoral e da legislação federal específica."
 
 § 2º - (Vetado).
+
+§ 3º - (Revogado)
 
 Dispositivo revogado:
 
@@ -1481,6 +1531,8 @@ Art. 91 - O magistrado nomeado tomará posse e entrará em exercício no prazo d
 § 1º - Havendo motivo justo, o prazo de que trata o "caput" deste artigo poderá ser prorrogado por quinze dias:
 
 I - pelo Presidente do Tribunal de Justiça, quando se tratar de Desembargador ou Juiz de Direito;
+
+II - (Revogado)
 
 Dispositivo revogado:
 
@@ -1748,9 +1800,13 @@ Subseção I
 
 Das Férias nos Tribunais
 
+Art. 118 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 118 - Os membros dos tribunais gozarão trinta dias de férias coletivas no período de 2 a 31 de janeiro e trinta dias de férias individuais em período a ser estabelecido de acordo com a conveniência do Tribunal de Justiça."
+
+Art. 119 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1774,6 +1830,8 @@ Subseção II
 
 Das Férias na Primeira Instância
 
+Art. 120 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 120 - Os magistrados de primeiro grau gozarão trinta dias de férias coletivas no período de 2 a 31 de janeiro e trinta dias de férias individuais em período a ser estabelecido de acordo com a conveniência do Tribunal de Justiça.
@@ -1785,6 +1843,8 @@ Dispositivo revogado:
 § 3º - As férias individuais só serão concedidas por períodos correspondentes aos das férias coletivas não gozadas.
 
 § 4º - As férias individuais não serão concedidas concomitantemente ao Juiz a quem caiba substituir e ao que deva ser substituído."
+
+Art. 121 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1807,6 +1867,8 @@ VII - as causas e os atos processuais referentes ao Juizado da Infância e da Ju
 VIII - todas as causas que a lei federal determinar;
 
 IX - os conflitos de competência, em casos de réus presos ou quando pendente pedido de liminar."
+
+Art. 122 - (Revogado)
 
 Dispositivo revogado:
 
@@ -2348,6 +2410,8 @@ a partir da data em que o Tribunal tomou conhecimento do fato.
 
 § 4º - A prorrogação do prazo de conclusão do processo administrativo disciplinar, prevista no § 9º - do art. 158, não impede o início da contagem do prazo prescricional de que trata o § 3º.
 
+Art. 161 -. (Revogado)
+
 Dispositivo revogado:
 
 "Concluída a sindicância, se apurados o descumprimento de dever ou o cometimento de falta funcional por parte do magistrado, o Corregedor-Geral de Justiça, em despacho, resumirá a acusação, mencionando e classificando os fatos, e encaminhará os autos ao Presidente da Corte Superior para instauração de processo administrativo, de conformidade com o que dispõe o Regimento Interno do Tribunal de Justiça"
@@ -2379,6 +2443,8 @@ II - Juiz de Direito de Primeira Entrância;
 III - Juiz de Direito de Segunda Entrância;
 
 IV - Juiz de Direito de Entrância Especial;
+
+V - (Revogado)
 
 Dispositivo revogado:
 
@@ -2533,6 +2599,8 @@ Art. 173 - Para a promoção por merecimento, será organizada, quando possível
 § 2º - Não havendo candidatos na situação prevista no § 1º ou se todos os que houver forem recusados, poderão ser votados, para a organização da lista de promoção, os demais candidatos.
 
 § 3º - Em qualquer das votações previstas nos §§ 1º e 2º, verificar-se-á previamente a existência de remanescentes de listas anteriores, cujos nomes serão apreciados com preferência sobre os não remanescentes, em escrutínio distinto, observadas as exigências previstas no caput deste artigo.
+
+§ 4º - (Revogado)
 
 Dispositivo revogado:
 
@@ -2884,17 +2952,23 @@ Art. 204 - (Vetado).
 
 § 1º - (Vetado).
 
+§ 2º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 2º - O Conselho Permanente de Justiça, uma vez constituído, funcionará durante três meses consecutivos."
 
 (Parágrafo vetado pelo Governador. Veto rejeitado pela ALMG em 22/5/2001.)
 
+§ 3º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 3º - Se, na convocação, estiver impedido de funcionar algum dos Juízes, será sorteado outro oficial para substituí-lo."
 
 (Parágrafo vetado pelo Governador. Veto rejeitado pela ALMG em 22/5/2001.)
+
+§ 4º - (Revogado)
 
 Dispositivo revogado:
 
@@ -3058,6 +3132,8 @@ Do Compromisso, da Posse e do Exercício
 
 Art. 215 - Nenhum magistrado ou servidor da Justiça Militar poderá tomar posse e entrar em exercício sem que tenha prestado compromisso de fiel cumprimento de seus deveres e suas atribuições.
 
+Parágrafo único - (Revogado)
+
 Dispositivo revogado:
 
 "Parágrafo único - Para a posse, serão apresentados os seguintes documentos:
@@ -3116,9 +3192,13 @@ IV - o Juiz Militar, por oficial do posto de Coronel da Polícia Militar ou do C
 
 V - o Juiz de Direito Titular do Juízo Militar, pelo Juiz de Direito Substituto;
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - o Presidente do Conselho Especial de Justiça pelo imediato em posto ou antiguidade se for oficial superior;"
+
+VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -3142,15 +3222,21 @@ Art. 223 - Constitui infração disciplinar a violação da disciplina judiciár
 
 Art. 224 - Na aplicação das penas disciplinares, serão consideradas a natureza e a gravidade da infração e os danos que dela advierem para o serviço judiciário militar.
 
+Art. 225 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 225 - A pena de repreensão ao servidor será aplicada por escrito, em caráter sigiloso ou não, nos casos de desobediência e não-cumprimento dos deveres funcionais ou descortesia no trato com autoridades ou com outras pessoas, no exercício da função."
+
+Art. 226 - (Revogado)
 
 Dispositivo revogado:
 
 "Art. 226 - A pena de suspensão, que não excederá, cada vez, a trinta dias, será aplicada ao servidor em caso de falta grave ou reincidência.
 
 Parágrafo único - Quando houver conveniência para o serviço, a pena de suspensão poderá ser convertida em multa correspondente a 50% (cinqüenta por cento) do vencimento diário, multiplicado pelo número de dias de punição, obrigado o punido a permanecer em serviço."
+
+Art. 227 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3217,6 +3303,8 @@ Art. 237 - São órgãos auxiliares dos Tribunais:
 I - a Secretaria do Tribunal de Justiça;
 
 II a Secretaria da Corregedoria-Geral de Justiça;
+
+III - (Revogado)
 
 Dispositivo revogado:
 
@@ -3292,13 +3380,19 @@ Capítulo III
 
 Da Secretaria do Tribunal de Alçada
 
+Art. 244 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 244 - O Tribunal de Alçada estabelecerá, por meio de regulamento, a organização e as atribuições de sua Secretaria."
 
+Art. 245 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 245 - O Quadro de Servidores da Secretaria é o fixado em lei de iniciativa do Tribunal de Justiça, consoante proposta do Tribunal de Alçada."
+
+Art. 246 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3424,6 +3518,8 @@ Dispositivo revogado:
 
 § 2º - Expedido o provimento a que se refere o § 1º, o Presidente do Tribunal de Justiça nomeará, para a realização do concurso, comissão composta pelo 2º-Vice-Presidente, que a presidirá, e por mais dois Desembargadores, a qual será secretariada por um servidor efetivo do Poder Judiciário."
 
+Art. 259 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 259 - O servidor nomeado será empossado pelo 2º-Vice-Presidente e entrará em exercício no prazo máximo de trinta dias, apresentando-se ao Juiz Diretor do Foro da comarca para a qual for designado.
@@ -3469,6 +3565,8 @@ Art. 262 - É vedada a acumulação de férias, salvo se motivada por necessidad
 Seção IV
 
 Das Licenças
+
+Art. 263 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3676,6 +3774,8 @@ Art. 289 - As penas disciplinares serão aplicadas:
 
 I - pelo Presidente do Tribunal, por proposição do Corregedor-Geral de Justiça ou do Diretor do Foro, quando se tratar de demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão ou destituição de função comissionada imposta aos servidores lotados nas Secretarias do Tribunal de Justiça e da Corregedoria-Geral de Justiça e nos órgãos auxiliares da Justiça de primeiro grau;
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - pelo Presidente do Tribunal de Alçada, quando se tratar de demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão, destituição de função comissionada, suspensão ou advertência impostas aos servidores da Secretaria do Tribunal de Alçada;"
@@ -3815,6 +3915,8 @@ Capítulo III
 Do Afastamento Preventivo
 
 Art. 296 - Como medida cautelar e a fim de que o servidor processado não venha a influir na apuração dos fatos e prejudicar a coleta de provas, a autoridade instauradora do processo disciplinar poderá, mediante despacho fundamentado, por requerimento da comissão processante, determinar o seu afastamento do exercício das funções do cargo, por sessenta dias, sem prejuízo da remuneração.
+
+§ 1º - (Revogado)
 
 Dispositivo revogado:
 
@@ -4152,6 +4254,8 @@ Parágrafo único - Para os fins previstos nos arts. 38 e 44 da lei a que se ref
 
 (Expressão "Corte Superior do Tribunal de Justiça" substituída pela expressão "órgão competente do Tribunal de Justiça" pelo art. 111 da Lei Complementar nº 135, de 27/6/2014.)
 
+Art. 317 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 317 - O Diretor do Foro comunicará imediatamente, à repartição local do sistema de previdência social federal, a entrada em exercício de titular de serviços notariais e de registro prevista no art. 23 da Lei nº 12.919, de 29 de junho de 1998.
@@ -4278,6 +4382,8 @@ Justiça Comum: cargos previstos e classificação das comarcas
 
 I.1 - Segunda Instância
 
+1 - Tribunal de Justiça 150 Desembargadores 2 -. 3 - (Vetado) (Revogado)
+
 (Nº de Desembargadores estabelecido pelo § 1º do art. 11 da L.C.nº 59, de 2001, de acordo com a redação dada pelo art. 8º da L.C. nº 105, de 2008.
 
 I.1.I - Juízes de Direito Auxiliares de Segundo Grau
@@ -4373,6 +4479,8 @@ Justiça Militar: cargos previstos
 III.1 - Segunda Instância
 
 (Art. 186 da Lei Complementar nº 59, de 2001, com redação dada pelo art. 2º da Lei Complementar nº 85, de 2005).
+
+4 - Tribunal de Justiça Militar 7 Juízes
 
 III.2 - Primeira Instância
 
