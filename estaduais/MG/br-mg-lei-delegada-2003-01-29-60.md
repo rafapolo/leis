@@ -170,6 +170,8 @@ e) 26 (vinte e seis) cargos de Supervisor Fazendário I, código EX-14, símbolo
 
 f) 86 (oitenta e seis) cargos de Supervisor Fazendário, código EX-17, símbolo F4, grau C.
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Ficam extintos, à medida em que forem sendo providos os cargos da Carreira de Auditoria e Controle Interno, de que trata a Lei nº 13.085, de 31 de dezembro de 1998, 20 (vinte) cargos de provimento em comissão de Inspetor da Fazenda, código EX-5, símbolo F-7, grau A, constantes no Anexo I – Quadro Específico de provimento em comissão, a que se refere o artigo 12 da Lei nº 6.762, de 23 de dezembro de 1975.”
