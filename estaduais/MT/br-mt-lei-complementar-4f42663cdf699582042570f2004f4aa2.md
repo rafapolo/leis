@@ -850,6 +850,8 @@ VI - produto oriundo de desbaste de floresta plantada, ou poda de frutíferas;
 
 VII - matéria-prima proveniente de corte de árvores ou podas urbanas devidamente autorizadas pelo órgão municipal;
 
+VIII - palmito _Orbignya oleifera_ Bur (babaçu, aguaçu). **__**
+
 Parágrafo único. A isenção não desobriga o interessado da comprovação junto ao órgão ambiental da origem e legitimidade da matéria-prima florestal ou dos resíduos.
 
 **Redação original.**
@@ -923,6 +925,8 @@ I - até (uma) UPF/MT por metro cúbico para madeira em tora a se calculada sobr
 II - até 0,75 (setenta e cinco centésimo) UPF/MT por estéreo para lenha a ser calculada sobre o consumo utilizado e/ou supressão realizada para fins comerciais, e até 0,10 (dez centésimos) UPF/MT por estéreo para lenha, quando não houver destinação comercial;
 
 III - até 1,5 (um e meia) UPF/MT por metro cúbico de carvão, excetuado aquele produzido utilizando-se resíduos de madeira;
+
+IV - até 0,15 (quinze centésimos) UPF/MT por cabeça explorada de palmito. **__**
 
 Parágrafo único A Taxa de Reposição Florestal é devida pelas pessoas físicas ou jurídicas obrigadas a promoverem a reposição florestal, que optarem pela forma de cumprimento prevista no inciso IV do art. 53 desta Lei Complementar **_(Renumerado de § 1º para § único e com nova redação dada pela LC_** [**_698/2021_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/d52df8648ccf16c004258712006af1e0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20698%2C%20DE%2013%20DE)**_)_**
 
