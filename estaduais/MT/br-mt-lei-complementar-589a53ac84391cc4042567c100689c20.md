@@ -762,7 +762,11 @@ XIX - nos casos de construção, instalação e operacionalização de estabelec
 
 § 2º Com base en justificativa técnica adequada e em função da magnitude das alterações ambientais efetivas ou potenciais decorrentes de sua implantação, a SEMA poderá determinar a elaboração dos Estudos de Impacto Ambiental - EIA e do respectivo Relatório de Impacto Ambiental - RIMA, para atividades não referidas nos incisos deste artigo ou com potência, consumo ou área inferiores à nele exigidas.
 
+**Art. 24-A** No licenciamento ambiental de atividades, obras e empreendimentos relacionados à produção de álcool e açúcar, sujeitos à obtenção da Licença Prévia - LP, Licença de Instalação - LI e Licença de Operação - LO, no âmbito da Secretaria de Estado do Meio Ambiente de Mato Grosso (SEMA/MT), ficam dispensadas de Estudo de Impacto Ambiental e Relatório de Impacto Ambiental, a reforma ou a ampliação de edificação, a modificação, a substituição de equipamento ou a ampliação da atividade de produção de açúcar ou de álcool, desde que essas alternativas impliquem uma capacidade de moagem inferior a 200.000 toneladas/ano de cana-de-açúcar. **__**
+
 Parágrafo único. As atividades, obras e empreendimentos enquadrados nas condições previstas neste artigo estão sujeitos e condicionados, nos termos da legislação em vigor, ao cumprimento das exigências legais de proteção aos recursos naturais, que deverão constar das licenças ambientais.
+
+**Art. 24-B** Estão sujeitos à Avaliação de Impacto Ambiental, mediante a apresentação de Relatório Ambiental Simplificado - RAS e Plano de Controle Ambiental - PCA, as atividades, obras e empreendimentos relacionados à produção de álcool e açúcar que pretendam, dentre outros: **__**
 
 I - reformar ou ampliar edificação, modificar, substituir equipamento ou ampliar a atividade de produção de açúcar ou de álcool, desde que essas alternativas impliquem uma capacidade de moagem compreendida entre 200.000 toneladas/ano de cana-de-açúcar até 1.500.000 toneladas/ano;
 
@@ -773,6 +777,10 @@ III - substituir total ou parcialmente o processo produtivo de açúcar para ál
 IV - ampliar instalações ou área de plantio em área de interesse ambiental, conforme listagem descrita no Anexo I.
 
 Parágrafo único. Se no decorrer da análise do Plano de Controle Ambiental - PCA e do Relatório Ambiental Simplificado - RAS o órgão ambiental considerar que se trata de atividade ou empreendimento com significativo impacto ambiental, o licenciamento deverá ser realizado através de apresentação de Estudo de Impacto Ambiental (EIA) e Relatório de Impacto do Meio Ambiente (RIMA).
+
+**Art. 24-C** Os empreendimentos cuja quantidade for igual ou maior a 1.500.000 toneladas/ano de cana-de-açúcar deverão solicitar, previamente, à SEMA a elaboração de Termo de Referência. **__**
+
+**Art. 24-D** Os empreendimentos sucroalcooleiros implantados sem licenciamento ambiental estão sujeitos à aplicação das sanções administrativas previstas na legislação em vigor, salvo se solicitada a regularização à SEMA. **__**
 
 § 1º A regularização dos empreendimentos não licenciados estará condicionada às exigências definidas em Termo de Compromisso a ser celebrado com a SEMA.
 
