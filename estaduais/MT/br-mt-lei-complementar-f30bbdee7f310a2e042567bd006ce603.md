@@ -2116,6 +2116,8 @@ c) Auxílio-funeral;
 
 d) auxílio-reclusão.
 
+§ 1º _(revogado)_ **__**
+
 **Redação original.**
 
 § 1º As aposentadorias e pensão serão concedidas e mantidas pelos órgãos ou entidades aos quais se encontram vinculados servidores, observando-se o disposto nos artigos 213 e 248, desta lei.
