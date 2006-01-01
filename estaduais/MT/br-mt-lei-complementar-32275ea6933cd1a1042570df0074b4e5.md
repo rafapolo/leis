@@ -1110,6 +1110,8 @@ Parágrafo único. O militar que contar com mais de 30 (trinta) anos de contribu
 
 **Art. 116** O militar que não tenha sido promovido nos últimos 06 (seis) anos, e conte com no mínimo 25 (vinte e cinco) e no máximo 30 (trinta) anos de contribuição se do sexo masculino, e no mínimo 20 (vinte) e no máximo 25 (vinte e cinco) anos se do sexo feminino, será transferido compulsoriamente para a reserva remunerada com subsídio proporcional ao seu tempo de contribuição quando o número de vagas de seu posto ou graduação estiver completo, devendo este ser escolhido pelo Governador dentre aqueles que contem com mais de 15 (quinze) anos na corporação.
 
+Parágrafo único. Aplica-se o disposto no _caput_ aos militares que contem com mais de 30 (trinta) anos de contribuição, se do sexo masculino, e 25 (vinte e cinco) anos de contribuição, se do sexo feminino, devendo nestes casos a transferência compulsória para a reserva remunerada se dar com subsídio integral. **__**
+
 **Art. 117** A transferência para reserva remunerada poderá ser suspensa na vigência do estado de guerra, estado de defesa, estado de sítio ou em caso de mobilização.
 
 **Art. 118** O militar da reserva remunerada poderá ser convocado para o serviço ativo, por ato do Governador do Estado, nos casos previstos em lei bem como para compor Conselho de Justificação ou para ser encarregado de Inquérito Policial Militar **_(Nova redação dada pela_** [**_LC 279/07_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0a417d85122e9126042573540052c95f?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20279%2C)**_)_**
