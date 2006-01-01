@@ -128,7 +128,7 @@ XIV - doações a qualquer título;
 
 XV - outras receitas destinadas ao FEMAM.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A declaração a que se refere o _caput_ deste artigo deverá ser subscrita pelo proprietário e seu responsável técnico, devendo ser protocolizada junto à SEMA no prazo máximo de 60 (sessenta) dias a contar da data da publicação desta lei complementar. **__**
 
 **Redação original.**
 
@@ -302,11 +302,13 @@ Art. 65 Na planície alagável do Pantanal não será permitido nenhum tipo de d
 
 (...)
 
-Art. 68 [redação anterior não preservada na fonte]
+Art. 68 A introdução e reintrodução de exemplares da fauna nativa em ambientes naturais serão definidas em lei. **__**
 
 **Redação original.**
 
 Art. 68 (...)
+
+Parágrafo único _(Revogado)_ **__**
 
 **Redação original.**
 
@@ -458,7 +460,7 @@ Art. 112 Os produtos e subprodutos perecíveis apreendidos pela fiscalização s
 
 Art. 113 Tratando-se de apreensão de substâncias ou produtos tóxicos, perigosos ou nocivos à saúde humana ou ao meio ambiente, as medidas a serem adotadas, seja destinação final ou destruição, serão determinadas pelo órgão ambiental e correrão às expensas do infrator.
 
-Art. 114 [redação anterior não preservada na fonte]
+Art. 114 Os veículos e as embarcações utilizados na prática de infração, apreendidos pela autoridade competente, somente serão liberados mediante o pagamento da multa ou após o deferimento da defesa administrativa, podendo ser os bens confiados a fiel depositário na forma da legislação federal vigente. **__**
 
 **Redação original.**
 

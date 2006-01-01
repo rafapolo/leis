@@ -1244,9 +1244,13 @@ III - programas de educação ambiental e conscientização popular voltadas par
 
 Parágrafo único. (VETADO)
 
+**Art. 68** A introdução e reintrodução de exemplares da fauna nativa em ambientes naturais serão definidas em lei. **__**
+
 **Redação original.**
 
 **Art. 68** A introdução e reintrodução de exemplares da fauna nativa em ambientes naturais somente será permitida mediante autorização expressa da FEMA.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -1777,6 +1781,8 @@ Parágrafo único. A penalidade de interdição temporária ou definitiva será 
 Art. 113 A imposição da penalidade de interdição, se definitiva, acarreta a cassação da licença e, se temporária, sua suspensão pelo período em que durar a interdição.
 
 Parágrafo único. A atividade que tiver a sua licença cassada somente poderá requerer nova licença após ter cumprido todas as exigências do órgão ambiental.
+
+**Art. 114** Os veículos e as embarcações utilizados na prática de infração, apreendidos pela autoridade competente, somente serão liberados mediante o pagamento da multa ou após o deferimento da defesa administrativa, podendo ser os bens confiados a fiel depositário na forma da legislação federal vigente. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
