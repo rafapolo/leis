@@ -366,6 +366,8 @@ Parágrafo único Os cargos em comissão ocupados por servidores do quadro de ca
 
 **Redação anterior** dada pela LC [266/06](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/d796b7eb31f912bb04257264005c41e0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20266%2C%20DE%2029).
 
+**Art. 45** _(revogado)_ __
+
 **Redação original.**
 
 Art. 45 A exoneração de cargo em comissão dar-se-á:
@@ -446,6 +448,8 @@ Art. 53. Redistribuição é o deslocamento do servidor sem o respectivo cargo, 
 
 **Da Substituição**
 
+**Art. 54** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 54 Os servidores investidos em função de direção ou chefia, e os ocupantes de cargos em comissão, terão substitutos indicados no regimento interno ou, no caso de omissão, previamente designados pela autoridade competente.
@@ -453,6 +457,8 @@ Art. 54 Os servidores investidos em função de direção ou chefia, e os ocupan
 § 1º O substituto assumirá automaticamente o exercício do cargo ou função de direção ou chefia, nos afastamentos ou impedimentos regulamentares do titular.
 
 § 2º - Vetado.
+
+**Art. 55** _(revogado)_ **__**
 
 **Redação original.**
 

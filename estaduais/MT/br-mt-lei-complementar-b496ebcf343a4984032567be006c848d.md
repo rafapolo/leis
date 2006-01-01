@@ -238,6 +238,8 @@ IX - Formação em serviço de Professores Leigos;
 
 Parágrafo único. Não se preencherá vaga, nem se abrirá concurso na Administração Direta, Autárquica e Fundacional sem que se verifique previamente no órgão de redistribuição de pessoal da Secretaria de Administração a existência de servidor qualificado a aproveitar.
 
+**Art. 28** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 28 Os cargos comissionados são de livre escolha do Governador e o seu provimento obedecerá os seguintes critérios:
