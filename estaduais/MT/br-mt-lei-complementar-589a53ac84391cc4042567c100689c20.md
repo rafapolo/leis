@@ -332,7 +332,7 @@ III - resultados da cobrança pelo uso da água;
 
 IV - receitas provenientes de condenação judicial;
 
-V – [redação anterior não preservada na fonte]
+V – 40% (quarenta por cento) do total das receitas provenientes de compensação financeira que o Estado receber em decorrência dos aproveitamentos hidroenergéticos ou pela exploração de petróleo, gás natural e recursos minerais, no exercício de 2006 e 50% (cinqüenta por cento) a partir do exercício de 2007, nos termos da legislação federal; **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -375,6 +375,10 @@ XV - outras receitas destinadas ao FEMAM.
 § 4º Os recursos mencionados no inciso IV serão aplicados necessariamente em ações que visem à restauração de bens lesados, enquanto que os mencionados nos incisos subseqüentes poderão ser aplicados na defesa e preservação do meio ambiente, bem como no funcionamento e custeio do órgão ambiental estadual. **__**
 
 § 5º As receitas provenientes de multas inerentes a atividade ambiental serão aplicadas preferencialmente onde ocorreram os danos objeto das autuações. **_(__Nova redação dada pela LC_** [**_232/05_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)**_)_**
+
+§ 6º Ficam garantidos à Secretaria de Estado de Indústria, Comércio, Minas e Energia - SICME e à Companhia de Mineração do Estado de Mato Grosso - METAMAT os 60% (sessenta por cento) dos recursos que integralizam o total das receitas mencionadas no inciso V, no exercício de 2006 e 50% (cinqüenta por cento) a partir de 2007, divididos entre ambas em percentuais a serem estabelecidos em Decreto. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
+
+§ 7º No exercício financeiro de 2006, os recursos de que trata o inciso V, no que se refere àqueles decorrentes da exploração do petróleo bruto e gás natural, serão utilizados para a pavimentação de rodovias. **__**
 
 **Redação anterior,** artigo revogado pela [LC 214/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/635d6837e73434a90425702d0058fc80?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20214%2C%20DE%2023%20DE)
 

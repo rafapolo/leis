@@ -102,7 +102,7 @@ III - resultados da cobrança pelo uso da água;
 
 IV - receitas provenientes de condenação judicial;
 
-V – [redação anterior não preservada na fonte]
+V – 40% (quarenta por cento) do total das receitas provenientes de compensação financeira que o Estado receber em decorrência dos aproveitamentos hidroenergéticos ou pela exploração de petróleo, gás natural e recursos minerais, no exercício de 2006 e 50% (cinqüenta por cento) a partir do exercício de 2007, nos termos da legislação federal; **__**
 
 **Redação original.**
 
@@ -141,6 +141,10 @@ XV - outras receitas destinadas ao FEMAM.
 § 4º Os recursos mencionados no inciso IV serão aplicados necessariamente em ações que visem à restauração de bens lesados, enquanto que os mencionados nos incisos subseqüentes poderão ser aplicados na defesa e preservação do meio ambiente, bem como no funcionamento e custeio do órgão ambiental estadual.
 
 § 5º As receitas provenientes de multas inerentes a atividade ambiental serão aplicadas preferencialmente onde ocorreram os danos objeto das autuações.
+
+§ 6º Ficam garantidos à Secretaria de Estado de Indústria, Comércio, Minas e Energia - SICME e à Companhia de Mineração do Estado de Mato Grosso - METAMAT os 60% (sessenta por cento) dos recursos que integralizam o total das receitas mencionadas no inciso V, no exercício de 2006 e 50% (cinqüenta por cento) a partir de 2007, divididos entre ambas em percentuais a serem estabelecidos em Decreto. **__**
+
+§ 7º No exercício financeiro de 2006, os recursos de que trata o inciso V, no que se refere àqueles decorrentes da exploração do petróleo bruto e gás natural, serão utilizados para a pavimentação de rodovias. **__**
 
 Art. 10 O FEMAM será presidido pelo Secretário de Estado do Meio Ambiente e terá um Diretor Executivo que fará seu gerenciamento administrativo, financeiro e contábil.
 
