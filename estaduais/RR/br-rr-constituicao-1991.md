@@ -58,6 +58,8 @@ II - convocar Secretários de Estado, dirigentes de autarquias, empresas públic
 
 Seção II Das Atribuições do Poder Legislativo
 
+Art. 32 [redação anterior não preservada na fonte]
+
 Seção III Dos Deputados
 
 Art. 34. Os Deputados são invioláveis, por suas opiniões, palavras e votos. Art. 34. Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.. § 1º Desde a expedição do diploma, os membros da Assembleia Legislativa não poderão ser presos, salvo em flagrante de crime inafiançável, nem processados criminalmente sem prévia licença do Plenário, mediante aprovação de 2/3 (dois terços) dos seus membros. § 1º Os Deputados, desde a expedição do diploma, serão submetidos a julgamento perante o Tribunal de Justiça de Roraima.. § 2º O indeferimento do pedido de licença, ou ausência de liberação, suspende a prescrição enquanto durar o mandato. § 2º Desde a expedição do diploma, os membros da Assembleia Legislativa não poderão ser presos, salvo em flagrante de crime inafiançável; nesse caso, os autos serão remetidos dentro de vinte e quatro horas ao Poder Legislativo, para que, pelo voto da maioria de seus membros, resolvam sobre a prisão.. § 3º No caso de flagrante de crime inafiançável, os autos serão remetidos dentro de 24(vinte e quatro) horas a Assembleia Legislativa para que, pelo voto secreto da maioria absoluta, resolva sobre a prisão e autorize, ou não, a formação da culpa. § 3º Recebida a denúncia contra o Deputado, por crime ocorrido após a diplomação, o Tribunal de Justiça de Roraima dará ciência à Assembleia Legislativa, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação.. § 4º Os Deputados serão submetidos a julgamento perante o Tribunal de Justiça do Estado.
@@ -71,6 +73,8 @@ Art. 37. Não perderá o mandato o Deputado: I - investido na função de Minist
 Seção IV Do Processo Legislativo
 
 Art. 38. O processo legislativo compreende a elaboração de: I - Emendas à Constituição; II - Leis Complementares; III - Leis Ordinárias; III - A - Leis Delegadas;. IV - Decretos Legislativos; e
+
+IV - [redação anterior não preservada na fonte]
 
 Seção V Da Consultoria da Assembleia Legislativa Da Procuradoria Geral da Assembleia Legislativa
 
