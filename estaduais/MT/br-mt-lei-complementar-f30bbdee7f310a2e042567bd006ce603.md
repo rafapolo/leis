@@ -136,7 +136,7 @@ Parágrafo único Os demais requisitos para o ingresso e o desenvolvimento do se
 
 **Art. 15**. O concurso público terá validade de até 02 (dois) anos, podendo ser prorrogada uma única vez, por igual período.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O prazo de validade do concurso e as condições de sua realização serão fixados em edital que será publicado no Diário Oficial do Estado. **__**
 
 **Redação original.**
 
