@@ -1597,7 +1597,7 @@ V – os partidos políticos com representação na Assembleia Legislativa;
 
 VI – as federações sindicais e as entidades de classe de âmbito estadual;
 
-VII – o Prefeito, a Mesa da Câmara ou um quarto dos Vereadores, o representante do Ministério Público, a Subseção da Ordem dos Advogados do Brasil e as associações representativas de classe ou da comunidade, quando se tratar de lei ou ato normativo municipal.
+VII – o Prefeito, a Mesa da Câmara ou um quarto dos Vereadores, o representante do Ministério Público, a subseção da Ordem dos Advogados do Brasil, os sindicatos e as associações representativas de classe ou da comunidade, quando se tratar de lei ou ato normativo municipal..
 
 § 1º O Procurador-Geral de Justiça deverá ser previamente ouvido nas ações de inconstitucionalidade.
 
