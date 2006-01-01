@@ -707,6 +707,7 @@ de representações atribuídas aos Membros da Comissão Executiva, aos
 Presidentes das Comissões Permanentes e aos Líderes Partidário,
 observado o disposto no artigo 37, inciso XI da Constituição Federal, na
 redação dada pela Emenda Constitucional nº. 41, de 19 de dezembro de
+2003.
 § 2º. considerar-se-á alterado o subsídio vigente, no valor correspondente
 a setenta e cinco por cento do subsídio dos Deputados Estaduais, sempre
 que a Assembléia Legislativa Estadual promova, a qualquer tempo, nova
