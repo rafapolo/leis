@@ -2084,7 +2084,7 @@ b) Auxílio-natalidade;
 
 c) salário-famílía;
 
-d) [redação anterior não preservada na fonte]
+d) licença à gestante, à adotante e licença-paternidade; **__**
 
 **Redação anterior** dada pela LC 124/03.
 
