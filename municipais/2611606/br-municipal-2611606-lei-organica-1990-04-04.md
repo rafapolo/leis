@@ -701,6 +701,7 @@ Regional Eleitoral.
 Art. 45 - O Vereador perceberá a remuneração fixada pela Câmara Municipal,
 observados os critérios estabelecidos nesta Lei Orgânica e os limites definidos
 nos artigos 29, Inciso VI e 37, Inciso XI, respectivamente, da Constituição Federal.
+
 § 1º - É vedada a concessão de gratificações, de qualquer natureza,
 inclusive pelas convocações extraordinárias, ressalvadas as gratificações
 de representações atribuídas aos Membros da Comissão Executiva, aos
@@ -713,6 +714,7 @@ a setenta e cinco por cento do subsídio dos Deputados Estaduais, sempre
 que a Assembléia Legislativa Estadual promova, a qualquer tempo, nova
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
+fixação dos subsídios dos seus respectivos Deputados;.
 § 3º. considera-se mantido o subsídio vigente, na hipótese de não se
 proceder à respectiva fixação na época própria, atualizado o valor
 monetário conforme estabelecer norma municipal específica. (alterado
