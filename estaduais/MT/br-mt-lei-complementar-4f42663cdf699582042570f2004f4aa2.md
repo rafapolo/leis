@@ -94,6 +94,8 @@ II - no pedido de autorização para queima controlada deverá constar a dimens�
 
 § 3º Dependendo das condições climáticas, o órgão ambiental estadual, poderá antecipar ou prorrogar o período de restrição ao uso do fogo, previsto no parágrafo anterior.
 
+§ 4º O uso do fogo em práticas agropastoris, desde que justificado, poderá ser autorizado pelo órgão ambiental do Estado no período proibitivo. **__**
+
 **Art. 11** A SEMA estimulará a criação de unidades de combate a incêndios florestais, nos municípios, propriedades ou empresas, além de promover ações educativas, visando reduzir o emprego do fogo na limpeza e manejo de áreas.
 
 **Art. 12** Em caso de incêndio rural ou florestal, que não se possa extinguir com os recursos ordinários, compete não só ao funcionário florestal como a qualquer outra autoridade pública estadual ou municipal, requisitar os meios materiais e convocar as pessoas em condições de prestar auxílio.
