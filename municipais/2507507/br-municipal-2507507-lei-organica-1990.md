@@ -550,6 +550,7 @@ SEÇÃO IV
 Das Reuniões
 Art. 25 A Câmara Municipal de João Pessoa reunir-se-á, na sede do Município, anualmente de
 31 de janeiro a 30 de junho e de 26 de julho a 31 de dezembro.
+.
 § 1° As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil
 subsequente, quando recaírem em sábados, domingos e feriados.
 § 2° A sessão legislativa não será interrompida sem aprovação da lei de diretrizes orçamentárias.
