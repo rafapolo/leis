@@ -726,6 +726,10 @@ II – ADMINISTRAÇÃO INDIRETA
 
 4.1.1. Centro de Processamento de Dados do Estado de Mato Grosso – CEPROMAT.
 
+§ 1º A Secretaria de Estado de Administração é o órgão responsável pela orientação técnica em todos os assuntos que tratam de desenvolvimento organizacional, principalmente no que se refere à criação e revisão de estruturas organizacionais, no âmbito do Poder Executivo Estadual. **__**
+
+§ 2º Projetos de lei que tratam da criação de órgãos, cargos efetivos ou comissionados e empregos públicos na administração direta e indireta deverão, necessariamente, receber parecer técnico dos seguintes sistemas para sua correta viabilização: **__**
+
 I - Sistema de Desenvolvimento Organizacional;
 
 II - Sistema de Planejamento e Orçamento;
@@ -918,9 +922,15 @@ Art. 27 Compete à Secretaria de Estado de Indústria e Comércio exercer a pol�
 
 **Da Secretaria de Estado de Administração**
 
+**Art. 29** Compete à Secretaria de Estado de Administração - SAD, como órgão central dos sistemas de pessoal, aquisições, material e patrimônio, desenvolvimento organizacional, imprensa oficial e gestão de documentos do Estado, a proposição e execução das políticas vinculadas a estas atividades. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8efb342afce8c5f7042572590069d677?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20264%2C%20DE%2028)
+
 **Redação original.**
 
 Art. 29 Compete à Secretaria de Estado de Administração, como órgão central do Sistema de Administração Geral do Estado, a normatização, execução e controle das atividades ligadas a pessoal, material, patrimônio mobiliário e imobiliário.
+
+§ 1º Compete à unidade de desenvolvimento organizacional, propor novos modelos ou técnicas de gestão que possibilitem o aperfeiçoamento e a racionalização das estruturas organizacionais dos órgãos e entidades do Poder Executivo Estadual, assegurando a padronização das estruturas organizacionais. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8efb342afce8c5f7042572590069d677?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20264%2C%20DE%2028)
+
+§ 2º Compete, ainda, à Secretaria de Estado de Administração - SAD o gerenciamento das locações dos bens imóveis do Poder Executivo Estadual, sendo as receitas provenientes destes aluguéis destinados ao Fundo de Previdência Estadual - FUNPREV. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8efb342afce8c5f7042572590069d677?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20264%2C%20DE%2028)
 
 **Seção IX**
 
@@ -1099,6 +1109,8 @@ Parágrafo único. O produto financeiro da alienação de que trata este artigo 
 Palácio Paiaguás, em Cuiabá 16 de janeiro de 1992, 171º da Independência e 104º da República.
 
 **ANEXO ÚNICO**
+
+**__**
 
 **DA ADMINISTRAÇÃO INDIRETA**
 
