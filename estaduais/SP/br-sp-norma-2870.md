@@ -1,10 +1,10 @@
 # LEI Nº 10.982, DE 04 DE DEZEMBRO DE 2001
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 593, de 2001, do Deputado Carlos Sampaio - PSDB)
 
 ### _Autoriza e disciplina a prática desportiva da sinuca, bilhar e congêneres no Estado de São Paulo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decretae eu promulgo a seguinte lei:
 
@@ -12,13 +12,9 @@ Faço saber que a Assembléia Legislativa decretae eu promulgo a seguinte lei:
 
 **§ 1º -** Vetado.
 
-**§ 1° -** As modalidades referidas no "caput", em razão de seu caráter esportivo, poderão ser praticadas, exercitadas e disputadas por maiores de 14 (quartoze) anos, sem qualquer lugar público, aberto ou não, tais como bares, restaurantes, mercearias, sorveterias, padarias, lanchonetes, clubes desportivos e de lazer, salões de jogos e grêmios recreativos, dentre outros. (NR)
-
 **§ 2º -** Fica proibida a prática destas modalidades desportivas, quando realizadas mediante apostas, em espécie ou “in natura”, ou qualquer outra forma que as caracterizem ou possibilitem a sua tipificação como sendo jogos de azar.
 
 **Artigo 2º -** Vetado.
-
-Artigo 2° - A comercialização e locação das mesas de sinuca, bilhar e congêneres, independentemente do fim a que se destinan, só poderão ser feitas por empresas do ramo de diversões públicas, devidamente registradas, regularizadas e fiscalizadas por Órgãos Públicos do Estado.
 
 **Artigo 3º -** O Poder Executivo regulamentará esta lei no prazo de 60 (sessenta) dias.
 
