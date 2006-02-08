@@ -674,6 +674,8 @@ a) toda atividade nuclear em território nacional somente será admitida para fi
 
 b) [redação anterior não preservada na fonte]
 
+c) sob regime de permissão, são autorizadas a produção, a comercialização e a utilização de radioisótopos para pesquisa e uso médicos; [__](http://intranet2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=540999&PalavrasDestaque=)
+
 d) a responsabilidade civil por danos nucleares independe da existência de culpa; [_(Primitiva alínea c renomeada pela Emenda Constitucional nº 49, de 2006)_](http://intranet2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=540999&PalavrasDestaque=)
 
 XXIV - organizar, manter e executar a inspeção do trabalho;
@@ -4236,7 +4238,7 @@ III - a importação e exportação dos produtos e derivados básicos resultante
 
 IV - o transporte marítimo do petróleo bruto de origem nacional ou de derivados básicos de petróleo produzidos no País, bem assim o transporte, por meio de conduto, de petróleo bruto, seus derivados e gás natural de qualquer origem;
 
-V - [redação anterior não preservada na fonte]
+V - a pesquisa, a lavra, o enriquecimento, o reprocessamento, a industrialização e o comércio de minérios e minerais nucleares e seus derivados, com exceção dos radioisótopos cuja produção, comercialização e utilização poderão ser autorizadas sob regime de permissão, conforme as alíneas _b_ e _c_ do inciso XXIII do _caput_ do art. 21 desta Constituição Federal. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=540999&seqTexto=42678&PalavrasDestaque=)
 
 § 1º A União poderá contratar com empresas estatais ou privadas a realização das atividades previstas nos incisos I a IV deste artigo observadas as condições estabelecidas em lei. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354957&PalavrasDestaque=)
 

@@ -418,6 +418,8 @@ Parágrafo único. Esses crimes serão definidos em lei especial, que § 5º Apl
 
 Art. 90. O Governador será julgado nos crimes de responsabilidade Seção IV pela Assembleia Legislativa e, nos comuns, pelo Superior Tribunal Dos Secretários de Estado de Justiça, após admitida a acusação por dois terços dos membros da Assembleia.38 Art. 91. Os Secretários de Estado são auxiliares de confiança do Governador, responsáveis pelos atos que praticarem ou referen- (Declarado parcialmente inconstitucional na ADI nº 4775. Data da sessão darem no exercício do cargo. de julgamento: 19 de maio de 2017). Art. 92. Os Secretários de Estado serão escolhidos dentre brasileiros maiores de § 1º O Governador será afastado de suas funções: vinte e um anos de idade e no exercício dos direitos políticos.
 
+§ 1º [redação anterior não preservada na fonte]
+
 (Decisão proferida na ADI nº 4775, no dia 19 de maio de 2017, publicada no dia 10 de agosto de 2017, do DJE e no DOU).
 
 37 Arguida a inconstitucionalidade na ADI nº 143-4 a qual foi julgada extinta pelo STF. Ver ADI n° 143-4 no Anexo II. 38 Ver ADI nº 4775, no Anexo II. 39 Ver ADI nº 4775, no Anexo II. 40 Ver ADI nº 4775, no Anexo II.
