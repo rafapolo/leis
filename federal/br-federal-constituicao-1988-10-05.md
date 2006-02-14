@@ -1582,7 +1582,7 @@ III - receber o compromisso do Presidente e do Vice-Presidente da República;
 
 IV - conhecer do veto e sobre ele deliberar.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Cada uma das Casas reunir-se-á em sessões preparatórias, a partir de 1º de fevereiro, no primeiro ano da legislatura, para a posse de seus membros e eleição das respectivas Mesas, para mandato de 2 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=541079&PalavrasDestaque=)
 
 § 5º A Mesa do Congresso Nacional será presidida pelo Presidente do Senado Federal, e os demais cargos serão exercidos, alternadamente, pelos ocupantes de cargos equivalentes na Câmara dos Deputados e no Senado Federal.
 
@@ -1590,9 +1590,9 @@ IV - conhecer do veto e sobre ele deliberar.
 
 I - pelo Presidente do Senado Federal, em caso de decretação de estado de defesa ou de intervenção federal, de pedido de autorização para a decretação de estado de sítio e para o compromisso e a posse do Presidente e do Vice-Presidente da República;
 
-II - [redação anterior não preservada na fonte]
+II - pelo Presidente da República, pelos Presidentes da Câmara dos Deputados e do Senado Federal ou a requerimento da maioria dos membros de ambas as Casas, em caso de urgência ou interesse público relevante, em todas as hipóteses deste inciso com a aprovação da maioria absoluta de cada uma das Casas do Congresso Nacional. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=541079&PalavrasDestaque=)
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Na sessão legislativa extraordinária, o Congresso Nacional somente deliberará sobre a matéria para a qual foi convocado, ressalvada a hipótese do § 8º deste artigo, vedado o pagamento de parcela indenizatória, em razão da convocação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=541079&PalavrasDestaque=)
 
 § 8º Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
