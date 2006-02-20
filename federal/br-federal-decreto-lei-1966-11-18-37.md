@@ -312,6 +312,10 @@ II - o representante, no País, do transportador estrangeiro;
 
 III - o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
 
+c) o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora;
+
+d) o encomendante predeterminado que adquire mercadoria de procedência estrangeira de pessoa jurídica importadora.
+
 TÍTULO II
 
 CONTROLE ADUANEIRO
@@ -679,6 +683,8 @@ III - O comandante ou condutor de veículo nos casos do inciso anterior, quando 
 IV - A pessoa natural ou jurídica, em razão do despacho que promover, de qualquer mercadoria;
 
 V - conjunta ou isoladamente, o adquirente de mercadoria de procedência estrangeira, no caso da importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora;
+
+VI - conjunta ou isoladamente, o encomendante predeterminado que adquire mercadoria de procedência estrangeira de pessoa jurídica importadora.
 
 CAPÍTULO II
 
