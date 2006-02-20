@@ -1,8 +1,8 @@
 # LEI Nº 8.819, DE 10 DE JUNHO DE 1994
 
-### _Cria o Programa Estadual de Incentivo à Cultura, institui o Conselho de Desenvolvimento Cultural, e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria o Programa Estadual de Incentivo à Cultura, institui o Conselho de Desenvolvimento Cultural, e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
