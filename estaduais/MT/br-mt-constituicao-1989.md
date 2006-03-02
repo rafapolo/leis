@@ -324,6 +324,8 @@ Art. 92 A lei de Organização Judiciária, de iniciativa do Tribunal de Justiç
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+III - [redação anterior não preservada na fonte]
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
 Art. 94 Os juízes gozam das seguintes garantias: I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do Tribunal de Justiça ou de sentença judicial transitada em julgado; II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII, da Constituição Federal; III - irredutibilidade de vencimentos, observado, quanto à remuneração, o que dispõem os artigos 37, XI, 150, II, 153, III e 153, § 2º, I, da Constituição Federal e o disposto na Seção III, Capítulo V, deste Título.
@@ -854,9 +856,9 @@ Art. 256-C O Estado criará o Conselho Estadual de Turismo, organizado em câmar
 
 Seção III Do Desporto
 
-Art. 257 [redação anterior não preservada na fonte]
+Art. 257 É dever do Estado fomentar práticas desportivas, formais e não formais, como direito de cada um, observados: I - a autonomia das entidades desportivas, dirigentes e associações, quanto à sua organização e funcionamento; II - a destinação de recursos humanos, financeiros e materiais para a promoção do desporto educacional e, em casos específicos, para o desporto de alto rendimento; III - o tratamento diferenciado para o desporto não-profissional e profissional. IV - a proteção e o incentivo às manifestações desportivas de criação nacional.
 
-Art. 258 [redação anterior não preservada na fonte]
+Art. 258 As ações do Poder Público Estadual e Municipal e a destinação de recursos para o setor, priorizarão: I - o esporte amador e educacional; II - o lazer popular; III - a criação e a manutenção de instalações esportivas e recreativas nos programas e projetos de urbanização, moradia popular e nas unidades educacionais, exigindo igual participação da iniciativa privada. § 1º Caberá ao Estado e aos Municípios estabelecerem e desenvolverem planos e programas de construção e manutenção de equipamentos esportivos comunitários e escolares com alternativa de utilização para os portadores de deficiências. § 2º A destinação de recursos para o desporto profissional dar-se-á por meio de lei estadual e municipal específica.
 
 Art. 259 A promoção, o apoio e o incentivo aos esportes e ao lazer serão garantidos mediante: I - o incentivo e a pesquisa no campo da educação física e do lazer social; II - programas de construção, preservação e manutenção de áreas para a prática esportiva e o lazer comunitário; III - provimento, por profissionais habilitados na área específica, dos cargos atinentes à educação física e ao esporte, tanto nas instituições públicas como nas privadas.
 
