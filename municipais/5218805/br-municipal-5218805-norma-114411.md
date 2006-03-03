@@ -1727,8 +1727,6 @@ DOS CEMITÉRIOS**
 
 Art. 168. Os cemitérios do Município terão caráter secular, sendo livres a todos os cultos religiosos, administrados pela autoridade municipal, podendo os seus serviços ser objeto de concessão, observadas as disposições da Lei Orgânica e legislação federal pertinente à matéria.
 
-Art.168. Só haverá no Município cemitérios municipais, de caráter secular, livres a todos os cultos religiosos, sendo expressamente proibido qualquer outro tipo de cemitério.
-
 Parágrafo único. As associações religiosas e as particulares, poderão, na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Município.
 
 Art. 169. Os cemitérios municipais deverão conter:
