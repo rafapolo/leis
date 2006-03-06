@@ -6624,6 +6624,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Apontador | 15 |
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
 | Assistente Social | 05 |
+| Assistente Social | 35 |
 | Assistente Social de Família | 05 |
 | Auditor | 01 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
@@ -6653,9 +6654,16 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Posturas | 30 |
 | Fiscal de Posturas (I) | 15 40 |
 | Fiscal de Edificações e Loteamento | 10 |
+| Fiscal de Edificações e Loteamento (I) [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | 0515 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
+| Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 101525 |
+| Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 2030 |
 | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
+| Fiscal de Vigilância Sanitária (I) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 0717
+| Fiscal de Meio Ambiente (I) (Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | 0515Fiscal de Meio Ambiente (I) |
+| Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
 | Gari | 115 |
+| Guarda [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 130 280 |
 | Impressor Gráfico | 01 |
 | Instrumentista | 50 |
 | Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
@@ -6670,6 +6678,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Mecânico I [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Mecânico II [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 10 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
+| Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
 | Operador de Computador [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 10 |
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
@@ -6694,6 +6703,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
+| Zootecnista | 03 08 |
 
 **ANEXO V**
 
