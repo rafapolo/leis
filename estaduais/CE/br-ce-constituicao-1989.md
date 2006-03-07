@@ -290,11 +290,15 @@ b) [redação anterior não preservada na fonte]
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 41
 
-Art. 47 [redação anterior não preservada na fonte]
+TÍTULO V [redação anterior não preservada na fonte]
+
+Art. 47. A Assembleia Legislativa reunir-se-á, anualmente, de 2 § 5º A convocação extraordinária da Assembleia Legislativa far-se-á: de fevereiro a 17 de julho e de 1° de agosto a 22 de dezembro... I – pelo Presidente em caso de intervenção em Município e para com- § 1º As reuniões marcadas para essas datas serão transferidas para promisso e posse do Governador e Vice-Governador do Estado; o primeiro dia útil subsequente, quando recaírem em sábados,. domingos ou feriados. II – pelo Governador, pelo seu Presidente, ou a requerimento da § 2º No primeiro ano da legislatura serão realizadas sessões preparatórias, maioria dos seus membros, em caso de urgência ou de interesse a partir de primeiro de fevereiro, para posse dos Deputados diplomados e público relevante e urgente, em todas as hipóteses deste inciso eleição de seu órgão colegiado dirigente, com mandato de dois anos, vedada com aprovação da maioria absoluta da Assembleia. a recondução ao mesmo cargo no período imediato. § 2º No primeiro ano da legislatura, serão realizadas sessões preparatórias,. a partir de primeiro de fevereiro, para a posse dos Deputados diplomados e § 6º No período extraordinário, restringir-se-á a Assembleia a deliberar sobre eleição da Mesa Diretora, com mandato de dois anos, admitida a recondução a matéria para a qual tenha sido convocada.
 
 19 Ver Emenda Constitucional nº 88, de 21 de dezembro de 2016 (Novo Regime Fiscal). 20 Havia o questionamento na ADI nº 6715. No entanto, houve a perda do objeto questionado devido à EC nº105/2020 ter modificado o dispositivo impugnado.
 
 42 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
+
+§ 6º [redação anterior não preservada na fonte]
 
 I – autorizar referendo e convocar plebiscito de amplitude estadual; IX – fixar para cada exercício financeiro a remuneração do Gover- nador e do Vice-Governador, observados os disciplinamentos II – aprovar a intervenção estadual em Município; constitucionais;
 
