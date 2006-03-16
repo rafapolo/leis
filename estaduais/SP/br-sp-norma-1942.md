@@ -1,10 +1,10 @@
 # LEI Nº 11.387, DE 27 DE MAIO DE 2003
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 41, de 2003, do Deputado Djalma Bom - PT)
 
 ### _Dispõe sobre a apresentação, pelo Poder Executivo, de um Plano Diretor de Resíduos Sólidos para o Estado de São Paulo_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
