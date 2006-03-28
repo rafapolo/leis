@@ -140,6 +140,8 @@ Seção III Das Reuniões
 
 Art. 29 [redação anterior não preservada na fonte]
 
+Amazonas somente deliberará sobre a matéria para a qual foi convocada, vedado o pagamento de parcela indenizatória de qualquer natureza. § 7º No ato de posse, o Deputado prestará o juramento de manter, defender e cumprir a Constituição e as Leis da República e do Estado do Amazonas.
+
 Seção IV Das Comissões
 
 Art. 30. A Assembleia Legislativa terá comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no Regime Interno ou no ato de que resulta sua criação. § 1º Na constituição da Mesa e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares integrantes da Assembleia Legislativa. § 2º Cabe às Comissões, em razão da matéria de sua competência: I – discutir e votar parecer sobre projeto de lei que dispensar, na forma do Regimento, a deliberação do Plenário, salvo se houver recurso de um décimo dos membros da Casa; II – realizar audiências públicas com entidades da sociedade civil; III – convocar Secretários e demais autoridades estaduais para prestar informações sobre assuntos inerentes às suas atribuições; IV – receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas; V – solicitar depoimento ou informações de qualquer autoridade ou cidadão; VI – apreciar programas de investimentos, planos estaduais, regionais e setoriais de desenvolvimento e sobre eles emitir parecer.
