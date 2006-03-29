@@ -1277,6 +1277,7 @@ convocação extraordinária.
 Art. 50. A Assembleia
 Legislativa reunir-se-á, anualmente, na Capital do Estado, de 1.º de fevereiro
 a 16 de julho e de 1.º de agosto a 22 de dezembro, salvo prorrogação, ou
+convocação extraordinária.
 
 § 1.º A convocação
 extraordinária da Assembleia Legislativa caberá:
