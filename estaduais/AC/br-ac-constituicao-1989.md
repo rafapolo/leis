@@ -624,6 +624,8 @@
 
 **Art. 48.** A Assembleia Legislativa reunir-se-á, anualmente, na sede do Poder Legislativo, Palácio Senador José Guiomard dos Santos, Praça Eurico Dutra - Centro, na Capital do Estado, de quinze de fevereiro a trinta de junho e de primeiro de agosto a quinze de dezembro.
 
+**Art. 48.** A Assembléia Legislativa reunir-se-à, anualmente, na sede do Poder Legislativo, Palácio Senador José Guiomard dos Santos, Rua Arlindo Porto Leal, 241 - Centro, na capital do Estado do Acre, de 1º de fevereiro a 18 de julho e de 31 de julho a 23 de dezembro.
+
 **§ 1º** As reuniões marcadas para as datas fixadas neste artigo serão transferidas para o primeiro dia útil subsequente, quando caírem em sábados, domingos e feriados.
 
 **§ 2º** A sessão legislativa ordinária não será interrompida enquanto não for aprovado o Projeto de Lei de Diretrizes Orçamentárias.
