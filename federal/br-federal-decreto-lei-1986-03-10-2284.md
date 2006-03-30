@@ -110,6 +110,8 @@ II - excluir o rendimento real e o deságio concedido na primeira colocação de
 
 DOS VENCIMENTOS, SOLDOS, SALÁRIOS, PENSÕES E PROVENTOS
 
+Art 17. (Revogado)
+
 Art. 18. São convertidos em cruzados, em 1º de março de 1986, pela forma do artigo 19 e seu parágrafo único, os vencimentos, soldos e demais remunerações dos servidores públicos, bem assim os proventos de aposentadorias e as pensões.
 
 Art. 19. Todos os salários e remunerações serão convertidos em cruzados em 1º de março de 1986, pelo valor médio da remuneração real dos últimos seis meses segundo a fórmula do Anexo II, utilizando-se a tabela do Anexo III (Fatores de Atualização).
