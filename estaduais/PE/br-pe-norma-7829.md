@@ -178,7 +178,7 @@ XIX - Procuradoria Geral do Estado: exercer a representação jurídica, judicia
 
 XX - Gabinete Civil: promover a articulação direta do Executivo com os demais Poderes do Estado e com os Municípios; exercer a coordenação das atividades governamentais concernentes aos aspectos políticos, cívicos e de representação em nível estadual, regional e nacional; e coordenar e executar o processo de comunicação social.
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. As atribuições e competências dos órgãos e entidades integrantes da administração indireta são as definidas nos respectivos instrumentos de criação e regulação.
 
 Parágrafo único. Para fins de remuneração de seus dirigentes, em função da complexidade e gestão operacional, financeira e de pessoal, as autarquias e fundações são assim classificadas:
 

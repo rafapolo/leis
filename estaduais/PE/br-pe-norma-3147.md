@@ -52,7 +52,7 @@ Parágrafo único. Em decorrência do disposto no _caput_ deste artigo, ficam ex
 
 Art. 6º Ficam criados, no âmbito da Secretaria de Educação e Cultura, 4.000 (quatro mil) cargos públicos de Professor e 200 (duzentos) cargos públicos de Técnico Educacional, todos de provimento efetivo, estando autorizada a realização de concurso público de provas ou de provas e títulos para os respectivos provimentos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Aos ocupantes do cargo de Técnico Educacional, de que trata o _caput_ deste artigo, poderá ser atribuída gratificação pelo desempenho de função técnica, correspondente a 50% (cinqüenta por cento) do respectivo vencimento base, a ser concedida por Portaria do Secretário de Educação e Cultura.
 
 Art. 7° Fica concedido, excepcional e exclusivamente, no mês de outubro de 2005, "prêmio de valorização", no valor correspondente a 45% (quarenta e cinco por cento) do respectivo vencimento ou salário-base, aos servidores públicos do quadro próprio de pessoal permanente da Secretaria de Educação e Cultura – SEDUC, bem como aos empregados públicos e contratados por prazo determinado.
 

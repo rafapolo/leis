@@ -1162,7 +1162,9 @@ VII - às verbas de natureza meramente indenizatória;
 
 VIII - ao abono de permanência de que trata o art. 2º da Lei Complementar Estadual n° 56, de 30 de dezembro de 2003;
 
-§ 2º [redação anterior não preservada na fonte]
+IX - a parcela percebida em decorrência do exercício de cargo em comissão ou de função gratificada.
+
+§ 2º As parcelas remuneratórias de cargos comissionados ou funções gratificadas, quando percebidas por servidor público ocupante de cargo efetivo, a partir do mês de abril de 2006, não integrarão a base de incidência da contribuição previdenciária devida.
 
 § 3º [redação anterior não preservada na fonte]
 
@@ -1176,7 +1178,9 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A contribuição prevista no _caput_ deste artigo incidirá apenas sobre as parcelas de proventos de aposentadoria e de pensão que superem o dobro do limite máximo estabelecido para o benefício do regime geral de previdência social de que trata o art. 201 da Constituição Federal, quando o beneficiário for portador de doença incapacitante referida no §5º do art. 34 desta Lei Complementar.
+
+§ 4º (SUPRIMIDO) (Revogado)
 
 Art. 72. Os contribuintes das contribuições dos segurados e dos pensionistas para os fundos, criados por esta Lei Complementar, serão os titulares da percepção efetiva ou da disponibilidade econômica ou jurídica:
 
@@ -1209,6 +1213,8 @@ Art. 74 [redação anterior não preservada na fonte]
 Parágrafo único. Para os efeitos deste artigo, com relação à gratificação natalina, será observado o disposto no § 6º, do art. 69.
 
 Art. 75 [redação anterior não preservada na fonte]
+
+Parágrafo único. (SUPRIMIDO) (Revogado)
 
 Art. 76 [redação anterior não preservada na fonte]
 
