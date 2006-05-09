@@ -2838,6 +2838,10 @@ b) os que, como empregados, exerçam cargos no Sindicato mediante autorização 
 
 Art. 526. Os empregados do sindicato serão nomeados pela diretoria respectiva ad referendum da Assembléia Geral, não podendo recair tal nomeação nos que estiverem nas condições previstas nos itens "II", "IV", "V", "VI", "VII" e "VIII" do art. 530 e, na hipótese de o nomeado haver sido dirigente sindical, também nas do item "I" do mesmo artigo.
 
+Parágrafo único. (Revogado)
+
+§ 2º Aplicam-se ao empregado de entidade sindical os preceitos das leis de proteção do trabalho e de previdência social, inclusive o direito de associação em sindicato.
+
 Art. 527. Na sede de cada Sindicato haverá um livro de registro, autenticado pelo funcionário competente do Ministério do Trabalho, Indústria e Comércio e do qual deverão constar:
 
 a) tratando-se de sindicato de empregadores, a firma, individual ou coletiva, ou a denominação das empresas e sua sede, o nome, idade, estado civil, nacionalidade e residência dos respectivos sócios, ou, em se tratando de sociedade por ações, dos diretores, bem como a indicação desses dados quanto ao sócio ou diretor que representar a empresa no sindicato;
