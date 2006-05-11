@@ -2358,6 +2358,8 @@ VII - nos dias em que estiver comprovadamente realizando provas de exame vestibu
 
 VIII - pelo tempo que se fizer necessário, quando tiver que comparecer a juízo;
 
+IX - pelo tempo que se fizer necessário, quando, na qualidade de representante de entidade sindical, estiver participando de reunião oficial de organismo internacional do qual o Brasil seja membro;
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
