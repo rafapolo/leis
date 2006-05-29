@@ -74,6 +74,8 @@ CARREIRAS DA ÁREA DE CIÊNCIA E TECNOLOGIA
 
 Art. 17. Os cargos efetivos da Carreira de Pesquisa em Ciência e Tecnologia, da Carreira de Desenvolvimento Tecnológico e da Carreira de Gestão, Planejamento e Infra-Estrutura em Ciência e Tecnologia, de que trata a Lei nº 8.691, de 28 de julho de 1993, reestruturados na forma do Anexo II, têm sua correlação estabelecida no Anexo V.
 
+Parágrafo único. (Revogado)
+
 Art. 18. Ficam extintas a Gratificação de Atividades em Ciência e Tecnologia - GCT, de que trata o art. 22 da Lei nº 8.691, de 1993, e a Gratificação de Desempenho de Atividade de Ciência e Tecnologia - GDCT, de que tratam a Lei nº 9.638, de 20 de maio de 1998, e a Lei nº 9.647, de 26 de maio de 1998.
 
 Art. 19. Fica instituída a Gratificação de Desempenho de Atividade de Ciência e Tecnologia - GDACT, devida aos ocupantes dos cargos efetivos integrantes das carreiras de que trata o art. 17 desta Medida Provisória.
@@ -244,6 +246,8 @@ Art. 50. O Advogado-Geral da União editará os atos necessários ao cumprimento
 
 CARREIRAS E CARGOS DO BANCO CENTRAL DO BRASIL
 
+Art. 51. A Lei nº 9.650, de 27 de maio de 1998, passa a vigorar com as seguintes alterações: (Revogado)
+
 "Art. 3º São atribuições dos titulares do cargo de Analista do Banco Central do Brasil:
 
 I - formulação, implementação, acompanhamento e avaliação de planos, programas e projetos relativos a:
@@ -290,6 +294,8 @@ VI - orientação aos agentes do Sistema Financeiro e ao público em geral sobre
 
 VII - representação da Autarquia junto a órgãos governamentais e instituições internacionais; e
 
+VIII - atividades de natureza organizacional e outras a elas relacionadas." (NR) (Revogado)
+
 "Art. 4º São atribuições dos titulares do cargo de Procurador do Banco Central do Brasil:
 
 I - a representação judicial e extrajudicial do Banco Central do Brasil;
@@ -328,6 +334,8 @@ III - que requeiram profissionalização específica." (NR)
 
 § 1º A contribuição mensal do servidor ativo, inativo ou do pensionista será de um por cento a três por cento de sua remuneração, provento ou pensão, e a contribuição relativa aos dependentes não presumidos será de um por cento a cinco por cento da remuneração ou provento do servidor contribuinte.
 
+................................................................................." (NR) (Revogado)
+
 "Art. 17-A. Além das proibições previstas no art. 17, ao Procurador do Banco Central do Brasil também é proibido:
 
 I - exercer a advocacia fora das atribuições do respectivo cargo;
@@ -341,6 +349,8 @@ IV - exercer suas atribuições em processo, judicial ou administrativo, em que 
 V - participar de comissão ou banca de concurso e intervir no seu julgamento, quando concorrer parente consangüíneo ou afim, em linha reta ou colateral, até o segundo grau, bem como cônjuge ou companheiro.
 
 Parágrafo único. Devem os Procuradores do Banco Central do Brasil dar-se por impedidos nas hipóteses em que tenham proferido manifestação favorável à pretensão deduzida em juízo pela parte adversa e naquelas da legislação processual, cumprindo-lhes comunicar, de pronto, o seu impedimento ao respectivo superior hierárquico, visando à designação de substituto." (NR)
+
+Art. 52. (Revogado)
 
 Art. 53. Os ocupantes dos cargos de Analista do Banco Central do Brasil da Carreira de Especialista do Banco Central do Brasil e de Procurador do Banco Central do Brasil da Carreira Jurídica do Banco Central do Brasil são enquadrados, a partir de 1º de agosto de 2000, na forma do Anexo XV a esta Medida Provisória.
 
