@@ -564,7 +564,7 @@ I - pelo Governador do Estado ou a requerimento da maioria de seus membros, em c
 
 II - por seu Presidente, em caso de decretação de interven- ção em Município, bem como para o compromisso e posse do Governador e do Vice-Governador do Estado.
 
-§ 6° [redação anterior não preservada na fonte]
+§ 6° Na sessão legislativa extraordinária, a Assembleia Legis- lativa somente deliberará sobre a matéria para qual foi convocada, ressalvada a hipótese do § 7° deste artigo, vedado o pagamento de parcela indenizatória em razão da convocação.
 
 § 7° Havendo medidas provisórias em vigor na data de convocação extraordinária da Assembleia Legislativa, serão elas automaticamente incluídas na pauta da convocação.
 
