@@ -228,6 +228,8 @@ Art. 13 – (Vetado).
 
 Parágrafo único – (Vetado)
 
+Art. 13-A – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13-A – O servidor público ocupante de cargo de provimento efetivo do Poder Executivo do Estado de Minas Gerais que, em razão de concurso público posterior à publicação desta lei, ingressar em cargo da carreira da Advocacia Pública do Estado, com jornada equivalente à do cargo de origem, cuja remuneração, incluídos adicionais, gratificações e vantagens pessoais, for superior à remuneração do cargo de Procurador do Estado, poderá perceber a diferença a título de vantagem pessoal nominalmente identificada, sujeita exclusivamente à revisão geral da remuneração dos servidores estaduais.
@@ -613,6 +615,8 @@ Art. 47 – As tabelas de vencimento básico das carreiras de que trata esta lei
 Parágrafo único – Os vencimentos básicos dos cargos das carreiras de que trata esta lei complementar serão estabelecidos em tabelas que conterão valores diferenciados para as cargas horárias definidas nos arts. 5º e 34 desta lei complementar.
 
 Art. 48 – Fica assegurado ao servidor que for enquadrado nos termos do caput do art. 46 desta lei complementar o direito a que se refere o art. 115 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado.
+
+Art. 49 – (Revogado)
 
 Dispositivo revogado:
 

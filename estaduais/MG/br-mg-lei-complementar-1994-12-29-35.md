@@ -422,13 +422,19 @@ Seção I
 
 Dos Cargos de Provimento Efetivo da Carreira
 
+Art. 37 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 37 – A remuneração do cargo de Procurador da Fazenda Estadual é constituída do vencimento nos termos do anexo desta lei, da gratificação de que trata o art. 39 desta lei e dos adicionais por tempo de serviço, que serão calculados sobre a remuneração, integrando-a.”
 
+Art. 38 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 38 – O vencimento do Procurador da Fazenda Estadual guardará diferença de, no máximo, 10% (dez por cento) de uma para outra classe de carreira, a partir do fixado para o cargo de Procurador da Fazenda Estadual de Classe Especial, de valor não inferior a 75% (setenta e cinco por cento) do vencimento fixado para o cargo de Procurador-Geral da Fazenda Estadual.”
+
+Art. 39 – (Revogado)
 
 Dispositivo revogado:
 

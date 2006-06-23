@@ -526,9 +526,13 @@ Seção I
 
 Dos Cargos de Provimento Efetivo da Carreira
 
+Art. 36 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 36 – A remuneração do cargo de Procurador do Estado, a qual será assegurada para efeito de aposentadoria, é constituída do vencimento, da gratificação de que trata o art. 38 desta lei e dos adicionais por tempo de serviço, que serão calculados sobre a remuneração.”
+
+Art. 37 – (Revogado)
 
 Dispositivo revogado:
 
@@ -853,6 +857,8 @@ Art. 82 – Os vencimentos das classes da carreira de Procurador do Estado e dos
 Parágrafo único – Sobre os valores dos vencimentos dos cargos de que trata este artigo, constantes no anexo desta lei, incidem, na mesma data de vigência e no mesmo índice percentual, os reajustamentos gerais concedidos aos servidores públicos estaduais, a partir da data de encaminhamento deste projeto de lei complementar à Assembléia Legislativa do Estado.
 
 Art. 83 – O grupo da Consultoria de que trata o art. 15 desta lei é o referido no art. 61 da Lei nº 9.724, de 29 de novembro de 1988.
+
+Art. 84 – (Revogado)
 
 Dispositivo revogado:
 
