@@ -108,6 +108,8 @@ Disposições Finais
 
 Art. 5º – A competência de gerenciar as ações do Jaíba II fica transferida para a Secretaria de Estado de Planejamento e Gestão, que será executada em articulação com o Secretário Extraordinário para o Desenvolvimento dos Vales do Jequitinhonha e Mucuri e do Norte de Minas.
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – A competência de executar as atividades de perícia médica e de saúde ocupacional dos servidores públicos estaduais no âmbito do Poder Executivo fica transferida para a autarquia Instituto de Previdência dos Servidores do Estado de Minas Gerais – IPSEMG.”

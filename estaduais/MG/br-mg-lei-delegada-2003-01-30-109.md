@@ -128,6 +128,8 @@ CAPÍTULO V
 
 Disposições Transitórias e Finais
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – A competência de executar as atividades de saúde ocupacional dos servidores públicos estaduais, no âmbito do Poder Executivo, fica transferida para a autarquia IPSEMG.
