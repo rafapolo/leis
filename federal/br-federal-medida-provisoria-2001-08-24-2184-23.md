@@ -4,6 +4,8 @@ Assegura percepção de gratificação por servidores das carreiras Policial Fed
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
+Art. 1º (Revogado)
+
 Art. 2º Os valores da Gratificação por Operações Especiais a que aludiam os Decretos-Leis nºs 1.727, de 10 de dezembro de 1979, e 2.387, de 18 de dezembro de 1987, ficam assegurados a todos os servidores das Carreiras de Delegado de Polícia do Distrito Federal e de Polícia Civil do Distrito Federal, de que trata a Lei nº 9.264, de 7 de fevereiro de 1996, nos seguintes percentuais:
 
 I - oitenta por cento, a partir de 1º de setembro de 2000, para os ocupantes dos cargos de Delegado de Polícia, de Perito Criminal e de Perito Médico-Legista;
