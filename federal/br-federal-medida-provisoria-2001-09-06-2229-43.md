@@ -404,6 +404,8 @@ Art. 60-B. A partir de 1º de julho de 2006, as gratificações a que se referem
 
 § 1º A hipótese prevista no caput aplica-se igualmente às aposentadorias e pensões concedidas ou instituídas antes que o servidor que lhes deu origem completasse sessenta meses de percepção das gratificações.
 
+§ 2º As gratificações referidas no caput aplicam-se às aposentadorias e pensões concedidas ou instituídas após 29 de junho de 2000 e serão calculadas conforme o disposto no inciso II do art. 59 desta Lei, desde que transcorridos pelo menos sessenta meses de percepção das gratificações.
+
 Art. 61. Enquanto não forem regulamentadas e até que sejam processados os resultados da avaliação de desempenho, as Gratificações referidas no art. 59 desta Medida Provisória corresponderão aos seguintes percentuais incidentes sobre o vencimento básico de cada servidor:
 
 I - Gratificação de Desempenho de Atividade do Ciclo de Gestão, vinte e cinco por cento;
