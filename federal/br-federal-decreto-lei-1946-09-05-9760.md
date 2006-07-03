@@ -610,7 +610,7 @@ Parágrafo único. A locação se fará, em concorrência pública e pelo maior 
 
 Art. 96. Em se tratando de exploração de frutos ou prestação de serviços, a locação se fará sob forma de arrendamento, mediante condições especiais, aprovadas pelo Ministro da Fazenda.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Salvo em casos especiais, expressamente determinados em lei, não se fará arrendamento por prazo superior a 20 (vinte) anos.
 
 Art. 97. Terão preferência para a locação de próprio nacional os Estados e Municípios, que, porém, ficarão sujeitos ao pagamento da cota ou aluguel fixado e ao cumprimento das demais obrigações estipuladas em contrato.
 

@@ -716,6 +716,8 @@ Parágrafo único. No caso de o dirigente da ANCINE ser sócio-controlador de em
 
 Art. 72. Ficam criados para exercício na ANCINE os cargos comissionados dispostos no Anexo II desta Medida Provisória.
 
+Art. 73. (Revogado)
+
 Art. 74. O Poder Executivo estimulará a associação de capitais nacionais e estrangeiros, inclusive por intermédio dos mecanismos de conversão da dívida externa, para o financiamento a empresas e a projetos voltados às atividades de que trata esta Medida Provisória, na forma do regulamento.
 
 Parágrafo único. Os depósitos em nome de credores estrangeiros à ordem do Banco Central do Brasil serão liberados pelo seu valor de face, em montante a ser fixado por aquele Banco.
