@@ -96,6 +96,8 @@ Disposições Finais
 
 Art. 8º – O Instituto deverá proceder em seu Estatuto as alterações decorrentes desta Lei e do decreto a que se refere o § 1º do artigo 3º.
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – São membros natos do Conselho Curador:
@@ -104,9 +106,13 @@ I – o Secretário de Estado de Cultura, que é o Presidente do Conselho;
 
 II – o Presidente da fundação Instituto Estadual do Patrimônio Histórico e Artístico de Minas Gerais, que é o Secretário-Executivo”.
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – O Presidente do Conselho Curador terá direito, além do voto comum, ao de qualidade e será substituído pelo Secretário-Adjunto de Cultura em seus impedimentos eventuais”.
+
+Art. 11 – (Revogado)
 
 Dispositivo revogado:
 
