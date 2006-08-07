@@ -1684,6 +1684,8 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
+IV -
+
 Art. 314 [redação anterior não preservada na fonte]
 
 Art. 315 [redação anterior não preservada na fonte]

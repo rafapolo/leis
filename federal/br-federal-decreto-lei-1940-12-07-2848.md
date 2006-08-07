@@ -558,7 +558,7 @@ d) com emprego de veneno, fogo, explosivo, tortura ou outro meio insidioso ou cr
 
 e) contra ascendente, descendente, irmão ou cônjuge;
 
-f) [redação anterior não preservada na fonte]
+f) com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica;
 
 g) com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão;
 
@@ -1265,6 +1265,8 @@ Violência Doméstica
 Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 
 § 10. Nos casos previstos nos §§ 1º a 3º deste artigo, se as circunstâncias são as indicadas no § 9º deste artigo, aumenta-se a pena em 1/3 (um terço).
+
+§ 11. Na hipótese do § 9º deste artigo, a pena será aumentada de um terço se o crime for cometido contra pessoa portadora de deficiência.
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
