@@ -118,10 +118,6 @@ II - utilizar qualquer bem de domínio público para atividade diferente daquela
 
 III - permitir o escoamento de água servida oriunda de lavagem de roupas, utilizadas em cozinhas e banheiros, das propriedades para as vias públicas, ficando os proprietários obrigados a lançá-la no esgoto ou em fossa séptica quando o bairro não for dotado do mesmo.
 
-III - permitir o escoamento de água servida das propriedades para as vias públicas;
-
-III - permitir o escoamento de água servida das propriedades para as vias públicas, ficando os proprietários obrigados a dotar seus imóveis de sumidouro para o lançamento da água referida, conforme projeto que se apresenta como Anexo Único desta Lei, sob pena de imputação de multa, na forma da lei.
-
 IV - obstruir a via pública com lixo, materiais velhos ou quaisquer detritos;
 
 V - danificar por qualquer meio os bens públicos colocados a serviço da comunidade ou utilizá-los, sem licença da Prefeitura ou para seu uso exclusivo;
