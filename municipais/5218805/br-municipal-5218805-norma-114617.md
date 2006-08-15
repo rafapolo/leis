@@ -249,11 +249,7 @@ f) vias arteriais II: são vias que interligam bairros, articulando-se com outra
 
 !
 
-Parágrafo único. As vias de circulação quando destinadas exclusivamente a pedestres, deverão ter largura mínima de 5% (cinco por cento) do comprimento total e nunca inferior a 3,00m (três metros);
-
 VII - as ruas sem saída não poderão ultrapassar 250,00m (duzentos e cinquenta metros) de comprimento devendo obrigatoriamente, ter no seu final, bolsão de retorno com diâmetro mínimo inscrito de 24,00m (vinte e quatro metros), com raio de 12m (doze metros);
-
-VII- as ruas sem saída não poderão ultrapassar 100,00m (cem metros) de comprimento devendo obrigatoriamente, ter no seu final, bolsão de retorno com diâmetro mínimo inscrito de 12,00m (doze metros);
 
 VIII - a rampa máxima da pista de rolamento será 10% (dez porcento). A critério da Prefeitura Municipal a declividade poderá ser aumentada, conforme estudos realizados através da Secretaria competente;
 
@@ -273,7 +269,7 @@ X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Munici
 
 XI - as áreas mínimas dos lotes bem como as testadas, válidas para lotes em novos loteamentos e para desmembramentos e remembramentos, são estipuladas em função das Zonas, na Lei de Uso e Ocupação do Solo Urbano - Zoneamento, Tabela I.
 
-XII- a Prefeitura Municipal, através de resolução própria do Conselho Municipal de Urbanismo, poderá aprovar novos loteamentos cujos lotes possuam área mínima de 200,00m2 (duzentos metros quadrados) e testada de 10,00m (dez metros) mantidos os demais parâmetros previstos nesta Lei, desde que o referido loteamento se destine a edificação de conjuntos habitacionais de interesse social, previamente aprovados pelos órgãos públicos competentes.
+XII- a Prefeitura Municipal, através de resolução própria do Conselho Municipal de Urbanismo, poderá aprovar novos loteamentos cujos lotes possuam área mínima de 250,00 m2 (duzentos e cinquenta metros quadrados) e testada de 10,00 m (dez metros), mantidos os demais parâmetros previstos nesta Lei, desde que o referido loteamento se destine à edificação de conjuntos habitacionais de interesse social ou de moradias populares, ficando proibidos quaisquer desmembramentos.
 
 XII - o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área igual ou maior que 125,00 m2 (cento e vinte e cinco metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
@@ -295,8 +291,6 @@ h) proteção de áreas de interesse histórico, cultural ou paisagístico.
 
 Parágrafo Único – Serão tratados como loteamentos especiais aqueles que, atendidos os demais parâmetros desta Lei, sejam acrescidos de equipamentos comunitários, sob a responsabilidade do loteador, em conformidade com os estudos de necessidades elaborados pela Coordenadoria Municipal de Desenvolvimento Urbano.
 
-XIII- O comprimento máximo das quadras não poderá exceder a 200,00 m (duzentos metros);
-
 XIII - O comprimento máximo das quadras não poderá exceder a 200,00 m (duzentos metros), ressalvada a hipótese prevista no inciso XII deste artigo.
 
 § 1º A Prefeitura Municipal exigirá para a aprovação do loteamento a reserva de faixa não edificável, quando conveniente e necessário na frente, lado ou fundo do lote para rede de água e esgoto e outros equipamentos urbanos;
@@ -314,8 +308,6 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
-
-§ 5º Os recursos auferidos com a contrapartida a que se refere o § 40 deste artigo serão administrados pelo Município, através do Fundo Municipal de Habitação de Interesse Social, com prévia aprovação de seu Conselho Gestor.
 
 I - quando destinados ao cumprimento dos encargos previstos nas alíneas a, b e c do inciso XII, deste artigo, serão administrados pelo Município mediante o Fundo Municipal de Habitação e Interesse Social, com prévia aprovação de seu Conselho Gestor;
 
