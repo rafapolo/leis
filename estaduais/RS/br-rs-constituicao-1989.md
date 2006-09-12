@@ -540,6 +540,7 @@ da Companhia Estadual de Energia Elétrica – CEEE –, que venha a ser procedi
 para atender ao que estabelece a Lei Federal n.º 10.848, de 15 de março de
 2004, no que se refere à necessidade de segregação das atividades de
 distribuição de energia elétrica das demais atividades por ela exercidas,
+devendo ser observado o seguinte:
 
 obrigatoriamente, manter o controle acionário e o poder direto de gestão das
 empresas resultantes da reestruturação que venha a ser procedida, conservando,
@@ -549,7 +550,10 @@ empresas, de forma direta na empresa controladora e através desta, nas
 controladas; (Incluído
 pela Emenda Constitucional n.º 53, de
 
+jurídica em qualquer das empresas referidas no inciso anterior;
+
 remanescentes da segregação das atividades da CEEE ficarão sujeitas à consulta
+plebiscitária prevista no § 4.º.
 
 Art. 23. Todas as
 pessoas têm direito, independentemente de pagamento de qualquer natureza, à
