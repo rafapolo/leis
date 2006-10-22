@@ -1108,6 +1108,8 @@ A Mesa da Assembleia Legislativa do Estado do Tocantins, nos termos do art. 26 d
 
 128
 
+Art. 14. Os militares do Estado excluídos da Corporação em virtude de movimento reivindicatório, ocorrido em maio de 2001, são incluídos nos Quadros do Corpo de Bombeiros Militar existentes na data da vigência desta Emenda, asseguradas a contagem do tempo e a graduação anteriores ao afastamento, desde que, no prazo de 30 dias, contados da publicação desta Emenda: I - apresentem requerimento escrito ao Governador do Estado; II - renunciem expressamente, nos correspondentes autos, a eventual ação que promovem contra o Estado, cujo objeto é o pedido de inclusão na Corporação decorrente dos fatos referidos no caput deste artigo; Parágrafo único. O Governador do Estado editará Decreto relacionando os nomes dos militares a que se refere este artigo. Art. 15. Ficam retirados das fichas individuais dos militares que participaram do movimento reivindicatório de maio de 2001 as anotações e os registros de punições administrativas ou disciplinares dele decorrentes. Art. 16. Esta Emenda Constitucional entra em vigor na data de sua publicação. Art. 17. São revogados o §10 do art. 13, o inciso III do art. 20 e o § 2º do art. 114, todos da Constituição do Estado. Palácio Deputado João D’Abreu, em Palmas, aos 26 dias do mês de setembro de 2005; 184º da Independência, 117º da República e 17º do Estado.
+
 Deputado CÉSAR HALUM Presidente
 
 Deputado CARLOS HENRIQUE GAGUIM Deputado SARGENTO ARAGÃO 1° Vice-Presidente 2° Vice-Presidente
