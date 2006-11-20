@@ -655,6 +655,9 @@ Secretário de Administração e Finanças
 | I a V | Auxiliar Serv. Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Apontador | Auxiliar Mecânico |
 | I a V | Impressor Gráfico | Recepcionista | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) |
 | I a V | Instrumentista | Recreador [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | Confeiteiro |
+| I a V | Agente de Combate às Endemias (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Coordenador de Projeto | Copeiro |
+| I a V | Agente Comunitário de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   | Costureira |
+| I a V | Laçador (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   | Coveiro [(Em extinção pela Lei Complementar nº 425, de 17 de novembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114120/lei-complementar-425) |
 | I a V |   |   | Cozinheira |
 | I a V |   |   | Eletricista [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |
 | I a V |   |   | Eletromecânico |
@@ -706,6 +709,7 @@ Secretário de Administração e Finanças
 | VI a IX | Fiscal de Vigilância Sanitária (I) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | VI a IX | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
 | VI a IX | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |   |   |
+| VI a IX | Protético dentário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Arquiteto [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | Assistente Social |   |
 | X a XII | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Auditor |   |
 | X a XII | Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Contador |   |
@@ -726,6 +730,8 @@ Secretário de Administração e Finanças
 | X a XII | Fiscal Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
 | X a XII | Fiscal de Posturas (II) |   |   |
+| X a XII | Fisioterapeuta (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| X a XII | Fonoaudiólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 
 **ANEXO II**
 
@@ -6621,6 +6627,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Agrimensor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 03 |
 | Agente Municipal de Trânsito (Transposto para a Lei 4.223, de 14 de dezembro de 2001) | 80 |
 | Agente Comunitário | 90 |
+| Agente Comunitário de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
+| Agente de Combate às Endemias (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
 | Apontador | 15 |
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
 | Assistente Social | 05 |
@@ -6632,6 +6640,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
 | Auxiliar de Enfermagem de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Auxiliar Mecânico | 08 |
+| Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
 | Bibliotecário | 05 |
 | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
@@ -6660,6 +6669,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 2030 |
 | Fiscal de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária I pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Fiscal de Vigilância Sanitária (I) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 0717
+| Fiscal de Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 081848 |
 | Fiscal de Meio Ambiente (I) (Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | 0515Fiscal de Meio Ambiente (I) |
 | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
 | Gari | 115 |
@@ -6670,6 +6680,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Jornalista | 02 |
 | Laboratorista | 06 |
 | Lanterneiro | 03 |
+| Laçador (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Lavador | 02 |
 | Locutor | 02 |
 | Marceneiro [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 06 |
@@ -6690,6 +6701,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Professor de Educação Física (Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) | 10 |
 | Professor de Educação Física “L” Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) | 05 |
 | Programador [(Em extinção pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 05 |
+| Protético Dentário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Psicólogo de Família | 05 |
 | Recepcionista | 10 |
 | Recuperador de Pontes [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
