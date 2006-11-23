@@ -236,6 +236,8 @@ gentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes 
 
 V - os rios e lagos de seu território não incluídos entre os bens da União.
 
+VI - as áreas das ilhas costeiras que integrem a sede de mu- nicípios, oriundas de propriedade da União.
+
 Parágrafo único. Cabe ao Estado o direito de explorar, dire- tamente, ou mediante concessão a empresa estatal, com exclusi- vidade de distribuição, os serviços de gás canalizado.
 
 Art. 14. É assegurado ao Estado o direito, nos termos da lei, a compensação financeira ou participação no resultado de exploração de petróleo ou de gás natural, de recursos hídricos e minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva.
@@ -2495,6 +2497,12 @@ VI- projetos agropecuários e industriais.
 § 3° São isentas de impostos estaduais as operações de transferência de imóveis que tenham por fim o assentamento de trabalhadores rurais em programas desenvolvidos pelo Poder Público estadual.
 
 § 4° A lei disporá sobre a alienação ou cessão de terras públi- cas para definir o interesse público e estabelecer regras que com- patibilizem o desenvolvimento econômico com o interesse social.
+
+§ 5° O Estado alienará, na forma de lei complementar e gratuitamente, as áreas das ilhas costeiras que integrem a sede de municípios, oriundas de propriedade da União, a quem com- provar que:
+
+I - possua como seu o domínio de área de ilha costeira, de- vidamente cadastrado junto à União; ou
+
+II - que esteja ocupando área de ilha costeira na data da publicação desta Emenda, adquirindo o título definitivo, assim que completados cinco anos de efetiva posse.
 
 § 6° A alienação gratuita de terras públicas, na hipótese do inciso II do parágrafo anterior, não poderá ter como objeto áreas superiores a mil metros quadrados na zona urbana e cinco hectares na zona rural, subordinando-se ao regime do art. 194 desta Constituição a alienação ou concessão de terras públicas para além desse limite, ressalvadas as áreas definidas em lei com- plementar como produtivas, que serão alienadas gratuitamente independentemente de sua dimensão.
 
