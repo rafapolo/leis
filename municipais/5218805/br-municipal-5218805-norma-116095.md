@@ -730,6 +730,9 @@ Secretário de Administração e Finanças
 | X a XII | Fiscal Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
 | X a XII | Fiscal de Posturas (II) |   |   |
+| X a XII | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) |   |   |
+| X a XII | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) |   |   |
+| X a XII | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) |   |   |
 | X a XII | Fisioterapeuta (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Fonoaudiólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 
@@ -6635,6 +6638,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Assistente Social | 35 |
 | Assistente Social de Família | 05 |
 | Auditor | 01 |
+| Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
+| Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 02 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
 | Auxiliar de Contabilidade | 10 |
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
@@ -6672,6 +6677,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 081848 |
 | Fiscal de Meio Ambiente (I) (Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | 0515Fiscal de Meio Ambiente (I) |
 | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
+| Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
 | Gari | 115 |
 | Guarda [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 130 280 |
 | Impressor Gráfico | 01 |
@@ -6823,6 +6829,10 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |   |
 | Fiscal de Posturas I | Fiscal de Posturas |   |
 | Fiscal de Posturas II | Fiscal de Posturas |   |
+| Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | Fiscal Meio Ambiente II (Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) |   |
+| Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- |   |
+| Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- |   |
+| Auditor-Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- |   |
 
 **ANEXO VI**
 
@@ -6882,8 +6892,12 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Fiscal de Vigilância Sanitária I (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 018 |
 | Operacional | Fiscal de Vigilância Sanitária II (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | OP - 018-A |
 | Operacional | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](http://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | OP - 018-B |
+| Operacional | Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-B |
 | Operacional | Fiscal de Meio Ambiente II (Modificado para Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | OP - 018-C |
+| Operacional | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-C |
 | Operacional | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | OP - 018-D |
+| Operacional | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-F |
+| Operacional | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-G |
 | Operacional | Fotógrafo | OP - 019 |
 | Operacional | Impressor Gráfico | OP - 020 |
 | Operacional | Instrumentista (Músico) | OP - 021 |
@@ -7063,6 +7077,11 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Fiscal de Edificações e Loteamentos | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |
 | Fiscal de Posturas | Fiscal de Posturas I | Fiscal de Posturas |
 | Fiscal de Posturas | Fiscal de Posturas II | Fiscal de Posturas |
+| Fiscal de Meio Ambiente II | a-Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | Fiscal de Meio Ambiente II |
+| \- | b-Auditor-Fiscal Ambiental | \- |
+| \- | c- Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- |
+| \- | d-Auditor-Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- |
+| Fiscal de Vigilância Sanitária II | a, b, c ou d (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | \- |
 
 **QUADRO COMPARATIVO DA SITUAÇÃO ATUAL COM A SITUAÇÃO PROPOSTA E CARGOS ABSORVIDOS**
 
