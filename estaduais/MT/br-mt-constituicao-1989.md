@@ -736,7 +736,7 @@ Art. 216 A seguridade social compreende um conjunto integrado de ações de inic
 
 Seção II Da Saúde
 
-Art. 217 [redação anterior não preservada na fonte]
+Art. 217 A saúde é direito de todos e dever do Estado, assegurada mediante políticas sociais, econômicas e ambientais que visem à eliminação de risco de doenças e outros agravos e ao acesso universal e igualitário às ações e serviços, para sua promoção, proteção e recuperação. § 1º Entende-se como saúde a resultante das condições de alimentação, habitação, educação, renda, meio ambiente, trabalho, transporte, emprego, lazer, liberdade, acesso e posse da terra e acesso aos serviços de saúde. § 2º As ações de saneamento básico são consideradas como inseridas no tratamento preventivo da saúde.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
