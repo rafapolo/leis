@@ -266,8 +266,6 @@ Seção III
 
 Das Aposentadorias Pela Regra de Transição
 
-.
-
 (R​evogado pela Lei Complementar nº 237, de 19 de fevereiro de 2025).
 
 CAPÍTULO V
@@ -721,20 +719,6 @@ XVIII - aportes provenientes de Certificados de Recebíveis Imobiliários - CRIs
 
 XVIV - outras receitas não previstas nos itens precedentes.
 
-Art. 78 -    São fontes de receita do FLPS com destinação exclusiva para acumulação de reserva financeira com finalidade de prover o pagamento dos benefícios de responsabilidade do Regime Próprio de Previdência Social de Aparecida de Goiânia:
-
-I -    contribuição previdenciária do Município ou patronal;
-
-II -    contribuição previdenciária dos Segurados Ativos, Inativos e Pensionistas;
-
-III -    aportes, doações, subvenções e legados;
-
-IV -    receitas decorrentes de aplicações financeiras e investimentos patrimoniais;
-
-V -    valores recebidos a título de compensação financeira, em razão do §9º do art. 201 da Constituição Federal; e
-
-VI -    demais dotações previstas na Lei Orçamentária Municipal.
-
 § 1º -    Constituem também fonte do plano de custeio do Regime Próprio de Previdência Social de Aparecida de Goiânia as contribuições previdenciárias previstas nos incisos I e II incidentes sobre o décimo terceiro salário e os valores pagos ao segurado pelo seu vínculo funcional com o Município, em razão de decisão judicial ou administrativa.
 
 § 2º -    O Fundo terá caráter contributivo e regime de capitalização, pelo menos para os benefícios de aposentadoria e será organizado com base em normas de contabilidade e atuária que preservem seu equilíbrio financeiro e atuarial.
@@ -743,23 +727,11 @@ VI -    demais dotações previstas na Lei Orçamentária Municipal.
 
 § 4º - Fica estabelecido o Plano de Custeio do APARECIDAPREV, que será financiado através das contribuições dos seus segurados ativos, inativos e pensionistas e da contribuição patronal previstas na presente Lei Complementar.
 
-§ 4º - Os segurados do APARECIDAPREV, elencados no art. 7°, desta Lei Complementar, para efeitos do PLANO DE CUSTEIO, serão subdivididos em 2 (dois) Grupos:
-
-I -O Grupo 1, será composto de:
-
-a) atuais segurados inativos e pensionistas que estejam em gozo de benefícios previdenciários concedidos pelo Regime de Previdência dos Servidores do Município de Aparecida de Goiânia;
-
-b) segurados ativos que completarem os requisitos necessários para entrar em gozo de benefício previdenciário de aposentadoria e seus dependentes, que entrarem em gozo de pensão por morte até 31/12/2016.
-
-II - O Grupo 2, será composto de:
-
-a) segurados ativos e seus dependentes, quando beneficiários de pensão, não referenciados no Grupo 1, que completarem os requisitos necessários para a entrada em gozo de benefício previdenciário a partir de 01/01/2017;
-
-b) todos os segurados efetivados no Município que ingressarem após a entrada em vigor desta Lei.
+.
 
 § 5 º - O Município de Aparecida de Goiânia, através de seus órgãos contribuintes do APARECIDAPREV, em adição à sua contribuição previdenciária prevista nesta Lei Complementar, é responsável pela realização de aportes mensais até a data de pagamento da folha de benefícios dos segurados inativos e pensionistas.
 
-§ 5º - As alíquotas de contribuição mensal previstas no art. 80, § 2°, incisos I e II, desta Lei Complementar, serão destinadas à formação da Conta Capitalizada, responsável pela constituição das Reservas Técnicas do Grupo 2.
+.
 
 § 6º - Para efeito do Plano de Custeio e obtenção do financeiro e atuarial do APARECIDAPREV, institui-se que a base de cálculo dos aportes previstos no parágrafo anterior é a constituída na forma abaixo:
 
@@ -773,29 +745,23 @@ IV – os beneficiários de pensão originadas por morte dos segurados referidos
 
 V – dependentes dos servidores ativos ou inativos, que venham a obter pensão até 31 de dezembro de 2024.
 
-§ 6º - A alíquota de contribuição prevista no art. 80, §2°, inciso III, desta Lei Complementar, serão destinadas a formação da Conta Tesouro, que será responsável pelo pagamento dos benefícios do Grupo 1.
+.
 
 § 7º - Os aportes de que trata o caput deste artigo, não excederão o prazo máximo de 35 anos.
 
-§ 7º - Os benefícios serão pagos aos segurados através do APARECIDAPREV, da seguinte forma:
-
-I - benefícios de aposentadoria e pensão concedidos antes até 31/12/2016, comporão o Grupo 1, serão pagos com as contribuições patronais oriundas do Município de Aparecida de Goiânia;
-
-II - benefícios de auxílio-doença, auxílio reclusão, salário-maternidade e salário-família dos integrantes do Grupo 1 e 2, serão custeados pelos recursos oriundos das contribuições dos segurados e dos recursos capitalizados pelo APARECIDAPREV, bem como os resultados das aplicações financeiras e da compensação financeira entre regimes previdenciários;
-
-III - benefícios de aposentadoria e pensão por morte, concedidos a partir de 01/01/2017, comporão o Grupo 2 e serão pagos com recursos oriundos das contribuições dos segurados e dos recursos capitalizados pelo APARECIDAPREV, bem como os resultados das aplicações financeiras e da compensação financeira entre regimes previdenciários.
+.
 
 § 8º - O valor dos aportes a que se refere o§ 4º, deste artigo, deverá ser equivalente à diferença entre o valor da contribuição patronal e a folha  mensal  de benefícios  dos segurados, que constituem a Base de Cálculo dos Aportes previstos nos incisos I, II, III, IV e V,  do § 6º, quando a folha de benefícios for superior à contribuição patronal.
 
-§ 8º - As despesas oriundas dos benefícios previstos no inciso I, do parágrafo anterior, que ultrapassarem o valor da contribuição patronal, deverão ser custeados pelo Município de Aparecida de Goiânia, sendo vedada a utilização dos recursos oriundos das contribuições dos segurados e dos recursos capitalizados pelo APARECIDAPREV, bem como os resultados das aplicações financeiras e da compensação financeira entre regimes previdenciários.
+.
 
 § 9º - O Plano de Custeio do APARECIDAPREV será revisto anualmente, observadas as normas gerais de atuária, objetivando a manutenção de seu equilíbrio financeiro e atuarial.
 
-§ 9º - As fontes de receita previstas nos incisos do caput deste artigo serão regulamentadas pelo Chefe do Poder Executivo, podendo este delegar esta função ao Presidente do APARECIDAPREV.
+.
 
 § 10 - O Demonstrativo de Resultado da Avaliação Atuarial – DRAA juntamente com o Plano de Custeio do APARECIDAPREV, a partir do exercício de 2010, será encaminhado ao Ministério da Previdência Social, até 31 de março de cada exercício.
 
-§ 10 - O pagamento dos benefícios ao Grupo 1, serão transferidos ao APARECIDAPREV quando o equilíbrio financeiro e atuarial do APARECIDAPREV atingir recursos suficientes para o custeio dos benefícios dos Grupos 1 e 2, em sua totalidade ou proporcionalmente ou até a extinção do Grupo 1.
+.
 
 Art. 79 - O valor anual da taxa de administração do APARECIDAPREV será de até 2,4% do valor total da remuneração, de contribuição dos servidores efetivos, com base no exercício anterior, observando que:
 
@@ -859,127 +825,21 @@ Da Contribuição Previdenciária
 
 Art. 80 - A alíquota de contribuição previdenciária total deverá ser de 22,50%, sendo 11,50% a parte total do Ente e a parte total contributiva do Servidor de 11,00% revistas de acordo com as reavaliações atuariais anuais e, havendo manutenção ou aumento da alíquota do Ente, a alteração poderá ser efetuada por Decreto Municipal.
 
-Art. 80. A contribuição previdenciária de que trata o inciso III, §2º do art. 80 desta Lei, de responsabilidade do ente, será de 9,00%  (alíquota do custo normal) incidente sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos, incluída nesse percentual 2% para as despesas administrativas conforme definida na reavaliação atuarial de 2014.
-
-Art. 80 -    O percentual da remuneração do servidor segurado ativo e inativo ou pensionista, bem como, o percentual do montante da folha mensal dos servidores segurados ativos a ser repassado como contribuição para o APARECIDAPREV, será o determinado por esta Lei e poderão ser alteradas segundo a necessidade verificada através de estudos atuariais.
-
 § 1º -    O Poder Executivo deverá, mediante Lei alterar os percentuais de contribuições  previstos no § 2º deste artigo, desde que o  custo  total dos benefícios previdenciários assim o exija, com base em estudo atuarial, observado como limite o estabelecido na Lei Federal nº 9.717, de 27 de novembro de 1998.
 
 § 2º. A contribuição previdenciária será de 19,24% (alíquota normal) incidente sobre a totalidade da remuneração de contribuição, incluída nesse percentual a fonte de financiamento para as despesas administrativas definida na avaliação atuarial.
 
 I – o produto da arrecadação referente às contribuições de caráter compulsório, dos servidores ativos de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento) sobre a remuneração de contribuição;
 
-I - Para custeio do déficit atuarial, do 1º período ao 5º período, fica instituída contribuição a cargo do ente o percentual de 2,76% (alíquota suplementar) incidente sobre a totalidade da remuneração de contribuição.
-
 II – o produto da arrecadação referente às contribuições dos aposentados e pensionistas de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento), incidentes sobre a parcela dos benefícios que supere o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social de que trata o Art. 201 da Constituição Federal;
-
-II - Para custeio do déficit atuarial total, fica instituída alíquota suplementar a cargo do ente a ser cobrada de forma escalonada conforme descrito na tabela a seguir:
-
-**Período**
-
-**Aliquota Custo Normal e Taxa de AdministraçãoTotal Mensal**
-
-**Alíquota Contribuição - Custo Suplementar Total Mensal**
-
-**Alíquota - Total Mensal**
-
-**Alíquota Ente/Prefeitura - Total Mensal**
-
-**Alíquota de do Servidor - Total Mensal**
-
-1º ao 5º ano
-
-19,24%
-
-2,76%
-
-22,00%
-
-11,00%
-
-11,00%
-
-6º ao 10º ano
-
-19,24%
-
-2,76%
-
-22,00%
-
-11,00%
-
-11,00%
-
-11º ao 15º ano
-
-19,24%
-
-3,76%
-
-23,00%
-
-12,00%
-
-11,00%
-
-16º ao 20º ano
-
-19,24%
-
-5,56%
-
-24,80%
-
-13,80%
-
-11,00%
-
-21º ao 25º ano
-
-19,24%
-
-5,76%
-
-25,00%
-
-14,00%
-
-11,00%
-
-26º ao 33º ano
-
-19,24%
-
-6,27%
-
-25,51%
-
-14,51%
-
-11,00%
 
 III. A contribuição previdenciária de responsabilidade do Município, incluidas suas autarquias e fundações, denominada de contribuição patronal, será de 14,50% (quatorze inteiros e cinco décimos percentuais – alíquota do custo normal + Custo Adicional Mensal de Insuficiência Financeira ou Suplementar – Patronal) calculada sobre a totalidade da remuneração de contribuição dos servidores efetivos.
 
 a)    No custo normal previsto no inciso III, já está incluído o percentual de 2,00% (dois por cento) para as despesas administrativas necessárias à organização e funcionamento da unidade gestora, calculada sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos e das folhas de benefícios dos aposentados e pensionistas, conforme definida na reavaliação atuarial de 2024.
 
-III – de uma contribuição mensal do Município e do Legislativo, incluídas suas autarquias e fundações, definida na reavaliação atuarial igual a 14,50% (quatorze e meio por cento) necessária à organização e funcionamento da unidade gestora calculada sobre a remuneração de contribuição dos segurados ativos.
-
-III – 11,50% (onze e meio por cento) sobre remuneração de contribuição mensal dos servidores segurados ativos, com contribuição do Município, denominada de Contribuição Patronal.
-
-III - As contribuições correspondentes às alíquotas normal e suplementar, relativas ao exercício de 2013, totalizando 22,00%, serão exigidas a partir do primeiro dia do mês seguinte ao da publicação desta lei.
-
 IV – A contribuição previdenciária para o APARECIDAPREV será de 11% (onze por cento) do que ultrapassar o teto estabelecido pelo regime geral de previdência, como remuneração de contribuição mensal, para o servidores segurados inativos e os pensionistas, e serão exigidas a partir do primeiro dia do mês seguinte ao da publicação desta lei.
 
 V - As alíquotas totais de contribuição previdenciária de 22,00%, incluído o custeio suplementar e a taxa de administração, sendo 11,00% a parte total do Ente e 11,00% a parte total do servidor serão revistas de acordo com as reavaliações atuariais anuais e havendo manutenção ou aumento da alíquota do Ente, a alteração poderá ser efetuada por  Autorização Legislativa.
-
-§ 2º -    Decorridos 90 (noventa) dias da data de publicação desta Lei, a contribuição previdenciária para o APARECIDAPREV será de:
-
-I -    11,00% (onze por cento) do que percebe, como remuneração de contribuição mensal, para os servidores segurados ativos;
-
-II -    11,00% (onze por cento) do que ultrapassar o teto estabelecido para o Regime Geral de Previdência, como remuneração de contribuição mensal, para os servidores segurados inativos e os pensionistas
-
-III -    11,00% (onze por cento) sobre remuneração de contribuição mensal dos servidores segurados ativos, como contribuição do Município, denominada de contribuição patronal.
 
 § 3º -    Entende-se como remuneração de contribuição o valor constituído pelo vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei, incorporadas, percebidas pelo segurado, exceto:
 
@@ -1031,19 +891,21 @@ II -    aos benefícios previdenciários de responsabilidade do regime pagos 
 
 § 11 - Todos os recursos oriundos da contribuição patronal serão repassados ao APARECIDAPREV, que como gestor único, destiná-los-á exclusivamente para o pagamento de benefícios previdenciários, ressalvada taxa de administração estabelecida nesta Lei Complementar.
 
+.
+
 § 12 - Os recursos das contribuições dos segurados e o excedente do resultado da contribuição patronal que ultrapassar o valor da folha base de aportes prevista no art. 78, § 6º, desta Lei Complementar, serão depositados na Conta Corrente do APARECIDAPREV, para constituição das reservas técnicas garantidoras de benefícios da qual será separada a taxa de administração anual.
 
-§ 12 - Os recursos das contribuições dos segurados e o excedente do resultado da contribuição patronal que ultrapassar o valor dos benefícios referentes ao Grupo 1, serão depositados na Conta Capitalizada do APARECIDAPREV para constituição das reservas técnicas, destinada à formação ao Grupo 2.
+.
 
 § 13. Para custeio do déficit atuarial fica instituída, também, a contribuição a cargo do ente o percentual de alíquota do custo suplementar, conforme tabela abaixo discriminada, incidente sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos, para o período de 2014 a 2045.
 
 <table><tbody><tr><td colspan="3">**Período**</td><td>**Custo Suplementar (%)**</td></tr><tr><td>2014</td><td>a</td><td>2018</td><td>2,00%</td></tr><tr><td>2019</td><td>a</td><td>2023</td><td>4,00%</td></tr><tr><td>2024</td><td>a</td><td>2028</td><td>4,50%</td></tr><tr><td>2029</td><td>a</td><td>2033</td><td>5,50%</td></tr><tr><td>2034</td><td>a</td><td>2038</td><td>6,50%</td></tr><tr><td>2039</td><td>a</td><td>2045</td><td>7,50%</td></tr></tbody></table>
 
-§ 13 - As receitas provenientes da realização financeira dos FI-BDA’s (Fundos Integrados de Bens Direitos e Ativos), previstos pelo art. 249, da Constituição Federal, serão alocados para formação das Reservas Técnicas do Grupo 2, até o limite necessário para atingir o equilíbrio financeiro e atuarial.
+.
 
 §14. A participação de responsabilidade total do Ente Federativo, já incluído o Custo Normal de 7,00%, o Custo Suplementar de 2,00% e a Taxa de Administração de 2% será de: 11,00% e a participação de responsabilidade total do servidor ativo efetivo será de: 11,00%.
 
-§ 14 - Os recursos previstos no parágrafo anterior que excederem o montante necessário para atingir o equilíbrio financeiro e atuarial do APARECIDAPREV, poderão ser utilizados pelo Tesouro Municipal para cumprimento das suas obrigações com Regime Próprio de Previdência Social do Município de Aparecida de Goiânia.
+.
 
 Art. 80-A. As contribuições devidas ao APARECIDAPREV, descontadas do servidor segurado e da parte de responsabilidade do Ente, deverão ser repassadas até o dia 15 (quinze) do mês subsequente da apuração.
 
