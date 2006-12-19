@@ -336,7 +336,7 @@ XXIII - adicional de remuneração para as atividades penosas, insalubres ou per
 
 XXIV - aposentadoria;
 
-XXV - [redação anterior não preservada na fonte]
+XXV - assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas; [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 XXVI - reconhecimento das convenções e acordos coletivos de trabalho;
 
@@ -770,7 +770,7 @@ XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e
 
 XII - estabelecer e implantar política de educação para a segurança do trânsito.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único_._ Leis complementares fixarão normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
 
@@ -938,7 +938,7 @@ IV - criar, organizar e suprimir Distritos, observada a legislação estadual;
 
 V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial;
 
-VI - [redação anterior não preservada na fonte]
+VI - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental; [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 VII - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;
 
@@ -4668,9 +4668,15 @@ III - pluralismo de idéias e de concepções pedagógicas, e coexistência de i
 
 IV - gratuidade do ensino público em estabelecimentos oficiais;
 
+V \- valorização dos profissionais da educação escolar, garantidos, na forma da lei, planos de carreira, com ingresso exclusivamente por concurso público de provas e títulos, aos das redes públicas; [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
+
 VI - gestão democrática do ensino público, na forma da lei;
 
 VII - garantia de padrão de qualidade.
+
+VIII - piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
+
+Parágrafo único. A lei disporá sobre as categorias de trabalhadores considerados profissionais da educação básica e sobre a fixação de prazo para a elaboração ou adequação de seus planos de carreira, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 Art. 207. As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão.
 
@@ -4686,7 +4692,7 @@ II - progressiva universalização do ensino médio gratuito; [__](http://www2.c
 
 III - atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino;
 
-IV - [redação anterior não preservada na fonte]
+IV - educação infantil, em creche e pré-escola, às crianças até 5 (cinco) anos de idade; [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 V - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a capacidade de cada um;
 
@@ -4722,6 +4728,8 @@ Art. 211. A União, os Estados, o Distrito Federal e os Municípios organizarão
 
 § 4º Na organização de seus sistemas de ensino, a União, os Estados, o Distrito Federal e os Municípios definirão formas de colaboração, de forma a assegurar a universalização, a qualidade e a equidade do ensino obrigatório. _
 
+§ 5º A educação básica pública atenderá prioritariamente ao ensino regular. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
+
 Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
 § 1º A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito Federal e aos Municípios, ou pelos Estados aos respectivos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita do governo que a transferir.
@@ -4732,7 +4740,9 @@ Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, 
 
 § 4º Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, VII, serão financiados com recursos provenientes de contribuições sociais e outros recursos orçamentários.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A educação básica pública terá como fonte adicional de financiamento a contribuição social do salário-educação, recolhida pelas empresas na forma da lei. __
+
+§ 6º As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de ensino. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o _caput_ do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, respeitadas as seguintes disposições: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 108, de 2020,_ _com produção de efeitos financeiros a partir de 1º/1/2021)_](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
