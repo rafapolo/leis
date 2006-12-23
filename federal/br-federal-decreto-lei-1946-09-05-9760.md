@@ -168,6 +168,12 @@ VI - planta de demarcação da Linha Média das Enchentes Ordinárias - LMEO, qu
 
 § 3º As plantas e memoriais mencionados nos incisos I e II do § 2º deste artigo devem ser assinados por profissional legalmente habilitado, com prova de anotação de responsabilidade técnica no competente Conselho Regional de Engenharia e Arquitetura - CREA.
 
+§ 4º Entende-se por responsável pelo imóvel o titular de direito outorgado pela União, devidamente identificado no RIP.
+
+Art. 18-B. Prenotado e autuado o pedido de registro da demarcação no registro de imóveis, o oficial, no prazo de 30 (trinta) dias, procederá às buscas para identificação de matrículas ou transcrições correspondentes à área a ser regularizada e examinará os documentos apresentados, comunicando ao apresentante, de 1 (uma) única vez, a existência de eventuais exigências para a efetivação do registro.
+
+Art. 18-C. Inexistindo matrícula ou transcrição anterior e estando a documentação em ordem, ou atendidas as exigências feitas no art. 18-B desta Lei, o oficial do registro de imóveis deve abrir matrícula do imóvel em nome da União e registrar o auto de demarcação.
+
 Art. 18-D. Havendo registro anterior, o oficial do registro de imóveis deve notificar pessoalmente o titular de domínio, no imóvel, no endereço que constar do registro imobiliário ou no endereço fornecido pela União, e, por meio de edital, os confrontantes, ocupantes e terceiros interessados.
 
 § 1º Não sendo encontrado o titular de domínio, tal fato será certificado pelo oficial encarregado da diligência, que promoverá sua notificação mediante o edital referido no caput deste artigo.
@@ -178,7 +184,11 @@ Art. 18-D. Havendo registro anterior, o oficial do registro de imóveis deve not
 
 § 4º Presumir-se-á a anuência dos notificados que deixarem de apresentar impugnação no prazo previsto no § 3º deste artigo.
 
+§ 5º A publicação dos editais de que trata este artigo será feita pela União, que encaminhará ao oficial do registro de imóveis os exemplares dos jornais que os tenham publicado.
+
 Art. 18-E. Decorrido o prazo previsto no § 3º do art. 18-D desta Lei sem impugnação, o oficial do registro de imóveis deve abrir matrícula do imóvel em nome da União e registrar o auto de demarcação, procedendo às averbações necessárias nas matrículas ou transcrições anteriores, quando for o caso.
+
+Parágrafo único. Havendo registro de direito real sobre a área demarcada ou parte dela, o oficial deverá proceder ao cancelamento de seu registro em decorrência da abertura da nova matrícula em nome da União.
 
 Art. 18-F. Havendo impugnação, o oficial do registro de imóveis dará ciência de seus termos à União.
 
@@ -187,6 +197,8 @@ Art. 18-F. Havendo impugnação, o oficial do registro de imóveis dará ciênci
 § 2º Julgada improcedente a impugnação, os autos devem ser encaminhados ao registro de imóveis para que o oficial proceda na forma do art. 18-E desta Lei.
 
 § 3º Sendo julgada procedente a impugnação, os autos devem ser restituídos ao registro de imóveis para as anotações necessárias e posterior devolução ao poder público.
+
+§ 4º A prenotação do requerimento de registro da demarcação ficará prorrogada até o cumprimento da decisão proferida pelo juiz ou até seu cancelamento a requerimento da União, não se aplicando às regularizações previstas nesta Seção o cancelamento por decurso de prazo.
 
 Seção IV
 
@@ -474,6 +486,12 @@ Art. 79. A entrega de imóvel para uso da Administração Pública Federal diret
 
 § 3º Havendo necessidade de destinar imóvel ao uso de entidade da Administração Pública Federal indireta, a aplicação se fará sob o regime da cessão de uso.
 
+§ 4º Não subsistindo o interesse do órgão da administração pública federal direta na utilização de imóvel da União entregue para uso no serviço público, deverá ser formalizada a devolução mediante termo acompanhado de laudo de vistoria, recebido pela gerência regional da Secretaria do Patrimônio da União, no qual deverá ser informada a data da devolução.
+
+§ 5º Constatado o exercício de posse para fins de moradia em bens entregues a órgãos ou entidades da administração pública federal e havendo interesse público na utilização destes bens para fins de implantação de programa ou ações de regularização fundiária ou para titulação em áreas ocupadas por comunidades tradicionais, a Secretaria do Patrimônio da União fica autorizada a reaver o imóvel por meio de ato de cancelamento da entrega, destinando o imóvel para a finalidade que motivou a medida, ressalvados os bens imóveis da União que estejam sob a administração do Ministério da Defesa e dos Comandos da Marinha, do Exército e da Aeronáutica, e observado o disposto no inciso III do § 1º do art. 91 da Constituição Federal.
+
+§ 6º O disposto no § 5º deste artigo aplica-se, também, a imóveis não utilizados para a finalidade prevista no ato de entrega de que trata o caput deste artigo, quando verificada a necessidade de sua utilização em programas de provisão habitacional de interesse social.
+
 Seção III
 
 Da Residência Obrigatória de Servidor da União
@@ -650,13 +668,25 @@ d) das Prefeituras Municipais, quando se tratar de terreno situado em zona que e
 
 § 5º [redação anterior não preservada na fonte]
 
+§ 6º Nos casos de aplicação do regime de aforamento gratuito com vistas à regularização fundiária de interesse social, ficam dispensadas as audiências previstas neste artigo, ressalvados os bens imóveis sob administração do Ministério da Defesa e dos Comandos do Exército, da Marinha e da Aeronáutica.
+
 Art. 101. Os terrenos aforados pela União ficam sujeitos ao foro de 0,6% (seis décimos por cento) do valor do respectivo domínio pleno, que será anualmente atualizado.
 
 Parágrafo único. O não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, importará a caducidade do aforamento. [(Primitivo § 2º transformado em Parágrafo único pela Lei nº 9.636, de 15/5/1998)](http://www2.camara.leg.br/legin/fed/lei/1998/lei-9636-15-maio-1998-367785-norma-pl.html)
 
 Art. 102. (Revogado)
 
-Art. 103 [redação anterior não preservada na fonte]
+Art. 103. O aforamento extinguir-se-á:
+
+I - por inadimplemento de cláusula contratual;
+
+II - por acordo entre as partes;
+
+III - pela remição do foro, nas zonas onde não mais subsistam os motivos determinantes da aplicação do regime enfitêutico;
+
+IV - pelo abandono do imóvel, caracterizado pela ocupação, por mais de cinco anos, sem contestação, de assentamentos informais de baixa renda, retornando o domínio útil à União; ou
+
+V - por interesse público, mediante prévia indenização.
 
 § 1º Consistindo o inadimplemento de cláusula contratual no não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, é facultado ao foreiro, sem prejuízo do disposto no art. 120, revigorar o aforamento mediante as condições que lhe forem impostas.
 
@@ -733,6 +763,8 @@ Art. 119 [redação anterior não preservada na fonte]
 Art. 120. A revigoração do aforamento poderá ser negada se a União necessitar do terreno para serviço público, ou, quanto às terras de que trata o art. 65, quando não estiverem as mesmas sendo utilizadas apropriadamente, obrigando-se, nesses casos, à indenização das benfeitorias porventura existentes.
 
 Art. 121. Decorrido o prazo de que trata o art. 118, sem que haja sido solicitada a revigoração do aforamento, o Chefe do órgão local do S.P.U. providenciará no sentido de ser cancelado o aforamento no Registro de Imóveis e procederá na forma do disposto no art. 110.
+
+Parágrafo único. Nos casos de cancelamento do registro de aforamento, considera-se a certidão da Secretaria do Patrimônio da União de cancelamento de aforamento documento hábil para o cancelamento de registro nos termos do inciso III do caput do art. 250 da Lei nº 6.015, de 31 de dezembro de 1973.
 
 Seção V
 

@@ -8,6 +8,14 @@ DECRETA:
 
 Art. 1º [redação anterior não preservada na fonte]
 
+§ 1º A situação de carência ou baixa renda será comprovada a cada 4 (quatro) anos, na forma disciplinada pelo órgão competente, devendo ser suspensa a isenção sempre que verificada a alteração da situação econômica do ocupante ou foreiro.
+
+§ 2º Considera-se carente ou de baixa renda, para fins da isenção disposta neste artigo, o responsável por imóvel da União que esteja devidamente inscrito no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), ou aquele responsável, cumulativamente:
+
+§ 3º A União poderá delegar aos Estados, Distrito Federal ou Municípios a comprovação da situação de carência de que trata o § 2º deste artigo, por meio de convênio.
+
+§ 4º A isenção de que trata este artigo aplica-se desde o início da efetiva ocupação do imóvel e alcança os débitos constituídos e não pagos, inclusive os inscritos em dívida ativa, bem como multas, juros de mora e atualização monetária.
+
 Art. 2º [redação anterior não preservada na fonte]
 
 I - quando os adquirentes forem:
@@ -15,6 +23,8 @@ I - quando os adquirentes forem:
 a) os Estados, o Distrito Federal, os Territórios e os Municípios, bem como as autarquias e as fundações por eles mantidas ou instituídas; e
 
 b) [redação anterior não preservada na fonte]
+
+c) as autarquias e fundações federais;
 
 II - quando feitas a pessoas físicas, por qualquer das entidades referidas neste artigo, desde que vinculadas a programas habitacionais de interesse social.
 
