@@ -1405,51 +1405,21 @@ DO HORÁRIO DE FUNCIONAMENTO**
 
 Art. 141. É livre o horário de funcionamento de estabelecimentos industriais e comerciais, inclusive aos sábados, domingos e feriados, respeitada a legislação federal, inclusive as normas de direito trabalhista, sob pena de cassação do respectivo Alvará de Licença para Localização e Funcionamento.
 
-Art. 141.  A abertura e o fechamento dos estabelecimentos industriais e comerciais no Município obedecerão ao seguinte horário observados os preceitos da Legislação Federal que regula o contrato de duração e as condições de trabalho.
-
-a) abertura e fechamento entre 7:00 e 17:00 horas nos dias úteis;
-
-b) nos domingos e feriados nacionais os estabelecimentos permanecerão fechados, bem como nos feriados locais, quando decretados pela autoridade competente.
-
-II - prestadores de serviço de modo geral:
-
-a) abertura e fechamento entre 8:00 e 18:00 horas nos dias úteis;
-
-b) aos sábados abertura a partir das 8:00 horas;
-
-III - para o comércio de modo geral:
-
-a) de segunda a sexta-feira abertura as 8: 00 horas podendo estender-se até às 22:00 horas, de acordo com as necessidades;
-
-b) facultativo aos Supermercados ao comércio em geral aos sábados até às 22:00 horas e aos domingos e feriados até às 22:00 horas, para médios e pequenos comércios, que utilizem mão-de-obra exclusivamente familiar, entendendo como familiar o pai e/ou padrasto, a mãe e/ou madrasta, os filhos e/ou enteados;
-
-§ 1º  Será permitido  trabalho em horários especiais, inclusive aos domingos, feriados nacionais ou locais, excluindo o expediente de escritório, exceto aqueles essenciais ao funcionamento dos estabelecimentos que se dediquem as seguintes atividades: frigoríficos e abatedouros; laticínios; frio industriais, fábricas de rações, secadores e armazéns de grãos, incubatórios, impressão de jornais, purificação e distribuição de água, produção e distribuição de gás, serviços de esgoto, serviços de transporte coletivo, serviço funerário, serviço de manutenção de energia elétrica, serviço de limpeza urbana ou em outras atividades que a juízo da autoridade Federal competente seja estendida tal prerrogativa.
-
-§ 2º O Prefeito Municipal poderá mediante solicitação das classes interessadas, prorrogar o horário dos estabelecimentos comerciais até as 22:00 horas na última quinzena de cada ano.
-
 Art. 142. A abertura e o fechamento dos estabelecimentos prestadores de serviços no Município obedecerá ao seguinte horário, observados os preceitos da Legislação Federal que regula o contrato de duração e as condições de trabalho:
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
-
-Art. 142. Por motivo de conveniência pública poderão funcionar em horários especiais os seguintes estabelecimentos:
 
 I - prestadores de serviço de modo em geral:
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
 
-I - varejista de frutas, legumes, verduras, aves e ovos:
-
 a) abertura e fechamento entre 08:00 e 18:00 nos dias úteis;
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
 
-a) nos dias úteis das 6: 00 às 22:00 horas;
-
 b) aos sábados, abertura e fechamento entre 08:00 e 16:00;
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
-
-b) aos domingos e feriados a partir das 6:00 horas;
 
 c) aos domingos e feriados não será autorizado o funcionamento.
 
@@ -1459,103 +1429,17 @@ II - escolas particulares, academias de ginástica e congêneres:
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
 
-II - varejistas de peixes:
-
 a) abertura e fechamento entre 06:00 e 23:00, de segunda a sábado;
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
-
-a) nos dias úteis das 5: 00 às 18:00 horas;
 
 b) aos domingos e feriados, abertura e fechamento entre 06:00 e 12:00.
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
 
-b) aos domingos e feriados a partir das 5:00 horas;
-
 III - para serviços funerários, hotéis, motéis e congêneres, o horário de funcionamento é livre.
 
 [(Restabelecido pela Lei Complementar nº. 5.255, de 08 de março de 2007)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114491/lei-complementar-5255)
-
-III - açougues e varejistas de carnes frescas:
-
-a) nos dias úteis das 5:00 as 18:00 horas;
-
-b) aos domingos e feriados a partir das 5:00 horas;
-
-IV - padarias:
-
-a) nos dias úteis das 5:00 às 22:00 horas;
-
-b) aos domingos e feriados a partir das 5:00 horas;
-
-V - farmácias:
-
-a) nos dias úteis das 8:00 às 22:00 horas;
-
-b) aos domingos e feriados no mesmo horário para os estabelecimentos que estiverem de plantão, obedecendo;
-
-c) a escala organizada pelo órgão competente da Prefeitura;
-
-VI - restaurantes, bares, botequins, confeitarias, sorveterias e bilhares, terão seus funcionamentos de conformidade com a conveniência de cada gênero de estabelecimento, inclusive aos sábados, domingos e feriados:
-
-VII - agências de aluguel de veículos:
-
-a) nos dias úteis das 6:00 às 22:00 horas;
-
-b) aos domingos e feriados a partir das 6:00 horas;
-
-VIII - Tabacarias e bombonieres:
-
-a) nos dias úteis das 7:00 às 22:00 horas;
-
-b) aos domingos e feriados a partir das 7:00 horas;
-
-IX - barbeiros cabeleireiros, massagistas e engraxates:
-
-a)  nos dias úteis das 8: 00 às 20: 00 horas;
-
-X - cafés e leiterias:
-
-a) nos dias úteis das 5:00 às 22:00 horas;
-
-b) aos domingos e feriados a partir das 5:00 horas;
-
-XI - distribuidores e vendedores de jornais e revistas:
-
-a) nos dias úteis das 5:00 às 20:00 horas;
-
-b) aos domingos e feriados a partir das 5:00 horas;
-
-XII- floriculturas:
-
-a) nos dias úteis das 7:00 às 22:00 horas;
-
-b) aos domingos e feriados a partir das 7:00 horas;
-
-XIII - Carvoarias e similares:
-
-a) nos dias úteis das 6:00 às 18:00 horas;
-
-b) aos domingos e feriados a partir das 6:00 horas;
-
-XIV - danceterias e similares:
-
-a) das 20:00 às 2:00 horas da manhã seguinte;
-
-XV - casas de loteria:
-
-a) nos dias úteis das 8:00 às 20:00 horas;
-
-b) aos domingos e feriados a partir das 8:00 horas;
-
-XVI - os postos de gasolina e as empresas funerárias poderão funcionar em qualquer dia e hora.
-
-§ 1º As farmácias de plantão quando fechadas, deverão atender ao público a qualquer hora do dia e da noite.
-
-§ 2º Quando fechadas as farmácias deverão afixar à porta uma placa com a indicação dos estabelecimentos análogos que estiverem de plantão.
-
-§ 3º Quanto ao funcionamento do comércio de um modo geral, respeitando o horário de abertura, o fechamento obedecerá aos interesses locais e de acordo com a Legislação Federal em vigor.
 
 Parágrafo único. O horário de funcionamento dos estabelecimentos prestadores de serviços a que se refere o caput deste artigo poderá ser alterado por prazo determinado para atender aos interesses locais e às excepcionalidades, o que será objeto de decreto do Poder Executivo.
 
