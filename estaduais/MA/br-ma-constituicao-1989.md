@@ -2696,7 +2696,7 @@ V - promoção humanística, científica e tecnológica.
 
 Parágrafo único. O plano de educação disporá sobre os currículos mínimos das escolas públicas estaduais e municipais, e sobre a criação de creches nas escolas.
 
-Art. 222 [redação anterior não preservada na fonte]
+Art. 222. O Estado dará apoio financeiro às atividades univer- sitárias de ensino, pesquisa e extensão, mediante a formação de recursos humanos, concessão de meios e condições especiais de trabalho, visando à solução de problemas regionais.
 
 § 1º [redação anterior não preservada na fonte]
 
@@ -2705,6 +2705,8 @@ Art. 222 [redação anterior não preservada na fonte]
 152 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
 serão ocupadas por candidatos excedentes que não concorreram pelo sistema de reserva de vagas.
+
+§ 3° O Poder Executivo promoverá, no prazo de dez anos, a contar de sua implantação, a revisão do sistema especial para o acesso de estudantes que tenham cursado todas as séries na rede pública de ensino médio.
 
 Art. 223. O Estado e os Municípios garantirão o ensino obrigatório em condições apropriadas para os portadores de deficiência física, mental e sensorial, com estimulação precoce e ensino profissionalizante.
 
