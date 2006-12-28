@@ -802,25 +802,25 @@ Art. 135. Pedida a especialização mediante requerimento, em que a parte estima
 
 § 6º Se o réu oferecer caução suficiente, em dinheiro ou em títulos de dívida pública, pelo valor de sua cotação em Bolsa, o juiz poderá deixar de mandar proceder à inscrição da hipoteca legal.
 
-Art. 136 [redação anterior não preservada na fonte]
+Art. 136. O arresto do imóvel poderá ser decretado de início, revogando-se, porém, se no prazo de 15 (quinze) dias não for promovido o processo de inscrição da hipoteca legal.
 
-Art. 137 [redação anterior não preservada na fonte]
+Art. 137. Se o responsável não possuir bens imóveis ou os possuir de valor insuficiente, poderão ser arrestados bens móveis suscetíveis de penhora, nos termos em que é facultada a hipoteca legal dos imóveis.
 
 § 1º Se esses bens forem coisas fungíveis e facilmente deterioráveis, proceder-se-á na forma do § 5º do art. 120.
 
 § 2º Das rendas dos bens móveis poderão ser fornecidos recursos arbitrados pelo juiz, para a manutenção do indiciado e de sua família.
 
-Art. 138 [redação anterior não preservada na fonte]
+Art. 138. O processo de especialização da hipoteca e do arresto correrão em auto apartado.
 
-Art. 139 [redação anterior não preservada na fonte]
+Art. 139. O depósito e a administração dos bens arrestados ficarão sujeitos ao regime do processo civil.
 
 Art. 140. As garantias do ressarcimento do dano alcançarão também as despesas processuais e as penas pecuniárias, tendo preferência sobre estas a reparação do dano ao ofendido.
 
-Art. 141 [redação anterior não preservada na fonte]
+Art. 141. O arresto será levantado ou cancelada a hipoteca, se, por sentença irrecorrível, o réu for absolvido ou julgada extinta a punibilidade.
 
 Art. 142. Caberá ao Ministério Público promover as medidas estabelecidas nos arts. 134, 136 e 137, se houver interesse da Fazenda Pública, ou se o ofendido for pobre e o requerer.
 
-Art. 143 [redação anterior não preservada na fonte]
+Art. 143. Passando em julgado a sentença condenatória, serão os autos de hipoteca ou arresto remetidos ao juiz do cível (art. 63). [
 
 Art. 144. Os interessados ou, nos casos do art. 142, o Ministério Público, poderão requerer no juízo cível contra o responsável civil as medidas previstas nos arts. 134, 136 e 137.
 
