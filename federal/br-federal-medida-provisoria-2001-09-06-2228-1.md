@@ -280,7 +280,13 @@ Das Receitas e do Patrimônio
 
 Art. 11. Constituem receitas da ANCINE:
 
+I - (Revogado)
+
+II - (Revogado)
+
 III - o produto da arrecadação das multas resultantes do exercício de suas atribuições;
+
+IV - (Revogado)
 
 V - o produto da execução da sua dívida ativa;
 
@@ -297,6 +303,8 @@ X - produto da cobrança de emolumentos por serviços prestados;
 XI - recursos provenientes de acordos, convênios ou contratos celebrados com entidades, organismos ou empresas, públicos ou privados, nacionais e internacionais;
 
 XII - produto da venda de publicações, material técnico, dados e informações, inclusive para fins de licitação pública;
+
+XIII - (Revogado)
 
 Art. 12. Fica a ANCINE autorizada a alienar bens móveis ou imóveis do seu patrimônio que não se destinem ao desempenho das funções inerentes à sua missão institucional.
 
@@ -318,7 +326,7 @@ Art. 16. Fica criado o Sistema de Informações e Monitoramento da Indústria Ci
 
 Art. 17. Toda sala ou espaço de exibição pública destinada à exploração de obra cinematográfica em qualquer suporte deverá utilizar o sistema de controle de receitas de bilheteria, conforme definido em regulamento pela ANCINE.
 
-Art. 18 [redação anterior não preservada na fonte]
+Art. 18. As empresas distribuidoras, as programadoras de obras audiovisuais para o segmento de mercado de serviços de comunicação eletrônica de massas por assinatura, as programadoras de obras audiovisuais para outros mercados, conforme assinalado na alínea e do Anexo I desta Medida Provisória, assim como as locadoras de vídeo doméstico e as empresas de exibição, devem fornecer relatórios periódicos sobre a oferta e o consumo de obras audiovisuais e as receitas auferidas pela exploração delas no período, conforme normas expedidas pela Ancine.
 
 Art. 19. As empresa distribuidoras e locadoras de obras cinematográficas para vídeo, doméstico ou para venda direta ao consumidor, em qualquer suporte, deverão emitir semestralmente relatório enumerando as obras cinematográficas brasileiras distribuídas no período, número de obras estrangeiras e sua relação, número de cópias distribuídas por título, conforme definido em regulamento, devendo estas informações serem remetidas à ANCINE.
 
@@ -394,7 +402,13 @@ II - [redação anterior não preservada na fonte]
 
 Art. 33-A. Para efeito de interpretação da alínea ‘e’ do inciso I do caput do art. 33 desta Medida Provisória, a oferta de vídeo por demanda, independentemente da tecnologia utilizada, a partir da vigência da contribuição de que trata o inciso I do caput do art. 32 desta Medida Provisória, não se inclui na definição de ‘outros mercados’.” [(Artigo vetado pelo Presidente da República na Lei nº 14.173, de 15/6/2021,](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-veto-pl.pdf) [mantido pelo Congresso Nacional e publicado no DOU de 8/10/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-promulgacaodevetos-163561-pl.html)
 
-Art. 34 [redação anterior não preservada na fonte]
+Art. 34. O produto da arrecadação da Condecine será destinado ao Fundo Nacional da Cultura - FNC e alocado em categoria de programação específica denominada Fundo Setorial do Audiovisual, para aplicação nas atividades de fomento relativas aos Programas de que trata o art. 47 desta Medida Provisória.
+
+I - (Revogado)
+
+II - (Revogado)
+
+III - (Revogado)
 
 Art. 35. A CONDECINE será devida pelos seguintes sujeitos passivos:
 
@@ -488,7 +502,7 @@ DOS FUNDOS DE FINANCIAMENTO DA INDÚSTRIA CINEMATOGRÁFICA NACIONAL
 
 FUNCINES
 
-Art. 41 [redação anterior não preservada na fonte]
+Art. 41. Os Fundos de Financiamento da Indústria Cinematográfica Nacional - FUNCINES serão constituídos sob a forma de condomínio fechado, sem personalidade jurídica, e administrados por instituição financeira autorizada a funcionar pelo Banco Central do Brasil ou por agências e bancos de desenvolvimento.
 
 § 1º O patrimônio dos FUNCINES será representado por quotas emitidas sob a forma escritural, alienadas ao público com a intermediação da instituição administradora do Fundo.
 
@@ -500,37 +514,45 @@ Parágrafo único. A Comissão de Valores Mobiliários comunicará a constituiç
 
 Art. 43. Os recursos captados pelos FUNCINES serão aplicados, na forma do regulamento, em projetos e programas que, atendendo aos critérios e diretrizes estabelecidos pela ANCINE, sejam destinados a:
 
-I - [redação anterior não preservada na fonte]
+I - projetos de produção de obras audiovisuais brasileiras independentes realizadas por empresas produtoras brasileiras;
 
-II - [redação anterior não preservada na fonte]
+II - construção, reforma e recuperação das salas de exibição de propriedade de empresas brasileiras;
 
-III - [redação anterior não preservada na fonte]
+III - aquisição de ações de empresas brasileiras para produção, comercialização, distribuição e exibição de obras audiovisuais brasileiras de produção independente, bem como para prestação de serviços de infraestrutura cinematográficos e audiovisuais;
 
-IV - [redação anterior não preservada na fonte]
+IV - projetos de comercialização e distribuição de obras audiovisuais cinematográficas brasileiras de produção independente realizados por empresas brasileiras; e
+
+V - projetos de infraestrutura realizados por empresas brasileiras.
 
 VI – (VETADO na Lei nº 13.594, de 5/1/2018)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para efeito da aplicação dos recursos dos Funcines, as empresas de radiodifusão de sons e imagens e as prestadoras de serviços de telecomunicações não poderão deter o controle acionário das empresas referidas no inciso III do caput deste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os Funcines deverão manter, no mínimo, 90% (noventa por cento) do seu patrimônio aplicados em empreendimentos das espécies enumeradas neste artigo, observados, em relação a cada espécie de destinação, os percentuais mínimos a serem estabelecidos em regulamento.
 
 § 3º A parcela do patrimônio do Fundo não comprometida com as aplicações de que trata este artigo, será constituída por títulos emitidos pelo Tesouro Nacional ou pelo Banco Central do Brasil.
 
 § 4º É vedada a aplicação de recursos de FUNCINES em projetos que tenham participação majoritária de quotista do próprio Fundo.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º As obras audiovisuais de natureza publicitária, esportiva ou jornalística não podem se beneficiar de recursos dos Funcines ou do FNC alocados na categoria de programação específica Fundo Setorial do Audiovisual.
 
 § 6º As obras cinematográficas e videofonográficas produzidas com recursos dos FUNCINES terão seu corte e edição finais aprovados para exibição pelo seu diretor e produtor responsável principal.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Nos casos do inciso I do caput deste artigo, o projeto deverá contemplar a garantia de distribuição ou difusão das obras.
+
+§ 8º Para os fins deste artigo, aplica-se a definição de empresa brasileira constante no § 1º do art. 1º desta Medida Provisória.
 
 Art. 44 [redação anterior não preservada na fonte]
 
 § 1º A dedução referida no caput deste artigo pode ser utilizada de forma alternativa ou conjunta com a referida nos arts. 1º e 1º-A da Lei nº 8.685, de 20 de julho de 1993. [(Parágrafo único transformado em § 1º com redação dada pela Lei nº 11.437, de 28/12/2006)](http://www2.camara.gov.br/legin/fed/lei/2006/lei-11437-28-dezembro-2006-548875-publicacaooriginal-64088-pl.html)
 
+§ 2º No caso das pessoas físicas, a dedução prevista no caput deste artigo fica sujeita ao limite de 6% (seis por cento) conjuntamente com as deduções de que trata o art. 22 da Lei nº 9.532, de 10 de dezembro de 1997.
+
 § 3º Somente são dedutíveis do imposto devido as quantias aplicadas na aquisição de cotas dos Funcines:
 
 I - pela pessoa física, no ano-calendário a que se referir a declaração de ajuste anual;
+
+II - pela pessoa jurídica, no respectivo período de apuração de imposto.
 
 Art. 45. A dedução de que trata o art. 44 incidirá sobre o imposto devido:
 
@@ -538,13 +560,19 @@ I - no trimestre a que se referirem os investimentos, para as pessoas jurídicas
 
 II - no ano-calendário, para as pessoas jurídicas que, tendo optado pelo recolhimento do imposto por estimativa, apuram o lucro real anual;
 
-§ 1º [redação anterior não preservada na fonte]
+III - no ano-calendário, conforme ajuste em declaração anual de rendimentos para a pessoa física.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º Em qualquer hipótese, não será dedutível a perda apurada na alienação das cotas dos Funcines.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 2º A dedução prevista neste artigo está limitada a 3% (três por cento) do imposto devido pelas pessoas jurídicas e deverá observar o limite previsto no inciso II do caput do art. 6º da Lei nº 9.532, de 10 de dezembro de 1997.
+
+§ 3º (Revogado)
+
+§ 4º A pessoa jurídica que alienar as cotas dos Funcines somente poderá considerar como custo de aquisição, na determinação do ganho de capital, os valores deduzidos na forma do caput deste artigo na hipótese em que a alienação ocorra após 5 (cinco) anos da data de sua aquisição.
 
 § 5º Em qualquer hipótese, não será dedutível a perda apurada na alienação das quotas dos FUNCINES.
+
+§ 6º (Revogado)
 
 Art. 46. Os rendimentos e ganhos líquidos e de capital auferidos pela carteira de FUNCINES ficam isentos do imposto de renda.
 
@@ -556,13 +584,19 @@ CAPÍTULO VIII
 
 DOS DEMAIS INCENTIVOS
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. Como mecanismos de fomento de atividades audiovisuais, ficam instituídos, conforme normas a serem expedidas pela Ancine:
+
+I - o Programa de Apoio ao Desenvolvimento do Cinema Brasileiro - PRODECINE, destinado ao fomento de projetos de produção independente, distribuição, comercialização e exibição por empresas brasileiras;
+
+II - o Programa de Apoio ao Desenvolvimento do Audiovisual Brasileiro - PRODAV, destinado ao fomento de projetos de produção, programação, distribuição, comercialização e exibição de obras audiovisuais brasileiras de produção independente;
+
+III - o Programa de Apoio ao Desenvolvimento da Infra- Estrutura do Cinema e do Audiovisual - PRÓ-INFRA, destinado ao fomento de projetos de infra-estrutura técnica para a atividade cinematográfica e audiovisual e de desenvolvimento, ampliação e modernização dos serviços e bens de capital de empresas brasileiras e profissionais autônomos que atendam às necessidades tecnológicas das produções audiovisuais brasileiras.
 
 § 1º Os recursos do PRODECINE poderão ser objeto de aplicação a fundo perdido, nos casos específicos previstos no regulamento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A Ancine estabelecerá critérios e diretrizes gerais para a aplicação e a fiscalização dos recursos dos Programas referidos no caput deste artigo.
 
-Art. 48 [redação anterior não preservada na fonte]
+Art. 48. São fontes de recursos dos Programas de que trata o art. 47 desta Medida Provisória:
 
 I - percentual do produto da arrecadação da Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - CONDECINE;
 
@@ -579,6 +613,8 @@ Art. 49. O abatimento do imposto de renda na fonte, de que o trata art. 3º da L
 Parágrafo único. A opção pelo benefício previsto no caput afasta a incidência do disposto no § 2º do art. 33 desta Medida Provisória.
 
 Art. 50 [redação anterior não preservada na fonte]
+
+Art. 51. (Revogado)
 
 Art. 52. A partir de 1º de janeiro de 2007, a alínea "a" do inciso II do art. 3º da Lei nº 8.313, de 23 de dezembro de 1991, passará a vigorar com a seguinte redação:
 
@@ -638,6 +674,8 @@ Art. 59 [redação anterior não preservada na fonte]
 
 Art. 60 [redação anterior não preservada na fonte]
 
+§ 1º (Revogado)
+
 § 2º Caso não seja possível apurar o valor da receita bruta referido no caput por falta de informações, a ANCINE arbitra-lo-á na forma do regulamento, que observará, isolada ou conjuntamente, dentre outros, os seguintes critérios:
 
 I - a receita bruta referente ao último período em que a pessoa jurídica manteve escrituração de acordo com as leis comerciais e fiscais, atualizado monetariamente;
@@ -660,7 +698,7 @@ VIII - o valor mensal do aluguel devido.
 
 § 4º Os veículos de comunicação que veicularem cópia ou original de obra cinematográfica ou obra videofonográfica publicitária, sem que conste na claquete de identificação o número do respectivo registro do título, pagarão multa correspondente a 3 (três) vezes o valor do contrato ou da veiculação.
 
-Art. 61 [redação anterior não preservada na fonte]
+Art. 61. O descumprimento dos projetos executados com recursos recebidos do FNC alocados na categoria de programação específica denominada Fundo Setorial do Audiovisual e dos Funcines, a não-efetivação do investimento ou a sua realização em desacordo com o estatuído implica a devolução dos recursos acrescidos de:
 
 I - juros moratórios equivalentes à taxa referencial do Sistema especial de Liquidação e Custódia - SELIC, para títulos federais, acumulados mensalmente, calculados a partir do primeiro dia do mês subseqüente ao do recebimento dos recursos até o mês anterior ao do pagamento e de um por cento no mês do pagamento;
 
