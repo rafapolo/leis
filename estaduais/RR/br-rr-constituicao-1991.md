@@ -52,6 +52,8 @@ Seção I Da Assembleia Legislativa
 
 Art. 30. O Poder Legislativo é exercido pela Assembleia Legislativa, constituída de Deputados eleitos e investidos na forma da legislação federal para uma legislatura de quatro anos. § 1º O número de Deputados Estaduais corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingindo o número de 36 (trinta e seis), será acrescido de tantos quantos forem os Deputados Federais acima de doze.
 
+§ 2º [redação anterior não preservada na fonte]
+
 § 5º [redação anterior não preservada na fonte]
 
 II - convocar Secretários de Estado, dirigentes de autarquias, empresas públicas, sociedades de economia mista e fundações instituídas ou mantidas pelo poder público para prestarem pessoalmente, no prazo de 15 (quinze) dias, informações sobre assuntos previamente determinados, importando em crime de responsabilidade a ausência sem justificativa adequada; III - convocar o Procurador-Geral da Justiça, o Procurador-Geral do Estado, o Defensor Público Geral e os Comandantes Militares para prestarem informações a respeito de assuntos previamente fixados, relacionados com a respectiva área; IV - acompanhar a execução orçamentária; V - velar pela completa adequação dos atos do Poder Executivo que regulamentem dispositivos legais; VI - receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas e; VII - apreciar planos de desenvolvimento e programas de obras do Estado e sobre eles emitir pareceres; § 2º As Comissões Parlamentares de Inquérito, observada a legislação, são específicas no que lhes couber; terão poderes de investigação própria das autoridades judiciais, além de outros previstos no Regimento Interno, serão criadas a requerimento de 1/3 (um terço) dos membros da Assembleia Legislativa, e sua aprovação dependerá de deliberação do Plenário, para apuração do fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público ou a outra autoridade competente, para que promova a responsabilidade civil, criminal ou administrativa dos infratores. § 3º A omissão de informações às Comissões Permanentes e Comissões Parlamentares de Inquérito, inclusive as que envolvam sigilo, ou a prestação de informações falsas, constitui crime de responsabilidade.
@@ -59,6 +61,10 @@ II - convocar Secretários de Estado, dirigentes de autarquias, empresas públic
 Seção II Das Atribuições do Poder Legislativo
 
 Art. 32 [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+XIX - [redação anterior não preservada na fonte]
 
 Seção III Dos Deputados
 
@@ -101,6 +107,8 @@ Art. 50 [redação anterior não preservada na fonte]
 Seção II Do Governador e do Vice-Governador do Estado
 
 Art. 54. O Poder Executivo é exercido pelo Governador do Estado com auxílio dos Secretários de Estado. Art. 55. O Governador e o Vice-Governador do Estado serão eleitos simultaneamente, atendido o disposto na Constituição Federal e legislação eleitoral vigente.
+
+Art. 59 [redação anterior não preservada na fonte]
 
 Seção III Das Atribuições do Governador
 
