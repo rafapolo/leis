@@ -47,7 +47,7 @@ Art. 5º - São instrumentos básicos de conscientização e defesa da cidadania
 I - o Conselho de Defesa dos Direitos Humanos;
 II - o Conselho de Defesa do Consumidor;
 III - o Conselho de Comunicação Social;
-IV - [redação anterior não preservada na fonte]
+IV - Revogado
 § 1º - O Conselho de Defesa do Consumidor será instituído, organizado e
 terá suas atribuições definidas em Lei.
 § 2º - O Conselho de Comunicação Social será vinculado ao Poder
@@ -55,7 +55,7 @@ Legislativo e assegurará, na sua composição, a participação das
 entidades representativas da Comunicação Social.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
-§ 3º [redação anterior não preservada na fonte]
+§ 3º - Revogado
 I - o Defensor do Povo será escolhido por 2/3 (dois terços) dos
 Vereadores, em lista tríplice, subscrita, no mínimo, por 1/3, (um terço) dos
 componentes da câmara, entre cidadões maiores de 30 (trinta) anos e
@@ -110,6 +110,7 @@ XVII - dispor, em relação aos estabelecimentos comerciais, industriais ou
 de prestação de serviços, quanto ao horário de funcionamento, sobre a
 concessão, renovação ou revogação de licença de localização ou de
 funcionamento, e sobre isenção de tributos e declaração de utilidade
+pública.
 Seção II
 Da Competência Comum
 CÂMARA MUNICIPAL DO RECIFE
@@ -119,6 +120,7 @@ cabe ao Município, em conjunto com a União e o Estado:
 I - zelar pela guarda da Constituição, das leis e das instituições
 democráticas e conservar o patrimônio público;
 II - cuidar da saúde e assistência pública, bem como da proteção e
+garantia das pessoas com deficiência;
 III - proteger os documentos, as obras e outros bens de valor histórico,
 artístico e cultural, os monumentos, as paisagens naturais e sítios
 arqueológicos;
@@ -140,6 +142,7 @@ XII - estabelecer e implantar a política de educação para a segurança do
 trânsito.
 XIII - estabelecer políticas de prevenção e combate à violência e a
 discriminação, particularmente contra a mulher, o negro e as minorias na
+forma da lei..
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 TÍTULO II
@@ -147,6 +150,7 @@ DA ORGANIZAÇÃO DOS PODERES MUNICIPAIS
 Capítulo I
 DAS DISPOSIÇÕES GERAIS
 Art. 8º - São poderes do Município, independentes e harmônicos entre si, o
+Legislativo e o Executivo.
 Art. 9º- O Poder Municipal será exercido pelo povo, nos termos da Constituição
 da República, da Constituição Estadual e desta Lei Orgânica.
 § 1º - O exercício indireto do poder pelo povo far-se-á através de
@@ -170,6 +174,7 @@ CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 § 5º - O Município criará instrumentos de participação popular nas
 decisões, na gestão e no controle da administração pública, na forma da
+lei.
 Capítulo II
 DO PODER LEGISLATIVO
 Seção I
@@ -288,6 +293,7 @@ Parágrafo Único - A participação popular nos trabalhos das comissões
 técnicas será viabilizada através de audiências públicas e ou reuniões
 públicas, por solicitação de qualquer Vereador, comissão permanente ou
 entidades representativas da sociedade civil, na forma do regimento
+interno.
 Art.16 - As reuniões do plenário e das comissões serão, obrigatoriamente,
 abertas ao público.
 Art.17 - As comissões parlamentares de inquérito, observada a legislação
@@ -351,6 +357,7 @@ ou indireto do Município;
 X - servidor público da administração direta, autárquica e fundacional, seu
 regime jurídico único, provimento de cargos, estabilidade e aposentadoria;
 XI - criação e extinção das secretarias municipais e demais órgãos e
+entidades da administração pública;
 XII - divisão regional da administração pública;
 XIII - divisão territorial do Município, respeitadas as legislações federal e
 estadual;
@@ -368,6 +375,7 @@ XX - autorização da participação do Município em entidade intermunicipal
 destinada à gestão, prestação ou execução de serviço público relevante
 de interesse comum;
 XXI - normatização dos mecanismos de participação popular e da
+transparência no Governo Municipal.
 Art. 23 - Compete privativamente à Câmara Municipal:
 I - dar posse ao Prefeito e Vice-Prefeito;
 II - eleger e destituir a Comissão Executiva e constituir comissões;
@@ -376,9 +384,11 @@ IV - dispor sobre sua organização, funcionamento e política;
 V - dispor sobre criação, transformação ou extinção de cargo, emprego ou
 função de seus serviços e a iniciativa de leis para fixação da respectiva
 remuneração, observados os parâmetros estabelecidos na lei de
+diretrizes orçamentárias;
 VI - aprovar crédito suplementar ao orçamento de sua secretaria, nos
 termos desta Lei Orgânica;
 VII - fixar o subsídio do Vereador, Prefeito, do Vice-Prefeito e dos
+Secretários Municipais;
 VIII - conhecer da renúncia do Prefeito e do Vice-Prefeito;
 IX - conceder licença ao Prefeito para interromper o exercício de suas
 funções;
@@ -417,6 +427,7 @@ Judiciário, declarado infringente desta Lei Orgânica;
 XVIII - sustar os atos normativos do Poder Executivo que exorbitem do
 poder regulamentar ou dos limites da delegação legislativa;
 XIX - fiscalizar e controlar os atos do Poder Executivo, incluídos os da
+administração indireta, observado o disposto no artigo 39;
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 XX - dispor sobre limites e condições para a concessão de garantia do
@@ -432,7 +443,7 @@ autoridade municipal, na forma desta Lei Orgânica;
 XXV - apreciar, por maioria absoluta, os vetos do Poder Executivo;
 XXVI - conceder honrarias a pessoas cujos serviços ao Município sejam
 reconhecidos e relevantes, na forma do regimento interno;
-XXVII - [redação anterior não preservada na fonte]
+XXVII - Revogado
 Parágrafo Único - A deliberação sobre as matérias constantes nos incisos
 II, III, IV, V, X, XIV e XV processar-se-á mediante resolução e, nos demais
 casos, através de decreto legislativo, excetuados os itens I, XI, XIII, XVII,
@@ -441,6 +452,7 @@ Seção IV
 Do Processo Legislativo
 Art. 24 - O processo legislativo compreende a elaboração de:
 I - emendas à Lei Orgânica;
+II - leis complementares;
 III - leis ordinárias;
 IV - decretos legislativos;
 V - resoluções.
@@ -478,11 +490,15 @@ Subseção II
 Das Leis
 Art. 26 - A iniciativa das leis complementares e ordinárias cabe ao Prefeito, a
 qualquer membro ou comissão da Câmara Municipal e aos cidadãos, mediante
+iniciativa popular, observado o disposto nesta Lei Orgânica.
 Parágrafo único - São objeto de lei complementar, aprovadas mediante
 maioria absoluta dos membros da Câmara Municipal, observadas, no que
+couber, as normas da Constituição Federal:
 ​
 I. a lei de diretrizes gerais em matéria de política urbana e do plano
+diretor;
 ​
+II. a organização da Procuradoria Geral do Município.
 Art. 27 - Compete privativamente ao Prefeito a iniciativa dos projetos de lei que
 disponham sobre:
 I - criação, extinção ou transformação de cargos, funções ou empregos
@@ -490,8 +506,9 @@ públicos na administração direta, autárquica e fundacional;
 II - fixação ou aumento de remuneração dos servidores;
 III - regime jurídico, provimento de cargos, estabilidade e aposentadoria
 dos servidores;
-IV - [redação anterior não preservada na fonte]
+IV - matéria orçamentária.
 V - criação e extinção de secretarias e órgãos da administração pública
+municipal.
 Parágrafo único - O Prefeito poderá solicitar à Comissão Executiva a
 devolução de projeto de lei de autoria do Poder Executivo, em qualquer
 fase de sua tramitação, excetuando-se a de votação, no que será, de
@@ -512,6 +529,7 @@ Vereadores planos de benefícios somente na modalidade de contribuição
 definida, decorrentes do pagamento de contribuições previdenciárias dos
 parlamentares, com adesão de modo opcional, o qual será regulamentado
 por lei municipal, de acordo com as regras estabelecidas na legislação
+federal de que trata a matéria.
 Art.29 - Não será admitido aumento da despesa prevista:
 I - nos projetos de iniciativa privativa do Prefeito;
 II - nos projetos sobre organização dos serviços administrativos da
@@ -604,10 +622,12 @@ Orgânica.
 Art. 39 - Os Vereadores são invioláveis por suas opiniões, palavras e votos, no
 exercício do mandato e na circunscrição do Município, podendo, no exercício de
 sua atividade fiscalizadora, ter acesso as repartições públicas, seus documentos
+e as informações relevantes só no interesse do município.
 Art. 40 - O Vereador poderá licenciar-se somente:
 I - por doença devidamente comprovada ou por gravidez, pelo prazo
 previsto para a licença-gestante ou licença-paternidade nos termos
 previstos no artigo 7º, incisos XVIII e XIX, da Constituição Federal;
+
 II - para desempenhar missões temporárias de caráter cultural ou de
 interesse do Município;
 III - para tratar, sem remuneração, de interesse particular, por prazo
@@ -660,14 +680,17 @@ IV - que perder ou tiver suspensos os direitos políticos;
 V - quando o decretar a justiça eleitoral, nos casos previstos na
 Constituição da República;
 VI - que sofrer condenação criminal em sentença transitada em julgado.
+
 § 1º - É incompatível com o decoro parlamentar, além dos casos definidos
 no regimento interno, o abuso das prerrogativas asseguradas ao Vereador
+ou a percepção de vantagens indevidas.
 § 2º Nos casos dos incisos I, II, e VI, a perda do mandato será decidida
 pela Câmara Municipal, por maioria absoluta e voto aberto, mediante
 provocação da Comissão Executiva ou de partido político, assegurada a
 § 3º - Nos casos previstos nos incisos III a V, a perda será declarada pela
 Comissão Executiva da Câmara Municipal, de ofício ou mediante
 provocação de qualquer de seus membros ou de partido político,
+assegurada ampla defesa.
 § 4º - Em todos os casos, o Vereador terá assegurado o direito de plena
 defesa.
 Art. 43. Não perderá o mandato o Vereador:
@@ -733,6 +756,7 @@ atuarão de forma integrada, nos termos do Artigo 74 e parágrafos, da
 Constituição da República.
 Art. 47 - A Câmara Municipal editará, em linguagem acessível, a prestação de
 contas do Município, para dar cumprimento ao disposto no §3º do Artigo 86 da
+Constituição Estadual.
 § 1º - A versão popular da prestação de contas ficará exposta ao público,
 durante 60 (sessenta) dias, nas repartições municipais e nos
 equipamentos coletivos municipais.
@@ -806,10 +830,12 @@ II - nomear e exonerar seus auxiliares diretos;
 III - iniciar o processo legislativo, nos termos desta Lei Orgânica;
 IV - sancionar, promulgar e fazer publicar leis, bem como expedir decretos
 e/ou regulamentos para sua fiel execução, os dois últimos no prazo de
+01(um) ano ou na forma definida na lei;
 V - vetar projetos de lei, total ou parcialmente;
-VI - [redação anterior não preservada na fonte]
+VI - dispor mediante decreto sobre:
 a)​ organização e funcionamento da administração municipal, quando
 não implicar aumento de despesa nem criação ou extinção de órgãos
+públicos;
 b) extinção de funções ou cargos públicos, quando vagos; (acrescido
 pela Emenda nº 21/07)
 VII - remeter mensagem e plano de governo à Câmara Municipal, por
@@ -871,6 +897,7 @@ Municipal;
 VIII - situação dos servidores do Município, seu custo global, quantidade e
 órgãos em que estão lotados.
 Parágrafo único - o disposto no caput não se aplica ao caso de reeleição
+do Prefeito.
 Art. 56 - Até 30 (trinta) dias antes da posse do Prefeito eleito, o Prefeito publicará
 no Diário Oficial e nos jornais de grande circulação, o balancete da administração
 direta e indireta do Município, relativo ao período compreendido entre 1º de
@@ -879,9 +906,15 @@ Seção III
 Das Responsabilidade
 Art. 57 - São crimes de responsabilidade os atos do Prefeito definidos em lei
 federal e, em especial, nos termos do artigo 85 da Constituição Federal, os que
+atentem contra:
+I - a existência do Município; ​
 ​
+II - o livre exercício do Poder Legislativo;
 ​
+III - a probidade na administração; ​
 ​
+IV - a lei orçamentária;
+V - o cumprimento das leis e decisões judiciais.
 Art. 58 - Admitida a acusação contra o Prefeito, por 2/3 (dois terços) da Câmara
 Municipal, será ele submetido a julgamento pelos crimes comuns e de
 responsabilidade, perante o Tribunal de Justiça do Estado de Pernambuco.
@@ -899,10 +932,12 @@ Art. 59 - São infrações político-administrativas do Prefeito, Vice-Prefeito 
 auxiliares:
 I - impedir o funcionamento regular da Câmara Municipal, bem como o
 cerceamento do exercício da atividade fiscalizadora do Vereador, nos
+termos do artigo 39 desta Lei Orgânica;
 II - impedir o exame de livros e documentos que devam constar dos
 arquivos da Prefeitura;
 III - desatender as convocações ou não responder integralmente os
 pedidos de informações da Câmara Municipal do Recife, sem motivo justo
+e comunicado no prazo de 30(trinta) dias;
 IV - retardar a publicação ou deixar de publicar as leis e atos sujeitos a
 essa formalidade;
 V - deixar de apresentar à Câmara Municipal, no devido tempo e em
@@ -922,11 +957,13 @@ autorização da Câmara Municipal;
 X - proceder de modo incompatível com a dignidade e o decoro do cargo.
 § 1º. - A denúncia das infrações definidas neste artigo, escrita e assinada,
 poderá ser formulada por qualquer Vereador ou cidadão com a exposição
+dos fatos, devidamente comprovada.
 ​
 § 2º - Por convocação de qualquer Vereador, será submetido ao Plenário
 requerimento de rejeição de informações prestadas pelo Prefeito a pedido
 formulado pela Câmara Municipal, que deliberará, com aprovação de 3/5
 (três quintos) dos seus membros, pelo envio de solicitação de abertura de
+processo especial ao Tribunal de Contas do Estado.
 Seção IV
 Dos Secretários Municipais
 Art. 60 - Os Secretários Municipais, nomeados e exonerados pelo Prefeito, estão
@@ -957,6 +994,7 @@ convocar Secretários do Município ou quaisquer titulares e servidor
 público de órgãos diretamente subordinados ao Prefeito para prestarem,
 pessoalmente, informações sobre assunto previamente determinado,
 importando em crime de responsabilidade, nos termos da legislação
+federal, a ausência sem justificação adequada.
 § 2º - A Mesa da Câmara Municipal poderá encaminhar pedidos escritos
 de informação aos Secretários do Município ou a qualquer das pessoas
 referidas no parágrafo anterior, importando em crime de responsabilidade,
@@ -978,12 +1016,15 @@ empresas públicas, sociedades de economia mista e outros órgãos
 dotados de personalidade jurídica própria.
 Art. 63 - A administração pública municipal direta, indireta ou fundacional
 obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade,
+eficiência e também ao seguinte:
 I - os cargos, empregos e funções públicas são acessíveis aos brasileiros
 que preencham os requisitos estabelecidos em lei, assim como aos
+estrangeiros, na forma da lei;
 II - a investidura em cargo ou emprego público depende de aprovação
 prévia em concurso público de provas ou de provas e títulos, de acordo
 com a natureza e a complexidade do cargo ou emprego, na forma
 prevista em lei, ressalvadas as nomeações para cargo em comissão,
+declarado em lei de livre nomeação e exoneração;
 III - o prazo de validade do concurso público será de até 02 (dois) anos,
 prorrogável uma vez, por igual período;
 IV - durante o prazo improrrogável previsto no edital de convocação,
@@ -999,19 +1040,23 @@ aqueles considerados inelegíveis nos termos da Lei Complementar nº
 VI - é garantido ao servidor público civil o direito à livre associação
 sindical;
 VII - o direito de greve será exercido nos termos e nos limites definidos
+em lei específica;
 VIII - a lei reservará percentual dos cargos e empregos públicos para as
 pessoas com deficiência e definirá os critérios de sua admissão;
+
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 IX - a lei estabelecerá os casos de contratação por tempo determinado,
 para atender a necessidade temporária de excepcional interesse público,
 observadas as seguintes normas:
 a)​ realização de seleção pública simplificada, ressalvados os casos
+de calamidade pública;
 ​
 b) as contratações serão feitas por tempo predeterminado, admitida a
 prorrogação, observados os prazos máximos estabelecidos em Lei.
 c) proibição de contratação de serviços para realização de atividades
 que possam ser, regularmente, exercidas por servidores públicos.
+
 X - as leis de fixação das remunerações e dos subsídios dos servidores
 públicos municipais deverão observar a especificidade de cada cargo e
 carreira e buscar, quando possível, a eficiência através de metas de
@@ -1023,12 +1068,15 @@ XI - os vencimentos dos cargos do Poder Legislativo não poderão ser
 superiores aos pagos pelo Poder Executivo;
 XII - é vedada a vinculação ou equiparação de quaisquer espécies
 remuneratórias para o efeito de remuneração de pessoal do servidor
+público;
 XIII - os acréscimos pecuniários percebidos por servidor público não
 serão computados nem acumulados, para fins de concessão de
+acréscimos ulteriores;
 XIV - a remuneração dos servidores públicos e os subsídios são
 irredutíveis, com as ressalvas da Constituição Federal, e somente
 poderão ser fixados ou alterados por lei específica, observada a iniciativa
 privativa em cada caso, assegurada revisão geral anual, sempre na
+mesma data e sem distinção de índices;
 XV - é vedada a acumulação remunerada de cargos públicos, exceto
 quando houver compatibilidade de horários:
 a) a de dois cargos de professor;
@@ -1036,15 +1084,18 @@ CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 b) a de um cargo de professor com outro técnico ou científico;
 c) a de dois cargos ou empregos privativos de profissionais de saúde,
+com profissões regulamentadas;
 XVI - a proibição de acumular estende-se a empregos e funções e
 abrange autarquias, fundações, empresas públicas, sociedades de
 economia mista, suas subsidiárias, e sociedades controladas, direta ou
+indiretamente, pelo poder público;
 XVII - a administração fazendária e seus servidores fiscais terão, dentro
 de suas áreas de competência e jurisdição, precedência sobre os demais
 setores administrativos, na forma da lei;
 XVIII - somente por lei específica poderá ser criada ou extinta autarquia e
 autorizada a instituição de empresa pública, de sociedade de economia
 mista e de fundação, cabendo à lei complementar, neste último caso,
+definir as áreas de sua atuação;
 XIX - depende de autorização legislativa, em cada caso, a criação de
 subsidiárias das entidades mencionadas no inciso anterior, assim como a
 participação de qualquer delas em empresa privada;
@@ -1055,10 +1106,12 @@ eletrônico, o que assegurará igualdade de condições a todos os
 concorrentes, com cláusulas que estabeleçam obrigações de pagamento,
 mantidas as condições efetivas da proposta, nos termos da lei, o qual
 somente permitirá as exigências de qualificação técnica e econômica,
+indispensáveis à garantia do cumprimento das obrigações.
 XXI - a lei reservará percentual dos cargos e empregos públicos para as
 pessoas da raça negra e definirá os critérios de garantia de sua fruição.
 ​
-XXII - [redação anterior não preservada na fonte]
+​
+XXII - REVOGADO
 § 1º - As ações do Poder Público, no campo da comunicação social,
 inclusive a programação visual e sonora, deverão ter caráter educativo,
 informativo e de orientação social, e basear-se, exclusivamente, nos
@@ -1096,23 +1149,31 @@ salvo se cometer falta grave definida em lei.
 entidades da administração direta e indireta poderá ser ampliada
 mediante contrato, a ser firmado entre seus administradores e o poder
 público, que tenha por objeto a fixação de metas de desempenho para o
+órgão ou entidade, cabendo à lei dispor sobre:
 ​
+I - o prazo de duração do contrato;
 ​
 II - os controles e critérios de avaliação de desempenho, direitos,
+obrigações e responsabilidade dos dirigentes;
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 ​
+III - a remuneração do pessoal.
 ​
 § 10. O limite máximo remuneratório do pessoal do Município aplica-se às
 empresas públicas e às sociedades de economia mista, e suas
 subsidiárias, que receberem recursos do Município para pagamento de
+despesas de pessoal ou de custeio em geral. ​
 ​
 § 11. Ao servidor público da administração direta, autárquica e
 fundacional, no exercício de mandato eletivo, aplicam-se as seguintes
+disposições:
 ​
 I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará
+afastado de seu cargo, emprego ou função;
 ​
 II - investido no mandato de Prefeito, será afastado do cargo, emprego ou
+função, sendo-lhe facultado optar pela sua remuneração;
 ​
 III - investido no mandato de Vereador, havendo compatibilidade de
 horários, perceberá as vantagens de seu cargo, emprego ou função, sem
@@ -1122,6 +1183,7 @@ pela Emenda nº 21/07)
 ​
 IV - em qualquer caso que exija o afastamento para o exercício de
 mandato eletivo, seu tempo de serviço será contado para todos os efeitos
+legais, exceto para promoção por merecimento;
 ​
 V - para efeito de benefício previdenciário, no caso de afastamento, os
 valores serão determinados como se no exercício estivesse. (acrescido
@@ -1132,6 +1194,7 @@ funcionamento, exercida por servidores de carreira específica, terá
 recursos prioritários para a realização de suas atividades e atuará de
 forma integrada às administrações tributárias da União e do Estado,
 inclusive com o compartilhamento de cadastros e de informações fiscais,
+na forma da lei ou convênio.
 ​
 § 13. Os doadores de sangue que contarem o mínimo de 02 (duas)
 doações, num período de 01 (um) ano, estarão isentos do pagamento da
@@ -1139,6 +1202,7 @@ taxa de inscrição em concursos públicos promovidos pelo Município,
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 realizados num prazo de até 12 (doze) meses decorridos da última
+doação.
 Art. 64 - As ações decorrentes da administração pública municipal, além dos
 princípios estabelecidos no Artigo anterior, obedecerão aos seguintes processos:
 I - participação popular;
@@ -1151,6 +1215,7 @@ participativa, dispondo, mediante lei, sobre a criação dos Conselhos Municipai
 nas diversas áreas, integrados por representantes do Poder Publico e dos
 usuários e concessionários dos serviços públicos, disciplinando a sua composição
 e funcionamento, compreendidas nas suas prerrogativas, entre outras:
+
 I - na formulação das políticas e diretrizes da ação pública global e
 setorial;
 II - no estabelecimento de estratégias de ação e encaminhamento de
@@ -1172,18 +1237,21 @@ V - audiências públicas;
 § 1º O Município, na sua atuação, atenderá aos princípios da democracia
 participativa, dispondo, mediante lei específica, sobre a criação dos
 conselhos e câmaras setoriais institucionais de que trata o inciso IV.
+
 ​
 § 2º. Os conselhos e as câmaras setoriais institucionais terão caráter
 opinativo e compõem-se de representantes do Poder Público e da
 sociedade civil, em regra de modo paritário e, quando possível, com a
 maioria de membros representantes da sociedade civil, na forma em que
+prever a lei específica.
 § 3º. Os Conselhos Municipais terão, obrigatoriamente, em sua
 composição, no mínimo, a participação de dois (02) Vereadores na
+qualidade de representantes do Poder Legislativo.
 Capítulo III
 DO PROCESSO DE DEMOCRATIZAÇÃO DAS INFORMAÇÕES
 Art. 67 - É assegurado aos cidadãos amplo acesso às informações relativas à
 ação da administração pública municipal, através dos instrumentos previstos no
-art. 66 [redação anterior não preservada na fonte]
+art. 66, conforme regulamentado em legislação específica.
 ​
 I - será garantido o acesso, a disponibilização e a divulgação das
 informações, inclusive referentes à legislação municipal, em linguagem
@@ -1191,6 +1259,7 @@ acessível e material especifico para os deficientes visuais; (acrescido
 pela Emenda nº 21/07)
 ​
 II - os instrumentos e informações referidos no inciso anterior serão
+obrigatórios para os Poderes Executivo e Legislativo.
 Parágrafo Único - Para efeito do cumprimento do disposto neste Artigo,
 será facilitado o acesso e a compreensão das referidas informações,
 especialmente através da informatização dos arquivos de dados do poder
@@ -1219,6 +1288,7 @@ Câmara Municipal, obedecidas as legislações federal, estadual e
 municipal, para as finalidades de:
 I - planejamento, programação e execução de atividades necessárias,
 convenientes ou úteis à comunidade, de interesse local e metropolitano;
+
 II - planejamento urbano;
 III - criação, implantação, operação e manutenção de obras e serviços
 locais de transportes, abastecimento, saneamento básico, saúde e outros
@@ -1229,12 +1299,14 @@ CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 V - proteção do patrimônio histórico e cultural, do meio ambiente e de
 programas de ação cultural.
+VI - defesa civil permanente.
 Capítulo V
 DAS OBRAS E SERVIÇOS PÚBLICOS
 Art. 71 - A realização de obras públicas adequar-se-á ao Estatuto das Cidades, à
 Lei de Diretrizes Gerais em matéria de política urbana, ao Plano Diretor, ao Plano
 Plurianual de Investimentos e à Lei de Orçamento Anual, com plano de metas
 para as obras de natureza estruturadora e plano por Região Político
+Administrativa.
 § 1º - O Poder Público é impedido de contratar, sob qualquer modalidade,
 empresas condenadas em crimes de corrupção ou ambientais, por um
 ​
@@ -1252,22 +1324,27 @@ usuários, inclusive o de participação paritária nos órgãos colegiados de
 fiscalização dos serviços concedidos ou permitidos.
 § 1º. A lei disciplinará as formas de participação do usuário na
 administração pública direta e indireta, regulando especialmente:
+
 ​
 I - as reclamações relativas à prestação dos serviços públicos em geral,
 asseguradas a manutenção de serviços de atendimento ao usuário e a
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 avaliação periódica, externa e interna, da qualidade dos serviços;
+
 ​
 II - o acesso dos usuários a registros administrativos e a informações
 sobre atos de governo, observado o disposto no art. 5º, X e XXXIII, da
+Constituição Federal;
 ​
 III - a disciplina da representação contra o exercício negligente ou abusivo
+de cargo, emprego ou função na administração pública;
 ​
 § 2º. - As empresas qualificadas como de utilidade pública terão a revisão
 de sua qualificação procedida pelo Município, a partir da promulgação
 desta Lei Orgânica, para renovação em até 10 (dez) anos, revogando-se
 o benefício daquelas que não estiverem mais atendendo aos requisitos
+legais ou sem cumprir suas funções.
 Capítulo VI
 DA GESTÃO DOS BENS PATRIMONIAIS
 Art. 74 - Constituem o patrimônio público municipal todos os bens móveis e
@@ -1285,12 +1362,14 @@ disponíveis.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 § 1º. É obrigatório o cadastramento dos bens que integram o patrimônio
+público municipal.
 ​
 ​
 § 2º. A conservação e manutenção dos bens públicos municipais serão
 exercidas pelo Poder Executivo, o qual prestará contas a cada 4 (quatro)
 anos, das condições de conservação, manutenção, estabilidade e
 segurança desses bens, através de relatório técnico a ser encaminhado à
+Câmara Municipal e providenciada sua ampla divulgação.
 ​
 Art. 76 - Toda alienação ou oneração de bens imóveis, a qualquer título,
 dependerá de autorização legislativa, avaliação prévia e licitação.
@@ -1329,6 +1408,7 @@ III - gratificação anual a título de décimo terceiro, com base na
 remuneração integral ou no valor da aposentadoria;
 IV - remuneração do trabalho noturno superior à do diurno;
 V - salário-família pago em razão do dependente do trabalhador de baixa
+renda nos termos da lei;
 VI - duração do trabalho não-superior a 08 (oito) horas diárias e 44
 (quarenta e quatro) semanais, facultada a compensação de horários e a
 redução da jornada, mediante acordo ou convenção coletiva de trabalho,
@@ -1340,6 +1420,7 @@ IX - gozo de férias anuais remuneradas com, pelo menos, 1/3 (um terço) a
 mais do que o vencimento normal;
 X - licença-maternidade à servidora e empregada municipal que gerar
 criança, sem prejuízo do emprego e do vencimento, com duração de 180
+(cento e oitenta) dias.
 XI - licença paternidade, nos termos fixados em lei;
 XII - proteção ao mercado de trabalho da mulher, mediante incentivos
 específicos, nos termos da lei;
@@ -1353,11 +1434,13 @@ XV - proibição de diferenças de vencimento, de exercício de funções e de
 critérios de admissão por motivo de sexo, idade, cor, estado civil, religião
 ou concepção política e filosófica;
 XVI - condições de trabalho apropriadas para as pessoas com deficiência;
+
 XVII - licença-maternidade à servidora e empregada municipal em caso
 de adoção judicial de criança com deficiência, sem prejuízo do emprego e
 do vencimento, com duração de 180 (cento e oitenta) dias, cabendo ao
 Poder Executivo regulamentar e disciplinar a adoção e os tipos de
 deficiência para efeito do exercício do direito previsto no presente inciso.
+
 XVIII - revogado
 XIX - licença-prêmio de 03 (três) meses por qüinqüênio de serviço
 prestado ao Município, na forma da lei;
@@ -1397,6 +1480,7 @@ remuneração o vencimento do cargo efetivo acrescido das vantagens
 pecuniárias permanentes estabelecidas em lei, os adicionais de caráter
 individual ou quaisquer outras vantagens, excluídas aquelas que possuem
 vedação legal, para integrar a base de calculo da contribuição
+previdenciária;
 XXVI - valor de proventos, pensão ou benefício de prestação continuada
 nunca inferior ao salário mínimo vigente, quando de sua percepção;
 XXVII - pensão especial, na forma que a lei estabelecer, à sua família, se
@@ -1404,7 +1488,9 @@ vier a falecer em conseqüência de acidente em serviço ou de moléstia
 dele decorrente;
 XXVIII - participação de seus representantes sindicais nos órgãos
 normativos e deliberativos de previdência social;
+XXIX - revogado
 XXX - revogado
+XXXI - revogado
 XXXII - revogado
 XXXIII - Os servidores da Administração Direta ou Indireta, fundacional,
 autárquica ou economia mista, ativos e inativos, detentores da vantagem
@@ -1414,6 +1500,7 @@ pessoal da estabilidade financeira, em valores correspondentes a cargos,
 extintos ou não, terão assegurados os mesmos percentuais de reajuste
 concedidos aos símbolos dos existentes cargos comissionados e funções
 gratificadas, nos termos que a lei complementar, de iniciativa do Poder
+Executivo, dispuser.
 ​
 XXXIV - pagamento, pelo Município, com correção monetária, dos valores
 atrasados devidos, a qualquer título;
@@ -1437,6 +1524,7 @@ comissionados anteriores à titularidade, para efeito de licença-prêmio.
 decorrentes do regime próprio dos servidores públicos com a
 remuneração de cargo, emprego ou função pública, ressalvados os
 cargos acumuláveis, os cargos eletivos e os cargos em comissão
+declarados em lei de livre nomeação e exoneração.
 ​
 § 5º. Para efeito da aplicação do disposto no § 2º, inciso XXXIII deste
 artigo, na hipótese de extinção ou transformação dos cargos
@@ -1444,6 +1532,7 @@ comissionados ou funções gratificadas e símbolos, observar-se-á a
 paridade ou similitude com aqueles que resultarem da extinção ou
 transformação, ou ainda com aqueles que forem criados, nos termos que
 a lei complementar, de iniciativa do Poder Executivo, dispuser. ​
+
 § 6º A concessão de aposentadoria ao servidor público vinculado a
 regime próprio de previdência social e de pensão por morte aos
 CÂMARA MUNICIPAL DO RECIFE
@@ -1466,12 +1555,17 @@ poderá ser aplicado ao servidor público que tiver ingressado no serviço públ
 municipal até a data da publicação do ato de instituição do regime de previdência
 Art. 80 - São estáveis após três anos de efetivo exercício os servidores
 nomeados para cargo de provimento efetivo em virtude de concurso público:
+
 Parágrafo único - O servidor público estável só perderá o cargo:
+
 ​
+I - em virtude de sentença judicial transitada em julgado;
 ​
 II - mediante processo administrativo em que lhe seja assegurada ampla
+defesa;
 ​
 III - mediante procedimento de avaliação periódica de desempenho, na
+forma de lei complementar, assegurada ampla defesa.
 Art. 81 - O servidor Municipal será responsável civil, criminal e
 administrativamente pelos os atos que praticar no exercício do cargo ou função.
 CÂMARA MUNICIPAL DO RECIFE
@@ -1502,6 +1596,7 @@ pela Emenda nº 21/07)
 urbana, receita ou contrapartida decorrente de bens imóveis ultrapassará
 o percentual de até 3,0% (três por cento) do valor venal do imóvel
 existente no Documento de Inscrição Imobiliária - DIM, ressalvado o
+imposto predial e territorial urbano - IPTU.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 Art. 83 - É vedado ao Município, sem prejuízo de outras garantias asseguradas
@@ -1544,12 +1639,15 @@ comprador da obrigação de pagar impostos relativamente ao bem imóvel.
 condição de responsável pelo pagamento de imposto ou contribuição,
 cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e
 preferencial restituição da quantia paga, caso não se realize o fato
+gerador presumido.
 ​
 § 4º - As isenções e anistias fiscais concedidas por lei e o reconhecimento
 das imunidades em favor das instituições de ensino, saúde e de
 assistência social, sem fins lucrativos, considerados de utilidade pública,
+serão revistas, nos termos do § 2º do art. 73.
 Art. 84 - Qualquer subsídio ou isenção, redução de base de cálculo, concessão
 de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou
+contribuições, só poderá ser concedido mediante lei específica.
 §1º - Quando for concedida, pelo Município, anistia ou remissão de
 crédito tributária envolvendo principal, multas e acessórios, fica
 assegurado aos contribuintes que tenham pago seus débitos
@@ -1562,8 +1660,10 @@ de anistia ou remissão.
 deficiência e portadores de doenças incapacitantes previstas na
 legislação federal, quando adquirirem único imóvel para sua residência e
 de sua família, desde que atendidos os requisitos para o gozo do
+beneficio.
 ​
 § 3º Os Servidores Municipais e os ex-combatentes poderão ter isenção
+parcial ou total do IPTU conforme a lei indicar.
 ​
 Art. 85 - Compete ao Município instituir impostos sobre:
 I - propriedade predial e territorial urbana;
@@ -1572,13 +1672,17 @@ RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 II - transmissão "inter-vivos", a qualquer título, por ato oneroso, de bens
 imóveis por natureza ou cessão de direitos reais sobre imóveis, exceto os
 de garantia, bem como cessão de direitos à sua aquisição;
+III - revogado
 IV - serviços de qualquer natureza, não compreendidos no Artigo 155,
 inciso I, alínea "b" da Constituição da República, definidos em lei
 complementar;
 § 1º. Sem prejuízo da progressividade no tempo a que se refere o art.
+105, II, o imposto previsto no inciso I poderá:
 ​
+I - ser progressivo em razão do valor do imóvel; e
 ​
 II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel.
+
 § 2º - O imposto a que se refere o inciso II incide sobre transmissões
 relativas a imóveis localizados no território do Município.
 § 3º - O imposto previsto no inciso II não incide sobre a transmissão de
@@ -1591,6 +1695,7 @@ bens imóveis ou arrendamento mercantil.
 § 4º - O Município poderá instituir contribuição, na forma da lei, para o
 custeio do serviço de iluminação pública, observado o disposto no art. 83,
 I e III, sendo facultada a cobrança da contribuição na fatura de consumo
+de energia elétrica.
 Art. 86 - O Município dispensará às micro-empresas e às empresas de pequeno
 porte assim definidas em lei, tratamento jurídico diferenciado, visando a
 incentivá-las pela simplificação de suas obrigações administrativas e tributárias,
@@ -1718,6 +1823,7 @@ saúde, manutenção e desenvolvimento do ensino e para realização de
 atividades de administração tributária, como determinado respectivamente
 pelos arts. 198, § 2º, 212 e art. 37, XXII da Constituição da República e à
 prestação de garantias às operações de crédito por antecipação de
+receita;
 VIII - a utilização, sem autorização legislativa específica, de recursos do
 orçamento fiscal para suprir necessidade ou cobrir déficit de empresas,
 CÂMARA MUNICIPAL DO RECIFE
@@ -1740,6 +1846,7 @@ guerra, comoção interna ou calamidade pública.
 § 4º. É permitida a vinculação de receitas próprias geradas pelos
 impostos a que se refere o art. 85, e dos recursos de que trata o art. 87,
 para a prestação de garantia ou contragarantia à União e para pagamento
+de débitos para com esta.
 Art. 100 - Os recursos correspondentes às dotações orçamentárias,
 compreendidos os créditos suplementares e especiais destinados aos órgãos do
 Poder Legislativo, ser-lhes-ão entregues até o dia 20 (vinte) de cada mês, na
@@ -1771,7 +1878,9 @@ acordo com as diretrizes gerais fixadas nas legislações federal e estadual, co
 objetivo de organizar, ordenar e dinamizar as funções sociais da Cidade e da
 propriedade urbana, no contexto da região metropolitana, em prol do bem
 coletivo, da segurança e do bem-estar dos cidadãos, bem como do equilíbrio
+ambiental.
 Parágrafo Único - São Instrumentos de política urbana os elencados nesta Lei e
+os contidos no Estatuto da Cidade, dentre outros:
 I - lei de diretrizes gerais em matéria de política urbana;
 II - plano diretor;
 III - área pública de uso temporário;
@@ -1790,6 +1899,7 @@ XI - desapropriação por interesse social, necessidade ou utilidade pública;
 XII - fundos destinados ao desenvolvimento urbano;
 XIII - usucapião urbano;
 Art. 104 - O plano diretor será instrumento para ordenar a ação do Município no
+sentido de promover:
 I - o desenvolvimento do sistema produtivo com a devida integração das
 parcelas marginalizadas da população, objetivando uma justa
 redistribuição de renda e dos recursos públicos;
@@ -1813,9 +1923,11 @@ VI - a integração das infra-estruturas físicas e naturais, como também a
 implementação de determinados serviços com os municípios conurbados
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
+e demais municípios da Região Metropolitana;
 ​
 VII - a elevação da qualidade de vida da população assegurando o
 atendimento às suas necessidades que propiciem a inclusão social.
+
 § 1º - São objetivos específicos do plano diretor:
 I - estabelecer parâmetros de equilíbrio ambiental e mecanismos de
 controle para seu cumprimento;
@@ -1837,12 +1949,13 @@ de reurbanização, de urbanização restrita, de regularização, de
 implantação de programas habitacionais e de transferência do direito de
 construir.
 § 4º - O plano diretor deverá ser revisto e atualizado a cada 10 (dez)
+anos.
 Art. 105 - O plano diretor indicará as zonas de adequado aproveitamento do solo
 urbano não-edificado, subutilizado ou não-utilizado, sob pena, sucessivamente,
 de:
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
-I - [redação anterior não preservada na fonte]
+I - parcelamento, utilização ou edificação compulsórios;
 II - taxação progressiva, no tempo, do imposto sobre a propriedade
 predial e territorial urbana;
 III - desapropriação, com o pagamento mediante título da dívida pública,
@@ -1854,6 +1967,7 @@ referidas neste Artigo.
 § 2º - A venda ou transferência de titularidade para terceiros não
 interrompe o prazo para o parcelamento, a edificação ou a utilização
 compulsória nem isenta da aplicação das penalidades de que fala este
+Artigo.
 Art. 106 - Na elaboração, execução, controle e revisão do plano diretor será
 assegurada, paritariamente, na forma da lei, a participação popular, através das
 entidades da sociedade civil organizada, habilitadas para esse fim, e dos órgãos
@@ -1899,8 +2013,10 @@ Especial, exceto nas Zonas Especiais de Interesse Social - ZEIS, e o
 decreto ou regulamento não for expedido no prazo de um ano, não será
 obstado o direito de construir, aplicando-se os parâmetros urbanísticos
 previstos para a localidade onde o imóvel e a respectiva Zona Especial
+estiverem situados.
 § 5º - Nas zonas Especiais já existentes, o prazo a que se refere o
 parágrafo anterior, contar-se-á e entrará em vigor a partir da publicação
+desta lei.
 ​
 Art. 109 - Executada a hipótese prevista no Artigo 105, inciso III, desta Lei
 Orgânica, as desapropriações de imóveis urbanos serão feitas com prévia e justa
@@ -1919,6 +2035,7 @@ Parágrafo Único - A lei garantirá o acesso adequado às necessidades
 especiais de pessoas com deficiência e mobilidade reduzida em espaços
 públicos e privados de uso individual e coletivo, bem como nas
 edificações destinadas ao uso industrial, comercial e de serviços.
+
 Art. 112 - A propriedade urbana cumpre sua função social quando:
 I - atende a função social da cidade, nos termos do Artigo 145, da
 Constituição Estadual;
@@ -1951,6 +2068,7 @@ baixa renda, passíveis de urbanização.
 IV - cadastrar os beneficiários de programas habitacionais,
 proporcionando um controle desses programas, especialmente, os
 financiados com recursos do sistema nacional de habitação vigente.
+
 Art. 115 - Na promoção de seus programas de habitação popular, o Município, em
 observância às legislações federal e estadual, deverá articular-se com os órgãos
 estaduais, regionais e federais competentes e, quando couber, estimular a
@@ -1959,6 +2077,7 @@ habitacionais e aumentar a oferta de moradias adequadas e compatíveis com a
 capacidade econômica da população.
 Art. 115 - A - O Município integrará o Sistema Nacional de Habitação de Interesse
 Social - SNHIS, segundo recomendações contidas na Lei Federal vigente.
+
 Art. 116 - Na desapropriação de área habitacional de baixa renda, decorrente de
 obra pública ou na desocupação de áreas de risco, o Município promoverá o
 reassentamento da população desalojada, em locais dotados de infra-estrutura,
@@ -1966,6 +2085,7 @@ equipamentos coletivos e serviços urbanos, prioritariamente em áreas
 circunvizinhas.
 Art. 117 - As áreas públicas não-utilizadas ou subutilizadas serão destinadas,
 prioritariamente, obedecido o plano diretor do Município, a programas e projetos
+habitacionais de interesse social e/ou amenização ambiental.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 Art. 118 - É obrigatória a apresentação de relatório de impacto ambiental e
@@ -1984,12 +2104,15 @@ concessão, permissão e autorização, nos termos da lei.
 § 2º - O Poder Público Municipal definirá, na forma da lei, mecanismos de
 avaliação e estudos periódicos, no que diz respeito à qualidade, ao
 desenvolvimento e à eficiência do transporte público de passageiros.
+
 ​
 § 3º - O Poder Público Municipal adotará medidas que visem melhorias no
 sistema de transporte público de passageiros para as pessoas com
+deficiência, na forma da lei.
 ​
 § 4º - O Poder Público Municipal regulamentará a carga, descarga e
 tráfego nas vias urbanas do Município, na forma da lei.​
+
 Art. 120 - A lei municipal disporá sobre a organização, funcionamento e
 fiscalização dos serviços de transporte público de passageiros e de táxi, devendo
 fixar diretrizes sobre a compatibilização do interesse público municipal no
@@ -2001,6 +2124,7 @@ CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 I - garantir o transporte público de passageiros como serviço público de
 caráter essencial, com qualidade, conforto e segurança para a população;
+
 II - dar prioridade à circulação de pedestres e de coletivos urbanos;
 III - compatibilizar o serviço de transporte e uso do solo;
 IV - promover integração física, operacional e tarifária entre as diversas
@@ -2048,10 +2172,12 @@ abastecimento de água, coleta e disposições de esgotos e de resíduos sólido
 limpeza pública, drenagem e controle de vetores serão planejados, organizados,
 coordenados, executados e controlados de modo integrado ou unificado com o
 sistema de saneamento de âmbito metropolitano, observadas as legislações
+federal e estadual.
 ​
 Parágrafo Único - Os serviços a que se refere este Artigo serão
 prestados, mediante execução direta ou indireta, através de concessão ou
 permissão, nos termos da lei e ouvidativamente o Conselho Municipal de
+Saneamento.
 Capítulo V
 DA POLÍTICA DO MEIO AMBIENTE
 Art. 125 - Todos têm o direito ao meio ambiente ecologicamente equilibrado, bem
@@ -2064,20 +2190,24 @@ dos recursos naturais.
 Parágrafo Único - Para assegurar a efetividade deste direito, cabe ao
 Município observar os preceitos enumerados nas Constituições da
 República e do Estado de Pernambuco, e legislação municipal pertinente,
+assumindo, entre outras, as seguintes atribuições:
 ​
 I - efetivar a participação dos diversos segmentos sociais no
 desenvolvimento da política ambiental, através de instrumentos de
 participação popular definidos nesta lei e em legislação especifica, para
 promover a conscientização e divulgar normas técnicas pertinentes ao
 saneamento ambiental integrado; ​
+
 II - fiscalizar, proteger, recuperar e preservar as florestas, a fauna, a flora
 e os recursos hídricos, conforme diretrizes da legislação ambiental de
+âmbito federal, estadual e municipal;
 III - prevenir e controlar a poluição em todas as suas formas,
 particularmente a poluição do ar, a erosão do solo, o assoreamento, a
 contaminação dos cursos d’água e o deslizamento de encostas;
 IV - consolidar a conservação da biodiversidade, como valor para o
 desenvolvimento sustentável, promovendo pesquisas, regulamentando o
 manejo dos recursos naturais para atividades empresariais, a exemplo da
+produção fitoterápica;
 V - fiscalizar a produção, a comercialização e o emprego de técnicas,
 métodos e substâncias que importem em riscos para a vida, a qualidade
 de vida e o meio ambiente, bem como o transporte e armazenamento
@@ -2206,6 +2336,7 @@ educação infantil, profissionalizantes e alunos especiais através de
 programas suplementares de material didático-pedagógico, fardamento,
 alimentação e assistência à saúde e transporte, mediante assistência
 técnica e financeira do governo federal e estadual, conforme a
+Constituição Federal;
 VI - oferta de cursos técnicos de nível médio;
 VII - currículo básico que, respeitadas as diretrizes e base da educação
 nacional e resguardada a dimensão universal do conhecimento, assegure
@@ -2221,6 +2352,7 @@ X - programa de orientação técnico-científica sobre a prevenção do uso
 de drogas e orientação sexual.
 XI - criação e execução de programas que visem à coibição da violência e
 da discriminação sexual, racial, social ou econômica, na forma da lei.
+
 § 1º - O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
@@ -2239,6 +2371,7 @@ princípios de acessibilidade universal e na política de ciência e tecnologia
 municipal em parceria com as Universidades, Centros Tecnológicos, Porto Digital,
 Escolas Técnicas, Fundações de Apoio à Ciência e entidades congêneres, de
 escolas municipais incubadoras, para incentivo ao desenvolvimento científico e
+tecnológico.
 Parágrafo Único - O Poder Executivo implantará política da formação de
 recursos humanos nas áreas de ciência, pesquisa e tecnologia e
 concederá, aos que dela se ocupem, meios e condições especiais de
@@ -2246,18 +2379,24 @@ trabalho.
 Art. 136-A - O Município atuará no processo de desenvolvimento econômico e
 social, por meio de políticas públicas municipais que estimulem as ações dos
 agentes públicos e privados na implementação de planos, programas e projetos
+voltados para o desenvolvimento local sustentável:
 ​
 I - apoiando a consolidação do Município do Recife como membro
+regional de serviços e comércio; ​
 ​
 II - estimulando iniciativas de caráter produtivo que gerem emprego e
+renda para a população;
 ​
+III - incentivando as cadeias produtivas locais;
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 ​
 IV - estimulando o empreendedorismo nos bairros periféricos como forma
+de promover a equidade social;
 ​
 V - incentivando a instalação de empreendimentos de interesse local e
 metropolitano, em consonância com o princípio da autonomia dos
+municípios nos termos da Constituição Federal.
 Capítulo VIII
 DA POLÍTICA DA CULTURA
 Art. 137 - O Município garantirá a todos o pleno exercício dos direitos culturais,
@@ -2290,6 +2429,7 @@ administração direta e indireta e autárquica, bem como em conselhos
 editoriais e comissões julgadoras de concursos, salões e eventos afins,
 segundo a lei.
 XIII - incentivo e apoio às comemorações das datas importantes para a
+cultura negra, da mulher e minorias.
 § 1º - Todo cidadão é um agente cultural e o Município incentivará, de
 forma democrática, os diferentes tipos de manifestação cultural
 existentes.
@@ -2318,6 +2458,7 @@ Art. 139 - O Município fomentará as atividades de lazer ativo e contemplativo,
 favorecendo a sua realização individualizada e grupal, observando:
 I - o atendimento a todas as faixas etárias de trabalhadores ativos e
 inativos, estudantes, idosos, pessoas com deficiência e enfermos;
+
 II - as programações específicas para períodos de férias, fins de semana,
 feriados e dias santificados;
 III - a atuação de praças e logradouros, locais de moradia e entidades
@@ -2343,11 +2484,13 @@ V - ampliar as áreas públicas destinadas a pedestres.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 VI - fomentar a integração de projetos pedagógicos e lúdicos à prática
+esportiva da população.
 § 1º - O Município, por meio de rede pública de saúde, propiciará
 acompanhamento médico e exames ao atleta integrantes de quadros de
 entidade amadorística carente de recursos.
 § 2º - O Município garantirá, as pessoas com deficiência, atendimento
 especial no que se refere à educação física e à prática de atividade
+esportiva sobretudo no âmbito escolar.
 Capítulo XI
 DA POLÍTICA DA ASSISTÊNCIA SOCIAL
 Art. 141 - A assistência social é direito do cidadão, cabendo ao Município prestar
@@ -2355,6 +2498,7 @@ assistência às crianças, aos adolescentes, às crianças em situação de rua
 desassistidas de qualquer renda ou de benefício previdenciário, à maternidade
 desamparada, aos desabrigados, aos portadores de deficiência, aos idosos, aos
 desempregados e aos doentes, independentemente de contribuição à seguridade
+social.
 Art. 142 - A coordenação da assistência social do Município deve ser exercida
 por um Conselho Municipal de Assistência Social, integrado por entidades
 representativas dos usuários, dos técnicos envolvidos nas ações de assistência e
@@ -2380,29 +2524,37 @@ aplicação dos recursos previstos no parágrafo único, Artigo 227, da
 Constituição Estadual.
 Art. 145-A - O Poder Público Municipal, por meio de ação descentralizada e
 articulada com entidades governamentais e não-governamentais, viabilizará:
+
 ​
 I - o atendimento à criança e ao adolescente, em caráter suplementar,
 mediante programas que incluam sua proteção, garantindo-lhes a
+permanência em seu próprio meio;
 ​
 II - condições para que a criança ou adolescente possa conciliar suas
 obrigações com a satisfação de suas necessidades lúdicas, de saúde e
+educação.
 ​
 Art. 145-B - O Poder Público Municipal apoiará a criação de associações civis de
 defesa dos direitos da criança e do adolescente, que busquem a garantia de seus
+direitos, de acordo com o Estatuto da Criança e do Adolescente.
 ​
 ​
 Art. 145-C - O Poder Público Municipal assegurará o integral cumprimento das
 determinações contidas no Estatuto do Idoso, criando uma Política Municipal da
+Pessoa Idosa, nos termos da lei.
 ​
 Art. 145-D - O Poder Público incentivará as entidades não-governamentais, sem
 fins lucrativos, atuantes na política de amparo e bem-estar do idoso, devidamente
 registradas nos órgãos competentes, subvencionando-as com auxílio financeiro e
+apoio técnico, na forma da lei. ​
 ​
 Art. 145-E - O Poder Público Municipal assegurará o cumprimento prioritário das
 legislações em vigor federal, estadual e municipal, no que se refere à pessoa com
+deficiência.
 ​
 ​
 Art. 145-F - Criação e manutenção de centros de atendimento integral para
+mulheres vítimas de violência doméstica, na forma da lei.
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 Capítulo XII
@@ -2411,15 +2563,19 @@ Art. 146 - A saúde é um direito de todos e dever do Poder Público, cabendo ao
 Município, com a cooperação da União e do Estado, assegurar, mediante políticas
 sociais, econômicas e ambientais, a diminuição do risco de doenças, bem como o
 acesso universal e igualitário às ações e serviços para sua promoção, proteção e
+recuperação.
 § 1º - Para atingir os objetivos estabelecidos no "caput" deste Artigo, o
 Município promoverá:
 I - condições dignas de trabalho, saneamento, moradia, alimentação,
+educação, transportes e lazer;
 II - respeito ao meio ambiente e controle da poluição ambiental;
 III - acesso a informação e aos métodos de planejamento familiar que não
 atentem contra à saúde, respeitando o direito de opção pessoal e da
+autonomia quanto ao tamanho da prole;
 ​
 § 2º - O não-oferecimento de atendimento especializado que se fizer
 necessário às pessoas com deficiência ou sua oferta irregular importará
+responsabilidade da autoridade competente.
 Art. 147 - As ações e serviços de saúde são de natureza pública, cabendo ao
 Município exercê-los em seu território e bem assim proceder regulamentação,
 fiscalização, controle, planejamento e execução que, na forma da lei, dar-se-á:
@@ -2435,19 +2591,24 @@ RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 IV - O Poder Público poderá contratar a rede privada, quando houver
 insuficiência de serviços públicos, para assegurar a plena cobertura de
 assistência à população, segundo as normas de direito público e
+mediante autorização do órgão competente;
 ​
 V - as instituições privadas na condição de contratadas e/ou conveniadas
 ficarão sujeitas às diretrizes e normas do SUS de âmbito municipal;
+
 ​
 VI - é assegurado, na gestão do SUS municipal, o direito de intervir na
 execução do contrato de prestação de serviço, quando ocorrer infração de
+normais contratuais e regulamentares;
 ​
 VII - caso a intervenção prevista no inciso anterior não restabeleça a
 normalidade da prestação do atendimento a saúde da população, poderá
 o Poder Executivo rescindir o convênio e/ou contrato, na forma da lei;
+
 ​
 VIII - a instalação de qualquer novo serviço público de saúde deve levar
 em consideração a demanda, cobertura, o território, o grau de
+complexidade da rede e articulação do sistema;
 ​
 Parágrafo Único - É vedada a cobrança ao usuário pela prestação das
 ações e serviços de assistência a saúde, nas instituições mantidas pelo
@@ -2474,6 +2635,7 @@ IV - participação dos usuários, trabalhadores, gestores e prestadores de
 serviços na formulação, gestão e controle das políticas e ações de saúde,
 no Município, através do fortalecimento do controle social nas instâncias
 do Conselho Municipal de Saúde, Conselho Distrital de Saúde e nos
+Conselhos de Unidade;
 V - participação direta do usuário, a nível das unidades prestadoras de
 serviços de saúde, no controle de suas ações e serviços.
 Art. 149 - Ao Sistema Único de Saúde, no âmbito do Município, compete, além de
@@ -2482,6 +2644,7 @@ I - controlar e fiscalizar procedimentos, produtos e substâncias de
 interesse para a saúde e participar da produção de medicamentos,
 equipamentos imunobiológicos, hemoderivados e outros insumos;
 II - executar e planejar as ações de vigilância sanitária, epidemiológica e
+ambiental bem como as de saúde do trabalhador;
 III - ordenar a formação de recursos humanos na área de saúde;
 IV - participar da formulação da política e da execução das ações de
 saneamento básico;
@@ -2499,6 +2662,7 @@ fitoterápicos;
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 X - executar ações de prevenção, tratamento e reabilitação de pessoas
+com deficiências física, mental e sensorial;
 XI - promover, no âmbito do Município, a pesquisa e o desenvolvimento
 de novas tecnologias e a produção de medicamentos, matérias primas
 insumos e equipamentos para prevenção e controle de doenças e
@@ -2510,14 +2674,18 @@ XIII - assegurar assistência integral a saúde da mulher, dentro dos
 melhores padrões técnicos, éticos e científicos, nas diferentes fases de
 sua vida, bem como que seja garantida assistência, no âmbito do
 município, para o atendimento ao abortamento, nos termos previsto em
+lei;
 ​
 § 1º. - Revisar o Código Sanitário Municipal a cada 10 (dez) anos.
+
 ​
 § 2º - O Município criará instrumentos de fiscalização e controle da
+infecção hospitalar, na forma da lei.
 ​
 § 3º - O gestor municipal de saúde poderá realizar intervenção nos
 serviços contratados e/ou conveniados ou não com o SUS, a partir da
 estrita necessidade da saúde publica municipal, ouvido opinativamente o
+Conselho Municipal da Saúde.
 Art. 150 - Ficam criadas duas instâncias colegiadas de caráter deliberativo, a
 Conferência Municipal de Saúde e o Conselho Municipal de Saúde, na forma da
 lei.
@@ -2545,6 +2713,7 @@ instituições privadas com fins lucrativos.
 Art. 153 - A gestão do Sistema Único de Saúde, no âmbito do Município,
 observará critérios de compromisso com o caráter público dos serviços e com a
 eficácia do seu desempenho, não podendo, o respectivo titular, ter dupla
+militância profissional com o setor privado.
 ​
 § 1º - A gestão do sistema único de saúde poderá admitir agentes
 comunitários de saúde e agentes de combate as endemias por meio de
@@ -2558,6 +2727,7 @@ pela Emenda nº 21/07)
 ​
 § 3º - Os agentes comunitários de saúde e os agentes de combate as
 endemias, somente poderão ser contratados diretamente pelo município
+na forma do § 1º deste artigo. ​
 I - Os profissionais que na data de 14 de fevereiro de 2006, e a qualquer
 titulo desempenhavam as atividades de agentes comunitárias de saúde
 ou agentes de combate as endemias, na forma da lei, ficam dispensados
@@ -2565,10 +2735,12 @@ de se submeter ao processo seletivo publico a qual se refere o § 1º deste
 artigo, desde que tenham sido contratados a partir de anterior processo
 de seleção publica, efetuado pelo município ou outras instituições com a
 efetiva supervisão e autorização da administração direta municipal.
+
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 Art. 154 - Os profissionais de nível superior da área de saúde admitidos pelo
 Poder Público poderão ter regime de tempo integral de acordo com as
+determinações do plano de cargos, carreiras e vencimentos.
 § 1º - O Poder executivo formulará e implantará política de recursos
 humanos, instituirá planos de carreira e possibilitará capacitação e
 reciclagem apropriadas para o exercício de suas atividades.
@@ -2732,18 +2904,20 @@ de 1817.
 Art. 175-A - O Município obrigatoriamente, promoverá a "Semana Frei Caneca",
 no mês de março de cada ano, em homenagem a figura do mártir recifense, uma
 das maiores expressões humanas da Pátria, o carmelita "Frei Joaquim do Amor
+Divino Caneca".
 ​
 Parágrafo Único - O evento a que se refere o "caput" será realizado através de
 palestras nas escolas municipais e amplamente veiculado com impressos sobre a
 história da vida e luta do herói recifense e divulgado por todos os meios de
 comunicação, de modo que venha a ultrapassar as fronteiras do Recife e do
 Estado de Pernambuco, em referência ao dia 13 de janeiro de 1825, quando foi
+covardemente arcabuzado.
 Art. 176 - É declarado o dia 12 de março de 1537 como data histórica da
 fundação do Recife.
 Art. 177 - Lei ordinária definirá os critérios para reconhecimento, como de
 utilidade pública, das entidades sem fins lucrativos, no âmbito do Município.
 Art. 178 - revogado
-Art. 179 [redação anterior não preservada na fonte]
+Art. 179 - revogado
 CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 Art. 180 - O Conselho de Defesa dos Direitos Humanos, previsto no inciso I do
@@ -2929,6 +3103,7 @@ IV - O prazo para o término do trabalho do Grupo ora instituído é de 120
 Art.- 13-B. A legislação complementar, objeto de regulamentação desta Lei
 Orgânica, deverá, obrigatoriamente, ser encaminhada ao Poder Legislativo no
 prazo máximo de 360 (trezentos e sessenta) dias a contar da data de
+promulgação desta Lei Orgânica.
 Art.- 13-C - Para a próxima Legislatura, a iniciar-se na data de 1º de janeiro de
 2013, o Poder Legislativo Municipal do Recife será composto por 39 (trinta e
 nove) Vereadores, observado o critério populacional, nos termos da previsão
