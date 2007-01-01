@@ -562,7 +562,7 @@ DAS REUNIÕES
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
-§5º [redação anterior não preservada na fonte]
+§5ºA convocação extraordinária da Assembleia Legislativa far-se-á: I - pelo Presidente da Assembleia, em caso de intervenção nos Municípios, e para o compromisso e posse do Governador e Vice-Governador do Estado; II - pelo Governador do Estado, ou a requerimento da maioria dos membros da Casa, em caso de urgência ou interesse público relevante. §6º Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada.
 
 SEÇÃO V
 
