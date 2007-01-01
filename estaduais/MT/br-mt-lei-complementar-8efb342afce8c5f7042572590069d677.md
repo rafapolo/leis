@@ -422,6 +422,8 @@ XII - Núcleo Saúde: formado pelas atividades sistêmicas da Secretaria de Esta
 
 XII - Núcleo Educação Superior: formado pelas atividades sistêmicas da Universidade do Estado de Mato Grosso.
 
+XIII - _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/4ca70fcd6b0895c7042573d3006bde49?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20304%2C%20DE%2016)
+
 **Redação original**, acrescentado pela LC [292/07](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1f14b022704e64ef042573c50044e8a4?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20292%2C%20DE%2026)
 
 XIII - Núcleo Educação Superior: formado pelas atividades sistêmicas da Universidade do Estado de Mato Grosso.
