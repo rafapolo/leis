@@ -480,11 +480,13 @@ militares, consideradas as peculiaridades de suas atividades; XI - não caberá 
 
 CAPÍTULO IV
 
+DA SEGURANÇA PÚBLICA E DA DEFESA SOCIAL
+
 SEÇÃO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. A segurança e a defesa social constituem dever do Estado, direito e responsabilidade de todos, devendo ser exercidas para preservar a ordem pública, a incolumidade das pessoas, do patrimônio e, também, com o propósito de garantir a defesa civil da coletividade, por meio de um sistema organizacional submetido ao comando do Governador do Estado. Art. 43. Integram o Sistema Organizacional da Segurança e da Defesa Social, sendo, funcional e operacionalmente vinculados à orientação e ao planejamento da Secretaria de Estado da Segurança e da Defesa Social, os seguintes Órgãos: I - Conselho Estadual da Segurança e da Defesa Social; II - Conselho Estadual de Trânsito; III - Polícia Militar do Estado da Paraíba; IV - Corpo de Bombeiros Militar do Estado da Paraíba; V - Polícia Civil do Estado da Paraíba; VI - Departamento Estadual de Trânsito;
 
 27
 
@@ -494,9 +496,13 @@ SEÇÃO II
 
 DA POLÍCIA CIVIL
 
+Art. 44. À Polícia Civil, instituída por lei como órgão de preservação da ordem jurídica, auxiliar direta e imediata da função jurisdicional do Estado, estruturada em carreira, incumbe, além de outras atribuições definidas em lei e, ressalvada a competência da União: I - prevenir e exercer as funções de polícia judiciária; II - prevenir e reprimir a criminalidade, bem como apurar as infrações penais, exceto as militares; III - realizar as perícias criminais e médico-legais e a identificação civil e criminal; IV - operacionalizar as ações ligadas à segurança pública do Estado, no que for de sua competência. Parágrafo único. A Polícia Civil será chefiada por um Delegado de carreira, que será nomeado para exercer o cargo, em comissão, de Delegado-Geral da Polícia Civil. Art. 45. O ingresso na carreira policial civil far-se-á nas classes iniciais de carreira, mediante concurso público de provas e títulos, em que se apurem qualificações e aptidões específicas para o desempenho das atribuições do cargo, exigido do candidato diploma de formação policial, ministrado por Academia de Polícia Civil. §1º Além de outros estabelecidos em lei, são requisitos básicos para participar dos concursos públicos da Polícia Civil: ter o candidato, no mínimo, dezoito e, no máximo, trinta e cinco anos de idade, até a data de encerramento da inscrição, salvo se já for funcionário integrante do grupo da Polícia Civil; e, para ingresso em carreira de nível superior, vinte e um anos de idade, possuir o grau de bacharel em direito, para o cargo de Delegado de Polícia; ser graduado em Medicina e em Odontologia, para os de médico-legista e odontolegista respectivamente; possuir curso superior para o de perito criminal, nas especialidades respectivas. 28
+
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
 SEÇÃO III
+
+DA POLÍCIA MILITAR E DO CORPO DE BOMBEIROS
 
 Art. 48 [redação anterior não preservada na fonte]
 
@@ -648,9 +654,11 @@ SEÇÃO II
 
 DAS ATRIBUIÇÕES DO GOVERNADOR DO ESTADO
 
-Art. 86 [redação anterior não preservada na fonte]
+Art. 86. Compete privativamente ao Governador do Estado: I - nomear e exonerar os Secretários de Estado; II - exercer, com o auxílio dos Secretários de Estado, a direção superior da administração estadual; III - iniciar o processo legislativo, na forma e nos casos previstos nesta Constituição; IV - sancionar, promulgar e fazer publicar as leis, expedir decretos e regulamentos para sua fiel execução; V - vetar projeto de lei, total ou parcialmente; VI - dispor sobre a organização e o funcionamento da administração estadual, na forma da lei; VII - celebrar convênios, empréstimos acordos e atos congêneres, sujeitos a referendo da Assembleia Legislativa; VIII - decretar e executar intervenção no Município, ouvida a Assembleia Legislativa; IX - remeter mensagem e plano de Governo à Assembleia Legislativa, por ocasião da abertura da sessão legislativa, expondo a situação do Estado e solicitando as providências que julgar necessárias; X – criar e extinguir os cargos públicos estaduais, na forma da lei; XI - realizar operações de crédito, autorizado pela Assembleia Legislativa; XII - nomear, após aprovação pela Assembleia Legislativa, Conselheiros do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, interventor em Município, e outros servidores, quando determinado em lei; XIII - enviar à Assembleia Legislativa o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição, com base 46
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
+
+nos textos específicos de cada Poder, não podendo um alterar as do outro, assegurado o direito de emenda do Poder Legislativo, na votação da matéria; XIV - prestar, anualmente, à Assembleia Legislativa, as contas referentes ao exercício anterior; XV - exercer outras atribuições previstas nesta Constituição; XVI - contrair empréstimos, contratar operações ou celebrar acordos externos, observadas a Constituição Federal e as leis federais; XVII - exercer o Poder regulamentar; XVIII - exercer o comando supremo de todos os órgãos integrantes do Sistema Organizacional da Segurança e da Defesa Social; XIX - propor ação de inconstitucionalidade; XX - prover, de forma definitiva ou temporária, as funções gratificadas e os cargos públicos criados por lei e integrados à Estrutura Organizacional do Poder Executivo Estadual. Parágrafo único. O Chefe do Poder Executivo poderá delegar as atribuições constantes nos incisos deste artigo, exceto as dos incisos I, III, IV, V, VIII, X, XII, XIII, XVII e XVIII, por Decreto Governamental, aos Secretários de Estado e ao Procurador Geral do Estado, que observarão os limites traçados nas respectivas delegações.
 
 SEÇÃO III
 
@@ -668,7 +676,7 @@ SEÇÃO IV
 
 DOS SECRETÁRIOS DE ESTADO
 
-Art. 89 [redação anterior não preservada na fonte]
+Art. 89. Os Secretários de Estado, auxiliares diretos e da confiança do Governador, serão livremente escolhidos e nomeados dentre brasileiros maiores de vinte e um anos e no exercício dos direitos políticos. Parágrafo único. Compete ao Secretário de Estado, além de outras atribuições estabelecidas nesta Constituição e na lei: regularmente convocado. §2º Art. 90. Lei disporá sobre a criação, estruturação e atribuições das Secretarias de Estado.
 
 48
 
@@ -698,7 +706,7 @@ Art. 102. O Tribunal de Justiça, com sede na Capital e jurisdição em todo o t
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
-IV - [redação anterior não preservada na fonte]
+IV - conceder licenças, férias e outros afastamentos aos seus membros, juízes e servidores da Secretaria e da Justiça Comum; V - prover, por concurso público de provas ou de provas e títulos, os cargos necessários à administração da justiça, exceto os de confiança, assim definidos em lei; VI - indicar, pelo voto secreto, dois juízes dentre os Desembargadores, dois entre os juízes de Direito e dois juízes dentre seis advogados de notável saber jurídico e idoneidade moral, para comporem o Tribunal Regional Eleitoral; VII - designar Juiz de entrância final para dirimir conflito de natureza fundiária; VIII - prover, na forma estabelecida na Constituição Federal e nesta, os cargos de carreira de Desembargadores, Juízes de Direito e Auditor Militar; IX - indicar, pelo voto secreto, a lista tríplice do quinto constitucional reservado aos membros do Ministério Público e da Advocacia; X - propor ao Poder Legislativo: a) alteração do número de seus membros; b) criação e extinção de cargos e a fixação dos vencimentos de seus membros, dos juízes do primeiro grau de jurisdição e dos serviços auxiliares da Justiça; c) criação e extinção de cargos de sua Secretaria, fixação e alteração dos respectivos vencimentos; d) alteração da Organização Judiciária; e) a criação e extinção de novas comarcas ou varas; f) o orçamento do Poder Judiciário. XI - intervenção no Estado por intermédio do Supremo Tribunal Federal; XII - nomear, na forma da lei, promover, remover, aposentar e colocar em disponibilidade os Juízes de sua jurisdição; XIII - processar e julgar: a) os Secretários de Estado, o Procurador-Geral do Estado, o Defensor Público- Geral do Estado, bem como seus substitutos legais, nos crimes comuns e de responsabilidade, não conexos com os do Governador; b) nos crimes comuns e de responsabilidade, o Vice-Governador, os Deputados Estaduais, os Juízes Estaduais, os membros do Ministério Público, da Procuradoria-Geral do Estado, da Defensoria Pública e os Prefeitos, ressalvada a competência da Justiça Eleitoral; c) os “habeas-corpus” quando o coator ou o paciente for juiz de primeiro grau, Deputado Estadual, Vice-Governador, membros da Procuradoria-Geral de Justiça, do Estado ou da Defensoria Pública, Prefeitos Municipais, Auditor e Juízes do Conselho Especial ou Permanente da Justiça Militar; d) os mandados de segurança e “habeas-data” contra atos e omissões do Governador do Estado, dos Secretários de Estado, da Assembleia Legislativa e de seus órgãos, do Tribunal de Contas e de seus órgãos, do Tribunal de Contas dos Municípios e de órgãos; e) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Governador do Estado, da Mesa ou da própria Assembleia Legislativa, do Tribunal de Contas do Estado, do Tribunal de Contas dos Municípios, dos Prefeitos, da Mesa 51
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
