@@ -120,7 +120,7 @@ VI – explorar, diretamente ou mediante concessão, os serviços de gás canali
 
 VII – explorar, em articulação com a União e com a colaboração do setor privado, mediante autorização, concessão ou permissão, serviços e instalações de energia elétrica e aproveitamento energético de cursos d’água, bem como o carvão mineral;
 
-VIII – explorar, diretamente ou mediante concessão ou permissão:
+VIII – explorar diretamente ou mediante delegação os recursos hídricos de seu domínio, os serviços de transporte rodoviário intermunicipal de passageiros e outros de sua competência conforme art. 137; (NR)..
 
 IX – celebrar e firmar contratos, convênios, acordos e ajustes; (NR)..
 
