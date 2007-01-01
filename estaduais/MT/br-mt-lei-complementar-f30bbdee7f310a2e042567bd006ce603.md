@@ -150,7 +150,7 @@ Parágrafo único Os demais requisitos para o ingresso e o desenvolvimento do se
 
 **Art. 16**. Posse é a investidura no cargo público mediante a aceitação expressa das atribuições, deveres e responsabilidades inerentes ao cargo público com o compromisso de bem servir, formalizada com a assinatura do termo pela autoridade competente e pelo empossado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A posse ocorrerá no prazo improrrogável de 30 (trinta) dias contados da publicação do ato de provimento. **__**
 
 **Redação original.**
 
@@ -174,7 +174,7 @@ Parágrafo único. Será empossado em cargo público aquele que for julgado apto
 
 **Art. 18**. Exercício é o efetivo desempenho das atribuições do cargo.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º É de 15 (quinze) dias o prazo para o servidor empossado em cargo público de provimento efetivo entrar em exercício, contados da data da posse. **__**
 
 **Redação original.**
 
