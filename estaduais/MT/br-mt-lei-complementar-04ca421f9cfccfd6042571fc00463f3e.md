@@ -250,6 +250,8 @@ Parágrafo único. Em caso de extinção do fundo, o patrimônio do FUNPREV-MT s
 
 Parágrafo único. As insuficiências financeiras apresentadas serão rateadas proporcionalmente entre os Poderes do Estado, por intermédio de seus órgãos, fundações, autarquias e universidades, tomando-se por base o valor global das aposentadorias e pensões pago em favor de beneficiários que eram vinculados aos respectivos órgãos.
 
+**Art. 22** _(revogado_) **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8ad4f2e7f66fae1c0425726e0064b210?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20268%2C%20DE%2008%20DE)
+
 **Redação original.**
 
 **Art. 22** O § 1º do art. 2º da [Lei Complementar nº 202/04](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/d37211fb327bce6804256f82006388b2?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20202%2C%20DE%2028%20DE) passa a vigorar com a seguinte redação:
@@ -259,6 +261,8 @@ Parágrafo único. As insuficiências financeiras apresentadas serão rateadas p
 § 1º A contribuição patronal dos Poderes, do Ministério Público, das autarquias, das fundações e das universidades será igual ao dobro da de seus servidores ativos, inativos e pensionistas”.
 
 **Art. 23** O Poder Judiciário, o Poder Legislativo, o Ministério Público e o Tribunal de Contas do Estado poderão aderir gradualmente ao Fundo Previdenciário do Estado de Mato Grosso, passando a compor o Conselho Administrativo-Fiscal no momento da adesão com um assento para o representante do respectivo Poder e outro para seus servidores ativos, inativos e pensionistas.
+
+§ 1º Os Poderes do Estado, o Ministério Público e o Tribunal de Contas passarão a recolher contribuições previdenciárias patronais, iguais ao dobro da de seus servidores ativos, inativos e pensionistas, noventa dias após a sua adesão ao Fundo Previdenciário do Estado – FUNPREV. **__**
 
 § 2º Até que ocorra a adesão de que trata este artigo, as contribuições previdenciárias recolhidas pelos Poderes Judiciário e Legislativo, pelo Ministério Público e Tribunal de Contas serão registradas, contabilizadas e destinadas por estes ao pagamento das aposentadorias e pensões de seus servidores. **_(Renumerado de p. único para § 2º pela LC_** [**_268/07_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8ad4f2e7f66fae1c0425726e0064b210?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20268%2C%20DE%2008%20DE)**_)_**
 
