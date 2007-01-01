@@ -3053,6 +3053,7 @@ poderão ser prorrogados pelo prazo máximo de 1 (um) ano, vedada qualquer
 recontratação, devendo o instrumento de prorrogação em caráter excepcional,
 conter cláusula específica prevendo a sua rescisão a partir do provimento de
 cargo de idênticas atribuições existentes na estrutura da Secretaria de Saúde.
+
 Art. 13-A - Institui a obrigatoriedade da consolidação da Legislação Municipal do
 Recife. (acrescidos Caput, Incisos, Parágrafos e Alíneas pela Emenda nº
 21/07)
