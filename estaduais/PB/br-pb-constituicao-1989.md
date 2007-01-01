@@ -416,7 +416,7 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 30 [redação anterior não preservada na fonte]
+Art. 30. A administração pública direta, indireta ou fundacional de qualquer dos Poderes do Estado obedecerá aos princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência, segurança jurídica e, também, ao seguinte: I - os atos administrativos são públicos, salvo quando o interesse da administração exigir sigilo declarado em lei; II - são vedados e considerados nulos de pleno direito, não gerando obrigações de espécie alguma para a pessoa jurídica interessada, nem qualquer direito para o beneficiário, os atos que importem em demitir, nomear, contratar, designar, promover, enquadrar, reclassificar, readaptar ou proceder a quaisquer outras formas de provimento de servidor público na administração direta e nas autarquias e empresas públicas mantidas pelo Poder Público, sem a obrigatória publicação no órgão oficial do Estado ou praticados sem observância dos princípios gerais da administração pública estabelecidos no art. 37 da Constituição Federal; III - as leis e atos administrativos serão publicados em órgão oficial, para que tenham eficácia e produzam seus efeitos jurídicos regulares; IV - todos os órgãos ou pessoas que recebem dinheiros ou valores públicos ficam obrigados à prestação de contas de sua aplicação ou utilização; V - a administração é obrigada a fornecer a qualquer interessado, no prazo previsto em lei federal, certidão de atos, contratos, decisões ou pareceres que não tenham sido previamente declarados sigilosos, sob pena de responsabilidade da autoridade ou do servidor que negar ou retardar a sua expedição; 16
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
@@ -497,6 +497,8 @@ DA POLÍCIA CIVIL
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
 SEÇÃO III
+
+Art. 48 [redação anterior não preservada na fonte]
 
 29
 
