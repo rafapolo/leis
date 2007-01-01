@@ -740,6 +740,8 @@ Art. 97. O servidor fará jus, anualmente, a 30 (trinta) dias consecutivos de f�
 
 § 5º As férias poderão ser parceladas em até 02 (duas) etapas, se assim requeridas pelo servidor, sendo cada uma destas de 15 (quinze dias).
 
+§ 6º Caso não cumprido o estabelecido no _caput_ deste artigo, o servidor público, automaticamente, entrará em gozo de férias a partir do primeiro dia do terceiro período aquisitivo. **__**
+
 **Art. 98** Quando em gozo de férias, o servidor terá direito a receber o equivalente a 01 (um) mês de vencimento. **__**
 
 **Redação original.**
@@ -893,6 +895,12 @@ Parágrafo único. As faltas injustificadas ao serviço retardarão a concessão
 **Art. 112**. Para efeito de aposentadoria será contado em dobro o tempo de licença-prêmio não gozado.
 
 **Art. 113**. Para possibilitar o controle das concessões da licença, o órgão de lotação deverá proceder anualmente a escala dos servidores, a fim de atender o disposto no artigo 109, Parágrafo 4º, e garantir os recursos orçamentários e financeiros necessários ao pagamento, no caso de opção em espécie.
+
+§ 1º O servidor não poderá cumular duas licenças-prêmio. **__**
+
+§ 2º O servidor deverá gozar a licença-prêmio concedida, obrigatoriamente, no período aquisitivo subseqüente. **__**
+
+§ 3º Caso não usufrua no período subseqüente, entrará, automaticamente, em gozo da referida licença a partir do primeiro dia do terceiro período aquisitivo. **__**
 
 **SEÇÃO VII**
 
@@ -1053,6 +1061,8 @@ III - não estar no exercício de cargo em comissão ou função gratificada.
 § 3º Fica concedida a redução da jornada prevista no _caput_ deste artigo apenas para um dos pais ou responsáveis do dependente com deficiência quando ambos forem servidores públicos estaduais efetivos.
 
 § 4º Fica vedado ao servidor alcançado pela redução prevista no caput deste artigo a ocupação de qualquer atividade, remunerada ou não, enquanto perdurar a redução.
+
+**Art. 125** _(revogado)_ **__**
 
 **Redação original.**
 
