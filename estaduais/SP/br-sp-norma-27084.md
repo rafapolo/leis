@@ -1,10 +1,10 @@
 # LEI Nº 4.980, DE 08 DE ABRIL DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 418, de 1985, do Deputado Evandro Mesquita )
 
 ### _Disciplina o registro de oficinas mecânicas de desmanche de veículos e dá outras providências_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
