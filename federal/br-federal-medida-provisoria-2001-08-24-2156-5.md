@@ -12,19 +12,35 @@ Seção I
 
 Do Plano de Desenvolvimento do Nordeste
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Seção II
 
 Do Fundo de Desenvolvimento do Nordeste
 
 Art. 3º [redação anterior não preservada na fonte]
 
-Art. 4º [redação anterior não preservada na fonte]
+Parágrafo único. (Revogado)
 
-I - [redação anterior não preservada na fonte]
+I - (Revogado)
 
-II - [redação anterior não preservada na fonte]
+II - (Revogado)
 
-III - [redação anterior não preservada na fonte]
+§ 1º O Conselho Deliberativo disporá sobre as prioridades de aplicação dos recursos do FDNE, bem como sobre os critérios adotados no estabelecimento de contrapartida dos Estados e dos Municípios nos investimentos.
+
+§ 2º A parcela de 1,5% (um inteiro e cinco décimos por cento) do valor a que se refere o inciso VI do caput do art. 4º desta Medida Provisória será destinada para apoio de atividades em pesquisa, desenvolvimento e tecnologia de interesse do desenvolvimento regional, a ser custodiado e operacionalizado pelo Banco do Nordeste S.A. e aplicado na forma regulamentada pelo Conselho Deliberativo.
+
+Art. 4º Constituem recursos do Fundo de Desenvolvimento do Nordeste - FDNE:
+
+I - os recursos do Tesouro Nacional correspondentes às dotações que lhe foram consignadas no orçamento anual;
+
+II - resultados de aplicações financeiras à sua conta;
+
+III - produto da alienação de valores mobiliários, dividendos de ações e outros a ele vinculados;
+
+IV - transferências financeiras de outros fundos destinados ao apoio de programas e projetos de desenvolvimento regional que contemplem a área de jurisdição da Sudene;
 
 VII - [redação anterior não preservada na fonte]
 
@@ -34,17 +50,23 @@ VII - [redação anterior não preservada na fonte]
 
 § 3º A partir de 2003 e até o exercício de 2013, a alocação anual de recursos do Tesouro Nacional para o Fundo de Desenvolvimento do Nordeste será equivalente ao valor da dotação referida no § 2º, atualizado pela variação acumulada da receita corrente líquida da União, na forma do regulamento.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º As disponibilidades financeiras do Fundo de Desenvolvimento do Nordeste ficarão depositadas na Conta Única do Tesouro Nacional.
 
 Art. 5º São dedutíveis do repasse dos recursos de que trata o inciso I do caput do art. 4º, as parcelas equivalentes às opções de incentivo fiscal, relativas ao Imposto de Renda de Pessoa Jurídica, exercidas pelas empresas, bem como quaisquer comprometimentos de recursos decorrentes de opções de incentivos fiscais no âmbito do Fundo de Investimentos do Nordeste - FINOR.
 
+Parágrafo único. (Revogado)
+
 Art. 6º [redação anterior não preservada na fonte]
 
-III - [redação anterior não preservada na fonte]
+I - identificação e orientação à preparação de projetos de investimentos a serem submetidos à aprovação da Sudene;
 
-IV - [redação anterior não preservada na fonte]
+II - caso sejam aprovados, os projetos de investimentos serão apoiados pelo FDNE, mediante a ação do agente operador;
 
-Art. 7º [redação anterior não preservada na fonte]
+III - fiscalização e comprovação da regularidade dos projetos sob sua condução;
+
+IV - proposição da liberação de recursos financeiros para os projetos em implantação sob sua responsabilidade.
+
+Art. 7º A participação do Fundo de Desenvolvimento do Nordeste nos projetos de investimento será realizada conforme dispuser o regulamento a ser aprovado pelo Conselho Deliberativo.
 
 Art. 7º-A Os riscos resultantes das operações realizadas com recursos do FDNE poderão ser suportados integralmente pelos agentes operadores, na forma que dispuser o Conselho Monetário Nacional - CMN, por proposta do Ministério da Integração Nacional.
 
