@@ -12,6 +12,10 @@ Seção I
 
 Do Plano de Desenvolvimento da Amazônia
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 Seção II
 
 Do Fundo de Desenvolvimento da Amazônia
@@ -20,13 +24,17 @@ Art. 3º [redação anterior não preservada na fonte]
 
 § 1º O Conselho Deliberativo da Sudam disporá sobre as prioridades de aplicação dos recursos do FDA, bem como sobre os critérios para o estabelecimento da contrapartida dos Estados e dos Municípios nos investimentos. [(Parágrafo único transformado em § 1º com redação dada pela Lei Complementar nº 124, de 3/1/2007)](http://www2.camara.gov.br/legin/fed/leicom/2007/leicomplementar-124-3-janeiro-2007-548988-publicacaooriginal-64227-pl.html)
 
-Art. 4º [redação anterior não preservada na fonte]
+§ 2º A parcela de 1,5% (um inteiro e cinco décimos por cento) do valor a que se refere o inciso VI do caput do art. 4º desta Medida Provisória será destinada para apoio de atividades em pesquisa, desenvolvimento e tecnologia de interesse do desenvolvimento regional, a ser custodiado e operacionalizado pelo Banco da Amazônia S.A. e aplicado na forma regulamentada pelo Conselho Deliberativo.
 
-I - [redação anterior não preservada na fonte]
+Art. 4º Constituem recursos do Fundo de Desenvolvimento da Amazônia - FDA:
 
-II - [redação anterior não preservada na fonte]
+I - os recursos do Tesouro Nacional correspondentes às dotações que lhe foram consignadas no orçamento anual;
 
-III - [redação anterior não preservada na fonte]
+II - resultados de aplicações financeiras à sua conta;
+
+III - produto da alienação de valores mobiliários, dividendos de ações e outros a ele vinculados;
+
+IV - transferências financeiras de outros fundos destinados ao apoio de programas e projetos de desenvolvimento regional que contemplem a área de jurisdição da Sudam;
 
 VII - [redação anterior não preservada na fonte]
 
@@ -40,15 +48,19 @@ VII - [redação anterior não preservada na fonte]
 
 Art. 5º São dedutíveis do repasse dos recursos de que trata o inciso I do caput do art. 4º, as parcelas equivalentes às opções de incentivo fiscal, relativas ao Imposto de Renda de Pessoa Jurídica, exercidas pelas empresas, bem como quaisquer comprometimentos de recursos decorrentes de opções de incentivos fiscais no âmbito do Fundo de Investimentos da Amazônia - FINAM.
 
+Parágrafo único. (Revogado)
+
 Art. 6º [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - fiscalizar os projetos sob sua condução e atestar sua regularidade;
 
-II - [redação anterior não preservada na fonte]
+II - propor a liberação de recursos financeiros para os projetos em implantação sob sua responsabilidade.
 
 Parágrafo único. O Poder Executivo disporá sobre a remuneração do agente operador.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º A participação do Fundo de Desenvolvimento da Amazônia nos projetos de investimento será realizada conforme dispuser o regulamento a ser aprovado pelo Conselho Deliberativo.
+
+Parágrafo único. (Revogado)
 
 Seção III
 
