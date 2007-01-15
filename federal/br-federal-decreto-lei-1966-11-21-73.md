@@ -32,6 +32,8 @@ V - [redação anterior não preservada na fonte]
 
 VI - [redação anterior não preservada na fonte]
 
+Art. 6º (Revogado)
+
 CAPÍTULO II
 
 DO SISTEMA NACIONAL DE SEGUROS PRIVADOS
@@ -44,7 +46,7 @@ a) do Conselho Nacional de Seguros Privados - CNSP;
 
 b) da Superintendência de Seguros Privados - SUSEP;
 
-c) [redação anterior não preservada na fonte]
+c) dos resseguradores;
 
 d) [redação anterior não preservada na fonte]
 
@@ -94,6 +96,8 @@ b) dos recursos previstos no artigo 23 deste decreto-lei; [(Retificado pelo Decr
 
 c) por dotações orçamentárias anuais, durante dez anos, a partir do presente decreto-lei ou mediante o crédito especial necessário para cobrir a deficiência operacional do exercício anterior. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967) ](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
 
+Art. 18. (Revogado)
+
 Art. 20. Sem prejuízo do disposto em leis especiais, são obrigatórios os seguros de:
 
 a) danos pessoais a passageiros de aeronaves comerciais;
@@ -109,6 +113,8 @@ f) garantia do pagamento a cargo de mutuário da construção civil, inclusive o
 g) edifícios divididos em unidades autônomas;
 
 h) incêndio e transporte de bens pertencentes a pessoas jurídicas, situados no País ou nele transportados;
+
+i) (Revogado)
 
 j) crédito à exportação, quando julgado conveniente pelo CNSP, ouvido o Conselho Nacional do Comércio Exterior (CONCEX).
 
@@ -131,6 +137,8 @@ Art. 21. Nos casos de seguros legalmente obrigatórios, o estipulante equipara-s
 Art. 22. As instituições financeiras públicas não poderão realizar operações ativas de crédito com as pessoas jurídicas e firmas individuais que não tenham em dia os seguros obrigatórios por lei, salvo mediante aplicação da parcela de crédito, que for concedido, no pagamento dos prêmios em atraso. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
 
 Parágrafo único. Para participar de concorrências abertas pelo Poder Público, é indispensável comprovar o pagamento dos prêmios dos seguros legalmente obrigatórios.
+
+Art. 23. (Revogado)
 
 Art. 24 [redação anterior não preservada na fonte]
 
@@ -196,11 +204,15 @@ VI - [redação anterior não preservada na fonte]
 
 VII - Estabelecer as diretrizes gerais das operações de resseguro;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - disciplinar as operações de co-seguro;
+
+IX - (Revogado)
 
 XI - [redação anterior não preservada na fonte]
 
 XII - Disciplinar a corretagem de seguros e a profissão de corretor;
+
+XIII - (Revogado)
 
 XIV - Decidir sobre sua própria organização, elaborando o respectivo Regimento Interno;
 
@@ -300,9 +312,13 @@ Art. 41. O IRB é uma sociedade de economia mista, dotada de personalidade jurí
 
 Parágrafo único. O IRB será representado em juízo ou fora dele por seu Presidente e responderá no foro comum.
 
+Art. 42. (Revogado)
+
 Art. 43. O capital social do IRB é representado por ações escriturais, ordinárias e preferenciais, todas sem valor nominal.
 
 Parágrafo único. As ações ordinárias, com direito a voto, representam, no mínimo, cinqüenta por cento do capital social.
+
+Art. 44 (Revogado)
 
 Art. 45. (Revogado)
 
@@ -357,6 +373,8 @@ Art. 55. Os serviços do IRB serão executados por pessoal admitido mediante con
 § 2º É permitida a contratação de pessoal destinado a funções técnicas especializadas ou para serviços auxiliares de manutenção, transporte, higiene e limpeza.
 
 § 3º Ficam assegurados aos servidores do IRB os direitos decorrentes de normas legais em vigor, no que digam respeito à participação nos lucros, aposentadoria, enquadramento sindical, estabilidade e aplicação da legislação do trabalho. [(Retificado pelo Decreto-Lei nº 296, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-296-28-fevereiro-1967-374560-norma-pe.html)
+
+§ 4º (Revogado)
 
 Seção IV
 
@@ -414,11 +432,17 @@ a) a situação econômico-financeira das Sociedades Seguradoras;
 
 b) as condições técnicas das respectivas carteiras;
 
+c) (Revogado)
+
+§ 1º (Revogado)
+
 § 2º Não haverá cobertura de resseguro para as responsabilidades assumidas pelas Sociedades Seguradoras em desacordo com as normas e instruções em vigor.
 
 Art. 80. As operações de cosseguro obedecerão a critérios fixados pelo CNSP, quanto à obrigatoriedade e normas técnicas.
 
 Art. 81. (Revogado)
+
+Art. 82. (Revogado)
 
 Art. 83. As apólices, certificados e bilhetes de seguro mencionarão a responsabilidade máxima da Sociedade Seguradora, expressa em moeda nacional, para cobertura dos riscos neles descritos e caracterizados.
 
@@ -434,7 +458,9 @@ Art. 85. Os bens garantidores das reservas técnicas, fundos e previsões serão
 
 Parágrafo único. Quando a garantia recair em bem imóvel, será obrigatoriamente inscrita no competente Cartório do Registro Geral de Imóveis, mediante simples requerimento firmado pela Sociedade Seguradora e pela SUSEP.
 
-Art. 86 [redação anterior não preservada na fonte]
+Art. 86. Os segurados e beneficiários que sejam credores por indenização ajustada ou por ajustar têm privilégio especial sobre reservas técnicas, fundos especiais ou provisões garantidoras das operações de seguro, de resseguro e de retrocessão.
+
+Parágrafo único. Após o pagamento aos segurados e beneficiários mencionados no caput deste artigo, o privilégio citado será conferido, relativamente aos fundos especiais, reservas técnicas ou provisões garantidoras das operações de resseguro e de retrocessão, às sociedades seguradoras e, posteriormente, aos resseguradores.
 
 Art. 87. As Sociedades Seguradoras não poderão distribuir lucros ou quaisquer fundos correspondentes às reservas patrimoniais, desde que essa distribuição possa prejudicar o investimento obrigatório do capital e reserva, de conformidade com os critérios estabelecidos neste Decreto-lei.
 
@@ -688,7 +714,7 @@ a) praticar atos nocivos à política de seguros determinada pelo CNSP;
 
 b) não formar as reservas, fundos e provisões a que esteja obrigada ou deixar de aplicá-las pela forma prescrita neste Decreto-lei;
 
-c) [redação anterior não preservada na fonte]
+c) acumular obrigações vultosas devidas aos resseguradores, a juízo do órgão fiscalizador de seguros, observadas as determinações do órgão regulador de seguros;
 
 d) configurar a insolvência econômico-financeira.
 
@@ -732,7 +758,7 @@ a) o arrolamento pormenorizado dos bens do ativo, com as respectivas avaliaçõe
 
 b) a lista dos credores por dívida de indenização de sinistro, capital garantidor de reservas técnicas ou restituição de prêmios, com a indicação das respectivas importâncias;
 
-c) [redação anterior não preservada na fonte]
+c) a relação dos créditos da Fazenda Pública e da Previdência Social;
 
 d) a relação dos demais credores, com indicação das importâncias e procedência dos créditos, bem como sua classificação, de acordo com a legislação de falências.
 
@@ -762,15 +788,15 @@ Seção I
 
 Art. 108 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - advertência;
 
-II - [redação anterior não preservada na fonte]
+II - suspensão do exercício das atividades ou profissão abrangidas por este Decreto-Lei pelo prazo de até 180 (cento e oitenta) dias;
 
-III - [redação anterior não preservada na fonte]
+III - inabilitação, pelo prazo de 2 (dois) anos a 10 (dez) anos, para o exercício de cargo ou função no serviço público e em empresas públicas, sociedades de economia mista e respectivas subsidiárias, entidades de previdência complementar, sociedades de capitalização, instituições financeiras, sociedades seguradoras e resseguradores;
 
-IV - [redação anterior não preservada na fonte]
+IV - multa de R$ 10.000,00 (dez mil reais) a R$ 1.000.000,00 (um milhão de reais); e
 
-V - [redação anterior não preservada na fonte]
+V - suspensão para atuação em 1 (um) ou mais ramos de seguro ou resseguro.
 
 a)
 
@@ -780,9 +806,27 @@ c)
 
 d)
 
+VI - (Revogado)
+
+VII - (Revogado)
+
+VIII - (Revogado)
+
+IX - (Revogado)
+
+§ 1º
+
 § 1º-A.
 
 § 1º-B.
+
+§ 2º Das decisões do órgão fiscalizador de seguros caberá recurso, no prazo de 30 (trinta) dias, com efeito suspensivo, ao órgão competente.
+
+§ 3º O recurso a que se refere o § 2º deste artigo, na hipótese do inciso IV do caput deste artigo, somente será conhecido se for comprovado pelo requerente o pagamento antecipado, em favor do órgão fiscalizador de seguros, de 30% (trinta por cento) do valor da multa aplicada.
+
+§ 4º Julgada improcedente a aplicação da penalidade de multa, o órgão fiscalizador de seguros devolverá, no prazo máximo de 90 (noventa) dias a partir de requerimento da parte interessada, o valor depositado.
+
+§ 5º Em caso de reincidência, a multa será agravada até o dobro em relação à multa anterior, conforme critérios estipulados pelo órgão regulador de seguros.
 
 Art. 109. Os Diretores, administradores, gerentes e fiscais das Sociedades Seguradoras responderão solidariamente com a mesma pelos prejuízos causados a terceiros, inclusive aos seus acionistas, em conseqüência do descumprimento de leis, normas e instruções referentes as operações de seguro, cosseguro, resseguro ou retrosseção, e em especial, pela falta de constituição das reservas obrigatórias.
 
@@ -790,11 +834,43 @@ Art. 110. Constitui crime contra a economia popular, punível de acordo com a le
 
 Art. 111. Serão aplicadas multas de até Cr$ 50.000.000 (cinqüenta milhões de cruzeiros) às Sociedades Seguradoras que:
 
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
+d) (Revogado)
+
+e) (Revogado)
+
 f) (Revogado)
 
-Art. 112 [redação anterior não preservada na fonte]
+g) (Revogado)
+
+h) (Revogado)
+
+i) (Revogado)
+
+§ 1º Os prestadores de serviços de auditoria independente aos resseguradores, às sociedades seguradoras, às sociedades de capitalização e às entidades abertas de previdência complementar responderão, civilmente, pelos prejuízos que causarem a terceiros em virtude de culpa ou dolo no exercício das funções previstas neste artigo.
+
+§ 2º Sem prejuízo do disposto no caput deste artigo, os prestadores de serviços de auditoria independente responderão administrativamente perante o órgão fiscalizador de seguros pelos atos praticados ou omissões em que houverem incorrido no desempenho das atividades de auditoria independente aos resseguradores, às sociedades seguradoras, às sociedades de capitalização e às entidades abertas de previdência complementar.
+
+§ 3º Instaurado processo administrativo contra resseguradores, sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência complementar, o órgão fiscalizador poderá, considerada a gravidade da infração, cautelarmente, determinar a essas empresas a substituição do prestador de serviços de auditoria independente.
+
+§ 4º Apurada a existência de irregularidade cometida pelo prestador de serviços de auditoria independente mencionado no caput deste artigo, serão a ele aplicadas as penalidades previstas no art. 108 deste Decreto-Lei.
+
+§ 5º Quando as entidades auditadas relacionadas no caput deste artigo forem reguladas ou fiscalizadas pela Comissão de Valores Mobiliários ou pelos demais órgãos reguladores e fiscalizadores, o disposto neste artigo não afastará a competência desses órgãos para disciplinar e fiscalizar a atuação dos respectivos prestadores de serviço de auditoria independente e para aplicar, inclusive a esses auditores, as penalidades previstas na legislação própria.
+
+Art. 112. Às pessoas que deixarem de contratar os seguros legalmente obrigatórios, sem prejuízo de outras sanções legais, será aplicada multa de:
+
+I - o dobro do valor do prêmio, quando este for definido na legislação aplicável; e
+
+II - nos demais casos, o que for maior entre 10% (dez por cento) da importância segurável ou R$ 1.000,00 (mil reais).
 
 Art. 113 [redação anterior não preservada na fonte]
+
+Art. 114. (Revogado)
 
 Art. 115. A suspensão de autorização para operar em determinado ramo de seguro será aplicada quando verificada má condução técnica ou financeira dos respectivos negócios.
 
