@@ -1634,6 +1634,8 @@ Art. 306 [redação anterior não preservada na fonte]
 
 § 1º Em até 24 (vinte e quatro) horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante e, caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública. [(Parágrafo único transformado em § 1º pela Lei nº 11.449, de 15/1/2007,](https://www2.camara.leg.br/legin/fed/lei/2007/lei-11449-15-janeiro-2007-549388-publicacaooriginal-64848-pl.html) e [com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
 
+§ 2º No mesmo prazo, será entregue ao preso, mediante recibo, a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas.
+
 Art. 307. Quando o fato for praticado em presença da autoridade, ou contra esta, no exercício de suas funções, constarão do auto a narração desse fato, a voz de prisão, as declarações que fizer o preso e os depoimentos das testemunhas, sendo tudo assinado pela autoridade, pelo preso e pelas testemunhas e remetido imediatamente ao juiz a quem couber tomar conhecimento do fato delituoso, se não o for a autoridade que houver presidido o auto.
 
 Art. 308. Não havendo autoridade no lugar em que se tiver efetuado a prisão, o preso será logo apresentado à do lugar mais próximo.
