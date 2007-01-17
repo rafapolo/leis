@@ -450,6 +450,8 @@ Art. 40 – O vencimento do cargo de Procurador-Geral da Fazenda Estadual é fix
 
 § 2º – Os vencimentos dos cargos de Subprocurador-Geral da Fazenda Estadual e Subprocurador-Geral de Defesa Contenciosa serão fixados em lei própria.
 
+§ 3º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 3º – O Procurador-Geral da Fazenda Estadual, o Subprocurador-Geral da Fazenda Estadual e o Subprocurador-Geral de Defesa Contenciosa fazem jus, pelo exercício de suas funções, a gratificação de 100% (cem por cento), incidente sobre o respectivo vencimento, a título de representação, inacumulável com a prevista no art. 39 desta lei.”
@@ -457,6 +459,8 @@ Dispositivo revogado:
 § 4º – O Procurador-Geral da Fazenda Estadual, o Subprocurador-Geral da Fazenda Estadual e o Subprocurador-Geral de Defesa Contenciosa perceberão, ainda, a título de gratificação de função, verba de 20% (vinte por cento), calculada sobre a remuneração, pelo exercício do cargo em comissão.
 
 Art. 41 – Os vencimentos dos cargos de provimento em comissão de Procurador Regional da Fazenda e de Procurador-Consultor da Fazenda serão fixados em lei própria.
+
+Art. 42 – (Revogado)
 
 Dispositivo revogado:
 
