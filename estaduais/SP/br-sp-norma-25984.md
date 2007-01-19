@@ -1,8 +1,8 @@
 # LEI Nº 5.811, DE 16 DE OUTUBRO DE 1987
 
-### _Art.1º - O art.1º da Lei nº 5344, de 03/10/86, que inclui no Calendário Turístico do Estado a "Festa do Morango", que se realiza, anualmente, em Atibaia, passa a vigorar com a seguinte redação:.._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Art.1º - O art.1º da Lei nº 5344, de 03/10/86, que inclui no Calendário Turístico do Estado a "Festa do Morango", que se realiza, anualmente, em Atibaia, passa a vigorar com a seguinte redação:.._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
