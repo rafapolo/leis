@@ -148,6 +148,8 @@ IV – câmaras técnicas.”
 
 Art. 3º – As atribuições e o funcionamento das câmaras técnicas do Conselho Estadual de Política Agrícola – CEPA – serão objeto do Regimento Interno.
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – O artigo 2º da Lei Delegada nº 31, de 28 de agosto de 1985, que reorganiza o Conselho Estadual de Educação, passa a vigorar com a seguinte redação:
