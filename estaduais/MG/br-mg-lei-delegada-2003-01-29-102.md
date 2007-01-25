@@ -100,6 +100,8 @@ Parágrafo único – As medidas necessárias à aplicação do disposto neste a
 
 Art. 10 – A Fundação deverá proceder em seu Estatuto as alterações decorrentes desta Lei Delegada e do decreto a que se refere o parágrafo 1º do artigo 3º desta Lei.
 
+Art. 11 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 – São membros natos do Conselho Curador:
@@ -110,13 +112,19 @@ II – o Presidente da Fundação Hospitalar do Estado de Minas Gerais, que é o
 
 Parágrafo único – As demais representações e membros do Conselho Curador serão estabelecidos no decreto a que se refere o parágrafo 1º do artigo 3º desta Lei.”
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – O Presidente do Conselho Curador terá direito, além do voto comum, ao de qualidade e será substituído pelo Secretário Adjunto em seus impedimentos eventuais.”
 
+Art. 13 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 – A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração.”
+
+Art. 14 – (Revogado)
 
 Dispositivo revogado:
 
