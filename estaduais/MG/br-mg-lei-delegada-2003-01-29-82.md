@@ -82,6 +82,8 @@ Disposições Finais
 
 Art. 8º – A Autarquia deverá proceder em seu Regulamento às alterações decorrentes desta Lei e do decreto a que se refere o § 1º do artigo 3º desta Lei.
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – São membros natos do Conselho de Administração:
@@ -92,13 +94,19 @@ II – o Diretor-Geral do Instituto de Geociências Aplicadas, que é o Secretá
 
 Parágrafo único – As demais representações e membros do Conselho de Administração serão estabelecidos no decreto a que se refere o § 1º do artigo 3º desta Lei.”
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – O Presidente do Conselho de Administração terá direito, além do voto comum, ao de qualidade e será substituído pelo Secretário Adjunto em seus impedimentos eventuais.”
 
+Art. 11 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 – A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração.”
+
+Art. 12 – (Revogado)
 
 Dispositivo revogado:
 
