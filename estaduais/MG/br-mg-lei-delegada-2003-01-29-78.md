@@ -88,6 +88,8 @@ Disposições Finais
 
 Art. 7º – A Autarquia deverá proceder em seu Regulamento as alterações decorrentes desta Lei e do decreto a que se refere o § 1º do artigo 3º desta Lei.
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – São membros natos do Conselho de Administração:
@@ -98,17 +100,25 @@ II – O Diretor-Geral do Instituto de Desenvolvimento do Norte e Nordeste de Mi
 
 Parágrafo único – As demais representações e membros do Conselho de Administração serão estabelecidos no Decreto a que se refere o parágrafo 1º do artigo 3º desta Lei.”
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – As Associações Micro Regionais de que trata o inciso IV do artigo 6º da Lei nº 14.171, de 15 de janeiro de 2002, serão representadas no Conselho de Administração, por três de seus presidentes.”
+
+Art. 10 – (Revogado)
 
 Dispositivo revogado:
 
 “Art. 10 – O Presidente do Conselho de Administração, terá direito além do voto comum, ao de qualidade e poderá delegar sua função a outro membro em seus impedimentos eventuais.”
 
+Art. 11 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 – A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração.”
+
+Art. 12 – (Revogado)
 
 Dispositivo revogado:
 
