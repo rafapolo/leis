@@ -96,6 +96,8 @@ Disposições Finais
 
 Art. 11 - A Autarquia deverá proceder em seu Regulamento as alterações decorrentes desta Lei e do decreto a que se refere o § 1º do artigo 3º.
 
+Art. 12 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 - São membros natos do Conselho de Administração:
@@ -106,13 +108,19 @@ II - O Diretor-Geral da Loteria do Estado de Minas Gerais, que é o Secretário-
 
 Parágrafo único - As demais representações e membros do Conselho de Administração serão estabelecidos no decreto a que se refere o § 1º do artigo 3º desta Lei.”
 
+Art. 13 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 - O Presidente do Conselho de Administração terá direito, além do voto comum, ao de qualidade e será substituído pelo Secretário Adjunto em seus impedimentos eventuais.”
 
+Art. 14 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 14 - A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração.”
+
+Art. 15 - (Revogado)
 
 Dispositivo revogado:
 
