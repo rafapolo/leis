@@ -108,6 +108,8 @@ Dispositivo revogado:
 
 “Art. 5º – Fica criado no Anexo XXXIV da Lei nº 10.623, de 16 de janeiro de 1992, 1(um) cargo de provimento em comissão de Auditor Seccional.”
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – O Anexo XXXIV da Lei nº 10.623, de 16 de janeiro de 1992, passa a vigorar na forma do Anexo I desta Lei.”
@@ -149,6 +151,8 @@ XIII – 13(treze) cargos de Secretário I;
 XIV – 1(um) cargo de Encarregado II;
 
 XV – 1(um) cargo de Encarregado I.”
+
+Art. 9º – (Revogado)
 
 Dispositivo revogado:
 
