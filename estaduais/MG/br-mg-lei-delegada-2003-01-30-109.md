@@ -136,11 +136,15 @@ Dispositivo revogado:
 
 Parágrafo único – Até que seja efetuada a transição das atividades de saúde ocupacional referida no “caput” deste artigo, a Secretaria de Estado de Planejamento e Gestão prestará ao IPSEMG os necessários apoios técnico, administrativo e logístico.”
 
+Art. 11 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 – As disposições relativas ao funcionamento dos Conselhos de que trata o inciso I do artigo 3º desta Lei serão fixados em seu Regimento Interno, inclusive as formas e prazos para a indicação dos representantes, observado o disposto na Lei Complementar nº 64, de 25 de março de 2002 e as prescrições desta Lei, no que couber.
 
 Parágrafo único – A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração.”
+
+Art. 12 – (Revogado)
 
 Dispositivo revogado:
 
