@@ -20,6 +20,8 @@ Art. 3º – Administração Estadual é, para efeito desta Lei, o conjunto das 
 
 Art. 4º – A Administração Estadual se orientará por políticas e diretrizes que visem promover o bem-estar social por meio da eficácia dos serviços públicos e da efetividade da ação governamental.
 
+Art. 5º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º – A Administração Estadual abrange:
@@ -46,6 +48,8 @@ Da Secretaria de Estado
 
 Art. 7º – À Secretaria de Estado, como órgão central de direção e coordenação das atividades de sua área de competência, cabe exercer a supervisão geral dos órgãos subordinados e das entidades vinculadas.
 
+Art. 8º –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – As atividades de Secretaria de Estado são classificadas em:
@@ -66,6 +70,8 @@ Do Órgão Autônomo
 
 Art. 9º – O órgão que, pela peculiaridade de seus objetivos e de sua organização, tem, assegurada pelo Poder Executivo, autonomia administrativa e financeira, denomina-se órgão autônomo.
 
+Parágrafo único –. (Revogado)
+
 Dispositivo revogado:
 
 “Parágrafo único – São peculiares ao órgão autônomo:
@@ -78,9 +84,13 @@ III – atividade industrial, comercial, agrícola ou pecuária;
 
 IV – serviços policiais.”
 
+Art. 10 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – O órgão autônomo disporá de fundo especial de natureza contábil, a cujo crédito se levarão todos os recursos vinculados às suas atividades, orçamentários e extra-orçamentários, inclusive receita própria.”
+
+Art. 11 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -89,6 +99,8 @@ Dispositivo revogado:
 Seção II
 
 Da Administração Indireta
+
+Art. 12 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -102,6 +114,8 @@ III – sociedades de economia mista.
 
 Parágrafo único – As entidades mencionadas neste artigo vinculam-se à Secretaria de Estado em cuja área de competência se enquadre sua principal atividade.”
 
+Art. 13 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 – Considera-se:
@@ -111,6 +125,8 @@ I – autarquia, a entidade criada por lei, com personalidade jurídica de direi
 II – empresa pública, a entidade instituída por lei, com personalidade jurídica de direito privado e organizada sob qualquer forma em direito permitida, para a exploração de atividade econômica imposta por força de contingência ou conveniência administrativa, dotada de patrimônio próprio e maioria de capital votante pertencente ao Estado, admitida a participação de outras pessoas jurídicas de direito público interno e de entidades da Administração Indireta;
 
 III – sociedade de economia mista, a entidade instituída sob a forma de sociedade anônima, para exploração de atividade econômica, com participação majoritária do Estado ou de entidade da Administração Indireta no capital votante.”
+
+Art. 14º –. (Revogado)
 
 Dispositivo revogado:
 
@@ -138,6 +154,8 @@ Seção II
 
 Da Criação
 
+Art. 17 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 17 – A criação de órgão ou entidade far-se-á pela forma prevista nesta Lei e será precedida de:
@@ -149,6 +167,8 @@ II – anteprojeto do ato de criação, acompanhado de exposição de motivos;
 III – subsídios úteis à decisão do Poder Executivo e à apreciação pelo Poder Legislativo.
 
 Parágrafo único – A entidade somente será criada se os objetivos a que vise não forem passíveis de consecução pela Administração Direta.”
+
+Art. 18 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -184,6 +204,8 @@ CAPÍTULO IV
 
 Do Cadastro Institucional
 
+Art. 19 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 19 – Os órgãos e autarquias da Administração Pública Estadual serão cadastrados e suas unidades administrativas caracterizadas pelos seguintes dados:
@@ -214,6 +236,8 @@ CAPÍTULO V
 
 Da Estrutura da Administração Pública Estadual
 
+Art. 20 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20 – A Administração Pública Estadual, para efeito desta Lei, é o conjunto dos órgãos da Administração Direta e autarquias.”
@@ -228,9 +252,13 @@ I – estrutura básica;
 
 II – estrutura complementar.
 
+Art. 22 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 22 – A estrutura básica conterá as unidades administrativas de primeiro nível hierárquico e será estabelecido em lei.”
+
+Art. 23 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -252,9 +280,13 @@ I – em Secretaria de Estado: Secretário de Estado;
 
 II – na Autarquia e Órgão Autônomo: Diretor Geral.
 
+Art. 27 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 27 – Os níveis hierárquicos de estrutura de órgão e autarquia não ultrapassarão a 5 (cinco).”
+
+Art. 28º –. (Revogado)
 
 Dispositivo revogado:
 
@@ -283,6 +315,8 @@ c) no terceiro nível: Serviço;
 d) no quarto nível: Seção;
 
 e) no quinto nível: Setor.”
+
+Art. 29 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -317,6 +351,8 @@ Art. 30 – Os órgãos, autarquias e unidades administrativas que exercem ativi
 CAPÍTULO VI
 
 Da Integração da Administração Estadual
+
+Art. 31 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -360,9 +396,13 @@ CAPÍTULO VIII
 
 Das Atividades Organizadas em Sistema
 
+Art. 34 –. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 34 – A organização em sistemas tem por finalidade assegurar a concentração e articulação do esforço técnico para padronização, aumento da rentabilidade, uniformização, celeridade e economia processuais, combate ao desperdício, contenção e progressiva redução dos custos operacionais.”
+
+Art. 35 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -385,6 +425,8 @@ Parágrafo único – A critério do Poder Executivo, poderão ser organizadas e
 CAPÍTULO IX
 
 Dos Princípios Fundamentais
+
+Art. 36 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -409,6 +451,8 @@ Seção I
 Do Planejamento
 
 Art. 37 – Planejamento é, para efeito desta Lei, o estabelecimento de políticas, diretrizes, objetivos, metas e normas gerais que orientem e conduzam a ação governamental a suas finalidades institucionais.
+
+Art. 38 –. (Revogado)
 
 Dispositivo revogado:
 
@@ -719,6 +763,8 @@ CAPÍTULO XXVIII
 Das Disposições Gerais e Finais
 
 Art. 91 – O Governador poderá avocar a si qualquer assunto da esfera da Administração Estadual, para decidí-lo.
+
+Art. 92 –. (Revogado)
 
 Dispositivo revogado:
 
