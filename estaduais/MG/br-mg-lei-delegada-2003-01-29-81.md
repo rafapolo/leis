@@ -118,6 +118,8 @@ Dispositivo revogado:
 
 “Art. 11 – A função de Conselheiro é considerada de relevante interesse público, não lhe cabendo qualquer remuneração”.
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – As disposições relativas ao funcionamento do Conselho serão fixadas em seu Regimento Interno, inclusive as formas e prazos para a indicação dos representantes.”
