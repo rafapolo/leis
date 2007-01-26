@@ -70,6 +70,8 @@ III - 1(um) Assessor de Comunicação Social.
 
 Art. 7º - O Anexo XXV da Lei nº 10.623, de 16 de janeiro de 1992, passa a vigorar na forma do Anexo I desta Lei.
 
+Art. 8º - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º - Os cargos de provimento em comissão de Chefia Intermediária da Loteria do Estado de Minas Gerais são os constantes no Anexo II desta Lei.”

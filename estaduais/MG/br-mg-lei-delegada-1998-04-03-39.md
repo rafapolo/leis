@@ -34,6 +34,8 @@ Art. 2º - Fica acrescido de 3 (três) anos, o tempo constante da alínea "b" do
 
 Art. 3º - Os valores do vencimento mensal dos cargos de classes de Técnico em Agropecuária I, II e III do Quadro Especial do Instituto Mineiro de Agropecuária IMA - Anexo III-H, do Decreto nº 36.033, de 14 de setembro de 1994, ficam ajustados, respectivamente, aos níveis 8, 9 e 10 da tabela do Anexo VIII, a partir da data a que se refere o inciso II do § 4º do artigo 1º desta Lei.
 
+Art. 4º - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 4º - A gratificação de chefia e assessoramento do quadro de pessoal da Fundação Hospitalar do Estado de Minas Gerais - FHEMIG, prevista na tabela do Anexo XLIX do Decreto nº 36.014, de 9 de setembro de 1994, é alterada na forma constante do Anexo XXXVIII, para a jornada de trabalho nele indicada, a partir da data a que se refere o inciso I do § 4º do artigo 1º desta Lei.
@@ -55,6 +57,8 @@ Art. 6º - Os fatores de ajustamento relativos aos cargos da estrutura básica s
 § 2º - Os mesmos níveis e graus de vencimento relativos aos cargos de chefia e assessoramento intermediários e de execução são mantidos para a jornada de 40 (quarenta) horas semanais de trabalho, conforme a tabela do Anexo XXXII, no caso da opção de que trata o § 1º do artigo 1º desta Lei.
 
 Art. 7º - A autarquia Loteria do Estado de Minas Gerais passa, a partir de 1º de janeiro de 1998, a integrar o Grupo 2, constante do Anexo I, a que se refere o artigo 6º do Decreto nº 36.796, de 19 de abril de 1995.
+
+Art. 8º - (Revogado)
 
 Dispositivo revogado:
 
@@ -110,6 +114,8 @@ Arésio A. de Almeida Dâmaso e Silva
 
 Cláudio Roberto Mourão da Silveira
 
+ANEXO I - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO I
@@ -147,6 +153,8 @@ NÍVEL DE ESCOLARIDADE GRAU E F G FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GR
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 312,46 328,03 344,40 2 395,09 414,83 435,57 3 499,01 523,91 550,04 1º GRAU COMPLETO 4 573,16 601,76 631,80 5 639,18 671,07 704,57 6 712,80 748,37 785,71 2º GRAU COMPLETO 7 838,79 880,64 924,59 8 964,70 1.013,04 1.063,39 9 1.109,47 1.164,83 1.222,97 SUPERIOR 10 1.209,53 1.269,88 1.333,24 11 1.229,39 1.290,74 1.355,15 12 1.437,01 1.508,72 1.584,00
+
+ANEXO III - (Revogado)
 
 Dispositivo revogado:
 
@@ -186,6 +194,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARI- DADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 246,42 258,19 270,54 2 296,99 311,19 326,06 3 357,96 375,07 392,99 1º GRAU COMPLETO 4 391,15 404,46 418,22 5 447,15 462,36 478,08 6 511,16 528,55 546,53 2º GRAU COMPLETO 7 538,05 562,51 588,07 8 642,73 671,94 702,48 9 767,75 802,63 839,11 SUPERIOR 10 823,41 860,62 899,50 11 982,62 1.027,01 1.073,43 12 1.172,62 1.225,61 1.280,99
 
+ANEXO V - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO V
@@ -206,6 +216,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS FATOR AJUSTAMENTO Chefe de Divisão 1,5545 Coordenador Regional 1,5545 Consultor Técnico 1,5545 Corregedor Chefe 1,5545 Assessor III 1,5545 Chefe de Serviço 1,2093 Assessor II 1,2093 Chefe de Seção Técnica 1,0241 Assessor I 1,0241 Chefe de Setor Técnico 0,9176 Assistente Nível Superior 0,9176 Fiel de Tesoureiro 0,9176 Chefe de Seção Adm. 0,7189 Encarregado VII 0,7189 Inspetor Turma de Lab. 0,7189 Insp. Turma Topografia 0,7189 Pagador Recebedor 0,7189 Encarregado VI 0,577 Inspetor de Transporte Coletivo 0,577 Sec. Unidade Colegiados 0,577 Encarregado V 0,5169 Fiscal Vistoriador 0,5169 Sec. Diretoria Geral 0,5169 Encarregado IV 0,4631 Secretário II 0,4631 Encarregado III 0,4148 Secretário I 0,4148 Encarregado II 0,3716 Encarregado I 0,2672"
 
+ANEXO VI - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO VI
@@ -221,6 +233,8 @@ CHEFIA E ASSESSORAMENTO INTERMEDIÁRIOS E DE EXECUÇÃO
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS NÍVEL/GRAU Superintendente 12-G Coordenador 12-E Assessor Especial 12-E Delegado Regional 12-E Chefe de Div. (Área Téc.) 12-C Chefe de Div. (Área Adm.) 12-A Assistente Técnico 12-C Supervisor de Inspeção 12-C Chefe Escr. Seccional 11-C Chefe de Setor 11-C Secretária Diret. Ger. 10-A Secretária Diretoria 9-A Secret. Superintendência 8-E Secret. Assessoria 8-E Secret. Gabinete 8-E Motorista Diretoria 7-A"
+
+ANEXO VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -259,6 +273,8 @@ NÍVEL DE ESCOLARIDADE GRAU E F G FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GR
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARI DADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 170,00 179,00 188,00 2 209,00 216,00 222,00 3 273,00 281,00 290,00 1º GRAU COMPLETO 4 316,00 327,00 338,00 5 339,00 346,00 353,00 6 398,00 405,00 414,00 2º GRAU COMPLETO 7 549,00 558,00 566,00 8 650,00 660,00 670,00 9 769,00 781,00 792,00 SUPERIOR 10 911,00 925,00 939,00 11 1.180,00 1.197,00 1.215,00 12 1.368,00 1.389,00 1.410,00 13 1.587,00 1.611,00 1.635,00 PÓS GRADUAÇÃO 14 1.727,00 1.744,00 1.762,00 15 1.889,00 1.908,00 1.927,00
+
+ANEXO IX - (Revogado)
 
 Dispositivo revogado:
 
@@ -328,6 +344,8 @@ CARGA HORÁRIA: 30 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 140,71 147,74 155,13 2 172,58 181,21 190,27 3 206,90 217,25 228,11 1º GRAU COMPLETO 4 258,08 270,99 284,54 5 284,88 299,12 314,08 6 314,45 330,17 346,68 2º GRAU COMPLETO 7 389,46 408,93 429,38 8 430,97 452,51 475,14 9 476,90 500,75 525,78 SUPERIOR 10 762,47 800,60 840,62 11 838,25 880,16 924,17 12 921,55 967,63 1.016,01
 
+ANEXO XIII - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XIII
@@ -396,6 +414,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS A B C D E Assistente 1.000,00 1.024,00 1.050,00 1.076,00 1.104,00 Adjunto 1.354,00 1.388,00 1.422,00 1.458,00 1.494,00 Titular 1.986,00 2.034,00 2.086,00 2.138,00 2.192,00
 
+ANEXO XVII - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XVII
@@ -445,6 +465,8 @@ DEDICAÇÃO EXCLUSIVA
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGO GRAU FAIXA DE VENCIMENTO A B C D E Professor Auxiliar 1 1000,00 1024,00 1050,00 1076,00 1104,00 Professor Assistente 2 1354,00 1388,00 1422,00 1458,00 1494,00 Professor Adjunto 3 1986,00 2034,00 2086,00 2138,00 2192,00 Professor Titular 4 2849,60 - - -
+
+ANEXO XX - (Revogado)
 
 Dispositivo revogado:
 
@@ -502,6 +524,8 @@ NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 2º GRAU COMPLETO 1 207,77
 
 SUPERIOR REGENTE FAIXA DE VENCIMENTO 4 PROFESSOR FAIXA DE VENCIMENTO 4-5-6
 
+ANEXO XXIII - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXIII
@@ -518,6 +542,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS NÍVEL/GRAU Assessor 12-G Coordenador Especial 12-I Coordenador 12-G Secretária Executiva 10-C Secretária Diretoria 9-J Motorista Diretoria 6-H Chefia de Divisão 12-I Chefia de Serviço 11-I Gerente Regional 12-I Ger. Téc. Regional 11-I Encarregado Administ. 9-J"
 
+ANEXO XXIV - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXIV
@@ -533,6 +559,8 @@ CHEFIA E ASSESSORAMENTO INTERMEDIÁRIOS E DE EXECUÇÃO
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS NÍVEL/GRAU Superintendente 12-J Diretor de Escola 12-J Coord. Geral de Eventos 11-H Coord. Geral de Cena 11-H Assessor 11-H Chefe de Departamento 11-H Chefe de Divisão 10-G Secret. do Presidente 10-G Chefe de Seção 9-J Ass. Orq. Jovem Exp. 9-J Ass. do Coral Inf. Juv. 9-J Ass. Grupo Exp. de Dança 9-J Secretária do Diretor 9-J Secretária Ass. Jurídica 9-J Secretária da APC 9-J Secretária de Superint. 8-J Secretária de Dir. Escola 8-J Chefe de Setor 8-J Motorista Presidente 7-F"
+
+ANEXO XXV - (Revogado)
 
 Dispositivo revogado:
 
@@ -614,6 +642,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 282,23 292,04 302,19 2 257,22 369,35 381,88 3 450,74 466,41 482,62 1º GRAU COMPLETO 4 490,88 504,09 517,66 5 547,43 562,16 577,29 6 610,47 626,90 643,77 2º GRAU COMPLETO 7 609,12 618,24 627,49 8 701,35 721,73 742,69 9 815,04 846,46 879,09 SUPERIOR 10 1.090,71 1.101,20 1.111,80 11 1.216,57 1.238,09 1.260,00 12 1.430,52 1.455,05 1.480,00
 
+ANEXO XXIX - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXIX
@@ -651,6 +681,8 @@ NÍVEL DE ESCOLARIDADE GRAU E F G FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GR
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 273,28 281,48 289,92 2 307,58 316,80 326,31 3 346,18 356,57 367,26 1º GRAU COMPLETO 4 501,31 516,35 531,84 5 564,23 581,15 598,59 6 635,04 654,09 673,72 2º GRAU COMPLETO 7 684,44 704,97 726,12 8 770,34 793,45 817,25 9 867,02 893,04 919,83 10 1.057,89 1.089,62 1.122,31 11 1.190,66 1.226,38 1.263,17 12 1.340,10 1.380,30 1.421,71
+
+ANEXO XXXI - (Revogado)
 
 Dispositivo revogado:
 
@@ -690,6 +722,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 NÍVEL DE ESCOLARIDADE GRAU H I J FAIXA DE VENCIMENTO 1ª A 4ª SÉRIE DO 1º GRAU 1 265,96 274,47 283,25 2 294,21 303,64 313,35 3 337,44 348,24 359,37 1º GRAU COMPLETO 4 359,04 370,53 382,39 5 410,57 423,72 437,27 6 472,08 487,19 502,77 2º GRAU COMPLETO 7 541,89 559,24 577,13 8 621,68 641,57 662,11 9 713,10 735,92 759,48 SUPERIOR 10 1.236,72 1.276,29 1.317,13 11 1.446,16 1.492,44 1.540,20 12 1.745,36 1.801,21 1.858,85
 
+ANEXO XXXIII - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXXIII
@@ -726,6 +760,8 @@ CARGA HORÁRIA: 40 HORAS
 
 CLASS. REFERÊNCIA H I J I 188,80 201,43 214,90 II 264,83 282,54 301,44 III 371,48 396,33 422,84 IV 515,67 548,71 583,86 V 686,37 726,82 769,65 VI 934,94 988,55 1.045,23 VII 1.164,07 1.222,27 1.283,38 VIII 1.506,22 1.588,74 1.671,28 IX 2.039,19 2.150,91 2.262,66 X 2.860,25 3.016,96 3.173,69
 
+ANEXO XXXV - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXXV
@@ -741,6 +777,8 @@ CHEFIA E ASSESSORAMENTO INTERMEDIÁRIOS E DE EXECUÇÃO
 CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 DENOMINAÇÃO DE CARGOS FATOR AJUST. REF.CÁLCULO Chefe de Divisão 1,6 12B Assessor 1,6 12B Coordenador 1,6 12B Supervisor Regional 1,2 11H Chefe de Serviço 1,2 11H Secretária de Diretoria 1,0 9B Motorista de Diretoria 1,0 6D"
+
+ANEXO XXXVI - (Revogado)
 
 Dispositivo revogado:
 
@@ -780,6 +818,8 @@ CARGA HORÁRIA: 30 HORAS
 
 GRAU 12 13 14 15 CLASSE E1 310,50 322,92 335,84 349,27 E2 310,50 322,92 335,84 349,27 E3 334,32 347,69 361,60 376,07 E4 344,74 358,53 372,88 387,79 E5 386,72 402,19 418,28 435,01 E6 406,10 422,34 439,23 456,80 E7 416,20 432,85 450,16 468,17 E8 542,22 563,90 586,46 609,92 E9 556,82 579,09 602,25 626,34 E10 584,52 607,90 632,21 657,50 E11 601,73 625,79 650,83 676,86 E12 619,58 644,36 670,13 696,94 E13 943,64 981,39 1.020,64 1.061,47 E14 1.004,05 1.044,21 1.085,98 1.129,42
 
+ANEXO XXXVIII - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXXVIII
@@ -802,6 +842,8 @@ NÍVEL GP MP PP C1 616,00 493,00 415,00 C2 475,00 396,00 317,00 C3 413,00 336,00
 
 CATEGORIAS DAS UNIDADES GP = Unidades de Grande Porte MP = Unidades de Médio Porte PP = Unidades de Pequeno Porte"
 
+ANEXO XXXIX - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XXXIX
@@ -822,6 +864,8 @@ CARGA HORÁRIA: 40 HORAS SEMANAIS
 
 CARGOS FATOR AJUSTAMENTO Analista Previdenciário 1,0826 Chefe de Divisão 1,0826 Assessor 1,0225 Assistente de Auditoria 1,0225 Supervisor 0,9023 Chefe de Serviço 0,7819 Assistente 0,6616"
 
+ANEXO XL - (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO XL
@@ -837,6 +881,8 @@ CHEFIA E ASSESSORAMENTO INTERMEDIÁRIOS E DE EXECUÇÃO
 CARGA HORÁRIA: 30 HORAS
 
 CARGOS NÍVEL/GRAU Coord. Hemocentro 12-F Assessor/Auditor 11-I Chefe de Divisão 11-I Gerente Administrativo 11-I Gerente Técnico 11-I Gerente de Núcleo 11-I Chefe de Serviço 11-E Chefe de Setor Administrativo 11-E Ch. Set. Téc. Nív. Region. 11-E Ch. Un. Coleta de Transfus. 11-E Chefe de Seção 11-B Ch. Un. de Hemoterapia 11-B Supervisor 11-B"
+
+ANEXO XLI - (Revogado)
 
 Dispositivo revogado:
 

@@ -82,6 +82,8 @@ Art. 6º – Ficam criados no Quadro específico de provimento em comissão da A
 
 Parágrafo único – Do total de cargos em comissão de recrutamento limitado, previstos no Anexo II, a que se refere o “caput” deste artigo, até vinte por cento (20%) poderão ser providos com servidor ocupante de cargo efetivo de outro quadro de pessoal da administração pública do Poder Executivo.
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Os cargos de provimento em comissão do Instituto de Previdência dos Servidores Públicos do Estado de Minas Gerais são os constantes nos Anexos I e II desta Lei.
@@ -89,6 +91,8 @@ Dispositivo revogado:
 § 1º – Os percentuais da Gratificação de Função, correspondentes aos níveis das classes de cargos de provimento em comissão constantes no Anexo II desta Lei, são os previstos do Anexo XLI, a que se refere o artigo 8º da Lei Delegada nº 39, de 3 de abril de 1998, para a jornada de trabalho prevista em seu parágrafo único.
 
 § 2º – Ficam extintos os cargos de provimento em comissão do IPSEMG não constantes nos Anexos de que trata o “caput” deste artigo.”
+
+Art. 8º – (Revogado)
 
 Dispositivo revogado:
 
