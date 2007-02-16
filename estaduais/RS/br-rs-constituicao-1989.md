@@ -3242,6 +3242,7 @@ a subsistência.
 civil ou militar, e os integrantes dos quadros dos servidores penitenciários e
 do Instituto-Geral de Perícias, quando feridos em serviço, terão direito ao
 custeio integral, pelo Estado, das despesas médicas, hospitalares e de
+reabilitação para o exercício de atividades que lhes garantam a subsistência.
 
 policial civil ou militar, o bombeiro militar, e os integrantes dos quadros dos
 servidores penitenciários e do Instituto-Geral de Perícias, quando feridos em
