@@ -1,8 +1,8 @@
 # LEI Nº 10.329, DE 15 DE JUNHO DE 1999
 
-### _Altera a Lei n. 10.003, de 24/06/1998, que instituiu o Programa Estadual de Vacinação da Terceira Idade_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei n. 10.003, de 24/06/1998, que instituiu o Programa Estadual de Vacinação da Terceira Idade_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -21,8 +21,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 **Artigo 2º -** Esta lei entrará em vigor na data de sua publicação.
 
 #### DISPOSIÇÃO TRANSITÓRIA
-
-**Artigo único -** Nos 2 (dois) primeiros anos de vigência da [Lei n. 10.003, de 24 de junho de 1998](http://www.al.sp.gov.br/norma?id=6672), a vacinação prevista em seu Artigo 2.° deverá ser efetuada em pessoas com idade igual ou superior a 65 (sessenta e cinco) anos de idade.
 
 Palácio dos Bandeirantes, 15 de junho de 1999.
 
