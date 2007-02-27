@@ -64,7 +64,7 @@ Art. 2º-C. [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br
 
 Art. 2º-D. É vedada a produção e importação de marcas de cigarros anteriormente comercializadas por fabricantes ou importadores que tiveram o registro especial cancelado conforme disposto no art. 2º.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Nas operações realizadas no mercado interno, o tabaco em folha total ou parcialmente destalado só poderá ser remetido a estabelecimento industrial de charutos, cigarros, cigarrilhas ou de fumo desfiado, picado, migado, em pó, em rolo ou em corda, admitida, ainda, a sua comercialização entre estabelecimentos que exerçam a atividade de beneficiamento e acondicionamento por enfardamento.
 
 Art. 4º Serão observadas as seguintes normas quanto à base de cálculo do Imposto sobre Produtos Industrializados, relativamente aos produtos do código 24.02.02.99 da TIPI:
 
