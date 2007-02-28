@@ -1218,7 +1218,7 @@ Art. 44 Lei Complementar criará Vara Especializada em Execução Penal para a C
 
 Art. 46 [redação anterior não preservada na fonte]
 
-Art. 48 [redação anterior não preservada na fonte]
+Art. 48 Anualmente, a Defensoria Pública deverá encaminhar a sua proposta orçamentária ao Poder Executivo Estadual que deverá guardar estrita conformidade com a política econômico-financeira do Governo.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
