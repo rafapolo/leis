@@ -710,6 +710,7 @@ Secretário de Administração e Finanças
 | VI a IX | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
 | VI a IX | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |   |   |
 | VI a IX | Protético dentário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
+| VI a IX | Auxiliar de Radiologia (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Arquiteto [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | Assistente Social |   |
 | X a XII | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Auditor |   |
 | X a XII | Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | Contador |   |
@@ -6644,6 +6645,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar de Contabilidade | 10 |
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
 | Auxiliar de Enfermagem de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
+| Auxiliar de Radiologia (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012) | 10 |
 | Auxiliar Mecânico | 08 |
 | Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
