@@ -1749,8 +1749,6 @@ Art. 185. Nos terrenos, edificados ou não, localizados na zona urbana é obriga
 
 § 3º Se o sujeito passivo, depois de notificado, não construir a calçada ou o passeio, o Poder Público Municipal poderá realizar a obra e cobrará o valor de seu custo, calculado na forma do item 05.02 da Tabela XX da Lei n. 1.985, de 11.12.84, acrescido de 20% (vinte por cento), sem prejuízo da multa correspondente.
 
-§ 3º Se o sujeito passivo, depois de notificado, não construir a calçada ou o passeio, o Poder Público Municipal realizará a obra e cobrará o valor de seu custo, calculado na forma do item 05.02 da Tabela XX da Lei n. 1.985, de 11.12.84, acrescido de 20% (vinte por cento), sem prejuízo da multa correspondente.
-
 Art. 186. É permitido, temporariamente, o fechamento de área urbanas não edificadas, localizadas na zona de expansão urbana, por meio de cercas de arame liso, de tela, de madeira ou cerca viva, construída no alinhamento do logradouro.
 
 Parágrafo Único. No fechamento de terrenos é vedado o emprego de plantas venenosas ou que tenham espinhos.
