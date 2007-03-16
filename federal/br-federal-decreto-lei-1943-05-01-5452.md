@@ -5435,6 +5435,12 @@ I - ao salário-mínimo, para as competências que integram o vínculo empregat�
 
 § 4º A União será intimada das decisões homologatórias de acordos que contenham parcela indenizatória, na forma do art. 20 da Lei nº 11.033, de 21 de dezembro de 2004, facultada a interposição de recurso relativo aos tributos que lhe forem devidos.
 
+§ 5º Intimada da sentença, a União poderá interpor recurso relativo à discriminação de que trata o § 3º deste artigo.
+
+§ 6º O acordo celebrado após o trânsito em julgado da sentença ou após a elaboração dos cálculos de liquidação de sentença não prejudicará os créditos da União.
+
+§ 7º O Ministro de Estado da Fazenda poderá, mediante ato fundamentado, dispensar a manifestação da União nas decisões homologatórias de acordos em que o montante da parcela indenizatória envolvida ocasionar perda de escala decorrente da atuação do órgão jurídico.
+
 Art. 833. Existindo na decisão evidentes erros ou enganos de escrita, de datilografia ou de cálculo, poderão os mesmos, antes da execução, ser corrigidos, ex officio, ou a requerimento dos interessados ou da Procuradoria da Justiça do Trabalho.
 
 Art. 834. Salvo nos casos previstos nesta Consolidação, a publicação das decisões e sua notificação aos litigantes, ou seus patronos, consideram-se realizadas nas próprias audiências em que forem as mesmas proferidas.
@@ -5751,11 +5757,13 @@ Art. 879. Sendo ilíquida a sentença exeqüenda, ordenar-se-á, previamente, a 
 
 § 4º A atualização do crédito devido à Previdência Social observará os critérios estabelecidos na legislação previdenciária.
 
+§ 5º O Ministro de Estado da Fazenda poderá, mediante ato fundamentado, dispensar a manifestação da União quando o valor total das verbas que integram o salário-de-contribuição, na forma do art. 28 da Lei nº 8.212, de 24 de julho de 1991, ocasionar perda de escala decorrente da atuação do órgão jurídico.
+
 # Seção II
 
 # Do Mandado e da Penhora
 
-Art. 880 [redação anterior não preservada na fonte]
+Art. 880. Requerida a execução, o juiz ou presidente do tribunal mandará expedir mandado de citação do executado, a fim de que cumpra a decisão ou o acordo no prazo, pelo modo e sob as cominações estabelecidas ou, quando se tratar de pagamento em dinheiro, inclusive de contribuições sociais devidas à União, para que o faça em 48 (quarenta e oito) horas ou garanta a execução, sob pena de penhora.
 
 § 1º O mandado de citação deverá conter a decisão exeqüenda ou o termo de acordo não cumprido.
 
