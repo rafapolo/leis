@@ -678,6 +678,7 @@ Secretário de Administração e Finanças
 | I a V |   |   | Oper. Máq. Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) |
 | I a V |   |   | Padeiro |
 | I a V |   |   | Pedreiro [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |
+| I a V |   |   | Eletricista de Linha Viva |
 | I a V |   |   | Pintor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |
 | I a V |   |   | Pintor de Veículos |
 | I a V |   |   | Recuperador de ponte [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) |
@@ -6661,6 +6662,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Desenhista | 10 |
 | Digitador | 10 |
 | Eletricista [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
+| Eletricista de Linha Viva | 20 |
 | Eletromecânico | 04 |
 | Encanador [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Engenheiro Agrônomo | 02 |
