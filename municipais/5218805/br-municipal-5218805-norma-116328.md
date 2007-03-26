@@ -238,8 +238,6 @@ O ocupante do cargo de Fiscal Agropecuário desenvolve as atividades de fiscaliz
 
 **01** \- Habilitação em cursos de nível superior nas áreas de Medicina Veterinária, Zootecnia e Engenharia Agronômica, assim reconhecidos pelo MEC;
 
-**01** - Habilitação em cursos de nível superior nas áreas de Medicina Veterinária e Engenharia Agronômica, assim reconhecidos pelo MEC;
-
 **02** - Aprovação em concurso público municipal;
 
 **03** - Registro profissional no órgão fiscalizador da profissão.
@@ -264,17 +262,9 @@ O ocupante do cargo de Auditor Fiscal Agropecuário desenvolve as atividades tí
 
 **01** - Habilitação em cursos de nível superior em bacharelado nas áreas de Medicina Veterinária, Zootecnia e Engenharia Agronômica, assim reconhecidos pelo MEC;
 
-**01** \- Habilitação em cursos de nível superior em bacharelado nas áreas de Medicina Veterinária e Engenharia Agronômica, assim reconhecidos pelo MEC;
-
 02- Aprovação em concurso público municipal;
 
-**02** - Ter cursado pós-graduação “Lato–Sensu” Especialização em Qualidade Total, ou área similar ou correlata à garantia da qualidade.
-
 03- Registro profissional no órgão fiscalizador da profissão.
-
-**03** - Aprovação em concurso público municipal;
-
-**04** - Registro profissional no órgão fiscalizador da profissão.
 
 **Obs.**: Demais curso de pós-graduação na área, faz jus ao beneficio do Titulo III, Capitulo I, Seção V, Subseção II, quanto a Gratificação de Incentivo Funcional, nos termos da Lei n°. 3.968/2000.
 
