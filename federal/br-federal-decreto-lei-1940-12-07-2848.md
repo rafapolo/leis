@@ -3504,6 +3504,8 @@ Pena - detenção, de três meses a um ano, e multa.
 
 Art. 319-A. Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo:
 
+Pena: detenção, de 3 (três) meses a 1 (um) ano.
+
 Condescendência criminosa
 
 Art. 320. Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:
