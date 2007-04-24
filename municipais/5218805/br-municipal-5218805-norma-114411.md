@@ -841,11 +841,11 @@ a) a não comercializar mercadoria estranha ao seu ramo de atividade, sob pena d
 
 b) a permissão de venda de bebidas alcoólicas, será exclusivamente para cervejas em lata, proibidas quaisquer outras;
 
-b) em virtude ainda da natureza desse comércio, fica proibida terminantemente a venda de bebidas alcoólicas;
+b)  a remover seus equipamentos do logradouro público, quando solicitado pelo órgão próprio da Prefeitura, que poderá fazê-lo na hipótese de ser desatendido dentro do prazo estabelecido;
 
 c) a remover seus equipamentos do logradouro público, quando solicitado pelo órgão próprio da Prefeitura, que poderá fazê-lo na hipótese de ser desatendido dentro do prazo estabelecido;
 
-c) a remover seus equipamentos do logradouro público, quando   solicitado pelo órgão próprio da Prefeitura, que poderá fazê-lo na hipótese de ser desatendido dentro do prazo estabelecido;
+c) a iniciar a atividade dentro de 90 (noventa) dias, a contar da expedição da autorização para funcionamento, sob pena de cancelamento imediato da permissão.
 
 d) a iniciar a atividade dentro de 90 (noventa) dias, a contar da expedição da autorização para funcionamento, sob pena de cancelamento imediato da permissão.
 
