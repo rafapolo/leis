@@ -6638,22 +6638,28 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
 | Assistente Social | 05 |
 | Assistente Social | 35 |
+| Assistente Social (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 35 |
 | Assistente Social de Família | 05 |
 | Auditor | 01 |
 | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
 | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 02 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
 | Auxiliar de Contabilidade | 10 |
+| Auxiliar de Dentista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05457575 |
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
 | Auxiliar de Enfermagem de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
+| Auxiliar de Farmácia (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05154545 |
 | Auxiliar de Radiologia (Transposto para a Lei Complementar nº. 6.111, de 19 de março de 2012) | 10 |
 | Auxiliar Mecânico | 08 |
 | Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
 | Bibliotecário | 05 |
+| Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020707 |
+| Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 051010 |
 | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Cabo de Fogo | 02 |
 | Coordenador de Projeto | 13 |
+| Cirurgião Dentista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 15658585 |
 | Cirurgião Dentista de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Confeiteiro | 02 |
 | Contador | 02 |
@@ -6667,6 +6673,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Encanador [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Engenheiro Agrônomo | 02 |
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
+| Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020717 17 |
 | Fotógrafo | 02 |
 | Fiscal de Serviços | 30 | (Revogado)
 | Fiscal de Posturas | 30 |
@@ -6682,6 +6689,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Meio Ambiente (I) (Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | 0515Fiscal de Meio Ambiente (I) |
 | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
 | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
+| Fonoaudiólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 10 |
 | Gari | 115 |
 | Guarda [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 130 280 |
 | Impressor Gráfico | 01 |
@@ -6698,6 +6706,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Mecânico de Motos | 02 |
 | Mecânico I [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Mecânico II [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 10 |
+| Médico(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 46 146 146 |
+| Médico Veterinário(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
 | Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
@@ -6712,6 +6722,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Professor de Educação Física “L” Transposto para a Lei Complementar n.º 5.841, de 23 de novembro de 2010) | 05 |
 | Programador [(Em extinção pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 05 |
 | Protético Dentário (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
+| Psicólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 03 08 18 18 |
 | Psicólogo de Família | 05 |
 | Recepcionista | 10 |
 | Recuperador de Pontes [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
@@ -6722,7 +6733,9 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico Agrícola | 05 |
 | Técnico em Contabilidade | 04 |
 | Técnico em Edificações | 03 |
+| Técnico em Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 205 255 255 |
 | Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
+| Técnico em Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 30 30 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 | Zootecnista | 03 08 |
