@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA,  no uso da atribuição que lhe confere o art. 55, 
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Ficam isentas do pagamento de foros, taxas de ocupação e laudêmios, referentes a imóveis de propriedade da União, as pessoas consideradas carentes ou de baixa renda cuja situação econômica não lhes permita pagar esses encargos sem prejuízo do sustento próprio ou de sua família.
 
 § 1º A situação de carência ou baixa renda será comprovada a cada 4 (quatro) anos, na forma disciplinada pelo órgão competente, devendo ser suspensa a isenção sempre que verificada a alteração da situação econômica do ocupante ou foreiro.
 
@@ -22,13 +22,15 @@ I - quando os adquirentes forem:
 
 a) os Estados, o Distrito Federal, os Territórios e os Municípios, bem como as autarquias e as fundações por eles mantidas ou instituídas; e
 
-b) [redação anterior não preservada na fonte]
+b) as empresas públicas, as sociedades de economia mista e os fundos públicos, nas transferências destinadas à realização de programas habitacionais ou de regularização fundiária de interesse social;
 
 c) as autarquias e fundações federais;
 
 II - quando feitas a pessoas físicas, por qualquer das entidades referidas neste artigo, desde que vinculadas a programas habitacionais de interesse social.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A isenção de que trata este artigo abrange também os foros e as taxas de ocupação enquanto os imóveis permanecerem no patrimônio das referidas entidades, assim como os débitos relativos a foros, taxas de ocupação e laudêmios constituídos e não pagos até 27 de abril de 2006 pelas autarquias e fundações federais.
+
+Art. 3º (Revogado)
 
 Art. 4º  Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

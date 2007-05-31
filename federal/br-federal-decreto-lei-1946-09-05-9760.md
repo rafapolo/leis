@@ -758,7 +758,9 @@ Art. 118. Caduco o aforamento na forma do parágrafo único do art. 101, o órg�
 
 Parágrafo único. Em caso de apresentação de reclamação, o prazo para o pedido de revigoração será contado da data da notificação ao foreiro da decisão final proferida.
 
-Art. 119 [redação anterior não preservada na fonte]
+Art. 119. Reconhecido o direito do requerente e pagos os foros em atraso, o chefe do órgão local da Secretaria do Patrimônio da União concederá a revigoração do aforamento.
+
+Parágrafo único. A Secretaria do Patrimônio da União disciplinará os procedimentos operacionais destinados à revigoração de que trata o caput deste artigo.
 
 Art. 120. A revigoração do aforamento poderá ser negada se a União necessitar do terreno para serviço público, ou, quanto às terras de que trata o art. 65, quando não estiverem as mesmas sendo utilizadas apropriadamente, obrigando-se, nesses casos, à indenização das benfeitorias porventura existentes.
 
