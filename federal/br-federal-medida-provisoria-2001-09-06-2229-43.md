@@ -366,6 +366,10 @@ Art. 58. Ficam criadas no Ministério do Planejamento, Orçamento e Gestão, par
 
 § 1º As Funções Comissionadas Técnicas destinam-se exclusivamente a ocupantes de cargos efetivos, constantes do Anexo V da Lei nº 9.367, de 16 de dezembro de 1996, que não tenham sido estruturados em carreiras ou abrangidos pelo art. 1º desta Medida Provisória.
 
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
 § 4º As Funções Comissionadas Técnicas não são cumulativas com os cargos em comissão de Natureza Especial e do Grupo-Direção e Assessoramento Superiores, de que trata a Lei nº 9.030, de 13 de abril de 1995, com as Funções Gratificadas, criadas pelo art. 26 da Lei nº 8.216, de 13 de agosto de 1991, com as Gratificações de Representação da Presidência da República e dos órgãos que a integram com os cargos de Direção e Funções Gratificadas de que trata o art. 1º da Lei nº 9.640, de 25 de maio de 1998, e com os Cargos Comissionados de Direção, de Gerência Executiva, de Assessoria, de Assistência e Técnicos a que se refere a Lei nº 9.986, de 18 de julho de 2000.
 
 § 5º A Função Comissionada Técnica a que se refere este artigo, caracterizada pela complexidade e responsabilidade, somente poderá ser ocupada por servidor com qualificação, capacidade e experiência, na forma definida em ato do Poder Executivo.
