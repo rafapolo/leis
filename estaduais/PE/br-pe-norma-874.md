@@ -14,6 +14,8 @@ Art. 1º A partir de 1º de julho de 2004, fica isenta do Imposto sobre Operaç�
 
 § 2° Fica exigido o pagamento do imposto correspondente à parcela de subvenção que exceder ao limite mencionado no § 1º.
 
+§ 3º (REVOGADO)
+
 § 4° O disposto neste artigo poderá ser regulamentado por Decreto do Poder Executivo.
 
 Art. 2º Fica o Poder Executivo autorizado a dispensar débito tributário do ICMS referente à subvenção da tarifa de energia elétrica, no fornecimento desta aos consumidores residenciais de baixa renda, nos termos do art. 1º, relativamente aos fatos geradores ocorridos até 30 de junho de 2004.
