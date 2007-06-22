@@ -5447,7 +5447,7 @@ Art. 834. Salvo nos casos previstos nesta Consolidação, a publicação das dec
 
 Art. 835. O cumprimento do acordo ou da decisão far-se-á no prazo e condições estabelecidas.
 
-Art. 836 [redação anterior não preservada na fonte]
+Art. 836. É vedado aos órgãos da Justiça do Trabalho conhecer de questões já decididas, excetuados os casos expressamente previstos neste Título e a ação rescisória, que será admitida na forma do disposto no Capítulo IV do Título IX da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil, sujeita ao depósito prévio de 20% (vinte por cento) do valor da causa, salvo prova de miserabilidade jurídica do autor.
 
 Parágrafo único. A execução da decisão proferida em ação rescisória far-se-á nos próprios autos da ação que lhe deu origem, e será instruída com o acórdão da rescisória e a respectiva certidão de trânsito em julgado.
 
