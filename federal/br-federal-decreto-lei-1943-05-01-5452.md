@@ -5859,9 +5859,17 @@ IV - agravo.
 
 § 2º A interposição de recurso para o Supremo Tribunal Federal não prejudicará a execução do julgado.
 
-Art. 894 [redação anterior não preservada na fonte]
+Art. 894. No Tribunal Superior do Trabalho cabem embargos, no prazo de 8 (oito) dias:
+
+I - de decisão não unânime de julgamento que:
+
+a) conciliar, julgar ou homologar conciliação em dissídios coletivos que excedam a competência territorial dos Tribunais Regionais do Trabalho e estender ou rever as sentenças normativas do Tribunal Superior do Trabalho, nos casos previstos em lei; e
 
 b) [(VETADA na Lei nº 11.496, de 22/6/2007)](http://www2.camara.leg.br/legin/fed/lei/2007/lei-11496-22-junho-2007-555749-veto-75121-pl.html)
+
+II - das decisões das Turmas que divergirem entre si ou das decisões proferidas pela Seção de Dissídios Individuais, ou contrárias a súmula ou orientação jurisprudencial do Tribunal Superior do Trabalho ou súmula vinculante do Supremo Tribunal Federal.
+
+Parágrafo único. (Revogado)
 
 § 3º O Ministro Relator denegará seguimento aos embargos:
 
