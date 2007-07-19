@@ -902,11 +902,29 @@
 
 **Art. 63.** O Tribunal de Contas do Estado, integrado por sete Conselheiros, tem sede na Capital do Estado, quadro próprio e jurisdição em território estadual, exercendo, no que couber, as atribuições previstas nesta Constituição.
 
+**Art. 63.** O Tribunal de Contas do Estado do Acre, integrado por sete conselheiros, tem sede na capital do Estado, quadro próprio e jurisdição em território estadual, exercendo, no que couber, as atribuições previstas nesta Constituição.
+
 **Parágrafo único.** Os Conselheiros do Tribunal de Contas do Estado serão escolhidos dentre brasileiros com mais de trinta e cinco e menos de sessenta anos de idade, de idoneidade moral, reputação ilibada, notórios conhecimentos jurídicos, contábeis, econômicos, financeiros e de administração pública, com mais de dez anos de exercício de função ou de efetiva atividade profissional, obedecidas as seguintes condições:
+
+**§ 1º** Os Conselheiros do Tribunal de Contas do Estado serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
 
 **I -** dois, pelo Governador do Estado, precedida a nomeação de aprovação da Assembléia Legislativa;
 
+**I -** mais de trinta e cinco e menos de sessenta e cinco anos de idade;
+
 **II -** cinco, pela Assembléia Legislativa do Estado.
+
+**II -** idoneidade moral e reputação ilibada;
+
+**III -** notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública; e
+
+**IV -** mais de dez anos de exercício de função ou de efetiva atividade profissional, que exija os conhecimentos mencionados no inciso anterior.
+
+**§ 2º** Os Conselheiros do Tribunal de Contas do Estado serão escolhidos:
+
+**I -** três pelo Governador do Estado, precedida a nomeação da aprovação da Assembléia Legislativa; e
+
+**II -** quatro pela Assembléia Legislativa do Estado do Acre.
 
 **Art. 64.** Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:
 
