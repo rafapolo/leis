@@ -198,6 +198,8 @@ X - relativas às atividades próprias das entidades a que se refere o art. 13.
 
 I - a empresa estabelecida na Amazônia Ocidental ou em área de livre comércio;
 
+II – (Revogado)
+
 III - a estabelecimento industrial, para industrialização de produtos destinados à exportação, ao amparo do art. 3º da Lei nº 8.402, de 8 de janeiro de 1992.
 
 Art. 15. As sociedades cooperativas poderão, observado o disposto nos arts. 2º e 3º da Lei nº 9.718, de 1998, excluir da base de cálculo da COFINS e do PIS/PASEP:
