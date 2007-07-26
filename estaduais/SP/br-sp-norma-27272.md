@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 423, DE 07 DE NOVEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 58, de 1984, do Deputado Waldyr Trigo)
 
 ### _Dá nova redação ao artigo 19 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969, a fim de ajustar as deliberações das Câmaras Municipais aos processos legislativos do Estado e da União_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -42,15 +42,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1985.
 

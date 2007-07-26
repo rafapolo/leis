@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 330, DE 01 DE SETEMBRO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 16, de 1983, do Deputado Wagner Rossi)
 
 ### _Dá nova redação ao § 6.º do artigo 19 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -26,11 +26,7 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
-
-Secretário do Interior
 
 Publicada na Assessoria Técnico-Legislativa, em 1º de setembro de 1983.
 

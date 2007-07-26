@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 346, DE 23 DE MAIO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 34, de 1983, do Deputado Gilberto Port)
 
 ### _Dá nova redação ao artigo 7.º do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios, que dispõe sobre posse dos vereadores paulistas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,15 +20,9 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 23 de maio de 1984.
 

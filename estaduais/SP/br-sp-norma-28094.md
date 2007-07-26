@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 356, DE 24 DE JULHO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 42, de 1983, do Deputado Waldyr Trigo)
 
 ### _Dá nova redação ao artigo 71 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -68,81 +68,41 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 João Sayad
-
-Secretário da Fazenda
 
 Nelson Mancini Nicolau
 
-Secretário de Agricultura e Abastecimento
-
 João Oswaldo Leiva
-
-Secretário de Obras e do Meio Ambiente
 
 Adriano Murgel Branco
 
-Secretário dos Transportes
-
 Paulo Renato Costa Souza
-
-Secretário da Educação
 
 João Yunes
 
-Secretário da Saúde
-
 Michel Miguel Elias Temer Lulia
-
-Secretário da Segurança Pública
 
 Carlos Alfredo de Souza Queiroz
 
-Secretário da Promoção Social
-
 Caio Sérgio Pompeu de Toledo
-
-Secretário de Esportes e Turismo
 
 Almir Pazzianotto Pinto
 
-Secretário de Relações do Trabalho
-
 Antônio Carlos Mesquita
-
-Secretário da Administração
 
 José Serra
 
-Secretário de Economia e Planejamento
-
 Chopin Tavares de Lima
-
-Secretário do Interior
 
 Almino Monteiro Alvares Affonso
 
-Secretário dos Negócios Metropolitanos
-
 Einar Alberto Kok
-
-Secretário da Indústria
-
-Comércio, Ciência e Tecnologia
 
 Jorge Cunha Lima
 
-Secretário Extraordinário da Cultura
-
 Franco Baruselli
 
-Secretário Extraordinário de Descentralização e Participação
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 24 de julho de 1984.
 

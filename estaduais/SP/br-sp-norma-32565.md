@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 251, DE 15 DE ABRIL DE 1981
 
-### _Dispensa a realização de processos de avaliação de desempenho dos funcionários e servidores do Quadro da Secretaria da Assembléia Legislativa, relativos aos exercícios de 1979 e 1980_
+# __ (Revogado)
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Januário Mantelli Neto, na qualidade de seu Presidente, promulgo, nos termos do § 4º do artigo 26 da Constituição do Estado [(Emenda Constitucional nº 2, de 30 de outubro de 1969)](http://www.al.sp.gov.br/norma?id=154951), a seguinte lei complementar:
+### _Dispensa a realização de processos de avaliação de desempenho dos funcionários e servidores do Quadro da Secretaria da Assembléia Legislativa, relativos aos exercícios de 1979 e 1980_
 
 **Artigo 1º -** Fica dispensada a realização dos processos de avaliação de desempenho dos funcionários e servidores da Assembléia Legislativa relativos aos exercícios de 1979 e 1980, atribuindo-se-lhes, em cada um desses exercícios, os pontos correspondentes aos conceitos "bom" das respectivas classes, na forma prevista no artigo 104 da [Lei Complementar nº 180, de 12 de maio de 1978](http://www.al.sp.gov.br/norma?id=30762).
 

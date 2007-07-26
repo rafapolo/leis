@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 262, DE 06 DE JULHO DE 1981
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 8, de 1981, do Deputado Archimedes Lammoglia)
 
 ### _Revoga o § 1.º do artigo 2.º da Lei Complementar n. 212, de 22 de maio de 1979_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ PAULO SALIM MALUF
 
 Affonso Celso Pastore
 
-Secretário da Fazenda
-
 Wadih Helu
 
-Secretário da Administração
-
 Rubens Vaz da Costa
-
-Secretário de Economia e Planejamento
 
 Publicada na Assessoria Técnico-Legislativa, aos 6 de julho de 1981.
 

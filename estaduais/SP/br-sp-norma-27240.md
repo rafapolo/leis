@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 425, DE 25 DE NOVEMBRO DE 1985
 
-### _Altera a redação do § 2.º do artigo 18 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969, a fim de atribuir às Câmaras Municipais o procedimento relativo à comunicação da convocação extraordinária dos Vereadores_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a redação do § 2.º do artigo 18 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969, a fim de atribuir às Câmaras Municipais o procedimento relativo à comunicação da convocação extraordinária dos Vereadores_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,11 +20,7 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 25 de novembro de 1985.
 

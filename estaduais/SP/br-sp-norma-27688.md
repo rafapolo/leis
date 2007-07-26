@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 390, DE 18 DE MARÇO DE 1985
 
-### _Cria cargos na Assembléia Legislativa do Estado_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria cargos na Assembléia Legislativa do Estado_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -19,8 +19,6 @@ Palácio dos Bandeirantes, 18 de março de 1985.
 FRANCO MONTORO
 
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 18 de março de 1985.
 

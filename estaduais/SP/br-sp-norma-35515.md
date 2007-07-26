@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 299, DE 10 DE DEZEMBRO DE 1982
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 25, de 1982, do Deputado Benedito Campos)
 
 ### _Altera a redação do § 3.° do artigo 26 e revoga os artigos 31 e 32 todos do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -28,16 +28,10 @@ JOSÉ MARIA MARIN
 
 Manoel Gonçalves Ferreira Filho
 
-Secretário da Justiça
-
 Hélio Franco Chaves
-
-Secretário do Interior
 
 Publicada na Assessoria Técnico-Legislativa, aos 10 de dezembro de 1982.
 
 Esther Zinsly
-
-Diretor (Divisão - Nível II).
 
 _\- Revogada pela [Lei Complementar nº 1.014, de 26/07/2007](http://www.al.sp.gov.br/norma?id=73260)._

@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 521, DE 23 DE OUTUBRO DE 1987
 
-### _Altera a redação do artigo 100 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a redação do artigo 100 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ ORESTES QUÉRCIA
 
 Mário Sérgio Duarte Garcia
 
-Secretário da Justiça
-
 Uebe Rezeck
 
-Secretário do Interior
-
 Antonio Carlos Mesquita
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 23 de outubro de 1987.
 

@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 416, DE 22 DE OUTUBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 9, de 1985, do Deputado Geraldo Alckmin)
 
 ### _Modifica o prazo para que a Câmara Municipal fixe o subsídio do Prefeito_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,11 +20,7 @@ FRANCO MONTORO
 
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 22 de outubro de 1985.
 

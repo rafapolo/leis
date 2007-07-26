@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 351, DE 26 DE JUNHO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 39, de 1983, do Deputado Floriano Leandrini)
 
 ### _Dá nova redação ao § 1.° do artigo 38 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,15 +20,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Sectetário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 26 de junho de 1984.
 

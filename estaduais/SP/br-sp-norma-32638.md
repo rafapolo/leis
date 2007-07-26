@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 254, DE 20 DE MAIO DE 1981
 
-### _Dispõe sobre enquadramento de cargos do Quadro da Secretaria da Assembléia Legislativa, criados pela Lei Complementar n. 249, de 10 de abril de 1981, nas Escalas de Vencimentos instituídas pela Lei Complementar n. 248, de 6 de abril de 1981_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre enquadramento de cargos do Quadro da Secretaria da Assembléia Legislativa, criados pela Lei Complementar n. 249, de 10 de abril de 1981, nas Escalas de Vencimentos instituídas pela Lei Complementar n. 248, de 6 de abril de 1981_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -38,20 +38,12 @@ PAULO SALIM MALUF
 
 Affonso Celso Pastore
 
-Secretário da Fazenda
-
 Wadih Helú
 
-Secretário da Administração
-
 Rubens Vaz da Costa
-
-Secretário de Economia e Planejamento
 
 Publicada na Assessoria Técnico-Legislativa, aos 20 de maio de 1981.
 
 Esther Zinsly
-
-Diretor (Divisão - Nível II)
 
 _\- Revogada pela [Lei Complementar nº 1.014, de 26/07/2007](http://www.al.sp.gov.br/norma?id=73260)._

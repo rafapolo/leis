@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 355, DE 23 DE JULHO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 14, de 1984, do Deputado Luiz Furlan)
 
 ### _Introduz modificação no artigo 100 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
-
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE SÃO PAULO decreta e eu, Néfi Tales, na qualidade de seu Presidente, promulgo, nos termos do § 2º do artigo 26 da Constituição do Estado [(Emenda Constitucional nº 2, de 30 de outubro de 1969)](http://www.al.sp.gov.br/norma?id=154951), a seguinte lei:
 
 **Artigo único -** O artigo 100 do [Decreto-lei Complementar nº 9, de 31 de dezembro de 1969](http://www.al.sp.gov.br/norma?id=47615), fica acrescido do seguinte parágrafo:
 

@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 253, DE 20 DE MAIO DE 1981
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 39, de 1980, do Deputado Marcos Aurélio Ribeiro)
 
 ### _Altera dispositivos do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -58,11 +58,7 @@ PAULO SALIM MALUF
 
 José Carlos Ferreira de Oliveira
 
-Secretário da Justiça
-
 Arthur Alves Pinto
-
-Secretário do Interior
 
 Publicada na Assessoria Técnico-Legislativa, aos 20 de maio de 1981.
 

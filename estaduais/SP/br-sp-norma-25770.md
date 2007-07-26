@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 533, DE 18 DE DEZEMBRO DE 1987
 
-### _Transfere cargo do Quadro do Tribunal de Justiça para o Quadro da Secretaria da Assembléia Legislativa_
+# __ (Revogado)
 
-O VICE-GOVERNADOR, EM EXERCÍCIO NO CARGO DE GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Transfere cargo do Quadro do Tribunal de Justiça para o Quadro da Secretaria da Assembléia Legislativa_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -16,11 +16,7 @@ ALMINO AFFONSO
 
 José de Castro Coimbra
 
-Secretário da Administração
-
 Antonio Carlos Mesquita
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1987.
 

@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 502, DE 05 DE JANEIRO DE 1987
 
-### _Acrescenta dispositivo ao artigo 39 do Decreto-Lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE São PAULO:
+### _Acrescenta dispositivo ao artigo 39 do Decreto-Lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ FRANCO MONTORO
 
 Eduardo Augusto Muylaert Antunes
 
-respondendo pelo expediente da Secretaria da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 5 de janeiro de 1987.
 

@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 391, DE 03 DE ABRIL DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 73, de 1984, do Deputado Paulo Sogayar)
 
 ### _Dá nova redação ao inciso III do artigo 101 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,19 +20,11 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
-
-Secretário do Interior
 
 Almino Monteiro Alvares Affonso
 
-Secretário dos Negócios Metropolitanos
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 3 de abril de 1985.
 

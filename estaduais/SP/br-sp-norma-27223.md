@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 424, DE 20 DE NOVEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 5, de 1985, do Deputado Fernado Morais)
 
 ### _Altera dispositivos e acrescenta parágrafo ao Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios, visando incluir o direito à licença-gestante às vereadoras e prefeitas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -30,15 +30,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 20 de novembro de 1985.
 

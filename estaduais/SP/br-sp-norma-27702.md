@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 381, DE 21 DE DEZEMBRO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 41, de 1984, do Deputado Waldyr Trigo)
 
 ### _Acrescenta parágrafo ao artigo do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 (Lei Orgânica dos Municípios)_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -20,15 +20,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretario da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Roberto Gusmão
-
-Secretario do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 21 de dezembro de 1984.
 

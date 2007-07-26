@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 347, DE 01 DE JUNHO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 31, de 1983, do Deputado Wagner Rossi)
 
 ### _Dá nova redação ao item n.° 2 do § 4.º do artigo 19 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, em 1º de junho de 1984.
 

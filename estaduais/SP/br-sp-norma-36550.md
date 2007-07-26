@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 337, DE 26 DE DEZEMBRO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 18, de 1983, do Deputado Luiz Máximo)
 
 ### _Acrescenta dispositivos ao artigo 25 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -42,83 +42,43 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 João Sayad
-
-Secretário da Fazenda
 
 Nelson Mancini Nicolau
 
-Secretário de Agricultura e Abastecimento
-
 João Oswaldo Leiva
-
-Secretário de Obras e do Meio Ambiente
 
 Horácio Ortiz
 
-Secretário dos Transportes
-
 Paulo de Tarso Santos
-
-Secretário da Educação
 
 João Yunes
 
-Secretário da Saúde
-
 Miguel Reale Júnior
-
-Secretário da Segurança Pública
 
 Carlos Alfredo de Souza Queiroz
 
-Secretário da Promoção Social
-
 Caio Sérgio Pompeu de Toledo
-
-Secretário de Esportes e Turismo
 
 Almir Pazzianotto Pinto
 
-Secretário de Relações do Trabalho
-
 Antônio Carlos Mesquita
-
-Secretário da Administração
 
 José Serra
 
-Secretário de Economia e Planejamento
-
 Chopin Tavares de Lima
-
-Secretário do Interior
 
 Marco Antonio Castello Branco de Oliveira
 
-Secretário de Governo para Assuntos Políticos
-
 Almino Monteiro Alvares Affonso
-
-Secretário dos Negócios Metropolitanos
 
 João Pacheco e Chaves
 
-Secretário Extraordinário da Cultura
-
 Jorge Cunha Lima
-
-Secretário Extraordinário de Informação e Comunicações
 
 Einar Alberto Kok
 
-Secretário da Indústria, Comércio, Ciência e Tecnologia
-
 Franco Baruselli
-
-Secretário Extraordinário de Descentralização e Participação
 
 Publicada na Assessoria Técnico-Legislativa, aos 26 de dezembro de 1983.
 

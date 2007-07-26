@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 433, DE 18 DE DEZEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 57, de 1984, do Deputado Gilberto Delmont)
 
 ### _Dá nova redação ao § 1.º do artigo 77 da Lei Orgânica dos Municípios no que se refere à notificação do contribuinte_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar.
 
@@ -32,15 +32,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 18 de dezembro de 1985.
 

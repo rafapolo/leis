@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 358, DE 28 DE SETEMBRO DE 1984
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 9, de 1984, do Deputado Marcos Aurélio Ribeiro)
 
 ### _Dá nova redação ao artigo 90 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Roberto Gusmão
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 28 de setembro de 1984.
 

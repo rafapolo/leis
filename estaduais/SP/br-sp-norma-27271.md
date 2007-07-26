@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 422, DE 07 DE NOVEMBRO DE 1985
 
-### _Cria cargos no Quadro da Secretaria da Assembléia Legislativa_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria cargos no Quadro da Secretaria da Assembléia Legislativa_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar
 
@@ -21,8 +21,6 @@ Palácio dos Bandeirantes, 7 de novembro de 1985.
 FRANCO MONTORO
 
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 7 de novembro de 1985.
 

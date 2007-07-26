@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 336, DE 22 DE DEZEMBRO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 35, de 1983, do Deputado Evandro Mesquita)
 
 ### _Altera o artigo 6.° do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969 - Lei Orgânica dos Municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -38,15 +38,9 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Marco Antonio Castello Branco de Oliveira
-
-Secretário de Governo para Assuntos Políticos
 
 Publicada na Assessoria Técnico-Legislativa, aos 22 de dezembro de 1983.
 

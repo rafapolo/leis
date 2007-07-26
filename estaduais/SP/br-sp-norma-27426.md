@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 413, DE 12 DE SETEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 27, de 1984, do Deputado José Yunes)
 
 ### _Proíbe exclusividade às empresas funerárias locais no transporte de cadáveres para fora de seus respectivos municípios_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -18,15 +18,9 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 12 de setembro de 1985.
 

@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 329, DE 01 DE SETEMBRO DE 1983
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 13, 1983, do Deputado Aloysio Nunes Ferreira)
 
 ### _Altera a redação do caput do artigo 18 do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -24,11 +24,7 @@ ANDRÉ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Chopin Tavares de Lima
-
-Secretário do Interior
 
 Publicada na Assessoria Técnico-Legislativa, em 1º de setembro de 1983.
 

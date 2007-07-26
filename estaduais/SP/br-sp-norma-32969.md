@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 267, DE 30 DE OUTUBRO DE 1981
 
-### _Cria cargos no Quadro da Secretaria da Assembléia Legislativa_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Cria cargos no Quadro da Secretaria da Assembléia Legislativa_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -16,12 +16,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **II -** vetado.
 
-**II -** no SQC-III, 20 (vinte) cargos de Oficial Legislativo, referências 5 a 22, A-II, VE-3, da Escala de Vencimentos 2, destinados a auxiliar a Administração. (NR)
-
-**II -** Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal.
-
-_\- Inciso II foi declarado inconstitucional pelo Supremo Tribunal Federal, nos autos da [Representação nº 1.126](http://www.stf.jus.br/portal/jurisprudencia/listarJurisprudencia.asp?s1=%28Rp%24%2ESCLA%2E+E+1126%2ENUME%2E%29+OU+%28Rp%2EACMS%2E+ADJ2+1126%2EACMS%2E%29&base=baseAcordaos&url=http://tinyurl.com/p5ddq6k), julgada em 27/04/1983._
-
 **Parágrafo único -** Os cargos de que trata o inciso I serão providos pela Mesa, mediante indicação de cada Deputado.
 
 **Artigo 3º -** As despesas com a execução do disposto nesta lei complementar correrão à conta das dotações próprias do orçamento.
@@ -34,20 +28,12 @@ PAULO SALIM MALUF
 
 Affonso Celso Pastore
 
-Secretário da Fazenda
-
 Wadih Helu
 
-Secretário da Administração
-
 Rubens Vaz da Costa
-
-Secretário de Economia e Planejamento
 
 Publicada na Assessoria Técnico-Legislativa, aos 30 de outubro de 1981.
 
 Esther Zinsly
-
-Diretor (Divisão - Nível II).
 
 _\- Revogada pela [Lei Complementar nº 1.014, de 26/07/2007](https://www.al.sp.gov.br/norma/73260)._

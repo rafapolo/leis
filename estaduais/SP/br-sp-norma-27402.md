@@ -1,10 +1,10 @@
 # LEI COMPLEMENTAR Nº 415, DE 24 DE SETEMBRO DE 1985
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 40, de 1984, do Deputado Edinho Araújo)
 
 ### _Dá nova redação a dispositivos do Decreto-lei Complementar n. 9, de 31 de dezembro de 1969, para disciplinar a aplicação, pela Câmara Municipal e pela Prefeitura, das respectivas disponibilidades financeiras no mercado de capitais_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -26,19 +26,11 @@ FRANCO MONTORO
 
 José Carlos Dias
 
-Secretário da Justiça
-
 Marcos Giannetti da Fonseca
-
-Secretário da Fazenda
 
 Chopin Tavares de Lima
 
-Secretário do Interior
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 24 de setembro de 1985.
 
