@@ -8,17 +8,23 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º O quantitativo máximo de servidores integrantes do quadro próprio de pessoal permanente do Poder Executivo Estadual, bem como de empregados públicos cedidos a outros Poderes e órgãos autônomos do próprio Estado e da união, são os fixados abaixo:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - Tribunal de Justiça de Pernambuco: 150;
 
-III - [redação anterior não preservada na fonte]
+III - Tribunal de Contas do Estado: 90;
 
-IV - [redação anterior não preservada na fonte]
+IV - Ministério Público do Estado: 200.
 
-Parágrafo único [redação anterior não preservada na fonte]
+V - Câmara dos Deputados: 50;
+
+VI - Senado Federal: 12.
+
+Parágrafo único. As cessões de que trata o _caput_ deste artigo dar-se-ão com ônus para o órgão de origem do servidor e/ou empregado cedido e serão formalizadas por ato do Governador do Estado, observando o procedimento disposto na legislação em vigor.
+
+Art. 2º (REVOGADO)
 
 Art. 3º O art. 29 da [Lei Complementar nº 49, de 31 de janeiro de 2003](https://legis.alepe.pe.gov.br/?lc492003), com a redação conferida pela [Lei n° 12.636, de 14 de julho de 2004](https://legis.alepe.pe.gov.br/?lo126362004), passa a vigorar com a seguinte modificação:
 
