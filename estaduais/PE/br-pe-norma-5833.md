@@ -44,7 +44,7 @@ VI – os valores de vencimento base dos cargos de nível auxiliar, médio e sup
 
 § 3º Será concedido, no mês de outubro de 2006, "Prêmio de Valorização Profissional" aos servidores de que trata o inciso V deste artigo e aos contratados por prazo determinado para funções iguais, no valor correspondente a 50% (cinqüenta por cento) do respectivo vencimento base.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O limite de 30% (trinta por cento) definido no art. 16, da [Lei nº 11.559, de 10 de junho de 1998](https://legis.alepe.pe.gov.br/AppData/Local/), com a redação dada pela [Lei nº 12.642, de 15 de julho de 2004](https://legis.alepe.pe.gov.br/AppData/Local/), fica elevado para 70% (setenta por cento), no ano letivo de 2008, mantidos os critérios ali definidos, para efeito da progressão horizontal, cujo reflexo financeiro dar-se-á após definição e aplicação dos critérios de avaliação, nos termos do art. 27 da [Lei nº 11.559, de 10 de junho de 1998](https://legis.alepe.pe.gov.br/AppData/Local/).
 
 § 5º Aos empregados públicos contratados nos termos das [Leis nºs 12.637](https://legis.alepe.pe.gov.br/AppData/Local/) e [12.638, de 14 de julho de 2004](https://legis.alepe.pe.gov.br/AppData/Local/), que, por força do art. 8º da [Lei Complementar nº 81, de 20 de dezembro de 2005](https://legis.alepe.pe.gov.br/AppData/Local/), tiveram modificado o regime jurídico do seu vínculo empregatício, fica assegurado, a partir de 1º de outubro de 2005, a percepção dos valores da gratificação de que trata o art. 4º da [Lei Complementar nº 63, de 15 de dezembro de 2004](https://legis.alepe.pe.gov.br/AppData/Local/).
 
