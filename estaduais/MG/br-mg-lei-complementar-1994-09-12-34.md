@@ -398,6 +398,8 @@ Dispositivo revogado:
 
 "§ 2º - Resolução do Procurador-Geral de Justiça disciplinará o pagamento da indenização decorrente da designação prevista no inciso XLIV do caput deste artigo."
 
+.
+
 Art. 19 - O Procurador-Geral de Justiça apresentará, no mês de abril de cada ano, o Plano Geral de Atuação do Ministério Público, destinado a viabilizar a consecução de metas prioritárias nas diversas áreas de suas atribuições, e o Programa de Integridade do MPMG.
 
 Parágrafo único - O Plano Geral de Atuação e o Programa de Integridade do MPMG serão elaborados com a participação dos Centros de Apoio Operacional, das Procuradorias e das Promotorias de Justiça e aprovados pela Câmara de Procuradores de Justiça.
@@ -1145,6 +1147,8 @@ III - (Vetado).
 IV - exercer o controle externo da atividade policial, observado o disposto no inciso II do art. 125 da Constituição do Estado de Minas Gerais;
 
 V - dar publicidade dos procedimentos administrativos não disciplinares que instaurar e das medidas adotadas;
+
+VI - (Revogado)
 
 Dispositivo revogado:
 
