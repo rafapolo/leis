@@ -62,67 +62,9 @@ Art. 5º O Quadro do Pessoal do IPARV fica assim constituído:
 
 I - Cargos de Confiança (CC), Cargos de Provimento em Comissão (DAS), Funções Gratificadas (FG) e Funções de Confiança (FC), cujo quadro de classificação e quantitativo serão os previstos na [Lei Complementar nº 182](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/111774), de 06 de maio de 2020, observado o disposto em seu art. 43, parágrafo único.
 
-I - Cargos Comissionados
-
 a) Superintendente
 
-Vencimentos: R$ 4.500,00
-
-Vencimentos: R$ 6.000,00
-
-Requisito: curso superior
-
-Quantitativo: 01
-
-b) Tesoureiro
-
-Vencimentos: R$ 2.500,00
-
-Requisito: curso superior
-
-Quantitativo: 01
-
-c) Secretário
-
-Vencimento: R$ 1.500,00
-
-Vencimento: R$ 1.800,00
-
-Quantitativo: 01
-
-d) Diretor de Assistência à Saúde
-
-Vencimento: R$ 1.800,00
-
-Quantitativo: 01
-
-e) Assessor Jurídico Vencimento: R$ 1.500,00
-
-Requisito: Bacharel em Direito
-
-Quantitativo: 01
-
-e) Diretor de Divisão de Compensação
-
-Vencimento: R$ 1.500,00
-
-Quantitativo: 01
-
-f) Assessor
-
-f) Assessor Jurídico
-
-Vencimento: R$ 1.800,00
-
-Requisito: Bacharel em Direito
-
-Quantitativo: 01
-
-II - Cargos Efetivos
-
 a) Analista de Benefícios Previdenciários;
-
-a) Técnico em Benefícios
 
 b) Assistente Administrativo
 
@@ -134,13 +76,9 @@ e) Operador de Computador
 
 f) Assistente de Tesouraria
 
-g) Auxiliar de Serviços Gerais
-
 (Extinto pela Lei Complementar nº 192, de 31 de agosto de 2020)
 
 h) Auxiliar de Expediente
-
-i) Guarda
 
 (Extinto pela Lei Complementar n. 160, de 30 de agosto de 2019)
 
