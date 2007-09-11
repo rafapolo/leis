@@ -236,7 +236,7 @@ CAPÍTULO I Do Poder Legislativo
 
 SEÇÃO I Da Assembleia Legislativa
 
-Art. 91 [redação anterior não preservada na fonte]
+Art. 91. O Poder Legislativo é exercido pela Assembleia Legislativa, constituída de Deputados Estaduais representantes do povo, eleitos pelo sistema proporcional, através do voto direto e secreto para uma legislatura de quatro anos. Parágrafo único. O número de Deputados Estaduais corresponderá ao triplo da representação do Estado na Câmara Federal e, atingindo o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze. Art. 92. A Assembleia Legislativa funcionará em sessões públicas, presente pelo menos um terço de seus membros. Parágrafo único. O direito de opção de que trata o presente artigo, esgotar-se-á em cento e vinte dias da data da promulgação da Constituição. Art. 92. A Assembleia Legislativa funcionará em sessões públicas, presentes pelos menos um quarto de seus membros.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 37
 
