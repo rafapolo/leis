@@ -10,7 +10,7 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º Ficam reajustados em 6%, a partir de 1º de março de 2006, e em 1,89%, a partir de 1º de junho de 2006, os valores nominais de vencimento base dos:
 
-I - [redação anterior não preservada na fonte]
+I - cargos de nível básico ou auxiliar; médio ou técnico e de nível superior do Quadro Próprio de Pessoal Permanente do Poder Executivo, símbolos de níveis CNA, CNAF, CNM, CNMF, CSN e CSNF, os quais, a partir da última data referida no _caput_ deste artigo, ficam enquadrados na faixa salarial "b", da classe I, da respectiva matriz de vencimento base unificada, ora criada, constante do Anexo I da presente Lei Complementar;
 
 II - cargos do quadro próprio de pessoal permanente da Fundação de Hematologia e Hemoterapia de Pernambuco – HEMOPE e da Autarquia Junta Comercial do Estado de Pernambuco – JUCEPE;
 
@@ -90,7 +90,7 @@ Art. 14. As promoções na carreira do Procurador do Estado, processadas pelo Co
 
 Art. 15. O valor do vencimento base dos cargos referidos no §1º do art. 7º da [Lei Complementar nº 63, de 15 de dezembro de 2004](https://legis.alepe.pe.gov.br/AppData/Local/), fica fixado em R$ 4.451,68, a partir de 1º de março de 2006; e em R$ 4.856,37, a partir de 1º de junho de 2006.
 
-Art. 16 [redação anterior não preservada na fonte]
+Art. 16. Fica o Poder Executivo autorizado a, mediante decreto, disciplinar a concessão de seguro-vida exclusivamente aos servidores de que trata o art. 1º, incisos I e II, neste último caso, apenas ao quadro de pessoal da última entidade nele indicada, e, ainda, àqueles de que trata o art. 2º da presente Lei.
 
 Art. 17. O valor da gratificação de que trata o art. 3º, da [Lei nº 12.476, de 1º de dezembro de 2003](https://legis.alepe.pe.gov.br/AppData/Local/), fica reajustado em: 6% (seis por cento), a partir de 1º de março de 2006; e em 1,89% (um vírgula oitenta e nove por cento), a partir de 1º de junho de 2006.
 
@@ -105,6 +105,10 @@ I - os critérios de concessão;
 II - o quantitativo de servidores a serem empregados no desempenho daquelas atividades, respeitado o limite global de 660 (seiscentos e sessenta) beneficiários;
 
 III - a retroatividade, a 1º de janeiro de 2006, do efeito financeiro decorrente da concessão da gratificação.
+
+§ 3º A antigüidade na lotação será critério prioritário para a concessão do benefício.
+
+§ 4º A partir de 31 de maio de 2007, a gratificação instituída no _caput_ deste artigo poderá ser concedida aos empregados públicos estaduais, quando postos à disposição dos órgãos ou entidades do Poder Executivo Estadual, desde que satisfaçam aos requisitos estabelecidos para sua concessão, cuja eventual percepção dar-se-á, invariavelmente, no órgão ou entidade cessionário.
 
 § 5º [redação anterior não preservada na fonte]
 
