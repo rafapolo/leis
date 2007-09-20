@@ -3796,6 +3796,8 @@ b) vinte e dois inteiros e cinco décimos por cento ao Fundo de Participação d
 
 c) três por cento, para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à região, na forma que a lei estabelecer;
 
+d) um por cento ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de dezembro de cada ano; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=559897&seqTexto=82343&PalavrasDestaque=)
+
 II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
