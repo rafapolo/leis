@@ -404,7 +404,7 @@ a) os nascidos na República Federativa do Brasil, ainda que de pais estrangeiro
 
 b) os nascidos no estrangeiro, de pai brasileiro ou de mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil;
 
-c) [redação anterior não preservada na fonte]
+c) os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira; [__](https://www2.camara.leg.br/legin/fed/emecon/2007/emendaconstitucional-54-20-setembro-2007-559896-publicacaooriginal-82340-pl.html)
 
 II - naturalizados:
 
@@ -5985,6 +5985,8 @@ II - preverá a possibilidade de utilização dos recursos do Fundo para compens
 Art. 93. A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
 
 Art. 94. Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
+
+Art. 95. Os nascidos no estrangeiro entre 7 de junho de 1994 e a data da promulgação desta Emenda Constitucional, filhos de pai brasileiro ou mãe brasileira, poderão ser registrados em repartição diplomática ou consular brasileira competente ou em ofício de registro, se vierem a residir na República Federativa do Brasil. [__](https://www2.camara.leg.br/legin/fed/emecon/2007/emendaconstitucional-54-20-setembro-2007-559896-publicacaooriginal-82340-pl.html)
 
 Art. 97. Até que seja editada a lei complementar de que trata o § 15 do art. 100 da Constituição Federal, os Estados, o Distrito Federal e os Municípios que, na data de publicação desta Emenda Constitucional, estejam em mora na quitação de precatórios vencidos, relativos às suas administrações direta e indireta, inclusive os emitidos durante o período de vigência do regime especial instituído por este artigo, farão esses pagamentos de acordo com as normas a seguir estabelecidas, sendo inaplicável o disposto no art. 100 desta Constituição Federal, exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14, e sem prejuízo dos acordos de juízos conciliatórios já formalizados na data de promulgação desta Emenda Constitucional. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 62, de 2009)_](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
 
