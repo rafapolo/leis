@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 873, DE 27 DE JUNHO DE 2000
 
-### _Institui Gratificação por Atividades da Polícia - GAP para os servidores que especifica e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação por Atividades da Polícia - GAP para os servidores que especifica e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,15 +22,9 @@ MÁRIO COVAS
 
 Yoshiaki Nakano
 
-Secretário da Fazenda
-
 Marco Vinicio Petrelluzzi
 
-Secretária da Segurança Pública
-
 Antonio Angarita
-
-Secretário do Governo e Gestão Estratégica
 
 Publicada na Assessoria Técnico-Legislativa, aos 27 de junho de 2000.
 
