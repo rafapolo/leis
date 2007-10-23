@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 998, DE 26 DE MAIO DE 2006
 
-### _Altera a Lei Complementar n. 994, de 2006, que institui Adicional Operacional de Localidade - A.O.L. para os integrantes das carreiras de Polícia Civil e da Polícia Militar do Estado, na forma que especifica_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei Complementar n. 994, de 2006, que institui Adicional Operacional de Localidade - A.O.L. para os integrantes das carreiras de Polícia Civil e da Polícia Militar do Estado, na forma que especifica_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

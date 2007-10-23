@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 994, DE 18 DE MAIO DE 2006
 
-### _Institui Adicional Operacional de Localidade - A.O.L. para os integrantes das carreiras da Polícia Civil e da Polícia Militar do Estado, na forma que especifica_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Adicional Operacional de Localidade - A.O.L. para os integrantes das carreiras da Polícia Civil e da Polícia Militar do Estado, na forma que especifica_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -40,8 +40,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **§ 2º** - O Policial Militar perderá o direito ao Adicional Operacional de Localidade - A.O.L. nas hipóteses de afastamentos, licenças e ausências de qualquer natureza, salvo nos casos de faltas abonadas, férias, licença-prêmio, licença a gestante, adoção, gala, nojo e júri.
 
-Artigo 4º - Fica concedido Adicional Operacional de Localidade - A.O.L. aos integrantes da Polícia Militar do Estado, que estejam exercendo suas atividades profissionais em Organização Policial Militar (OPM), classificadas em razão da complexidade das atividades exercidas e dificuldade de fixação do profissional, nos termos do artigo 2º da [Lei Complementar nº 689, de 13 de outubro de 1992](http://www.al.sp.gov.br/norma?id=17115), alterado pelo artigo 3º da [Lei Complementar nº 830, de 15 de setembro de 1997](http://www.al.sp.gov.br/norma?id=5438), e que percebam o Adicional de Local de Exercício instituído pelo artigo 1º da [Lei Complementar nº 689, de 13 de outubro de 1992](http://www.al.sp.gov.br/norma?id=17115), e alterações posteriores, na seguinte conformidade: (NR)
-
 **I** - R$ 100,00 (cem reais), para o Local I; (NR)
 
 **II** \- R$ 200,00 (duzentos reais), para o Local II; (NR)
@@ -53,8 +51,6 @@ Artigo 4º - Fica concedido Adicional Operacional de Localidade - A.O.L. aos int
 **§ 1º** - Para o aluno oficial, o valor do Adicional Operacional de Localidade - A.O.L., de que trata o “caput” deste artigo, corresponde a R$ 400,00 (quatrocentos reais). (NR)
 
 **§ 2º** - O Policial Militar perderá o direito ao Adicional Operacional de Localidade - A.O.L. nas hipóteses de afastamentos, licenças e ausências de qualquer natureza, salvo nos casos de faltas abonadas, férias, licença-prêmio, licença a gestante, adoção, gala, nojo e júri. (NR)
-
-_\- Artigo 4º com redação dada pela [Lei Complementar nº 998, de 26/05/2006](http://www.al.sp.gov.br/norma?id=62269), retroagindo seus efeitos a 01/05/2006._
 
 **Artigo 5º** \- O parágrafo único do artigo 11 da [Lei Complementar nº 975, de 6 de outubro de 2005](http://www.al.sp.gov.br/norma?id=58294), passa a vigorar com a seguinte redação:
 
