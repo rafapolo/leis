@@ -52,6 +52,12 @@ VI – os valores de vencimento base dos cargos de nível auxiliar, médio e sup
 
 Art. 4º [redação anterior não preservada na fonte]
 
+Parágrafo único. (SUPRIMIDO) (Revogado)
+
+§ 1º A gratificação de que trata o _caput_ deste artigo será concedida apenas e tão somente nas hipóteses de impossibilidade da concessão do benefício do vale-transporte ou equivalente.
+
+§ 2º A concessão da gratificação de locomoção fica condicionada à apresentação de requerimento individual acompanhado de declaração emitida pelo Diretor da escola em que esteja lotado o servidor, em conjunto com o respectivo Gerente Regional de Educação, atestando a plena satisfação aos requisitos ora estatuídos e conforme critérios complementares a serem estabelecidos em portaria do Secretário de Educação.
+
 Art. 5º A gratificação de representação, de que trata o art. 3º da [Lei nº 12.242, de 28 de junho de 2002](https://legis.alepe.pe.gov.br/AppData/Local/), atribuída ao psicólogo escolar, fica fixada em 60% (sessenta por cento) do valor do respectivo vencimento base.
 
 Art. 6º O percentual da gratificação de que trata o art. 4º da [Lei nº 10.565, de 11 de janeiro de 1991](https://legis.alepe.pe.gov.br/AppData/Local/), fica elevado de 30% (trinta por cento) para 40% (quarenta por cento).
