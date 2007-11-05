@@ -976,6 +976,8 @@ Parágrafo único – No período de que trata o “caput” deste artigo, as co
 
 (Sigla Confip substituída por Funfip pelo art. 4º da Lei Complementar nº 77, de 13/01/2004.)
 
+Art. 79 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 79 – O Estado, por meio de seus Poderes Legislativo, Executivo e Judiciário, suas autarquias e fundações, do Ministério Público e do Tribunal de Contas, poderá assegurar aposentadoria a seus servidores não titulares de cargo efetivo e pensão aos seus dependentes, bem como os demais benefícios previdenciários, observadas as regras do RGPS, conforme o disposto no § 13 do art. 40 da Constituição da República e, no que couber, as normas previstas nesta lei complementar.
