@@ -12,6 +12,10 @@ Art. 1º Fica criado o Fundo Nacional de Desenvolvimento Científico e Tecnológ
 
 § 2º O regulamento do FNDCT, a ser expedido por Decreto do Poder Executivo, disciplinará o mecanismo e condições de financiamento de programas e projetos.
 
+Art. 2º (Revogado)
+
+Art. 3º (Revogado)
+
 Art. 3º-A Serão destinados ao financiamento de projetos de implantação e recuperação de infra-estrutura de pesquisa nas instituições públicas de ensino superior e de pesquisa vinte por cento dos recursos destinados:
 
 I - ao Fundo Nacional de Desenvolvimento Científico e Tecnológico - FNDCT oriundos de:
