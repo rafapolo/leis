@@ -30,6 +30,8 @@ Art. 2º VETADO.
 
 Art. 3º O Distrito Estadual de Fernando de Noronha constitui Distrito Judiciário Especial da Comarca do Recife cujo juiz designado e serviço auxiliar terão competência plena relativamente às causas da respectiva área territorial.
 
+Art. 4º. (REVOGADO)
+
 Art. 5º As atuais Zonas Judiciárias da Comarca do Recife voltarão a ser denominadas Distritos Judiciários.
 
 Art. 6º As funções gratificadas, os cargos vagos e aqueles que vierem a vagar, constantes da estrutura das comarcas reclassificadas, ficam transformados em funções e cargos correspondentes à entrância que vierem a integrar.

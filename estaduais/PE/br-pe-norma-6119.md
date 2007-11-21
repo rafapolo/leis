@@ -108,9 +108,31 @@ V _–_ 2 (dois), de Psicólogo, referência PJ-IV para a Vara Privativa da Inf�
 
 VI _–_ 2 (dois), cargos de Assistente Social, referência PJ-IV para a Vara Privativa da Infância e da juventude e de Família da Comarca de Garanhuns e da Vara Privativa da Infância e da Juventude e Família da Comarca de Petrolina, respectivamente;
 
-b) VETADO;
+Art. 24. (REVOGADO)
+
+I. (REVOGADO)
+
+a)  (REVOGADA
 
 b) VETADO;
+
+c)  (REVOGADA)
+
+d)  (REVOGADA)
+
+II.  (REVOGADO)
+
+a)  (REVOGADA)
+
+b) VETADO;
+
+c)  (REVOGADA)
+
+d)  (REVOGADA)
+
+§ 1º  (REVOGADO)
+
+§ 2º  (REVOGADO)
 
 Art. 25. A função de Distribuição do Foro competirá ao servidor designado pelo Presidente do TJPE, mediante indicação do Diretor do Foro.
 
@@ -271,6 +293,8 @@ V _–_ 6 (seis) de Auxiliar Judiciário de 2ª Entrância, referência PJ-II."
 Parágrafo único. Os cargos criados por este artigo serão lotados pelo Presidente do Tribunal de Justiça, observado o disposto no inciso IV, do art. 37, da Constituição do Estado de Pernambuco, cabendo, 1 (um) de Psicólogo e 1 (um) de Assistente Social, à Vara da Infância e da Juventude e de Família da Comarca de Caruaru."
 
 Art. 44. Os cartórios de registro civil para os quais não haja concorrente em concurso público, serão extintos e os serviços anexados ao cartório mais próximo na região.
+
+Art. 45. (REVOGADO)
 
 Art. 46. O Tribunal de Justiça do Estado, em 120 (cento e vinte), dias de vigência desta Lei Complementar enviará à Assembléia Legislativa Projeto de Consolidação do Código de Organização Judiciária de Pernambuco.
 
