@@ -2726,6 +2726,8 @@ Parágrafo único. É assegurado a participação paritária do Poder Público, 
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 153
 
+de ensino, dos professores, dos alunos do segundo e do terceiro grau, emancipados e em pleno exercício da capacidade civil, e dos pais de alunos na composição do Conselho Estadual de Edu- cação.
+
 Seção II Da Cultura
 
 Art. 227. O Estado assegurará acesso às fontes de cultura, apoiando e incentivando todas as manifestações de natureza cultural.
