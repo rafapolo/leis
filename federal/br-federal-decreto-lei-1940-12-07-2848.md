@@ -1038,7 +1038,7 @@ II - pela pronúncia;
 
 III - pela decisão confirmatória da pronúncia;
 
-IV - [redação anterior não preservada na fonte]
+IV - pela publicação da sentença ou acórdão condenatórios recorríveis;
 
 V - pelo início ou continuação do cumprimento da pena;
 
