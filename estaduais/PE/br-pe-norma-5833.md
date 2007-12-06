@@ -154,7 +154,7 @@ I - [redação anterior não preservada na fonte]
 
 Art. 22. Os ocupantes dos cargos de nível administrativo - NA e nível médio - NM que tenham, até 31 de dezembro de 2005, efetivo exercício na Unidade Técnica Agência de Defesa e Fiscalização Agropecuária – ADAGRO, integrante da Secretaria de Produção Rural e Reforma Agrária, mantidas as respectivas sínteses de atribuições e requisitos para investidura, terão seus cargos transformados em Auxiliar de Defesa Agropecuária "AD", nível AD-I.
 
-Art. 23 [redação anterior não preservada na fonte]
+Art. 23. Os cargos transformados de que tratam os artigos anteriores, terão jornada normal de trabalho de 8 (oito) horas diárias ou 40 (quarenta) horas semanais, passando a integrar, a partir da publicação desta Lei, o Grupo Ocupacional de Defesa e Inspeção Agropecuária do Quadro de Pessoal Permanente do Poder Executivo.
 
 Art. 24. A gratificação de desempenho de que trata o § 1º do art. 6º da [Lei nº 12.506, de 16 de dezembro de 2003](https://legis.alepe.pe.gov.br/AppData/Local/), no percentual de até 100% do respectivo vencimento base, será também atribuída aos ocupantes dos cargos, ora transformados, de Fiscal de Defesa Agropecuária "A" e "V", Apoio Técnico de Defesa Agropecuária "TD", Auxiliar Técnico de Defesa Agropecuária "AT" e Auxiliar de Defesa Agropecuária "AD", do Grupo Ocupacional de Defesa e Inspeção Agropecuária.
 
