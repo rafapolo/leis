@@ -48,7 +48,9 @@ VI - (SUPRIMIDO) (Revogado)
 
 § 3º Os servidores públicos estaduais titulares de cargo efetivo, servidores das autarquias e fundações públicas estaduais titulares de cargo efetivo, membros de Poder ou militares do Estado de Pernambuco, cedidos a órgão ou entidade da administração pública estadual ou cedidos a órgão ou entidade da administração pública de outro ente da Federação, com ou sem ônus para o órgão cessionário, permanecerão vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco e para ele contribuindo nos termos desta Lei Complementar, devendo os órgãos cedentes, na forma prevista em Decreto do Poder Executivo, tomarem as providências necessárias à aplicação do disposto neste parágrafo.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Em se tratando de cessão de segurados, com ônus para o cessionário, inclusive para o exercício de mandato eletivo, será de responsabilidade do órgão ou entidade cessionário a retenção da contribuição previdenciária devida pelo servidor e o recolhimento das contribuições devidas pelo segurado e pelo órgão ou entidade cedente aos Fundos criados por esta Lei Complementar, devendo constar tais responsabilidades no termo de cessão do segurado.
+
+§ 5º A retenção e o recolhimento da contribuição devida pelo segurado aos Fundos criados por esta Lei Complementar serão de responsabilidade do órgão ou entidade cedente, no caso de o pagamento da remuneração do segurado continuar a ser efetuado pelo órgão ou entidade de origem.
 
 Art. 2º Ficam criados sob a direção, administração e gestão da FUNAPE, os seguintes Fundos:
 
@@ -166,11 +168,13 @@ II - Diretoria, como órgão executivo colegiado, composto por:
 
 a) Presidência;
 
-b) [redação anterior não preservada na fonte]
+b) Diretoria de Arrecadação e Investimentos;
 
-c) [redação anterior não preservada na fonte]
+c) Diretoria de Articulação Institucional;
 
-d) [redação anterior não preservada na fonte]
+d) Diretoria de Previdência Social; e
+
+e) Diretoria de Apoio Jurídico-Previdenciário.
 
 III - Conselho Fiscal, que atuará como órgão superior consultivo, fiscalizador e de controle interno, com poderes de revisão das contas e da administração dos recursos financeiros dos Fundos e, demais ativos das operações financeiras, dos contratos, das contratações de pessoal e editais de licitação, competindo-lhe, ainda a elaboração:
 
@@ -178,33 +182,51 @@ a) do parecer anual sobre proposta orçamentária; e
 
 b) do parecer sobre as contas dos administradores e sobre a constituição de reservas;
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Integrarão a estrutura de administração superior da FUNAPE, chefiadas por titulares providos em comissão pelo Governador do Estado:
 
-I - [redação anterior não preservada na fonte]
+I - Coordenadoria de Desenvolvimento Institucional e Ouvidoria, vinculada diretamente à Presidência;
 
-II - [redação anterior não preservada na fonte]
+II - Coordenadoria de Desenvolvimento da Tecnologia da Informação, vinculada diretamente à Diretoria de Articulação Institucional;
 
-III - [redação anterior não preservada na fonte]
+III - Gerência de Arrecadação e Aplicação Financeira, vinculada diretamente à Diretoria de Arrecadação e Investimentos.
 
 IV- (SUPRIMIDO) (Revogado)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os cargos de que tratam os incisos I e II do § 1º deste artigo são de símbolo CDA-4, na forma prevista em lei.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O cargo de que trata o inciso III do § 1º deste artigo é de símbolo CDA-5, na forma prevista em lei.
+
+§ 4º (REVOGADO)
 
 Art. 9º Os Presidentes dos Conselhos da FUNAPE e seus membros serão nomeados pelo Governador do Estado, para um mandato de 4 (quatro) anos, de acordo com os arts. 10 e 21 desta Lei Complementar, respeitadas as indicações feitas pelos órgãos e entidades competentes quanto às nomeações dos membros representativos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Quando for requisito de investidura, como Diretor ou Conselheiro, a condição de segurado do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, a perda da mesma acarretará a extinção do mandato ou função.
 
-§ 2º [redação anterior não preservada na fonte]
+I - (SUPRIMIDO) (Revogado)
 
-§ 3º [redação anterior não preservada na fonte]
+II - (SUPRIMIDO) (Revogado)
 
-§ 4º [redação anterior não preservada na fonte]
+III - (SUPRIMIDO) (Revogado)
 
-§ 5º [redação anterior não preservada na fonte]
+§ 2º Em qualquer hipótese, os Diretores, os Presidentes de Conselho ou os Conselheiros permanecerão no exercício da função, até que seus sucessores assumam.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
+
+§ 3º Para períodos consecutivos de mandato como membro do Conselho, somente será permitida uma recondução.
+
+§ 4º O Diretor-Presidente e cada um dos demais Diretores da FUNAPE são, respectivamente, de símbolo CDA-1 e de símbolo CDA-3, na forma prevista em lei.
+
+§ 5º Os Diretores, Presidentes de Conselho e Conselheiros serão pessoalmente responsáveis pelos atos lesivos que praticarem, com dolo, desídia ou fraude.
 
 § 6º Aos Presidentes do Conselho de Administração e do Conselho Fiscal, seus membros efetivos e suplentes, será atribuída remuneração, por efetivo comparecimento, a cada sessão dos respectivos colegiados, equivalente à gratificação de Função de Supervisão Gratificada, nível 1, símbolo FSG-1, observado o limite máximo de 04 (quatro) sessões mensais remuneradas para o Conselho de Administração e 02 (duas) para o Conselho Fiscal.
+
+§ 7º (REVOGADO)
+
+§ 8º (REVOGADO)
 
 **Seção II**
 
@@ -306,7 +328,7 @@ VII - praticar os demais atos atribuídos, por esta Lei Complementar, à sua com
 
 **Da Diretoria e dos Diretores**
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. A Diretoria será órgão superior colegiado de administração da instituição, composta de 05 (cinco) Diretores, sendo um Diretor-Presidente, cabendo-lhe a execução das decisões do Conselho de Administração.
 
 § 1º O Diretor-Presidente e os demais Diretores da FUNAPE serão indicados pelo Governador do Estado, dentre as pessoas qualificadas para a função, com formação de nível superior e atuação anterior na mesma área ou em outra afim, e submetidos à apreciação do Conselho de Administração.
 
@@ -530,19 +552,63 @@ a) [redação anterior não preservada na fonte]
 
 b) [redação anterior não preservada na fonte]
 
+c) (SUPRIMIDA) (Revogado)
+
+§ 1º (SUPRIMIDO) (Revogado)
+
+1\. Equiparar-se-ão aos filhos:
+
+I - (SUPRIMIDO) (Revogado)
+
+1.1 os enteados do segurado que estiverem com ele residindo sob a dependência econômica e sustento alimentar deste, não sendo credores de alimentos nem recebendo benefícios previdenciários do Estado de Pernambuco ou de outro Sistema de Seguridade Previdenciária, inclusive privado e, caso venha a perceber renda dos seus bens, desde que esta não seja superior ao valor correspondente a duas vezes a menor remuneração paga pelo Estado de Pernambuco aos seus servidores; e
+
+II - (SUPRIMIDO) (Revogado)
+
+1.2 os menores de 18 (dezoito) anos que, por determinação judicial, estiverem sob tutela do segurado e sob a dependência e sustento deste.
+
 § 2º Para efeito do disposto no inciso I, deste artigo, é reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
 
 § 3º Equiparar-se-ão ao cônjuge ou ao companheiro de união estável o cônjuge separado judicialmente ou de fato, o divorciado e o ex-companheiro de união estável que recebiam pensão de alimentos.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Se não houver dependentes enumerados nos incisos I e II deste artigo, inclusive os equiparados a eles, poderão ser considerados dependentes os pais que estiverem sob a sua dependência econômica e sustento alimentar.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+a) (SUPRIMIDA) (Revogado)
+
+b) (SUPRIMIDA) (Revogado)
+
+c) (SUPRIMIDA) (Revogado)
+
+d) (SUPRIMIDA) (Revogado)
 
 § 5º [redação anterior não preservada na fonte]
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º A dependência do menor que, por determinação judicial, estiver sob tutela do segurado, somente será caracterizada, quando cumulativamente:
 
-§ 7º [redação anterior não preservada na fonte]
+I - não for credor de alimentos;
+
+II - não receber benefícios previdenciários do Estado ou de outro Sistema de Seguridade Previdenciária, inclusive privado; e
+
+III - não receber renda de seus bens, superior a duas vezes a menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
+
+§ 7º A FUNAPE utilizará os meios admitidos pela legislação em procedimentos administrativos para a comprovação da qualidade dos dependentes enumerados neste artigo.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+III - (SUPRIMIDO) (Revogado)
 
 IV - (SUPRIMIDO) (Revogado)
+
+§ 8º (REVOGADO)
+
+§ 9º (REVOGADO)
+
+§ 10. (REVOGADO)
 
 **Seção III**
 
@@ -647,6 +713,8 @@ Art. 34. Ao segurado será garantida aposentadoria por invalidez permanente, sen
 § 4º Acidente em serviço é aquele ocorrido no exercício do cargo, que se relacione, direta ou indiretamente, com as atribuições deste, provocando lesão corporal ou perturbação funcional que cause a perda ou redução, permanente ou temporária, da capacidade para o trabalho.
 
 § 5º Consideram-se doenças graves, contagiosas ou incuráveis, a que se refere o _caput_ deste artigo: tuberculose ativa, hanseníase, alienação mental, neoplasia maligna, cegueira posterior ao ingresso no serviço público, cardiopatia grave, paralisia irreversível e incapacitante, doença de Parkinson, AIDS, nefropatia grave, hepatopatia grave, doença pulmonar grave, doenças inflamatórias do tecido conjuntivo com lesões sistêmicas ou de musculatura esquelética, estados avançados da doença de Paget (osteíte deformante), pênfigo foliáceo e vulgar, contaminação por radiação com base em conclusões da medicina especializada.
+
+§ 6º Os proventos, quando proporcionais ao tempo de contribuição, não poderão ser inferiores a 50% (cinqüenta por cento) do valor calculado na forma prevista no art. 44 desta Lei Complementar.
 
 # Subseção II
 
@@ -816,7 +884,7 @@ Parágrafo único. O benefício do _caput_ será devido em caráter provisório,
 
 Art. 49. A pensão por morte será devida aos dependentes a contar:
 
-I - [redação anterior não preservada na fonte]
+I - do dia seguinte ao óbito, quando requerida até 30 (trinta) dias depois deste;
 
 II - da data da decisão judicial, no caso de declaração de ausência; e
 
@@ -832,17 +900,21 @@ II - caso o segurado falecido estiver em atividade na data anterior a do óbito,
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º No caso do parágrafo anterior, o valor do benefício destinado aos demais dependentes, será calculado mediante o abatimento do valor da pensão devida aos dependentes credores de alimentos, dividindo-se o valor remanescente em cotas-partes iguais.
 
 I - (SUPRIMIDO) (Revogado)
 
 II - (SUPRIMIDO) (Revogado)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Apenas será revertida em favor dos dependentes e rateada entre eles a parte do benefício daqueles cujo direito à pensão se extinguir, desde que pertençam ao mesmo grupo familiar.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Para os efeitos do disposto no parágrafo anterior, norma interna da FUNAPE definirá o conceito de grupo familiar.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Não será postergada a concessão do benefício aos dependentes, já habilitados, por falta de habilitação de qualquer outro.
+
+§ 7º Qualquer habilitação superveniente que importe em exclusão ou inclusão de dependente somente produzirá efeito a contar da data da habilitação, não fazendo jus à percepção de valores correspondentes ao período que antecedeu o seu requerimento, excetuando-se os requerimentos formulados dentro do prazo de que trata o inciso I do art. 49 desta Lei Complementar.
+
+§ 8º O pensionista de que trata o parágrafo único do art. 48 desta Lei Complementar deverá, anualmente, declarar que o segurado permanece desaparecido ou ausente, ficando obrigado a comunicar imediatamente à FUNAPE o reaparecimento deste, sob pena de ser responsabilizado civil e penalmente pelo ilícito cometido.
 
 § 9º [redação anterior não preservada na fonte]
 
@@ -850,9 +922,13 @@ Art. 51. A cota da pensão será extinta, dentre outros motivos:
 
 I - pela morte do dependente;
 
-II - [redação anterior não preservada na fonte]
+II - pelo implemento da idade de 18 (dezoito) anos para o tutelado e de 21 (vinte e um) anos para o filho ou enteado;
 
 IV - [redação anterior não preservada na fonte]
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
 
 Parágrafo único. Com a extinção do direito do último pensionista, cessará automaticamente a pensão por morte.
 
@@ -890,33 +966,45 @@ III - impossibilidade de locomoção.
 
 § 2º O benefício poderá ser pago a procurador legalmente constituído, cujo mandato específico não exceda de 6 (seis) meses, renováveis.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O pagamento de benefício devido ao segurado ou pensionista civilmente incapaz será feito ao seu representante-legal, guardião, tutor ou curador na forma da lei civil.
 
 § 4º O benefício devido ao segurado inativo e por ele não recebido em vida, inclusive a gratificação natalina na proporção do número de meses, será pago somente aos dependentes habilitados à pensão por morte, ou, na falta deles, aos seus sucessores, independentemente de inventário ou arrolamento, na forma da lei, mediante alvará judicial, dispensado este nos casos de pequeno valor.
 
 § 5º O benefício devido ao pensionista e por ele não recebido em vida, inclusive a gratificação natalina na proporção do número de meses, será pago somente aos seus sucessores, independentemente de inventário ou arrolamento, na forma da lei, mediante alvará judicial, dispensado este nos casos de pequeno valor.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Para os fins desta Lei, considerar-se-á pequeno valor, aquele que for igual ou inferior a R$ 1.352,54 (um mil trezentos e cinqüenta e dois reais e cinqüenta e quatro centavos), atualizados na mesma periodicidade e pelos mesmos índices aplicados aos benefícios do Regime Geral de Previdência Social – RGPS, de que trata o art. 201 da Constituição Federal.
 
 Art. 57. Poderão ser descontados dos proventos ou dos benefícios pagos aos segurados e aos pensionistas pelos Fundos criados por esta Lei Complementar:
 
-I - [redação anterior não preservada na fonte]
+I - as contribuições dos segurados e pensionistas e outros valores por eles devidos aos Fundos criados por esta Lei Complementar;
 
 II - o valor da restituição do que tiver sido pago indevidamente;
 
 III - o imposto de renda retido na fonte;
 
-IV - [redação anterior não preservada na fonte]
+IV - a pensão de alimentos;
 
 V - as contribuições associativas ou sindicais autorizadas pelos segurados e pensionistas; e
 
 VI - outros valores autorizados pelos segurados, na forma prevista em contrato celebrado entre a FUNAPE e a entidade credora de valores consignados, com ônus para esta última.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na hipótese do inciso II, o desconto será feito em parcelas mensais correspondentes a 10% (dez por cento) do valor do benefício.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º No caso de má-fé, devidamente comprovada, o percentual a que se refere o parágrafo anterior poderá chegar a 50% (cinqüenta por cento).
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O somatório dos valores de que tratam os incisos V e VI deste artigo não poderá exceder ao percentual previsto em decreto do Governador do Estado que disponha sobre averbação de consignações em folha de pagamento.
+
+Art. 57-A. O pagamento dos benefícios previdenciários, quando existentes eventuais débitos contraídos pelos segurados e pensionistas, fica condicionado à regularização do débito pelos mesmos, mediante acerto de contas entre o débito apurado e o crédito relativo ao benefício.
+
+§ 1º Quando o débito apurado for superior ao crédito relativo ao benefício, a diferença será liquidada nos moldes previstos no § 1º do art. 57 desta Lei Complementar.
+
+§ 2º Os débitos contraídos pelos segurados e pensionistas e não liquidados em vida, estender-se-ão aos seus sucessores e contra eles será procedida a cobrança administrativa ou judicial.
+
+§ 3º A liquidação dos débitos pelos sucessores dos segurados e pensionistas poderá, após verificados e confessados, ser objeto de acordo para pagamento parcelado em até 36 (trinta e seis) meses, observado o disposto em regulamento.
+
+Art. 57-B. Fica a FUNAPE dispensada de proceder à cobrança judicial de pequenos valores devidos aos Fundos criados por esta Lei Complementar, decorrentes de débitos deixados em vida pelos beneficiários vinculados ao Sistema de Previdência Social dos Servidores do Estado de Pernambuco.
+
+Parágrafo único. Para os fins do disposto no _caput_ deste artigo, considerar-se-á pequeno valor, aquele que não for superior ao valor previsto no § 6º do art. 56 desta Lei Complementar.
 
 Art. 58. É assegurado aos segurados e aos pensionistas o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
 
@@ -926,19 +1014,33 @@ Art. 58. É assegurado aos segurados e aos pensionistas o reajustamento dos bene
 
 Parágrafo único. Salvo em caso de divisão entre aqueles que a ele fizerem jus, nenhum dos benefícios previstos nesta Lei Complementar terá valor inferior a 01 (um) salário mínimo.
 
-Art. 59 [redação anterior não preservada na fonte]
+Art. 59. Os benefícios de aposentadoria, transferência para a inatividade, reforma e pensão, ou o somatório destes, decorrente da legítima acumulação de cargos não poderão ultrapassar os limites estabelecidos na Constituição Federal.
 
-Art. 59-A [redação anterior não preservada na fonte]
+Art. 59-A. Das decisões do Diretor-Presidente da FUNAPE que indeferirem pedido de natureza previdenciária caberá recurso para o Conselho de Administração da FUNAPE.
 
 § 1º Na tramitação do recurso de que trata este artigo observar-se-á o seguinte procedimento:
 
-I - [redação anterior não preservada na fonte]
+I - o recurso deverá ser protocolizado, pelo interessado, no setor competente da FUNAPE, no prazo de 90 (noventa) dias, contados da publicação da decisão no Diário Oficial do Estado, sob pena de não ser conhecido por intempestivo;
 
 II - oferecido o recurso, este será encaminhado à autoridade prolatora da decisão para que se pronuncie mantendo sua decisão ou retratando-se, no todo ou em parte, ouvida a Diretoria de Apoio Jurídico-Previdenciário da FUNAPE;
 
 III - [redação anterior não preservada na fonte]
 
 § 2º Até a efetiva implantação do Conselho de Administração da FUNAPE, as decisões definitivas sobre o recurso de que trata este artigo serão proferidas pelo Diretor-Presidente da FUNAPE.
+
+Art. 59-B. Salvo no caso de direito adquirido, não é permitido o recebimento conjunto dos seguintes benefícios:
+
+I - mais de uma aposentadoria à conta do FUNAFIN, salvo as decorrentes dos cargos legalmente acumuláveis previstos na Constituição Federal;
+
+II - aposentadoria com abono de permanência;
+
+III - mais de uma pensão deixada por cônjuge, salvo as acumulações legais previstas na Constituição Federal;
+
+IV - mais de uma pensão deixada por companheiro ou companheira, salvo as acumulações legais previstas na Constituição Federal;
+
+V - mais de uma pensão deixada por segurados distintos, na condição de cônjuge, companheiro ou companheira.
+
+Parágrafo único. No caso dos incisos III, IV e V deste artigo é facultado ao dependente optar pela pensão mais vantajosa.
 
 **TÍTULO IV**
 
@@ -1198,6 +1300,8 @@ II - de proventos ou de pensões oriundas dos cofres públicos estaduais, das au
 
 § 3º Os segurados do Sistema de Previdência Social dos Servidores do Estado de Pernambuco que não estiverem, na forma da lei, percebendo remuneração oriunda dos cofres públicos do Estado, de suas autarquias e fundações públicas, excetuado o disposto nos §§ 3º e 4º do art. 1º desta Lei Complementar, poderão continuar a contribuir para o fundo ao qual estiverem vinculados em montantes equivalentes àqueles que seriam recolhidos como contribuições do segurado e do Estado, ou das autarquias e fundações públicas estaduais.
 
+§ 4º Os segurados de que trata o parágrafo anterior só contarão tempo para fins de obtenção do benefício de aposentadoria, se houver comprovação de recolhimento de contribuição previdenciária durante o período em que não estiverem percebendo remuneração oriunda dos cofres públicos do Estado, de suas autarquias e fundações públicas.
+
 Art. 73. O sujeito passivo das contribuições de que trata esta Lei Complementar terá direito, ressalvado o disposto no § 3º, do art. 72, independentemente de prévio protesto, à restituição total ou parcial do tributo, nos seguintes casos:
 
 I - cobrança ou pagamento espontâneo de tributo indevido ou maior do que o devido, em face do disposto nesta Lei Complementar; e
@@ -1252,9 +1356,9 @@ Art. 79. Cada um dos Poderes do Estado, os órgãos autônomos, as autarquias e 
 
 I - pela retenção na fonte, na forma prevista no § 1º do art. 69 desta Lei Complementar, na qualidade de responsável tributário e contribuinte substituto do segurado e pensionista, por ocasião da ocorrência do seu fato gerador, da parcela, em espécie, da remuneração, proventos e pensões, a qualquer título, inclusive dos subsídios, oriunda dos cofres públicos estaduais, das autarquias e das fundações públicas, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, oriunda dos órgãos e entidades cessionários, correspondente à contribuição do segurado ativo por este devidas, na forma desta Lei Complementar, aos fundos por ela criados;
 
-II - [redação anterior não preservada na fonte]
+II - pelo recolhimento tempestivo, em espécie, aos Fundos criados por esta Lei Complementar, das contribuições dos segurados e pensionistas retidas na forma prevista no inciso anterior, devendo o seu recolhimento ser efetuado, impreterivelmente, até 30 (trinta) dias contados da ocorrência do fato gerador, sob pena de responsabilidade, na forma desta Lei Complementar e sem prejuízo das demais penalidades cabíveis; e
 
-III - [redação anterior não preservada na fonte]
+III - pelo recolhimento tempestivo, em espécie, na forma prevista no § 1º do art. 76 desta Lei Complementar, das contribuições devidas pelo Estado, por suas autarquias e fundações públicas, bem como, nos termos dos §§ 3º, 4º e 5º do art. 1º desta Lei Complementar, dos órgãos e entidades cessionários, aos Fundos por ela criados, devendo o seu recolhimento ser efetuado, impreterivelmente, no mês subseqüente da ocorrência do fato gerador, sob pena de responsabilidade, na forma desta Lei Complementar e sem prejuízo das demais penalidades cabíveis.
 
 § 1º Os recolhimentos de que trata o _caput_ deste artigo dar-se-ão na forma, modo e local previstos em decreto do Poder Executivo.
 
@@ -1283,6 +1387,22 @@ e) (SUPRIMIDA) (Revogado)
 f) (SUPRIMIDA) (Revogado)
 
 Parágrafo único. (SUPRIMIDO) (Revogado)
+
+Art. 80-A. As contribuições devidas pelos Poderes do Estado, órgãos autônomos, autarquias e fundações públicas, órgãos e entidades cessionários e não repassadas aos Fundos criados por esta Lei Complementar até o seu vencimento, incluídas ou não em notificação de débito, depois de apuradas e confessadas, poderão ser objeto de acordo, mediante termo administrativo específico, para pagamento parcelado em pecúnia, observado os seguintes critérios para preservação do equilíbrio financeiro e atuarial do sistema:
+
+I - previsão, em cada acordo de parcelamento, do número máximo de 60 (sessenta) contribuições mensais, iguais e sucessivas, sendo o fracionamento para cada competência em atraso de, no máximo, quatro parcelas;
+
+II - consolidação do montante devido até a data da efetiva formalização do acordo de parcelamento com a utilização da atualização monetária e multa prevista nos arts. 81 e 81-A desta Lei Complementar;
+
+III - por ocasião do pagamento, aplicação de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia-SELIC, prevista em lei, acumulada mensalmente, calculados a partir do 1º dia do mês da concessão do parcelamento até o mês anterior ao do pagamento e de 1% (um por cento) relativamente ao mês do pagamento, a fim de preservar o valor real do montante parcelado.
+
+§ 1° Não poderão ser objeto do acordo de que trata o caput, as contribuições descontadas dos segurados ativos, inativos e pensionistas.
+
+§ 2º O acordo do parcelamento deverá ser acompanhado de demonstrativo que discrimine, por competência, os valores originários, as atualizações, os juros e o valor total consolidado.
+
+§ 3º O vencimento da 1ª parcela dar-se-á, no máximo, até o último dia útil do mês subseqüente ao da assinatura do acordo de que trata o _caput_ deste artigo.
+
+§ 4º Será admitido o reparcelamento por uma única vez.
 
 **CAPÍTULO V**
 
