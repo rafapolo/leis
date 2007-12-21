@@ -1216,7 +1216,9 @@ Art. 43 Lei Complementar criará Varas Especializadas em Delitos de Trânsito, p
 
 Art. 44 Lei Complementar criará Vara Especializada em Execução Penal para a Capital do Estado.
 
-Art. 46 [redação anterior não preservada na fonte]
+Art. 45 Parágrafo único (Revogado)
+
+Art. 46 Os cargos de Auditor e de Membros do Ministério Público junto ao Tribunal de Contas constantes do Art. 49, I, estão sujeitos ao cumprimento dos requisitos estabelecidos nos Arts. 95 e 128 da Constituição Federal. § 1º I - II - III - IV - § 2º Os membros do Ministério Público junto ao Tribunal de Contas, bem como o seu Procurador-Chefe, serão nomeados pelo Presidente do Tribunal de Contas.
 
 Art. 48 Anualmente, a Defensoria Pública deverá encaminhar a sua proposta orçamentária ao Poder Executivo Estadual que deverá guardar estrita conformidade com a política econômico-financeira do Governo.
 
