@@ -932,7 +932,7 @@ Seção III Da Fiscalização Financeira, Orçamentária, Operacional e Patrimon
 
 Art. 50. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da adminis- tração direta e indireta, quanto à legalidade, legitimidade, econo- micidade, aplicações das subvenções e renúncia de receitas, será exercida pela Assembleia Legislativa, mediante controle externo e pelo sistema de controle interno de cada Poder.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
 Art. 51. O controle externo, a cargo da Assembleia Legisla- tiva, será exercido com auxílio do Tribunal de Contas do Estado, ao qual compete:
 
@@ -946,7 +946,7 @@ III - apreciar, para fins de registro, a legalidade dos atos de admissão de pes
 
 IV - realizar, por iniciativa própria, da Assembleia Legislativa, de comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patri- monial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, bem assim nas demais entidades referidas no inciso II;
 
-V - [redação anterior não preservada na fonte]
+V - fiscalizar a aplicação de quaisquer recursos repassados pelo Estado mediante convênio, acordo, ajuste ou outros instru- mentos congêneres a município e a entidades públicas ou priva- das.
 
 VI - prestar as informações solicitadas pela Assembleia Legis- lativa ou por qualquer de suas Comissões sobre a fiscalização con- tábil, financeira, orçamentária, operacional ou patrimonial e, de igual modo, sobre resultados de auditorias e inspeções realizadas;
 
@@ -960,9 +960,9 @@ IX - sustar, se não atendido, a execução do ato impugnado, comunicando a deci
 
 X - representar ao Poder competente sobre irregularidades ou abusos apurados;
 
-XI - [redação anterior não preservada na fonte]
+XI - fiscalizar a distribuição das quotas-partes pertencentes aos Municípios, provenientes do imposto sobre operações relati- vas à circulação de mercadorias e sobre prestação de serviços de transporte interestadual e intermunicipal e de comunicação e do imposto sobre a propriedade de veículos automotores, instituídos e arrecadados pelo Estado, promovendo a publicação oficial dos índices e valores.
 
-XII - [redação anterior não preservada na fonte]
+XII - exercer outras atribuições previstas nesta Constituição, especificamente o disposto no Art. 172, incisos I a XI, e seus pa- rágrafos.
 
 § 1° No caso de contrato, o ato de sustação será adotado diretamente pela Assembleia Legislativa, que solicitará, de ime- diato, ao Poder Executivo as medidas cabíveis.
 
@@ -1007,6 +1007,10 @@ IV - (Revogado)
 IV - O sexto mediante escolha da Assembleia Legislativa; (In- cluído pela Emenda Constitucional n° 32, de 9 de janeiro de 2001)
 
 V - O sétimo por escolha do Governador, com a aprovação da Assembleia Legislativa, dentre os membros do Ministério Público junto ao Tribunal de Contas, por este indicado mediante uma lista tríplice segundo os critérios da antiguidade e merecimento. (In- cluído pela Emenda Constitucional n° 32, de 9 de janeiro de 2001)
+
+§ 4° Os Conselheiros do Tribunal de Contas do Estado terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça, aplican- do-se- lhes, quanto à aposentadoria e pensão, as normas cons- tantes do art. 40 da Constituição Federal
+
+§ 5° O Auditor, quando em substituição a Conselheiro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Direito de última entrância.
 
 Art. 53. Os Poderes Legislativo, Executivo e Judiciário man- terão, de forma integrada, sistema de controle interno com a finalidade de:
 
@@ -1516,9 +1520,21 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 101. Aplica-se ao Ministério Público, no que couber, o disposto no art. 72, incisos IV e VIII.
 
-Art. 102 [redação anterior não preservada na fonte]
+Art. 102. Os membros do Ministério Público junto à Justiça Militar integram o quadro único do Ministério Público Estadual.
+
+Art. 102-A. O Ministério Público junto ao Tribunal de Contas é essencial à função de controle externo exercida pelo Estado, aplicando-se aos seus membros as disposições desta seção perti- nentes a direitos, vedações e forma de investidura.
 
 88 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+§ 1° Ao Ministério Público junto ao Tribunal de Contas, apli- cam-se os princípios institucionais da unidade, da indivisibilidade e da independência funcional.
+
+§ 2° Os Procuradores do Ministério Público junto ao Tribunal de Contas formarão lista tríplice dentre seus integrantes, na forma da Lei Orgânica do Tribunal, para escolha de seu Procurador-Geral, que será nomeado pelo Governador do Estado, para mandato de dois anos, permitida uma recondução.
+
+§ 3° O Chefe do Ministério Público junto ao Tribunal de Contas é o seu Procurador-Geral, que tem tratamento protocolar, direitos e prerrogativas correspondentes aos de cargo de Conse- lheiro do Tribunal.
+
+§ 4° Aos Membros do Ministério Público junto ao Tribunal de Contas, são asseguradas as mesmas garantias, prerrogativas e impedimentos dos Procuradores de Justiça.
+
+§ 5° As atribuições do Ministério Público junto ao Tribunal de Contas serão estabelecidas na Lei Orgânica do Tribunal.
 
 Seção II Da Procuradoria Geral do Estado
 
@@ -2230,7 +2246,7 @@ VII - celebrar convênios, acordos, contratos e outros ajustes de interesse do M
 
 VIII - praticar todos os demais atos previstos em lei.
 
-IX - [redação anterior não preservada na fonte]
+IX - prestar, anualmente, ao Tribunal de Contas do Estado, dentro de sessenta dias após a abertura da sessão legislativa mu- nicipal, as contas referentes ao exercício anterior.
 
 Art. 159. Perderá o mandato o Prefeito que vier a assumir outro cargo na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público, nos termos da Consti- tuição Federal.
 
@@ -2304,7 +2320,7 @@ II - tratar-se de entidade componente da administração direta ou indireta do M
 
 Seção VII Da Fiscalização Contábil, Financeira e Orçamentária do Município
 
-Art. 171 [redação anterior não preservada na fonte]
+Art. 171. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial dos Municípios e de todas as entidades de sua administração direta, indireta e fundacional, quanto à legalidade, legitimidade, economicidade, aplicações das subvenções e renúncia de receitas, será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
 
 132 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
@@ -2318,11 +2334,15 @@ III -; (Revogado)
 
 IV -. (Revogado)
 
+§ 1° O controle externo da Câmara Municipal será exercido com o auxílio do Tribunal de Contas do Estado.
+
 § 2º: (Revogado)
 
 I -; (Revogado)
 
 II -. (Revogado)
+
+§ 2° O parecer prévio, emitido pelo Tribunal de Contas do Estado, sobre as contas que o Prefeito deve prestar anualmente, só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal.
 
 § 3°. (Revogado)
 
@@ -2330,11 +2350,17 @@ II -. (Revogado)
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 133
 
+e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
+
+§ 4° É vedada a criação de Tribunais, Conselhos ou órgãos de contas municipais.
+
+§ 5° Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Município res- ponda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
+
 Art. 172. Ao Tribunal de Contas do Estado, no âmbito do controle externo do Município, além das atribuições previstas nesta Constituição, compete:
 
-I - [redação anterior não preservada na fonte]
+I - apreciar as contas prestadas anualmente pelos Prefeitos Municipais, mediante parecer prévio;
 
-II - [redação anterior não preservada na fonte]
+II - julgar as contas de qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais os Municípios respondam ou que, em nome destes, assuma obri- gações de natureza pecuniária, bem como daqueles que derem causa a perda, a extravio ou a outra irregularidade de que resulte dano ao erário;
 
 III - julgar as contas prestadas anualmente pelo Presidente das Câmaras Municipais;
 
@@ -2342,23 +2368,31 @@ IV - realizar, por iniciativa própria ou por solicitação da
 
 134 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-V - [redação anterior não preservada na fonte]
+Câmara Municipal, de comissão técnica ou de inquérito, auditorias, inspeções ou acompanhamentos de natureza contábil, financeira, orçamentária, operacional ou patrimonial nas unidades admi- nistrativas dos Poderes Legislativo e Executivo, e demais órgãos e entidades referidas no inciso II;
 
-VI - [redação anterior não preservada na fonte]
+V - fiscalizar a aplicação de quaisquer recursos repassados pelo Município mediante convênio, acordo, ajuste ou outros ins- trumentos congêneres, a qualquer entidade pública ou privada;
 
-VII - [redação anterior não preservada na fonte]
+VI - prestar as informações solicitadas pelas Câmaras Muni- cipais, por qualquer de suas comissões, sobre a fiscalização con- tábil, financeira, orçamentária, operacional e patrimonial, e sobre resultados de auditorias e inspeções realizadas;
+
+VII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Po- der Público Municipal, excetuadas as nomeações para cargo de provimento em comissão, bem como a legalidade das concessões de aposentadorias, reformas e pensões a servidores públicos mu- nicipais, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;
 
 VIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;
 
-IX - [redação anterior não preservada na fonte]
+IX - assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
 
 X - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara Municipal;
 
-§ 1° [redação anterior não preservada na fonte]
+XI - representar ao Poder competente sobre irregularidades ou abusos apurados.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 1° No caso de contrato, o ato de sustação será adotado diretamente pela Câmara Municipal, que solicitará, de imediato, ao Poder Executivo, as medidas cabíveis.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 2° Se a Câmara Municipal, ou o Poder Executivo Munici- pal, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal de Contas do Estado decidirá a respeito.
+
+§ 3° As decisões do Tribunal de Contas do Estado de que resulte imputação de débito ou multa terão eficácia de título executivo.
+
+§ 4° O Tribunal de Contas do Estado comunicará à Câmara Municipal a remessa, ou sua falta, das contas a que se refere o inciso I deste artigo.
+
+§ 5° O Tribunal de Contas do Estado, no exercício da com- petência de que trata o inciso IV deste artigo, e para assegurar a eficácia do controle externo, procederá à tomada de contas do Prefeito Municipal e do Presidente da Câmara, quando não apre- sentadas no prazo da lei.
 
 136 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
