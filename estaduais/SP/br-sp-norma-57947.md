@@ -1,8 +1,8 @@
 # LEI Nº 12.058, DE 26 DE SETEMBRO DE 2005
 
-### _Institui isenções do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui isenções do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações - ICMS_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
