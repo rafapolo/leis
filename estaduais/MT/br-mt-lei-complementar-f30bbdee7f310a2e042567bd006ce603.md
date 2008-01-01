@@ -134,6 +134,14 @@ Parágrafo único Os demais requisitos para o ingresso e o desenvolvimento do se
 
 § 1º A publicação do resultado do concurso deverá ser efetivado no prazo máximo de 30 (trinta) dias após a realização do mesmo. **_(Renumerado de p. único para § 1º pela LC_** [**_298/08_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/c6aec5b50bee1fa3042573cb0065083e?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20298%2C%20DE%2007)**_)_**
 
+§ 2º O concurso público e as vagas estabelecidas no edital poderão ser dispostas por região ou municípios pólos, a critério da Administração Pública. **__**
+
+§ 3º A Administração Pública, observando-se estritamente a ordem classificatória e a pontuação obtida no certame, quando não forem preenchidas todas as vagas existentes em determinada região ou município pólo poderá aproveitar os candidatos classificados e excedentes dos demais pólos. **__**
+
+§ 4º O aproveitamento dos candidatos classificados e excedentes de que trata o § 3° se dará por convocação publicada em Diário Oficial. **__**
+
+§ 5º O candidato que opta por assumir vagas em outros municípios ou região pólo que eventualmente tiver vagas não preenchidas, automaticamente, será considerado desistente de assumir na região ou município pólo opção para qual se inscreveu para o concurso. **__**
+
 **Art. 15**. O concurso público terá validade de até 02 (dois) anos, podendo ser prorrogada uma única vez, por igual período.
 
 § 1º O prazo de validade do concurso e as condições de sua realização serão fixados em edital que será publicado no Diário Oficial do Estado. **__**
