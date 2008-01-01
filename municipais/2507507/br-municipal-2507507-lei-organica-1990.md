@@ -342,6 +342,7 @@ IV - o domicílio eleitoral na circunscrição;
 V - a filiação partidária;
 VI - a idade mínima de dezoito anos;
 VII - ser alfabetizado.
+
 § 2º A Câmara Municipal de João Pessoa poderá, obedecidas as diretrizes do parágrafo
 anterior, amparada por informações técnicas, elevar o número de vagas até o limite estabelecido
 pelo art. 29, inciso IV da CF/88, a partir de 2025, obedecendo ao princípio da anterioridade
