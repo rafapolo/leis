@@ -308,6 +308,12 @@ Art. 154 [redação anterior não preservada na fonte]
 
 Seção II Da Cultura
 
+Art. 157 [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
+
+VI - [redação anterior não preservada na fonte]
+
 Art. 161. Fica criado o Conselho Estadual de Cultura, cujas estruturação, organização e atribuições serão definidas em Lei.
 
 Seção III Do Desporto
