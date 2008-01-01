@@ -3110,6 +3110,7 @@ Art.- 13-C - Para a próxima Legislatura, a iniciar-se na data de 1º de janeiro
 nove) Vereadores, observado o critério populacional, nos termos da previsão
 constante do Art. 29, da Constituição da República Federativa do Brasil, com nova
 redação dada pela Emenda nº 58, de 23/09/2009 e, do Art. 10 desta Lei Orgânica,
+
 Art. 14. A Câmara Municipal do Recife funcionará em regime extraordinário no
 período de 6 a 31 de julho de 2020.
 Parágrafo único. O funcionamento de que trata o caput implica cancelamento do
