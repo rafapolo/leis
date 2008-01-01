@@ -1946,6 +1946,8 @@ Art. 122 A defesa do autuado deverá, desde logo, indicar as provas que desejar 
 
 Parágrafo único. O recurso será interposto, perante a autoridade que tiver proferido a decisão administrativa, no prazo de quinze dias contados da intimação.
 
+**Art. 125** Da decisão proferida no julgamento de autuações administrativas caberá recurso para o CONSEMA no prazo de 20 (vinte) dias contados da intimação do autuado. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 Art. 125 Da decisão proferida no julgamento de autuações administrativas caberá recurso para o CONSEMA no prazo de 20 (vinte) dias contados da intimação do autuado, condicionada a apreciação do recurso ao depósito de 10% (dez por cento) do valor da multa em conta específica do FEMAM.
