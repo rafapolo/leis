@@ -378,6 +378,8 @@ V - nome dos agentes responsáveis pela apreciação dos pedidos.
 
 **DO REGISTRO DE PESSOAS FÍSICAS E JURÍDICAS**
 
+**Art. 26** É obrigatória a inscrição no Cadastro de Consumidores de Matéria-Prima de Origem Florestal – CC–SEMA, junto à SEMA, das pessoas físicas e jurídicas que extraiam, coletem, beneficiem, transformem, industrializem, comercializem e consumam produtos, subprodutos ou matéria-prima proveniente da exploração de vegetação primária e de formações florestais vinculadas à reposição florestal obrigatória. **__**
+
 **Redação original.**
 
 **Art. 26** É obrigatória a inscrição no Cadastro de Consumidores de Matéria-Prima de Origem Florestal – CC – SEMA, junto à SEMA, das pessoas físicas e jurídicas que extraiam, coletem, beneficiem, transformem, industrializem, comercializem, armazenem e consumam produtos, subprodutos ou matéria-prima originária de qualquer formação florestal.
@@ -391,6 +393,8 @@ V - nome dos agentes responsáveis pela apreciação dos pedidos.
 **Redação original.**
 
 **Parágrafo único.** A inscrição do CC-SEMA, e sua renovação anual, é condição obrigatória para o exercício de suas atividades no Estado de Mato Grosso, não os desobrigando do cumprimento da legislação ambiental e demais exigências legais.
+
+§ 3º Entende-se por vegetação primária aquela de máxima expressão local com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos ou ausentes a ponto de não afetar significativamente suas características originais de estrutura e espécie. **__**
 
 **Art. 27** Ficam isentas de inscrição nos CC–SEMA as pessoas físicas e jurídicas:
 
@@ -727,6 +731,8 @@ XVI - carvão.
 § 2º A Guia Florestal somente será fornecida após o cumprimento da reposição florestal, nos casos em que esta é exigida.
 
 § 3º Ficam dispensadas do uso da Guia Florestal as remessas de lenha para uso próprio e doméstico em quantidade inferior a 1 (um) metro estéreo e todo material lenhoso proveniente de erradicação de culturas, pomares ou de poda de arborização urbana.
+
+§ 4º Para os empreendimentos isentos na forma do inciso III, Art. 27, deverá conter na nota fiscal em seu campo de observação a isenção instituída por esta lei complementar. **__**
 
 I - plantio ou reflorestamento de espécies exóticas, bem como dos produtos e subprodutos beneficiados desta mesma origem;
 
