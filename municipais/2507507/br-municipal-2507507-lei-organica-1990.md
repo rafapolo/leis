@@ -190,6 +190,7 @@ VIII - fixar, fiscalizar e cobrar tarifas ou preços públicos;
 IX - dispor sobre organização, administração e execução dos serviços locais;
 X - dispor sobre administração, utilização e alienação dos bens públicos;
 XI - organizar o quadro e estabelecer o regime jurídico dos servidores públicos;
+
 XII - organizar e prestar, diretamente, ou sob regime de concessão ou permissão, os serviços
 públicos;
 XIII - planejar o uso e ocupação do solo em seu território;
@@ -363,6 +364,7 @@ Das Atribuições da Câmara Municipal
 Art. 13 Compete à Câmara Municipal, com a sanção do Prefeito, não exigida esta para o
 disposto no art. 14, desta lei, dispor sobre todas as matérias de competência do Município e,
 especialmente:
+
 I - legislar sobre tributos municipais;
 II - autorizar isenções e anistias fiscais e a remissão de dívidas;
 III - votar o orçamento anual e o plurianual de investimentos, bem como autorizar a abertura de
@@ -377,29 +379,36 @@ IX - autorizar a alienação de bens imóveis;
 X - autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo;
 XI - criar, transformar e extinguir cargos, empregos ou funções públicas e fixar a remuneração
 da administração direta, autárquica e fundacional;
+
 XII - criar, estruturar e conferir atribuições a Secretários ou Diretores equivalentes e órgãos da
 administração pública;
 Câmara Municipal | Lei Orgânica do Município 16
 XIII - aprovar as diretrizes gerais de desenvolvimento urbano, o Plano Diretor de
 Desenvolvimento Integrado, a legislação de controle de uso, de parcelamento e de ocupação do
 solo urbano;
+
 XIV - autorizar acordos com entidades públicas ou particulares e consórcios com outros
 Municípios;
 XV - delimitar o perímetro urbano e o de expansão urbana;
+
 XVI - autorizar a alteração da denominação própria de vias e logradouros públicos;
 XVII - estabelecer normas urbanísticas, particularmente as relativas a zoneamento e loteamento;
 XVIII - aprovar o Código de Obras e de Edificações;
+
 XIX - legislar sobre a criação, organização e funcionamento de Conselhos e Comissões.
+
 Parágrafo único. As sessões plenárias da Câmara Municipal serão abertas com a expressão “em
 nome de Deus “ e com a leitura de um trecho Bíblico.
 Art. 14 Compete privativamente à Câmara Municipal exercer as seguintes atribuições, dentre
 outras:
 I - eleger sua Mesa, bem como destituí-la, na forma regimental;
+
 II - elaborar o Regimento Interno;
 III - organizar os serviços administrativos internos e prover os cargos respectivos;
 IV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção
 dos cargos, empregos e funções de seus serviços e a iniciativa de lei para fixação da respectiva
 remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
+
 V - conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores;
 VI - autorizar o Prefeito a ausentar-se do Município, por mais de vinte dias, por necessidade do
 serviço;
@@ -436,17 +445,22 @@ XVIII - julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos 
 XIX - fiscalizar e controlar os atos do Poder Executivo, incluídos os da Administração Indireta,
 acompanhando sua gestão e avaliando seu resultado operacional, com o auxílio do Tribunal de
 Contas do Estado ou órgão equivalente, sempre que solicitado;
+
 XX - fixar, observado o que dispõe os artigos 37, XI, 39, § 4º, 150, II, 153, III e 153, § 2º, I da
 Constituição Federal, a remuneração dos Vereadores, em cada legislatura para a subsequente;
+
 Câmara Municipal | Lei Orgânica do Município 18
 XXI - fixar, observado o que dispõe os arts. 37, XI, 39, § 4º, 150, II, 153, III e 153, § 2º, I da
 Constituição Federal, em cada legislatura para a subsequente, a remuneração do Prefeito e do
 Vice-Prefeito;
+
 XXII - fixar para cada exercício financeiro, a remuneração dos Secretários Municipais,
 atendidas as disposições dos artigos 37, inciso XI, 39, § 4º, 150, II, 153, III e 153, § 2º, I da
 Constituição Federal;
+
 XXIII - zelar pela preservação de sua competência legislativa em face da atribuição normativa
 dos outros Poderes.
+
 Art. 15 À Câmara Municipal, observando o disposto nesta Lei Orgânica, compete elaborar seu
 Regimento Interno, dispondo sobre sua organização, política e provimento de cargos e de seus
 serviços e, especialmente, sobre:
@@ -572,14 +586,17 @@ público relevante.
 § 6º Na sessão legislativa extraordinária, a Câmara somente deliberará sobre a matéria para a
 qual foi convocada, ressalvada a hipótese do § 5º deste artigo, vedado o pagamento de parcela
 indenizatória, em razão da convocação.
+
 § 7º Havendo medidas provisórias em vigor na data de convocação extraordinária da Câmara,
 serão elas automaticamente incluídas na pauta da convocação.
+
 § 8º Não se considera recondução a eleição para o mesmo cargo em legislaturas diferentes,
 ainda que sucessivas.
 SEÇÃO V
 Das Comissões
 Art. 26 A Câmara terá comissões permanentes e especiais.
 § 1º Às comissões, em razão da matéria de sua competência, cabe:
+
 I - discutir e votar projeto de lei que dispensar, na forma do Regimento Interno, a competência do
 Plenário, salvo se houver recurso de um décimo (1/10) dos membros da Casa;
 II - realizar audiências públicas com entidades da sociedade civil;
@@ -594,6 +611,7 @@ Administração Indireta;
 VII - Requisitar ao Tribunal de Contas do Estado ou órgão equivalente, que proceda, em prazo
 determinado, às inspeções e auditorias necessárias à apuração de denúncias de irregularidades
 em órgãos e entidades da administração municipal.
+
 § 2° As comissões especiais, criadas por deliberação do Plenário, serão destinadas ao estudo de
 assuntos específicos e à representação da Câmara em congressos, solenidades ou outros atos
 públicos;
@@ -618,34 +636,46 @@ III - leis ordinárias;
 IV - decretos legislativos;
 V - resoluções;
 VI - medidas provisórias.
+
 Câmara Municipal | Lei Orgânica do Município 24
 § 1º Em caso de relevância e urgência, o Prefeito poderá adotar medidas provisórias, com força
 de lei, devendo submetê-las de imediato à Câmara Municipal, que, estando em recesso, será
 convocada extraordinariamente para se reunir no prazo de 5 (cinco) dias.
+
 § 2º Medida provisória que implique instituição ou majoração de impostos só produzirá efeitos
 no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que
 foi editada.
+
 § 3º As medidas provisórias perderão eficácia, desde a edição, se não forem convertidas em lei
 no prazo de 60 (sessenta) dias, prorrogável uma vez, por igual período, devendo a Câmara
 Municipal disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes.
+
 § 4º O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória,
 suspendendo-se durante os períodos de recesso da Câmara.
+
 § 5º A deliberação sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o
 atendimento de seus pressupostos constitucionais.
+
 § 6º Se a medida provisória não for apreciada em até 45 (quarenta e cinco) dias contados de sua
 publicação, entrará em regime de urgência, ficando sobrestadas, até que se ultime a votação,
 todas as demais deliberações legislativas.
+
 § 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no
 prazo de 60 (sessenta dias), contado de sua publicação, não tiver a sua votação encerrada.
+
 § 8º Caberá à comissão de Constituição e Justiça examinar as medidas provisórias e sobre elas
 emitir parecer, antes de serem apreciadas pelo plenário.
+
 § 9° É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido
 rejeitada ou que tenha perdido sua eficácia por decurso de prazo.
+
 § 10 Não editado o decreto legislativo a que se refere o § 3º até 60 (sessenta) dias após a
 rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e
 decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas.
+
 § 11 Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta
 manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto.
+
 Câmara Municipal | Lei Orgânica do Município 25
 SUBSEÇÃO II
 Das Emendas à Lei Orgânica Municipal
@@ -767,11 +797,13 @@ instituídos em lei.
 Parágrafo único. O controle externo será exercido pela Câmara, com o auxílio do Tribunal de
 Contas do Estado ou órgão equivalente, e compreenderá a apreciação das Contas do Prefeito e
 o julgamento das contas da Mesa da Câmara.
+
 Art. 43 As contas do Prefeito e da Mesa da Câmara serão enviadas ao Tribunal de Contas do
 Estado ou órgão equivalente até o dia 31 de março, devendo, a partir desta data, durante no
 mínimo 60 (sessenta dias), uma das vias permanecer à disposição, na Câmara e no Tribunal,
 para exame e apreciação de qualquer contribuinte, que poderá questionar sua legalidade, nos
 termos da lei. As referidas contas se comporão de:
+
 I - demonstrações contábeis, orçamentárias da Administração direta e indireta, inclusive dos
 fundos especiais e das fundações instituídas ou mantidas pelo Poder Público;
 Câmara Municipal | Lei Orgânica do Município 29
@@ -785,6 +817,7 @@ demonstrado.
 Art. 44 Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize,
 arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos ou pelos quais o
 Município responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
+
 § 1º O tesouro do Município fica obrigado à apresentação de boletim diário de tesouraria, que
 será afixado em local próprio na sede da Prefeitura Municipal.
 § 2º Os demais agentes municipais apresentarão as suas respectivas prestações de contas até o dia
@@ -793,10 +826,13 @@ Art. 45 As contas do Prefeito, prestadas anualmente, serão julgadas pela Câmar
 (sessenta) dias após o recebimento do parecer prévio do Tribunal de Contas do Estado ou órgão
 equivalente, considerando-se julgadas nos termos das conclusões desse parecer, se não houver
 deliberação dentro desse prazo.
+
 § 1º Somente por decisão de dois terços dos membros da Câmara Municipal deixará de
 prevalecer o parecer emitido pelo Tribunal de Contas do Estado ou órgão equivalente.
+
 § 2º As contas da Câmara Municipal serão julgadas pelo Tribunal de Contas do Estado ou órgão
 equivalente, a que for atribuída essa incumbência.
+
 SUBSEÇÃO II
 Do Controle Interno Integrado
 Art. 46 Os poderes Executivo e Legislativo manterão, de forma integrada, um sistema de controle
@@ -812,6 +848,7 @@ direitos e haveres do Município.
 Parágrafo único. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer
 irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas do Estado ou órgão
 equivalente, sob pena de responsabilidade solidária.
+
 SUBSEÇÃO III
 Do Exame Público das Contas Municipais
 Art. 47 Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na
@@ -1082,15 +1119,18 @@ V - a administração é obrigada a fornecer a qualquer interessado, no prazo pr
 federal, certidão de atos, contratos, decisões ou pareceres que não tenham sido previamente
 declarados sigilosos, sob pena de responsabilidade da autoridade ou do servidor que negar ou
 retardar a sua expedição;
+
 VI - as entidades da administração descentralizada ficam sujeitas aos princípios fixados neste
 capítulo, quanto à publicidade de seus atos e à prestação de suas contas, além das normas
 estatuídas em leis;
 VII - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os
 requisitos estabelecidos em lei, assim como aos estrangeiros na forma da lei;
+
 VIII - a investidura em cargo ou emprego público depende de aprovação prévia em concurso
 público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo
 ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão,
 declarado em lei de livre nomeação e exoneração;
+
 Câmara Municipal | Lei Orgânica do Município 39
 IX - o prazo de validade do concurso público será de até dois (02) anos, prorrogável uma vez por
 igual período;
@@ -1105,6 +1145,7 @@ termos da Lei Complementar nº 135, de 04 de junho de 2010;
 XII - é garantido ao servidor público civil o direito à associação sindical;
 XIII - o direito de greve será exercido nos termos e nos limites definidos em lei federal
 específica;
+
 XIV - a lei reservará percentual dos cargos e empregos públicos, nunca inferior a 5% (cinco por
 cento), para as para as pessoas portadoras de deficiências físicas e definirá os critérios de
 admissão;
@@ -1113,24 +1154,30 @@ temporária de excepcional interesse público;
 XVI - a remuneração dos servidores públicos e o subsídio de que trata o § 4° do art. 77, somente
 poderão ser fixados ou alterados por lei específica, observada a iniciativa privada em cada caso,
 assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;
+
 XVII - Lei poderá estabelecer a relação entre a maior e a menor remuneração dos servidores
 públicos, observados, como limite máximo e no âmbito dos poderes, os valores percebidos como
 remuneração, em espécie, a qualquer título, pelo Prefeito;
+
 XVIII - os vencimentos dos cargos do Poder Legislativo, não poderão ser superiores aos pagos
 pelo Poder Executivo;
 XIX - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito
 de remuneração de pessoal do Serviço Público;
+
 XX - os acréscimos pecuniários percebidos por servidor público não serão computados nem
 acumulados, para fins de concessão de acréscimos ulteriores;
+
 Câmara Municipal | Lei Orgânica do Município 40
 XXI - é vedada a acumulação remunerada de cargos públicos, exceto quando houver
 compatibilidade de horário, observado em qualquer caso o disposto no inciso XVII:
 a) a dois (02) cargos de professor;
 b) a de um cargo de professor com outro técnico ou científico;
 c) a de dois cargos privativos de profissionais de saúde, com profissões regulamentadas.
+
 XXII - a proibição de acumular estende-se a empregos e funções e abrange autarquias,
 fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades
 controladas e mantidas pelo Poder Público;
+
 XXIII - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações
 serão contratados mediante processos de licitação pública que assegure a igualdade de condições
 a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as
@@ -1243,57 +1290,80 @@ CAPÍTULO III
 DOS SERVIDORES PÚBLICOS
 Artigo. 77 O Município instituirá conselho de política de administração e remuneração de
 pessoal, integrado por servidores designados pelos respectivos Poderes.
+
 § 1º A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório
 observará:
 I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada
 carreira;
 II - os requisitos para a investidura;
 III - as peculiaridades dos cargos.
+
 Câmara Municipal | Lei Orgânica do Município 44
 § 2º O membro de Poder, o detentor de mandato eletivo e os Secretários Municipais serão
 remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de
 qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie
 remuneratória, obedecido, em qualquer caso, o disposto no art. 70, XVI e XVII.
+
 § 3º A lei poderá estabelecer a relação entre a maior e a menor remuneração dos servidores
 públicos, obedecido, em qualquer caso, o disposto no art. 70, XVII.
+
 § 4º Os Poderes Executivo e Legislativo publicarão anualmente os valores do subsídio e da
 remuneração dos cargos e empregos públicos.
+
 § 5º Lei disciplinará a aplicação de recursos orçamentários provenientes da economia com
 despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de
 programas de qualidade e produtividade, treinamento e desenvolvimento, modernização,
 reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou
 prêmio de produtividade.
+
 § 6º A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos
 termos do §4º deste artigo.
+
 Art. 78 São direitos dos servidores públicos:
 I - vencimento fixado em lei, sendo vedada sua vinculação para qualquer fim;
+
 II - irredutibilidade de vencimento, salário e remuneração, ressalvado o disposto nos incisos XVI
 e XX do art. 70 e os artigos 39, § 4º, 150, II, 153, III e 153, § 2º, I da Constituição Federal;
+
 III - garantia de remuneração não inferior ao salário mínimo;
+
 IV - décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria;
+
 V - remuneração do trabalho noturno superior à do diurno;
+
 VI - salário-família pago em razão do dependente do servidor de baixa renda, nos termos da lei;
+
 VII - duração do trabalho normal não superior a oito horas diárias e quarenta e quatro
 semanais, facultada a compensação de horários e a redução do expediente, a critério da
 Administração;
+
 Câmara Municipal | Lei Orgânica do Município 45
 VIII - repouso semanal remunerado, preferencialmente aos domingos;
+
 IX - remuneração do serviço extraordinário superior, no mínimo, em cinquenta por cento à do
 normal;
+
 X - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que a remuneração
 normal;
+
 XI - licença à gestante sem prejuízo do emprego e da remuneração, com prazo fixado no art.
 221, § 6º desta lei;
+
 XII - (declarado inconstitucional, em controle concentrado, pelo Tribunal de Justiça da Paraíba);
 XIII - licença-paternidade, nos termos fixados em lei;
+
 XIV - proteção do mercado de trabalho da mulher, mediante incentivos específicos, nos termos
 da lei.
+
 XV - redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e
 segurança;
+
 XVI - proibição de diferença de remuneração, de exercício de funções e de critério de admissão
 por motivo de sexo, idade, cor ou estado civil;
+
 XVII - aposentadoria voluntária, compulsória ou por invalidez, e revisão dos proventos da
 aposentadoria na forma e condições previstas na Constituição da República.
+
 XVIII - o(a) servidor(a) público(a) que tenha filho(a) portador(a) de necessidade especial, que
 esteja sob sua guarda, e cuja deficiência o(a) torne incapaz, que, comprovadamente, necessite de
 assistência permanente, independentemente de estar sob tratamento terapêutico, terá sua carga
@@ -1512,21 +1582,27 @@ empréstimos a seus segurados, na modalidade de consignados, observada regulamen
 específica estabelecida pelo Conselho Monetário Nacional.
 Art. 80 São estáveis, após três anos de efetivo exercício, os servidores nomeados para cargo de
 provimento efetivo em virtude de concurso público.
+
 § 1º O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em
 julgado, mediante processo administrativo, em que lhe seja assegurada ampla defesa, ou
 mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar,
 assegurada ampla defesa.
+
 § 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado e o
 eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a
 indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração
 proporcional ao tempo de serviço.
+
 § 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em
 disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado
 aproveitamento em outro cargo.
+
 §4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de
 desempenho por comissão instituída para essa finalidade.
+
 Art. 81 Nos cargos organizados em carreira, as promoções serão feitas por merecimento e
 antiguidade, alternadamente.
+Parágrafo único. (Revogado)
 Art. 82 Ao funcionário é assegurado o direito de petição, para reclamar, requerer, representar,
 pedir reconsideração e recorrer, desde que o faça dentro das normas de urbanidade e em termos,
 vedado à autoridade negar conhecimento à petição devidamente assinada, devendo decidi-lo no
@@ -1610,37 +1686,49 @@ Federal 8.666 de 1993;
 c) investidura;
 d) doação, permitida exclusivamente para outro órgão ou entidade da administração pública, de
 qualquer esfera de governo, ressalvado o disposto nas alíneas f e h;
+
 e) venda a outro órgão ou entidade da administração pública, de qualquer esfera de governo;
+
 f) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação ou
 permissão de uso de bens imóveis residenciais construídos, destinados ou efetivamente utilizados
 no âmbito de programas habitacionais ou de regularização fundiária de interesse social
 desenvolvidos por órgãos ou entidades da administração pública;
+
 g) procedimentos de legitimação de posse de que trata o art. 29 da Lei nº 6.383, de 7 de
 dezembro de 1976, mediante iniciativa e deliberação dos órgãos da Administração Pública em
 cuja competência legal inclua-se tal atribuição;
+
 h) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação ou
 permissão de uso de bens imóveis de uso comercial de âmbito local com área de até 250 m²
 (duzentos e cinquenta metros quadrados) e inseridos no âmbito de programas de regularização
 fundiária de interesse social desenvolvidos por órgãos ou entidades da administração pública.
+
 II - quando móveis, dependerá de licitação, esta dispensável nos seguintes casos:
 a) doação, permitida exclusivamente para fins e uso de interesse social, após avaliação de sua
 oportunidade e conveniência sócio-econômica, relativamente à escolha de outra forma de
 alienação;
+
 b) permuta, permitida exclusivamente entre órgãos ou entidades da Administração Pública;
+
 c) venda de ações, que poderão ser negociadas em bolsa, ou de títulos na forma da legislação
 pertinente;
 d) venda de títulos, na forma da legislação pertinente;
 Câmara Municipal | Lei Orgânica do Município 55
+
 e) venda de bens produzidos ou comercializados por órgãos ou entidades da Administração
 Pública, em virtude de suas finalidades;
+
 f) venda de materiais e equipamentos para outros órgãos ou entidades da Administração
 Pública, sem utilização previsível por quem deles dispõe.
+
 § 1º Os imóveis doados com base na alínea “d” do inciso I deste artigo, cessadas as razões que
 justificaram a sua doação, reverterão ao patrimônio da pessoa jurídica doadora, vedada a sua
 alienação pelo beneficiário.
+
 § 2º A Administração também poderá conceder título de propriedade ou de direito real de uso de
 imóveis, dispensada licitação, quando o uso destinar-se a outro órgão ou entidade da
 Administração Pública, qualquer que seja a localização do imóvel.
+
 Art. 94 O uso de bens municipais, por terceiros, poderá ser feito mediante concessão, permissão
 ou autorização, conforme o interesse púbico o exigir.
 Parágrafo único. O Município poderá ceder seus bens a outros entes públicos, inclusive os da
@@ -1663,6 +1751,8 @@ extravio ou danos de bens municipais.
 Câmara Municipal | Lei Orgânica do Município 56
 Art. 98 O Município, preferencialmente à venda ou à doação de bens imóveis, concederá direito
 real de uso, mediante concorrência nos termos da lei.
+
+Parágrafo único. (Revogado)
 CAPÍTULO VIII
 DAS OBRAS E SERVIÇOS PÚBLICOS
 Art. 99 É de responsabilidade do Município, mediante licitação e de conformidade com os
@@ -1753,28 +1843,37 @@ a) propriedade predial e territorial urbana;
 b) transmissão inter-vivos, a qualquer título, por ato oneroso, de bens imóveis, por natureza ou
 acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de
 direitos à sua aquisição;
+c) (Revogado)
 Câmara Municipal | Lei Orgânica do Município 59
 d) serviços de qualquer natureza, não compreendidos no art. 155, II da CF, definidos em lei
 complementar.
+
 II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de
 serviços públicos específicos ou divisíveis, prestados ao contribuinte ou postos à sua disposição;
 III - contribuição de melhoria, decorrente de obras públicas.
 IV - contribuição cobrada de seus servidores, para custeio, em benefício deles, de sistemas de
 previdência e assistência social;
+
 V - contribuição de iluminação pública.
+
 §1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II da
 Constituição Federal, o imposto previsto na alínea ‘a’ do inciso I poderá:
 I - ser progressivo em razão do valor do imóvel; e
 II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel.
+
 §2º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a
 capacidade econômica do contribuinte, facultado à administração tributária, especialmente para
 conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e, nos
 termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+
 §3º As taxas não poderão ter base de cálculo própria de impostos.
+
 §4º A arrecadação e a fiscalização dos tributos municipais são de competência do poder público.
+
 §5º O Município coordenará e unificará serviços de fiscalização e arrecadação de tributos, bem
 como poderá delegar à União, Estados e outros Municípios e deles receber encargos de
 fiscalização tributária.
+
 Art. 110-A Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado ao
 Município:
 I - exigir ou aumentar tributo sem lei que o estabeleça;
@@ -1821,6 +1920,7 @@ o correspondente tributo ou contribuição.
 pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente,
 assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato
 gerador presumido.
+
 Art. 111 A Administração tributária é atividade vinculada, essencial ao Município e deverá estar
 dotada de recursos humanos e materiais necessários ao fiel exercício de sua atribuição,
 principalmente no que se refere a:
@@ -1878,6 +1978,7 @@ Art. 119 A isenção ou imunidade de tributos municipais não alcança Escolas, 
 mantidas por entidades beneficentes, inclusive as religiosas, cujos serviços não se revestirem do
 caráter de gratuidade para os carentes que delas necessitem e, cuja renda não seja integralmente
 revertida para manutenção, melhoria e aplicação desses respectivos serviços.
+Parágrafo único. (Revogado)
 Art. 120 A lei poderá isentar do pagamento de taxas e do imposto sobre Serviços as clínicas ou
 órgãos similares que exerçam a educação para pessoas portadoras de deficiências, desde que o
 estabelecimento educacional reserve, em caráter gratuito e na mesma razão da isenção, vagas
@@ -1904,21 +2005,28 @@ quer da Administração Indireta, com as respectivas metas, incluindo a despesa 
 exercício financeiro subsequente;
 II - orientações para elaboração da lei orçamentária anual;
 III - disposições sobre as alterações na legislação tributária;
+
 IV - autorização para a concessão de qualquer vantagem ou aumento de remuneração, criação
 de cargos ou alterações de estrutura de carreira, bem como a admissão ou contratação de
 pessoal a qualquer título, pelas unidades governamentais da Administração Direta ou Indireta,
 inclusive as fundações instituídas e mantidas pelo Poder Político Municipal, ressalvadas as
 empresas públicas e as sociedades de economia mista, obedecidas as especificações do Art. 127A;
+
 V - equilíbrio entre receitas e despesas;
+
 Câmara Municipal | Lei Orgânica do Município 64
 VI - critérios e forma de limitação de empenho, a ser efetivada nas hipóteses previstas em lei
 federal que estabelece normas gerais de finanças públicas;
+
 VII - disciplinamento das condições para a transferência de recursos para o setor público ou
 privado;
+
 VIII - o Anexo de Metas Fiscais e Anexo de Riscos Fiscais, cujos elementos são estabelecidos em
 lei federal que estabelece normas gerais de finanças públicas;
+
 IX - forma de utilização e montante da Reserva de Contingência, a qual estará contida na lei
 orçamentária anual.
+
 § 3º O orçamento anual compreenderá:
 I - o orçamento fiscal da Administração Direta Municipal, incluindo seus fundos especiais;
 II - os orçamentos das entidades de Administração indireta, inclusive fundações instituídas pelo
@@ -1928,6 +2036,7 @@ detenha a maioria do capital social com direito a voto;
 IV - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados,
 da administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo
 Poder Público.
+
 § 4º As leis orçamentárias a que se refere este artigo deverão incorporar as prioridades e ações
 estratégicas do Programa de Metas e da lei do Plano Diretor Estratégico.
 § 5º As diretrizes do Programa de Metas serão incorporadas ao projeto de lei que visar à
@@ -1958,12 +2067,14 @@ orçamentários originais ou adicionais;
 IV - a realização de operações de créditos que excedam o montante das despesas de capital,
 ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa,
 aprovados pela Câmara Municipal por maioria absoluta;
+
 V - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a destinação de
 recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do
 ensino e para realização de atividades da administração tributária, como determinado, pela
 Constituição Federal e a prestação de garantias às operações de crédito por antecipação de
 receita, previstas no art. 165, § 8º, bem como o disposto no § 4º do art. 167, ambos da
 Constituição Federal;
+
 VI - a abertura de créditos adicionais suplementares ou especiais sem prévia autorização
 legislativa e sem indicação dos recursos correspondentes;
 VII - a concessão ou utilização de créditos ilimitados;
@@ -1974,9 +2085,11 @@ IX - a instituição de fundos especiais de qualquer natureza, sem prévia autor
 Câmara Municipal | Lei Orgânica do Município 66
 X - a transposição, o remanejamento ou a transferência de recursos de uma categoria de
 programação para outra ou de um órgão para outro, sem prévia autorização legislativa;
+
 XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a,
 e II, da CF para a realização de despesas distintas do pagamento de benefícios do regime geral
 de previdência social.
+
 § 1º Os créditos adicionais especiais e extraordinários terão vigência no exercício financeiro em
 que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses
 daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao
@@ -2526,6 +2639,7 @@ participação de todos os segmentos que integram a comunidade escolar.
 IX - valorização dos profissionais da educação escolar, garantidos, na forma da lei, planos de
 carreira para o magistério público municipal, com ingresso exclusivamente por concurso
 público de provas e títulos.
+
 § 2º O Prefeito convocará anualmente a Conferência Municipal de Educação, reunindo todos os
 segmentos e entidades ligados ao setor para avaliação da situação do Município no tocante à
 política de educação, tendo aspecto político e científico.
@@ -2582,6 +2696,7 @@ IV - a criação e o funcionamento do Conselho de Educação no âmbito municipa
 V - as diretrizes do plano municipal de educação.
 Art. 195 É dever do município garantir o atendimento das crianças de zero a cinco anos de
 idade, em creches, pré-escolas e nos locais de moradia.
+
 Parágrafo único. Entende-se por creches um equipamento social com função educacional e de
 guarda, assistência, alimentação, saúde, higiene, atendida por equipes de formação
 interdisciplinar.
@@ -2753,6 +2868,7 @@ subsequente.
 § 4° O Poder Municipal destinará em cada exercício orçamentário um percentual mínimo da
 ordem de 15% do total das receitas próprias e transferidas para o setor de saúde, até que o
 percentual definitivo seja regulado pela Lei Complementar citada no art. 198, § 3º da
+Constituição Federal.
 SEÇÃO V
 Da Previdência e Assistência Social
 Art. 218 O Município, dentro de sua competência, regulará o serviço social, favorecendo e
@@ -2783,6 +2899,7 @@ c) prevenção da violência no ambiente das relações familiares.
 Município, de oferta a todas as famílias que desejarem, da educação especializada e gratuita em
 instituições como creches e pré-escolas para crianças de até cinco anos, bem como o ensino
 universal, obrigatório e gratuito.
+
 § 3° Estende-se ao nascituro, no que couber, os direitos previstos nesta lei para as crianças e
 adolescentes, assegurando, por parte da família, da sociedade e do Estado, com absoluta
 prioridade, e expectativa ao direito à vida, à saúde, à alimentação, à dignidade, ao respeito, à
@@ -2810,6 +2927,7 @@ como o apoio a programas de integração do dependente, na comunidade.
 instituídas pelo Poder Público Municipal, que contam com mais de cem empregados, a criação e
 manutenção de creches destinadas ao atendimento dos filhos menores de cinco anos de seus
 servidores.
+
 § 5º É facultada à mulher nutriz, desde que servidora municipal, a redução de um quarto de sua
 jornada de trabalho durante a fase de amamentação, na forma da lei.
 § 6º Fica assegurada licença maternidade à servidora municipal efetiva, comissionada,
