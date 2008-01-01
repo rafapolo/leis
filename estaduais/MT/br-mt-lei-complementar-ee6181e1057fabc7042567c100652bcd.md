@@ -14,6 +14,8 @@
 
 Parágrafo único. Fica extinta a Fundação de Ensino Superior de Mato grosso – FESMT, juntamente com os cargos que a integram.
 
+**Art. 2º** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 2º A Universidade do Estado de Mato Grosso será mantida pela Fundação Universidade do Estado de Mato Grosso FUNEMAT, entidade sem fins lucrativos e com duração indeterminada.
@@ -25,6 +27,10 @@ Art. 2º A Universidade do Estado de Mato Grosso será mantida pela Fundação U
 **Art. 3º** Passa a integrar a Fundação Universidade do Estado de Mato Grosso, todo o patrimônio da Fundação de Ensino Superior de Mato Grosso – FESMT, tendo em vista as sucessivas alterações efetivadas após a criação do Instituto de Ensino Superior de Cáceres – IESC, pela Lei Municipal nº 703, de 20/07/78, estadualizado pela Lei nº 4.960, de 19/12/85, sob a denominação de Fundação de Centro Universitário de Cáceres – FCUG, alterado pela Lei nº 5.495, de 17/07/89, passando a denominar-se Fundação Centro de Ensino Superior de Cáceres – FCESC, e finalmente, Fundação Centro de Ensino Superior de Mato Grosso – FESMT, através da Lei Complementar nº 14, de 16/01/92.
 
 **Art. 4º** Os servidores estáveis e efetivos da Fundação de Ensino Superior de Mato Grosso – FESMT, serão remanejados para o Quadro de Pessoal da Fundação Universidade do Estado de Mato Grosso – FUNEMT, de acordo com o Plano de Cargos e Salários desta, mediante enquadramento, sem prejuízo dos direitos e vantagens.
+
+**Art. 5º** (V E T A D O) _(revogado)_ **__**
+
+**Art. 6º** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -41,6 +47,8 @@ IV - dos saldos dos exercícios financeiros transferidos para conta patrimonial;
 V - das heranças vacantes, assim declaradas por decisão judicial, no Estado de Mato Grosso;
 
 VI - dos fundos especiais
+
+**Art. 7º** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -61,6 +69,8 @@ VI – as taxas e emolumentos;
 VII – os rendimentos eventuais decorrentes da alienação de bens ou da comercialização de produtos e serviços, incluindo direitos autorias e royalties;
 
 VIII – as rendas de qualquer espécie constituídas a seu favor, por terceiros.
+
+**Art. 8º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6c53f80753eddabe04257479004bd627?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20319%2C%20DE%203)
 
 **Art. 8º** Constituem a estrutura organizacional da FUNEMT:
 
@@ -274,19 +284,27 @@ i) Campus Universitário de Tangará da Serra:
 
 1\. Coordenadoria Regional
 
+**Art. 9º** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 9º Ficam criados os cargos constantes do Anexo I e II desta lei.
 
+**Art. 10** _(revogado)_ **__**
+
 **Redação original:**
 
 Art. 10 Fica o Chefe do Poder Executivo autorizado, mediante decreto regulamentar e sem aumento de despesas, a executar todos os atos necessários à implantação da Fundação Universidade do Estado de Mato grosso – FUNEMT, bem como as transformações e transferências de cargos e funções dentro de sua estrutura organizacional.
+
+**Art. 11** _(revogado)_ **__**
 
 **Redação original.**
 
 Art. 11 As dotações e créditos orçamentários previstos na legislação do estado para a Fundação de Ensino Superior de Mato Grosso – FESMT, nos exercícios de 1993 e 1994, ficam remanejados para a Fundação Universidade do Estado de Mato Grosso – FUNEMT e suplementados se necessário.
 
 Parágrafo único Para assegurar a manutenção da FUNEMT, fica o Poder Executivo obrigado a efetivar repasses mensais, nos termos do art. 246 da Constituição Estadual.
+
+**Art. 12** (V E T A D O) _(revogado)_ **__**
 
 Parágrafo Único (V E T A D O)
 
