@@ -226,27 +226,33 @@ Parágrafo único. A transferência da responsabilidade, nos casos previstos em 
 
 **DA AUTORIZAÇÃO DE DESMATAMENTO E DE EXPLORAÇÃO FLORESTAL**
 
+**Art. 21** A Secretaria de Estado do Meio Ambiente – SEMA poderá autorizar a conversão florestal e/ou, a exploração florestal em propriedades devidamente licenciadas, mediante apresentação de projeto, acompanhado, obrigatoriamente, de um Diagnóstico Ambiental, sempre que o somatório da área a ser explorada no projeto proposto com a área que já foi objeto de supressão vegetal ultrapassar a 1.000 ha (mil hectares). **__**
+
 **Redação original.**
 
 **Art. 21** A SEMA poderá autorizar o desmatamento e a exploração florestal em áreas devidamente licenciadas, mediante a apresentação de projeto com a devida responsabilidade técnica.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Diagnóstico Ambiental mencionado no _caput_ deste artigo deve demonstrar que o empreendimento, mediante a aplicação de medidas mitigadoras elencadas no Diagnostico Ambiental, terão os efeitos de suas atividades reduzidos a níveis aceitáveis. Caso contrário, a apresentação do Estudo de Impacto Ambiental e respectivo Relatório de Impacto Ambiental – EIA/RIMA torna-se obrigatória para a continuidade da análise da licença ambiental requerida. **__**
 
 **Redação original**, § 1º acrescentado pela LC [245/06](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/21fc99cfd5993f4704257187006aec65?OpenDocument#LEICOMPLEMENTAR%20N%C2%BA%20245%2C%20DE%2006%20DE).
 
 § 1º Será exigido diagnóstico ambiental para a conversão florestal de área até 10km² por ano, de propriedade rural de 50km² até 100km², mediante Termo de Referência a ser estabelecido pelo órgão ambiental estadual, que deverá contemplar os meios físico, biológico e socioeconômico.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º VETADO. **__**
 
 **Redação original,** § 2º acrescentado pela LC [245/06](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/21fc99cfd5993f4704257187006aec65?OpenDocument#LEICOMPLEMENTAR%20N%C2%BA%20245%2C%20DE%2006%20DE)**.**
 
 § 2º Será exigido o Estudo de Impacto Ambiental - EIA, nos casos de conversão florestal em propriedades rurais superiores a 100km² ou na conversão anual de área acima de 10km² ou, sempre que julgar necessário, quando se tratar de áreas sensíveis.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A SEMA recomendará ao CONSEMA a dispensa de elaboração de Estudo de Impacto Ambiental e respectivo relatório de Impacto Ambiental EIA/RIMA, se considerar que o empreendimento não cause significativa degradação ao ambiente. **__**
 
 **Redação original**, § 3º acrescentado pela LC [245/06](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/21fc99cfd5993f4704257187006aec65?OpenDocument#LEICOMPLEMENTAR%20N%C2%BA%20245%2C%20DE%2006%20DE).
 
 § 3º Considera-se propriedade rural a somatória de todas as matrículas de áreas contíguas em nome de único proprietário ou sociedade.
+
+§ 4º Para a elaboração do Estudo de Impacto Ambiental e respectivo Relatório de Impacto Ambiental – EIA/RIMA, bem como do Diagnóstico Ambiental, deve ser considerada a área total do projeto proposto, independentemente, dos proprietários ou da relação existentes entre eles. **__**
+
+§ 5º O roteiro previsto para a elaboração do diagnóstico ambiental é composto das seguintes informações: **__**
 
 I - Informações Gerais.
 
