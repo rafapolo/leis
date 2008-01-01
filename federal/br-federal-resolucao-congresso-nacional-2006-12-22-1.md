@@ -320,26 +320,6 @@ Das Áreas Temáticas
 
 Art. 26. O projeto será dividido nas seguintes áreas temáticas, cujos relatórios ficarão a cargo dos respectivos Relatores Setoriais:
 
-I - Infra-Estrutura;
-
-II - Saúde;
-
-III - Integração Nacional e Meio Ambiente;
-
-IV - Educação, Cultura, Ciência e Tecnologia e Esporte;
-
-V - Planejamento e Desenvolvimento Urbano;
-
-VI - Fazenda, Desenvolvimento e Turismo;
-
-VII - Justiça e Defesa;
-
-VIII - Poderes do Estado e Representação;
-
-IX - Agricultura e Desenvolvimento Agrário;
-
-X- Trabalho, Previdência e Assistência Social.
-
 I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
@@ -364,7 +344,33 @@ X - [redação anterior não preservada na fonte]
 
 § 2º O Parecer Preliminar poderá atualizar o Anexo de que trata o § 1º com o objetivo de adequá-lo a alterações que ocorrerem na estrutura de órgãos do Poder Executivo.
 
+§ 3º A Comissão de Ciência, Tecnologia, Inovação, Comunicação e Informática do Senado Federal, criada após a entrada em vigência desta Resolução, terá direito a 3 (três) emendas de apropriação e a 3 (três) emendas de remanejamento:
+
+I - a área temática da referida Comissão será:
+
+a) Infra-Estrutura;
+
+b) Educação, Cultura, Ciência e Tecnologia e Esporte;
+
+c) Justiça e Defesa;
+
+d) Saúde;
+
+e) Agricultura;
+
+II - as subáreas temáticas serão:
+
 a) Ministério das Comunicações;
+
+b) Ministério da Ciência e Tecnologia;
+
+c) Ministério da Defesa;
+
+d) Ministério da Educação;
+
+e) Ministério da Saúde;
+
+f) Ministério da Agricultura.
 
 e) Ministério do Trabalho e Emprego;
 
