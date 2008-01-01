@@ -82,6 +82,8 @@ XII - receitas decorrentes de convênios ou acordos de cooperação financeira c
 
 XIII - receitas oriundas da Superintendência da Imprensa Oficial do Estado de Mato Grosso.
 
+Parágrafo único _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0df53d6a94cfea4e04257409004a5aaa?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20310%2C)
+
 **Redação original.**
 
 Parágrafo único Do total arrecadado pelo FUNDESP, à exceção das receitas dispostas nos incisos IV e XIII deste artigo, 50% (cinqüenta por cento) serão repassados para a Escola de Governo.
