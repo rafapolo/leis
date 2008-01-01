@@ -1536,11 +1536,13 @@ Parágrafo único. É proibido ao militar estadual o uso de uniforme:
 
 I - em reunião, propaganda, ou qualquer outra manifestação de caráter político partidário, salvo estando a serviço;
 
-II - [redação anterior não preservada na fonte]
+II - na inatividade, salvo para comparecer às solenidades militares e, quando autorizado pelo Comandante-Geral da respectiva Instituição a que pertença o militar, nas cerimônias cívicas ou atos sociais solenes e para a feitura de documento de identificação, que conterá realçada a denominação “INATIVO” no anverso; **_._**
 
 **Redação anterior:**
 
 II - na inatividade, salvo para comparecer às solenidades militares e, quando autorizado, nas cerimônias cívicas ou atos sociais solenes.
+
+III - no estrangeiro, quando em atividade não relacionada com a missão, salvo quando expressamente determinado ou autorizado. **_._**
 
 § 2º O militar na inatividade, cuja conduta possa ser considerada como ofensiva à dignidade da classe, por decisão do Comandante-Geral de sua respectiva Instituição Militar, poderá ser definitivamente proibido de usar uniforme. **_._**
 
