@@ -218,6 +218,10 @@ V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato
 
 § 1º Fica ainda o detentor do Plano de Manejo obrigado a entregar pelo menos 01 Kg (um quilograma), por hectare de área manejada, de sementes de espécies nativas, de acordo com a relação de espécies contidas na Autorização de Exploração – AUTEX, contendo um percentual de até 10% (dez por cento) por espécie desse total
 
+§ 2º VETADO. **__**
+
+§ 3º O não cumprimento do disposto neste artigo implicará na suspensão do CC-SEMA do projeto. **__**
+
 **Art. 20** As obrigações assumidas pelo titular do plano de manejo, expressas no Termo de Responsabilidade de Manutenção de Floresta Manejada, são pessoais, por elas respondendo o titular, pessoa física ou jurídica, sem prejuízo da responsabilização solidária do proprietário da área manejada e de terceiros.
 
 Parágrafo único. A transferência da responsabilidade, nos casos previstos em lei, somente se efetivará após o expresso assentimento da SEMA, no processo de licenciamento ambiental.
