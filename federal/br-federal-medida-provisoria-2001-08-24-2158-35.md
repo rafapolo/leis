@@ -404,6 +404,10 @@ Art. 42. Ficam reduzidas a zero as alíquotas da contribuição para o PIS/PASEP
 
 I - gasolinas, exceto gasolina de aviação, óleo diesel e GLP, auferida por distribuidores e comerciantes varejistas;
 
+II - (Revogado)
+
+III - (Revogado)
+
 Parágrafo único. O disposto neste artigo não se aplica às hipóteses de venda de produtos importados, que se sujeita ao disposto no art. 6º da Lei nº 9.718, de 1998.
 
 Art. 43. As pessoas jurídicas fabricantes e os importadores dos veículos classificados nas posições 8432, 8433, 8701, 8702, 8703 e 8711, e nas subposições 8704.2 e 8704.3, da TIPI, relativamente às vendas que fizerem, ficam obrigadas a cobrar e a recolher, na condição de contribuintes substitutos, a contribuição para o PIS/PASEP e COFINS, devidas pelos comerciantes varejistas.
