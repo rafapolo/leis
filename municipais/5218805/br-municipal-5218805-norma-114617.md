@@ -307,6 +307,8 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
+§ 3º Para efeito de aplicação do Parágrafo Único do art. 148 da Lei Complementar nº. 5.318/2007, os loteamentos vizinhos são considerados ocupados pela posse direta ou indireta dos adquirentes dos lotes, independente de efetiva edificação.
+
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
 I - quando destinados ao cumprimento dos encargos previstos nas alíneas a, b e c do inciso XII, deste artigo, serão administrados pelo Município mediante o Fundo Municipal de Habitação e Interesse Social, com prévia aprovação de seu Conselho Gestor;
