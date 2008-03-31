@@ -3353,13 +3353,35 @@ Art. 589. Da importância da arrecadação da contribuição sindical serão fei
 
 I - para os empregadores:
 
+a) 5% (cinco por cento) para a confederação correspondente;
+
+b) 15% (quinze por cento) para a federação;
+
+c) 60% (sessenta por cento) para o sindicato respectivo; e
+
+d) 20% (vinte por cento) para a 'Conta Especial Emprego e Salário';
+
 II - para os trabalhadores:
+
+a) 5% (cinco por cento) para a confederação correspondente;
+
+b) 10% (dez por cento) para a central sindical;
+
+c) 15% (quinze por cento) para a federação;
+
+d) 60% (sessenta por cento) para o sindicato respectivo; e
+
+e) 10% (dez por cento) para a 'Conta Especial Emprego e Salário';
 
 III -
 
 IV -
 
-Art. 590 [redação anterior não preservada na fonte]
+§ 1º O sindicato de trabalhadores indicará ao Ministério do Trabalho e Emprego a central sindical a que estiver filiado como beneficiária da respectiva contribuição sindical, para fins de destinação dos créditos previstos neste artigo.
+
+§ 2º A central sindical a que se refere a alínea b do inciso II do caput deste artigo deverá atender aos requisitos de representatividade previstos na legislação específica sobre a matéria.
+
+Art. 590. Inexistindo confederação, o percentual previsto no art. 589 desta Consolidação caberá à federação representativa do grupo.
 
 § 1º
 
@@ -3367,9 +3389,11 @@ Art. 590 [redação anterior não preservada na fonte]
 
 § 3º Não havendo sindicato, nem entidade sindical de grau superior ou central sindical, a contribuição sindical será creditada, integralmente, à 'Conta Especial Emprego e Salário'.
 
+§ 4º Não havendo indicação de central sindical, na forma do § 1º do art. 589 desta Consolidação, os percentuais que lhe caberiam serão destinados à 'Conta Especial Emprego e Salário'.
+
 Art. 591. Inexistindo sindicato, os percentuais previstos na alínea c do inciso I e na alínea d do inciso II do caput do art. 589 desta Consolidação serão creditados à federação correspondente à mesma categoria econômica ou profissional.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na hipótese do caput deste artigo, os percentuais previstos nas alíneas a e b do inciso I e nas alíneas a e c do inciso II do caput do art. 589 desta Consolidação caberão à confederação.
 
 # Seção II
 
@@ -3497,7 +3521,9 @@ m) finalidades desportivas e sociais.
 
 § 3º O uso da contribuição sindical prevista no § 2º não poderá exceder do valor total das mensalidades sociais consignadas nos orçamentos dos sindicatos, salvo autorização expressa do Ministro do Trabalho.
 
-Art. 593 [redação anterior não preservada na fonte]
+Art. 593. As percentagens atribuídas às entidades sindicais de grau superior e às centrais sindicais serão aplicadas de conformidade com o que dispuserem os respectivos conselhos de representantes ou estatutos.
+
+Parágrafo único. Os recursos destinados às centrais sindicais deverão ser utilizados no custeio das atividades de representação geral dos trabalhadores decorrentes de suas atribuições legais.
 
 Art. 594. (Revogado)
 
