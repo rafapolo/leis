@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 879, DE 28 DE SETEMBRO DE 2000
 
-### _Institui Gratificação por Atividade Técnico-Administrativa e por Trabalho Educacional - GATAE para os servidores que especifica do Centro Estadual de Educação Tecnológica "Paula Souza", e dá outras providências._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação por Atividade Técnico-Administrativa e por Trabalho Educacional - GATAE para os servidores que especifica do Centro Estadual de Educação Tecnológica "Paula Souza", e dá outras providências._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
