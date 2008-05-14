@@ -466,6 +466,10 @@ III - fixada, além da jornada normal de trabalho, a jornada especial, em regime
 
 § 2º [redação anterior não preservada na fonte]
 
+Art. 47. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
 **TITULO VI**
 
 **DA EDUCAÇÃO E DA SAÚDE**
