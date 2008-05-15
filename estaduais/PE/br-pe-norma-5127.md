@@ -518,21 +518,27 @@ XI - editar as súmulas fixadoras da interpretação de normas constitucionais, 
 
 XII - dirimir conflitos e divergências de natureza jurídica existentes entre os órgãos e entidades da administração estadual;
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Integram o Conselho Superior da Procuradoria Geral do Estado:
 
-I - [redação anterior não preservada na fonte]
+I - o Procurador Geral do Estado, que o presidirá;
 
-II - [redação anterior não preservada na fonte]
+II - o Procurador Geral Adjunto do Estado, na qualidade de Vice-Presidente;
 
-III - [redação anterior não preservada na fonte]
+III - O Corregedor Geral;
 
-IV - [redação anterior não preservada na fonte]
+IV - o Secretário Geral;
 
-V - [redação anterior não preservada na fonte]
+V - Os Procuradores Chefes das Procuradorias de que trata o art. 5º, inciso I, alíneas “d”, “e”, “f” e “g”, da Lei Complementar nº 02, de 20 de agosto de 1990);
+
+VI - 1 (um) Procurador Chefe representante das Procuradorias Regionais, designado conforme estabelecido em resolução do Conselho;
+
+VII - 9 (nove) Procuradores do Estado e dois suplentes, indicados diretamente pelos integrantes da carreira mediante escrutínio secreto.
 
 § 2º [redação anterior não preservada na fonte]
 
 § 3º Todos os membros do Conselho terão direito a voto, cabendo ainda ao Procurador Geral do Estado, quando for o caso, o voto de desempate.
+
+§ 4º (REVOGADO)
 
 Art. 45. À Procuradoria do Contencioso compete representar o Estado de Pernambuco e suas autarquias em Juízo, ressalvada a competência da Procuradoria da Fazenda Estadual e das Procuradorias Regionais.
 
