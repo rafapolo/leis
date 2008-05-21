@@ -836,6 +836,7 @@ Constituição Federal, somente poderão ser fixados ou alterados por lei
 específica, observada a iniciativa privativa em cada caso, sendo assegurada
 através de lei de iniciativa do Poder Executivo a revisão geral anual da
 remuneração de todos os agentes públicos, civis e militares, ativos, inativos e
+pensionistas, sempre na mesma data e sem distinção de índices.
 
 § 2.º O índice de
 reajuste dos vencimentos dos servidores não poderá ser inferior ao necessário
@@ -885,6 +886,7 @@ do disposto no art. 37, § 12, da Constituição Federal, fica fixado como limit
 único, no âmbito de qualquer dos Poderes, do Ministério Público e do Tribunal
 de Contas, o subsídio mensal, em espécie, dos Desembargadores do Tribunal de
 Justiça do Estado do Rio Grande do Sul, não se aplicando o disposto neste
+parágrafo aos subsídios dos Deputados Estaduais.
 
 § 8.º Para fins
 do disposto no art. 37, § 12, da Constituição Federal, fica fixado como limite
@@ -1510,6 +1512,7 @@ Constituição Federal e desta;
 
 XXXI - apresentar projeto de lei para fixar os
 subsídios do Governador, do Vice-Governador, dos Secretários de Estado e dos
+Deputados Estaduais, observadas as regras da Constituição Federal e desta;
 
 XXXII - elaborar seu Regimento;
 
