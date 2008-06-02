@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 899, DE 13 DE JULHO DE 2001
 
-### _Institui Gratificação de Suporte à Atividade Penitenciária - GSAP, aos integrantes da carreira de Agente de Segurança Penitenciária e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação de Suporte à Atividade Penitenciária - GSAP, aos integrantes da carreira de Agente de Segurança Penitenciária e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -26,15 +26,9 @@ GERALDO ALCKMIN
 
 Nagashi Furukawa
 
-Secretário da Administração Penitenciária
-
 João Caramez
 
-Secretário-Chefe da Casa Civil
-
 Antonio Angarita
-
-Secretário do Governo e Gestão Estratégica
 
 Publicada na Assessoria Técnico-Legislativa, aos 13 de julho de 2001.
 

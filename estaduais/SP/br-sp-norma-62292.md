@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 999, DE 31 DE MAIO DE 2006
 
-### _Institui Adicional Operacional Penitenciário - AOP para os integrantes da carreira de Agente de Segurança Penitenciária e da classe de Agente de Escolta e Vigilância Penitenciária_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Adicional Operacional Penitenciário - AOP para os integrantes da carreira de Agente de Segurança Penitenciária e da classe de Agente de Escolta e Vigilância Penitenciária_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -19,8 +19,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **II** - Para os integrantes da classe de Agente de Escolta e Vigilância Penitenciária, o valor do Adicional Operacional Penitenciário - AOP corresponderá a R$ 400,00 (quatrocentos reais).
 
 **Parágrafo único** - Para os Agentes de Segurança Penitenciária classificados e em exercício nas Unidades Prisionais com Regime Disciplinar Diferenciado - RDD ou nos Centros de Ressocialização, o valor do Adicional Operacional Penitenciário - AOP corresponderá a R$ 400,00 (quatrocentos reais).
-
-_\- Vide Artigo 6º da [Lei Complementar nº 1.047, de 02/06/2008](http://www.al.sp.gov.br/norma?id=77760)._
 
 **Artigo 2º** - O Agente de Segurança Penitenciária e o Agente de Escolta e Vigilância Penitenciária perderão o direito ao Adicional Operacional Penitenciário - AOP nas hipóteses de afastamento, licença e ausência de qualquer natureza, salvo nos casos de falta abonada, férias, licença-prêmio, licença quando acidentados no exercício de suas atribuições ou por doença profissional, licença a gestante, adoção, gala, nojo e júri.
 
