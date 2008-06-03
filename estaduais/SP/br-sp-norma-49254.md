@@ -1,10 +1,10 @@
 # LEI Nº 11.630, DE 07 DE JANEIRO DE 2004
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 304, de 2003, do Deputado Renato Simões)
 
 ### _Institui o "Dia de Luto em Memória das Vítimas dos Acidentes e Doenças do Trabalho", a ser comemorado, anualmente, no dia 28 de abril_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
