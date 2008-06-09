@@ -894,11 +894,23 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 155 [redação anterior não preservada na fonte]
+Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.
 
-Art. 156 [redação anterior não preservada na fonte]
+Parágrafo único. Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil.
+
+Art. 156. A prova da alegação incumbirá a quem a fizer, sendo, porém, facultado ao juiz de ofício:
+
+I - ordenar, mesmo antes de iniciada a ação penal, a produção antecipada de provas consideradas urgentes e relevantes, observando a necessidade, adequação e proporcionalidade da medida;
+
+II - determinar, no curso da instrução, ou antes de proferir sentença, a realização de diligências para dirimir dúvida sobre ponto relevante.
 
 Art. 157. São inadmissíveis, devendo ser desentranhadas do processo, as provas ilícitas, assim entendidas as obtidas em violação a normas constitucionais ou legais.
+
+§ 1º São também inadmissíveis as provas derivadas das ilícitas, salvo quando não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente das primeiras.
+
+§ 2º Considera-se fonte independente aquela que por si só, seguindo os trâmites típicos e de praxe, próprios da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova.
+
+§ 3º Preclusa a decisão de desentranhamento da prova declarada inadmissível, esta será inutilizada por decisão judicial, facultado às partes acompanhar o incidente.
 
 § 4º [(VETADO na Lei nº 11.690, de 9/6/2008)](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11690-9-junho-2008-576211-veto-99463-pl.html)
 
@@ -964,15 +976,25 @@ Art. 158-E. Todos os Institutos de Criminalística deverão ter uma central de c
 
 Art. 158-F. Após a realização da perícia, o material deverá ser devolvido à central de custódia, devendo nela permanecer.
 
-Art. 159 [redação anterior não preservada na fonte]
+Art. 159. O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na falta de perito oficial, o exame será realizado por 2 (duas) pessoas idôneas, portadoras de diploma de curso superior preferencialmente na área específica, dentre as que tiverem habilitação técnica relacionada com a natureza do exame.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os peritos não oficiais prestarão o compromisso de bem e fielmente desempenhar o encargo.
+
+§ 3º Serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos e indicação de assistente técnico.
+
+§ 4º O assistente técnico atuará a partir de sua admissão pelo juiz e após a conclusão dos exames e elaboração do laudo pelos peritos oficiais, sendo as partes intimadas desta decisão.
 
 § 5º Durante o curso do processo judicial, é permitido às partes, quanto à perícia:
 
 I - requerer a oitiva dos peritos para esclarecerem a prova ou para responderem a quesitos, desde que o mandado de intimação e os quesitos ou questões a serem esclarecidas sejam encaminhados com antecedência mínima de 10 (dez) dias, podendo apresentar as respostas em laudo complementar;
+
+II - indicar assistentes técnicos que poderão apresentar pareceres em prazo a ser fixado pelo juiz ou ser inquiridos em audiência.
+
+§ 6º Havendo requerimento das partes, o material probatório que serviu de base à perícia será disponibilizado no ambiente do órgão oficial, que manterá sempre sua guarda, e na presença de perito oficial, para exame pelos assistentes, salvo se for impossível a sua conservação.
+
+§ 7º Tratando-se de perícia complexa que abranja mais de uma área de conhecimento especializado, poder-se-á designar a atuação de mais de um perito oficial, e a parte indicar mais de um assistente técnico.
 
 Art. 160. Os peritos elaborarão o laudo pericial, onde descreverão minuciosamente o que examinarem, e responderão aos quesitos formulados.
 
@@ -1134,9 +1156,19 @@ Art. 200. A confissão será divisível e retratável, sem prejuízo do livre co
 
 DO OFENDIDO
 
-Art. 201 [redação anterior não preservada na fonte]
+Art. 201. Sempre que possível, o ofendido será qualificado e perguntado sobre as circunstâncias da infração, quem seja ou presuma ser o seu autor, as provas que possa indicar, tomando-se por termo as suas declarações.
 
 § 1º Se, intimado para esse fim, deixar de comparecer sem motivo justo, o ofendido poderá ser conduzido à presença da autoridade. [(Parágrafo único transformado em § 1º pela Lei nº 11.690, de 9/6/2008, publicada no DOU de 10/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11690-9-junho-2008-576211-norma-pl.html)
+
+§ 2º O ofendido será comunicado dos atos processuais relativos ao ingresso e à saída do acusado da prisão, à designação de data para audiência e à sentença e respectivos acórdãos que a mantenham ou modifiquem.
+
+§ 3º As comunicações ao ofendido deverão ser feitas no endereço por ele indicado, admitindo-se, por opção do ofendido, o uso de meio eletrônico.
+
+§ 4º Antes do início da audiência e durante a sua realização, será reservado espaço separado para o ofendido.
+
+§ 5º Se o juiz entender necessário, poderá encaminhar o ofendido para atendimento multidisciplinar, especialmente nas áreas psicossocial, de assistência jurídica e de saúde, a expensas do ofensor ou do Estado.
+
+§ 6º O juiz tomará as providências necessárias à preservação da intimidade, vida privada, honra e imagem do ofendido, podendo, inclusive, determinar o segredo de justiça em relação aos dados, depoimentos e outras informações constantes dos autos a seu respeito para evitar sua exposição aos meios de comunicação.
 
 CAPÍTULO VI
 
@@ -1164,13 +1196,17 @@ Art. 209. O juiz, quando julgar necessário, poderá ouvir outras testemunhas, a
 
 § 2º Não será computada como testemunha a pessoa que nada souber que interesse à decisão da causa.
 
-Art. 210 [redação anterior não preservada na fonte]
+Art. 210. As testemunhas serão inquiridas cada uma de per si, de modo que umas não saibam nem ouçam os depoimentos das outras, devendo o juiz adverti-las das penas cominadas ao falso testemunho.
+
+Parágrafo único. Antes do início da audiência e durante a sua realização, serão reservados espaços separados para a garantia da incomunicabilidade das testemunhas.
 
 Art. 211. Se o juiz, ao pronunciar sentença final, reconhecer que alguma testemunha fez afirmação falsa, calou ou negou a verdade, remeterá cópia do depoimento à autoridade policial para a instauração de inquérito.
 
 Parágrafo único. Tendo o depoimento sido prestado em plenário de julgamento, o juiz, no caso de proferir decisão na audiência (art. 538, § 2º), o tribunal (art. 561), ou o conselho de sentença, após a votação dos quesitos, poderão fazer apresentar imediatamente a testemunha à autoridade policial.
 
-Art. 212 [redação anterior não preservada na fonte]
+Art. 212. As perguntas serão formuladas pelas partes diretamente à testemunha, não admitindo o juiz aquelas que puderem induzir a resposta, não tiverem relação com a causa ou importarem na repetição de outra já respondida.
+
+Parágrafo único. Sobre os pontos não esclarecidos, o juiz poderá complementar a inquirição.
 
 Art. 213. O juiz não permitirá que a testemunha manifeste suas apreciações pessoais, salvo quando inseparáveis da narrativa do fato.
 
@@ -1180,7 +1216,9 @@ Art. 215. Na redação do depoimento, o juiz deverá cingir-se, tanto quanto pos
 
 Art. 216. O depoimento da testemunha será reduzido a termo, assinado por ela, pelo juiz e pelas partes. Se a testemunha não souber assinar, ou não puder fazê-lo, pedirá a alguém que o faça por ela, depois de lido na presença de ambos.
 
-Art. 217 [redação anterior não preservada na fonte]
+Art. 217. Se o juiz verificar que a presença do réu poderá causar humilhação, temor, ou sério constrangimento à testemunha ou ao ofendido, de modo que prejudique a verdade do depoimento, fará a inquirição por videoconferência e, somente na impossibilidade dessa forma, determinará a retirada do réu, prosseguindo na inquirição, com a presença do seu defensor.
+
+Parágrafo único. A adoção de qualquer das medidas previstas no caput deste artigo deverá constar do termo, assim como os motivos que a determinaram.
 
 Art. 218. Se, regularmente intimada, a testemunha deixar de comparecer sem motivo justificado, o juiz poderá requisitar à autoridade policial a sua apresentação ou determinar seja conduzida por oficial de justiça, que poderá solicitar o auxílio da força pública.
 
@@ -2082,17 +2120,19 @@ II - não haver prova da existência do fato;
 
 III - não constituir o fato infração penal;
 
-IV - [redação anterior não preservada na fonte]
+IV - estar provado que o réu não concorreu para a infração penal;
 
-V - [redação anterior não preservada na fonte]
+V - não existir prova de ter o réu concorrido para a infração penal;
 
-VI - [redação anterior não preservada na fonte]
+VI - existirem circunstâncias que excluam o crime ou isentem o réu de pena (arts. 20, 21, 22, 23, 26 e § 1º do art. 28, todos do Código Penal), ou mesmo se houver fundada dúvida sobre sua existência;
+
+VII - não existir prova suficiente para a condenação.
 
 Parágrafo único. Na sentença absolutória, o juiz:
 
 I - mandará, se for o caso, pôr o réu em liberdade;
 
-II - [redação anterior não preservada na fonte]
+II - ordenará a cessação das medidas cautelares e provisoriamente aplicadas;
 
 III - aplicará medida de segurança, se cabível.
 
