@@ -102,7 +102,7 @@ Art. 17. O valor da gratificação de que trata o art. 3º, da [Lei nº 12.476, 
 
 Art. 18. O vencimento base do cargo inicial de que trata o art. 4º da [Lei nº 12.635, de 14 de julho de 2004](https://legis.alepe.pe.gov.br/AppData/Local/), fica fixado em R$ 1.200,00, a partir de 1º de março de 2006, mantido os interstícios existentes entre os demais níveis de vencimento do mesmo cargo.
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19. Aos servidores públicos estaduais e militares do Quadro Próprio de Pessoal Permanente do Poder Executivo, excetuados os integrantes dos grupos ocupacionais da Procuradoria Geral do Estado, Auditoria do Tesouro Estadual e Defensoria Pública, em efetivo exercício nas unidades gestoras dos órgãos e entidades, unidades setoriais do sistema de controle interno e da gerência de controle do Tesouro Estadual, que executem, exclusivamente, nas respectivas unidades, as atribuições relacionadas à análise, execução, processamento, prestação de contas e controle orçamentário e financeiro, poderá ser concedida a gratificação de incentivo pela participação na execução, processamento e controle orçamentário e financeiro do Estado de Pernambuco, fixada em R$ 440,00 (quatrocentos e quarenta reais), ora instituída.
 
 § 1º Serão disciplinados, em regulamento:
 

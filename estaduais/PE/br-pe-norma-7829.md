@@ -646,7 +646,7 @@ III - Controle das Despesas com Pessoal, vinculado à Secretaria de Administraç
 
 Parágrafo único. O Poder Executivo regulamentará, através de Decreto, os programas acima, dispondo sobre seus objetivos, resultados esperados, duração, forma de organização e funcionamento.
 
-Art. 68 [redação anterior não preservada na fonte]
+Art. 68. Os cargos de provimento em comissão e as funções gratificadas no âmbito da administração direta, autárquica e fundacional do Poder Executivo, são as criadas nesta Lei, nos quantitativos, nomenclaturas, símbolos de vencimentos e gratificações e síntese de atribuições constantes dos anexos.
 
 Parágrafo único [redação anterior não preservada na fonte]
 

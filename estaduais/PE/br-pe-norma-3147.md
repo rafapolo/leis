@@ -48,6 +48,8 @@ VIII - do nível FS-IX – para o nível PCPM-MG8.
 
 § 2º A gratificação pelo exercício do magistério, percebida exclusivamente pelos servidores de que trata o _caput_ deste artigo, passa a ter o seu valor nominal correspondente ao percentual de 30% (trinta por cento), incidente sobre o respectivo vencimento base.
 
+Art. 5º [redação anterior não preservada na fonte]
+
 Parágrafo único. Em decorrência do disposto no _caput_ deste artigo, ficam extintas, por incorporação dos seus respectivos valores ao referido vencimento-base, a gratificação pelo exercício do magistério e a parcela autônoma de vantagem pessoal – PAVP, esta última criada pela [Lei nº 12.396, de 3 de julho de 2003](https://legis.alepe.pe.gov.br/?lo123962003), atualmente percebidas por esses servidores.
 
 Art. 6º Ficam criados, no âmbito da Secretaria de Educação e Cultura, 4.000 (quatro mil) cargos públicos de Professor e 200 (duzentos) cargos públicos de Técnico Educacional, todos de provimento efetivo, estando autorizada a realização de concurso público de provas ou de provas e títulos para os respectivos provimentos.
