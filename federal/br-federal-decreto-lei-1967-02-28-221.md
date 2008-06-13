@@ -170,6 +170,8 @@ Art. 93. Fica instituído o Registro Geral da Pesca, sob a responsabilidade da S
 
 Parágrafo único. O registro dos armadores de pesca será feito mediante o pagamento de uma taxa anual correspondente a 20 OTNs.
 
+Art. 94. (Revogado)
+
 Art. 95 a 99. [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após decorridos 60 (sessenta) dias de sua publicação oficial)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-11959-29-junho-2009-589114-norma-pl.html)
 
 Brasília, 28 de fevereiro de 1967; 146º da Independência e 79º da República.
