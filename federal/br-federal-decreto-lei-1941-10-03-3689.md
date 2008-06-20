@@ -342,6 +342,8 @@ Art. 41. A denúncia ou queixa conterá a exposição do fato criminoso, com tod
 
 Art. 42. O Ministério Público não poderá desistir da ação penal.
 
+Art. 43. (Revogado)
+
 Art. 44. A queixa poderá ser dada por procurador com poderes especiais, devendo constar do instrumento do mandato o nome do querelante e a menção do fato criminoso, salvo quando tais esclarecimentos dependerem de diligências que devem ser previamente requeridas no juízo criminal.
 
 Art. 45. A queixa, ainda quando a ação penal for privativa do ofendido, poderá ser aditada pelo Ministério Público, a quem caberá intervir em todos os termos subseqüentes do processo.
@@ -403,6 +405,8 @@ TÍTULO IV
 DA AÇÃO CIVIL
 
 Art. 63. Transitada em julgado a sentença condenatória, poderão promover-lhe a execução, no juízo cível, para o efeito da reparação do dano, o ofendido, seu representante legal ou seus herdeiros.
+
+Parágrafo único. Transitada em julgado a sentença condenatória, a execução poderá ser efetuada pelo valor fixado nos termos do inciso IV do caput do art. 387 deste Código sem prejuízo da liquidação para a apuração do dano efetivamente sofrido.
 
 Art. 64. Sem prejuízo do disposto no artigo anterior, a ação para ressarcimento do dano poderá ser proposta no juízo cível, contra o autor do crime e, se for caso, contra o responsável civil.
 
@@ -1434,7 +1438,11 @@ CAPÍTULO II
 
 DO MINISTÉRIO PÚBLICO
 
-Art. 257 [redação anterior não preservada na fonte]
+Art. 257. Ao Ministério Público cabe:
+
+I - promover, privativamente, a ação penal pública, na forma estabelecida neste Código; e
+
+II - fiscalizar a execução da lei.
 
 Art. 258. Os órgãos do Ministério Público não funcionarão nos processos em que o juiz ou qualquer das partes for seu cônjuge, ou parente, consangüíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive, e a eles se estendem, no que lhes for aplicável, as prescrições relativas à suspeição e aos impedimentos dos juízes.
 
@@ -1463,6 +1471,8 @@ Art. 264. Salvo motivo relevante, os advogados e solicitadores serão obrigados,
 Art. 265 [redação anterior não preservada na fonte]
 
 § 1º A audiência poderá ser adiada se, por motivo justificado, o defensor não puder comparecer. [(Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 11.719, de 20/6/2008, publicada no DOU de 23/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-norma-pl.html)
+
+§ 2º Incumbe ao defensor provar o impedimento até a abertura da audiência. Não o fazendo, o juiz não determinará o adiamento de ato algum do processo, devendo nomear defensor substituto, ainda que provisoriamente ou só para o efeito do ato.
 
 Art. 266. A constituição de defensor independerá de instrumento de mandato, se o acusado o indicar por ocasião do interrogatório.
 
@@ -1982,13 +1992,23 @@ Art. 360. Se o réu estiver preso, será pessoalmente citado.
 
 Art. 361. Se o réu não for encontrado, será citado por edital, com o prazo de quinze dias.
 
-Art. 362 [redação anterior não preservada na fonte]
+Art. 362. Verificando que o réu se oculta para não ser citado, o oficial de justiça certificará a ocorrência e procederá à citação com hora certa, na forma estabelecida nos arts. 227 a 229 da Lei nº 5.869, de 11 de janeiro de 1973 - Código de Processo Civil.
 
-Art. 363 [redação anterior não preservada na fonte]
+Parágrafo único. Completada a citação com hora certa, se o acusado não comparecer, ser-lhe-á nomeado defensor dativo.
+
+Art. 363. O processo terá completada a sua formação quando realizada a citação do acusado.
+
+I - (Revogado)
+
+II - (Revogado)
+
+§ 1º Não sendo encontrado o acusado, será procedida a citação por edital.
 
 § 2º [(VETADO na Lei nº 11.719, de 20/6/2008)](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-veto-100047-pl.html)
 
 § 3º [(VETADO na Lei nº 11.719, de 20/6/2008)](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-veto-100047-pl.html)
+
+§ 4º Comparecendo o acusado citado por edital, em qualquer tempo, o processo observará o disposto nos arts. 394 e seguintes deste Código.
 
 Art. 364. No caso do artigo anterior, n. I, o prazo será fixado pelo juiz entre quinze e noventa dias, de acordo com as circunstâncias, e, no caso do n. II, o prazo será de trinta dias.
 
@@ -2104,11 +2124,23 @@ VI - a data e a assinatura do juiz.
 
 Art. 382. Qualquer das partes poderá, no prazo de dois dias, pedir ao juiz que declare a sentença, sempre que nela houver obscuridade, ambigüidade, contradição ou omissão.
 
-Art. 383 [redação anterior não preservada na fonte]
+Art. 383. O juiz, sem modificar a descrição do fato contida na denúncia ou queixa, poderá atribuir-lhe definição jurídica diversa, ainda que, em conseqüência, tenha de aplicar pena mais grave.
 
-Art. 384 [redação anterior não preservada na fonte]
+§ 1º Se, em conseqüência de definição jurídica diversa, houver possibilidade de proposta de suspensão condicional do processo, o juiz procederá de acordo com o disposto na lei.
+
+§ 2º Tratando-se de infração da competência de outro juízo, a este serão encaminhados os autos.
+
+Art. 384. Encerrada a instrução probatória, se entender cabível nova definição jurídica do fato, em conseqüência de prova existente nos autos de elemento ou circunstância da infração penal não contida na acusação, o Ministério Público deverá aditar a denúncia ou queixa, no prazo de 5 (cinco) dias, se em virtude desta houver sido instaurado o processo em crime de ação pública, reduzindo-se a termo o aditamento, quando feito oralmente.
 
 § 1º Não procedendo o órgão do Ministério Público ao aditamento, aplica-se o art. 28 deste Código. [(Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 11.719, de 20/6/2008, publicada no DOU de 23/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-norma-pl.html)
+
+§ 2º Ouvido o defensor do acusado no prazo de 5 (cinco) dias e admitido o aditamento, o juiz, a requerimento de qualquer das partes, designará dia e hora para continuação da audiência, com inquirição de testemunhas, novo interrogatório do acusado, realização de debates e julgamento.
+
+§ 3º Aplicam-se as disposições dos §§ 1º e 2º do art. 383 ao caput deste artigo.
+
+§ 4º Havendo aditamento, cada parte poderá arrolar até 3 (três) testemunhas, no prazo de 5 (cinco) dias, ficando o juiz, na sentença, adstrito aos termos do aditamento.
+
+§ 5º Não recebido o aditamento, o processo prosseguirá.
 
 Art. 385. Nos crimes de ação pública, o juiz poderá proferir sentença condenatória, ainda que o Ministério Público tenha opinado pela absolvição, bem como reconhecer agravantes, embora nenhuma tenha sido alegada.
 
@@ -2140,15 +2172,17 @@ Art. 387. O juiz, ao proferir sentença condenatória:
 
 I - mencionará as circunstâncias agravantes ou atenuantes definidas no Código Penal, e cuja existência reconhecer;
 
-II - [redação anterior não preservada na fonte]
+II - mencionará as outras circunstâncias apuradas e tudo o mais que deva ser levado em conta na aplicação da pena, de acordo com o disposto nos arts. 59 e 60 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal;
 
-III - [redação anterior não preservada na fonte]
+III - aplicará as penas de acordo com essas conclusões;
 
-IV - [redação anterior não preservada na fonte]
+IV - fixará valor mínimo para reparação dos danos causados pela infração, considerando os prejuízos sofridos pelo ofendido;
 
 V - atenderá, quanto à aplicação provisória de interdições de direitos e medidas de segurança, ao disposto no Título XI deste Livro;
 
 VI - determinará se a sentença deverá ser publicada na íntegra ou em resumo e designará o jornal em que será feita a publicação (art. 73, § 1º, do Código Penal).
+
+§ 1º O juiz decidirá, fundamentadamente, sobre a manutenção ou, se for o caso, a imposição de prisão preventiva ou de outra medida cautelar, sem prejuízo do conhecimento de apelação que vier a ser interposta.
 
 Art. 388. A sentença poderá ser datilografada e neste caso o juiz a rubricará em todas as folhas.
 
@@ -2188,7 +2222,7 @@ CAPÍTULO I
 
 DA INSTRUÇÃO CRIMINAL
 
-Art. 394 [redação anterior não preservada na fonte]
+Art. 394. O procedimento será comum ou especial.
 
 § 1º O procedimento comum será ordinário, sumário ou sumaríssimo:
 
@@ -2196,37 +2230,89 @@ I - ordinário, quando tiver por objeto crime cuja sanção máxima cominada for
 
 II - sumário, quando tiver por objeto crime cuja sanção máxima cominada seja inferior a 4 (quatro) anos de pena privativa de liberdade;
 
-Art. 395 [redação anterior não preservada na fonte]
+III - sumaríssimo, para as infrações penais de menor potencial ofensivo, na forma da lei.
+
+§ 2º Aplica-se a todos os processos o procedimento comum, salvo disposições em contrário deste Código ou de lei especial.
+
+§ 3º Nos processos de competência do Tribunal do Júri, o procedimento observará as disposições estabelecidas nos arts. 406 a 497 deste Código.
+
+§ 4º As disposições dos arts. 395 a 398 deste Código aplicam-se a todos os procedimentos penais de primeiro grau, ainda que não regulados neste Código.
+
+§ 5º Aplicam-se subsidiariamente aos procedimentos especial, sumário e sumaríssimo as disposições do procedimento ordinário.
+
+Art. 395. A denúncia ou queixa será rejeitada quando:
+
+I - for manifestamente inepta;
+
+II - faltar pressuposto processual ou condição para o exercício da ação penal; ou
+
+III - faltar justa causa para o exercício da ação penal.
+
+Parágrafo único. (Revogado).
 
 Art. 396. Nos procedimentos ordinário e sumário, oferecida a denúncia ou queixa, o juiz, se não a rejeitar liminarmente, recebê-la-á e ordenará a citação do acusado para responder à acusação, por escrito, no prazo de 10 (dez) dias.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No caso de citação por edital, o prazo para a defesa começará a fluir a partir do comparecimento pessoal do acusado ou do defensor constituído.
 
 Art. 396-A. Na resposta, o acusado poderá argüir preliminares e alegar tudo o que interesse à sua defesa, oferecer documentos e justificações, especificar as provas pretendidas e arrolar testemunhas, qualificando-as e requerendo sua intimação, quando necessário.
 
 § 1º A exceção será processada em apartado, nos termos dos arts. 95 a 112 deste Código.
 
-Art. 397 [redação anterior não preservada na fonte]
+§ 2º Não apresentada a resposta no prazo legal, ou se o acusado, citado, não constituir defensor, o juiz nomeará defensor para oferecê-la, concedendo-lhe vista dos autos por 10 (dez) dias.
 
-Art. 399 [redação anterior não preservada na fonte]
+Art. 397. Após o cumprimento do disposto no art. 396-A, e parágrafos, deste Código, o juiz deverá absolver sumariamente o acusado quando verificar:
 
-Art. 400 [redação anterior não preservada na fonte]
+I - a existência manifesta de causa excludente da ilicitude do fato;
+
+II - a existência manifesta de causa excludente da culpabilidade do agente, salvo inimputabilidade;
+
+III - que o fato narrado evidentemente não constitui crime; ou
+
+IV - extinta a punibilidade do agente.
+
+Art. 398. (Revogado)
+
+Art. 399. Recebida a denúncia ou queixa, o juiz designará dia e hora para a audiência, ordenando a intimação do acusado, de seu defensor, do Ministério Público e, se for o caso, do querelante e do assistente.
+
+§ 1º O acusado preso será requisitado para comparecer ao interrogatório, devendo o poder público providenciar sua apresentação.
+
+§ 2º O juiz que presidiu a instrução deverá proferir a sentença.
+
+Art. 400. Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 60 (sessenta) dias, proceder-se-á à tomada de declarações do ofendido, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado.
+
+§ 1º As provas serão produzidas numa só audiência, podendo o juiz indeferir as consideradas irrelevantes, impertinentes ou protelatórias.
+
+§ 2º Os esclarecimentos dos peritos dependerão de prévio requerimento das partes.
 
 Art. 400-A. Na audiência de instrução e julgamento, e, em especial, nas que apurem crimes contra a dignidade sexual, todas as partes e demais sujeitos processuais presentes no ato deverão zelar pela integridade física e psicológica da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo ao juiz garantir o cumprimento do disposto neste artigo, vedadas:
 
 I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos;
 
-Art. 401 [redação anterior não preservada na fonte]
+Art. 401. Na instrução poderão ser inquiridas até 8 (oito) testemunhas arroladas pela acusação e 8 (oito) pela defesa.
 
 § 1º Nesse número não se compreendem as que não prestem compromisso e as referidas. [(Parágrafo único transformado em § 1º com nova redação dada pela Lei nº 11.719, de 20/6/2008, publicada no DOU de 23/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-norma-pl.html)
 
-Art. 402 [redação anterior não preservada na fonte]
+§ 2º A parte poderá desistir da inquirição de qualquer das testemunhas arroladas, ressalvado o disposto no art. 209 deste Código.
 
-Art. 403 [redação anterior não preservada na fonte]
+Art. 402. Produzidas as provas, ao final da audiência, o Ministério Público, o querelante e o assistente e, a seguir, o acusado poderão requerer diligências cuja necessidade se origine de circunstâncias ou fatos apurados na instrução.
 
-Art. 404 [redação anterior não preservada na fonte]
+Art. 403. Não havendo requerimento de diligências, ou sendo indeferido, serão oferecidas alegações finais orais por 20 (vinte) minutos, respectivamente, pela acusação e pela defesa, prorrogáveis por mais 10 (dez), proferindo o juiz, a seguir, sentença.
 
-Art. 405 [redação anterior não preservada na fonte]
+§ 1º Havendo mais de um acusado, o tempo previsto para a defesa de cada um será individual.
+
+§ 2º Ao assistente do Ministério Público, após a manifestação desse, serão concedidos 10 (dez) minutos, prorrogando-se por igual período o tempo de manifestação da defesa.
+
+§ 3º O juiz poderá, considerada a complexidade do caso ou o número de acusados, conceder às partes o prazo de 5 (cinco) dias sucessivamente para a apresentação de memoriais. Nesse caso, terá o prazo de 10 (dez) dias para proferir a sentença.
+
+Art. 404. Ordenado diligência considerada imprescindível, de ofício ou a requerimento da parte, a audiência será concluída sem as alegações finais.
+
+Parágrafo único. Realizada, em seguida, a diligência determinada, as partes apresentarão, no prazo sucessivo de 5 (cinco) dias, suas alegações finais, por memorial, e, no prazo de 10 (dez) dias, o juiz proferirá a sentença.
+
+Art. 405. Do ocorrido em audiência será lavrado termo em livro próprio, assinado pelo juiz e pelas partes, contendo breve resumo dos fatos relevantes nela ocorridos.
+
+§ 1º Sempre que possível, o registro dos depoimentos do investigado, indiciado, ofendido e testemunhas será feito pelos meios ou recursos de gravação magnética, estenotipia, digital ou técnica similar, inclusive audiovisual, destinada a obter maior fidelidade das informações.
+
+§ 2º No caso de registro por meio audiovisual, será encaminhado às partes cópia do registro original, sem necessidade de transcrição.
 
 CAPÍTULO II
 
@@ -2948,19 +3034,49 @@ CAPÍTULO V
 
 DO PROCESSO SUMÁRIO
 
-Art. 531 [redação anterior não preservada na fonte]
+Art. 531. Na audiência de instrução e julgamento, a ser realizada no prazo máximo de 30 (trinta) dias, proceder-se-á à tomada de declarações do ofendido, se possível, à inquirição das testemunhas arroladas pela acusação e pela defesa, nesta ordem, ressalvado o disposto no art. 222 deste Código, bem como aos esclarecimentos dos peritos, às acareações e ao reconhecimento de pessoas e coisas, interrogando-se, em seguida, o acusado e procedendo-se, finalmente, ao debate.
 
-Art. 532 [redação anterior não preservada na fonte]
+Art. 532. Na instrução, poderão ser inquiridas até 5 (cinco) testemunhas arroladas pela acusação e 5 (cinco) pela defesa.
 
-Art. 533 [redação anterior não preservada na fonte]
+Art. 533. Aplica-se ao procedimento sumário o disposto nos parágrafos do art. 400 deste Código.
 
-Art. 534 [redação anterior não preservada na fonte]
+§ 1º (Revogado)
 
-Art. 535 [redação anterior não preservada na fonte]
+§ 2º (Revogado)
 
-Art. 536 [redação anterior não preservada na fonte]
+§ 3º (Revogado)
 
-Art. 538 [redação anterior não preservada na fonte]
+§ 4º (Revogado)
+
+Art. 534. As alegações finais serão orais, concedendo-se a palavra, respectivamente, à acusação e à defesa, pelo prazo de 20 (vinte) minutos, prorrogáveis por mais 10 (dez), proferindo o juiz, a seguir, sentença.
+
+§ 1º Havendo mais de um acusado, o tempo previsto para a defesa de cada um será individual.
+
+§ 2º Ao assistente do Ministério Público, após a manifestação deste, serão concedidos 10 (dez) minutos, prorrogando-se por igual período o tempo de manifestação da defesa.
+
+Art. 535. Nenhum ato será adiado, salvo quando imprescindível a prova faltante, determinando o juiz a condução coercitiva de quem deva comparecer.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+Art. 536. A testemunha que comparecer será inquirida, independentemente da suspensão da audiência, observada em qualquer caso a ordem estabelecida no art. 531 deste Código.
+
+Art. 537. (Revogado)
+
+Art. 538. Nas infrações penais de menor potencial ofensivo, quando o juizado especial criminal encaminhar ao juízo comum as peças existentes para a adoção de outro procedimento, observar-se-á o procedimento sumário previsto neste Capítulo.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
+
+Art. 539. (Revogado)
+
+Art. 540. (Revogado)
 
 CAPÍTULO VI
 
@@ -3313,6 +3429,8 @@ d) for a decisão dos jurados manifestamente contrária à prova dos autos.
 § 3º Se a apelação se fundar no nº III, letra d, deste artigo, e o Tribunal ad quem se convencer de que a decisão dos jurados é manifestamente contrária à prova dos autos, dar-lhe-á provimento para sujeitar o réu a novo julgamento; não se admite, porém, pelo mesmo motivo, segunda apelação. [
 
 § 4º Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra. [(Parágrafo único transformado em § 4º pela Lei nº 263, de 23/2/1948, publicada no DOU de 26/2/1948, em vigor: no Distrito Federal, 3 dias após a publicação; 10 dias nos Estados do Rio de Janeiro, São Paulo e Minas; e, 20 dias, nos demais Estados e Territórios](http://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-263-23-fevereiro-1948-367239-norma-pl.html))
+
+Art. 594. (Revogado)
 
 Art. 596. A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade.
 
