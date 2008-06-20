@@ -1352,11 +1352,11 @@ Art. 170. A licença dependente de inspeção médica poderá ser prorrogada de 
 
 Parágrafo único. O pedido de prorrogação deverá ser apresentado pelo menos 10 (dez) dias antes de findo o prazo da licença; se indeferido, contar-se-á como de licença o período compreendido entre seu término e a data do conhecimento do despacho denegatório.
 
-Art. 171. O funcionário não poderá permanecer em licença por prazo superior a 30 (trinta) dias nos casos previstos no art. nº 178.
+Art. 171. As condições e prazos a serem concedidos para licença por motivo de doença em pessoa da família são os relacionados no art. 178.
 
-§ 1º Terminada a licença, o funcionário reassumirá imediatamente o exercício do cargo, salvo pedido aceito de prorrogação.
+§ 1º Terminada a licença, o funcionário reassumirá imediatamente o exercício do cargo, salvo quando ocorrer pedido aceito de prorrogação.
 
-§ 2º O não cumprimento do disposto no parágrafo anterior importará na perda total do vencimento e, se a ausência perdurar por mais de 30 (trinta) dias sem causa justificada, na demissão por abandono de cargo.
+§ 2º O descumprimento do disposto no parágrafo anterior importará na perda total do vencimento e, se a ausência perdurar por período que exceda a licença, na demissão por abandono de cargo.
 
 Art. 172. Decorrido o prazo de 24 (vinte e quatro) meses de licença para tratamento de saúde, o funcionário será submetido à nova inspeção médica e aposentado, se for julgado total e definitivamente inválido para o serviço público.
 
@@ -1398,21 +1398,25 @@ Art. 177. O funcionário que apresentar indícios de lesões orgânicas ou funci
 
 **DA LICENÇA POR  MOTIVO DE DOENÇA EM PESSOA DA FAMÍLIA**
 
-Art. 178. Ao funcionário poderá ser deferida licença por motivo de doença de marido, esposa e/ou filhos.
+Art. 178. Ao funcionário poderá ser deferida licença em razão de doença de ascendente, descendente, colateral, consanguíneo ou afim, até o segundo grau civil, e do cônjuge ou companheiro.
 
-§1º São condições indispensáveis para a concessão da licença prevista nesta seção:
+§ 1º São condições essenciais para a concessão da licença:
 
-§ 1º [redação anterior não preservada na fonte]
+a) constatação da doença em inspeção médica, realizada por médico oficial do Instituto de previdência e Assistência dos servidores do Município de Rio Verde- IPARV;
 
-I - prova da doença em inspeção médica realizada por médico oficial do IPARV.
+b) ser indispensável a assistência pessoal do servidor, incompatível com o exercício regular do cargo;
 
-a) [redação anterior não preservada na fonte]
+§ 2º A licença a que se refere este artigo será:
 
-II - ser indispensável a assistência pessoal do funcionário e que esta seja incompatível com o exercício simultâneo do cargo.
+a) com vencimento ou remuneração integral até o quarto mês;
 
-b) [redação anterior não preservada na fonte]
+b) com dois terços do vencimento ou da remuneração, do quinto ao oitavo mês;
 
-§ 2º A licença a que se refere este artigo não será com vencimentos. Finda a licença, o funcionário será obrigado a retornar ao serviço imediatamente, de acordo com o art. 171.
+c) com um terço do vencimento ou da remuneração, do nono ao décimo segundo mês; e
+
+d) sem vencimento ou remuneração, a partir do décimo terceiro mês.
+
+§ 3º Finda a licença, o funcionário será obrigado a retornar ao serviço imediatamente, de acordo com o art. 171.
 
 **SEÇÃO III**
 
