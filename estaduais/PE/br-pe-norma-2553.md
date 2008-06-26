@@ -262,6 +262,8 @@ Art. 34. Ao servidor público estadual e ao militar do Estado de Pernambuco, inc
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 3º (REVOGADO)
+
 Art. 35. O disposto no artigo anterior aplica-se ao servidor público estadual e ao militar do Estado que se submeterem a curso de formação para ingresso na Polícia Civil do Estado de Pernambuco.
 
 Art. 36. Fica criado o posto de Segundo-Tenente no Quadro de Oficiais Médicos (QOM), no Quadro de Oficiais Dentistas (QOD), no Quadro de Oficiais Veterinários (QOV), e no Quadro de Oficiais Farmacêuticos (QOF), todos do Quadro de Oficiais de Saúde da Polícia Militar de Pernambuco.

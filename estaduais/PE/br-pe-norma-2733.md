@@ -42,6 +42,8 @@ Art. 5º É assegurado ao servidor público estadual o direito à licença para 
 
 § 2º O direito à remuneração, na forma do _caput_ deste artigo, não abrange vantagens decorrentes do exercício de cargo em comissão ou função de confiança, exercidos quando da concessão da licença.
 
+§ 3º (REVOGADO)
+
 Art. 6º O exercício de mandato classista pelos empregados públicos será definido nos termos e condições fixados em acordo coletivo de trabalho celebrado com a respectiva entidade sindical.
 
 Art. 7º Ficam convalidadas as licenças de servidores para mandato sindical efetuadas, sob regime de cessão, até a data da publicação desta Lei Complementar.
