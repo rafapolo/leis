@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 874, DE 04 DE JULHO DE 2000
 
-### _Institui Gratificação por Trabalho Educacional - GTE para os servidores que especifica e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação por Trabalho Educacional - GTE para os servidores que especifica e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -32,15 +32,9 @@ MÁRIO COVAS
 
 Teresa Roserley Neubauer da Silva
 
-Secretária da Educação
-
 João Caramez
 
-Secretário-Chefe da Casa Civil
-
 Antonio Angarita
-
-Secretário do Governo e Gestão Estratégica
 
 Publicada na Assessoria Técnico-Legislativa, aos 4 de julho de 2000.
 
