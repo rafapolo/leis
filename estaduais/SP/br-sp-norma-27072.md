@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 445, DE 01 DE ABRIL DE 1986
 
-### _Considera de efetivo exercício a ausência ao serviço do funcionário ou servidor público do sexo masculino, por um dia, no decorrer da primeira semana, a fim de possibilitar o registro do filho_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Considera de efetivo exercício a ausência ao serviço do funcionário ou servidor público do sexo masculino, por um dia, no decorrer da primeira semana, a fim de possibilitar o registro do filho_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,11 +22,7 @@ FRANCO MONTORO
 
 Antônio Carlos Mesquita
 
-Secretário da Administração
-
 Yoshiaki Nakano
-
-Secretário Adjunto, respondendo pelo expediente da Secretaria do Governo
 
 Publicada na Assessoria Técnico-Legislativa, em 1º de abril de 1986.
 
