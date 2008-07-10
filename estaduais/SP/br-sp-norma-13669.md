@@ -1,10 +1,10 @@
 # LEI Nº 8.671, DE 08 DE ABRIL DE 1994
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 185, de 1993, do Deputado Campos Machado)
 
 ### _Dá denominação de "Dr. Emílio Hernandez Aguilar" ao CEFAM de Franco da Rocha_
-
-GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
