@@ -120,6 +120,8 @@ II – cinco funções gratificadas de Coordenador da Defensoria Pública do Est
 
 § 5º As funções gratificadas criadas neste artigo serão identificadas em decreto.
 
+Art. 18. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 18. Os cargos de Consultor-Chefe e de Consultor-Técnico do Quadro da Advocacia Geral do Estado, a que se refere o Anexo da Lei Complementar nº 30, de 1993, passam a denominar-se, respectivamente, Consultor Legislativo-Chefe e Consultor Técnico-Legislativo, mantidos a remuneração e o código.”

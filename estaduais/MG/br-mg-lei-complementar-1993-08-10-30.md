@@ -50,9 +50,13 @@ XVI – opinar em processo administrativo em que haja questão judicial correlat
 
 XVII – orientar as Secretarias de Estado sobre interpretação e aplicação da legislação;
 
+XVIII – (Revogado)
+
 Dispositivo revogado:
 
 “XVIII – preparar a redação de despacho, de projeto de lei de iniciativa do Governador do Estado e respectiva mensagem a serem enviados ao Poder Legislativo, bem como a fundamentação de razões de veto;”
+
+XIX – (Revogado)
 
 Dispositivo revogado:
 
@@ -111,6 +115,8 @@ III – as unidades de execução na área consultiva e assessoramento jurídico
 a) Consultoria Jurídica:
 
 1 – Diretoria de Documentação e Jurisprudência;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -183,6 +189,8 @@ XIII – aprovar minuta-padrão de escritura, contrato, convênio e outros instr
 XIV – representar o Estado nas assembléias de sociedade de que participe;
 
 XV – delegar competência aos Procuradores do Estado;
+
+XVI – (Revogado)
 
 Dispositivo revogado:
 
@@ -326,6 +334,8 @@ V – às Procuradorias Regionais compete representar o Estado, no âmbito de su
 
 VI – à Consultoria Jurídica compete prestar assessoramento jurídico e advocacia consultiva aos órgãos da administração direta, emitir parecer em consulta dirigida à Procuradoria-Geral do Estado, bem como coordenar e orientar as atividades de consultoria e assessoramento jurídico nas Secretarias de Estado e órgãos autônomos;
 
+VII – (Revogado)
+
 Dispositivo revogado:
 
 “VII – à Assessoria Técnico-Legislativa compete preparar a redação final dos projetos de lei de iniciativa do Governador do Estado e elaborar as mensagens a serem encaminhadas à Assembléia Legislativa; fazer pesquisa para fundamentar a elaboração dos projetos de lei, dos decretos, dos regulamentos e de outros atos do Governador do Estado; fazer estudo técnico determinado pelo Governador do Estado para esclarecer matéria a ser objeto de lei ou de decreto; acompanhar a discussão de projeto de lei em tramitação na Assembléia Legislativa e sugerir as providências indicadas; preparar as razões de veto a proposição de lei; e incumbir-se de qualquer trabalho de natureza técnico-legislativa determinado pelo Governador do Estado ou por sua ordem.”
@@ -366,15 +376,21 @@ IX – providenciar pessoal, material, equipamento e transporte indispensáveis 
 
 X – encaminhar, mensalmente, ao Procurador-Geral do Estado o relatório da Procuradoria.
 
+Art. 13 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 – Ao Consultor-Chefe incumbe, além das atribuições administrativas comuns ao Procurador-Chefe, distribuir as matérias submetidas ao exame da Assessoria Técnico-Legislativa relativas ao preparo de projeto de lei e respectiva mensagem, de decreto e despacho, da fundamentação de razões de veto, bem como dos estudos de trabalhos de natureza técnico-legislativa determinados pelo Governador do Estado, orientando a sua execução.”
 
 Art. 14 – Os cargos de Procurador-Chefe, em número de 5 (cinco), são de provimento em comissão e de recrutamento limitado dentre os Procuradores do Estado.
 
+Parágrafo único – (Revogado)
+
 Dispositivo revogado:
 
 “Parágrafo único – O cargo de Consultor-Chefe, de provimento em comissão, é de recrutamento amplo dentre bacharéis em Direito, de reputação ilibada, com notório conhecimento da área técnico-legislativa e de comprovada experiência na administração pública.”
+
+Art. 15 – (Revogado)
 
 Dispositivo revogado:
 
@@ -383,6 +399,8 @@ Dispositivo revogado:
 Parágrafo único – Ao Consultor Técnico incumbem trabalhos de natureza técnico-legislativa, a elaboração de pareceres e pesquisas de interesse do Governo do Estado e a prestação de consultoria sobre matérias determinadas pelo Governador do Estado.”
 
 Art. 16 – Haverá funções de Coordenador de Área, em número não inferior a 10% (dez por cento) dos cargos da carreira, exercidas por Procurador do Estado, para auxiliar o Procurador-Geral do Estado, o Procurador-Geral Adjunto do Estado e o Procurador-Chefe no desempenho de suas atribuições.
+
+§ 1º – (Revogado)
 
 Dispositivo revogado:
 
@@ -511,6 +529,8 @@ IV – utilizar-se dos meios de transporte e comunicação estaduais, quando o i
 V – agir, no desempenho de suas funções, em juízo ou fora dele, com dispensa de emolumentos e custas, que não são devidos, mesmo que as serventias não sejam oficializadas;
 
 VI – ingressar livremente em qualquer edifício ou recinto em que funcione repartição judicial, ou outro serviço público onde deva praticar ato ou colher prova ou informação útil ao exercício de suas funções, dentro do expediente regulamentar ou fora dele, desde que se ache presente qualquer funcionário.
+
+§ 1º – (Revogado)
 
 Dispositivo revogado:
 
