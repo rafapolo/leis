@@ -130,6 +130,12 @@ c) o lucro real.
 
 § 2º [redação anterior não preservada na fonte]
 
+I - livros ou registros contábeis auxiliares; ou
+
+II - livros fiscais, inclusive no livro de que trata o inciso I do caput deste artigo.
+
+§ 3º O disposto neste artigo será disciplinado em ato normativo da Secretaria da Receita Federal do Brasil.
+
 § 1º A multa de que trata o inciso I do caput será limitada em:
 
 I - R$ 100.000,00 (cem mil reais) para as pessoas jurídicas que no ano-calendário anterior tiverem auferido receita bruta total, igual ou inferior a R$ 3.600.000,00 (três milhões e seiscentos mil reais);
