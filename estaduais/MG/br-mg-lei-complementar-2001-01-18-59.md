@@ -684,6 +684,8 @@ Dispositivo revogado:
 
 "Art. 38 - As atividades do Conselho da Magistratura serão disciplinadas em regimento por ele elaborado e aprovado."
 
+Art. 39 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 39 - Os membros natos do Conselho da Magistratura não receberão distribuição, exercendo o 1º-Vice-Presidente a função de relator de processo contra Desembargador.
@@ -1730,6 +1732,8 @@ Dispositivo revogado:
 
 VII - auxílio-moradia;
 
+VIII - (Revogado)
+
 Dispositivo revogado:
 
 "VIII - reembolso de despesas de hospedagem, alimentação e transporte, quando se afastar da sede em substituição."
@@ -2533,6 +2537,8 @@ Capítulo III
 Da Promoção e da Remoção
 
 Art. 171 - Ocorrendo vaga a ser provida, o Tribunal de Justiça publicará, no Diário do Judiciário, edital com prazo de quinze dias para inscrição dos candidatos.
+
+§ 1º - (Revogado)
 
 Dispositivo revogado:
 
@@ -3510,6 +3516,8 @@ Art. 257-B - O Quadro de Pessoal de que trata o art. 257-A é composto por cargo
 
 § 4º - A lotação e as atribuições dos cargos previstos no caput deste artigo serão estabelecidas em regulamento expedido pelo Tribunal de Justiça.
 
+Art. 258 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 258 - A nomeação para os cargos das Secretarias do Juízo e dos Serviços Auxiliares da Justiça ocorrerá após aprovação em concurso público de provas ou de provas e títulos, observada a ordem de classificação.
@@ -4316,6 +4324,8 @@ Art. 327 - O Juiz de Direito da primeira entrância cuja comarca foi, por força
 
 Art. 328 - O Juiz de Direito classificado na entrância intermediária, extinta por força desta lei, cuja comarca tenha sido classificada na segunda entrância, somente poderá pleitear remoção mediante permuta com outro Juiz que se encontre na mesma situação.
 
+Art. 329 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 329 - Até que seja alterada a legislação relativa aos planos de carreira dos servidores do Poder Judiciário, os integrantes do Quadro de Servidores da Justiça de Primeira Instância lotados em comarca cuja classificação tenha sido alterada por força desta lei terão, a partir da efetivação dessa alteração, direito à percepção dos vencimentos correspondentes à nova classificação da comarca em que servirem."
@@ -4333,6 +4343,8 @@ Art. 334 - Em comarca composta por mais de um município ou localidade, poderá 
 Art. 335 - (Vetado).
 
 Art. 336 - É facultado ao Tribunal de Justiça celebrar convênio com universidades e faculdades para a contratação de estagiários.
+
+Art. 337 - (Revogado)
 
 Dispositivo revogado:
 
