@@ -6,6 +6,8 @@ FAÇO SABER QUE A CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU E EU, PREFE
 
 Art. 1º - Fica o Poder Executivo Municipal autorizado a doar imóveis para o Estado de Goiás, destinados a construção de 02 (duas) escolas, mediante os seguintes procedimentos:
 
+. (Revogado)
+
 b)    Área “D”, com 10.290,00m²,  a qual é desafetada do uso comum do povo;
 
 .
