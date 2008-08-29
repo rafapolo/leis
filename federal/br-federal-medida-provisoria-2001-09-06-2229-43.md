@@ -94,7 +94,15 @@ Art. 19. Fica instituída a Gratificação de Desempenho de Atividade de Ciênci
 
 Parágrafo único. Fazem jus à gratificação de que trata o caput os empregados de nível superior mencionados no art. 27 da Lei nº 8.691, de 28 de julho de 1993.
 
+Art. 20. (Revogado)
+
 Art. 20-A.
+
+Art. 21. (Revogado)
+
+Art. 22. (Revogado)
+
+Art. 23. (Revogado)
 
 Art. 24. (Revogado)
 
