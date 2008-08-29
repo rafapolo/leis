@@ -56,7 +56,13 @@ Parágrafo único. Os cargos vagos de Técnico de Planejamento e Orçamento exis
 
 Art. 7º Incumbe aos ocupantes dos cargos de que trata o art. 6º o exercício das atribuições previstas em leis e regulamentos específicos, em especial o disposto nos arts. 21 a 24 da Lei nº 9.625, de 1998, e no inciso II do art. 1º da Lei nº 9.620, de 1998.
 
+Art. 8º (Revogado)
+
 Art. 8º\-A.
+
+Art. 9º (Revogado)
+
+Art. 10. (Revogado)
 
 CARREIRAS E CARGOS DA CVM E DA SUSEP
 
@@ -66,9 +72,15 @@ Parágrafo único. Ficam criados trinta cargos de Analista Técnico no Quadro Ge
 
 Art. 12. Incumbe aos ocupantes dos cargos de que trata o art. 11 o exercício das atribuições previstas em leis e regulamentos específicos, em especial o disposto no art. 1° da Lei nº 9.015, de 30 de março de 1995.
 
+Art. 13. (Revogado)
+
 Art. 13\-A.
 
 Art. 14. Os ocupantes dos cargos de Inspetor e Analista da CVM e de Analista Técnico da SUSEP não fazem jus à percepção da Retribuição Variável da Comissão de Valores Mobiliários e da Retribuição Variável da Superintendência de Seguros Privados, respectivamente, de que trata a Lei nº 9.015, de 1995.
+
+Art. 15. (Revogado)
+
+Art. 16. (Revogado)
 
 CARREIRAS DA ÁREA DE CIÊNCIA E TECNOLOGIA
 
