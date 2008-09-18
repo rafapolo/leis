@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 779, DE 23 DE DEZEMBRO DE 1994
 
-### _Altera a Lei Complementar n. 567, de 20 de julho de 1988, e a Lei Complementar nº 652, de 27 de dezembro de 1990._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei Complementar n. 567, de 20 de julho de 1988, e a Lei Complementar nº 652, de 27 de dezembro de 1990._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

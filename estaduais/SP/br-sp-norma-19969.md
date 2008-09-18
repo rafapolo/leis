@@ -1,8 +1,8 @@
 # LEI Nº 7.469, DE 19 DE AGOSTO DE 1991
 
-### _Altera a Lei Complementar n. 567, de 20/07/1988 e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei Complementar n. 567, de 20/07/1988 e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -49,10 +49,6 @@ V - valor da sexta-parte prevista na Constituição do Estado de São Paulo, cal
 **Parágrafo único -** Os créditos suplementares a que se refere este artigo serão abertos na Administração Geral do Estado, Encargos Gerais do Estado, Categoria de Programação 15.82.495.2.321 - Assistência Previdenciária a Inativos e Pensionistas, Elemento Econômico 31.130 - Obrigações Patronais.
 
 **Artigo 5º -** Esta lei e sua Disposição Transitória entrarão em vigor na data de sua publicação.
-
-Disposição Transitória
-
-Artigo único - Os Agentes Fiscais de Rendas aposentados anteriormente à vigência desta lei farão jus, a partir desta data, às alterações da quantidade de quotas atribuída a função de natureza interna ocorridas a partir de suas aposentadorias.
 
 Palácio dos Bandeirantes, 19 de agosto de 1991.
 
