@@ -36,6 +36,8 @@ Art. 7º Todos os Oficiais que satisfaçam as condições de acesso serão relac
 
 § 2º Ficam declaradas como de natureza policial militar as funções exercidas por militar do Estado à disposição da Força Nacional de Segurança Pública, da Secretaria Nacional de Segurança Pública – Ministério da Justiça.
 
+§ 3º (REVOGADO)
+
 Art. 8º [redação anterior não preservada na fonte]
 
 Art. 9º A promoção do Oficial efetiva-se por ato do Governador do Estado, mediante proposta do Secretário de Defesa Social.
