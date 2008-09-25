@@ -2030,6 +2030,8 @@ Art. 428. Contrato de aprendizagem é o contrato de trabalho especial, ajustado 
 
 § 6º Para os fins do contrato de aprendizagem, a comprovação da escolaridade de aprendiz com deficiência deve considerar, sobretudo, as habilidades e competências relacionadas com a profissionalização.
 
+§ 7º Nas localidades onde não houver oferta de ensino médio para o cumprimento do disposto no § 1º deste artigo, a contratação do aprendiz poderá ocorrer sem a freqüência à escola, desde que ele já tenha concluído o ensino fundamental.
+
 Art. 429. Os estabelecimentos de qualquer natureza são obrigados a empregar e matricular nos cursos dos Serviços Nacionais de Aprendizagem número de aprendizes equivalente a cinco por cento, no mínimo, e quinze por cento, no máximo, dos trabalhadores existentes em cada estabelecimento, cujas funções demandem formação profissional.
 
 a) (Revogado)

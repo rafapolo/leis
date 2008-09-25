@@ -106,6 +106,8 @@ Art. 5º Acrescentem-se os seguintes §§ 2º e 3º ao art. 2º da Lei nº 6.321
 
 § 3º As pessoas jurídicas beneficiárias do PAT poderão estender o benefício previsto nesse Programa aos empregados que estejam com contrato suspenso para participação em curso ou programa de qualificação profissional, limitada essa extensão ao período de cinco meses." (NR)
 
+Art. 6º (Revogado)
+
 Art. 7º O inciso II do art. 2º da Lei nº 7.998, de 11 de janeiro de 1990, passa a vigorar com a redação seguinte:
 
 "II - auxiliar os trabalhadores na busca ou preservação do emprego, promovendo, para tanto, ações integradas de orientação, recolocação e qualificação profissional." (NR)
