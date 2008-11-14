@@ -232,7 +232,7 @@ I - até o 20º (vigésimo) dia do mês subsequente ao mês de ocorrência dos f
 
 II - até o 25º (vigésimo quinto) dia do mês subsequente ao mês de ocorrência dos fatos geradores, pelas demais pessoas jurídicas.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Se o dia do vencimento de que trata este artigo não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder.
 
 Art. 19. O art. 2º da Lei nº 9.715, de 25 de novembro de 1998, passa a vigorar acrescido do seguinte § 6º:
 
