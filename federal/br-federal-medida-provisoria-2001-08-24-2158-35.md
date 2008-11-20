@@ -540,7 +540,7 @@ II - será concedido mediante opção e sob condição de que os serviços de tr
 
 a) sejam executados ou contratados exclusivamente por estabelecimento industrial;
 
-b) [redação anterior não preservada na fonte]
+b) sejam cobrados juntamente com o preço dos produtos referidos no caput deste artigo, nas operações de saída do estabelecimento industrial;
 
 c) compreendam a totalidade do trajeto, no País, desde o estabelecimento industrial até o local de entrega do produto ao adquirente.
 
