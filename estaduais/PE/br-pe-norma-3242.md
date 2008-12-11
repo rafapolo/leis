@@ -30,9 +30,19 @@ IV - manifesta falta de interesse processual na medida a ser adotada.
 
 Art. 2º
 
-§ 1º [redação anterior não preservada na fonte]
+Ficam o Estado de Pernambuco, suas autarquias e fundações públicas autorizados a não ajuizar ação de execução fiscal cujo montante seja equivalente ou inferior a:
 
-§ 2º [redação anterior não preservada na fonte]
+I - R$ 10.000,00 (dez mil reais), nos créditos relativos ao Imposto de Circulação de Mercadorias e Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS);
+
+II - R$ 5.000,00 (cinco mil reais), em relação aos demais créditos tributários ou não tributários.
+
+§ 1º É obrigatório o ajuizamento da ação de execução fiscal quando o valor total dos débitos de igual espécie e não ajuizados do mesmo devedor superar os limites fixados nos incisos I e II do _caput_ deste artigo.
+
+§ 2º O Estado de Pernambuco adotará meios extrajudiciais para a cobrança dos créditos referidos neste artigo.
+
+Art. 2º-A. Ficam o Estado de Pernambuco, suas autarquias e fundações públicas autorizados a desistir ou requerer a extinção de ação de execução fiscal quando o valor total dos débitos do mesmo devedor for equivalente ou inferior aos limites fixados no art. 2º desta Lei.
+
+Parágrafo único. A autorização de que trata o _caput_ deste artigo é condicionada à inexistência de embargos à execução, salvo desistência do embargante, sem ônus para a Fazenda Pública.
 
 **Seção II**
 
