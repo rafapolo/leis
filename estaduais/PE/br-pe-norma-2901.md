@@ -50,21 +50,21 @@ Art. 6º Os servidores ocupantes dos cargos que integram a Carreira de Gestão A
 
 **Atribuições e Vedações**
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º São atribuições dos cargos integrantes da Carreira de Gestão Administrativa:
 
 I - [redação anterior não preservada na fonte]
 
-a) [redação anterior não preservada na fonte]
+a) planejamento, implementação e avaliação de políticas públicas administrativas, formulando e promovendo a articulação de programas e parcerias estratégicas;
 
-b) [redação anterior não preservada na fonte]
+b) desenvolvimento e implementação de programas, projetos, processos, sistemas, produtos e serviços para o Poder Executivo Estadual, cujas soluções implicam em níveis elevados de complexidade, articulação e tecnicidade e que possam contribuir para a governabilidade e sustentabilidade da administração estadual;
 
-c) [redação anterior não preservada na fonte]
+c) supervisão, coordenação e execução trabalhos especializados e aqueles referentes ao suporte de gerenciamento da administração pública estadual;
 
-d) [redação anterior não preservada na fonte]
+d) análise de processos e emissão de pareceres fundamentados técnica e legalmente com fins de orientar decisões;
 
-e) [redação anterior não preservada na fonte]
+e) elaboração de pareceres, relatórios, planos, projetos e outros que se exija a aplicação de conhecimentos inerentes à sua área de especialização;
 
-f) [redação anterior não preservada na fonte]
+f) planejamento, organização, direção e controle de sistemas, programas e projetos que envolvam recursos humanos, financeiros, previdenciários, materiais, patrimoniais, informacionais e estruturais de interesse do Estado;
 
 II - [redação anterior não preservada na fonte]
 
@@ -88,7 +88,7 @@ Parágrafo único. São deveres dos servidores ocupantes do cargo de Analista em
 
 I - resguardar, em sua conduta, a honra e a dignidade de sua função, em harmonia com a preservação da boa imagem institucional;
 
-II - [redação anterior não preservada na fonte]
+II - manterem-se atualizados com as instruções, normas de serviço e legislação pertinentes às atividades de gestão administrativa;
 
 III - cumprir, rigorosamente, os prazos estabelecidos para realização de auditorias, inspeções e outros trabalhos correlatos que lhes forem atribuídos;
 
@@ -117,6 +117,8 @@ Art. 13 [redação anterior não preservada na fonte]
 § 2º As provas do concurso serão prestadas na forma do respectivo Edital, do qual constarão os programas das disciplinas, bem como outras disposições pertinentes à organização e realização do concurso, incluindo a etapa do programa de formação.
 
 Art. 14. Poderão concorrer aos cargos de que trata esta Lei Complementar os portadores de diploma de curso superior ou habilitação legal equivalente, reconhecidos pelo órgão competente, facultada a exigência de qualificação específica no Edital do Concurso.
+
+Parágrafo único. Havendo exigência de qualificação específica, também será requisito de provimento o registro regular no Conselho regional respectivo.
 
 Art. 15. Somente aos candidatos classificados na primeira etapa do concurso público, dentro das condições e dos quantitativos estabelecidos em Edital, será assegurado o direito de participar da segunda etapa, prevista no § 1º do art. 13 desta Lei Complementar.
 

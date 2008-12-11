@@ -654,7 +654,7 @@ a) [redação anterior não preservada na fonte]
 
 b) [redação anterior não preservada na fonte]
 
-c) [redação anterior não preservada na fonte]
+c) controle contábil do Poder Executivo Estadual;
 
 d) [redação anterior não preservada na fonte]
 
@@ -688,7 +688,7 @@ a) gestão financeira dos recursos do Tesouro Estadual;
 
 b) planejamento e monitoramento da programação financeira dos recursos do Tesouro Estadual;
 
-c) [redação anterior não preservada na fonte]
+c) supervisão e análise dos registros contábeis consolidados, executados no âmbito dos Poderes de Estado, do Ministério Público, do Tribunal de Contas do Estado e demais órgãos autônomos;
 
 d) elaboração do Balanço Geral do Estado, dos relatórios de gestão fiscal e demais demonstrativos exigidos pela legislação pertinente;
 

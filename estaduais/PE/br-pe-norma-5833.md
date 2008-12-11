@@ -50,7 +50,7 @@ VI – os valores de vencimento base dos cargos de nível auxiliar, médio e sup
 
 § 6º A majoração prevista no _caput_ deste artigo é extensiva à remuneração dos cargos e aos valores de retribuição das funções de que trata o art. 13 da [Lei Complementar nº 49, de 31 de janeiro de 2003](https://legis.alepe.pe.gov.br/AppData/Local/).
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º Aos servidores integrantes dos grupos ocupacionais de que trata a [Lei nº 11.559, de 10 de junho de 1998](https://legis.alepe.pe.gov.br/AppData/Local/), e alterações, lotados e com efetivo exercício na Secretaria de Educação, que necessitem de transporte coletivo regular para sua locomoção diária, e residam em Município diverso daquele onde forem localizados ou, ainda, quando a sua localização se dê em Distrito dentro do próprio Município onde residam, será concedida gratificação de locomoção, no percentual de 40% (quarenta por cento), incidente sobre o respectivo vencimento base.
 
 Parágrafo único. (SUPRIMIDO) (Revogado)
 
@@ -112,6 +112,8 @@ II - o quantitativo de servidores a serem empregados no desempenho daquelas ativ
 
 III - a retroatividade, a 1º de janeiro de 2006, do efeito financeiro decorrente da concessão da gratificação.
 
+§ 2º (REVOGADO)
+
 § 3º A antigüidade na lotação será critério prioritário para a concessão do benefício.
 
 § 4º A partir de 31 de maio de 2007, a gratificação instituída no _caput_ deste artigo poderá ser concedida aos empregados públicos estaduais, quando postos à disposição dos órgãos ou entidades do Poder Executivo Estadual, desde que satisfaçam aos requisitos estabelecidos para sua concessão, cuja eventual percepção dar-se-á, invariavelmente, no órgão ou entidade cessionário.
@@ -151,6 +153,10 @@ IX – a parcela percebida em decorrência do exercício de cargo em comissão o
 Art. 21. Mantidas as sínteses de atribuições e os requisitos para investidura, ficam transformados, nos termos descritos a seguir, os cargos de nível superior e médio, integrantes do Quadro Suplementar de Pessoal em Extinção criado pela [Lei nº 12.506 de 16 de dezembro de 2003](https://legis.alepe.pe.gov.br/AppData/Local/).
 
 I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
+III - [redação anterior não preservada na fonte]
 
 Art. 22. Os ocupantes dos cargos de nível administrativo - NA e nível médio - NM que tenham, até 31 de dezembro de 2005, efetivo exercício na Unidade Técnica Agência de Defesa e Fiscalização Agropecuária – ADAGRO, integrante da Secretaria de Produção Rural e Reforma Agrária, mantidas as respectivas sínteses de atribuições e requisitos para investidura, terão seus cargos transformados em Auxiliar de Defesa Agropecuária "AD", nível AD-I.
 
