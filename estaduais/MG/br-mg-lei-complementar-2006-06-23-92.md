@@ -222,6 +222,8 @@ Nível de Escolaridade Nível Grau A B C D Superior I 3.700,00 3.811,00 3.925,33
 
 ”
 
+II.2 – (Revogado)
+
 Dispositivo revogado:
 
 “II.2 – TABELA DE VENCIMENTO BÁSICO DA CARREIRA DE ADVOGADO AUTÁRQUICO
