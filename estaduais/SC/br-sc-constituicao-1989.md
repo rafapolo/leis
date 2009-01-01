@@ -999,14 +999,6 @@ V – a organização da Procuradoria-Geral do Estado e da Defensoria Pública;
 
 VI – a criação e extinção das Secretarias de Estado e órgãos da administração pública, observado o disposto no art. 71, IV. (NR).
 
-Art. 51. Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de lei, devendo submete-las de imediato a Assembleia Legislativa, que, estando em recesso, será convocada extraordinariamente no prazo de cinco dias.
-
-§ 1º As medidas provisórias perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de trinta dias a partir de sua publicação, devendo a Assembleia Legislativa disciplinar as relações jurídicas delas decorrentes.
-
-§ 2º É vedada a edição de medida provisória sobre matéria que não possa ser objeto de lei delegada.
-
-§ 3º É vedada a reedição, na mesma sessão legislativa, de medida provisória não deliberada ou rejeitada pela Assembleia Legislativa.
-
 ADI STF 2391, de 2001 (§§ 1º 2º 3º art. 51). Decisão Final: julgada improcedente. DJ. 16.03.2007.
 
 Art. 51. Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato à Assembleia Legislativa.
@@ -1025,7 +1017,7 @@ Art. 51. Em caso de relevância e urgência, o Governador do Estado poderá adot
 
 § 7º Não editado o decreto legislativo a que se refere o § 1º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante a sua vigência conservar-se-ão por ela regidas.
 
-§ 8º [redação anterior não preservada na fonte]
+§ 8º Aprovado o projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto..
 
 Art. 52. Não será admitido aumento da despesa prevista:
 
