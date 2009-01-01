@@ -1162,6 +1162,8 @@ VI - _Vetado_.
 
 **Art. 131**. É assegurado ao servidor o direito de requerer aos Poderes Públicos, em defesa de direito ou de interesse legítimo.
 
+Parágrafo único. É possibilitado, dependente somente de sindicalização prévia, que o requerimento seja subscrito pelo respectivo Sindicato da categoria do servidor. **__**
+
 **Art. 132**. O requerimento será dirigido à autoridade competente para decidi-lo e encaminhado através daquela a que estiver imediatamente subordinado o requerente.
 
 **Art. 133**. Cabe pedido de reconsideração à autoridade que houver expedido o ato ou proferido a primeira decisão, não podendo ser renovado.
