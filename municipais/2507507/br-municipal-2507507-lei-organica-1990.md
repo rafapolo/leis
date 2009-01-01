@@ -2909,14 +2909,17 @@ criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida,
 alimentação, educação, lazer, profissionalização, cultura, dignidade, respeito, liberdade,
 convivência familiar e comunitária, além de colocá-la a salvo de toda forma de negligência,
 discriminação, exploração, violência, crueldade e opressão.
+
 § 1º A garantia de prioridade absoluta se exprime na forma seguinte:
 I - precedência no atendimento por órgão público de qualquer poder;
 II - preferência aos programas de atendimento à criança, ao adolescente e ao jovem, na
 formação e na execução das políticas sociais públicas;
+
 III - garantir, privilegiando recursos públicos para programas de atendimentos de direitos e
 proteção especial da criança, do adolescente, do jovem e da família, através de entidades
 governamentais sem fins lucrativos.
 Câmara Municipal | Lei Orgânica do Município 91
+
 IV - aproveitamento da capacidade laborativa, notadamente de menores abandonados, através de
 convênios com entidades governamentais e filantrópicas.
 § 2º O Município estimulará mediante incentivos fiscais, subsídios e sanções promocionais, nos
@@ -2948,6 +2951,7 @@ b) acesso ao primeiro emprego e à habitação;
 c) lazer;
 d) segurança social; e
 e) desenvolvimento cultural.
+
 Art. 222 O Município e a sociedade têm o dever de amparar as pessoas idosas, com políticas e
 programas que assegurem a sua participação na comunidade e defendam sua dignidade, saúde e
 bem-estar.
