@@ -358,7 +358,7 @@ I - contribuições dos beneficiários, inclusive co-participação;
 
 II - contribuições suplementares, complementares ou extraordinárias autorizadas em lei;
 
-III - [redação anterior não preservada na fonte]
+III - contribuição mensal do Estado, prevista na Lei Orçamentária Estadual - LOA; **__**
 
 **Redação original.**
 
