@@ -80,7 +80,7 @@ Parágrafo único. Unidade Militar Estadual (UME), Unidade Policial Militar/Unid
 
 I - ser brasileiro;
 
-II - [redação anterior não preservada na fonte]
+II - estar, no mínimo, com 18 (dezoito) e, no máximo, com 30 (trinta) anos; **_._**
 
 **Redação original:**
 
