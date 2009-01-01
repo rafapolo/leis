@@ -990,6 +990,8 @@ VII - para cumprimento de punição disciplinar;
 
 VIII - em casos de instauração de Conselho de Justificação ou Conselho de Disciplina.
 
+**Art. 105** Será concedida à militar estadual gestante licença por um período de 180 (cento e oitenta) dias consecutivos, sem prejuízo da remuneração, mediante inspeção médica. **__**
+
 § 1º A licença poderá ter início no primeiro dia do oitavo mês da gestação, salvo antecipação por prescrição médica.
 
 § 2º No caso de nascimento prematuro, a licença terá início a partir do parto.
