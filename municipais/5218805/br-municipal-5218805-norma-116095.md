@@ -6671,6 +6671,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Eletricista de Linha Viva | 20 |
 | Eletromecânico | 04 |
 | Encanador [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
+| Enfermeiro (a) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10305070 |
 | Engenheiro Agrônomo | 02 |
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
 | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020717 17 |
