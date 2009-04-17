@@ -5441,7 +5441,9 @@ Parágrafo único. Os depoimentos das testemunhas serão resumidos, por ocasião
 
 Art. 829. A testemunha que for parente até o terceiro grau civil, amigo íntimo ou inimigo de qualquer das partes, não prestará compromisso, e seu depoimento valerá como simples informação.
 
-Art. 830 [redação anterior não preservada na fonte]
+Art. 830. O documento em cópia oferecido para prova poderá ser declarado autêntico pelo próprio advogado, sob sua responsabilidade pessoal.
+
+Parágrafo único. Impugnada a autenticidade da cópia, a parte que a produziu será intimada para apresentar cópias devidamente autenticadas ou o original, cabendo ao serventuário competente proceder à conferência e certificar a conformidade entre esses documentos.
 
 # Seção X
 
@@ -5906,6 +5908,10 @@ Parágrafo único. (Revogado)
 I - se a decisão recorrida estiver em consonância com súmula da jurisprudência do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal, ou com iterativa, notória e atual jurisprudência do Tribunal Superior do Trabalho, cumprindo-lhe indicá-la;
 
 Art. 895. Cabe recurso ordinário para a instância superior:
+
+I - das decisões definitivas ou terminativas das Varas e Juízos, no prazo de 8 (oito) dias; e
+
+II - das decisões definitivas ou terminativas dos Tribunais Regionais, em processos de sua competência originária, no prazo de 8 (oito) dias, quer nos dissídios individuais, quer nos dissídios coletivos.
 
 § 1º Nas reclamações sujeitas ao procedimento sumaríssimo, o recurso ordinário:
 
