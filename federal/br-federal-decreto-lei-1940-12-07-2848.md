@@ -1798,6 +1798,8 @@ Pena - reclusão, de quatro a dez anos, e multa.
 
 § 2º Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo anterior.
 
+§ 3º Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas previstas no art. 159, §§ 2º e 3º, respectivamente.
+
 Extorsão mediante seqüestro
 
 Art. 159. Seqüestrar pessoa com o fim de obter, para si ou para outrem, qualquer vantagem, como condição ou preço do resgate:
