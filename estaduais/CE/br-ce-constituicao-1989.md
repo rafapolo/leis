@@ -146,11 +146,17 @@ Em nome do povo cearense, no exercício da atividade constituinte, derivada da e
 
 TÍTULO I integrado, a erradicação da miséria e da marginalidade, com generalizada DOS PRINCÍPIOS FUNDAMENTAIS partilha dos benefícios civilizatórios pelos diferentes núcleos populacionais.
 
+Art. 1º [redação anterior não preservada na fonte]
+
 § 2º [redação anterior não preservada na fonte]
 
 1 Ver Lei Complementar nº 03, de 26 de junho de 1995; Lei Complementar nº 18, de 29 de dezembro de 1999; e Lei Complementar n° 34, de 21 de maio de 2003 no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 24 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
+
+§ 3º (Revogado). TÍTULO II DA PARTICIPAÇÃO POPULAR.
+
+I - [redação anterior não preservada na fonte]
 
 2 Ver Lei Complementar Estadual n° 29, de 21/02/2002, que regulamenta a realização de plebiscito e referendo no âmbito do estado do Ceará no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 3 Ver Lei Complementar Estadual n° 29, de 21/02/2002, que regulamenta a realização de plebiscito e referendo no âmbito do estado do Ceará no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 4 Arguida a inconstitucionalidade na ADI nº 143-4 a qual foi julgada extinta pelo STF. Ver ADI n° 143-4 no Anexo II. 5 Arguida a inconstitucionalidade na ADI nº 143-4 a qual foi julgada extinta pelo STF. Ver ADI n° 143-4 no Anexo I.
 
@@ -218,6 +224,8 @@ Art. 25. O Estado do Ceará se constitui de Municípios, politicamente X – dar
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 31
 
+- Trabalhadores; Art. 32. O Estado e os Municípios atuarão conjuntamente, nas microrregiões, na região metropolitana e nas aglomerações urbanas, para ordenar as ações. governamentais, assim configuradas: - Estudantes; Art. 32. O Estado e os Municípios atuarão conjuntamente nas microrregiões, nas aglomerações urbanas e nas regiões metro-. politanas visando integrar, articular e compatibilizar as ações - Câmara Municipal; governamentais, com base:..
+
 9 Ver ADI nº 307-1 no Anexo II.
 
 32 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
@@ -274,6 +282,10 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 § 10 [redação anterior não preservada na fonte]
 
+CAPÍTULO VI II – microrregiões, formadas pelos Municípios com peculiaridades A INTEGRAÇÃO REGIONAL fisiográficas, socioeconômicas e socioculturais comuns; Art. 43. A conformação municipalista exprime-se pela convergência de dois III – aglomerados urbanos, definidos por agrupamentos de Municí- processos articulados descentralização e integração: pios limítrofes que possuam função pública de interesse comum. Art. 43. O desenvolvimento regional se realiza por meio dos processos. de descentralização, afirmando-se a individualidade política do Município, compreendendo a auto-organização, o autogoverno e a § 2º. Cada Município participará, igualitariamente, na composição dos seguintes integração, aglutinando municípios limítrofes que se identifiquem órgãos regionais: Conselho Deliberativo e Conselho Diretor. por suas afinidades geoambientais, socioespaciais, socioeconômicas § 2º Cada Município integrante da Região Metropolitana e das Microrregiões, e socioculturais, visando a utilização dos potenciais locais e das participará, igualitariamente, do órgão regional denominado Conselho Deli- regiões, sem prejuízo de ações exógenas, para buscar inibir os fatores berativo, com composição e funções definidas em Lei Complementar. (Redação que provocam desequilíbrios e desigualdades inter e intrarregionais. dada pela Emenda Constitucional nº 34, de 30 de junho de 1998).
+
+. I – funções do Conselho Deliberativo:
+
 I – pela descentralização, afirma-se a individualidade política do Município, I – (revogado). compreendendo a auto-organização e autogoverno; I – (revogado). a) manifestar-se nos assuntos de interesse dos Municípios integrantes do. complexo microrregional ou metropolitano; II – pela integração regional, realiza-se a aglutinação de Municípios limítrofes, a) (revogado). identificados por afinidades geoeconômicas, socioeconômicas e socioculturais, para superar os desequilíbrios internos e os efeitos inibitórios do desenvolvi-. mento harmônico em todo o espaço territorial cearense, com as discriminações b) formular proposições sobre os planejamentos, programas e definições de seguintes: prioridades nos escalões intermunicipais e estaduais;
 
 II – (revogado). b) (revogado)...
@@ -282,9 +294,9 @@ II – (revogado). b) (revogado)...
 
 c) transmitir indicações à Assembleia Legislativa sobre os planos plurianuais, f) (revogado). diretrizes orçamentárias e orçamentos anuais;. c) (revogado). g) representante da área discente, de preferência da área universitária, quando. existente no complexo regional; d) indicar medidas que abstêm o comprometimento da integridade de espaços g) (revogado). territoriais que exijam proteção especial do Estado;. d) (revogado). h) representante escolhido pelos advogados em reunião conjunta de sua. categoria profissional; e) formular representações sobre os atentados perpetrados aos ecossistemas h) (revogado). naturais;. e) (revogado). i) deputados que tiverem os mais elevados índices de votação no contexto regional.. i) (revogado). f) decidir a realização de empreendimentos comuns sobre questões educacio-. nais, saúde, defesa ecológica, utilização de recursos hídricos, abastecimento, transportes, saneamento básico, observadas as formalizações compatíveis. III – função do Conselho Diretor: acompanhar a execução das medidas de interesse comum dos Municípios regionalmente interligados. f) (revogado).. III – (revogado). II – composição do Conselho Deliberativo:.
 
-II – [redação anterior não preservada na fonte]
+II – (revogado). IV - composição do Conselho Diretor: integrado dos respectivos Prefeitos sendo substituídos, em seus impedimentos, pelos Vice-Prefeitos ou por quem, even-. tualmente, estiver no exercício da chefia do Executivo Municipal. a) presidentes das Câmaras Municipais e de dois vereadores, sendo um representante IV – (revogado). das correntes majoritárias e o outro, das minoritárias de cada unidade municipal;. a) (revogado). § 2º Lei Complementar disporá sobre a composição e alterações da. Região Metropolitana, aglomerados urbanos e das microrregiões.18 b) representante de sindicato dos trabalhadores rurais ou urbanos, respecti- vamente para as microrregiões ou região metropolitana;.
 
-b) [redação anterior não preservada na fonte]
+b) (revogado). § 3º As medidas que acarretarem compromissos das microrregiões ou regiões metropolitanas demandam manifestação de assentimento ou rejeição pelo. Conselho Diretor, somente podendo ser sobrepujado seu ato por manifestação c) representante de associação dos proprietários rurais ou urbanos, nas mesmas plebiscitária por maioria absoluta. circunstâncias da alínea precedente; § 3º (Revogado). c) (revogado)... § 3º Cada Município integrante da Região Metropolitana, das d) representante da área médica, por equivalente critério; aglomerações urbanas e das microrregiões participará, igualita- d) (revogado). riamente, do órgão regional denominado Conselho Deliberativo,. com composição e funções definidas em Lei Complementar. e) arquiteto, preferencialmente urbanista;. e) (revogado). Art. 44. Os Municípios que compõem a Região Metropolitana. de Fortaleza deverão, também, ser contemplados em todos os programas específicos de desenvolvimento rural, oriundos dos f) professor do magistério público ou particular, eleito entre os profissionais Governos Federal e Estadual. da região;
 
 18 Ver Lei Complementar nº 03, de 26 de junho de 1995; Lei Complementar nº 18, de 29 de dezembro de 1999; e Lei Complementar n° 34, de 21 de maio de 2003, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
