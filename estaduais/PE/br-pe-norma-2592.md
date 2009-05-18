@@ -14,7 +14,9 @@ Art. 2º O Conselho será constituído pelo Secretário de Defesa Social, Secret
 
 Parágrafo único. O Conselho ora criado será presidido pelo Secretário de Defesa Social e, no seu impedimento, pelo Secretário Especial da Casa Militar.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º O Conselho Superior, de posse da classificação do Quadro de Acesso de Merecimento, homologado e publicado pela Comissão de Promoção de Oficiais organizará, por voto da maioria de seus membros, a lista dos indicados à promoção e a submeterá ao Governador do Estado, para decisão final e subsequente edição dos atos.
+
+Parágrafo único. (REVOGADO)
 
 Art. 4º Fica criada, no âmbito da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Pernambuco, a Comissão de Promoção de Oficiais, com a finalidade de processar as promoções.
 
@@ -37,6 +39,8 @@ Art. 7º Todos os Oficiais que satisfaçam as condições de acesso serão relac
 § 2º Ficam declaradas como de natureza policial militar as funções exercidas por militar do Estado à disposição da Força Nacional de Segurança Pública, da Secretaria Nacional de Segurança Pública – Ministério da Justiça.
 
 § 3º (REVOGADO)
+
+§ 4º (REVOGADO)
 
 Art. 8º [redação anterior não preservada na fonte]
 
