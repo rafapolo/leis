@@ -112,8 +112,6 @@ Art. 3º Esta Lei será regulamentada por ato próprio do Poder Executivo no sen
 
 Art. 4º Para o atendimento das despesas decorrentes desta lei, fica o Poder Executivo autorizado à abertura de crédito especial no Orçamento vigente, no valor de R$ 400.000,00 (quatrocentos mil reais), em favor da Fundação Municipal de Cultura, na dotação 20 38 13 392 4024 2138, Programa Desenvolvimento Cultural, ação Manter Programa Desenvolvimento Cultural no elemento de despesa 339048 – Outros Auxílios Financeiros a Pessoas Físicas.
 
-Art. 4º Para o atendimento das despesas decorrentes desta lei, fica o Poder Executivo autorizado à abertura de crédito especial no Orçamento vigente, no valor de R$ 400.000,00 (quatrocentos mil reais), em favor da Fundação Municipal de Cultura, na dotação 20 38 13 392 4024 2038, Programa Desenvolvimento Cultural, ação Manter Programa Desenvolvimento Cultural no elemento de despesa 339048 – Outros Auxílios Financeiros a Pessoas Físicas.
-
 Art. 5º Os recursos necessários à execução do disposto no artigo 4º decorrerão de anulação parcial das dotações orçamentárias 03 0316 13 122 4000 2551 319013, no valor de R$ 30.000,00 (trinta mil reais); 03 0316 13 122 4000 2551 319011, no valor de R$ 270.000,00 (duzentos e setenta mil reais) e 03 0316 13 392 4024 1029 449051, no valor de R$ 100.000,00 (cem mil reais), totalizando R$ 400.000,00 (quatrocentos mil reais).
 
 Art. 6º Revogadas disposições em contrário, esta Lei entrará em vigor na data de sua publicação, retroagindo os seus efeitos a 1º de março de 2009.
