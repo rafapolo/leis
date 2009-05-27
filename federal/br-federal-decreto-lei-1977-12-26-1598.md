@@ -128,7 +128,7 @@ b) [redação anterior não preservada na fonte]
 
 c) o lucro real.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para fins da escrituração contábil, inclusive da aplicação do disposto no § 2º do art. 177 da Lei nº 6.404, de 15 de dezembro de 1976, os registros contábeis que forem necessários para a observância das disposições tributárias relativos à determinação da base de cálculo do imposto de renda e, também, dos demais tributos, quando não devam, por sua natureza fiscal, constar da escrituração contábil, ou forem diferentes dos lançamentos dessa escrituração, serão efetuados exclusivamente em:
 
 I - livros ou registros contábeis auxiliares; ou
 
@@ -288,7 +288,7 @@ I - a parte das receitas financeiras que exceder das despesas financeiras, sendo
 
 II - os rendimentos e prejuízos das participações societárias; e
 
-III - [redação anterior não preservada na fonte]
+III - outras receitas ou outras despesas de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976;.
 
 IV -
 
