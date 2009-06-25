@@ -608,24 +608,6 @@ Da Entidade Gestora
 
 .
 
-Art. 71 - A Diretoria do APARECIDAPREV será composta por:
-
-I - Presidente;
-
-II - Diretor Financeiro;
-
-III - Diretor de Benefícios;
-
-IV - Procurador Previdenciário.
-
-§ 1º- O cargo em comissão de Presidente da autarquia APARECIDAPREV, será de livre nomeação e exoneração pelo Chefe do Poder Executivo, tendo o nomeado status e vencimentos de secretário municipal.
-
-§ 1º - O cargo em comissão de Presidente será exercida por servidor segurado, pelo APARECIDAPREV, sendo de livre nomeação e exoneração do Chefe do Poder Executivo, com status de Secretário Municipal.
-
-§ 2º - Os cargos em comissão de Diretor Financeiro e Diretor de Benefícios são de livre nomeação e exoneração do Chefe do Poder Executivo, devendo os escolhidos possuir como qualificação mínima curso superior completo ou em curso.
-
-§ 3º - O cargo em comissão de Procurador Previdenciário é de livre nomeação e exoneração do Chefe do Poder Executivo.
-
 .
 
 | CARGO | VAGAS | PROVIMENTO | LOTAÇÃO | VENCIMENTO |
