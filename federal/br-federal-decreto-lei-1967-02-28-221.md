@@ -20,6 +20,8 @@ TÍTULO I
 
 DAS EMBARCAÇÕES PESQUEIRAS
 
+Art. 5º (Revogado)
+
 Art. 6º Toda embarcação nacional ou estrangeira que se dedique à pesca, além do cumprimento das exigências das autoridades marítimas, deverá ser inscrita na Superintendência do Desenvolvimento da Pesca - SUDEPE, mediante pagamento anual de taxa, variável conforme o comprimento total da embarcação, no valor correspondente a:
 
 I - até 8m - isento;
@@ -47,6 +49,8 @@ Art. 7º a 17 [(Revogados pela Lei nº 11.959, de 29/6/2009, em vigor após deco
 TÍTULO II
 
 DAS EMPRESAS PESQUEIRAS
+
+Art. 18. (Revogado)
 
 Art. 19. Nenhuma indústria pesqueira poderá exercer suas atividades no Território Nacional, sem prévia inscrição no Registro Geral da Pesca, sob a responsabilidade da Superintendência do Desenvolvimento da Pesca - SUDEPE, mediante pagamento da taxa anual no valor correspondente a 50 OTNs.
 
@@ -98,9 +102,13 @@ TÍTULO II
 
 DOS APARELHOS DE PESCA E SUA UTILIZAÇÃO
 
+Art. 39. (Revogado)
+
 TÍTULO III
 
 DA PESCA SUBAQUÁTICA
+
+Art. 40. (Revogado)
 
 TÍTULO IV
 
@@ -112,9 +120,13 @@ TÍTULO V
 
 DOS INVERTEBRADOS AQUÁTICOS E ALGAS
 
+Art. 46 a 49. (Revogado)
+
 TÍTULO VI
 
 DA AQUICULTURA E SEU COMÉRCIO
+
+Art. 50. (Revogado)
 
 Art. 51. Será mantido registro de aqüicultores amadores e profissionais.
 
