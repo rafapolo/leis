@@ -618,6 +618,8 @@ Art. 205 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 95
 
+b) [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 96
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 97
