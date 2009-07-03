@@ -652,6 +652,12 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 69. Ficam criados nos quadros de empregos públicos da administração direta do Poder Executivo os empregos públicos de Gestor Público I, II, III e IV, constantes dos anexos desta Lei, nos quantitativos, nomenclatura, nível salarial e atribuições ali indicados.
 
+Art. 70. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
 Art. 71. A jornada especial de trabalho, em regime de plantão, aplicável às atividades de segurança, custódia, saúde e arrecadação e fiscalização de tributos, será fixada em razão das necessidades dos serviços, respeitada a proporcionalidade de uma hora de trabalho para três de repouso, observado o disposto no parágrafo único do artigo 8º da [Lei n° 9.627, de 11 de dezembro de 1984](https://legis.alepe.pe.gov.br/?lo96271984) e as situações especiais definidas em regulamento.
 
 (Regulamentado pelo [Decreto nº 44.128, de 20 de fevereiro de 2017.)](https://legis.alepe.pe.gov.br/?lo441282017)
@@ -663,6 +669,8 @@ Parágrafo único. (REVOGADO)
 Art. 73. Ficam revogadas as normas constantes dos Estatutos próprios e regulamentos de promoções que condicionem a efetivação ou acesso aos cargos, postos ou graduações superiores da carreira à realização, pelo servidor civil ou militar do Estado, de viagens de instrução ao exterior, à conta do Estado.
 
 Art. 74. Em caso de impedimento ou afastamento do titular de cargo em comissão, por prazo superior a trinta dias, será designado substituto remunerado pelo prazo que durar o afastamento.
+
+Parágrafo único. Aplica-se o disposto no _caput_ deste artigo às hipóteses de designação de servidor para responder, interinamente, pelas atribuições do cargo vinculado ao órgão ou entidade do Poder Executivo Estadual, por prazo superior a trinta dias.
 
 Art. 75. (REVOGADO)
 

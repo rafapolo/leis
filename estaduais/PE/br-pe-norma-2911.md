@@ -324,6 +324,8 @@ Art. 41. Fica autorizada a contratação temporária de técnicos para exercerem
 
 § 1º Os servidores contratados na forma do _caput_ deste artigo, terão exercício nas Secretarias de Educação, Saúde, Defesa Social e Planejamento e Gestão.
 
+§ 2º (REVOGADO)
+
 Art. 42. As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias da Secretaria de Planejamento e Gestão - SEPLAG, que serão suplementadas se insuficientes.
 
 Art. 43. Esta Lei Complementar entra em vigor na data de sua publicação.

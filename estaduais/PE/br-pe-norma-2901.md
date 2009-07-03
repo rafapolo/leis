@@ -310,6 +310,8 @@ Art. 45. Fica autorizada a contratação temporária de técnicos para exercerem
 
 § 1º Os servidores contratados na forma do _caput_ deste artigo, terão exercício nas Secretarias de Educação, Saúde, Defesa Social e Administração.
 
+§ 2º (REVOGADO)
+
 § 3º A remuneração da contratação temporária será composta de parcela única no valor de R$ 2.200,00 (dois mil e duzentos reais) mensais.
 
 Art. 46. Ficam extintos os empregos públicos criados pelo art. 69, constantes do Anexo III, da [Lei Complementar nº 49, de 31 de janeiro de 2003](https://legis.alepe.pe.gov.br/?lc492003).

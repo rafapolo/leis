@@ -16,7 +16,11 @@ I - R$ 819,00 (oitocentos e dezenove reais), a partir de 1º de junho de 2008;
 
 II - R$ 859,95 (oitocentos e cinqüenta e nove reais e noventa e cinto centavos), a partir de 1º de outubro de 2008.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os interstícios entre os níveis vencimentais atribuídos aos cargos referidos no _caput_ deste artigo, de simbologias QPC-I, QPC-II, QPC-III e QPC-E, passam a ser de:
+
+I - 5% (cinco inteiros por cento), a partir de 1º de junho de 2008; e
+
+II - 7,5% (sete inteiros e cinquenta décimos percentuais), 12,5% (doze inteiros e cinquenta décimos percentuais) e 17,5% (dezessete inteiros e cinquenta décimos percentuais), respectivamente, a partir de 1º de outubro de 2008.
 
 Art. 3º A partir de 1º de junho e de 1º de outubro de 2008, o valor nominal de vencimento base, do nível inicial da carreira, do cargo de que trata o art. 6º, da [Lei Complementar nº 96, de 20 de setembro de 2007](https://legis.alepe.pe.gov.br/?lc962007), passa a ser, respectivamente, de R$ 1.701,34 (um mil setecentos e um reais e trinta e quatro centavos) e de R$ 1.786,40 (um mil setecentos e oitenta e seis reais e quarenta centavos).
 

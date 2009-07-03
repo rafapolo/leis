@@ -10,7 +10,7 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º O quantitativo máximo de servidores integrantes do quadro próprio de pessoal permanente do Poder Executivo Estadual, bem como de empregados públicos cedidos a outros Poderes e órgãos autônomos do próprio Estado e da união, são os fixados abaixo:
 
-I - [redação anterior não preservada na fonte]
+I - Assembleia Legislativa do Estado: 100;
 
 II - Tribunal de Justiça de Pernambuco: 150;
 
