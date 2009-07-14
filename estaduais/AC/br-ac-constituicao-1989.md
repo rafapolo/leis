@@ -1456,23 +1456,67 @@
 
 **Art. 119.** A Procuradoria-Geral do Estado exerce atividades inerentes ao regime de legalidade na administração e a função jurisdicional, vinculada diretamente ao Gabinete do Governador do Estado, com autonomia funcional e administrativa, cabendo-lhe a representação judicial e extrajudicial do Estado, além do exercício das atividades de consultoria e assessoramento jurídico do Poder Executivo, observados desde logo os princípios estabelecidos nesta seção.
 
+**Art. 119.** A Procuradoria Geral do Estado é a instituição que representa o Estado do Acre, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+
+**§ 1º** A representação extrajudicial do Estado do Acre será realizada nos casos previstos em lei.
+
+**§ 2º** A Procuradoria Geral do Estado é dotada de autonomia administrativa e funcional, vinculada diretamente ao Governador do Estado.
+
 **Art. 120.** O ingresso no quadro da Procuradoria-Geral do Estado, que se comporá de Procuradores em três níveis, far-se-á na classe inicial da carreira, mediante concurso público específico de provas e títulos, organizado pelo órgão e com a participação da Ordem dos Advogados do Brasil em toda as suas fases, entre bacharéis em direito, com experiência forense de, pelo menos, dois anos, na qualidade de advogado ou no exercício de atividades correlatas ou assemelhadas, observando-se nas nomeações a ordem de classificação dos candidatos.
 
 **Art. 120 -** O ingresso no quadro da Procuradoria Geral do Estado, que se comporá de Procuradores em três níveis, far-se-á na classe inicial da carreira, mediante concurso público específico de provas e títulos, organizado pelo órgão e com a participação da Ordem dos Advogados do Brasil em todas as suas fases, entre bacharéis em direito, observando-se nas nomeações a ordem de classificação dos candidatos.
 
+**Art. 120.** O ingresso no quadro da Procuradoria Geral do Estado é privativo de bacharel em direito com inscrição definitiva na Ordem dos Advogados do Brasil e far-se-á na classe inicial da carreira, mediante concurso público específico de provas e títulos, coordenado pela Instituição e com participação da Ordem dos Advogados do Brasil em todas as suas fases, observando-se nas nomeações a ordem de classificação dos candidatos.
+
 **Art. 121.** Os membros da Procuradoria-Geral do Estado são regidos por Estatuto próprio, observadas as disposições contidas nos arts. 132 e 135, da Constituição Federal e as desta Constituição.
+
+**Art. 121.** Os membros da Procuradoria Geral do Estado são regidos por Lei Orgânica própria, aplicando-lhes nos casos omissos o estatuto dos servidores públicos civis do Estado do Acre.
 
 **Art. 122.** É vedado aos membros da Procuradoria-Geral do Estado:
 
+**Art. 122.** Lei Orgânica da Procuradoria Geral do Estado estabelecerá os direitos e deveres, observando-se:
+
 **I -** exercer, ainda que em disponibilidade, qualquer outra função pública, salvo a de magistério;
+
+**I -** as seguintes garantias:
+
+**a)** inamovibilidade, salvo por motivo de interesse público, mediante decisão do Procurador-Geral do Estado;
+
+**b)** a independência funcional no desempenho de suas atribuições;
+
+**c)** a irredutibilidade de vencimentos, observado o disposto nesta Constituição; e
+
+**d)** a estabilidade, após o estágio confirmatório.
 
 **II -** perceber, a qualquer título e sob qualquer pretexto, honorários e percentagens de custas processuais, no desempenho do cargo;
 
+**II -** as seguintes vedações:
+
+**a)** exercer acumulação remunerada de cargos públicos, salvo com a de magistério;
+
+**b)** exercício da advocacia fora de suas funções institucionais;
+
+**c)** perceber, a qualquer título, e sob qualquer pretexto, honorários e percentagens de custas processuais no desempenho do cargo; e
+
+**d)** participar de sociedade comercial, exceto como acionista ou quotista.
+
+**III -** participar de sociedade comercial, exceto como acionistas ou quotistas; (Revogado)
+
+**IV -** residir fora dos Municípios em que forem lotados; (Revogado)
+
+**V -** o exercício da advocacia fora de suas funções institucionais. (Revogado)
+
 **Art. 123.** Fica assegurada aos membros do quadro da Procuradoria-Geral do Estado aposentadoria com vencimentos integrais: compulsória, por invalidez permanente ou aos setenta anos de idade, e facultativa, aos trinta anos de serviço, após cinco anos de efetivo exercício na carreira.
+
+**Art. 123.** A aposentadoria do Procurador do Estado dar-se-á nos termos da Constituição Federal.
 
 **Art. 124.** A Procuradoria-Geral do Estado terá por chefe o Procurador-Geral do Estado, de livre escolha do Governador e com prerrogativas de Secretário de Estado.
 
+**Art. 124.** A Procuradoria Geral do Estado terá por chefe o Procurador-Geral do Estado, que será nomeado pelo Governador dentre os membros estáveis da carreira, maiores de trinta anos.
+
 **Art. 125.** O pessoal do serviço auxiliar da Procuradoria-Geral do Estado será organizado em carreira, com quadro próprio, sujeito a regime jurídico estatutário e recrutado exclusivamente por concurso público de provas ou de provas e títulos.
+
+**Art. 125.** O pessoal do serviço auxiliar da Procuradoria Geral do Estado será organizado em carreira, com quadro próprio, observando os termos do art. 27 desta Constituição.
 
 **Seção III**
 
