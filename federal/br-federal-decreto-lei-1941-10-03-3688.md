@@ -472,6 +472,8 @@ Parágrafo único. A aquisição superveniente de renda, que assegure ao condena
 
 Mendicância
 
+Art. 60. (Revogado)
+
 Importunação ofensiva ao pudor
 
 Embriaguez
