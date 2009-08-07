@@ -2380,21 +2380,33 @@ Estupro
 
 Art. 213. Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso:
 
+Pena - reclusão, de 6 (seis) a 10 (dez) anos.
+
 § 1º Se da conduta resulta lesão corporal de natureza grave ou se a vítima é menor de 18 (dezoito) ou maior de 14 (catorze) anos:
+
+Pena - reclusão, de 8 (oito) a 12 (doze) anos.
 
 § 2º Se da conduta resulta morte:
 
+Pena - reclusão, de 12 (doze) a 30 (trinta) anos.
+
 Atentado violento ao pudor
+
+Art. 214. (Revogado)
+
+Violação sexual mediante fraude
 
 Art. 215. Ter conjunção carnal ou praticar outro ato libidinoso com alguém, mediante fraude ou outro meio que impeça ou dificulte a livre manifestação de vontade da vítima:
 
 Pena - reclusão, de 2 (dois) a 6 (seis) anos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Se o crime é cometido com o fim de obter vantagem econômica, aplica-se também multa.
 
 Art. 215-A. Praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro:
 
 Atentado ao pudor mediante fraude
+
+Art. 216. (Revogado)
 
 Assédio sexual
 
@@ -2403,6 +2415,8 @@ Art. 216-A. Constranger alguém com o intuito de obter vantagem ou favorecimento
 Pena - detenção, de 1 (um) a 2 (dois) anos.
 
 Parágrafo único. [(VETADO na Lei nº 10.224, de 15/5/2001)](https://www2.camara.leg.br/legin/fed/lei/2001/lei-10224-15-maio-2001-332602-veto-14630-pl.html)
+
+§ 2º A pena é aumentada em até um terço se a vítima é menor de 18 (dezoito) anos.
 
 CAPÍTULO I-A
 
@@ -2420,17 +2434,51 @@ Sedução
 
 Art. 217. ([Revogado pela Lei nº 11.106, de 28/3/2005)](http://www2.camara.leg.br/legin/fed/lei/2005/lei-11106-28-marco-2005-536218-norma-pl.html)
 
+Estupro de vulnerável
+
+Art. 217-A. Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 (catorze) anos:
+
+Pena - reclusão, de 10 (dez) a 18 (dezoito) anos, e multa.
+
+§ 1º Incorre na mesma pena quem pratica as ações descritas no caput com alguém que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, ou que, por qualquer outra causa, não pode oferecer resistência.
+
 § 2º [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+§ 3º Se da conduta resulta lesão corporal de natureza grave:
+
+Pena - reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa.
+
+§ 4º Se da conduta resulta morte:
+
+Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.
 
 Corrupção de menores
 
-Art. 218 [redação anterior não preservada na fonte]
+Art. 218. Induzir alguém menor de 14 (catorze) anos a satisfazer a lascívia de outrem:
 
 Parágrafo único. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+Satisfação de lascívia mediante presença de criança ou adolescente
+
+Art. 218-A. Praticar, na presença de alguém menor de 14 (catorze) anos, ou induzi-lo a presenciar, conjunção carnal ou outro ato libidinoso, a fim de satisfazer lascívia própria ou de outrem:
+
+Pena - reclusão, de 5 (cinco) a 12 (doze) anos, e multa.
+
+Favorecimento da prostituição ou de outra forma de exploração sexual de criança ou adolescente ou de vulnerável
+
+Art. 218-B. Submeter, induzir ou atrair à prostituição ou outra forma de exploração sexual alguém menor de 18 (dezoito) anos ou que, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato, facilitá-la, impedir ou dificultar que a abandone:
+
+Pena - reclusão, de 7 (sete) a 16 (dezesseis) anos, e multa.
+
+§ 1º
 
 § 2º Incorre nas mesmas penas:
 
 I - quem pratica conjunção carnal ou outro ato libidinoso com alguém menor de 18 (dezoito) e maior de 14 (catorze) anos na situação descrita no caput deste artigo;
+
+II - o proprietário, o gerente ou o responsável pelo local em que se verifiquem as práticas referidas no caput deste artigo.
+
+§3º Na hipótese do inciso II do § 2º, constitui efeito obrigatório da condenação a cassação da licença de localização e de funcionamento do estabelecimento.
 
 Aumento de pena
 
@@ -2462,7 +2510,11 @@ DISPOSIÇÕES GERAIS
 
 Formas qualificadas
 
+Art. 223. (Revogado)
+
 Presunção de violência
+
+Art. 224. (Revogado)
 
 Ação penal
 
@@ -2506,9 +2558,15 @@ Pena - reclusão, de dois a oito anos, além da pena correspondente à violênci
 
 § 3º Se o crime é cometido com o fim de lucro, aplica-se também multa.
 
+Favorecimento da prostituição ou outra forma de exploração sexual
+
 Art. 228. Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone:
 
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
 § 1º Se o agente é ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou se assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:
+
+Pena - reclusão, de 3 (três) a 8 (oito) anos.
 
 § 2º Se o crime é cometido com emprego de violência, grave ameaça ou fraude:
 
@@ -2518,7 +2576,7 @@ Pena - reclusão, de quatro a dez anos, além da pena correspondente à violênc
 
 Casa de prostituição
 
-Art. 229 [redação anterior não preservada na fonte]
+Art. 229. Manter, por conta própria ou de terceiro, estabelecimento em que ocorra exploração sexual, haja, ou não, intuito de lucro ou mediação direta do proprietário ou gerente:
 
 Pena - reclusão, de dois a cinco anos, e multa.
 
@@ -2530,11 +2588,19 @@ Pena - reclusão, de um a quatro anos, e multa.
 
 § 1º Se a vítima é menor de 18 (dezoito) e maior de 14 (catorze) anos ou se o crime é cometido por ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor ou curador, preceptor ou empregador da vítima, ou por quem assumiu, por lei ou outra forma, obrigação de cuidado, proteção ou vigilância:
 
+Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa.
+
 § 2º Se o crime é cometido mediante violência, grave ameaça, fraude ou outro meio que impeça ou dificulte a livre manifestação da vontade da vítima:
+
+Pena - reclusão, de 2 (dois) a 8 (oito) anos, sem prejuízo da pena correspondente à violência.
+
+Tráfico internacional de pessoa para fim de exploração sexual
 
 Tráfico interno de pessoa para fim de exploração sexual
 
 Art. 231-A.
+
+Art. 232. (Revogado)
 
 Art. 232-A. Promover, por qualquer meio, com o fim de obter vantagem econômica, a entrada ilegal de estrangeiro em território nacional ou de brasileiro em país estrangeiro:
 
@@ -2576,9 +2642,19 @@ CAPÍTULO VII
 
 DISPOSIÇÕES GERAIS
 
+Aumento de pena
+
+Art. 234-A. Nos crimes previstos neste Título a pena é aumentada:
+
 I - [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
 
 II - [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
+
+III - de metade a 2/3 (dois terços), se do crime resulta gravidez;
+
+IV - de 1/3 (um terço) a 2/3 (dois terços), se o agente transmite à vítima doença sexualmente transmissível de que sabe ou deveria saber ser portador, ou se a vítima é idosa ou pessoa com deficiência.
+
+Art. 234-B. Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça.
 
 Art. 234-C. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
 
