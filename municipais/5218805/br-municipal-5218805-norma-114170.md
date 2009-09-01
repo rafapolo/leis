@@ -1422,15 +1422,19 @@ d) sem vencimento ou remuneração, a partir do décimo terceiro mês.
 
 **DA LICENÇA À GESTANTE**
 
-Art. 179. À funcionária gestante será concedida, mediante inspeção de médico oficial do IPARV, licença por 4 (quatro) meses, com o vencimento e vantagens do cargo, de acordo com os Arts. 51 e 52 da Lei 3.844/99, e alterações posteriores, se houver.
+Art. 179. À funcionária gestante, mediante inspeção de médico oficial do IPARV ou à adotante de criança de até 1 (um) ano de idade, mediante apresentação de documento oficial comprobatório será concedida licença por 120 (cento e vinte) dias, prorrogada automaticamente por mais 60 (sessenta) dias, com vencimento e vantagens do cargo.
 
-§1º No caso de natimorto, decorridos 30 (trinta) dias do evento, a funcionária será submetida a exame por médico oficial do IPARV e, se julgada apta, resumirá o exercício, se ela não se dispuser ao retorno espontaneamente.
+§ 1º O prazo de prorrogação iniciar-se-á imediatamente após a fruição da licença-maternidade ou da licença adotante.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 2º No caso de o período de prorrogação da licença coincidir com o da fruição de férias, estas serão alteradas para o término da prorrogação, se outra data não houver sido requerida pela interessada.
+
+§ 3º Em caso de falecimento da criança cessará o direito à prorrogação da licença-maternidade ou à adotante.
+
+Art. 179-A. É vedado o exercício de qualquer atividade remunerada durante a prorrogação da licença de que trata o art. 179 desta lei, bem como a criança não poderá ser mantida em creche ou organização similar, sob pena da interessada perder o direito à prorrogação, sem prejuízo da responsabilidade funcional.
+
+Art. 179-B. Durante o período de prorrogação de licença, a interessada terá direito à contagem de tempo de serviço.
 
 Art. 180. A funcionária gestante, quando ocupante de cargo cujas atribuições exijam esforço físico considerável, será deslocada para função mais compatível com o seu estado, a partir do quinto mês de gestação.
-
-Art. 181. Em caso de adoção de recém-nascido, à funcionária serão concedidos 30 (trinta) dias de licença remunerada, quando comprovada legalmente.
 
 Art. 182. Em qualquer dos casos previstos neste capítulo, após o término da licença, a funcionária disporá de 02 (duas) horas por dia, para amamentação do filho até os 6 (seis) meses de idade deste.
 
