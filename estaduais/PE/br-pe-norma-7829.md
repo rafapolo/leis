@@ -132,6 +132,92 @@ II - atividades públicas concorrentes, de interesse público, aquelas que, exer
 
 **DA ESTRUTURA ADMINISTRATIVA**
 
+Art. 10. (REVOGADO)
+
+I - (REVOGADO)
+
+a) (REVOGADA)
+
+b) (REVOGADA)
+
+c) (REVOGADA)
+
+d) (REVOGADA)
+
+Parágrafo único. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+II - (REVOGADO)
+
+a) (REVOGADA)
+
+1\) (REVOGADO)
+
+2\) (REVOGADO)
+
+3\) (REVOGADO)
+
+4\) (REVOGADO)
+
+5\) (REVOGADO)
+
+6\) (REVOGADO)
+
+7\) (REVOGADO)
+
+8\) (REVOGADO)
+
+9\) (REVOGADO)
+
+10\) (REVOGADO)
+
+b) (REVOGADA)
+
+1\) (REVOGADO)
+
+2\) (REVOGADO)
+
+3\) (REVOGADO)
+
+4\) (REVOGADO)
+
+5\) (REVOGADO)
+
+6\) (REVOGADO)
+
+c) (REVOGADA)
+
+1\) (REVOGADO)
+
+2\) (REVOGADO)
+
+3\) (REVOGADO)
+
+d) (REVOGADA)
+
+1\) (REVOGADO)
+
+2\) (REVOGADO)
+
+3\) (REVOGADO)
+
+4\) (REVOGADO)
+
+5\) (REVOGADO)
+
+6\) (REVOGADO)
+
+7\) (REVOGADO)
+
+8\) (REVOGADO)
+
 **CAPITULO II**
 
 **DA FINALIDADE E COMPETÊNCIA**
@@ -177,6 +263,22 @@ XVIII - Secretaria de Desenvolvimento Urbano: planejar, acompanhar e desenvolver
 XIX - Procuradoria Geral do Estado: exercer a representação jurídica, judicial e extrajudicial do Estado e das suas entidades de direito público interno; prestar apoio em assuntos jurídicos e legislativos ao Governador do Estado; prestar serviços de consultoria jurídica aos órgãos e entidades da Administração Pública Estadual; normatizar e promover a uniformização de jurisprudência administrativa no âmbito do Estado; desempenhar as funções relativas à execução fiscal da dívida ativa; zelar pela observância da legalidade e da finalidade dos atos administrativos e das atividades governamentais; exercer a representação judicial das fundações públicas; de elaboração e publicação dos atos do Governador; e outras elencadas na [Lei Complementar nº 2, de 1990](https://legis.alepe.pe.gov.br/?lc21990), respeitadas, em todos os casos, as disposições da [Lei Estadual nº 10.707, de 8 de janeiro de 1992](https://legis.alepe.pe.gov.br/?lo107071992); e
 
 XX - Gabinete Civil: promover a articulação direta do Executivo com os demais Poderes do Estado e com os Municípios; exercer a coordenação das atividades governamentais concernentes aos aspectos políticos, cívicos e de representação em nível estadual, regional e nacional; e coordenar e executar o processo de comunicação social.
+
+Art. 12. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
 
 Art. 13. As atribuições e competências dos órgãos e entidades integrantes da administração indireta são as definidas nos respectivos instrumentos de criação e regulação.
 
@@ -258,9 +360,25 @@ Parágrafo único. As atribuições e funcionamento dos órgãos integrantes da 
 
 **Da Organização por Sistemas**
 
+Art. 15. (REVOGADO)
+
 **Seção III**
 
 **Da Organização por Programas**
+
+Art. 16. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
 
 **CAPITULO IV**
 
@@ -411,6 +529,16 @@ Parágrafo único. Aos servidores de que trata este artigo será pago, além do 
 **CAPITULO V**
 
 **DA EXECUÇÃO DESCENTRALIZADA**
+
+Art. 38. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
 
 **Seção I**
 
@@ -636,6 +764,12 @@ Parágrafo único. Os cargos comissionados e as funções gratificadas necessár
 
 Art. 65. O Departamento de Telecomunicações de Pernambuco - DETELPE passa a constituir unidade operacional da Secretaria de Infra-Estrutura, em nível de Superintendência Técnica.
 
+Art. 66. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
 Art. 67. Ficam instituídos os seguintes programas para a modernização e eficientização da administração publica estadual, sem prejuízo de outras iniciativas do Poder Executivo:
 
 I - Governo Digital, vinculado à Secretaria de Administração e Reforma do Estado, em articulação com a Secretaria de Ciência, Tecnologia e Meio Ambiente voltado para incrementar o uso da Tecnologia da Informação e Comunicação na administração dos órgãos e entidades do Poder Executivo Estadual e no acesso e relacionamento da sociedade com os órgãos e entidades governamentais;
@@ -648,7 +782,7 @@ Parágrafo único. O Poder Executivo regulamentará, através de Decreto, os pro
 
 Art. 68. Os cargos de provimento em comissão e as funções gratificadas no âmbito da administração direta, autárquica e fundacional do Poder Executivo, são as criadas nesta Lei, nos quantitativos, nomenclaturas, símbolos de vencimentos e gratificações e síntese de atribuições constantes dos anexos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os cargos e funções, de que trata este artigo, serão alocados às Secretarias de Estado e órgãos equivalentes, Autarquias e Fundações através de regulamentos aprovados por decreto, por proposta da Secretária de Administração do Estado.
 
 Art. 69. Ficam criados nos quadros de empregos públicos da administração direta do Poder Executivo os empregos públicos de Gestor Público I, II, III e IV, constantes dos anexos desta Lei, nos quantitativos, nomenclatura, nível salarial e atribuições ali indicados.
 
