@@ -6,6 +6,8 @@ Art. 1º Salvo disposição contrária, a lei começa a vigorar em todo o país 
 
 § 1º Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada.
 
+§ 2º (Revogado)
+
 § 3º Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
 
 § 4º As correções a texto de lei já em vigor consideram-se lei nova.
@@ -44,7 +46,7 @@ Art. 7º A lei do país em que domiciliada a pessoa determina as regras sobre o 
 
 § 5º O estrangeiro casado, que se naturalizar brasileiro, pode, mediante expressa anuência de seu cônjuge, requerer ao juiz, no ato de entrega do decreto de naturalização, se apostile ao mesmo a adoção do regime de comunhão parcial de bens, respeitados os direitos de terceiros e dada esta adoção ao competente registro.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º O divórcio realizado no estrangeiro, se um ou ambos os cônjuges forem brasileiros, só será reconhecido no Brasil depois de 1 (um) ano da data da sentença, salvo se houver sido antecedida de separação judicial por igual prazo, caso em que a homologação produzirá efeito imediato, obedecidas as condições estabelecidas para a eficácia das sentenças estrangeiras no país. O Superior Tribunal de Justiça, na forma de seu regimento interno, poderá reexaminar, a requerimento do interessado, decisões já proferidas em pedidos de homologação de sentenças estrangeiras de divórcio de brasileiros, a fim de que passem a produzir todos os efeitos legais.
 
 § 7º Salvo o caso de abandono, o domicílio do chefe da família estende-se ao outro cônjuge e aos filhos não emancipados, e o do tutor ou curador aos incapazes sob sua guarda.
 
@@ -97,6 +99,8 @@ c) ter passado em julgado e estar revestida das formalidades necessárias para a
 d) estar traduzida por intérprete autorizado;
 
 e) ter sido homologada pelo Supremo Tribunal Federal.
+
+Parágrafo único. (Revogado)
 
 Art. 16. Quando, nos termos dos artigos precedentes, se houver de aplicar a lei estrangeira, ter-se-á em vista a disposição desta, sem considerar-se qualquer remissão por ela feita a outra lei.
 
