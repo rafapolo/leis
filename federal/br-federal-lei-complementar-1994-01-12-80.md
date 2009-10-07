@@ -10,7 +10,7 @@ TÍTULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, assim considerados na forma do inciso LXXIV do art. 5º da Constituição Federal.
 
 Art. 2º A Defensoria Pública abrange:
 
@@ -32,41 +32,75 @@ II - a afirmação do Estado Democrático de Direito;
 
 III - a prevalência e efetividade dos direitos humanos; e
 
+IV - a garantia dos princípios constitucionais da ampla defesa e do contraditório.
+
 Art. 4º São funções institucionais da Defensoria Pública, dentre outras:
 
-I - [redação anterior não preservada na fonte]
+I - prestar orientação jurídica e exercer a defesa dos necessitados, em todos os graus;
 
-II - [redação anterior não preservada na fonte]
+II - promover, prioritariamente, a solução extrajudicial dos litígios, visando à composição entre as pessoas em conflito de interesses, por meio de mediação, conciliação, arbitragem e demais técnicas de composição e administração de conflitos;
 
-III - [redação anterior não preservada na fonte]
+III - promover a difusão e a conscientização dos direitos humanos, da cidadania e do ordenamento jurídico;
 
-IV - [redação anterior não preservada na fonte]
+IV - prestar atendimento interdisciplinar, por meio de órgãos ou de servidores de suas Carreiras de apoio para o exercício de suas atribuições;
 
-V - [redação anterior não preservada na fonte]
+V - exercer, mediante o recebimento dos autos com vista, a ampla defesa e o contraditório em favor de pessoas naturais e jurídicas, em processos administrativos e judiciais, perante todos os órgãos e em todas as instâncias, ordinárias ou extraordinárias, utilizando todas as medidas capazes de propiciar a adequada e efetiva defesa de seus interesses;
 
-VI - [redação anterior não preservada na fonte]
+VI - representar aos sistemas internacionais de proteção dos direitos humanos, postulando perante seus órgãos;
 
-VII - [redação anterior não preservada na fonte]
+VII - promover ação civil pública e todas as espécies de ações capazes de propiciar a adequada tutela dos direitos difusos, coletivos ou individuais homogêneos quando o resultado da demanda puder beneficiar grupo de pessoas hipossuficientes;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - exercer a defesa dos direitos e interesses individuais, difusos, coletivos e individuais homogêneos e dos direitos do consumidor, na forma do inciso LXXIV do art. 5º da Constituição Federal;
 
-IX - [redação anterior não preservada na fonte]
+IX - impetrar habeas corpus, mandado de injunção, habeas data e mandado de segurança ou qualquer outra ação em defesa das funções institucionais e prerrogativas de seus órgãos de execução;
 
-X - [redação anterior não preservada na fonte]
+X - promover a mais ampla defesa dos direitos fundamentais dos necessitados, abrangendo seus direitos individuais, coletivos, sociais, econômicos, culturais e ambientais, sendo admissíveis todas as espécies de ações capazes de propiciar sua adequada e efetiva tutela;
 
-XI - [redação anterior não preservada na fonte]
+XI - exercer a defesa dos interesses individuais e coletivos da criança e do adolescente, do idoso, da pessoa portadora de necessidades especiais, da mulher vítima de violência doméstica e familiar e de outros grupos sociais vulneráveis que mereçam proteção especial do Estado;
 
 XII - (VETADO)
 
 XIII - (VETADO)
 
+XIV - acompanhar inquérito policial, inclusive com a comunicação imediata da prisão em flagrante pela autoridade policial, quando o preso não constituir advogado;
+
+XV - patrocinar ação penal privada e a subsidiária da pública;
+
+XVI - exercer a curadoria especial nos casos previstos em lei;
+
+XVII - atuar nos estabelecimentos policiais, penitenciários e de internação de adolescentes, visando a assegurar às pessoas, sob quaisquer circunstâncias, o exercício pleno de seus direitos e garantias fundamentais;
+
+XVIII - atuar na preservação e reparação dos direitos de pessoas vítimas de tortura, abusos sexuais, discriminação ou qualquer outra forma de opressão ou violência, propiciando o acompanhamento e o atendimento interdisciplinar das vítimas;
+
 XIX - atuar nos Juizados Especiais;
+
+XX - participar, quando tiver assento, dos conselhos federais, estaduais e municipais afetos às funções institucionais da Defensoria Pública, respeitadas as atribuições de seus ramos;
+
+XXI - executar e receber as verbas sucumbenciais decorrentes de sua atuação, inclusive quando devidas por quaisquer entes públicos, destinando-as a fundos geridos pela Defensoria Pública e destinados, exclusivamente, ao aparelhamento da Defensoria Pública e à capacitação profissional de seus membros e servidores;
+
+XXII - convocar audiências públicas para discutir matérias relacionadas às suas funções institucionais.
 
 § 1º (VETADO)
 
 § 2º As funções institucionais da Defensoria Pública serão exercidas inclusive contra as Pessoas Jurídicas de Direito Público.
 
 § 3º (VETADO)
+
+§ 4º O instrumento de transação, mediação ou conciliação referendado pelo Defensor Público valerá como título executivo extrajudicial, inclusive quando celebrado com a pessoa jurídica de direito público.
+
+§ 5º A assistência jurídica integral e gratuita custeada ou fornecida pelo Estado será exercida pela Defensoria Pública.
+
+§ 6º A capacidade postulatória do Defensor Público decorre exclusivamente de sua nomeação e posse no cargo público.
+
+§ 7º Aos membros da Defensoria Pública é garantido sentar-se no mesmo plano do Ministério Público.
+
+§ 8º Se o Defensor Público entender inexistir hipótese de atuação institucional, dará imediata ciência ao Defensor Público- Geral, que decidirá a controvérsia, indicando, se for o caso, outro Defensor Público para atuar.
+
+§ 9º O exercício do cargo de Defensor Público é comprovado mediante apresentação de carteira funcional expedida pela respectiva Defensoria Pública, conforme modelo previsto nesta Lei Complementar, a qual valerá como documento de identidade e terá fé pública em todo o território nacional.
+
+§ 10. O exercício do cargo de Defensor Público é indelegável e privativo de membro da Carreira.
+
+§ 11. Os estabelecimentos a que se refere o inciso XVII do caput reservarão instalações adequadas ao atendimento jurídico dos presos e internos por parte dos Defensores Públicos, bem como a esses fornecerão apoio administrativo, prestarão as informações solicitadas e assegurarão acesso à documentação dos presos e internos, aos quais é assegurado o direito de entrevista com os Defensores Públicos.
 
 Art. 4º-A São direitos dos assistidos da Defensoria Pública, além daqueles previstos na legislação estadual ou em atos normativos internos:
 
@@ -81,6 +115,8 @@ II - a qualidade e a eficiência do atendimento;
 III - o direito de ter sua pretensão revista no caso de recusa de atuação pelo Defensor Público;
 
 IV - o patrocínio de seus direitos e interesses pelo defensor natural;
+
+V - a atuação de Defensores Públicos distintos, quando verificada a existência de interesses antagônicos ou colidentes entre destinatários de suas funções.
 
 TÍTULO II
 
@@ -110,21 +146,21 @@ b) os Núcleos da Defensoria Pública da União;
 
 III - órgãos de execução:
 
-a) [redação anterior não preservada na fonte]
+a) os Defensores Públicos Federais nos Estados, no Distrito Federal e nos Territórios.
 
 Seção I
 
 ## Do Defensor Público-Geral Federal e do Subdefensor Público-Geral Federal
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º A Defensoria Pública da União tem por chefe o Defensor Público-Geral Federal, nomeado pelo Presidente da República, dentre membros estáveis da Carreira e maiores de 35 (trinta e cinco) anos, escolhidos em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório de seus membros, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de 2 (dois) anos, permitida uma recondução, precedida de nova aprovação do Senado Federal.
 
 § 1º (VETADO)
 
 § 2º (VETADO)
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º O Defensor Público-Geral Federal será substituído, em suas faltas, impedimentos, licenças e férias, pelo Subdefensor Público-Geral Federal, nomeado pelo Presidente da República, dentre os integrantes da Categoria Especial da Carreira, escolhidos pelo Conselho Superior, para mandato de 2 (dois) anos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A União poderá, segundo suas necessidades, ter mais de um Subdefensor Público-Geral Federal.
 
 Art. 8º São atribuições do Defensor Público-Geral, dentre outras:
 
@@ -136,7 +172,7 @@ III - velar pelo cumprimento das finalidades da Instituição;
 
 IV - integrar, como membro nato, e presidir o Conselho Superior da Defensoria Pública da União;
 
-V - [redação anterior não preservada na fonte]
+V - submeter ao Conselho Superior proposta de criação ou de alteração do Regimento Interno da Defensoria Pública-Geral da União;
 
 VI - autorizar os afastamentos dos membros da Defensoria Pública da União;
 
@@ -164,7 +200,11 @@ XVII - aplicar a pena da remoção compulsória, aprovada pelo voto de dois ter�
 
 XVIII - delegar atribuições a autoridade que lhe seja subordinada, na forma da lei.
 
-Parágrafo único [redação anterior não preservada na fonte]
+XIX - requisitar força policial para assegurar a incolumidade física dos membros da Defensoria Pública da União, quando estes se encontrarem ameaçados em razão do desempenho de suas atribuições institucionais;
+
+XX - apresentar plano de atuação da Defensoria Pública da União ao Conselho Superior.
+
+Parágrafo único. Ao Subdefensor Público-Geral Federal, além da atribuição prevista no art. 7º desta Lei Complementar, compete:
 
 I - auxiliar o Defensor Público-Geral nos assuntos de interesse da Instituição;
 
@@ -174,7 +214,7 @@ Seção II
 
 Do Conselho Superior da Defensoria Pública da União
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º A composição do Conselho Superior da Defensoria Pública da União deve incluir obrigatoriamente o Defensor Público- Geral Federal, o Subdefensor Público-Geral Federal e o Corregedor-Geral Federal, como membros natos, e, em sua maioria, representantes estáveis da Carreira, 2 (dois) por categoria, eleitos pelo voto direto, plurinominal, obrigatório e secreto de todos integrantes da Carreira.
 
 § 1º O Conselho Superior é presidido pelo Defensor Público-Geral, que, além do seu voto de membro, tem o de qualidade, exceto em matéria de remoção e promoção, sendo as deliberações tomadas por maioria de votos.
 
@@ -182,7 +222,7 @@ Art. 9º [redação anterior não preservada na fonte]
 
 § 3º Os membros do Conselho Superior são eleitos para mandato de dois anos, mediante voto nominal, direto e secreto.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º São elegíveis os Defensores Públicos Federais que não estejam afastados da Carreira, para mandato de 2 (dois) anos, permitida 1 (uma) reeleição.
 
 § 5º São suplentes dos membros eleitos de que trata o caput deste artigo os demais votados, em ordem decrescente.
 
@@ -212,11 +252,13 @@ X - decidir acerca da destituição do Corregedor-Geral, por voto de dois terço
 
 XI - deliberar sobre a organização de concurso para ingresso na carreira e designar os representantes da Defensoria Pública da União que integrarão a Comissão de Concurso;
 
-XII - [redação anterior não preservada na fonte]
+XII - organizar os concursos para provimento dos cargos da Carreira de Defensor Público Federal e editar os respectivos regulamentos;
 
 XIII - recomendar correições extraordinárias;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - indicar os 6 (seis) nomes dos membros da classe mais elevada da Carreira para que o Presidente da República nomeie, dentre esses, o Subdefensor Público-Geral Federal e o Corregedor- Geral Federal da Defensoria Pública da União;
+
+XV - editar as normas regulamentando a eleição para Defensor Público-Geral Federal.
 
 Parágrafo único. As decisões do Conselho Superior serão motivadas e publicadas, salvo as hipóteses legais de sigilo.
 
@@ -264,7 +306,7 @@ Art. 15. Os órgãos de atuação da Defensoria Pública da União em cada Estad
 
 Parágrafo único. Ao Defensor Público-Chefe, sem prejuízo de suas funções institucionais, compete, especialmente:
 
-I - [redação anterior não preservada na fonte]
+I - coordenar as atividades desenvolvidas pelos Defensores Públicos Federais que atuem em sua área de competência;
 
 II - sugerir ao Defensor Público-Geral providências para o aperfeiçoamento das atividades institucionais em sua área de competência;
 
@@ -273,6 +315,8 @@ III - deferir ao membro da Defensoria Pública da União sob sua coordenação d
 IV - solicitar providências correicionais ao Defensor Público-Geral, em sua área de competência;
 
 V - remeter, semestralmente, ao Corregedor-Geral, relatório das atividades na sua área de competência.
+
+Art. 15-A. A organização da Defensoria Pública da União deve primar pela descentralização, e sua atuação deve incluir atendimento interdisciplinar, bem como a tutela dos interesses individuais, difusos, coletivos e individuais homogêneos.
 
 Seção V
 
@@ -288,7 +332,7 @@ Seção VI
 
 # Dos Defensores Públicos Federais
 
-Art. 18 [redação anterior não preservada na fonte]
+Art. 18. Aos Defensores Públicos Federais incumbe o desempenho das funções de orientação, postulação e defesa dos direitos e interesses dos necessitados, cabendo-lhes, especialmente:
 
 I - atender às partes e aos interessados;
 
@@ -304,6 +348,12 @@ VI - sustentar, oralmente ou por memorial, os recursos interpostos e as razões 
 
 VII - defender os acusados em processo disciplinar.
 
+VIII - participar, com direito de voz e voto, do Conselho Penitenciário;
+
+IX - certificar a autenticidade de cópias de documentos necessários à instrução de processo administrativo ou judicial, à vista da apresentação dos originais;
+
+X - atuar nos estabelecimentos penais sob a administração da União, visando ao atendimento jurídico permanente dos presos e sentenciados, competindo à administração do sistema penitenciário federal reservar instalações seguras e adequadas aos seus trabalhos, franquear acesso a todas as dependências do estabelecimento independentemente de prévio agendamento, fornecer apoio administrativo, prestar todas as informações solicitadas, assegurar o acesso à documentação dos presos e internos, aos quais não poderá, sob fundamento algum, negar o direito de entrevista com os membros da Defensoria Pública da União.
+
 #### CAPÍTULO II
 
 # DA CARREIRA
@@ -314,13 +364,13 @@ I - Defensor Público Federal de 2ª Categoria (inicial);
 
 II - Defensor Público Federal de 1ª Categoria (intermediária);
 
-III - [redação anterior não preservada na fonte]
+III - Defensor Público Federal de Categoria Especial (final)
 
-Art. 20 [redação anterior não preservada na fonte]
+Art. 20. Os Defensores Públicos Federais de 2ª Categoria atuarão junto aos Juízos Federais, aos Juízos do Trabalho, às Juntas e aos Juízes Eleitorais, aos Juízes Militares, às Auditorias Militares, ao Tribunal Marítimo e às instâncias administrativas.
 
-Art. 21 [redação anterior não preservada na fonte]
+Art. 21. Os Defensores Públicos Federais de 1ª Categoria atuarão nos Tribunais Regionais Federais, nas Turmas dos Juizados Especiais Federais, nos Tribunais Regionais do Trabalho e nos Tribunais Regionais Eleitorais.
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. Os Defensores Públicos Federais de Categoria Especial atuarão no Superior Tribunal de Justiça, no Tribunal Superior do Trabalho, no Tribunal Superior Eleitoral, no Superior Tribunal Militar e na Turma Nacional de Uniformização dos Juizados Especiais Federais.
 
 Art. 23. O Defensor Público-Geral atuará junto ao Supremo Tribunal Federal.
 
@@ -328,7 +378,7 @@ Seção I
 
 Do Ingresso na Carreira
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. O ingresso na Carreira da Defensoria Pública da União far-se-á mediante aprovação prévia em concurso público, de âmbito nacional, de provas e títulos, com a participação da Ordem dos Advogados do Brasil, no cargo inicial de Defensor Público Federal de 2ª Categoria.
 
 § 1º Do regulamento do concurso constarão os programas das disciplinas sobre as quais versarão as provas, bem como outras disposições pertinentes à sua organização e realização.
 
@@ -338,9 +388,11 @@ Art. 25. O concurso de ingresso realizar-se-á, obrigatoriamente, quando o núme
 
 Art. 26. O candidato, no momento da inscrição, deve possuir registro na Ordem dos Advogados do Brasil, ressalvada a situação dos proibidos de obtê-la, e comprovar, no mínimo, dois anos de prática forense, devendo indicar sua opção por uma das unidades da Federação onde houver vaga.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Considera-se como atividade jurídica o exercício da advocacia, o cumprimento de estágio de Direito reconhecido por lei e o desempenho de cargo, emprego ou função, de nível superior, de atividades eminentemente jurídicas.
 
 § 2º Os candidatos proibidos de inscrição na Ordem dos Advogados do Brasil comprovarão o registro até a posse no cargo de Defensor Público.
+
+Art. 26-A. Aos aprovados no concurso deverá ser ministrado curso oficial de preparação à Carreira, objetivando o treinamento específico para o desempenho das funções técnico-jurídicas e noções de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública.
 
 Art. 27. O concurso será realizado perante bancas examinadoras constituídas pelo Conselho Superior.
 
@@ -350,7 +402,7 @@ Da Nomeação, da Lotação e da Distribuição
 
 Art. 28. O candidato aprovado no concurso público para ingresso na carreira da Defensoria Pública será nomeado pelo Presidente da República para cargo inicial da carreira, respeitada a ordem de classificação e o número de vagas existentes.
 
-Art. 29 [redação anterior não preservada na fonte]
+Art. 29. Os Defensores Públicos Federais serão lotados e distribuídos pelo Defensor Público-Geral Federal, assegurado aos nomeados para os cargos iniciais o direito de escolha do órgão de atuação, desde que vago e obedecida a ordem de classificação no concurso.
 
 Seção III
 
@@ -366,7 +418,7 @@ Art. 31. As promoções obedecerão aos critérios de antigüidade e merecimento
 
 § 3º Os membros da Defensoria Pública somente poderão ser promovidos após dois anos de efetivo exercício na categoria, dispensado o interstício se não houver quem preencha tal requisito ou se quem o preencher recusar a promoção.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º As promoções serão efetivadas por ato do Defensor Público-Geral Federal.
 
 Art. 32. É facultada a recusa de promoção, sem prejuízo do critério para o preenchimento da vaga recusada.
 
@@ -398,7 +450,7 @@ Art. 37. A remoção a pedido far-se-á mediante requerimento ao Defensor Públi
 
 § 2º A remoção precederá o preenchimento da vaga por promoção.
 
-Art. 38 [redação anterior não preservada na fonte]
+Art. 38. Quando por permuta, a remoção será concedida mediante requerimento do interessado, atendida a conveniência do serviço e observada a ordem de antiguidade na Carreira.
 
 # CAPÍTULO IV
 
@@ -444,6 +496,12 @@ Art. 42. O afastamento para estudo ou missão no interesse da Defensoria Públic
 
 § 2º Quando o interesse público o exigir, o afastamento poderá ser interrompido a juízo do Defensor Público-Geral.
 
+Art. 42-A. É assegurado o direito de afastamento para exercício de mandato em entidade de classe de âmbito nacional, de maior representatividade, sem prejuízo dos vencimentos, vantagens ou qualquer direito inerente ao cargo.
+
+§ 1º O afastamento será concedido ao presidente da entidade de classe e terá duração igual à do mandato, devendo ser prorrogado no caso de reeleição.
+
+§ 2º O afastamento para exercício de mandato será contado como tempo de serviço para todos os efeitos legais.
+
 Seção III
 
 Das Garantias e das Prerrogativas
@@ -460,7 +518,7 @@ IV - a estabilidade.
 
 Art. 44. São prerrogativas dos membros da Defensoria Pública da União:
 
-I - [redação anterior não preservada na fonte]
+I - receber, inclusive quando necessário, mediante entrega dos autos com vista, intimação pessoal em qualquer processo e grau de jurisdição ou instância administrativa, contando-se-lhes em dobro todos os prazos.
 
 II - não ser preso, senão por ordem judicial escrita, salvo em flagrante, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral;
 
@@ -472,9 +530,9 @@ V - (VETADO)
 
 VI - ter vista pessoal dos processos fora dos cartórios e secretarias, ressalvadas as vedações legais;
 
-VII - [redação anterior não preservada na fonte]
+VII - comunicar-se, pessoal e reservadamente, com seus assistidos, ainda quando esses se acharem presos ou detidos, mesmo incomunicáveis, tendo livre ingresso em estabelecimentos policiais, prisionais e de internação coletiva, independentemente de prévio agendamento;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - examinar, em qualquer repartição pública, autos de flagrantes, inquéritos e processos, assegurada a obtenção de cópias e podendo tomar apontamentos.
 
 IX - manifestar-se em autos administrativos ou judiciais por meio de cota;
 
@@ -642,7 +700,7 @@ Do Defensor Público-Geral e do Subdefensor Público-Geral do
 
 Distrito Federal e dos Territórios
 
-Art. 54 [redação anterior não preservada na fonte]
+Art. 54. A Defensoria Pública do Distrito Federal e dos Territórios tem por Chefe o Defensor Público-Geral, nomeado pelo Presidente da República, dentre membros estáveis da Carreira e maiores de 35 (trinta e cinco) anos, escolhidos em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório de seus membros, para mandato de 2 (dois) anos, permitida 1 (uma) recondução.
 
 § 1º (VETADO) [(Parágrafo único transformado em § 1º pela Lei Complementar nº 132, de 7/10/2009)](http://www2.camara.leg.br/legin/fed/leicom/2009/leicomplementar-132-7-outubro-2009-591579-norma-pl.html)
 
@@ -698,19 +756,21 @@ Seção II
 
 Do Conselho Superior da Defensoria Pública do Distrito Federal e dos Territórios
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 57. A composição do Conselho Superior da Defensoria Pública do Distrito Federal e dos Territórios deve incluir obrigatoriamente o Defensor Público-Geral, o Subdefensor Público- Geral e o Corregedor-Geral, como membros natos, e, em sua maioria, representantes estáveis da Carreira, 2 (dois) por categoria, eleitos pelo voto direto, plurinominal, secreto e obrigatório, de todos os integrantes da Carreira.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Conselho Superior é presidido pelo Defensor Público- Geral, que terá voto de qualidade, exceto em matéria disciplinar.
 
-§ 2 [redação anterior não preservada na fonte]
+§ 2 As eleições serão realizadas em conformidade com as instruções baixadas pelo Conselho Superior.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os membros do Conselho Superior são eleitos para mandato de 2 (dois) anos, permitida 1 (uma) reeleição.
 
 § 4º São elegíveis os Defensores Públicos do Distrito Federal e dos Territórios que não estejam afastados da carreira.
 
 § 5º São suplentes dos membros eleitos de que trata o caput deste artigo os demais votados, em ordem decrescente.
 
 § 6º Qualquer membro, exceto o nato, pode desistir de sua participação no Conselho Superior, assumindo, imediatamente, o cargo, o respectivo suplente.
+
+§ 7º O presidente da entidade de classe de âmbito distrital de maior representatividade dos membros da Defensoria Pública do Distrito Federal e dos Territórios terá assento e voz nas reuniões do Conselho Superior.
 
 Art. 58. Ao Conselho Superior da Defensoria Pública do Distrito Federal e dos Territórios compete:
 
@@ -741,6 +801,8 @@ XII - organizar os concursos para provimento dos cargos da carreira de Defensor 
 XIII - recomendar correições extraordinárias;
 
 XIV - indicar os seis nomes dos membros da classe mais elevada da carreira para que o Presidente da República nomeie, dentre estes, o Subdefensor Público-Geral e o Corregedor-Geral.
+
+XV - editar as normas regulamentando a eleição para Defensor Público-Geral.
 
 Parágrafo único. As decisões do Conselho Superior serão motivadas e publicadas, salvo as hipóteses legais de sigilo.
 
@@ -809,6 +871,12 @@ V - interpor recurso para qualquer grau de jurisdição e promover Revisão Crim
 VI - sustentar, oralmente ou por memorial, os recursos interpostos e as razões apresentadas por intermédio da Defensoria Pública do Distrito Federal e dos Territórios;
 
 VII - defender os acusados em processo disciplinar.
+
+VIII - participar, com direito a voz e voto, do Conselho Penitenciário;
+
+IX - certificar a autenticidade de cópias de documentos necessários à instrução de processo administrativo ou judicial, à vista da apresentação dos originais;
+
+X - atuar nos estabelecimentos penais sob a administração do Distrito Federal, visando ao atendimento jurídico permanente dos presos e sentenciados, competindo à administração do sistema penitenciário distrital reservar instalações seguras e adequadas aos seus trabalhos, franquear acesso a todas as dependências do estabelecimento, independentemente de prévio agendamento, fornecer apoio administrativo, prestar todas as informações solicitadas e assegurar o acesso à documentação dos presos e internos, aos quais não poderá, sob fundamento algum, negar o direito de entrevista com os membros da Defensoria Pública do Distrito Federal.
 
 CAPÍTULO II
 
@@ -948,6 +1016,12 @@ Art. 87. O afastamento para estudo ou missão no interesse da Defensoria Públic
 
 § 2º Quando o interesse público o exigir, o afastamento poderá ser interrompido a juízo do Defensor Público-Geral.
 
+Art. 87-A. É assegurado o direito de afastamento para exercício de mandato em entidade de classe de âmbito nacional e distrital, de maior representatividade, sem prejuízo dos vencimentos, vantagens ou qualquer direito inerente ao cargo.
+
+§ 1º O afastamento será concedido ao presidente da entidade de classe e terá duração igual à do mandato, devendo ser prorrogado no caso de reeleição.
+
+§ 2º O afastamento para exercício de mandato será contado como tempo de serviço para todos os efeitos legais.
+
 # Seção III
 
 Das Garantias e das Prerrogativas
@@ -964,7 +1038,7 @@ IV - a estabilidade.
 
 Art. 89. São prerrogativas dos membros da Defensoria Pública do Distrito Federal e dos Territórios:
 
-I - [redação anterior não preservada na fonte]
+I - receber, inclusive quando necessário, mediante entrega dos autos com vista, intimação pessoal em qualquer processo e grau de jurisdição ou instância administrativa, contando-se-lhes em dobro todos os prazos.
 
 II - não ser preso, senão por ordem judicial escrita, salvo em flagrante, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral;
 
@@ -976,9 +1050,9 @@ V - (VETADO)
 
 VI - ter vista pessoal dos processos fora dos cartórios e secretarias, ressalvadas as vedações legais;
 
-VII - [redação anterior não preservada na fonte]
+VII - comunicar-se, pessoal e reservadamente, com seus assistidos, ainda quando esses se acharem presos ou detidos, mesmo incomunicáveis, tendo livre ingresso em estabelecimentos policiais, prisionais e de internação coletiva, independentemente de prévio agendamento;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - examinar, em qualquer repartição pública, autos de flagrante, inquéritos e processos, assegurada a obtenção de cópias e podendo tomar apontamentos;
 
 IX - manifestar-se em autos administrativos ou judiciais por meio de cota;
 
@@ -993,6 +1067,8 @@ XIII - ter o mesmo tratamento reservado aos Magistrados e demais titulares dos c
 XIV - ser ouvido como testemunha, em qualquer processo ou procedimento, em dia, hora e local previamente ajustados com a autoridade competente;
 
 XV - (VETADO)
+
+XVI - ter acesso a qualquer banco de dados de caráter público, bem como a locais que guardem pertinência com suas atribuições.
 
 Parágrafo único. Quando, no curso de investigação policial, houver indício de prática de infração penal por membro da Defensoria Pública do Distrito Federal e dos Territórios, a autoridade policial, civil ou militar, comunicará imediatamente o fato ao Defensor Público-Geral, que designará membro da Defensoria Pública para acompanhar a apuração.
 
@@ -1130,6 +1206,22 @@ V - elaborar suas folhas de pagamento e expedir os competentes demonstrativos;
 
 VI - praticar atos e decidir sobre situação funcional e administrativa do pessoal, ativo e inativo da Carreira, e dos serviços auxiliares, organizados em quadros próprios;
 
+VII - exercer outras competências decorrentes de sua autonomia.
+
+Art. 97-B. A Defensoria Pública do Estado elaborará sua proposta orçamentária atendendo aos seus princípios, às diretrizes e aos limites definidos na lei de diretrizes orçamentárias, encaminhando- a ao Chefe do Poder Executivo para consolidação e encaminhamento ao Poder Legislativo.
+
+§ 1º Se a Defensoria Pública do Estado não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do caput.
+
+§ 2º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados no caput, o Poder Executivo procederá aos ajustes necessários para fim de consolidação da proposta orçamentária anual.
+
+§ 3º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais.
+
+§ 4º Os recursos correspondentes às suas dotações orçamentárias próprias e globais, compreendidos os créditos suplementares e especiais, ser-lhe-ão entregues, até o dia 20 (vinte) de cada mês, na forma do art. 168 da Constituição Federal.
+
+§ 5º As decisões da Defensoria Pública do Estado, fundadas em sua autonomia funcional e administrativa, obedecidas as formalidades legais, têm eficácia plena e executoriedade imediata, ressalvada a competência constitucional do Poder Judiciário e do Tribunal de Contas.
+
+§ 6º A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da Defensoria Pública do Estado, quanto à legalidade, legitimidade, aplicação de dotações e recursos próprios e renúncia de receitas, será exercida pelo Poder Legislativo, mediante controle externo e pelo sistema de controle interno estabelecido em lei.
+
 Art. 98. A Defensoria Pública dos Estados compreende:
 
 I - órgãos de administração superior:
@@ -1152,23 +1244,43 @@ III - órgãos de execução:
 
 a) os Defensores Públicos do Estado.
 
+IV - órgão auxiliar: Ouvidoria-Geral da Defensoria Pública do Estado.
+
 Seção I
 
 Do Defensor Público-Geral e do Subdefensor Público-Geral do Estado
 
-Art. 99 [redação anterior não preservada na fonte]
+Art. 99. A Defensoria Pública do Estado tem por chefe o Defensor Público-Geral, nomeado pelo Governador do Estado, dentre membros estáveis da Carreira e maiores de 35 (trinta e cinco) anos, escolhidos em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório de seus membros, para mandato de 2 (dois) anos, permitida uma recondução.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Defensor Público-Geral será substituído em suas faltas, licenças, férias e impedimentos pelo Subdefensor Público- Geral, por ele nomeado dentre integrantes estáveis da Carreira, na forma da legislação estadual.
 
 § 2º Os Estados, segundo suas necessidades, poderão ter mais de um Subdefensor Público-Geral.
 
+§ 3º O Conselho Superior editará as normas regulamentando a eleição para a escolha do Defensor Público-Geral.
+
+§ 4º Caso o Chefe do Poder Executivo não efetive a nomeação do Defensor Público-Geral nos 15 (quinze) dias que se seguirem ao recebimento da lista tríplice, será investido automaticamente no cargo o Defensor Público mais votado para exercício do mandato.
+
 Art. 100. Ao Defensor Público-Geral do Estado compete dirigir a Defensoria Pública do Estado, superintender e coordenar suas atividades, orientando sua atuação, e representando-a judicial e extrajudicialmente.
 
-Art. 101 [redação anterior não preservada na fonte]
+Art. 101. A composição do Conselho Superior da Defensoria Pública do Estado deve incluir obrigatoriamente o Defensor Público-Geral, o Subdefensor Público-Geral, o Corregedor-Geral e o Ouvidor-Geral, como membros natos, e, em sua maioria, representantes estáveis da Carreira, eleitos pelo voto direto, plurinominal, obrigatório e secreto de seus membros, em número e forma a serem fixados em lei estadual.
 
 § 1º O Conselho Superior é presidido pelo Defensor Público- Geral, que terá voto de qualidade, exceto em matéria disciplinar. [(Parágrafo único transformado em § 1º e com nova redação dada pela Lei Complementar nº 132, de 7/10/2009)](http://www2.camara.leg.br/legin/fed/leicom/2009/leicomplementar-132-7-outubro-2009-591579-norma-pl.html)
 
+§ 2º As eleições serão realizadas em conformidade com as instruções baixadas pelo Conselho Superior da Defensoria Pública do Estado.
+
+§ 3º Os membros do Conselho Superior são eleitos para mandato de 2 (dois) anos, permitida uma reeleição.
+
+§ 4º São elegíveis os membros estáveis da Defensoria Pública que não estejam afastados da Carreira.
+
+§ 5º O presidente da entidade de classe de maior representatividade dos membros da Defensoria Pública do Estado terá assento e voz nas reuniões do Conselho Superior.
+
 Art. 102. Ao Conselho Superior compete exercer as atividades consultivas, normativas e decisórias a serem previstas na lei estadual.
+
+§ 1º Caberá ao Conselho Superior decidir sobre a fixação ou a alteração de atribuições dos órgãos de atuação da Defensoria Pública e, em grau de recurso, sobre matéria disciplinar e os conflitos de atribuições entre membros da Defensoria Pública, sem prejuízo de outras atribuições.
+
+§ 2º Caberá ao Conselho Superior aprovar o plano de atuação da Defensoria Pública do Estado, cujo projeto será precedido de ampla divulgação.
+
+§ 3º As decisões do Conselho Superior serão motivadas e publicadas, e suas sessões deverão ser públicas, salvo nas hipóteses legais de sigilo, e realizadas, no mínimo, bimestralmente, podendo ser convocada por qualquer conselheiro, caso não realizada dentro desse prazo.
 
 Seção III
 
@@ -1176,9 +1288,11 @@ Da Corregedoria-Geral da Defensoria Pública do Estado
 
 Art. 103. A Corregedoria-Geral é órgão de fiscalização da atividade funcional e da conduta dos membros e dos servidores da Instituição.
 
-Art. 104 [redação anterior não preservada na fonte]
+Art. 104. A Corregedoria-Geral é exercida pelo Corregedor- Geral indicado dentre os integrantes da classe mais elevada da Carreira, em lista tríplice formada pelo Conselho Superior, e nomeado pelo Defensor Público-Geral para mandato de 2 (dois) anos, permitida 1 (uma) recondução.
 
 § 1º O Corregedor-Geral poderá ser destituído por proposta do Defensor Público-Geral, pelo voto de dois terços do Conselho Superior, antes do término do mandato. [(Parágrafo único transformado em § 1º pela Lei Complementar nº 132, de 7/10/2009)](http://www2.camara.leg.br/legin/fed/leicom/2009/leicomplementar-132-7-outubro-2009-591579-norma-pl.html)
+
+§ 2º A lei estadual poderá criar um ou mais cargos de Subcorregedor, fixando as atribuições e especificando a forma de designação.
 
 Art. 105. À Corregedoria-Geral da Defensoria Pública do Estado compete:
 
@@ -1198,9 +1312,29 @@ VII - acompanhar o estágio probatório dos membros da Defensoria Pública do Es
 
 VIII - propor a exoneração de membros da Defensoria Pública do Estado que não cumprirem as condições do estágio probatório.
 
+IX - baixar normas, no limite de suas atribuições, visando à regularidade e ao aperfeiçoamento das atividades da Defensoria Pública, resguardada a independência funcional de seus membros;
+
+X - manter atualizados os assentamentos funcionais e os dados estatísticos de atuação dos membros da Defensoria Pública, para efeito de aferição de merecimento;
+
+XI - expedir recomendações aos membros da Defensoria Pública sobre matéria afeta à competência da Corregedoria-Geral da Defensoria Pública;
+
+XII - desempenhar outras atribuições previstas em lei ou no regulamento interno da Defensoria.
+
 Seção III-A
 
 Da Ouvidoria-Geral da Defensoria Pública do Estado
+
+Art. 105-A. A Ouvidoria-Geral é órgão auxiliar da Defensoria Pública do Estado, de promoção da qualidade dos serviços prestados pela Instituição.
+
+Parágrafo único. A Ouvidoria-Geral contará com servidores da Defensoria Pública do Estado e com a estrutura definida pelo Conselho Superior após proposta do Ouvidor-Geral.
+
+Art. 105-B. O Ouvidor-Geral será escolhido pelo Conselho Superior, dentre cidadãos de reputação ilibada, não integrante da Carreira, indicados em lista tríplice formada pela sociedade civil, para mandato de 2 (dois) anos, permitida 1 (uma) recondução.
+
+§ 1º O Conselho Superior editará normas regulamentando a forma de elaboração da lista tríplice.
+
+§ 2º O Ouvidor-Geral será nomeado pelo Defensor Público- Geral do Estado.
+
+§ 3º O cargo de Ouvidor-Geral será exercido em regime de dedicação exclusiva.
 
 Art. 105-C. À Ouvidoria-Geral compete:
 
@@ -1220,6 +1354,10 @@ VII - contribuir para a disseminação das formas de participação popular no a
 
 VIII - manter contato permanente com os vários órgãos da Defensoria Pública do Estado, estimulando-os a atuar em permanente sintonia com os direitos dos usuários;
 
+IX - coordenar a realização de pesquisas periódicas e produzir estatísticas referentes ao índice de satisfação dos usuários, divulgando os resultados.
+
+Parágrafo único. As representações podem ser apresentadas por qualquer pessoa, inclusive pelos próprios membros e servidores da Defensoria Pública do Estado, entidade ou órgão público.
+
 Seção IV
 
 Da Defensoria Pública do Estado
@@ -1228,17 +1366,19 @@ Art. 106. A Defensoria Pública do Estado prestará assistência jurídica aos n
 
 Parágrafo único. À Defensoria Pública do Estado caberá interpor recursos aos Tribunais Superiores, quando cabíveis.
 
+Art. 106-A. A organização da Defensoria Pública do Estado deve primar pela descentralização, e sua atuação deve incluir atendimento interdisciplinar, bem como a tutela dos interesses individuais, difusos, coletivos e individuais homogêneos.
+
 Seção V
 
 Dos Núcleos da Defensoria Pública do Estado
 
-Art. 107 [redação anterior não preservada na fonte]
+Art. 107. A Defensoria Pública do Estado poderá atuar por intermédio de núcleos ou núcleos especializados, dando-se prioridade, de todo modo, às regiões com maiores índices de exclusão social e adensamento populacional.
 
 Seção VI
 
 Dos Defensores Públicos dos Estados
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. Aos membros da Defensoria Pública do Estado incumbe, sem prejuízo de outras atribuições estabelecidas pelas Constituições Federal e Estadual, pela Lei Orgânica e por demais diplomas legais, a orientação jurídica e a defesa dos seus assistidos, no âmbito judicial, extrajudicial e administrativo.
 
 Parágrafo único. São, ainda, atribuições dos Defensores Públicos Estaduais:
 
@@ -1247,6 +1387,8 @@ I - atender às partes e aos interessados;
 II - participar, com direito a voz e voto, dos Conselhos Penitenciários;
 
 III - certificar a autenticidade de cópias de documentos necessários à instrução de processo administrativo ou judicial, à vista da apresentação dos originais;
+
+IV - atuar nos estabelecimentos prisionais, policiais, de internação e naqueles reservados a adolescentes, visando ao atendimento jurídico permanente dos presos provisórios, sentenciados, internados e adolescentes, competindo à administração estadual reservar instalações seguras e adequadas aos seus trabalhos, franquear acesso a todas as dependências do estabelecimento independentemente de prévio agendamento, fornecer apoio administrativo, prestar todas as informações solicitadas e assegurar o acesso à documentação dos assistidos, aos quais não poderá, sob fundamento algum, negar o direito de entrevista com os membros da Defensoria Pública do Estado.
 
 Seção VII
 
@@ -1271,6 +1413,8 @@ Art. 112. O ingresso nos cargos iniciais da carreira far-se-á mediante aprovaç
 § 1º Do regulamento do concurso constarão os programas das disciplinas sobre as quais versarão as provas, bem como outras disposições pertinentes à sua organização e realização.
 
 § 2º O edital de abertura de inscrições no concurso indicará, obrigatoriamente, o número de cargos vagos na categoria inicial da carreira.
+
+Art. 112-A. Aos aprovados no concurso deverá ser ministrado curso oficial de preparação à Carreira, objetivando o treinamento específico para o desempenho das funções técnicojurídicas e noções de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública.
 
 Seção II
 
@@ -1324,7 +1468,9 @@ Parágrafo único. Findo o prazo fixado neste artigo e, havendo mais de um candi
 
 Art. 122. A remoção precederá o preenchimento da vaga por merecimento.
 
-Art. 123 [redação anterior não preservada na fonte]
+Art. 123. Quando por permuta, a remoção será concedida mediante requerimento dos interessados, respeitada a antiguidade dos demais, na forma da lei estadual.
+
+Parágrafo único. O Defensor Público-Geral dará ampla divulgação aos pedidos de permuta.
 
 #### CAPÍTULO IV
 
@@ -1368,6 +1514,14 @@ Art. 126. O afastamento para estudo ou missão, no interesse da Defensoria Públ
 
 § 2º Quando o interesse público o exigir, o afastamento poderá ser interrompido a juízo do Defensor Público-Geral.
 
+Art. 126-A. É assegurado o direito de afastamento para exercício de mandato em entidade de classe de âmbito estadual ou nacional, de maior representatividade, sem prejuízo dos vencimentos, vantagens ou qualquer direito inerente ao cargo.
+
+§ 1º O afastamento será concedido ao presidente da entidade de classe e terá duração igual à do mandato, devendo ser prorrogado no caso de reeleição.
+
+§ 2º O afastamento para exercício de mandato será contado como tempo de serviço para todos os efeitos legais.
+
+§ 3º Lei estadual poderá estender o afastamento a outros membros da diretoria eleita da entidade.
+
 ## Seção III
 
 Das Garantias e das Prerrogativas
@@ -1384,7 +1538,7 @@ IV - a estabilidade.
 
 Art. 128. São prerrogativas dos membros da Defensoria Pública do Estado, dentre outras que a lei local estabelecer:
 
-I - [redação anterior não preservada na fonte]
+I - receber, inclusive quando necessário, mediante entrega dos autos com vista, intimação pessoal em qualquer processo e grau de jurisdição ou instância administrativa, contando-se-lhes em dobro todos os prazos;
 
 II - não ser preso, senão por ordem judicial escrita, salvo em flagrante, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral;
 
@@ -1394,7 +1548,7 @@ IV - usar vestes talares e as insígnias privativas da Defensoria Pública;
 
 V - (VETADO)
 
-VI - [redação anterior não preservada na fonte]
+VI - comunicar-se, pessoal e reservadamente, com seus assistidos, ainda quando estes se acharem presos ou detidos, mesmo incomunicáveis, tendo livre ingresso em estabelecimentos policiais, prisionais e de internação coletiva, independentemente de prévio agendamento;
 
 VII - ter vista pessoal dos processos fora dos cartórios e secretarias, ressalvadas as vedações legais;
 
@@ -1512,7 +1666,7 @@ TÍTULO V
 
 # DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-Art. 136 [redação anterior não preservada na fonte]
+Art. 136. Os Defensores Públicos Federais, bem como os do Distrito Federal, estão sujeitos ao regime jurídico desta Lei Complementar e gozam de independência no exercício de suas funções, aplicando-se-lhes, subsidiariamente, o instituído pela Lei nº 8.112, de 11 de dezembro de 1990.
 
 Art. 137. Aos Defensores Públicos investidos na função até a data da instalação da Assembléia Nacional Constituinte é assegurado o direito de opção pela carreira, garantida a inamovibilidade e vedado o exercício da advocacia fora das atribuições constitucionais.
 
