@@ -180,6 +180,12 @@ II - decorrido o prazo a que se refere o inciso I:
 
 a) sem manifestação por parte de qualquer interessado, serão declaradas abandonadas e estarão disponíveis para destinação, dispensada a formalidade a que se refere o caput, observado o disposto nos arts. 28 a 30 deste Decreto-Lei; ou
 
+b) com manifestação contrária de interessado, será adotado o procedimento previsto nos arts. 27-A a 27-F deste Decreto-Lei.
+
+§ 6º O Ministro de Estado da Fazenda poderá complementar a disciplina do disposto no § 5º, bem como aumentar em até 2 (duas) vezes o limite nele estabelecido.
+
+§ 7º O disposto nos §§ 5º e 6º não se aplica na hipótese de mercadorias de importação proibida.
+
 Art. 27-A. Efetuada a intimação relativa à aplicação da penalidade de que trata o art. 27 deste Decreto-Lei, caberá impugnação no prazo de 20 (vinte) dias, contado da data da ciência do intimado.
 
 § 1º A intimação será efetuada por meio das seguintes modalidades:
