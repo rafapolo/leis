@@ -24,75 +24,13 @@ Capítulo II
 
 Da Estrutura Administrativa
 
-.
-
-Art. 5º – Integram a estrutura da Coordenadoria da Guarda Municipal
-
-I – Núcleo Administrativo e serviços auxiliares;
-
-II – Núcleo de Apoio e controle operacional;
-
-III – Núcleo de Planejamento, Programação e Controle operacional
+. (Revogado)
 
 Seção I
 
 Do Coordenador da Guarda Municipal
 
-Art. 6º – Ao coordenador da Guarda Municipal compete:
-
-I – Assessorar o Secretario da Administração e colaborar com os órgãos do município nos assuntos de sua competência;
-
-II – Programar, orientar, fiscalizar e controlar os serviços de Guarda, segurança e proteção dos bens públicos municipais, inclusive de Trânsito;
-
-III – Manter serviços de proteção contra danos, roubos e furtos em praças, bosques, parques e jardins do município;
-
-IV – Manter serviços de vigilância interna dos edifícios da Prefeitura;
-
-V – Promover a segurança contra incêndios em edifícios, praças, bosques, parques e jardins públicos;
-
-VI – Manter a supervisão e o treinamento em serviço do pessoal, tomando as medidas administrativos cabíveis previstas em regulamento;
-
-VII – Estabelecer critérios de conduta e zelar pela disciplina pessoal;
-
-VIII – Manter e promover atividades de recrutamento seleção e treinamento do pessoal entrosando-se para isso com as autoridades próprias da área;
-
-IX – manter sistema de controle do pessoal da Guarda, para fins disciplinares e de promoção acesso;
-
-X – Promover a inspeção permanente dos serviços de Guarda segurança e vigilância;
-
-XI – Manter a Guarda e controle das chaves dos prédios e escolas públicas;
-
-XII – Apropriar as custas dos serviços de Guarda e vigilância;
-
-XIII – Cumprir e fazer cumprir as normas legais relativas a Guarda Municipal, bem cmo as determinações das autoridades superiores do Município.
-
-XIV – Manter permanentemente articulação com os demais órgãos da Secretaria da Administração;
-
-XV – Manter-se permanente articulado com os órgãos e entidades correlatas, visando maior eficiência e integração dos serviços;
-
-XVI – Aprovar até a data prevista pelo órgão de pessoas a escola de férias do pessoal que lhe for subordinado;
-
-XVII – Informar das necessidades de treinamento do pessoal lotado no órgão que dirige;
-
-XVIII – Promover o treinamento do pessoal lotado no órgão que dirige;
-
-XIX – Acompanhar, orientar, avaliar e controlar e trabalho e o desempenho de seus subordinados.
-
-XX – Indicar ao titular da pasta nomes para provimento das funções de chefia que lhe sejam subordinadas;
-
-XXI – Despachar decisoriamente nos assuntos de sua competência e interiocutoriamente nos casos demais.
-
-XXII – Responsabilizar-se pelo bom funcionamento, progresso e eficiência do órgão que dirige;
-
-XXIII – Distribuir o equipamento a ser usado no serviço e zelar pela sua conservação.
-
-XXV – Requisitar o material de consumo necessário ao serviço
-
-XXVI – Baixar instruções e expedir ordens de serviço referente ao funcionamento do órgão que dirige;
-
-XXVII – Zelar pela Fiel observância deste regimento, dos regulamentos das normas e das instruções de serviço;
-
-XXVIII – Exercer outras atividades que lhe forma consignadas através de regulamentos ou pelo secretario Municipal da Administração.
+. (Revogado)
 
 Seção II
 
