@@ -4734,7 +4734,7 @@ Art. 207. As universidades gozam de autonomia didático-científica, administrat
 
 Art. 208. O dever do Estado com a educação será efetivado mediante a garantia de:
 
-I - [redação anterior não preservada na fonte]
+I - educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=592136&seqTexto=117213&PalavrasDestaque=)
 
 II - progressiva universalização do ensino médio gratuito; [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=372814&PalavrasDestaque=)
 
@@ -4746,7 +4746,7 @@ V - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artí
 
 VI - oferta de ensino noturno regular, adequado às condições do educando;
 
-VII - [redação anterior não preservada na fonte]
+VII - atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=592136&seqTexto=117213&PalavrasDestaque=)
 
 § 1º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
 
@@ -4784,7 +4784,7 @@ Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, 
 
 § 2º Para efeito do cumprimento do disposto no _caput_ deste artigo, serão considerados os sistemas de ensino federal, estadual e municipal e os recursos aplicados na forma do art. 213.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino obrigatório, no que se refere a universalização, garantia de padrão de qualidade e equidade, nos termos do plano nacional de educação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=592136&seqTexto=117213&PalavrasDestaque=)
 
 § 4º Os programas suplementares de alimentação e assistência à saúde previstos no art. 208, VII, serão financiados com recursos provenientes de contribuições sociais e outros recursos orçamentários.
 
@@ -4837,6 +4837,8 @@ III - melhoria da qualidade do ensino;
 IV - formação para o trabalho;
 
 V - promoção humanística, científica e tecnológica do País.
+
+VI - estabelecimento de meta de aplicação de recursos públicos em educação como proporção do produto interno bruto. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=592136&seqTexto=117213&PalavrasDestaque=)
 
 **Seção II**
 
@@ -5847,6 +5849,8 @@ Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de
 § 1º [_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)_
 
 § 2º Excetua-se da desvinculação de que trata o _caput_ a arrecadação da contribuição social do salário-educação a que se refere o § 5º do art. 212 da Constituição Federal. __
+
+§ 3º __
 
 Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 93, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
