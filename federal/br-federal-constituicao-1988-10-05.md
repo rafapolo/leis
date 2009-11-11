@@ -6006,6 +6006,8 @@ Art. 89. Os integrantes da carreira policial militar e os servidores municipais 
 
 § 1º Os membros da Polícia Militar continuarão prestando serviços ao Estado de Rondônia, na condição de cedidos, submetidos às corporações da Polícia Militar, observadas as atribuições de função compatíveis com o grau hierárquico. __
 
+§ 2º Os servidores a que se refere o _caput_ continuarão prestando serviços ao Estado de Rondônia na condição de cedidos, até seu aproveitamento em órgão ou entidade da administração federal direta, autárquica ou fundacional. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-60-11-novembro-2009-592145-publicacaooriginal-117219-pl.html)
+
 Art. 90. O prazo previsto no _caput_ do art. 84 deste Ato das Disposições Constitucionais Transitórias fica prorrogado até 31 de dezembro de 2007.
 
 § 1º Fica prorrogada, até a data referida no _caput_ deste artigo, a vigência da Lei nº 9.311, de 24 de outubro de 1996, e suas alterações.
