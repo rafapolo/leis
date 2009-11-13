@@ -58,9 +58,7 @@ DA ADMINISTRAÇÃO ESCOLAR
 
 Art. 7º - Compreendem-se como atividades da Administração Escolar os atos inerentes à direção, assessoramento e assistência em unidades escolares com atribuições básicas pertinentes ao ensino, bem como nas unidades regionais e em unidade da Secretaria Municipal de Educação, com atribuições educacionais específicas.
 
-Art. 8º - A função de Diretor de unidade escolar, será exercida por portador de curso de graduação em educação, de livre escolha do Chefe do Poder Executivo, e que possua, no mínimo, três anos de experiência no exercício de atividades docentes ou de suporte pedagógico direto.
-
-Parágrafo Único - O Diretor, nos seus afastamentos legais superiores a 30 (trinta) dias, terá um substituto remunerado que preencha os requisitos exigidos para o exercício da função, escolhido pelo titular da Secretaria Municipal de Educação.
+. (Revogado)
 
 Art. 9º - Será constituído, em cada estabelecimento de ensino municipal, o Conselho Escolar composto pela direção da unidade escolar, por representantes dos Profissionais da Educação, dos servidores de apoio técnico-especializado, administrativos e de serviços auxiliares, dos alunos e dos pais, eleitos pelos seus pares, de acordo com as normas estabelecidas pela Secretaria Municipal de Educação.
 
