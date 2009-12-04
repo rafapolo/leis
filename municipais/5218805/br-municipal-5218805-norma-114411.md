@@ -1921,15 +1921,7 @@ Art. 190. As multas serão judicialmente executadas se, impostas de forma regula
 
 Art. 191. Para a apuração do valor final da multa será levado em conta se o infrator é reincidente, assim considerado quem cometeu duas ou mais infrações a este Código com interstício inferior a 01 (um) ano e, neste caso, o valor da multa será acrescido de 50% (cinquenta por cento) a cada reincidência.
 
-Art. 191. No cálculo final para recolhimento da multa será levado em conta:
-
-I - se o infrator é primário, assim considerado aquele que não cometeu nenhuma infração a este Código, nos últimos 03 (três) anos contados da data do ilícito punido, neste caso o valor da multa será reduzido em 30% (trinta) por cento, se recolhida no prazo estabelecido.
-
-II - se o infrator é reincidente, assim considerado quem cometeu duas ou mais infrações a este Código, com interstício menor do que 01 (um) ano entre as infrações, nesse caso a cada reincidência o valor da multa será acrescido de 50% (cinquenta) por cento.
-
-§ 1º O desconto do inciso I supra, é concedido apenas nos casos em que o ilícito possa ser corrigido imediatamente, não se aplicando àqueles que pela sua natureza gera danos irreparáveis.
-
-§ 2º O valor da multa aplicada aos infratores está sujeito a juros de mora e correção monetária, contados da data do vencimento.
+§ 1º O desconto do inciso I supra, é concedido apenas nos casos em que o ilícito possa ser corrigido imediatamente, não se aplicando àqueles que pela sua natureza gera danos irreparáveis, bem como quando houver resistência ou desacato por parte do infrator.
 
 Parágrafo único. O valor da multa aplicada será corrigido monetariamente pelo índice de correção que se aplica aos tributos municipais e acrescido de juros de mora a contar do vencimento.
 
