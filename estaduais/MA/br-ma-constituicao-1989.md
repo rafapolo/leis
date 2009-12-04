@@ -138,7 +138,7 @@ Art. 8° A cidade de São Luís é a capital do Estado, situada na Ilha de Upaon
 
 Art. 9° A alteração territorial do Estado dependerá de apro- vação da população diretamente interessada, através de plebiscito, e do Congresso Nacional, por lei complementar.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. A criação, a incorporação, a fusão e o desmem- bramento de Município, preservarão a continuidade e a unidade histórico-cultural do ambiente urbano, far-se-ão por lei estadual, obedecidos os requisitos previstos em lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às popu- lações diretamente interessadas, após divulgação dos estudos de viabilidade municipal, apresentadas e publicados na forma da lei.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 17
 
@@ -256,7 +256,15 @@ III - não tiver sido aplicado na manutenção e desenvolvimen- to do ensino e n
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 21
 
-IV - [redação anterior não preservada na fonte]
+IV - O Tribunal de Justiça der provimento à representação para prover a execução de lei, de ordem ou de decisão judicial;
+
+V - O Tribunal de Justiça der provimento à representação para assegurar a observância dos seguintes princípios:
+
+a) forma republicana, sistema representativo e regime de- mocrático;
+
+b) dignidade e direitos da pessoa humana;
+
+c) prestação de contas da administração pública direta e indireta.
 
 Art. 17. A decretação de intervenção dependerá:
 
@@ -276,7 +284,7 @@ no prazo de vinte e quatro horas.
 
 § 3° Nos casos do inciso IV do artigo anterior, dispensada apreciação pela Assembleia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
 
-§ 4° [redação anterior não preservada na fonte]
+§ 4° Cessados os motivos da intervenção, as autoridades afastadas voltarão a seus cargos, salvo impedimento legal, sem prejuízo da apuração administrativa, civil ou criminal decorrente de seus atos.
 
 Art. 18. Enquanto durar a intervenção, o interventor, que tomará posse perante o Governador do Estado, prestará contas de seus atos ao Chefe do Executivo Estadual e de sua administração financeira à Câmara Municipal.
 
@@ -284,7 +292,7 @@ CAPÍTULO III DA ADMINISTRAÇÃO PÚBLICA
 
 Seção I Disposições Gerais
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19. A Administração Pública direta, indireta ou fun- dacional de qualquer dos Poderes do Estado e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, mo- ralidade, publicidade, razoabilidade e eficiência e, também, ao seguinte:
 
 I - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei; (Redação dada
 
@@ -332,7 +340,7 @@ a) de dois cargos de professor;
 
 b) a de um cargo de professor com outro de natureza técnica ou científica;
 
-c) [redação anterior não preservada na fonte]
+c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas;
 
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público; (Reda- ção dada pela Emenda Constitucional n° 100, de 1° de novembro de 2024)
 
@@ -534,7 +542,7 @@ Seção I Da Assembleia Legislativa
 
 Art. 27. O Poder Legislativo é exercido pela Assembleia Legislativa, constituída de Deputados, eleitos pelo sistema pro- porcional, para uma legislatura de quatro anos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O número de parlamentares a que se refere este artigo corresponderá ao triplo de representantes do Estado na Câmara dos Deputados e, atingindo o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
 
 Art. 28. Ao Poder Legislativo fica assegurada autonomia funcional, administrativa e financeira.
 
@@ -858,11 +866,11 @@ IV - servidores públicos do Estado, seu regime jurídico, pro- vimento de cargo
 
 V - criação, estruturação e atribuições das Secretarias de Estado ou órgãos equivalentes e outros órgãos da administração pública estadual.
 
-Art. 44 [redação anterior não preservada na fonte]
+Art. 44. É garantida a participação popular nos atos decisó- rios dos Poderes Executivo e Legislativo, dentre outras formas me- diante plebiscito, referendo ou iniciativa popular.
 
 52 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° A iniciativa popular pode ser exercida pela apresenta- ção à Assembleia Legislativa de Projeto de Lei subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído por pelo menos dezoito por cento dos municípios, com não menos de três décimos por cento dos eleitores de cada um deles, e que deverá ser apreciado no prazo máximo de sessenta dias.
 
 § 2° A Assembleia Legislativa e as Câmaras Municipais, no âmbito de suas competências, poderão promover consultas refe- rendarias e plebiscitarias sobre atos, autorizações ou concessões do Poder Executivo e sobre matéria legislativa.
 
@@ -1042,7 +1050,7 @@ equivalente.
 
 Parágrafo único. Os cargos equivalentes ao de Secretário de Estado são os definidos em lei.
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. A eleição do Governador e do Vice-Governador será feita simultaneamente, no primeiro domingo de outubro, em pri- meiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato vigente, por sufrágio universal e pelo voto direto e secreto.
 
 § 1° A eleição do Governador do Estado importará a do Vice-Governador com ele registrado.
 
@@ -1084,6 +1092,8 @@ Art. 59. Substituirá o Governador, no caso de impedimento, e suceder-lhe-á no 
 
 § 4° Na hipótese de substituição do Governador, o Vice-Go- vernador investido em cargo de Secretário ou equivalente deverá dele se afastar.
 
+§ 5°. (Revogado)
+
 Art. 60. Em casos de impedimento do Governador e do Vi- ce-Governador do Estado, ou de vacância dos respectivos cargos, serão sucessivamente chamados ao exercício do Poder Executivo o Presidente da Assembleia Legislativa e o Presidente do Tribunal de Justiça.
 
 Art. 61. Vagando os cargos de Governador e de Vice-Gover- nador do Estado, far-se-á eleição noventa dias depois de aberta a última vaga.
@@ -1122,7 +1132,7 @@ VI - decretar e executar a intervenção nos Municípios, na forma desta Constit
 
 VII - remeter mensagem e plano de governo à Assembleia Legislativa, por ocasião da abertura da sessão legislativa, expon- do a situação do Estado e solicitando as providências que julgar necessárias;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - nomear o Procurador-Geral da Justiça e o Defensor Público-Geral do Estado, dentre os indicados em lista tríplice, composta, na forma desta Constituição, de integrantes da carreira, respectivamente, do Ministério Público e da Defensoria Pública do Estado;
 
 IX - nomear, observado o disposto no art. 52, § 1° desta Constituição, os Conselheiros do Tribunal de Contas do Estado;
 
@@ -1134,7 +1144,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 67
 
 seus oficiais e nomeá-los para os cargos que lhes são privativos;
 
-XII - [redação anterior não preservada na fonte]
+XII - nomear os membros do Tribunal de Justiça na hipótese do art. 77, parágrafo único, desta Constituição.
 
 XIII - enviar à Assembleia Legislativa os projetos de lei do plano estratégico de longo prazo, o Plano Plurianual, o Projeto de Lei de Diretrizes Orçamentárias e as propostas de orçamento previstas nesta Constituição;
 
@@ -1184,6 +1194,10 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 69
 
 mento não estiver concluído, cessará o afastamento do Governa- dor, sem prejuízo do regular prosseguimento do processo.
 
+§ 3°. (Revogado)
+
+Art. 67.. (Revogado)
+
 Seção IV Dos Secretários de Estado ou Ocupantes de Cargos Equivalentes
 
 Art. 68 [redação anterior não preservada na fonte]
@@ -1214,6 +1228,8 @@ Art. 71. São órgãos do Poder Judiciário:
 
 I - o Tribunal de Justiça;
 
+II -. (Revogado)
+
 III - o Conselho de Justiça Militar;
 
 IV - os Tribunais do Júri;
@@ -1230,9 +1246,9 @@ I - ingresso na carreira cujo cargo inicial será o de Juiz Subs- tituto, median
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 71
 
-II - [redação anterior não preservada na fonte]
+II - previsão de cursos oficiais de preparação, aperfeiçoa- mento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamente a participação em curso oficial ou reconhecido por escola de formação e aperfeiçoamento de ma- gistrados;
 
-III - [redação anterior não preservada na fonte]
+III - exigência do bacharel em direito, para ingresso na carrei- ra, de, no mínimo, três anos de atividade jurídica;
 
 IV - promoção de entrância para entrância, alternadamente, por antiguidade ou merecimento, observados os seguintes critérios:
 
@@ -1240,25 +1256,27 @@ a) é obrigatória a promoção do juiz que figure por três vezes consecutivas 
 
 b) a promoção por merecimento pressupõe dois anos de exercício na respectiva entrância e integrar o juiz a primeira quinta parte da lista de antiguidade desta, salvo se não houver com tais requisitos quem aceite o lugar vago;
 
-c) [redação anterior não preservada na fonte]
+c) aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade, presteza e segurança no exercício da jurisdição e pela frequência e aproveitamento em cursos reconhecidos de aperfeiçoamento;
 
 d) na apuração de antiguidade, o Tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação; (Re- dação dada pela Emenda Constitucional n° 58, de 4 de dezembro de 2009)
 
-V - [redação anterior não preservada na fonte]
+e) não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê- -los ao cartório sem o devido despacho ou decisão.
 
-VI - [redação anterior não preservada na fonte]
+V - o acesso ao Tribunal de Justiça far-se-á por antiguidade e merecimento, alternadamente, apurados na última ou única entrância;
+
+VI - o subsídio dos magistrados estaduais será fixado com uma diferença não superior a dez por cento ou inferior a cinco por cento de uma categoria para outra da carreira, não podendo exceder, a qualquer título, o dos membros do Tribunal de Justiça, nem exceder a noventa e cinco por cento do subsídio mensal dos Ministros dos Tribunais Superiores, obedecido, em qualquer caso, o disposto nos arts. 37, XI; 39, § 4° e 93 da Constituição Federal;
 
 VII - os proventos dos magistrados na inatividade serão pagos na mesma data e revistos segundo os mesmos índices dos magistrados em atividade, observado o disposto no art. 22, § 2° desta Constituição;
 
 VIII - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucio- nalidade n° 4698, DJe de 11 de setembro de 2018)
 
-IX - [redação anterior não preservada na fonte]
+IX - o ato de remoção, disponibilidade e aposentadoria do magistrado, por interesse público, fundar-se-á em decisão por voto da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada ampla defesa;
 
 X - todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interes- sado no sigilo não prejudique o interesse público à informação;
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 73
 
-XI - [redação anterior não preservada na fonte]
+XI - as decisões administrativas dos tribunais serão motiva- das e em sessão pública, sendo as de natureza disciplinar tomadas pelo voto da maioria absoluta de seus membros;
 
 XII - o Juiz de Direito residirá na sede da comarca de que seja titular, salvo autorização do Tribunal, constituindo falta grave a violação deste preceito;
 
@@ -1282,17 +1300,23 @@ haverá, pelo menos três cartórios, obedecido, quando for o caso, o disposto n
 
 XVI - a atividade jurisdicional será ininterrupta, sendo veda- do férias coletivas nos juízos e tribunais de segundo grau, funcio- nando, nos dias em que não houver expediente forense normal, juízes em plantão permanente;
 
+XVII - a distribuição de processos será imediata, em todos os graus de jurisdição;
+
+XVIII - a remoção a pedido ou a permuta de magistrados de comarca de igual entrância atenderá, no que couber, ao disposto nas alíneas “a”, “b”, “c” e “e” do inciso IV.
+
 Art. 73. O Tribunal de Justiça poderá designar juiz itinerante para questões de atentados graves ao meio ambiente, auxílio em comarcas com serviços congestionados ou desprovidos de titula- res, por tempo determinado.
 
 Art. 74. Os magistrados gozam das seguintes garantias, na forma da Constituição Federal:
 
-I - [redação anterior não preservada na fonte]
+I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do tribunal a que o juiz estiver vinculado, e, nos demais casos, de sentença judicial transitada em julgado;
 
-II - [redação anterior não preservada na fonte]
+II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 72, IX;
 
 III - irredutibilidade de subsídio, ressalvado o disposto nos
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 75
+
+arts. 37, X e XI; 39, § 4°; 150, II; 153, III e 153, § 2°, I da Constituição Federal.
 
 Art. 75. Aos magistrados é vedado:
 
@@ -1301,6 +1325,8 @@ I - exercer, ainda que em disponibilidade, outro cargo ou função, salvo uma de
 II - receber, a qualquer título ou pretexto, custas ou partici- pação em processo;
 
 III - dedicar-se à atividade político-partidária;
+
+IV - receber, a qualquer título ou pretexto, auxílios ou con- tribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;
 
 V - exercer a advocacia no juízo ou tribunal do qual se afas- tou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.
 
@@ -1324,7 +1350,7 @@ Art. 77. Um quinto dos lugares do Tribunal de Justiça será composto de membros
 
 Parágrafo único. Recebida a indicação, o Tribunal de Jus- tiça formará lista tríplice, enviando-a ao Governador do Estado que, nos vinte dias subsequentes, nomeará um dentre os seus integrantes.
 
-Art. 78 [redação anterior não preservada na fonte]
+Art. 78. Ao Poder Judiciário é assegurada autonomia admi- nistrativa e financeira, sendo a ele assegurados recursos suficientes para manutenção, expansão e aperfeiçoamento de suas atividades jurisdicionais, visando ao acesso de todos à Justiça.
 
 Parágrafo único. O Tribunal de Justiça elaborará, junto com os demais Poderes, a sua proposta de orçamento dentro dos limi- tes estipulados na lei de diretrizes orçamentárias.
 
@@ -1338,9 +1364,17 @@ proibida a designação de casos ou de pessoas nas dotações orça- mentárias 
 
 § 2° As dotações orçamentárias e os créditos abertos serão consignados ao Poder Judiciário, recolhendo-se as importâncias respectivas à repartição competente, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o paga- mento segundo possibilidades do depósito, e autorizar, a reque- rimento do credor e exclusivamente para o caso de preterimento de seu direito de precedência, o sequestro da quantia necessária à satisfação do débito.
 
+§ 3° Os débitos de natureza alimentícia compreendem aque- les decorrentes de salários, vencimentos, proventos, pensões e suas complementações, benefícios previdenciários e indenizações por morte ou invalidez, fundadas na responsabilidade civil, em virtude de sentença transitada em julgado.
+
+§ 4° O disposto no “caput” deste artigo, relativamente à expedição dos precatórios, não se aplica aos pagamentos de obri- gações definidas em lei como de pequeno valor que a Fazenda Estadual ou Municipal deva fazer em virtude de sentença judicial transitada em julgado.
+
+§ 5° São vedados a expedição de precatório complementar ou suplementar de valor pago, bem como fracionamento, reparti- ção ou quebra do valor da execução, a fim de que seu pagamento não se faça, em parte, na forma estabelecida no § 4° deste artigo e, em parte, mediante expedição de precatório.
+
+§ 6° A lei poderá fixar valores distintos para o fim previsto no § 4° deste artigo, segundo as diferentes capacidades das entidades de direito público.
+
 Seção II Do Tribunal de Justiça
 
-Art. 80 [redação anterior não preservada na fonte]
+Art. 80. O Tribunal de Justiça, órgão superior do Poder Judi- ciário do Estado, com jurisdição em todo o seu território e sede na Capital, compõe-se de Desembargadores em número fixado por lei complementar de sua iniciativa e com competência definida nesta Constituição e na legislação pertinente.
 
 Art. 81. Compete ao Tribunal de Justiça processar e julgar, originariamente:
 
@@ -1376,7 +1410,27 @@ XIV - exercer todas as demais atribuições previstas em lei.
 
 Seção III Do Tribunal de Alçada
 
+Art. 82.. (Revogado)
+
 80 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+Art. 83.: (Revogado)
+
+I -; (Revogado)
+
+II -; (Revogado)
+
+Parágrafo único.. (Revogado)
+
+Art. 84.: (Revogado)
+
+I -: (Revogado)
+
+a); (Revogado)
+
+b); (Revogado)
+
+II -. (Revogado)
 
 Seção IV Da Justiça Militar
 
@@ -1456,7 +1510,13 @@ Art. 95. O Ministério Público elaborará sua proposta
 
 orçamentária dentro dos limites da lei de diretrizes orçamentá- rias, submetendo-a à Assembleia Legislativa.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° O controle externo da utilização dos recursos orçamen- tários do Ministério Público será exercido pela Assembleia Legis- lativa, e o interno, na forma da lei.
+
+§ 2° Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do caput deste artigo.
+
+§ 3° Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do caput deste artigo, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual.
+
+§ 4° Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obriga- ções que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais.
 
 Art. 96. Lei complementar de iniciativa facultada ao Procura- dor-Geral da Justiça estabelecerá a organização, as atribuições e o Estatuto do Ministério Público Estadual, observadas, relativamente a seus membros:
 
@@ -1468,9 +1528,9 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 85
 
 perder o cargo senão por sentença judicial transitada em julgado;
 
-b) [redação anterior não preservada na fonte]
+b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegu- rada ampla defesa;
 
-c) [redação anterior não preservada na fonte]
+c) irredutibilidade de subsídio, ressalvado o disposto nos arts.37, X e XI;150, II; 153, III e 153, § 2°, I da Constituição Fede- ral.
 
 II - as seguintes vedações:
 
@@ -1482,7 +1542,11 @@ c) participar de sociedade comercial, na forma da lei;
 
 d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério;
 
-e) [redação anterior não preservada na fonte]
+e) exercer atividade político-partidária;
+
+f) receber, a qualquer título ou pretexto, auxílios ou con- tribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;
+
+g) exercer a advocacia no juízo ou tribunal perante o qual atuavam, antes de decorridos três anos do afastamento do car- go por aposentadoria ou exoneração.
 
 Art. 97. Os membros do Ministério Público em exercício
 
@@ -1506,17 +1570,21 @@ VI - exercer o controle externo da atividade policial, na forma da lei;
 
 VII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;
 
+VIII -; (Revogado)
+
 IX - exercer outras funções que lhe forem conferidas, desde
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 87
 
+que compatíveis com sua finalidade, sendo-lhe vedada a repre- sentação judicial e a consultoria jurídica de entidades públicas;
+
 Parágrafo único. A legitimação do Ministério Público para as ações previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto na lei e na Constituição.
 
-Art. 99 [redação anterior não preservada na fonte]
+Art. 99. O ingresso na carreira do Ministério Público far- -se-á mediante concurso público de provas e títulos, assegurada a participação da Ordem dos Advogados do Brasil em sua reali- zação, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observada, nas nomeações, a ordem de classificação.
 
 Art. 100. As funções do Ministério Público só podem ser exercidas por integrantes da carreira.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os membros do Ministério Público deverão, obrigatoriamente, residir na Comarca da respectiva lotação, salvo autorização do chefe da Instituição.
 
 Art. 101. Aplica-se ao Ministério Público, no que couber, o disposto no art. 72, incisos IV e VIII.
 
@@ -1568,6 +1636,8 @@ III - independência funcional e estabilidade, após três anos de exercício do
 
 90 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+judicial ou em virtude de processo administrativo, facultada ampla defesa.
+
 Art. 107. O Procurador-Geral e os Procuradores do Estado poderão requisitar a qualquer autoridade ou órgão da adminis- tração pública informações, esclarecimentos e diligências que entender necessários ao fiel cumprimento de suas funções.
 
 Parágrafo único. Sem prévia autorização do Governador do Estado, na forma da lei, o Procurador-Geral e os Procuradores do Estado não poderão praticar atos de processo que importem confissão, reconhecimento de procedência de pedido, transação, desistência, renúncia ao direito sobre o qual se funda a ação, recebimento de valores e compromisso.
@@ -1582,7 +1652,13 @@ Art. 110. A Defensoria Pública tem como chefe o Defensor Público-Geral, nomead
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 91
 
+de cargo equivalente.
+
+Parágrafo único. O Defensor Público-Geral somente poderá ser exonerado, de ofício, antes do término do seu mandato, pela deliberação da maioria absoluta da Assembleia Legislativa, na forma da lei complementar respectiva.
+
 Art. 111. A lei disporá sobre a estrutura, funcionamento e competência da Defensoria Pública, observado o disposto na Constituição Federal e nas normas gerais prescritas por lei com- plementar federal, assegurada a seus integrantes a garantia da inamovibilidade e o provimento dos cargos de carreira, na classe inicial, mediante concurso público de provas e títulos, vedado o exercício da advocacia fora das atribuições institucionais. (Reda- ção dada pela Emenda Constitucional n° 58, de 4 de dezembro de 2009)
+
+Parágrafo único. À Defensoria Pública é assegurada auto- nomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias e subordinação ao disposto no art.99, § 2°, da Constituição Federal.
 
 92 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
@@ -2256,7 +2332,7 @@ Seção V Do Orçamento, Fiscalização e Controle
 
 Art. 160. O orçamento anual do Município atenderá às disposições contidas nas Constituições Federal e Estadual, às normas gerais de direito financeiro, e traduzirá os programas de trabalho e a política econômico-financeira do governo municipal, dele constando os recursos de qualquer natureza ou procedência vinculados à sua execução.
 
-Art. 161 [redação anterior não preservada na fonte]
+Art. 161. O Projeto de Lei Orçamentária será enviado pelo prefeito até o dia 31 de agosto de cada ano à Câmara Munici- pal.
 
 Parágrafo único. A Sessão Legislativa não será interrompida
 
@@ -3034,6 +3110,14 @@ Parágrafo único. A lei regulará o uso de carros oficiais des- tinados ao serv
 
 Art. 274. Dos recursos arrecadados pelo Estado nas multas de trânsito, quinze por cento serão repassados aos municípios que possuírem serviço de trânsito organizado, na forma da lei.
 
+Art. 275.: (Revogado)
+
+I -; (Revogado)
+
+II -; (Revogado)
+
+III -. (Revogado)
+
 Art. 276. Esta Constituição e o Ato das Disposições Constitu- cionais Transitórias entrarão em vigor na data de sua publicação.
 
 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
@@ -3068,6 +3152,10 @@ Art. 7° O Poder Executivo encaminhará à Assembleia Legis-
 
 lativa, no prazo de cento e vinte dias, contados da promulgação desta Constituição, o plano de carreira, cargos e salários dos ser- vidores da administração direta, autarquias e fundações públicas.
 
+§ 1°. (Revogado)
+
+§ 2°. (Revogado)
+
 Art. 8° Dentro de cento e oitenta dias, contados da promul- gação desta Constituição, proceder-se-á à revisão dos direitos dos servidores públicos inativos e pensionistas do Estado, e à atuali- zação dos proventos e pensões a eles devidos, a fim de ajustá-los ao nela disposto.
 
 Art. 9° Ficam oficializadas as serventias do foro judicial, assim definidas em lei, remuneradas exclusivamente pelo Poder Público.
@@ -3087,6 +3175,10 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 169
 § 2° A revogação não prejudicará os direitos que já tiverem sido adquiridos àquela data em relação a incentivos concedidos sob condição e com prazo certo.
 
 Art. 12. Fica criada, na Assembleia Legislativa do Estado, uma Procuradoria-Geral destinada a prestar assessoramento jurídico interno a seus órgãos e membros, cuja estrutura, organização, funcionamento e quadro de pessoal serão definidos em lei de iniciativa da Assembleia Legislativa.
+
+Art. 13.. (Revogado)
+
+Parágrafo único.. (Revogado)
 
 Art. 14. Até a entrada em vigor da lei complementar a que se refere o art. 137, § 9º, serão obedecidas as seguintes normas:
 
@@ -3147,6 +3239,8 @@ Art. 29. Até promulgação da lei complementar referida no art. 140, desta Cons
 Art. 30.. (Revogado)
 
 Parágrafo único.. (Revogado)
+
+Art. 31.. (Revogado)
 
 Art. 32. O Poder Judiciário, no prazo de seis meses, remeterá à Assembleia Legislativa o projeto de Lei de Organização Judiciária do Estado.
 
