@@ -2322,13 +2322,33 @@ Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Dis
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O disposto no _caput_ deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de obrigações definidas em leis como de pequeno valor que as Fazendas referidas devam fazer em virtude de sentença judicial transitada em julgado. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Para os fins do disposto no § 3º, poderão ser fixados, por leis próprias, valores distintos às entidades de direito público, segundo as diferentes capacidades econômicas, sendo o mínimo igual ao valor do maior benefício do regime geral de previdência social. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
 
 § 5º [redação anterior não preservada na fonte]
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder Judiciário, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o pagamento integral e autorizar, a requerimento do credor e exclusivamente para os casos de preterimento de seu direito de precedência ou de não alocação orçamentária do valor necessário à satisfação do seu débito, o sequestro da quantia respectiva. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
+
+§ 7º O Presidente do Tribunal competente que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e responderá, também, perante o Conselho Nacional de Justiça. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
+
+§ 8º É vedada a expedição de precatórios complementares ou suplementares de valor pago, bem como o fracionamento, repartição ou quebra do valor da execução para fins de enquadramento de parcela do total ao que dispõe o § 3º deste artigo. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
+
+§ 9º Sem que haja interrupção no pagamento do precatório e mediante comunicação da Fazenda Pública ao Tribunal, o valor correspondente aos eventuais débitos inscritos em dívida ativa contra o credor do requisitório e seus substituídos deverá ser depositado à conta do juízo responsável pela ação de cobrança, que decidirá pelo seu destino definitivo. __ __
+
+§ 10. Antes da expedição dos precatórios, o Tribunal solicitará à Fazenda Pública devedora, para resposta em até 30 (trinta) dias, sob pena de perda do direito de abatimento, informação sobre os débitos que preencham as condições estabelecidas no § 9º, para os fins nele previstos. _ _e na_ [_Questão de Ordem na ADIN nº 4.425_](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADIN&s1=4357&processo=4425)_, publicadas no DOU de 15/4/2015, p. 1)_
+
+§ 11. É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, com autoaplicabilidade para a União, a oferta de créditos líquidos e certos que originalmente lhe são próprios ou adquiridos de terceiros reconhecidos pelo ente federativo ou por decisão judicial transitada em julgado para: __ __
+
+§ 12. A partir da promulgação desta Emenda Constitucional, a atualização de valores de requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança, e, para fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios. __ _(Expressões “índice oficial de remuneração básica da caderneta de poupança” e “independentemente de sua natureza” declaradas inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal, pela_ [_ADIN nº 4.357_](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADIN&s1=4357&processo=4357) _e_ [_ADIN nº 4.425_](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADIN&s1=4357&processo=4425)_, publicadas no DOU de 2/4/2013, p. 1) _
+
+§ 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
+
+§ 14. A cessão de precatórios, observado o disposto no § 9º deste artigo, somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de origem e ao ente federativo devedor. __
+
+§ 15. Sem prejuízo do disposto neste artigo, lei complementar a esta Constituição Federal poderá estabelecer regime especial para pagamento de crédito de precatórios de Estados, Distrito Federal e Municípios, dispondo sobre vinculações à receita corrente líquida e forma e prazo de liquidação. [_
+
+§ 16. A seu critério exclusivo e na forma de lei, a União poderá assumir débitos, oriundos de precatórios, de Estados, Distrito Federal e Municípios, refinanciando-os diretamente. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
 
 § 18. Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo segundo mês imediatamente anterior ao de referência e os 11 (onze) meses precedentes, excluídas as duplicidades, e deduzidas:
 
@@ -6050,6 +6070,8 @@ Art. 97. Até que seja editada a lei complementar de que trata o § 15 do art. 1
 
 I - pelo depósito em conta especial do valor referido pelo § 2º deste artigo; ou
 
+II - pela adoção do regime especial pelo prazo de até 15 (quinze) anos, caso em que o percentual a ser depositado na conta especial a que se refere o § 2º deste artigo corresponderá, anualmente, ao saldo total dos precatórios devidos, acrescido do índice oficial de remuneração básica da caderneta de poupança e de juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança para fins de compensação da mora, excluída a incidência de juros compensatórios, diminuído das amortizações e dividido pelo número de anos restantes no regime especial de pagamento. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
 § 2º Para saldar os precatórios, vencidos e a vencer, pelo regime especial, os Estados, o Distrito Federal e os Municípios devedores depositarão mensalmente, em conta especial criada para tal fim, 1/12 (um doze avos) do valor calculado percentualmente sobre as respectivas receitas correntes líquidas, apuradas no segundo mês anterior ao mês de pagamento, sendo que esse percentual, calculado no momento de opção pelo regime e mantido fixo até o final do prazo a que se refere o § 14 deste artigo, será:
 
 I - para os Estados e para o Distrito Federal:
@@ -6062,15 +6084,29 @@ II - para Municípios:
 
 a) de, no mínimo, 1% (um por cento), para Municípios das regiões Norte, Nordeste e Centro-Oeste, ou cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a até 35% (trinta e cinco por cento) da receita corrente líquida;
 
+b) de, no mínimo, 1,5% (um inteiro e cinco décimos por cento), para Municípios das regiões Sul e Sudeste, cujo estoque de precatórios pendentes das suas administrações direta e indireta corresponder a mais de 35 % (trinta e cinco por cento) da receita corrente líquida. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
 § 3º Entende-se como receita corrente líquida, para os fins de que trata este artigo, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo mês de referência e os 11 (onze) meses anteriores, excluídas as duplicidades, e deduzidas:
 
 I - nos Estados, as parcelas entregues aos Municípios por determinação constitucional;
+
+II - nos Estados, no Distrito Federal e nos Municípios, a contribuição dos servidores para custeio do seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 4º As contas especiais de que tratam os §§ 1º e 2º serão administradas pelo Tribunal de Justiça local, para pagamento de precatórios expedidos pelos tribunais. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 5º Os recursos depositados nas contas especiais de que tratam os §§ 1º e 2º deste artigo não poderão retornar para Estados, Distrito Federal e Municípios devedores. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 6º Pelo menos 50% (cinquenta por cento) dos recursos de que tratam os §§ 1º e 2º deste artigo serão utilizados para pagamento de precatórios em ordem cronológica de apresentação, respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100, para requisitórios de todos os anos. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 7º Nos casos em que não se possa estabelecer a precedência cronológica entre 2 (dois) precatórios, pagar-se-á primeiramente o precatório de menor valor. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
 
 § 8º A aplicação dos recursos restantes dependerá de opção a ser exercida por Estados, Distrito Federal e Municípios devedores, por ato do Poder Executivo, obedecendo à seguinte forma, que poderá ser aplicada isoladamente ou simultaneamente:
 
 I - destinados ao pagamento dos precatórios por meio do leilão;
 
 II - destinados a pagamento a vista de precatórios não quitados na forma do § 6º e do inciso I, em ordem única e crescente de valor por precatório;
+
+III - destinados a pagamento por acordo direto com os credores, na forma estabelecida por lei própria da entidade devedora, que poderá prever criação e forma de funcionamento de câmara de conciliação. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
 
 § 9º Os leilões de que trata o inciso I do § 8º deste artigo:
 
@@ -6090,6 +6126,8 @@ VII - ocorrerão na modalidade deságio, associado ao maior volume ofertado cumu
 
 VIII - o mecanismo de formação de preço constará nos editais publicados para cada leilão;
 
+IX - a quitação parcial dos precatórios será homologada pelo respectivo Tribunal que o expediu. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
 § 10. No caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e os §§ 2º e 6º deste artigo:
 
 I - haverá o sequestro de quantia nas contas de Estados, Distrito Federal e Municípios devedores, por ordem do Presidente do Tribunal referido no § 4º, até o limite do valor não liberado;
@@ -6104,9 +6142,27 @@ a) não poderá contrair empréstimo externo ou interno;
 
 b) ficará impedida de receber transferências voluntárias;
 
+V - a União reterá os repasses relativos ao Fundo de Participação dos Estados e do Distrito Federal e ao Fundo de Participação dos Municípios, e os depositará nas contas especiais referidas no § 1º, devendo sua utilização obedecer ao que prescreve o § 5º, ambos deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 11. No caso de precatórios relativos a diversos credores, em litisconsórcio, admite-se o desmembramento do valor, realizado pelo Tribunal de origem do precatório, por credor, e, por este, a habilitação do valor total a que tem direito, não se aplicando, neste caso, a regra do § 3º do art. 100 da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
 § 12. Se a lei a que se refere o § 4º do art. 100 não estiver publicada em até 180 (cento e oitenta) dias, contados da data de publicação desta Emenda Constitucional, será considerado, para os fins referidos, em relação a Estados, Distrito Federal e Municípios devedores, omissos na regulamentação, o valor de:
 
 I - 40 (quarenta) salários mínimos para Estados e para o Distrito Federal;
+
+II - 30 (trinta) salários mínimos para Municípios. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 13. Enquanto Estados, Distrito Federal e Municípios devedores estiverem realizando pagamentos de precatórios pelo regime especial, não poderão sofrer sequestro de valores, exceto no caso de não liberação tempestiva dos recursos de que tratam o inciso II do § 1º e o § 2º deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 14. O regime especial de pagamento de precatório previsto no inciso I do § 1º vigorará enquanto o valor dos precatórios devidos for superior ao valor dos recursos vinculados, nos termos do § 2º, ambos deste artigo, ou pelo prazo fixo de até 15 (quinze) anos, no caso da opção prevista no inciso II do § 1º. __
+
+§ 15. Os precatórios parcelados na forma do art. 33 ou do art. 78 deste Ato das Disposições Constitucionais Transitórias e ainda pendentes de pagamento ingressarão no regime especial com o valor atualizado das parcelas não pagas relativas a cada precatório, bem como o saldo dos acordos judiciais e extrajudiciais. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 16. A partir de 1º de agosto de 2025, a atualização de valores de requisitórios expedidos contra os Estados, o Distrito Federal e os Municípios, a partir da sua expedição até o efetivo pagamento, será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, desde a expedição, incidirão juros simples de 2% a.a. (dois por cento ao ano), ficando excluída a incidência de juros compensatórios. _
+
+§ 17. O valor que exceder o limite previsto no § 2º do art. 100 da Constituição Federal será pago, durante a vigência do regime especial, na forma prevista nos §§ 6º e 7º ou nos incisos I, II e III do § 8º deste artigo, devendo os valores dispendidos para o atendimento do disposto no § 2º do art. 100 da Constituição Federal serem computados para efeito do § 6º deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
+
+§ 18. Durante a vigência do regime especial a que se refere este artigo, gozarão também da preferência a que se refere o § 6º os titulares originais de precatórios que tenham completado 60 (sessenta) anos de idade até a data da promulgação desta Emenda Constitucional. [__](https://www2.camara.leg.br/legin/fed/emecon/2009/emendaconstitucional-62-9-dezembro-2009-596950-publicacaooriginal-120069-pl.html)
 
 Art. 98. O número de defensores públicos na unidade jurisdicional será proporcional à efetiva demanda pelo serviço da Defensoria Pública e à respectiva população.
 
