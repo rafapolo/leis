@@ -192,6 +192,8 @@ d)    - remessa de processos de um para outro órgão da administração.
 
 II – de 10 (dez) dias, contados a partir do recebimento do processo, para:
 
+. (Revogado)
+
 b)    - cumprimento de diligências;
 
 c)    - manifestação sobre pedidos de restituição de indébito tributário;
@@ -228,11 +230,17 @@ i)    - o Colegiado de Recursos Tributários  - CRT, proceder julgamento de 
 
 j) - apresentação de contra-arrazoamento de impugnação ou recurso;
 
+.
+
 k – as hipóteses de recursos previstas no artigo 48 desta Lei.
 
 § 1º – Não havendo prazo expressamente previsto, o ato será praticado considerando o que for fixado pelos julgadores de primeira e segunda instâncias e pela representação fazendária.
 
+.
+
 § 2º - Os prazos referentes aos atos de defesa do contribuinte, terão sua contagem iniciada após citação valida, não sendo o mesmo encontrado, esta deverá se realizar através de edital.
+
+.
 
 Art. 18 – Terão prioridades os atos que devam ser praticados por repartições, estabelecimentos e ofícios públicos, inclusive entidades da administração indireta, para atendimento de solicitações dos órgãos do processo administrativo tributário.
 
@@ -520,8 +528,6 @@ DAS DECISÕES
 
 Art. 48 Os processos especiais a serem decididos em instância única pelo Secretário da Fazenda após manifestação do órgão competente da Secretaria ao qual for dirigido o processo, na forma desta Lei, compreendem:
 
-.
-
 I – os pedidos de equidade;
 
 .
@@ -540,7 +546,11 @@ IV – os não previstos nesta Lei, mas que, pela sua natureza, comportem decis�
 
 V – os pedidos de reconsideração.
 
+.
+
 § 1º - É de competência privativa do Secretário de Finanças, as decisões de equidade, referentes a multas moratórias cujo valor não ultrapasse o montante de 2.808 UVFA, as demais decisões restritas à dispensa de penalidade, serão proferidas mediante proposta de acordão do Colegiado de Recursos Tributários.
+
+.
 
 § 2º - A proposta da aplicação da equidade se dará em casos especiais e será acompanhada das informações sobre os antecedentes do contribuinte relativos à observânci de suas obrigações.
 
@@ -555,6 +565,8 @@ V – os pedidos de reconsideração.
 I - dos pedidos de revisão das decisões das Câmaras Julgadoras, deste que fundamentado pelo sujeito passivo e que a decisão anterior não tenha sido unânime;
 
 II – dos casos em que houver decisões divergentes entre as Câmeras Julgadoras sobre idêntico tema.
+
+.
 
 SEÇÃO II
 
@@ -724,19 +736,7 @@ II – Câmaras Julgadoras, e
 
 III – Secretaria Geral.
 
-Art. 70 – O Colegiado de Recursos Tributários – CRT integra a estrutura da Secretaria de Finanças, ao nível de órgão especial, e será regido pelas normas constantes desta lei e de seu regimento interno.
-
-§ 1º - As unidades administrativas do Colegiado de Recursos Tributários – CRT são:
-
-I – a Presidência;
-
-II – a Câmara Julgadora;
-
-III – a Secretaria Executiva;
-
-IV – a Assessoria Jurídica.
-
-§ Único – As unidades administrativas do Colegiado de Recursos Tributários – CRT são as constantes do seu regimento interno.
+.
 
 § 1º O Conselho Pleno e/ou Sessão Plena, será composto pela junção das Câmaras Julgadoras.
 
@@ -774,6 +774,14 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 
 .
 
+.
+
+.
+
+.
+
+.
+
 Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tributários – CRT será de 02 (dois) anos.
 
 § 1º A vigência do mandato será contada a partir do primeiro dia seguinte à data do término do mandato anterior.
@@ -789,8 +797,6 @@ Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tri
 § 6º Após o término do segundo mandato consecutivo deverá ser observado o limite mínimo de 01 (um) mandato para nova nomeação do mesmo conselheiro.
 
 § 7º Se ocorrer vaga antes de findar o mandato, novo conselheiro será nomeado para completar o período.
-
-.
 
 .
 
@@ -879,6 +885,8 @@ Art. 79 – Os Membros/Conselheiros do Colegiado de Recursos Tributários – CR
 § 1º Os integrantes da Secretaria Geral, quando assessorarem as Câmaras Julgadoras e/ou o Conselho Pleno, farão jus ao recebimento de jetons nos valores estabelecidos no caput deste artigo.
 
 § 2º O Presidente do CRT fará jus ao recebimento mensal de jetons no limite de sessões estabelecido no caput.
+
+.
 
 I - A 64 (sessenta e quatro) UVFA aos representantes dos contribuintes;
 
