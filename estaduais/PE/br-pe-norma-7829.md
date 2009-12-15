@@ -692,7 +692,7 @@ Art. 59. Ficam criadas a Agência Estadual de Tecnologia da Informação - ATI, 
 
 I - Agência Estadual de Tecnologia da Informação - ATI: Propor e prover soluções integradoras de meios, métodos e competências, com uso intensivo e adequado da Tecnologia da Informação, canalizando esforços para melhoria dos serviços, sobretudo na atualização tecnológica e expansão do emprego da informática na Administração Pública Estadual; preservando a gestão, o controle e a integridade das informações estratégicas de Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Agência Estadual de Meio Ambiente - CPRH: Gestão ambiental no Estado, através da Política Estadual do Meio Ambiente;
 
 III - Agência Estadual de Planejamento e Pesquisas de Pernambuco - CONDEPE/FIDEM: Prover o Estado de informações, na qualidade de órgão de estatística do Estado de Pernambuco, e instrumentalizar as ações de planejamento estratégico do Governo, em cumprimento à Lei Federal nº 6.183, de 11 de dezembro de 1974; efetuar estudos e pesquisas para acompanhamento, controle e avaliação das ações prioritárias do Governo; promover o planejamento do desenvolvimento municipal, regional e metropolitano; prestar apoio ao Conselho de Desenvolvimento da Região Metropolitana do Recife - CONDERM, e aos Conselhos Regionais, no que se refere ao planejamento e gestão municipal, regional e metropolitana; gerir o Fundo de Desenvolvimento da Região Metropolitana do Recife - FUNDERM, submetendo os instrumentos de controle financeiro à deliberação do CONDERM.
 
