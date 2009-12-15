@@ -130,6 +130,22 @@ c) supervisão e análise dos registros contábeis consolidados, executados no �
 
 ........................................................................................................................."
 
+Art. 13. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+a) (REVOGADA)
+
+b) (REVOGADA)
+
+c) (REVOGADA)
+
+d) (REVOGADA)
+
+Parágrafo único. (REVOGADO)
+
 Art. 14. O parágrafo único do art. 2º da [Lei Complementar nº 122, de 1º de julho de 2008](https://legis.alepe.pe.gov.br/?lc1222008), passa a vigorar, retroagindo seus efeitos àquela data, com a seguinte redação:
 
 "Art. 2º............................................................................................................
