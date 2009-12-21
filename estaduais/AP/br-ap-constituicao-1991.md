@@ -882,6 +882,8 @@ municípios que os sediarem. Parágrafo único. A infraestrutura sócioeconômic
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 139
 
+projeto de lei a que se refere o § 2º do art. 357. Art. 63. O servidor público federal da categoria de Fiscal de Tributos e Auxiliar de Fiscal do Ex-território Federal do Amapá, citados na Lei nº 0982, de 03 de abril de 2006, que na data da promulgação desta Emenda estiver regularmente à disposição do Estado, poderá optar, sem prejuízo de suas atividades, por integrar o quadro pessoal da secretaria da Receita Estadual de que trata a Lei nº 0982/2006. § 1º No enquadramento dos optantes será considerado o tempo de serviço e a irredutibilidade de vencimentos. § 2º O direito de opção de que trata o presente artigo, esgotar-se-á em sessenta meses a contar da data da promulgação desta Emenda. § 3º A opção será regulamentada por decreto do Executivo Estadual.
+
 Macapá – AP, 20 de dezembro de 1991.
 
 Deputado Nelson Salomão - Presidente Deputado Nilde Santiago - 1º Vice-Presidente Deputado Luis Barreto - 2º Vice-Presidente Deputado Félix Ramalho - Secretário Geral Deputado Dáqueo Ribeiro - 1º Secretário Deputado Adonias Trajano - 2º Secretário Deputado Aluízio Gomes Deputado Amiraldo Favacho Deputado Antônio Teles Deputado Fran Júnior Deputado Geraldo Rocha Deputado Hildo Fonseca Deputada Janete Capiberibe Deputado Jarbas Gato Deputado Jefri Hippolyte Deputado João Dias Deputado Júlio Miranda Deputado Manoel Brasil Deputado Maurício Júnior Deputado Regildo Salomão Deputado Ricardo Soares Deputado Sebastião Rocha Deputado Waldez Góes
