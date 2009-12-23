@@ -785,21 +785,7 @@ I - deverá ser aplicada a partir do início do exercício subsequente ao da pub
 
 II - deixará de ser aplicada se, no prazo de dois anos, contado a partir da data prevista no inciso I, o RPPS não obtiver a certificação institucional em um dos níveis de aderência estabelecidos no Pró-Gestão RPPS;
 
-Art. 79 - O valor anual da taxa de administração do Aparecidaprev será de até 2% do valor total da remuneração, subsídios, proventos e pensões pagos aos seus segurados e beneficiários no exercício anterior.
-
-Art. 79 - O valor anual da taxa de administração do APARECIDAPREV é de 2% (dois por cento) do valor total da remuneração, subsídios, proventos e pensões pagas aos seus segurados e beneficiários no exercício financeiro anterior.
-
-Art. 79 -    O APARECIDAPREV terá seus gastos administrativos mantidos pelos recursos do FLPS, até o limite anual de dois por cento do total gasto com os seus segurados no exercício anterior.
-
-§ 1º -    A extinção, mediante autorização prévia da Câmara Municipal e Conselho Municipal de Previdência, somente dar-se-á no caso de inequívoca comprovação da absoluta impossibilidade de sua manutenção.
-
-§ 2º -    No caso de extinção do regime previdenciário do município, será o seu patrimônio destinado exclusivamente para assumir integralmente a responsabilidade pelo pagamento dos benefícios concedidos durante a sua vigência, bem como daqueles benefícios cujos requisitos necessários a sua concessão foram implementados anteriormente à sua extinção, ficando o Município responsável pela eventual insuficiente dos recursos para fazer frente aos compromissos aqui citados.
-
-§ 3º -    Em nenhuma hipótese poderá haver transferência de recursos do APARECIDAPREV para outras finalidades que não seja o pagamento dos benefícios previdenciários aqui previstos, com exceção das despesas previstas no caput.
-
-§ 4º -    É vedada a utilização dos recursos do FLPS para pagamento de assistência médica e financeira aos beneficiários do Regime Próprio de Previdência Social de Aparecida de Goiânia.
-
-§ 5º -    A extinção do APARECIDAPREV, que se trata da unidade gestora do regime próprio de previdência social do Município, não acarretará na extinção do FLPS e do próprio sistema previdenciário próprio de Aparecida de Goiânia, ficando seus recursos destinados a constituir o patrimônio da futura unidade gestora e para os fins dispostos no §1º, deste artigo.
+.
 
 Seção III
 
@@ -883,11 +869,11 @@ II -    aos benefícios previdenciários de responsabilidade do regime pagos 
 
 <table><tbody><tr><td colspan="3">**Período**</td><td>**Custo Suplementar (%)**</td></tr><tr><td>2014</td><td>a</td><td>2018</td><td>2,00%</td></tr><tr><td>2019</td><td>a</td><td>2023</td><td>4,00%</td></tr><tr><td>2024</td><td>a</td><td>2028</td><td>4,50%</td></tr><tr><td>2029</td><td>a</td><td>2033</td><td>5,50%</td></tr><tr><td>2034</td><td>a</td><td>2038</td><td>6,50%</td></tr><tr><td>2039</td><td>a</td><td>2045</td><td>7,50%</td></tr></tbody></table>
 
-.
+. (Revogado)
 
 §14. A participação de responsabilidade total do Ente Federativo, já incluído o Custo Normal de 7,00%, o Custo Suplementar de 2,00% e a Taxa de Administração de 2% será de: 11,00% e a participação de responsabilidade total do servidor ativo efetivo será de: 11,00%.
 
-.
+. (Revogado)
 
 Art. 80-A. As contribuições devidas ao APARECIDAPREV, descontadas do servidor segurado e da parte de responsabilidade do Ente, deverão ser repassadas até o dia 15 (quinze) do mês subsequente da apuração.
 
