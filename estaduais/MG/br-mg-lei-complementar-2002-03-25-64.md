@@ -502,6 +502,8 @@ Parágrafo único – O tempo de contribuição a que se refere o caput será co
 
 Art. 32 – Não haverá restituição de contribuição vertida para o Regime Próprio de Previdência Social, exceto no caso de recolhimento indevido, hipótese em que a restituição se fará na forma do regulamento.
 
+Art. 33 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 33 – A contribuição do segurado a que se refere o inciso IV do art. 3º destina-se, exclusivamente, ao pagamento da pensão por morte.”
