@@ -622,9 +622,13 @@ Art. 92 (...)
 
 Parágrafo único. Fica a SEMA autorizada a regulamentar a extração mineral feita por plataforma flutuante no leito dos rios, vedada à atividade escariante.”
 
+**Art. 3º** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 3º Será excluído do Cadastro de Proprietários Rurais da Secretaria de Estado da Fazenda, o proprietário rural que no prazo de 5 (cinco) anos, a contar da vigência desta lei complementar, não tiver requerido a Licença Ambiental Única de sua propriedade rural.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação original.**
 

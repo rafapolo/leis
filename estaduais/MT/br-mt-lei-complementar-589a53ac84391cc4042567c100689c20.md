@@ -994,7 +994,7 @@ Parágrafo único Os produtos florestais que forem transportados em desacordo co
 
 **Art. 58** Consideram-se de preservação permanente, no âmbito estadual, as florestas e demais formas de vegetação situadas:
 
-a) [redação anterior não preservada na fonte]
+a) ao longo de qualquer cruso d'água, desde o seu nível mais alto, em faixa marginal, cuja largura mínima será: **__**
 
 1 - de 30 (trinta) metros para os cursos d'água de menos de 10 (dez) metros de largura;
 
@@ -1018,37 +1018,43 @@ a) ao longo de qualquer cruso d'água, desde o seu nível mais alto, em faixa ma
 
 4 - de 500m (quinhentos metros), para os cursos d'água que tenham largura superior a 600m (seiscentos metros);
 
-b) [redação anterior não preservada na fonte]
+b) ao redor das lagoas, lagos ou reservatórios d'água naturais ou artificiais; **__**
 
 **Redação original.**
 
 b) ao redor das lagoas ou lagos e reservatórios d'água naturais ou artificiais, represas hidrelétricas ou de uso múltiplo, em faixa marginal, cuja largura mínima será de 100m (cem metros);
 
-c) [redação anterior não preservada na fonte]
+c) nas nascentes, ainda que intermitentes e nos chamados "olhos d'água", qualquer que seja a sua situação topográfica, num raio mínimo de 50 (cinquenta) metros de largura; **__**
 
 **Redação original.**
 
 c) nas nascentes, ainda que intermitentes, nos chamados "olhos d'água", qualquer que seja sua situação topográfica, nas veredas e nas cachoeiras ou quedas d'água, num raio mínimo de 100m (cem metros);
 
-d) [redação anterior não preservada na fonte]
+d) no topo de morros, montes, montanhas e serras; **__**
 
 **Redação original.**
 
 d) no topo dos morros, montes e serras;
 
-e) [redação anterior não preservada na fonte]
+e) nas encostas ou partes destas, com declividade superior a 45°, equivalente a 100% (cem por cento) na linha de maior declive; **__**
 
 **Redação original.**
 
 e) nas encostas ou partes destas, com declividade superior a 45 (quarenta e cinco) graus;
 
-f) [redação anterior não preservada na fonte]
+f) nas restingas, como fixadoras de dunas ou estabilizadoras de mangues; **__**
 
 **Redação original.**
 
 f) nas bordas dos tabuleiros e chapadas, a partir da linha de ruptura do relevo, em faixa nunca inferior a 100m (cem metros) em projeção horizontal.
 
+g) nas bordas dos tabuleiros ou chapadas, a partir da linha de ruptura do relevo, em faixa nunca inferior a 100 (cem) metros em projeções horizontais; **__**
+
+h) em altitude superior a 1.800 (mil e oitocentos) metros, qualquer que seja a vegetação. **__**
+
 § 1º Na áreas urbanas, definidas por lei municipal, obervar-se-á o disposto nos respectivos planos diretores ou leis de uso do solo; na ausência desta, respeitar-se-á os princípios e limites a que se refere este artigo.
+
+§ 2º (_revogado)_ **_
 
 **Redação original.**
 
