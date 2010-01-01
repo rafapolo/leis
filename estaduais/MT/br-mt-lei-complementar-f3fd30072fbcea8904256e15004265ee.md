@@ -66,6 +66,8 @@ XI - patrocinar os direitos e interesses do consumidor necessitado lesado;
 
 Art. 4º A Defensoria Pública é instituição com autonomia funcional, e terá dotação orçamentária própria.
 
+**Art. 5º** Aos membros da Defensoria Pública fica assegurado, quando necessário, mediante entrega dos autos com vista, intimação pessoal em qualquer processo e grau de jurisdição ou instância administrativa, contando-se-lhes em dobro todos os prazos, nos termos do Art. 128, I, da Lei Complementar Federal n° 80, de 12 de janeiro de 1994. **__**
+
 **Redação original.**
 
 **Art. 5º** Aos membros da Defensoria Pública fica assegurado prazo em dobro e intimação pessoal no exercício das funções institucionais, em qualquer processo e grau de jurisdição, nos termos do art. 128, I, da Lei Complementar Federal nº 80/94.
@@ -84,7 +86,7 @@ I - Órgãos de Administração Superior:
 
 a) Defensoria Pública-Geral do Estado;
 
-b) [redação anterior não preservada na fonte]
+b) Subdefensorias Públicas-Gerais do Estado. **__**
 
 **Redação original.**
 
@@ -93,6 +95,8 @@ b) Subdefensoria Pública-Geral do Estado;
 c) Conselho Superior da Defensoria Pública do Estado;
 
 d) Corregedoria-Geral da Defensoria Pública do Estado;
+
+e) Subcorregedorias-Gerais da Defensoria Pública do Estado; **__**
 
 **Redação original,** _acrescentada pela LC_ [_398/10_](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
@@ -106,7 +110,7 @@ b) Núcleos da Defensoria Pública do Estado;
 
 III - Órgãos de Execução:
 
-a) [redação anterior não preservada na fonte]
+a) Defensores Públicos de Segunda Instância; **__**
 
 **Redação original.**
 
@@ -156,6 +160,8 @@ a) Ouvidoria-Geral da Defensoria Pública do Estado.
 
 **Do Defensor Público-Geral e do Subdefensor Público-Geral**
 
+**Art. 7º** A Defensoria Pública do Estado de Mato Grosso tem por Chefe o Defensor Público-Geral, nomeado pelo Governador do Estado, escolhido em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório dentre membros estáveis da carreira maiores de 35 (trinta e cinco) anos, para mandato de 02 (dois) anos, permitida uma recondução. **__**
+
 **Redação anterior,** dada pela LC [229/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE)
 
 Art. 7º A Defensoria Pública do Estado de Mato Grosso tem por chefe o Defensor Público-Geral do Estado, escolhido dentre os Procuradores da Defensoria Pública, maiores de 35 (trinta e cinco) anos, indicados em lista tríplice, e nomeado pelo Governador do Estado para mandato de 2 (dois) anos, permitida uma recondução.
@@ -164,7 +170,7 @@ Art. 7º A Defensoria Pública do Estado de Mato Grosso tem por chefe o Defensor
 
 Art. 7º A Defensoria Pública do Estado de Mato Grosso tem por chefe o Defensor Público-Geral do Estado, com prerrogativas e representação de Secretário de Estado, escolhido dentre os Procuradores da Defensoria Pública, maiores de 35 (trinta e cinco) anos, indicados em lista tríplice, e nomeado pelo Governador do Estado, para mandato de 2 (dois) anos, permitida uma recondução.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Integrarão a lista tríplice os 03 (três) membros estáveis mais votados e, ocorrendo empate, terá preferência, sucessivamente: **__**
 
 I - o ocupante da categoria mais elevada, entre membros de categorias distintas;
 
@@ -180,7 +186,7 @@ V - o de mais idade.
 
 § 1º A formação da lista tríplice dar-se-á mediante voto secreto de todos os membros da Defensoria Pública do Estado, e dela constará o nome dos candidatos mais votados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A eleição a que se refere o _caput_ deste artigo será realizada, na Capital do Estado, na primeira quinzena do mês de novembro do último ano do mandato do Defensor Público-Geral, devendo a lista tríplice ser encaminhada ao Governador do Estado até o dia 30 (trinta) daquele mês; **__**
 
 **Redação original.**
 
@@ -194,33 +200,39 @@ III - o de maior tempo de serviço público em geral;
 
 IV - o de mais idade.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Não havendo publicação do ato de nomeação do Defensor Público-Geral no Diário Oficial do Estado, no prazo de 15 (quinze) dias, contados do recebimento da lista tríplice pela Casa Civil do Estado, será empossado o Defensor Público mais votado. **__**
 
 **Redação original,** acrescentado pela LC [229/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE).
 
 § 3º A eleição a que se refere o § 1º deste artigo será realizada na primeira quinzena do mês de novembro do último ano do mandato do Defensor Público-Geral, devendo a lista tríplice ser encaminhada ao Governador do Estado até o dia 30 (trinta) daquele mês.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A posse do Defensor Público-Geral será realizada no dia 02 (dois) do mês de janeiro seguinte à eleição. **__**
 
 **Redação original,** acrescentado pela LC [229/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE)**.**
 
 § 4º Não havendo publicação do ato de nomeação do Defensor Público-Geral no Diário Oficial do Estado, no prazo de 15 (quinze) dias, contados do recebimento da lista tríplice pelo protocolo da Casa Civil do Governo do Estado, será empossado o Procurador mais bem votado.
 
+§ 5º _(suprimido)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398) (Revogado)
+
 **Redação original,** acrescentado pela LC [229/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE)**.**
 
 § 5º A posse do novo Defensor Público-Geral será realizada no dia 2 (dois) do mês de janeiro seguinte à eleição. Acrescentado pela LC [229/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b3c978a91eb90e23042570d800691750?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20229%2C%20DE%2014%20DE))
+
+**Art. 8º** A destituição do Defensor Público-Geral, observado o disposto nos incisos XXII e XXIII, do Art. 26, da Constituição Estadual, ocorrerá nos casos de abuso de poder, conduta incompatível, ou grave omissão dos deveres do cargo. **__**
 
 **Redação original.**
 
 **Art. 8º** A destituição do Defensor Público-Geral, por iniciativa motivada de 2/3 (dois terços) dos membros do Conselho Superior da Defensoria Pública, deverá ser apreciada pelo Chefe do Poder Executivo que poderá decidir pela destituição.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na hipótese de vacância do cargo do Defensor Público-Geral, assumirá a Chefia da Defensoria Pública o Primeiro Subdefensor Público-Geral que, na qualidade de Presidente do Conselho Superior, no prazo de 10 (dez) dias, convocará novas eleições que deverão se realizar dentro de 30 (trinta) dias da publicação do edital. **__**
 
 **Redação original.**
 
 Parágrafo único. Na hipótese de vacância do cargo do Defensor Público Geral, assumirá a Chefia da Defensoria Pública o Subdefensor Público-Geral que, na qualidade de Presidente do Conselho Superior, no prazo de 10 (dez) dias, convocará novas eleições que deverão realizar-se dentro de 30 (trinta) dias da publicação do edital.
 
 **Art. 9º** O Defensor Público-Geral poderá convocar para auxilia-lo, por prazo determinado, comprovada a necessidade do serviço, até dois membros estáveis da Defensoria Pública.
+
+**Art. 10** O Defensor Público-Geral será substituído em suas faltas, impedimentos, licenças e férias, observando a seguinte ordem: **__**
 
 I - pelo Primeiro Subdefensor Público-Geral;
 
@@ -316,6 +328,14 @@ XXVIII - promover por merecimento o membro da Defensoria Pública indicado em li
 
 XXVIII - promover por merecimento o membro da Defensoria Pública indicado em lista tríplice, e efetuar a promoção por antigüidade, conforme deliberação do Conselho Superior.
 
+XXIX - elaborar a proposta orçamentária anual da Defensoria Pública do Estado, atendendo aos princípios institucionais, às diretrizes estabelecidas no plano anual de atuação e aos limites defendidos na lei de diretrizes orçamentária; **__**
+
+XXX - enviar a proposta orçamentária anual da Defensoria Púbica do Estado, observado o disposto no Art. 99, § 2°, da Constituição Federal; **__**
+
+XXXI - propor à Assembleia Legislativa a criação e a extinção de cargos da Defensoria Pública e de seus serviços auxiliares, a fixação e a revisão da remuneração dos seus membros e servidores; **__**
+
+XXXII - elaborar e propor ao Conselho Superior o Plano Anual da Defensoria Pública do Estado. **__**
+
 Parágrafo único. Para desempenho de suas funções, o Defensor Público-Geral poderá requisitar, na Capital, de órgão estadual, e no interior, de órgão municipal, transporte de qualquer natureza, para si, para qualquer membro da instituição ou para os servidores da Defensoria-Geral, à realização de serviço funcional da Defensoria.
 
 **Art. 12** Todas as decisões do Defensor Público-Geral serão motivadas e publicadas, salvo os casos de sigilo previstos em lei.
@@ -324,11 +344,15 @@ Parágrafo único. Para desempenho de suas funções, o Defensor Público-Geral 
 
 **Da Primeira e Segunda Subdefensoria Pública-Geral**
 
+**__**
+
 **Art. 13** A Primeira Subdefensoria Pública-Geral, órgão da administração superior tem por competência auxiliar o Defensor Público-Geral na promoção, execução e controle das atividades de gestão administrativa da Defensoria Pública do Estado, em especial o planejamento, a elaboração do orçamento e o acompanhamento de sua execução; a coordenação e orientação das atividades de contabilidade e finanças; a captação de recursos financeiros via projetos, além de exercer outras atribuições correlatas ou que lhe forem conferidas ou determinadas. (**_Nova redação dada ao caput pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 **Art. 13** A Primeira Subdefensoria Pública-Geral, órgão da administração superior tem por competência auxiliar o Defensor Público-Geral nos assuntos institucionais, em especial a coordenação e a orientação da atuação dos órgãos regionais da Defensoria Pública do Estado, além de exercer outras atribuições correlatas ou que lhe forem conferidas ou determinadas.
+
+Parágrafo único. O órgão será dirigido pelo Primeiro Subdefensor Público-Geral, nomeado pelo Defensor Público-Geral dentre os membros estáveis em efetivo exercício, que terá como substituto, em suas ausências legais ou eventuais, o segundo Subdefensor Público-Geral. **__**
 
 **Redação original.**
 
@@ -339,6 +363,8 @@ Art. 13 O Subdefensor Público-Geral do Estado será escolhido pelo Defensor Pú
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 **Art. 14** A Segunda Subdefensoria Pública-Geral, o órgão da administração superior, tem por competência auxiliar o Defensor Público-Geral na promoção, execução e controle das atividades de gestão administrativa da Defensoria Pública de Estado, em especial, o planejamento, a elaboração do orçamento e o acompanhamento de sua execução; a coordenação e orientação das atividades de recursos humanos, contabilidade, e finanças, serviços auxiliares, materiais e patrimônio, inclusive de documentação e arquivo inerentes ao funcionamento da Instituição, além de exercer outras atribuições correlatas ou que lhe forem conferidas ou determinadas.
+
+Parágrafo único**.** O órgão será dirigido pelo Segundo Subdefensor Público-Geral, nomeado pelo Defensor Público-Geral, dentre os membros estáveis em efetivo exercício, que terá como substituto, em suas ausências legais, ou eventuais, o Primeiro Subdefensor Público-Geral. **__**
 
 **Redação original.**
 
@@ -364,9 +390,17 @@ II - desincumbir-se das tarefas e delegações que lhe forem determinadas pelo D
 
 **Art. 16** O Conselho Superior é integrado pelo Defensor Público-Geral, pelo Subdefensor Público-Geral e pelo Corregedor-Geral, como membros natos, e por 04 (quatro) Procuradores da Defensoria Pública.
 
+**Art. 17** Os membros do Conselho Superior serão escolhidos por voto direto, plurinominal, obrigatório e secreto de todos os membros da instituição, para mandato de 02 (dois) anos, facultada uma reeleição. **__**
+
 **Redação original.**
 
 Art. 17 Os membros do Conselho Superior serão escolhidos por voto secreto e obrigatório de todos os membros estáveis da instituição, para mandato de 02 (dois) anos, facultada a reeleição.
+
+§ 1º É vedada a elegibilidade de Defensores Públicos estáveis submetidos à aplicação de sanção administrativa disciplinar a menos de 02 (dois) anos das inscrições dos candidatos. **__**
+
+§ 2º Serão proclamados eleitos os mais votados e, ocorrendo empate, será observado o disposto no § 1° do Art. 7° desta lei complementar. **__**
+
+§ 3º Os candidatos que, no processo eleitoral, obtiverem votação imediatamente inferior a dos eleitos, serão proclamados, pela ordem, suplentes do Conselho Superior. **__**
 
 **Redação original.**
 
@@ -380,15 +414,21 @@ Parágrafo único. É vedada a elegibilidade de Procuradores submetidos à aplic
 
 **Art. 18** As eleições serão realizadas conforme instruções baixadas pelo Defensor Público-Geral.
 
+§1º. A eleição e a posse dos Conselheiros deverão ser realizadas na mesma data da eleição e posse do Defensor Público-Geral. **__**
+
+**Art. 19** Caso haja vacância do cargo de Conselheiro, este será preenchido pelo Suplente que houver alcançado o maior número de votos dentre os não eleitos. **__**
+
 **Redação original.**
 
 Art. 19 Caso haja vacância do cargo de Conselheiro, este será preenchido pelo Procurador que houver alcançado o maior número de votos dentre os não-eleitos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O membro da Defensoria Pública que for nomeado para vaga de Conselheiro que não terminou o mandato, apenas o completará. **__**
 
 **Redação original.**
 
 Parágrafo único. O Procurador da Defensoria Pública que for nomeado para a vaga de Conselheiro que não terminou o mandato, apenas o completará.
+
+**Art. 20** O Conselho Superior será presidido pelo Defensor Público-Geral e, em sua falta, pelo Primeiro Subdefensor Público-Geral e, na ausência deste, pelo Segundo Subdefensor Público-Geral. **__**
 
 **Redação original.**
 
@@ -432,7 +472,7 @@ XI - opinar acerca das remoções voluntárias e das permutas dos integrantes da
 
 XII - regulamentar a forma pela qual será manifestada a recusa à promoção;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - organizar a lista de antiguidade e a lista tríplice destinada à promoção por merecimento e decidir sobre as reclamações a elas concernentes; **__**
 
 **Redação original.**
 
@@ -470,7 +510,7 @@ XXI - indicar o nome do mais antigo membro da Defensoria Pública para remoção
 
 XXII - decidir sobre a estabilidade de membros da Defensoria Pública;
 
-XXIII - [redação anterior não preservada na fonte]
+XXIII - opinar sobre o afastamento de membro da Defensoria Pública, nos casos de estudo ou missão, no interesse da instituição, no país ou no exterior, de duração máxima de 02 (dois) anos; **__**
 
 **Redação original.**
 
@@ -492,11 +532,17 @@ XXV - homologar a indicação dos Subcorregedores-Gerais, a serem designados pel
 
 XXV - homologar a indicação do Corregedor-Geral Adjunto, a ser designado pelo Defensor Público-Geral, nos termos do art. 25, § 2º, desta lei complementar;
 
-XXVI - [redação anterior não preservada na fonte]
+XXVI - destituir, pelo voto de 2/3 (dois terços) de seus membros, o Corregedor-Geral em casos de abuso de poder, conduta incompatível ou grave omissão no deveres de cargo, assegurada a ampla defesa; **__**
 
 **Redação original.**
 
 XXVI - exercer outras atribuições previstas em lei.
+
+XXVII - apreciar as justificativas de abstenção de voto para provimento do cargo de Defensor Público-Geral do Estado e eleição para composição do Conselho Superior; **__**
+
+XXVIII - indicar os representantes da Defensoria Pública que integrarão a Comissão de Concursos; **__**
+
+XXIX - autorizar ao membro da Defensoria Pública o exercício de outro cargo, emprego ou função de nível equivalente ou superior na administração direta ou indireta; **__**
 
 XXX - [redação anterior não preservada na fonte]
 
@@ -528,17 +574,19 @@ Parágrafo único. Nos casos não previstos nesta lei complementar, a deliberaç
 
 **Art. 24** A Corregedoria-Geral da Defensoria Pública é órgão de fiscalização da atividade funcional e da conduta dos membros e dos servidores da instituição.
 
+**Art. 25** A Corregedoria-Geral da Defensoria Pública é exercida pelo Corregedor-Geral indicado dentre os Defensores Públicos de Segunda Instância, em lista tríplice formada pelo Conselho Superior e nomeado pelo Defensor Público-Geral, para mandato de 02 (dois) anos, permitida uma recondução. **__**
+
 **Redação original.**
 
 **Art. 25** A Corregedoria-Geral da Defensoria Pública é exercida pelo Corregedor-Geral indicado dentre os Procuradores da Defensoria Pública, em lista sêxtupla formada pelo Conselho Superior e nomeado pelo Governador do Estado, para mandato de 02 (dois) anos, permitida uma recondução.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Corregedor-Geral será auxiliado pelo Primeiro e Segundo Subcorregedores-Gerais, de sua livre escolha dentre os Defensores Públicos de Segunda Instância, homologado pelo Conselho Superior e designados pelo Defensor Público-Geral. **__**
 
 **Redação original.**
 
 § 1º O Corregedor-Geral será auxiliado, quando necessário, por um Corregedor-Geral Adjunto, de sua livre escolha dentre os Procuradores, homologado pelo Conselho Superior e designado pelo Defensor Público-Geral.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Corregedor-Geral da Defensoria Pública será substituído em suas faltas, licenças, férias e impedimentos, pelo Primeiro Subcorregedor-Geral e, em sua falta, pelo Segundo Subcorregedor-Geral. **__**
 
 **Redação original.**
 
@@ -547,6 +595,8 @@ Parágrafo único. Nos casos não previstos nesta lei complementar, a deliberaç
 § 3º O Corregedor-Geral poderá ser destituído por proposta do Defensor Público-Geral, pelo voto de 2/3 (dois terços) do Conselho Superior, antes do término do mandato.
 
 § 4º No caso da destituição do Corregedor-Geral, o Conselho Superior, no prazo de 03 (três) dias, elaborará nova lista, na forma do _caput_ deste artigo.
+
+§ 5º A posse do Corregedor-Geral será realizada no mesmo dia da posse do Defensor Público-Geral. **__**
 
 **Art. 26** À Corregedoria-Geral da Defensoria Pública compete:
 
@@ -626,9 +676,17 @@ XVI - apresentar ao Defensor Público-Geral do Estado, em fevereiro de cada ano,
 
 **Da Primeira e Segunda Subcorregedoria-Geral**
 
+**__**
+
+**Art. 26-A** Compete ao Primeiro Subcorregedor-Geral auxiliar o Corregedor-Geral nos assuntos do órgão, em especial, inspecionar em caráter permanente, as atividades dos membros da Defensoria Pública. **__**
+
+**Art. 26-B** Compete ao Segundo Subcorregedor-Geral, auxiliar o Corregedor-Geral nos assuntos do órgão em especial, inspecionar em caráter permanente, as atividades dos servidores administrativos da Defensoria Pública. **__**
+
 **Seção III-B**
 
 **Do Colégio de Defensores Públicos**
+
+**__**
 
 **Redação original**, acrescentado pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
@@ -650,7 +708,23 @@ IV - desempenhar outras atribuições que lhe forem conferidas por lei.
 
 **Da Ouvidoria-Geral**
 
+**__**
+
+**Art. 26-E** A Ouvidoria-Geral é órgão auxiliar da Defensoria Pública do Estado, de promoção da qualidade dos serviços prestados pela instituição. **__**
+
+Parágrafo único. A estrutura da Ouvidoria-Geral será definida pelo Conselho Superior após proposta do Ouvidor-Geral. **__**
+
+**Art. 26-F** O Ouvidor-Geral será escolhido pelo Conselho Superior e nomeado pelo Defensor Público-Geral na forma do Art. 105-B, e exercerá suas atribuições nos termos do Art. 105-C, ambos da Lei Complementar Federal nº 80, de 12 de janeiro de 1994. **__**
+
+§ 1º Na hipótese de vacância do cargo de Ouvidor-Geral, o Defensor Público-Geral nomeará integrante da lista tríplice elaborada pela sociedade civil, para assumir o cargo. **__**
+
+§ 2º O cidadão que for nomeado para a vaga de Ouvidor-Geral que não terminou o mandato, apenas o completará. **__**
+
 **Art. 26-G** O subsídio do Ouvidor-Geral será correspondente ao de Diretor-Geral da Defensoria Pública, nos termos da lei.
+
+**Art. 26-H** O Ouvidor-Geral será substituído em suas faltas, licenças, férias e impedimentos, pelo Segundo Subcorregedor-Geral. **__**
+
+**Art. 26-I** A posse do Ouvidor-Geral será realizada no mesmo dia da posse do Defensor Público-Geral. **__**
 
 **Seção III-D**
 
@@ -746,6 +820,8 @@ V - exercer as funções que forem delegadas pelo Defensor Público-Geral.
 
 **Dos Defensores Públicos de Segunda Instância**
 
+**__**
+
 **Redação original.**
 
 Seção VI
@@ -759,6 +835,8 @@ Dos Procuradores da Defensoria Pública
 **Redação original.**
 
 **Art. 29** Os Procuradores da Defensoria Pública do Estado ocupam a categoria mais elevada da carreira.
+
+**Art. 30** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
 **Redação original.**
 
@@ -803,6 +881,8 @@ Dos Procuradores da Defensoria Pública
 § 4º O Defensor Público-Geral fará publicar através de edital a vacância do cargo, no prazo de 10 (dez) dias.
 
 **Redação anterior.**
+
+§ 5º _(revogado)_ __](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
 **Redação original.**
 
@@ -988,6 +1068,8 @@ VI - Defensor Público Substituto, com designação para exercer as funções pr
 
 **Art. 36** O Conselho Superior da Defensoria Pública, através de Resolução, definirá as normas relativas à realização do Concurso Público de Provas e Títulos, para ingresso na carreira de Defensor Público Substituto do Estado.
 
+**Art. 37** _(revogado)_ **__**
+
 **Redação original.**
 
 Art. 37 Ainda que inscrito, e até julgamento final do concurso, qualquer candidato poderá ser excluído se verificado, pela Comissão de Concurso, desatendimento de exigência legal, cabendo pedido de reconsideração ao Conselho Superior da Defensoria Pública, com efeito suspensivo.
@@ -1110,6 +1192,8 @@ Parágrafo único. Em caso de candidato ocupante de cargo incompatível com o ex
 
 § 5º Os Procuradores que exercem suas atividades nas Procuradorias Criminais e Cíveis, a que se refere o parágrafo anterior, não poderão ser removidos das respectivas Procuradorias, salvo se a pedido ou por permuta.
 
+§6º _(revogado)_ **__**
+
 **Redação original.**
 
 § 6º É defeso ao Defensor Público ou Procurador, exercer as suas funções, quando cônjuge, parente, consangüíneo ou afim, em linha reta ou na colateral, até o terceiro grau, no mesmo Núcleo da Defensoria ou Câmara, respectivamente, em 1º ou 2º Grau de jurisdição.
@@ -1208,6 +1292,8 @@ b) direção de Centro de Estudos e Aperfeiçoamento Funcional da Defensoria Pú
 
 VIII - os demais casos previstos em lei.
 
+§1º _(revogado)_ **__**
+
 **Redação original.**
 
 § 1º Não será permitido o afastamento das funções durante o estágio probatório.
@@ -1279,6 +1365,8 @@ VI - idoneidade moral.
 **Redação original.**
 
 **Art. 52** A apuração do tempo de serviço na entrância como na carreira serão feitos em dias, convertidos em anos e meses, à razão de 365 (trezentos e sessenta e cinco) dias por ano e 30 (trinta) dias por mês.
+
+Parágrafo único. _(revogado)_ **__**
 
 **Redação original.**
 
@@ -1704,6 +1792,8 @@ IV - abono de natal com base no subsídio integral ou no valor dos proventos da 
 
 V - licença-prêmio de 03 (três) meses, adquirida em cada período de 05 (cinco) anos de efetivo exercício no serviço público do Estado de Mato Grosso, a ser usufruída a critério do Defensor Público-Geral.
 
+VI - auxílio funeral. **__**
+
 § 1º A ajuda de custo, para atender as despesas de mudança de transporte, em virtude de designação, promoção ou remoção, será de 30% (trinta por cento) sobre o subsídio do cargo efetivo. **_(__Nova redação dada pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
@@ -1775,6 +1865,12 @@ Parágrafo único No cálculo do abono pecuniário será considerado o valor do 
 **Seção IV-A**
 
 **Auxílio Funeral**
+
+**__**
+
+**Art. 87-A** Será concedido auxílio funeral ao cônjuge ou companheiro sobrevivente e, em sua falta, aos herdeiros ou dependentes do _de cujus_, ainda que aposentado ou em disponibilidade, no valor de 01 (um) subsídio ou provento percebido pelo falecido na época do óbito, através de procedimento sumário que será concluído no prazo de 5 (cinco) dias úteis da prova do óbito. **__**
+
+Parágrafo único. Se o Defensor Público falecer no desempenho de suas funções em local diverso de sua atuação, no país ou no exterior, as despesas efetuadas com o transporte do corpo serão indenizadas, subordinando-se o pagamento à apresentação dos comprovantes através de procedimento sumário, no prazo de 20 (vinte) dias. **__**
 
 **Seção IV-B**
 
@@ -1879,6 +1975,8 @@ Parágrafo único. A licença para tratamento de saúde, por tempo superior a tr
 Subseção III
 
 Da Licença à Gestante, Paternidade e Adoção.
+
+**Art. 94** À gestante será concedida licença, com vencimentos integrais, pelo prazo de 180 (cento e oitenta) dias. **__**
 
 **Redação original.**
 
@@ -3103,6 +3201,8 @@ Parágrafo único. Na hipótese de não-preenchimento de 5% (cinco por cento) da
 **Art. 183** Os Procuradores, atualmente, em razão do reduzido quadro de Defensores Públicos no Estado, exercerão, excepcionalmente, as funções de Defensores de Entrância Especial, nas respectivas Defensorias dos Núcleos em que antes se encontravam lotados.
 
 Parágrafo único. Cabe ao Defensor Geral, com a modificação no quadro da Defensoria Pública, definir o final da excepcionalidade de que trata este artigo.
+
+**Art. 183-A** Os Defensores Públicos estão sujeitos ao regime jurídico desta lei complementar e gozam de independência no exercício de suas funções, aplicando-se-lhes, subsidiariamente, o instituído pela Lei Complementar nº 04, de 15 de outubro de 1990. **__**
 
 § 1º O membro da Defensoria Pública designado Coordenador de Atuação Estratégica pela Defensoria Pública-Geral fará jus a um acréscimo de 10% (dez por cento) sobre o valor de seu subsídio.
 
