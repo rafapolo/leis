@@ -152,6 +152,8 @@ Parágrafo único Os demais requisitos para o ingresso e o desenvolvimento do se
 
 § 2º Não se abrirá novo concurso enquanto houver candidato aprovado em concurso anterior com prazo de validade ainda não expirado.
 
+§ 3º Os princípios da ética e da filosofia serão matérias obrigatórias nos concursos públicos. **__**
+
 **SEÇÃO IV**
 
 **Da Posse e do Exercício**
