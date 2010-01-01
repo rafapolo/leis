@@ -1324,6 +1324,8 @@ Parágrafo único. As atividades de irrigação serão objeto de regulamentaçã
 
 **Art. 79** É vedado o lançamento de águas residuárias nos cursos d'água, quando essas não forem compatíveis com a classificação dos mesmos.
 
+**Art. 80** As atividades industriais e os depósitos de substâncias capazes de causar riscos aos recursos hídricos deverão ser dotados de dispositivos de segurança e prevenção de acidentes, e deverão estar localizados a uma distância mínina de 100 (cem) metros dos corpos d’água, em áreas urbanas, e 200 (duzentos) metros, em áreas rurais, respeitada a área de preservação permanente. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 Art. 80 As atividades industriais e os depósitos de substâncias capazes de causar riscos aos recursos hídricos deverão ser dotados de dispositivos de segurança e prevenção de acidentes, e deverão estar localizados a uma distância mínima de 200 (duzentos) metros dos corpos d’água, em áreas urbanas, e 300 (trezentos) metros, em áreas rurais, respeitada a área de preservação permanente.
