@@ -4,6 +4,8 @@ Título I Princípios Fundamentais
 
 Art. 1º [redação anterior não preservada na fonte]
 
+III - do meio ambiente ecologicamente equilibrado; IV - da razoabilidade e da proporcionalidade; e V - gerais da ordem econômica, previstos no art. 170 da Constituição Federal de 1988; Art. 3º-B. São declaradas de utilidade pública e de interesse social as atividades de produção nas áreas de preservação permanentes - localizadas no território do Estado de Roraima - destinadas às atividades praticadas no Estado, especialmente a agricultura familiar, a rizicultura e a piscicultura, que se reputam indispensáveis ao desenvolvimento econômico- social, considerando as peculiaridades regionais..
+
 Título II Dos Direitos e Garantias Fundamentais
 
 Capítulo I Dos Direitos e Deveres Individuais e Coletivos
@@ -82,6 +84,8 @@ Art. 38. O processo legislativo compreende a elaboração de: I - Emendas à Con
 
 IV - [redação anterior não preservada na fonte]
 
+§ 1º [redação anterior não preservada na fonte]
+
 Seção V Da Consultoria da Assembleia Legislativa Da Procuradoria Geral da Assembleia Legislativa
 
 Seção VI Do Tribunal de Contas
@@ -95,6 +99,8 @@ Art. 47-C [redação anterior não preservada na fonte]
 Art. 48. O Tribunal de Contas, quando do encerramento do exercício financeiro, prestará contas da execução orçamentária anual à Assembleia Legislativa.
 
 Seção VII Da Fiscalização Contábil, Financeira e Orçamentária
+
+Art. 49 [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
 
