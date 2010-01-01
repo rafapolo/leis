@@ -1186,7 +1186,7 @@ I - serão consideradas como tipologia florestal as seguintes fitofisionomias: F
 
 II - serão consideradas como tipologia cerrado as seguintes fitofisionomias: Campinarana Arborizada; Campinarana Gramíneo-lenhosa; Savana Arborizada; Savana Parque; Savana Gramíneo-lenhosa; Savana-Estépica Arborizada; Savana-Estépica Parque; Savana-Estépica Gramíneo-lenhosa; Campinarana Florestada; Savana Florestada e Savana Estépica Florestada;
 
-III - [redação anterior não preservada na fonte]
+III - as áreas de contato entre as seguintes fitofisionomias, quando ocorrerem na forma de ecótonos, serão consideradas como tipologia florestal, para fins de definição de reserva legal: Contato Savana com Floresta Ombrófila; Contato Floresta Ombrófila com Floresta Estacional; Contato Campinarana com Floresta Ombrófila; Contato Savana com Floresta Estacional; Contato Savana Estépica com Floresta Ombrófila e Contato Savana Estépica com Floresta Estacional; **__**
 
 **Redação anterior** dada pela LC 402/10.
 
@@ -1201,6 +1201,8 @@ IV - as áreas de contato entre duas ou mais fitofisionomias de Savana, quando o
 **Redação original,** inciso acrescentado pela LC [382/10.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/20aa7c64d75eed9b842576aa00431b4e?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20382%2C%20DE%2012)
 
 IV - a fitofisionomia Contato Savana com Savana Estépica será considerada como contato na forma de ecótonos, mas devendo para fins de definição de reserva legal se enquadrar como tipologia cerrado.
+
+V - as fitofisionomias de floresta e de cerrado em área de contato, quando ocorrerem na forma de encraves, deverão, para fins de definição de reserva legal, se enquadrar, considerando-se separadamente os percentuais aplicáveis para floresta e cerrado. **__**
 
 **Art. 63** O proprietário ou possuidor rural que empregar técnica de manejo florestal e renunciar, perante a SEMA, em caráter permanente ou temporário, ao direito de supressão, a corte raso, da vegetação nativa em área passível de conversão, receberá a Certidão de Regularização da Propriedade como requisito para habitação a incentivos fiscais, podendo ainda, utilizar o percentual passível de conversão para fins de compensação ambiental, na forma do regulamento. **__**
 
