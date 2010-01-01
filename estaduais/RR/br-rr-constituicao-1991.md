@@ -364,7 +364,7 @@ VIII - a guarda e fiscalização do trânsito urbano, quando em conjunto com as 
 
 Seção III Do Sistema Penitenciário
 
-Art. 181 [redação anterior não preservada na fonte]
+Art. 181. A política penitenciária do Estado tem como objetivo a reeducação e reintegração social dos presos, devendo priorizar a manutenção de colônias penais agrícolas ou industriais, visando a promover a escolarização e a profissionalização dos presos. § 1º O Sistema Penal terá quadro especial de servidores, composto por categorias diversas, abrangendo o aproveitamento em curso de formação específica, conforme dispuser a Lei; § 2º Aos servidores do Sistema Penal do Estado são assegurados, no que lhes couber, direitos e vantagens conferidas nesta Constituição aos policiais civis estaduais. § 2º Aos servidores do Sistema Penal do Estado são assegurados, no que lhes couber, direitos e vantagens conferidas nesta Constituição..
 
 Capítulo X Da Política Habitacional
 
