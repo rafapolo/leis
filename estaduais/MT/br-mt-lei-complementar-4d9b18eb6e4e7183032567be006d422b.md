@@ -1026,6 +1026,8 @@ I - ÓRGÃOS DA DAMINISTRAÇÃO DESCONCENTRADA
 
 3\. Corpo de Bombeiros Militar.
 
+4 - Perícia Oficial e Identificação Técnica. **__**
+
 II - ENTIDADE DA ADMINISTRAÇÃO DESCENTRALIZADA
 
 1\. Departamento Estadual de Trânsito - DETRAN/MT.
