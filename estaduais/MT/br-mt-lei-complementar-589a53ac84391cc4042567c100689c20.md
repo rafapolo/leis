@@ -1180,6 +1180,8 @@ III - efetuar o depósito à conta do FEMAM, do valor correspondente a área a s
 
 § 8º Exclui-se da obrigação prevista no caput deste artigo o proprietário rural que tenha realizado a conversão de florestas ou outra forma de vegetação nativa para uso alternativo do solo, de acordo com os índices de reserva legal aplicáveis à época da conversão.
 
+**Art. 62-B** A classificação da tipologia vegetal, a nível de imóvel rural, para fins de definição de reserva legal, será norteada pela fisionomia, estrutura da vegetação e/ou pela composição florística, conforme procedimentos definidos pelo regulamento e seguindo-se as seguintes definições: **__**
+
 I - serão consideradas como tipologia florestal as seguintes fitofisionomias: Floresta Ombrófila Densa; Floresta Ombrófila Aberta; Floresta Estacional Semidecidual e Floresta Estacional Decidual;
 
 II - serão consideradas como tipologia cerrado as seguintes fitofisionomias: Campinarana Arborizada; Campinarana Gramíneo-lenhosa; Savana Arborizada; Savana Parque; Savana Gramíneo-lenhosa; Savana-Estépica Arborizada; Savana-Estépica Parque; Savana-Estépica Gramíneo-lenhosa; Campinarana Florestada; Savana Florestada e Savana Estépica Florestada;
