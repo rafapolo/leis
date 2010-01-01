@@ -1196,7 +1196,7 @@ III - as áreas de contato entre as seguintes fitofisionomias, quando ocorrerem 
 
 III - as seguintes fitofisionomias serão consideradas como contato na forma de ecótonos, devendo para fins de definição de reserva legal se enquadrarem como tipologia florestal: Contato Savana com Floresta Ombrófila; Contato Floresta Ombrófila com Floresta Estacional; Contato Campinarana com Floresta Ombrófila; Contato Savana com Floresta Estacional; Contato Savana Estépica com Floresta Ombrófila e Contato Savana Estépica com Floresta Estacional;
 
-IV - [redação anterior não preservada na fonte]
+IV - as áreas de contato entre duas ou mais fitofisionomias de Savana, quando ocorrerem na forma de ecótonos ou encraves deverão, para fins de definição de reserva legal se enquadrar como tipologia de cerrado. **__**
 
 **Redação original,** inciso acrescentado pela LC [382/10.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/20aa7c64d75eed9b842576aa00431b4e?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20382%2C%20DE%2012)
 
