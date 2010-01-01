@@ -58,6 +58,8 @@ IV – **Empresa Pública –** entidade de personalidade jurídica de direito p
 
 **Da Organização Básica**
 
+**Art. 6º** A organização básica dos órgãos da Administração Direta e Indireta compreende: **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/b9387ea7863f8f7984257800004b4ddc?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20413%2C%20DE)
+
 I - Nível de Decisão Colegiada - representado pelos Conselhos Superiores dos órgãos e entidades ou assemelhados e suas unidades de apoio, necessárias ao cumprimento de suas competências legais e funções regimentais;
 
 II - Nível de Direção Superior - representado pelos titulares dos órgãos, entidades e Secretários de Estado, no desempenho de suas funções estratégicas institucionais e administrativas;
@@ -157,6 +159,8 @@ XVII – outras atribuições a serem definidas através de Decreto.
 **Capítulo I**
 
 **Da Estrutura da Administração Pública**
+
+**Art. 10** O Sistema Administrativo Estadual terá a seguinte estrutura organizacional básica: **__**
 
 I - ADMINISTRAÇÃO DIRETA
 
@@ -756,31 +760,47 @@ VII - Sistema jurídico-normativo e de assessoria e orientação legal da Procur
 
 **Art. 12** Compete ao Conselho de Desenvolvimento Econômico e Social fixar diretrizes para:
 
-I - [redação anterior não preservada na fonte]
+I - fixar as diretrizes e objetivos estratégicos para as políticas públicas que integrarão o Plano Plurianual; **__**
 
 **Redação original.**
 
 I – política econômica, financeira, social e de administração de recursos humanos;
 
-II - [redação anterior não preservada na fonte]
+II - aprovar propostas de elaboração e revisão do Plano de Longo Prazo - PLP, do Estado; **__**
 
 **Redação original.**
 
 II – elaboração de planos governamentais;
 
-III - [redação anterior não preservada na fonte]
+III - aprovar a indicação de órgãos e entidades responsáveis pelos programas estratégicos e prioritários intersetoriais; **__**
 
 **Redação original.**
 
 III – analisar a conveniência de endividamento do Estado, sem prejuízo das atribuições do Poder Legislativo;
 
-IV - [redação anterior não preservada na fonte]
+IV - aprovar o projeto da Lei de Diretrizes Orçamentárias – LDO; **__**
 
 **Redação original.**
 
 IV – manifestar-se em outros assuntos sugeridos pelo Governador ou Secretários de Estado;
 
-§ 1º [redação anterior não preservada na fonte]
+V - aprovar os programas a serem priorizados para alocação de recursos provenientes de excesso de arrecadação; **__**
+
+VI - aprovar a proposta da Lei Orçamentária Anual - LOA; **__**
+
+VII - aprovar a formação de Núcleos Temáticos; **__**
+
+VIII - decidir sobre as estratégicas de planejamento, replanejamento e avaliação dos resultados fiscais; **__**
+
+IX - formalizar Contratos de Gestão; **__**
+
+X - avaliar e aprovar programas e ações de desenvolvimento regional; **__**
+
+XI - dar transparência à ação governamental e à evolução dos indicadores de resultados dos órgãos e entidades. **__**
+
+§ 1º A organização, funcionamento e demais atribuições do Conselho de Desenvolvimento Econômico e Social, serão disciplinados através do seu Regimento Interno. **__**
+
+§ 2º Fica criada e vinculada ao Conselho de Desenvolvimento Econômico e Social – CONDES a Secretaria Técnica do CONDES, cujas atividades ficarão subordinadas à Casa Civil. **__**
 
 **Seção II**
 
