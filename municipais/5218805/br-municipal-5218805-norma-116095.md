@@ -6689,6 +6689,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 081848 |
 | Fiscal de Meio Ambiente (I) (Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | 0515Fiscal de Meio Ambiente (I) |
 | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
+| Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 08 16 |
 | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
 | Fisioterapeuta (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 202030 |
 | Fonoaudiólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 10 |
