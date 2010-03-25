@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 875, DE 04 DE JULHO DE 2000
 
-### _Dispõe sobre a concessão de abono complementar nas situações que especifica._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a concessão de abono complementar nas situações que especifica._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -29,14 +29,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **I -** aos servidores das Autarquias;
 
 **II -** aos servidores dos Quadros do Tribunal de Justiça, do Primeiro Tribunal e Segundo Tribunal de Alçada Civil, do Tribunal de Alçada Criminal, do Tribunal de Justiça Militar, do Quadro da Secretaria do Tribunal de Contas, do Quadro da Secretaria da Assembléia Legislativa e do Quadro da Secretaria do Ministério Público.
-
-**III -**  aos servidores da autarquia de regime especial Centro Estadual de Educação Tecnológica "Paula Souza". (NR)
-
-_\- Inciso III acrescentado pela [Lei Complementar nº 879, de 28/09/2000](http://www.al.sp.gov.br/norma?id=5207), retroagindo seus efeitos a 01/06/2000._
-
-**III -**  Revogado.
-
-_\- A [Lei Complementar nº 879, de 28/09/2000](http://www.al.sp.gov.br/norma?id=5207), que acrescentou o inciso III, foi revogada pela [Lei Complementar nº 1.044, de 13/05/2008](http://www.al.sp.gov.br/norma?id=77392)._
 
 **Artigo 3º -** O disposto nesta lei complementar aplica-se nas mesmas bases e condições aos inativos e aos pensionistas.
 
