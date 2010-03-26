@@ -542,6 +542,8 @@ III - [redação anterior não preservada na fonte]
 
 § 3º Às gratificações previstas neste artigo aplica-se o disposto no art. 43, inciso II, alíneas "a" a "j".
 
+§ 4º A Gratificação de Administração Fiscal referida no inciso III do "caput" é extensiva, a partir de 01 de junho de 2010, aos inativos e pensionistas.
+
 **Seção III**
 
 **Indenizações**
