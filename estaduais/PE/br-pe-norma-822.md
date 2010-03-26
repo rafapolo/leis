@@ -110,7 +110,7 @@ VI - [redação anterior não preservada na fonte]
 
 VII - [redação anterior não preservada na fonte]
 
-VIII - [redação anterior não preservada na fonte]
+VIII - Dactiloscopista Policial, símbolo de nível "QPC";
 
 IX - Operador de Telecomunicação - símbolo de nível "QPC".
 
@@ -208,11 +208,19 @@ Parágrafo único. A progressão por desempenho terá seus critérios definidos 
 
 Art. 19. O enquadramento dos atuais servidores no presente Plano de Cargos, Carreiras e Vencimentos, dar-se-á em 03 (três) etapas distintas, sucessivas e complementares, observados critérios relacionados à remuneração, ao tempo de serviço e ao nível de qualificação profissional, na data da efetivação do mencionado enquadramento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na primeira etapa, o servidor será enquadrado na classe inicial, na faixa salarial cujo valor nominal de vencimento base seja igual, ou imediatamente superior, aos valores percebidos a esse título.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Cumprido o disposto no parágrafo antecedente, o servidor será enquadrado, na segunda etapa, na faixa salarial inicial da classe, pelo critério objetivo de efetivo tempo de serviço, respeitada a correspondência, abaixo definida, e observada a proporcionalidade mínima estipulada no inciso I do art. 1º da Lei Complementar Federal nº 51, de 20 de dezembro de 1985:
 
-§ 3º [redação anterior não preservada na fonte]
+I - servidor com até 10 (dez) anos, inclusive: classe I, faixas salariais "a", "b", "c", "d", "e", "f" ou "g";
+
+II - servidor com mais de 10 (dez) anos e até 20 (vinte) anos, inclusive: classe II, faixa salarial "a";
+
+III - servidor com mais de 20 (vinte) anos e até 30 (trinta) anos, inclusive: classe III, faixa salarial "a";
+
+IV - servidor com mais de 30 (trinta) anos: classe IV ou Especial, faixa salarial "a".
+
+§ 3º Na terceira e última etapa do enquadramento, considerar-se-á o nível de formação ou qualificação profissional dos servidores, quando estes, mantida a respectiva classe e faixa de enquadramento, decorrentes das etapas antecedentes, serão enquadrados na matriz de vencimento base correspondente ao respectivo nível de formação ou qualificação profissional.
 
 § 4º Na terceira e última etapa do enquadramento, considerar-se-á o nível de formação ou qualificação profissional dos servidores, quando estes, mantida a respectiva classe e faixa de enquadramento, decorrente das etapas antecedentes, serão enquadrados na matriz de vencimento base correspondente ao respectivo nível de formação ou qualificação profissional.
 
