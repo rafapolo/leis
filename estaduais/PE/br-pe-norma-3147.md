@@ -66,7 +66,11 @@ Art. 8º A gratificação de que trata o art. 31, da [Lei nº 11.627, de 29 de d
 
 § 2º A comprovação referida no § 1º deste artigo será feita através de documento encaminhado ao Instituto de Recursos Humanos do Estado de Pernambuco – IRH pelo superior hierárquico do órgão onde o servidor está lotado atualmente.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º As disposições previstas nos parágrafos anteriores poderão ser extensivas aos servidores cedidos pelo Instituto de Recursos Humanos do Estado – IRH/PE à Organização Social Instituto Tecnológico de Pernambuco – OS/ITEP, ou a outro órgão ou entidade da Administração Pública, após a publicação da presente Lei Complementar, observados os seguintes critérios.
+
+I – os servidores cedidos pelo IRH/PE ao ITEP/OS que percebam o benefício de regime de tempo integral e dedicação exclusiva, que solicitarem afastamento normal das suas atividades no ITEP/OS, deverão aguardar naquele órgão um prazo de até 180 (cento e oitenta) dias, para que haja a sua indispensável substituição;
+
+II – a devolução dos servidores do ITEP/OS ao IRH/PE, por iniciativa da Administração da "OS", observará os mesmos prazos e critérios referidos no inciso anterior.
 
 Art. 9º O Anexo V - A, da [Lei nº 12.642, de 15 de julho de 2004](https://legis.alepe.pe.gov.br/?lo126422004), passa a vigorar com os valores definidos no Anexo III da presente Lei.
 
