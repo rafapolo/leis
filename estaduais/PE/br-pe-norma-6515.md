@@ -172,6 +172,8 @@ c) servidor com mais de 20 (vinte) anos e até 30 (trinta) anos, inclusive: sím
 
 d) servidor com mais de 30 (trinta) anos: símbolo de nível "AJE-IV”;
 
+III - (REVOGADO)
+
 Parágrafo único. As disposições contidas neste artigo são extensivas às respectivas aposentadorias e pensões pertinentes, observada a legislação previdenciária em vigor, computando-se, para esse fim, o tempo de efetivo exercício na data de concessão dos referidos benefícios previdenciários.
 
 Art. 17. Fica autorizada a prorrogação, por até 12 (doze) meses, a contar do seu termo final, dos contratos temporários de pessoal vigentes na data de publicação desta Lei Complementar, no âmbito da Fundação da Criança e do Adolescente - FUNDAC, firmados em decorrência da seleção pública simplificada regida pela Portaria Conjunta SARE/FUNDAC nº 30, de 5 de agosto de 2004.

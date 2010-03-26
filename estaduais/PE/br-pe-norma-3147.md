@@ -48,7 +48,7 @@ VIII - do nível FS-IX – para o nível PCPM-MG8.
 
 § 2º A gratificação pelo exercício do magistério, percebida exclusivamente pelos servidores de que trata o _caput_ deste artigo, passa a ter o seu valor nominal correspondente ao percentual de 30% (trinta por cento), incidente sobre o respectivo vencimento base.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º Os cargos de professor, do grupo ocupacional magistério, exclusivamente nas especialidades relacionadas ao ensino profissionalizante de artes, datilografia, artesanato, manicure, serralharia e solda, símbolo de níveis FS-I, FS-IV e FS-VII, vinculados à Secretaria de Desenvolvimento Social e Cidadania, passam a compor quadro especial em extinção, com vencimento básico único, fixado seu valor nominal em R$ 412,00 (quatrocentos e doze reais) mensais.
 
 Parágrafo único. Em decorrência do disposto no _caput_ deste artigo, ficam extintas, por incorporação dos seus respectivos valores ao referido vencimento-base, a gratificação pelo exercício do magistério e a parcela autônoma de vantagem pessoal – PAVP, esta última criada pela [Lei nº 12.396, de 3 de julho de 2003](https://legis.alepe.pe.gov.br/?lo123962003), atualmente percebidas por esses servidores.
 
