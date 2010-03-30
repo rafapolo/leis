@@ -140,8 +140,6 @@ II - depositar materiais de construção em logradouro público.
 
 Art. 6º As edificações deverão ser convenientemente conservadas pelos respectivos proprietários, inquilinos ou possuidores, em especial quanto à estabilidade e à higiene.
 
-Art. 6º Os proprietários ou inquilinos são obrigados a conservar limpos seus quintais, pátios, prédios e terrenos.
-
 Art. 6º-A. Não será permitida a permanência de edificações em estado de abandono, que ameacem ruir ou estejam em ruína.
 
 § 1º O proprietário ou possuidor da edificação que ameace ruir ou esteja em ruína, será obrigado a demoli-la, conforme as exigências da Lei n. 3.636, de 04 de março de 1998, Código de Obras do Município.
