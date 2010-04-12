@@ -1,10 +1,10 @@
 # LEI Nº 5.223, DE 07 DE JULHO DE 1986
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 803, de 1985, do Deputado Geraldo Alckmin)
 
 ### _Dispõe sobre a inclusão no Conselho da Carteira de Previdência das Serventias não Oficializadas da Justiça do Estado da Associação Paulista dos Aposentados de Cartórios Extrajudiciais_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
