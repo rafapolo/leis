@@ -1200,7 +1200,7 @@ Art. 67.. (Revogado)
 
 Seção IV Dos Secretários de Estado ou Ocupantes de Cargos Equivalentes
 
-Art. 68 [redação anterior não preservada na fonte]
+Art. 68. Os Secretários de Estado ou ocupante de cargo equivalente serão escolhidos dentre brasileiros maiores de dezoi- to anos e no exercício dos direitos políticos.
 
 Art. 69. Compete aos Secretários de Estado ou ocupante de cargo equivalente, além de outras atribuições estabelecidas nesta Constituição e na lei:
 
@@ -3034,7 +3034,21 @@ Art. 252. A família, a sociedade e o Estado promoverão ações que assegurem �
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 161
 
+violência, crueldade e opressão.
+
 § 1º [redação anterior não preservada na fonte]
+
+Art. 252-A. O Estado protegerá os direitos econômicos, sociais e culturais das juventudes mediante políticas específicas, visando assegurar-lhes:
+
+I - formação profissional e o desenvolvimento da cultura;
+
+II - acesso ao primeiro emprego e a habitação;
+
+III - lazer;
+
+IV - segurança social.
+
+Parágrafo único. A lei estabelecerá o plano estadual de juventude, de duração decenal, visando à articulação das várias esferas do poder público para a execução de políticas públicas.
 
 162 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
