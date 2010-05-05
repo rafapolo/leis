@@ -958,7 +958,7 @@ Art. 108. A extinção da punibilidade de crime que é pressuposto, elemento con
 
 Prescrição antes de transitar em julgado a sentença
 
-Art. 109 [redação anterior não preservada na fonte]
+Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1º do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:
 
 I - em vinte anos, se o máximo da pena é superior a doze;
 
@@ -970,7 +970,7 @@ IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a 
 
 V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
 
-VI - [redação anterior não preservada na fonte]
+VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.
 
 Prescrição das penas restritivas de direito
 
@@ -980,7 +980,9 @@ Prescrição depois de transitar em julgado sentença final condenatória
 
 Art. 110. A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa.
+
+§ 2º (Revogado)
 
 Termo inicial da prescrição antes de transitar em julgado a sentença final
 
