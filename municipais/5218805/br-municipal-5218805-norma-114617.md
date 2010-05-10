@@ -269,7 +269,7 @@ X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Munici
 
 XI - as áreas mínimas dos lotes bem como as testadas, válidas para lotes em novos loteamentos e para desmembramentos e remembramentos, são estipuladas em função das Zonas, na Lei de Uso e Ocupação do Solo Urbano - Zoneamento, Tabela I.
 
-XII- a Prefeitura Municipal de Rio Verde, através de resolução própria da Coordenadoria Municipal de Desenvolvimento Urbano, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área maior que 250,00 m2 (duzentos e cinquenta metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados), testada mínima de 10,00 m (dez metros) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que, atendidos os demais parâmetros desta lei, sejam acrescidos de equipamentos comunitários, sob a responsabilidade do loteador, em conformidade com os estudos de necessidades elaborados pela Coordenadoria Municipal de Desenvolvimento Urbano.
+XII- o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área maior que 250,00 m2 (duzentos e cinquenta metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei e, mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação  pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
 XII - o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área igual ou maior que 125,00 m2 (cento e vinte e cinco metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
@@ -280,6 +280,8 @@ b) execução de programas e projetos habitacionais de interesse social;
 c) constituição de reserva fundiária;
 
 d) ordenamento e direcionamento da expansão urbana;
+
+e) implantação de equipamentos urbanos e comunitários;
 
 e) implantação de equipamentos urbanos e comunitários;
 
@@ -308,6 +310,14 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
 § 3º As vias de circulação quando destinadas exclusivamente a pedestres, deverão ter largura mínima de 5% (cinco por cento) do comprimento total e nunca inferior a 3,00 m (três metros).
+
+§ 4º A outorga onerosa do direito de parcelar será concedida mediante o pagamento, pelo loteador, de contrapartida financeira, correspondente em reserva fundiária (lotes), de acordo com o resultado da aplicação da seguinte fórmula:
+
+NL (1) – NL (2): 2 = contrapartida a ser depositada em espécie, a título de caução, junto ao Fundo Municipal de Habitação de Interesse Social, enquanto não ocorrer a transferência do domínio dos lotes dados em pagamento da outorga onerosa do direito de parcelar:
+
+NL (1) = Número de lotes estimados na metragem proposta, abaixo de 360,00 m2 (trezentos e sessenta metros quadrados), porém, com metragem mínima de 250,00 m2 (duzentos e cinquenta metros quadrados)
+
+NL (2) = Número de lotes possíveis na metragem de 360 m2 (trezentos e sessenta metros quadrados)
 
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
@@ -742,8 +752,6 @@ DAS DISPOSIÇÕES FINAIS**
 Art. 27. Os loteamentos e desmembramentos de terrenos efetuados sem aprovação da Prefeitura, inscritos ou não no Registro de Imóveis, em época anterior a presente lei e cujos lotes já tenham sido alienados ou compromissados a terceiros, no todo ou em parte, serão examinados por comissão específica a ser designada pelo Prefeito Municipal.
 
 § 1º A aprovação de loteamento e/ou desmembramento será feita mediante decreto do Prefeito Municipal, baseado no relatório da comissão específica a que se refere o caput deste artigo e o parecer do Conselho Municipal da Cidade – CONCIDADE-RV.
-
-§1º A aprovação de loteamento e/ou desmembramento, será feita mediante Decreto do Prefeito Municipal, baseado no relatório da comissão específica, a que se refere o "caput" deste Artigo e o parecer do Conselho Municipal de Urbanismo.
 
 § 2º A aprovação estará condicionada ao pagamento da multa prevista no Capítulo IX desta Lei, à cessão de áreas para fins de utilidade pública, ou o correspondente em dinheiro, à época das primeiras alienações.
 
