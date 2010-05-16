@@ -448,8 +448,6 @@ Art. 53. É proibido fumar no interior de veículos de transporte coletivo ou tr
 
 Art. 54. É proibido perturbar o sossego e o bem-estar público ou da vizinhança com ruídos, algazarras, barulhos ou sons de qualquer natureza, excessivos e evitáveis, produzidos de qualquer forma, exceto para festas de largo, feiras, exposições, eventos religiosos e similares, festas relacionadas às tradições e grandes eventos artísticos, esportivos, culturais e turísticos, de organização da iniciativa pública ou privada.
 
-Art. 54. É proibido perturbar o sossego e o bem-estar público ou da vizinhança com ruídos, algazarras, barulhos ou sons de qualquer natureza, excessivos e evitáveis, produzidos por qualquer forma.
-
 § 1º Os instrumentos musicais, mecânicos de uso profissional ou não, apreendidos em razão do “caput” deste artigo, serão encaminhadas ao depósito público municipal e liberados somente após o pagamento das multas aplicadas.
 
 Art. 55. Nas igrejas, conventos e capelas, os sinos não poderão tocar antes das 6:00 horas e depois das 22:00 horas, salvo os toques de rebates por ocasião de calamidade pública ou os toques de sinos nas festividades religiosas de caráter tradicional.
@@ -474,13 +472,11 @@ III - o estabelecimento será previamente vistoriado por técnicos da Secretaria
 
 Art.59. A intensidade do som ou ruído, medida em decibéis, não poderá ser superior à estabelecida nos §§ 1º e 2º deste artigo.
 
-Art. 59. A intensidade de som ou ruído, medida em decibéis, não poderá ser superior à estabelecida nas normas técnicas.
-
 § 1º O nível máximo de som ou ruído permitido para veículos é de 85 dB (oitenta e cinco decibéis), medidos na curva "B", do respectivo aparelho, à distância de 7,00 m (sete metros), do veículo, ao ar livre, engatado na primeira marcha, no momento da saída.
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 2º O nível máximo de som ou ruído permitido para a produção por pessoas ou por qualquer tipo de aparelho sonoro, orquestras, instrumentos, utensílios ou engenhos, máquinas, compressores, geradores estacionários ou equipamentos de qualquer natureza, é de 55 dB (cinquenta e cinco decibéis), das 7:00 às 19:00 horas, medidos na curva "B", e de 45 dB (quarenta e cinco decibéis), das 19:00 horas às 7:00 horas, medidos na curva "A" do respectivo aparelho, ambos à distância de 5,00 m ( cinco metros) de qualquer ponto das divisas do imóvel onde aquelas instalações estejam localizadas ou do ponto de maior intensidade de ruídos produzidos no local de sua geração.
+§ 2º O nível máximo de som ou ruído permitido para a produção por pessoas ou qualquer tipo de aparelho sonoro, orquestras, instrumentos, utensílios ou engenhos, máquinas, compressores, geradores estacionários ou equipamentos de qualquer natureza é 70 dB (setenta decibéis), das 07:00 às 22:00 e de 65 dB (sessenta e cinco decibéis), das 22:00 às 07:00, medidos na vizinhança, onde permaneçam pessoas que possam ser incomodadas.
 
 | Tipos de áreas | Diurno | Noturno |
 | --- | --- | --- |
