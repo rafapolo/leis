@@ -1,8 +1,8 @@
 # LEI Nº 7.007, DE 09 DE JANEIRO DE 1991
 
-### _Institui Gratificação de Produtividade aos servidores do Quadro da Secretaria do Tribunal de Alçada Criminal_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui Gratificação de Produtividade aos servidores do Quadro da Secretaria do Tribunal de Alçada Criminal_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
