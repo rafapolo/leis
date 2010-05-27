@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 917, DE 04 DE ABRIL DE 2002
 
-### _Altera a Lei Complementar nº 842, de 24 de março de 1998, que institui Gratificação por Comando de Unidade Prisional - COMP._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei Complementar nº 842, de 24 de março de 1998, que institui Gratificação por Comando de Unidade Prisional - COMP._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -51,8 +51,6 @@ c) 0,81625 (oitenta e um mil, seiscentos e vinte e cinco centésimos de milésim
 Artigo 3º - As despesas resultantes da aplicação desta lei complementar correrão à conta das dotações próprias consignadas no orçamento vigente, ficando o Poder Executivo autorizado a abrir, para o presente exercício, na Secretaria da Administração Penitenciária, créditos adicionais até o limite de R$ 44.000,00 (quarenta e quatro mil reais), mediante a utilização de recursos nos termos do § 1º do artigo 43 da Lei federal nº 4320, de 17 de março de 1964.
 
 Artigo 4º - Esta lei complementar entra em vigor na data de sua publicação.
-
-Palácio dos Bandeirantes, 4 de abril de 2002.
 
 GERALDO ALCKMIN
 
