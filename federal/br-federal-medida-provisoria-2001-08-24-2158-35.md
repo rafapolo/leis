@@ -280,9 +280,17 @@ Art. 30. A partir de 1º de janeiro de 2000, as variações monetárias dos dire
 
 I - o direito de efetuar a opção pelo regime de competência de que trata o § 1º somente poderá ser exercido no mês de janeiro; e
 
+II - o direito de alterar o regime adotado na forma do inciso I, no decorrer do ano-calendário, é restrito aos casos em que ocorra elevada oscilação da taxa de câmbio.
+
+§ 5º Considera-se elevada oscilação da taxa de câmbio, para efeito de aplicação do inciso II do § 4º, aquela superior a percentual determinado pelo Poder Executivo.
+
 § 6º A opção ou sua alteração, efetuada na forma do § 4º, deverá ser comunicada à Secretaria da Receita Federal do Brasil:
 
 I - no mês de janeiro de cada ano-calendário, no caso do inciso I do § 4º; ou
+
+II - no mês posterior ao de sua ocorrência, no caso do inciso II do § 4º.
+
+§ 7º A Secretaria da Receita Federal do Brasil disciplinará o disposto no § 6º.
 
 Art. 31. Na determinação da base de cálculo da contribuição para o PIS/PASEP e COFINS poderá ser excluída a parcela das receitas financeiras decorrentes da variação monetária dos direitos de crédito e das obrigações do contribuinte, em função da taxa de câmbio, submetida à tributação, segundo o regime de competência, relativa a períodos compreendidos no ano-calendário de 1999, excedente ao valor da variação monetária efetivamente realizada, ainda que a operação correspondente já tenha sido liquidada.
 
