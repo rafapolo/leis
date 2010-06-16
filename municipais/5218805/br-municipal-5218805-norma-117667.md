@@ -1792,19 +1792,7 @@ Isenção
 
 Art. 60. São isentos do imposto:
 
-I - sapateiro remendão, engraxate ambulante, bordadeira, costureira, cozinheira, doceira, guarda noturno, jardineiro, cobrador ambulante, lavadeira, faxineira, lavador de carro ambulante, manicura e pedicuro ambulante, passadeira, servente de pedreiro, vendedor ambulante de bilhetes lotéricos, carregador, carroceiro, que trabalhem por conta própria, individualmente e sem auxiliar;
-
-II - a execução, por administração, empreitada e sub empreitada, de obras hidráulicas ou de construção civil e os respectivos serviços de engenharia consultiva, quando contratadas com o Município de Rio Verde suas autarquias, suas fundações e com as empresas concessionárias de serviços públicos instituídas pelo município.
-
 III – os serviços de transporte Coletivo Público Municipal prestado por concessionária do Município de Rio Verde.
-
-Parágrafo único. Os serviços de engenharia consultiva a que se refere o inciso II deste artigo, são os seguintes:
-
-a) elaboração de planos diretores, estudos de viabilidade, estudos organizacionais e outros relacionados com obras e serviços de engenharia;
-
-b) elaboração de anteprojetos básicos e projetos executivos para trabalho de engenharia;
-
-c) fiscalização e supervisão de obras e serviços de engenharia.
 
 IV - os serviços executados na construção de empreendimentos habitacionais de interesse social realizados em parceria com o Município e com recursos do Fundo de Arrendamento Residencial - FAR.
 
@@ -1842,9 +1830,11 @@ Art. 63. A base de cálculo do imposto é o preço do serviço, sem nenhuma dedu
 
 I - o valor dos materiais empregados produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência do ICMS, na prestação dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços tributáveis constante do art. 55 desta Lei, cuja forma de apuração poderá ser regulamentada em ato normativo;
 
-I - o valor dos materiais fornecidos pelo prestador dos serviços, previstos nos itens 7.02 e 7.05 da Lista de Serviços Tributáveis, a ser regulamentada por ato normativo;
+I - o valor dos materiais produzidos pelo prestador fora do local da prestação dos serviços, previstos nos itens 7.02 e 7.05 da Lista de Serviços Tributáveis (que fica sujeito ao ICMS);
 
 II - o valor das sub empreitadas já tributadas pelo imposto, exceto as de contribuintes com domicílio tributário fora de Rio Verde;
+
+II - o valor das sub empreitadas já tributadas pelo imposto, exceto as de contribuintes com domicílio tributário fora de Rio Verde. II o valor das sub empreitadas já tributadas pelo imposto.
 
 § 3º O montante do imposto é considerado parte integrante indissociável do preço referido neste artigo, constituindo o respectivo destaque nos documentos fiscais mera indicação de controle.
 
@@ -1972,8 +1962,6 @@ II - sobre serviços prestados pelo próprio contribuinte, constantes da lista d
 
 a) 02% (dois por cento): subitens “04.01 a 04.21”, quando o faturamento for contra a previdência social, cooperativas médicas, entidades de medicina de grupo, ou empresas que por sua natureza prestam serviços ao Fundo Municipal de Saúde.
 
-a) 02% (dois por cento): subitens “04.01 a 04.21”, quando o faturamento for contra a previdência social, cooperativas médicas, ou entidades de medicina de grupo;
-
 b) 04% (quatro por cento): subitens “04.01 a 04.21”, quando o faturamento não for para previdência social; subitens “04.22 e 04.23” e subitem “6.05”; itens “05” (cinco) - “09” (nove) - “14” (quatorze) - “31” (trinta e um);
 
 c) 03% (três por cento): itens “01” (um) - “06” (seis), exceto o subitem “6.05” - “08” (oito) - “11” (onze) - “16” (dezesseis) - “17” (dezessete), exceto os subitens “17.05, 17.08, 17.11, 17.22 e 17.23” - “20” (vinte) - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
@@ -1982,11 +1970,11 @@ c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem
 
 d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (sete) - “10” (dez) - “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” - “13” (treze) - “15” (quinze) - “17.05, 17.08, 17.11, 17.22 e 17.23” - “18” (dezoito) - “19” (dezenove) - “21” (vinte e um) - “22” (vinte de dois) -“23” (vinte e três) - “25” (vinte e cinco) - “26” (vinte e seis) - “28” (vinte e oito) - “32” (trinta e dois) e “34” (trinta e quatro);
 
-d) 05% (cinco por cento): itens “02” (dois)—“03” (três)—“07” (sete)—“10” (dez) “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” “13” (treze)—“15” (quinze)—“4-8” (dezoito)—“19” (dezenove)—“20” (vinte)—“21” (vinte e um)—“22” (vinte de dois) “23” (vinte e três)—“25” (vinte e cinco)—“26” (vinte e seis)—“28” (vinte e oito)—“32” (trinta e dois) e “34” (trinta e quatro);subitens “17.08, 17.11, 17.22 e 1723”.
+d) 05% (cinco por cento): itens “02” (dois)—“03” (três)—“07” (sete), exceto os subitens “7.02 e 7.05” “10” (dez) “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” “13” (treze)—“15” (quinze)—“18” (dezoito)—“19” (dezenove)—“20” (vinte)—“21” (vinte e um)—“22” (vinte de dois) “23” (vinte e três)—“25” (vinte e cinco)—“26” (vinte e seis) “28” (vinte e oito)—“32” (trinta e dois) e “34” (trinta e quatro); subitens “17.08, 17.11, 17.22 e 1723”.
+
+e) 03,50% (três vírgula cinquenta por cento): os subitens “7.02 e 7.05, do Item “07” (sete).
 
 III - profissionais autônomos, como definidos no inciso II, do artigo 77:
-
-III - profissionais autônomos, como definidos no inciso II, do artigo 76:
 
 a) habilitados de nível superior;
 
