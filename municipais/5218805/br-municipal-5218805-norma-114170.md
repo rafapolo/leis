@@ -1184,7 +1184,7 @@ I - adicional de insalubridade de 20% (vinte por cento) do salário mínimo naci
 
 II - adicional de periculosidade de 30% (trinta por cento) do vencimento base.
 
-III - a concessão da gratificação que trata este artigo será mediante apresentação de atestado pelo médico credenciado pelo IPARV.
+III - a concessão da gratificação que trata este artigo será mediante a apresentação de atestado médico emitido por profissional habilitado, autorizado pelo Município.
 
 **SUBSEÇÃO IV - A**
 
