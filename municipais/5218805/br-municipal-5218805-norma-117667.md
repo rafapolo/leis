@@ -4126,8 +4126,6 @@ I- o primeiro ato de ofício, escrito, praticado por servidor competente, cienti
 
 a) identificação do contribuinte;
 
-a) notificação do contribuinte;
-
 b) período de apuração do levantamento;
 
 c) identificação do fiscal tributário;
@@ -4140,11 +4138,7 @@ f) comprovação da ciência do contribuinte nos termos do inciso I do art. 237 
 
 II - a apreensão de mercadorias, documentos ou livros.
 
-a) o contribuinte depois de notificado terá que apresentar ao fisco as documentações solicitadas no prazo de 15 (quinze dias).
-
-b) poderá o fiscal tributário prorrogar por igual período o prazo de apresentação dos documentos solicitados, nos casos de necessidade de efetivar levantamentos.
-
-Parágrafo único. O início do procedimento exclui a espontaneidade do contribuinte em relação aos atos anteriores e independentemente de intimação, a dos demais envolvidos nas infrações verificadas.
+a) o contribuinte depois de notificado terá que apresentar ao fisco as documentações solicitadas no prazo de 07 (sete dias).
 
 § 1º A conclusão da ação fiscal deverá ocorrer no prazo de 60 (sessenta) dias contados da ciência do início do procedimento fiscal ou da data da apreensão de mercadorias, documentos ou livros.
 
