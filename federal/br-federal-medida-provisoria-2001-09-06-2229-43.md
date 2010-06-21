@@ -142,6 +142,8 @@ CARREIRAS E CARGOS DA ÁREA JURÍDICA
 
 Art. 35. Fica criada a Carreira de Procurador Federal no âmbito da Administração Pública Federal, nas respectivas autarquias e fundações, composta de cargos de igual denominação, regidos pela Lei nº 8.112, de 1990, com a estrutura de cargo constante do Anexo III.
 
+Art. 36. (Revogado)
+
 Art. 37. São atribuições dos titulares do cargo de Procurador Federal:
 
 I - a representação judicial e extrajudicial da União, quanto às suas atividades descentralizadas a cargo de autarquias e fundações públicas, bem como a representação judicial e extrajudicial dessas entidades;
