@@ -6035,6 +6035,8 @@ Art. 899. Os recursos serão interpostos por simples petição e terão efeito m
 
 § 6º Quando o valor da condenação, ou o arbitrado para fins de custas, exceder o limite de 10 (dez) vezes o salário-mínimo da região, o depósito para fins de recursos será limitado a este valor.
 
+§ 7º No ato de interposição do agravo de instrumento, o depósito recursal corresponderá a 50% (cinquenta por cento) do valor do depósito do recurso ao qual se pretende destrancar.
+
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
 Art. 901. Sem prejuízo dos prazos previstos neste Capítulo, terão as partes vistas dos autos em cartório ou na secretaria.
