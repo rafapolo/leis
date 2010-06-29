@@ -40,6 +40,8 @@ IV – nível a posição do servidor no escalonamento vertical dentro da mesma 
 
 V – grau a posição do servidor no escalonamento horizontal no mesmo nível de determinada carreira.”
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – O servidor ocupante de cargo de provimento efetivo de Agente de Polícia tem por atribuição as atividades integrantes da ação investigativa, para o estabelecimento das causas, circunstâncias e autoria das infrações penais, administrativas e disciplinares e:
@@ -116,6 +118,8 @@ Dispositivo revogado:
 
 “Art. 9º – O ingresso em cargo das carreiras de que trata esta Lei depende de aprovação em concurso público de provas ou de provas e títulos bem como em curso de formação desenvolvido pela Academia de Polícia – Acadepol -, na forma do edital do concurso, e dar-se-á no primeiro grau do nível inicial da carreira.”
 
+Parágrafo único – (Revogado)
+
 Dispositivo revogado:
 
 “Parágrafo único – O ingresso na carreira de Agente de Polícia dar-se-á no nível I da carreira.”
@@ -131,6 +135,8 @@ II – superior, correspondente a graduação em Medicina, para ingresso na carr
 III – superior, conforme definido no edital do concurso público, para ingresso na carreira de Perito Criminal, Escrivão de Polícia I e Investigador de Polícia I.
 
 Parágrafo único – Para fins do disposto nesta Lei Complementar, considera-se nível superior a formação em educação superior, que compreende curso ou programa de graduação, na forma da Lei de Diretrizes e Bases da Educação.”
+
+Art. 11 – (Revogado)
 
 Dispositivo revogado:
 
@@ -231,6 +237,8 @@ Dispositivo revogado:
 I – sofrer punição disciplinar em que seja:
 
 a) suspenso;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -486,9 +494,13 @@ Art. 34 – O servidor aposentado em cargo de provimento efetivo transformado em
 
 Parágrafo único – Para fins do disposto no caput, a escolaridade de que trata o inciso I do art. 31 é a do cargo no qual se deu a aposentadoria.
 
+Art. 35 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 35. O nível T da carreira de Agente de Polícia extinguir-se-á com a vacância dos cargos dele integrantes.”
+
+Art. 36 – (Revogado)
 
 Dispositivo revogado:
 
