@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 920, DE 28 DE MAIO DE 2002
 
-### _Altera o artigo 24 da Lei Complementar nº 700, de 15 de dezembro de 1992, que instituiu Plano de Cargos, Vencimentos e Salários para os servidores das classes que especifica, da Secretaria da Fazenda e das Autarquias e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera o artigo 24 da Lei Complementar nº 700, de 15 de dezembro de 1992, que instituiu Plano de Cargos, Vencimentos e Salários para os servidores das classes que especifica, da Secretaria da Fazenda e das Autarquias e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

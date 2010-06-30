@@ -1,8 +1,8 @@
 # LEI Nº 8.491, DE 27 DE DEZEMBRO DE 1993
 
-### _Institui gratificação para os integrantes das classes e séries de classes que especifica, e dá outras providências_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui gratificação para os integrantes das classes e séries de classes que especifica, e dá outras providências_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -20,15 +20,7 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
 **2 -** os integrantes das classes mencionadas no inciso III que se encontrem em efetivo exercício na Coordenadoria de Assistência Técnica Integral da Secretaria de Agricultura e Abastecimento.
 
-**2 -** os integrantes das classes mencionadas no inciso III que se encontram em efetivo exercício na Coordenadoria de Assistência Técnica Integral ou na Coordenadoria de Defesa Agropecuária da Secretaria de Agricultura e Abastecimento. (NR)
-
-_\- Item 2 com redação dada pela [Lei nº 10.666, de 17/10/2000](http://www.al.sp.gov.br/norma?id=4329), retroagindo seus efeitos a 01/09/1998._
-
 **§ 2º -** A Gratificação de Apoio à Pesquisa Científica e Agropecuária - GAPCA corresponderá a 15% (quinze por cento) do valor do vencimento acrescido da Gratificação Especial.
-
-_\- Vide [Lei Complementar nº 821, de 16/12/1996](http://www.al.sp.gov.br/norma?id=9703)._
-
-_\- Vide [Lei Complementar nº 1.030, de 27/12/2007](http://www.al.sp.gov.br/norma?id=74939)._
 
 **§ 3º -** O valor da Gratificação de Apoio à Pesquisa Científica e Agropecuária - GAPCA será computado no cálculo do décimo terceiro salário, de acordo com o § 1° do Artigo 1.° da [Lei Complementar n. 644, de 26 de dezembro de 1989](http://www.al.sp.gov.br/norma?id=23602), não podendo ser considerado para efeito de quaisquer outras vantagens pecuniárias.
 

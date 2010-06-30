@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 869, DE 17 DE ABRIL DE 2000
 
-### _Dispõe sobre a percepção da Gratificação de Gestão e Controle do Erário Estadual - GECE nas situações que especifica e dá outras providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a percepção da Gratificação de Gestão e Controle do Erário Estadual - GECE nas situações que especifica e dá outras providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -11,10 +11,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 **Artigo 2º** \- Aplica-se aos servidores que percebem a Gratificação de Gestão e Controle do Erário Estadual - GECE nos termos do artigo anterior o disposto no artigo 3º da [Lei Complementar nº 803, de 8 de dezembro de 1995](http://www.al.sp.gov.br/norma?id=10925), com a redação dada pela [Lei Complementar nº 819, de 18 de novembro de 1996](http://www.al.sp.gov.br/norma?id=9869), na forma prevista no item 2 do parágrafo único desse dispositivo.
 
 **Artigo 3º** \- Esta lei complementar entrará em vigor na data de sua publicação.
-
-Palácio dos Bandeirantes, aos 17 de abril de 2000.
-
-MÁRIO COVAS
 
 Yoshiaki Nakano
 
@@ -27,7 +23,5 @@ Secretário - Chefe da Casa Civil
 Antonio Angarita
 
 Secretário do Governo e Gestão Estratégica
-
-Publicada na Assessoria Técnico-Legislativa, aos 17 de abril de 2000.
 
 _\- Revogada pela [Lei Complementar nº 1.122, de 30/06/2010](http://www.al.sp.gov.br/norma?id=159820)._

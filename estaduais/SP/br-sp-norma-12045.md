@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 780, DE 23 DE DEZEMBRO DE 1994
 
-### _Altera dispositivos da Lei Complementar n. 700, de 15 de dezembro de 1992._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera dispositivos da Lei Complementar n. 700, de 15 de dezembro de 1992._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

@@ -1,14 +1,12 @@
 # LEI COMPLEMENTAR Nº 676, DE 26 DE JUNHO DE 1992
 
+# __ (Revogado)
+
 ## (Projeto de Lei Complementar nº 1, de 1992, do Deputado Israel Zekcer)
 
 ### _Institui gratificações que especifica e dá providências correlatas._
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
-
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
-
-Artigo 1º - Fica instituída a Gratificação Especial Fazendária - GEF, nos termos do inciso V do artigo 135, [Lei nº 10.261, de 28 de outubro de 1968](http://www.al.sp.gov.br/norma?id=28593), para os intentes das classes e série de classes:
 
 **I -** de Controlador de Pagamento de Pessoal I a IV auxiliar Administrativo Fazendário I a IV;
 
@@ -22,15 +20,9 @@ Artigo 1º - Fica instituída a Gratificação Especial Fazendária - GEF, nos t
 
 **II -** o valor do nível de vencimento do respectivo cargo para os abrangidos pelo inciso III do artigo anterior.
 
-**§ 1º -** O percentual a que se refere o "caput" será:
-
 **a)** em 1º de outubro de 1991, de 20% (vinte por cento;
 
 **b)** a partir de 1º de novembro de 1991, de 44% (quarenta e quatro por cento).
-
-**§ 2º -** Na determinação do valor da Gratificação Especial Fazendária a que se refere o artigo 1º desta lei, observar-se-á a Jornada de Trabalho a que estiver sujeito ocupante do cargo ou função-atividade.
-
-Artigo 3º - Fica instituída a Gratificação de Atividade Contábil - GAC, aos ocupantes de cargos de que trata a [Lei Complementar nº 549, de 24 de junho de 1988](http://www.al.sp.gov.br/norma?id=25476), calculada sobre o valor do vencimento do respectivo cargo, mediante aplicação de percentual na forma estabelecida nos '§§ 1º e 2º do artigo 2º desta lei complementar.
 
 **Artigo 4º -** O funcionário ou servidor não perderá o direito à percepção das gratificações instituídas por esta lei complementar quando se afastar em virtude de férias, licença-prêmio, gala, nojo, júri, licença à gestante, faltas abonadas, serviços obrigatórios por lei ou outros afastamentos que a legislação considere de efetivo exercício.
 
@@ -39,10 +31,6 @@ Artigo 3º - Fica instituída a Gratificação de Atividade Contábil - GAC, aos
 **Artigo 6º -** A Gratificação Especial Fazendária, bem como a Gratificação de Atividade Contábil a que se referem, respectivamente, os artigos 1º e 3º desta lei complementar serão concedidas mediante ato da autoridade competente.
 
 **Artigo 7º -** Os ocupantes dos cargos de Auxiliar Administrativo Fazendário I a IV, de Controlador de Pagamento de Pessoal I a IV e de Auxiliar Administrativo Tributário, quando respondendo pelas atribuições correspondentes aos cargos de Encarregado de Setor II e Chefe de Seção II, farão jus a gratificação de produtividade de que tratam, respectivamente, os artigos 6º, 7º e 15 das Leis Complementares nº 591, de 29 de dezembro de 1988, nº 578, de 13 de dezembro de 1988, e nº 565, de 20 de julho de 1988.
-
-Parágrafo único - Para os funcionários abrangidos por este artigo, o valor da gratificação de produtividade será correspondente a 20% (vinte por cento) do vencimento do cargo de Auxiliar Administrativo Fazendário IV, Controlador de Pagamento de Pessoal IV ou Auxiliar Administrativo Tributário nível IV, respectivamente.
-
-Artigo 8º - Os funcionários ou servidores não abrangidos pelo artigo anterior, quando respondendo pelas atribuições correspondentes aos cargos de Chefe de Seção II ou de Encarregado de Setor II, de unidades pertencentes à estrutura da Secretaria da Fazenda, farão jus à gratificação de produtividade de que trata o artigo anterior, no percentual fixado em seu parágrafo único, desde que tenham sob seu comando funcionários ou servidores ocupantes dos cargos de Auxiliar Administrativo Fazendário I a IV, de Controlador de Pagamento de Pessoal I a IV ou de Auxiliar Administrativo Tributário, e estejam percebendo gratificação de produtividade.
 
 **Artigo 9º -** As gratificações instituídas por esta lei complementar serão consideradas:
 
@@ -57,8 +45,6 @@ Artigo 8º - Os funcionários ou servidores não abrangidos pelo artigo anterior
 **Artigo 12 -** As despesas resultantes da aplicação desta lei complementar correrão a conta das dotações consignadas no orçamento vigente.
 
 **Artigo 13 -** Esta lei complementar entrará em vigor na data de sua publicação, retroagindo efeitos a 1º de outubro de 1991.
-
-Palácio dos Bandeirantes, 26 de junho de 1992.
 
 LUIZ ANTONIO FLEURY FILHO
 
