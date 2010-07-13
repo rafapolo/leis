@@ -5112,7 +5112,7 @@ Art. 226. A família, base da sociedade, tem especial proteção do Estado.
 
 § 5º Os direitos e deveres referentes à sociedade conjugal são exercidos igualmente pelo homem e pela mulher.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º O casamento civil pode ser dissolvido pelo divórcio. [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-66-13-julho-2010-607267-publicacao-128079-pl.html)
 
 § 7º Fundado nos princípios da dignidade da pessoa humana e da paternidade responsável, o planejamento familiar é livre decisão do casal, competindo ao Estado propiciar recursos educacionais e científicos para o exercício desse direito, vedada qualquer forma coercitiva por parte de instituições oficiais ou privadas.
 
