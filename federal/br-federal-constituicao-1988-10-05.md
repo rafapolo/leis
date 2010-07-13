@@ -5098,6 +5098,8 @@ VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que col
 
 DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO JOVEM E DO IDOSO
 
+[__](http://www2.camara.leg.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacaooriginal-128078-pl.html)
+
 Art. 226. A família, base da sociedade, tem especial proteção do Estado.
 
 § 1º O casamento é civil e gratuita a celebração.
@@ -5118,11 +5120,11 @@ Art. 226. A família, base da sociedade, tem especial proteção do Estado.
 
 Art. 227. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 65, de 2010)_](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Estado promoverá programas de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais, mediante políticas específicas e obedecendo aos seguintes preceitos: [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
 I - aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
 
-II - [redação anterior não preservada na fonte]
+II - criação de programas de prevenção e atendimento especializado para as pessoas portadoras de deficiência física, sensorial ou mental, bem como de integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência, e a facilitação do acesso aos bens e serviços coletivos, com a eliminação de obstáculos arquitetônicos e de todas as formas de discriminação. [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
 § 2º A lei disporá sobre normas de construção dos logradouros e dos edifícios de uso público e de fabricação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
 
@@ -5132,7 +5134,7 @@ I - idade mínima de quatorze anos para admissão ao trabalho, observado o dispo
 
 II - garantia de direitos previdenciários e trabalhistas;
 
-III - [redação anterior não preservada na fonte]
+III - garantia de acesso do trabalhador adolescente e jovem à escola; [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
 IV - garantia de pleno e formal conhecimento da atribuição de ato infracional, igualdade na relação processual e defesa técnica por profissional habilitado, segundo dispuser a legislação tutelar específica;
 
@@ -5140,7 +5142,7 @@ V - obediência aos princípios de brevidade, excepcionalidade e respeito à con
 
 VI - estímulo do poder público, através de assistência jurídica, incentivos fiscais e subsídios, nos termos da lei, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado;
 
-VII - [redação anterior não preservada na fonte]
+VII - programas de prevenção e atendimento especializado à criança, ao adolescente e ao jovem dependente de entorpecentes e drogas afins. [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
 § 4º A lei punirá severamente o abuso, a violência e a exploração sexual da criança e do adolescente.
 
@@ -5153,6 +5155,8 @@ VII - [redação anterior não preservada na fonte]
 § 8º A Lei estabelecerá:
 
 I - o estatuto da juventude, destinado a regular os direitos dos jovens;
+
+II - o plano nacional de juventude, de duração decenal, visando à articulação das várias esferas do poder público para a execução de políticas públicas. [__](http://www2.camara.gov.br/legin/fed/emecon/2010/emendaconstitucional-65-13-julho-2010-607266-publicacao-128078-pl.html)
 
 Art. 228. São penalmente inimputáveis os menores de dezoito anos, sujeitos às normas da legislação especial.
 
