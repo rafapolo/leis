@@ -414,6 +414,8 @@ I - dar assistência jurídica, judicial e extra-judicial aos necessitados; II -
 
 Art. 119 Aos membros da Defensoria Pública é assegurado o direito de comunicar-se pessoal e reservadamente com o preso, tendo livre acesso e trânsito em qualquer local e dependências em que ele se encontrar.
 
+Art. 120 [redação anterior não preservada na fonte]
+
 Seção V Do Conselho Estadual de Justiça
 
 Art. 121 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 98-5, julgada em 07/08/1997, publicada no DJ em 31/10/1997)
