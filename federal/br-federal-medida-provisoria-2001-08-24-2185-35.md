@@ -154,6 +154,8 @@ II - [redação anterior não preservada na fonte]
 
 III - as operações de crédito destinadas à implantação de projeto de melhoria em sistemas de iluminação pública, no âmbito do Programa Nacional de Iluminação Pública Eficiente – Reluz;
 
+IV - as operações de crédito destinadas ao financiamento de infraestrutura para a realização da Copa do Mundo Fifa 2014 e dos Jogos Olímpicos e Paraolímpicos de 2016, autorizadas pelo Conselho Monetário Nacional.
+
 V - [(VETADO na Lei nº 12.348, de 15/12/2010)](http://www2.camara.gov.br/legin/fed/lei/2010/lei-12348-15-dezembro-2010-609683-publicacaooriginal-130998-pl.html)
 
 § 2º Os efeitos da exclusão a que se refere o inciso III do § 1º deste artigo retroagem a 29 de junho de 2000.
