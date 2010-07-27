@@ -250,13 +250,17 @@ Art. 22. O imposto será calculado pela aplicação, das alíquotas previstas na
 
 Art. 23. Quando se tratar de mercadoria despachada para consumo, considera-se ocorrido o fato gerador na data do registro, na repartição aduaneira, da declaração a que se refere o artigo 44.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A mercadoria ficará sujeita aos tributos vigorantes na data em que a autoridade aduaneira efetuar o correspondente lançamento de ofício no caso de:
+
+I - falta, na hipótese a que se refere o § 2º do art. 1º; e
+
+II - introdução no País sem o registro de declaração de importação, a que se refere o inciso III do § 4º do art. 1º.
 
 Art. 24. Para efeito de cálculo do imposto, os valores expressos em moeda estrangeira serão convertidos em moeda nacional à taxa de câmbio vigente no momento da ocorrência do fato gerador. [(Retificado no DOU de 21/11/1966)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-37-18-novembro-1966-375637-retificacao-36290-pe.html)
 
 Parágrafo único. A taxa a que se refere este artigo será a estabelecida para venda da moeda respectiva no último dia útil de cada semana, para vigência na semana subseqüente.
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Na ocorrência de dano casual ou de acidente, o valor aduaneiro da mercadoria será reduzido proporcionalmente ao prejuízo, para efeito de cálculo dos tributos devidos, observado o disposto no art. 60.
 
 Parágrafo único. Quando a alíquota for específica, o montante do imposto será reduzido proporcionalmente ao valor do prejuízo apurado.
 
@@ -500,13 +504,17 @@ Art. 60. Considerar-se-á, para efeitos fiscais:
 
 I - Dano ou avaria - qualquer prejuízo que sofrer a mercadoria ou seu envoltório;
 
-II - [redação anterior não preservada na fonte]
+II - extravio - toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição.
 
 § 1º Os créditos relativos aos tributos e direitos correspondentes às mercadorias extraviadas na importação serão exigidos do responsável mediante lançamento de ofício. [(Parágrafo único transformado em § 1º, com redação dada pela Medida Provisória nº 497, de 27/7/2010,](http://www2.camara.leg.br/legin/fed/medpro/2010/medidaprovisoria-497-27-julho-2010-607456-publicacaooriginal-128420-pe.html) [convertida na Lei nº 12.350, de 20/12/2010)](http://www2.camara.leg.br/legin/fed/lei/2010/lei-12350-20-dezembro-2010-609723-publicacaooriginal-131031-pl.html)
 
 § 2º Para os efeitos do disposto no § 1º, considera-se responsável:
 
 I - o transportador, quando constatado o extravio até a conclusão da descarga da mercadoria no local ou recinto alfandegado, observado o disposto no art. 41; ou
+
+II - o depositário, quando o extravio for constatado em mercadoria sob sua custódia, em momento posterior ao referido no inciso I.
+
+§ 3º Fica dispensado o lançamento de ofício de que trata o § 1º na hipótese de o importador ou de o responsável assumir espontaneamente o pagamento dos tributos.
 
 Seção IV
 
@@ -592,6 +600,8 @@ III - Identificação dos bens.
 
 § 3º A disposição do parágrafo anterior somente se aplica aos bens de pessoa que entrar no país em caráter temporário.
 
+§ 4º A Secretaria da Receita Federal do Brasil disporá sobre os casos em que poderá ser dispensada a garantia a que se refere o inciso I do § 1º.
+
 Art. 76. O Departamento de Rendas Aduaneiras poderá disciplinar, com a adoção das cautelas que forem necessárias, a entrada dos bens a que se refere o § 2º do artigo anterior, quando importados por brasileiro domiciliado ou residente no exterior, que entre no país em viagem temporária.
 
 Art. 77. Os bens importados sob o regime de admissão temporária poderão ser despachados, posteriormente, para consumo, mediante cumprimento prévio das exigências legais e regulamentares.
@@ -605,6 +615,8 @@ II - Suspensão do pagamento dos tributos incidentes sobre a importação de mer
 III - Isenção dos tributos que incidirem sobre importação de mercadoria, em quantidade e qualidade equivalente à utilizada no beneficiamento, fabricação, complementação ou acondicionamento de produto exportado.
 
 § 1º A restituição de que trata este artigo poderá ser feita mediante crédito da importância correspondente, a ser ressarcida em importação posterior.
+
+§ 2º (Revogado)
 
 § 3º Aplicam-se a este artigo, no que couber, as disposições do § 1º do artigo 75.
 

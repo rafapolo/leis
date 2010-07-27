@@ -158,7 +158,7 @@ V - estrangeiras ou nacionais, na importação ou na exportação, na hipótese 
 
 § 2º Presume-se interposição fraudulenta na operação de comércio exterior a não-comprovação da origem, disponibilidade e transferência dos recursos empregados.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º As infrações previstas no caput serão punidas com multa equivalente ao valor aduaneiro da mercadoria, na importação, ou ao preço constante da respectiva nota fiscal ou documento equivalente, na exportação, quando a mercadoria não for localizada, ou tiver sido consumida ou revendida, observados o rito e as competências estabelecidos no Decreto nº 70.235, de 6 de março de 1972.
 
 § 4º O disposto no § 3º não impede a apreensão da mercadoria nos casos previstos no inciso I ou quando for proibida sua importação, consumo ou circulação no território nacional.
 
@@ -232,19 +232,31 @@ Parágrafo único. São definitivas as decisões:
 
 I - de primeira instância, quando decorrido o prazo previsto no caput sem que haja interposição de recurso; e
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. Compete ao Ministro de Estado da Fazenda autorizar a destinação de mercadorias abandonadas, entregues à Fazenda Nacional ou objeto de pena de perdimento.
 
-Art. 29 [redação anterior não preservada na fonte]
+Art. 29. A destinação das mercadorias a que se refere o art. 28 será feita das seguintes formas:
 
-I - [redação anterior não preservada na fonte]
+I - alienação, mediante:
 
-a) [redação anterior não preservada na fonte]
+a) licitação; ou
 
-b) [redação anterior não preservada na fonte]
+b) doação a entidades sem fins lucrativos;
 
 II - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+III - destruição; ou
+
+IV - inutilização.
+
+§ 1º As mercadorias de que trata o caput poderão ser destinadas:
+
+I - após a declaração de revelia, prevista no § 1º do art. 27-C deste Decreto-Lei, ou após a decisão administrativa de primeira instância, ainda que relativas a processos pendentes de apreciação judicial, inclusive as que estiverem à disposição da justiça como corpo de delito, produto ou objeto de crime, exceto se houver determinação expressa em contrário, em cada caso, emanada de autoridade judiciária; ou
+
+II - após a apreensão, quando se tratar de:
+
+a) semoventes, perecíveis, inflamáveis, explosivos ou outras mercadorias que exijam condições especiais de armazenamento;
+
+b) mercadorias deterioradas, danificadas, estragadas, com data de validade vencida, que não atendam exigências sanitárias ou agropecuárias ou que estejam em desacordo com regulamentos ou normas técnicas e que devam ser destruídas; ou
 
 § 1º-A [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-publicacaooriginal-137602-pl.html)
 
@@ -256,9 +268,35 @@ II - [redação anterior não preservada na fonte]
 
 § 4º Caberá à Secretaria da Receita Federal a administração e alienação das mercadorias apreendidas.
 
+§ 5º O produto da alienação de que trata a alínea a do inciso I do caput terá a seguinte destinação:
+
+I - 60% (sessenta por cento) ao Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf), instituído pelo Decreto-Lei nº 1.437, de 17 de dezembro de 1975; e
+
+II - 40% (quarenta por cento) à seguridade social.
+
+§ 6º Serão expedidos novos certificados de registro e licenciamento de veículos em favor de adquirente em licitação ou beneficiário da destinação de que trata este artigo, mediante a apresentação de comprovante da decisão que aplica a pena de perdimento em favor da União, ficando os veículos livres de multas, gravames, encargos, débitos fiscais e outras restrições financeiras e administrativas anteriores a tal decisão, não se aplicando ao caso o disposto nos arts. 124, 128 e 134 da Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro).
+
+§ 7º As multas, gravames, encargos e débitos fiscais a que se refere o § 6º serão de responsabilidade do proprietário do veículo à época da prática da infração punida com o perdimento.
+
+§ 8º Cabe ao destinatário da alienação ou incorporação a responsabilidade pelo adequado consumo, utilização, industrialização ou comercialização das mercadorias, na forma da legislação pertinente, inclusive no que se refere ao cumprimento das normas de saúde pública, meio ambiente, segurança pública ou outras, cabendo-lhe observar eventuais exigências relativas a análises, inspeções, autorizações, certificações e outras previstas em normas ou regulamentos.
+
+§ 9º Aplica-se o disposto neste artigo a outras mercadorias que, por força da legislação vigente, possam ser destinadas, ainda que relativas a processos pendentes de apreciação judicial.
+
+§ 10.  Compete ao Ministro de Estado da Fazenda estabelecer os critérios e as condições para cumprimento do disposto neste artigo e dispor sobre outras formas de destinação de mercadorias.
+
+§ 11.  Compete à Secretaria da Receita Federal do Brasil a administração e destinação das mercadorias de que trata este artigo.
+
+§ 12.  Não haverá incidência de tributos federais sobre o valor da alienação, mediante licitação, das mercadorias de que trata este artigo.
+
 Art. 30 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Tomar-se-á como base o valor constante do procedimento fiscal correspondente nos casos em que:
+
+I – não houver declaração de importação ou de exportação;
+
+II – a base de cálculo do imposto de importação ou de exportação apurada for inferior ao valor referido no caput; ou
+
+III – em virtude de depreciação, o valor da mercadoria apreendida em posse do interessado for inferior ao referido no caput.
 
 § 2º [redação anterior não preservada na fonte]
 
