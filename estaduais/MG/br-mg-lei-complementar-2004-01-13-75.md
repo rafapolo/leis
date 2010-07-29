@@ -114,6 +114,8 @@ Parágrafo único – Compete ao Corregedor Auxiliar assistir o Corregedor em su
 
 Art. 20 – Ficam criados, no Anexo da Lei Complementar nº 30, de 10 de agosto de 1993, cento e cinqüenta cargos de provimento efetivo de Procurador do Estado de 1ª Classe, código PG-E1, da carreira única da Advocacia Pública do Estado.
 
+Art. 21 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 21 – Os Procuradores do Estado nomeados após a publicação desta lei complementar, ressalvadas as hipóteses de acumulações constitucionais, ficam obrigados a cumprir jornada de trabalho em regime de tempo integral, de quarenta horas semanais, sendo-lhes vedado o exercício da advocacia fora de suas atribuições institucionais.”

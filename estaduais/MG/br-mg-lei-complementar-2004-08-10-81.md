@@ -406,6 +406,8 @@ X – prestar informações sobre a execução de suas atribuições.
 
 Art. 28 – Além das proibições legais decorrentes do exercício de cargo público, ao Procurador do Estado é vedado especialmente:
 
+I – (Revogado)
+
 Dispositivo revogado:
 
 “I – exercer a advocacia fora de suas atribuições institucionais;”
@@ -493,6 +495,8 @@ IV – quando for requerido com dolo, fraude ou simulação, caso em que a apura
 Seção VI
 
 Disposição Transitórias
+
+Art. 31 – (Revogado)
 
 Dispositivo revogado:
 

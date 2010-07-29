@@ -124,6 +124,8 @@ b) três cargos de Assistente Administrativo, código EX-06, símbolo 9/A;
 
 Art. 10. O Poder Executivo identificará, em decreto, os cargos criados por esta Lei.
 
+Art. 11 - (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11. Aplica-se ao ocupante de cargo de Procurador do Estado nomeado até 16 de junho de 2004 o disposto no art. 31 da Lei Complementar nº 81, de 2004.”
