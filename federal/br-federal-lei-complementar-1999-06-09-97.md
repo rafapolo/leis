@@ -28,7 +28,7 @@ I - no que concerne ao emprego de meios militares, pelo Conselho Militar de Defe
 
 II - no que concerne aos demais assuntos pertinentes à área militar, pelo Ministro de Estado da Defesa.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Conselho Militar de Defesa é composto pelos Comandantes da Marinha, do Exército e da Aeronáutica e pelo Chefe do Estado-Maior Conjunto das Forças Armadas.
 
 § 2º Na situação prevista no inciso I deste artigo, o Ministro de Estado da Defesa integrará o Conselho Militar de Defesa na condição de seu Presidente.
 
@@ -48,7 +48,9 @@ Art. 3º-A O Estado-Maior Conjunto das Forças Armadas, órgão de assessorament
 
 § 2º É assegurado ao Chefe do Estado-Maior Conjunto das Forças Armadas o mesmo grau de precedência hierárquica dos Comandantes e precedência hierárquica sobre os demais oficiaisgenerais das 3 (três) Forças Armadas.
 
-Art. 4º [redação anterior não preservada na fonte]
+§ 3º É assegurado ao Chefe do Estado-Maior Conjunto das Forças Armadas todas as prerrogativas, direitos e deveres do Serviço Ativo, inclusive com a contagem de tempo de serviço, enquanto estiver em exercício.
+
+Art. 4º A Marinha, o Exército e a Aeronáutica dispõem, singularmente, de 1 (um) Comandante, indicado pelo Ministro de Estado da Defesa e nomeado pelo Presidente da República, o qual, no âmbito de suas atribuições, exercerá a direção e a gestão da respectiva Força.
 
 Art. 5º Os cargos de Comandante da Marinha, do Exército e da Aeronáutica são privativos de oficiais-generais do último posto da respectiva Força.
 
@@ -60,7 +62,7 @@ Art. 5º Os cargos de Comandante da Marinha, do Exército e da Aeronáutica são
 
 Art. 6º O Poder Executivo definirá a competência dos Comandantes da Marinha, do Exército e da Aeronáutica para a criação, a denominação, a localização e a definição das atribuições das organizações integrantes das estruturas das Forças Armadas.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º Compete aos Comandantes das Forças apresentar ao Ministro de Estado da Defesa a Lista de Escolha, elaborada na forma da lei, para a promoção aos postos de oficiais-generais e propor-lhe os oficiais-generais para a nomeação aos cargos que lhes são privativos..
 
 Parágrafo único. O Ministro de Estado da Defesa, acompanhado do Comandante de cada Força, apresentará os nomes ao Presidente da República, a quem compete promover os oficiais-generais e nomeá-los para os cargos que lhes são privativos.
 
@@ -100,19 +102,23 @@ I - a Política de Defesa Nacional;
 
 II - a Estratégia Nacional de Defesa;
 
-III - [redação anterior não preservada na fonte]
+III - o Livro Branco de Defesa Nacional.
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 10. (Revogado)
+
+Art. 11. Compete ao Estado-Maior Conjunto das Forças Armadas elaborar o planejamento do emprego conjunto das Forças Armadas e assessorar o Ministro de Estado da Defesa na condução dos exercícios conjuntos e quanto à atuação de forças brasileiras em operações de paz, além de outras atribuições que lhe forem estabelecidas pelo Ministro de Estado da Defesa..
+
+Art. 11-A. Compete ao Ministério da Defesa, além das demais competências previstas em lei, formular a política e as diretrizes referentes aos produtos de defesa empregados nas atividades operacionais, inclusive armamentos, munições, meios de transporte e de comunicações, fardamentos e materiais de uso individual e coletivo, admitido delegações às Forças.
 
 CAPÍTULO III
 
 DO ORÇAMENTO
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. O orçamento do Ministério da Defesa contemplará as prioridades definidas pela Estratégia Nacional de Defesa, explicitadas na lei de diretrizes orçamentárias..
 
 § 1º O orçamento do Ministério da Defesa identificará as dotações próprias da Marinha, do Exército e da Aeronáutica.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A proposta orçamentária das Forças será elaborada em conjunto com o Ministério da Defesa, que a consolidará, obedecendo às prioridades estabelecidas na Estratégia Nacional de Defesa, explicitadas na lei de diretrizes orçamentárias.
 
 § 3º A Marinha, o Exército e a Aeronáutica farão a gestão, de forma individualizada, dos recursos orçamentários que lhes forem destinados no orçamento do Ministério da Defesa.
 
@@ -142,9 +148,9 @@ DO EMPREGO
 
 Art. 15. O emprego das Forças Armadas na defesa da Pátria e na garantia dos poderes constitucionais, da lei e da ordem, e na participação em operações de paz, é de responsabilidade do Presidente da República, que determinará ao Ministro de Estado da Defesa a ativação de órgãos operacionais, observada a seguinte forma de subordinação:
 
-I - [redação anterior não preservada na fonte]
+I - ao Comandante Supremo, por intermédio do Ministro de Estado da Defesa, no caso de Comandos conjuntos, compostos por meios adjudicados pelas Forças Armadas e, quando necessário, por outros órgãos;
 
-II - [redação anterior não preservada na fonte]
+II - diretamente ao Ministro de Estado da Defesa, para fim de adestramento, em operações conjuntas, ou por ocasião da participação brasileira em operações de paz;
 
 III - diretamente ao respectivo Comandante da Força, respeitada a direção superior do Ministro de Estado da Defesa, no caso de emprego isolado de meios de uma única Força.
 
@@ -178,6 +184,8 @@ II - revista de pessoas, de veículos terrestres, de embarcações e de aeronave
 
 III - prisões em flagrante delito.
 
+Parágrafo único. As Forças Armadas, ao zelar pela segurança pessoal das autoridades nacionais e estrangeiras em missões oficiais, isoladamente ou em coordenação com outros órgãos do Poder Executivo, poderão exercer as ações previstas nos incisos II e III deste artigo.
+
 Art. 17. Cabe à Marinha, como atribuições subsidiárias particulares:
 
 I - orientar e controlar a Marinha Mercante e suas atividades correlatas, no que interessa à defesa nacional;
@@ -200,6 +208,8 @@ II – cooperar com órgãos públicos federais, estaduais e municipais e, excep
 
 III – cooperar com órgãos federais, quando se fizer necessário, na repressão aos delitos de repercussão nacional e internacional, no território nacional, na forma de apoio logístico, de inteligência, de comunicações e de instrução;
 
+IV – (Revogado)
+
 Art. 18. Cabe à Aeronáutica, como atribuições subsidiárias particulares:
 
 I - orientar, coordenar e controlar as atividades de Aviação Civil;
@@ -216,7 +226,7 @@ VI – cooperar com os órgãos federais, quando se fizer necessário, na repres
 
 VII – preservadas as competências exclusivas das polícias judiciárias, atuar, de maneira contínua e permanente, por meio das ações de controle do espaço aéreo brasileiro, contra todos os tipos de tráfego aéreo ilícito, com ênfase nos envolvidos no tráfico de drogas, armas, munições e passageiros ilegais, agindo em operação combinada com organismos de fiscalização competentes, aos quais caberá a tarefa de agir após a aterragem das aeronaves envolvidas em tráfego aéreo ilícito, podendo, na ausência destes, revistar pessoas, veículos terrestres, embarcações e aeronaves, bem como efetuar prisões em flagrante delito. e  [com  redação dada pela Lei Complementar nº 136, de 26/8/2010)](http://www2.camara.leg.br/legin/fed/leicom/2010/leicomplementar-136-25-agosto-2010-608087-norma-pl.html)
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Pela especificidade dessas atribuições, é da competência do Comandante da Aeronáutica o trato dos assuntos dispostos neste artigo, ficando designado como 'Autoridade Aeronáutica Militar, para esse fim.
 
 Art. 18-A. (VETADO)
 
