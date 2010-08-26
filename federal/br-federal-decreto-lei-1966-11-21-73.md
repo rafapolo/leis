@@ -98,6 +98,8 @@ c) por dotações orçamentárias anuais, durante dez anos, a partir do presente
 
 Art. 18. (Revogado)
 
+Art. 19. As operações de Seguro Rural gozam de isenção tributária irrestrita, de quaisquer impostos ou tributos federais. (Revogado)
+
 Art. 20. Sem prejuízo do disposto em leis especiais, são obrigatórios os seguros de:
 
 a) danos pessoais a passageiros de aeronaves comerciais;
@@ -218,6 +220,12 @@ XIV - Decidir sobre sua própria organização, elaborando o respectivo Regiment
 
 XVI - Regular a instalação e o funcionamento das Bolsas de Seguro.
 
+XVII - fixar as condições de constituição e extinção de entidades autorreguladoras do mercado de corretagem, sua forma jurídica, seus órgãos de administração e a forma de preenchimento de cargos administrativos;
+
+XVIII - regular o exercício do poder disciplinar das entidades autorreguladoras do mercado de corretagem sobre seus membros, inclusive do poder de impor penalidades e de excluir membros;
+
+XIX - disciplinar a administração das entidades autorreguladoras do mercado de corretagem e a fixação de emolumentos, comissões e quaisquer outras despesas cobradas por tais entidades, quando for o caso.
+
 Art. 33. O CNSP será integrado pelos seguintes membros:
 
 I - Ministro de Estado da Fazenda, ou seu representante;
@@ -247,6 +255,10 @@ Parágrafo único. A sede da SUSEP será na cidade do Rio de Janeiro, Estado da 
 Art. 36 [redação anterior não preservada na fonte]
 
 a) a j) [(Revogadas pela Lei Complementar nº 213, de 15/1/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-213-15-janeiro-2025-796898-publicacaooriginal-174108-pl.html)
+
+k)
+
+l)
 
 Art. 36-A. Compete, ainda, à Susep:
 
@@ -786,7 +798,7 @@ DO REGIME REPRESSIVO
 
 Seção I
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. A infração às normas referentes às atividades de seguro, cosseguro, resseguro, retrocessão e capitalização sujeita, na forma definida pelo órgão regulador de seguros, a pessoa natural ou jurídica responsável às seguintes penalidades administrativas, aplicadas pelo órgão fiscalizador de seguros:
 
 I - advertência;
 
@@ -947,6 +959,8 @@ Art. 126. O corretor de seguros responderá civilmente perante os segurados e as
 Art. 127 [redação anterior não preservada na fonte]
 
 Art. 127-A. As entidades autorreguladoras do mercado de corretagem terão autonomia administrativa, financeira e patrimonial, operando sob a supervisão da Superintendência de Seguros Privados (Susep), aplicando-se a elas, inclusive, o disposto no art. 108 deste Decreto-Lei.
+
+Parágrafo único. Incumbe às entidades autorreguladoras do mercado de corretagem, na condição de órgãos auxiliares da Susep, fiscalizar os respectivos membros e as operações de corretagem que estes realizarem.
 
 Art. 128 [redação anterior não preservada na fonte]
 
