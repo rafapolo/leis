@@ -2114,6 +2114,10 @@ Art. 261 [redação anterior não preservada na fonte]
 
 Art. 261-A. O dia 28 outubro será consagrado ao Dia do Funcionário Público Municipal e considerado ponto facultativo.
 
+Art. 261-B. Fica concedido ponto facultativo aos servidores efetivos e comissionados no dia de seu aniversário natalício.
+
+Parágrafo único. O servidor poderá optar por outra data para gozar o benefício, inclusive se o seu aniversário ocorrer em sábado, domingo ou feriado.
+
 Art. 262. A decretação de luto oficial não determinará a paralização dos trabalhos das repartições públicas municipais.
 
 Art. 263. O Chefe do Poder Executivo baixará os regulamentos que se fizerem necessários à execução deste Estatuto.
