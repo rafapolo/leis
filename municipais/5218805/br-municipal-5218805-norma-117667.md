@@ -1972,8 +1972,6 @@ d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (se
 
 d) 05% (cinco por cento): itens “02” (dois)—“03” (três)—“07” (sete), exceto os subitens “7.02 e 7.05” “10” (dez) “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” “13” (treze)—“15” (quinze)—“18” (dezoito)—“19” (dezenove)—“20” (vinte)—“21” (vinte e um)—“22” (vinte de dois) “23” (vinte e três)—“25” (vinte e cinco)—“26” (vinte e seis) “28” (vinte e oito)—“32” (trinta e dois) e “34” (trinta e quatro); subitens “17.08, 17.11, 17.22 e 1723”.
 
-e) 03,50% (três vírgula cinquenta por cento): os subitens “7.02 e 7.05, do Item “07” (sete).
-
 III - profissionais autônomos, como definidos no inciso II, do artigo 77:
 
 a) habilitados de nível superior;
@@ -2609,8 +2607,6 @@ VI - os dísticos ou denominações de estabelecimentos apostos em suas paredes 
 VII - os anúncios através de imprensa, rádio e televisão;
 
 VIII - as associações religiosas, templo de qualquer culto, instituições filantrópicas e assistenciais, sem fins lucrativos orfanatos, asilos e órgãos da administração direta e indireta da União e do Estado que atendam as disposições do artigo 6º, desta Lei, por ato do Secretário da Fazenda, mediante requerimento.
-
-VIII - as associações religiosas, templo de qualquer culto, instituições filantrópicas e assistenciais, sem fins lucrativos, orfanatos, e asilos que atendam as disposições do artigo 6°, desta Lei, por ato do Secretário da Fazenda, mediante requerimento.
 
 IX - as exposições e feiras periódicas e tradicionais assim consideradas por ato do Chefe do Executivo Municipal, assim como os expositores instalados no ambiente de tais eventos.
 
