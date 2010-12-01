@@ -8,6 +8,8 @@ Art. 1º Será admitida, no âmbito do Sistema Financeiro da Habitação - SFH, 
 
 Parágrafo único. Nas operações de financiamento habitacional realizadas com recursos do Fundo de Garantia do Tempo de Serviço - FGTS, o Conselho Curador do FGTS poderá definir os planos de reajustamento do encargo mensal a serem nelas aplicados.
 
+Art. 2º (Revogado)
+
 Art. 3º O art. 25 da Lei nº 8.692, de 1993, passa a vigorar com a seguinte redação:
 
 "Art. 25. Nos financiamentos celebrados no âmbito do Sistema Financeiro da Habitação, a taxa efetiva de juros será de, no máximo, doze por cento ao ano." (NR)
