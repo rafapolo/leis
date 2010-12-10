@@ -2622,6 +2622,8 @@ Parágrafo único. (Revogado)
 
 Art. 507-B. É facultado a empregados e empregadores, na vigência ou não do contrato de emprego, firmar o termo de quitação anual de obrigações trabalhistas, perante o sindicato dos empregados da categoria.
 
+Art. 508. (Revogado)
+
 Art. 509. (Revogado)
 
 Art. 510. Pela infração das proibições constantes deste Título, será imposta à empresa a multa de valor igual a 1 (um) salário-mínimo regional elevada ao dobro, no caso de reincidência, sem prejuízo das demais cominações legais.
