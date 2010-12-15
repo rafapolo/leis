@@ -5181,6 +5181,8 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | **01.** | **QUANTO A CADASTRO, REVALIDAÇÃO, TRANSFERÊNCIA DE CADASTRO E BAIXA DE VEÍCULO DE TRANSPORTE DE PESSOAS E CARGAS E DE EQUIPAMENTOS.** |
 | 01.01 | Moto Táxi  | 17,56 |
 | 01.02 | Veículo de aluguel automóvel (táxi e similar). | 36,88 |
+| 01.03 | Micro ônibus de transporte coletivo. | 76,11 | (Revogado)
+| 01.04 | Ônibus Micro e Ônibus de transporte coletivo/aluguel Ônibus de transporte coletivo | 76,11 92,15 |
 | 01.05 | Micro ônibus e ônibus de transporte escolar. | 76,11 |
 | 01.06 | Micro ônibus e ônibus de turismo. | 92,15 |
 | 01.07 | Caminhonete e similares. | 92,15 |
@@ -5188,23 +5190,77 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 01.09 | Caminhão com truk. | 122,94 |
 | 01.10 | Elevador. | 76,11 |
 | 01.11 | Guindaste. | 61,47 |
+| 01.12 | Veículo de carga – Betoneira Britador. | 45,43 |
 | 01.13 | Outros veículos de transporte de pessoas e carga. | 45,43 |
 | 01.14 | Baixa do cadastro de qualquer dos veículos acima. | 45,43 |
 | 01.15 | Transferência de privilégio para exploração de veículo de aluguel, dependente de autorização. | 61,47 |
 | 01.16 | Relicenciamento de Veículos e de Equipamentos | 45,43 |
+| 01.17 | Substituição de Veículo de Aluguel – Táxi e Escolar | 30,69 | (Revogado)
 | 02.01 | Moto Táxi | 14,75 |
 | 02.02 | Táxi e similar | 30,69 |
 | 02.03 | Caminhonete e similar | 36,88 |
 | 02.04 | Micro ônibus | 45,43 |
 | 02.05 | Ônibus | 61,47 |
+| 02.06 | Veículo de Carga até 4.500 kg Caminhão sem truk | 68,00 61,47 |
+| 02.07 | Veículo de Carga acima de 4.500 kg Caminha com truk | 81,47 76,11 |
 | 02.08 | Elevadores | 61,47 |
 | 02.09 | Guindastes | 61,47 |
+| 02.10 | Veículo de carga – Betoneira Britadores | 61,47 |
+| 02.11 | Motocicleta e Sidcar | 18,00 |
+| 02.12 | Carretinha/baú | 15,00 |
+| **03.** | **QUANTO A CADASTRO DE PERMISSIONÁRIO, CONDUTOR, COBRADOR E CAÇAMBAS:** **QUANTO A CADASTRO DE EMPRESA, PERMISSIONÁRIO, CONDUTOR E COBRADOR:** |
+| 03.01 | Cadastro de Empresa de Táxi | 122,94 | (Revogado)
+| 03.02 | Cadastro de Empresa de Transporte Coletivo |   | (Revogado)
+| 03.03 | Cadastro de Empresa de Transporte Escolar | 122,94 | (Revogado)
+| 03.04 | Cadastro de Empresa Coletora de Entulho | 122,94 | (Revogado)
+| 03.05 | Cadastro de Permissionário de Táxi  | 122,94 |
 | 03.06 | Cadastro de Permissionário de Transporte Coletivo | 122,94 |
 | 03.07 | Cadastro de Permissionário de Transporte Escolar | 122,94 |
+| 03.07.01 | Cadastro de Permissionário de Motofrete e Sindcar | 50,00 |
 | 03.08 | Cadastro de Cobrador de Veículo de Aluguel em Geral | 36,88 |
+| 03.09 | Cadastro de Condutor de Veículo de Aluguel em Geral | 43,00 45,43 |
+| 03.09.01 | Cadastro de Condutor de Veículo Taxi   | 25,00 |
+| 03.09.02 | Cadastro de Condutor de Veículo Moto Taxi | 25,00 |
+| 03.09.03 | Cadastro de Condutor de Veículo Motofrete e Sidcar | 25,00 |
+| 03.09.04 | Cadastro e Licenciamento anual de Ciclomotor | 80,00 |
+| 03.10 | Baixa de cadastro Baixa no cadastro em geral | 30,69 |
+| 03.10.1 | Baixa de cadastro de permissionários de transporte coletivo, empresas de coleta e remoção de entulhos empresas de taxi | 45,43 |
+| 03.10.02 | Baixa de cadastro e licenciameno de ciclomotor | 20,00 |
+| 03.10.03 | Baixa de cadastro de caçambas | 5,00 |
+| 03.11 | Relicenciamento de permissionários Relicenciamento de Empresas de Táxi; de Transporte Coletivo; de Transporte Escolar; de Rádio Táxi e de Coleta de Entulho e Permissionários. | 45,43 |
+| 03.11.01 | Táxi; Transporte Coletivo/Aluguel; Transporte Escolar; Coleta de Entulho | 115,20 |
+| 03.11.02 | Moto Taxi, Motofrete e sidcar | 45,43 |
+| 03.12 | Vistorias de local para colocar Caçamba em via Pública/até 7 (sete) dias Vistorias para colocar Caçamba em via Pública (anual) | 6,00 8,00  |
+| 03.13 | Cadastro e Licenciamento por caçamba | 8,00 |
 | **04.** | **QUANTO A PONTO DE ESTACIONAMENTO DE VEÍCULO DE ALUGUEL** |
+| 04.01 | Criação e Registro de ponto de estacionamento de veículo, em favor de empresa ou pessoa física, inclusive Táxi. | 122,94 | (Revogado)
+| 04.02 | Desmembramento de Ponto de Táxi e de outros veículos de aluguel | 122,94 | (Revogado)
+| 04.03 | Extensão de Ponto de Táxi e de outros veículos de aluguel | 122,94 | (Revogado)
+| 04.04 | Transferência de Ponto de Serviço de RádioTáxi e de outros veículos | 45,43 | (Revogado)
+| 04.05 | Inclusão de Permissionário em geral em Serviço de Rádio, inclusive Taxi | 45,43 | (Revogado)
+| 04.06 | Inclusão de Permissionário em geral em Ponto de Veículo de Aluguel, inclusive Táxi. | 92,15 | (Revogado)
+| 04.07 | Exclusão de Permissionário de Serviço de Rádio em Geral e de Ponto Estacionamento de veículo de aluguel, inclusive Táxi. | 17,56 | (Revogado)
+| 04.08 | Troca de Permissão em Ponto de Veículo de Aluguel, inclusive Táxi. | 45,43 | (Revogado)
+| 04.09 | Transferência de Permissão (somente em caso de espólio) | 122,94 | (Revogado)
+| 04.10 | Transferência de ponto para exploração de veículo de aluguel, dependente de autorização. | 61,47 | (Revogado)
 | **05.** | **OUTROS ATOS** |
+| 05.01 | Transferência de outros privilégios. |   | (Revogado)
+| 05.02 | Troca de taxímetro | 30,69 | (Revogado)
+| 05.03 | Aferição de taxímetro, por ano. |   | (Revogado)
+| 05.04 | Postular em nome do permissionário. | 14,75 | (Revogado)
+| 05.05 | Desarquivamento de processo. | 40,00 14,75 |
+| 05.06 | Autorização para corte de asfalto, por metro quadrado. | 30,69 | (Revogado)
+| 05.08 | **Autorização para colocar de caçamba em via pública, por semana.**   | **6,00** | (Revogado)
+| 05.09 | Emissão de 2ª via de documento em geral, por lauda. | 5,00 6,15 |
 | 05.10 | Expedição de Certidão, declaração e autorização. | 18,44 |
+| 05.11 | Estadia de veículo Estadia de veículo por número de rodas. | 12,61 |
+| 05.11.01 | Estadia de motocicletas, ciclomotores, motonetas, quadriciclo e similares (Redação dada Lei Complementar n.º 187, de 29 de junho de 2020) Estadia de motocicletas ou similares | 6,60 (Redação dada Lei Complementar n.º 187, de 29 de junho de 2020) 15,00 |
+| 05.11.02 | Estadia Veiculo passageiro e Camionete | 32,00 |
+| 05.11.03 | Estadia Onibus, Micro Onibus e Camioneta | 48,00 |
+| 05.11.04 | Estadia Veiculo de Carga 4.500 kg | 55,00 |
+| 05.11.05 | Estadia Veiculo de Carga acima de 4.500 kg ou reboques | 72,00 |
+| 05.12 | Análise de relatório de impacto de trânsito | 135,00 [(Redação dada Lei Complementar n.º 6.202, de 26 de novembro de 2012)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/118139/lei-complementar-6202) 80,00 |
+| 05.13 | Instrução de Trânsito por condutor | 40,00 |
 | **6.** | **ATOS PRÓPRIOS DA SMT – RECEITA PRÓPRIA** |
 | 06.01 | Multas aplicadas a condutor e proprietário de veículo |   |
 | 06.03 | Serviço de produção, reparação e manutenção de sinalização, realizado para a Prefeitura ou para terceiros, conforme regulamento | Preço do regulamento |
@@ -5456,6 +5512,9 @@ Taxa de Vistoria e Inspeção Sanitária, Para Concessão de Alvará De Localiza
 | 1.7.06 | Inspeção das etapas de conservação de derivados de origem animal e vegetal |   | 1.0 | 30,00 |   |
 | 1.7.07 | Inspeção das etapas de transporte de derivados de origem animal e vegetal |   | 1.0 | 30,00 |   |
 | 1.7.08 | Inspeção das etapas de depósitos de derivados de origem animal e vegetal |   | 1.0 | 30,00 |   |
+| **1.8** | **CERTIFICAÇÃO - SELO SIM** **CERTIFICAÇÃO - SELO SIM** |
+| 1.8.01 | Taxa de expediente para expedição de registro. Taxa de expediente para expedição de registro provisório até 60 dias |   |   |   | 50,00 |
+| 1.8.02 | Taxa de expediente para certificação - carimbo de inspeção - expedição do alvará após 60 dias |   |   |   | 60,00 | (Revogado)
 | **1.9** | **GERAIS** |
 | 1.9.01 | Visto: responsabilidade técnica, alterações contratuais |   | 2.0 | 30,00 |   |
 | 1.9.02 | Certidão de baixa |   | 1.5 | 30,00 |   |
