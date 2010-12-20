@@ -242,7 +242,7 @@ a) licitação; ou
 
 b) doação a entidades sem fins lucrativos;
 
-II - [redação anterior não preservada na fonte]
+II - incorporação ao patrimônio de órgão da administração pública;
 
 III - destruição; ou
 
@@ -288,7 +288,7 @@ II - 40% (quarenta por cento) à seguridade social.
 
 § 12.  Não haverá incidência de tributos federais sobre o valor da alienação, mediante licitação, das mercadorias de que trata este artigo.
 
-Art. 30 [redação anterior não preservada na fonte]
+Art. 30. Na hipótese de decisão administrativa ou judicial que determine a restituição de mercadorias que houverem sido destinadas, será devida indenização ao interessado, com recursos do Fundaf, tendo por base o valor declarado para efeito de cálculo do imposto de importação ou de exportação.
 
 § 1º Tomar-se-á como base o valor constante do procedimento fiscal correspondente nos casos em que:
 
@@ -298,7 +298,7 @@ II – a base de cálculo do imposto de importação ou de exportação apurada 
 
 III – em virtude de depreciação, o valor da mercadoria apreendida em posse do interessado for inferior ao referido no caput.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Ao valor da indenização será aplicada a taxa de juro prevista no § 4º do art. 39 da Lei nº 9.250, de 26 de dezembro de 1995, tendo como termo inicial a data da apreensão.
 
 Art. 31. Decorrido o prazo de que trata a letra a do inciso II do artigo 23, o depositário fará, em 5 (cinco) dias, comunicação ao órgão local da Secretaria da Receita Federal, relacionando as mercadorias e mencionando todos os elementos necessários à identificação dos volumes e do veículo transportador.
 

@@ -420,7 +420,7 @@ Art. 48. Na hipótese de mercadoria, cuja importação esteja sujeita a restriç
 
 Art. 49. O despacho aduaneiro poderá ser efetuado em zona primária ou em outros locais admitidos pela autoridade aduaneira.
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. A verificação de mercadoria, na conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil ou, sob a sua supervisão, por Analista-Tributário, na presença do viajante, do importador, do exportador ou de seus representantes, podendo ser adotados critérios de seleção e amostragem, de conformidade com o estabelecido pela Secretaria da Receita Federal do Brasil.
 
 § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador ou do exportador. [(Parágrafo único transformado em § 1º com redação dada pela Medida Provisória nº 135, de 30/10/2003,](http://www2.camara.leg.br/legin/fed/medpro/2003/medidaprovisoria-135-30-outubro-2003-497307-publicacaooriginal-1-pe.html) [convertida na Lei nº 10.833, de 29/12/2003)](http://www2.camara.leg.br/legin/fed/lei/2003/lei-10833-29-dezembro-2003-497045-publicacaooriginal-1-pl.html)
 
