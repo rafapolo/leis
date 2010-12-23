@@ -564,7 +564,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 37
 
 do projeto de lei de diretrizes orçamentárias.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° A partir de 1° de fevereiro, no primeiro ano da Legislatu- ra, a Assembleia Legislativa reunir-se-á em Sessões Preparatórias, para a posse de seus membros e eleição da Mesa Diretora para o mandato de dois anos, permitida a reeleição. (De- clarado constitucional nas Ações Diretas de Inconstitucionalidade n°s 6685 e 6699, DJe de 5 de novembro de 2021)
 
 § 4° Por motivo de conveniência pública e deliberação da maioria absoluta de seus membros, poderá a Assembleia reunir-se, temporariamente, em qualquer cidade do Estado.
 
