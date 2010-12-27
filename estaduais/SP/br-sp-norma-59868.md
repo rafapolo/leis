@@ -1,8 +1,8 @@
 # LEI Nº 12.189, DE 06 DE JANEIRO DE 2006
 
-### _Autoriza o Poder Executivo a extinguir a Faculdade de Medicina de São José do Rio Preto - FAMERP, e dá outras providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a extinguir a Faculdade de Medicina de São José do Rio Preto - FAMERP, e dá outras providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
