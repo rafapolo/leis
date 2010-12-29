@@ -3228,6 +3228,8 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 171
 
 Art. 22-A. O Poder Público reconhece as Escolas Famílias Agrícolas, Casas Famílias Rurais e Centro Familiares de Formação por Alternância existentes no Maranhão, sendo-lhes garantidos seus princípios e suas metodologias.
 
+Parágrafo único. A Lei disporá sobre a forma adequada de estímulo a criação das Escolas Famílias Agrícolas, Casas Familiares Rurais e Centro Familiares de Formação por Alternância, além de garantir o apoio necessário para o seu funcionamento.
+
 Art. 23. É assegurada a participação dos sindicatos ou as- sociações de professores públicos no processo da reformulação do Estatuto do Magistério e na implantação do regimento das escolas públicas do Estado.
 
 Art. 24. As áreas das nascentes dos rios Parnaíba, Farinha, Itapecuruzinho, Pindaré, Mearim, Corda, Grajaú, Turiaçu e ainda os campos naturais inundáveis das Baixadas Ocidental e Oriental Maranhenses serão limitadas em lei como reservas ecológicas.
