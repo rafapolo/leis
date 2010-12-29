@@ -666,7 +666,7 @@ Parágrafo único. Nos casos previstos nos incisos VIII e IX, funcionará como p
 
 Art. 32. A Assembleia Legislativa terá Comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° Na constituição da Mesa Diretora da Assembleia e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou blocos parlamentares que participam da respectiva Casa, bem como a representação proporcional de cada sexo dos integrantes da Casa, assegurando, ao menos, uma vaga para cada sexo.
 
 § 2° Às Comissões, em razão da matéria de sua compe- tência, cabe:
 
