@@ -976,6 +976,8 @@ Parágrafo único. Por decisão plenária, o Tribunal de Contas poderá transfor
 
 **TRIBUNAL PLENO**
 
+**Art. 89** Ao Tribunal Pleno, órgão máximo de deliberação, compete julgar, emitir parecer prévio e deliberar sobre todas as matérias de sua competência, nos termos regimentais. **__**
+
 **Redação original.**
 
 **Art. 89** Ao Tribunal Pleno, órgão máximo de deliberação compete com exclusividade, julgar, emitir parecer prévio e deliberar sobre todas as matérias de sua competência, nos termos regimentais.
@@ -996,7 +998,7 @@ Parágrafo único. Por decisão plenária, o Tribunal de Contas poderá transfor
 
 § 2º Aos Conselheiros é vedado intervir nos processos que envolvam interesses próprios, de cônjuge ou de parente consangüíneo até o 3º grau.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os Conselheiros e os Auditores Substitutos de Conselheiros poderão funcionar como juízo singular, nos termos regimentais, ressalvados os casos em que, por disposição constitucional ou legal, imponha-se a deliberação do Tribunal Pleno ou de quaisquer das Câmaras. **__**
 
 **Redação original.**
 
@@ -1036,6 +1038,8 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Parágrafo único. Os Conselheiros Substitutos contarão com unidades de apoio e de pessoal para assessoramento técnico e administrativo necessário ao exercício de suas atribuições
 
+**Art. 95** Os Auditores Substitutos de Conselheiros substituirão os Conselheiros em suas ausências e impedimentos por motivo de licença, férias ou outro afastamento legal, bem como nos casos de vacância do cargo, até nomeação de novo conselheiro, nos termos regimentais, e quando não convocados para substituição, presidirão a instrução de processos que lhes forem distribuídos, relatando-os com proposta de decisão a ser votada pelo Tribunal Pleno ou pela Câmara para a qual estiverem designados, sem prejuízo das suas demais atribuições. **__**
+
 Parágrafo único Quando em substituição a Conselheiro, os Auditores Substitutos de Conselheiros terão as mesmas garantias, prerrogativas, impedimentos, subsídios e vantagens do titular do cargo, e quando no exercício das demais atribuições de judicatura, as de Juiz de Direito de Entrância Especial, aplicando-se a eles os mesmos deveres, vedações, sistemática de vitaliciedade e de férias a que se submetem os Conselheiros.
 
 **Redação original.**
@@ -1048,9 +1052,13 @@ Parágrafo único Quando em substituição a Conselheiro, os Auditores Substitut
 
 § 3º Se o processo já estiver incluído em pauta depois de cessada a substituição, o Conselheiro relator poderá acolher o voto do Auditor substituto de Conselheiro ou retirá-lo de pauta.
 
+**Art. 96** A sistemática de substituição e efetiva atuação do Auditor Substituto de Conselheiro será definida em Regimento Interno, vedada a vinculação permanente entre Auditor Substituto e Conselheiro. **__**
+
 **Redação original.**
 
 **Art. 96** Os Auditores substitutos de conselheiros, quando em substituição, terão as mesmas garantias, deveres e impedimentos do titular.
+
+**Art. 97** Os Auditores Substitutos de Conselheiro ficarão vinculados aos processos conclusos que lhes forem distribuídos para relatar, até o retorno do Conselheiro afastado. **__**
 
 Parágrafo único Se o processo já estiver incluído em pauta depois de cessada a substituição, o Conselheiro relator poderá acolher o voto do Auditor Substituto de Conselheiro ou retirá-lo de pauta.
 
