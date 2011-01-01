@@ -782,7 +782,7 @@ XXV – aprovar, previamente, por maioria absoluta dos Deputados, proposta de em
 
 ADI STF 1628, de 1997 (expressão "por oito anos", inserida no parágrafo único). Decisão Final procedente. DJ. 24.11.2006.
 
-§ 2º O voto dos representantes do Estado nos conselhos administrativos das Sociedades de Economia Mista, que implique em alteração do estatuto social, será precedido de autorização do Poder Legislativo, pela maioria absoluta dos seus membros. (Redação do §2º, incluída pela EC/52, de 2010).
+§ 2º O voto dos representantes do Estado nos conselhos administrativos das Sociedades de Economia Mista, exceto da Companhia Catarinense de Águas e Saneamento S.A. (Casan), que implique em alteração do estatuto social, será precedido de autorização do Poder Legislativo, pela maioria absoluta dos seus membros. (NR).
 
 Art. 41. A Assembleia Legislativa ou qualquer de suas comissões poderá convocar Secretário de Estado e titulares de Fundações, Autarquias, Empresas Públicas e Sociedades de Economia Mista para prestar, pessoalmente, informações sobre assuntos previamente determinados, importando a ausência injustificada em crime de responsabilidade.
 
