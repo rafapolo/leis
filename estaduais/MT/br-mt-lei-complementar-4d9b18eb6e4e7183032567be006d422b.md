@@ -286,6 +286,12 @@ II - ADMINISTRAÇÃO INDIRETA:
 
 1.5. vinculada à Casa Civil:
 
+1.5.1. Agência Estadual de Execução dos Projetos da Copa do Mundo - FIFA 2014 - AGECOPA. **__**
+
+1.6. vinculada à Vice-Governadoria. **__**
+
+1.6.1. Agência Estadual de Regulação dos Serviços Públicos Delegados -AGER. **__**
+
 2\. Fundações:
 
 2.1. vinculadas à Secretaria de Estado de Ciência e Tecnologia - SECITEC:
@@ -304,6 +310,8 @@ II - ADMINISTRAÇÃO INDIRETA:
 
 3.1.1. Empresa Mato-grossense de Pesquisa, Assistência e Extensão Rural S.A.- EMPAER. **__**
 
+3.2. vinculadas à Secretaria de Estado de Indústria, Comércio, Minas e Energia - SICME:**__**
+
 3.2.1. Companhia Mato-grossense de Mineração - METAMAT;
 
 3.2.2. Companhia Mato-grossense de Gás - MT Gás.
@@ -314,7 +322,11 @@ II - ADMINISTRAÇÃO INDIRETA:
 
 3.3.1. Companhia de Saneamento do Estado de Mato Grosso - SANEMAT.
 
+3.4. vinculada à Vice-Governadoria: **__**
+
 3.4.1. Agência de Fomento do Estado de Mato Grosso S.A - MT-FOMENTO.
+
+4\. Empresa Pública:**__**
 
 4.1. vinculada à Vice-Governadoria:
 
