@@ -3033,6 +3033,7 @@ Direitos da Criança e do Adolescente, garantindo a participação dos órgãos 
 encarregados pela execução das políticas públicas voltadas à infância e a adolescência, assim
 como, em igual número de representantes de entidades não governamentais em funcionamento
 no mínimo há um ano.
+
 SEÇÃO VII
 Da Segurança do Trabalho e Saúde do Trabalhador
 Art. 231-A O Município, coordenando sua ação com a União, o Estado e as entidades
