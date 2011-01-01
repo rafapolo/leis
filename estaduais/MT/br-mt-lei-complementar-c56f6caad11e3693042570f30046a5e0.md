@@ -54,6 +54,8 @@ II -...
 
 1.2.2 Escola de Governo.”
 
+**Art. 3º** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 3º** A Secretaria de Estado de Trabalho, Emprego, Cidadania – SETEC, passa a vigorar com a seguinte denominação, Secretaria de Estado de Trabalho, Emprego, Cidadania e Assistência Social – SETECS.
