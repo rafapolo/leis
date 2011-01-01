@@ -356,6 +356,7 @@ II - o número de Vereadores será fixado até o final da sessão legislativa do
 eleições, observadas as disposições constantes da Constituição Federal;
 III - a Mesa da Câmara enviará ao Tribunal Regional Eleitoral, o número definido de
 Vereadores, até o final da sessão legislativa do ano que anteceder às eleições.
+
 Art. 12 Salvo disposições em contrário desta Lei Orgânica, as deliberações da Câmara Municipal
 e de suas comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus
 membros.
