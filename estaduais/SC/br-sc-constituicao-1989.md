@@ -1635,7 +1635,7 @@ Art. 90. Os Conselhos de Justiça funcionarão como órgãos de Primeiro Grau da
 
 § 1º Como órgão de segundo grau funcionará o Tribunal de Justiça, cabendo-lhe decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.
 
-§ 2º Os juizes auditores terão as mesmas garantias, prerrogativas, vencimentos e impedimentos dos magistrados estaduais da ultima entrância.
+§ 2º Os juízes auditores terão, as mesmas garantias, prerrogativas, vencimentos e impedimentos dos magistrados estaduais da última entrância, exceto o acesso por promoção ao Tribunal de Justiça..
 
 § 3º Os juizes auditores substitutos sucedem aos juizes auditores e são equiparados, para todos os fins, aos magistrados estaduais da penúltima entrância.
 
