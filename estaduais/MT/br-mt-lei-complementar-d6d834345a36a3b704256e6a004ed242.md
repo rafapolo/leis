@@ -82,13 +82,19 @@ III – propor medidas que visem ao aperfeiçoamento dos meios de transportes e 
 
 IV – propor anteprojeto de lei e/ou apreciar e opinar, quando solicitado, matérias referentes às atribuições aqui especificadas ou a elas relacionadas;
 
+V - _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/e55b273189d4afee842578d50046c375?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20429%2C)
+
 **Redação original.**
 
 V – deliberar sobre as propostas de concessões, permissões ou autorizações, bem como suas prorrogações, relativas à prestação de serviço público de transporte em todas suas modalidades;
 
+VI - _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/e55b273189d4afee842578d50046c375?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20429%2C)
+
 **Redação original.**
 
 VI – deliberar sobre a implantação de novos serviços de transportes coletivos intermunicipal de passageiros no Estado de Mato Grosso.
+
+VII - _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/e55b273189d4afee842578d50046c375?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20429%2C)
 
 **Redação original.**
 
