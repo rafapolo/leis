@@ -20,6 +20,8 @@
 
 § 2º As alterações a que se referem o parágrafo anterior incidirão sobre a classe e nível em que se encontrava o servidor no ato da aposentadoria, na data da concessão do benefício de pensão ou reenquadramento nas tabelas de subsídios, instituídas pela Lei Complementar nº 79/00.
 
+§ 3º _(revogado)_ **__**
+
 **Redação anterior** dada pela LC [350/09](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/357c5420f77d7d850425759b004bdf47?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20350%2C%20DE%2016).
 
 § 3º Os valores constantes das tabelas dos Anexos I, II e III da Lei Complementar nº 79/00, serão reajustados nos mesmos índices e data fixada para o subsídio do Governador do Estado.
