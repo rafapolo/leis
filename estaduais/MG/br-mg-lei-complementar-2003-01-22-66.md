@@ -98,6 +98,8 @@ X – fazer editar, diretamente ou em colaboração com órgãos oficiais, mater
 
 XI – auxiliar o Procon-MG no planejamento, na elaboração e na coordenação da Política Estadual de Proteção e Defesa do Consumidor;
 
+XII – (Revogado)
+
 Dispositivo revogado:
 
 “XII – examinar e aprovar projetos de modernização administrativa de órgãos públicos voltados para a proteção do consumidor.”
