@@ -908,6 +908,8 @@ III – prestar serviços de saúde, de vigilância sanitária e epidemio- XIX �
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 117
 
+§ 3.º O Estado promoverá políticas públicas de incentivo e apoio § 4º Outros serviços de saúde de média complexidade, previstos à saúde mental, com o objetivo de prevenir, diagnosticar e tratar em Decreto do Governador do Estado, poderão ser mantidos por os transtornos mentais, bem como promover a saúde mental e o recursos do Fundo Estadual de Atenção Secundária à Saúde. bem-estar da população..
+
 128 Ver ADI nº 4597, no Anexo II.
 
 118 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
