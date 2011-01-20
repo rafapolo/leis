@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – A Secretaria de Estado de Defesa Social, de que trata o inciso IV do art. 19 da Lei Delegada nº 112, de 25 de janeiro de 2007, tem sua estrutura orgânica básica definida nesta Lei Delegada.
@@ -17,6 +19,8 @@ Parágrafo único – Para os efeitos desta Lei Delegada, a expressão “Secret
 CAPÍTULO II
 
 DA FINALIDADE E DA COMPETÊNCIA
+
+Art. 2º – (Revogado)
 
 Dispositivo revogado:
 
@@ -45,6 +49,8 @@ X – exercer atividades correlatas.”
 CAPÍTULO III
 
 DA ESTRUTURA ORGÂNICA BÁSICA
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
@@ -110,6 +116,8 @@ Seção I
 
 Das Unidades Prisionais
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – Integram a estrutura orgânica básica da Secretaria de Estado de Defesa Social, subordinadas à Subsecretaria de Administração Prisional, as seguintes unidades prisionais:
@@ -129,6 +137,8 @@ VI – Presídio Doutor Carlos Vitoriano, no Município de Araçuaí;
 VII – Cadeia Pública de São Lourenço, que passa a ser denominada Presídio de São Lourenço, no Município de São Lourenço.
 
 Parágrafo único – As unidades prisionais de que trata este artigo correspondem ao perfil denominado Unidades Prisionais de Pequeno Porte, assim consideradas as unidades existentes ou que vierem a ser criadas, com capacidade para até noventa e nove presos.”
+
+Art. 5º – (Revogado)
 
 Dispositivo revogado:
 
@@ -184,6 +194,8 @@ XXIV – Presídio de Sete Lagoas, no Município de Sete Lagoas.
 
 Parágrafo único – As unidades prisionais de que trata este artigo correspondem ao perfil denominado Unidades Prisionais de Médio Porte, assim consideradas as unidades existentes ou que vierem a ser criadas, com capacidade para receber entre cem e setecentos e noventa e nove presos.”
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – Integram a estrutura orgânica básica da Secretaria de Estado de Defesa Social, subordinadas à Subsecretaria de Administração Prisional, as seguintes unidades prisionais:
@@ -202,6 +214,8 @@ VI – Presídio Professor Jacy de Assis, no Município de Uberlândia.
 
 Parágrafo único – As unidades prisionais de que trata este artigo correspondem ao perfil denominado Unidades Prisionais de Grande Porte, assim consideradas as unidades existentes ou que vierem a ser criadas, com capacidade para receber a partir de oitocentos presos.”
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Integram a estrutura orgânica básica da Secretaria de Estado de Defesa Social, subordinadas à Subsecretaria de Administração Prisional, as seguintes unidades prisionais de perícia e atendimento médico:
@@ -217,6 +231,8 @@ Parágrafo único – As unidades prisionais de que trata este artigo correspond
 Seção II
 
 Das Unidades Socioeducativas
+
+Art. 8º – (Revogado)
 
 Dispositivo revogado:
 
@@ -252,6 +268,8 @@ CAPÍTULO IV
 
 DA ÁREA DE COMPETÊNCIA
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – Integram a área de competência da Secretaria de Estado de Defesa Social:
@@ -272,6 +290,8 @@ V – o Conselho Estadual de Trânsito.
 
 § 3º – A presidência do Conselho Estadual de Trânsito cabe ao Secretário de Estado de Defesa Social, sendo passível de delegação.”
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – A Polícia Militar, a Polícia Civil, o Corpo de Bombeiros Militar e a Defensoria Pública do Estado de Minas Gerais subordinam-se ao Governador do Estado, integrando, para fins operacionais, a Secretaria de Estado de Defesa Social.”
@@ -281,6 +301,8 @@ Dispositivo revogado:
 CAPÍTULO V
 
 DISPOSIÇÕES FINAIS
+
+Art. 11 – (Revogado)
 
 Dispositivo revogado:
 
@@ -294,13 +316,19 @@ Art. 12 – O parágrafo único do art. 2º da Lei nº 16.301, de 7 agosto de 20
 
 Parágrafo único – O registro de que trata o caput será feito pelo Corpo de Bombeiros Militar de Minas Gerais, que será competente para a operacionalização do disposto nesta Lei.”
 
+Art. 13 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 – A Secretaria de Estado de Defesa Social é o órgão gestor do Fundo Penitenciário Estadual.”
 
+Art. 14 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 14 – Fica revogada a Lei Delegada nº 56, de 29 de janeiro de 2003.”
+
+Art. 15 – (Revogado)
 
 Dispositivo revogado:
 

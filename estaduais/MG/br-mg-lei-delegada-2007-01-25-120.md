@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º A Secretaria de Estado de Desenvolvimento Social - SEDESE -, de que trata o inciso VII do art. 19 da Lei Delegada nº 112, de 25 de janeiro de 2007, tem sua estrutura orgânica básica definida nesta Lei Delegada.
@@ -17,6 +19,8 @@ Parágrafo único. Para os efeitos desta Lei Delegada, a expressão "Secretaria 
 CAPÍTULO II
 
 DA FINALIDADE E DA COMPETÊNCIA
+
+Art. 2º (Revogado)
 
 Dispositivo revogado:
 
@@ -51,6 +55,8 @@ XIII - exercer atividades correlatas. “
 CAPÍTULO III
 
 DA ESTRUTURA ORGÂNICA BÁSICA
+
+Art. 3º (Revogado)
 
 Dispositivo revogado:
 
@@ -166,6 +172,8 @@ CAPÍTULO IV
 
 DA ÁREA DE COMPETÊNCIA
 
+Art. 4º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º Integram a área de competência da Secretaria de Estado de Desenvolvimento Social:
@@ -198,9 +206,13 @@ CAPÍTULO V
 
 DISPOSIÇÕES FINAIS
 
+Art. 5º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º O órgão autônomo Coordenadoria de Apoio e Assistência à Pessoa Deficiente - CAADE passa a ser a unidade Coordenadoria Especial de Apoio e Assistência à Pessoa Deficiente - CAADE, subordinada diretamente ao Secretário de Estado de Desenvolvimento Social.”
+
+Art. 6º (Revogado)
 
 Dispositivo revogado:
 
@@ -224,13 +236,19 @@ c) Analista de Gestão e Políticas Públicas em Desenvolvimento".
 
 Art. 9º Nos itens 1.I. do Anexo I, II.1 do Anexo II e III.1 do Anexo III da Lei nº 15.468, de 2005, fica excluída a sigla "CAADE", e a sigla "SEDESE" fica substituída por "SEDESE e SEEJ".
 
+Art. 10. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 Os cargos de provimento efetivo e as funções públicas da então Secretaria de Estado de Desenvolvimento Social e Esportes serão identificados e lotados, por meio de decreto, na Secretaria de Estado de Desenvolvimento Social e na Secretaria de Estado de Esportes e Juventude, e seus ocupantes serão transferidos para esses órgãos, nos termos da legislação vigente.”
 
+Art. 11. (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 Os cargos de provimento efetivo e as funções públicas do então órgão autônomo CAADE serão identificados e lotados, por meio de decreto, na Secretaria de Estado de Desenvolvimento Social, e seus ocupantes ficam transferidos para esse órgão.”
+
+Art.12. (Revogado)
 
 Dispositivo revogado:
 

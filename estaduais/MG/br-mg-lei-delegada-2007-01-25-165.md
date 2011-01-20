@@ -6,6 +6,8 @@ Altera a Lei Delegada nº 104, de 29 de janeiro de 2003, que dispõe sobre a est
 
 O GOVERNADOR DO ESTADO, no uso de atribuição que lhe confere o inciso IX do art. 90 da Constituição do Estado e tendo em vista o disposto na Resolução nº 5.294, de 15 de dezembro de 2006, da Assembléia Legislativa do Estado de Minas Gerais, decreta a seguinte Lei Delegada:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Os arts. 1º e 3º da Lei Delegada nº 104, de 29 de janeiro de 2003, passam a vigorar com a seguinte redação:

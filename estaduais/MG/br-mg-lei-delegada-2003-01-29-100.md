@@ -6,6 +6,8 @@ CAPÍTULO I
 
 Disposições Preliminares
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – A autarquia Departamento de Estradas de Rodagem do Estado de Minas Gerais, de que trata a alínea "a" do inciso XII do art. 28 da Lei Delegada nº 112, de 25 de janeiro de 2007, tem autonomia administrativa e financeira, personalidade jurídica de direito público, prazo de duração indeterminado e sede e foro na Capital do Estado.
@@ -20,6 +22,8 @@ CAPÍTULO II
 
 Da Finalidade
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – O Departamento de Estradas de Rodagem do Estado de Minas Gerais tem por finalidade assegurar soluções adequadas de transporte rodoviário de pessoas e bens, no âmbito do Estado, observadas as diretrizes definidas pela Secretaria de Estado de Transportes e Obras Públicas.
@@ -31,6 +35,8 @@ Dispositivo revogado:
 CAPÍTULO III
 
 Da Estrutura Orgânica
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
@@ -86,6 +92,8 @@ CAPÍTULO IV
 
 Dos Cargos
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – Ficam extintos os seguintes cargos de provimento em comissão, constantes no Anexo XXXIV da Lei nº 10.623, de 16 de janeiro de l992:
@@ -104,6 +112,8 @@ VI – 1(um) cargo de Coordenador de Programas Especiais;
 
 VII – 1(um) cargo de Auditor-Chefe.”
 
+Art. 5º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º – Fica criado no Anexo XXXIV da Lei nº 10.623, de 16 de janeiro de 1992, 1(um) cargo de provimento em comissão de Auditor Seccional.”
@@ -114,9 +124,13 @@ Dispositivo revogado:
 
 “Art. 6º – O Anexo XXXIV da Lei nº 10.623, de 16 de janeiro de 1992, passa a vigorar na forma do Anexo I desta Lei.”
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Fica criado no Anexo III da Lei nº 11.403, de 21 de janeiro de 1994, referente à estrutura intermediária do Departamento de Estradas de Rodagem do Estado de Minas Gerais – DER, 1(um) cargo de Chefe de Setor Técnico.”
+
+Art. 8º – (Revogado)
 
 Dispositivo revogado:
 
@@ -158,9 +172,13 @@ Dispositivo revogado:
 
 “Art. 9º – O Anexo III da Lei nº 11.403, de 21 de janeiro de 1994, passa a vigorar na forma do Anexo II desta Lei.”
 
+Art. 10 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 10 – Ficam extintos os cargos de provimento em comissão do Departamento de Estradas de Rodagem do Estado de Minas Gerais – DER, não constantes nos Anexos I e II desta Lei.”
+
+Art. 11 – (Revogado)
 
 Dispositivo revogado:
 

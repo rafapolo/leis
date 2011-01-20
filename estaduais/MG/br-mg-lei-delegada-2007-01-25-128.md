@@ -6,6 +6,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º A Secretaria de Estado de Transportes e Obras Públicas - SETOP, de que trata o inciso XV do art. 19 da Lei Delegada nº 112, de 25 de janeiro de 2007, tem sua estrutura orgânica básica definida nesta Lei Delegada.
@@ -15,6 +17,8 @@ Parágrafo único. Para os efeitos desta Lei Delegada, a expressão "Secretaria 
 CAPÍTULO II
 
 DA FINALIDADE E DA COMPETÊNCIA
+
+Art. 2º (Revogado)
 
 Dispositivo revogado:
 
@@ -53,6 +57,8 @@ XV - exercer atividades correlatas.”
 CAPÍTULO III
 
 DA ESTRUTURA ORGÂNICA BÁSICA
+
+Art. 3º (Revogado)
 
 Dispositivo revogado:
 
@@ -97,6 +103,8 @@ Parágrafo único. A descrição e as competências das unidades previstas neste
 CAPÍTULO IV
 
 DA ÁREA DE COMPETÊNCIA
+
+Art. 4º (Revogado)
 
 Dispositivo revogado:
 
@@ -176,9 +184,13 @@ Parágrafo único. O atendimento das demandas a que se refere o "caput" deste ar
 
 Art. 8º A SETOP poderá delegar ao DER-MG e ao DEOP-MG, por ato do Secretário de Estado de Transportes e Obras Públicas, competências e atribuições previstas nesta Lei Delegada.
 
+Art. 9º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º Ficam transferidos para o Estado, representado pela a Secretaria de Transportes e Obras Públicas, os contratos de outorga de autorização, concessão ou permissão para a prestação de serviços e a exploração de infra-estrutura de transporte celebrados pelo DER-MG, na condição de poder concedente.”
+
+Art. 10. (Revogado)
 
 Dispositivo revogado:
 

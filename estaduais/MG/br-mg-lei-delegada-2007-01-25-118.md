@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – A Secretaria de Estado de Desenvolvimento Econômico, de que trata o inciso V do art. 19 da Lei Delegada nº 112, de 25 de janeiro de 2007, tem sua estrutura orgânica básica definida nesta Lei Delegada.
@@ -17,6 +19,8 @@ Parágrafo único – Para os efeitos desta Lei Delegada, a expressão "Secretar
 CAPÍTULO II
 
 DA FINALIDADE E DA COMPETÊNCIA
+
+Art. 2º – (Revogado)
 
 Dispositivo revogado:
 
@@ -61,6 +65,8 @@ XVIII – exercer atividades correlatas.”
 CAPÍTULO III
 
 DA ESTRUTURA ORGÂNICA BÁSICA
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
@@ -108,6 +114,8 @@ CAPÍTULO IV
 
 DA ÁREA DE COMPETÊNCIA
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – Integram a área de competência da Secretaria de Estado de Desenvolvimento Econômico:
@@ -142,6 +150,8 @@ CAPÍTULO V
 
 DISPOSIÇÕES FINAIS
 
+Art. 5º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º – A Secretaria de Estado de Desenvolvimento Econômico é o órgão gestor dos seguintes fundos estaduais:
@@ -155,6 +165,8 @@ III – Fundo de Universalização do Acesso a Serviços de Telecomunicações e
 IV – Fundo Máquinas para o Desenvolvimento – FUNDOMAQ
 
 V – Fundo de Equalização do Estado de Minas Gerais.”
+
+Art. 6º – (Revogado)
 
 Dispositivo revogado:
 
@@ -186,9 +198,13 @@ Art. 7º – Os §§ 3º e 4º, do art. 14 da Lei nº 15.075, de 5 de abril de 2
 
 § 4º – O CECOOP terá uma secretaria executiva, à qual competirão as ações operacionais do Conselho e o fornecimento das informações necessárias às suas deliberações, a ser exercida pela Superintendência de Cooperativismo da SEDE.".(nr)
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – Fica revogada a Lei Delegada nº 57, de 29 de janeiro de 2003.”
+
+Art. 9º – (Revogado)
 
 Dispositivo revogado:
 

@@ -6,6 +6,8 @@ Altera a Lei delegada nº 100, de 29 de janeiro de 2003, que dispõe sobre a est
 
 O GOVERNADOR DO ESTADO DE MINAS GERAIS, no uso de atribuição que lhe confere o inciso IX do art. 90, da Constituição do Estado, e tendo em vista o disposto na Resolução nº 5.294, de 15 de dezembro de 2006, da Assembléia Legislativa do Estado de Minas Gerais, decreta a seguinte Lei Delegada:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Os arts. 1º, 2º, 3º da Lei Delegada nº 100, de 29 de janeiro de 2003, passam a vigorar com a seguinte redação:
@@ -111,6 +113,8 @@ V – o Vice-Diretor Geral do DER-MG.
 § 1º – O Presidente do Conselho de Administração terá direito, além do voto comum, ao de qualidade, e será substituído pelo Secretário-Adjunto em seus impedimentos eventuais.
 
 § 2º – A função de Conselheiro é considerada de relevante interesse público, não cabendo ao titular qualquer remuneração por seu exercício.
+
+Art. 5º – (Revogado)
 
 Dispositivo revogado:
 
