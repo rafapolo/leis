@@ -206,9 +206,13 @@ DOS CARGOS DE PROVIMENTO EM COMISSÃO
 
 DO PROGRAMA ESTADO PARA RESULTADO
 
+Art. 18 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 18 - Ficam criados os cargos de provimento em comissão, de recrutamento amplo, de Coordenador Executivo do Programa Estado para Resultado e de Coordenador Adjunto do Programa Estado para Resultado, com as mesmas vantagens e sistemática remuneratória dos cargos de Secretário de Estado Adjunto e Subsecretário, respectivamente.".
+
+Art. 19 - (Revogado)
 
 Dispositivo revogado:
 
@@ -353,6 +357,8 @@ Espécie/nível Valor (em R$) GTE-unitário GTE-1 250,00 1,00 GTE-2 500,00 2,00 
 ANEXO IV
 
 QUANTITATIVOS DE VALORES UNITÁRIOS DE CARGOS DE PROVIMENTO EM COMISSÃO
+
+IV.1 - (Revogado)
 
 Dispositivo revogado:
 
@@ -650,11 +656,15 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-1 4 GTED-2 8 GTED-3 7 GTED-4 2
 
+IV.2.11.2 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.2 - ASSESSORIA DO GOVERNADOR
 
 Espécie/nível Quantidade de Cargos Valor (em DAD unitário) DAD-8 21 178,50 TOTAL 21 178,50"
+
+IV.2.11.3 - (Revogado)
 
 Dispositivo revogado:
 
@@ -662,17 +672,23 @@ Dispositivo revogado:
 
 Espécie/nível Quantitativo de Cargos Valor (em DAD unitário) DAD-2 1 1,50 DAD-3 9 20,25 DAD-4 3 10,50 DAD-5 1 4,00 DAD-6 6 30,00 DAD-7 2 13,50 DAD-8 1 8,50 DAD-10 2 23,32 TOTAL 25 111,57"
 
+IV.2.11.4 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.4 - ASSESSORIA ECONÔMICA
 
 Espécie/nível Quantitativo de Cargos Valor (em DAD unitário) DAD-8 4 34,00 DAD-10 1 11,66 TOTAL 5 45,66"
 
+IV.2.11.5 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.5 - ASSESSORIA DE IMPRENSA DO GOVERNADOR
 
 Espécie/nível Quantitativo de Cargos Valor (em DAD unitário) DAD-4 5 17,50 DAD-6 7 35,00 DAD-7 5 33,75 DAD-8 1 8,50 DAD-9 1 10,00 DAD-10 1 11,66 TOTAL 20 116,41"
+
+IV.2.11.6 - (Revogado)
 
 Dispositivo revogado:
 

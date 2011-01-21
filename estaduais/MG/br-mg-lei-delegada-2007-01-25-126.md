@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES PRELIMINARES
 
+Art. 1º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º A Secretaria de Estado de Planejamento e Gestão, de que trata o inciso XIII do art. 19 da Lei Delegada n.º 112, de 25 de janeiro de 2007, tem sua estrutura orgânica básica definida nesta Lei Delegada.
@@ -17,6 +19,8 @@ Parágrafo único. Para os efeitos desta Lei Delegada, a expressão "Secretaria 
 CAPÍTULO II
 
 DA FINALIDADE E COMPETÊNCIA
+
+Art. 2º (Revogado)
 
 Dispositivo revogado:
 
@@ -52,29 +56,43 @@ DA ESTRUTURA ÔRGANICA BÁSICA
 
 Art. 3º A Secretaria de Estado de Planejamento e Gestão tem a seguinte estrutura orgânica básica:
 
+I - (Revogado)
+
 Dispositivo revogado:
 
 “I - Gabinete;”
+
+II - (Revogado)
 
 Dispositivo revogado:
 
 “II - Auditoria Setorial;”
 
+III - (Revogado)
+
 Dispositivo revogado:
 
 “III - Assessoria Jurídico-Administrativa;”
+
+IV - (Revogado)
 
 Dispositivo revogado:
 
 “IV - Assessoria de Relações Sindicais;”
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 “V - Assessoria de Apoio Administrativo;”
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 “VI - Assessoria de Comunicação Social;”
+
+VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -85,6 +103,8 @@ a) Superintendência Central de Coordenação Geral;
 b) Superintendência Central de Gestão Estratégica de Recursos e Ações do Estado;
 
 c) Superintendência Central de Planejamento e Programação Orçamentária;”
+
+VIII - (Revogado)
 
 Dispositivo revogado:
 
@@ -102,9 +122,13 @@ e) Superintendência Central de Perícia Médica e Saúde Ocupacional;
 
 f) Superintendência Central de Política de Recursos Humanos;”
 
+IX - (Revogado)
+
 Dispositivo revogado:
 
 “IX - Superintendência de Planejamento, Gestão e Finanças;”
+
+X - (Revogado)
 
 Dispositivo revogado:
 
@@ -174,6 +198,8 @@ CAPÍTULO IV
 
 DA ÁREA DE COMPETÊNCIA
 
+Art. 4º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º Integram a área de competência da Secretaria de Estado de Planejamento e Gestão:
@@ -195,6 +221,8 @@ c) as empresas:
 CAPÍTULO V
 
 DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+
+Art. 5º (Revogado)
 
 Dispositivo revogado:
 
@@ -242,17 +270,25 @@ XX - Fundo Financeiro de Previdência - FUNFIP;
 
 XXI - Fundo Máquinas para o Desenvolvimento - FUNDOMAQ.”.
 
+Art. 6º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º A competência de gerenciar o Fundo de Desenvolvimento Regional Jaíba/Morro Solto - Projeto Jaíba II fica transferida para a Secretaria de Estado de Agricultura, Pecuária e Abastecimento e será executada em articulação com o Secretário Extraordinário para o Desenvolvimento dos Vales do Jequitinhonha e Mucuri e do Norte de Minas.”.
+
+Art. 7º (Revogado)
 
 Dispositivo revogado:
 
 “Art. 7º A competência de gerenciar o Fundo Pró-Floresta fica transferida para a Secretaria de Estado de Agricultura, Pecuária e Abastecimento.”.
 
+Art. 8º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º Fica a revogada a Lei Delegada n.º 63, de 29 de janeiro de 2003.”.
+
+Art. 9º (Revogado)
 
 Dispositivo revogado:
 
