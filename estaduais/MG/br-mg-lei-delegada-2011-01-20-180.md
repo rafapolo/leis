@@ -4542,6 +4542,8 @@ IV - promover a educação ambiental, visando à compreensão pela sociedade da 
 
 V - atuar junto ao COPAM e ao CERH como órgão seccional de apoio nas matérias inerentes ao IEF;
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - prestar apoio técnico-operacional ao Fundo Pró-Floresta e atuar na fiscalização de projetos financiados com recursos do Fundo;"
@@ -4847,6 +4849,8 @@ XVIII - Fundo de Universalização do Acesso a Serviços de Telecomunicação em
 XIX - Fundo Estadual de Cultura - FEC;
 
 XX - Fundo Financeiro de Previdência - FUNFIP; e
+
+XXI - (Revogado)
 
 Dispositivo revogado:
 
@@ -5459,6 +5463,8 @@ VI - conceder, permitir ou explorar diretamente os serviços públicos de transp
 VII - conceder, regular e monitorar os serviços públicos concedidos à iniciativa privada na área de sua competência;
 
 VIII - buscar, em parcerias com os órgãos competentes, modelos de financiamento que assegurem, primordialmente, recursos para a manutenção e a operação da infraestrutura viária de transportes e obras públicas;
+
+IX - (Revogado)
 
 Dispositivo revogado:
 
