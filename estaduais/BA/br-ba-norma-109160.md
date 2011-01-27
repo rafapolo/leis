@@ -2,6 +2,8 @@ LEI Nº 8.345 DE 21 DE AGOSTO DE 2002
 
 Decreto nº 12.556 de 27 de janeiro de 2011 - Regulamenta o Prêmio Especial, instituído pela Lei nº 8.345, de 21 de agosto de 2002, alterada pela Lei nº 12.043, de 04 de janeiro de 2011, e dá outras providências.
 
+Decreto nº 8.351, de 29 de outubro de 2002 - Regulamenta o Prêmio Especial, instituído pela Lei nº 8.345, de 21 de agosto de 2002, e dá outras providências.. (Revogado)
+
 Institui Prêmio Especial, para o objetivo que indica, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
