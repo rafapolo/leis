@@ -4,7 +4,7 @@ Autoriza a concessão de subvenção econômica ao Banco Nacional de Desenvolvim
 
 A PRESIDENTA DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica a União autorizada a conceder subvenção econômica ao Banco Nacional de Desenvolvimento Econômico e Social - BNDES, a partir da publicação desta Medida Provisória, sob a modalidade de equalização de taxas de juros, em operações de financiamento contratadas até 31 de dezembro de 2011, destinadas a capital de giro e investimento de empresas, micro empreendedores individuais, produtores rurais, sejam pessoas físicas ou jurídicas, localizados em Municípios do Estado do Rio de Janeiro atingidos por desastres naturais e que tiveram decretado estado de emergência ou de calamidade pública.
 
 § 1º O valor total dos financiamentos a que se refere o caput fica limitado ao montante de até R$ 400.000.000,00 (quatrocentos milhões de reais).
 
