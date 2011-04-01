@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 1.106, DE 25 DE MARÇO DE 2010
 
-### _Dispõe sobre a concessão de abono complementar aos servidores, na forma que especifica_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a concessão de abono complementar aos servidores, na forma que especifica_
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
