@@ -754,6 +754,8 @@ II – gratificação de produtividade e;
 
 III – gratificação de periculosidade.
 
+.
+
 § 5º - Aos servidores ocupantes da categoria funcional de Fiscal de Posturas, Fiscal de Saúde Pública, Assistente de Fiscal de Posturas e Assistente de Fiscal de Saúde Pública, Fiscal de Defesa Ambiental, Fiscal de Edificações e Loteamentos e demais fiscais da Prefeitura, será concedida, por qüinqüênio de efetivo serviço público, gratificação adicional de 5% (cinco por cento) calculados sobre a:
 
 I – remuneração;
