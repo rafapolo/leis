@@ -10,9 +10,13 @@ Art. 1º O Departamento dos Correios e Telégrafos (DCT) fica transformado em em
 
 § 1º A ECT tem sede e foro na cidade de Brasília, no Distrito Federal. [(Parágrafo único transformado em § 1º, com redação dada pela Medida Provisória nº 532, de 28/4/2011,](http://www2.camara.gov.br/legin/fed/medpro/2011/medidaprovisoria-532-28-abril-2011-610585-publicacaooriginal-132348-pe.html) [convertida na Lei nº 12.490, de 16/9/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12490-16-setembro-2011-611479-publicacaooriginal-133650-pl.html)
 
+§ 2º A ECT tem atuação no território nacional e no exterior.
+
 § 3º Para a execução de atividades compreendidas em seu objeto, a ECT poderá:
 
 I - constituir subsidiárias; e
+
+II - adquirir o controle ou participação acionária em sociedades empresárias já estabelecidas.
 
 § 5º [(VETADO na Lei nº 12.490, de 16/9/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12490-16-setembro-2011-611479-publicacaooriginal-133650-pl.html)
 
@@ -28,9 +32,31 @@ a) logística integrada;
 
 b) financeiros; e
 
-Art. 3º [redação anterior não preservada na fonte]
+c) eletrônicos.
+
+Parágrafo único. A ECT poderá, obedecida a regulamentação do Ministério das Comunicações, firmar parcerias comerciais que agreguem valor à sua marca e proporcionem maior eficiência de sua infraestrutura, especialmente de sua rede de atendimento.
+
+Art. 3º A ECT tem a seguinte estrutura:
+
+I - Assembleia Geral;
+
+II - Conselho de Administração;
+
+III - Diretoria Executiva; e
+
+IV - Conselho Fiscal.
+
+Parágrafo único. (Revogado)
 
 Art. 4º Os Estatutos da ECT, que serão expedidos por decreto, estabelecerão a organização, atribuições e funcionamento dos órgãos que compõem sua estrutura básica.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
 
 Art. 5º Caberá ao Presidente representar a ECT em Juízo ou fora dele, ativa ou passivamente, podendo constituir mandatários e delegar competência, permitindo, se for o caso, a subdelegação às autoridades subordinadas.
 
@@ -73,6 +99,8 @@ Art. 19. Compete ao Ministro das Comunicações exercer a supervisão das ativid
 Art. 20. A ECT enviará ao Tribunal de Contas, da União as suas contas gerais relativas a cada exercício, na forma da legislação em vigor.
 
 Art. 21. Até que sejam expedidos os Estatutos, continuarão em vigor as normas regulamentares e regimentais que não contrariarem o disposto neste Decreto-Lei.
+
+Art. 21-A. Aplica-se subsidiariamente a este Decreto-Lei a Lei nº 6.404, de 15 de dezembro de 1976.
 
 Art. 22. Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
