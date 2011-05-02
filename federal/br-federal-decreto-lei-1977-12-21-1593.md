@@ -108,6 +108,8 @@ Art. 9º Ressalvadas as operações realizadas pelas empresas comerciais exporta
 
 Art. 10. (Revogado)
 
+Art. 11. (Revogado)
+
 Art. 12 [redação anterior não preservada na fonte]
 
 § 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão Somente para exportação - proibida a venda no Brasil, admitida sua substituição por dizeres com exata correspondência em outro idioma.
@@ -123,6 +125,10 @@ Art. 12 [redação anterior não preservada na fonte]
 I - a dispensa seja necessária para atender as exigências do mercado estrangeiro importador;
 
 II - o importador no exterior seja pessoa jurídica vinculada ao estabelecimento industrial, de acordo com o disposto no art. 23 da Lei nº 9.430, de 27 de dezembro de 1996; e
+
+III - seja comprovada pelo estabelecimento industrial, mediante documentação hábil e idônea, a importação dos cigarros no país de destino.
+
+§ 6º As exportações de cigarros autorizadas pela Secretaria da Receita Federal do Brasil na forma do § 5º ficam isentas do Imposto de Exportação.
 
 Art. 13. É vedada aos fabricantes dos cigarros do código 24.02.02.99 da TIPI a coleta, para qualquer fim de carteiras de cigarros vazias, ou de selos de controle já utilizados.
 
@@ -155,6 +161,10 @@ Art. 18. Consideram-se como produtos estrangeiros introduzidos clandestinamente 
 § 1º Será exigido do proprietário do produto em infração deste artigo o imposto que deixou de ser pago, aplicando-se-lhe, independentemente de outras sanções cabíveis, a multa de 150% (cento e cinqüenta por cento) do seu valor.
 
 § 2º Se o proprietário não for identificado, considera-se como tal, para os efeitos do § 1º, o possuidor, transportador ou qualquer outro detentor do produto.
+
+§ 3º Na hipótese de cigarros de que trata o caput, cuja exportação tenha sido autorizada pela Secretaria da Receita Federal do Brasil de acordo com o disposto no § 5º do art. 12, os impostos devidos, bem como a multa de que trata o § 1º do presente artigo, serão exigidos do estabelecimento industrial exportador.
+
+§ 4º O disposto no § 3º aplica-se inclusive à hipótese de ausência de comprovação pelo estabelecimento industrial da importação dos cigarros no país de destino, de que trata o inciso III do § 5º do art. 12.
 
 Art. 19. Serão ainda aplicadas as seguintes penalidades, na ocorrência de infrações relativas aos cigarros do código 24.02.02.99 da TIPI:
 
