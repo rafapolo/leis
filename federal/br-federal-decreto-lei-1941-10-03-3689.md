@@ -1570,9 +1570,29 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. 282 [redação anterior não preservada na fonte]
+Art. 282. As medidas cautelares previstas neste Título deverão ser aplicadas observando-se a:
+
+I - necessidade para aplicação da lei penal, para a investigação ou a instrução criminal e, nos casos expressamente previstos, para evitar a prática de infrações penais;
+
+II - adequação da medida à gravidade do crime, circunstâncias do fato e condições pessoais do indiciado ou acusado.
+
+§ 1º As medidas cautelares poderão ser aplicadas isolada ou cumulativamente.
+
+§ 2º As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério Público.
+
+§ 3º Ressalvados os casos de urgência ou de perigo de ineficácia da medida, o juiz, ao receber o pedido de medida cautelar, determinará a intimação da parte contrária, para se manifestar no prazo de 5 (cinco) dias, acompanhada de cópia do requerimento e das peças necessárias, permanecendo os autos em juízo, e os casos de urgência ou de perigo deverão ser justificados e fundamentados em decisão que contenha elementos do caso concreto que justifiquem essa medida excepcional.
+
+§ 4º No caso de descumprimento de qualquer das obrigações impostas, o juiz, mediante requerimento do Ministério Público, de seu assistente ou do querelante, poderá substituir a medida, impor outra em cumulação, ou, em último caso, decretar a prisão preventiva, nos termos do parágrafo único do art. 312 deste Código.
+
+§ 5º O juiz poderá, de ofício ou a pedido das partes, revogar a medida cautelar ou substituí-la quando verificar a falta de motivo para que subsista, bem como voltar a decretá-la, se sobrevierem razões que a justifiquem.
+
+§ 6º A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, observado o art. 319 deste Código, e o não cabimento da substituição por outra medida cautelar deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, de forma individualizada.
 
 Art. 283 [redação anterior não preservada na fonte]
+
+§ 1º As medidas cautelares previstas neste Título não se aplicam à infração a que não for isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.
+
+§ 2º A prisão poderá ser efetuada em qualquer dia e a qualquer hora, respeitadas as restrições relativas à inviolabilidade do domicílio.
 
 Art. 284. Não será permitido o emprego de força, salvo a indispensável no caso de resistência ou de tentativa de fuga do preso.
 
@@ -1598,9 +1618,13 @@ Art. 288. Ninguém será recolhido à prisão, sem que seja exibido o mandado ao
 
 Parágrafo único. O recibo poderá ser passado no próprio exemplar do mandado, se este for o documento exibido.
 
-Art. 289 [redação anterior não preservada na fonte]
+Art. 289. Quando o acusado estiver no território nacional, fora da jurisdição do juiz processante, será deprecada a sua prisão, devendo constar da precatória o inteiro teor do mandado.
 
 § 1º Havendo urgência, o juiz poderá requisitar a prisão por qualquer meio de comunicação, do qual deverá constar o motivo da prisão, bem como o valor da fiança se arbitrada. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
+
+§ 2º A autoridade a quem se fizer a requisição tomará as precauções necessárias para averiguar a autenticidade da comunicação.
+
+§ 3º O juiz processante deverá providenciar a remoção do preso no prazo máximo de 30 (trinta) dias, contados da efetivação da medida.
 
 Art. 289-A. O juiz competente providenciará o imediato registro do mandado de prisão em banco de dados mantido pelo Conselho Nacional de Justiça para essa finalidade.
 
@@ -1613,6 +1637,8 @@ Art. 289-A. O juiz competente providenciará o imediato registro do mandado de p
 § 4º O preso será informado de seus direitos, nos termos do inciso LXIII do art. 5º da Constituição Federal e, caso o autuado não informe o nome de seu advogado, será comunicado à Defensoria Pública.
 
 § 5º Havendo dúvidas das autoridades locais sobre a legitimidade da pessoa do executor ou sobre a identidade do preso, aplica-se o disposto no § 2º do art. 290 deste Código.
+
+§ 6° O Conselho Nacional de Justiça regulamentará o registro do mandado de prisão a que se refere o caput deste artigo.
 
 Art. 290. Se o réu, sendo perseguido, passar ao território de outro município ou comarca, o executor poderá efetuar-lhe a prisão no lugar onde o alcançar, apresentando-o imediatamente à autoridade local, que, depois de lavrado, se for o caso, o auto de flagrante, providenciará para a remoção do preso. [(“Caput” do artigo retificado no DOU de 24/10/1941)](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-retificacao-13392-pe.html)
 
@@ -1672,9 +1698,13 @@ Art. 296. Os inferiores e praças de pré, onde for possível, serão recolhidos
 
 Art. 297. Para o cumprimento de mandado expedido pela autoridade judiciária, a autoridade policial poderá expedir tantos outros quantos necessários às diligências, devendo neles ser fielmente reproduzido o teor do mandado original.
 
-Art. 299 [redação anterior não preservada na fonte]
+Art. 298. (Revogado)
 
-Art. 300 [redação anterior não preservada na fonte]
+Art. 299. A captura poderá ser requisitada, à vista de mandado judicial, por qualquer meio de comunicação, tomadas pela autoridade, a quem se fizer a requisição, as precauções necessárias para averiguar a autenticidade desta.
+
+Art. 300. As pessoas presas provisoriamente ficarão separadas das que já estiverem definitivamente condenadas, nos termos da lei de execução penal.
+
+Parágrafo único. O militar preso em flagrante delito, após a lavratura dos procedimentos legais, será recolhido a quartel da instituição a que pertencer, onde ficará preso à disposição das autoridades competentes.
 
 CAPÍTULO II
 
@@ -1704,7 +1734,7 @@ Art. 304. Apresentado o preso à autoridade competente, ouvirá esta o condutor 
 
 Art. 305. Na falta ou no impedimento do escrivão, qualquer pessoa designada pela autoridade lavrará o auto, depois de prestado o compromisso legal.
 
-Art. 306 [redação anterior não preservada na fonte]
+Art. 306. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada.
 
 § 1º Em até 24 (vinte e quatro) horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante e, caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública. [(Parágrafo único transformado em § 1º pela Lei nº 11.449, de 15/1/2007,](https://www2.camara.leg.br/legin/fed/lei/2007/lei-11449-15-janeiro-2007-549388-publicacaooriginal-64848-pl.html) e [com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
 
@@ -1717,6 +1747,12 @@ Art. 308. Não havendo autoridade no lugar em que se tiver efetuado a prisão, o
 Art. 309. Se o réu se livrar solto, deverá ser posto em liberdade, depois de lavrado o auto de prisão em flagrante.
 
 Art. 310 [redação anterior não preservada na fonte]
+
+I - relaxar a prisão ilegal; ou
+
+II - converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou
+
+III - conceder liberdade provisória, com ou sem fiança.
 
 § 1º Se o juiz verificar, pelo auto de prisão em flagrante, que o agente praticou o fato em qualquer das condições constantes dos incisos I, II ou III do caput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), poderá, fundamentadamente, conceder ao acusado liberdade provisória, mediante termo de comparecimento obrigatório a todos os atos processuais, sob pena de revogação.
 
@@ -1744,6 +1780,8 @@ Art. 311 [redação anterior não preservada na fonte]
 
 Art. 312 [redação anterior não preservada na fonte]
 
+§ 1º A prisão preventiva também poderá ser decretada em caso de descumprimento de qualquer das obrigações impostas por força de outras medidas cautelares (art. 282, § 4º).
+
 § 3º Devem ser considerados na aferição da periculosidade do agente, geradora de riscos à ordem pública:
 
 I - o modus operandi, inclusive quanto ao uso reiterado de violência ou grave ameaça à pessoa ou quanto à premeditação do agente para a prática delituosa;
@@ -1752,17 +1790,19 @@ II - a participação em organização criminosa;
 
 III - a natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas; ou
 
-Art. 313 [redação anterior não preservada na fonte]
+Art. 313. Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva:
 
-I - [redação anterior não preservada na fonte]
+I - nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 (quatro) anos;
 
-II - [redação anterior não preservada na fonte]
+II - se tiver sido condenado por outro crime doloso, em sentença transitada em julgado, ressalvado o disposto no inciso I do caput do art. 64 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal;
 
-III - [redação anterior não preservada na fonte]
+III - se o crime envolver violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência, para garantir a execução das medidas protetivas de urgência;
 
 IV -
 
-Art. 314 [redação anterior não preservada na fonte]
+§ 1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da medida.
+
+Art. 314. A prisão preventiva em nenhum caso será decretada se o juiz verificar pelas provas constantes dos autos ter o agente praticado o fato nas condições previstas nos incisos I, II e III do caput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
 
 Art. 315 [redação anterior não preservada na fonte]
 
@@ -1784,9 +1824,19 @@ CAPÍTULO IV
 
 DA PRISÃO DOMICILIAR
 
-Art. 317 [redação anterior não preservada na fonte]
+Art. 317. A prisão domiciliar consiste no recolhimento do indiciado ou acusado em sua residência, só podendo dela ausentar-se com autorização judicial.
 
-Art. 318 [redação anterior não preservada na fonte]
+Art. 318. Poderá o juiz substituir a prisão preventiva pela domiciliar quando o agente for:
+
+I - maior de 80 (oitenta) anos;
+
+II - extremamente debilitado por motivo de doença grave;
+
+III - imprescindível aos cuidados especiais de pessoa menor de 6 (seis) anos de idade ou com deficiência;
+
+IV - gestante;
+
+Parágrafo único. Para a substituição, o juiz exigirá prova idônea dos requisitos estabelecidos neste artigo.
 
 Art. 318-A. A prisão preventiva imposta à mulher gestante ou que for mãe ou responsável por crianças ou pessoas com deficiência será substituída por prisão domiciliar, desde que:
 
@@ -1796,47 +1846,73 @@ I - não tenha cometido crime com violência ou grave ameaça a pessoa;
 
 DAS OUTRAS MEDIDAS CAUTELARES
 
-Art. 319 [redação anterior não preservada na fonte]
+Art. 319. São medidas cautelares diversas da prisão:
 
-I - [redação anterior não preservada na fonte]
+I - comparecimento periódico em juízo, no prazo e nas condições fixadas pelo juiz, para informar e justificar atividades;
 
-II - [redação anterior não preservada na fonte]
+II - proibição de acesso ou frequência a determinados lugares quando, por circunstâncias relacionadas ao fato, deva o indiciado ou acusado permanecer distante desses locais para evitar o risco de novas infrações;
 
-III - [redação anterior não preservada na fonte]
+III - proibição de manter contato com pessoa determinada quando, por circunstâncias relacionadas ao fato, deva o indiciado ou acusado dela permanecer distante;
 
-§ 4º [redação anterior não preservada na fonte]
+IV - proibição de ausentar-se da Comarca quando a permanência seja conveniente ou necessária para a investigação ou instrução;
 
-Art. 320 [redação anterior não preservada na fonte]
+V - recolhimento domiciliar no período noturno e nos dias de folga quando o investigado ou acusado tenha residência e trabalho fixos;
+
+VI - suspensão do exercício de função pública ou de atividade de natureza econômica ou financeira quando houver justo receio de sua utilização para a prática de infrações penais;
+
+VII - internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser inimputável ou semi-imputável (art. 26 do Código Penal) e houver risco de reiteração;
+
+VIII - fiança, nas infrações que a admitem, para assegurar o comparecimento a atos do processo, evitar a obstrução do seu andamento ou em caso de resistência injustificada à ordem judicial;
+
+IX - monitoração eletrônica.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º A fiança será aplicada de acordo com as disposições do Capítulo VI deste Título, podendo ser cumulada com outras medidas cautelares.
+
+Art. 320. A proibição de ausentar-se do País será comunicada pelo juiz às autoridades encarregadas de fiscalizar as saídas do território nacional, intimando-se o indiciado ou acusado para entregar o passaporte, no prazo de 24 (vinte e quatro) horas.
 
 # CAPÍTULO VI
 
 DA LIBERDADE PROVISÓRIA, COM OU SEM FIANÇA
 
-Art. 321 [redação anterior não preservada na fonte]
+Art. 321. Ausentes os requisitos que autorizam a decretação da prisão preventiva, o juiz deverá conceder liberdade provisória, impondo, se for o caso, as medidas cautelares previstas no art. 319 deste Código e observados os critérios constantes do art. 282 deste Código.
 
-Art. 322 [redação anterior não preservada na fonte]
+I - (Revogado)
+
+II - (Revogado)
+
+Art. 322. A autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 (quatro) anos.
 
 Parágrafo único. Nos demais casos, a fiança será requerida ao juiz, que decidirá em 48 (quarenta e oito) horas.
 
-Art. 323 [redação anterior não preservada na fonte]
+Art. 323. Não será concedida fiança:
 
-I - [redação anterior não preservada na fonte]
+I - nos crimes de racismo;
 
-II - [redação anterior não preservada na fonte]
+II - nos crimes de tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e nos definidos como crimes hediondos;
 
-III - [redação anterior não preservada na fonte]
+III - nos crimes cometidos por grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;
+
+IV - (Revogado)
 
 V -
 
-Art. 324 [redação anterior não preservada na fonte]
+Art. 324. Não será, igualmente, concedida fiança:
 
-I - [redação anterior não preservada na fonte]
+I - aos que, no mesmo processo, tiverem quebrado fiança anteriormente concedida ou infringido, sem motivo justo, qualquer das obrigações a que se referem os arts. 327 e 328 deste Código;
 
-II - [redação anterior não preservada na fonte]
+II - em caso de prisão civil ou militar;
+
+III - (Revogado)
 
 IV - quando presentes os motivos que autorizam a decretação da prisão preventiva (art. 312).
 
-Art. 325 [redação anterior não preservada na fonte]
+Art. 325. O valor da fiança será fixado pela autoridade que a conceder nos seguintes limites:
 
 a)
 
@@ -1844,11 +1920,17 @@ b)
 
 c)
 
+I - de 1 (um) a 100 (cem) salários mínimos, quando se tratar de infração cuja pena privativa de liberdade, no grau máximo, não for superior a 4 (quatro) anos;
+
+II - de 10 (dez) a 200 (duzentos) salários mínimos, quando o máximo da pena privativa de liberdade cominada for superior a 4 (quatro) anos.
+
 § 1º Se assim recomendar a situação econômica do preso, a fiança poderá ser: [(Parágrafo único transformado em § 1º pela Lei nº 8.035, de 27/4/1990,](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8035-27-abril-1990-365154-publicacaooriginal-1-pl.html) e [com redação dada pela Lei nº 12.403, de 4/5/2011, publicada no DOU de 5/5/2011, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2011/lei-12403-4-maio-2011-610596-norma-pl.html)
 
 I - dispensada, na forma do art. 350 deste Código;
 
 II - reduzida até o máximo de 2/3 (dois terços); ou
+
+III - aumentada em até 1.000 (mil) vezes.
 
 § 2º
 
@@ -1876,15 +1958,15 @@ Art. 332. Em caso de prisão em flagrante, será competente para conceder a fian
 
 Art. 333. Depois de prestada a fiança, que será concedida independentemente de audiência do Ministério Público, este terá vista do processo a fim de requerer o que julgar conveniente.
 
-Art. 334 [redação anterior não preservada na fonte]
+Art. 334. A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória.
 
-Art. 335 [redação anterior não preservada na fonte]
+Art. 335. Recusando ou retardando a autoridade policial a concessão da fiança, o preso, ou alguém por ele, poderá prestá-la, mediante simples petição, perante o juiz competente, que decidirá em 48 (quarenta e oito) horas.
 
 Art. 336. O dinheiro ou objetos dados como fiança servirão ao pagamento das custas, da indenização do dano, da prestação pecuniária e da multa, se o réu for condenado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Este dispositivo terá aplicação ainda no caso da prescrição depois da sentença condenatória (art. 110 do Código Penal).
 
-Art. 337 [redação anterior não preservada na fonte]
+Art. 337. Se a fiança for declarada sem efeito ou passar em julgado sentença que houver absolvido o acusado ou declarada extinta a ação penal, o valor que a constituir, atualizado, será restituído sem desconto, salvo o disposto no parágrafo único do art. 336 deste Código.
 
 Art. 338. A fiança que se reconheça não ser cabível na espécie será cassada em qualquer fase do processo.
 
@@ -1900,17 +1982,27 @@ III - quando for inovada a classificação do delito.
 
 Parágrafo único. A fiança ficará sem efeito e o réu será recolhido à prisão, quando, na conformidade deste artigo, não for reforçada.
 
-Art. 341 [redação anterior não preservada na fonte]
+Art. 341. Julgar-se-á quebrada a fiança quando o acusado:
+
+I - regularmente intimado para ato do processo, deixar de comparecer, sem motivo justo;
+
+II - deliberadamente praticar ato de obstrução ao andamento do processo;
+
+III - descumprir medida cautelar imposta cumulativamente com a fiança;
+
+IV - resistir injustificadamente a ordem judicial;
+
+V - praticar nova infração penal dolosa.
 
 Art. 342. Se vier a ser reformado o julgamento em que se declarou quebrada a fiança, esta subsistirá em todos os seus efeitos.
 
-Art. 343 [redação anterior não preservada na fonte]
+Art. 343. O quebramento injustificado da fiança importará na perda de metade do seu valor, cabendo ao juiz decidir sobre a imposição de outras medidas cautelares ou, se for o caso, a decretação da prisão preventiva.
 
-Art. 344 [redação anterior não preservada na fonte]
+Art. 344. Entender-se-á perdido, na totalidade, o valor da fiança, se, condenado, o acusado não se apresentar para o início do cumprimento da pena definitivamente imposta.
 
-Art. 345 [redação anterior não preservada na fonte]
+Art. 345. No caso de perda da fiança, o seu valor, deduzidas as custas e mais encargos a que o acusado estiver obrigado, será recolhido ao fundo penitenciário, na forma da lei.
 
-Art. 346 [redação anterior não preservada na fonte]
+Art. 346. No caso de quebramento de fiança, feitas as deduções previstas no art. 345 deste Código, o valor restante será recolhido ao fundo penitenciário, na forma da lei.
 
 Art. 347. Não ocorrendo a hipótese do art. 345, o saldo será entregue a quem houver prestado a fiança, depois de deduzidos os encargos a que o réu estiver obrigado.
 
@@ -1920,7 +2012,7 @@ Art. 349. Se a fiança consistir em pedras, objetos ou metais preciosos, o juiz 
 
 Art. 350. Nos casos em que couber fiança, o juiz, verificando a situação econômica do preso, poderá conceder-lhe liberdade provisória, sujeitando-o às obrigações constantes dos arts. 327 e 328 deste Código e a outras medidas cautelares, se for o caso.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Se o beneficiado descumprir, sem motivo justo, qualquer das obrigações ou medidas impostas, aplicar-se-á o disposto no § 4º do art. 282 deste Código.
 
 TÍTULO IX-A
 
@@ -2235,6 +2327,8 @@ VI - mediante edital, se o réu, não tendo constituído defensor, não for enco
 § 1º O prazo do edital será de 90 dias, se tiver sido imposta pena privativa de liberdade por tempo igual ou superior a um ano, e de 60 dias, nos outros casos.
 
 § 2º O prazo para apelação correrá após o término do fixado no edital, salvo se, no curso deste, for feita a intimação por qualquer das outras formas estabelecidas neste artigo.
+
+Art. 393. (Revogado)
 
 LIVRO II
 
@@ -2576,7 +2670,7 @@ Art. 438. A recusa ao serviço do júri fundada em convicção religiosa, filos�
 
 § 2º O juiz fixará o serviço alternativo atendendo aos princípios da proporcionalidade e da razoabilidade.
 
-Art. 439 [redação anterior não preservada na fonte]
+Art. 439. O exercício efetivo da função de jurado constituirá serviço público relevante e estabelecerá presunção de idoneidade moral.
 
 Art. 440. Constitui também direito do jurado, na condição do art. 439 deste Código, preferência, em igualdade de condições, nas licitações públicas e no provimento, mediante concurso, de cargo ou função pública, bem como nos casos de promoção funcional ou remoção voluntária.
 
@@ -3457,6 +3551,8 @@ d) for a decisão dos jurados manifestamente contrária à prova dos autos.
 § 4º Quando cabível a apelação, não poderá ser usado o recurso em sentido estrito, ainda que somente de parte da decisão se recorra. [(Parágrafo único transformado em § 4º pela Lei nº 263, de 23/2/1948, publicada no DOU de 26/2/1948, em vigor: no Distrito Federal, 3 dias após a publicação; 10 dias nos Estados do Rio de Janeiro, São Paulo e Minas; e, 20 dias, nos demais Estados e Territórios](http://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-263-23-fevereiro-1948-367239-norma-pl.html))
 
 Art. 594. (Revogado)
+
+Art. 595. (Revogado)
 
 Art. 596. A apelação da sentença absolutória não impedirá que o réu seja posto imediatamente em liberdade.
 
