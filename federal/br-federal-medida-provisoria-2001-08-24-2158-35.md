@@ -556,6 +556,8 @@ c) compreendam a totalidade do trajeto, no País, desde o estabelecimento indust
 
 § 3º Na hipótese do § 2º deste artigo, o disposto na alínea "c" do inciso II do 1º alcança o trajeto, no País, desde o estabelecimento executor da encomenda até o local de entrega do produto ao adquirente.
 
+§ 4º O regime especial de tributação de que trata este artigo, por não se configurar como benefício ou incentivo fiscal, não impede ou prejudica a fruição destes.
+
 Art. 57 [redação anterior não preservada na fonte]
 
 I - [redação anterior não preservada na fonte]
