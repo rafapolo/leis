@@ -6700,6 +6700,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Jornalista | 02 |
 | Laboratorista | 06 |
+| Laboratorista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 36 36 56 |
 | Lanterneiro | 03 |
 | Laçador (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Lavador | 02 |
