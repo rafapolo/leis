@@ -40,7 +40,7 @@ VI - remuneração: o vencimento do cargo, acrescido de todas as vantagens pecun
 
 Art. 4º [redação anterior não preservada na fonte]
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º O exercício dos cargos da carreira de Gestão Administrativa dar-se-á na Secretaria de Administração do Estado - SAD e nos órgãos da Administração Direta Estadual, integrantes do Sistema Estadual de Gestão Administrativa. ](https://legis.alepe.pe.gov.br/?lc1722011)
 
 Parágrafo único. A definição do exercício de que trata o _caput_ será estabelecida por ato do Secretário de Administração.
 
