@@ -126,6 +126,8 @@ VI – [redação anterior não preservada na fonte]
 
 Art. 25. Não perderá o mandato o Deputado: I – investido no cargo de Ministro de Estado, Secretário de Estado, Secretário do Distrito Federal, Secretário-Geral da Presidência da República, Secretário de Ministérios, Secretário Municipal da Capital, Reitor de Universidade, Superintendente de Órgão de Desenvolvimento Regional, Diretor-Presidente de Autarquia ou Chefe de Missão Diplomática Temporária; II – licenciado pela Assembleia Legislativa por motivo de doença, sua ou de seu dependente, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse cento e vinte dias por sessão legislativa. § 1º O Suplente será convocado nos casos de vaga, de investidura em funções previstas no inciso I, deste artigo, ou de licença superior a cento e vinte dias.
 
+§ 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato. § 3º Na hipótese do inciso I, deste artigo, o Deputado poderá optar pela remuneração do cargo eletivo. § 4º Fica vedada a posse de Deputados Estaduais durante o recesso parlamentar, excetuada a hipótese de convocação extraordinária.
+
 Art. 26. Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa serão tomadas por maioria de voto, presente a maioria absoluta dos seus membros.
 
 Seção II Das Atribuições da Assembleia Legislativa
