@@ -3354,11 +3354,33 @@ II -. (Revogado)
 
 Art. 51 [redação anterior não preservada na fonte]
 
+Parágrafo único. O Fundo previsto neste artigo terá Conselho Consultivo e de Acompanhamento que contará com a participação de representantes da sociedade civil, nos termos da lei.
+
+Art. 52. Compõem o Fundo Estadual de Combate ao Cân- cer:
+
 178 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+I - a parcela do produto da arrecadação correspondente a 5% (cinco por cento) da receita bruta do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de servi- ços de transporte interestadual, intermunicipal e de comunicação – ICMS, incidentes sobre cigarros, cigarrilhas, charutos, demais derivados do tabaco;
+
+II - a parcela do produto da arrecadação correspondente a 3% (três por cento) da receita bruta do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de servi- ços de transporte interestadual, intermunicipal e de comunicação- ICMS, incidentes sobre bebidas alcoólicas;
+
+III - dotações orçamentárias próprias do Estado;
+
+IV - doações, repasses, subvenções, contribuições ou quais- quer outras transferências de pessoas físicas ou jurídicas de direito público ou privado do País ou do exterior;
+
+V - verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais, federais e estrangeiras;
+
+VI - outras receitas, a serem definidas na regulamentação do referido Fundo.
+
+§ 1° Aos recursos integrantes do Fundo de que trata este artigo não se aplica o disposto nos arts.130, inciso IV e 138, in- ciso IV, da Constituição, assim como qualquer desvinculação de recursos orçamentários.
 
 § 2° A arrecadação decorrente do disposto nos incisos I e
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 179
+
+II deste artigo, será integralmente repassada ao Fundo.
+
+Art. 53. Os recursos do Fundo são rotativos, não se rever- tendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
 Art. 54. Fica instituído, para vigorar até o ano de 2025, no âmbito do Poder Executivo Estadual, o Fundo Estadual de Desen- volvimento da Agricultura Familiar, a ser regulamentado por meio de lei complementar, com o objetivo de proporcionar recursos financeiros para o apoio às atividades de agricultura familiar no território maranhense, na forma de investimentos diretos nas comunidades rurais e de financiamentos aos produtores rurais enquadrados nessa categoria.
 
