@@ -1024,9 +1024,11 @@ I - o recurso deverá ser protocolizado, pelo interessado, no setor competente d
 
 II - oferecido o recurso, este será encaminhado à autoridade prolatora da decisão para que se pronuncie mantendo sua decisão ou retratando-se, no todo ou em parte, ouvida a Diretoria de Apoio Jurídico-Previdenciário da FUNAPE;
 
-III - [redação anterior não preservada na fonte]
+III - mantida a decisão, o recurso será remetido ao Conselho de Administração da FUNAPE, para apreciação e decisão.
 
 § 2º Até a efetiva implantação do Conselho de Administração da FUNAPE, as decisões definitivas sobre o recurso de que trata este artigo serão proferidas pelo Diretor-Presidente da FUNAPE.
+
+§ 3º Na hipótese de a decisão do Conselho de Administração da FUNAPE contrariar entendimento manifesto em parecer da Procuradoria Geral do Estado, o Diretor-Presidente da FUNAPE, de ofício, deverá encaminhar o processo ao Secretário de Administração, para decisão final.
 
 Art. 59-B. Salvo no caso de direito adquirido, não é permitido o recebimento conjunto dos seguintes benefícios:
 
