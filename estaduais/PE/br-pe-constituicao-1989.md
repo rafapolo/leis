@@ -180,11 +180,9 @@ Art. 6º O Poder Legislativo
 é exercido pela Assembléia Legislativa, constituída de Deputados eleitos e
 investidos na forma da legislação federal.
 
-Art. 7º A
 Assembléia Legislativa reunir-se-á, anualmente, na Capital do Estado, de 15 de
 fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.
 
-Art. 7º A
 Assembléia Legislativa reunir-se-á, anualmente, na Capital do Estado, de 1º de
 fevereiro a 30 de junho e de 1º de agosto a 30 de dezembro.
 
@@ -197,12 +195,10 @@ marcadas para as datas fixadas no *caput* deste artigo serão transferidas
 para o primeiro dia útil subseqüente, quando recaírem em sábados, domingos ou
 feriados.
 
-§ 2º No
 primeiro ano da Legislatura, a Assembléia Legislativa reunir-se-á em sessão
 preparatória, a partir de 1º de fevereiro, para a posse dos Deputados e eleição
 da Mesa.
 
-§ 2º No
 primeiro ano de Legislatura, a Assembléia Legislativa reunir-se-á em sessão
 preparatória, a partir de 1º de fevereiro para a posse dos Deputados e eleição
 da Mesa. No segundo biênio, a eleição será realizada entre os dias 1º de
@@ -212,7 +208,6 @@ dezembro do último ano de mandato e 1º de fevereiro do ano subseqüente.
 primeiro ano de Legislatura, a Assembleia Legislativa reunir-se-á em sessão
 preparatória, a partir de 1º de fevereiro para a posse dos Deputados e eleição
 
-§ 3º A convocação
 extraordinária da Assembléia Legislativa far-se-á:
 
 § 3º A
@@ -222,7 +217,6 @@ I -
 pelo seu Presidente, para o compromisso e posse do Governador e do
 Vice-Governador;
 
-II - pelo
 Governador, pela maioria absoluta de seus membros ou pelo seu Presidente,
 quando houver matéria de interesse relevante e urgente a deliberar.
 
@@ -235,11 +229,9 @@ Governador ou pelo seu Presidente, com a aprovação da maioria de seus membros;
 b) pela maioria
 dos seus membros.
 
-§ 4º Na
 sessão extraordinária, a Assembléia Legislativa deliberará, exclusivamente,
 sobre a matéria da convocação.
 
-§ 4º Na
 sessão extraordinária, a Assembléia Legislativa deliberará, exclusivamente,
 sobre a matéria da convocação, vedado o pagamento da indenização remuneratória
 em valor superior ao subsídio mensal.
@@ -265,15 +257,12 @@ previstos nesta Constituição.
 comissões parlamentares de inquérito, salvo por deliberação da maioria absoluta
 dos membros da Assembléia.
 
-§ 9º Será de dois anos o mandato dos membros da
 Mesa Diretora, vedada a recondução para quaisquer cargos na eleição
 imediatamente subseqüente.
 
-§ 9º Será de
 dois anos o mandato da mesa Diretora, permitida a reeleição de seus membros
 para quaisquer dos cargos.
 
-§ 9º Será de
 dois (02) anos o mandato dos membros da Mesa Diretora, vedada a recondução para
 quaisquer cargos a eleição imediatamente subseqüente, dentro da mesma
 Legislatura, ou de uma Legislatura para outra.
@@ -281,6 +270,7 @@ Legislatura, ou de uma Legislatura para outra.
 § 9º Será de
 dois anos o mandato dos membros da Mesa Diretora, vedada a recondução para o
 terceiro mandato consecutivo para o mesmo cargo, mesmo que de uma legislatura
+para a outra.
 
 (Vide
 art. 3º da Emenda Constitucional nº 33, de 22 de
@@ -894,10 +884,12 @@ de defesa ou de estado de sítio.
 § 5º A alteração
 das regras referentes à eleição para a Mesa Diretora, constantes do § 9º do
 art. 7º desta Constituição, feita em uma legislatura somente entrará em vigor
+na legislatura subsequente.
 
 § 6º Não será
 objeto de deliberação a proposta de emenda com a finalidade de modificar as
 normas definidoras do processo de alteração desta Constituição, salvo se
+tornarem mais difícil seu processo.
 
 Art. 18. As leis
 complementares serão aprovadas por maioria absoluta dos membros da Assembléia
@@ -8467,7 +8459,6 @@ Art. 6º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 7º Os cargos
 de Desembargador criados pela Constituição do Estado serão providos em sessenta
 dias a partir da sua promulgação.
 
