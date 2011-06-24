@@ -86,6 +86,10 @@ b) processo produtivo básico é o conjunto mínimo de operações, no estabelec
 
 § 10. Em nenhum caso o percentual previsto no parágrafo anterior poderá ser superior a cem.
 
+§ 11. A alíquota que serviu de base para a aplicação dos coeficientes de redução de que trata este artigo permanecerá aplicável, ainda que haja alteração na classificação dos produtos beneficiados na Nomenclatura Comum do Mercosul.
+
+§ 12. O disposto no § 11 não se aplica no caso de alteração da classificação fiscal do produto decorrente de incorreção na classificação adotada à época da aprovação do projeto respectivo.
+
 § 14. [(VETADO na Lei nº 13.755, de 10/12/2018)](http://www2.camara.leg.br/legin/fed/lei/2018/lei-13755-10-dezembro-2018-787430-veto-156921-pl.html)
 
 Art. 8º As mercadorias de origem nacional destinadas à Zona Franca com a finalidade de serem reexportadas para outros pontos do território nacional serão estocadas em armazéns, ou embarcações, sob controle da Superintendência e pagarão todos os impostos em vigor para a produção e circulação de mercadorias no país.
