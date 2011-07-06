@@ -5229,6 +5229,8 @@ Art. 791. Os empregados e os empregadores poderão reclamar pessoalmente perante
 
 § 2º Nos dissídios coletivos é facultada aos interessados a assistência por advogado.
 
+§ 3º A constituição de procurador com poderes para o foro em geral poderá ser efetivada, mediante simples registro em ata de audiência, a requerimento verbal do advogado interessado, com anuência da parte representada.
+
 Art. 791-A. Ao advogado, ainda que atue em causa própria, serão devidos honorários de sucumbência, fixados entre o mínimo de 5% (cinco por cento) e o máximo de 15% (quinze por
 
 cento) sobre o valor que resultar da liquidação da sentença, do proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa.
