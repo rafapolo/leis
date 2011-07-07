@@ -1,8 +1,8 @@
 # LEI Nº 12.970, DE 30 DE ABRIL DE 2008
 
-### _Cria a Fundação "Nove de Julho de Rádio e Televisão Legislativa - F9JL" e dá providências correlatas_
+# __ (Revogado)
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:
+### _Cria a Fundação "Nove de Julho de Rádio e Televisão Legislativa - F9JL" e dá providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 4º, da Constituição do Estado, a seguinte lei:
 
