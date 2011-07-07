@@ -3955,6 +3955,8 @@ II - o inadimplemento de obrigações decorrentes de execução de acordos firma
 
 § 3º A CNDT certificará a empresa em relação a todos os seus estabelecimentos, agências e filiais.
 
+§ 4º O prazo de validade da CNDT é de 180 (cento e oitenta) dias, contado da data de sua emissão.
+
 TÍTULO VIII
 
 DA JUSTIÇA DO TRABALHO
