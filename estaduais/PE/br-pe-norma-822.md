@@ -222,6 +222,16 @@ IV - servidor com mais de 30 (trinta) anos: classe IV ou Especial, faixa salaria
 
 § 3º Na terceira e última etapa do enquadramento, considerar-se-á o nível de formação ou qualificação profissional dos servidores, quando estes, mantida a respectiva classe e faixa de enquadramento, decorrentes das etapas antecedentes, serão enquadrados na matriz de vencimento base correspondente ao respectivo nível de formação ou qualificação profissional.
 
+I - servidor com até 08 (oito) anos, inclusive: classe I, faixa salarial “d”;
+
+II - servidor com mais de 08 (oito) anos e até 14 (quatorze) anos, inclusive: classe II, faixa salarial “a”;
+
+III - servidor com mais de 14(quatorze) anos e até 20 (vinte) anos, inclusive: classe III, faixa salarial “a”;
+
+IV - servidor com mais de 20 (vinte) anos e até 30 (trinta) anos, inclusive: classe IV, faixa salarial “a”;
+
+V - servidor acima de 30 (trinta) anos, assim como, excepcionalmente, os Comissários Especiais de Polícia - símbolo QPC-E, de que trata o art. 4º da [Lei Complementar nº 156, de 26 de março de 2010](https://legis.alepe.pe.gov.br/?lc1562010): classe IV, faixa salarial “f”_._
+
 § 4º Na terceira e última etapa do enquadramento, considerar-se-á o nível de formação ou qualificação profissional dos servidores, quando estes, mantida a respectiva classe e faixa de enquadramento, decorrente das etapas antecedentes, serão enquadrados na matriz de vencimento base correspondente ao respectivo nível de formação ou qualificação profissional.
 
 **CAPÍTULO VII**
