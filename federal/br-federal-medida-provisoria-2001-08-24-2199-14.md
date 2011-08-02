@@ -8,9 +8,13 @@ Art. 1º [redação anterior não preservada na fonte]
 
 § 1º A fruição do benefício fiscal referido no caput deste artigo dar-se-á a partir do ano-calendário subseqüente àquele em que o projeto de instalação, ampliação, modernização ou diversificação entrar em operação, segundo laudo expedido pelo Ministério da Integração Nacional até o último dia útil do mês de março do ano-calendário subsequente ao do início da operação.
 
+§ 1º-A. As pessoas jurídicas fabricantes de máquinas, equipamentos, instrumentos e dispositivos, baseados em tecnologia digital, voltados para o programa de inclusão digital com projeto aprovado nos termos do caput terão direito à isenção do imposto sobre a renda e do adicional, calculados com base no lucro da exploração.
+
 § 2º Na hipótese de expedição de laudo constitutivo após a data referida no § 1º, a fruição do benefício dar-se-á a partir do ano-calendário da expedição do laudo.
 
 § 3º [redação anterior não preservada na fonte]
+
+§ 3º-A. No caso de projeto de que trata o § 1º-A que já esteja sendo utilizado para o benefício fiscal nos termos do caput, o prazo de fruição passa a ser de 10 (dez) anos contado a partir da data de publicação da Medida Provisória nº 540, de 2 de agosto de 2011.
 
 § 4º Para os fins deste artigo, a diversificação e a modernização total de empreendimento existente serão consideradas implantação de nova unidade produtora, segundo critérios estabelecidos em regulamento.
 
