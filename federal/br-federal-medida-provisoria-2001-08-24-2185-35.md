@@ -150,7 +150,7 @@ II - somente poderá contrair novas dívidas, inclusive operações de Antecipa�
 
 I - a contratação de operações de crédito instituídas por programas federais, destinadas à modernização e ao aparelhamento da máquina administrativa dos Municípios;
 
-II - [redação anterior não preservada na fonte]
+II - os empréstimos ou financiamentos tomados perante organismos financeiros multilaterais e instituições de fomento e cooperação ligadas a governos estrangeiros, o Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e a Caixa Econômica Federal, que tenham avaliação positiva da agência financiadora, e desde que contratados no prazo de 2 (dois) anos, contados a partir da publicação da Lei de conversão da Medida Provisória nº 527, de 18 de março de 2011, e destinados exclusivamente à complementação de programas em andamento;
 
 III - as operações de crédito destinadas à implantação de projeto de melhoria em sistemas de iluminação pública, no âmbito do Programa Nacional de Iluminação Pública Eficiente – Reluz;
 
