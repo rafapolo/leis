@@ -3670,6 +3670,8 @@ e) Diretoria de Educação e Assistência.
 
 Art. 176 - Ficam revogados:
 
+I - (Revogado)
+
 Dispositivo revogado:
 
 "I - o parágrafo único do art. 9º da Lei nº. 12.262, de 23 de julho de 1996;"
