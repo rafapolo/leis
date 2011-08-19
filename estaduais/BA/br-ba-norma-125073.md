@@ -6,6 +6,8 @@ Ver também:
 
 Decreto nº [13.202](https://www.legislabahia.ba.gov.br/documentos/decreto-no-13202-de-19-de-agosto-de-2011), de 19 de agosto de 2011 - Regulamenta o artigo 18 da Lei nº 8.261, de 29 de maio de 2002, dispondo sobre os critérios e procedimentos do processo seletivo interno a ser realizado pela unidade escolar, requisito para o preenchimento dos cargos de Diretor e Vice-diretor das Unidades Escolares do Estado da Bahia, e dá outras providências.
 
+Decreto nº [11.218](https://www.legislabahia.ba.gov.br/documentos/decreto-no-11218-de-18-de-setembro-de-2008), de 18 de setembro de 2008 - Regulamenta o artigo 18 da Lei nº 8.261, de 29 de maio de 2002, dispondo sobre os critérios e procedimentos do processo seletivo interno a ser realizado pela unidade escolar, requisitos para o preenchimento dos cargos de Diretor e Vice-diretor das Escolas Públicas do Estado da Bahia, e dá outras providências.. (Revogado)
+
 Dispõe sobre o Estatuto do Magistério Público do Ensino Fundamental e Médio do Estado da Bahia e dá outras providências.
 
 **O GOVERNADOR DO ESTADO DA BAHIA,**  faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
@@ -169,6 +171,8 @@ Ver também:
 Decreto nº [16.385](https://www.legislabahia.ba.gov.br/documentos/decreto-no-16385-de-26-de-outubro-de-2015) de 26 de outubro de 2015 - Dispõe sobre os critérios e procedimentos do processo seletivo interno a ser realizado pela unidade escolar, requisitos para o preenchimento dos cargos de Diretor e Vice-Diretor das unidades escolares estaduais, conforme disposto no art. 18 da Lei nº 8.261, de 29 de maio de 2002 - Estatuto do Magistério, e dá outras providências.
 
 Regulamentado pelo Decreto nº 13.202, de 19 de agosto de 2011.
+
+Regulamentado pelo Decreto nº 11.218, de 18 de setembro de 2008. (Revogado)
 
 **§ 1º** - Na hipótese de não haver na Unidade Escolar profissionais com formação em licenciatura plena o candidato ao cargo em comissão deverá contar com o mínimo de 05 (cinco) anos de exercício de magistério na Unidade Escolar.
 
