@@ -1909,7 +1909,7 @@ Art. 190. As multas serão judicialmente executadas se, impostas de forma regula
 
 § 1º As multas pagas dentro do prazo previsto no art. 203 terão desconto de 15% (quinze por cento).
 
-§ 1º A multa não paga no prazo regulamentar será inscrita em dívida ativa.
+§ 1º As multas pagas dentro do prazo previsto no art. 203 terão descontos de 40% (quarenta por cento); as não paga no prazo regulamentar serão inscritas na dívida ativa, porém, antes de ser judicialmente cobradas, poderão ter desconto de 30 % (trinta por cento) e parceladas em até 12 (doze) parcelas acrescidas de correção monetária e juros compensatórios de 1 % (um por cento) ao mês.
 
 § 2º Os infratores que estiverem em débito de multa não poderão receber quaisquer quantias ou créditos que tiverem com a Prefeitura, participar de concorrências, tomadas de preços ou convites, celebrar contratos ou termos de qualquer natureza, ou transacional a qualquer título com a Administração Municipal.
 
