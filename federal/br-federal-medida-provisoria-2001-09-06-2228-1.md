@@ -68,6 +68,8 @@ XXI - claquete de identificação: imagem fixa ou em movimento inserida no iníc
 
 I - serviço de comunicação eletrônica de massa por assinatura: serviço de acesso condicionado de que trata a lei específica sobre a comunicação audiovisual de acesso condicionado;
 
+II - programadoras de obras audiovisuais para o segmento de mercado de serviços de comunicação eletrônica de massa por assinatura: empresas programadoras de que trata a lei específica sobre a comunicação audiovisual de acesso condicionado.
+
 CAPÍTULO II
 
 DA POLÍTICA NACIONAL DO CINEMA
@@ -203,6 +205,14 @@ XV - articular-se com órgãos e entidades voltados ao fomento da produção, da
 XVI - prestar apoio técnico e administrativo ao Conselho Superior do Cinema;
 
 XVII - atualizar, em consonância com a evolução tecnológica, as definições referidas no art. 1º desta Medida Provisória;
+
+XVIII - regular e fiscalizar o cumprimento dos princípios da comunicação audiovisual de acesso condicionado, das obrigações de programação, empacotamento e publicidade e das restrições ao capital total e votante das produtoras e programadoras fixados pela lei que dispõe sobre a comunicação audiovisual de acesso condicionado;
+
+XIX - elaborar e tornar público plano de trabalho como instrumento de avaliação da atuação administrativa do órgão e de seu desempenho, estabelecendo os parâmetros para sua administração, bem como os indicadores que permitam quantificar, objetivamente, a sua avaliação periódica, inclusive com relação aos recursos aplicados em fomento à produção de audiovisual;
+
+XX - enviar relatório anual de suas atividades ao Ministério da Cultura e, por intermédio da Presidência da República, ao Congresso Nacional;
+
+XXI - tomar dos interessados compromisso de ajustamento de sua conduta às exigências legais no âmbito de suas competências, nos termos do § 6º do art. 5º da Lei nº 7.347, de 24 de julho de 1985;
 
 Parágrafo único. A organização básica e as competências das unidades da ANCINE serão estabelecidas em ato do Poder Executivo.
 
@@ -368,17 +378,25 @@ Parágrafo único. No caso de obra cinematográfica ou videofonográfica publici
 
 Art. 30. Para concessão da classificação etária indicativa de obras cinematográficas e videofonográficas será exigida pelo órgão responsável a comprovação do pagamento da CONDECINE no segmento de mercado a que a classificação etária indicativa se referir.
 
+Art. 31. (Revogado)
+
 CAPÍTULO VI
 
 DA CONTRIBUIÇÃO PARA O DESENVOLVIMENTO DA INDÚSTRIA
 
 CINEMATOGRÁFICA NACIONAL CONDECINE
 
-Art. 32 [redação anterior não preservada na fonte]
+Art. 32. A Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional - Condecine terá por fato gerador:
+
+I - a veiculação, a produção, o licenciamento e a distribuição de obras cinematográficas e videofonográficas com fins comerciais, por segmento de mercado a que forem destinadas;
+
+II - a prestação de serviços que se utilizem de meios que possam, efetiva ou potencialmente, distribuir conteúdos audiovisuais nos termos da lei que dispõe sobre a comunicação audiovisual de acesso condicionado, listados no Anexo I desta Medida Provisória;
+
+III - a veiculação ou distribuição de obra audiovisual publicitária incluída em programação internacional, nos termos do inciso XIV do art. 1º desta Medida Provisória, nos casos em que existir participação direta de agência de publicidade nacional, sendo tributada nos mesmos valores atribuídos quando da veiculação incluída em programação nacional.
 
 Parágrafo único. A CONDECINE também incidirá sobre o pagamento, o crédito, o emprego, a remessa ou a entrega, aos produtores, distribuidores ou intermediários no exterior, de importâncias relativas a rendimento decorrente da exploração de obras cinematográficas e videofonográficas ou por sua aquisição ou importação, a preço fixo.
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. A Condecine será devida para cada segmento de mercado, por:
 
 I - título ou capítulo de obra cinematográfica ou videofonográfica destinada aos seguintes segmentos de mercado:
 
@@ -392,13 +410,23 @@ d) serviços de comunicação eletrônica de massa por assinatura;
 
 e) outros mercados, conforme anexo.
 
-II - [redação anterior não preservada na fonte]
+II - título de obra publicitária cinematográfica ou videofonográfica, para cada segmento dos mercados previstos nas alíneas "a" a "e" do inciso I a que se destinar;
+
+III - prestadores dos serviços constantes do Anexo I desta Medida Provisória, a que se refere o inciso II do art. 32 desta Medida Provisória.
 
 § 1º A CONDECINE corresponderá aos valores das tabelas constantes do Anexo I a esta Medida Provisória.
 
 § 2º Na hipótese do parágrafo único do art. 32, a CONDECINE será determinada mediante a aplicação de alíquota de onze por cento sobre as importâncias ali referidas.
 
 § 3º A Condecine será devida:
+
+I - uma única vez a cada 5 (cinco) anos, para as obras a que se refere o inciso I do caput deste artigo;
+
+II - a cada 12 (doze) meses, para cada segmento de mercado em que a obra seja efetivamente veiculada, para as obras a que se refere o inciso II do caput deste artigo;
+
+III - a cada ano, para os serviços a que se refere o inciso III do caput deste artigo.
+
+§ 4º Na ocorrência de modalidades de serviços qualificadas na forma do inciso II do art. 32 não presentes no Anexo I desta Medida Provisória, será devida pela prestadora a Contribuição referente ao item "a" do Anexo I, até que lei fixe seu valor.
 
 Art. 33-A. Para efeito de interpretação da alínea ‘e’ do inciso I do caput do art. 33 desta Medida Provisória, a oferta de vídeo por demanda, independentemente da tecnologia utilizada, a partir da vigência da contribuição de que trata o inciso I do caput do art. 32 desta Medida Provisória, não se inclui na definição de ‘outros mercados’.” [(Artigo vetado pelo Presidente da República na Lei nº 14.173, de 15/6/2021,](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-veto-pl.pdf) [mantido pelo Congresso Nacional e publicado no DOU de 8/10/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-promulgacaodevetos-163561-pl.html)
 
@@ -416,7 +444,11 @@ I - detentor dos direitos de exploração comercial ou de licenciamento no País
 
 II - empresa produtora, no caso de obra nacional, ou detentor do licenciamento para exibição, no caso de obra estrangeira, na hipótese do inciso II do art. 33;
 
-III - [redação anterior não preservada na fonte]
+III - o responsável pelo pagamento, crédito, emprego, remessa ou entrega das importâncias referidas no parágrafo único do art. 32;
+
+IV - as concessionárias, permissionárias e autorizadas de serviços de telecomunicações, relativamente ao disposto no inciso II do art. 32;
+
+V - o representante legal e obrigatório da programadora estrangeira no País, na hipótese do inciso III do art. 32.
 
 Art. 36. A CONDECINE deverá ser recolhida à ANCINE, na forma do regulamento:
 
@@ -448,6 +480,8 @@ II - ANCINE, nos demais casos.
 
 § 1º Aplicam-se à CONDECINE, na hipótese de que trata o inciso I do caput, as normas do Decreto nº 70.235, de 6 de março de 1972. [(Parágrafo único transformado em § 1º pela Lei nº 12.485, de 12/9/2011, publicada no DOU de 13/9/2011, produzindo efeitos a partir do ano seguinte à sua publicação)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12485-12-setembro-2011-611410-publicacaooriginal-133578-pl.html)
 
+§ 2º A Ancine e a Agência Nacional de Telecomunicações - Anatel exercerão as atividades de regulamentação e fiscalização no âmbito de suas competências e poderão definir o recolhimento conjunto da parcela da Condecine devida referente ao inciso III do caput do art. 33 e das taxas de fiscalização de que trata a Lei nº 5.070, de 7 de julho de 1966, que cria o Fundo de Fiscalização das Telecomunicações.
+
 Art. 39. São isentos da CONDECINE:
 
 I - a obra cinematográfica e videofonográfica destinada à exibição exclusiva em festivais e mostras, desde que previamente autorizada pela ANCINE;
@@ -469,6 +503,8 @@ VIII - obras cinematográficas e videofonográficas publicitárias brasileiras d
 IX - as obras cinematográficas e videofonográficas incluídas na programação internacional de que trata o inciso XIV do art. 1º, quanto à CONDECINE prevista no inciso I, alínea d do art. 33;
 
 X - a CONDECINE de que trata o parágrafo único do art. 32, referente à programação internacional, de que trata o inciso XIV do art. 1º, desde que a programadora beneficiária desta isenção opte por aplicar o valor correspondente a 3% (três por cento) do valor do pagamento, do crédito, do emprego, da remessa ou da entrega aos produtores, distribuidores ou intermediários no exterior, das importâncias relativas a rendimentos ou remuneração decorrentes da exploração de obras cinematográficas ou videofonográficas ou por sua aquisição ou importação a preço fixo, bem como qualquer montante referente a aquisição ou licenciamento de qualquer forma de direitos, em projetos de produção de obras cinematográficas e videofonográficas brasileiras de longa, média e curta metragens de produção independente, de co-produção de obras cinematográficas e videofonográficas brasileiras de produção independente, de telefilmes, minisséries, documentais, ficcionais, animações e de programas de televisão de caráter educativo e cultural, brasileiros de produção independente, aprovados pela ANCINE;
+
+XI - a Anatel, as Forças Armadas, a Polícia Federal, as Polícias Militares, a Polícia Rodoviária Federal, as Polícias Civis e os Corpos de Bombeiros Militares.
 
 § 1º As obras audiovisuais brasileiras, produzidas pelas empresas de serviços de radiodifusão de sons e imagens e empresas de serviços de comunicação eletrônica de massa por assinatura, estarão sujeitas ao pagamento da CONDECINE se vierem a ser comercializadas em outros segmentos de mercado. [(Parágrafo único transformado em § 1º pela Lei nº 10.454, de 13/5/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10454-13-maio-2002-382900-publicacaooriginal-1-pl.html)
 
@@ -925,6 +961,8 @@ R$ 710,00
 R$ 240,00
 
 e) [(VETADO na Lei nº 14.173, de 15/6/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-veto-pl.pdf)
+
+Art. 33, inciso III do caput: [ da Medida Provisória nº 1.018, de 18/12/2020,](https://www2.camara.leg.br/legin/fed/medpro/2020/medidaprovisoria-1018-18-dezembro-2020-790933-anexo-pe.pdf) [convertida na Lei nº 14.173, de 15/6/2021, com produção de efeitos a partir de 1º/1/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-anexo-pl.pdf)
 
 ANEXO II
 
