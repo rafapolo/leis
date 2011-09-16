@@ -18,7 +18,11 @@ I - constituir subsidiárias; e
 
 II - adquirir o controle ou participação acionária em sociedades empresárias já estabelecidas.
 
+§ 4º É vedado às empresas constituídas ou adquiridas nos termos do § 3º atuar no serviço de entrega domiciliar de que trata o monopólio postal.
+
 § 5º [(VETADO na Lei nº 12.490, de 16/9/2011)](http://www2.camara.gov.br/legin/fed/lei/2011/lei-12490-16-setembro-2011-611479-publicacaooriginal-133650-pl.html)
+
+§ 6º A constituição de subsidiárias e a aquisição do controle ou participação acionária em sociedades empresárias já estabelecidas deverão ser comunicadas à Câmara dos Deputados e ao Senado Federal no prazo máximo de 30 (trinta) dias, contado da data da concretização do ato correspondente.
 
 Art. 2º À ECT compete:
 
@@ -101,6 +105,8 @@ Art. 20. A ECT enviará ao Tribunal de Contas, da União as suas contas gerais r
 Art. 21. Até que sejam expedidos os Estatutos, continuarão em vigor as normas regulamentares e regimentais que não contrariarem o disposto neste Decreto-Lei.
 
 Art. 21-A. Aplica-se subsidiariamente a este Decreto-Lei a Lei nº 6.404, de 15 de dezembro de 1976.
+
+Art. 21-B. As funções gerenciais e técnicas da ECT, em âmbito regional, serão exercidas exclusivamente por empregados do quadro de pessoal permanente da empresa.
 
 Art. 22. Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
