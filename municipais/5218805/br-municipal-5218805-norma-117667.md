@@ -2116,13 +2116,11 @@ I - o tomador ou intermediário de serviço proveniente do exterior do País, ou
 
 II - a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços tributáveis, exceto:
 
-II - a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.14, 7.15, 7.16, 7.17, 11.02, 17.05 e 17.10 da lista de serviços tributáveis;
+II - a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.14, 7.15, 7.16, 7.17, 11.02, 17.05 e 17.10 da lista de serviços tributáveis, exceto os órgãos públicos que possuam verbas de suprimento de fundo, destinados a adiantamento para pequenas despesas, que ficam dispensados de efetuar a retenção e o recolhimento ISSQN, na condição de substituto tributário, daqueles serviços cujo valor não exceda o limite de R$600,00 (seiscentos reais), atualizado anualmente pelo índice oficial do município, ficando a responsabilidade do imposto a cargo do prestador de serviço.
 
 a) os órgãos públicos que possuam verbas de suprimento de fundo, destinados a adiantamento para pequenas despesas, que ficam dispensados de efetuar a retenção e o recolhimento do ISSQN, na condição de substituto tributário, daqueles serviços cujo o valor não exceda o limite constante da Tabela XVII anexa a este Código, atualizados anualmente pelo índice oficial do município ficando a responsabilidade do imposto a cargo do prestador de serviço;
 
 b) na hipótese dos serviços do subitem 11.05 da lista de serviços tributáveis, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza;
-
-III - a pessoa jurídica vendedora ou ainda intermediária da venda ou da celebração de contratos de arrendamento mercantil de bens móveis, vinculada ao fato gerador do imposto e aos serviços descritos no subitem 15.09 da lista dos serviços tributáveis;
 
 IV - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no §4º do art. 58 desta Lei Complementar;
 
