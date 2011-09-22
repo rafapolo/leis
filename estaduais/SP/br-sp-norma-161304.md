@@ -1,10 +1,10 @@
 # LEI Nº 14.419, DE 20 DE ABRIL DE 2011
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 531, de 2010, do Deputado João Caramez - PSDB)
 
 ### _Dá denominação ao estabelecimento de ensino que especifica._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
