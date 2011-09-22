@@ -292,9 +292,9 @@ Art. 41. O servidor ocupante de cargo integrante da Carreira de Gestão Administ
 
 **Adicional de Incentivo à Qualificação Profissional**
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. O Adicional de Incentivo à Qualificação Profissional - AIQP, instituído pelo art. 35 desta Lei Complementar, será atribuído, na sua integralidade, ao servidor que possuir Ações de Capacitação, na condição de docente ou discente, que totalizem, pelo menos, 60 (sessenta) horas-aula, anualmente, em áreas definidas na forma do parágrafo único do art. 22 desta Lei Complementar.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para efeito de percepção do adicional definido no art. 35 e referido no _caput_ deste artigo, serão computadas as horas-aulas utilizadas para o desenvolvimento funcional previsto no inciso II do art. 22 da presente Lei Complementar.
 
 **CAPÍTULO IV**
 

@@ -92,6 +92,8 @@ III - serem empregados da administração pública regidos pela CLT.
 
 § 8º É permitida a recondução dos membros do Conselho, limitada a 03 (três) períodos consecutivos de mandato, desde que a sua composição seja renovada, a cada 02 (dois) anos, em pelo menos ¼ (um quarto), respeitada a paritariedade.
 
+§ 9º Dos conselheiros escolhidos na forma prevista no § 2º deste artigo 02 (dois) efetivos e 02 (dois) suplentes ficarão dispensados do cumprimento do requisito de obrigatoriedade de inscrição no SASSEPE, sem prejuízo da observância das demais condições estabelecidas no § 4º deste artigo.
+
 Art. 6º O CONDASPE reunir-se-á, ordinariamente, duas vezes por mês, e extraordinariamente sempre que convocado, com a presença da maioria absoluta dos Conselheiros, deliberando por maioria simples dos presentes.
 
 § 1º (SUPRIMIDO) (Revogado)
