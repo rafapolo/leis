@@ -10,6 +10,8 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º Os valores nominais da gratificação de que trata o artigo 5º [da Lei nº 10.659, de 02 de dezembro de 1991](https://legis.alepe.pe.gov.br/?lo106591991), com a redação conferida pelas [Leis nº 11.629, de 28 de janeiro de 1999](https://legis.alepe.pe.gov.br/?lo116291999), [12.493, de 10 de dezembro de 2003](https://legis.alepe.pe.gov.br/?lo124932003), [12.635, de 14 de julho de 2004](https://legis.alepe.pe.gov.br/?lo126352004), e pela [Lei Complementar nº 81, de 20 de dezembro de 2005](https://legis.alepe.pe.gov.br/?lc812005), mantidos os atuais critérios de concessão, passam a ser os constantes do Anexo Único da presente Lei Complementar.
 
+Parágrafo único. (REVOGADO)
+
 Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Art. 3º Revogam-se as disposições em contrário, em especial os incisos II e III do artigo 5º da [Lei nº 10.659, de 2 de dezembro de 1991](https://legis.alepe.pe.gov.br/?lo106591991), e alterações.

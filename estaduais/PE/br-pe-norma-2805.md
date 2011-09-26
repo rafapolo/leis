@@ -134,6 +134,8 @@ Art. 11. Ao ingressar no regime estatutário, o empregado público não preserva
 
 Parágrafo único. O tempo de efetivo exercício nos empregos públicos transformados em cargos públicos pela presente Lei será computado para todos os efeitos legais, no regime estatutário, inclusive para aquisição de estabilidade.
 
+Art. 12 (REVOGADO)
+
 Art. 13. Os servidores públicos atingidos pela transformação dos seus empregos em cargos públicos passarão a ser obrigatoriamente vinculados ao regime próprio de previdência dos servidores públicos estaduais, previsto na [Lei Complementar nº 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), e alterações posteriores.
 
 Parágrafo único. A transformação prevista nesta lei não poderá implicar decesso no valor da remuneração percebida pelos exercentes dos empregos por ela alcançados.
