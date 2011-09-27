@@ -6,17 +6,19 @@ FAÇO SABER QUE A CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU E EU, PREFE
 
 Art. 1° - Fica instituído o Adicional de Produtividade para os ocupantes do Cargo de Agente de Trânsito e Transportes da Superintendência Municipal de Trânsitos e Transportes de Aparecida de Goiânia, a qual não poderá ultrapassar 180% (cento e oitenta por cento) do vencimento percebido pelo Cargo de Coordenador – CC1, definido na Lei Municipal nº 2.555, de 23 de dezembro de 2005, ou outra que vier a substituí-la.
 
-Art. 1º. Os servidores ocupantes do cargo de Agente de Trânsito e Transportes da Superintendência Municipal de Trânsito e Transportes de Aparecida de Goiânia, terão por remuneração, além do vencimento base na forma definida na legislação específica, adicional de produtividade, a qual não poderá ultrapassar a 113,60% (cem e treze vírgula sessenta por cento) do vencimento percebido pelo cargo de Coordenador – CC1, definido na Lei Municipal n.º 2.555, de 23 de dezembro de 2005.
+.
 
 §1º. O adicional de produtividade será concedido aos Agentes de Trânsito e Transportes, no efetivo exercício de seu cargo, em razão de apuração objetiva da quantidade de trabalho realizado pelo servidor, calculada proporcionalmente ao número de pontos obtidos, sendo paga no mês subseqüente ao da apuração considerando-se para tanto o limite máximo individual de 3.000 (Três mil) pontos.
 
-§ 1º - O adicional de produtividade será concedido aos Agentes de Trânsito e Transportes no efetivo exercício de seu cargo mediante Relatório de Atividades apresentado pelo funcionário, calculada proporcionalmente ao número de pontos obtidos, considerando-se para tanto o limite máximo individual de 2.000 (dois mil) pontos ou 40.000 (quarenta mil) pontos mensais para todo o conjunto de Agentes correspondentes a 100% (cem por cento) do adicional, de conformidade com estabelecido em regulamento levando-se em consideração a quantidade de tarefas executadas, utilizando-se critérios exclusivamente objetivos,
+.
 
 §2º. Regulamento próprio disporá sobre quais tarefas executadas serão pontuadas e seus respectivos valores.
 
-§ 2º - Não fará jus ao Adicional de Produtividade o Agente de Trânsito e Transportes que individualmente não perfizer o mínimo de 400 (quatrocentos) pontos.
+.
 
 §3º. Não fará jus ao Adicional de Produtividade o Agente de Trânsito e Transportes que individualmente não perfizer o mínimo de 1.000 (um mil) pontos.
+
+.
 
 §4º. O adicional de produtividade de que trata este artigo incorpora-se ao vencimento do servidor que faça jus, de forma permanente,  para todos os efeitos legais, integrando, inclusive, os proventos de inatividade, incidindo a contribuição previdenciária mensal na medida da pontuação atingida.
 
