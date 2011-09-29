@@ -214,6 +214,10 @@ XX - enviar relatório anual de suas atividades ao Ministério da Cultura e, por
 
 XXI - tomar dos interessados compromisso de ajustamento de sua conduta às exigências legais no âmbito de suas competências, nos termos do § 6º do art. 5º da Lei nº 7.347, de 24 de julho de 1985;
 
+XXII - promover interação com administrações do cinema e do audiovisual dos Estados membros do Mercosul e demais membros da comunidade internacional, com vistas na consecução de objetivos de interesse comum; e
+
+XXIII - estabelecer critérios e procedimentos administrativos para a garantia do princípio da reciprocidade no território brasileiro em relação às condições de produção e exploração de obras audiovisuais brasileiras em territórios estrangeiros.
+
 Parágrafo único. A organização básica e as competências das unidades da ANCINE serão estabelecidas em ato do Poder Executivo.
 
 Seção II
@@ -372,6 +376,10 @@ Art. 28. Toda obra cinematográfica e videofonográfica brasileira deverá, ante
 
 § 2º As versões, as adaptações, as vinhetas e as chamadas realizadas a partir da obra cinematográfica e videofonográfica publicitária original, brasileira ou estrangeira, até o limite máximo de 5 (cinco), devem ser consideradas um só título, juntamente com a obra original, para efeito do pagamento da Condecine.
 
+§ 3º As versões, as adaptações, as vinhetas e as chamadas realizadas a partir da obra cinematográfica e videofonográfica publicitária original destinada à publicidade de varejo, até o limite máximo de 50 (cinquenta), devem ser consideradas um só título, juntamente com a obra original, para efeito do pagamento da Condecine.
+
+§ 4º Ultrapassado o limite de que trata o § 2º ou o § 3º, deverá ser solicitado novo registro do título de obra cinematográfica e videofonográfica publicitária original.
+
 Art. 29. A contratação de direitos de exploração comercial, de licenciamento, produção, co-produção, exibição, distribuição, comercialização, importação e exportação de obras cinematográficas e videofonográficas em qualquer suporte ou veículo no mercado brasileiro, deverá ser informada à ANCINE, previamente à comercialização, exibição ou veiculação da obra, com a comprovação do pagamento da CONDECINE para o segmento de mercado em que a obra venha a ser explorada comercialmente.
 
 Parágrafo único. No caso de obra cinematográfica ou videofonográfica publicitária, deverá ser enviado à ANCINE, o resumo do contrato firmado entre as partes, conforme modelo a ser estabelecido em regulamento.
@@ -456,7 +464,7 @@ I - na data do registro do título para os mercados de salas de exibição e de 
 
 II - na data do registro do título para o mercado de serviços de radiodifusão de sons e imagens e outros mercados, conforme Anexo I;
 
-III - [redação anterior não preservada na fonte]
+III - na data do registro do título ou até o primeiro dia útil seguinte à sua solicitação, para obra cinematográfica ou videofonográfica publicitária brasileira, brasileira filmada no exterior ou estrangeira para cada segmento de mercado, conforme Anexo I;
 
 IV - na data do registro do título, para o mercado de serviços de radiodifusão de sons e imagens e de comunicação eletrônica de massa por assinatura, para obra cinematográfica e videofonográfica nacional, conforme Anexo I;
 
@@ -488,7 +496,7 @@ I - a obra cinematográfica e videofonográfica destinada à exibição exclusiv
 
 II - a obra cinematográfica e videofonográfica jornalística, bem assim os eventos esportivos;
 
-III - [redação anterior não preservada na fonte]
+III - as chamadas dos programas e a publicidade de obras cinematográficas e videofonográficas veiculadas nos serviços de radiodifusão de sons e imagens, nos serviços de comunicação eletrônica de massa por assinatura e nos segmentos de mercado de salas de exibição e de vídeo doméstico em qualquer suporte;
 
 IV - as obras cinematográficas ou videofonográficas publicitárias veiculadas em Municípios que totalizem um número de habitantes a ser definido em regulamento;
 
@@ -704,9 +712,13 @@ Parágrafo único. Constitui embaraço à fiscalização, sujeitando o infrator 
 
 I - imposição de obstáculos ao livre acesso dos agentes da Ancine às entidades fiscalizadas; e
 
+II - o não atendimento da requisição de arquivos ou documentos comprobatórios do cumprimento das cotas legais de exibição e das obrigações tributárias relativas ao recolhimento da Condecine.
+
 Art. 59 [redação anterior não preservada na fonte]
 
 § 1º Se a receita bruta de bilheteria do complexo não puder ser apurada, será aplicado multa no valor de R$ 100,00 (cem reais) por dia de descumprimento multiplicado pelo número de salas do complexo. [(Parágrafo único transformado em § 1º com redação dada pela Lei nº 12.599, de 23/3/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12599-23-marco-2012-612594-publicacaooriginal-135574-pl.html)
+
+§ 2º A multa prevista neste artigo deverá respeitar o limite máximo estabelecido no caput do art. 60.
 
 Art. 60 [redação anterior não preservada na fonte]
 
@@ -816,7 +828,7 @@ Pedro Parente
 
 ANEXO I
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33, inciso I do caput:
 
 a) MERCADO DE SALAS DE EXIBIÇÃO (exceto obra publicitária)
 
@@ -904,7 +916,7 @@ R$ 3.000,00
 
 R$ 750,00
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33, inciso II do caput:
 
 a) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA BRASILEIRA FILMADA NO EXTERIOR PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
 
@@ -915,6 +927,8 @@ R$ 28.000,00
 - obra cinematográfica ou videofonográfica publicitária brasileira filmada no exterior, para o mercado de serviços de radiodifusão de sons e imagens
 
 R$ 20.000,00
+
+- obra cinematográfica ou videofonográfica publicitária brasileira filmada no exterior, para o mercado de serviços de comunicação eletrônica de massa por assinatura
 
 R$ 6.000,00
 
@@ -932,15 +946,27 @@ R$ 500,00
 
 b) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA ESTRANGEIRA PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
 
+- obra cinematográfica ou videofonográfica publicitária estrangeira com pagamento simultâneo para todos os segmentos de mercado
+
 R$ 200.000,00
+
+- obra cinematográfica ou videofonográfica publicitária estrangeira para o mercado de serviços de radiodifusão de sons e imagens
 
 R$ 166.670,00
 
+- obra cinematográfica ou videofonográfica publicitária estrangeira, para o mercado de serviços de comunicação eletrônica de massa por assinatura
+
 R$ 23.810,00
 
-R$ 14.290,00
+- obra cinematográfica ou videofonográfica publicitária estrangeira para o mercado de vídeo doméstico, em qualquer suporte
 
 R$ 14.290,00
+
+- obra cinematográfica ou videofonográfica publicitária estrangeira para o mercado de salas de exibição
+
+R$ 14.290,00
+
+- obra cinematográfica ou videofonográfica publicitária estrangeira para outros segmentos de mercado
 
 R$ 2.380,00
 
@@ -948,15 +974,27 @@ c)
 
 d) OBRA CINEMATOGRÁFICA OU VIDEOFONOGRÁFICA PUBLICITÁRIA BRASILEIRA PARA EXIBIÇÃO EM CADA SEGMENTO DE MERCADO
 
+- obra cinematográfica ou videofonográfica publicitária brasileira com pagamento simultâneo para todos os segmentos de mercado
+
 R$ 3.570,00
+
+- obra cinematográfica ou videofonográfica publicitária brasileira, para o mercado de serviços de radiodifusão de sons e imagens
 
 R$ 2.380,00
 
+- obra cinematográfica ou videofonográfica publicitária brasileira, para o mercado de serviços de comunicação eletrônica de massa por assinatura
+
 R$ 1.190,00
 
-R$ 710,00
+- obra cinematográfica ou videofonográfica publicitária brasileira, para o mercado de vídeo doméstico, em qualquer suporte
 
 R$ 710,00
+
+- obra cinematográfica ou videofonográfica publicitária brasileira, para o mercado de salas de exibição
+
+R$ 710,00
+
+- obra cinematográfica ou videofonográfica publicitária brasileira para outros segmentos de mercado
 
 R$ 240,00
 

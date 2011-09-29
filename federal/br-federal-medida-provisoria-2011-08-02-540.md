@@ -104,6 +104,8 @@ Art. 6º A redução de que trata o art. 5º aplica-se aos produtos de procedên
 
 § 1º Respeitados os acordos internacionais dos quais a República Federativa do Brasil seja signatária, o disposto no caput aplica-se somente no caso de saída dos produtos importados de estabelecimento importador pertencente a pessoa jurídica fabricante que atenda aos requisitos mencionados nos §§ 1º e 2º do art. 5º. [(Parágrafo único transformado em § 1º pela Medida Provisória nº 545, de 29/9/2011)](http://www2.camara.gov.br/legin/fed/medpro/2011/medidaprovisoria-545-29-setembro-2011-611522-publicacaooriginal-133720-pe.html)
 
+§ 2º A exigência de que trata o § 1º não se aplica às importações de veículos realizadas ao amparo de acordos internacionais que contemplem programas de integração específicos, nos termos estabelecidos em ato do Poder Executivo.
+
 Art. 7º Até 31 de dezembro de 2012, a contribuição devida pelas empresas que prestam exclusivamente os serviços de tecnologia da informação - TI e tecnologia da informação e comunicação - TIC, referidos no § 4º do art. 14 da Lei nº 11.774, de 2008, incidirá sobre o valor da receita bruta, excluídas as vendas canceladas e os descontos incondicionais concedidos, em substituição às contribuições previstas nos incisos I e III do art. 22 da Lei nº 8.212, de 24 de julho de 1991, à alíquota de 2,5% (dois inteiros e cinco décimos por cento).
 
 Parágrafo único. Durante a vigência deste artigo, as empresas abrangidas pelo caput não farão jus às reduções previstas no caput do art. 14 da Lei nº 11.774, de 2008.
