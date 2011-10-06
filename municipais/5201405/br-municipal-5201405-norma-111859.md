@@ -764,6 +764,8 @@ II – gratificação de produtividade e;
 
 III – gratificação de periculosidade.
 
+.
+
 SUBSEÇÃO V
 
 DAS GRATIFICAÇÕES DE INSALUBRIDADE, PERICULOSIDADE E PENOSIDADE
