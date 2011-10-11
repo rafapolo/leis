@@ -144,6 +144,8 @@ Art. 11. O art. 1º da Medida Provisória nº 2.199-14, de 24 de agosto de 2001,
 
 "§ 3º-A. No caso de projeto de que trata o § 1º-A que já esteja sendo utilizado para o beneficio fiscal nos termos do caput, o prazo de fruição passa a ser de dez anos contado a partir da data de publicação da Medida Provisória nº 540, de 2 de agosto de 2011." (NR)
 
+Art. 12. (Revogado)
+
 Art. 13. O art. 19-A da Lei nº 11.196, de 2005, passa a vigorar com a seguinte redação:
 
 "Art. 19-A. A pessoa jurídica poderá excluir do lucro líquido, para efeito de apuração do lucro real e da base de cálculo da Contribuição Social sobre o Lucro Líquido - CSLL, os dispêndios efetivados em projeto de pesquisa científica e tecnológica e de inovação tecnológica a ser executado por Instituição Científica e Tecnológica - ICT, a que se refere o inciso V do caput do art. 2º da Lei nº 10.973, de 2 de dezembro de 2004, ou por entidades científicas e tecnológicas privadas, sem fins lucrativos, conforme regulamento.
