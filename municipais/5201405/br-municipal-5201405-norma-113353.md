@@ -299,35 +299,11 @@ XI – Comprovar, nos termos em que dispuser o edital, ter cursado o ensino méd
 
 XII – Ser aprovado no Curso de Formação de Guardas Municipal de caráter eliminatório, sendo vedado ao Guarda Municipal, e em caso de reprovação por qualquer motivo, expulsão da escola de formação ou desistência, realizar o curso em turma diversa da que foi matriculado inicialmente.
 
+.
+
 XIII – estar em gozo dos direitos políticos;
 
 XIV – ser aprovado em avaliação psicológica.
-
-Art. 23 – Para  concorrer ao ingresso na carreira de  Guarda Municipal o candidato deverá observar as seguintes condições:
-
-I – Atender  aos requisitos para movimento das classes a que concorra;
-
-II – Ser aprovado em concurso público;
-
-III – Ter idade mínima de 18 (dezoito) compatível na data de admissão;
-
-IV – Ser brasileiro nato ou naturalizado;
-
-V – Ter altura mínima de 1,60 m;
-
-VI – Esta quite com o serviço Militar e com as obrigações eleitorais;
-
-VII – Ter conduta moral ilibada, comprovada por autoridade policial ou judiciária do local de residência do candidato;
-
-VIII – Ser aprovado em exames físicos;
-
-IX – Aprovado em exame de saúde físico e metal;
-
-X – Assinar o termo de compromisso e de aceitação do treinamento profissional e de disciplina interna;
-
-XI – Comprovar, nos termos em que dispuser o edital, ter cursado o ensino médio completo até a data da inscrição no Curso de Formação de Guardas Municipal;
-
-XII – Ser aprovado no Curso de Formação de Guardas Municipal de caráter eliminatório, sendo vedado ao Guarda Municipal, e em caso de reprovação por qualquer motivo, expulsão da escola de formação ou desistência, realizar o curso em turma diversa da que foi matriculado inicialmente.
 
 Seção IV
 
