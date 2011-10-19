@@ -1,10 +1,10 @@
 # LEI Nº 12.224, DE 11 DE JANEIRO DE 2006
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 1301, de 2003, do Deputado Alberto "Turco Loco" Hiar - PSDB)
 
 ### _Disciplina o consumo de bebidas alcoólicas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
