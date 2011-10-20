@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 418, DE 24 DE OUTUBRO DE 1985
 
-### _Dispõe sobre a promoção ao posto ou graduação imediatamente superior de policiais militares com pelo menos 30 anos de serviço_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a promoção ao posto ou graduação imediatamente superior de policiais militares com pelo menos 30 anos de serviço_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -14,15 +14,7 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **§ 3º -** O disposto nesteartigo não se aplica ao Coronel PM.
 
-**§ 3º -** o disposto neste artigo não se aplica aos oficiais da Polícia Militar. (NR)
-
-_\- § 3º com redação dada pela [Lei Complementar nº 673, de 30/12/1991](http://www.al.sp.gov.br/norma?id=18834), retroagindo seus efeitos a 01/07/1990._
-
 **Artigo 2º -** O Coronel PM fará jus, a pedido, a acréscimo de valor correspondente a 20% (vinte por cento) do padrão de vencimentos, desde que conte, pelo menos, 30 (trinta) anos de serviço e 18 (dezoito) meses no posto.
-
-Artigo 2º - O Coronel PM fará jus, a pedido, a acréscimo de valor correspondente a 20% (vinte por cento) do padrão de vencimentos, desde que conte, pelo menos, 30 (trinta) anos de serviço. (NR)
-
-_\- Artigo 2º, "caput", com redação dada pela [Lei Complementar nº 472, de 07/07/1986](http://www.al.sp.gov.br/norma?id=26788)._
 
 **§ 1º -** Incidirão sobre o acréscimo de que trata este artigo as vantagens pecuniárias previstas na legislação aplicável aos componentes da Polícia Militar do Estado de São Paulo.
 
@@ -42,15 +34,9 @@ FRANCO MONTORO
 
 Michel Miguel Elias Temer Lulia
 
-Secretário da Segurança Pública
-
 Antônio Carlos Mesquita
 
-Secretário da Administração
-
 Luiz Carlos Bresser Pereira
-
-Secretário do Governo
 
 Publicada na Assessoria Técnico-Legislativa, aos 24 de outubro de 1985.
 
