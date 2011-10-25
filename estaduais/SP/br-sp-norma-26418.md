@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 503, DE 06 DE JANEIRO DE 1987
 
-### _Dispõe sobre promoção na série de Classes de Delegado de Polícia._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre promoção na série de Classes de Delegado de Polícia._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -36,10 +36,6 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **1 -** interstício na classe de 3 (três) anos;
 
-**1 -** interstício na classe de 2 (dois) anos. (NR)
-
-_\- Item 1 com redação dada pela [Lei Complementar nº 637, de 16/11/1989](http://www.al.sp.gov.br/norma?id=23977)._
-
 **2 -** estar o candidato na primeira metade da lista de classificação, em sua respectiva classe;
 
 **3 -** não ter sido punido disciplinarmente:
@@ -49,10 +45,6 @@ _\- Item 1 com redação dada pela [Lei Complementar nº 637, de 16/11/1989](htt
 **b) -** com as penas de multa ou suspensão, nos 24 (vinte e quatro) meses anteriores;
 
 **4 -** estar em efetivo exercício na Secretaria da Segurança Pública, ou regularmente afastado para exercer cargo ou função de interesse estritamente policial.
-
-**5 -** ser portador de certificado de conclusão de Curso Específico de Aperfeiçoamento, na promoção para Segunda Classe, e de conclusão de Curso Superior de Polícia, na promoção para a Classe Especial, ministrados pela Academia de Polícia de São Paulo. (NR)
-
-_\- Item 5 acrescentado pela [Lei Complementar nº 771, de 16/12/1994](http://www.al.sp.gov.br/norma?id=12133)._
 
 **§ 2º -** O preenchimento dos pré-requisitos é exigido até o dia anterior a publicação da portaria de abertura do concurso.
 
@@ -67,10 +59,6 @@ _\- Item 5 acrescentado pela [Lei Complementar nº 771, de 16/12/1994](http://ww
 **4 -** elaboração de trabalho técnico-científico de interesse policial;
 
 **5 -** ser portador de certificado de conclusão de curso de aperfeiçoamento, especialização ou atualização, para Delegado de Polícia, ministrado pela Academia de Polícia de São Paulo, bem como outros cursos ou estágios considerados de interesse para o serviço policial.
-
-**§ 4.° -** Os pré-requisitos previstos no § 1.°, itens 1 e 2, deste artigo, não serão exigidos para o Delegado de Polícia que, até o dia da publicação da portaria de abertura do concurso, haja completado o tempo de serviço exigido para a aposentadoria voluntária. (NR)
-
-_\- § 4º acrescentado pela [Lei Complementar nº 637, de 16/11/1989](http://www.al.sp.gov.br/norma?id=23977)._
 
 **Artigo 4º -** Serão indicados tantos Delegados de Polícia quantos forem os cargos vagos de cada classe, mais 2 (dois).
 
