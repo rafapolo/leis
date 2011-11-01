@@ -8,9 +8,11 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei C
 
 Art. 1º Será concedido parcelamento de débito do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS a contribuintes em recuperação judicial, nos termos do art. 155-A da Lei Federal nº 5.172, de 25 de outubro de 1966.
 
-Art. 2º [redação anterior não preservada na fonte]
+Parágrafo único. Para os efeitos desta Lei, atribui-se a condição de devedor em recuperação judicial ao contribuinte, a partir do despacho que deferir o processamento da citada recuperação, na forma do art. 52 da Lei nº 11.101, de 9 de fevereiro de 2005.
 
-I - [redação anterior não preservada na fonte]
+Art. 2º O parcelamento de que trata o art. 1º deverá ser solicitado pelo interessado à Secretaria da Fazenda - SEFAZ, após o despacho que deferir o processamento da recuperação judicial, na forma do art. 52 da Lei nº 11.101, de 2005, observando-se:
+
+I - deverão ser apresentados, juntamente com a solicitação do parcelamento, a relação de todas as ações judiciais em que o contribuinte e o Estado figurem como partes;
 
 II - a mencionada solicitação implica a aceitação plena das condições estabelecidas nesta Lei Complementar e constitui confissão irretratável e irrevogável da dívida relativa aos débitos tributários ali incluídos, com reconhecimento expresso da certeza e liquidez do crédito correspondente;
 
@@ -19,6 +21,12 @@ III - na hipótese de existência de depósito judicial vinculado ao débito obj
 IV - [redação anterior não preservada na fonte]
 
 V - fica dispensada, para a respectiva concessão, a indicação de bens suficientes para garantia dos débitos exequendos, bem como a apresentação de fiança bancária.
+
+§ 1° [redação anterior não preservada na fonte]
+
+I - ficará sujeito à condição resolutória da decretação da falência do devedor; e
+
+II - o contribuinte deverá apresentar à SEFAZ, a cada período de 6 (seis) meses, contados do vencimento da primeira quota do parcelamento, certidão de andamento do processo, em que conste a informação de que a empresa permanece em recuperação judicial, sob pena de perda do parcelamento.
 
 II - [redação anterior não preservada na fonte]
 
