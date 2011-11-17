@@ -1172,6 +1172,8 @@
 
 **Art. 92.** O Tribunal de Justiça, com jurisdição no território estadual e sede na sua Capital, compõe-se de nove Desembargadores.
 
+**Art. 92.** O Tribunal de Justiça, com jurisdição em todo o Estado e sede na Capital, compor-se-á de desembargadores, em número fixado em lei de sua iniciativa.
+
 **Art. 93.** Compete ao Tribunal de Justiça do Estado a iniciativa da Lei de Organização Judiciária do Estado, observados os seguintes princípios:
 
 **I -** ingresso na carreira, cujo cargo inicial será o de Juiz Substituto, por meio de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, obedecendo-se, nas nomeações, à ordem de classificação;
