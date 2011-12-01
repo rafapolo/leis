@@ -309,15 +309,7 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
-§ 3º As vias de circulação quando destinadas exclusivamente a pedestres, deverão ter largura mínima de 5% (cinco por cento) do comprimento total e nunca inferior a 3,00 m (três metros).
-
-§ 4º A outorga onerosa do direito de parcelar será concedida mediante o pagamento, pelo loteador, de contrapartida financeira, de acordo com o resultado da aplicação da seguinte fórmula:
-
-NL (1) – NL (2): 2 = contrapartida a ser recolhida aos cofres do Município.
-
-NL (1) = Número de lotes estimados na metragem proposta, abaixo de 360,00 m2 (trezentos e sessenta metros quadrados), porém, com metragem mínima de 250,00 m2 (duzentos e cinquenta metros quadrados)
-
-NL (2) = Número de lotes possíveis na metragem de 360 m2 (trezentos e sessenta metros quadrados).
+§ 3º Para efeito de aplicação do Parágrafo Único do art. 148 da Lei Complementar nº. 5.318/2007, os loteamentos vizinhos são considerados ocupados pela direta dos lotes, com a efetiva edificação.
 
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
