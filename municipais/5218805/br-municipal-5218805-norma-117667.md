@@ -1830,11 +1830,9 @@ Art. 63. A base de cálculo do imposto é o preço do serviço, sem nenhuma dedu
 
 I - o valor dos materiais empregados produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência do ICMS, na prestação dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços tributáveis constante do art. 55 desta Lei, cuja forma de apuração poderá ser regulamentada em ato normativo;
 
-I - o valor dos materiais produzidos pelo prestador fora do local da prestação dos serviços, previstos nos itens 7.02 e 7.05 da Lista de Serviços Tributáveis (que fica sujeito ao ICMS);
+I - o valor dos materiais fornecidos pelo prestador dos serviços, previstos nos itens 7.02 e 7.05 da Lista de Serviços Tributáveis, a ser regulamentado por ato normativo;
 
 II - o valor das sub empreitadas já tributadas pelo imposto, exceto as de contribuintes com domicílio tributário fora de Rio Verde;
-
-II - o valor das sub empreitadas já tributadas pelo imposto, exceto as de contribuintes com domicílio tributário fora de Rio Verde. II o valor das sub empreitadas já tributadas pelo imposto.
 
 § 3º O montante do imposto é considerado parte integrante indissociável do preço referido neste artigo, constituindo o respectivo destaque nos documentos fiscais mera indicação de controle.
 
@@ -3554,9 +3552,7 @@ Do Parcelamento de Débitos Fiscais
 
 Art. 190. Poderá ser concedido parcelamento de débitos fiscais provenientes de tributos e multas tributárias ou administrativas na forma e condições previstas nesta Seção e em ato do Secretário da Fazenda.
 
-Art. 190. Poderá ser concedida pelo Diretor do Departamento da Receita, parcelamento de débitos fiscais provenientes do Imposto Sobre Serviços de Qualquer Natureza, Taxa de Vistorias para Exploração dos meios de Publicidade, Imposto Sobre a Propriedade Predial e Territorial Urbana, Contribuição de Melhoria, e demais tributos cuja a cobrança seja delegada ao Município, independentemente de procedimento fiscal, na forma e nas condições previstas em regulamento.
-
-§ 1º O parcelamento não exclui a espontaneidade e os débitos parcelados ficam sujeitos apenas a juros e correção monetária, até a data da concessão do parcelamento, quando serão consolidados.
+Art. 190. Poderá ser concedida pelo Diretor do Departamento da Receita, parcelamento de débitos fiscais provenientes do Imposto Sobre Serviços de Qualquer Natureza, Taxa de Vistorias para Exploração dos meios de Publicidade, Imposto Sobre a Propriedade Predial e Territorial Urbana, Contribuição de Melhoria, multas por descumprimento de obrigações acessórias e demais tributos cuja cobrança seja delegada ao Município, independentemente de procedimento fiscal, na forma e nas condições previstas em regulamento.
 
 § 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados:
 
@@ -3574,23 +3570,11 @@ III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e
 
 § 4º O número de parcelas será definido por ato do Secretário da Fazenda, nunca superior a 120 (cento e vinte) parcelas, que levará em conta:
 
-I - a capacidade contributiva do sujeito passivo;
-
-II - o valor do débito;
-
-III - valor mínimo de cada parcela.
-
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
 § 5º O não pagamento de duas ou mais parcelas consecutivas determina o vencimento antecipado das parcelas vincendas, neste caso deverá ser excluído os juros compensatórios e a atualização monetária, que compuseram os valores das parcelas vencidas por antecipação, relativas ao período entre a data da inscrição em dívida ativa e a de seus vencimentos.
 
-§ 6º A Procuradoria Geral do Município poderá fazer parcelamento de débitos tributários ajuizados, a que se refere este artigo, na forma estabelecida em regulamento.
-
-§ 7º Aplica se também a espontaneidade, eliminando se a multa componente do valor do débito, quando nos levantamentos fiscais de ofício, o recolhimento for efetuado sob orientação fiscal, na forma prevista no parágrafo único do artigo 241 deste código.
-
 § 8º Ocorrendo o vencimento antecipado previsto no §5º deste artigo, o contribuinte perderá o benefício da redução da multa, ou se for o caso da espontaneidade, aplicando-se em ambos os casos o valor integral da multa que fora reduzida ou exonerada.
-
-§ 8º Ocorrendo o vencimento antecipado previsto no parágrafo 5° deste artigo, por atraso no pagamento das parcelas, o contribuinte perderá o benefício da espontaneidade, aplicando se neste caso a multa da qual foi exonerado, inscrevendo se o débito na dívida ativa para execução.
 
 § 9º A adesão ao parcelamento por parte do contribuinte, mediante termo próprio, implica de forma irrevogável e irretratável na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesas ou impugnações administrativas ou judiciais.
 
