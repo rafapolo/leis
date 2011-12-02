@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 997, DE 26 DE MAIO DE 2006
 
-### _Altera a Lei Complementar n. 784, de 26 de dezembro de 1994_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei Complementar n. 784, de 26 de dezembro de 1994_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 

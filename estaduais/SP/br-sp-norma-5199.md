@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 871, DE 19 DE JUNHO DE 2000
 
-### _Institui a Gratificação de Assistência e Suporte à Saúde - GASS para os servidores que especifica, e dá providências correlatas._
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Institui a Gratificação de Assistência e Suporte à Saúde - GASS para os servidores que especifica, e dá providências correlatas._
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -14,15 +14,11 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **II** \- R$ 36,00 (trinta e seis reais), quando em Jornada Reduzida de Trabalho Médico-Odontológica.
 
-Parágrafo único - Para os cargos e funções-atividades das classes regidas pela [Lei Complementar nº 674, de 8 de abril de 1992](http://www.al.sp.gov.br/norma?id=18412), e em consonância com o disposto nas Leis Complementares nº 840, de 31 de dezembro de 1997, e nº 848, de 19 de novembro de 1998, o valor da gratificação a que se refere o “caput” deste artigo, corresponderá a: (NR)
-
 **I** - R$ 72,00 (setenta e dois reais), quando em Jornada Ampliada de Trabalho Médico; (NR)
 
 **II** - R$ 60,00 (sessenta reais), quando em Jornada Básica de Trabalho, ou Jornada Básica de Trabalho Médico - Odontológica; e (NR)
 
 **III** \- R$ 36,00 (trinta e seis reais), quando em Jornada Reduzida de Trabalho Médico - Odontológica. (NR)
-
-__\- Parágrafo único com redação dada pela [Lei Complementar nº 975, de 06/10/2005](http://www.al.sp.gov.br/norma?id=58294), retroagindo seus efeitos a partir de 01/09/2005.__
 
 **Artigo 2º** \- O disposto no artigo 1º desta lei complementar aplica-se aos servidores cedidos ou afastados sem prejuízo dos vencimentos ou salários, junto a unidades federais, municipais, ou entidades que estiverem ou vierem a ser integradas ao Sistema Único de Saúde - SUS.
 

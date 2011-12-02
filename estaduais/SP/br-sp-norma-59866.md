@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 987, DE 06 DE JANEIRO DE 2006
 
-### _Dispõe sobre a execução de atividades de Enfermeiro, Fisioterapeuta, Farmacêutico e Auxiliar de Enfermagem, sob a forma de plantão, e dá outras providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a execução de atividades de Enfermeiro, Fisioterapeuta, Farmacêutico e Auxiliar de Enfermagem, sob a forma de plantão, e dá outras providências correlatas_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
@@ -22,13 +22,9 @@ Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei c
 
 **II -** 1,42 (um inteiro e quarenta e dois centésimos) sobre o valor do padrão inicial da classe de Auxiliar de Enfermagem, a que se refere a Escala de Vencimentos Nível Intermediário da [Lei Complementar nº 674, de 8 de abril de 1992](http://www.al.sp.gov.br/norma?id=18412), na redação dada pela [Lei Complementar nº 840, de 31 de dezembro de 1997](http://www.al.sp.gov.br/norma?id=6168).
 
-Artigo 3º - Os servidores que cumprem Plantões na forma prevista no artigo 1º desta lei complementar farão jus, por Plantão efetivamente realizado, à quantia resultante da aplicação dos coeficientes adiante mencionados, na seguinte conformidade: (NR)
-
 **I -** 0,57 (cinqüenta e sete centésimos) sobre o valor do padrão inicial da classe de Enfermeiro, Fisioterapeuta e Farmacêutico, a que se refere a Estrutura de Vencimentos II da Escala de Vencimentos - Nível Universitário, da [Lei complementar nº 674, de 8 de abril de 1992](http://www.al.sp.gov.br/norma?id=18412), na redação dada pela [Lei complementar nº 840, de 31 de dezembro de 1997](http://www.al.sp.gov.br/norma?id=6168); (NR)
 
 **II -** 0,60 (sessenta centésimos) sobre o valor do padrão inicial da classe de Auxiliar de Enfermagem, a que se refere a Escala de Vencimentos - Nível Intermediário, da [Lei complementar nº 674, de 8 de abril de 1992](http://www.al.sp.gov.br/norma?id=18412), na redação dada pela [Lei complementar nº 840, de 31 de dezembro de 1997](http://www.al.sp.gov.br/norma?id=6168). (NR)
-
-_\- Artigo 3º com redação dada pela [Lei Complementar nº 1.055, de 07/07/2008](http://www.al.sp.gov.br/norma?id=98434), produzindo efeitos a partir de primeiro dia do mês subsequente ao de sua vigência._
 
 **Artigo 4º  -** Em caráter excepcional, os integrantes das classes de Enfermeiro, Fisioterapeuta e Farmacêutico, ocupantes de cargos em comissão ou de função de confiança, designados para o exercício de funções especificas, retribuídas mediante "pro labore", nos termos do artigo 28 da [Lei nº 10.168, de 10 de julho de 1968](http://www.al.sp.gov.br/norma?id=28479), ou responsáveis por cargo vago de comando de direção, chefia, supervisão e encarregatura, regidos pela [Lei Complementar nº 674, de 8 de abril de 1992](http://www.al.sp.gov.br/norma?id=18412), poderão cumprir Plantão.
 
