@@ -40,7 +40,7 @@ VI - remuneração: o vencimento do cargo, acrescido de todas as vantagens pecun
 
 Art. 4º [redação anterior não preservada na fonte]
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º O exercício dos cargos da carreira criada por esta Lei Complementar, dar-se-á na unidade central da SEPLAG ou nos núcleos setoriais, conforme o definido no art. 15 da [Lei Complementar nº 141, de 3 de setembro de 2009](https://legis.alepe.pe.gov.br/?lc1412009).
 
 Art. 6º Os servidores ocupantes dos cargos que integram a Carreira de Planejamento, Orçamento e Gestão ficam sujeitos a jornada semanal de 40 (quarenta) horas de trabalho.
 
@@ -191,6 +191,8 @@ VII - dedicação ao serviço público.
 § 2º Deve ser exonerado do cargo de Analista em Planejamento, Orçamento e Gestão o ocupante que, durante o estágio probatório, deixar de atender qualquer das exigências e requisitos referidos no parágrafo anterior.
 
 § 3º A apuração quanto ao não atendimento, se for o caso, da exigência ou requisito a que se referem os incisos do § 1º do _caput_ deste artigo deve ser realizada em tempo hábil, de modo que a exoneração do servidor seja feita antes de findo o período do estágio probatório.
+
+§ 4º Os Analistas de Planejamento, Orçamento e Gestão cumprirão estágio probatório, conforme definido no art. 1º do [Decreto 34.491, de 30 de dezembro de 2009](https://legis.alepe.pe.gov.br/?de344912009).
 
 Art. 19. Deverá ser instituída Comissão Específica com a finalidade de promover a avaliação especial de desempenho dos servidores em estágio probatório, nos termos e condições previstas em decreto.
 
