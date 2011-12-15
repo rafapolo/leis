@@ -58,7 +58,9 @@ VII - higiene pessoal;
 
 Art. 5º A todo trabalho de igual valor corresponderá salário igual sem distinção de sexo.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Não se distingue entre o trabalho realizado no estabelecimento do empregador, o executado no domicílio do empregado e o realizado a distância, desde que estejam caracterizados os pressupostos da relação de emprego.
+
+Parágrafo único. Os meios telemáticos e informatizados de comando, controle e supervisão se equiparam, para fins de subordinação jurídica, aos meios pessoais e diretos de comando, controle e supervisão do trabalho alheio.
 
 Art. 7º Os preceitos constantes da presente Consolidação, salvo quando for, em cada caso, expressamente determinado em contrário, não se aplicam:
 
