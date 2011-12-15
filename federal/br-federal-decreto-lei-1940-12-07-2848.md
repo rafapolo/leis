@@ -446,6 +446,8 @@ III - suspensão de autorização ou de habilitação para dirigir veículo;
 
 IV - proibição de freqüentar determinados lugares;
 
+V - proibição de inscrever-se em concurso, avaliação ou exame públicos.
+
 Limitação de fim de semana
 
 Art. 48. A limitação de fim de semana consiste na obrigação de permanecer, aos sábados e domingos, por cinco horas diárias, em casa de albergado ou outro estabelecimento adequado.
@@ -3468,6 +3470,8 @@ CAPÍTULO V
 
 DAS FRAUDES EM CERTAMES DE INTERESSE PÚBLICO
 
+Fraudes em certames de interesse público
+
 Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de:
 
 I - concurso público;
@@ -3485,6 +3489,8 @@ Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
 § 2º Se da ação ou omissão resulta dano à administração pública:
 
 Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+
+§ 3º Aumenta-se a pena de 1/3 (um terço) se o fato é cometido por funcionário público.
 
 TÍTULO XI
 
