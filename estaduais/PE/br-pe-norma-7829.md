@@ -522,6 +522,8 @@ Art. 37. A Administração Pública poderá contratar por prazo determinado, sob
 
 I - servidores temporários para o exercício de funções públicas de excepcional interesse público, por prazo não superior a vinte e quatro meses, prorrogável por igual período, na forma que a Lei estabelecer;
 
+II - (REVOGADO)
+
 III - servidores temporários, mediante suspensão do vinculo mantido com o serviço público estadual, para fins de cumprimento de contrato de gestão.
 
 Parágrafo único. Aos servidores de que trata este artigo será pago, além do vencimento e vantagens previstas na legislação em referência, férias anuais remuneradas e décimo terceiro salário.
