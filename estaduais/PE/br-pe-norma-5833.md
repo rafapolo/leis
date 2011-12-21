@@ -152,11 +152,11 @@ IX – a parcela percebida em decorrência do exercício de cargo em comissão o
 
 Art. 21. Mantidas as sínteses de atribuições e os requisitos para investidura, ficam transformados, nos termos descritos a seguir, os cargos de nível superior e médio, integrantes do Quadro Suplementar de Pessoal em Extinção criado pela [Lei nº 12.506 de 16 de dezembro de 2003](https://legis.alepe.pe.gov.br/AppData/Local/).
 
-I - [redação anterior não preservada na fonte]
+I - Fiscal de Defesa Agropecuária "A", nível FDA A-I, e Fiscal de Defesa Agropecuária "V", nível FDA V-1, para servidor ocupante de cargo de nível superior, com formação profissional nas áreas definidas no art. 4º da [Lei nº 12.766, de 27 de janeiro de 2005](https://legis.alepe.pe.gov.br/AppData/Local/);
 
-II - [redação anterior não preservada na fonte]
+II - Apoio Técnico de Defesa Agropecuária "TD", nível TD-I, para servidor ocupante de cargo de nível superior, com formação profissional em área não definida no artigo citado no inciso anterior;
 
-III - [redação anterior não preservada na fonte]
+III - Auxiliar Técnico de Defesa Agropecuária "AT", nível AT-I, para servidor ocupante de cargo de nível médio denominado de TFA, e mencionado no § 4º do art. 8º da Lei de que trata o _caput_ deste artigo.
 
 Art. 22. Os ocupantes dos cargos de nível administrativo - NA e nível médio - NM que tenham, até 31 de dezembro de 2005, efetivo exercício na Unidade Técnica Agência de Defesa e Fiscalização Agropecuária – ADAGRO, integrante da Secretaria de Produção Rural e Reforma Agrária, mantidas as respectivas sínteses de atribuições e requisitos para investidura, terão seus cargos transformados em Auxiliar de Defesa Agropecuária "AD", nível AD-I.
 
