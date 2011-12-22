@@ -230,6 +230,8 @@ Art. 54. Compete privativamente ao Governador ao Estado: I – nomear e exonerar
 
 promover seus oficiais e nomeá-los para os cargos que lhes são privativos; XV – nomear: a) o Procurador-Geral de Justiça, o Procurador-Geral do Estado e o Defensor Público-Geral nos termos desta Constituição; b) após aprovação pela Assembleia Legislativa, os Conselheiros do Tribunal de Contas do Estado, observado o disposto no artigo 43, § 1º, desta Constituição; c) os magistrados, nos casos previstos nesta Constituição. XVI – conferir condecorações e distinções honoríficas estaduais; XVII – enviar à Assembleia Legislativa o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição; XVIII – prestar, anualmente, à Assembleia Legislativa, dentro de sessenta (60) dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior; XIX – prover os cargos públicos estaduais, demitir, exonerar e aposentar seus titulares, com as restrições desta Constituição e na forma que a lei estabelecer; XX – mediante autorização da Assembleia Legislativa, desde que haja recursos hábeis, subscrever ou adquirir ações, realizar ou aumentar capital de sociedade de economia mista ou de empresa pública, bem como dispor, a qualquer título, no todo ou em parte, de ações ou capital que tenha subscrito, adquirido, realizado ou aumentado; XXI – propor à Assembleia Legislativa a criação de regiões metropolitanas, aglomerações urbanas e microrregiões, nos termos e para os fins a que se refere o artigo 140, desta
 
+Constituição, e o artigo 25, § 3º, da Constituição da República; XXII – exercer as demais atribuições previstas nesta Constituição; XXIII – (REVOGADO) XXIV – (REVOGADO) XXV – (REVOGADO) § 1º O Governador poderá delegar a atribuições mencionadas nos incisos X e XIX deste artigo aos Secretários de Estado, que observarão os limites traçados nas respectivas delegações, salvaguardado o foro constitucional do Chefe do Poder Executivo. § 2º É vedada a inclusão daqueles inelegíveis em razão de atos ilícitos, nos termos da legislação federal, em lista tríplice a ser submetida ao Governador do Estado para escolha e nomeação de autoridade nos casos previstos nesta Constituição.
+
 Seção III Da Responsabilidade do Governador
 
 Art. 55. São crimes de responsabilidade os atos do Governador que atentem contra a Constituição da República e do Estado e, especialmente, contra: I – a existência da União, do Estado ou do Município; II – o livre exercício dos Poderes constituídos e do Ministério Público; III – o exercício dos direitos políticos, individuais e sociais; IV – a segurança interna do País, do Estado ou dos Municípios; V – a probidade na administração; VI – a lei orçamentária;
@@ -381,6 +383,8 @@ Art. 103 [redação anterior não preservada na fonte]
 CAPÍTULO VII DA ADMINISTRAÇÃO PÚBLICA
 
 Seção I Disposições Gerais
+
+Art. 104 [redação anterior não preservada na fonte]
 
 Seção II Da Administração Direta e Indireta Subseção I Disposições Gerais
 
