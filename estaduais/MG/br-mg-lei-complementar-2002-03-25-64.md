@@ -160,15 +160,21 @@ I – ao segurado:
 
 a) aposentadoria;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 “b) licença para tratamento de saúde;”
+
+c) (Revogado)
 
 Dispositivo revogado:
 
 “c) licença-maternidade;”
 
 d) (vetado);
+
+e) (Revogado)
 
 Dispositivo revogado:
 
@@ -177,6 +183,8 @@ Dispositivo revogado:
 II ao dependente:
 
 a) pensão por morte;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -292,6 +300,8 @@ Subseção II
 
 Da Licença para Tratamento de Saúde
 
+Art. 16 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 16 – O segurado será licenciado para tratamento de saúde quando incapacitado temporariamente para o exercício de suas atividades laborais, nos termos do regulamento.”
@@ -300,6 +310,8 @@ Subseção III
 
 Da Licença-Maternidade
 
+Art. 17 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 17 – À segurada gestante será concedida licença-maternidade por cento e vinte dias, com remuneração integral, mediante a apresentação de atestado médico oficial.”
@@ -307,6 +319,8 @@ Dispositivo revogado:
 Subseção IV
 
 Do Abono-Família
+
+Art. 18 – (Revogado)
 
 Dispositivo revogado:
 
@@ -413,6 +427,8 @@ Art. 24-C – Assegurado o direito de opção, é vedada a percepção cumulativ
 Subseção VI
 
 Do Auxílio-Reclusão
+
+Art. 25 – (Revogado)
 
 Dispositivo revogado:
 
@@ -557,6 +573,8 @@ Dispositivo revogado:
 “b) aos dependentes do segurado de que trata o art. 3º cujo provimento tenha ocorrido após 31 de dezembro de 2001, quando o fato gerador do direito previsto neste inciso ocorrer até 31 de dezembro de 2012.”
 
 c) aos dependentes do segurado de Municípios e entidades municipais da administração indireta, quando o fato gerador do direito previsto neste inciso tiver ocorrido até 31 de dezembro de 2003.
+
+III – (Revogado)
 
 Dispositivo revogado:
 
@@ -894,6 +912,8 @@ Dispositivo revogado:
 
 Art. 69 – Caso o servidor se aposente no Regime Próprio de Previdência Social de que trata esta lei complementar e tenha computado tempo de contribuição para outro regime de previdência, haverá compensação financeira entre esses, segundo os critérios definidos em lei.
 
+Art. 70 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 70 – À servidora que adotar ou obtiver guarda judicial de criança para fins de adoção será concedida licença-maternidade pelo período de:
@@ -1060,6 +1080,8 @@ Dispositivo revogado:
 
 § 1º-C – O limite máximo de que trata o § 1º considerará o somatório das contribuições do segurado e dos seus dependentes inscritos, exceto os referidos no § 1º-B.
 
+§ 2º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 2º – O piso mínimo de contribuição estabelecido no § 1º não se aplica ao servidor que tenha renda bruta mensal igual ou inferior ao montante estabelecido no art. 13 da Emenda à Constituição da República nº 20, de 15 de dezembro de 1998, aplicando-se nesse caso a alíquota de 3,2% (três vírgula dois por cento).”
@@ -1073,6 +1095,8 @@ Dispositivo revogado:
 (Palavra “compulsoriamente” declarada inconstitucional em 14/4/2010 – ADI 3106 – Acórdão publicado no Diário da Justiça em 24/9/2010.Efeitos da declaração de inconstitucionalidade conferidos apenas a partir da data da conclusão do julgamento do mérito da ação, ou seja: 14/4/2010. Acórdão publicado no Diário da Justiça em 13/8/2015.)
 
 § 6º – A assistência a que se refere o caput será prestada pelo Ipsemg exclusivamente aos segurados e seus dependentes inscritos, mediante a comprovação do desconto no contracheque do último mês recebido ou do pagamento da contribuição diretamente ao Ipsemg até o último dia útil do mês de contribuição, nos termos de regulamento.
+
+§ 7º – (Revogado)
 
 Dispositivo revogado:
 
