@@ -648,9 +648,13 @@ VIII - _Vetado_.
 
 Parágrafo único A fração igual ou superior a 15 (quinze) dias será considerada como mês integral.
 
+**Art. 84** A gratificação natalina será paga até o dia 20 (vinte) do mês de dezembro de cada ano. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/72066c99afb650af84257ae10061356c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20479%2C%20DE%2026%20DE)
+
 **Redação original.**
 
 Art. 84. A gratificação será paga até o dia 20 (vinte) do mês, de dezembro de cada ano.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação original.**
 
