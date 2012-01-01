@@ -972,6 +972,7 @@ estabelecidas para os Vereadores.
 Art. 60. A - Fica vedado o exercício de cargos de secretários municipais ou
 equiparados por quem for considerado inelegível nos termos da Lei
 Complementar nº 135, de 04 de junho de 2010, sob pena de nulidade do ato de
+nomeação.
 Art. 61 - Além de outras atribuições fixadas em lei, compete aos Secretários
 Municipais:
 I - exercer a orientação, coordenação e supervisão dos órgãos e
@@ -1037,6 +1038,7 @@ preenchidos por servidores de carreira, nos casos, condições e
 percentuais mínimos previstos em lei, destinam-se apenas às atribuições
 de direção, chefia e assessoramento, sendo vedada a ocupação por
 aqueles considerados inelegíveis nos termos da Lei Complementar nº
+135, de 04 de junho de 2010;
 VI - é garantido ao servidor público civil o direito à livre associação
 sindical;
 VII - o direito de greve será exercido nos termos e nos limites definidos
@@ -1309,8 +1311,10 @@ para as obras de natureza estruturadora e plano por Região Político
 Administrativa.
 § 1º - O Poder Público é impedido de contratar, sob qualquer modalidade,
 empresas condenadas em crimes de corrupção ou ambientais, por um
+período de 8 (oito) anos à contar trânsito em julgado.
 ​
 § 2º A proibição de que trata o § 1º estende-se aos sócios com poderes
+de administração.
 ​
 ​
 Art. 72 - Os serviços públicos municipais serão prestados, preferencialmente,
