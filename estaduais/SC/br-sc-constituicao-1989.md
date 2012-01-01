@@ -1063,11 +1063,9 @@ Parágrafo único. Além de outros casos previstos nesta Constituição, serão 
 
 I – organização e divisão judiciárias;
 
-II – organização do Ministério Público e da Procuradoria Geral do Estado;
+II – organização do Ministério Público, da Procuradoria-Geral do Estado e da Defensoria Pública;.
 
 III – organização do Tribunal de Contas;
-
-V – organização da Polícia Militar e do Corpo de Bombeiros Militar e o regime jurídico de seus servidores;.
 
 VI – atribuições do Vice-Governador do Estado;
 
@@ -1083,7 +1081,7 @@ Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, públi
 
 Art. 59. O controle externo, a cargo da Assembleia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:
 
-I – Apreciar as contas prestadas anualmente pelo Governador, as quais serão anexadas as dos Poderes Legislativo e Judiciário, do Ministério Público e do Tribunal de Contas, mediante parecer prévio que levará em consideração as contas dos três últimos exercícios financeiros e que deverá ser elaborado em sessenta dias a contar de seu recebimento;.
+I – apreciar as contas prestadas anualmente pelo Governador, as quais serão anexadas às dos Poderes Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Contas, mediante parecer prévio que levará em consideração as contas dos três últimos exercícios financeiros e que deverá ser elaborado em sessenta dias a contar de seu recebimento;.
 
 II – julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores da administração direta e indireta, incluídas as sociedades instituídas e mantidas pelo Poder Público estadual, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário;
 
@@ -3050,7 +3048,6 @@ comoção interna ou calamidade pública, observado o disposto no art. 51.
 
 ADI TJSC 5004760-58.2023.8.24.0000 - EC/81 (art. 1º) Recurso Extraordinário RE 1504153 Provido 13/09/2024. - Em sede de Agravo Regimental, a decisão foi parcialmente reconsiderada "para permitir a continuidade da execução das transferências especiais para realização de obras em andamento nos Municípios Catarinenses, com a estrita observância dos requisitos postos por este Supremo Tribunal na Ação Direta de Inconstitucionalidade n. 7695". 19/03/2025.
 
-Art. 124. Os recursos relativos as
 dotações orçamentárias dos Poderes Legislativo e Judiciário, do
 Ministério Público e do Tribunal de Contas, acrescidos dos créditos
 suplementares e especiais, ser-lhes-ão entregues no segundo decêndio de
@@ -3060,6 +3057,7 @@ Art. 124. Os recursos relativos às
 dotações orçamentárias dos Poderes Legislativo e Judiciário, do
 Ministério Público, da Defensoria Pública e do Tribunal de Contas,
 acrescidos dos créditos suplementares e especiais, ser-lhes-ão
+entregues no segundo decêndio de cada mês..
 
 CAPÍTULO III
 
