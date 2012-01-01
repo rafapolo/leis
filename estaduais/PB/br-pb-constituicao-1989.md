@@ -500,6 +500,8 @@ Art. 44. À Polícia Civil, instituída por lei como órgão de preservação da
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
+§2º O policial civil, por exercer atividade considerada penosa e perigosa, aposentar-se-á aos trinta anos de serviço público, se homem, e aos vinte e cinco, se mulher, conforme preceitua o art. 40, §1º, da Constituição Federal vigente, com proventos integrais. §3º São policiais civis os integrantes do quadro de pessoal da Polícia Civil que serão regidos por estatuto funcional próprio. §4º O preparo e aperfeiçoamento dos funcionários dos quadros policiais serão realizados por Academia de Polícia. §5° O cargo de Delegado de Polícia Civil, privativo de bacharel em direito, integra para todos os fins as carreiras jurídicas do Estado. Art. 46. O Estado promoverá, post mortem, o policial civil que vier a falecer no exercício da atividade profissional ou em razão dela. Parágrafo único. Aplica-se aos beneficiários dos policiais civis promovidos post mortem, nas condições do art. 45 desta Constituição, o disposto no inciso V e §5º do art. 201 e no art. 202, da Constituição Federal. Art. 47. Aplica-se também aos Policiais Civis, o disposto no art. 7º, VIII, XII, XVII, XVIII e XIX da Constituição Federal.
+
 SEÇÃO III
 
 DA POLÍCIA MILITAR E DO CORPO DE BOMBEIROS
