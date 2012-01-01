@@ -476,7 +476,7 @@ Art. 30 [redação anterior não preservada na fonte]
 
 § 3º [redação anterior não preservada na fonte]
 
-Seção III [redação anterior não preservada na fonte]
+Seção III Dos Militares do Estado
 
 Art. 31 [redação anterior não preservada na fonte]
 
@@ -487,6 +487,8 @@ Art. 31 [redação anterior não preservada na fonte]
 § 3º [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
+
+§14. (Revogado)
 
 TÍTULO IV DA ORGANIZAÇÃO DOS PODERES CAPÍTULO I DO PODER LEGISLATIVO Seção I Da Assembleia Legislativa
 
@@ -762,7 +764,7 @@ Art. 46 [redação anterior não preservada na fonte]
 
 § 1º São de iniciativa privativa do Governador do Estado as leis que:
 
-I – [redação anterior não preservada na fonte]
+I – fixem ou modifiquem o efetivo da Polícia Militar ou do Corpo de Bombeiros Militar;
 
 II – disponham sobre:
 
@@ -796,7 +798,7 @@ II – organização e divisão judiciárias;
 
 III – [redação anterior não preservada na fonte]
 
-IV – [redação anterior não preservada na fonte]
+IV – organização da Polícia Militar e do Corpo de Bombeiros Militar, bem como estatuto e remuneração dos policiais militares e dos bombeiros militares;
 
 V – estatuto dos servidores públicos civis.
 
@@ -1008,7 +1010,7 @@ XI – remeter mensagem e plano de Governo à Assembleia Legislativa, por ocasi�
 
 XII – julgar recursos administrativos legalmente previstos;
 
-XIII – [redação anterior não preservada na fonte]
+XIII – exercer o comando supremo da Polícia Militar, promover seus Oficiais e nomeá-los para os cargos públicos que lhes são privativos;
 
 XIV – [redação anterior não preservada na fonte]
 
@@ -1110,7 +1112,7 @@ n) os conflitos de atribuições entre autoridades administrativas estaduais ou 
 
 o) as causas e os conflitos entre o Estado e os Municípios bem como entre estes, inclusive as respectivas entidades da administração indireta;
 
-p) [redação anterior não preservada na fonte]
+p) os processos relativos à perda do posto e da patente dos Oficiais, bem como da graduação dos Praças da Polícia Militar e do Corpo de Bombeiros Militar;
 
 II – representar ao Supremo Tribunal Federal para a decretação de intervenção no Estado;
 
@@ -1354,6 +1356,8 @@ I – Polícia Civil;
 
 II – Polícia Militar;
 
+III – Corpo de Bombeiros Militar; e
+
 § 1º À Polícia Civil, dirigida por Delegado de Polícia de carreira escolhido e nomeado pelo Governador do Estado, dentre os integrantes da última classe, incumbe, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
 § 2º [redação anterior não preservada na fonte]
@@ -1409,6 +1413,8 @@ a) definição de tributos e de suas espécies, bem como, em relação aos impos
 b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
 c) o ato cooperativo praticado pelas sociedades cooperativas e seu tratamento tributário;
+
+d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso do imposto previsto no art. 98, II, desta Constituição.
 
 Art. 94 [redação anterior não preservada na fonte]
 
