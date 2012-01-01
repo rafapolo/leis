@@ -1378,6 +1378,7 @@ parágrafo anterior.
 Câmara Municipal | Lei Orgânica do Município 46
 § 3 A redução da carga horária será considerada como de efetivo exercício para todos os fins e
 efeitos legais.
+
 Art. 79 O regime próprio de previdência social dos servidores titulares de cargos efetivos e
 estabilizados, no âmbito do Município de João Pessoa, tem caráter contributivo e solidário,
 mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de
