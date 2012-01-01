@@ -2890,6 +2890,7 @@ Câmara Municipal | Lei Orgânica do Município 90
 SEÇÃO VI
 Da família, do nascituro, da criança, do adolescente, da juventude, do idoso e do
 portador de necessidades especiais
+
 Art. 220 A família receberá proteção do Município na forma da lei.
 § 1º O Poder Público, isoladamente ou em cooperação, manterá programas destinados à
 assistência à família, com o objetivo de assegurar:
@@ -2905,6 +2906,7 @@ universal, obrigatório e gratuito.
 adolescentes, assegurando, por parte da família, da sociedade e do Estado, com absoluta
 prioridade, e expectativa ao direito à vida, à saúde, à alimentação, à dignidade, ao respeito, à
 liberdade, e à convivência.
+
 Art. 221 É dever da família, da sociedade e Município promover ações que visem a assegurar à
 criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, saúde,
 alimentação, educação, lazer, profissionalização, cultura, dignidade, respeito, liberdade,
