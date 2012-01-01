@@ -478,7 +478,7 @@ Art. 30 [redação anterior não preservada na fonte]
 
 Seção III Dos Militares do Estado
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. Os membros da Polícia Militar e do Corpo de Bombeiros Militar, instituições organizadas com base na hierarquia e disciplina, são militares do Estado.
 
 § 1º [redação anterior não preservada na fonte]
 
