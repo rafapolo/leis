@@ -344,7 +344,7 @@ VII – [redação anterior não preservada na fonte]
 
 VIII – a lei reserva percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e define os critérios de sua admissão;
 
-IX – [redação anterior não preservada na fonte]
+IX – a lei estabelecerá os casos de contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público;
 
 X – [redação anterior não preservada na fonte]
 
