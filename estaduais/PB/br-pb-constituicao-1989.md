@@ -988,7 +988,7 @@ SEÇÃO III
 
 DA PREVIDÊNCIA SOCIAL
 
-Art. 201 [redação anterior não preservada na fonte]
+Art. 201. O Estado garantirá a previdência social aos seus servidores, de caráter contributivo e filiação obrigatórios, observados critérios que preservam o equilíbrio financeiro e atuarial, e atenderá, nos termos da lei: I - aposentadoria: a) compulsória, por limite de idade ou por invalidez permanente; b) facultativa, por tempo de serviço; II - pensão por morte do segurado, homem ou mulher, ao cônjuge, companheiro ou dependente; III - licença para tratamento de saúde do segurado; IV - licença à gestante e à mãe adotiva, independente da idade do adotado, sem prejuízo do emprego e da remuneração, com duração de 180 (cento e oitenta) dias, sendo os últimos 60 (sessenta) dias em regime de meio expediente; VI - auxílio-reclusão; 79
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
