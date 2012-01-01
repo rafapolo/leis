@@ -358,7 +358,7 @@ XIV - doações a qualquer título;
 
 XV - outras receitas destinadas ao FEMAM.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os recursos do FEMAM - Fundo Estadual do Meio Ambiente serão recolhidos na Conta Única do Tesouro Estadual, regida pela Lei Complementar nº 360, de 18 de junho de 2009, e registrados em conta contábil específica para controle de aplicação nas finalidades previstas nesta lei. **__**
 
 **Redação anterior** dada pela LC [243/06](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/73c0c9ec9c2233170425715c0053fc98?OpenDocument#LEICOMPLEMENTAR%20N%C2%BA%20243%2C%20DE%2011%20DE), que alterou a LC [232/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
@@ -379,6 +379,8 @@ XV - outras receitas destinadas ao FEMAM.
 § 6º Ficam garantidos à Secretaria de Estado de Indústria, Comércio, Minas e Energia - SICME e à Companhia de Mineração do Estado de Mato Grosso - METAMAT os 60% (sessenta por cento) dos recursos que integralizam o total das receitas mencionadas no inciso V, no exercício de 2006 e 50% (cinqüenta por cento) a partir de 2007, divididos entre ambas em percentuais a serem estabelecidos em Decreto. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
 § 7º No exercício financeiro de 2006, os recursos de que trata o inciso V, no que se refere àqueles decorrentes da exploração do petróleo bruto e gás natural, serão utilizados para a pavimentação de rodovias. **__**
+
+§ 8º Os recursos financeiros arrecadados pelo Fundo Estadual do Meio Ambiente poderão ser aplicados para pagamento de despesas com pessoal e encargos vinculados à atividade finalística da Secretaria de Estado do Meio Ambiente - SEMA. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2d18a9fc58c216fb84257ae2005ce19b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20481%2C%20DE%2027%20DE)
 
 **Redação anterior,** artigo revogado pela [LC 214/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/635d6837e73434a90425702d0058fc80?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20214%2C%20DE%2023%20DE)
 
@@ -401,6 +403,8 @@ V - recursos arrecadados em licitações de produtos apreendidos, e
 VI - outras receitas destinadas ao FUNDER.
 
 Parágrafo único. Os recursos mencionados no inciso I e II serão aplicados necessáriamente em ações que visem à restauração de bens naturais lesados, enquanto que os mencionados nos incisos subsequentes poderão ser aplicados na defesa e preservação do meio ambiente, a partir de Planos de Aplicação previamente aprovados.
+
+**Art. 9º-A** As receitas disponíveis a que se refere o artigo anterior, serão determinadas observando as afetações geradas pelas vinculações constitucionais e legais incidentes, especialmente aquelas a que se referem os Arts. 198 e 212 da Constituição Federal de 1988, bem como as disposições do Art. 163 da Constituição Federal quanto aos reflexos de integrar a base de cálculo de que trata o Art. 9º da Lei Complementar Federal nº 101, de 04 de maio de 2000, observando, ainda, o disposto no § 3º do Art. 164 da Constituição Federal e Art. 56 da Lei Federal nº 4.320, de 17 de março de 1964, na regulamentação que lhe foi conferida pela Lei Complementar nº [360](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/50038862ba475e2d042575da00444e97?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20360%2C%20DE%2018), de 18 de junho de 2009 **__**
 
 **Redação original,** art. 9º-A acrescentado pela LC [199/04](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2229ab3712c0f1a704256f780048f4ea?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20199-04).
 

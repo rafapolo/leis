@@ -28,13 +28,15 @@ III - apoiar programas, projetos e atividades que visem à valorização dos ser
 
 IV - apoiar programas, projetos e atividades que visem à melhoria tecnológica na área de administração de recursos humanos do Poder Executivo Estadual;
 
-V - [redação anterior não preservada na fonte]
+V - captar recursos para fazer face às despesas de pessoal, encargos sociais, despesas de custeio, modernização, arquivo público, imprensa oficial e investimento das atividades administrativas dos entes que compõem o Fundo. **__**
 
 **Redação original.**
 
 V - captar recursos para fazer face às despesas de gestão de pessoas, modernização, arquivo público, imprensa oficial, custeio e investimento das atividades administrativas dos entes que compõem o Fundo.
 
 § 1º Os entes que compõem o FUNDESP são a Secretaria de Estado de Administração e a Escola de Governo.
+
+§ 2º _(Revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2d18a9fc58c216fb84257ae2005ce19b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20481%2C%20DE%2027%20DE)
 
 **Redação original.**
 
@@ -43,6 +45,10 @@ V - captar recursos para fazer face às despesas de gestão de pessoas, moderniz
 § 3º Consideram-se custeio e investimento as despesas disciplinadas nos §§ 1º e 4º do art. 12 da Lei Federal nº 4.320, de 17 de março de 1964.
 
 § 4º Os programas descritos no inciso I deste artigo serão executados através da Escola de Governo.
+
+§ 5º A receita disponível a que se refere o _caput_ deste artigo, será determinada observando as afetações geradas pelas vinculações constitucionais e legais incidentes, especialmente aquelas a que se referem os Arts. 198 e 212 da Constituição Federal de 1988, bem como, as disposições do Art. 163 da Constituição Federal quanto aos reflexos de integrar a base de cálculo de que trata o Art. 9º da Lei Complementar Federal nº 101, de 04 de maio de 2000, observando, ainda, o disposto no § 3º do Art. 164 da Constituição Federal e Art. 56 da Lei Federal nº 4.320, de 17 de março de 1964, na regulamentação que lhe foi conferida pela Lei Complementar nº 360, de 18 de junho de 2009. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2d18a9fc58c216fb84257ae2005ce19b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20481%2C%20DE%2027%20DE)
+
+§ 6º Os recursos do FUNDESP - Fundo de Desenvolvimento de Sistema de Pessoal serão recolhidos na Conta Única do Tesouro Estadual, regida pela Lei Complementar nº 360, de 18 de junho de 2009, e registrados em conta contábil específica, para controle de aplicação nas finalidades previstas nesta lei. **__**
 
 **Art. 2º** O FUNDESP tem como agente financeiro o Banco do Brasil S/A.
 
