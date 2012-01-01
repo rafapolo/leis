@@ -1100,6 +1100,10 @@ III - o militar da ativa que, de acordo com a lei, tomar posse em cargo, emprego
 
 Parágrafo único. O disposto no inciso I, deste artigo, não se aplica ao militar que esteja ocupando cargo comissionado de livre nomeação e exoneração pelo Governador do Estado, de natureza militar, nível DGA-1. **__**
 
+§ 1º A previsão de transferência para a inatividade a que se refere o caput, na forma do inciso I, não se aplica ao Comandante Geral da Polícia Militar, ao Comandante Geral do Corpo de Bombeiros Militar e ao Secretário-Chefe da Casa Militar. **__**
+
+§ 2º Quando ocorrer de as autoridades previstas no parágrafo anterior se enquadrarem no disposto no inciso I do caput, o Governador do Estado poderá autorizar a abertura de vagas no Quadro respectivo. **__**
+
 **Art. 114** A transferência compulsória para a reserva remunerada, com subsídio proporcional ao tempo de contribuição será efetuada quando o militar atingir as seguintes idades:
 
 I - 60 (sessenta) anos, se oficial;
