@@ -828,6 +828,8 @@ II - formular e coordenar a política estadual de desenvolvimento metropolitano 
 
 III - implementar e consolidar o modelo institucional de gestão metropolitana em conformidade com o art. 65 da Constituição Estadual e legislação complementar;
 
+IV - (Revogado)
+
 Dispositivo revogado:
 
 "IV - regular a expansão urbana e emitir anuência prévia nos processos de loteamento e desmembramento para os Municípios da região metropolitana do Vale do Aço;"
