@@ -1,10 +1,10 @@
 # LEI Nº 9.337, DE 09 DE JANEIRO DE 1996
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 622, de 1992, do Deputado José Zico Prado - PT)
 
 ### _Altera a Lei n. 1.284/1977, que dispõe sobre a denominação de prédios, rodovias e repartições públicas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

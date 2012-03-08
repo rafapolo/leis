@@ -1,10 +1,10 @@
 # LEI Nº 7.388, DE 28 DE JUNHO DE 1991
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 164, de 1988, do Deputado Walter Lazzarini)
 
 ### _Acrescenta parágrafo ao artigo 1º da Lei nº 1284, de 18/04/77, que dispõe sobre a denominação de prédios, rodovias e repartições públicas._
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

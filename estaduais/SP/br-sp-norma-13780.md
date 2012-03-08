@@ -1,10 +1,10 @@
 # LEI Nº 8.596, DE 23 DE MARÇO DE 1994
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 888, de 1991, do Deputado Ivan Valente)
 
 ### _Acrescenta parágrafo ao artigo 1.º da Lei n. 1.284, de 18 de abril de 1977_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa do Estado decreta e eu promulgo, nos termos do § 7º do artigo 28 da Constituição do Estado, a seguinte lei:
 

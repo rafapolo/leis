@@ -1,10 +1,10 @@
 # LEI Nº 2.796, DE 15 DE ABRIL DE 1981
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 447, de 1979, do Deputado Sylvio Martini)
 
 ### _Dá nova redação ao Artigo 3.° da Lei n. 1.284, de 18 de abril de 1977_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 

@@ -1,5 +1,7 @@
 # LEI Nº 8.118, DE 30 DE OUTUBRO DE 1992
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 841, de 1991, do Deputado José Maria de Araújo Junior)
 
 ### _Dá nova redação ao artigo 1º da Lei nº 1284, de 18/04/77, que dispõe sobre a denominação de prédios, rodovias e repartições públicas._

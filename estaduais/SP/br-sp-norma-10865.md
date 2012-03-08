@@ -1,18 +1,16 @@
 # LEI Nº 9.248, DE 14 DE DEZEMBRO DE 1995
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 171, de 1991, do Deputado Hatiro Shimomoto - PDS)
 
 ### _Dá nova redação ao § 1.º, da Lei n. 1.284 de 18 de abril de 1977, dispondo sobre a denominação de estabelecimentos oficiais de ensino_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
 **Artigo 1º -** O § 1º do artigo 1º da [Lei n. 1.284, de 18 de abril de 1977](http://www.al.sp.gov.br/norma?id=29432), com a redação dada pela [Lei n. 7.388, de 28 de junho de 1991](http://www.al.sp.gov.br/norma?id=20245), passa a vigorar com a seguinte redação:
 
 **§ 1º -** Quando a denominação se referir a estabelecimento oficial de ensino, a proposta deverá obedecer ao seguinte procedimento:
-
-**1 -** Será dada preferência a nome de educador cuja vida se vincule de maneira especial à comunidade em que se situe a escola;
 
 **2 -** No caso de nome de personalidade que não tenha sido educador, sua biografia deverá conter informações que estimulem os educandos ao estudo.
 
