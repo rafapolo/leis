@@ -38,6 +38,8 @@ Art. 6º O Ministério da Fazenda poderá definir regras acerca da prestação d
 
 § 2º Regularizado o envio das informações de que trata o caput, os repasses serão retomados e os valores retidos serão entregues no mês imediatamente posterior.
 
+Art. 7º (Revogado)
+
 Art. 8º Esta Medida Provisória entra em vigor na data de sua publicação.
 
 Brasília, 29 de setembro de 2011; 190º da Independência e 123º da República.
