@@ -58,20 +58,6 @@ II - o custo de construção limita-se a R$ 10.000,00 (dez mil reais) por unidad
 
 III - o custo de material de construção a ser doado limita-se a R$ 3.500,00 (três mil e quinhentos reais);
 
-IV - o valor da locação limita-se a R$ 350,00 (trezentos e cinquenta reais) mensais, pelo prazo de até 6 (seis) meses.
-
-IV - o valor da locação limita-se a R$ 350,00 (trezentos e cinquenta reais) mensais, pelo prazo de até 6 (seis) meses, podendo ser renovado por igual período.
-
-IV - o valor da locação limita-se a R$ 700,00 (setecentos reais) mensais, pelo prazo de até 6 (seis) meses, podendo ser renovado por igual período.
-
-IV - o valor da locação limita-se a R$ 800,00 (oitocentos reais) mensais, pelo prazo de até 1 (um) ano, podendo ser renovado por igual período.
-
-IV - o valor da locação limita-se ao valor de R$ 1.100 (hum mil e cem reais) mensais, pelo prazo de até 1 (um) ano, prorrogável por uma vez por igual período.
-
-IV - locação no valor de até R$ 2.000,00 (dois mil reais) mensais, pelo prazo de até 1 (um) ano, prorrogável uma vez por igual período.
-
-Parágrafo único. A locação poderá se estender além do prazo previsto no inciso IV deste artigo em situações excepcionais devidamente justificadas.
-
 Art. 4º O Programa “Lar Solidário” atenderá pessoas previamente cadastradas pela Superintendência Municipal de Habitação e Desenvolvimento Urbano, devendo os interessados apresentar a seguinte documentação:
 
 I – cédula de identidade;
