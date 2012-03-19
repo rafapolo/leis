@@ -648,6 +648,7 @@ Secretário de Administração e Finanças
 
 **DISTRIBUIÇÃO DAS FUNÇÕES POR CATEGORIAS FUNCIONAIS E CLASSES DE VENCIMENTOS**
 
+| **Classe de vencimento** | **Operacional** | **Administrativa** | **Manutenção** | (Revogado)
 | --- | --- | --- | --- |
 | **Função** | **Função** | **Função** |
 | --- | --- | --- |
