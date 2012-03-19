@@ -174,8 +174,6 @@ Dispõe sobre o Plano de Cargos e Vencimentos dos Funcionários do Município e 
 
 Art. 1º O Plano de Cargos, Vencimentos e Carreira aplica-se a todos os servidores públicos municipais de Rio Verde, no âmbito do Poder Executivo, constantes dos quadros de pessoal da Administração direta.
 
-Art. 1º Esta Lei institui o Plano de Classificação de Cargos e Vencimentos dos Funcionários Públicos do Município de Rio Verde - GO, abrangendo os cargos de provimento efetivo do Poder Executivo, organizados em carreiras, bem como os institutos da promoção e progressão horizontal, por mérito e antiguidade e, ainda, do acesso por procedimento seletivo, os quais estão disciplinados no Estatuto dos Funcionários Públicos do Município de Rio Verde.
-
 § 1º Estão excluídos da aplicação desta Lei os servidores regidos pelo Estatuto do Magistério e os servidores da área da saúde, que terão plano específico.
 
 § 2º A sistemática e a tabela de vencimento adotadas por esta Lei aplicam-se à Fundação Altair Coelho de Lima, à Fundação da Cultura, à Superintendência Municipal de Trânsito e ao Instituto de Previdência e Assistência dos Servidores do Município de Rio Verde - IPARV, sem prejuízo da autonomia administrativa e financeira dos entes da Administração indireta.
@@ -222,8 +220,6 @@ I - Anexo I - Distribuição das Funções por Categorias e Classes de Venciment
 
 II - Anexo II - Especificação de Funções.
 
-III - Anexo III - Tabela de Vencimento em Classe.
-
 IV - Anexo IV - Quadro de Quantitativo de Cargo por Função.
 
 V - Anexo V - Demonstrativo de Quadro de Cargos e Empregos Anteriores e funções Similares no Quadro Proposto, Requisitos e Categoria Funcional.
@@ -265,8 +261,6 @@ Art. 7º - A Os cargos públicos municipais poderão ter concursos públicos rea
 § 7º O candidato aprovado em concurso por área de atuação específica operará nas atividades próprias do cargo que exigem o domínio de habilidades ou formação específica, bem como nas áreas de atuação comum.
 
 Art. 8º A tabela de Vencimentos do Quadro Permanente a que se refere o inciso I do art. 3 desta Lei, será constituída na implantação do plano, pelos atuais vencimentos ou salários dos funcionários.
-
-Parágrafo único. Os vencimentos previstos na tabela que trata este artigo corresponderão sempre a carga horária de 36 (trinta e seis) horas semanais de trabalho, ressalvada a carga horária estabelecida pelo Estatuto do Magistério, no caso dos professores que tem regime próprio.
 
 Art. 9º Os funcionários perceberão os vencimentos fixados para os cargos integrantes do plano instituído por essa Lei a partir da data de seu enquadramento no Quadro Permanente, observadas s disposições pertinentes ao regime de trabalho estabelecidas no Estatuto dos Funcionários e do Magistério.
 
@@ -361,66 +355,6 @@ XI - elaborar programas de treinamento e aperfeiçoamento do funcionário públi
 **CAPÍTULO V**
 
 **DO ENQUADRAMENTO**
-
-Art. 16. Os servidores municipais serão enquadrados, em caráter efetivo, em cargos do Quadro Permanente a que se refere o inciso I do art. 3, desde que, na data da publicação desta lei, satisfaçam uma das condições abaixo relacionadas:
-
-I- sejam estáveis;
-
-II- sejam concursados;
-
-III- sejam estatutários.
-
-§ 1º O servidor será enquadrado na forma disposta no próximo Parágrafo, desprezando-se, contudo, o requisito escolaridade, que prevalecerá àqueles que sejam admitidos após a publicação desta Lei. Aos que não sejam subordinados ao regime estatutário, fica facultada a opção para posterior enquadramento.
-
-I- atender os requisitos de escolaridade mínima ou de habilitação profissional, necessários ao provimento do cargo, bem como os de especialização e pós graduação quando for o caso, nos termos do anexo II.
-
-II- fizer expressamente opção pelo regime estatutário, caso não esteja a ele subordinado.
-
-§ 2º Atendendo ao disposto no art.16, “caput”, e no parágrafo anterior, o enquadramento far-se-á com a observância da relação de correspondência entre os cargos do Quadro Anterior e as funções similares do Quadro Proposto, conforme estabelecido no anexo IV.
-
-§ 3º O disposto no parágrafo anterior aplica-se as demais hipóteses de enquadramento previstas neste capítulo;
-
-§ 4º Para efeito de enquadramento no quadro permanente, os procedimentos estabelecidos serão considerados:
-
-I- na classe de I a V: portadores de escolaridade mínima ou até o 1º grau;
-
-II- na classe de VI a IX: portadores de escolaridade do IIº grau completo;
-
-III- na classe de X a XII: portadores de grau superior.
-
-§ 5º -
-
-I- Classe de I a V:
-
-\- na classe I, os que contarem com tempo de serviço público de até 5 anos;
-
-\- na classe II, os que contarem com tempo de serviço público de 6 a 9 anos;
-
-\- na classe III, os que contarem com tempo de serviço público de 10 a 20 anos;
-
-\- na classe IV, os que contarem com tempo de serviço público de 21 a 30 anos;
-
-\- na classe V, os que contarem com tempo de serviço público superior a 30 anos.
-
-II- Classes de VI a IX:
-
-\- na classe VI, os que contarem com tempo de serviço público de até 5 anos;
-
-\- na classe VII, os que contarem com tempo de serviço público de 6 a 10 anos;
-
-\- na classe VIII, os que contarem com tempo de serviço público de 11 a 20 anos;
-
-\- na classe IX, os que contarem com tempo de serviço público de 21 anos em diante.
-
-III- Classe de X a XII:
-
-\- na classe X, os que contarem com tempo de serviço público de até 5 anos;
-
-\- na classe XI, os que contarem com tempo de serviço público de 6 a 10 anos;
-
-\- na classe XII, os que contarem com tempo de serviço público superior a 11 anos.
-
-§6º Quando se tratar de classes seriadas, o enquadramento, sem prejuízo das exigências já estabelecidas neste artigo, ainda se fará em função do tempo de serviço público prestado até a data da vigência desta lei.
 
 **CAPÍTULO V-A DA EVOLUÇÃO FUNCIONAL**
 
@@ -596,10 +530,6 @@ Art. 31. Terminado o prazo a que se refere o inciso I do art. 24 a Secretaria de
 
 **DAS DISPOSIÇÕES FINAIS**
 
-Art. 32. Uma vez concluídos os enquadramentos previstos nos arts. 16 a 21, as vagas remanescentes serão providas mediante transposição.
-
-Art. 33. Quando da passagem do servidor do Quadro Transitório para o Quadro Permanente, a cada extinção de cargo naquele corresponderá a criação automática de outro neste, destinado ao provimento respectivo.
-
 Art. 34. Em decorrência desta lei e por opção do interessado a ser manifestada no prazo de 30 (trinta) dias a contar da vigência desta lei, os proventos percebidos por servidores serão revistos, se integrais, para os mesmos valores dos vencimentos das categorias, classes e referências a que teriam direito como se em exercício estivessem, observado o tempo de serviço, se for o caso.
 
 § 1º A opção de que se trata este artigo importa na renúncia das vantagens incorporadas aos proventos de aposentadoria, ressalvadas as gratificações adicionais por quinquênio de serviço, de representação e de função;
@@ -608,11 +538,7 @@ Art. 34. Em decorrência desta lei e por opção do interessado a ser manifestad
 
 § 3º O chefe do Executivo, por proposta do Secretário de Administração e Finanças, baixará ato de aprovação da tabela de proventos, na hipótese do parágrafo anterior;
 
-§ 4º Para os efeitos deste artigo, aplicam-se as disposições dos arts. 24, inciso I, 26 e 27 desta lei.
-
 Art. 35. Nenhum funcionário enquadrado no Quadro Permanente sofrerá redução de vencimento base em decorrência da execução desta lei.
-
-Art. 36. Dentro do prazo de 2 (dois) anos a contar da vigência desta lei, por proposta fundamentada do titular do órgão interessado e a critério exclusivo do Chefe do Poder Executivo, poderão efetiva-se testes seletivos internos, objetivando promoções por merecimento de funcionários.
 
 Art. 37. Criação e transformação de cargos bem como a fixação de seus quantitativos, dependerão, sempre da iniciativa do Chefe do Poder Executivo.
 
