@@ -362,7 +362,7 @@ Art. 24. Os serviços técnicos de cópia e reprodução de matrizes de obras ci
 
 Parágrafo único. As obras cinematográficas e videofonográficas estrangeiras estão dispensadas de copiagem obrigatória no País até o limite de 6 (seis) cópias, bem como seu material de promoção e divulgação nos limites estabelecidos em regulamento.
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Toda e qualquer obra cinematográfica ou videofonográfica publicitária estrangeira só poderá ser veiculada ou transmitida no País, em qualquer segmento de mercado, devidamente adaptada ao idioma português e após pagamento da Condecine, de que trata o art. 32.
 
 Parágrafo único. A adaptação de obra cinematográfica ou videofonográfica publicitária deverá ser realizada por empresa produtora brasileira registrada na Ancine, conforme normas por ela expedidas.
 
@@ -514,6 +514,8 @@ X - a CONDECINE de que trata o parágrafo único do art. 32, referente à progra
 
 XI - a Anatel, as Forças Armadas, a Polícia Federal, as Polícias Militares, a Polícia Rodoviária Federal, as Polícias Civis e os Corpos de Bombeiros Militares.
 
+XII - as hipóteses previstas pelo inciso III do art. 32, quando ocorrer o fato gerador de que trata o inciso I do mesmo artigo, em relação à mesma obra audiovisual publicitária, para o segmento de mercado de comunicação eletrônica de massa por assinatura.
+
 § 1º As obras audiovisuais brasileiras, produzidas pelas empresas de serviços de radiodifusão de sons e imagens e empresas de serviços de comunicação eletrônica de massa por assinatura, estarão sujeitas ao pagamento da CONDECINE se vierem a ser comercializadas em outros segmentos de mercado. [(Parágrafo único transformado em § 1º pela Lei nº 10.454, de 13/5/2002)](http://www2.camara.gov.br/legin/fed/lei/2002/lei-10454-13-maio-2002-382900-publicacaooriginal-1-pl.html)
 
 § 2º Os valores correspondentes aos 3% (três por cento) previstos no inciso X do caput deste artigo deverão ser depositados na data do pagamento, do crédito, do emprego, da remessa ou da entrega aos produtores, distribuidores ou intermediários no exterior das importâncias relativas a rendimentos decorrentes da exploração de obras cinematográficas e videofonográficas ou por sua aquisição ou importação a preço fixo, em conta de aplicação financeira especial em instituição financeira pública, em nome do contribuinte.
@@ -539,6 +541,8 @@ b) obras cinematográficas e videofonográficas destinadas à veiculação em se
 d) [(VETADA na Lei nº 13.196, de 1/12/2015)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13196-1-dezembro-2015-781983-veto-148792-pl.html)
 
 III - (Revogado)
+
+IV - 10% (dez por cento), quando se tratar de obra publicitária brasileira realizada por microempresa ou empresa de pequeno porte, segundo as definições do art. 3º da Lei Complementar nº 123, de 14 de dezembro de 2006, com custo não superior a R$ 10.000,00 (dez mil reais), conforme regulamento da Ancine.
 
 CAPÍTULO VII
 
