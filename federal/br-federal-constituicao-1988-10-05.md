@@ -648,7 +648,7 @@ e) os serviços de transporte rodoviário interestadual e internacional de passa
 
 f) os portos marítimos, fluviais e lacustres;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - organizar e manter o Poder Judiciário, o Ministério Público do Distrito Federal e dos Territórios e a Defensoria Pública dos Territórios; [__](http://www2.camara.gov.br/legin/fed/emecon/2012/emendaconstitucional-69-29-marco-2012-612629-publicacaooriginal-135665-pl.html)
 
 XIV - [redação anterior não preservada na fonte]
 
@@ -716,7 +716,7 @@ XV - emigração e imigração, entrada, extradição e expulsão de estrangeiro
 
 XVI - organização do sistema nacional de emprego e condições para o exercício de profissões;
 
-XVII - [redação anterior não preservada na fonte]
+XVII - organização judiciária, do Ministério Público do Distrito Federal e dos Territórios e da Defensoria Pública dos Territórios, bem como organização administrativa destes; [__](http://www2.camara.gov.br/legin/fed/emecon/2012/emendaconstitucional-69-29-marco-2012-612629-publicacaooriginal-135665-pl.html)
 
 XVIII - sistema estatístico, sistema cartográfico e de geologia nacionais;
 
@@ -1412,7 +1412,7 @@ VII - transferência temporária da sede do Governo Federal;
 
 VIII - concessão de anistia;
 
-IX - [redação anterior não preservada na fonte]
+IX - organização administrativa, judiciária, do Ministério Público e da Defensoria Pública da União e dos Territórios e organização judiciária e do Ministério Público do Distrito Federal; [__](http://www2.camara.gov.br/legin/fed/emecon/2012/emendaconstitucional-69-29-marco-2012-612629-publicacaooriginal-135665-pl.html)
 
 X - criação, transformação e extinção de cargos, empregos e funções públicas, observado o que estabelece o art. 84, VI, _b_; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=395730&PalavrasDestaque=)
 
