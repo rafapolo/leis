@@ -288,6 +288,8 @@ II - 40% (quarenta por cento) à seguridade social.
 
 § 12.  Não haverá incidência de tributos federais sobre o valor da alienação, mediante licitação, das mercadorias de que trata este artigo.
 
+§ 13. A alienação mediante licitação prevista na alínea a do inciso I do caput será realizada mediante leilão, preferencialmente por meio eletrônico
+
 Art. 30. Na hipótese de decisão administrativa ou judicial que determine a restituição de mercadorias que houverem sido destinadas, será devida indenização ao interessado, com recursos do Fundaf, tendo por base o valor declarado para efeito de cálculo do imposto de importação ou de exportação.
 
 § 1º Tomar-se-á como base o valor constante do procedimento fiscal correspondente nos casos em que:
