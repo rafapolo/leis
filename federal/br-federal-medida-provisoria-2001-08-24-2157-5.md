@@ -36,7 +36,11 @@ III - produto da alienação de valores mobiliários, dividendos de ações e ou
 
 IV - transferências financeiras de outros fundos destinados ao apoio de programas e projetos de desenvolvimento regional que contemplem a área de jurisdição da Sudam;
 
-VII - [redação anterior não preservada na fonte]
+V - a reversão dos saldos anuais não aplicados;
+
+VI - o produto do retorno das operações de financiamentos concedidos; e
+
+VII - outros recursos previstos em lei.
 
 § 1º No exercício de 2001, a alocação dos recursos de que trata o inciso I do caput será de R$ 308.000.000,00 (trezentos e oito milhões de reais).
 
@@ -61,6 +65,12 @@ Parágrafo único. O Poder Executivo disporá sobre a remuneração do agente op
 Art. 7º A participação do Fundo de Desenvolvimento da Amazônia nos projetos de investimento será realizada conforme dispuser o regulamento a ser aprovado pelo Conselho Deliberativo.
 
 Parágrafo único. (Revogado)
+
+Art. 7º-A. Os riscos resultantes das operações realizadas com recursos do FDA poderão ser suportados integralmente pelos agentes operadores, na forma que dispuser o Conselho Monetário Nacional - CMN, por proposta do Ministério da Integração Nacional.
+
+§ 1º Ficam a Sudam e os agentes operadores autorizados a celebrar aditivos entre si para o aumento da remuneração do agente operador, para operações contratadas até 3 de abril de 2012, caso este assuma 100% (cem por cento) do risco da operação.
+
+§ 2º Os aditivos referidos no § 1º contemplarão redução da parcela dos juros destinados como receitas ao FDA, de forma que a taxa total de encargos paga pelo tomador dos recursos mantenha- se inalterada.
 
 Seção III
 

@@ -42,7 +42,11 @@ III - produto da alienação de valores mobiliários, dividendos de ações e ou
 
 IV - transferências financeiras de outros fundos destinados ao apoio de programas e projetos de desenvolvimento regional que contemplem a área de jurisdição da Sudene;
 
-VII - [redação anterior não preservada na fonte]
+V - a reversão dos saldos anuais não aplicados;
+
+VI - o produto do retorno das operações de financiamentos concedidos; e
+
+VII - outros recursos previstos em lei.
 
 § 1º No exercício de 2001, a alocação dos recursos de que trata o inciso I do caput será de R$ 462.000.000,00 (quatrocentos e sessenta e dois milhões de reais).
 
@@ -66,11 +70,17 @@ III - fiscalização e comprovação da regularidade dos projetos sob sua condu�
 
 IV - proposição da liberação de recursos financeiros para os projetos em implantação sob sua responsabilidade.
 
+Parágrafo único. (Revogado)
+
 Art. 7º A participação do Fundo de Desenvolvimento do Nordeste nos projetos de investimento será realizada conforme dispuser o regulamento a ser aprovado pelo Conselho Deliberativo.
+
+Parágrafo único. (Revogado)
 
 Art. 7º-A Os riscos resultantes das operações realizadas com recursos do FDNE poderão ser suportados integralmente pelos agentes operadores, na forma que dispuser o Conselho Monetário Nacional - CMN, por proposta do Ministério da Integração Nacional.
 
 § 1º Ficam a Sudene e os agentes operadores autorizados a celebrar aditivos entre si para o aumento da remuneração do agente operador, para operações contratadas até 3 de abril de 2012, caso este assuma 100% (cem por cento) do risco da operação.
+
+§ 2º Os aditivos referidos no § 1º contemplarão redução da parcela dos juros destinados como receitas ao FDNE, de forma que a taxa total de encargos paga pelo tomador dos recursos mantenha-se inalterada.
 
 Art. 7º-B Os agentes operadores de que trata o art. 6º desta Medida Provisória estão autorizados, nos termos do regulamento do Fundo, a renegociar os termos, os prazos e as demais condições financeiras das operações de crédito cujos riscos são suportados, parcial ou integralmente, pela União, podendo inclusive realizar novos desembolsos.
 
