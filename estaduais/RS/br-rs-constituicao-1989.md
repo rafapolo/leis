@@ -5277,7 +5277,7 @@ das políticas educacionais e sua administração.
 
 ensino em regime de colaboração com os sistemas federal e estadual.
 
-Art. 206 [redação anterior não preservada na fonte]
+Art. 206. O sistema estadual de ensino compreende:
 
 I - as instituições de ensino
 mantidas pelo Poder Público Estadual; (Redação dada
@@ -5297,8 +5297,10 @@ dada pela Emenda Constitucional n.º 64, de
 18/04/12 )
 
 IV - os órgãos de educação
+estaduais.
 
 § 1.º O Estado organizará seu sistema de ensino em
+regime de colaboração com os sistemas municipais e federal.
 
 § 2.º Na organização do Sistema Estadual de Ensino,
 o Estado definirá com os municípios formas de colaboração, de modo a assegurar
