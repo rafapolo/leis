@@ -4674,8 +4674,6 @@ Art. 295. O Conselho de Contribuintes elaborará e aprovará o seu regimento int
 
 Art. 296. O recolhimento dos tributos e multas estabelecidos nesta Lei poderão ser realizados em instituições financeiras ou em estabelecimentos que as represente, em espécie ou cheque visado, em caixa eletrônico de autoatendimento, ou ainda, pela rede mundial de computadores (internet) ou diretamente na Secretaria Municipal da Fazenda, através de cartão de crédito ou cartão de débito, conforme definido em regulamento.
 
-Art. 296. O recolhimento dos tributos e multas instituídas nesta Lei serão feitos nas instituições financeiras ou em estabelecimentos que as represente, previamente credenciados, conforme for definido em regulamento.
-
 Art. 297. No mês de janeiro de cada ano, o Chefe do Poder Executivo, por ato próprio, fará a atualização das tabelas das taxas, vistorias, preços públicos, impostos, valores das multas e demais valores constantes deste código, expressos em moeda corrente, adotando-se o IPCA (Índice de Preço ao Consumidor Amplo) como índice oficial, com exceção dos casos expressos neste Código.
 
 Art. 297. No mês de janeiro de cada ano, o Chefe do Poder Executivo, por ato próprio, fará a atualização das tabelas das taxas, vistorias, preços públicos, impostos e valores das multas constantes deste código expressas em moeda corrente, com base no índice oficial adotado.
