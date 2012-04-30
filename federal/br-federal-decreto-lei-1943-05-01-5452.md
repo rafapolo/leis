@@ -378,6 +378,8 @@ Art. 71. Em qualquer trabalho contínuo, cuja duração exceda de 6 (seis) horas
 
 § 4º A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho.
 
+§ 5º O intervalo expresso no caput poderá ser reduzido e/ou fracionado, e aquele estabelecido no § 1º poderá ser fracionado, quando compreendidos entre o término da primeira hora trabalhada e o início da última hora trabalhada, desde que previsto em convenção ou acordo coletivo de trabalho, ante a natureza do serviço e em virtude das condições especiais de trabalho a que são submetidos estritamente os motoristas, cobradores, fiscalização de campo e afins nos serviços de operação de veículos rodoviários, empregados no setor de transporte coletivo de passageiros, mantida a remuneração e concedidos intervalos para descanso menores ao final de cada viagem.
+
 Art. 72. Nos serviços permanentes de mecanografia (datilografia, escrituração ou cálculo), a cada período de 90 (noventa) minutos de trabalho consecutivo corresponderá um repouso de 10 (dez) minutos não deduzidos da duração normal de trabalho.
 
 Seção IV
@@ -1158,11 +1160,35 @@ Art. 235. Nos estabelecimentos cujo funcionamento normal seja noturno, será fac
 
 Do Serviço do Motorista Profissional Empregado
 
+Art. 235-A. Os preceitos especiais desta Seção aplicam-se ao motorista profissional empregado:
+
+Art. 235-B. São deveres do motorista profissional empregado:
+
+I - estar atento às condições de segurança do veículo;
+
+II - conduzir o veículo com perícia, prudência, zelo e com observância aos princípios de direção defensiva;
+
+III - respeitar a legislação de trânsito e, em especial, as normas relativas ao tempo de direção e de descanso controlado e registrado na forma do previsto no art. 67-E da Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro;
+
+IV - zelar pela carga transportada e pelo veículo;
+
+V - colocar-se à disposição dos órgãos públicos de fiscalização na via pública;
+
 VI - [(VETADO na Lei nº 12.619, de 30/4/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-veto-135866-pl.html)
+
+VII - submeter-se a exames toxicológicos com janela de detecção mínima de 90 (noventa) dias e a programa de controle de uso de droga e de bebida alcoólica, instituído pelo empregador, com sua ampla ciência, pelo menos uma vez a cada 2 (dois) anos e 6 (seis) meses, podendo ser utilizado para esse fim o exame obrigatório previsto na Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, desde que realizado nos últimos 60 (sessenta) dias.
+
+Parágrafo único. A recusa do empregado em submeter-se ao teste ou ao programa de controle de uso de droga e de bebida alcoólica previstos no inciso VII será considerada infração disciplinar, passível de penalização nos termos da lei.
+
+Art. 235-C. A jornada diária de trabalho do motorista profissional será de 8 (oito) horas, admitindo-se a sua prorrogação por até 2 (duas) horas extraordinárias ou, mediante previsão em convenção ou acordo coletivo, por até 4 (quatro) horas extraordinárias.
 
 § 1º Será considerado como trabalho efetivo o tempo em que o motorista empregado estiver à disposição do empregador, excluídos os intervalos para refeição, repouso e descanso e o tempo de espera. [(Primitivo § 2º acrescido pela Lei nº 12.619, de 30/4/2012,](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-publicacaooriginal-135863-pl.html)  [renumerado e com redação dada pela Lei nº 13.103, de 2/3/2015, publicada no DOU de 3/3/2015, em vigor 45 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13103-2-marco-2015-780193-publicacaooriginal-146213-pl.html) [(Expressão “e o tempo de espera” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
 
 § 2º Será assegurado ao motorista profissional empregado intervalo mínimo de 1 (uma) hora para refeição, podendo esse período coincidir com o tempo de parada obrigatória na condução do veículo estabelecido pela Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, exceto quando se tratar do motorista profissional enquadrado no § 5º do art. 71 desta Consolidação. [(Primitivo § 3º acrescido pela Lei nº 12.619, de 30/4/2012,](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-publicacaooriginal-135863-pl.html)  [renumerado e com redação dada pela Lei nº 13.103, de 2/3/2015, publicada no DOU de 3/3/2015, em vigor 45 dias após a publicação, produzindo efeitos nos termos do art. 12 da referida Lei)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13103-2-marco-2015-780193-publicacaooriginal-146213-pl.html)
+
+§ 3º Dentro do período de 24 (vinte e quatro) horas, são asseguradas 11 (onze) horas de descanso, sendo facultados o seu fracionamento e a coincidência com os períodos de parada obrigatória na condução do veículo estabelecida pela Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, garantidos o mínimo de 8 (oito) horas ininterruptas no primeiro período e o gozo do remanescente dentro das 16 (dezesseis) horas seguintes ao fim do primeiro período. [(Expressão “sendo facultados o seu fracionamento e a coincidência com os períodos de parada obrigatória na condução do veículo estabelecida pela Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, garantidos o mínimo de 8 (oito) horas ininterruptas no primeiro período e o gozo do remanescente dentro das 16 (dezesseis) horas seguintes ao fim do primeiro período” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 4º Nas viagens de longa distância, assim consideradas aquelas em que o motorista profissional empregado permanece fora da base da empresa, matriz ou filial e de sua residência por mais de 24 (vinte e quatro) horas, o repouso diário pode ser feito no veículo ou em alojamento do empregador, do contratante do transporte, do embarcador ou do destinatário ou em outro local que ofereça condições adequadas.
 
 § 5º As horas consideradas extraordinárias serão pagas com o acréscimo estabelecido na Constituição Federal ou compensadas na forma do § 2º do art. 59 desta Consolidação. [(Primitivo § 4º acrescido pela Lei nº 12.619, de 30/4/2012,](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-publicacaooriginal-135863-pl.html) [renumerado e com redação dada pela Lei nº 13.103, de 2/3/2015, publicada no DOU de 3/3/2015, em vigor 45 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13103-2-marco-2015-780193-publicacaooriginal-146213-pl.html)
 
@@ -1170,9 +1196,49 @@ VI - [(VETADO na Lei nº 12.619, de 30/4/2012)](http://www2.camara.leg.br/legin/
 
 § 7º [(VETADO na Lei nº 12.619, de 30/4/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-veto-135866-pl.html)
 
+§ 8º São considerados tempo de espera as horas em que o motorista profissional empregado ficar aguardando carga ou descarga do veículo nas dependências do embarcador ou do destinatário e o período gasto com a fiscalização da mercadoria transportada em barreiras fiscais ou alfandegárias, não sendo computados como jornada de trabalho e nem como horas extraordinárias. [(Expressão “não sendo computadas como jornada de trabalho e nem como horas extraordinárias” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 9º As horas relativas ao tempo de espera serão indenizadas na proporção de 30% (trinta por cento) do salário-hora normal. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+Art. 235-D. Nas de longa distância viagens com duração superior a 7 (sete) dias, o repouso semanal será de 24 (vinte e quatro) horas por semana ou fração trabalhada, sem prejuízo do intervalo de repouso diário de 11 (onze) horas, totalizando 35 (trinta e cinco) horas, usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso. [(Expressão “usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+I -
+
+II -
+
+III -
+
+Art. 235-E. Para o transporte de passageiros, serão observados os seguintes dispositivos:
+
+§ 1º
+
 § 2º [(VETADO na Lei nº 12.619, de 30/4/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-veto-135866-pl.html)
 
+§ 3º
+
+§ 4º
+
+§ 5º
+
+§ 6º
+
+§ 7º
+
 § 8º [(VETADO na Lei nº 12.619, de 30/4/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12619-30-abril-2012-612781-veto-135866-pl.html)
+
+§ 9º
+
+§ 10.
+
+§ 11.
+
+§ 12.
+
+Art. 235-F. Convenção e acordo coletivo poderão prever jornada especial de 12 (doze) horas de trabalho por 36 (trinta e seis) horas de descanso para o trabalho do motorista profissional empregado em regime de compensação.
+
+Art. 235-G. É permitida a remuneração do motorista em função da distância percorrida, do tempo de viagem ou da natureza e quantidade de produtos transportados, inclusive mediante oferta de comissão ou qualquer outro tipo de vantagem, desde que essa remuneração ou comissionamento não comprometa a segurança da rodovia e da coletividade ou possibilite a violação das normas previstas nesta Lei.
+
+Art. 235-H.
 
 # Seção V
 
