@@ -192,6 +192,8 @@ IV – celebrar convênios com a União, outros Estados ou Municípios, para exe
 
 V – cooperar com a União, Estados e Municípios para o desenvolvimento nacional equilibrado e o fomento de bem-estar de todo o povo brasileiro.
 
+VI - organizar e manter a Polícia Civil, a Polícia Penal, a Polícia Militar e o Corpo de Bombeiros Militar."
+
 Art. 19. É competência comum do Estado e dos Municípios:
 
 I – zelar pela guarda da Constituição Federal, desta Constituição, das leis e das instituições democráticas e conservar o patrimônio público;
