@@ -998,6 +998,8 @@ III - nos crimes permanentes, do dia em que cessou a permanência;
 
 IV - nos de bigamia e nos de falsificação ou alteração de assentamento do registro civil, da data em que o fato se tornou conhecido;
 
+V - nos crimes contra a dignidade sexual ou que envolvam violência contra a criança e o adolescente, previstos neste Código ou em legislação especial, da data em que a vítima completar 18 (dezoito) anos, salvo se a esse tempo já houver sido proposta a ação penal.
+
 Termo inicial da prescrição após a sentença condenatória irrecorrível
 
 Art. 112. No caso do art. 110 deste Código, a prescrição começa a correr:
