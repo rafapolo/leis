@@ -60,6 +60,8 @@ XIV - manutenção de casas de abrigo destinadas a acolher vítimas de violênci
 
 § 3º Os saldos verificados no final de cada exercício serão obrigatoriamente transferidos para crédito do FUNPEN no exercício seguinte.
 
+§ 4º Os entes federados integrantes do Sistema Nacional de Informações de Segurança Pública, Prisionais, de Rastreabilidade de Armas e Munições, de Material Genético, de Digitais e de Drogas (Sinesp) que deixarem de fornecer ou atualizar seus dados no Sistema não poderão receber recursos do Funpen.
+
 I - 90% (noventa por cento) dos recursos serão destinados aos fundos penitenciários dos Estados e do Distrito Federal, desta forma:
 
 a) 30% (trinta por cento) distribuídos conforme as regras do Fundo de Participação dos Estados;
