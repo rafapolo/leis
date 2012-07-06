@@ -320,7 +320,7 @@ X - a remuneração dos servidores públicos e o subsídio dos servidores públi
 
 24 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-XI - [redação anterior não preservada na fonte]
+XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárqui- ca e fundacional, dos Poderes do Estado, do Ministério Público, do Tribunal de Contas, da Procuradoria-Geral do Estado e da Defensoria Pública e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Desembargadores do Tribunal de Justiça, nos termos do § 12 do art. 37 da Constituição da República.
 
 XII - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
 
