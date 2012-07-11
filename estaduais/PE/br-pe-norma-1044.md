@@ -474,6 +474,8 @@ b) de, pelo menos, dois dos conselheiros.
 
 § 8º Os membros do Conselho serão dispensados de suas atribuições funcionais próprias do cargo, emprego ou função pública ocupada, por ocasião de reuniões do colegiado, inclusive quanto ao cumprimento dos horários de trabalho, sem prejuízo da remuneração a que fizerem jus.
 
+§ 9º O Presidente do Conselho Fiscal da FUNAPE poderá ser, a critério do Governador do Estado, dispensado do cumprimento dos requisitos de que trata o § 3º.
+
 Art. 22. Será da competência do Conselho Fiscal:
 
 I - fiscalizar os atos dos administradores e verificar o cumprimento dos deveres legais, regulamentares e regimentais destes;
