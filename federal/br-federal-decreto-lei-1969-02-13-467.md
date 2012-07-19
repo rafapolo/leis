@@ -26,7 +26,7 @@ VII - biodisponibilidade: indica a velocidade e o grau com que uma substância a
 
 VIII - bioequivalência: equivalência farmacêutica entre produtos apresentados sob a mesma forma farmacêutica, contendo idêntica composição qualitativa e quantitativa de princípios ativos, e que tenham comparável biodisponibilidade quando estudados sob um mesmo desenho experimental, nas mesmas espécies animais;
 
-IX - [redação anterior não preservada na fonte]
+IX - equivalência terapêutica: quando a administração, na mesma dose, de medicamentos veterinários terapeuticamente equivalentes gera efeitos iguais quanto à eficácia, à segurança e, no caso de animais de produção, ao período de carência, avaliados por meio de ensaios clínicos nas mesmas espécies animais.
 
 Art. 2º A fiscalização de que trata o presente Decreto-Lei será exercida em todos os estabelecimentos privados e oficiais, cooperativas, sindicatos rurais ou entidades congêneres que fabriquem, fracionem, comerciem ou armazenem produtos de uso veterinário, estendendo-se essa fiscalização à manipulação, ao acondicionamento e à fase de utilização dos mesmos.
 
@@ -44,7 +44,13 @@ I - bioequivalência em relação ao medicamento de referência de uso veteriná
 
 II - equivalência terapêutica nas espécies animais a que se destina;
 
+III - taxa de excreção, determinação de resíduos e período de carência equivalentes aos do medicamento de referência de uso veterinário, quando destinados a animais de consumo e exigidos no regulamento deste Decreto-Lei.
+
 Art. 3º\-B. Os medicamentos de referência e similares de uso veterinário ostentarão também, obrigatoriamente, com o mesmo destaque e de forma legível, nas embalagens, nos rótulos, nas bulas, nos impressos, nos prospectos e nos materiais promocionais, a DCB ou, na sua falta, a DCI.
+
+Parágrafo único. A DCB e a DCI deverão ser grafadas em letras ou em caracteres cujo tamanho não seja inferior a 2 (duas) vezes o tamanho das letras e caracteres do nome comercial ou da marca.
+
+Art. 3º\-C. O Ministério da Agricultura, Pecuária e Abastecimento fará análise fiscal do medicamento genérico de uso veterinário, mediante coleta de amostras do produto na indústria e no comércio, para confirmação da bioequivalência.
 
 Art. 5º (Revogado)
 
