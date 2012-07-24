@@ -794,6 +794,10 @@ a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, aliena
 
 b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso.
 
+§ 1º Poderá ser decretada a perda de bens ou valores equivalentes ao produto ou proveito do crime quando estes não forem encontrados ou quando se localizarem no exterior.
+
+§ 2º Na hipótese do § 1º, as medidas assecuratórias previstas na legislação processual poderão abranger bens ou valores equivalentes do investigado ou acusado para posterior decretação de perda.
+
 § 1º Para efeito da perda prevista no caput deste artigo, entende-se por patrimônio do condenado todos os bens:
 
 I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente; e

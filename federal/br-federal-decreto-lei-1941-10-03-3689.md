@@ -842,6 +842,8 @@ Art. 144-A. O juiz determinará a alienação antecipada para preservação do v
 
 § 6º O valor dos títulos da dívida pública, das ações das sociedades e dos títulos de crédito negociáveis em bolsa será o da cotação oficial do dia, provada por certidão ou publicação no órgão oficial.
 
+§ 7º (VETADO).
+
 CAPÍTULO VII
 
 DO INCIDENTE DE FALSIDADE
