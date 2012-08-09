@@ -3852,6 +3852,7 @@ alterações na legislação tributária e estabelecerá a política tarifária 
 empresas da Administração Indireta e a de aplicação das agências financeiras
 oficiais de fomento, sendo que, no primeiro ano do mandato do Governador, as
 metas e as prioridades para o exercício subsequente integrarão o Projeto de Lei
+do Plano Plurianual, como anexo.
 
 elaborados em conformidade com a lei de diretrizes orçamentárias, serão os
 seguintes:
