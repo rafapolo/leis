@@ -3092,20 +3092,18 @@ direto e simultâneo realizado em todo o País.
 Vereadores são invioláveis no exercício do seu mandato, por suas opiniões,
 palavras e votos, e na circunscrição do Município.
 
-§ 3º A remuneração dos Vereadores obedecerá aos
 preceitos do art. 29, V, da Constituição da República Federativa do Brasil e
 será regulamentada, no que couber, pela Lei Orgânica do respectivo Município,
 considerando-se a sua população e receita financeira.
 
-§ 3º Os
 vereadores perceberão subsídio fixado por lei de iniciativa da Câmara
 Municipal, na razão de, no máximo, setenta e cinco por cento daquele
 estabelecido, em espécie, para os deputados estaduais, observado o que dispõem
 os arts. 39, § 4º; 57, § 7º; 150, II; 153, III e 153, § 2º, I, da Constituição
 da República Federativa do Brasil.
 
-§ 3º O subsídio dos vereadores será fixado pelas respectivas câmaras
 em cada legislatura para a subsequente, observados os critérios estabelecidos
+na respectiva Lei Orgânica e os seguintes limites máximos:
 
 § 3º O subsídio dos Vereadores será fixado pelas respectivas Câmaras
 Municipais em cada legislatura para a subsequente, observados os critérios
@@ -3114,8 +3112,8 @@ inciso VI do art. 29 da Constituição da República. (Redação
 alterada pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-a) em Municípios de até dez mil habitantes,
 o subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio
+dos Deputados Estaduais;
 
 a)
 
@@ -3145,6 +3143,7 @@ d)
 
 e) em Municípios de trezentos mil e um a
 quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a
+sessenta por cento do subsídio dos Deputados Estaduais;
 
 e)
 
