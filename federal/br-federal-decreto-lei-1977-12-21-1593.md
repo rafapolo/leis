@@ -34,9 +34,15 @@ I - desatendimento dos requisitos que condicionaram a concessão do registro;
 
 II - não-cumprimento de obrigação tributária principal ou acessória, relativa a tributo ou contribuição administrado pela Secretaria da Receita Federal;
 
-III - [redação anterior não preservada na fonte]
+III - prática de conluio ou fraude, como definidos na Lei nº 4.502, de 30 de novembro de 1964, ou de crime contra a ordem tributária previsto na Lei nº 8.137, de 27 de dezembro de 1990, ou de crime de falsificação de selos de controle tributário previsto no art. 293 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, ou de qualquer outra infração cuja tipificação decorra do descumprimento de normas reguladoras da produção, importação e comercialização de cigarros e outros derivados de tabaco, após decisão transitada em julgado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para os fins de aplicação do disposto no inciso II do caput, deverão ser consideradas as seguintes práticas reiteradas por parte da pessoa jurídica detentora do registro especial:
+
+I - comercialização de cigarros sem a emissão de nota fiscal;
+
+II - não recolhimento ou recolhimento de tributos menor que o devido;
+
+III - omissão ou erro nas declarações de informações exigidas pela Secretaria da Receita Federal do Brasil.
 
 § 2º Na ocorrência das hipóteses mencionadas nos incisos I e II do caput  deste artigo, a empresa será intimada a regularizar sua situação fiscal ou a apresentar os esclarecimentos e provas cabíveis, no prazo de dez dias.
 
@@ -54,15 +60,23 @@ III - [redação anterior não preservada na fonte]
 
 § 9º O disposto neste artigo aplica-se também aos demais produtos cujos estabelecimentos produtores ou importadores estejam sujeitos a registro especial.
 
+§ 10. Para fins do disposto no § 1º, considera-se prática reiterada a reincidência das hipóteses ali elencadas, independentemente de ordem ou cumulatividade.
+
+Art. 2º-A. A caracterização das práticas descritas nos incisos II e III do art. 2º, para fins de cancelamento do registro especial, independe da prova de regularidade fiscal da pessoa jurídica perante a Fazenda Nacional.
+
 Art. 2º-B. Fica vedada a concessão de novo registro especial, pelo prazo de 5 (cinco) anos-calendário, à pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º.
 
 Parágrafo único. A vedação de que trata o caput também se aplica à concessão de registro especial a pessoas jurídicas que possuam em seu quadro societário:
 
 I - pessoa física que tenha participado, na qualidade de sócio, diretor, gerente ou administrador, de pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º; II - cônjuge, companheiro ou parente em linha reta ou colateral, por consanguinidade ou afinidade, até o terceiro grau, das pessoas físicas mencionadas no inciso I;
 
+III - pessoa jurídica que teve registro especial cancelado conforme disposto no art. 2º.
+
 Art. 2º-C. [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-norma-pl.html)
 
 Art. 2º-D. É vedada a produção e importação de marcas de cigarros anteriormente comercializadas por fabricantes ou importadores que tiveram o registro especial cancelado conforme disposto no art. 2º.
+
+Parágrafo único. Aplicar-se-á a pena de perdimento aos cigarros produzidos ou importados em desacordo com o disposto no caput.
 
 Art. 3º Nas operações realizadas no mercado interno, o tabaco em folha total ou parcialmente destalado só poderá ser remetido a estabelecimento industrial de charutos, cigarros, cigarrilhas ou de fumo desfiado, picado, migado, em pó, em rolo ou em corda, admitida, ainda, a sua comercialização entre estabelecimentos que exerçam a atividade de beneficiamento e acondicionamento por enfardamento.
 
