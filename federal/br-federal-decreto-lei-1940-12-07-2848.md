@@ -1124,6 +1124,8 @@ Aumento de pena
 
 § 5º Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingiram o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
 
+§ 6º A pena é aumentada de 1/3 (um terço) até a metade se o crime for praticado por milícia privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio.
+
 § 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:
 
 I - violência doméstica e familiar;
@@ -1264,7 +1266,7 @@ Pena - detenção, de dois meses a um ano.
 
 Aumento de pena
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Aumenta-se a pena de 1/3 (um terço) se ocorrer qualquer das hipóteses dos §§ 4º e 6º do art. 121 deste Código.
 
 § 8º Aplica-se à lesão culposa o disposto no § 5º do art. 121. [
 
@@ -3222,7 +3224,11 @@ Pena - reclusão, de 1 (um) a 3 (três) anos.
 
 § 1º [redação anterior não preservada na fonte]
 
+Constituição de milícia privada
+
 Art. 288-A. Constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão com a finalidade de praticar qualquer dos crimes previstos neste Código:
+
+Pena - reclusão, de 4 (quatro) a 8 (oito) anos.
 
 TÍTULO X
 
