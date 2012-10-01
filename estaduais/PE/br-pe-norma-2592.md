@@ -42,7 +42,7 @@ Art. 7º Todos os Oficiais que satisfaçam as condições de acesso serão relac
 
 § 4º (REVOGADO)
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º As promoções por antiguidade e merecimento serão realizadas nas Corporações Militares Estaduais, no dia 6 de março de cada ano (Data Magna de Pernambuco), para as vagas existentes e publicadas oficialmente até o dia 1º de março do mesmo ano.
 
 Art. 9º A promoção do Oficial efetiva-se por ato do Governador do Estado, mediante proposta do Secretário de Defesa Social.
 
