@@ -104,6 +104,8 @@ Art. 15-A. Poderá ser autorizada a instalação de lojas francas para a venda d
 
 § 1º A autorização mencionada no caput deste artigo poderá ser concedida às sedes de Municípios caracterizados como cidades gêmeas de cidades estrangeiras na linha de fronteira do Brasil, a critério da autoridade competente.
 
+§ 2º A venda de mercadoria nas lojas francas previstas neste artigo somente será autorizada à pessoa física, obedecidos, no que couberem, as regras previstas no art. 15 e demais requisitos e condições estabelecidos pela autoridade competente.
+
 Art. 16. O regime especial de entreposto aduaneiro na importação permite, ainda, a armazenagem de mercadoria estrangeira destinada a exposição em feira, congresso, mostra ou evento semelhante, realizado em recinto de uso privativo, previamente alfandegado pela Secretaria da Receita Federal para esse fim, a título temporário.
 
 Art. 17. (Revogado)
