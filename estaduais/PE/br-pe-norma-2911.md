@@ -266,21 +266,51 @@ Art. 31.  O ato de desenvolvimento funcional será declarado nulo quando não o
 
 Art. 32 [redação anterior não preservada na fonte]
 
-Art. 34 [redação anterior não preservada na fonte]
+Parágrafo único. (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2142012)
 
-§ 1º [redação anterior não preservada na fonte]
+Art. 33. (REVOGADO)
 
-§ 2º [redação anterior não preservada na fonte]
+I - (REVOGADO)
 
-Art. 35 [redação anterior não preservada na fonte]
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+§ 6º (REVOGADO)
+
+Art. 34. Fica instituído, a partir de 1º de setembro de 2012, o Adicional de Incentivo à Qualificação Profissional – AIQP devido aos ocupantes dos cargos de Analista de Planejamento, Orçamento e Gestão da Secretaria de Planejamento e Gestão, no percentual de até 50% (cinquenta por cento) incidente sobre o vencimento base do servidor.
+
+§ 1º O Adicional mencionado no _caput_ será atribuído, na sua integralidade, ao servidor que possuir Ações de Capacitação, na condição de docente ou discente, que totalizem, pelo menos, 60 (sessenta) horas-aula, anualmente em áreas a serem definidas na forma do parágrafo único do art. 22 desta Lei Complementar.
+
+§ 2º Para efeito de percepção do Adicional mencionado no _caput_, serão computadas as horas-aulas utilizadas para o desenvolvimento funcional previsto no inciso II do art. 22 desta Lei Complementar.
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+Art. 35. O valor do AIQP observará o seguinte:
 
 (Regulamentado pelo [Decreto nº 33.708, de 27 de julho de 2009](https://legis.alepe.pe.gov.br/?de337082009).)
 
-Parágrafo único [redação anterior não preservada na fonte]
+I - no primeiro e segundo exercícios de ingresso no cargo será considerado o resultado final do Programa de Formação do concurso público correspondente, nos termos do [Decreto nº 33.708, de 27 de julho de 2009](https://legis.alepe.pe.gov.br/?de337082009);
 
-Art. 36 [redação anterior não preservada na fonte]
+II - a partir do terceiro exercício de ingresso no cargo, será considerada a carga horária cumprida no exercício anterior.
 
-I - [redação anterior não preservada na fonte]
+Parágrafo único. Fica vedada a utilização da mesma carga horária da ação de capacitação para mais de um período de referência para a percepção do AIQP.
+
+Art. 36. Para efeito de concessão do adicional de que trata o art. 34 da [Lei Complementar nº 118, de 2008](https://legis.alepe.pe.gov.br/?lc1182008), serão observadas as seguintes normas:
+
+I - fica assegurada a fruição do adicional, aplicando-se o disposto no inciso III deste artigo, nas seguintes hipóteses:
 
 a) férias;
 
@@ -302,9 +332,15 @@ i) [redação anterior não preservada na fonte]
 
 II - os valores a serem percebidos serão considerados de forma isolada e autônoma, vedada a sua utilização para cômputo de qualquer vantagem ou indenização, independentemente de sua natureza ou denominação, exceto para cálculo de gratificação natalina e de abono de férias;
 
-III - [redação anterior não preservada na fonte]
+III - o valor a ser percebido será o valor do adicional efetivamente pago no mês anterior ao da ocorrência das hipóteses previstas no inciso I deste artigo.
 
-Art. 37 [redação anterior não preservada na fonte]
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 37. O adicional de que trata o art. 34 integrará os proventos da aposentadoria, realizando-se o cálculo de seu valor:
 
 I - com base na média da remuneração variável da respectiva referência nos últimos 36 (trinta e seis) meses, na hipótese do servidor aposentar-se com fundamento na regra contida no art. 6º da Emenda Constitucional 41, de 19 de dezembro de 2003 ou no art. 3º da Emenda Constitucional 47, de 5 de julho de 2005;
 
