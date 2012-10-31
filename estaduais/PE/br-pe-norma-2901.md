@@ -240,11 +240,15 @@ Art. 31. O ato de desenvolvimento funcional será declarado nulo quando não obs
 
 Art. 32 [redação anterior não preservada na fonte]
 
-Art. 35 [redação anterior não preservada na fonte]
+Art. 33. (REVOGADO)
 
-Art. 36 [redação anterior não preservada na fonte]
+Art. 34. (REVOGADO)
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 35. Fica instituído, a partir de 1º de setembro de 2012, o Adicional de Incentivo à Qualificação Profissional – AIQP devido aos ocupantes dos cargos de Analista em Gestão Administrativa da Secretaria de Administração, atribuído na forma definida no art. 42, no percentual de até 50% (cinquenta por cento) incidente sobre o vencimento base do servidor.
+
+Art. 36. As normas pertinentes à percepção do Adicional instituído nesta Lei Complementar serão estabelecidas em decreto.
+
+Art. 37. O adicional de que trata o art. 35 desta Lei integrará os proventos da aposentadoria, realizando-se o cálculo de seu valor:
 
 I - com base na média da remuneração variável da respectiva referência nos últimos 36 (trinta e seis) meses, na hipótese de o servidor aposentar-se com fundamento na regra contida no art. 6º da Emenda Constitucional 41, de 19 de dezembro de 2003 ou no art. 3º da Emenda Constitucional 47, de 5 de julho de 2005;
 
@@ -254,7 +258,7 @@ Art. 38. Fica criada, junto ao Gabinete do Secretário de Administração, a Com
 
 Parágrafo único. A composição e as competências da Comissão a que se refere o _caput_ deste artigo serão estabelecidas em decreto.
 
-Art. 39 [redação anterior não preservada na fonte]
+Art. 39. Para efeito de concessão do adicional de que trata o art. 35 desta Lei Complementar, serão observadas as seguintes normas:
 
 I - fica assegurada a fruição dos adicionais, aplicando-se o disposto no inciso III deste artigo, nas seguintes hipóteses:
 
@@ -278,13 +282,17 @@ i) [redação anterior não preservada na fonte]
 
 II - o valor a ser percebido será considerado de forma isolada e autônoma, vedada a sua utilização para cômputo de qualquer vantagem ou indenização, independentemente de sua natureza ou denominação, exceto para cálculo de gratificação natalina e de abono de férias;
 
-III - [redação anterior não preservada na fonte]
+III - o valor a ser percebido será o valor do adicional efetivamente pago no mês anterior ao da ocorrência das hipóteses previstas no inciso I.
 
-Art. 40 [redação anterior não preservada na fonte]
+Art. 40. O valor do AIQP observará o seguinte:
 
 (Regulamentado pelo [Decreto nº 33.708, de 27 de julho de 2009](https://legis.alepe.pe.gov.br/?de337082009).)
 
-Parágrafo único [redação anterior não preservada na fonte]
+I - no primeiro e segundo exercícios de ingresso no cargo será considerado o resultado final do Programa de Formação do concurso público correspondente, nos termos do [Decreto nº 33.708, de 27 de julho de 2009](https://legis.alepe.pe.gov.br/?de337082009);
+
+II - a partir do terceiro exercício de ingresso no cargo, será considerada a carga horária cumprida no exercício anterior.
+
+Parágrafo único. Fica vedada a utilização da mesma carga horária da ação de capacitação para mais de um período de referência para a percepção do AIQP.
 
 Art. 41. O servidor ocupante de cargo integrante da Carreira de Gestão Administrativa que vier a ser nomeado para exercer cargo de provimento em comissão, de assessoramento ou direção, poderá optar pelos vencimentos integrais do cargo em comissão ou pela remuneração do cargo efetivo de que é titular, acrescida da gratificação de representação do cargo em comissão, observado o disposto no art. 39, inciso I, alínea "i", e inciso III, desta Lei Complementar.
 
