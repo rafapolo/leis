@@ -82,7 +82,7 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A distribuição do quantitativo de cargos previsto no inciso I será efetivada por Região Fiscal e Município, conforme o caso, nos termos e condições previstos em decreto. ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 § 2° Nas hipóteses de vacância na carreira de AFTE, as vagas serão consideradas ocorridas na referência inicial de cada classe.
 
@@ -100,39 +100,49 @@ Art. 11. O ingresso nos cargos das carreiras de que trata esta Lei Complementar 
 
 § 1º A Administração Tributária deverá efetuar estudos a fim de verificar a viabilidade financeira e a conveniência administrativa de realização de concurso público sempre que houver vacância de, pelo menos, 20% (vinte por cento) dos cargos de cada carreira.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As vagas serão fixadas por órgão fazendário, na forma estabelecida no edital do concurso. ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 § 3º O concurso para AFTE somente será realizado para preencher até 10% (dez por cento) dos cargos integrantes da carreira, podendo ser realizados novos concursos para o preenchimento total das vagas remanescentes.
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. O concurso para AFTE será de provas, com exigência de graduação superior, em curso reconhecido pelo Ministério da Educação, e constará de processo seletivo, do qual farão parte provas de conhecimento, com caráter eliminatório e classificatório. ](https://legis.alepe.pe.gov.br/?lc2122012)
 
-§ 1º [redação anterior não preservada na fonte]
+I - (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2122012)
+
+II - (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2122012)
+
+§ 1º Será considerado aprovado no concurso o candidato que obtiver, pelo menos, a nota mínima estabelecida no edital e cuja classificação esteja compreendida no número de vagas nele fixado. ](https://legis.alepe.pe.gov.br/?lc2122012)
+
+§ 2º (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2122012)
+
+§ 3º (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 Art. 13. O concurso para JATTE será de provas e títulos, com exigência de graduação superior em curso de Direito, reconhecido pelo Ministério da Educação, observando-se, no que couber, o disposto no art. 12.
 
 § 1° Aos títulos mencionados neste artigo, será atribuído caráter exclusivamente classificatório.
 
+§ 2º (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2122012)
+
 Art. 14. Os servidores nomeados para os cargos previstos nesta Lei Complementar serão submetidos, durante o estágio probatório, à avaliação especial de desempenho, por comissão instituída para essa finalidade, com vistas a aferir a aptidão para o exercício do cargo.
 
 Parágrafo único. Como requisito para cumprimento do estágio probatório, será exigida também a participação do servidor em cursos e treinamentos constantes do programa de capacitação de que trata esta Lei Complementar.
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. O exercício inicial do servidor nomeado para o cargo de AFTE ocorrerá de acordo com o critério interior-capital, respeitada a opção do servidor e a ordem de classificação no respectivo concurso e atendidos os demais critérios estabelecidos no edital. ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 § 1º A movimentação subseqüente do AFTE ocorrerá por meio dos seguintes institutos, a serem disciplinados em decreto:
 
-I - [redação anterior não preservada na fonte]
+I - remanejamento - processo de alocação que visa a atender às necessidades de pessoal no âmbito de toda a Secretaria da Fazenda, a ser efetuado, preferencialmente, no sentido interior-capital, observada a opção do servidor e a ordem de preferência, por classe; ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 II - seleção - processo de alocação que visa a atender às necessidades de pessoal dos órgãos da Secretaria da Fazenda, considerando os requisitos previamente estabelecidos;
 
-III - [redação anterior não preservada na fonte]
+III - rodízio - processo de alocação que proporciona a movimentação de servidores de um mesmo órgão fazendário; ](https://legis.alepe.pe.gov.br/?lc2122012)
 
-IV - [redação anterior não preservada na fonte]
+IV - permuta - processo de alocação, de interesse mútuo de servidores, precedido de autorização das chefias envolvidas e do Secretário ou dos Secretários Executivos da Fazenda; ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 V - remoção - processo de alocação, de ofício, a ser utilizado, excepcionalmente, para atender aos interesses da Administração Tributária.
 
 § 2º O remanejamento de que trata o § 1º, inciso I, deste artigo poderá ser feito no sentido capital-interior, para cumprimento da distribuição do quantitativo de vagas por Região Fiscal.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Na hipótese do inciso I do § 1º, a ordem de preferência entre os servidores para escolha das vagas existentes, por classe, dar-se-á com a observância, sucessivamente, dos seguintes critérios: ](https://legis.alepe.pe.gov.br/?lc2122012)
 
 I - maior referência na classe;
 
@@ -496,6 +506,8 @@ II - os valores a serem percebidos serão apurados no primeiro mês subseqüente
 
 III - [redação anterior não preservada na fonte]
 
+a) do bimestre de julho e agosto de 2011 ao bimestre de maio e junho de 2012: a primeira a zero por cento e a segunda a 72% (setenta e dois por cento) do vencimento-base; e
+
 b) [redação anterior não preservada na fonte]
 
 c) [redação anterior não preservada na fonte]
@@ -503,6 +515,8 @@ c) [redação anterior não preservada na fonte]
 IV - do valor devido nos termos do inciso III, 50% (cinqüenta por cento) serão pagos com base na obtenção dos resultados estabelecidos no Nível Institucional e 50% (cinqüenta por cento) no Nível Gerencial.
 
 § 3º O percentual resultante do desempenho no Nível Institucional servirá de limite para o percentual alcançado no Nível Gerencial.
+
+§ 4º A partir de 1º de julho de 2012, fica incorporado ao vencimento-base dos cargos previstos no Anexo II o valor equivalente à diferença, mensal, entre os percentuais de GRG estabelecidos nas alíneas “a” e “b” do inciso III do § 2º.
 
 Art. 45. O disposto nesta Subseção é extensivo aos aposentados e pensionistas dos cargos do GOATE.
 
@@ -514,9 +528,13 @@ Art. 45. O disposto nesta Subseção é extensivo aos aposentados e pensionistas
 
 **Vantagens**
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. Além das vantagens previstas na Constituição da República e na [Constituição do Estado de Pernambuco](https://legis.alepe.pe.gov.br/?lc19891989), serão asseguradas aos titulares de cargos do GOATE as seguintes vantagens de natureza pecuniária:
 
-I - [redação anterior não preservada na fonte]
+I - Gratificação de Risco de Vida, no percentual de 5% (cinco por cento) sobre o vencimento-base:
+
+a) até 31 de agosto de 2012, pelo desempenho de atividades externas de fiscalização de tributos;
+
+b) a partir de 1º de setembro de 2012, pelo desempenho de atribuições descritas no Anexo I;
 
 II - Gratificação de Operações Fiscais, em função da Região Fiscal onde o servidor desempenhar suas atividades externas de fiscalização de tributos, nos seguintes percentuais sobre o vencimento-base:
 
@@ -530,19 +548,33 @@ III - Gratificação de Administração Fiscal, pelo desempenho de atividades in
 
 IV - Gratificação de Responsabilidade Fiscal, pelo desempenho de atividades relativas à administração financeira do Tesouro Estadual.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Dentre as gratificações de que trata o _caput_, somente haverá percepção cumulativa das gratificações de que tratam os incisos I e II, I e III ou I e IV.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As gratificações de que tratam os incisos III e IV corresponderão à aplicação dos seguintes percentuais sobre o vencimento-base:
 
-I - [redação anterior não preservada na fonte]
+I - quando o servidor estiver em exercício na I Região Fiscal:
 
-II - [redação anterior não preservada na fonte]
+a) até 31 de agosto de 2012, 8% (oito por cento);
 
-III - [redação anterior não preservada na fonte]
+b) a partir de 1º de setembro de 2012, 3% (três por cento), ressalvado o disposto no § 5º;
+
+II - quando o servidor estiver em exercício na II Região Fiscal:
+
+a) até 31 de agosto de 2012, 14% (quatorze por cento);
+
+b) a partir de 1º de setembro de 2012, 9% (nove por cento);
+
+III - quando o servidor estiver em exercício na III Região Fiscal:
+
+a) até 31 de agosto de 2012, 20% (vinte por cento);
+
+b) a partir de 1º de setembro de 2012, 15% (quinze por cento).
 
 § 3º Às gratificações previstas neste artigo aplica-se o disposto no art. 43, inciso II, alíneas "a" a "j".
 
 § 4º A Gratificação de Administração Fiscal referida no inciso III do "caput" é extensiva, a partir de 01 de junho de 2010, aos inativos e pensionistas.
+
+§ 5º Relativamente à percepção da Gratificação de Administração Fiscal pelos inativos e pensionistas, nos termos do § 4º, o percentual de 8% (oito por cento) será mantido a partir de 1º de setembro de 2012.
 
 **Seção III**
 
@@ -557,6 +589,8 @@ Art. 49. Será concedida a ajuda de custo, calculada sobre os vencimentos, nos t
 Parágrafo único. A ajuda de custo destina-se, exclusivamente, a compensar as despesas de instalação do servidor que, no interesse do serviço, passar a ter exercício em nova sede, com mudança de domicílio em caráter permanente, vedado o duplo pagamento de indenização, a qualquer tempo, no caso de o cônjuge, ou companheiro que detenha também a condição de servidor, vier a ter exercício na mesma sede.
 
 Art. 50. A concessão de diárias aos titulares de cargos do GOATE obedecerá ao disciplinamento geral do Estado.
+
+Parágrafo único. A partir de 1º de setembro de 2012, a concessão de que trata o _caput_ equivalerá, em termos de valor monetário, ao disposto no inciso II do artigo 26 da [Lei Complementar nº 2, de 20 de agosto de 1990](https://legis.alepe.pe.gov.br/?lc21990).
 
 **CAPÍTULO VI**
 
