@@ -16,7 +16,7 @@ Art. 1º Esta Lei Complementar estabelece o plano de carreira de praça em servi
 
 Art. 2º A promoção de praça ao grau hierárquico superior será efetivada, obedecendo a um planejamento que assegure um fluxo regular e equilibrado, para a carreira dos graduados, de acordo com o que preceitua esta Lei Complementar.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º A promoção de Subtenente, 1º Sargento e 2º Sargento será realizada no dia 6 de março de cada ano, na Data Magna de Pernambuco, observando-se os requisitos constantes desta Lei Complementar.
 
 **TÍTULO II**
 
