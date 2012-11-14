@@ -34,7 +34,9 @@ Art. 3º Todos os produtos de uso veterinário, elaborados no País ou importado
 
 § 1º A licença que habilitará ao funcionamento do estabelecimento será renovada anualmente.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A licença que habilitará a comercialização dos produtos de uso veterinário elaborados no País ou importados, total ou parcialmente, será válida por 10 (dez) anos.
+
+§ 3º (Revogado)
 
 § 4º Decorridos 45 (quarenta e cinco) dias da entrada do pedido de registro ou da renovação da licença do produto no Órgão Central competente, quando este não houver se manifestado, será imediatamente emitida licença provisória válida por 1 (um) ano, salvo os casos especiais definidos na regulamentação do presente Decreto-Lei.
 
@@ -51,6 +53,8 @@ Art. 3º\-B. Os medicamentos de referência e similares de uso veterinário oste
 Parágrafo único. A DCB e a DCI deverão ser grafadas em letras ou em caracteres cujo tamanho não seja inferior a 2 (duas) vezes o tamanho das letras e caracteres do nome comercial ou da marca.
 
 Art. 3º\-C. O Ministério da Agricultura, Pecuária e Abastecimento fará análise fiscal do medicamento genérico de uso veterinário, mediante coleta de amostras do produto na indústria e no comércio, para confirmação da bioequivalência.
+
+Art. 4º (Revogado)
 
 Art. 5º (Revogado)
 
