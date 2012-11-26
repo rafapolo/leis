@@ -3552,8 +3552,6 @@ Do Parcelamento de Débitos Fiscais
 
 Art. 190. Poderá ser concedido parcelamento de débitos fiscais provenientes de tributos e multas tributárias ou administrativas na forma e condições previstas nesta Seção e em ato do Secretário da Fazenda.
 
-Art. 190. Poderá ser concedida pelo Diretor do Departamento da Receita, parcelamento de débitos fiscais provenientes do Imposto Sobre Serviços de Qualquer Natureza, Taxa de Vistorias para Exploração dos meios de Publicidade, Imposto Sobre a Propriedade Predial e Territorial Urbana, Contribuição de Melhoria, multas por descumprimento de obrigações acessórias e demais tributos cuja cobrança seja delegada ao Município, independentemente de procedimento fiscal, na forma e nas condições previstas em regulamento.
-
 § 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados:
 
 § 2º Os valores das parcelas serão atualizados até a data do vencimento e acrescidos de juros compensatórios de 1% (um) por cento ao mês, salvo se o parcelamento for de no máximo 04 (quatro) parcelas.
@@ -3564,7 +3562,7 @@ II - acima de 4 (quatro) parcelas, correção pela taxa referencial do Sistema E
 
 III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e cinco centésimos por cento), por dia de atraso, até o limite de 20% (vinte por cento).
 
-§ 3º As reduções previstas no “caput” do artigo 102 serão de 40% (quarenta) por cento, quando o parcelamento for requerido dentro do prazo previsto para defesa e 30% (trinta) por cento se for depois, mas antes de ser ajuizado.
+§ 3º As reduções previstas no “caput” do artigo 102 serão de 40% (quarenta) por cento, quando o parcelamento for requerido dentro do prazo previsto para defesa e 30% (trinta) por cento se for depois, mas antes de ser ajuizado. Serão excluídos os benefícios do artigo 207 para os parcelamentos de multas provenientes de descumprimento de obrigações acessórias.
 
 § 4º O número de parcelas não será superior a 60 (sessenta).
 
@@ -3670,25 +3668,15 @@ Subseção única Espécies de Acréscimos
 
 Art. 199. O contribuinte que deixar de pagar o tributo, o preço público ou rendas Municipais no vencimento ficará sujeito aos seguintes acréscimos legais:
 
-Art. 199. O contribuinte que deixar de pagar o tributo, o preço público ou rendas municipais no vencimento estabelecido no Calendário Fiscal, ou for autuado, ou intimado em decorrência de lançamento de ofício, ou ainda parcelar débito, além da multa infracional, ficará sujeito aos seguintes acréscimos legais:
-
-I - correção Monetária;
-
-II - juros Moratórios;
-
-III - juros Compensatórios;
-
 IV - multa de mora, calculada à taxa de 0,25% (vinte e cinco centésimos por cento), por dia de atraso; e
+
+IV - multas moratórias.
 
 V - juros de mora, calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), a partir do primeiro dia do mês subsequente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês de pagamento.
 
-§ 1º A correção monetária incidirá sobre o valor do débito de qualquer origem, a partir do vencimento, será aplicada de acordo com índice oficial adotado, no início de cada exercício, pelo Secretário da Fazenda.
-
-§ 2º Os juros moratórios incidirão sobre o valor corrigido do débito, à razão de 1% (um por cento) ao mês, contados a partir do mês seguinte ao de vencimento da obrigação, ou o do cometimento da infração de obrigação acessória.
-
-§ 3º Nos parcelamentos, depois da consolidação do débito, as parcelas ficam sujeitas os juros compensatórios, à razão de 1% (um por cento) ao mês.
-
 § 4º A multa de que trata este artigo será calculada a partir do primeiro dia subsequente do vencimento, até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento).
+
+§ 4º O valor da multa de que trata este artigo, será limitado ao percentual de 10% (dez por cento), sendo calculado a partir do primeiro dia subsequente ao do vencimento do prazo previsto para o pagamento do débito e até o dia em que ocorrer o pagamento.
 
 Art. 199-A. Sobre as multas por descumprimento de obrigações acessórias aplicam- se os acréscimos legais previstos no artigo anterior, exceto a multa do inciso IV.
 
@@ -4664,9 +4652,7 @@ Art. 293. Consideradas as circunstancias especiais em que foi praticada a omiss�
 
 Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza, não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos aos juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic, salvo regra especial prevista nesta Lei.
 
-Art. 294—Os créditos da Fazenda Pública Municipal, de qualquer natureza não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos a juros de mora de 1% (um) por cento ao mês e atualização monetária, com base em índice legalmente permitido.
-
-Parágrafo único. Dentro de um único exercício será utilizado apenas um índice de correção monetária, salvo se for extinto, neste caso será substituído por outro previsto em Lei.
+Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos a juros de mora de 1% (um) por cento ao mês, multa de mora, e atualização monetária com base em índice legalmente permitido.
 
 Art. 295. O Conselho Administrativo de Recursos Fiscais elaborará o seu regimento interno, no prazo de 30 (trinta) dias, contados da nomeação dos seus membros.
 
