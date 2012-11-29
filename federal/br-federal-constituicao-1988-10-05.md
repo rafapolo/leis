@@ -4962,6 +4962,8 @@ IX - sistemas setoriais de cultura.
 
 § 3º Lei federal disporá sobre a regulamentação do Sistema Nacional de Cultura, bem como de sua articulação com os demais sistemas nacionais ou políticas setoriais de governo.
 
+§ 4º Os Estados, o Distrito Federal e os Municípios organizarão seus respectivos sistemas de cultura em leis próprias. [__](http://www2.camara.gov.br/legin/fed/emecon/2012/emendaconstitucional-71-29-novembro-2012-774688-publicacaooriginal-138236-pl.html)
+
 **Seção III**
 
 **Do Desporto**
