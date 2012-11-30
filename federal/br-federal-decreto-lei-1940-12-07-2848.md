@@ -1700,6 +1700,22 @@ Pena - detenção, de três meses a um ano, ou multa.
 
 Parágrafo único. Somente se procede mediante representação.
 
+Invasão de dispositivo informático
+
+Art. 154-A. Invadir dispositivo informático de uso alheio, conectado ou não à rede de computadores, com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa ou tácita do usuário do dispositivo ou de instalar vulnerabilidades para obter vantagem ilícita:
+
+Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+
+§ 1º Na mesma pena incorre quem produz, oferece, distribui, vende ou difunde dispositivo ou programa de computador com o intuito de permitir a prática da conduta definida no caput.
+
+§ 2º Aumenta-se a pena de 1/3 (um terço) a 2/3 (dois terços) se da invasão resulta prejuízo econômico.
+
+§ 3º Se da invasão resultar a obtenção de conteúdo de comunicações eletrônicas privadas, segredos comerciais ou industriais, informações sigilosas, assim definidas em lei, ou o controle remoto não autorizado do dispositivo invadido:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+
+§ 4º Na hipótese do § 3º, aumenta-se a pena de um a dois terços se houver divulgação, comercialização ou transmissão a terceiro, a qualquer título, dos dados ou informações obtidos.
+
 § 5º Aumenta-se a pena de um terço à metade se o crime for praticado contra:
 
 I - Presidente da República, governadores e prefeitos;
@@ -1707,6 +1723,12 @@ I - Presidente da República, governadores e prefeitos;
 II - Presidente do Supremo Tribunal Federal;
 
 III - Presidente da Câmara dos Deputados, do Senado Federal, de Assembleia Legislativa de Estado, da Câmara Legislativa do Distrito Federal ou de Câmara Municipal; ou
+
+IV - dirigente máximo da administração direta e indireta federal, estadual, municipal ou do Distrito Federal.
+
+Ação penal
+
+Art. 154-B. Nos crimes definidos no art. 154-A, somente se procede mediante representação, salvo se o crime é cometido contra a administração pública direta ou indireta de qualquer dos Poderes da União, Estados, Distrito Federal ou Municípios ou contra empresas concessionárias de serviços públicos.
 
 TÍTULO II
 
@@ -3014,7 +3036,11 @@ Pena - reclusão, de um a cinco anos, e multa.
 
 Parágrafo único. Aumentar-se-á a pena de 1/3 (um terço) até a metade, se o dano ocorrer em virtude de subtração de material essencial ao funcionamento dos serviços.
 
+Interrupção ou perturbação de serviço telegráfico, telefônico, informático, telemático ou de informação de utilidade pública
+
 Art. 266. Interromper ou perturbar serviço telegráfico, radio-telegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:
+
+§ 1º Incorre na mesma pena quem interrompe serviço telemático ou de informação de utilidade pública, ou impede ou dificulta-lhe o restabelecimento.
 
 § 2º Aplicam-se as penas em dobro se o crime é cometido: [(Parágrafo único transformado em § 2º pela Lei nº 12.737, de 30/11/2012,](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12737-30-novembro-2012-774695-norma-pl.html) [e com redação dada pela Lei nº 15.397, de 30/4/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15397-30-abril-2026-799020-publicacaooriginal-179083-pl.html)
 
@@ -3379,6 +3405,10 @@ Falsificação de documento particular
 Art. 298. Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:
 
 Pena - reclusão, de um a cinco anos, e multa.
+
+Falsificação de cartão
+
+Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito.
 
 Falsidade ideológica
 
