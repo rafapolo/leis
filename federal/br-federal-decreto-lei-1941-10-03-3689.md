@@ -2304,6 +2304,8 @@ VI - determinará se a sentença deverá ser publicada na íntegra ou em resumo 
 
 § 1º O juiz decidirá, fundamentadamente, sobre a manutenção ou, se for o caso, a imposição de prisão preventiva ou de outra medida cautelar, sem prejuízo do conhecimento de apelação que vier a ser interposta.
 
+§ 2º O tempo de prisão provisória, de prisão administrativa ou de internação, no Brasil ou no estrangeiro, será computado para fins de determinação do regime inicial de pena privativa de liberdade.
+
 Art. 388. A sentença poderá ser datilografada e neste caso o juiz a rubricará em todas as folhas.
 
 Art. 389. A sentença será publicada em mão do escrivão, que lavrará nos autos o respectivo termo, registrando-a em livro especialmente destinado a esse fim.
