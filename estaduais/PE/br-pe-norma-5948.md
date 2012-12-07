@@ -382,6 +382,38 @@ Art. 33. Os Defensores Públicos integrantes do quadro da Defensoria Pública Ge
 
 **Do Desenvolvimento na Carreira**
 
+Art. 34. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+§ 6º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+§ 7º (REVOGADO)
+
+§ 8º (REVOGADO)
+
 **CAPÍTULO VI**
 
 **DA INAMOVIBILIDADE E DA REMOÇÃO**
