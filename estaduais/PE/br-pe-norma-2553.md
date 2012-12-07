@@ -40,7 +40,7 @@ d) Avaliação psicológica, de caráter eliminatório.
 
 II - 2ª Etapa, que consistirá de Curso de Formação Profissional, de caráter eliminatório e classificatório.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O candidato será submetido à investigação social, de caráter eliminatório, que se realizará durante o processo seletivo, até o prazo de 120 (cento e vinte) dias, contados a partir da data da matrícula no respectivo Curso de Formação.
 
 **Subseção I**
 
@@ -150,7 +150,7 @@ I - ser brasileiro;
 
 II - estar em dia com as obrigações militares e eleitorais;
 
-III - [redação anterior não preservada na fonte]
+III - não possuir antecedentes criminais;
 
 IV - estar no gozo de seus direitos civis e políticos;
 
@@ -168,17 +168,17 @@ VII - ter aptidão para a carreira de militar do Estado, aferida através da pro
 
 Art. 21. São requisitos particulares para ingresso nos Quadros de Oficiais Policiais Militares (QOPM) e de Oficiais Combatentes (QOC):
 
-I - [redação anterior não preservada na fonte]
+I - para o ingresso no Quadro de Oficiais Policiais Militares (QOPM), possuir curso superior de Direito, reconhecido nos moldes da legislação federal, no ato da matrícula no Curso de Formação de Oficiais;
 
-II - [redação anterior não preservada na fonte]
+II - para o ingresso no Quadro de Oficiais Combatentes (QOC), possuir curso superior em qualquer área do conhecimento, reconhecido nos moldes da legislação federal, no ato da matrícula no Curso de Formação de Oficiais;
 
-III - [redação anterior não preservada na fonte]
+III - ser habilitado para a condução de veículos automotores, no mínimo na Categoria B; e
 
-IV - [redação anterior não preservada na fonte]
+IV - possuir altura mínima de 1,65 m para homens e 1,60 m para mulheres.
 
 V - [redação anterior não preservada na fonte]
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. Depois de concluído com aproveitamento o Curso de Formação de Oficiais, será o Aluno-Oficial nomeado Aspirante-a-Oficial e, nessa condição, realizará estágio probatório na forma prevista no Estatuto dos Policiais Militares do Estado de Pernambuco, sendo promovido a Segundo-Tenente e incluído como Oficial de Carreira do Quadro de Oficiais Policiais Militares (QOPM) ou do Quadro de Oficiais Combatente (QOC), desde que venha a ser declarado apto no referido estágio, mediante julgamento da Comissão de Promoção de Oficiais.
 
 Art. 23. A ordem hierárquica de colocação dos Oficiais resultará da classificação final e geral do curso de formação para o Quadro de Oficiais Policiais Militares (QOPM) e para o Quadro de Oficiais Combatente (QOC).
 
@@ -190,19 +190,19 @@ Art. 24 [redação anterior não preservada na fonte]
 
 Parágrafo único [redação anterior não preservada na fonte]
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. O aluno que concluir o Curso de Formação de Oficiais de Saúde (CFOS), com aproveitamento, satisfeitos os demais requisitos previstos nesta Lei Complementar, realizará um estágio probatório como Aspirante-a-Oficial, conforme previsto no Estatuto dos Policiais Militares do Estado de Pernambuco, sendo promovido a Segundo-Tenente e incluído como Oficial de Carreira no Quadro de Oficiais de Saúde (QOS) para o qual concorreu, desde que seja declarado apto no referido estágio, mediante julgamento da Comissão de Promoção de Oficiais.
 
 Parágrafo único. A ordem hierárquica de colocação dos Oficiais resultará da classificação final e geral do curso de formação para o Quadro de Oficiais de Saúde (QOS).
 
 Art. 26. São requisitos particulares para o ingresso no Quadro de Oficiais de Saúde:
 
-I - [redação anterior não preservada na fonte]
+I - no Quadro de Oficiais Médicos (QOM), possuir o Curso Superior de Medicina, reconhecido nos moldes da legislação federal, e registro válido no órgão profissional competente, no ato da matrícula no Curso de Formação de Oficiais de Saúde (CFOS);
 
-II - [redação anterior não preservada na fonte]
+II - no Quadro de Oficiais Dentistas (QOD), possuir o Curso Superior de Odontologia, reconhecido nos moldes da legislação federal, e registro válido no órgão profissional competente, no ato da matrícula no Curso de Formação de Oficiais de Saúde (CFOS);
 
-III - [redação anterior não preservada na fonte]
+III - no Quadro de Oficiais Veterinários (QOV), possuir o Curso Superior de Medicina Veterinária, reconhecido nos moldes da legislação federal, e registro válido no órgão profissional competente, no ato da matrícula no Curso de Formação de Oficiais de Saúde (CFOS);
 
-IV - [redação anterior não preservada na fonte]
+IV - no Quadro de Oficiais Farmacêuticos (QOF), possuir o Curso Superior de Farmácia, reconhecido nos moldes da legislação federal, e registro válido no órgão profissional competente, no ato da matrícula no Curso de Formação de Oficiais de Saúde (CFOS).
 
 **CAPÍTULO IV**
 
@@ -220,17 +220,17 @@ I - ser brasileiro;
 
 II - estar em dia com as obrigações militares e eleitorais;
 
-III - [redação anterior não preservada na fonte]
+III - não possuir antecedentes criminais;
 
 IV - estar no gozo de seus direitos civis e políticos;
 
-V - [redação anterior não preservada na fonte]
+V - possuir altura mínima de 1,65 m para homens e 1,60 m para mulheres;
 
-VI - [redação anterior não preservada na fonte]
+VI - ter concluído o ensino médio ou correspondente, em instituição de ensino reconhecida nos moldes da legislação federal, no ato da matrícula no respectivo Curso de Formação;
 
 VII - [redação anterior não preservada na fonte]
 
-VIII - [redação anterior não preservada na fonte]
+VIII - ser habilitado para a condução de veículos automotores, no mínimo na Categoria B.
 
 Art. 29. A ordem hierárquica de colocação dos aprovados resultará da classificação final e geral do curso de formação respectivo.
 
@@ -258,9 +258,9 @@ Art. 33. Fica instituída a Bolsa-Auxílio de Formação Profissional, destinada
 
 Art. 34. Ao servidor público estadual e ao militar do Estado de Pernambuco, inclusive aos que se encontram em estágio probatório, será concedido afastamento para participação em curso de formação de que trata a presente Lei Complementar, devendo haver, no ato da matrícula, a opção, pelo servidor público ou militar do Estado, entre a sua remuneração e a Bolsa-Auxílio.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O estágio probatório ficará suspenso na hipótese de servidor ou militar do Estado participar de curso de formação na forma do _caput_ deste artigo, e será retomado a partir do término do afastamento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Ao servidor público estadual e ao militar do Estado, afastado na forma deste artigo, será assegurado o retorno à situação anterior, observada a legislação pertinente.
 
 § 3º (REVOGADO)
 
@@ -268,9 +268,9 @@ Art. 35. O disposto no artigo anterior aplica-se ao servidor público estadual e
 
 Art. 36. Fica criado o posto de Segundo-Tenente no Quadro de Oficiais Médicos (QOM), no Quadro de Oficiais Dentistas (QOD), no Quadro de Oficiais Veterinários (QOV), e no Quadro de Oficiais Farmacêuticos (QOF), todos do Quadro de Oficiais de Saúde da Polícia Militar de Pernambuco.
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. Compete à Secretaria de Administração do Estado, após deliberação da Câmara de Política de Pessoal - CPP, autorizar realização de concurso para ingresso nas carreiras de que trata a presente Lei Complementar, fixando o quantitativo de vagas a serem preenchidas em cada certame.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Dependerá, ainda, de autorização prévia da CPP, a realização dos cursos de formação de que trata a presente Lei Complementar.
 
 Art. 38. As despesas com a execução da presente Lei Complementar correrão por conta de dotações orçamentárias próprias.
 
