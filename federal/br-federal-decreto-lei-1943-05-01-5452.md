@@ -964,11 +964,17 @@ Parágrafo único. Caberá às Delegacias Regionais do Trabalho, comprovada a in
 
 Art. 192. O exercício de trabalho em condições insalubres, acima dos limites de tolerância estabelecidos pelo Ministério do Trabalho, assegura a percepção de adicional respectivamente de 40% (quarenta por cento), 20% (vinte por cento) e 10% (dez por cento) do salário mínimo da região, segundo se classifiquem nos graus máximo, médio e mínimo.
 
-Art. 193 [redação anterior não preservada na fonte]
+Art. 193. São consideradas atividades ou operações perigosas, na forma da regulamentação aprovada pelo Ministério do Trabalho e Emprego, aquelas que, por sua natureza ou métodos de trabalho, impliquem risco acentuado em virtude de exposição permanente do trabalhador a:
+
+I - inflamáveis, explosivos ou energia elétrica;
+
+II - roubos ou outras espécies de violência física nas atividades profissionais de segurança pessoal ou patrimonial;
 
 § 1º O trabalho em condições de periculosidade assegura ao empregado um adicional de 30% (trinta por cento) sobre o salário sem os acréscimos resultantes de gratificações, prêmios ou participações nos lucros da empresa.
 
 § 2º O empregado poderá optar pelo adicional de insalubridade que porventura lhe seja devido.
+
+§ 3º Serão descontados ou compensados do adicional outros da mesma natureza eventualmente já concedidos ao vigilante por meio de acordo coletivo.
 
 Art. 194. O direito do empregado ao adicional de insalubridade ou de periculosidade cessará com a eliminação do risco à sua saúde ou integridade física, nos termos desta Seção e das normas expedidas pelo Ministério do Trabalho.
 
