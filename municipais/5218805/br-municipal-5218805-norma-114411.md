@@ -965,11 +965,9 @@ Art. 106. São considerados veículos de divulgação, para os efeitos deste Có
 
 I - veículos de porte simples: mural, letreiro, equipamento eólico, balão, mobiliário urbano, muro, parede e veículo automotor;
 
-I - veículos de porte simples:  mural, letreiro, equipamento eólico, balão, mobiliário urbano e veículo automotor;
+I - veículos de porte simples: mural, letreiro, equipamento eólico, balão, mobiliário urbano e veículo automotor, painel rodoviário, outdoor e painel empena;
 
 II - veículos de porte complexo: painel ou placa, sendo elas, estruturas iluminadas em uma ou duas faces, triedro, topo de prédio e led;
-
-II-veículos de porte complexo; painel ou placa e "outdoor".
 
 Parágrafo único. São considerados ainda veículos de divulgação de porte complexo, aqueles de dimensão e forma que exijam conhecimento técnico estrutural e que ofereçam risco potencial a população.
 
@@ -997,15 +995,11 @@ X - meios-fios, calçadas, canteiros   centrais, áreas remanescentes e refúgi
 
 XI - nos pilares externos e internos, no teto e interior de galerias e túneis, em passeios de uso público, nas paredes e muros de bens públicos, salvo as informações de interesse público, em muros e paredes de particulares, dependem de expressa autorização do proprietário, desde de que, 30% (por cento da publicidade sejam destinados à divulgação de interesse social (antidrogas, educação e saúde), patrocinada pelo anunciante e os  textos serão produzidos pelas Secretarias de Ação Urbana e de Comunicação;
 
-XI  - nos pilares externos e internos, no teto e no interior de galerias em passeios de uso público, muros e paredes voltados para área pública, excetuando-se o letreiro;
-
 XII - material publicitário ou vinhetas que contenham informações ou imagens imorais, obscenas, pornográficas, injuriosas, preconceituosas, ilícitas, ilegais ou contrárias à ordem pública, ofensivos a moral ou contenham dizeres desfavoráveis a indivíduos, crenças e instituições;
-
-XII - sejam ofensivos a moral ou contenham dizeres desfavoráveis a indivíduos, crenças e instituições;
 
 XIII - quando, pela sua forma, dimensões e localização, vierem a configurar situações que ponham em risco o estado físico dos deficientes, ou dificulte o seu acesso a localidades, muito especificamente os portadores de deficiência visual;
 
-Parágrafo único. Os anúncios destinados a serem lançados ou distribuídos nos logradouros públicos, não poderão ter dimensões superiores a quarenta centímetros por trinta centímetros.
+Parágrafo único. As estruturas tanto de porte simples como de porte complexas deverão ter no mínimo 15m² exceto as estruturas LED que poderão ter o mínimo de 7m², não considerando os 20% dos apliques. Os anúncios destinados a serem lançados ou distribuídos nos logradouros públicos, não poderão ter dimensões superiores a quarenta centímetros por trinta centímetros.
 
 § 1º As estruturas de porte simples e de porte complexas deverão ter, no mínimo, 15m², exceto as estruturas de LED que poderão ter o mínimo de 7m², não considerando os 20% dos apliques.
 
@@ -1045,11 +1039,7 @@ Art. 110. É considerado letreiro, para os efeitos deste Código, o veículo de 
 
 Art. 111. O letreiro será permitido obedecendo às restrições gerais estabelecidas no artigo 106 desta Lei e as seguintes disposições:
 
-Art. 111. O letreiro será permitido obedecendo as restrições gerais estabelecidas no artigo 106 desta Lei e as seguintes disposições:
-
 I - não fique instalado à altura inferior a 2,30 m (dois metros e trinta centímetros) do passeio, nem possua balanço que exceda a largura do mesmo, recuado a 40cm do término do passeio ou meio fio. Quando aplicados no primeiro pavimento poderão ser aumentadas mais 0,30 (trinta centímetros), quando instalado em pavimento superior.
-
-I - não fique instalado à altura inferior a 2,50 m (dois metros e cinquenta centímetros) do passeio, nem possua balanço que exceda a 1,20 m (um metro e vinte centímetros) sem ultrapassar a largura do passeio, quando aplicados no primeiro pavimento. Poderá ser aumentada mais 0,30 (trinta centímetros), quando instalado em pavimento superior.
 
 II - tratando-se de luminosos, os pedidos deverão ainda indicar o sistema de iluminação a ser adotado;
 
@@ -1061,23 +1051,13 @@ DO PAINEL OU PLACA**
 
 Art. 112. Para os efeitos deste Código considera-se painel ou placa o engenho fixo ou móvel de uma ou mais faces constituídas por materiais que, expostos por longo período de tempo, não sofram deterioração física substancial, que exija estruturas metálicas, fundações ou redes elétricas, deverão estar dimensionados para suportar vendavais com ou sem movimento, luminoso, iluminado ou sem iluminação, excluindo-se aqueles que identifiquem no próprio local do estabelecimento.
 
-Art. 112. Para os efeitos deste Código considera-se painel ou placa, o veículo de informação visual que exija estruturas metálicas, fundações ou redes elétricas, deverá estar dimensionado para suportar vendavais com ou sem movimento, luminoso, iluminado ou sem iluminação, excluindo-se aqueles que identifique no próprio local do estabelecimento.
-
 Art. 113. O painel ou placa será permitido obedecendo as restrições gerais estabelecidas no artigo 107 desta Lei e as seguintes disposições:
 
-Art. 113. O painel ou placa será permitido obedecendo as restrições gerais estabelecidas no artigo 106 desta Lei e as seguintes disposições:
-
 I - quando se projetar perpendicularmente à divisa do terreno com o logradouro público, não ultrapassar o limite da calçada ou meio fio;
-
-I - quando se projetar perpendicularmente à divisa do terreno com o logradouro público, não ultrapassar o limite de 1,20m (um metro e vinte centímetros) da calçada e não ter a sua parte inferior a uma distância da mesma menos que 2,50 m (dois metros e cinquenta centímetros);
-
-II - ter sua origem estrutural dentro dos limites das propriedades;
 
 II - ter sua origem estrutural dentro dos limites das propriedades;
 
 III- quando enquadrado como de porte complexo, ter estrutura própria independente de qualquer outra edificação, exceto topo de prédio;
-
-III - quando enquadrado como de porte complexo, ter estrutura própria independente de qualquer oura edificação;
 
 IV - ter sua área máxima de um quadro não superior a 75m² (setenta e cinco metros quadrados) e uma de suas dimensões de 15m (quinze metros), excetos projetos especiais de topos de prédios, empenas, parques e estádios que não poderão exceder 120m² (cento e vinte metros quadrados) sendo uma de suas dimensões máxima de 20m (vinte metros) lineares. Quando instalados apliques que excedam o limite do quadro, o mesmo deverá ter tamanho máximo de 20% do tamanho do painel;
 
@@ -1090,6 +1070,8 @@ VII - serem instalados individualmente, sendo que no mesmo campo de visão poder
 VIII - ter na moldura placa de identificação constando o nome e telefone da empresa;
 
 IX - painéis de LED deverão possuir metragem de, no mínimo, 7,0 m² e, no máximo, de 30,0 m² de área, excetuando-se os painéis instalados em mobiliário urbano de que trata o § 1º do art. 85 desta Lei, que deverão possuir área útil em cada face publicitária, entre 2,0 m² e 4,0 m², conforme especificações a serem definidas no edital de licitação.
+
+IX - painéis de Led deverão possuir metragem de no mínimo 7,0 m² e máximo de 30 m² de área, excluído desta metragem a estrutura de instalação. Tais equipamentos que tenha o consumo maior que 30A, não podendo ser instalados em postos de gasolina e ou    estabelecimentos   de    produtos inflamáveis. Os mesmos deverão ser desligados automaticamente até às 2 horas da manhã, possuindo equipamento de controle que regule o brilho automático com luminosidade de 15 a 35 % de brilho, durante o período noturno;
 
 X - é de responsabilidade da empresa proponente a confirmação do uso do sistema mensuração de brilho do painel durante a noite (luxímetro) devendo o mesmo ser enquadrado entre 1.000 NITS a 2.000 NITS, durante o período noturno, visando à segurança e conforto dos condutores no trânsito.
 
@@ -1183,10 +1165,6 @@ DO “OUTDOOR”**
 
 Art.125. Para os efeitos da presente Lei é considerado "outdoor", o veículo de divulgação constituído de quadro próprio, onde são colocados informes publicitários formando anúncios e possuindo estrutura de sustentação própria, devendo esta ser resistente à intempérie da natureza.
 
-Art. 125. Para os efeitos da presente Lei é considerado "outdoor", o veículo de divulgação constituído de quadro próprio, onde são colocados informes publicitários formando anúncios e possuindo estrutura de sustentação própria, devendo esta ser resistente à intempérie da natureza.
-
-Parágrafo único. O "outdoor" deverá ter área útil de 27 m2 (vinte e sete metros quadrados), sendo as medidas de: altura igual a 3 metros e largura igual a 9 metros, não se considerando nesta área os apliques que extrapolam a moldura do quadro, desde que sua área não ultrapasse 5% (cinco por cento) da área do "outdoor".
-
 § 1º O outdoor, estrutura de porte simples deverá ter área útil de 27 m² (vinte e sete metros quadrados), sendo as medidas de: altura igual a 3 metros e largura igual a 9 metros.
 
 § 2º Para o outdoor rodoviário, as medidas poderão chegar a 75m² (setenta e cinco metros quadrados), limitado suas medidas até 5 metros de altura por 15 metros de largura, não se considerando nesta área os apliques que extrapolam a moldura do quadro, desde que sua área não ultrapasse 20% (vinte por cento) da área do quadro.
@@ -1205,23 +1183,11 @@ V - manter afastamento de 1.50 m (um metro e cinquenta centímetros) nas divisas
 
 VI - ser pintado e afixado sobre quadros próprios constituídos por chapas metálicas, madeiras e/ou ferros sem quebras ou depressões;
 
-VI - ser pintado ou afixado sobre quadros próprios constituídos por:
-
-a) chapas metálicas ou madeiras sem quebras ou depressões;
-
-b) moldura contornando todo o quadro, com até 0,25m (vinte e cinco centímetros) de largura, pintada na cor verde;
-
-c) estrutura de sustentação pintada na cor verde;
-
 VII - ter na moldura placa de identificação constando o nome e telefone da empresa;
-
-VII - ter na moldura superior o nome e o número de telefone do locador, o número do alvará de funcionamento da empresa, o nome do órgão competente, devendo constar ainda uma frase sobre o meio ambiente;
 
 VIII - quando em conjunto não ultrapassar, para o mesmo logradouro cinco quadros, mantendo ainda:
 
 a) o espaçamento mínimo entre quadros de 1 m (um metro);
-
-b) afastamento lateral mínimo entre conjuntos de 10 m (dez metros);
 
 b) afastamento frontal mínimo entre conjuntos de 15m (quinze metros);
 
@@ -1229,11 +1195,7 @@ c) afastamento frontal mínimo entre conjuntos de 25 m (vinte e cinco metros);
 
 IX - quando instalados perpendicularmente às rodovias, quer em conjunto ou isoladamente, manter entre si o afastamento de 20 m (vinte metros) das vias estaduais e federais;
 
-IX - quando   instalados   perpendicularmente às vias de tráfego, quer em conjunto ou isoladamente, manter entre si o afastamento de 50 m (cinquenta metros) nas vias urbanas de 150 m (cento e cinquenta metros) nas vias Municipais, Estaduais e Federais;
-
 X- quando instalados nas rodovias, distar no mínimo 50 m (cinquenta metros) das áreas de cruzamentos;
-
-X - quando instalados nas rodovias, distar no mínimo 400 m das áreas de cruzamentos;
 
 XI - estar devidamente autorizado pelo proprietário do imóvel;
 
@@ -1242,8 +1204,6 @@ XII - a exibição de publicidade ou propaganda fica condicionada a capina e a r
 XIII - não   prejudicar   a   visibilidade   da   edificação   em cujo terreno esteja localizado;
 
 XIV- não conter material publicitário que contenham informações ou imagens imorais, obscenas, pornográficas, injuriosas, preconceituosas, ilícitas, ilegais ou contrárias à ordem pública, ofensivos a moral ou contenham dizeres desfavoráveis a indivíduos, crenças e instituições.
-
-XIV - manter afastamento   mínimo de   100 m (cem metros) de estações de passageiros, escolas, creches, cemitérios, hospitais, asilos, orfanatos, repartições públicas, vias de tráfego e rotatórias.
 
 **TÍTULO V
 
