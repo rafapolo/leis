@@ -118,7 +118,7 @@ III - a retroatividade, a 1º de janeiro de 2006, do efeito financeiro decorrent
 
 § 4º A partir de 31 de maio de 2007, a gratificação instituída no _caput_ deste artigo poderá ser concedida aos empregados públicos estaduais, quando postos à disposição dos órgãos ou entidades do Poder Executivo Estadual, desde que satisfaçam aos requisitos estabelecidos para sua concessão, cuja eventual percepção dar-se-á, invariavelmente, no órgão ou entidade cessionário.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A gratificação instituída no _caput_ deste artigo poderá ser concedida aos empregados públicos estaduais integrantes do quadro de pessoal da Agência Estadual de Tecnologia da Informação – ATI, desde que satisfaçam aos requisitos estabelecidos para sua concessão, observados os quantitativos fixados em decreto.
 
 Art. 20. Os arts. 70, 71 e 75 da [Lei Complementar n° 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/AppData/Local/), e suas alterações, passam a vigorar com as seguintes modificações:
 
