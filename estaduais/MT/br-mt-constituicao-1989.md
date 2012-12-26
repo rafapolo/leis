@@ -278,6 +278,8 @@ Parágrafo único A organização, a competência e as atribuições das Secreta
 
 Subseção II Da Polícia Civil
 
+Art. 78 A Polícia Judiciária Civil, incumbida das funções de polícia judiciária e da apuração de infrações penais, exceto as militares e ressalvada a competência da União, é dirigida por Delegado de Polícia estável na carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado. Parágrafo único O cargo de Delegado de Polícia integra, para todos os fins, as carreiras jurídicas do Estado.
+
 Art. 79 Lei complementar estabelecerá a organização e o estatuto da Polícia Judiciária Civil, observado: I - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) II - ingresso inicial na carreira por concurso público, sendo: a) de provas e títulos, com exame oral e público dos candidatos, para os cargos de Delegado de Polícia, privativos de bacharéis em Direito, assegurada a participação da Ordem dos Advogados do Brasil em sua realização e observado, nas nomeações, a ordem de classificação; b) de provas ou provas e títulos para os demais cargos; III - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) IV - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) V - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019)
 
 Subseção III Da Polícia Militar
