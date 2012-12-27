@@ -560,13 +560,21 @@ c) compreendam a totalidade do trajeto, no País, desde o estabelecimento indust
 
 Art. 57 [redação anterior não preservada na fonte]
 
-I - [redação anterior não preservada na fonte]
+I - por apresentação extemporânea;
+
+a) R$ 500,00 (quinhentos reais) por mês-calendário ou fração, relativamente às pessoas jurídicas que estiverem em início de atividade ou que sejam imunes ou isentas ou que, na última declaração apresentada, tenham apurado lucro presumido ou pelo Simples Nacional;
+
+b) R$ 1.500,00 (mil e quinhentos reais) por mês-calendário ou fração, relativamente às demais pessoas jurídicas;
 
 II - por não cumprimento à intimação da Secretaria da Receita Federal do Brasil para cumprir obrigação acessória ou para prestar esclarecimentos nos prazos estipulados pela autoridade fiscal: R$ 500,00 (quinhentos reais) por mês-calendário; [(Inciso com redação pela Lei nº 12.873, de 24/10/2013)](http://www2.camara.leg.br/legin/fed/lei/2013/lei-12873-24-outubro-2013-777292-publicacaooriginal-141557-pl.html)
 
+III - por cumprimento de obrigação acessória com informações inexatas, incompletas ou omitidas:
+
 §1º Na hipótese de pessoa jurídica optante pelo Simples Nacional, os valores e o percentual referidos nos incisos II e III deste artigo serão reduzidos em 70% (setenta por cento). [(Parágrafo único transformado em § 1º pela Lei nº 12.766, de 27/12/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12766-27-dezembro-2012-774840-norma-pl.html)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para fins do disposto no inciso I, em relação às pessoas jurídicas que, na última declaração, tenham utilizado mais de uma forma de apuração do lucro, ou tenham realizado algum evento de reorganização societária, deverá ser aplicada a multa de que trata a alínea b do inciso I do caput.
+
+§ 3º A multa prevista no inciso I do caput será reduzida à metade, quando a obrigação acessória for cumprida antes de qualquer procedimento de ofício.
 
 Art. 58. A importação de produtos do capítulo 22 da TIPI, relacionados em ato do Secretário da Receita Federal, quando sujeitos ao selo de controle de que trata o art. 46 da Lei nº 4.502, de 30 de novembro de 1964, será efetuada com observância ao disposto neste artigo, sem prejuízo de outras exigências, inclusive quanto à comercialização do produto, previstas em legislação específica.
 
