@@ -2328,6 +2328,8 @@ VI - previdência privada;
 
 VII - [(VETADO na Lei nº 10.243, de 19/6/2001)](http://www2.camara.leg.br/legin/fed/lei/2001/lei-10243-19-junho-2001-329744-veto-14646-pl.html)
 
+VIII - o valor correspondente ao vale-cultura.
+
 § 3º A habitação e a alimentação fornecidas como salário-utilidade deverão atender aos fins a que se destinam e não poderão exceder, respectivamente, a 25% (vinte e cinco por cento) e 20% (vinte por cento) do salário-contratual.
 
 § 4º Tratando-se de habitação coletiva, o valor do salário-utilidade a ela correspondente será obtido mediante a divisão do justo valor da habitação pelo número de co-ocupantes, vedada, em qualquer hipótese, a utilização da mesma unidade residencial por mais de uma família.
