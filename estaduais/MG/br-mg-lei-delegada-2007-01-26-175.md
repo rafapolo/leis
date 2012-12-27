@@ -638,11 +638,15 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTEI-2 32 GTEI-4 19
 
+V.11.3 - (Revogado)
+
 Dispositivo revogado:
 
 "V.11.3 - FUNÇÕES GRATIFICADAS E REGULAÇÃO DE ASSISTÊNCIA À SAÚDE - FGR
 
 Denominação Quantitativo Jornada de Trabalho FGRCE - Coordenador 8 40 horas semanais FGRMP - Médico Plantonista 21 24 horas semanais FGRES - Especialista 3 24 horas semanais"
+
+V.11.4 - (Revogado)
 
 Dispositivo revogado:
 
