@@ -2522,13 +2522,19 @@ VII - articular e coordenar as políticas de ensino, correição e qualidade da 
 
 VIII - articular, coordenar e consolidar as informações de inteligência no Sistema de Defesa Social;
 
+IX - (Revogado)
+
 Dispositivo revogado:
 
 "IX - elaborar e propor as políticas estaduais sobre drogas, bem como as ações necessárias à sua implantação;"
 
+X - (Revogado)
+
 Dispositivo revogado:
 
 "X - planejar, desenvolver, implantar e coordenar projetos, programas e ações de prevenção do uso de substâncias e produtos psicoativos, visando ao tratamento, à recuperação e à reinserção social do dependente químico;"
+
+XI - (Revogado)
 
 Dispositivo revogado:
 
@@ -2583,6 +2589,8 @@ a) Escola de Formação da Secretaria de Estado de Defesa Social;
 b) Superintendência de Análise Integrada e Avaliação das Informações de Defesa Social; e
 
 c) Superintendência de Integração e Promoção da Qualidade Operacional do Sistema de Defesa Social;
+
+XIII - (Revogado)
 
 Dispositivo revogado:
 
@@ -2654,6 +2662,8 @@ IV - o Conselho Penitenciário Estadual;
 
 V - o Conselho Estadual de Trânsito; e
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - o Conselho Estadual Antidrogas."
@@ -2662,37 +2672,55 @@ VII - o Conselho Estadual de Políticas sobre Drogas."
 
 VIII - o Comitê Estadual para a Prevenção da Tortura e de Outros Tratamentos ou Penas Cruéis,Desumanos ou Degradantes - Cept-MG
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - Para fins de integração do Sistema de Defesa Social, poderão ser criados comitês gestores temáticos, nos termos do regulamento."
+
+§ 2º - (Revogado)
 
 Dispositivo revogado:
 
 "§ 2º - A instalação de unidades descentralizadas do Conselho Penitenciário Estadual será determinada por decreto, atendidos os critérios de oportunidade e necessidade."
 
+§ 3º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 3 º Ao Conselho Estadual de Trânsito compete a coordenação do sistema estadual de trânsito e o julgamento de recursos administrativos, nos termos da legislação em vigor."
+
+§ 4º - (Revogado)
 
 Dispositivo revogado:
 
 "§ 4 º A presidência do Conselho Estadual de Trânsito cabe ao Secretário de Estado de Defesa Social, sendo passível de delegação."
 
+5º - (Revogado)
+
 Dispositivo revogado:
 
 "5º - A Secretaria Executiva do Conselho Estadual Antidrogas será exercida pela Subsecretaria de Política sobre Drogas."
+
+6º - (Revogado)
 
 Dispositivo revogado:
 
 "6º - Ficam transferidos para a Secretaria de Estado de Defesa Social os arquivos, as cargas patrimoniais, a execução dos contratos, convênios, acordos e outras modalidades de ajustes específicos à temática da política antidrogas, celebrados pela Secretaria de Estado de Esportes e da Juventude até a data da publicação desta lei delegada, desde que procedidas as adequações, as ratificações, as renovações ou o apostilamento, quando necessários."
 
+7º - (Revogado)
+
 Dispositivo revogado:
 
 "7º - Compete à Secretaria de Estado de Defesa Social o monitoramento e o acompanhamento da execução e da prestação de contas dos contratos, dos convênios, dos acordos e de outras modalidades de ajustes referidos no §6º."
 
+8º - (Revogado)
+
 Dispositivo revogado:
 
 "8º - Os servidores em exercício em 20 de janeiro de 2011 na Subsecretaria de Políticas Antidrogas da Secretaria de Estado de Esportes e da Juventude poderão ser cedidos, excepcionalmente, à Secretaria de Estado de Defesa Social para exercerem as atribuições dos respectivos cargos de provimento efetivo."
+
+9º - (Revogado)
 
 Dispositivo revogado:
 

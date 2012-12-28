@@ -108,6 +108,8 @@ b) Subsecretaria de Atendimento às Medidas Socioeducativas;
 
 c) Subsecretaria de Inovação e Logística do Sistema de Defesa Social;
 
+d) (Revogado)
+
 Dispositivo revogado:
 
 “d) Subsecretaria de Políticas sobre Drogas;”
