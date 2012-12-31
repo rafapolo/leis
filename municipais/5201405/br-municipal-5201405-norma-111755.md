@@ -424,8 +424,6 @@ Art. 34 – A notificação será feita por edital publicado em jornal local, Di
 
 § 2º. Do lançamento considera-se também regularmente notificado o sujeito passivo com a entrega do carnê ou boleto de pagamento pessoalmente ou por via postal, no seu domicílio, observadas as disposições de Regulamento.
 
-§ 3º. Em nenhuma hipótese o valor do imposto instituído neste Capítulo será inferior a 40 (quarenta) Unidades de Valor Fiscal de Aparecida de Goiânia – UVFA.
-
 Art. 35 – Do lançamento do imposto, quando o sujeito passivo discordar, caberá reclamação, e respectivo pedido de revisão, à autoridade lançadora nos termos deste Código e observadas as disposições de Regulamento.
 
 Subseção II
@@ -1856,8 +1854,6 @@ b) até 30 (trinta) dias, contados da alteração, quando ocorrer mudança de at
 
 Art. 130 – A Taxa de Licença para Localização será devida no ato de licenciamento ou antes do início da atividade e toda vez que se verificar mudança de local do estabelecimento, da atividade ou do ramo da atividade.
 
-Art. 131 – A Taxa de Licença para Localização, quando devida no decorrer do exercício financeiro, será recolhida no início ou alteração da atividade.
-
 Subseção V
 
 Do Alvará de Licença para Localização
@@ -2102,11 +2098,7 @@ Subseção I
 
 Do Sujeito Passivo
 
-Art. 159 – O sujeito passivo da taxa é a pessoa física ou jurídica que realize o transporte de passageiros em veículos automóveis de aluguel no município.
-
 .
-
-Art. 160 – A licença para exploração de veículo de aluguel será exigida uma única vez quando da concessão ou autorização para exploração do serviço.
 
 .
 
@@ -2114,33 +2106,17 @@ Subseção II
 
 Da Incidência
 
-Art. 161 – A taxa incide para o licenciamento e a renovação anual para a exploração de veículos de aluguel nas seguintes modalidades:
-
-I – Táxi.
-
-II – Moto-táxi.
-
-III – Micro-ônibus.
-
-IV – Veículo de transporte escolar.
-
-V – outros veículos que explorem o aluguel em geral para o transporte de passageiros no Município.
-
 .
 
 Subseção III
 
 Da Base de Cálculo e Alíquotas
 
-Art. 162 – Os valores da taxa de licença para a exploração de veículo de aluguel em geral, são previstos na Tabela 7, e subdivisões, do Anexo III, que faz parte integrante e indissociável deste Código.
-
 .
 
 Subseção IV
 
 Da Inscrição
-
-Art. 163 – É obrigatória a inscrição de qualquer veículo que explore o aluguel para o transporte de passageiros no Município, bem como o seu condutor.
 
 .
 
@@ -3482,7 +3458,7 @@ III – em até 36 (trinta e seis) parcelas para débitos superiores a 7.713,00 
 
 “§ 2º. O valor de cada parcela não poderá ser inferior a 20 (vinte) Unidades de Valor Fiscal de Aparecida de Goiânia – UVFA, à data da consolidação e parcelamento do débito, ressalvado os casos previstos neste Código.
 
-§ 2º. O valor de cada parcela não poderá ser inferior a 40 (quarenta) UVFA’s, à data da consolidação e parcelamento do débito, ressalvado os casos previstos neste Código;
+.
 
 § 3º. Para o parcelamento poderão ser consolidados todos os créditos tributários vencidos e não pagos na data do requerimento pertencentes ao mesmo sujeito passivo, observado o que dispõe o artigo 311 deste Código.
 
@@ -3493,8 +3469,6 @@ III – em até 36 (trinta e seis) parcelas para débitos superiores a 7.713,00 
 § 6º Vencidas duas parcelas consecutivas, ou de qualquer das parcelas após 30 (trinta) dias contados da data final do parcelamento considerar-se-á denunciado o acordo do parcelamento.
 
 .
-
-§ 6º. Vencidas duas parcelas consecutivas, considerar-se-á denunciado o acordo do parcelamento, e proceder-se-á à execução da dívida.
 
 § 7º. Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, relativas à moratória.
 
@@ -3507,8 +3481,6 @@ II – poderá o devedor desistir de parcelamento em curso e solicitar o process
 III – é causa de rescisão do parcelamento a não concessão da recuperação judicial de que trata o art. 58 da Lei nº 11.101, de 9 de fevereiro de 2005, bem como a decretação da falência do devedor;
 
 IV – a concessão do parcelamento não implica a liberação dos bens e direitos do devedor ou de seus responsáveis que tenham sido constituídos em garantia dos respectivos créditos.
-
-§ 8º. As condições de parcelamento dos créditos tributários previstos no §1º e §5º deste artigo, aplicam- se ao devedor em recuperação judicial.
 
 Art. 310 – O pedido de parcelamento, formalizado em requerimento, será apreciado e decidido:
 
