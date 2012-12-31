@@ -303,7 +303,11 @@ XII – Ser aprovado no Curso de Formação de Guardas Municipal de caráter eli
 
 XIII – estar em gozo dos direitos políticos;
 
+.
+
 XIV – ser aprovado em avaliação psicológica.
+
+.
 
 Seção IV
 
@@ -330,6 +334,8 @@ IV – Curso de aperfeiçoamento de Inspetores (CAI)
 § 5º – Os integrantes do Grupo operacional “serviço da Guarda Municipal” estão sujeitos ainda a cursos de especialização para o serviço, quando houver justificativa para tanto bem como o estágio de atualização profissional.
 
 § 6º. Considerando o artigo 13, da Lei Federal nº. 10.826/2003 e o artigo 242, da Lei Federal nº. 8.069/1990, somente poderão participar do curso de formação descrito no § 3º, deste mesmo artigo, aqueles que tiverem idade mínima de 18 (dezoito) anos completos até a data de inscrição no referido curso.
+
+.
 
 Art. 25 – As normas segmentais para os diversos cursos a serem ministrados aos Guardas Municipais serão baixadas pelo coordenador da Guarda Municipais de comum acordo com o órgão de desenvolvimento de recursos humanos e submetidas ao Secretario de Administração na Época oportuna.
 
