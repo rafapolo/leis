@@ -703,6 +703,7 @@ IV - criação, estruturação e atribuições dos órgãos da Administração d
 Art. 31 A iniciativa popular será exercida pela apresentação de Projeto de lei à Câmara
 Municipal, do interesse específico do Município, distrito ou bairros, através da manifestação de,
 pelo menos, 0,5% (zero vírgula cinco por cento) do eleitorado respectivo.
+
 § 1º A proposta popular deverá ser articulada, exigindo-se, para recebimento pela Câmara, a
 identificação dos assinantes, mediante indicação do número do respectivo título eleitoral bem
 como a certidão expedida pelo órgão eleitoral competente, contendo a informação do número
