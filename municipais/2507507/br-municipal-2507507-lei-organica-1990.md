@@ -1642,6 +1642,7 @@ Parágrafo único. Quando estes agentes contraírem doenças graves advindas do 
 contato com raios solares e produtos tóxicos ou qualquer outro elemento que comprometa a saúde
 do servidor, mesmo diante da proteção prevista no art. 78, inciso XV, deste diploma, terão direito
 a relocação para o trabalho distante destes agravantes.
+
 CAPÍTULO IV
 DOS ORGANISMOS DE COOPERAÇÃO
 Art. 87 São organismos de cooperação com o Poder Público os Conselhos Municipais, as
