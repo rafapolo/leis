@@ -60,6 +60,8 @@ XVII – decidir a respeito de consultas formuladas por autoridades competentes 
 
 XVIII – aplicar as sanções previstas nesta lei;
 
+XIX - celebrar Termos de Ajustamento de Gestão - TAG. **__**
+
 § 1º No julgamento de contas e na fiscalização que lhe compete, o Tribunal decidirá sobre a legalidade, a legitimidade, a eficiência e a economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções e a renúncia de receitas.
 
 § 2º [redação anterior não preservada na fonte]
@@ -332,9 +334,13 @@ Parágrafo único. Se o Poder competente não efetivar as medidas previstas no _
 
 **Art. 42** Os prazos e a forma de remessa das informações e documentos referentes a atos e contratos de que trata esta seção serão estabelecidos através de provimento do Tribunal de Contas.
 
+**Art. 42-A** O Tribunal de Contas do Estado de Mato Grosso, por intermédio do seu Presidente e dos respectivos Relatores, pode celebrar Termo de Ajustamento de Gestão com a autoridade competente, visando o desfazimento ou saneamento de ato ou negócio jurídico impugnado. **__**
+
 § 1º O Termo de Ajustamento de Gestão pode ser utilizado de forma alternativa ou cumulada às providencias mencionadas no Art. 38 e seguintes desta lei complementar, e por meio das disposições constantes em regulamentação própria.
 
 § 2º O Ministério Público de Contas deverá participar de todas as fases do procedimento administrativo de celebração do TAG.
+
+**Art. 42-B** O documento de formalização de termo de Ajustamento de Gestão deverá conter, no mínimo: **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/47ec2f3c43b80bfd84257aed00570f6e?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20486%2C%20DE%2007%20DE)
 
 I - a identificação precisa da obrigação ajustada e da autoridade responsável pelo seu cumprimento;
 
