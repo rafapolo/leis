@@ -270,6 +270,8 @@ Art. 1º O Estado da Paraíba, com autonomia político-administrativa, é parte 
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
+XXI - erradicar a pobreza e reduzir as desigualdades sociais e regionais.
+
 TÍTULO II
 
 DOS DIREITOS E GARANTIAS FUNDAMENTAIS
