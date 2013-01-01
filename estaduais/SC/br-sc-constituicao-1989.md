@@ -4640,28 +4640,24 @@ VI – concessão de apoio administrativo, técnico e financeiro às entidades
 culturais municipais e privadas, em especial à Academia Catarinense de
 Letras e ao Instituto Histórico e Geográfico de Santa Catarina;
 
-VI
 – Concessão de apoio administrativo, técnico e financeiro às entidades
 culturais estaduais, municipais e privadas, em especial à Academia
 Catarinense de Letras, à Academia Catarinense de Letras e Artes e ao
 Instituto Histórico e Geográfico de Santa Catarina. (Redação do inciso VI, dada pela EC/48, de 2009).
 
-VI
 – concessão de apoio administrativo, técnico e financeiro às entidades
 culturais estaduais, municipais e privadas, em especial à Academia
 Catarinense de Letras, à Academia Catarinense de Letras e Artes, ao
 Instituto Histórico e Geográfico de Santa Catarina, à Orquestra
 Sinfônica de Santa Catarina, à Associação Cultural Cinemateca
+Catarinense e à Federação Catarinense de Teatro;.
 
-VI
 – concessão de apoio administrativo, técnico e financeiro às entidades
 culturais estaduais, municipais e privadas, em especial à Academia
 Catarinense de Letras, à Academia Catarinense de Letras e Artes, ao
 Instituto Histórico e Geográfico de Santa Catarina, à Orquestra
 Sinfônica de Santa Catarina, à Associação Cultural Cinemateca
 Catarinense, à Federação Catarinense de Teatro e ao Instituto Escola do
-
-VI
 
 VII – concessão de incentivos, nos termos da lei, para a produção e difusão
 de bens e valores culturais, como forma de garantir a preservação das
