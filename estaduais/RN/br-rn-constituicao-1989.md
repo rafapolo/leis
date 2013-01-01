@@ -1386,6 +1386,8 @@ III – Corpo de Bombeiros Militar; e
 
 § 11 [redação anterior não preservada na fonte]
 
+Art. 90-A. O Estado aplicará, anualmente, 9,5% (nove inteiros e cinco décimos por cento), no mínimo, da receita corrente orçamentária nos órgãos integrantes do Sistema de Segurança Pública do Estado, podendo estender estes recursos assegurados ao Fundo Penitenciário do Rio Grande do Norte.
+
 TÍTULO V DA TRIBUTAÇÃO E DO ORÇAMENTO
 
 CAPÍTULO I DO SISTEMA TRIBUTÁRIO
