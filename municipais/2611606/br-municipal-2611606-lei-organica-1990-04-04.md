@@ -687,6 +687,7 @@ ou a percepção de vantagens indevidas.
 § 2º Nos casos dos incisos I, II, e VI, a perda do mandato será decidida
 pela Câmara Municipal, por maioria absoluta e voto aberto, mediante
 provocação da Comissão Executiva ou de partido político, assegurada a
+ampla defesa.
 § 3º - Nos casos previstos nos incisos III a V, a perda será declarada pela
 Comissão Executiva da Câmara Municipal, de ofício ou mediante
 provocação de qualquer de seus membros ou de partido político,
