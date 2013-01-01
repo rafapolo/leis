@@ -1038,6 +1038,7 @@ modicidade das tarifas e preços públicos que considerem diferentemente as cond
 econômicas da população.
 § 6º Ao final de cada ano, o Prefeito divulgará o relatório da execução do Programa de Metas, o
 qual será disponibilizado integralmente pelos meios de comunicação previstos neste artigo.
+
 SEÇÃO III
 Da Perda e Extinção do Mandato
 Art. 61 É vedado ao Prefeito assumir outro cargo ou função na Administração Pública direta ou
@@ -2041,9 +2042,11 @@ Poder Público.
 
 § 4º As leis orçamentárias a que se refere este artigo deverão incorporar as prioridades e ações
 estratégicas do Programa de Metas e da lei do Plano Diretor Estratégico.
+
 § 5º As diretrizes do Programa de Metas serão incorporadas ao projeto de lei que visar à
 instituição do plano plurianual dentro do prazo legal definido para a sua apresentação à
 Câmara Municipal.
+
 Art. 123 Os planos e programas municipais de execução plurianual ou anual serão elaborados em
 consonância com o plano plurianual e com as diretrizes orçamentárias, respectivamente, e
 apreciados pela Câmara Municipal.
