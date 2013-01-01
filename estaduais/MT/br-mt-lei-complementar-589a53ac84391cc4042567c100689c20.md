@@ -382,6 +382,8 @@ XV - outras receitas destinadas ao FEMAM.
 
 § 8º Os recursos financeiros arrecadados pelo Fundo Estadual do Meio Ambiente poderão ser aplicados para pagamento de despesas com pessoal e encargos vinculados à atividade finalística da Secretaria de Estado do Meio Ambiente - SEMA. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/2d18a9fc58c216fb84257ae2005ce19b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20481%2C%20DE%2027%20DE)
 
+§ 9º Na forma e valor fixado na Lei de Diretrizes Orçamentária ou Lei Orçamentária Anual aprovada ou sua programação financeira, em cada ano, poderá o recurso financeiro de que trata esta lei ser desvinculado da aplicação nela estatuída. **__**
+
 **Redação anterior,** artigo revogado pela [LC 214/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/635d6837e73434a90425702d0058fc80?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20214%2C%20DE%2023%20DE)
 
 Art. 9º (revogado)

@@ -50,6 +50,8 @@ V - captar recursos para fazer face às despesas de gestão de pessoas, moderniz
 
 § 6º Os recursos do FUNDESP - Fundo de Desenvolvimento de Sistema de Pessoal serão recolhidos na Conta Única do Tesouro Estadual, regida pela Lei Complementar nº 360, de 18 de junho de 2009, e registrados em conta contábil específica, para controle de aplicação nas finalidades previstas nesta lei. **__**
 
+§ 7º Na forma e valor fixado na Lei de Diretrizes Orçamentária ou Lei Orçamentária Anual aprovada ou sua programação financeira, em cada ano, poderá o recurso financeiro de que trata esta lei ser desvinculado da aplicação nela estatuída. **__**
+
 **Art. 2º** O FUNDESP tem como agente financeiro o Banco do Brasil S/A.
 
 **Seção II**
