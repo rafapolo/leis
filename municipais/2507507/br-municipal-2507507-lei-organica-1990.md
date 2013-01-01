@@ -2944,6 +2944,7 @@ jornada de trabalho durante a fase de amamentação, na forma da lei.
 prestadora de serviço e contratada, que gerar criança, pelo prazo de 180 (canto e oitenta) dias a
 partir da protocolização do requerimento, no setor competente, devidamente acompanhado de
 laudo médico, sem prejuízo de seus vencimentos.
+
 § 7º Fica assegurada licença maternidade à servidora pública municipal efetiva, comissionada,
 prestadora de serviço e contratada, que adotar criança com deficiência, pelo prazo de 180
 (cento e oitenta) dias a partir da protocolização do requerimento, no setor competente,
