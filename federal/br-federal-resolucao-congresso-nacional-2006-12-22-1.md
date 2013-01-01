@@ -372,7 +372,47 @@ e) Ministério da Saúde;
 
 f) Ministério da Agricultura.
 
+§ 4º A Comissão de Educação e a Comissão de Cultura criadas por desmembramento da Comissão de Educação e Cultura da Câmara dos Deputados após a entrada em vigência desta Resolução, farão jus, cada colegiado, a 3 (três) emendas de apropriação e a 3 (três) emendas de remanejamento:
+
+I - as áreas temáticas da Comissão de Educação serão:
+
+a) Educação, Cultura, Ciência e Tecnologia e Esporte;
+
+b) Justiça e Defesa;
+
+c) Trabalho, Previdência e Assistência Social;
+
+II - as áreas temáticas da Comissão de Cultura serão:
+
+a) Educação, Cultura, Ciência e Tecnologia e Esporte;
+
+b) Justiça e Defesa;
+
+III - as subáreas temáticas da Comissão de Educação serão:
+
+a) Ministério da Educação;
+
+b) Ministério da Cultura;
+
+c) Ministério da Ciência, Tecnologia e Inovação;
+
+d) Ministério do Esporte;
+
 e) Ministério do Trabalho e Emprego;
+
+f) Ministério da Defesa;
+
+IV - as subáreas temáticas da Comissão de Cultura serão:
+
+a) Ministério da Cultura;
+
+b) Ministério da Educação;
+
+c) Ministério da Ciência, Tecnologia e Inovação;
+
+d) Ministério do Esporte;
+
+e) Ministério da Justiça.
 
 SEÇÃO II
 
