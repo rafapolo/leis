@@ -170,6 +170,8 @@ I - ADMINISTRAÇÃO DIRETA
 
 1.2. Conselho de Governo;
 
+1.3. Conselho Deliberativo Metropolitano da Região do Vale do Rio Cuiabá; **__**
+
 1.4. Vice-Governadoria;
 
 1.5. Casa Civil;
