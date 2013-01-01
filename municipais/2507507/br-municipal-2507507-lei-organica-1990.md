@@ -2952,6 +2952,7 @@ devidamente acompanhado da documentação comprobatória judicial que homologou 
 sem prejuízo de seus vencimentos, cabendo ao Poder Executivo baixar a regulamentação e
 disciplinar sobre os tipos de adoção e deficiência para efeito do pleno exercício do direito
 previsto neste parágrafo.
+
 Art. 221-A O Município protegerá os direitos econômicos, sociais e culturais dos jovens,
 mediante políticas específicas, visando a assegurar-lhes:
 a) formação profissional e garantia de acesso do trabalhador jovem e adolescente à escola;
