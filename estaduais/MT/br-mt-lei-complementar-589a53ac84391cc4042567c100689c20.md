@@ -1132,7 +1132,7 @@ Da áreas de Reserva Legal
 
 § 7º Para averbação da área de reserva legal será exigida a apresentação de imagem da área obtida por sensoreamento remoto, com a identificação da área reservada e suas coordenadas, aprovada pela SEMA. **__**
 
-§ 8º [redação anterior não preservada na fonte]
+§ 8º A averbação da reserva legal não será exigida na hipótese de Plano de Manejo Florestal Sustentável-PMFS, bem como no licenciamento de projetos de florestamento e reflorestamento, devendo a SEMA exigir nestes casos as coordenadas geográficas da propriedade ou posse. **__**
 
 **Redação original**, § 8º acrescentado pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 

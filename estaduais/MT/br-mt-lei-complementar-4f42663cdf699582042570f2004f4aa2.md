@@ -170,7 +170,7 @@ i) garantia das medidas mitigadoras dos impactos ambientais.
 
 **Art. 18** Os planos de manejo serão submetidos à aprovação da SEMA, devendo o pedido ser instruídos com os seguintes documentos, sem prejuízo de outras exigências previstas no regulamento:
 
-I - [redação anterior não preservada na fonte]
+I - Cadastro Ambiental Rural-CAR, ou licença, da propriedade ou posse rural; **__**
 
 **Redação original.**
 
@@ -200,7 +200,7 @@ V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato
 
 § 4º Não será exigido o Estudo de Impacto Ambiental - EIA e Relatório de Impacto Ambiental - RIMA no processo de aprovação do plano de manejo florestal de uso múltiplo.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O Plano de Manejo Florestal aprovado pela SEMA será consignado no Cadastro Ambiental Rural-CAR ou na Licença Ambiental Única correspondente. **__**
 
 **Redação original.**
 
@@ -213,6 +213,8 @@ V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato
 **Redação original.**
 
 **Art. 19** O detentor do plano de manejo deverá apresentar, anualmente, relatório da unidade de produção já explorada, bem como do plano operativo anual da unidade a ser explorada, que será objeto de vistoria e laudo técnico.
+
+§ 1º _(revogado)_ **__**
 
 **Redação original**, § 1º acrescentado pela LC [309/08](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/c8bb3633a95aeb0b042573e20048a3b2?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20309%2C%20D).
 
@@ -403,6 +405,8 @@ I - que utilizem matéria-prima de origem florestal para uso doméstico e/ou ben
 II - que desenvolvam em regime individual ou na célula familiar atividades artesanais com utilização de matéria-prima florestal, previstas no regulamento.
 
 III - pessoas físicas ou jurídicas que plantem, produzam, beneficiam, produtos e/ou subprodutos florestais provenientes de plantios ou reflorestamento, exceto os casos com florestas vinculadas à reposição florestal obrigatória. **_(Acrescentado pela_** [**_LC 312/08_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/24f9d114b6fccc22042574270053db39?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20312%2C%20DE)**_)_**
+
+**Art. 27-A** A desvinculação da floresta plantada será realizada na forma do regulamento. **__**
 
 **CAPÍTULO V**
 
