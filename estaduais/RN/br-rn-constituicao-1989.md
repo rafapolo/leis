@@ -146,7 +146,11 @@ Art. 11. A cidade do Natal é a Capital do Estado.
 
 Art. 12. São símbolos do Estado a bandeira, o brasão de armas e o hino, existentes na data da promulgação desta Constituição.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Municípios podem ter símbolos próprios.
+
+§ 2º A administração pública direta e indireta, de qualquer dos Poderes do Estado e dos Municípios, somente poderão utilizar em peças publicitárias, como marca de Governo, o brasão de armas ou a bandeira oficial, respectivos, e, como slogan, a frase contendo a indicação do Poder, do Estado ou do Município.
+
+§ 3º Fica vedada a fixação de imagem de Chefe de Poder ou Presidente de Órgão nas repartições públicas.
 
 Art. 13. A organização político-administrativa do Estado do Rio Grande do Norte compreende o Estado e seus Municípios, todos autônomos, nos termos da Constituição Federal, desta Constituição e de suas leis orgânicas.
 
