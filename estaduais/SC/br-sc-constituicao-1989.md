@@ -768,13 +768,13 @@ XXI – processar e julgar o Procurador-Geral de Justiça e o Procurador-Geral d
 
 XXII – escolher quatro dentre os sete membros do Tribunal de Contas do Estado;
 
-XXIII – aprovar, previamente, por voto secreto, após argüição pública, a escolha dos:
+XXIII – aprovar, previamente, após argüição pública, a escolha dos:.
 
 a) conselheiro tribunal de contas indicados pelo Governador do Estado;
 
 b) titulares de outros cargos ou funções que a lei determinar;
 
-XXIV – destituir, por deliberação da maioria absoluta e por voto secreto, na forma da lei complementar, o Procurador – Geral de Justiça;
+XXIV – destituir, por deliberação da maioria absoluta, na forma de lei complementar, o Procurador-Geral de Justiça;.
 
 XXV – aprovar, previamente, por maioria absoluta dos Deputados, proposta de empréstimo externo.
 
@@ -850,7 +850,7 @@ VI – que sofrer condenação criminal em sentença transitada em julgado.
 
 § 1º É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro da Assembleia Legislativa ou a percepção de vantagens indevidas.
 
-§ 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Assembleia Legislativa, por voto secreto e maioria absoluta, mediante provocação da Mesa ou de partido político representado na Casa, assegurada ampla defesa.
+§ 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Assembleia Legislativa, por maioria absoluta, mediante provocação da Mesa ou de partido político representado na Casa, assegurada ampla defesa..
 
 § 3º Nos casos previstos nos incisos III a V a perda será declarada pela Mesa da Assembleia, de ofício ou mediante provocação de qualquer de seus membros, ou de partido político representado na Casa, assegurada ampla defesa.
 
@@ -1039,7 +1039,7 @@ Art. 54. Concluída a votação e aprovado o projeto de lei, a Assembleia Legisl
 
 § 3º Decorrido o prazo de quinze dias, o silêncio do Governador do Estado importará em sanção.
 
-§ 4º O veto será apreciado pela Assembleia Legislativa dentro de trinta dias a contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados, em escrutínio secreto.
+§ 4º O veto será apreciado pela Assembleia Legislativa dentro de trinta dias a contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados..
 
 § 5º Se o veto não for mantido, será o projeto enviado ao Governador do Estado para promulgação.
 
@@ -1209,9 +1209,7 @@ Art. 67. Em caso de impedimento do Governador e do Vice-Governador, ou vacância
 
 Art. 68. Vagando os cargos de Governador e Vice-Governador, far-se-á eleição noventa dias depois de aberta a última vaga.
 
-§1º Ocorrendo a vacância nos últimos dois anos do período governamental, a eleição para ambos os cargos será feita trinta dias depois da ultima vaga, pela Assembleia Legislativa, por voto secreto e maioria absoluta.
-
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Ocorrendo a vacância nos últimos dois anos do período governamental, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pela Assembleia Legislativa, por maioria absoluta..
 
 § 2º Se, no primeiro escrutínio, nenhum candidato obtiver essa maioria, a eleição se fará em segundo escrutínio por maioria relativa, considerando-se eleito o mais idoso, no caso de empate.
 
