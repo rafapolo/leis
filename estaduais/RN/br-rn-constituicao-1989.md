@@ -354,7 +354,7 @@ IX – a lei estabelecerá os casos de contratação por tempo determinado para 
 
 X – [redação anterior não preservada na fonte]
 
-XI – [redação anterior não preservada na fonte]
+XI – a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta e indireta, neste último caso observado o disposto no § 9º do art. 37 da Constituição Federal, dos membros de qualquer dos Poderes do Estado, do Ministério Público, do Tribunal de Contas, da Defensoria Pública, dos detentores de mandato eletivo, dos Procuradores Públicos e dos demais agentes políticos, e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste inciso aos subsídios dos Deputados Estaduais;
 
 XII – os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não podem ser superiores aos pagos pelo Poder Executivo;
 
@@ -2353,6 +2353,8 @@ II – a segunda, dentre Membros do Ministério Público junto ao Tribunal de Co
 § 2º Providas as sete (7) vagas que se abrirem no Tribunal de Contas do Estado, a partir da vigência da Constituição Estadual, as vagas que se derem em seguida serão providas ou pela Assembleia Legislativa, ou pelo Governador do Estado, conforme tenha sido investido o Conselheiro a ser substituído.
 
 Art. 31. Não serão computados, para efeito dos limites remuneratórios de que trata o art. 26, inciso XI, da Constituição Estadual, valores recebidos a título de indenização prevista em lei, nos termos do art. 37, § 11, da Constituição Federal, o abono
+
+de permanência de que trata o art. 40, § 19, da Constituição Federal, bem como o adicional por tempo de serviço e outras vantagens pessoais percebidos até 31 de dezembro de 2003, data da publicação da Emenda à Constituição Federal nº 41, de 19 de dezembro de 2003, que compunham a remuneração ou integravam o cálculo de aposentadoria ou pensão do ocupante de cargo, função e emprego público da Administração Direta e Indireta, observado, neste último caso, o disposto no § 9º do art. 37 da Constituição Federal, do membro de qualquer dos Poderes do Estado, do Ministério Público, do Tribunal de Contas, da Defensoria Pública, do Procurador Público, dos demais agentes políticos e dos beneficiários de proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não. (Dispositivo declarado inconstitucional pelo Supremo Tribunal Federal em controle concentrado de constitucionalidade – Vide ADI 5087)
 
 Natal, 03 de outubro de 1989.
 
