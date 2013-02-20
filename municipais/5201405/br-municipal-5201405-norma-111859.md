@@ -18,7 +18,7 @@ Art. 3° - Cargo público é o conjunto de atribuições e responsabilidades con
 
 Parágrafo único – Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei.
 
-Parágrafo único - Os cargos, empregos ou funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei.
+.
 
 Art. 4° - Os cargos de provimento efetivo da administração pública municipal direta serão organizados em carreiras.
 
@@ -42,7 +42,7 @@ DISPOSIÇÕES GERAIS
 
 Art. 8º. São requisitos básicos para ingresso no serviço público do Município, ressalvada a disciplina legal específica para a admissão de estrangeiros:
 
-Art. 8° - São requisitos básicos para ingresso no serviço público do Município:
+.
 
 I - a nacionalidade brasileira;
 
