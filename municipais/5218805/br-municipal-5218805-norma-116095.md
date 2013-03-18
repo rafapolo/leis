@@ -6606,6 +6606,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Serviços | 30 | (Revogado)
 | Fiscal de Posturas | 30 |
 | Fiscal de Posturas (I) | 15 40 |
+| Fiscal de Posturas (II) | 15 40 |
 | Fiscal de Edificações e Loteamento | 10 |
 | Fiscal de Edificações e Loteamento (I) [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | 0515 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
