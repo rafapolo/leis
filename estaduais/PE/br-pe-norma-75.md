@@ -32,6 +32,12 @@ II - a compensação do ICMS devido com valores recolhidos a título de tributo 
 
 § 4º Não se inclui nos serviços relacionados no § 1º aquele concernente à assinatura de serviço de voz sem a inclusão de minutos.
 
+§ 5º Relativamente aos serviços de valor adicionado e disponibilização ou locação de equipamentos, citados no § 1º, alternativamente ao disposto no _caput_, deve-se observar:
+
+I - o contribuinte pode efetuar, até 15 de março de 2013, o recolhimento do ICMS sobre eles incidente, referente aos fatos geradores ocorridos até 31 de dezembro de 2012, sem os benefícios de que trata a presente Lei, com todos os acréscimos legais cabíveis; e
+
+II - efetuado o recolhimento de que trata o inciso I, a contestação promovida pelo contribuinte, administrativa ou judicialmente, relativamente aos fatos geradores que ocorrerem a partir de 1º de janeiro de 2013, acerca da incidência do ICMS sobre os referidos serviços, não configurará infração ao disposto no art. 2º.
+
 Art. 2º A aplicação do disposto nesta Lei Complementar fica condicionada:
 
 I - a que o contribuinte beneficiado não questione a incidência do ICMS sobre as prestações de serviço indicadas no § 1º do art. 1º, judicial ou administrativamente, e que desista formalmente de ações judiciais e recursos administrativos de sua iniciativa contra a Fazenda Pública, porventura existentes, que visem ao afastamento da cobrança do ICMS sobre os mencionados serviços;
@@ -42,7 +48,7 @@ III - a que o imposto devido, calculado na forma desta Lei Complementar, seja in
 
 Parágrafo único. O descumprimento do disposto neste artigo implica imediato cancelamento dos benefícios fiscais concedidos por esta Lei Complementar, restaurando-se integralmente o débito fiscal objeto do benefício.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Para efeito de fruição dos benefícios previstos no art. 1º, a empresa beneficiária deverá efetuar solicitação à Diretoria Geral de Planejamento da Ação Fiscal - DPC, da Secretaria da Fazenda - SEFAZ, instruída com a declaração de que aceita e se submete às exigências desta Lei Complementar, bem como renuncia a qualquer questionamento administrativo ou judicial sobre a incidência do ICMS nas prestações de serviços mencionadas no referido art. 1º, sob pena de perda dos benefícios outorgados, ressalvado o disposto no inciso II do § 5º do citado artigo.
 
 Art. 4º A aplicação do disposto nesta Lei Complementar, nos termos do Convênio ICMS 81/2011, não confere ao sujeito passivo direito à restituição ou à compensação de valores recolhidos até a data da respectiva publicação.
 
