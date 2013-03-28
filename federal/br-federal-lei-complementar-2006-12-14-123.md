@@ -46,7 +46,7 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 
 § 4º Os Comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução.
 
-§ 5º O Fórum referido no inciso II do caput deste artigo, que tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, será presidido e coordenado pelo Ministério do Desenvolvimento, Indústria e Comércio Exterior.
+§ 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República.
 
 § 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
 
@@ -1662,9 +1662,9 @@ CAPÍTULO XIII
 
 DO APOIO E DA REPRESENTAÇÃO
 
-Art. 76. Para o cumprimento do disposto nesta Lei Complementar, bem como para desenvolver e acompanhar políticas públicas voltadas às microempresas e empresas de pequeno porte, o poder público, em consonância com o Fórum Permanente das Microempresas e Empresas de Pequeno Porte, sob a coordenação do Ministério do Desenvolvimento, Indústria e Comércio Exterior, deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor.
+Art. 76. Para o cumprimento do disposto nesta Lei Complementar, bem como para desenvolver e acompanhar políticas públicas voltadas às microempresas e empresas de pequeno porte, o poder público, em consonância com o Fórum Permanente das Microempresas e Empresas de Pequeno Porte, sob a coordenação da Secretaria da Micro e Pequena Empresa da Presidência da República, deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor.
 
-Parágrafo único. O Ministério do Desenvolvimento, Indústria e Comércio Exterior coordenará com as entidades representativas das microempresas e empresas de pequeno porte a implementação dos fóruns regionais nas unidades da federação.
+Parágrafo único. A Secretaria da Micro e Pequena Empresa da Presidência da República coordenará com as entidades representativas das microempresas e empresas de pequeno porte a implementação dos fóruns regionais nas unidades da federação.
 
 CAPÍTULO XIV
 
@@ -1804,7 +1804,7 @@ II - haver concluído, com aproveitamento, curso de qualificação básica para 
 
 III - haver concluído o ensino fundamental.
 
-§ 3º O Ministério do Desenvolvimento, Indústria e Comércio Exterior, juntamente com as entidades municipalistas e de apoio e representação empresarial, prestarão suporte aos referidos agentes na forma de capacitação, estudos e pesquisas, publicações, promoção de intercâmbio de informações e experiências.
+§ 3º A Secretaria da Micro e Pequena Empresa da Presidência da República juntamente com as entidades municipalistas e de apoio e representação empresarial prestarão suporte aos referidos agentes na forma de capacitação, estudos e pesquisas, publicações, promoção de intercâmbio de informações e experiências.
 
 Art. 86. As matérias tratadas nesta Lei Complementar que não sejam reservadas constitucionalmente a lei complementar poderão ser objeto de alteração por lei ordinária.
 
