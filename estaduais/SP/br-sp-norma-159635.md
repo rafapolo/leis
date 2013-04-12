@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 1.117, DE 27 DE MAIO DE 2010
 
-### _Dispõe sobre a concessão do Adicional de Local de Exercício - ALE aos policiais militares reformados e policiais civis aposentados em decorrência de invalidez permanente, nas condições que especifica_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a concessão do Adicional de Local de Exercício - ALE aos policiais militares reformados e policiais civis aposentados em decorrência de invalidez permanente, nas condições que especifica_
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
