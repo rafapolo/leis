@@ -6,6 +6,8 @@ Altera as Leis nº 12.096, de 24 de novembro de 2009, para autorizar a concessã
 
 A PRESIDENTA DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
+Art. 1º (Revogado)
+
 Art. 2º A Lei nº 6.704, de 26 de outubro de 1979, passa a vigorar com as seguintes alterações:
 
 "Art. 1º....................................................................................
