@@ -1912,6 +1912,8 @@ Art. 391. Não constitui justo motivo para a rescisão do contrato de trabalho d
 
 Parágrafo único. Não serão permitidos em regulamentos de qualquer natureza, contratos coletivos ou individuais de trabalho, restrições ao direito da mulher ao seu emprego, por motivo de casamento ou de gravidez.
 
+Art. 391-A. A confirmação do estado de gravidez advindo no curso do contrato de trabalho, ainda que durante o prazo do aviso prévio trabalhado ou indenizado, garante à empregada gestante a estabilidade provisória prevista na alínea b do inciso II do art. 10 do Ato das Disposições Constitucionais Transitórias.
+
 Art. 392. A empregada gestante tem direito à licença-maternidade de 120 (cento e vinte) dias, sem prejuízo do emprego e do salário.
 
 § 1º A empregada deve, mediante atestado médico, notificar o seu empregador da data do início do afastamento do emprego, que poderá ocorrer entre o 28º (vigésimo oitavo) dia antes do parto e ocorrência deste.
