@@ -589,7 +589,6 @@ Diretora e constituir suas comissões;
 II - elaborar e
 votar o seu Regimento Interno;
 
-III - dispor sobre sua organização, funcionamento,
 polícia, criação, transformação ou extinção de cargos, empregos e funções dos
 seus serviços, fixação da respectiva remuneração, observados os princípios
 estabelecidos na lei de diretrizes orçamentárias;
@@ -632,11 +631,9 @@ VII - B - julgar as contas do
 VIII - dar posse ao Governador e ao Vice-Governador do Estado,
 conhecer-lhes da renúncia e apreciar os seus pedidos de licença;
 
-IX - fixar,
 para cada exercício financeiro, a remuneração do Governador, do Vice-Governador
 e dos Secretários do Estado;
 
-IX -
 fixar a remuneração do Governador, do Vice-Governador e dos Secretários de
 Estado; (Redação
 alterada pelo art. 1º da Emenda Constitucional
@@ -659,11 +656,9 @@ instauração de processos contra o Governador e o Vice-Governador, relativos a
 crime de responsabilidade, ou contra os Secretários de Estado, nos crimes
 conexos aos do Chefe do Poder Executivo;
 
-XIII - deliberar, por maioria absoluta em reunião e
 escrutínio secretos, sobre a exoneração do Procurador-Geral da Justiça, antes
 do término do seu mandato, na forma prevista em lei complementar;
 
-XIII
 - deliberar, por maioria absoluta, em reunião e escrutínio secreto, sobre a
 exoneração do Procurador-Geral da Justiça, antes do término do seu mandato, nos
 seguintes casos: (Redação alterada
@@ -675,13 +670,11 @@ XIII
 Justiça, antes do término de seu mandato, na forma prevista em Lei
 Complementar; (
 
-a)
 por proposta do Colégio de Procuradores da Justiça, conforme Lei Complementar;
 
 a)
 (SUPRIMIDA)
 
-b) por
 proposta subscrita por um terço dos membros da Assembléia Legislativa"
 
 b)
@@ -691,14 +684,12 @@ XIV - autorizar o
 Governador do Estado e o Vice-Governador, quando no exercício do cargo de
 Governador, a se ausentarem do Estado por mais de quinze dias;
 
-XV - aprovar ou suspender, por votação secreta, a
 intervenção nos Municípios, salvo quando decorrente de decisão judicial;
 
 XV - aprovar,
 ou suspender a intervenção nos Municípios, salvo quando decorrente da decisão
 judicial;
 
-XVI - aprovar, por maioria absoluta e escrutínio
 secreto, a escolha dos Conselheiros do Tribunal de Contas do Estado;
 
 XVI - aprovar,
@@ -710,7 +701,6 @@ por deliberação da maioria absoluta, intervenção federal para assegurar o
 cumprimento da Constituição da República e desta Constituição, bem como para
 assegurar o livre exercício de suas atribuições;
 
-XVIII - apreciar,
 em escrutínio secreto e por maioria absoluta, os vetos apostos pelo Governador;
 
 XVIII -
@@ -743,7 +733,6 @@ XXV - autorizar referendo e convocar plebiscito;
 
 XXVI - propor ação de inconstitucionalidade pela Mesa Diretora;
 
-XXVII - aprovar,
 por voto secreto e maioria absoluta, a nomeação do Administrador-Geral do
 Distrito Estadual de Fernando de Noronha;
 
@@ -756,7 +745,6 @@ terços dos seus membros;
 
 XXIX - receber renúncia de Deputado;
 
-XXX - declarar a perda de mandato de Deputado por
 voto da maioria absoluta de seus membros;
 
 XXX - declarar
@@ -4323,6 +4311,7 @@ art. 37, XI da Constituição da República Federativa do Brasil.
 estadual ou municipal poderá estabelecer a relação entre a maior e a menor
 remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no
 art. 37, XI, e § 12, da Constituição Federal, bem como o art. 97, § 6º, desta
+Constituição.
 
 § 6º Os Poderes
 do Estado e dos Municípios publicarão, anualmente, os valores do subsídio e da
@@ -6803,7 +6792,6 @@ tempo de contribuição diferenciados para aposentadoria de servidores cujas
 atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e
 biológicos prejudiciais à saúde, ou associação desses agentes, vedada a
 
-§ 5º Os
 requisitos de idade e de tempo de contribuição reduzidos em cinco anos, em
 relação ao disposto no § 1º, III, a, para o professor que comprove
 exclusivamente tempo de efetivo exercício das funções de magistério na educação
@@ -6818,7 +6806,6 @@ leis complementares do Estado e dos Municípios. (Redação
 alterada pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-§ 6º
 Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da
 Constituição, é vedada a percepção de mais de uma aposentadoria à conta do
 regime de previdência previsto neste artigo.
@@ -6839,7 +6826,6 @@ de pensão por morte será concedido nos termos de leis do Estado e dos
 Municípios, as quais tratarão de forma diferenciada a hipótese de morte dos
 servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou
 
-§ 7º
 Observado o disposto no art. 37, XI, os proventos de aposentadoria e as pensões
 serão revistos na mesma proporção e na mesma data, sempre que se modificar a
 remuneração dos servidores em atividade, sendo também estendidos aos
@@ -6849,7 +6835,6 @@ transformação ou reclassificação do cargo ou função em que se deu a
 aposentadoria ou que serviu de referência para a concessão da pensão, na forma
 da lei.
 
-§ 7º
 Observado o disposto no art. 37, XI, e § 12, da Constituição Federal, bem como
 o art. 97, § 6º, desta Constituição, os proventos de aposentadoria e as pensões
 serão revistos na mesma proporção e na mesma data, sempre que se modificar a
@@ -6858,6 +6843,7 @@ aposentados e aos pensionistas quaisquer benefícios ou vantagens posteriormente
 concedidos aos servidores em atividade, inclusive quando decorrentes da
 transformação ou reclassificação do cargo ou função em que se deu a
 aposentadoria ou que serviu de referência para a concessão da pensão, na forma
+da lei.
 
 § 7º É
 assegurado o reajustamento dos benefícios para preservar-lhes, em caráter
@@ -6870,7 +6856,6 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 do art. 40 da Constituição Federal com redação dada pela Emenda Constitucional
 nº 41, de 19 de dezembro de 2003.)
 
-§ 8º O tempo
 de contribuição federal, estadual ou municipal será contado para efeito de
 aposentadoria e o tempo de serviço correspondente para efeito de
 disponibilidade. (Acrescido
@@ -6888,7 +6873,6 @@ fictício. (Acrescido
 pelo art. 1º da Emenda Constitucional n˚ 16,
 de 4 de junho de 1999.)
 
-§ 10.
 Aplica-se o limite fixado no art. 37, XI, da Constituição da República à soma
 total dos proventos de inatividade, inclusive quando decorrentes da acumulação
 de cargos ou empregos públicos, bem como de outras atividades sujeitas a
@@ -6897,7 +6881,6 @@ resultante da adição de proventos de inatividade com remuneração de cargo
 acumulável na forma desta Constituição, cargo em comissão declarado em lei de
 livre nomeação e exoneração, e de cargo eletivo.
 
-§ 10.
 Aplica-se o disposto no art. 37, XI, e § 12, da Constituição Federal, bem como
 no art. 97, § 6º, desta Constituição, à soma total dos proventos de
 inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos
@@ -6919,7 +6902,6 @@ e exoneração, e de cargo eletivo. (Redação alterada
 pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-§ 11. Além
 do disposto neste artigo, o regime de previdência dos servidores públicos
 titulares de cargo efetivo observará, no que couber, os requisitos e critérios
 fixados para o regime de previdência social.
@@ -6928,7 +6910,6 @@ fixados para o regime de previdência social.
 disposto neste artigo, serão observados, em regime próprio de previdência
 social, no que couber, os requisitos e critérios fixados para o Regime Geral de
 
-§ 12. Ao
 servidor ocupante, exclusivamente, de cargo em comissão declarado em lei de
 livre nomeação e exoneração bem como de outro cargo temporário ou de emprego
 público, aplica-se o regime de previdência social. (Acrescido
@@ -6939,7 +6920,6 @@ de 4 de junho de 1999.)
 ao agente público ocupante, exclusivamente, de cargo em comissão declarado em
 lei de livre nomeação e exoneração, de outro cargo temporário, inclusive
 
-§ 13. O
 Estado e os Municípios, desde que instituam regime de previdência complementar
 para os seus respectivos servidores titulares de cargo efetivo, poderão fixar,
 para o valor das aposentadorias e pensões a serem concedidas pelo regime de que
@@ -6953,7 +6933,6 @@ Executivo, regime de previdência complementar para servidores públicos
 ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime
 Geral de Previdência Social para o valor das aposentadorias e das pensões em
 
-§ 14.
 Observado o disposto no art. 202, da Constituição da República, lei
 complementar disporá sobre a instituição de regime de previdência complementar
 dos Estados e Municípios, para atender aos seus respectivos servidores
@@ -8524,7 +8503,6 @@ organização e o funcionamento da Procuradoria Geral do Estado.
 
 Art. 13. (REVOGADO)
 
-Art. 14.
 Os atuais cargos efetivos de Procurador da Fazenda Estadual, de Procurador
 Fiscal do Estado, de Consultor Geral, de Consultor Jurídico do Estado, de
 Consultor Jurídico Tributário, e de Procurador, de Subprocurador e de Consultor
