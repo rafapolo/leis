@@ -48,61 +48,15 @@ Art. 4º Compete aos loteamentos fechados as seguintes restrições e índices u
 
 I – nas áreas declaradas como Zona de Expansão Urbana, implementadas ou não com equipamentos urbanísticos, podem ser permitidos loteamentos fechados, com lote mínimo de 360 m2 (trezentos e sessenta metros quadrados), não podendo um novo empreendimento ser instalado nas proximidades de outro dessa mesma natureza, caso comprometa a mobilidade urbana, o que pode ser comprovado a partir de análise a ser procedida nos termos do art. 30 desta Lei;
 
-I - nas áreas declaradas como Zona de Expansão Urbana, implementadas ou não com equipamentos urbanísticos, podem ser permitidos loteamentos fechados, com lote mínimo de (trezentos e sessenta metros quadrados), sendo que um novo empreendimento não pode ser instalado em raio inferior a 500 (quinhentos) metros de distância de outro existente;
-
 II - o empreendimento referido neste artigo se caracteriza pela adoção de acessos privativos e de muros delimitadores ou outro sistema de vedação admitido pela autoridade municipal, que o se separem da malha viária urbana ou da área adjacente, sendo-lhe permitido controlar a entrada de pessoas, a critério de sua administração, salvo de servidores municipais, estaduais ou federais, no exercício de suas funções públicas;
 
 III - os muros ou fechamentos voltados diretamente para as vias públicas deverão contar com uma faixa destinada à cobertura vegetal com largura mínima de 2m (dois metros) entre o passeio e o muro, que não será computada como parte da área verde exigida para o empreendimento, exceto se a referida faixa contar com largura mínima de 4m (quatro metros) ao longo de todas as vias, hipótese em que será integralmente computada como parte da área verde exigida.
 
-III - os muros ou fechamentos voltados diretamente para as vias públicas deverão contar com uma faixa destinada à área verde com largura mínima de (dois metros) entre o passeio e o muro, a qual poderá ser computada como parte do total exigido para o loteamento;
-
-V - as áreas institucionais, além de serem doadas ao Município, deverão ficar situadas fora dos limites da área privativa;
-
 IV - as áreas institucionais, no percentual mínimo de 7%, além de serem doadas ao Município, deverão ser situadas fora dos limites da área privativa, podendo se localizar em área não contígua ao loteamento ou, para atender ao interesse público, serem substituídas por obras a serem construídas pelo empreendedor em terrenos públicos, segundo as regras estabelecidas nos §§ 2º e 3º deste artigo;
-
-IV - as áreas institucionais, além de serem doadas ao Município, deverão ficar situadas fora dos limites da área privativa;
-
-IV - as áreas institucionais, além de serem doadas ao Município, deverão ser situadas fora dos limites da área privativa, podendo se localizar em área não contígua ao loteamento ou, para atender ao interesse público, serem substituídas por obras a serem construídas pelo empreendedor em terrenos públicos, segundo as regras estabelecidas nos §§ 1º e 2º deste artigo.
-
-VI - as áreas verdes, que correspondem a 10% (dez por cento) da área do empreendimento, serão divididas em duas, sendo que 50% (cinquenta por cento) deverão ficar situadas dentro dos limites da área privativa e 50% (cinquenta por cento) fora;
 
 V - as áreas verdes, que correspondem a 10% (dez por cento) da área do empreendimento, serão divididas em duas, sendo que 50% (cinquenta por cento) deverão ficar situadas dentro dos limites da área privativa e 50% (cinquenta por cento) fora;
 
-VII - os fundos de vale e cursos d’água que estejam na área do loteamento em aprovação, não poderão ser loteados e deverão ficar excluídos do processo de parcelamento, devendo ser consideradas áreas de preservação;
-
 VI - os fundos de vale e cursos d’água que estejam na área do loteamento em aprovação, não poderão ser loteados e deverão ficar excluídos do processo de parcelamento, devendo ser consideradas áreas de preservação;
-
-VII - Os projetos das vias de circulação de loteamento deverão obedecer às dimensões mínimas estabelecidas na tabela abaixo:
-
-Extensão
-
-Largura total(metros)
-
-Passeio esq.(metros)
-
-Pista (metros)
-
-Passeio dir.(metros)
-
-50 m a 800 m
-
-12,00
-
-2,00
-
-8,00
-
-2,00
-
-&gt;800 m
-
-15,00
-
-2,50
-
-10,00
-
-2,50
 
 VII - Os projetos das vias de circulação de loteamento deverão obedecer às dimensões mínimas estabelecidas na tabela abaixo:
 
@@ -123,24 +77,6 @@ Passeio dir. (metros)
 8,00
 
 2,50
-
-1\. Ruas
-
-Largura total (metros)
-
-Passeio esq. (metros)
-
-Pista (metros)
-
-Passeio dir. (metros)
-
-14,00
-
-3,00
-
-8,00
-
-3,00
 
 2\. Avenidas
 
@@ -168,91 +104,31 @@ Passeio dir. (metros)
 
 3,00
 
-2\. Avenidas
-
-Largura total (metros)
-
-Passeio esq. (metros)
-
-Pistas (metros)
-
-Canteiro central (metros)
-
-Passeio dir. (metros)
-
-28,50
-
-6,50
-
-8,50
-
-2,00
-
-3,00
-
 VIII - as vias de circulação quando destinadas exclusivamente a pedestres, deverão ter largura mínima de (cinco metros);
 
 IX - todas as vias públicas constantes do loteamento fechado, antes de serem objeto da concessão a que se refere o inciso XIV deste artigo, deverão ser construídas pelo proprietário recebendo, no mínimo, redes de distribuição de energia elétrica e iluminação pública, que nas avenidas deverá ser subterrânea; de drenagem de águas pluviais (captação e lançamento); de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venham lhe substituir; de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico; pavimentação asfáltica; meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos esses serviços especificados tecnicamente em regulamento, através de decreto do Poder Executivo;
 
-IX - as ruas sem saída não poderão ultrapassar 100,00m (cem metros) de comprimento devendo obrigatoriamente, ter no seu final, bolsão de retorno com diâmetro mínimo inscrito de 12,00m (doze metros);
-
-IX - todas as vias públicas constantes do loteamento fechado, antes de serem objeto da concessão a que se refere o inciso XII deste artigo, deverão ser construídas pelo proprietário recebendo, no mínimo, redes de distribuição de energia elétrica e iluminação pública, que nas avenidas deverá ser subterrânea; de drenagem de águas pluviais (captação e lançamento); de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venham lhe substituir; de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico; pavimentação asfáltica; meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos esses serviços especificados tecnicamente em regulamento, através de decreto do Poder Executivo.
-
 X - a rampa máxima da pista de rolamento será 10% (dez por cento) e, a critério do Município a declividade poderá ser aumentada, conforme estudos realizados através do órgão competente;
-
-IX - todas as vias públicas constantes do loteamento fechado, antes de serem objeto da concessão a que se refere o inciso XII deste artigo, deverão ser construídas pelo proprietário recebendo, no mínimo, redes de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venham lhe substituir, de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico; pavimentação asfáltica; meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos esses serviços especificados tecnicamente em regulamento, através de decreto do Poder Executivo;
 
 XI - as ruas sem saída não poderão ultrapassar 100,00m (cem metros) de comprimento devendo, obrigatoriamente, ter, no seu final, bolsão de retorno com diâmetro mínimo inscrito de 12,00m (doze metros);
 
-XI - todas as vias públicas constantes do loteamento fechado, antes de serem objeto da concessão a que se refere o inciso XII deste artigo, deverão ser construídas pelo proprietário recebendo, no mínimo, redes de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venham lhe substituir, de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico; pavimentação asfáltica; meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos esses serviços especificados tecnicamente em regulamento, através de decreto do Poder Executivo;
-
-X - nas vias pavimentadas dos novos loteamentos, a sinalização vertical e horizontal será executada às expensas dos respectivos empreendedores do parcelamento do solo, a partir de projeto previamente aprovado pela Superintendência Municipal de Trânsito;
-
 XII - nas vias pavimentadas dos novos loteamentos, a sinalização vertical e horizontal será executada às expensas dos respectivos empreendedores do parcelamento do solo, a partir de projeto previamente aprovado pela Superintendência Municipal de Trânsito;
-
-XI – os loteamentos fechados situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), fora dos limites da área delimitada por muro ou outro tipo de tapagem admitido pelo Poder Executivo, porém, integrando o percentual de área destinada a vias públicas exigido por lei;
 
 XIII – os loteamentos fechados situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), fora dos limites da área delimitada por muro ou outro tipo de tapagem admitido pelo Poder Executivo, porém, integrando o percentual de área destinada a vias públicas exigido por lei;
 
-XII - nos loteamentos fechados, as vias internas e as áreas de uso comum serão incorporadas ao domínio público, recaindo sobre elas concessão especial de uso em favor de seus moradores, salvo nas áreas institucionais e 50% (cinquenta por cento) das áreas verdes;
-
 XIV - nos loteamentos fechados, as vias internas e as áreas de uso comum serão incorporadas ao domínio público, recaindo sobre elas concessão especial de uso em favor de seus moradores, salvo nas áreas institucionais e 50% (cinquenta por cento) das áreas verdes;
-
-XIII - as edificações de sedes de clube, sanitários, vestiários e piscinas deverão ser construídas em área específica, ficando vedado o uso de área verde para tal fim.
 
 XV - as edificações de sedes de clube, sanitários, vestiários e piscinas deverão ser construídas em área específica, ficando vedado o uso de área verde para tal fim.
 
-Parágrafo único. A rede de distribuição de energia elétrica subterrânea de que trata o inciso IX, e demais serviços públicos, poderá ser executada, se necessário, sob a faixa a que se refere o inciso III, deste artigo, desde que não desvirtue o seu propósito, o que será objeto de análise quando da aprovação do projeto.
-
 §1º A rede de distribuição de energia elétrica subterrânea de que trata o inciso IX, e demais serviços públicos, poderá ser executada, se necessário, sob a faixa a que se refere o inciso III, deste artigo, desde que não desvirtue o seu propósito, o que será objeto de análise quando da aprovação do projeto.
-
-§ 1º A localização de área institucional não contígua à gleba loteada poderá ser aceita desde que:
-
-I - seja apresentada proposta pelo empreendedor, acompanhada de desenhos, memoriais descritivos, certidão negativa de tributos incidentes sobre o imóvel e certidão atualizada, expedida pelo Cartório de Registro de Imóveis local, que sirva à comprovação da propriedade, que deve ser do empreendedor, bem como a comprovação da inexistência de ônus;
-
-II - seja comprovada a conveniência e interesse público, através de relatório emitido pelo órgão municipal responsável pelo desenvolvimento urbano, aprovado, em última instância, pelo Chefe do Poder Executivo Municipal;
-
-III - seja comprovada a equivalência de valores entre o imóvel que seria destinado à área institucional, se contíguo à gleba a ser loteada e ainda que fora dela, com o imóvel destinado ao mesmo fim, não contíguo à gleba, observadas as disposições do art. 60, inciso II da Lei n. 3.633/98, que dispõe sobre o parcelamento do solo urbano;
-
-IV - apresentação de garantia real, em valor correspondente à do imóvel que será destinado à área institucional, cuja escritura e respectivo registro no cartório competente deverá ocorrer no prazo de até 60 (sessenta) dias, a contar da data de aprovação do plano de loteamento;
-
-V - o empreendedor arque com os custos decorrentes de custas e emolumentos notariais e de registro imobiliário de todos os procedimentos necessários ao cumprimento desta lei.
 
 § 2º A localização de área institucional não contígua à gleba loteada poderá ser aceita desde que:
 
-§ 2º A substituição da área institucional por execução de obra pública pelo empreendedor poderá ocorrer desde que:
-
 I - seja apresentada proposta pelo empreendedor, acompanhada de desenhos, memoriais descritivos, certidão negativa de tributos incidentes sobre o imóvel e certidão atualizada, expedida pelo Cartório de Registro de Imóveis local, que sirva à comprovação da propriedade, que deve ser do empreendedor, bem como a comprovação da inexistência de ônus;
-
-I - o órgão municipal responsável pelo desenvolvimento urbano comprove a conveniência e interesse público, indicando o imóvel público onde deverá ser edificada a obra, fornecendo ao empreendedor o respectivo projeto, cuja execução ocorrerá às expensas deste, sendo fiscalizado pelo mesmo órgão municipal;
 
 II - seja comprovada a conveniência e interesse público, através de relatório emitido pelo órgão municipal responsável pelo desenvolvimento urbano, aprovado, em última instância, pelo Chefe do Poder Executivo Municipal;
 
-II - o empreendedor apresente garantia real representada por imóveis cuja avaliação coincida com o valor da obra a ser executada, liberada somente após a conclusão desta;
-
 III - seja comprovada a equivalência de valores entre o imóvel que seria destinado à área institucional, se contíguo à gleba a ser loteada e ainda que fora dela, com o imóvel destinado ao mesmo fim, não contíguo à gleba, observadas as disposições do art. 6º, inciso II da Lei n. 3.633/98, que dispõe sobre o parcelamento do solo urbano;
-
-III - o empreendedor arque com os custos excedentes em razão da execução da obra, caso não consiga executá-la nos valores a que se refere o inciso anterior.
 
 IV - apresentação de garantia real, em valor correspondente à do imóvel que será destinado à área institucional, cuja escritura e respectivo registro no cartório competente deverá ocorrer no prazo de até 60 (sessenta) dias, a contar da data de aprovação do plano de loteamento;
 
