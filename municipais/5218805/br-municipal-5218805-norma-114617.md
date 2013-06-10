@@ -168,11 +168,7 @@ I - só poderão ser loteadas áreas com acesso direto à via pública em boas c
 
 II - o proprietário cederá ao Município, sem ônus para este, uma porcentagem de no mínimo 35% (trinta e cinco por cento) da área a lotear, sendo 15% (quinze por cento) destinado à implantação de equipamentos urbanos e área verde, cujas localizações serão aprovadas pelo setor competente do Município, dos quais, 5% (cinco por cento), no mínimo, destinados à implantação de área verde e 7% (sete por cento), no mínimo, destinados à implantação de equipamentos urbanos e comunitários, salvo loteamentos destinados ao uso industrial, cujos lotes forem maiores que 15.000,00 m² (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal da Cidade - CONCIDADE. As áreas destinadas a equipamentos urbanos não poderão apresentar características que dificultem ou onerem edificações.
 
-II- O proprietário cederá à Prefeitura Municipal, sem ônus para esta, uma percentagem de no mínimo 35% (trinta e cinco por cento) da área a lotear, que correspondem às áreas destinadas a sistema de circulação, a implantação de equipamentos urbanos e comunitários, bem como à espaços livres de uso público, salvo loteamentos destinados ao uso industrial cujos os lotes forem maiores que 15.000,00m2 (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal de Urbanismo - CMU;
-
-II- o proprietário cederá à Prefeitura Municipal, sem ônus para esta, uma percentagem de, no mínimo, 35% (trinta e cinco por cento) da área a lotear, que correspondem às áreas destinadas ao sistema de circulação, à implantação de equipamentos urbanos e comunitários, bem como à espaços livres de uso público, salvo loteamentos destinados ao uso industrial, cujos lotes forem maiores que 15.000,00 m2 (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal da Cidade CONCIDADE-RV;
-
-II- o proprietário cederá à Prefeitura Municipal, sem ônus para esta, uma percentagem de, no mínimo, 35% (trinta e cinco por cento) da área a lotear, que correspondem às áreas destinadas ao sistema de circulação, à implantação de equipamentos urbanos e comunitários, bem como à espaços livres de uso público, salvo loteamentos destinados ao uso industrial, cujos lotes forem maiores que 15.000,00 m2 (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Sistema Municipal de Planejamento;
+II- o proprietário cederá ao Município, sem ônus para este, uma percentagem de no mínimo 35% (trinta e cinco por cento) da área a lotear, sendo 7% (sete por cento) destinado à implantação de equipamentos urbanos e comunitários, 5% à implantação de área verde, salvo loteamentos destinados ao uso industrial cujos os lotes forem maiores que 15.000,00m2 (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal da Cidade CONCIDADE;
 
 III - as vias de loteamento deverão articular-se com as vias adjacentes oficiais existentes ou projetadas e adequar-se com a topografia local;
 
@@ -196,18 +192,22 @@ b) vias coletoras I: são as primeiras vias paralelas a ambos os lados das vias 
 
 !
 
-VI- os projetos das vias de circulação de loteamento deverão obedecer as dimensões mínimas estabelecidas na tabela abaixo, ou salvo quando determinada maior largura em função de prolongamentos de vias existentes no sistema viário:
-
 | Extensão | Total (m) | Passeio esquerda (m) | Pista (m) | Passeio Dir. (m) |
 | --- | --- | --- | --- | --- |
 | 50m a 300 m | 12 | 2 | 8 | 2 |
 | 300m a 800m | 15 | 2,5 | 10 | 2,5 |
 | \> 800m | 18 | 3 | 12 | 3 |
 
+VI- os projetos das vias de circulação de loteamento deverão obedecer às dimensões mínimas estabelecidas na tabela abaixo, ou salvo quando determinada maior largura em função de prolongamentos de vias existentes no sistema viário:
+
+a) vias de circulação de pista simples:
+
 | Extensão | Total (m) | Passeio esquerda (m) | Pista (m) | Passeio Dir. (m) |
 | --- | --- | --- | --- | --- |
 | Vias de até 800 m | 15,00 | 2,50 | 10,00 | 2,50 |
 | Vias > 800m | 18,00 | 3,00 | 12,00 | 3,00 |
+
+b) vias de circulação de pista dupla:
 
 |   | Total (m) | Passeio esquerda (m) | Pista (m) | Passeio Dir. (m) |
 | --- | --- | --- | --- | --- |
@@ -259,7 +259,7 @@ IX- todas as vias públicas constantes do loteamento deverão ser construídas p
 
 X - os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), conforme dimensões mínimas estabelecidas na tabela e no perfil de via abaixo:
 
-X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 10,00m (dez metros);
+X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros);
 
 | Largura total (metros) | Pista (metros) | Calçada (metros) |
 | --- | --- | --- |
