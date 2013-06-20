@@ -5213,18 +5213,16 @@ lei.
 elaborados em consonância com o plano plurianual e apreciados pela Assembléia
 Legislativa.
 
-Art. 123-A. É
 obrigatória a execução dos créditos constantes da Lei Orçamentária Anual,
 resultantes de emendas parlamentares, financiadas exclusivamente com recursos
 consignados na reserva parlamentar instituída com a finalidade de dar cobertura
+às referenciadas emendas.
 
-Art. 123-A.
 É obrigatória a execução, de forma equitativa, dos créditos constantes da Lei
 Orçamentária Anual, resultantes de emendas parlamentares, financiadas
 exclusivamente com recursos consignados na reserva parlamentar, no montante de
 0,5% (cinco décimos por cento) da receita corrente líquida realizada no
 
-Art. 123-A.
 É obrigatória a execução, de forma equitativa, dos créditos constantes da Lei
 Orçamentária Anual, resultantes de emendas parlamentares, financiadas
 exclusivamente com recursos consignados na reserva parlamentar, no montante de
@@ -5239,20 +5237,19 @@ exclusivamente com recursos consignados na reserva parlamentar, no montante de
 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente
 líquida realizada no exercício anterior ao do encaminhamento do Projeto de Lei
 
-§ 1º
 Aplicam-se aos créditos decorrentes das emendas parlamentares de que trata
 o *caput *as mesmas normas e obrigações acessórias de execução
+orçamentária previstas na legislação específica sobre a matéria.
 
 § 1º
 Aplicam-se aos créditos decorrentes das emendas parlamentares de que trata o
 caput as mesmas normas e obrigações acessórias de execução orçamentária
 previstas na legislação específica sobre a matéria, sendo vedada a imposição de
 
-§ 2º O
 Poder Executivo inscreverá em Restos a Pagar os valores dos saldos
 orçamentários, referentes às emendas parlamentares de que trata o *caput*,
+que se verifiquem no final de cada exercício.
 
-§ 2º Quando
 a emenda parlamentar for destinada a Município, a transferência independerá da
 adimplência do ente federativo destinatário e não integrará a base de cálculo
 da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal.
@@ -5268,7 +5265,6 @@ programações orçamentárias previstas neste artigo não serão de execução
 § 4º O Poder
 Executivo inscreverá em restos a pagar os valores das emendas parlamentares
 
-§ 5º Os
 restos a pagar poderão ser considerados para fins de cumprimento da execução
 
 § 5º
