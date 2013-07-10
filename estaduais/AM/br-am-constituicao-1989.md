@@ -588,11 +588,13 @@ Art. 148. A participação dos Municípios na arrecadação estadual, além do d
 
 Seção VI Da Política de Incentivos Fiscais e Extrafiscais Art. 149. O Estado e os Municípios poderão conceder incentivos fiscais relativos aos tributos de sua competência e incentivos extrafiscais, para as atividades consideradas de fundamental interesse ao seu desenvolvimento. § 1º A lei poderá, em relação à empresa e cooperativas
 
-Art. 150 [redação anterior não preservada na fonte]
+brasileiras de capital nacional, conceder proteção e benefícios especiais temporários para execução de atividades imprescindíveis ao desenvolvimento do Estado. § 2º Os atos de concessão de isenções e benefícios fiscais, mediante deliberação dos Estados e do Distrito Federal, nos termos do art. 155, § 2º, XII, g, da Constituição da República, deverão ser obrigatoriamente submetidos à homologação pela Assembleia Legislativa do Estado, devendo esta pronunciar-se após publicação do ato no Diário Oficial da União, no prazo máximo de quinze dias.
+
+Art. 150. Os incentivos fiscais de competência do Estado são os relativos ao que trata o artigo 145, I, b, desta Constituição, e destinar-se-ão à empresas industriais e cooperativas instaladas, ou que venham a instalar-se no Estado do Amazonas, e os incentivos fiscais de competência dos Municípios são os referentes ao artigo 146, IV, desta Constituição. § 1º A lei regulamentará a Política de Incentivos Fiscais e Extrafiscais, guardando obediência aos seguintes princípios: I – reciprocidade - contrapartida a ser oferecida pela beneficiária, expressa em salários, encargos e benefícios sociais locais, definidos no art. 212, desta Constituição; II – transitoriedade - condição ou caráter de prazo certo que deve ter o incentivo; III – regressividade - condição necessária à retirada do incentivo num processo gradual; IV – gradualidade - concessão diferenciada do benefício de acordo com prioridades estabelecidas. § 2º A lei atenderá, também, às seguintes diretrizes gerais: I – concessão de tratamento diferenciado às empresas de micro e pequeno porte, inclusive as de base tecnológica, às empresas localizadas no interior do Estado, àquelas que utilizem matéria-prima regional, às empresas que produzam insumos
 
 Art. 151 [redação anterior não preservada na fonte]
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A aplicação dos recursos do fundo destinados à área social, deverá ser feita através de investimentos em programas e/ou projetos definidos pelo Poder Executivo. § 6º Constituirão crime de responsabilidade, imputado ao autor da ocorrência, a destinação de qualquer valor do fundo sem a prévia e expressa autorização do Comitê mencionado no § 4º, e sem a observância das disposições do parágrafo anterior, no caso dos recursos para aplicação na área social.
 
 Art. 152. Os incentivos fiscais e extrafiscais de competência dos Municípios deverão guardar coerência com o que estabelece a legislação federal e estadual.
 
@@ -626,7 +628,7 @@ diretas que excedam os créditos orçamentários ou adicionais; III – a realiz
 
 § 1º Sob pena de crime de responsabilidade, nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão. § 2º Os créditos especiais e extraordinários somente terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subsequente. § 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna e calamidade pública. § 4º É permitida a vinculação de receitas próprias geradas pelos impostos a que se refere o art. 155, e dos recursos de que tratam os arts. 157, e 159, I, a, e II, para a prestação de garantia ou contragarantia à União e para pagamento de débitos para com esta.
 
-Art. 160 [redação anterior não preservada na fonte]
+Art. 160. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser- lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º, da Constituição Federal.
 
 Art. 161. A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal. § 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos órgãos e
 
