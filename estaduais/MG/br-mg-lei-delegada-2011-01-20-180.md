@@ -1740,6 +1740,8 @@ Art. 100 - A Fundação Helena Antipoff - FHA -, a que se refere a alínea "d" d
 
 I - manter cursos de educação básica e profissional, com vistas à preparação para o trabalho e à habilitação profissional técnica;
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - manter cursos de ensino superior para a formação de docentes, de modo a atender aos objetivos das diferentes etapas e modalidades da educação básica;"
