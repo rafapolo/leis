@@ -3244,7 +3244,9 @@ Art. 287. Fazer, publicamente, apologia de fato criminoso ou de autor de crime:
 
 Pena - detenção, de três a seis meses, ou multa.
 
-Art. 288 [redação anterior não preservada na fonte]
+Associação Criminosa
+
+Art. 288. Associarem-se 3 (três) ou mais pessoas, para o fim específico de cometer crimes:
 
 Pena - reclusão, de 1 (um) a 3 (três) anos.
 
@@ -3975,6 +3977,8 @@ Pena - detenção, de três meses a dois anos, ou multa.
 Falso testemunho ou falsa perícia
 
 Art. 342. Fazer afirmação falsa, ou negar ou calar a verdade, como testemunha, perito, contador, tradutor ou intérprete em processo judicial, ou administrativo, inquérito policial, ou em juízo arbitral:
+
+Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
 
 § 1º As penas aumentam-se de um sexto a um terço, se o crime é praticado mediante suborno ou se cometido com o fim de obter prova destinada a produzir efeito em processo penal, ou em processo civil em que for parte entidade da administração pública direta ou indireta.
 
