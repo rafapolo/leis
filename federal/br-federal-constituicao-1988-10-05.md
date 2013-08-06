@@ -3068,6 +3068,8 @@ Art. 134. A Defensoria Pública é instituição permanente, essencial à funç�
 
 § 2º Às Defensorias Públicas Estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias e subordinação ao disposto no art. 99, § 2º. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
+§ 3º Aplica-se o disposto no § 2º às Defensorias Públicas da União e do Distrito Federal. [__](http://www2.camara.leg.br/legin/fed/emecon/2013/emendaconstitucional-74-6-agosto-2013-776732-publicacaooriginal-140713-pl.html)
+
 Art. 135. Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do art. 39, § 4º. [__](https://www2.camara.leg.br/legin/fed/emecon/1998/emendaconstitucional-19-4-junho-1998-372816-publicacaooriginal-1-pl.html)
 
 TÍTULO V
