@@ -860,7 +860,7 @@ I - fixação e alteração dos efetivos da Polícia Militar e do Corpo de Bombe
 
 II - criação de cargos, funções ou empregos públicos na ad- ministração direta e autárquica ou aumento de sua remuneração;
 
-III - [redação anterior não preservada na fonte]
+III - organização administrativa e matéria orçamentária;
 
 IV - servidores públicos do Estado, seu regime jurídico, pro- vimento de cargos, estabilidade e aposentadoria de civis, reforma e transferência de militares para a inatividade;
 
