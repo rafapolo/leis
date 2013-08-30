@@ -842,7 +842,7 @@ correntes.
 
 § 8° Prorrogar-se-á uma única vez por igual período a vigên- cia de medida provisória que, no prazo de sessenta dias, contando de sua publicação, não tiver a sua votação encerrada na Assem- bleia Legislativa.
 
-§ 9° [redação anterior não preservada na fonte]
+§ 9° Caberá à Comissão de Constituição, Justiça e Cidadania da Assembleia examinar as Medidas Provisórias e sobre elas emitir Parecer, antes de serem apreciadas em definitivo pela Assembleia Legislativa.
 
 § 10. É vedada a reedição, na mesma Sessão Legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo.
 
@@ -2791,6 +2791,8 @@ Art. 220. O Estado e os Municípios aplicarão, anualmente, vinte e cinco por ce
 Parágrafo único. As receitas provenientes dos royalties e da participação especial devida em função da exploração do pe- tróleo, gás natural e outros hidrocarbonetos fluidos deverão ser
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 151
+
+aplicadas pelo Estado e Municípios, à base de 75% (setenta e cinco por cento) para a educação e 25% (vinte e cinco por cento) para a saúde.
 
 Art. 221. A lei estabelecerá o plano estadual e municipal de educação plurianual, articulando e desenvolvendo o ensino estadual em seus diversos níveis, mediante ação integrada do Poder Público para o fim de:
 
