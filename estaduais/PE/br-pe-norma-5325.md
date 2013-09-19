@@ -26,6 +26,8 @@ Art. 2º A partir de 1º de julho de 2011, ficam instituídas as Grades de Venci
 
 § 1º O servidor ocupante de quaisquer dos cargos mencionados no _caput_ deste artigo, que labore em regime de curso noturno e perceba a gratificação correspondente, será enquadrado, salvo manifestação em contrário, na respectiva grade vencimental de 40 horas, na faixa, classe e matriz de vencimento base equivalentes na qual se encontre.
 
+§2º (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2392013)
+
 § 3º Os servidores ocupantes dos cargos mencionados no _caput_ e que não satisfaçam os requisitos do § 1º deverão manifestar, de maneira definitiva, no prazo máximo de 120 (cento e vinte) dias da publicação desta Lei, se optam pela carga horária instituída no _caput_ e grades de vencimento base constantes nos Anexos VI e VII.
 
 Art. 3º Fica extinta, a partir de 1º de julho de 2011, a Gratificação de que trata o artigo 2° do [Decreto-Lei n° 207, de 26 de fevereiro de 1970](https://legis.alepe.pe.gov.br/?di2071970).
