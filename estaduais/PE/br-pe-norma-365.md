@@ -68,7 +68,7 @@ a) o local e a data da lei, seguida da indicação do número de anos decorridos
 
 b) a assinatura; e
 
-c) [redação anterior não preservada na fonte]
+c) a identificação da autoria do projeto de lei, com a sigla do partido do parlamentar ao tempo da proposição do projeto, no caso do art. 10. ](https://legis.alepe.pe.gov.br/?lc2402013)
 
 Art. 5º A epígrafe propiciará identificação numérica singular à lei e será formada pelo título designativo da espécie normativa, pelo número respectivo e pela data de sanção ou promulgação.
 
