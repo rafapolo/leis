@@ -2360,23 +2360,9 @@ Art. 193 – A Taxa de Serviços Urbanos tem como fato gerador a prestação, ef
 
 I - coleta, remoção e destinação de resíduos sólidos de qualquer natureza;
 
-I – remoção e depósito de lixo, de lixo extra-residencial e entulhos de qualquer natureza, e a manutenção e conservação do aterro sanitário do Município;
-
-I – remoção e depósito de lixo, de lixo extra-residencial e entulhos de qualquer natureza;
-
 II – roçagem de lotes e/ou limpeza de terrenos baldios;
 
 III – remoção e depósito de entulhos de qualquer natureza.
-
-III – coleta, remoção e depósito de lixo e entulhos de qualquer natureza;
-
-IV – varrição de vias e logradouros públicos;
-
-V – colocação de recipientes coletores de papéis;
-
-VI – limpeza de galerias pluviais, bueiros ou bocas de lobos.
-
-VII – conservação de estradas municipais;
 
 § 2°. A base de cálculo da Taxa será o custo apurado ou presumido dos serviços prestados e terá valor fixado em Unidade de Valor Fiscal de Aparecida de Goiânia (UVFA), para cada imóvel beneficiado, conforme previstos na Tabelas I (um) e II (dois), e subdivisões, do Anexo IV, que faz parte integrante e indissociável deste Código.
 
@@ -2743,20 +2729,6 @@ IV - outras atividades correlatas.
 § 2º Considera-se custeio, expansão e melhoria do serviço de iluminação pública: aquisição, implantação, instalação, expansão, manutenção, operação, gestão e desenvolvimento de projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital.
 
 § 3º Considera-se custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: aquisição, implantação, instalação, expansão, manutenção, operação, gestão e desenvolvimento de projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos, todos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluindo os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela Administração Pública.
-
-Parágrafo único. Os serviços de iluminação pública a ser custeado pela COSIP compreende as despesas com:
-
-I – 20,91 (vinte vírgula noventa e um centésimos) UVFA’s, para o contribuinte não residencial.
-
-II – 14,51 (quatorze vírgula cinquenta e um centésimos) UVFA’s, para o contribuinte residencial.
-
-I – o consumo de energia para iluminação de vias, logradouros e demais bens públicos;
-
-II – a instalação, a manutenção, o melhoramento, a modernização e a expansão da rede de iluminação pública;
-
-III – a administração do serviço de iluminação pública; e
-
-IV – outras atividades correlatas.
 
 Art. 234 O valor mensal da COSIP corresponde, para as unidades consumidoras, a 10% (dez por cento) do valor líquido da conta de consumo da energia elétrica do contribuinte no respectivo mês, excluído ICMS, PIS e COFINS.
 
