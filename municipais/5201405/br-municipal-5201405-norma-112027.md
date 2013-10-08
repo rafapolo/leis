@@ -799,11 +799,17 @@ Art. 80 - A alíquota de contribuição previdenciária total deverá ser de 22,
 
 I – o produto da arrecadação referente às contribuições de caráter compulsório, dos servidores ativos de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento) sobre a remuneração de contribuição;
 
+.
+
 II – o produto da arrecadação referente às contribuições dos aposentados e pensionistas de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento), incidentes sobre a parcela dos benefícios que supere o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social de que trata o Art. 201 da Constituição Federal;
+
+.
 
 III. A contribuição previdenciária de responsabilidade do Município, incluidas suas autarquias e fundações, denominada de contribuição patronal, será de 14,50% (quatorze inteiros e cinco décimos percentuais – alíquota do custo normal + Custo Adicional Mensal de Insuficiência Financeira ou Suplementar – Patronal) calculada sobre a totalidade da remuneração de contribuição dos servidores efetivos.
 
 a)    No custo normal previsto no inciso III, já está incluído o percentual de 2,00% (dois por cento) para as despesas administrativas necessárias à organização e funcionamento da unidade gestora, calculada sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos e das folhas de benefícios dos aposentados e pensionistas, conforme definida na reavaliação atuarial de 2024.
+
+.
 
 IV – A contribuição previdenciária para o APARECIDAPREV será de 11% (onze por cento) do que ultrapassar o teto estabelecido pelo regime geral de previdência, como remuneração de contribuição mensal, para o servidores segurados inativos e os pensionistas, e serão exigidas a partir do primeiro dia do mês seguinte ao da publicação desta lei.
 
