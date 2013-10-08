@@ -20,6 +20,8 @@ Art. 4º O art. 9º da [Lei Complementar nº 112, de 6 de junho de 2008](https:/
 
 Parágrafo único. Fica limitado em 180 (cento e oitenta) o quantitativo máximo de professores que poderão ser designados para o exercício das funções técnicas indicadas no _caput_ deste artigo, distribuídas, pelas Secretarias Executivas de Desenvolvimento da Educação e de Gestão da Rede, Superintendências e Gerências Regionais, conforme estabelecido em portaria do Secretário de Educação."
 
+Art. 5º (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2442013)
+
 Art. 6º O art. 7º, o inciso II do art. 9º e a alínea "i" do art. 39 da [Lei Complementar nº 117, de 26 de junho de 2008](https://legis.alepe.pe.gov.br/?lc1172008), passam avigorar com a seguinte redação:
 
 "Art. 7º São atribuições dos cargos integrantes da Carreira de Gestão Administrativa:

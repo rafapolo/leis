@@ -14,6 +14,10 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º [redação anterior não preservada na fonte]
 
+I - [redação anterior não preservada na fonte]
+
+II - [redação anterior não preservada na fonte]
+
 Art. 2º Fica aprovado o Plano de Cargos e Carreiras dos servidores da Carreira de Gestão Administrativa, obedecidas as disposições contidas nesta Lei Complementar.
 
 **CAPÍTULO II**
@@ -52,7 +56,7 @@ Art. 6º Os servidores ocupantes dos cargos que integram a Carreira de Gestão A
 
 Art. 7º São atribuições dos cargos integrantes da Carreira de Gestão Administrativa:
 
-I - [redação anterior não preservada na fonte]
+I - Para os cargos de Analista em Gestão Administrativa e Analista em Gestão Administrativa - Qualificação: Contador, coordenar e executar, no âmbito do Poder Executivo Estadual, as atividades de:
 
 a) planejamento, implementação e avaliação de políticas públicas administrativas, formulando e promovendo a articulação de programas e parcerias estratégicas;
 
@@ -66,13 +70,43 @@ e) elaboração de pareceres, relatórios, planos, projetos e outros que se exij
 
 f) planejamento, organização, direção e controle de sistemas, programas e projetos que envolvam recursos humanos, financeiros, previdenciários, materiais, patrimoniais, informacionais e estruturais de interesse do Estado;
 
-II - [redação anterior não preservada na fonte]
+g) implementação de projetos visando ao aperfeiçoamento da SAD;
 
-a) [redação anterior não preservada na fonte]
+h) desenvolvimento dos recursos humanos e da tecnologia da informação relacionadas à área da SAD; e
 
-b) [redação anterior não preservada na fonte]
+i) outras atividades correlatas que lhes sejam atribuídas.
 
-c) [redação anterior não preservada na fonte]
+II - Para o cargo de Analista em Gestão Administrativa – Qualificação: Contador:
+
+a) coordenar, supervisionar e organizar as atividades de natureza contábil, no âmbito do Órgão Setorial de Contabilidade no qual tiver exercício, observando os Princípios Fundamentais da Contabilidade e as Normas Brasileiras de Contabilidade;
+
+b) prestar informações sobre as normas e procedimentos relacionados à gestão orçamentária, financeira e patrimonial e de custos;
+
+c) elaborar e analisar balanços, balancetes e demais demonstrações contábeis das unidades gestoras vinculadas ao Órgão Setorial de Contabilidade no qual tiver exercício, de acordo com a legislação vigente;
+
+d) realizar a conformidade contábil dos atos e fatos da gestão orçamentária, financeira e patrimonial;
+
+e) apoiar a elaboração das prestações de contas obrigatórias;
+
+f) acompanhar os trabalhos de execução orçamentária, financeira e patrimonial das unidades gestoras vinculadas ao Órgão Setorial de Contabilidade, no qual tiver exercício;
+
+g) representar o Secretário ou Gestor do Órgão nas situações de responsabilidade solidária com a Gestão, definidas em lei, quando estiver responsável pelo Órgão Setorial de Contabilidade; e
+
+h) executar outras atividades correlatas que lhes sejam atribuídas.
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+Parágrafo único. A critério da administração, aos ocupantes do cargo de Analista em Gestão Administrativa de que trata o inciso I do art. 1º, que possuam graduação em Ciências Contábeis, além das atribuições previstas no inciso I, podem ser conferidas as mesmas atribuições previstas no inciso II.
 
 Art. 8º [redação anterior não preservada na fonte]
 
