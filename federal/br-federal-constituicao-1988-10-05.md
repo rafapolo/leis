@@ -3388,6 +3388,8 @@ c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas funda
 
 d) livros, jornais, periódicos e o papel destinado a sua impressão;
 
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a _laser_. [__](http://www2.camara.leg.br/legin/fed/emecon/2013/emendaconstitucional-75-15-outubro-2013-777256-publicacaooriginal-141456-pl.html)
+
 § 1º A vedação do inciso III, _b,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, _c,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
 § 2º [redação anterior não preservada na fonte]
