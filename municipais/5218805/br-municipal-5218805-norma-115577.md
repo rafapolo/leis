@@ -24,12 +24,6 @@ Institui o Programa “Lar Solidário” e dá outras providências.
 
 Art. 1º Fica instituído o Programa “Lar Solidário”, a ser desenvolvido pelo órgão municipal que tem por atribuição a execução da política habitacional, que consiste no atendimento de pessoas em situação de vulnerabilidade e risco social, cuja renda bruta familiar não ultrapasse três salários mínimos e que comprovem, por qualquer meio, residência na cidade de Rio Verde - GO por, no mínimo, um ano, em razão da necessidade premente de construção, reforma, ou adaptações de moradia.
 
-Art. 1º Fica instituído o Programa “Lar Solidário”, a ser executado pela Superintendência Municipal de Habitação e Desenvolvimento Urbano, que consiste no atendimento de pessoas em situação de vulnerabilidade social em razão da necessidade premente de construção, reforma ou adaptações de moradia, cuja renda bruta familiar não ultrapasse três salários mínimos.
-
-Art. 1º Fica instituído o Programa “Lar Solidário”, a ser executado pela Agência Municipal de Habitação e Regularização Fundiária que consiste no atendimento de pessoas em situação de vulnerabilidade e risco social em razão da necessidade premente de construção, reforma ou adaptações de moradia, cuja renda bruta familiar não ultrapasse três salários mínimos.
-
-Art. 1º Fica instituído o Programa “Lar Solidário”, a ser desenvolvido pelo órgão municipal que tem por atribuição a execução da política habitacional, que consiste no atendimento de pessoas em situação de vulnerabilidade e risco social, cuja renda bruta familiar não ultrapasse três salários mínimos e que comprovem, por qualquer meio, residência na cidade de Rio Verde - GO por, no mínimo, um ano, em razão da necessidade premente de locação, construção, reforma ou adaptações de moradia.
-
 Art. 2º O Programa “Lar Solidário” compreende:
 
 I – a reforma de moradias em estado extremamente precário;
