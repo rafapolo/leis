@@ -1,10 +1,10 @@
 # LEI Nº 12.277, DE 21 DE FEVEREIRO DE 2006
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 54, de 2004, do Deputado Sebastião Almeida - PT)
 
 ### _Assegura gratuidade no Transporte Coletivo Intermunicipal aos maiores de 65 anos_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
