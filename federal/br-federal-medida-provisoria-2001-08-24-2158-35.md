@@ -558,7 +558,7 @@ c) compreendam a totalidade do trajeto, no País, desde o estabelecimento indust
 
 § 4º O regime especial de tributação de que trata este artigo, por não se configurar como benefício ou incentivo fiscal, não impede ou prejudica a fruição destes.
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 57. O sujeito passivo que deixar de cumprir as obrigações acessórias exigidas nos termos do art. 16 da Lei nº 9.779, de 19 de janeiro de 1999, ou que as cumprir com incorreções ou omissões será intimado para cumpri-las ou para prestar esclarecimentos relativos a elas nos prazos estipulados pela Secretaria da Receita Federal do Brasil e sujeitar-se-á às seguintes multas:
 
 I - por apresentação extemporânea;
 
@@ -566,15 +566,23 @@ a) R$ 500,00 (quinhentos reais) por mês-calendário ou fração, relativamente 
 
 b) R$ 1.500,00 (mil e quinhentos reais) por mês-calendário ou fração, relativamente às demais pessoas jurídicas;
 
+c) R$ 100,00 (cem reais) por mês-calendário ou fração, relativamente às pessoas físicas;
+
 II - por não cumprimento à intimação da Secretaria da Receita Federal do Brasil para cumprir obrigação acessória ou para prestar esclarecimentos nos prazos estipulados pela autoridade fiscal: R$ 500,00 (quinhentos reais) por mês-calendário; [(Inciso com redação pela Lei nº 12.873, de 24/10/2013)](http://www2.camara.leg.br/legin/fed/lei/2013/lei-12873-24-outubro-2013-777292-publicacaooriginal-141557-pl.html)
 
 III - por cumprimento de obrigação acessória com informações inexatas, incompletas ou omitidas:
+
+a) 3% (três por cento), não inferior a R$ 100,00 (cem reais), do valor das transações comerciais ou das operações financeiras, próprias da pessoa jurídica ou de terceiros em relação aos quais seja responsável tributário, no caso de informação omitida, inexata ou incompleta;
+
+b) 1,5% (um inteiro e cinco décimos por cento), não inferior a R$ 50,00 (cinquenta reais), do valor das transações comerciais ou das operações financeiras, próprias da pessoa física ou de terceiros em relação aos quais seja responsável tributário, no caso de informação omitida, inexata ou incompleta.
 
 §1º Na hipótese de pessoa jurídica optante pelo Simples Nacional, os valores e o percentual referidos nos incisos II e III deste artigo serão reduzidos em 70% (setenta por cento). [(Parágrafo único transformado em § 1º pela Lei nº 12.766, de 27/12/2012)](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12766-27-dezembro-2012-774840-norma-pl.html)
 
 § 2º Para fins do disposto no inciso I, em relação às pessoas jurídicas que, na última declaração, tenham utilizado mais de uma forma de apuração do lucro, ou tenham realizado algum evento de reorganização societária, deverá ser aplicada a multa de que trata a alínea b do inciso I do caput.
 
 § 3º A multa prevista no inciso I do caput será reduzida à metade, quando a obrigação acessória for cumprida antes de qualquer procedimento de ofício.
+
+§ 4º Na hipótese de pessoa jurídica de direito público, serão aplicadas as multas previstas na alínea a do inciso I, no inciso II e na alínea b do inciso III.
 
 Art. 58. A importação de produtos do capítulo 22 da TIPI, relacionados em ato do Secretário da Receita Federal, quando sujeitos ao selo de controle de que trata o art. 46 da Lei nº 4.502, de 30 de novembro de 1964, será efetuada com observância ao disposto neste artigo, sem prejuízo de outras exigências, inclusive quanto à comercialização do produto, previstas em legislação específica.
 

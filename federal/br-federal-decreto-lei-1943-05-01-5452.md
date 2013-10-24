@@ -1942,6 +1942,12 @@ Art. 392-A. À empregada que adotar ou obtiver guarda judicial para fins de ado�
 
 § 4º A licença-maternidade só será concedida mediante apresentação do termo judicial de guarda à adotante ou guardiã.
 
+§ 5º A adoção ou guarda judicial conjunta ensejará a concessão de licença-maternidade a apenas um dos adotantes ou guardiães empregado ou empregada.
+
+Art. 392-B. Em caso de morte da genitora, é assegurado ao cônjuge ou companheiro empregado o gozo de licença por todo o período da licença-maternidade ou pelo tempo restante a que teria direito a mãe, exceto no caso de falecimento do filho ou de seu abandono.
+
+Art. 392-C. Aplica-se, no que couber, o disposto no art. 392-A e 392-B ao empregado que adotar ou obtiver guarda judicial para fins de adoção.
+
 Art. 392-D.
 
 Art. 393. Durante o período a que se refere o art. 392, a mulher terá direito ao salário integral e, quando variável, calculado de acordo com a média dos 6 (seis) últimos meses de trabalho, bem como aos direitos e vantagens adquiridos, sendo-lhe ainda facultado reverter à função que anteriormente ocupava.
