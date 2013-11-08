@@ -4,6 +4,8 @@ O GOVERNADOR DO ESTADO DE MINAS GERAIS,
 
 O Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, promulgo a seguinte Lei:
 
+Art. 1º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º Os arts. 1º, 5º, 8º e 10 da Lei Complementar nº 84, de 25 de julho de 2005, passam a vigorar com a seguinte redação:
@@ -50,6 +52,8 @@ III - superior, conforme definido no edital do concurso público, para ingresso 
 
 Parágrafo único. Para fins do disposto nesta Lei Complementar, considera-se nível superior a formação em educação superior, que compreende curso ou programa de graduação, na forma da Lei de Diretrizes e Bases da Educação." (nr)”
 
+Art. 2º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º O caput do art. 7º da Lei Complementar nº 84, de 2005, passa a vigorar com a seguinte redação, ficando acrescentado ao artigo o seguinte § 6º:
@@ -59,6 +63,8 @@ Dispositivo revogado:
 ...........................................................
 
 § 6º Não há subordinação hierárquica entre o Médico-Legista, o Perito Criminal, o Escrivão de Polícia e o Investigador de Polícia." (nr)”
+
+Art. 3º (Revogado)
 
 Dispositivo revogado:
 
@@ -87,6 +93,8 @@ IV - ter vinte anos de efetivo exercício na Polícia Civil do Estado de Minas G
 V - ter requerido a aposentadoria, em caráter irretratável, e não se ter beneficiado da faculdade prevista no § 6º do art. 36 da Constituição do Estado.
 
 § 3º Caso o policial civil posicionado no último nível da carreira decida beneficiar-se da faculdade prevista no § 6º do art. 36 da Constituição do Estado, será revogada a progressão, o mesmo ocorrendo caso não se efetive a aposentadoria devido ao não atendimento dos requisitos legais." (nr)”
+
+Art. 4º (Revogado)
 
 Dispositivo revogado:
 
@@ -118,11 +126,15 @@ b) após vinte e cinco anos de contribuição e de efetivo exercício nos cargos
 
 § 1º Para a obtenção do prazo mínimo de efetivo exercício nos cargos, poderá ser considerado o tempo de serviço prestado como militar integrante dos Quadros da Polícia Militar do Estado de Minas Gerais." (nr)”
 
+Art. 5º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º O Anexo I da Lei Complementar nº 84, de 2005, passa a vigorar na forma do Anexo I desta Lei Complementar.
 
 Parágrafo único. O vencimento do grau "B" do último nível hierárquico das carreiras policiais civis, de que trata a Lei Complementar nº 84, de 2005, com as alterações promovidas por esta Lei Complementar, será fixado com diferença não superior a 10% (dez por cento) do valor fixado para o grau "A" do mesmo nível.”
+
+Art. 6º (Revogado)
 
 Dispositivo revogado:
 
@@ -161,6 +173,8 @@ Art. 9º Ficam transformados 1.878 (mil oitocentos e setenta e oito) cargos de p
 Art. 10. Para fins de percepção dos seus proventos, o servidor aposentado em cargo de provimento efetivo integrante de carreira alterada ou transformada por esta Lei Complementar será posicionado na estrutura das carreiras de que trata esta Lei Complementar, observado o nível e o grau no qual se aposentou.
 
 Art. 11. Na tabela constante no Anexo III da Lei Complementar nº 84, de 2005, na coluna referente à carreira, a expressão "Agente de Polícia" fica substituída pela expressão "Investigador de Polícia II".
+
+Art. 12 (Revogado)
 
 Dispositivo revogado:
 
@@ -254,6 +268,8 @@ V - para vinte e seis ADIs com resultado satisfatório: até 54% (cinquenta e qu
 
 Art. 20-G. (VETADO)."”
 
+“Art. 13 (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13. O art. 54 e os incisos II, VI e IX do art. 80 da Lei nº 5.406, de 16 de dezembro de 1969, passam a vigorar com a seguinte redação:
@@ -284,6 +300,8 @@ c) exames biofísicos, feitos por meio de testes físicos específicos;
 
 IX - ter, no caso de candidato à carreira de Investigador de Polícia, habilitação ou permissão para dirigir veículo automotor, no mínimo, na categoria "B";" (nr)”
 
+Art. 14 (Revogado)
+
 Dispositivo revogado:
 
 “Art. 14. Fica acrescentado ao art. 81 da Lei nº 5.406, de 1969, o seguinte parágrafo único:
@@ -297,6 +315,8 @@ I - abandono do curso sem ser por motivo de saúde;
 II - não tomar posse no cargo para o qual foi aprovado; ou
 
 III - não permanecer na carreira pelo período mínimo de cinco anos após o término do curso, salvo se em decorrência de aprovação e posse em cargo de carreira da Polícia Civil do Estado de Minas Gerais."”
+
+Art. 15 (Revogado)
 
 Dispositivo revogado:
 
@@ -337,6 +357,8 @@ Danilo de Castro
 Renata Maria Paes de Vilhena
 
 Moacyr Lobato de Campos Filho
+
+ANEXO I (Revogado)
 
 Dispositivo revogado:
 
@@ -397,6 +419,8 @@ Carga horária: 40 horas semanais
 Nível Nível de Escolaridade Quantidade Graus T Fundamental 7.867 T-A T-B T-C T-D T-E I Médio I-A I-B I-C I-D I-E II Médio II-A II-B II-C II-D II-E III Médio III-A III-B III-C III-D III-E Especial Médio Especial A Especial B
 
 "(nr) “
+
+ANEXO II (Revogado)
 
 Dispositivo revogado:
 

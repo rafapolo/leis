@@ -16,6 +16,8 @@ Dispositivo revogado:
 
 “Art. 2º – A situação de integrante do Quadro Suplementar não impede que o servidor policial civil possa exercer ou continue exercendo cargo de provimento em comissão.”
 
+Art. 3º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º – O policial civil ocupante de cargo de classe intermediária da respectiva carreira que, na data da publicação desta Lei, conte tempo para aposentadoria e que, em até 60 (sessenta) dias, a contar da mesma data, a requeira voluntariamente será promovido, independentemente de vaga, à classe imediatamente superior.

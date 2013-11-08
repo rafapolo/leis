@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DISPOSIÇÕES GERAIS
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º As carreiras policiais civis são as seguintes:
@@ -22,9 +24,13 @@ IV – Escrivão de Polícia;
 
 V – Investigador de Polícia.”
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – A estrutura das carreiras de que trata o art. 1º desta Lei e o número de cargos de cada uma delas são os constantes do Anexo I.”
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
@@ -60,6 +66,8 @@ V – a coleta de elementos objetivos e subjetivos para fins de apuração das i
 
 § 2º – As infrações administrativas e disciplinares de que trata o caput deste artigo são aquelas ocorridas no âmbito da Polícia Civil do Estado de Minas Gerais.”
 
+Art. 5º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º As atribuições dos cargos de provimento efetivo que integram as carreiras policiais civis são essenciais, próprias e típicas de Estado, têm natureza especial e caráter técnico-jurídico-científico derivado da aplicação dos conhecimentos das ciências humanas, sociais e naturalísticas.
@@ -76,6 +84,8 @@ Dispositivo revogado:
 
 (Artigo com redação do art. 1º da Lei Complementar nº 113, de 29/6/2010.)
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – Os cargos das carreiras de que trata esta Lei são lotados no Quadro de Pessoal da Polícia Civil do Estado de Minas Gerais.
@@ -83,6 +93,8 @@ Dispositivo revogado:
 § 1º – São vedadas a mudança de lotação dos cargos das carreiras policiais civis e a transferência de seus ocupantes para os demais órgãos e entidades da administração pública.
 
 § 2º – A cessão de ocupante de cargo das carreiras de que trata esta Lei somente será permitida para o exercício de cargo de provimento em comissão ou função gratificada, em conformidade com a legislação.”
+
+Art. 7º – (Revogado)
 
 Dispositivo revogado:
 
@@ -102,6 +114,8 @@ Vide art. 21 da Lei nº 18.974, de 29/6/2010.)
 
 § 6º Não há subordinação hierárquica entre o Médico-Legista, o Perito Criminal, o Escrivão de Polícia e o Investigador de Polícia.”
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º A carga horária semanal de trabalho dos ocupantes dos cargos das carreiras de que trata esta Lei Complementar é de quarenta horas, vedado o cumprimento de jornada em regime de plantão superior a doze horas.”
@@ -114,6 +128,8 @@ Seção I
 
 Do Ingresso
 
+Art. 9º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – O ingresso em cargo das carreiras de que trata esta Lei depende de aprovação em concurso público de provas ou de provas e títulos bem como em curso de formação desenvolvido pela Academia de Polícia – Acadepol -, na forma do edital do concurso, e dar-se-á no primeiro grau do nível inicial da carreira.”
@@ -123,6 +139,8 @@ Parágrafo único – (Revogado)
 Dispositivo revogado:
 
 “Parágrafo único – O ingresso na carreira de Agente de Polícia dar-se-á no nível I da carreira.”
+
+Art. 10 – (Revogado)
 
 Dispositivo revogado:
 
@@ -142,6 +160,8 @@ Dispositivo revogado:
 
 “Art. 11 – Não haverá ingresso na carreira de Auxiliar de Necropsia nem no nível T da carreira de Agente de Polícia.”
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – O servidor público ocupante de cargo de provimento efetivo do Poder Executivo do Estado de Minas Gerais que, em razão de concurso público posterior à publicação desta Lei, ingressar em cargo de carreira de que trata esta Lei, com jornada equivalente à do cargo de origem, cuja remuneração, incluídos adicionais, gratificações e vantagens pessoais, for superior à remuneração do cargo de carreira de que trata esta Lei, poderá perceber a diferença a título de vantagem pessoal nominalmente identificada, sujeita exclusivamente à revisão geral da remuneração dos servidores estaduais.
@@ -152,11 +172,15 @@ Seção II
 
 Do Desenvolvimento na Carreira
 
+Art. 13 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13. O desenvolvimento do servidor nas carreiras de que trata esta Lei dar-se-á mediante progressão ou promoção.
 
 Parágrafo único – O regulamento disporá sobre as regras de desenvolvimento do servidor nas carreiras policiais civis, observados os requisitos estabelecidos nesta Lei.”
+
+Art. 14 – (Revogado)
 
 Dispositivo revogado:
 
@@ -184,6 +208,8 @@ V – ter requerido a aposentadoria, em caráter irretratável, e não se ter be
 
 § 3º – Caso o policial civil posicionado no último nível da carreira decida beneficiar-se da faculdade prevista no § 6º do art. 36 da Constituição do Estado, será revogada a progressão, o mesmo ocorrendo caso não se efetive a aposentadoria devido ao não atendimento dos requisitos legais.”
 
+Art. 15 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 15 – Promoção é a passagem do servidor do nível em que se encontra para o nível subseqüente, na carreira a que pertence.
@@ -206,6 +232,8 @@ V – comprovar a escolaridade mínima exigida para o nível ao qual pretende se
 
 § 4º – O posicionamento do servidor no nível para o qual for promovido dar-se-á no primeiro grau cujo vencimento básico seja superior ao percebido pelo servidor no momento da promoção.”
 
+Art. 16 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 16 – Fará jus a promoção especial o ocupante de cargo das carreiras de Investigador de Polícia e de Escrivão de Polícia que preencher os seguintes requisitos:
@@ -222,13 +250,19 @@ IV – comprovar participação e aprovação em atividades de aperfeiçoamento.
 
 § 2º – A promoção de que trata este artigo aplica-se a partir de julho de 2005.”
 
+Art. 17 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 17 – Após a conclusão do estágio probatório, o servidor considerado apto será posicionado no segundo grau do nível de ingresso na carreira.”
 
+Art. 18 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 18 – A contagem do prazo para fins da segunda progressão terá início após a conclusão do estágio probatório, desde que o servidor tenha sido aprovado.”
+
+Art. 19 – (Revogado)
 
 Dispositivo revogado:
 
@@ -248,13 +282,19 @@ II – afastar-se das funções específicas de seu cargo, excetuados os casos p
 
 Parágrafo único – Na hipótese prevista no inciso II do caput deste artigo, o afastamento ensejará a suspensão do período aquisitivo para fins de promoção e progressão, contando-se, para tais fins, o período anterior ao afastamento, desde que tenha sido concluída a respectiva avaliação periódica de desempenho individual.”
 
+Art. 20 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20 – As atividades acadêmicas para o desenvolvimento do servidor na carreira a que pertence serão desenvolvidas pela Academia de Polícia Civil, podendo ser realizadas em parceria com a Escola de Governo da Fundação João Pinheiro e com outros organismos governamentais de âmbito estadual ou federal.”
 
+Art. 20-A – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20-A – Será adotado regime especial de aposentadoria, nos termos do art. 40, § 4º, incisos II e III, da Constituição Federal, para os ocupantes dos cargos de provimento efetivo que integram as carreiras policiais civis, cujo exercício é considerado atividade de risco.”
+
+Art. 20-B – (Revogado)
 
 Dispositivo revogado:
 
@@ -276,6 +316,8 @@ CAPÍTULO II-A
 
 DO ADICIONAL DE DESEMPENHO
 
+Art. 20-C – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20-C – O Adicional de Desempenho – ADE – constitui vantagem remuneratória, concedida mensalmente ao policial civil que tenha ingressado no serviço público após a publicação da Emenda à Constituição nº 57, de 15 de julho de 2003, ou que tenha feito a opção prevista no art. 115 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado e que cumprir os requisitos estabelecidos nesta Lei Complementar.
@@ -289,6 +331,8 @@ Dispositivo revogado:
 § 4º – O somatório de percentuais de ADE e de adicionais por tempo de serviço na forma de quinquênio ou trintenário não poderá exceder a 90% (noventa por cento) do vencimento básico do policial civil.
 
 § 5º – O policial civil poderá utilizar para fins de aquisição do ADE o período anterior à sua opção por esse adicional, que será considerado de resultado satisfatório, salvo o período já computado para obtenção de adicional por tempo de serviço na forma de quinquênio.”
+
+Art. 20-D – (Revogado)
 
 Dispositivo revogado:
 
@@ -305,6 +349,8 @@ II – o número de resultados satisfatórios obtidos pelo policial civil na ADI
 § 3º – Na ADI será considerado fator de avaliação o aproveitamento em curso profissional realizado pela Academia de Polícia Civil.
 
 § 4º – A regulamentação da ADI, no que se refere ao disposto no § 3º –, poderá ser delegada ao Chefe da Polícia Civil.”
+
+Art. 20-E – (Revogado)
 
 Dispositivo revogado:
 
@@ -347,6 +393,8 @@ III – privação ou suspensão de exercício de cargo ou função, nos casos p
 IV – cumprimento de sentença penal ou de prisão judicial, sem exercício das funções;
 
 V – exercício temporário de cargo público civil.”
+
+Art. 20-F – (Revogado)
 
 Dispositivo revogado:
 
@@ -452,6 +500,8 @@ Art. 28 – Os servidores que, na data de publicação desta Lei, forem ocupante
 
 Art. 29 – Fica assegurado ao servidor que for enquadrado nos termos do art. 28, o direito previsto no art. 115 do Ato das Disposições Constitucionais Transitórias da Constituição do Estado.
 
+Art. 30 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 30 – As tabelas de vencimento básico das carreiras de que trata esta Lei serão estabelecidas em lei, observada a estrutura prevista no Anexo I.”
@@ -506,9 +556,13 @@ Dispositivo revogado:
 
 “Art. 36 – Os cargos integrantes da carreira de Auxiliar de Necropsia ficam extintos com a vacância.”
 
+Art. 37 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 37 – Enquanto não ocorrer a publicação das tabelas de vencimento básico das carreiras policiais civis, serão aplicadas, para todos os efeitos, as tabelas previstas na legislação vigente, observado o disposto no edital do concurso público.”
+
+Art. 38 – (Revogado)
 
 Dispositivo revogado:
 
@@ -526,6 +580,8 @@ Art. 39 – Fica extinto o Quadro Suplementar ao Quadro Específico de Proviment
 
 § 3º – Os cargos ocupados pelos servidores reintegrados nos termos do § 1º – deste artigo serão identificados e codificados em decreto e extintos com a vacância.
 
+Art. 40 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 40 – Os cargos de provimento em comissão e as funções de confiança da estrutura da Polícia Civil, ressalvados os cargos de Chefe de Polícia Civil e Chefe Adjunto de Polícia Civil, são privativos de servidores que:
@@ -535,6 +591,8 @@ I – estejam no nível final da respectiva carreira;
 II – não tenham excedido em cinco anos o tempo exigido para a aposentadoria voluntária.”
 
 Art. 41 – (Vetado).
+
+Art. 42 – (Revogado)
 
 Dispositivo revogado:
 
@@ -555,6 +613,8 @@ AÉCIO NEVES
 Danilo de Castro
 
 Antonio Augusto Junho Anastasia
+
+ANEXO I (Revogado)
 
 Dispositivo revogado:
 
@@ -623,6 +683,8 @@ Quantitativo de Funções Públicas e Cargos Resultantes de Efetivação pela Em
 TABELA DE CORRELAÇÃO DA CARREIRA DE INVESTIGADOR DE POLÍCIA
 
 Situação anterior à publicação desta lei Situação posterior à publicação desta lei Carreira Nível Carreira Nível Auxiliar de Necropsia I Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) T Auxiliar de Necropsia II Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) T Auxiliar de Necropsia III Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) T Auxiliar de Necropsia Especial Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) I Investigador de Polícia II T Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) T Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) I Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) I Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) II Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) II Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) III Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) III Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) Especial Investigador de Polícia II (Item com expressão "Agente de Polícia" substituída por “Investigador de Polícia II”.) Especial
+
+ANEXO IV (Revogado)
 
 Dispositivo revogado:
 
