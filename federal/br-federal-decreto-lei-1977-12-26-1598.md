@@ -108,25 +108,33 @@ Art. 7º O lucro real será determinado com base na escrituração que o contrib
 
 § 5º (Revogado)
 
+§ 6º A escrituração prevista neste artigo deverá ser entregue em meio digital ao Sistema Público de Escrituração Digital - SPED.
+
 Livros fiscais
 
 Art. 8º O contribuinte deverá escriturar, além dos demais registros requeridos pelas leis comerciais e pela legislação tributária, os seguintes livros:
 
-I - [redação anterior não preservada na fonte]
+I - de apuração do lucro real, que será entregue em meio digital, e no qual:
 
 a) serão lançados os ajustes do lucro líquido do exercício, de que tratam os §§ 2º e 3º do artigo 6º;
 
-b) [redação anterior não preservada na fonte]
+b) será transcrita a demonstração do lucro real e a apuração do Imposto sobre a Renda;
 
 c) serão mantidos os registros de controle de prejuízos a compensar em exercícios subsequentes (art. 64), de depreciação acelerada, de exaustão mineral com base na receita bruta, de exclusão por investimento das pessoas jurídicas que explorem atividades agrícolas ou pastoris e de outros valores que devam influenciar a determinação do lucro real de exercício futuro e não constem de escrituração comercial (§ 2º).
 
-§ 1º [redação anterior não preservada na fonte]
+II - (Revogado)
+
+§ 1º Completada a ocorrência de cada fato gerador do imposto, o contribuinte deverá elaborar o livro de que trata o inciso I do caput, de forma integrada às escriturações comercial e fiscal, que discriminará:
 
 a) o lucro líquido do exercício do período-base de incidência;
 
-b) [redação anterior não preservada na fonte]
+b) os registros de ajuste do lucro líquido, com identificação das contas analíticas do plano de contas e indicação discriminada por lançamento correspondente na escrituração comercial, quando presentes;
 
 c) o lucro real.
+
+d) a apuração do Imposto sobre a Renda devido, com a discriminação das deduções, quando aplicáveis; e
+
+e) demais informações econômico-fiscais da pessoa jurídica.
 
 § 2º Para fins da escrituração contábil, inclusive da aplicação do disposto no § 2º do art. 177 da Lei nº 6.404, de 15 de dezembro de 1976, os registros contábeis que forem necessários para a observância das disposições tributárias relativos à determinação da base de cálculo do imposto de renda e, também, dos demais tributos, quando não devam, por sua natureza fiscal, constar da escrituração contábil, ou forem diferentes dos lançamentos dessa escrituração, serão efetuados exclusivamente em:
 
@@ -136,13 +144,35 @@ II - livros fiscais, inclusive no livro de que trata o inciso I do caput deste a
 
 § 3º O disposto neste artigo será disciplinado em ato normativo da Secretaria da Receita Federal do Brasil.
 
+§ 4º Para fins do disposto na alínea "b" do § 1º, considera-se conta analítica aquela que registra em último nível os lançamentos contábeis.
+
+Art. 8º-A. O sujeito passivo que deixar de apresentar o livro de que trata o inciso I do caput do art. 8o, nos prazos fixados no ato normativo a que se refere o seu § 3º, ou que o apresentar com inexatidões, incorreções ou omissões, fica sujeito às seguintes multas:
+
+I - equivalente a 0,25% (vinte e cinco centésimos por cento), por mês-calendário ou fração, do lucro líquido antes do Imposto de Renda da pessoa jurídica e da Contribuição Social sobre o Lucro Líquido, no período a que se refere a apuração, limitada a 10% (dez por cento) relativamente às pessoas jurídicas que deixarem de apresentar ou apresentarem em atraso o livro; e
+
+II - 3% (três por cento), não inferior a R$ 100,00 (cem reais), do valor omitido, inexato ou incorreto.
+
 § 1º A multa de que trata o inciso I do caput será limitada em:
 
 I - R$ 100.000,00 (cem mil reais) para as pessoas jurídicas que no ano-calendário anterior tiverem auferido receita bruta total, igual ou inferior a R$ 3.600.000,00 (três milhões e seiscentos mil reais);
 
+II - R$ 5.000.000,00 (cinco milhões de reais) para as pessoas jurídicas que não se enquadrarem na hipótese de que trata o inciso I deste parágrafo.
+
+§ 2º A multa de que trata o inciso I do caput será reduzida:
+
+I - em 90% (noventa por cento), quando o livro for apresentado em até 30 (trinta) dias após o prazo;
+
+II - em 75% (setenta e cinco por cento), quando o livro for apresentado em até 60 (sessenta) dias após o prazo;
+
 § 3º A multa de que trata o inciso II do caput:
 
 I - não será devida se o sujeito passivo corrigir as inexatidões, incorreções ou omissões antes de iniciado qualquer procedimento de ofício; e
+
+II - será reduzida em 50% (cinquenta por cento) se forem corrigidas as inexatidões, incorreções ou omissões no prazo fixado em intimação.
+
+§ 4º Quando não houver lucro líquido, antes do Imposto de Renda e da Contribuição Social, no período de apuração a que se refere a escrituração, deverá ser utilizado o lucro líquido, antes do Imposto de Renda e da Contribuição Social do último período de apuração informado, atualizado pela taxa referencial do Sistema Especial de Liquidação e de Custódia - Selic, até o termo final de encerramento do período a que se refere a escrituração.
+
+§ 5º Sem prejuízo das penalidades previstas neste artigo, aplica-se o disposto no art. 47 da Lei no 8.981, de 20 de janeiro de 1995, à pessoa jurídica que não escriturar o livro de que trata o inciso I do caput do art. 8o da presente Lei de acordo com as disposições da legislação tributária.
 
 Determinação pela autoridade tributária
 
@@ -204,13 +234,33 @@ Art. 11. Será classificado como lucro operacional o resultado das atividades, p
 
 Receita de vendas e serviços
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. A receita bruta compreende:
 
-§ 1º [redação anterior não preservada na fonte]
+I - o produto da venda de bens nas operações de conta própria;
+
+II - o preço da prestação de serviços em geral;
+
+III - o resultado auferido nas operações de conta alheia; e
+
+IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.
+
+§ 1º A receita líquida será a receita bruta diminuída de:
+
+I - devoluções e vendas canceladas;
+
+II - descontos concedidos incondicionalmente;
+
+III - tributos sobre ela incidentes; e
+
+IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, das operações vinculadas à receita bruta.
 
 § 2º O fato de a escrituração indicar saldo credor de caixa ou a manutenção, no passivo, de obrigações já pagas, autoriza presunção de omissão no registro de receita, ressalvada ao contribuinte a prova da improcedência da presunção.
 
 § 3º Provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.
+
+§ 4º Na receita bruta não se incluem os tributos não cumulativos cobrados, destacadamente, do comprador ou contratante pelo vendedor dos bens ou pelo prestador dos serviços na condição de mero depositário.
+
+§ 5º Na receita bruta, incluem-se os tributos sobre ela incidentes e os valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, das operações previstas no caput, observado o disposto no § 4º.
 
 Custo dos bens ou serviços
 
@@ -229,6 +279,10 @@ d) os encargos de amortização diretamente relacionados com a produção;
 e) os encargos de exaustão dos recursos naturais utilizados na produção.
 
 § 2º A aquisição de bens de consumo eventual, cujo valor não exceda de 5% do custo total dos produtos vendidos no exercício social anterior, poderá ser registrada diretamente como custo.
+
+§ 3º O disposto nas alíneas “c”, “d” e “e” do § 1º não alcança os encargos de depreciação, amortização e exaustão gerados por bem objeto de arrendamento mercantil, na pessoa jurídica arrendatária.
+
+§ 4º No caso de que trata o § 3º, a pessoa jurídica deverá proceder ao ajuste no lucro líquido para fins de apuração do lucro real, no período de apuração em que o encargo de depreciação, amortização ou exaustão for apropriado como custo de produção.
 
 Determinação do custo dos bens
 
@@ -252,7 +306,9 @@ b) os dos produtos acabados, em 70% do maior preço de venda no período-base.
 
 Despesas operacionais
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. O custo de aquisição de bens do ativo não circulante imobilizado e intangível não poderá ser deduzido como despesa operacional, salvo se o bem adquirido tiver valor unitário não superior a R$ 1.200,00 (mil e duzentos reais) ou prazo de vida útil não superior a 1 (um) ano.
+
+§ 1º (Revogado)
 
 § 2º A quota de exaustão, calculada nos termos do Decreto-Lei nº 1.096, de 23 de março de 1970, na parte em que exceder da quota de exaustão com base no custo de aquisição dos direitos minerais, será creditada à conta especial de reserva de lucros, que somente poderá ser utilizada para absorção de prejuízos ou incorporação ao capital social, observado o disposto nos §§ 3º e 4º do artigo 19.
 
@@ -269,6 +325,10 @@ Art. 17. Os juros, o desconto, a correção monetária prefixada, o lucro na ope
 a) os juros pagos antecipadamente, os descontos de títulos de crédito, a correção monetária prefixada e o deságio concedido na colocação de debêntures ou títulos de crédito deverão ser apropriados, pro rata tempore, nos exercícios sociais a que competirem; e
 
 b) os juros e outros encargos, associados a empréstimos contraídos, especificamente ou não, para financiar a aquisição, construção ou produção de bens classificados como estoques de longa maturação, propriedade para investimentos, ativo imobilizado ou ativo intangível, podem ser registrados como custo do ativo, desde que incorridos até o momento em que os referidos bens estejam prontos para seu uso ou venda. [(Parágrafo único transformado em § 1º e com redação dada pela Medida Provisória nº 627, de 11/11/2013,](http://www2.camara.leg.br/legin/fed/medpro/2013/medidaprovisoria-627-11-novembro-2013-777412-publicacaooriginal-141798-pe.html) [convertida na Lei nº 12.973, de 13/5/2014, em vigor a partir de 1/1/2015)](http://www2.camara.leg.br/legin/fed/lei/2014/lei-12973-13-maio-2014-778703-publicacaooriginal-144097-pl.html)
+
+§ 2º Considera-se como encargo associado a empréstimo aquele em que o tomador deve necessariamente incorrer para fins de obtenção dos recursos.
+
+§ 3º Alternativamente, nas hipóteses a que se refere a alínea “b” do § 1º, os juros e outros encargos poderão ser excluídos na apuração do lucro real quando incorridos, devendo ser adicionados quando o respectivo ativo for realizado, inclusive mediante depreciação, amortização, exaustão, alienação ou baixa.
 
 § 4º [(VETADO na Lei nº 13.137, de 19/6/2015)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13137-19-junho-2015-781060-veto-147311-pl.html)
 
@@ -292,6 +352,10 @@ III - outras receitas ou outras despesas de que trata o inciso IV do caput do ar
 
 IV -
 
+V -
+
+VI - ganhos ou perdas decorrentes de avaliação de ativo ou passivo com base no valor justo.
+
 § 1º Aplicam-se ao lucro da exploração:
 
 a) as isenções de que tratam os artigos 13 da Lei nº 4.239, de 27 de junho de 1963; 34 da Lei nº 5.508, de 11 de outubro de 1968; 23 do Decreto-Lei nº 756, de 11 de agosto de 1969; 1º do Decreto-Lei nº 1.328, de 20 de maio de 1974; e 1º e 2º do Decreto-Lei nº 1.564, de 29 de julho de 1977;
@@ -306,17 +370,27 @@ e) a redução da alíquota do imposto de que tratam os artigos 4º a 6º do Dec
 
 § 2º O valor da exclusão do lucro correspondente a exportações incentivadas e a exploração de atividades monopolizadas será determinado mediante a aplicação, sobre o lucro da exploração referido neste artigo, de porcentagem igual à relação, no mesmo período, entre a receita líquida de vendas nas exportações incentivadas, ou a receita líquida oriunda das vendas correspondentes às atividades monopolizadas, e o total da receita liquida de vendas da pessoa jurídica.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º não poderá ser distribuído aos sócios e constituirá a reserva de incentivos fiscais de que trata o art. 195-A da Lei nº 6.404, de 15 de dezembro de 1976, que poderá ser utilizada somente para:
+
+I - absorção de prejuízos, desde que anteriormente já tenham sido totalmente absorvidas as demais Reservas de Lucros, com exceção da Reserva Legal; ou
+
+II - aumento do capital social.
 
 § 4º Consideram-se distribuição do valor do imposto:
 
 a) a restituição de capital aos sócios, em caso de redução do capital social, até o montante do aumento com incorporação da reserva;
 
-b) [redação anterior não preservada na fonte]
+b) a partilha do acervo líquido da sociedade dissolvida, até o valor do saldo da reserva de que trata o art. 195-A da Lei nº 6.404, de 15 de dezembro de 1976.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A inobservância do disposto nos §§ 3º, 4º, 8º e 9º importa em perda da isenção e em obrigação de recolher, com relação à importância distribuída ou valor da reserva não constituída, não recomposta ou absorvida indevidamente, o imposto que deixou de ser pago.
 
 § 6º O benefício fiscal previsto no artigo 23 da Lei nº 5.508, de 11 de outubro de 1968, e 29 do Decreto-Lei nº 756, de 11 de agosto de 1969, com a redação dada pelo artigo 4º do Decreto-Lei nº 1.564, de 29 de julho de 1977, será apurado com base no Imposto de Renda calculado sobre o lucro da exploração, referido neste artigo, das atividades industriais, agrícolas, pecuárias e de serviços básicos.
+
+§ 7º No cálculo da diferença entre as receitas e despesas financeiras a que se refere o inciso I do caput, não serão computadas as receitas e despesas financeiras decorrentes do ajuste a valor presente de que tratam o inciso VIII do caput do art. 183 e o inciso III do caput do art. 184 da Lei nº 6.404, de 15 de dezembro de 1976.
+
+§ 8º Se, no período em que deveria ter sido constituída a reserva de incentivos fiscais de que trata o art. 195-A da Lei nº 6.404, de 15 de dezembro de 1976, a pessoa jurídica tiver apurado prejuízo contábil ou lucro líquido contábil inferior ao valor do imposto que deixou de ser pago na forma prevista no § 3º, a constituição da reserva deverá ocorrer nos períodos subsequentes.
+
+§ 9º Na hipótese do inciso I do § 3º, a pessoa jurídica deverá recompor a reserva à medida que forem apurados lucros nos períodos subsequentes.
 
 Subseção II
 
@@ -326,15 +400,19 @@ Controladas Avaliado pelo Valor de Patrimônio Líquido
 
 Desdobramento do custo de aquisição
 
-Art. 20 [redação anterior não preservada na fonte]
+Art. 20. O contribuinte que avaliar investimento pelo valor de patrimônio líquido deverá, por ocasião da aquisição da participação, desdobrar o custo de aquisição em:
 
 I - valor de patrimônio líquido na época da aquisição, determinado de acordo com o disposto no artigo 21; e
 
-II - [redação anterior não preservada na fonte]
+II - mais ou menos-valia, que corresponde à diferença entre o valor justo dos ativos líquidos da investida, na proporção da porcentagem da participação adquirida, e o valor de que trata o inciso I do caput; e
 
-§ 1º [redação anterior não preservada na fonte]
+III - ágio por rentabilidade futura (goodwill), que corresponde à diferença entre o custo de aquisição do investimento e o somatório dos valores de que tratam os incisos I e II do caput.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 1º Os valores de que tratam os incisos I a III do caput serão registrados em subcontas distintas.
+
+§ 2º (Revogado)
+
+§ 3º O valor de que trata o inciso II do caput deverá ser baseado em laudo elaborado por perito independente que deverá ser protocolado na Secretaria da Receita Federal do Brasil ou cujo sumário deverá ser registrado em Cartório de Registro de Títulos e Documentos, até o último dia útil do 13º (décimo terceiro) mês subsequente ao da aquisição da participação.
 
 § 4º (Revogado)
 
@@ -350,29 +428,29 @@ II - posteriormente, do ágio por rentabilidade futura (goodwill) ou do ganho pr
 
 Avaliação do investimento no balanço
 
-Art. 21 [redação anterior não preservada na fonte]
+Art. 21. Em cada balanço, o contribuinte deverá avaliar o investimento pelo valor de patrimônio líquido da investida, de acordo com o disposto no art. 248 da Lei nº 6.404, de 15 de dezembro de 1976, e com as seguintes normas:
 
-I - [redação anterior não preservada na fonte]
+I - o valor de patrimônio líquido será determinado com base em balanço patrimonial ou balancete de verificação da investida levantado na mesma data do balanço do contribuinte ou até 2 (dois) meses, no máximo, antes dessa data, com observância da lei comercial, inclusive quanto à dedução das participações nos resultados e da provisão para o imposto sobre a renda;
 
-II - [redação anterior não preservada na fonte]
+II - se os critérios contábeis adotados pela investida e pelo contribuinte não forem uniformes, o contribuinte deverá fazer no balanço ou balancete da investida os ajustes necessários para eliminar as diferenças relevantes decorrentes da diversidade de critérios;
 
-III - [redação anterior não preservada na fonte]
+III - o balanço ou balancete da investida, levantado em data anterior à do balanço do contribuinte, deverá ser ajustado para registrar os efeitos relevantes de fatos extraordinários ocorridos no período;
 
-IV - [redação anterior não preservada na fonte]
+IV - o prazo de 2 (dois) meses de que trata o inciso I do caput aplica-se aos balanços ou balancetes de verificação das sociedades de que a investida participe, direta ou indiretamente, com investimentos que devam ser avaliados pelo valor de patrimônio líquido para efeito de determinar o valor de patrimônio líquido da investida;
 
-V - [redação anterior não preservada na fonte]
+V - o valor do investimento do contribuinte será determinado mediante a aplicação sobre o valor de patrimônio líquido ajustado de acordo com os números anteriores da porcentagem da participação do contribuinte na investida; e
 
 Ajuste do valor do investimento e dividendos
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. O valor do investimento na data do balanço, conforme o disposto no inciso I do caput do art. 20, deverá ser ajustado ao valor de patrimônio líquido determinado de acordo com o disposto no art. 21, mediante lançamento da diferença a débito ou a crédito da conta de investimento.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Os lucros ou dividendos distribuídos pela investida deverão ser registrados pelo contribuinte como diminuição do valor do investimento, e não influenciarão as contas de resultado.
 
 Contrapartida do ajuste no valor do investimento.
 
 Art. 23. A contrapartida do ajuste de que trata o artigo 22, por aumento ou redução no valor de patrimônio líquido do investimento, não será computada na determinação do lucro real.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Não serão computadas na determinação do lucro real as contrapartidas de ajuste do valor do investimento ou da redução dos valores de que tratam os incisos II e III do caput do art. 20, derivados de investimentos em sociedades estrangeiras que não funcionem no País.
 
 Ajuste decorrente de reavaliação na coligada ou controlada
 
@@ -390,6 +468,8 @@ b) no período-base em que a coligada ou controlada utilizar sua reserva de reav
 
 § 4º A reserva de reavaliação relativa a participações societárias vinculadas ao Fundo Nacional de Desestatização (art. 9º da Lei nº 8.031, de 12 de abril de 1990), poderá, quando da conclusão da operação de venda, ser estornada em contrapartida da conta de investimentos.
 
+Ajuste Decorrente de Avaliação a Valor Justo na Investida
+
 Art. 24-A. A contrapartida do ajuste positivo, na participação societária, mensurada pelo patrimônio líquido, decorrente da avaliação pelo valor justo de ativo ou passivo da investida, deverá ser compensada pela baixa do respectivo saldo da mais-valia de que trata o inciso II do caput do art. 20.
 
 § 1º O ganho relativo à contrapartida de que trata o caput, no caso de bens diferentes dos que serviram de fundamento à mais-valia de que trata o inciso II do caput do art. 20, ou relativo à contrapartida superior ao saldo da mais-valia, deverá ser computado na determinação do lucro real, salvo se o ganho for evidenciado contabilmente em subconta vinculada à participação societária, com discriminação do bem, do direito ou da obrigação da investida objeto de avaliação com base no valor justo, em condições de permitir a determinação da parcela realizada, liquidada ou baixada em cada período.
@@ -397,6 +477,8 @@ Art. 24-A. A contrapartida do ajuste positivo, na participação societária, me
 § 2º O valor registrado na subconta de que trata o § 1º será baixado à medida que o ativo da investida for realizado, inclusive mediante depreciação, amortização, exaustão, alienação ou baixa, ou quando o passivo da investida for liquidado ou baixado, e o ganho respectivo não será computado na determinação do lucro real nos períodos de apuração em que a investida computar o ganho na determinação do lucro real.
 
 § 3º O ganho relativo ao saldo da subconta de que trata o § 1º deverá ser computado na determinação do lucro real do período de apuração em que o contribuinte alienar ou liquidar o investimento.
+
+§ 4º A Secretaria da Receita Federal do Brasil irá disciplinar o controle em subcontas de que trata este artigo.
 
 Art. 24-B. A contrapartida do ajuste negativo na participação societária, mensurada pelo patrimônio líquido, decorrente da avaliação pelo valor justo de ativo ou passivo da investida, deverá ser compensada pela baixa do respectivo saldo da menos-valia de que trata o inciso II do caput do art. 20.
 
@@ -408,7 +490,11 @@ Art. 24-B. A contrapartida do ajuste negativo na participação societária, men
 
 § 4º Na hipótese de não ser evidenciada por meio de subconta na forma prevista no § 1º, a perda será considerada indedutível na apuração do lucro real.
 
-Art. 25 [redação anterior não preservada na fonte]
+§ 5º A Secretaria da Receita Federal do Brasil disciplinará o controle em subcontas de que trata este artigo.
+
+Redução da Mais ou Menos-Valia e do Goodwill
+
+Art. 25. A contrapartida da redução dos valores de que tratam os incisos II e III do caput do art. 20 não será computada na determinação do lucro real, ressalvado o disposto no art. 33.
 
 § 1º (Revogado)
 
@@ -442,9 +528,13 @@ b) os custos diretos (art. 13, § 1º) de estudo, planejamento, legalização e 
 
 II - no caso de empreendimento que compreenda duas ou mais unidades a serem vendidas separadamente, o registro de estoque deve discriminar, ao menos por ocasião do balanço, o custo de cada unidade distinta;
 
+III - (Revogado)
+
 § 1º O lucro bruto na venda de cada unidade será apurado e reconhecido quando, contratada a venda, ainda que mediante instrumento de promessa, ou quando implementada a condição suspensiva a que estiver sujeita a venda.
 
 § 2º Na correção de que trata o item III, o contribuinte poderá, à sua opção, observar o disposto no artigo 48 e no § 3º do artigo 41.
+
+§ 3º Na hipótese de operações de permuta envolvendo unidades imobiliárias, a parcela do lucro bruto decorrente da avaliação a valor justo das unidades permutadas será computada na determinação do lucro real pelas pessoas jurídicas permutantes, quando o imóvel recebido em permuta for alienado, inclusive como parte integrante do custo de outras unidades imobiliárias ou realizado a qualquer título, ou quando, a qualquer tempo, for classificada no ativo não circulante investimentos ou imobilizado.
 
 § 4º O disposto no § 3º será disciplinado pela Secretaria da Receita Federal do Brasil. [(Primitivo parágrafo §5º acrescido pela Medida Provisória nº 627, de 11/11/2013](http://www2.camara.leg.br/legin/fed/medpro/2013/medidaprovisoria-627-11-novembro-2013-777412-publicacaooriginal-141798-pe.html), [transformado em §4º e com redação dada pela Lei nº 12.973, de 13/5/2014, em vigor a partir de 1/1/2015)](http://www2.camara.leg.br/legin/fed/lei/2014/lei-12973-13-maio-2014-778703-publicacaooriginal-144097-pl.html)
 
@@ -460,13 +550,17 @@ Art. 28. Se a venda for contratada antes de completado o empreendimento, o contr
 
 Venda a prazo ou em prestações
 
-Art. 29 [redação anterior não preservada na fonte]
+Art. 29. Na venda a prazo, ou em prestações, com pagamento após o término do período de apuração da venda, o lucro bruto de que trata o § 1º do art. 27 poderá, para efeito de determinação do lucro real, ser reconhecido proporcionalmente à receita de venda recebida, observadas as seguintes normas:
 
-II - [redação anterior não preservada na fonte]
+I - (Revogado)
 
-III - [redação anterior não preservada na fonte]
+II - por ocasião da venda, será determinada a relação entre o lucro bruto e a receita bruta de venda e, em cada período, será computada, na determinação do lucro real, parte do lucro bruto proporcional à receita recebida no mesmo período;
+
+III - a relação entre o lucro bruto e a receita bruta de venda, de que trata o inciso II do caput, deverá ser reajustada sempre que for alterado o valor do orçamento, em decorrência de modificações no projeto ou nas especificações do empreendimento, e apurada diferença entre custo orçado e efetivo, devendo ser computada na determinação do lucro real, do período de apuração desse reajustamento, a diferença de custo correspondente à parte da receita de venda já recebida;
 
 IV - se o custo efetivo foi inferior, em mais de 15%, ao custo orçado, aplicar-se-á o disposto no § 2º do artigo 28.
+
+V - os ajustes pertinentes ao reconhecimento do lucro bruto, na forma do inciso II do caput, e da diferença de que trata o inciso III do caput deverão ser realizados no livro de apuração do lucro real de que trata o inciso I do caput do art. 8º.
 
 § 1º Se a venda for contratada com juros, estes deverão ser apropriados nos resultados dos exercícios sociais a que competirem.
 
@@ -490,11 +584,13 @@ Ganhos e Perdas de Capital
 
 Conceito e determinação
 
-Art. 31 [redação anterior não preservada na fonte]
+Art. 31. Serão classificados como ganhos ou perdas de capital, e computados na determinação do lucro real, os resultados na alienação, inclusive por desapropriação (§ 4º), na baixa por perecimento, extinção, desgaste, obsolescência ou exaustão, ou na liquidação de bens do ativo não circulante, classificados como investimentos, imobilizado ou intangível.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Ressalvadas as disposições especiais, a determinação do ganho ou perda de capital terá por base o valor contábil do bem, assim entendido o que estiver registrado na escrituração do contribuinte, diminuído, se for o caso, da depreciação, amortização ou exaustão acumulada e das perdas estimadas no valor de ativos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nas vendas de bens do ativo não circulante classificados como investimentos, imobilizado ou intangível, para recebimento do preço, no todo ou em parte, após o término do exercício social seguinte ao da contratação, o contribuinte poderá, para efeito de determinar o lucro real, reconhecer o lucro na proporção da parcela do preço recebida em cada período de apuração.
+
+§ 3º (Revogado)
 
 § 4º O contribuinte poderá diferir a tributação do ganho de capital na alienação de bens desapropriados, desde que:
 
@@ -506,21 +602,33 @@ c) discrimine, na reserva de lucros, os bens objeto da aplicação de que trata 
 
 § 5º A reserva de que trata o parágrafo anterior será computada na determinação do lucro real nos termos do § 1º do artigo 35, ou quando for utilizada para distribuição de dividendos.
 
+§ 6º A parcela de depreciação anteriormente excluída do lucro líquido na apuração do lucro real deverá ser adicionada na apuração do imposto no período de apuração em que ocorrer a alienação ou baixa do ativo.
+
+§ 7º A Secretaria da Receita Federal do Brasil, no âmbito de suas atribuições, disciplinará o disposto neste artigo.
+
 Provisão para perdas prováveis na realização de investimentos
+
+Art. 32. (Revogado)
 
 Investimento avaliado pelo valor de patrimônio líquido
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. O valor contábil, para efeito de determinar o ganho ou perda de capital na alienação ou liquidação do investimento avaliado pelo valor de patrimônio líquido (art. 20), será a soma algébrica dos seguintes valores:
 
 I - valor de patrimônio líquido pelo qual o investimento estiver registrado na contabilidade do contribuinte;
 
-II - [redação anterior não preservada na fonte]
+II - de que tratam os incisos II e III do caput do art. 20, ainda que tenham sido realizados na escrituração comercial do contribuinte, conforme previsto no art. 25 deste Decreto-Lei;
 
 III - (Revogado)
 
-§ 2º [redação anterior não preservada na fonte]
+IV - (Revogado)
+
+§ 1º (Revogado)
+
+§ 2º Não será computado na determinação do lucro real o acréscimo ou a diminuição do valor de patrimônio líquido de investimento, decorrente de ganho ou perda por variação na porcentagem de participação do contribuinte no capital social da investida.
 
 Participação extinta em fusão, incorporação ou cisão
+
+Art. 34. (Revogado)
 
 Subseção II
 
@@ -578,9 +686,15 @@ I - ágio na emissão de ações por preço superior ao valor nominal, ou a part
 
 II - valor da alienação de partes beneficiárias e bônus de subscrição;
 
+III - [convertida na Lei nº 12.973, de 13/5/2014)](http://www2.camara.leg.br/legin/fed/lei/2014/lei-12973-13-maio-2014-778703-publicacaooriginal-144097-pl.html) (Revogado)
+
 IV - lucro na venda de ações em tesouraria.
 
 § 1º O prejuízo na venda de ações em tesouraria não será dedutível na determinação do lucro real.
+
+Despesa com Emissão de Ações
+
+Art. 38-A. Os custos associados às transações destinadas à obtenção de recursos próprios, mediante a distribuição primária de ações ou bônus de subscrição contabilizados no patrimônio líquido, poderão ser excluídos, na determinação do lucro real, quando incorridos.
 
 Art. 38-B. A remuneração, os encargos, as despesas e demais custos, ainda que contabilizados no patrimônio líquido, referentes a instrumentos de capital ou de dívida subordinada, emitidos pela pessoa jurídica, exceto na forma de ações, poderão ser excluídos na determinação do lucro real e da base de cálculo de Contribuição Social sobre o Lucro Líquido quando incorridos.
 

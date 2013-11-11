@@ -734,6 +734,8 @@ Parágrafo único. Para fins de aplicação das multas, o período a que se refe
 
 Art. 73. (Revogado)
 
+Art. 74. (Revogado)
+
 Art. 75. A Lei nº 9.532, de 10 de dezembro de 1997, passa a vigorar acrescido do seguinte art. 64-A:
 
 "Art. 64-A. O arrolamento de que trata o art. 64 recairá sobre bens e direitos suscetíveis de registro público, com prioridade aos imóveis, e em valor suficiente para cobrir o montante do crédito tributário de responsabilidade do sujeito passivo.
