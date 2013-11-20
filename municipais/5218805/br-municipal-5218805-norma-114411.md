@@ -995,11 +995,11 @@ X - meios-fios, calçadas, canteiros   centrais, áreas remanescentes e refúgi
 
 XI - nos pilares externos e internos, no teto e interior de galerias e túneis, em passeios de uso público, nas paredes e muros de bens públicos, salvo as informações de interesse público, em muros e paredes de particulares, dependem de expressa autorização do proprietário, desde de que, 30% (por cento da publicidade sejam destinados à divulgação de interesse social (antidrogas, educação e saúde), patrocinada pelo anunciante e os  textos serão produzidos pelas Secretarias de Ação Urbana e de Comunicação;
 
+XI - nos pilares externos e internos, no teto e interior de galerias, em passeios de uso público, nas paredes voltadas para área pública, excetuando-se o letreiro;
+
 XII - material publicitário ou vinhetas que contenham informações ou imagens imorais, obscenas, pornográficas, injuriosas, preconceituosas, ilícitas, ilegais ou contrárias à ordem pública, ofensivos a moral ou contenham dizeres desfavoráveis a indivíduos, crenças e instituições;
 
 XIII - quando, pela sua forma, dimensões e localização, vierem a configurar situações que ponham em risco o estado físico dos deficientes, ou dificulte o seu acesso a localidades, muito especificamente os portadores de deficiência visual;
-
-Parágrafo único. As estruturas tanto de porte simples como de porte complexas deverão ter no mínimo 15m² exceto as estruturas LED que poderão ter o mínimo de 7m², não considerando os 20% dos apliques. Os anúncios destinados a serem lançados ou distribuídos nos logradouros públicos, não poderão ter dimensões superiores a quarenta centímetros por trinta centímetros.
 
 § 1º As estruturas de porte simples e de porte complexas deverão ter, no mínimo, 15m², exceto as estruturas de LED que poderão ter o mínimo de 7m², não considerando os 20% dos apliques.
 
