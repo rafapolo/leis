@@ -230,11 +230,25 @@ I - cumprimento do interstício mínimo de 01 (um) ano de exercício efetivo na 
 
 II - participação, como docente ou discente, em cursos, na respectiva área de atuação, com no mínimo 60 (sessenta) horas-aula anuais, considerado o somatório das horas-aula referentes às duas formas de participação.
 
-Art. 23 [redação anterior não preservada na fonte]
+§ 1° Os Analistas em Gestão Administrativa ocupantes de cargos comissionados com simbologia DAS, DAS-1 a DAS-5 ou de Funções Gratificadas de Direção e Assessoramento com simbologia FDA, FDA-1 a FDA-3 serão, para fins de progressão, dispensados do cumprimento do requisito exigido no inciso II, na seguinte proporção:
+
+I - a cada 04 (quatro) meses de investidura, por exercício, serão dispensadas 20 (vinte) horas-aula;
+
+II - a cada 08 (oito) meses de investidura, por exercício, serão dispensadas 40 (quarenta) horas-aula;
+
+III - a cada 12 (doze) meses de investidura, por exercício, serão dispensadas 60 (sessenta) horas-aula.
+
+§ 2° As áreas dos cursos consideradas para efeito do inciso II do _caput_ serão definidas em decreto.
+
+Art. 23. O quantitativo para progressão será em número equivalente ao total de servidores habilitados, observado o disposto no art. 28.
 
 § 1º Serão habilitados à progressão os servidores que tenham obtido resultado satisfatório na avaliação de desempenho de que trata o § 2º do art. 20 e que tenham atendido aos requisitos dos arts. 21 e 22.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A progressão da referência 2 (dois) para a referência 3 (três), no ano de 2014, será em número equivalente a 90% (noventa por cento) do total dos servidores habilitados, observado o disposto no art. 28.
+
+§ 3º O critério para a progressão disposto no § 2º será aferido de acordo com a melhor classificação na avaliação de desempenho, da maior para a menor nota.
+
+Art. 24. (REVOGADO)
 
 Art. 25. Nas progressões, havendo empate na classificação, serão adotados os seguintes critérios de desempate, sucessivamente:
 

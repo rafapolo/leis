@@ -14,6 +14,14 @@ Art. 1º Os valores nominais da Tabela de Vencimento Base do cargo público de A
 
 § 2º Fica extinto, a partir de 1º de setembro de 2012, o Adicional de Desempenho de Atividade de Controladoria - ADAC, instituído pela referida Lei Complementar, para os ocupantes do cargo previsto no _caput_.
 
+Art.2º(REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2492013)
+
+I-(REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2492013)
+
+II-(REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2492013)
+
+III-(REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2492013)
+
 Art. 3º Aos ocupantes do cargo de que trata a presente Lei Complementar, fi ca instituído o Bônus de Desempenho Anual, no valor nominal de até R$ 3.000,00 (três mil reais), vinculado ao alcance de metas de programas governamentais específicos, a ser concedido no mês de março de cada ano. (Regulamentado pelo [Decreto nº 39.844, de 19 de setembro de 2013](https://legis.alepe.pe.gov.br/?de398442013).)
 
 Parágrafo único. O bônus referido no _caput_ deste artigo será percebido a partir do exercício de 2014, cujos critérios de concessão e demais normas regulamentares serão definidos em decreto específico, a ser editado até o final de cada exercício que antecede o período de aferição.
