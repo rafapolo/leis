@@ -530,6 +530,8 @@ Art. 35 – Os recursos provenientes das contribuições dos segurados serão ut
 
 Art. 36 – Os recursos das contribuições a que se referem os arts. 29 e 30 serão destinados ao FFP-MG.
 
+Art. 37 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 37. As contribuições do segurado de que trata o art. 3º cujo provimento em cargo efetivo ocorreu depois de 31 de dezembro de 2001 bem como a respectiva contribuição patronal serão recolhidas e repassadas gradativamente ao FUNPEMG, atingindo sua integralidade em 2013, conforme estabelecido no Anexo desta Lei Complementar.
@@ -558,6 +560,8 @@ I – os benefícios de aposentadoria:
 
 a) ao segurado de que trata o art. 3º;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 “b) ao segurado de que trata o art. 3º cujo provimento tenha ocorrido após 31 de dezembro de 2001, quando o benefício for concedido até 31 de dezembro de 2012;”
@@ -567,6 +571,8 @@ c) aos operários dos Municípios e de entidades municipais da administração i
 II – os benefícios de pensão por morte:
 
 a) aos dependentes do segurado de que trata o art. 3º;
+
+b – (Revogado)
 
 Dispositivo revogado:
 
@@ -579,6 +585,8 @@ III – (Revogado)
 Dispositivo revogado:
 
 “III – o pagamento do saldo negativo oriundo da compensação financeira prevista no § 9º do art. 201 da Constituição da República.”
+
+Art. 40 – (Revogado)
 
 Dispositivo revogado:
 
@@ -644,9 +652,13 @@ Dispositivo revogado:
 
 I – as contribuições previdenciárias do servidor público titular de cargo efetivo da administração direta, autárquica e fundacional dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Contas, do membro da magistratura e do Ministério Público, do Conselheiro do Tribunal de Contas e aposentados;
 
+II – (Revogado)
+
 Dispositivo revogado:
 
 “II – as parcelas das contribuições previdenciárias do servidor público titular de cargo efetivo da administração direta, autárquica e fundacional dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas, do membro da magistratura e do Ministério Público, do Conselheiro do Tribunal de Contas e aposentados até 31 de dezembro de 2012 cujo provimento tenha ocorrido após 31 de dezembro de 2001, as quais não forem devidas ao FUNPEMG nos termos do art. 37;”
+
+III – (Revogado)
 
 Dispositivo revogado:
 
@@ -654,9 +666,13 @@ Dispositivo revogado:
 
 IV – as contribuições previdenciárias patronais relativas aos segurados de que trata o inciso I deste artigo;
 
+V – (Revogado)
+
 Dispositivo revogado:
 
 “V – as parcelas das contribuições previdenciárias patronais relativas aos segurados a que se refere o inciso II, que não forem devidas ao FUNPEMG nos termos do art. 37;”
+
+VI – (Revogado)
 
 Dispositivo revogado:
 
@@ -700,13 +716,19 @@ Seção II
 
 Do Fundo de Previdência do Estado de Minas Gerais – FUNPEMG
 
+Art. 53 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 53 – O Fundo de Previdência do Estado de Minas Gerais – Funpemg –, instituído por esta Lei, com a finalidade de prover os recursos necessários para garantir o pagamento dos benefícios concedidos na forma do art. 38, tem sua constituição e administração nos termos e condições apontados nos arts. 54 a 63, seguintes.”
 
+Art. 54 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 54 – O FUNPEMG é integrado de bens, direitos e ativos, para operar, administrar e pagar benefícios previdenciários, nos termos dos arts. 3º e 40, observado o disposto no art. 38 e os critérios e limites estabelecidos nesta lei complementar.”
+
+Art. 55 – (Revogado)
 
 Dispositivo revogado:
 
@@ -732,6 +754,8 @@ II – a aplicação de recursos em títulos públicos, com exceção de título
 
 § 4º – O Tribunal de Contas do Estado emitirá parecer em separado sobre o balanço e os relatórios atuariais, encaminhando-os, com suas conclusões, à Assembléia Legislativa do Estado de Minas Gerais.”
 
+Art 56 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 56 – São fontes de receita do FUNPEMG:
@@ -754,21 +778,31 @@ Art. 57 – Cabem ao órgão ou à entidade responsável pelo pagamento da remun
 
 § 1º – O repasse a que se refere o “caput” deste artigo será efetivado até o último dia do pagamento da folha dos servidores públicos do Estado.
 
+§ 2º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 2º – O Estado destinará ao Ipsemg, a título de taxa de administração do FUNPEMG, 2% (dois por cento) do valor das contribuições devidas ao Fundo até 2012.”
+
+§ 3º – (Revogado)
 
 Dispositivo revogado:
 
 “§ 3º – A partir de 2013, o Ipsemg fará jus à taxa de administração de 2% (dois por cento) do valor das contribuições que são devidas ao FUNPEMG, deduzidas do próprio Fundo.”
 
+Art. 58 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 58 – O encarregado de ordenar ou de supervisionar o recolhimento das contribuições a que se referem os arts. 29 e 30 que deixar de recolhê-las ao FUNPEMG no prazo legal será pessoalmente responsável pelo pagamento dessas contribuições, em prejuízo da sua responsabilidade administrativa, civil e penal correspondente ao ilícito praticado.”
 
+Art. 59 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 59 – No caso de inexistência de recursos do FUNPEMG, o Ipsemg responderá solidariamente, e o Tesouro do Estado, subsidiariamente, pelo pagamento dos benefícios a cargo do Fundo.”
+
+Art. 60 – (Revogado)
 
 Dispositivo revogado:
 
@@ -785,6 +819,8 @@ II – o Conselho Fiscal.
 § 3º – Aplica-se aos gestores, ordenadores de despesas e membros do Conselho de Administração e do Conselho Fiscal do Fundo de Previdência do Estado de Minas Gerais – FUNPEMG – o disposto no art. 8º da Lei Federal nº 9.717, de 27 de novembro de 1998.
 
 § 4º – A participação nos Conselhos será remunerada, obedecendo à legislação existente e a dispositivo do regulamento a ser adotado.”
+
+Art. 61 – (Revogado)
 
 Dispositivo revogado:
 
@@ -825,6 +861,8 @@ XIII – um representante da Defensoria Pública.
 § 4º – Os membros a que se referem os incisos VII, VIII, XI e XII do § 2º deste artigo são escolhidos pelo Governador do Estado, a partir de lista tríplice elaborada pelas entidades representativas dos servidores públicos estaduais.
 
 § 5º – O Conselho de Administração reunir-se-á, mensalmente, em reuniões ordinárias e, extraordinariamente, quando convocado por seu Presidente ou a requerimento de um terço de seus membros.”
+
+Art. 62 – (Revogado)
 
 Dispositivo revogado:
 
@@ -867,6 +905,8 @@ XIII – um representante da Defensoria Pública.
 § 5º – O Conselho Fiscal reunir-se-á, trimestralmente, em reuniões ordinárias ou, extraordinariamente, mediante convocação do Conselho de Administração.
 
 § 6º – O Presidente do Conselho Fiscal terá, além do próprio voto, o de qualidade.”
+
+Art. 63 – (Revogado)
 
 Dispositivo revogado:
 
@@ -1153,6 +1193,8 @@ Henrique Eduardo Ferreira Hargreaves
 José Pedro Rodrigues de Oliveira
 
 Mauro Santos Ferreira
+
+ANEXO – (Revogado)
 
 Dispositivo revogado:
 

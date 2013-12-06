@@ -14,6 +14,8 @@ Art. 1º – Fica criado o Fundo Financeiro de Previdência – FUNFIP -, de nat
 
 § 4º – O agente financeiro do FUNFIP não é remunerado.
 
+§ 5º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 5º – O FUNFIP se extinguirá quando cessar a obrigação de pagamento dos benefícios por ele devidos, ocasião em que seus eventuais saldos serão transferidos para o Fundo de Previdência do Estado de Minas Gerais – FUNPEMG.”
