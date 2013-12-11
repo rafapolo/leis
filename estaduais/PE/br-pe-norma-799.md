@@ -576,6 +576,8 @@ b) a partir de 1º de setembro de 2012, 15% (quinze por cento).
 
 § 5º Relativamente à percepção da Gratificação de Administração Fiscal pelos inativos e pensionistas, nos termos do § 4º, o percentual de 8% (oito por cento) será mantido a partir de 1º de setembro de 2012.
 
+§ 6º O servidor em exercício em órgão fazendário que tenha jurisdição em todo o território do Estado e que esteja, pela especificidade de suas tarefas, sujeito a, em cada mês e de forma permanente, desempenhá-las em diversas Regiões Fiscais, fará jus à gratificação de que trata o inciso II do _caput_ no percentual de 9% (nove por cento).
+
 **Seção III**
 
 **Indenizações**
