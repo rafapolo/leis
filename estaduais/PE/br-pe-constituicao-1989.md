@@ -7744,7 +7744,6 @@ da política estadual e preverá a adoção de medidas indispensáveis à utiliz
 racional da natureza e redução da poluição resultante das atividades humanas,
 inclusive visando a:
 
-I - proteger
 as praias marítimas e fluviais, as zonas estuarinas e manguezais, as matas de
 restinga e os resquícios da mata atlântica e a realização de estudos de
 balneabilidade, com ampla divulgação para a comunidade;
@@ -7752,6 +7751,7 @@ balneabilidade, com ampla divulgação para a comunidade;
 I - proteger as
 praias marítimas e fluviais, as zonas estuarinas e manguezais, as matas de
 restinga, de caatinga e os resquícios da mata atlântica e a realização de
+estudos de balneabilidade, com ampla divulgação para a comunidade;
 
 II - proteger os rios,
 correntes de águas, lagos, lagoas e espécies neles existentes, sobretudo para
