@@ -5598,6 +5598,7 @@ recursos para a manutenção de desenvolvimento de ensino, como determinado no
 art. 212 da Constituição da República, a destinação de recursos para a pesquisa
 científica e tecnológica, conforme dispõe o § 5° do art. 218 da Constituição da
 República, e a prestação de garantias às operações de crédito por antecipação
+de receita a que se refere o art. 165, § 8º, da Constituição da República;
 
 VIII - a utilização sem autorização legislativa específica, de
 recursos do orçamento fiscal para suprir necessidades ou cobrir *déficit *de
