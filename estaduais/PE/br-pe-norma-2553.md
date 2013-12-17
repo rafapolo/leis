@@ -244,6 +244,14 @@ Art. 30. O aluno que concluir o Curso de Formação de Soldados, com aproveitame
 
 **Da Qualificação Bombeiro Militar Geral (QBMG)**
 
+Art. 31 (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2562013)
+
+I - (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2562013)
+
+II - (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2562013)
+
+Parágrafo único. (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2562013)
+
 Art. 32. O aluno que concluir o Curso de Formação de Soldados, com aproveitamento, satisfeitos os demais requisitos previstos nesta Lei Complementar, será nomeado soldado e incluído como Praça da Qualificação Bombeiro Militar Geral.
 
 **CAPÍTULO V**
@@ -263,6 +271,8 @@ Art. 34. Ao servidor público estadual e ao militar do Estado de Pernambuco, inc
 § 2º Ao servidor público estadual e ao militar do Estado, afastado na forma deste artigo, será assegurado o retorno à situação anterior, observada a legislação pertinente.
 
 § 3º (REVOGADO)
+
+Art. 34-A. Os dispositivos previstos nesta Lei Complementar aplicam-se aos concursos vigentes na data de publicação desta Lei Complementar, inclusive em relação àquele instituído pela Portaria Conjunta SAD/SDS n° 101, de 31 de agosto de 2009.
 
 Art. 35. O disposto no artigo anterior aplica-se ao servidor público estadual e ao militar do Estado que se submeterem a curso de formação para ingresso na Polícia Civil do Estado de Pernambuco.
 
