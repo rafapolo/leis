@@ -84,7 +84,11 @@ Art. 4º Para fins do disposto nesta Lei Complementar, entender-se-á como:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+a) (SUPRIMIDO) (Revogado)
+
+b) (SUPRIMIDO) (Revogado)
+
+II - inelegíveis os beneficiários referidos no § 1º, do art. 1º:
 
 a) [redação anterior não preservada na fonte]
 
@@ -94,7 +98,7 @@ c) [redação anterior não preservada na fonte]
 
 III - Regime Financeiro de Repartição de capital de cobertura: aquele em que deverão estar integralizadas as reservas matemáticas dos benefícios já concedidos;
 
-IV – [redação anterior não preservada na fonte]
+IV – Regime Financeiro de Capitalização: aquele em que as contribuições são acumuladas, capitalizando-se os rendimentos ﬁnanceiros para que, no momento da concessão do benefício, tal montante seja suﬁciente para o seu custeio vitalício;
 
 V - Modelo Dinâmico de Solvência: o modelo matemático que compatibiliza o passivo atuarial com os ativos financeiros que dão cobertura ao plano de benefícios;
 
@@ -1082,7 +1086,7 @@ Art. 61. Constituirão receita ou patrimônio do FUNAPREV:
 
 I - as contribuições sociais do Estado, bem como das suas autarquias e fundações públicas, na forma desta Lei Complementar;
 
-II - [redação anterior não preservada na fonte]
+II - as contribuições sociais dos servidores públicos estaduais, dos servidores das autarquias e das fundações públicas estaduais, titulares de cargo efetivo, dos membros de Poder, dos membros do Ministério Público e do Tribunal de Contas do Estado, em atividade ou inativos, bem como dos respectivos pensionistas, considerados elegíveis na forma deﬁnida nesta Lei Complementar;
 
 III - o produto das aplicações financeiras e demais investimentos realizados com as receitas previstas neste artigo;
 
@@ -1284,6 +1288,10 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
+§1º (REVOGADO)
+
+§2º (REVOGADO)
+
 § 3º A contribuição prevista no _caput_ deste artigo incidirá apenas sobre as parcelas de proventos de aposentadoria e de pensão que superem o dobro do limite máximo estabelecido para o benefício do regime geral de previdência social de que trata o art. 201 da Constituição Federal, quando o beneficiário for portador de doença incapacitante referida no §5º do art. 34 desta Lei Complementar.
 
 § 4º (SUPRIMIDO) (Revogado)
@@ -1324,7 +1332,7 @@ Art. 75 [redação anterior não preservada na fonte]
 
 Parágrafo único. (SUPRIMIDO) (Revogado)
 
-Art. 76 [redação anterior não preservada na fonte]
+Art. 76. As alíquotas das contribuições mensais do Estado, das suas autarquias e fundações públicas, bem como dos órgãos ou entidades cessionários, nos termos dos §§ 3º e 4º do art. 1º, para os Fundos criados por esta Lei Complementar, serão, excludentemente, conforme o caso, em função da vinculação do segurado a cada um dos Fundos criados por esta Lei Complementar:
 
 I - [redação anterior não preservada na fonte]
 
@@ -1412,7 +1420,7 @@ III - por ocasião do pagamento, aplicação de juros equivalentes à taxa refer
 
 **DAS PENALIDADES**
 
-Art. 81 [redação anterior não preservada na fonte]
+Art. 81. Na hipótese de atraso no recolhimento pelo Estado, por ato ou por omissão de qualquer dos Poderes, órgãos autônomos, pelas suas autarquias ou fundações públicas estaduais, bem como, nos termos dos §§ 3º e 4º do art. 1º, pelos órgãos e entidades cessionários, inclusive em virtude da não retenção na fonte, das verbas de que tratam os arts. 71 e 76, aos fundos por ela criados, respectivamente credores das contribuições vencidas, estas ﬁ carão sujeitas à incidência de juros capitalizáveis mensais equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia – SELIC, prevista em lei, sendo a aplicação de tais juros moratórios de caráter irrelevável, sem prejuízo das demais sanções cabíveis.
 
 Parágrafo único. O percentual dos juros moratórios, previstos no _caput_ deste artigo, relativos aos meses de vencimento e de pagamento das contribuições em atraso corresponderá a 1% (um por cento).
 
@@ -1507,6 +1515,8 @@ Art. 86. O regime financeiro do FUNAPREV será de capitalização para todos os 
 I - (SUPRIMIDO) (Revogado)
 
 II - (SUPRIMIDO) (Revogado)
+
+Art.87 (REVOGADO)
 
 Art. 88. O regime financeiro do FUNAFIN é o de mera cobertura do passivo atuarial já constituído na data da promulgação desta Lei Complementar e a constituir relativamente aos segurados considerados inelegíveis para vinculação ao FUNAPREV.
 
