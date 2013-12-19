@@ -168,7 +168,7 @@ Art. 31. O processo legislativo compreende a elaboração de: I – emendas à C
 
 Subseção II Da Emenda à Constituição
 
-Art. 32 [redação anterior não preservada na fonte]
+Art. 32. A Constituição poderá ser emendada mediante proposta: I – um terço, no mínimo, dos membros da Assembleia Legislativa; II – do Governador do Estado; III – de mais da metade das Câmaras Municipais, por deliberação da maioria relativa de seus membros; IV – de iniciativa popular, subscrita, inclusive por meio eletrônico, por, no mínimo, um por cento do eleitorado estadual, distribuído pelo menos em vinte e cinco por cento dos Municípios existentes no Estado, não inferior a dois e meio por cento dos eleitores de cada um deles. § 1º É vedada emenda à Constituição na vigência de intervenção federal, de estado de defesa ou de estado de sítio. § 2º A proposta será discutida e votada em dois turnos, considerando-se aprovada se obtiver, em ambos, três quintos dos votos dos membros da Casa. § 3º A emenda à Constituição será promulgada pela Mesa da Assembleia Legislativa, com o respectivo número de ordem. § 4º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa. § 5º Poderão ser apresentadas emendas de iniciativa popular à proposta de emenda à Constituição perante a Assembleia Legislativa do Amazonas, atendidas as exigências de subscrição contidas no inciso IV.
 
 Subseção III Das Leis
 
