@@ -1,10 +1,10 @@
 # LEI Nº 11.612, DE 29 DE DEZEMBRO DE 2003
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 459, de 2003, do Deputado José Bittencourt - PSD)
 
 ### _Declara de utilidade pública o Centro de Assistência aos Moradores de Rua - CAMOR, com sede na Capital_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
