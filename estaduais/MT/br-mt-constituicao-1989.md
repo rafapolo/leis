@@ -330,6 +330,8 @@ III - [redação anterior não preservada na fonte]
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+cargos de corregedoria, por todos os magistrados em atividade, de primeiro e segundo graus, da respectiva jurisdição, para um mandato de 02 (dois) anos, permitida uma recondução. § 4º O disposto no parágrafo anterior não se aplica ao Tribunal Regional Eleitoral, competindo- lhe eleger seu órgão diretor na forma de seu Regimento Interno, observado o previsto no § 2º do Art. 120 da Constituição Federal.
+
 Art. 93 [redação anterior não preservada na fonte]
 
 Art. 94 Os juízes gozam das seguintes garantias: I - vitaliciedade, que, no primeiro grau, só será adquirida após dois anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do Tribunal de Justiça ou de sentença judicial transitada em julgado; II - inamovibilidade, salvo por motivo de interesse público, na forma do art. 93, VIII, da Constituição Federal; III - irredutibilidade de vencimentos, observado, quanto à remuneração, o que dispõem os artigos 37, XI, 150, II, 153, III e 153, § 2º, I, da Constituição Federal e o disposto na Seção III, Capítulo V, deste Título.
