@@ -1,8 +1,8 @@
 # LEI Nº 10.710, DE 29 DE DEZEMBRO DE 2000
 
-### _Altera a Lei n. 7.645, de 23/12/1991, que dispõe sobre a Taxa de Fiscalização e Serviços Diversos_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Altera a Lei n. 7.645, de 23/12/1991, que dispõe sobre a Taxa de Fiscalização e Serviços Diversos_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
@@ -79,8 +79,6 @@ Nota - a emissão dos documentos referidos no item 1-A da Tabelas "A" anexa a es
 **Parágrafo único -** O Poder Executivo deverá publicar, trimestralmente, no Diário Oficial do Estado, o montante de da arrecadação da taxa prevista no "caput", bem como os repasses ao Fundo de Incentivo à Segurança Pública.
 
 **Artigo 4º -** Vetado.
-
-Artigo 4º - Os §§ 5º, 7º e 9º do artigo 1º, ao qual fica acrescido o § 10, os artigos 31 e 32, todos da [Lei n.º 4.476, de 29 de dezembro de 1984](http://www.al.sp.gov.br/norma?id=27760), com suas modificações posteriores, passam a vigorar com a seguinte redação: (NR)
 
 "Artigo 1º -......................................................................
 
@@ -168,13 +166,7 @@ aplicada sobre o total devido, atualizado de correção monetária e juros, alé
 
 § 12 - As despesas administrativas e operacionais, inclusive de tributos decorrentes das movimentações financeiras e em conta corrente junto às instituições bancárias, relativas à arrecadação e devidos repasses, serão suportadas, exclusivamente, pelas contribuições destinadas ao custeio dos atos gratuitos de registro civil e complementação da receita das serventias deficitárias, arrecadadas. (NR)"
 
-Artigo 4º - Revogado.
-
-_\- Artigo 4º revogado pela [Lei nº 11.331, de 26/12/2002](http://www.al.sp.gov.br/norma?id=1480)._
-
 **Artigo 5º -** Vetado.
-
-Artigo 5º - Os artigos 2º e 3º da [Lei n.º 8.876, de 2 de setembro de 1994](http://www.al.sp.gov.br/norma?id=12762), passam a vigorar acrescidos dos incisos com a seguinte redação: (NR)
 
 "Artigo 2º -....................................................................
 
@@ -190,19 +182,9 @@ IV - reaparelhamento e modernização das atividades jurisdicionais;
 
 XII - parte das custas recolhidas ao Estado, devidas pelos serviços de informações prestadas pelos serviços notariais e de registros, na forma da lei."
 
-Artigo 5º - Revogado.
-
-_\- Artigo 5º revogado pela [Lei nº 11.331, de 26/12/2002](http://www.al.sp.gov.br/norma?id=1480)._
-
 **Artigo 6º -** Vetado.
 
 **Artigo 7º -** Vetado.
-
-Artigo 7º - A tabela XI - Dos Tabelionatos de Protesto de Títulos e a Tabela XII - dos Registros Civis de Pessoas Naturais, ambas da [Lei n.º 4.476, de 20 de dezembro de 1984](http://www.al.sp.gov.br/norma?id=27760), modificada pela [Lei n.º 10.199, de 30 de dezembro de 1998](http://www.al.sp.gov.br/norma?id=7441), com as partes promulgadas pela Assembléia Legislativa em 14 de dezembro de 1999, passam a vigorar, alteradas, nas seguintes disposições: (NR)
-
-"TABELA XI - DOS TABELIONATOS DE PROTESTO DE TÍTULOS (Em UFESPs)
-
-Item - Ao Tabelião - Ao Estado - Total
 
 Discriminação - UFESPs - UFESPs - UFESPs
 
@@ -224,10 +206,6 @@ B.1 - A CADA NOME DO PROTESTO OU DO CANCELAMENTO RELACIONADO, MAIS
 
 ...............................................................................
 
-NOTAS EXPLICATIVAS:
-
-...............................................................................
-
 12 - Os tabeliães de protesto poderão exigir depósito prévio, nos limites das tabelas, do total das custas, emolumentos e despesas reembolsáveis, pelos atos a serem praticados, exceção feita ao item I da tabela, fornecendo aos interessados, obrigatoriamente, recibo provisório, com a especificação de todas as parcelas.
 
 12.1 - O protesto de títulos e de outros documentos de dívida independe de prévio depósito de valores de custas, emolumentos e de qualquer outra despesa, cujos valores serão pagos pelos respectivos interessados no ato elisivo do protesto ou, quando protestado o título, no ato do pedido do cancelamento de seu respectivo registro, salvo na sustação judicial do protesto que serão cobrados do sucumbente quando tomada em caráter definitivo, observados para o cálculo, cobrança e recolhimentos, os seguintes critérios:
@@ -240,10 +218,6 @@ b) por ocasião do pedido do cancelamento do protesto ou da determinação judic
 
 14 - Compreendem-se como títulos e outros documentos de dividas sujeitos a protesto comum ou falimentar os títulos de crédito, como tais definidos em lei, e os documentos considerados como títulos executivos judiciais ou extrajudiciais pela legislação processual, inclusive as certidões da dívida ativa inscritas de interesse da União, do Estado e dos Municípios, em relação aos quais a apresentação a protesto independe de depósito ou pagamento prévio de emolumentos, custas e de qualquer outra despesa, cujos valores serão pagos pelos respectivos interessados no ato elisivo do protesto ou, quando protestado o título, no ato do pedido de cancelamento de seu registro, observados os valores vigentes na data da protocolização do título ou documento, nos casos de aceite, devolução, pagamento ou desistência do protesto, ou na data do cancelamento do protesto, considerada, nesse caso, a faixa de referência do título na data de sua protocolização.
 
-TABELA XII - DOS OFÍCIOS DE REGISTROS CIVIS E DAS PESSOAS NATURAIS (Em UFESPs)
-
-Item - Ao Oficial - Total
-
 Discriminação - UFESPs - UFESPs -
 
 2 - LAVRATURA DE ASSENTO DE CASAMENTO FORA DA SEDE, EXCETO O CUSTO DE EDITAIS
@@ -255,12 +229,6 @@ NOTAS EXPLICATIVAS:
 ......................................................................
 
 6 - Do total dos emolumentos devidos ao oficial registrador, consoante o item 2 desta Tabela, 20% (vinte por cento) deverão ser repassados aos juizes de casamento, a título de custeio das despesas relativas a transporte."
-
-Artigo 7º - Revogado.
-
-_\- Artigo 7º revogado pela [Lei nº 11.331, de 26/12/2002](http://www.al.sp.gov.br/norma?id=1480)._
-
-**Artigo 8º -**  Esta lei entra em vigor na data se sua publicação, produzindo efeitos a partir do dia 1º de janeiro do ano seguinte ao da sua publicação.
 
 Palácio dos Bandeirantes, 29 de dezembro de 2000.
 

@@ -1,10 +1,10 @@
 # LEI Nº 8.190, DE 15 DE DEZEMBRO DE 1992
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 907, de 1991, do Deputado Afanasio Jazadji)
 
 ### _Determina a devolução de taxas de inscrição nos concursos não realizados_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
