@@ -10,6 +10,12 @@ Art. 1º O Conselho Federal de Contabilidade - CFC será constituído por 1 (um)
 
 § 1º Os Conselhos Federal e Regionais de Contabilidade serão compostos por contadores e, no mínimo, por um representante dos técnicos em contabilidade, que será eleito no pleito para a renovação de 2/3 (dois terços) do Plenário. [(Primitivo parágrafo único transformado em §1º e com redação dada pela Lei nº 12.932, de 26/12/2013)](http://www2.camara.leg.br/legin/fed/lei/2013/lei-12932-26-dezembro-2013-777775-publicacaooriginal-142524-pl.html)
 
+a) [; (Revogado)
+
+b); (Revogado)
+
+§ 2º Os ex-presidentes do Conselho Federal de Contabilidade terão assento no Plenário, na qualidade de membros honorários, com direito somente a voz nas sessões.
+
 Art. 2º Os membros do Conselho Federal de Contabilidade e respectivos suplentes serão eleitos por um colégio eleitoral composto de um representante de cada Conselho Regional de Contabilidade, por este eleito em reunião especialmente convocada.
 
 § 1º O colégio eleitoral convocado para a composição do Conselho Federal reunir-se-á, preliminarmente, para exame, discussão, aprovação, e registro das chapas concorrentes, realizando as eleições 24 (vinte e quatro) horas após a sessão preliminar.
