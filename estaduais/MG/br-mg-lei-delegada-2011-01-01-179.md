@@ -460,6 +460,8 @@ b) Agência de Desenvolvimento da Região Metropolitana de Belo Horizonte – Ag
 
 c) Agência de Desenvolvimento da Região Metropolitana do Vale do Aço – Agência RMVA;
 
+d) (Revogado)
+
 Dispositivo revogado:
 
 “d) Departamento Estadual de Telecomunicações – DETEL;”

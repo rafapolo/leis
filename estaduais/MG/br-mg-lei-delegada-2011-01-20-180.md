@@ -1588,6 +1588,8 @@ II - por vinculação:
 
 a) a Fundação Centro Internacional de Educação, Capacitação e Pesquisa Aplicada em Águas - HIDROEX;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) a Fundação Centro Tecnológico de Minas Gerais - CETEC;"
@@ -1680,6 +1682,8 @@ Seção II
 
 Da Fundação Centro Tecnológico de Minas Gerais
 
+Art. 96 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 96 - A Fundação Centro Tecnológico de Minas Gerais - CETEC -, a que se refere a alínea "b" do inciso III do art. 12 da Lei Delegada nº 179, de 2011, tem por finalidade apoiar, por meio de parcerias, a gestão e a difusão de conhecimentos técnicos e científicos e o desenvolvimento tecnológico das empresas, com vistas à elevação da produtividade e da competitividade industrial no Estado e ao desenvolvimento econômico e social sustentável.
@@ -1705,6 +1709,8 @@ VIII - prestar, direta ou indiretamente, serviços relacionados à transferênci
 IX - contribuir para a formação e a capacitação de recursos humanos em sua área de atuação;
 
 X - estimular a utilização adequada das potencialidades naturais do Estado e contribuir para a consolidação de seu parque industrial."
+
+Art. 97 - (Revogado)
 
 Dispositivo revogado:
 
