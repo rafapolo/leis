@@ -4092,6 +4092,8 @@ Seção I
 
 Da Administração de Estádios do Estado de Minas Gerais
 
+Art. 185 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 185 - A Administração de Estádios do Estado de Minas Gerais - ADEMG -, a que se refere o inciso IX do art. 12 da Lei Delegada nº 179, de 2011, autarquia criada pela Lei nº 3.410, de 8 de julho de 1965, tem por finalidade administrar direta ou indiretamente estádios próprios ou de terceiros, mediante convênio, contrato ou instrumento congênere, observada a política formulada pela Secretaria de Estado de Esportes e da Juventude, competindo-lhe:
@@ -4103,6 +4105,8 @@ II - promover e incentivar a utilização de suas dependências para práticas e
 III - promover obras de manutenção, ampliação, reforma, recuperação e melhoramentos dos estádios sob sua administração; e
 
 IV - exercer atividades correlatas."
+
+Art. 186 - (Revogado)
 
 Dispositivo revogado:
 

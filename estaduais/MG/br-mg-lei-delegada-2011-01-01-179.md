@@ -478,6 +478,8 @@ a) Fundação Educacional Caio Martins – Fucam;
 
 b) Fundação de Educação para o Trabalho de Minas Gerais – Utramig;
 
+IX – (Revogado)
+
 Dispositivo revogado:
 
 “IX – à Secretaria de Estado de Esportes e da Juventude: Administração de Estádios do Estado de Minas Gerais – ADEMG;”
