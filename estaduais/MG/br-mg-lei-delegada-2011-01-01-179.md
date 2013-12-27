@@ -408,6 +408,8 @@ III – à Secretaria de Estado de Ciência, Tecnologia e Ensino Superior:
 
 a) Fundação Centro Internacional de Educação, Capacitação e Pesquisa Aplicada em Águas – HIDROEX;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 “b) Fundação Centro Tecnológico de Minas Gerais – CETEC;”

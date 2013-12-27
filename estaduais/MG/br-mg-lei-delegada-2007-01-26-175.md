@@ -822,6 +822,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTEI-2 3
 
+V.20 (Revogado)
+
 Dispositivo revogado:
 
 "V.20 - FUNDAÇÃO CENTRO TECNOLÓGICO DE MINAS GERAIS - CETEC
