@@ -154,6 +154,8 @@ c) Subsecretaria de Gestão de Recursos Humanos;
 
 d) Subsecretaria de Informações e Tecnologias Educacionais;
 
+XI – (Revogado)
+
 Dispositivo revogado:
 
 “XI – Secretaria de Estado de Esportes e da Juventude:
@@ -209,6 +211,8 @@ c) Subsecretaria de Regulação em Saúde;
 d) Subsecretaria de Vigilância em Saúde;
 
 e) Subsecretaria de Gestão Regional;
+
+XVII – (Revogado)
 
 Dispositivo revogado:
 
@@ -268,6 +272,8 @@ IX – Secretário de Estado de Desenvolvimento Social;
 
 X – Secretário de Estado de Educação;
 
+XI – (Revogado)
+
 Dispositivo revogado:
 
 “XI – Secretário de Estado de Esportes e da Juventude;”
@@ -281,6 +287,8 @@ XIV – Secretário de Estado de Meio Ambiente e Desenvolvimento Sustentável;
 XV – Secretário de Estado de Planejamento e Gestão;
 
 XVI – Secretário de Estado de Saúde;
+
+XVII – (Revogado)
 
 Dispositivo revogado:
 
@@ -314,6 +322,8 @@ Dispositivo revogado:
 
 "§ 5º – Para fins de valor e sistemática de remuneração, direitos e vantagens, o cargo de Gestor do Centro de Serviços Compartilhados equipara-se ao de Subsecretário de Estado."
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Fica criado o cargo de Secretário de Estado Extraordinário da Copa do Mundo, com as atribuições definidas em lei.
@@ -322,6 +332,8 @@ Dispositivo revogado:
 
 § 2º – O apoio logístico e operacional para o funcionamento do Gabinete referido no § 1º será prestado pela Secretaria-Geral da Governadoria.”
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – Fica criado o cargo de Secretário de Estado Extraordinário de Gestão Metropolitana, com as atribuições definidas em lei.
@@ -329,6 +341,8 @@ Dispositivo revogado:
 § 1º – Fica criado o Gabinete de Secretário de Estado Extraordinário a que se refere o caput, no âmbito da Governadoria do Estado.
 
 § 2º – O apoio logístico e operacional para o funcionamento do Gabinete referido no § 1º será prestado, no que couber, pela Agência de Desenvolvimento da Região Metropolitana de Belo Horizonte – Agência RMBH.”
+
+Art. 9º – (Revogado)
 
 Dispositivo revogado:
 
@@ -502,6 +516,8 @@ b) Fundação Ezequiel Dias – FUNED;
 
 c) Fundação Hospitalar do Estado de Minas Gerais – FHEMIG;
 
+XIV – (Revogado)
+
 Dispositivo revogado:
 
 “XIV – à Secretaria de Estado de Trabalho e Emprego: Fundação de Educação para o Trabalho de Minas Gerais – UTRAMIG;”
@@ -515,6 +531,8 @@ b) Departamento de Obras Públicas do Estado de Minas Gerais – DEOP;
 c) Trem Metropolitano de Belo Horizonte S. A. – METROMINAS; e
 
 XVI – à Secretaria de Estado de Turismo: Companhia Mineira de Promoções – Prominas;
+
+§ 1º – (Revogado)
 
 Dispositivo revogado:
 

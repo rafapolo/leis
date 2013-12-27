@@ -338,13 +338,19 @@ IV - Assessoria de Coordenação de Investimentos.
 
 § 1º - Integram a Governadoria, em caráter complementar e temporário:
 
+I - (Revogado)
+
 Dispositivo revogado:
 
 "I - Gabinete de Secretário de Estado Extraordinário da Copa do Mundo;"
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - Gabinete de Secretário de Estado Extraordinário de Gestão Metropolitana; e"
+
+III - (Revogado)
 
 Dispositivo revogado:
 
@@ -369,6 +375,8 @@ III - na proposição de padrões para a redação oficial, no âmbito da Govern
 IV - na orientação, coordenação e promoção de atividades de cerimonial de interesse da Governadoria;
 
 V - na coordenação da agenda institucional oficial, em articulação com a Secretaria de Estado de Governo e a Secretaria de Estado de Casa Civil e de Relações Institucionais;
+
+VI - (Revogado)
 
 Dispositivo revogado:
 
@@ -511,6 +519,8 @@ Parágrafo único - As funções de controle interno estendem-se aos fundos espe
 Art. 37 - A Controladoria-Geral do Estado tem a seguinte estrutura orgânica básica:
 
 I - Gabinete;
+
+II - (Revogado)
 
 Dispositivo revogado:
 
@@ -770,6 +780,8 @@ Seção IV
 
 Do Gabinete do Secretário de Estado Extraordinário da Copa do Mundo
 
+Art. 55 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 55 - O Gabinete do Secretário de Estado Extraordinário da Copa do Mundo tem por finalidade coordenar a integração das ações governamentais visando à modernização da infraestrutura logística do Estado, voltada para o suporte aos eventos da Copa do Mundo de 2014, ao fluxo de negócios e à dinâmica dos setores envolvidos nesses eventos, competindo-lhe:
@@ -787,6 +799,8 @@ V - promover eventos e ações de marketing e divulgação para a realização d
 VI - atuar em parceria com a Prefeitura de Belo Horizonte e dos demais Municípios envolvidos na realização dos eventos para a execução, o monitoramento, o controle e a avaliação do planejamento estratégico integrado para a Copa do Mundo de 2014, especialmente nas ações dos grupos temáticos de mobilidade, turismo e rede hoteleira; e
 
 VII - exercer atividades correlatas."
+
+Art. 56 - (Revogado)
 
 Dispositivo revogado:
 
@@ -818,6 +832,8 @@ Seção V
 
 Do Gabinete do Secretário de Estado Extraordinário de Gestão Metropolitana
 
+Art. 59 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 59 - O Gabinete do Secretário de Estado Extraordinário de Gestão Metropolitana - SEGEM -, a que se refere o § 1º do art. 8º da Lei Delegada nº 179, de 2011, tem por finalidade apoiar o Governo na condução da estratégia metropolitana do Estado, notadamente na consolidação da gestão da Região Metropolitana de Belo Horizonte - RMBH -, na implementação do arranjo de gestão metropolitana do Vale do Aço e na regulação urbana dessa região, competindo-lhe:
@@ -846,15 +862,21 @@ VI - gerir o Fundo de Desenvolvimento Metropolitano.
 
 § 4º - As unidades de que trata o inciso V do art. 63 desta lei delegada atuarão de forma integrada com a Agência RMBH, darão suporte às ações relativas à implementação do arranjo de gestão metropolitana do Vale do Aço e poderão ser absorvidas na estrutura da agência metropolitana correspondente."
 
+Art. 60 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 60 - O Gabinete do Secretário de Estado Extraordinário de Gestão Metropolitana é o órgão gestor do Fundo de Desenvolvimento Metropolitano, enquanto perdurarem suas atividades.
+
+Art. 61 - (Revogado)
 
 Dispositivo revogado:
 
 "Art. 61 - Nas instâncias do arranjo da Gestão Metropolitana, o Secretário de Estado Extraordinário de Gestão Metropolitana representará o Poder Executivo quando designado pelo Governador."
 
 Art. 62 - Extinto o Gabinete do Secretário de Estado Extraordinário de Gestão Metropolitana, as competências a ele atribuídas por esta Lei Delegada serão transferidas para as respectivas Secretarias temáticas.
+
+Art. 63 - (Revogado)
 
 Dispositivo revogado:
 
@@ -870,6 +892,8 @@ IV - Assessoria Metropolitana de Desenvolvimento Institucional; e
 
 V - Assessoria de Desenvolvimento Institucional da Região Metropolitana do Vale do Aço: Núcleo Técnico para o Controle do Uso do Solo Metropolitano do Vale do Aço."
 
+Art. 64 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 64 - Os projetos estratégicos em território metropolitano geridos pelas Secretarias e entidades do Estado devem ser compatíveis com as macrodiretrizes da estratégia metropolitana governamental, e sua operacionalização deverá ser precedida de oitiva do Gabinete do Secretário de Estado Extraordinário de Gestão Metropolitana e dos órgãos de gestão das regiões metropolitanas."
@@ -877,6 +901,8 @@ Dispositivo revogado:
 Seção VI
 
 Do Gabinete do Secretário de Estado Extraordinário de Regularização Fundiária
+
+Art. 65 - (Revogado)
 
 Dispositivo revogado:
 
@@ -897,6 +923,8 @@ VI - intermediar conflitos fundiários, urbanos e rurais, em articulação com o
 VII - promover a intersetorialidade e a articulação para a integração dos esforços público e privados que visem à democratização do acesso do homem à terra rural e urbana; e
 
 VIII - exercer atividades correlatas."
+
+Art. 66 - (Revogado)
 
 Dispositivo revogado:
 
@@ -982,6 +1010,8 @@ Art. 71 - A Vice-Governadoria do Estado tem a seguinte estrutura orgânica bási
 
 I - Gabinete;
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - Assessoria de Apoio Administrativo;"
@@ -1055,6 +1085,8 @@ I - Gabinete;
 II - Assessoria Jurídica;
 
 III - Auditoria Setorial;
+
+IV - (Revogado)
 
 Dispositivo revogado:
 
@@ -1158,6 +1190,8 @@ II - Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -1235,6 +1269,8 @@ I - Conselho Curador;
 II - Direção Superior:
 
 a) Presidente; e
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -1342,6 +1378,8 @@ V - Assessoria de Planejamento;
 
 (Expressão "Assessoria de Gestão Estratégica e Inovação" substituída por "Assessoria de Planejamento", pelo art. 5º da Lei nº 21.693, de 26/3/2015.)
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - Assessoria de Apoio Administrativo;"
@@ -1365,6 +1403,8 @@ VIII - Subsecretaria de Casa Civil:
 a) Assessoria Técnica;
 
 b) Núcleo de Acompanhamento de Tramitação Legislativa;
+
+c) (Revogado)
 
 Dispositivo revogado:
 
@@ -1424,6 +1464,8 @@ II - Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -1437,6 +1479,8 @@ b) Procuradoria;
 c) Auditoria Seccional;
 
 d) Assessoria de Comunicação Social;
+
+e) (Revogado)
 
 Dispositivo revogado:
 
@@ -1486,6 +1530,8 @@ II - Assessoria Jurídica;
 
 III - Auditoria Setorial;
 
+IV - (Revogado)
+
 Dispositivo revogado:
 
 "IV - Assessoria de Apoio Administrativo;"
@@ -1500,6 +1546,8 @@ VII - Assessoria de Parcerias Nacionais e Internacionais;
 
 VIII - Subsecretaria de Ensino Superior:
 
+a) (Revogado)
+
 Dispositivo revogado:
 
 "a) Coordenadoria Especial de Relações Institucionais;"
@@ -1512,11 +1560,15 @@ IX - Subsecretaria de Ciência, Tecnologia e Inovação:
 
 a) Superintendência de Inovação Tecnológica;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Superintendência de Ciência, Tecnologia e Inovação Ambiental; e"
 
 c) Superintendência de Inovação Social;
+
+X - (Revogado)
 
 Dispositivo revogado:
 
@@ -1720,6 +1772,8 @@ c) Auditoria Seccional;
 
 d) Assessoria de Comunicação Social;
 
+e) (Revogado)
+
 Dispositivo revogado:
 
 "e) Assessoria de Apoio Administrativo;"
@@ -1765,6 +1819,8 @@ I - Conselho Curador;
 II - Direção Superior:
 
 a) Presidente; e
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -1840,6 +1896,8 @@ II - Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -1905,6 +1963,8 @@ I - Conselho de Administração;
 II - Direção Superior:
 
 a) Diretor-Geral; e
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -2224,6 +2284,8 @@ II - Direção Superior:
 
 a) Presidente; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Presidente; e"
@@ -2277,6 +2339,8 @@ I - Conselho Curador;
 II - Direção Superior:
 
 a) Presidente; e
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -2391,6 +2455,8 @@ I - Conselho Curador;
 II - Direção Superior:
 
 a) Presidente; e
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -2553,6 +2619,8 @@ XV - exercer atividades correlatas.
 Art. 133 - A Secretaria de Estado de Defesa Social tem a seguinte estrutura orgânica básica:
 
 I - Gabinete;
+
+II (Revogado)
 
 Dispositivo revogado:
 
@@ -3270,6 +3338,8 @@ IV - Assessoria de Planejamento;
 
 V - Assessoria de Comunicação Social;
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - Assessoria de Apoio Administrativo;"
@@ -3385,6 +3455,8 @@ V - Gabinete;
 VI - Auditoria Seccional;
 
 VII - Assessoria de Comunicação Social;
+
+VIII (Revogado)
 
 Dispositivo revogado:
 
@@ -3796,6 +3868,8 @@ Art. 178 - A Secretaria de Estado de Educação tem a seguinte estrutura orgâni
 
 I - Gabinete;
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - Assessoria de Apoio Administrativo;"
@@ -3880,6 +3954,8 @@ CAPÍTULO XIV
 
 DA SECRETARIA DE ESTADO DE ESPORTES E DA JUVENTUDE
 
+Art. 181 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 181 - A Secretaria de Estado de Esportes e da Juventude - SEEJ -, a que se refere o inciso XI do art. 5º da Lei Delegada nº 179, de 2011, tem por finalidade planejar, dirigir, executar, controlar e avaliar as atividades setoriais a cargo do Estado que visem ao desenvolvimento social, por meio de ações relativas ao esporte, ao lazer e ao protagonismo juvenil, competindo-lhe:
@@ -3921,6 +3997,8 @@ XVII - credenciar organizações públicas, privadas e não governamentais para 
 XVIII - exercer atividades correlatas.
 
 Parágrafo único - A Subsecretaria de Políticas sobre Drogas e a Subsecretaria da Juventude, no limite de suas competências, deverão elaborar, coordenar e desenvolver políticas públicas em conjunto."
+
+Art. 182 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3970,6 +4048,8 @@ b) Superintendência de Prevenção, Tratamento e Reinserção Social;
 
 c)Centro de Referência Estadual em Álcool e outras Drogas."
 
+Art. 183 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 183 - Integram a área de competência da Secretaria de Estado de Esportes e da Juventude:
@@ -3985,6 +4065,8 @@ c) o Conselho Estadual de Políticas sobre Drogas.
 II - por vinculação, a Administração de Estádios do Estado de Minas Gerais - ADEMG;
 
 Parágrafo único - A Secretaria Executiva do Conselho Estadual de Políticas Sobre Drogas será exercida pela Subsecretaria de Políticas sobre Drogas."
+
+Art. 183- A - (Revogado)
 
 Dispositivo revogado:
 
@@ -4402,6 +4484,8 @@ II - Assessoria Jurídica;
 
 III - Auditoria Setorial;
 
+IV (Revogado)
+
 Dispositivo revogado:
 
 "IV - Assessoria de Apoio Administrativo;"
@@ -4425,6 +4509,8 @@ d) Superintendência de Tecnologia da Informação;
 VIII - Subsecretaria de Gestão e Regularização Ambiental Integrada:
 
 a) Superintendência de Regularização Ambiental;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -4536,6 +4622,8 @@ II - Direção Superior:
 
 a) Presidente; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Presidente; e"
@@ -4547,6 +4635,8 @@ a) Gabinete;
 b) Procuradoria;
 
 c) Auditoria Seccional;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -4596,6 +4686,8 @@ II - Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -4607,6 +4699,8 @@ a) Gabinete;
 b) Procuradoria;
 
 c) Auditoria Seccional;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -4684,6 +4778,8 @@ II - Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -4695,6 +4791,8 @@ a) Gabinete;
 b) Procuradoria;
 
 c) Auditoria Seccional;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -4758,6 +4856,8 @@ IV - Assessoria de Planejamento;
 
 (Expressão "Assessoria de Gestão Estratégica e Inovação" substituída por "Assessoria de Planejamento", pelo art. 5º da Lei nº 21.693, de 26/3/2015.)
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 "V - Assessoria de Apoio Administrativo;"
@@ -4795,6 +4895,8 @@ X - Superintendência Central de Governança Eletrônica;
 XI - Superintendência de Planejamento, Gestão e Finanças;
 
 XII - Coordenadoria Especial de Gestão das UAIs;
+
+XIII - (Revogado)
 
 Dispositivo revogado:
 
@@ -5160,6 +5262,8 @@ II - Unidades de Direção Superior:
 
 a) Diretor-Geral; e
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Vice-Diretor-Geral; e"
@@ -5338,6 +5442,8 @@ CAPÍTULO XX
 
 DA SECRETARIA DE ESTADO DE TRABALHO E EMPREGO
 
+Art. 234 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 234 A - Secretaria de Estado de Trabalho e Emprego - SETE -, a que se refere o inciso XVII do art. 5º da Lei Delegada nº 179, de 2011, tem por finalidade planejar, dirigir, executar, controlar e avaliar as ações setoriais a cargo do Estado voltadas ao fomento das políticas públicas de trabalho e emprego, competindo-lhe:
@@ -5359,6 +5465,8 @@ VII - apoiar ações e projetos com vistas à interiorização do desenvolviment
 VIII - promover a articulação das ações voltadas para a qualificação e formação profissional, buscando o incremento das políticas públicas para a geração de emprego e renda no Estado; e
 
 IX - exercer atividades correlatas."
+
+Art. 235 - (Revogado)
 
 Dispositivo revogado:
 
@@ -5390,6 +5498,8 @@ XI - Superintendência de Regionalização.
 
 Parágrafo único - As Unidades Regionais da Superintendência de Regionalização, até o limite de dez unidades, terão sua sede e área de abrangência estabelecidas em decreto."
 
+Art. 236 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 236 - Integram a área de competência da Secretaria de Estado de Trabalho e Emprego:
@@ -5410,6 +5520,8 @@ Art. 237 - Ficam transferidos para a Secretaria de Estado de Trabalho e Emprego 
 
 Parágrafo único - Compete à Secretaria de Estado de Trabalho e Emprego o monitoramento e o acompanhamento da execução e da prestação de contas dos contratos, dos convênios, dos acordos e de outras modalidades de ajustes referidos no caput.
 
+Art. 238 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 238 - A afetação dos imóveis pertencentes ao Estado necessários ao cumprimento das finalidades da Secretaria de Trabalho e Emprego será estabelecida em decreto."
@@ -5421,6 +5533,8 @@ Parágrafo único - Em decorrência do disposto no caput, os itens I.1 do Anexo 
 Seção I
 
 Fundação de Educação para o Trabalho de Minas Gerais
+
+Art. 240 - (Revogado)
 
 Dispositivo revogado:
 
@@ -5443,6 +5557,8 @@ VII - qualificar, formar e especializar profissionais em nível técnico para at
 VIII - estabelecer parcerias com entidades nacionais e internacionais com o objetivo de desenvolver projetos de pesquisa e extensão na área de ensino; e
 
 IX - exercer atividades correlatas."
+
+Art. 241 - (Revogado)
 
 Dispositivo revogado:
 
@@ -5514,6 +5630,8 @@ Art. 244 - A Secretaria de Estado de Transportes e Obras Públicas tem a seguint
 
 I - Gabinete:
 
+II - (Revogado)
+
 Dispositivo revogado:
 
 "II - Assessoria de Apoio Administrativo;"
@@ -5527,6 +5645,8 @@ V - Assessoria de Planejamento;
 (Expressão "Assessoria de Gestão Estratégica e Inovação" substituída por "Assessoria de Planejamento", pelo art. 5º da Lei nº 21.693, de 26/3/2015.)
 
 VI - Assessoria de Comunicação Social;
+
+VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -5655,6 +5775,8 @@ j) Diretoria de Projetos;
 k) Diretoria de Infraestrutura Rodoviária;
 
 l) Diretoria de Operações;
+
+m) - (Revogado)
 
 Dispositivo revogado:
 

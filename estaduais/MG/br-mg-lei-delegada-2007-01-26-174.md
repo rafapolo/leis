@@ -598,6 +598,8 @@ FUNÇÕES GRATIFICADAS
 
 Espécie/nível Quantitativo de Cargos FGD-1 13"
 
+IV.2.9 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.9 - SECRETARIA DE ESTADO DE ESPORTES E DA JUVENTUDE
@@ -696,6 +698,8 @@ Dispositivo revogado:
 
 Espécie/nível Quantitativo de Cargos Valor (em DAD unitário) DAD-4 4 14,00 DAD-7 1 6,75 DAD-8 1 8,50 TOTAL 6 29,25"
 
+IV.2.11.7 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.7 - GABINETE DE SECRETÁRIO DE ESTADO EXTRAORDINÁRIO DE REGULARIZAÇÃO FUNDIÁRIA
@@ -709,6 +713,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 Espécie/nível Quantitativo de Cargos GTED-1 2 GTED-2 3 GTED-3 2"
 
 (Vide art. 11 da Lei nº 21.082, de 27/12/2013
+
+IV.2.11.8 - (Revogado)
 
 Dispositivo revogado:
 
@@ -766,6 +772,8 @@ CARGOS DE PROVIMENTO EM COMISSÃO
 
 Espécie/nível Quantitativo de Cargos DAD-4 1 DAD-5 1 DAD-6 11 DAD-8 2
 
+IV.2.11.14 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.14 - GABINETE DE SECRETÁRIO DE ESTADO EXTRAORDINÁRIO DA COPA DO MUNDO
@@ -781,6 +789,8 @@ Espécie/nível Quantitativo de Cargos FGD-7 2 FGD-9 5
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-4 6
+
+IV.2.11.15 - (Revogado)
 
 Dispositivo revogado:
 
@@ -853,6 +863,8 @@ Espécie/nível Quantitativo de Cargos FGD-1 23 FGD-2 15 FGD-3 14 FGD-4 2 FGD-5 
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-1 33 GTED-2 60 GTED-3 5 GTED-4 30
+
+IV.2.14-A - (Revogado)
 
 Dispositivo revogado:
 
