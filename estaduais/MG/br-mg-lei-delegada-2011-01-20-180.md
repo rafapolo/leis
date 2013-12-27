@@ -936,6 +936,8 @@ Subseção I
 
 Do Instituto de Terras do Estado de Minas Gerais
 
+Art. 67 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 67 - O Instituto de Terras do Estado de Minas Gerais - ITER -, a que se refere o § 2º do art. 12 da Lei Delegada nº 179, de 2011, tem por finalidade planejar, coordenar e executar a política agrária e fundiária do Estado, por meio da regularização de áreas devolutas urbanas e rurais e de outras ações destinadas à democratização do acesso e à fixação do homem à terra, de acordo com as diretrizes do desenvolvimento sustentável e do Governo do Estado, competindo-lhe:
@@ -963,6 +965,8 @@ X - apoiar o Estado no processo de captação de recursos relativos ao crédito 
 XI - desenvolver ou fomentar ações de apoio voltadas à consolidação dos projetos de assentamento e reforma agrária no Estado sob a responsabilidade do Governo Federal e coordenar e executar ações da mesma natureza; e
 
 XII - exercer atividades correlatas."
+
+Art. 68 - (Revogado)
 
 Dispositivo revogado:
 

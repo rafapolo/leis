@@ -604,6 +604,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTEI-1 30 GTEI-2 30 GTEI-3 5 GTEI-4 2
 
+V.10 (Revogado)
+
 Dispositivo revogado:
 
 "V.10 - INSTITUTO DE TERRAS DO ESTADO DE MINAS GERAIS - ITER

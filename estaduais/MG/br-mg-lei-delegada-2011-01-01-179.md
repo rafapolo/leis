@@ -542,6 +542,8 @@ Dispositivo revogado:
 
 “§ 1º – A Agência de Desenvolvimento da Região Metropolitana de Belo Horizonte – Agência RMBH ficará vinculada ao Gabinete do Secretário Extraordinário de Gestão Metropolitana enquanto perdurarem as atividades desse Gabinete, observado o disposto no art. 17 da Lei Complementar nº 88, de 12 de janeiro de 2006.”
 
+§ 2º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 2º – O Instituto de Terras do Estado de Minas Gerais – ITER vincula-se ao Gabinete do Secretário de Estado Extraordinário de Regularização Fundiária enquanto perdurarem as atividades desse Gabinete.”
