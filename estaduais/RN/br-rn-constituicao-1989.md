@@ -132,7 +132,7 @@ c) dezoito (18) anos para Vereador.
 
 § 2º São inelegíveis os inalistáveis e os analfabetos.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Governador do Estado, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subsequente.
 
 § 4º Para concorrerem a outros cargos, o Governador do Estado e os Prefeitos devem renunciar aos respectivos mandatos até seis (6) meses antes do pleito.
 
@@ -154,7 +154,7 @@ Art. 12. São símbolos do Estado a bandeira, o brasão de armas e o hino, exist
 
 Art. 13. A organização político-administrativa do Estado do Rio Grande do Norte compreende o Estado e seus Municípios, todos autônomos, nos termos da Constituição Federal, desta Constituição e de suas leis orgânicas.
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. A criação, a incorporação, a fusão e o desmembramento de Municípios, devem preservar a continuidade e a unidade histórico-cultural do ambiente urbano, e far- se-ão por lei estadual, dentro do período determinado por Lei Complementar Federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei.
 
 Art. 15. É vedado ao Estado e aos Municípios:
 
@@ -186,7 +186,7 @@ CAPÍTULO III DA COMPETÊNCIA DO ESTADO
 
 Art. 18. O Estado exerce em seu território todo o poder que lhe não seja vedado pela Constituição Federal, competindo-lhe, especialmente:
 
-I – [redação anterior não preservada na fonte]
+I – explorar, diretamente ou mediante concessão, os serviços locais de gás canalizado, na forma da lei;
 
 II – explorar, diretamente ou mediante concessão, permissão ou autorização, os serviços de transporte rodoviário de passageiros, ferroviário e aquaviário de qualquer espécie, que não ultrapassem os limites do território estadual;
 
@@ -270,27 +270,31 @@ Art. 21. Os Municípios se regem por suas leis orgânicas respectivas, votadas e
 
 I – eleição do Prefeito, do Vice-Prefeito e dos Vereadores para mandato de quatro (4) anos, mediante pleito direto e simultâneo realizado em todo o País;
 
-II – [redação anterior não preservada na fonte]
+II – eleição do Prefeito e do Vice-Prefeito realizada no primeiro domingo de outubro do ano anterior ao término do mandato dos que devam suceder, aplicadas as regras do artigo 77, da Constituição Federal, no caso de Municípios com mais de duzentos mil eleitores;
 
 III – posse do Prefeito e do Vice-Prefeito no dia 1º de janeiro do ano subsequente ao da eleição;
 
 IV – número de Vereadores proporcional à população do Município, observados os limites previstos na Constituição Federal;
 
-V – [redação anterior não preservada na fonte]
+V – subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais fixados por lei de iniciativa da Câmara Municipal, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I, da Constituição Federal;
 
-VI – [redação anterior não preservada na fonte]
+VI – o subsídio dos Vereadores será fixado pelas respectivas Câmaras Municipais em cada legislatura para a subsequente, observados os critérios estabelecidos na respectiva Lei Orgânica e os limites máximos definidos na Constituição Federal;
 
-VII – [redação anterior não preservada na fonte]
+VII – o total da despesa com a remuneração dos Vereadores não poderá ultrapassar o montante de cinco por cento (5%) da receita do Município, e o total da despesa do Poder Legislativo Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, obedecerá aos critérios e percentuais estabelecidos no art. 29-A, e seus §§ 1º e 3º, da Constituição Federal;
 
-VIII – [redação anterior não preservada na fonte]
+VIII – inviolabilidade dos Vereadores por suas opiniões, palavras e votos, no exercício do mandato e na circunscrição do Município;
 
-IX – [redação anterior não preservada na fonte]
+IX – proibições e incompatibilidades, no exercício da vereança, similares, no que couber, ao disposto na Constituição Federal, para os membros do Congresso Nacional e, nesta Constituição, para os membros da Assembleia Legislativa;
 
-X – [redação anterior não preservada na fonte]
+X – julgamento do Prefeito perante o Tribunal de Justiça;
 
-XI – [redação anterior não preservada na fonte]
+XI – organização das funções legislativas e fiscalizadoras da Câmara Municipal;
 
-XII – [redação anterior não preservada na fonte]
+XII – cooperação das associações representativas no planejamento municipal;
+
+XIII – iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros, através de manifestação de, pelo menos, cinco por cento (5%) do eleitorado;
+
+XIV – perda do mandato do Prefeito, nos termos do art. 28, parágrafo único, da Constituição Federal;
 
 Parágrafo único. Os orçamentos municipais preveem despesa de custeio da política agropecuária a ser executada no exercício.
 
@@ -320,7 +324,7 @@ I – deixar de ser paga, sem motivo de força maior, por dois (2) anos consecut
 
 II – não forem prestadas contas devidas, na forma da lei;
 
-III – [redação anterior não preservada na fonte]
+III – não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde;
 
 IV – o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados nesta Constituição, ou para prover a execução de lei, de ordem ou de decisão judicial.
 
@@ -332,53 +336,55 @@ IV – o Tribunal de Justiça der provimento a representação para assegurar a 
 
 CAPÍTULO VI DA ADMINISTRAÇÃO PÚBLICA Seção I Disposições Gerais
 
-Art. 26 [redação anterior não preservada na fonte]
+Art. 26. A administração pública direta e indireta, de qualquer dos Poderes do Estado e dos Municípios, obedece aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, observando-se:
 
-I – [redação anterior não preservada na fonte]
+I – os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei;
 
-II – [redação anterior não preservada na fonte]
+II – a investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração;
 
 III – o prazo de validade de concurso público é de até dois (2) anos, prorrogável uma vez, por igual período;
 
 IV – durante o prazo improrrogável, previsto no edital de convocação, aquele aprovado em concurso público de provas ou de provas e títulos é convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira;
 
-V – [redação anterior não preservada na fonte]
+V – as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento;
 
 VI – é garantido ao servidor público civil o direito à livre associação sindical;
 
-VII – [redação anterior não preservada na fonte]
+VII – o direito de greve será exercido nos termos e nos limites definidos em lei específica;
 
 VIII – a lei reserva percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e define os critérios de sua admissão;
 
 IX – a lei estabelecerá os casos de contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público;
 
-X – [redação anterior não preservada na fonte]
+X – a remuneração dos servidores públicos e o subsídio de que trata o § 8º, do art. 28, desta Constituição, somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;
 
 XI – a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta e indireta, neste último caso observado o disposto no § 9º do art. 37 da Constituição Federal, dos membros de qualquer dos Poderes do Estado, do Ministério Público, do Tribunal de Contas, da Defensoria Pública, dos detentores de mandato eletivo, dos Procuradores Públicos e dos demais agentes políticos, e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste inciso aos subsídios dos Deputados Estaduais;
 
 XII – os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não podem ser superiores aos pagos pelo Poder Executivo;
 
-XIII – [redação anterior não preservada na fonte]
+XIII – é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;
 
-XIV – [redação anterior não preservada na fonte]
+XIV – os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores;
 
-XV – [redação anterior não preservada na fonte]
+XV – o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XI e XIV, deste artigo, e § 8º, do art. 28, desta Constituição, e os artigos 150, II, 153, III, e 153, § 2º, I, todos da Constituição Federal;
 
-XVI – [redação anterior não preservada na fonte]
+XVI – é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI:
 
 a) a de dois (2) cargos de professor; b) a de um (1) cargo de professor com outro técnico ou científico;
 
-c) [redação anterior não preservada na fonte]
+c) a de dois (2) cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
 
-XVII – [redação anterior não preservada na fonte]
+XVII – a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo Poder Público;
 
 XVIII – a administração fazendária e seus servidores fiscais têm, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei;
 
-XIX – [redação anterior não preservada na fonte]
+XIX – somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;
 
 XX – depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
 XXI – ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações são contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permite as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;
+
+XXII – a administração tributária do Estado, atividade essencial ao seu funcionamento, exercida por servidores de carreira específica, terá recursos prioritários para a realização de suas atividades e atuará de forma integrada com os demais entes federados, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.
 
 § 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deve ter caráter educativo, informativo ou de orientação social, dela não podendo
 
@@ -386,7 +392,13 @@ constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autor
 
 § 2º A não observância do disposto nos incisos II e III implica a nulidade do ato e a punição da autoridade responsável, nos termos da lei.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente:
+
+I – as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços;
+
+II – o acesso dos usuários a registros administrativos e a informações sobre atos de governo, observado o disposto no art. 5º, X e XXXIII da Constituição Federal;
+
+III – a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública.
 
 § 4º Os atos de improbidade administrativa importam a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
 
@@ -394,7 +406,23 @@ constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autor
 
 § 6º Na composição de comissão de concurso público, para investidura em cargo ou emprego na administração direta ou indireta do Estado, exceto para ingresso na Magistratura, é obrigatória, sob pena de nulidade, a inclusão de um (1) membro do Ministério Público e de um (1) representante eleito, por voto direto e secreto, pelos servidores do órgão para o qual é feito o concurso.
 
-Art. 27 [redação anterior não preservada na fonte]
+§ 7º A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a informações privilegiadas.
+
+§ 8º A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o Poder Público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei dispor sobre:
+
+I – o prazo de duração do contrato;
+
+II – os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes;
+
+III – a remuneração do pessoal.
+
+§ 9º O disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral.
+
+§ 10. É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 29 ou do art. 31, desta Constituição, com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração.
+
+§ 11. Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório previstas em lei.
+
+Art. 27. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:
 
 I – tratando-se de mandato eletivo federal, estadual ou distrital, fica afastado de seu cargo, emprego ou função;
 
@@ -410,17 +438,37 @@ Seção II Dos Servidores Públicos
 
 Art. 28. No âmbito de sua competência, o Estado e os Municípios devem instituir regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório do serviço público estadual e municipal observará:
+
+I – a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira;
+
+II – os requisitos para a investidura;
+
+III – as peculiaridades dos cargos.
 
 § 2º Só com sua concordância, ou por comprovada necessidade de serviço, pode o servidor da administração direta ou indireta ser transferido de seu local de trabalho, de forma que acarrete mudança de residência.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Não é admitida a dispensa sem justa causa de servidor da administração direta, indireta, autárquica e fundacional.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 4º (Revogado)
 
-§ 6º [redação anterior não preservada na fonte]
+§ 5º Os vencimentos dos servidores públicos estaduais, da administração direta, indireta, autárquica e fundacional são pagos até o último dia de cada mês, corrigindo-se monetariamente os seus valores, se o pagamento se der além desse prazo.
+
+§ 6º Aplica-se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX, da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 § 7º O Estado manterá escola de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para
+
+a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados.
+
+§ 8º O membro de Poder, o detentor de mandato eletivo, os Secretários Estaduais e os Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 26, X e XI, desta Constituição.
+
+§ 9º Leis do Estado e dos Municípios poderão estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 26, XI, desta Constituição.
+
+§ 10. Os Poderes Executivo, Legislativo e Judiciário, bem como o Tribunal de Contas, o Ministério Público e a Defensoria Pública, publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos.
+
+§ 11. Leis do Estado e dos Municípios disciplinarão a aplicação de recursos orçamentários provenientes da economia com despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou prêmio de produtividade.
+
+§ 12. A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do § 8º.
 
 Art. 29 [redação anterior não preservada na fonte]
 
@@ -434,6 +482,12 @@ a) (Reposicionada pela Emenda Constitucional nº 13, de 2014)
 
 b) (Reposicionada pela Emenda Constitucional nº 13, de 2014)
 
+c) (Revogado)
+
+d) (Revogado)
+
+§ 1º (Revogado)
+
 § 2º [redação anterior não preservada na fonte]
 
 I – [redação anterior não preservada na fonte]
@@ -446,6 +500,10 @@ III – [redação anterior não preservada na fonte]
 
 § 4º [redação anterior não preservada na fonte]
 
+I – (Revogado)
+
+II – (Revogado)
+
 § 5º [redação anterior não preservada na fonte]
 
 § 6º Os ocupantes do cargo de professor terão idade mínima reduzida em 7 (sete) anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 2º que, nos termos fixados em lei complementar, comprovem tempo de efetivo exercício das funções de magistério na educação infantil, no ensino fundamental e médio e nos cargos de direção e coordenação pedagógica, supervisores, orientadores e demais profissionais
@@ -454,11 +512,17 @@ III – [redação anterior não preservada na fonte]
 
 § 8º [redação anterior não preservada na fonte]
 
+§ 9º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
+
 § 10 [redação anterior não preservada na fonte]
 
 § 11 [redação anterior não preservada na fonte]
 
+§ 12. A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício.
+
 § 13. Aplica-se o limite fixado no art. 26, XI, desta Constituição, à soma total dos proventos de inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como de outras atividades sujeitas à contribuição para o regime
+
+geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo.
 
 § 14 [redação anterior não preservada na fonte]
 
@@ -468,31 +532,61 @@ III – [redação anterior não preservada na fonte]
 
 § 17 [redação anterior não preservada na fonte]
 
+§ 18. Somente mediante sua prévia e expressa opção, o disposto nos §§ 16 e 17 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar.
+
+§ 19. Todos os valores de remuneração considerados para o cálculo do benefício previsto no § 4º serão devidamente atualizados, na forma da lei.
+
 § 20. Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social, com percentual equivalente ao
 
 § 21 [redação anterior não preservada na fonte]
 
 § 22 [redação anterior não preservada na fonte]
 
-Art. 30 [redação anterior não preservada na fonte]
+Art. 30. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O servidor público estável só perderá o cargo:
 
-§ 2º [redação anterior não preservada na fonte]
+I – em virtude de sentença judicial transitada em julgado;
 
-§ 3º [redação anterior não preservada na fonte]
+II – mediante processo administrativo em que lhe seja assegurada ampla defesa;
+
+III – mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.
+
+§ 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
+
+§ 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.
+
+§ 4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.
 
 Seção III Dos Militares do Estado
 
 Art. 31. Os membros da Polícia Militar e do Corpo de Bombeiros Militar, instituições organizadas com base na hierarquia e disciplina, são militares do Estado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Aplicam-se aos militares do Estado, além do que vier a ser fixado em lei, as disposições do art. 14, § 8º; do art. 40, § 9º; e do art. 142, §§ 2º e 3º, todos da Constituição Federal, cabendo à lei estadual dispor sobre as matérias do art. 142, § 3º, inciso X, sendo as patentes dos oficiais conferidas pelo Governador do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Aos pensionistas dos militares do Estado aplica-se o que for fixado em lei específica.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O acesso aos Quadros de Oficiais da Polícia Militar e do Corpo de Bombeiros Militar exige, entre outros requisitos, a aprovação em curso de formação de oficiais.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Ao aluno-soldado é garantido soldo nunca inferior ao salário mínimo vigente.
+
+§ 5º (Revogado)
+
+§ 6º (Revogado)
+
+§ 7º (Revogado)
+
+§ 8º (Revogado)
+
+§ 9º (Revogado)
+
+§10. (Revogado)
+
+§11. (Revogado)
+
+§12. (Revogado)
+
+§13. (Revogado)
 
 §14. (Revogado)
 
@@ -520,7 +614,7 @@ Art. 35. Compete privativamente à Assembleia Legislativa:
 
 I – eleger a Mesa e constituir suas Comissões;
 
-II – [redação anterior não preservada na fonte]
+II – dispor sobre seu regimento interno, sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
 III – autorizar o Governador e o Vice-Governador a se ausentarem do País, quando a ausência exceder a quinze (15) dias;
 
@@ -530,7 +624,7 @@ V – sustar os atos normativos do Poder Executivo que exorbitem do poder regula
 
 VI – mudar temporariamente sua sede;
 
-VII – [redação anterior não preservada na fonte]
+VII – fixar os subsídios dos Deputados Estaduais, do Governador, Vice- Governador e Secretários de Estado, observado o que dispõem os arts. 26, XI, e 28, § 8º, desta Constituição, e os arts. 150, II, 153, III, e 153, § 2º, I, da Constituição Federal;
 
 VIII – julgar, anualmente, as contas prestadas pelo Governador do Estado e conhecer os relatórios sobre a execução dos planos de Governo;
 
@@ -538,7 +632,7 @@ IX – fiscalizar e controlar, diretamente, ou por qualquer de suas Comissões, 
 
 X – zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;
 
-XI – [redação anterior não preservada na fonte]
+XI – eleger quatro (4) membros do Tribunal de Contas do Estado, e aprovar as indicações dos demais;
 
 XII – aprovar iniciativas do Poder Executivo referentes a atividades nucleares;
 
@@ -568,11 +662,17 @@ XXII – receber o Governador, em reunião previamente designada, sempre que ele
 
 XXIII – determinar o sobrestamento da execução dos atos a que se referem os arts. 53, § 1º e 54, § 2º;
 
+XXIV – (Revogado)
+
+XXV – aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral de Justiça;
+
 Art. 36. A Assembleia Legislativa, ou qualquer de suas Comissões, podem convocar Secretário de Estado, Procurador-Geral do Estado, Comandantes da Polícia Militar e do Corpo de Bombeiros Militar, ou quaisquer titulares de órgãos diretamente subordinados ao Governador do Estado, para prestarem, pessoalmente, informações sobre
 
-§ 1º [redação anterior não preservada na fonte]
+assunto previamente determinado, importando crime de responsabilidade o não comparecimento sem justificativa adequada.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º Os Secretários de Estado, Procurador-Geral do Estado, Comandantes da Polícia Militar e do Corpo de Bombeiros Militar podem comparecer à Assembleia Legislativa ou a qualquer de suas Comissões, por sua iniciativa e mediante entendimentos com a Mesa respectiva, para expor assunto de relevância atinente às suas funções.
+
+§ 2º A Mesa da Assembleia Legislativa pode encaminhar pedidos escritos de informações a Secretários de Estado, Procurador-Geral do Estado, Comandantes da Polícia Militar e do Corpo de Bombeiros Militar, ou a qualquer das pessoas referidas no caput deste artigo, importando crime de responsabilidade a recusa, ou o não atendimento no prazo de trinta (30) dias, bem como a prestação de informações falsas.
 
 Art. 37. Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, não exigida esta para o especificado no art. 35, dispor sobre todas as matérias de competência do Estado, especialmente sobre:
 
@@ -614,19 +714,19 @@ XVIII – previdência social dos Deputados Estaduais.
 
 Seção III Dos Deputados
 
-Art. 38 [redação anterior não preservada na fonte]
+Art. 38. Os Deputados Estaduais são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Desde a expedição do diploma, os Deputados Estaduais não poderão ser presos, salvo em flagrante de crime inafiançável. Neste caso, os autos serão remetidos dentro de vinte e quatro horas à Assembleia Legislativa, para que, pelo voto da maioria de seus membros, em votação nominal, resolva sobre a prisão.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Recebida denúncia contra Deputado Estadual, por crime ocorrido após a diplomação, o Tribunal de Justiça ou o Órgão Judiciário competente darão ciência à Assembleia Legislativa, que, por iniciativa de partido político nela representado, ou no Congresso Nacional, e pelo voto nominal da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A sustação do processo suspende a prescrição, enquanto durar o mandato.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os Deputados, desde a expedição do diploma, são submetidos a julgamento perante o Tribunal de Justiça do Estado.
 
 § 5º Os Deputados não são obrigados a testemunhar sobre informações recebidas ou prestadas em razão do exercício do mandato nem sobre as pessoas que lhes confiaram ou deles receberam informações.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º A incorporação de Deputado às Forças Armadas, embora militar e ainda que em tempo de guerra, depende de prévia licença da Assembleia Legislativa.
 
 § 7º As imunidades dos Deputados subsistem durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços (2/3) dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Casa, que sejam incompatíveis com a execução da medida.
 
@@ -664,9 +764,11 @@ VI – que sofrer condenação criminal em sentença transitada em julgado.
 
 § 1º É incompatível com o decoro parlamentar, além dos casos definidos no regimento interno, o abuso das prerrogativas asseguradas a membro da Assembleia Legislativa ou a percepção de vantagens indevidas.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Assembleia Legislativa, por maioria absoluta e votação nominal, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional ou na própria Assembleia, assegurada ampla defesa.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Nos casos previstos nos incisos III, IV e V, a perda é declarada pela Mesa da Assembleia Legislativa, de ofício ou mediante provocação de qualquer de seus membros, ou de partido político representado na Casa, ou no Congresso Nacional, assegurada ampla defesa.
+
+§ 4º A renúncia de parlamentar submetido a processo que vise ou possa levar à perda do mandato, nos termos deste artigo, terá seus efeitos suspensos até as deliberações finais de que tratam os §§ 2º e 3º.
 
 Art. 41. Não perde o mandato o Deputado:
 
@@ -682,7 +784,7 @@ II – licenciado pela Assembleia Legislativa, por motivo de doença, ou para tr
 
 Seção IV Das Reuniões
 
-Art. 42 [redação anterior não preservada na fonte]
+Art. 42. A Assembleia Legislativa reunir-se-á, anualmente, na Capital do Estado, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.
 
 § 1º As reuniões marcadas para essas datas são transferidas para o primeiro dia útil subsequente, quando recaiam em sábados, domingos ou feriados.
 
@@ -702,15 +804,15 @@ III – conhecer de veto e sobre ele deliberar.
 
 I – por seu Presidente, em caso de intervenção em Município e posse do Governador ou do Vice-Governador;
 
-II – [redação anterior não preservada na fonte]
+II – pelo Governador do Estado, pelo Presidente ou a requerimento da maioria dos Deputados, em caso de urgência ou interesse público relevante, em todas as hipóteses deste inciso com a aprovação da maioria absoluta da Assembleia.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Na sessão legislativa extraordinária, a Assembleia Legislativa somente deliberará sobre a matéria para a qual foi convocada, vedado o pagamento de parcela indenizatória, em razão da convocação.
 
 Seção V Das Comissões
 
 Art. 43. A Assembleia Legislativa tem comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no seu regimento ou no ato de que resultar sua criação.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na constituição da Mesa e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da Casa.
 
 § 2º Às Comissões, em razão da matéria de sua competência, cabe:
 
@@ -754,6 +856,8 @@ I – de um terço (1/3), no mínimo, dos membros da Assembleia Legislativa;
 
 II – do Governador do Estado;
 
+III – de iniciativa popular, subscrita por, no mínimo, três por cento do eleitorado estadual, distribuídos, pelo menos, em três quintos dos Municípios do Estado.
+
 § 1º A Constituição não pode ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
 
 § 2º A proposta de emenda é discutida e votada em dois (2) turnos, considerando- se aprovada se obtiver, em ambos, três quintos (3/5) dos votos dos membros da Assembleia.
@@ -766,7 +870,7 @@ II – do Governador do Estado;
 
 Seção III Das Leis
 
-Art. 46 [redação anterior não preservada na fonte]
+Art. 46. A iniciativa das leis complementares e ordinárias cabe a qualquer Deputado, Comissão ou Mesa da Assembleia Legislativa, ao Governador do Estado, ao Tribunal de Justiça e Tribunal de Contas, ao Procurador-Geral de Justiça, ao Defensor Público-Geral do Estado e aos cidadãos, na forma e nos casos previstos nesta Constituição.
 
 § 1º São de iniciativa privativa do Governador do Estado as leis que:
 
@@ -776,21 +880,25 @@ II – disponham sobre:
 
 a) criação de cargos, funções ou empregos públicos na administração direta e autárquica, ou aumento de sua remuneração;
 
-b) [redação anterior não preservada na fonte]
+b) servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria;
 
-c) [redação anterior não preservada na fonte]
+c) militares do Estado e respectivo regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e condições de transferência para a reserva;
 
-§ 2º [redação anterior não preservada na fonte]
+d) [redação anterior não preservada na fonte]
+
+§ 2º A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito por, no mínimo, um por cento do eleitorado estadual, conforme dispuser a lei.
 
 Art. 47. Não é admitido aumento da despesa prevista:
 
 I – nos projetos de iniciativa exclusiva do Governador, ressalvado o disposto no art. 107, §§ 2º e 5º;
 
-II – [redação anterior não preservada na fonte]
+II – nos projetos sobre organização dos serviços administrativos da Assembleia Legislativa, dos Tribunais Estaduais, do Ministério Público e da Defensoria Pública.
 
 § 1º O Governador do Estado pode solicitar urgência para apreciação de projetos de sua iniciativa.
 
 § 2º Se, no caso do parágrafo anterior, a Assembleia Legislativa não se manifestar sobre a proposição em até quarenta e cinco (45) dias, é esta incluída na Ordem do Dia, sobrestando-se todas as demais deliberações legislativas, com exceção das que
+
+tenham prazo constitucional determinado, até que se ultime a votação.
 
 § 3º O prazo de quarenta e cinco (45) dias, de que trata o § 2º, não corre nos períodos de recesso da Assembleia Legislativa, nem se aplica aos projetos de código.
 
@@ -802,7 +910,7 @@ I – organização do Poder Executivo;
 
 II – organização e divisão judiciárias;
 
-III – [redação anterior não preservada na fonte]
+III – organização do Ministério Público, da Defensoria Pública e do Tribunal de Contas;
 
 IV – organização da Polícia Militar e do Corpo de Bombeiros Militar, bem como estatuto e remuneração dos policiais militares e dos bombeiros militares;
 
@@ -816,7 +924,7 @@ Art. 49. O projeto de lei aprovado pela Assembleia Legislativa é enviado à san
 
 § 3º Decorrido o prazo de quinze (15) dias, o silêncio do Governador do Estado importa em sanção.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O veto é apreciado em sessão, dentro de trinta (30) dias a contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados.
 
 § 5º Esgotado, sem deliberação, o prazo estabelecido no parágrafo anterior, o veto é colocado na Ordem do Dia da sessão imediata, sobrestadas as demais proposições, até sua votação final.
 
@@ -830,7 +938,7 @@ Art. 51. As leis delegadas são elaboradas pelo Governador do Estado, que deve s
 
 § 1º Não podem ser objeto de delegação os atos de competência exclusiva da Assembleia Legislativa, matéria reservada a lei complementar, nem a legislação sobre:
 
-I – [redação anterior não preservada na fonte]
+I – organização do Poder Judiciário, do Ministério Público e da Defensoria Pública, a carreira e a garantia de seus membros;
 
 II – planos plurianuais, diretrizes orçamentárias e orçamentos.
 
@@ -844,7 +952,7 @@ Art. 52. A fiscalização contábil, financeira, orçamentária, operacional e p
 
 subvenções e renúncias de receitas, é exercida pela Assembleia Legislativa, mediante o controle externo e pelo sistema de controle interno de cada um dos Poderes.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
 § 2º A fiscalização de que trata este artigo compreende:
 
@@ -864,7 +972,7 @@ I – apreciar as contas prestadas, anualmente, pelo Governador do Estado, media
 
 II – julgar as contas dos administradores dos três Poderes do Estado e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, inclusive das fundações, empresas públicas, autarquias, sociedades de economia mista e demais sociedades instituídas ou mantidas pelo Poder Público, e as contas daqueles que derem causa a perda, extravio ou outra irregularidade de que resulte prejuízo ao erário;
 
-III – [redação anterior não preservada na fonte]
+III – apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;
 
 IV – realizar, por iniciativa própria, da Assembleia Legislativa, de Comissão técnica ou de inquérito, ou em razão de denúncia, inspeções e auditorias de natureza financeira, contábil, orçamentária, operacional e patrimonial nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário e demais entidades referidas no inciso II;
 
@@ -936,7 +1044,7 @@ II – quatro (4), pela Assembleia Legislativa.
 
 § 3º A nomeação dos Conselheiros do Tribunal de Contas, indicados pelo Governador, é precedida de arguição pública, deliberando a Assembleia por voto secreto.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os Conselheiros do Tribunal de Contas do Estado terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 40 da Constituição Federal.
 
 § 5º Os Auditores são nomeados mediante concurso público de provas e títulos, dentre portadores de título de curso superior em Ciências Contábeis e Atuariais, Ciências Jurídicas e Sociais, Ciências Econômicas ou Administração, observando-se o disposto nos arts. 26, § 6º e 110, quando em substituição a Conselheiros, têm as mesmas garantias e impedimentos dos titulares e, quando no exercício das demais atribuições da judicatura, as de Juiz da mais alta entrância.
 
@@ -944,7 +1052,7 @@ CAPÍTULO V DO PODER EXECUTIVO Seção I Do Governador e do Vice-Governador do E
 
 Art. 57. O Poder Executivo, com sede na Capital do Estado, é exercido pelo Governador, auxiliado pelos Secretários de Estado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A eleição do Governador e do Vice-Governador do Estado, para mandato de quatro anos, realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em primeiro de janeiro do ano subsequente.
 
 I – (Reposicionado pela Emenda Constitucional nº 13, de 2014)
 
@@ -958,11 +1066,23 @@ V – (Reposicionado pela Emenda Constitucional nº 13, de 2014)
 
 § 2º A eleição do Governador importa a do Vice-Governador com ele registrado. (Reposicionado pela Emenda Constitucional nº 13, de 2014)
 
+§ 3º É considerado eleito Governador o candidato que, registrado por partido político, obtenha a maioria absoluta de votos, não computados os em branco e os nulos.
+
+§ 4º Se nenhum candidato alcançar a maioria absoluta na primeira votação, faz- se nova eleição em até vinte (20) dias após a proclamação do resultado, concorrendo os dois (2) candidatos mais votados e considerando-se eleito aquele que obtenha a maioria dos votos válidos.
+
+§ 5º Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convoca-se, dentre os remanescentes, o de maior votação.
+
+§ 6º Se, na hipótese dos parágrafos anteriores, remanescer, em segundo lugar, mais de um (1) candidato com a mesma votação, qualifica-se o mais idoso.
+
 § 7º O Governador perde o mandato se assumir outro cargo ou função na
+
+administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no art. 38, I, IV e V, da Constituição Federal.
 
 Art. 58. O Governador e o Vice-Governador do Estado tomam posse em sessão especial perante a Assembleia Legislativa, prestando o compromisso de manter, defender e cumprir as Constituições da República e do Estado, observar as leis, promover o bem geral do povo e exercer o cargo com lealdade e honra.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Se, decorridos dez (10) dias da data fixada para a posse, o Governador ou o Vice-Governador, salvo motivo de força maior, não tiver assumido o cargo, é este declarado vago.
+
+§ 2º A partir da posse e durante todo o mandato o Governador e o Vice- Governador devem manter residência na Capital do Estado.
 
 Art. 59. Substitui o Governador, no caso de impedimento, e o sucede, no caso de vaga, o Vice-Governador.
 
@@ -1004,7 +1124,7 @@ V – sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e
 
 VI – vetar projetos de lei, total ou parcialmente;
 
-VII – [redação anterior não preservada na fonte]
+VII – dispor sobre a organização e o funcionamento da administração estadual, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, e sobre a extinção de funções ou cargos públicos, quando vagos;
 
 VIII – transferir, temporariamente, com prévia autorização da Assembleia Legislativa, a sede do Governo, ressalvados os casos de guerra, comoção interna ou calamidade pública, em que a transferência pode ser feita “ad referendum” da Assembleia;
 
@@ -1064,7 +1184,7 @@ III – apresentar ao Governador do Estado relatório anual de sua gestão na Se
 
 IV – praticar os atos pertinentes às atribuições que lhe forem outorgadas pelo Governador do Estado.
 
-Art. 67 [redação anterior não preservada na fonte]
+Art. 67. A lei disporá sobre a criação e extinção de Secretarias e órgãos da administração pública.
 
 Seção V Da Consultoria-Geral do Estado
 
@@ -1176,11 +1296,17 @@ b) a criação e a extinção de Comarcas, Termos, Distritos e Varas Judiciária
 
 c) [redação anterior não preservada na fonte]
 
-d) [redação anterior não preservada na fonte]
+d) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos Juízes;
+
+e). (Revogado)
+
+§ 1º O Tribunal de Justiça poderá funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo.
+
+§ 2º O Tribunal de Justiça instalará a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, servindo-se de equipamentos públicos e comunitários.
 
 Art. 73. Lei complementar, de iniciativa do Tribunal de Justiça, dispõe sobre a organização e divisão judiciárias do Estado, observado o Estatuto da Magistratura, editado em lei complementar federal, e os seguintes princípios:
 
-I – [redação anterior não preservada na fonte]
+I – ingresso na carreira, cujo cargo inicial será o de juiz substituto, mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e obedecendo-se, nas nomeações, à ordem de classificação;
 
 II – promoção de entrância para entrância, alternadamente, por antiguidade e merecimento, atendidas as seguintes normas:
 
@@ -1188,45 +1314,83 @@ a) obrigatoriedade de promoção do Juiz que figure por três (3) vezes consecut
 
 b) promoção por merecimento, pressupondo dois (2) anos de exercício na respectiva entrância e integrar o Juiz a primeira quinta parte da lista de antiguidade desta, salvo se não houver, com tais requisitos, juiz que aceite o lugar vago;
 
-c) [redação anterior não preservada na fonte]
+c) aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade e presteza no exercício da jurisdição e pela frequência e aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento;
 
-d) [redação anterior não preservada na fonte]
+d) apuração de antiguidade, na qual só pode o Tribunal recusar o Juiz mais antigo pelo voto fundamentado de dois terços (2/3) de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação;
+
+e) não promoção do Juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão;
 
 III – [redação anterior não preservada na fonte]
 
-IV – [redação anterior não preservada na fonte]
+IV – previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamento a participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados;
 
-V – [redação anterior não preservada na fonte]
+V – fixação do subsídio dos Desembargadores, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal, e dos subsídios dos demais magistrados, que serão fixados conforme as respectivas categorias da estrutura judiciária, não podendo a diferença entre uma e outra ser superior a dez por cento ou inferior a cinco por cento, nem exceder a noventa e cinco por cento do subsídio mensal dos Desembargadores, obedecido, em qualquer caso, o disposto nos arts. 26, XI, e 28, § 8º, desta Constituição;
 
-VI – [redação anterior não preservada na fonte]
+VI – aposentadoria dos magistrados e pensão de seus dependentes, observado o disposto no art. 40 da Constituição Federal;
 
-VII – [redação anterior não preservada na fonte]
+VII – residência do Juiz na respectiva Comarca, salvo autorização do Tribunal de Justiça;
 
-VIII – [redação anterior não preservada na fonte]
+VIII – remoção, disponibilidade e aposentadoria do magistrado por interesse público, decididas por voto da maioria absoluta do Tribunal de Justiça, assegurada ampla defesa, ressalvada a competência do Conselho Nacional de Justiça;
 
-IX – [redação anterior não preservada na fonte]
+VIII-A – remoção a pedido ou permuta de magistrados entre comarcas de igual entrância, atendido, no que couber ao disposto nas alíneas “a”, “b”, “c” e “e” do inciso II;
 
-X – [redação anterior não preservada na fonte]
+IX – julgamentos públicos e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação;
 
-XI – [redação anterior não preservada na fonte]
+X – decisões administrativas motivadas e tomadas em sessão pública, sendo as disciplinares tomadas pelo voto da maioria absoluta dos membros do Tribunal de Justiça;
+
+XI – atividade jurisdicional ininterrupta, sendo vedadas férias coletivas nos juízos e no Tribunal de Justiça, funcionando, nos dias em que não houver expediente forense normal, juízes em plantão permanente;
+
+a) (Reposicionada pela Emenda Constitucional nº 13, de 2014) b) (Reposicionada pela Emenda Constitucional nº 13, de 2014) c) (Reposicionada pela Emenda Constitucional nº 13, de 2014)
+
+XII – número de Juízes na unidade jurisdicional proporcional à efetiva demanda judicial e à respectiva população;
 
 a) (Reposicionada pela Emenda Constitucional nº 13, de 2014) b) (Reposicionada pela Emenda Constitucional nº 13, de 2014) c) (Reposicionada pela Emenda Constitucional nº 13, de 2014)
 
-XII – [redação anterior não preservada na fonte]
+XIII – delegação a servidores para a prática de atos de administração e de mero expediente sem caráter decisório;
 
-a) (Reposicionada pela Emenda Constitucional nº 13, de 2014) b) (Reposicionada pela Emenda Constitucional nº 13, de 2014) c) (Reposicionada pela Emenda Constitucional nº 13, de 2014)
+XIV – distribuição imediata de processos em todos os graus de jurisdição;
+
+XV – garantia aos magistrados de:
+
+a) vitaliciedade, que, no primeiro grau, só é adquirida após dois (2) anos de exercício, dependendo a perda do cargo, nesse período, de deliberação do Tribunal de Justiça e, nos demais casos, de sentença judicial transitada em julgado;
+
+b) inamovibilidade, salvo por motivo de interesse público, na forma do inciso VIII;
+
+c) irredutibilidade de subsídio, ressalvado o disposto nos arts. 26, X e XI, 28, § 8º, desta Constituição, nos arts. 150, II, 153, III, e 153, § 2º, I, da Constituição Federal;
+
+XVI – vedação aos magistrados de:
+
+a) exercício, ainda que em disponibilidade, de outro cargo, emprego ou função, salvo um de magistério;
+
+b) recepção, a qualquer título ou pretexto, de custas ou participação em processo;
+
+c) atividade político-partidária;
+
+d) recebimento, a qualquer título ou pretexto, de auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei;
+
+e) exercício da advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.
 
 Art. 74 [redação anterior não preservada na fonte]
 
+I – (Revogado)
+
+II – (Revogado)
+
+§ 1º (Revogado)
+
 § 2º [redação anterior não preservada na fonte]
 
-§ 4º [redação anterior não preservada na fonte]
+§ 3º (Revogado)
 
-Art. 75 [redação anterior não preservada na fonte]
+§ 4º No preenchimento das vagas às quais se refere este artigo, nomeado representante de uma das categorias, a nomeação seguinte recai em membro da outra, e assim sucessivamente.
+
+Art. 75. Cabe ao Presidente do Tribunal de Justiça prover os cargos de magistrado de carreira.
 
 Art. 76 [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Tribunal de Justiça é a instância recursal da Justiça Militar Estadual.
+
+§ 2º Compete aos Juízes Auditores do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares, cabendo ao Conselho de Justiça Militar, sob a presidência de Juiz Auditor, processar e julgar os demais crimes militares.
 
 Art. 77 [redação anterior não preservada na fonte]
 
@@ -1234,7 +1398,15 @@ Art. 77 [redação anterior não preservada na fonte]
 
 § 2º [redação anterior não preservada na fonte]
 
+I – (Revogado)
+
+II – (Revogado)
+
+III – (Revogado)
+
 Art. 78 [redação anterior não preservada na fonte]
+
+Parágrafo único. As custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça.
 
 Art. 79 [redação anterior não preservada na fonte]
 
@@ -1242,21 +1414,41 @@ Art. 80. Ao Poder Judiciário é assegurada autonomia administrativa e financeir
 
 § 1º O Tribunal de Justiça elabora a proposta orçamentária do Poder Judiciário, dentro dos limites estipulados conjuntamente com os demais Poderes na lei de diretrizes orçamentárias, cabendo-lhe, ainda, propor à Assembleia Legislativa os créditos adicionais, suplementares e especiais de que necessitar.
 
+§ 2º Se o Tribunal de Justiça não encaminhar a proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 1º deste artigo.
+
+§ 3º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 1º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual.
+
+§ 4º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais.
+
+§ 5º Os recursos consignados no orçamento, bem como aqueles correspondentes aos créditos adicionais, suplementares e especiais, destinados ao Poder Judiciário, são entregues ao Tribunal de Justiça, na forma e no prazo do art. 109.
+
+§ 6º Cabe ao Tribunal de Justiça gerir o Fundo de Desenvolvimento da Justiça, ao qual são recolhidas as custas judiciais, os depósitos prévios decorrentes de ajuizamento, nunca inferiores a um por cento (1%) sobre o valor da causa, bem como as multas impostas na jurisdição criminal, além de outros recursos definidos em lei, destinando-se à melhoria dos serviços judiciários.
+
+Art. 81. Os pagamentos devidos pelas Fazendas Públicas Estadual e Municipal, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos, proibida a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
+
+§ 1º Os débitos de natureza alimentícia compreendem aqueles decorrentes de salários, vencimentos, proventos, pensões e suas complementações, benefícios previdenciários e indenizações por morte ou por invalidez, fundadas em responsabilidade civil, em virtude de sentença judicial transitada em julgado, e serão pagos com preferência sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo.
+
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de obrigações definidas em leis como de pequeno valor que as Fazendas Públicas devam fazer em virtude de sentença judicial transitada em julgado.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 4º Para os fins do disposto no § 3º, poderão ser fixados, por leis próprias, valores distintos às entidades de direito público, segundo as diferentes capacidades econômicas, sendo o mínimo igual ao valor do maior benefício do regime geral de previdência social.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 5º É obrigatória a inclusão, no orçamento das entidades de direito público, de verba necessária ao pagamento de seus débitos, oriundos de sentenças transitadas em julgado, constantes de precatórios judiciários apresentados até 1º de julho, fazendo-se o pagamento até o final do exercício seguinte, quando terão seus valores atualizados monetariamente.
 
-Art. 81 [redação anterior não preservada na fonte]
+§ 6º As dotações orçamentárias e os créditos abertos serão consignados diretamente ao Poder Judiciário, cabendo ao Presidente do Tribunal que proferir a decisão exequenda determinar o pagamento integral e autorizar, a requerimento do credor e exclusivamente para os casos de preterimento de seu direito de precedência ou de não alocação orçamentária do valor necessário à satisfação do seu débito, o sequestro da quantia respectiva.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 7º O Presidente do Tribunal que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em crime de responsabilidade e responderá, também, perante o Conselho Nacional de Justiça.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 8º É vedada a expedição de precatórios complementares ou suplementares de valor pago, bem como o fracionamento, repartição ou quebra do valor da execução para fins de enquadramento de parcela do total ao que dispõe o § 3º deste artigo.
+
+§ 11. É facultada ao credor, conforme estabelecido em lei estadual ou municipal, a entrega de créditos em precatórios para compra de imóveis públicos do Estado ou do respectivo Município.
 
 § 12 [redação anterior não preservada na fonte]
+
+§ 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º.
+
+§ 14. A cessão de precatórios somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de Justiça.
 
 § 18. Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos precatórios apresentados nos termos do § 5º deste artigo, 15% (quinze por
 
@@ -1266,11 +1458,19 @@ Art. 82. O Ministério Público é instituição permanente, essencial à funç�
 
 § 1º São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Ao Ministério Público é assegurada autonomia funcional e administrativa, podendo, observado o disposto no art. 169 da Constituição Federal, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos, a política remuneratória e os planos de carreira; a lei disporá sobre sua organização e funcionamento.
 
 § 3º O Ministério Público elabora sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias.
 
 § 4º As funções do Ministério Público na primeira e segunda instâncias são assemelhadas às de membros do Poder Judiciário.
+
+§ 5º Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 3º.
+
+§ 6º Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 3º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual.
+
+§ 7º Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais.
+
+Art. 83. O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador do Estado, dentre integrantes da carreira, indicados em lista tríplice formada por seus membros, para mandato de dois (2) anos, permitida uma recondução.
 
 § 1º A destituição do Procurador-Geral de Justiça, por iniciativa do Governador, depende de prévia autorização da maioria absoluta da Assembleia Legislativa.
 
@@ -1282,9 +1482,9 @@ I – as seguintes garantias:
 
 a) vitaliciedade, após dois (2) anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado;
 
-b) [redação anterior não preservada na fonte]
+b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa;
 
-c) [redação anterior não preservada na fonte]
+c) irredutibilidade de subsídio, fixado na forma do art. 28, § 8º, e ressalvado o disposto no art. 26, X e XI, todos desta Constituição, e os arts. 150, II, 153, III, e 153, § 2º, I, da Constituição Federal;
 
 d) vencimentos fixados com diferença, não excedente a dez por cento (10%), de uma para outra entrância ou categoria e da categoria ou entrância mais elevada para o cargo de Procurador-Geral de Justiça, garantindo-se aos Procuradores de Justiça não menos de noventa e cinco por cento (95%) dos vencimentos atribuídos àquele;
 
@@ -1300,7 +1500,11 @@ c) participar de sociedade comercial, na forma da lei;
 
 d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério;
 
-e) [redação anterior não preservada na fonte]
+e) exercer atividade político-partidária;
+
+f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.
+
+§ 4º Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V, da Constituição Federal.
 
 Art. 84. São funções institucionais do Ministério Público:
 
@@ -1322,11 +1526,13 @@ VIII – exercer outras funções que lhe forem conferidas, desde que compatíve
 
 § 1º A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto constitucionalmente ou em lei.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que deverão residir na Comarca da respectiva lotação, salvo autorização do chefe da instituição.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos, assegurada a participação da Ordem dos Advogados do Brasil em sua realização, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observando-se, nas nomeações, a ordem de classificação.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Aplica-se ao Ministério Público, no que couber, o disposto no art. 93 da Constituição Federal.
+
+§ 5º A distribuição de processos no Ministério Público será imediata.
 
 Art. 85. Ao Ministério Público junto ao Tribunal de Contas aplicam-se, no que couber, as disposições desta seção pertinentes a direitos, vedações, forma de investidura e de nomeação do seu Procurador-Geral.
 
@@ -1334,11 +1540,13 @@ Seção II Da Procuradoria-Geral do Estado
 
 Art. 86 [redação anterior não preservada na fonte]
 
+Parágrafo único. Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado da corregedoria.
+
 Art. 87. A Procuradoria-Geral do Estado tem por chefe o Procurador-Geral do Estado, nomeado pelo Governador, dentre integrantes da carreira.
 
 § 1º Lei complementar estabelece a organização, as atribuições e o estatuto da Procuradoria-Geral, observando, quanto ao ingresso na classe inicial da carreira da instituição, concurso público de provas e títulos e o disposto nos arts. 26, § 6º, e 110, desta Constituição, e 135, da Constituição Federal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os vencimentos dos Procuradores do Estado são fixados com diferença não superior a dez por cento (10%) de uma para outra das classes da carreira, observado o disposto no art. 28, § 8º, desta Constituição.
 
 Art. 88. Para assessoramento jurídico auxiliar aos órgãos da administração direta, indireta, fundacional e autárquica, o Estado organiza nos termos da lei, em cargos de carreira, providos, na classe inicial mediante concurso público de provas e títulos,
 
@@ -1348,11 +1556,15 @@ Parágrafo único. Nas mesmas condições do “caput” deste artigo para asses
 
 Seção III Da Defensoria Pública
 
-Art. 89 [redação anterior não preservada na fonte]
+Art. 89. A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º da Constituição Federal.
 
 § 1º Lei complementar organiza a Defensoria Pública do Estado, observadas as normas gerais prescritas pela União e o disposto nos arts. 26, § 6º, e 110, desta Constituição, em cargos de carreira, providos, na classe inicial, mediante concurso público de provas e títulos, assegurada a seus integrantes a garantia da inamovibilidade e os princípios prescritos nos arts. 26, XI, e 28, § 1º, desta Constituição, vedado o exercício da advocacia fora das atribuições institucionais.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os servidores integrantes da carreira disciplinada nessa Seção serão remunerados na forma do art. 28, § 8º, desta Constituição.
+
+§ 3º À Defensoria Pública é assegurada autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias, aplicando-se, no que couber, o disposto no art. 80 e seus parágrafos, desta Constituição.
+
+§ 4º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, aplicando-se também, no que couber, o disposto no art. 93 e no inciso II do art. 96 da Constituição Federal.
 
 CAPÍTULO VIII DA SEGURANÇA PÚBLICA
 
@@ -1366,11 +1578,11 @@ III – Corpo de Bombeiros Militar; e
 
 § 1º À Polícia Civil, dirigida por Delegado de Polícia de carreira escolhido e nomeado pelo Governador do Estado, dentre os integrantes da última classe, incumbe, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 8º, do art. 28, desta Constituição.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O cargo de Delegado de Polícia Civil, privativo de bacharel em Direito, integra as carreiras jurídicas típicas de Estado.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A Polícia Militar é comandada por oficial da ativa, do último posto da Corporação.
 
 § 5º À Polícia Militar cabe o policiamento ostensivo e a preservação da ordem pública. (Remunerado pela Emenda Constitucional nº 13, de 2014)
 
@@ -1378,13 +1590,13 @@ III – Corpo de Bombeiros Militar; e
 
 § 7º A lei disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. (Remunerado pela Emenda Constitucional nº 13, de 2014)
 
-§ 8º [redação anterior não preservada na fonte]
+§ 8º O Delegado de Polícia reside no Município de sua lotação.
 
-§ 9º [redação anterior não preservada na fonte]
+§ 9º Os Municípios podem constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei complementar.
 
-§ 10 [redação anterior não preservada na fonte]
+§ 10. Cabe ao Corpo de Bombeiros Militar, além das atribuições previstas em lei complementar, a coordenação, o controle e a execução das atividades de defesa civil e de atendimento pré-hospitalar.
 
-§ 11 [redação anterior não preservada na fonte]
+§ 11. O Corpo de Bombeiros Militar é comandado por Oficial da ativa, ocupante do último posto do Quadro de Oficiais combatentes da Corporação.
 
 Art. 90-A. O Estado aplicará, anualmente, 9,5% (nove inteiros e cinco décimos por cento), no mínimo, da receita corrente orçamentária nos órgãos integrantes do Sistema de Segurança Pública do Estado, podendo estender estes recursos assegurados ao Fundo Penitenciário do Rio Grande do Norte.
 
@@ -1424,11 +1636,17 @@ c) o ato cooperativo praticado pelas sociedades cooperativas e seu tratamento tr
 
 d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso do imposto previsto no art. 98, II, desta Constituição.
 
-Art. 94 [redação anterior não preservada na fonte]
+Art. 93-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.
+
+Art. 94. O Estado e os Municípios instituirão contribuição, cobrada de seus servidores, para o custeio, em benefício destes, do regime previdenciário de que trata o art. 29, cuja alíquota não será inferior à da contribuição dos servidores titulares de cargos efetivos da União.
+
+Art. 94-A. Os Municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio do serviço de iluminação pública, observado o disposto no art. 95, I e III.
+
+Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica.
 
 Seção II Das Limitações do Poder de Tributar
 
-Art. 95 [redação anterior não preservada na fonte]
+Art. 95. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado ao Estado e aos Municípios:
 
 I – exigir ou aumentar tributo sem lei que o estabeleça;
 
@@ -1439,6 +1657,8 @@ III – cobrar tributos:
 a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
 
 b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;
+
+c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b.
 
 IV – utilizar tributo com efeito de confisco;
 
@@ -1454,6 +1674,8 @@ c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas funda
 
 d) livros, jornais, periódicos e o papel destinado a sua impressão;
 
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
+
 § 1º A vedação expressa no inciso VI, “a”, é extensiva às autarquias e às fundações instituídas ou mantidas pelo Poder Público, no que se refere ao patrimônio, à renda e aos serviços vinculados às suas finalidades essenciais ou delas decorrentes, não se aplicando ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonerando o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
 
 § 2º A vedação expressa no inciso VI, alíneas “b” e “c”, compreende somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas.
@@ -1462,25 +1684,33 @@ d) livros, jornais, periódicos e o papel destinado a sua impressão;
 
 § 4º O julgamento administrativo de recursos em procedimentos fiscais é realizado por órgão próprio.
 
-Art. 96 [redação anterior não preservada na fonte]
+§ 5º A vedação do inciso III, “c”, não se aplica à fixação da base de cálculo dos impostos previstos nos arts. 98, I, “c”, e 99, I.
 
-Art. 97 [redação anterior não preservada na fonte]
+Art. 96. Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos à impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 98, § 3º, VII.
+
+Parágrafo único. A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.
+
+Art. 97. É vedado ao Estado e aos Municípios estabelecer diferença tributária entre bens e serviços de qualquer natureza, em razão de sua procedência ou destino.
 
 Seção III Dos Impostos do Estado
 
-Art. 98 [redação anterior não preservada na fonte]
+Art. 98. Compete ao Estado instituir impostos sobre:
 
-I – [redação anterior não preservada na fonte]
+I – transmissão causa mortis e doação, de quaisquer bens ou direitos;
 
 a) (Convertida em inciso I pela Emenda Constitucional nº 13, de 2014) b) (Convertida em inciso II pela Emenda Constitucional nº 13, de 2014) c) (Convertida em inciso III pela Emenda Constitucional nº 13, de 2014)
 
 II – operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as
 
-III – [redação anterior não preservada na fonte]
+operações e as prestações se iniciem no exterior;
 
-§ 1º [redação anterior não preservada na fonte]
+III – propriedade de veículos automotores;
 
-§ 2º [redação anterior não preservada na fonte]
+IV – outros impostos que sejam atribuídos à competência do Estado.
+
+§ 1º O imposto previsto no inciso I terá suas alíquotas máximas fixadas pelo Senado Federal.
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte:
 
 I – é não cumulativo, compensando-se o que foi devido, em cada operação relativa à circulação de mercadoria ou prestação de serviços, com o montante cobrado nas anteriores por este, outro Estado ou pelo Distrito Federal;
 
@@ -1504,23 +1734,25 @@ VIII – [redação anterior não preservada na fonte]
 
 IX – incide também sobre:
 
-a) [redação anterior não preservada na fonte]
+a) a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, se no Estado estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço;
 
 b) o valor total da operação, quando as mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
 
 X – não incide sobre:
 
-a) [redação anterior não preservada na fonte]
+a) operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores;
 
 b) operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
 
 c) o ouro, quando definido em lei como ativo financeiro ou instrumento cambial;
 
+d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;
+
 XI – não compreende, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a
 
 produto destinado à industrialização ou comercialização, configure fato gerador dos dois (2) impostos.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Adota-se o que dispuser lei complementar federal, quanto ao imposto de que trata o inciso II, do “caput” deste artigo, sobre:
 
 I – definição dos seus contribuintes;
 
@@ -1536,7 +1768,19 @@ VI – manutenção de crédito, relativamente à remessa para outro Estado e ex
 
 VII – forma como isenções, incentivos e benefícios são concedidos e revogados;
 
+VIII – os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, “b”;
+
+IX – a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.
+
 § 4º As Fazendas Públicas do Estado e dos Municípios prestam-se, mutuamente, assistência para fiscalização dos tributos de suas competências e permutam informações consoante estabeleçam em convênios.
+
+§ 5º À exceção dos impostos de que trata o inciso II do caput deste artigo, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica, serviços de telecomunicações, derivados de petróleo, combustíveis e minerais do País.
+
+§ 6º O imposto previsto no inciso III:
+
+I – terá alíquotas mínimas fixadas pelo Senado Federal;
+
+II – poderá ter alíquotas diferenciadas em função do tipo e utilização.
 
 Seção IV Dos Impostos dos Municípios
 
@@ -1546,9 +1790,15 @@ I – propriedade predial e territorial urbana;
 
 II – transmissão “inter vivos” a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos à sua aquisição;
 
-III – [redação anterior não preservada na fonte]
+III – serviços de qualquer natureza, não compreendidos no art. 98, II, desta Constituição, definidos em lei complementar federal;
 
-§ 1º [redação anterior não preservada na fonte]
+IV – (Revogado)
+
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 116, § 4º, inciso II, desta Constituição, o imposto previsto no inciso I poderá:
+
+I – ser progressivo em razão do valor do imóvel;
+
+II – ter alíquotas diferentes de acordo com a localização e o uso do imóvel.
 
 § 2º O imposto previsto no inciso II:
 
@@ -1556,7 +1806,15 @@ a) não incide sobre a transmissão de bens ou direitos incorporados ao patrimô
 
 b) compete ao Município da situação do bem.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar federal:
+
+I – fixar as suas alíquotas máximas e mínimas;
+
+II – excluir da sua incidência exportações de serviços para o exterior;
+
+III – regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+
+§ 4º (Revogado)
 
 § 5º A competência tributária dos Municípios é exercida com observância dos princípios gerais relativos ao sistema tributário estadual.
 
@@ -1600,7 +1858,11 @@ II – às disposições sobre o acompanhamento, pelos Municípios, do cálculo 
 
 Art. 102. É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos aos Municípios na forma do artigo anterior, neles compreendidos adicionais e acréscimos relativos a impostos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A vedação prevista neste artigo não impede o Estado de condicionar a entrega de recursos:
+
+I – ao pagamento de seus créditos, inclusive de suas autarquias;
+
+II – ao cumprimento do disposto no art. 128, § 2º, inciso II.
 
 Art. 103. O Estado divulga, discriminando por Município, no que couber, até o último dia do mês subsequente ao da arrecadação, montante de cada um dos tributos arrecadados, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.
 
@@ -1617,6 +1879,8 @@ II – dívida pública externa e interna, incluída a das autarquias, fundaçõ
 III – concessão de garantias pelas entidades públicas;
 
 IV – emissão e resgate de títulos da dívida pública;
+
+V – fiscalização financeira da administração pública direta e indireta.
 
 Art. 105. As disponibilidades de caixa do Estado e dos Municípios, bem como de qualquer dos seus órgãos ou entidades da administração direta e indireta, são depositadas em instituições financeiras oficiais, preferencialmente controladas pelo Poder Público Estadual, ressalvados os casos previstos em lei.
 
@@ -1696,7 +1960,7 @@ II – a realização de despesas ou assunção de obrigações diretas que exce
 
 III – a realização de operações de crédito que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pela Assembleia Legislativa por maioria absoluta;
 
-IV – [redação anterior não preservada na fonte]
+IV – a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, da Constituição Federal, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, da Constituição Federal, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no art. 106, § 8º, desta Constituição, bem como o disposto no § 4º deste artigo;
 
 V – a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;
 
@@ -1708,15 +1972,19 @@ VIII – a utilização, sem autorização legislativa específica, de recursos 
 
 IX – a instituição de fundos de qualquer natureza, sem prévia autorização legislativa;
 
+X – a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelo Governo Estadual e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Municípios;
+
 § 1º Nenhum investimento cuja execução ultrapasse um (1) exercício financeiro pode ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
 
 § 2º Os créditos especiais e extraordinários têm vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro (4) meses daquele exercício, caso em que, reabertos nos limites dos seus saldos, são incorporados ao orçamento do exercício financeiro subsequente.
 
 § 3º A abertura de crédito extraordinário somente é admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública.
 
-Art. 109 [redação anterior não preservada na fonte]
+§ 4º É permitida a vinculação de receitas próprias geradas pelos impostos a que se referem os arts. 98 e 99, desta Constituição, e dos recursos de que tratam os arts. 157, 158 e 159, I, “a” e “b”, e II, da Constituição Federal, para a prestação de garantia ou contragarantia à União e para pagamento de débitos para com esta.
 
-Art. 110 [redação anterior não preservada na fonte]
+Art. 109. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar.
+
+Art. 110. A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal.
 
 § 1º A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo poder público, só poderão ser feitas: (Renumeração e redação dadas pela Emenda Constitucional nº 13, de 2014)
 
@@ -1725,6 +1993,22 @@ I – se houver prévia dotação orçamentária suficiente para atender às pro
 II – se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as sociedades de economia mista.
 
 § 2º Decorrido o prazo estabelecido na lei complementar referida neste artigo para a adaptação aos parâmetros ali previstos, serão imediatamente suspensos os repasses
+
+de verbas estaduais aos Municípios que não observarem os referidos limites.
+
+§ 3º Para o cumprimento dos limites estabelecidos com base neste artigo, dentro do prazo fixado na lei complementar referida no caput, o Estado e os Municípios adotarão as seguintes providências:
+
+I – redução em pelo menos vinte por cento das despesas com cargos em comissão e funções de confiança;
+
+II – exoneração dos servidores não estáveis.
+
+§ 4º Se as medidas adotadas com base no parágrafo anterior não forem suficientes para assegurar o cumprimento da determinação da lei complementar referida neste artigo, o servidor estável poderá perder o cargo, desde que ato normativo motivado de cada um dos Poderes especifique a atividade funcional, o órgão ou unidade administrativa objeto da redução de pessoal.
+
+§ 5º O servidor que perder o cargo na forma do parágrafo anterior fará jus à indenização correspondente a um mês de remuneração por ano de serviço.
+
+§ 6º O cargo objeto da redução prevista nos parágrafos anteriores será considerado extinto, vedada a criação de cargo, emprego ou função com atribuições iguais ou assemelhadas pelo prazo de quatro anos.
+
+§ 7º Lei federal disporá sobre as normas gerais a serem obedecidas na efetivação do disposto no § 4º.
 
 TÍTULO VI DA ORDEM ECONÔMICA E FINANCEIRA CAPÍTULO I DOS PRINCÍPIOS GERAIS DA ATIVIDADE ECONÔMICA
 
@@ -1782,7 +2066,7 @@ Art. 113. O Estado e os Municípios dispensam às microempresas e às empresas d
 
 Art. 114. O Estado e os Municípios promovem e incentivam o turismo como fator de desenvolvimento social e econômico, devendo fazê-lo em harmonia com a preservação dos recursos paisagísticos, o equilíbrio da natureza e o respeito às tradições culturais de cada localidade.
 
-Art. 115 [redação anterior não preservada na fonte]
+Art. 115. O sistema financeiro estadual, composto de instituições controladas pelo Poder Público, essencial para promover, harmonicamente, o desenvolvimento de todas as regiões do Estado e para servir como instrumento de desconcentração econômico-financeira, catalisador de poupança e fator de integração estadual, é regulado em lei complementar, que dispõe, inclusive, sobre:
 
 I – a criação de fundos orçamentários estáveis de recursos para aplicação em programas de fomento a empresas sediadas no Estado;
 
@@ -1812,7 +2096,7 @@ CAPÍTULO III DA POLÍTICA AGRÍCOLA E FUNDIÁRIA E DA REFORMA AGRÁRIA
 
 Art. 117. A política agrícola é planejada e executada na forma da lei, com a participação efetiva do setor de produção, envolvendo produtores e trabalhadores rurais, bem como dos setores de comercialização, de armazenamento e de transportes, observado o disposto no art. 187, da Constituição Federal.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. No planejamento da política agrícola, o Estado disciplina e estimula a exploração socioeconômica dos vales úmidos e das regiões serranas, nos termos da lei, visando ao interesse coletivo e considerando os aspectos fundiário, agrário, extrativista, social e ecológico.
 
 Art. 118. São isentas dos impostos estaduais e municipais as operações de transferência de imóveis desapropriados para fins de reforma agrária.
 
@@ -1846,7 +2130,7 @@ V – equidade na forma de participação no custeio;
 
 VI – [redação anterior não preservada na fonte]
 
-VII – [redação anterior não preservada na fonte]
+VII – caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.
 
 Art. 124. As receitas do Estado e dos Municípios destinadas à seguridade social constam dos respectivos orçamentos.
 
@@ -1880,6 +2164,8 @@ IV – valorização dos profissionais de saúde, garantida, na forma da lei, po
 
 § 2º São prioritários os serviços de controle das epidemias e o atendimento aos casos de agravo à saúde geral, nos termos da lei.
 
+§ 3º O Estado e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre:
+
 I – [redação anterior não preservada na fonte]
 
 II – [redação anterior não preservada na fonte]
@@ -1892,13 +2178,15 @@ Seção III Da Previdência Social
 
 Art. 130. Os planos estaduais de previdência social, mediante contribuição, atendem, nos termos da lei, a:
 
-I – [redação anterior não preservada na fonte]
+I – cobertura dos eventos de doença, invalidez, morte e idade avançada;
 
-II – [redação anterior não preservada na fonte]
+II – proteção à maternidade, especialmente à gestante;
 
-III – [redação anterior não preservada na fonte]
+III – proteção ao trabalhador em situação de desemprego involuntário;
 
-IV – [redação anterior não preservada na fonte]
+IV – salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda;
+
+V – pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º.
 
 § 1º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei.
 
@@ -1920,6 +2208,14 @@ I – descentralização político-administrativa, cabendo ao Estado e ao respec
 
 II – participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis.
 
+Parágrafo único. É facultado ao Estado vincular a programa de apoio à inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida, vedada a aplicação desses recursos no pagamento de:
+
+I – despesas com pessoal e encargos sociais;
+
+II – serviço da dívida;
+
+III – qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.
+
 CAPÍTULO III DA EDUCAÇÃO, DA CULTURA E DO DESPORTO Seção I Da Educação
 
 Art. 134. A educação, direito de todos e dever do Estado e da família, é promovida e incentivada com a colaboração da sociedade visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
@@ -1934,13 +2230,15 @@ III – pluralismo de ideias e de concepções pedagógicas, e coexistência de 
 
 IV – gratuidade do ensino público em estabelecimentos oficiais;
 
-V – [redação anterior não preservada na fonte]
+V – valorização dos profissionais da educação escolar, garantidos, na forma da lei, planos de carreira, com ingresso exclusivamente por concurso público de provas e títulos, aos das redes públicas;
 
 VI – gestão democrática do ensino público, na forma da lei, assegurada a eleição direta da respectiva direção pelos corpos docente, discente, servidores e pais de alunos de cada estabelecimento de ensino estadual ou municipal;
 
 VII – garantia de padrão de qualidade;
 
 VIII – adequação do ensino à realidade estadual e, circunstancialmente, local;
+
+IX – piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal.
 
 Art. 136. O ensino é livre à iniciativa privada, atendidas as seguintes condições:
 
@@ -1958,33 +2256,33 @@ Art. 137. São fixados conteúdos mínimos para o ensino fundamental, de modo a 
 
 Art. 138. O Estado e os Municípios organizam, em regime de colaboração com a União, seus sistemas de ensino visando à garantia de:
 
-I – [redação anterior não preservada na fonte]
+I – educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada inclusive sua oferta gratuita para todos os que a ela não tiveram acesso na idade própria;
 
-II – [redação anterior não preservada na fonte]
+II – progressiva universalização do ensino médio gratuito;
 
 III – atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino;
 
-IV – [redação anterior não preservada na fonte]
+IV – educação infantil, em creche e pré-escola, às crianças até 5 (cinco) anos de idade;
 
 V – acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, considerando-se o ritmo de aprendizagem e as potencialidades individuais;
 
 VI – oferta de ensino noturno regular, adequado às condições do educando;
 
-VII – [redação anterior não preservada na fonte]
+VII – atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde;
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.
 
 § 2º Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 § 3º O não oferecimento do ensino obrigatório pelo Poder Público ou sua oferta irregular importam responsabilidade da autoridade competente.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O Município assegura à criança de quatro (4) a seis (6) anos a educação infantil obrigatória, laica, pública e gratuita, com o objetivo de promover o seu desenvolvimento biossocial, psicoafetivo e intelectual.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O Estado atuará prioritariamente no ensino fundamental e médio.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Na organização de seus sistemas de ensino, o Estado e os Municípios definirão formas de colaboração, de modo a assegurar a universalização do ensino obrigatório.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º A educação básica pública atenderá prioritariamente ao ensino regular.
 
 Art. 139. O Estado e os Municípios aplicam, anualmente, nunca menos de vinte e cinco por cento (25%) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
@@ -1992,7 +2290,7 @@ Art. 139. O Estado e os Municípios aplicam, anualmente, nunca menos de vinte e 
 
 § 2º Para efeito do cumprimento do disposto no “caput” deste artigo, são considerados os sistemas de ensino estadual e municipal e os recursos aplicados na forma do art. 140.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino obrigatório, no que se refere a universalização, garantia de padrão de qualidade e equidade, nos termos do plano nacional de educação.
 
 Art. 140. Os recursos públicos são destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 
@@ -2006,7 +2304,11 @@ II – assegurem a destinação de seu patrimônio a outra escola comunitária, 
 
 Art. 141. As universidades estaduais gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, obedecido o princípio de indissociabilidade entre ensino, pesquisa e extensão, na forma da lei.
 
-Art. 142 [redação anterior não preservada na fonte]
+§ 1º É facultado às universidades admitir professores, técnicos e cientistas estrangeiros, na forma da lei.
+
+§ 2º O disposto neste artigo aplica-se às instituições de pesquisa científica e tecnológica.
+
+Art. 142. A lei estabelece os planos estadual e municipais de educação, de duração decenal, com o objetivo de articular o sistema estadual de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de implementação para assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações integradas dos poderes públicos das diferentes esferas que conduzam a:
 
 I – erradicação do analfabetismo;
 
@@ -2028,6 +2330,18 @@ Art. 143. O Estado garante a todos o pleno exercício dos direitos culturais e o
 
 § 2º A lei dispõe sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais.
 
+§ 3º A lei estabelece o Plano Estadual de Cultura, de duração plurianual, visando ao desenvolvimento cultural do Estado e à integração das ações do poder público que conduzem à:
+
+I – defesa e valorização do patrimônio cultural estadual;
+
+II – produção, promoção e difusão de bens culturais;
+
+III – formação de pessoal qualificado para a gestão da cultura em suas múltiplas dimensões;
+
+IV – democratização do acesso aos bens de cultura;
+
+V – valorização da diversidade étnica e regional.
+
 Art. 144. Constituem patrimônio cultural estadual os bens de natureza material e imaterial, tomados, individualmente ou em conjunto, portadores de referência à identidade, à ação, à memória dos diferentes grupos formadores da sociedade norte-rio- grandense, nos quais se incluem:
 
 I – as formas de expressão;
@@ -2047,6 +2361,64 @@ V – os conjuntos urbanos e sítios de valor histórico, paisagístico, artíst
 § 3º A lei estabelece incentivos para a produção e o conhecimento de bens e valores culturais.
 
 § 4º Os danos e ameaças ao patrimônio cultural são punidos, na forma da lei.
+
+§ 5º É facultado ao Estado vincular a fundo estadual de fomento à cultura até cinco décimos por cento de sua receita tributária líquida, para o financiamento de programas e projetos culturais, vedada a aplicação desses recursos no pagamento de:
+
+I – despesas com pessoal e encargos sociais;
+
+II – serviço da dívida;
+
+III – qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados.
+
+Art. 144-A. O Sistema Estadual de Cultura, organizado em regime de colaboração, de forma descentralizada e participativa, institui um processo de gestão e promoção conjunta de políticas públicas de cultura, democráticas e permanentes, pactuadas entre o Estado e a sociedade, tendo por objetivo promover o desenvolvimento humano, social e econômico com pleno exercício dos direitos culturais.
+
+§ 1º O Sistema Estadual de Cultura fundamenta-se na política estadual de cultura e nas suas diretrizes, estabelecidas no Plano Estadual de Cultura, e rege-se pelos seguintes princípios:
+
+I – diversidade das expressões culturais;
+
+II – universalização do acesso aos bens e serviços culturais;
+
+III – fomento à produção, difusão e circulação de conhecimento e bens culturais;
+
+IV – cooperação entre o Estado e os agentes públicos e privados atuantes na área cultural;
+
+V – integração e interação na execução das políticas, programas, projetos e ações desenvolvidas;
+
+VI – complementaridade nos papéis dos agentes culturais;
+
+VII – transversalidade das políticas culturais;
+
+VIII – autonomia do Estado e das instituições da sociedade civil;
+
+IX – transparência e compartilhamento das informações;
+
+X – democratização dos processos decisórios com participação e controle social;
+
+XI – descentralização articulada e pactuada da gestão, dos recursos e das ações;
+
+XII – ampliação progressiva dos recursos contidos nos orçamentos públicos para a cultura.
+
+§ 2º Constitui a estrutura do Sistema Estadual de Cultura no Estado:
+
+I – órgãos gestores da cultura;
+
+II – conselhos de política cultural;
+
+III – conferências de cultura;
+
+IV – comissões intergestores;
+
+V – planos de cultura;
+
+VI – sistemas de financiamento à cultura;
+
+VII – sistemas de informações e indicadores culturais;
+
+VIII – programas de formação na área da cultura;
+
+IX – sistemas setoriais de cultura.
+
+§ 3º O Estado e os Municípios organizarão seus respectivos sistemas de cultura em leis próprias.
 
 Art. 145. Cabe ao ensino fundamental criar as bases para formação de culturas técnica e associativista.
 
@@ -2146,7 +2518,7 @@ Art. 154. A gestão ambiental é executada pelo Poder Público, na forma da lei.
 
 § 2º A Polícia Militar do Estado participa, através de organismos especializados, da defesa do meio ambiente.
 
-CAPÍTULO VII [redação anterior não preservada na fonte]
+CAPÍTULO VII DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO JOVEM E DO IDOSO
 
 Art. 155. A família, base da sociedade, tem especial proteção do Estado.
 
@@ -2166,25 +2538,25 @@ II – prioridade dos valores éticos e sociais;
 
 III – atenção especial à gestante e à nutriz, inclusive através de subsídios.
 
-Art. 157 [redação anterior não preservada na fonte]
+Art. 157. É dever da família, da sociedade e do Estado assegurar à criança, ao adolescente e ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Estado promove programas de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais, mediante políticas específicas e obedecendo aos seguintes preceitos:
 
 I – aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
 
 II – criação de programas de prevenção e atendimento especializado para os portadores de deficiência física, sensorial ou mental;
 
-III – [redação anterior não preservada na fonte]
+III – promoção de integração social do adolescente e do jovem portador de deficiência, mediante o treinamento para o trabalho e a convivência social;
 
-IV – [redação anterior não preservada na fonte]
+IV – facilitação do acesso aos bens e serviços coletivos, com a eliminação de obstáculos arquitetônicos e de todas as formas de discriminação.
 
 § 2º O direito à proteção especial abrange os seguintes aspectos:
 
-I – [redação anterior não preservada na fonte]
+I – idade mínima de dezesseis (16) anos para admissão ao trabalho, observado o disposto no art. 7º, XXXIII, da Constituição Federal;
 
 II – garantia de direitos previdenciários e trabalhistas;
 
-III – [redação anterior não preservada na fonte]
+III – garantia de acesso do trabalhador adolescente e jovem à escola;
 
 IV – garantia de pleno e formal conhecimento da atribuição de ato infracional, igualdade na relação processual e defesa técnica por profissional habilitado, segundo dispõe a legislação tutelar específica;
 
@@ -2192,7 +2564,7 @@ V – obediência aos princípios de brevidade, especialidade e respeito à cond
 
 VI – estímulo do Poder Público, através de assistência jurídica, incentivos fiscais a subsídios, nos termos da lei, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado;
 
-VII – [redação anterior não preservada na fonte]
+VII – programas de prevenção e atendimento especializado à criança, ao adolescente e ao jovem dependente de entorpecentes e drogas afins;
 
 VIII – respeito aos direitos humanos;
 
@@ -2218,6 +2590,8 @@ XVI – quando institucionalizado, observada completa separação de adultos con
 
 § 5º A lei cria Conselho Estadual e Comissões Municipais de Defesa dos Direitos da Criança e do Adolescente.
 
+Art. 158. (Revogado)
+
 Art. 159. A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida.
 
 § 1º Os programas de amparo aos idosos são executados, preferencialmente, em seus lares.
@@ -2227,6 +2601,12 @@ Art. 159. A família, a sociedade e o Estado têm o dever de amparar as pessoas 
 § 3º Nos Municípios com população urbana superior a vinte mil (20.000) habitantes, o Poder Público Estadual mantém estabelecimento com a finalidade de dar abrigo ao idoso maior de sessenta (60) anos que dele necessitar.
 
 TÍTULO VIII DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
+
+Art. 160. (Revogado)
+
+Art. 161. (Revogado)
+
+Art. 162. (Revogado)
 
 Natal, 03 de outubro de 1989.
 
@@ -2274,11 +2654,15 @@ Art. 10. A Lei de Organização e Divisão Judiciárias estatiza as serventias d
 
 Art. 11. O Poder Executivo Estadual instala, no prazo de três (3) anos da promulgação da Constituição, os estabelecimentos de abrigo de que trata o art. 159, § 3º, da Constituição.
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. Fica extinta a vinculação à remuneração do Ministério Público dos proventos de aposentadoria de titulares de ofício e serventuários de Justiça, prevista na legislação vigente.
 
 Art. 13. A legislação que cria a Justiça de Paz mantém os atuais Juízes de Paz até a posse dos novos titulares, assegurando-lhes os direitos e atribuições conferidos a estes, e designa o dia para eleição, prevista no art. 78, da Constituição.
 
 Art. 14 [redação anterior não preservada na fonte]
+
+Art. 15. Art. 16. O Estado, ao instituir o regime jurídico único e planos de carreira, cria o seu Grupo Técnico de Nível Superior, enquadrando os servidores desse nível, nos termos da lei. (Revogado)
+
+Art. 17. (Revogado)
 
 Art. 18. A imprensa oficial e demais gráficas do Estado, da administração direta ou indireta, inclusive fundações, promovem edição popular do texto integral da Constituição do Estado, para distribuição gratuita nas escolas, cartórios, sindicatos, órgãos e repartições públicas, igrejas e outras instituições representativas da sociedade.
 
