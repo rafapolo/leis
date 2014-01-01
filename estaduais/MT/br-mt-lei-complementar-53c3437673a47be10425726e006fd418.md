@@ -996,7 +996,7 @@ Parágrafo único. Por decisão plenária, o Tribunal de Contas poderá transfor
 
 **Art. 91** Os Conselheiros do Tribunal de Contas do Estado, em número de sete, nomeados e escolhidos nos termos Constitucionais, terão as mesmas garantias, prerrogativas, vedações, impedimentos, subsídio e vantagens dos Desembargadores;
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não podem ocupar, simultânea ou alternadamente, cargos de conselheiros o cônjuge, o (a) companheiro (a) ou o parente em linha reta, colateral ou por afinidade, até o 3º (terceiro) grau, da autoridade nomeante ou de Conselheiro. **__**
 
 **Redação original.**
 
