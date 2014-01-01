@@ -2692,7 +2692,6 @@ CAPÍTULO II
 
 DOS ORÇAMENTOS
 
-Art.
 120. O plano plurianual, as diretrizes orçamentárias e os orçamentos
 anuais serão estabelecidos em leis de iniciativa do Poder Executivo
 
@@ -2726,7 +2725,6 @@ tributária;
 IV- estabelecerá a política de aplicação das
 instituições financeiras oficiais de fomento.
 
-V – destinará, obrigatoriamente, 10% (dez por cento) da receita corrente
 do Estado, através de dotação orçamentária, aos programas de
 desenvolvimento da agricultura, pecuária e abastecimento. (Redação inciso V, incluída pela EC/14, de 1997).
 
@@ -2743,14 +2741,11 @@ controle seja, direta ou indiretamente, detido pelo Estado;
 III – o orçamento da seguridade social, abrangendo todas as entidades,
 órgãos e fundos da administração pública a ela vinculados.
 
-§ 5º A lei orçamentária não poderá conter
 matéria estranha a previsão da receita e a fixação da despesa, exceto
 para autorizar:
 
-I – a abertura de créditos suplementares, até o
 limite de um quarto do montante das respectivas dotações orçamentárias;
 
-II – a contratação de operações de crédito,
 ainda que por antecipação da receita, nos termos da lei.
 
 §
@@ -2771,7 +2766,6 @@ catarinenses. (Redação do § 5º-A, incluída pela EC/26, de 2002).
 § 6º O Tribunal de Contas do Estado participará da
 audiência pública regional a que se refere o parágrafo anterior. (Redação do § 6º, incluída pela EC/12, de 1996).
 
-§
 7º Os poderes Executivo e Judiciário do Estado promoverão, nos
 municípios designados e nas datas marcadas para a realização das
 audiências públicas regionais pela Assembleia Legislativa, audiência
@@ -2791,7 +2785,6 @@ limite de um quarto do montante das respectivas dotações orçamentárias;
 II – a contratação de operações de crédito, ainda
 que por antecipação da receita, nos termos da lei. (Redação do § 8º renumerada do anterior § 5º, pela EC/12, de 1996).
 
-§
 9º As emendas individuais de parlamentares ao projeto de Lei
 Orçamentária Anual (LOA) serão aprovadas no limite de 1% (um inteiro
 por cento) da receita corrente líquida prevista no projeto de lei
@@ -2806,24 +2799,19 @@ se refere o § 9º deste artigo, nos termos da Lei Complementar.
 serão de execução obrigatória nos casos dos impedimentos de ordem
 técnica.
 
-§ 12. No caso de impedimento de
 ordem técnica, no empenho de despesa que integre a programação, na
 forma dos §§ 9º e 10 deste artigo, serão adotadas as seguintes medidas:
 
-I – até 120 (cento e vinte) dias após a
 publicação da lei orçamentária, o Poder Executivo, o Poder Legislativo,
 o Poder Judiciário, o Ministério Público e o Tribunal de Contas
 enviarão ao Poder Legislativo as justificativas do impedimento;
 
-II – até 30 (trinta) dias após o término do prazo previsto no inciso I
 deste parágrafo, o Poder Legislativo indicará ao Poder Executivo o
 remanejamento da programação cujo impedimento seja insuperável;
 
-III – até 30 de setembro ou até 30 (trinta) dias após o prazo previsto no
 inciso II deste parágrafo, o Poder Executivo encaminhará projeto de lei
 sobre o remanejamento da programação cujo impedimento seja insuperável;
 
-IV – se, até 20 de novembro ou até 30
 (trinta) dias após o término do prazo previsto no inciso III deste
 parágrafo, a Assembleia Legislativa não deliberar sobre o projeto, o
 remanejamento será implementado por ato do Poder Executivo, nos termos
@@ -2836,33 +2824,30 @@ independerá da adimplência do ente federativo destinatário. (Redação dos §
 
 § 14. A garantia de execução de que tratam os §§ 10, 11, 12 e 13 deste artigo aplica-se às programações incluídas por todas as emendas de iniciativa de bancada regional, no montante de 25% (vinte e cinco por cento), no mínimo, da restituição de recursos financeiros oriundos da participação do Poder Legislativo na Receita Líquida Disponível não utilizados e restituídos ao Poder Executivo, no ano subsequente à devolução. (Redação do § 14, incluída pela EC/94, de 2024)
 
-Art.
 120-A. Recebidos os projetos do Plano Plurianual e da Lei Orçamentária
 Anual e constatado não haverem sido integralmente contempladas as
 prioridades estabelecidas nas audiências públicas regionais, a
 Assembleia Legislativa as incluirá como emenda da competente comissão
 técnica permanente, no texto legislativo a ser submetido à deliberação
+do Plenário..
 
 ADI STF 5274, de 2015 (art. 120-A e 120-B, com Redação dada pela EC/70, de 2014) – julgado procedente o pedido formulado na ação direta para declarar a inconstitucionalidade do art. 120-A, 19.10.2021.
 
-Art.
 120-B. É de execução impositiva a programação constante da Lei
 Orçamentária Anual relativa às prioridades estabelecidas nas audiências
 públicas regionais, nos termos da lei complementar.
 
-§
 1º A Lei de Diretrizes Orçamentárias fixará, anualmente, o valor
 destinado às prioridades eleitas nas audiências públicas regionais, com
 base na receita corrente líquida efetivamente realizada no exercício
 anterior.
 
-§ 2º A comissão técnica permanente a
 que se refere o art. 122 estabelecerá o indicador que será utilizado na
 distribuição regional dos recursos de que trata o § 1º deste artigo.
 
-§
 3º As dotações referentes às prioridades eleitas nas audiências
 públicas regionais poderão ser contingenciadas na forma da lei
+complementar de que trata o art. 163 da Constituição Federal. (NR)
 
 ADI STF 5274, de 2015 (art. 120-A e 120-B, com redação dada pela EC/70, de 2014) – julgado procedente o pedido formulado na ação direta para declarar a inconstitucionalidade do art. 120-B, 19.10.2021.
 
