@@ -2212,6 +2212,8 @@ Parágrafo único. São estendidos aos inativos quaisquer benefícios ou vantage
 
 **Art. 217**. O servidor aposentado com provento proporcional ao tempo de serviço, se acometido de qualquer das moléstias especificadas no artigo 213, parágrafo 1º, passará a perceber provento integral.
 
+**Art. 218**. _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 218**. Quando proporcional ao tempo de serviço, o provento não será inferior a 1/3 (um terço) da remuneração da atividade, nem ao valor do vencimento mínimo do respectivo plano de carreira.
@@ -2470,13 +2472,13 @@ a) cônjuge;
 
 b) a pessoa desquitada, separada judicialmente ou divorciada, com percepção de pensão alimentícia;
 
-c) [redação anterior não preservada na fonte]
+c) o companheiro ou companheira designado(a) que comprove união estável como entidade familiar, por meio de ação judicial própria ao reconhecimento; **__**
 
 **Redação original.**
 
 c) O companheiro ou companheira designado que comprove união estável com entidade familiar;
 
-d) [redação anterior não preservada na fonte]
+d) a mãe e o pai que comprovem a dependência econômica do servidor, por meio de ação judicial própria ao reconhecimento. **__**
 
 **Redação original.**
 
@@ -2506,7 +2508,7 @@ b) _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiCompl
 
 b) O menor sob guarda ou tutela até 21 (vinte a um) anos de idade;
 
-c) [redação anterior não preservada na fonte]
+c) o irmão órfão de pai e sem padrasto, até18 (dezoito) anos e o irmão inválido, enquanto durar a invalidez, que comprovem dependência econômica do servidor, por meio de ação judicial própria ao reconhecimento.” (NR) **__**
 
 **Redação original.**
 
@@ -2530,9 +2532,19 @@ d) A pessoa designada que vivia na dependência econômica do servidor, até 21 
 
 § 3º Ocorrendo habilitação somente à pensão temporária, o valor integral da pensão será rateada, em partes iguais, entre os que se habilitarem.
 
+§ 4º Quando o beneficiário se tratar de pessoa desquitada, separada judicialmente ou divorciada, com percepção de pensão alimentícia, o valor do benefício corresponderá àquele determinado judicialmente a título de alimentos. **__**
+
+**Art. 247** A pensão poderá ser requerida a qualquer tempo, sendo que será devida a contar da data: **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/f1e233450282f61c84257c5f00716d7d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20524%2C%20DE%2002%20DE)
+
 **Redação original.**
 
 **Art. 247**. A pensão poderá ser requerida a qualquer tempo, prescrevendo tão somente as prestações exigíveis há mais de 05 (cinco) anos.
+
+I - do óbito, quando requerida até 30 (trinta) dias depois deste; **__**
+
+II - do requerimento, quando requerida após o prazo previsto no inciso anterior; **__**
+
+III - da decisão judicial, no caso de morte presumida. **__**
 
 Parágrafo único. Concedida a pensão, qualquer prova posterior ou habilitação tardia que implique exclusão de beneficiários ou redução de pensão só produzirá efeitos a partir da data em que foi oferecida.
 
@@ -2577,6 +2589,8 @@ VII - a constituição de nova união estável ou a celebração de novo casamen
 I - da pensão vitalícia para os remanescentes desta pensão ou para os titulares da pensão temporária se não houver pensionista remanescente da pensão vitalícia;
 
 II - da pensão temporária para os co-beneficiários ou, na falta destes, para o beneficiário da pensão vitalícia.
+
+**Art. 252** As pensões serão reajustadas segundo critérios estabelecidos pelas normas constitucionais e legais aplicáveis ao benefício. **__**
 
 **Redação original.**
 

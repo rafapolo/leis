@@ -104,7 +104,7 @@ Acima de 9.000,00
 
 § 2º O valor do abono de permanência será equivalente ao valor da contribuição efetivamente descontada do servidor, ou recolhida por este, relativamente a cada competência.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O pagamento do abono de permanência é de responsabilidade dos Poderes do Estado, do Ministério Público, das autarquias, fundações e universidades e será devido, em havendo o preenchimento dos requisitos, a partir da data de solicitação do benefício, conforme disposto no _caput_ e § 1º, mediante opção expressa pela permanência em atividade.” (NR) **__**
 
 **Redação Original**
 
