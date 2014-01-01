@@ -232,11 +232,13 @@ constante da estimativa mais atualizada do órgão oficial de estatística.
 Constituição Federal, de modo a modificar os critérios ora estabelecidos,
 a Câmara Municipal do Recife proverá a observância das novas regras.
 § 4° - A Câmara Municipal obedece ao princípio da transparência em
+todos seus atos, sendo vedada a reunião secreta.
 ​
 Art. 11 - A Câmara Municipal reunir-se-á no dia 1º de janeiro do primeiro ano da
 legislatura, para dar posse aos Vereadores, Prefeito e Vice-Prefeito e eleger sua
 comissão executiva, para mandato de 2 (dois) anos, em votação aberta, por meio
 de procedimento que garanta o conhecimento público de cada voto, podendo ser
+reconduzido por mais um mandato..
 Art. 12. A Câmara Municipal do Recife reunir-se-á anualmente de:
 I - 1º de fevereiro a 5 de julho; e
 II - 1º de agosto a 22 de dezembro.
@@ -590,6 +592,7 @@ deste Artigo, o veto será colocado na ordem do dia da sessão imediata,
 sobrestadas as demais proposições, até sua votação final.
 § 4º - O veto somente será rejeitado pela maioria absoluta dos membros
 da Câmara Municipal, em votação aberta, por meio de procedimento que
+garanta o conhecimento público de cada voto.
 § 5º - Se o veto for rejeitado, o projeto será enviado ao Prefeito em 48
 (quarenta e oito) horas, para promulgação.
 § 6º - Se o Prefeito não promulgar a lei em 48 (quarenta e oito) horas, nos
