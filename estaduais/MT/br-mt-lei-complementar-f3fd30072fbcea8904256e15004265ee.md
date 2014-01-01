@@ -56,6 +56,8 @@ X - atuar junto aos juizados especiais cíveis e criminais;
 
 XI - patrocinar os direitos e interesses do consumidor necessitado lesado;
 
+XII - assistir juridicamente as pessoas jurídicas de direito privado na forma da lei. **__**
+
 § 1º A defesa da criança e do adolescente caberá, especialmente, nas hipóteses previstas no § 3º do art. 227 da Constituição Federal.
 
 § 2º As funções institucionais da Defensoria Pública serão exercitadas mesmo que contra as pessoas jurídicas de direito público e as demais pessoas jurídicas por aquelas criadas.
