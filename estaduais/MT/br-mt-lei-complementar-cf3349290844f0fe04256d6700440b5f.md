@@ -46,6 +46,8 @@
 
 § 6º O MTSAÚDE poderá participar, inclusive com custeio, de programas voltados à promoção da saúde e do bem-estar físico e mental dos servidores públicos e outros serviços prestados por meio de sua rede credenciada. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/b979ab18684846a403256733004e6f15/d49046ad8afc770d03258dd2004c7b94?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20838%2C%20DE%206%20DE)
 
+**Art. 3º** As fontes de Custeio para concessão dos benefícios e serviços que integram o sistema serão proporcionadas pelas contribuições do segurado, dos dependentes, do segurado conveniado, do segurado facultativo e do agregado previstas nesta lei complementar. **__**
+
 **Redação original.**
 
 **Art. 3º** As fontes de custeio para concessão dos benefícios e serviços que integram o sistema serão proporcionadas pelas contribuições dos segurados previstaas nesta lei complementar.
@@ -90,7 +92,7 @@ I - os servidores afastados ou ex-servidores, originários da condição previst
 
 I - o cônjuge;
 
-II - [redação anterior não preservada na fonte]
+II - o (a) companheiro (a) reconhecido (a) pelos meios legais existentes, na ausência de dependente na condição do inciso I; **__**
 
 **Redação original.**
 
@@ -124,7 +126,7 @@ III - os menores de 18 (dezoito) anos que estejam sob a guarda judicial.
 
 IV - pai e mãe. (**_Acrescentado pela Lei Complementar nº_** [**_838/2026)_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/b979ab18684846a403256733004e6f15/d49046ad8afc770d03258dd2004c7b94?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20838%2C%20DE%206%20DE)
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Os agregados e dependentes, para os efeitos deste artigo, somente poderão manter-se filiados no plano mediante a regularidade do segurado titular com o plano. **__**
 
 **Redação original.**
 
@@ -238,6 +240,8 @@ Redação original.
 
 **Redação original.**
 
+§ 6º As carências para utilização dos serviços de saúde prestados aos beneficiários deverão ser observadas como seguem: **__**
+
 I - para consultas e exames complementares: 90 (noventa) dias;
 
 II - para procedimentos ambulatoriais, hospitalares, psicológicos e fonoaudiológicos: 180 (cento e oitenta) dias;
@@ -269,6 +273,8 @@ IV - doenças e lesões pré-existentes: 360 (trezentos e sessenta) dias.
 **SEÇÃO VI**
 
 **Da Administração**
+
+**Art. 14** O MATO GROSSO SAÚDE, enquanto órgão gestor do sistema de assistência à saúde dos servidores do Estado, terá a estrutura organizacional básica composta por: **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/02c9febdb37d21fc84257d0000581fc9?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20539%2C%20DE%2018%20DE)
 
 I - NÍVEL DE DECISÃO COLEGIADA
 
@@ -388,6 +394,8 @@ XI - rendas resultantes de aplicações financeiras, inclusive dos fundos de res
 
 § 2º A receita formadora da contribuição tratada no inciso III deste artigo será, proveniente da fonte de recursos do tesouro estadual, conforme previsão na Lei Orçamentária Anual – LOA. **_(Acrescentado pela_** [**_LC 378/09_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/54874f18f4482c77842576950043578b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20378%2C%20DE)**_)_**
 
+§ 3º A contribuição mensal do Estado de Mato Grosso a que se refere o inciso III deste artigo terá como base de cálculo a média dos repasses efetuados pelo Tesouro Estadual ao MATO GROSSO SAÚDE nos exercícios de 2011, 2012 e o orçado na LOA de 2013. **__**
+
 **Art. 18** O patrimônio do MATO GROSSO SAÚDE constitui-se de:
 
 I - [redação anterior não preservada na fonte]
@@ -401,6 +409,8 @@ II - reservas técnicas.
 **SEÇÃO VIII**
 
 **Das Contribuições**
+
+**Art. 19** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/02c9febdb37d21fc84257d0000581fc9?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20539%2C%20DE%2018%20DE)
 
 **Redação original.**
 
@@ -430,7 +440,13 @@ IV - definida em cálculo atuarial para os segurados facultativos e respectivos 
 
 Parágrafo único. Aquele que voltar a ser segurado, segurado conveniado ou segurado facultativo, dependente ou agregado, depois de ter perdido esta qualidade, fica sujeito a novo período de carência.
 
+**Art. 21** As contribuições dos segurados titulares e dependentes do MATO GROSSO SAÚDE serão lançadas diretamente na folha de pagamento do titular do plano de acordo com a faixa etária de cada beneficiário, com exceção dos casos em que o titular não tenha margem para a consignação, observando a disposição contida no Art. 23 da Lei Complementar nº 127/2003. **__**
+
 § 1º O MATO GROSSO SAÚDE fica autorizado a firmar convênio com entidades bancárias, responsáveis pela liquidação da folha de pagamento dos órgãos da Administração Direta e Indireta, para reterem as contribuições incidentes na remuneração dos segurados para repasse diretamente ao Instituto. **_(Renumerado de p. único para § 1º pela LC_** [**_539/14_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/02c9febdb37d21fc84257d0000581fc9?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20539%2C%20DE%2018%20DE)**_)_**
+
+§ 2º O disposto no caput se aplica aos casos de co-participações, quando houver. **__**
+
+§ 3º Os pagamentos das contribuições mensais, co-participações e demais valores dos segurados conveniados, segurados facultativos e agregados serão efetuados pelos beneficiários por meio de Boleto Bancário ou outras formas que venham a ser definidas pelo MATO GROSSO SAÚDE. **__**
 
 **Redação original.**
 
@@ -452,6 +468,8 @@ Parágrafo único. As contribuições recolhidas em atraso deverão ser acrescid
 
 **Art. 25** O processo administrativo de fiscalização e arrecadação terá suas normas estatuídas em regimento interno.
 
+**Art. 26** O MATO GROSSO SAÚDE suspenderá o atendimento do segurado, dos dependentes, do segurado conveniado, do segurado facultativo e do agregado, cujas contribuições estejam em atraso por mais de 30 (trinta) dias após a última data do vencimento. **__**
+
 **Redação original.**
 
 **Art. 26** O MATO GROSSO SAÚDE, representado pelo seu Presidente, suspenderá o atendimento do segurado conveniado e do segurado facultativo, cujas contribuições estejam em atraso por mais de 30 (trinta) dias após a última data do vencimento.
@@ -471,6 +489,10 @@ Parágrafo único. As contribuições recolhidas em atraso deverão ser acrescid
 **Redação original.**
 
 § 2º As quantias devidas ao MATO GROSSO SAÚDE e não recolhidas no prazo estipulado nesta lei complementar, devidamente corrigidas, ficam acrescidas da multa e juros de mora.
+
+§ 3º A suspensão de que trata o caput deste artigo deverá ser precedida de uma comunicação prévia, separadamente, aos beneficiários do MATO GROSSO SAÚDE que estejam em atraso com suas contribuições por mais de 30 (trinta) dias após a última data do vencimento. **__**
+
+**Art. 27** Compete ao MATO GROSSO SAÚDE fiscalizar a arrecadação e o recolhimento de qualquer importância que lhe seja devida e verificar as folhas de pagamento dos beneficiários, ficando os responsáveis obrigados a prestarem os esclarecimentos e as informações que lhes forem solicitadas. **__**
 
 **Redação original.**
 
@@ -507,6 +529,8 @@ Parágrafo único. Excetuam-se os arquivos de cadastro de dependentes e de arrec
 Parágrafo único. Os cargos comissionados de direção e assessoramento do Instituto de Previdência do Estado de Mato Grosso – IPEMAT, serão remanejados para o MATO GROSSO SAÚDE.
 
 **Art. 35** O Estado de Mato Grosso substituirá o Instituto de Previdência do Estado de Mato Grosso – IPEMAT nas ações judiciais que este figure como parte.
+
+**Art. 36** _(revogado)_ **__**
 
 **Redação original.**
 
