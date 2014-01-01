@@ -5042,42 +5042,32 @@ solidariedade e da não discriminação; e
 VIII – valorização do diálogo e convívio do jovem com as
 demais gerações. (Redação do art. 187, dada pela EC/69, de 2014).
 
-Art. 188. O Estado criará e manterá organismos estruturados para dar cumprimento as ações de atendimento à criança e ao adolescente.
-
-§
 1º A criança ou o adolescente infrator ou de conduta social irregular
 será, prioritariamente, atendido no âmbito familiar e comunitário.
 
-§
 2º A medida de internação será aplicada como último recurso, malogrados
 os esforços de outras alternativas, e pelo menor espaço de tempo
 possível.
 
-§ 3º A criança e o
 adolescente internados em estabelecimento de recuperação oficial
 receberão proteção, cuidados e assistência social, educacional,
 profissional, psicológica, médica e jurídica.
 
-§
 4º A internação em estabelecimento de recuperação dependerá de processo
 legal e técnico e será restrita aos casos previstos em lei.
 
-§
 5º Em toda e qualquer situação infracional ou de desvio de conduta, se
 necessário, a criança ou o adolescente serão encaminhados para centros
 exclusivos de recolhimento provisório e, excepcionalmente, permanecerão
 em dependências de delegacias ou cadeias públicas.
 
-§
 6º Sempre que internados em estabelecimento de recuperação, a criança e
 o adolescente serão mantidos separados dos adultos infratores.
 
-§
 7º A escolarização e a profissionalização de crianças ou adolescentes
 serão obrigatórias, inclusive em instituições fechadas, sempre que não
 for possível a freqüência às escolas da comunidade.
 
-§
 8º A lei garantirá ao aprendiz portador de deficiência os direitos
 previdenciários e trabalhistas durante o período de treinamento.
 
@@ -5120,6 +5110,7 @@ for possível a frequência às escolas da comunidade.
 
 §
 8º A lei garantirá ao aprendiz deficiente os direitos previdenciários e
+trabalhistas durante o período de treinamento. (NR).
 
 Seção III
 
@@ -5155,28 +5146,20 @@ associativismo de trabalho das pessoas idosas que visem ao
 aproveitamento de suas habilidades profissionais e complementação da
 renda para sua sobrevivência.
 
-Art. 190. O Estado assegurará as pessoas
 portadoras de deficiência os direitos previstos na Constituição
 Federal.
 
-Parágrafo
 único. O Estado, isoladamente ou em cooperação, manterá programas
 destinados a assistência a pessoa portadora de deficiência, com o
 objetivo de assegurar:
 
-I – respeito aos direitos humanos;
-
-II – tendo discernimento, ser ouvida sempre que
 esteja em causa o seu direito;
 
-III – não ser submetida a intromissões
 arbitrárias e ilegais na vida privada, na família, no domicilio ou
 correspondência;
 
-IV – exprimir livremente sua opinião sobre todas
 as questões, consoante a idade e maturidade;
 
-V – atendimento médico e psicológico imediato em caso de exploração
 sexual, tortura, pressão psicológica ou intoxicação por efeito de
 entorpecentes e drogas.
 
@@ -5224,14 +5207,12 @@ normas de construção dos logradouros e dos edifícios de uso público a
 fim de garantir acesso adequado às pessoas portadoras de deficiência.
 (Redação do art. 190, dada pela EC/69, de 2014).
 
-Art.
 191. Cabe ao Estado a formulação e a execução da política de
 atendimento à saúde das pessoas portadoras de deficiência, de modo a
 garantir a prevenção de doenças ou condições que favoreçam o seu
 surgimento, assegurando aquele segmento o direito a habilitação e a
 reabilitação com todos os recursos necessários.
 
-Parágrafo
 único. As pessoas portadoras de deficiências profundas terão
 assistência em instituições em regime de internato ou semi-internato.
 
@@ -5244,6 +5225,7 @@ habilitação e a reabilitação com todos os recursos necessários.
 
 Parágrafo
 único. As pessoas com deficiências profundas terão assistência em
+instituições em regime de internato ou semi-internato. (NR)
 
 CAPÍTULO VIII
 
