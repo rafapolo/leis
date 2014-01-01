@@ -20,6 +20,8 @@ Autor: Poder Executivo
 
 **DA CRIAÇÃO**
 
+**Art. 1º** Fica criado o Fundo Previdenciário de Mato Grosso - FUNPREV-MT, vinculado a Mato Grosso Previdência - MTPREV, integrado de bens, direitos e ativos, com a finalidade de administrar e prover recursos para o pagamento dos benefícios provenientes de transferência para a inatividade, aposentadoria e pensões dos servidores públicos civis e dos militares do Estado de Mato Grosso, observado o disposto na Constituição Federal, na legislação federal e nesta lei. **__**
+
 **Redação original.**
 
 **Art. 1º** Fica criado, em regime de repartição simples, vinculado à Secretaria de Estado de Administração, o Fundo Previdenciário de Mato Grosso - FUNPREV-MT, integrado de bens, direitos e ativos, com a finalidade de administrar e prover recursos para o pagamento dos benefícios provenientes de transferência para a inatividade, aposentadoria e pensões dos servidores públicos civis e dos militares do Estado de Mato Grosso, observado o disposto na Constituição Federal, na legislação federal e nesta lei.
@@ -48,19 +50,29 @@ X - doações, legados, auxílios, subvenções e outras rendas extraordinárias
 
 XI - os bens arrecadados em função da ocorrência de herança jacente;
 
-XII - [redação anterior não preservada na fonte]
+XII - títulos, quotas e ações de fundos de investimentos integrados por patrimônio, direitos creditórios e verbas anteriormente destinadas ao FUNPREV-MT, na forma dessa lei; (NR); **__**
 
 **Redação original.**
 
 XII - outras rendas, extraordinárias ou eventuais.
 
+XIII - provenientes da recuperação de créditos tributários inadimplidos junto ao Estado. (NR); **__**
+
+XIV - outras rendas, extraordinárias ou eventuais. **__**
+
 § 1º Constituem também, como fonte do plano de custeio do Fundo Previdenciário do Estado de Mato Grosso - FUNPREV, as contribuições previdenciárias incidentes sobre a gratificação natalina, e outros valores pagos aos segurados elencados no inciso II, deste artigo pelo seu vínculo funcional com o Estado, em razão de decisão judicial ou administrativa.
 
 § 2º As contribuições e quaisquer outras importâncias devidas ao FUNPREV-MT por seus segurados elencados no inciso II, deste artigo serão arrecadadas, mediante desconto em folha, pelos órgãos responsáveis pelo pagamento de pessoal, e por estes recolhidas ao Fundo.
 
+§ 3º Os recursos elencados no presente artigo somente poderão ser utilizados para o pagamento de benefícios previdenciários aos segurados e pensionistas vinculados ao Regime Próprio de Previdência do Estado de Mato Grosso, salvo o valor destinado à taxa de administração. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/aa654d1a6fe0e3fa84257dc400428b0b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20560%2C%20DE%2031)
+
+**Art. 3º** A Mato Grosso Previdência - MTPREV é a Unidade Gestora do Regime Próprio de Previdência do Estado de Mato Grosso, devendo a fonte de recursos do Fundo Previdenciário de Mato Grosso ser nela alocada e é o órgão responsável pela administração do FUNPREV-MT com base nas normas gerais de contabilidade e atuária de modo a garantir o seu equilíbrio financeiro e atuarial, bem como gerir os seus recursos financeiros. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/aa654d1a6fe0e3fa84257dc400428b0b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20560%2C%20DE%2031)
+
 **Redação original.**
 
 **Art. 3º** A Secretaria de Estado de Administração é a Unidade Gestora do Regime Próprio de Previdência do Estado de Mato Grosso, devendo a fonte de recursos do Fundo Previdenciário de Mato Grosso ser nela alocada e é o órgão responsável pela administração do FUNPREV-MT com base nas normas gerais de contabilidade e atuária de modo a garantir o seu equilíbrio financeiro e atuarial, bem como gerir os seus recursos financeiros.
+
+**Art. 4º** O FUNPREV-MT fará a identificação e consolidação, em demonstrativos financeiros e orçamentários independentes, de todas as despesas fixas e variáveis com pessoal inativo civil e militar e seus pensionistas, bem como os encargos incidentes sobre proventos e pensões pagas, sendo que as receitas e despesas operacionais, patrimoniais e administrativas do Fundo serão escrituradas em regime de competência, de forma autônoma em relação às contas do Estado e da Mato Grosso Previdência - MTPREV e deverão obedecer às normas e aos princípios contábeis previstos na Lei Federal nº 4.320, de 17 de março de 1964, e outras normas em vigor. **__**
 
 **Redação original.**
 
@@ -84,25 +96,37 @@ Parágrafo único. Verificada a viabilidade econômico-financeira aferida no lau
 
 **DA ESTRUTURA**
 
+**Art. 10** O FUNPREV-MT será administrado pela Mato Grosso Previdência - MTPREV, na forma da lei. **__**
+
 **Redação original.**
 
 **Art. 10** A estrutura técnico-administrativa do FUNPREV-MT compõe-se dos seguintes órgãos:
+
+I - _(revogado)_ **__**
 
 **Redação original.**
 
 I - Gabinete do Secretário de Estado de Administração; e
 
+II - _(revogado)_ **__**
+
 **Redação original.**
 
 II - Conselho Administrativo-Fiscal.
+
+§ 1º - _(revogado)_ **__**
 
 **Redação original.**
 
 § 1º Não poderão integrar o Conselho Administrativo-Fiscal, ao mesmo tempo, representantes que guardem entre si relação conjugal ou de parentesco, consangüíneo ou afim até o segundo grau.
 
+§ 2º _- (revogado)_ **__**
+
 **Redação original.**
 
 § 2º Os representantes que integrarão os órgãos de que trata o caput deste artigo, serão escolhidos dentre integrantes do Governo e servidores ativos, militares, inativos e pensionistas, sendo estes para um mandato de dois anos, permitida uma recondução.
+
+§ 3º - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -111,6 +135,8 @@ II - Conselho Administrativo-Fiscal.
 **Seção I**
 
 **Do Conselho Administrativo-Fiscal**
+
+**Art. 11** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -156,6 +182,8 @@ VI - um representante dos militares ativos, inativos e de seus pensionistas.
 
 **Da Competência do Conselho**
 
+**Art. 12** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 12** Compete, privativamente, ao Conselho Administrativo-Fiscal:
@@ -186,6 +214,8 @@ XI - sugerir medidas para sanar irregularidades encontradas.
 
 **Das Atribuições do Presidente do Conselho**
 
+**Art. 13** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 13** São atribuições do Presidente do Conselho Administrativo-Fiscal:
@@ -206,6 +236,8 @@ VI - praticar os demais atos atribuídos por esta Lei como de sua competência.
 
 **DO PATRIMÔNIO E DAS RECEITAS**
 
+**Art. 14** O patrimônio do FUNPREV-MT é autônomo, livre e desvinculado, constituído dos recursos arrecadados na forma prevista nesta lei, direcionado para pagamento de benefícios previdenciários, ressalvadas as despesas administrativas estabelecidas no Art. 17 desta lei, sendo vedada a utilização de seus recursos para empréstimos para qualquer fim. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/aa654d1a6fe0e3fa84257dc400428b0b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20560%2C%20DE%2031)
+
 **Redação original.**
 
 **Art. 14** O patrimônio do FUNPREV-MT é autônomo, livre e desvinculado de qualquer fundo do Estado e será constituído dos recursos arrecadados na forma prevista nesta lei e direcionado para pagamento de benefícios previdenciários, ressalvadas as despesas administrativas estabelecidas no art. 15, desta lei.
@@ -221,6 +253,8 @@ III - que vierem a ser constituídos na forma legal.
 **Art. 15** A inobservância do disposto neste Capítulo constituirá falta grave, sujeitando os responsáveis às sanções administrativas e judiciais cabíveis previstas em lei.
 
 **Art. 16** Fica o Poder Executivo autorizado a doar ou destinar, pelas modalidades previstas em lei, bens móveis ou imóveis ao FUNPREV-MT.
+
+Parágrafo único Realizada a doação ou a destinação dos bens de que tratam o _caput_, a alienação, a cessão, a oneração ou qualquer outro ato que implique na transferência do domínio ou da posse dos bens móveis e imóveis e direitos destinados ao FUNPREV-MT, passa a ser de competência exclusiva da MTPREV, mediante autorização do Conselho de Previdência. **__**
 
 **TÍTULO II**
 
