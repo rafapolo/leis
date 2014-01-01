@@ -602,7 +602,11 @@ SUBSEÇÃO III
 
 DAS LEIS
 
+Art. 63 [redação anterior não preservada na fonte]
+
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
+
+§8º [redação anterior não preservada na fonte]
 
 40
 
