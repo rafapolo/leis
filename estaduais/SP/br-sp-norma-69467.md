@@ -1,10 +1,10 @@
 # LEI Nº 12.521, DE 02 DE JANEIRO DE 2007
 
+# __ (Revogado)
+
 ## (Projeto de Lei n° 558, de 2003, do Deputado Vanderlei Siraque - PT)
 
 ### _Disciplina o funcionamento de estabelecimentos comerciais de desmonte de veículos automotores de via terrestre_
-
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:
 
@@ -51,12 +51,6 @@ VI - número do documento de baixa do registro do veículo junto ao DETRAN.
 **Artigo 6º -** Somente poderão ser destinados ao desmonte para comercialização de peças, os veículos automotores de via terrestre alienados ou leiloados como sucata, irrecuperáveis ou sinistrados com laudo de perda total.
 
 **Artigo 7º -** As autopeças usadas e recondicionadas destinadas à comercialização deverão ser gravadas com o número do chassi do veículo (VIN) em baixo relevo, com os 8 (oito) dígitos finais.
-
-Artigo 7º - As autopeças usadas e recondicionadas destinadas à comercialização deverão ser gravadas com os 17 (dezessete) caracteres integrantes do número do chassi do veículo (VIN) em baixo relevo.  (NR)
-
-_\- Artigo 7º com redação dada pela _[Lei n° 13.546, de 20/05/2009](http://www.al.sp.gov.br/norma?id=156076)__.
-
-Artigo 8º - Os estabelecimentos comerciais a que se refere esta lei deverão enviar ao DETRAN e à Delegacia Seccional responsável pela área onde estiverem instalados relatório mensal contendo:
 
 I - número do seu registro junto ao DETRAN;
 
