@@ -276,6 +276,7 @@ Art. 7º Ficam aumentados na proporção especificada, os quantitativos dos carg
 | --- | --- |
 | Assessor | 01 |
 | Auxiliar Administrativo | 02 |
+| Auxiliar Administrativo | 03 |
 | Técnico em Contabilidade | 01 |
 | Operador de Computador | 02 |
 | Auxiliar de Serviços Gerais  (Extinto pela Lei Complementar nº 192, de 31 de agosto de 2020) | 01 |
