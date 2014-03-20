@@ -1528,9 +1528,7 @@ Art. 159 - O processo disciplinar é o instrumento destinado a apurar responsabi
 
 Art. 160. O processo disciplinar será conduzido por Comissão Permanente, presidida por um Procurador do Município de caráter efetivo e estável, mais três (03) ou no máximo cinco (05) servidores outros, também efetivos e estáveis.
 
-Art. 160 - O processo disciplinar será conduzido por comissão permanente, composta de servidores estáveis, em número mínimo de três e máximo de cinco, escolhidos dentre aqueles isentos de quaisquer penalidades, a ser instituída por decreto do Chefe do Executivo.
-
-Parágrafo único. Não poderá participar de comissão de sindicância ou de inquérito, cônjuge, companheiro ou parente do acusado, consangüíneo ou afim, em linha reta ou colateral, até o terceiro grau.
+.
 
 Art. 161 - A Comissão Permanente do Processo Disciplinar exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário à elucidação do fato ou exigido pelo interesse da administração.
 
