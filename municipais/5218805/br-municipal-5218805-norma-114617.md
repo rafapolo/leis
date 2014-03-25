@@ -168,8 +168,6 @@ I - só poderão ser loteadas áreas com acesso direto à via pública em boas c
 
 II - o proprietário cederá ao Município, sem ônus para este, uma porcentagem de no mínimo 35% (trinta e cinco por cento) da área a lotear, sendo 15% (quinze por cento) destinado à implantação de equipamentos urbanos e área verde, cujas localizações serão aprovadas pelo setor competente do Município, dos quais, 5% (cinco por cento), no mínimo, destinados à implantação de área verde e 7% (sete por cento), no mínimo, destinados à implantação de equipamentos urbanos e comunitários, salvo loteamentos destinados ao uso industrial, cujos lotes forem maiores que 15.000,00 m² (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal da Cidade - CONCIDADE. As áreas destinadas a equipamentos urbanos não poderão apresentar características que dificultem ou onerem edificações.
 
-II- o proprietário cederá ao Município, sem ônus para este, uma percentagem de no mínimo 35% (trinta e cinco por cento) da área a lotear, sendo 7% (sete por cento) destinado à implantação de equipamentos urbanos e comunitários, 5% à implantação de área verde, salvo loteamentos destinados ao uso industrial cujos os lotes forem maiores que 15.000,00m2 (quinze mil metros quadrados), caso em que a percentagem poderá ser reduzida a critério do Conselho Municipal da Cidade CONCIDADE;
-
 III - as vias de loteamento deverão articular-se com as vias adjacentes oficiais existentes ou projetadas e adequar-se com a topografia local;
 
 IV - a hierarquia das vias deverá respeitar o sistema viário ou a definição pelo órgão competente da Prefeitura Municipal;
@@ -309,7 +307,7 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
-§ 3º Para efeito de aplicação do Parágrafo Único do art. 148 da Lei Complementar nº. 5.318/2007, os loteamentos vizinhos são considerados ocupados pela direta dos lotes, com a efetiva edificação.
+§ 3º Para efeito de aplicação do Parágrafo Único do art. 148 da Lei Complementar nº. 5.318/2007, os loteamentos vizinhos são considerados ocupados pela posse direta ou indireta dos adquirentes dos lotes, independentemente da efetiva edificação.
 
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
@@ -326,6 +324,8 @@ IV - quando destinados ao cumprimento dos encargos previstos na alínea h, do in
 § 7º As áreas de que trata o Inciso X ficam declaradas não edificantes, e deverão ser utilizadas para implantação de vias de tráfego e seus acessos e transposições deverão ser aprovados pelos órgãos ou concessionários responsáveis.
 
 § 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) da área loteada como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
+
+§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 25% (vinte e cinco por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 250 m2 (duzentos e cinquenta metros quadrados), respeitada a testada mínima de 10 m2 (dez metros quadrados).
 
 § 9º As pistas, passeios públicos e canteiros centrais, estes, no caso de vias de circulação de pista dupla, serão dimensionados levando-se em conta a classificação a que se refere o inciso VI deste artigo.
 
