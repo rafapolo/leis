@@ -356,6 +356,8 @@ Dispositivo revogado:
 
 "III - Gabinete de Secretário de Estado Extraordinário de Regularização Fundiária."
 
+IV - (Revogado)
+
 Dispositivo revogado:
 
 "IV - Gabinete de Secretário de Estado Extraordinário para Coordenação de Investimentos."
