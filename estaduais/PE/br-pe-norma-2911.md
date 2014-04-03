@@ -12,7 +12,7 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 **DISPOSIÇÕES PRELIMINARES**
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica criado no Quadro Permanente de Pessoal da Secretaria de Planejamento e Gestão - SEPLAG, a Carreira de Planejamento, Orçamento e Gestão, composta de 220 (duzentos e vinte) cargos de Analista de Planejamento, Orçamento e Gestão, de provimento efetivo, de nível superior, estruturados na forma do art. 4º.
 
 Art. 2º Fica aprovado o Plano de Cargos e Carreiras dos Servidores da Carreira Planejamento, Orçamento e Gestão, obedecidas as disposições contidas nesta Lei Complementar.
 
@@ -34,11 +34,27 @@ III - classe: conjunto de cargos da mesma natureza funcional e semelhante quanto
 
 IV - referência: nível vencimental integrante de faixa de vencimentos fixado para a classe e atribuído ao ocupante do cargo efetivo em decorrência do seu progresso salarial;
 
-V - [redação anterior não preservada na fonte]
+V - vencimento-base: valor da parcela pecuniária atribuída mensalmente ao cargo público ocupado, para cada uma das referências das classes;
 
 VI - remuneração: o vencimento do cargo, acrescido de todas as vantagens pecuniárias, permanentes e transitórias, estabelecidas em lei.
 
-Art. 4º [redação anterior não preservada na fonte]
+VII - matriz: conjunto de classes e referências salariais sequenciadas, estruturadas segundo a formação, habilitação, titulação ou qualificação profissional com respectivos valores nominais de vencimento base;
+
+VIII - progressão horizontal: correspondente à passagem do servidor, decorrido o lapso temporal do estágio probatório, de uma referência de vencimento base para a imediatamente superior, dentro de uma mesma classe, na estrutura do cargo que ocupa, em decorrência de critérios de desempenho;
+
+IX - progressão vertical: correspondente à passagem do servidor da última referência salarial da classe em que se encontre para a referência inicial da outra imediatamente superior, motivada por critérios de desempenho e/ou tempo de serviço, observado, para essa última hipótese, o disposto no parágrafo único deste artigo;
+
+X - progressão por elevação de nível de qualificação profissional, titulação ou escolaridade: mudança de matriz, respeitada a classe e referência anteriormente ocupadas, condicionada à comprovação da titulação, qualificação profissional ou escolaridade exigida.
+
+Parágrafo único. Após a efetivação da progressão prevista no inciso IX do _caput_, haverá progressão vertical automática por tempo de serviço para o servidor que permanecer, por mais de 10 (dez) anos consecutivos, em efetivo exercício numa mesma classe, referência e matriz de vencimento base, independentemente da referência na qual esteja enquadrado.
+
+Art. 4º Os cargos integrantes da Carreira de Planejamento, Orçamento e Gestão do Quadro Permanente de Pessoal da Secretaria de Planejamento e Gestão – SEPLAG ficam organizados em duas classes.
+
+§ 1º A grade de vencimento base da carreira referida no _caput_ será composta de 02 (duas) matrizes, correspondentes a níveis de formação, titulação ou qualificação profissional, sequenciadas hierarquicamente, cada uma integrada por 02 (duas) classes, em ordem crescente, identificadas pelos numerais romanos de "I a II" e subdivididas, em referências salariais, num total de 08 (oito) cada, representadas pelos algarismos de "1 a 8" e de “9 a 16”, respectivamente.
+
+§ 2º As matrizes referidas no § 1º são ordenadas em graduação e pós-graduação, esta última correspondente à conclusão de pós-graduação _lato_ _sensu_ ou _stricto sensu_.
+
+§ 3º Os intervalos entre as referências salariais, definidas no § 1º, para ambas as matrizes, serão de 2% (dois por cento), da referência “1” até a referência “4”, de 5% (cinco por cento), da referência “4” até a referência “8”, de 20% (vinte por cento), da referência “8” até a referência “9”, de 2% (dois por cento), da referência “9” até a referência “12”, de 5% (cinco por cento), da referência “12” para a referência “13”, e de 2% (dois por cento), da referência “13” até a referência “16” cujo valor inicial, referência salarial “I-1", da matriz de vencimento de graduação, fica fixado em R$ 5.200,00 (cinco mil e duzentos reais), e para a mesma referência da matriz de vencimento de pós-graduação, fica fixado em R$ 7.280,00 (sete mil, duzentos e oitenta reais).
 
 Art. 5º O exercício dos cargos da carreira criada por esta Lei Complementar, dar-se-á na unidade central da SEPLAG ou nos núcleos setoriais, conforme o definido no art. 15 da [Lei Complementar nº 141, de 3 de setembro de 2009](https://legis.alepe.pe.gov.br/?lc1412009).
 
@@ -140,7 +156,7 @@ Art. 12. A repreensão será aplicada no caso de violação do parágrafo único
 
 **Concurso Público**
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13. O ingresso na Carreira de Analista de Planejamento, Orçamento e Gestão, dar-se-á na referência inicial da primeira classe na matriz graduação do cargo, mediante concurso público.
 
 § 1º O concurso público a que se refere este artigo realizar-se-á em duas etapas, tendo a primeira etapa caráter eliminatório e classificatório, e a segunda, constando de programa de formação, com caráter eliminatório, que habilitará ou não candidatos para efeito de nomeação.
 
@@ -204,7 +220,7 @@ Art. 19. Deverá ser instituída Comissão Específica com a finalidade de promo
 
 Art. 20. O desenvolvimento funcional do servidor dar-se-á por progressão, nos termos disciplinados em decreto.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A progressão funcional consiste na movimentação do servidor da referência em que se encontra para a outra imediatamente superior.
 
 § 2º A progressão dar-se-á pelo critério de merecimento, aferido mediante avaliação do desempenho funcional do servidor, a ser disciplinada em decreto, e ao atendimento dos requisitos dos arts. 21 e 22.
 
@@ -256,7 +272,7 @@ III - mais idade;
 
 IV - maior prole.
 
-Art. 26 [redação anterior não preservada na fonte]
+Art. 26. A progressão por elevação do nível de qualificação profissional, da matriz graduação para a matriz pós-graduação, dar-se-á a qualquer tempo, mediante a conclusão de pós-graduação _lato_ _sensu_ ou _stricto sensu_ na respectiva área de habilitação, nos prazos e áreas definidos em decreto.
 
 Art. 27. O Analista de Planejamento, Orçamento e Gestão somente concorrerá ao desenvolvimento funcional após o cumprimento do estágio probatório.
 
@@ -278,7 +294,7 @@ Art. 31.  O ato de desenvolvimento funcional será declarado nulo quando não o
 
 **DA REMUNERAÇÃO**
 
-Art. 32 [redação anterior não preservada na fonte]
+Art. 32. Compõe a remuneração dos titulares do cargo de Analista de Planejamento, Orçamento e Gestão o vencimento base do cargo, demonstrado no art. 4º, acrescido do Adicional de Incentivo à Qualificação Profissional – AIQP.
 
 Parágrafo único. (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2142012)
 
