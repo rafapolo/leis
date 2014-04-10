@@ -4592,7 +4592,6 @@ de identificação civil e criminal será de livre escolha do Chefe do Poder
 Executivo, entre os ocupantes de cargos de nível superior, do quadro de pessoal
 policial civil do Estado.
 
-§ 4º Aos Delegados de Polícia de carreira
 aplica-se o princípio do art. 39, § 1º, correspondente às carreiras
 disciplinadas no art. 135, ambos da Constituição da República.
 
@@ -4600,6 +4599,7 @@ disciplinadas no art. 135, ambos da Constituição da República.
 
 § 5º O cargo de
 Delegado de Polícia Civil, privativo de bacharel em Direito, integra as
+carreiras jurídicas típicas de Estado.
 
 Art. 104. As
 atividades de manutenção da ordem e segurança interna dos estabelecimentos
