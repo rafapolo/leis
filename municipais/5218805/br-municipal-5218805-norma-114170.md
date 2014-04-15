@@ -1258,6 +1258,8 @@ Art. 160. Até o dia 20 de dezembro de cada ano será paga a gratificação nata
 
 § 3º As faltas legais e justificadas ao serviço não serão deduzidas para os fins previstos no parágrafo primeiro.
 
+§ 4º Para efeito de cálculo da gratificação natalina, nos termos do § 1º deste artigo, considerar-se-á, além da remuneração (art. 120), os adicionais noturno, de insalubridade e de periculosidade, a gratificação de produtividade e a parcela correspondente à função comissionada.
+
 Art. 161. A gratificação natalina é extensiva ao inativo e será paga até o dia 20 de dezembro de cada ano, tomando-se por base o valor do provento devido nesse mês.
 
 Art. 162. A gratificação natalina não será considerada no cálculo de qualquer outra vantagem pecuniária.
@@ -1280,7 +1282,7 @@ Art. 162-A. Os membros da Comissão de Processo Disciplinar farão jus à gratif
 
 **DAS FÉRIAS**
 
-Art. 163. O servidor fará jus a férias anuais remuneradas, com adicional de 1/3 (um terço) sobre o vencimento, na seguinte proporção:
+Art. 163. O servidor fará jus a férias anuais remuneradas, na seguinte proporção:
 
 I - 30 (trinta) dias corridos, quando não houver faltado ao serviço mais de 05 (cinco) vezes;
 
@@ -1301,6 +1303,18 @@ IV - 12 (doze) dias corridos, quando houver tido de 24 (vinte quatro) a 32 (trin
 § 5º Na hipótese do Parágrafo anterior, caso o servidor não tenha completado um período aquisitivo, poderá ser incluído nas férias coletivas, mas perceberá o adicional de férias proporcionalmente, reiniciando novo período aquisitivo a partir do término das férias.
 
 § 6º Só se considera falta para efeitos dos incisos deste artigo, aquelas sem motivo justificado.
+
+§ 7º A base de cálculo das férias será a remuneração (art. 120) do mês de gozo, acrescida, se houver, dos adicionais noturno, insalubridade e periculosidade e da gratificação de produtividade, calculada esta última pela média dos últimos 12 (doze) meses.
+
+§ 8º Para efeito do § 7º deste artigo, os adicionais, por serem parcelas transitórias, só irão compor a base de cálculo das férias se o servidor os percebeu no mês anterior ao mês de gozo.
+
+§ 9º Ao servidor de cargo efetivo que exercer cargo comissionado ou função de confiança aplicar-se-á a seguinte regra, para efeito da base de cálculo das férias:
+
+I - se ainda estiver no cargo comissionado ou na função de confiança, a parcela comissionada será considerada integralmente na composição das férias, ou aplicada a média dos últimos 12 (doze) meses, se esta for maior;
+
+II - se o servidor não estiver mais no cargo comissionado ou na função de confiança, a parcela comissionada será considerada pela média dos últimos 12 (doze) meses.
+
+§ 10. Independentemente de solicitação, será pago ao servidor, por ocasião de férias, um adicional correspondente a 1/3 (um terço) da remuneração do período das férias.
 
 Art. 164 – Não terá direito a férias o servidor que, no curso do período aquisitivo:
 
@@ -1377,6 +1391,8 @@ Art. 175. A licença para tratar de saúde será concedida de ofício ou a pedid
 § 3º No caso de não ser homologada a licença, o funcionário será obrigado a reassumir o cargo, sendo considerado como falta o período que exceder a 03 (três) dias em que deixou de comparecer ao serviço por haver alegado doença.
 
 § 4º A licença para tratamento de saúde será remunerada pelo ente ao qual estiver subordinado o servidor, pelo prazo previsto no “caput” do art. 175 ou pelo prazo de até 15 (quinze) dias, em se tratando de servidor exclusivamente comissionado.
+
+§ 5º Para efeito do § 4º deste artigo, considerar-se-á, além da remuneração (art. 120), a gratificação de produtividade, apurada esta pela média dos últimos 12 (doze) meses, os adicionais noturno, de insalubridade e de periculosidade, e a parcela correspondente à função comissionada, caso o servidor esteja percebendo os adicionais ou a parcela comissionada no momento da licença.
 
 § 6º A partir do 31º dia, no caso de servidor de cargo efetivo, ou a partir do 16º dia, no caso de servidor de cargo exclusivamente comissionado, o licenciado ficará afastado e perceberá o auxílio-doença ou auxílio-acidente, a cargo do Instituto de Previdência correspondente, nos termos da legislação previdenciária própria.
 
@@ -1498,11 +1514,15 @@ Parágrafo único. Na hipótese deste artigo, o funcionário deverá apresentar-
 
 **DA LICENÇA PRÊMIO**
 
-Art. 194. A cada quinquênio de efetivo exercício prestado na condição de titular de cargo de provimento efetivo, o funcionário terá direito a licença prêmio de 3(três) meses, a ser usufruída ininterruptamente, com todos os direitos e vantagens do cargo.
+Art. 194. A cada quinquênio de exercício prestado na Administração direta ou indireta do Município de Rio Verde, o servidor no cargo efetivo terá direito de licença-prêmio de 3 (três) meses, a ser usufruída ininterruptamente, com todos os direitos e vantagens do cargo.
 
-Parágrafo único. O funcionário ao entrar em gozo de licença prêmio perceberá, durante esse período, vencimento do em provimento efetivo, acrescido das vantagens pecuniárias a que fizer jus.
+§1º O servidor ao entrar em gozo de licença-prêmio, perceberá, além da remuneração (art. 120), a gratificação de produtividade, apurada esta pela média dos últimos 12 (doze) meses, e os adicionais noturno, de insalubridade e de periculosidade, caso o servidor esteja percebendo os adicionais no momento da licença.
+
+§2º Não prejudica a contagem do quinquênio, de que trata o “caput” deste artigo, a condição do servidor titular de cargo efetivo estar em exercício em cargo ou função comissionada na Administração direta ou indireta do Município de Rio Verde – GO.
 
 § 2º [redação anterior não preservada na fonte]
+
+§ 3º Não será computado o tempo de serviço prestado em cargo comissionado, salvo na hipótese do § 2º deste artigo.
 
 Art. 195. Em caso de acumulação legal de cargos, a licença prêmio será concedida a um deles, por opção do funcionário.
 
