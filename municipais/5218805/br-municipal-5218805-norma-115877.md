@@ -182,13 +182,13 @@ Art. 8º Os cargos do Quadro Permanente serão providos mediante concurso públi
 
 Art. 9º A jornada de trabalho dos ocupantes dos cargos de que trata esta lei será a prevista no Anexo V - Tabela de Cargos, Quantitativos, Vencimentos e Carga Horária do Quadro Permanente desta Lei.
 
-Art. 9º A jornada de trabalho dos ocupantes dos cargos de que trata esta lei será de 40, 30, 24 ou 20 horas semanais, conforme previsto no Anexo I desta Lei Complementar.
-
 §1º Poderá haver prorrogação da jornada de trabalho, por necessidade do serviço ou motivo de força maior, nos termos do Estatuto dos Servidores Públicos.
 
 §2º Em caso de cargos criados para o atendimento de programas federais, observar-se-á a jornada prevista em tais normas.
 
 §3º Para os cargos de plantonistas serão adotadas escalas de trabalho definidas pela Administração, que não poderá ultrapassar a carga horária prevista no Anexo V desta lei.
+
+§3º A jornada de trabalho dos especialistas em saúde, titulares do cargo de médico, será de 20 (vinte) horas semanais, podendo o servidor médico ser enquadrado, de forma definitiva, no regime de 40 (quarenta) horas semanais.
 
 §4º O titular do cargo de médico que estiver no regime de 20 horas semanais não poderá ser enquadrado no regime de 40 horas semanais sem sua expressa anuência.
 
@@ -388,10 +388,6 @@ PAULO FARIA DO VALE
 
 Secretário de Saúde
 
-ANEXO I
-
-QUADRO PERMANENTE E CORRELAÇÃO COM CARGA HORÁRIA
-
 | **Denominação** | **Carga Horária Semanal** | **Classe** |
 | --- | --- | --- |
 | Auxiliar em Saúde | 30 h | I |
@@ -399,6 +395,8 @@ QUADRO PERMANENTE E CORRELAÇÃO COM CARGA HORÁRIA
 | Técnico em Saúde no cargo de Técnico em Radiologia | 24 h | II |
 | Especialista em Saúde | 30 h | III |
 | Especialista em Saúde no cargo de Médico, Odontólogo, Médico Veterinário, Farmacêutico, Biomédico e Bioquímico | 20h | III |
+| Especialista em Saúde no cargo de Odontólogo, Médico Veterinário, Farmacêutico, Biomédico e Bioquímico | 20h | III |
+| Especialista em Saúde no cargo de Médico | 20h ou 40h | III |
 | Auditor em Saúde | 30 h | IV |
 | Estratégia Saúde da Família (PSF) | § 2º do art. 9º |   |
 
@@ -412,10 +410,6 @@ QUADRO PERMANENTE E CORRELAÇÃO COM CARGA HORÁRIA
 | Técnico em Saúde | 30 h | II |
 | Especialista em Saúde | 30 h | III |
 | Especialista em Saúde no cargo de Médico, Odontólogo, Médico Veterinário, Farmacêutico, Biomédico e Bioquímico | 20h | III |
-
-**ANEXO II**
-
-**TABELA DE VENCIMENTOS**
 
 | **REFERÊNCIA** | **TEMPO DE EXERCÍCIO NO CARGO (anos)** | **CLASSE I** | **CLASSE II** | **CLASSE III** | **CLASSE IV** |
 | --- | --- | --- | --- | --- | --- |
@@ -469,10 +463,6 @@ QUADRO PERMANENTE E CORRELAÇÃO COM CARGA HORÁRIA
 | **J** | 27 a 30 | R$ 4.053,58 | R$ 5.675,01 |
 | **K** | 30 a 33 | R$ 4.301,66 | R$ 6.022,32 |
 | **L** | 33 a 36 | R$ 4.564,92 | R$ 6.390,89 |
-
-**ANEXO III**
-
-**TABELA DE ENQUADRAMENTO E CORRELAÇÃO DE CARGOS DO QUADRO PERMANENTE**
 
 | **CLASSE** | **CARGO** | **QUANTITATIVO** | **CARGO ANTIGO** |
 | --- | --- | --- | --- |
@@ -713,98 +703,6 @@ Atividades envolvendo serviços auxiliares de enfermagem, bem como participaçã
 
 • Participar de equipe de saúde.
 
-**Cargo: Auxiliar de Laboratório Classe: I**
-
-**Grupo Ocupacional:** Auxiliar em Saúde
-
-**Requisitos para atribuição:**
-
-1º Grau completo e registro no órgão fiscalizador, se obrigatório.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Auxiliar na prestação de serviços laboratoriais, receber, coletar, triar e organizar amostras de material para exames, esterilizar instrumentos e local de trabalho.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Receber e coletar amostras de material para exames de laboratório, preenchendo dados em formulários apropriados e tirando previamente para efetivação do exame laboratorial;
-
-• Registrar e identificar as amostras colhidas prepara lâminas, meios de cultura e reagentes que serão utilizados;
-
-• Fazer manutenção da vidraria e aparelhagem;
-
-• Bater fezes, separar sangue, centrifugar urina, etc;
-
-• Limpar o laboratório;
-
-• Executar exames e análises de rotina em laboratório para os quais não exija aplicação de teoria tecnológica com interpretação dos resultados;
-
-• Auxiliar nas análises de exames de urina, fezes, escarro, sangue, secreção e outros;
-
-• Fazer semeadura, isolamento e recapagens de germes;
-
-• Realizar determinadas operações para contagem de bactérias;
-
-• Proceder a exames de exsudação de amídalas;
-
-• Proceder à elaboração de lâminas e cortes histológicos;
-
-• Auxiliar na inoculação, sangria e necropsia de animais de laboratório;
-
-• Proceder à coleta de material para os diversos exames de laboratório;
-
-• Preparar aparelhos de laboratório para provas e exames;
-
-• Registrar e arquivar cópias dos resultados de exames;
-
-• Controlar o estoque e distribuição de roupas de uso de laboratório;
-
-• Orientar e fiscalizar a limpeza do bicténio e alimentação dos animais;
-
-• Participar ou encarregar da preparação de soluções e reativos de suas titulações;
-
-• Proceder e centrifugação;
-
-• Fazer a destilação da água.
-
-• Fazer esfregaços de sangue e secreções e coloração lâminas;
-
-• Fazer desprotenização de sangue;
-
-• Preparar meios de cultura;
-
-• Lavar, esterilizar, embalar e rotular vidros e ampolas;
-
-• Controlar as autoclaves;
-
-• Controlar o estoque de sais, reativos e outras substâncias necessárias às rotinas do laboratório;
-
-• Transportar material destinado às rotinas laboratoriais;
-
-• Colher amostras de água, leite e outros materiais para análise;
-
-• Receber verificar, identificar e registrar material para análise clínica;
-
-• Documentar as análises realizadas, registrar e arquivar as cópias dos resultados dos exames;
-
-• Preparar dados para a elaboração de mapas diários e mensais de atividades do laboratório para fins estatísticos;
-
-•Manejar instrumentos simples de laboratório;
-
-• Preparar esfregaço;
-
-• Colaborar nos testes hormonais;
-
-• Conservar instrumentos, equipamentos e local de trabalho, procedendo a limpeza e esterilização para adequar as condições de uso;
-
-• Auxiliar na execução de laboratoriais de rotina;
-
-• Manter em arquivo dados referentes à clientela atendida, preenchendo relatório de atividades em formulários apropriados, conferindo sua exatidão e submetendo à apreciação superior;
-
-• Executar outras tarefas semelhantes que contribuem para o bom andamento da Instituição.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 **Cargo: Auxiliar de Farmácia Classe: I**
@@ -909,64 +807,6 @@ Atividades de natureza repetitiva, envolvendo operações sob supervisão mediat
 
 • Executar outras tarefas semelhantes.
 
-**Cargo: Auxiliar de Saneamento Classe: I**
-
-**Grupo Ocupacional:** Auxiliar em Saúde
-
-**Requisitos para atribuição:**
-
-1º Grau completo e registro no órgão fiscalizador, se obrigatório.
-
-**Descrição Das Atividades:**
-
-**a) Sumária**
-
-Atividades de natureza pouco repetitiva envolvendo a participação em grau auxiliar em programas comunitários de saúde para o desenvolvimento educativo, visando um progresso gradual de mudanças de comportamento, bem como, a execução de medidas relacionadas com a proteção sanitária.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Identificar maneiras para abastecimento de água em pequenas comunidades;
-
-• Colocar na elaboração de levantamentos topográficos;
-
-• Acompanhar e elaborar na implantação de sistema de abastecimento de água e escoamento de objetos em pequenas comunidades, bem como supervisionar a operação de administração de sistemas;
-
-• Realizar coletas de amostras de água para exames laboratoriais;
-
-• Levantar as condições sanitárias e programar atividades de saneamento;
-
-• Realizar inquéritos sanitários domiciliares e consolidar os dados levantados em fichas cadastrais;
-
-• Providenciar, estocar e controlar o material usando na execução das atividades de saneamento;
-
-• Promover e executar reuniões comunitárias visando o envolvimento e participação da população nos trabalhos de saneamento;
-
-• Cadastrar e inspecionar os estabelecimentos comerciais e gêneros alimentícios; Inspecionar os estabelecimentos de uso coletivo e recreação.
-
-• Orientar na execução de trabalhos para melhoria de habilitação rural;
-
-• Participar de campanhas de vacinação; Participar de trabalhos especiais de saneamento em calamidade pública;
-
-• Supervisionar as operações inseticidas;
-
-• Verificar o cumprimento dos autos de intimação, inflação e multas;
-
-• Executar serviços internos de saneamento;
-
-• Controlar estabelecimentos através de cadastramento, vistorias e orientação com base na legislação e normas pré-estabelecidas;
-
-• Detectar problemas na área sanitária;
-
-• Realizar observação clínica de animais agressores e suspeitos;
-
-• Coletar amostra de água e alimentação sob suspeita de denúncia de irregularidades, encaminhando ao à análise laboratorial;
-
-• Detectar irregularidades quanto à saúde ocupacional;
-
-• Auxiliar na execução das atividades desenvolvidas pela Unidade participando de reuniões e campanhas;
-
-• Executar outras tarefas semelhantes que contribuem para o bom andamento dos serviços da instituição.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 **Cargo: Agente Comunitário de Saúde Classe: I**
@@ -975,13 +815,9 @@ Atividades de natureza pouco repetitiva envolvendo a participação em grau auxi
 
 **Requisitos para atribuição:**
 
-•1º grau completo;
-
 • Ensino Médio Completo;
 
 • Residir na área da comunidade em que atuar, desde a data da publicação do edital;
-
-• Haver concluído, com aproveitamento, curso introdutório de formação inicial e continuada (para o exercício da atividade);
 
 • Ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de quarenta horas (para exercício da atividade);
 
@@ -993,29 +829,7 @@ Atividades de natureza pouco repetitiva envolvendo a participação em grau auxi
 
 **a) Sumária**
 
-O Agente Comunitário de Saúde tem como atribuição o exercício de atividades de prevenção de doenças e promoção da saúde, mediante ações domiciliares ou comunitárias, individuais ou coletivas, desenvolvidas em conformidade com as diretrizes do SUS e sob supervisão do gestor municipal. São consideradas atividades do Agente Comunitário da Saúde, na sua área de atuação: a utilização de instrumentos para diagnóstico demográfico e sociocultural da comunidade; a promoção de ações de educação para a saúde individual e coletiva; o registro, para fins exclusivos de controle e planejamento das ações de saúde, de nascimentos, óbitos, doenças e outros agravos à saúde; o estímulo à participação da comunidade nas políticas públicas voltadas para a área da saúde; a realização de visitas domiciliares periódicas para monitoramento de situações de risco à família; e a participação em ações que fortaleçam os elos entre o setor saúde e outras políticas que promovam a qualidade de vida.
-
-**a) Sumária**
-
 O exercício de atividades de prevenção de doenças e de promoção da saúde, a partir dos referenciais da Educação Popular em Saúde, mediante ações domiciliares ou comunitárias, individuais ou coletivas, desenvolvidas em conformidade com as diretrizes do SUS que normatizam a saúde preventiva e a atenção básica em saúde, com objetivo de ampliar o acesso da comunidade assistida às ações e aos serviços de informação, de saúde, de promoção social e de proteção da cidadania, sob supervisão do gestor municipal.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Desenvolver ações que busquem a integração entre a equipe de saúde e a população adscrita à UBS, considerando as características e as finalidades do trabalho de acompanhamento de indivíduos e grupos sociais ou coletividade;
-
-• Trabalhar com adscrição de famílias em base geográfica definida, a área;
-
-• Estar em contato permanente com as famílias desenvolvendo ações educativas, visando à promoção da saúde e a prevenção das doenças, de acordo com o planejamento da equipe;
-
-• Cadastrar todas as pessoas de sua área e manter os cadastros atualizados;
-
-• Orientar famílias quanto à utilização dos serviços de saúde disponíveis;
-
-• Desenvolver atividades de promoção da saúde, de prevenção das doenças e de agravos, e de vigilância à saúde, por meio de visitas domiciliares e de ações educativas individuais e coletivas nos domicílios e na comunidade, mantendo a equipe informada, principalmente a respeito daquelas em situação de risco;
-
-•Acompanhar, por meio de visita domiciliar, todas as famílias e indivíduos sob sua responsabilidade, de acordo com as necessidades definidas pela equipe; e
-
-• Cumprir com as atribuições atualmente definidas para os ACS em relação à prevenção e ao controle da malária e da dengue.
 
 **b) Tarefas Típicas / Aglomeradas**
 
@@ -1071,11 +885,7 @@ O exercício de atividades de prevenção de doenças e de promoção da saúde,
 
 **Requisitos para atribuição**
 
-• 1º grau completo;
-
 • Ensino Médio Completo;
-
-• Haver concluído, com aproveitamento, curso introdutório de formação inicial e continuada (para o exercício da atividade);
 
 • Ter concluído, com aproveitamento, curso de formação inicial, com carga horária mínima de quarenta horas (para exercício da atividade);
 
@@ -1087,31 +897,7 @@ O exercício de atividades de prevenção de doenças e de promoção da saúde,
 
 **a) Sumária**
 
-O Agente de Combate às Endemias tem como atribuição o exercício de atividades de vigilância, prevenção e controle de doenças e promoção da saúde, desenvolvidas em conformidade com as diretrizes do SUS e sob supervisão do gestor municipal.
-
-**a) Sumária**
-
 O exercício de atividades de vigilância, prevenção e controle de doenças e promoção da saúde, desenvolvidas em conformidade com as diretrizes do SUS, sob supervisão do gestor municipal.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Levantamento de índice amostral e tratamento focal em ciclos bimestrais e, vigilância em localidades não infestadas;
-
-• Pesquisa entomológica nos pontos estratégicos em ciclos quinzenais com tratamento químico mensal, ou quando necessário;
-
-• Atividades de informação, educação e comunicação em saúde (IEC), buscando a conscientização e participação comunitária na promoção do saneamento domiciliar;
-
-• Delimitação de foco;
-
-• Bloqueio de transmissão de dengue;
-
-• Pesquisa, vetorial especial e serviços complementares;
-
-• Participação efetiva no manejo ambiental no município visando a eliminação ou remoção dos depósitos predominantes;
-
-• Pesquisa combate e controle do transmissor da doença de chagas, malária, leishmaniose e outras;
-
-• Cumprir ou fazer cumprir metas e técnicas pré-estabelecidas para os agentes de combates às endemias.
 
 **b) Tarefas Típicas / Aglomeradas**
 
@@ -1193,60 +979,6 @@ Responder pela execução das atividades de captura e apreensão de animais erra
 
 • Manter a ordem, higiene e segurança do ambiente de trabalho, observando normas e instruções para prevenir acidentes;
 
-**Cargo: Motorista de Ambulância Classe: II**
-
-**Grupo Ocupacional:** Técnico em Saúde
-
-**Requisitos para atribuição:**
-
-2º Grau completo e habilitação (CNH “D”)
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Dirigir ambulâncias de quaisquer espécies, conforme as regras de trânsito e as instruções recebidas.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Dirigir com documentação necessária;
-
-• Manter o veículo abastecido de combustível e lubrificante;
-
-• Completar água do radiador e verificar o grau de densidade e nível de bateria;
-
-• Verificar o funcionamento e manter em perfeitas condições, o sistema elétrico do veículo sob sua responsabilidade;
-
-• Verificar e manter a pressão dos pneus, testando-os quando em serviço, e substituindo quando necessário;
-
-• Executar pequenos reparos de emergência;
-
-• Respeitar as leis do trânsito e as ordens de serviço recebido;
-
-• Recolher o veículo à garagem quando concluir o serviço e/ou terminar seu expediente de trabalho,
-
-• Submeter-se a exames legais quando forem exigidos;
-
-• Zelar pela limpeza e conservação do veículo sob sua guarda;
-
-• Cumprir com a regulamentação do setor de transporte;
-
-• Examinar as ordens de serviço verificando o itinerário a ser seguido para programar sua tarefa;
-
-• Quando em viagem, zelar pelo bom andamento, adotando medidas cabíveis na prevenção ou solução de qualquer anomalia para garantir a segurança dos passageiros, transeuntes e outros veículos;
-
-• Zelar pela documentação de carga e do veículo, verificando a sua legalidade e correspondência aos volumes para apresentá-la às autoridades competentes, quando solicitada, nos postos de fiscalização;
-
-• Auxiliar e participar da catalogação e classificação de material bibliográfico;
-
-• Receber, registrar e encaminhar documentos em geral;
-
-• Registrar e distribuir documentos;
-
-• Verificar e encaminhar documentos;
-
-• Desempenhar outras tarefas semelhantes.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 **Cargo: Técnico em Enfermagem Classe: II**
@@ -1295,101 +1027,7 @@ Desenvolver atividades auxiliares e técnicos nos serviços de enfermagem, atrav
 
 • Ministrar treinamento quando necessário, na sua área específica.
 
-**Cargo: Técnico em Imobilização Ortopédica Classe: II**
-
-**Grupo Ocupacional:** Técnico em Saúde
-
-**Requisitos para atribuição:**
-
-Ensino Médio e habilitação específica e registro no órgão fiscalizador.
-
-**Descrição das atividades:**
-
-**a) Tarefas Típicas/ Aglomeradas**
-
-• Retirar aparelhos de imobilização ortopédica;
-
-• Confeccionar imobilizações e aparelhos gessados nas salas de gesso e cirurgia;
-
-• Preparar o material para confeccionar as imobilizações;
-
-• Observar o tipo de imobilização a confeccionar, as condições do paciente, seguindo as Orientações médicas;
-
-• Obedecer às normas técnicas da Sociedade Brasileira de Ortopedia e Traumatologia -SBOT- e às normas internacionais para confecção de imobilização;
-
-• Zelar pela limpeza da sala de imobilização, bem como pela limpeza, preservação e Guarda de todo o instrumental de uso na sua especialidade;
-
-• Executar outros encargos semelhantes, pertinentes ao emprego.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
-
-**Cargo: Técnico em Saúde Bucal Classe: II**
-
-**Grupo Ocupacional:** Técnico em Saúde
-
-**Requisitos para atribuição:**
-
-2º Grau completo e habilitação específica e / ou registro no órgão fiscalizador.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Desenvolvimento de atividades relacionadas ao campo odontológico sempre supervisionado pelo Cirurgião Dentista. 0 Técnico (T.H.D.) desenvolve tarefas referentes ao atendimento de pacientes, auxiliando diretamente o Cirurgião Dentista na instrumentação, manutenção e administração da clínica odontológica escolar.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Compete, sob a supervisão do cirurgião dentista;
-
-• Participar do treinamento de atendentes de consultório dentários;
-
-• Colaborar nos programas educativos de saúde bucal;
-
-• Colaborar nos levantamentos e estudo epidemiológicos como coordenador, monitor e anotador;
-
-• Educar e orientar pacientes sobre prevenção e tratamento das doenças bucais;
-
-• Fazer demonstração de técnicas de escovação;
-
-• Responder pela administração do consultório;
-
-• Supervisionar o trabalho dos atendentes nos consultórios odontológicos;
-
-• Proceder à conservação e manutenção do equipamento odontológico;
-
-• Instrumentar o cirurgião dentista junto à cadeira operária;
-
-• Realizar a remoção de indultos, placas e cálculos supra gengivais;
-
-• Executar a aplicação tópica de substâncias para a prevenção da cárie dentária; Inserir e condensar substância restauradora;
-
-• Polir restauração;
-
-• Proceder à limpeza e assepsia do campo operatório antes e após os atos cirúrgicos;
-
-• Remover suturas;
-
-• Preparar materiais restauradores e de Confeccionar modelos;
-
-• Preparar molduras;
-
-• Organizar fichários dos pacientes;
-
-• Realizar a esterilização de instrumentos;
-
-• Confeccionar e reparar dentaduras e ou demais aparelhos de prótese dentária;
-
-• Examinar moldes extraídos de parte ou de todo arcado dentário do paciente;
-
-• Executar, em cerca, moldes de peças dentárias;
-
-• Preparar e carregar as muflas (moldação prensada em ferro) em laboratório dentário, utilizando argamassa de gesso, folhas de metal apropriado e prensa manual e cozinhando para obter, por moldação aparelhos de prótese dentária acúlico, a partir do modelo e cerca,
-
-• Fundir metal precioso para obter peças de próteses dentárias;
-
-• Eliminar pequenas deficiências nas superfícies das peças dentárias confeccionadas;
-
-• Executar outras semelhantes para o bom desenvolvimento da Instituição.
 
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
@@ -1479,87 +1117,7 @@ Atividade de nível médio, de natureza repetitiva, envolvendo a geração sob s
 
 • Desempenhar outras tarefas semelhantes;
 
-**Cargo: Técnico em Registro de Saúde Classe: II**
-
-**Grupo Ocupacional:** Técnico em Saúde
-
-**Requisitos para atribuição:**
-
-2º Grau completo e habilitação específica e/ ou registro no órgão fiscalizador.
-
-**Descrição das atividades**
-
-**a) Sumária**
-
-Executar tarefas de caráter relativas à arquivamento de prontuários, conservação e guarda.
-
-Estatística médica hospitalar e ambulatorial.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Executar arquivamento de prontuários médicos hospitalares a ambulatorial;
-
-• Aplicar os métodos de arquivamento de prontuários;
-
-• Utilizar o sistema de remuneração unitária e seriada;
-
-• Aplicar o sistema de arquivamento alfabético e numérico;
-
-• Elaborar estatística dos procedimentos, diagnóstico principal e secundário;
-
-• Manter o controle e admissão e alta dos leitos;
-
-• Conservar em sigilo as informações contidas nos prontuários.
-
-• Colaborar na manutenção da conservação e guarda de prontuários;
-
-• Executar outras tarefas afins.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
-
-**Cargo: Técnico em Saneamento Classe: II**
-
-**Grupo Ocupacional:** Técnico em Saúde
-
-**Requisitos para atribuição:**
-
-2º Grau completo e habilitação específica e / ou registro no órgão fiscalizador.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Atividades de nível médio, de execução qualificada de tarefas relacionadas com saneamento básico ambiental, bem como, com educação e proteção sanitária, envolvendo orientação, controle e treinamento de equipes auxiliares, com vistas aos problemas de saúde coletiva e proteção do meio ambiente.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Cooperar na realização de inquéritos e levantamento sanitários e epidemiológicos;
-
-• Elaborar planos de trabalhos referentes à implantação e manutenção de melhorias; sanitárias, bem como no setor educativo;
-
-• Coordenar as equipes de fiscalização sanitária dos estabelecimentos de gêneros alimentícios, mercearias, bares, pensões, restaurantes, hortas, cozinhas de hotéis, etc;
-
-• Organizar sistema público de coleta e destino de lixo nas pequenas cidades do interior do Estado;
-
-• Colher amostras de materiais que estejam relacionados ao saneamento, para exames de laboratório;
-
-• Coordenar trabalhos especiais de saneamento de emergência e calamidade pública;
-
-• Participar na elaboração de trabalhos e levantamentos estatísticos sobre as causas de endemias e epidemias;
-
-• Participar de campanhas de imunização;
-
-• Supervisionar e controlar o atendimento de reclamações;
-
-• Auxiliar no levantamento de dados para pesquisas sociais realizando i visitas domiciliares, verificando situações, visando a adequação de recursos disponíveis da comunidade; Inspecionar estabelecimentos de uso coletivo e de recreação;
-
-• Orientar autoridades municipais no controle rural, na disposição final do lixo e no cadastramento de fontes poluidoras;
-
-• Colaborar com os sanitaristas e outros profissionais nos problemas de saneamento do meio;
-
-• Desenvolver programas de identificação e eliminação de criadouros;
-
-• Desenvolver outras tarefas semelhantes.
 
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
@@ -1701,50 +1259,6 @@ Realizar pesquisas referentes às necessidades básicas, competindo-lhe contribu
 
 • Desempenhar outras tarefas semelhantes.
 
-**Cargo: Biólogo Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Realizar e analisar pesquisas, efetuar estudos bacteriológicos e hidrobiológicos de coleções verificando o comportamento, Variações e mudanças no equilíbrio dos organismos presentes em tais coleções, coordenar, supervisionar e dirigir atividades inerentes as ciências biológicas perícias e laudos técnicos, emitir laudos técnicos.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Realizar estudos e pesquisas para renovação e criação de documentos científicos;
-
-• Realizar pesquisas, executar trabalhos referentes à área de biotecnologia;
-
-• Elaborar e/ou assinar laudos técnicos a perícias referentes a qualquer campo de área biológica;
-
-• Estudar e pesquisar fenômenos, relacionados direta ou indiretamente com características dos seres vivos, analisando origem, evolução, função, estrutura, meio e demais aspectos, para o conhecimento científico de organismos vivos;
-
-• Participar de equipe multiprofissional no desenvolvimento de programas que visem o controle às fontes de infecção e vetores das protozooses;
-
-• Realizar experiência laboratorial e de meio ambiente utilizando técnicas específicas com organismos vivos e substâncias químicas, observando resistência e suscetibilidade da fauna e agentes poluentes, visando a defesa da saúde pública;
-
-• Desenvolver atividades de supervisão, coordenação orientação, execução e avaliação de trabalhos de campo, e de laboratório às ciências biológicas;
-
-• Promover e/ou realizar a preparação de reativos, antígenos, vacinas, lâminas microscópicas, meio de cultura e peças anatômicas;
-
-• Orientar e/ou realizar exames biológicos para verificação da qualidade do alimento, medicamento e produtos de interesse humano; Investigar e interpretar as funções biológicas, verificando as causas e os efeitos maléficos das enfermidades e distúrbios generalizando no organismo dos seres vivos e substâncias químicas, observando resistências e suscetibilidade da fauna e agentes poluentes, visando a defesa da saúde pública;
-
-• Emitir e fornecer laudos técnicos de análises efetuadas;
-
-• Preparar informes descobertas e convenções, anotando, analisando e avaliando as informações obtidas a empregando técnicas estatísticas, para possibilitar a utilização desses dados em medicina, agricultura, fabricação de produtos farmacêuticos e outros campos, ou para auxiliar futuras pesquisas;
-
-• Cultivar plantas, criar animais e outras espécies vivas em laboratórios com fins experimentais;
-
-• Assessorar e prestar consultoria a órgãos públicos;
-
-• Desempenhar outras tarefas semelhantes.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 **Cargo: Biomédico Classe: III**
@@ -1866,36 +1380,6 @@ Executar atividades de assistência buco-dentária; participar de estudos e pesq
 • Manter controle de material odontológico, solicitando reposição de medicamentos e produtos utilizados para a continuidade da prestação de serviço;
 
 • Desempenhar outras tarefas semelhantes.
-
-**Cargo: Educador Físico Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Coordenar, planejar, programar, supervisionar, dinamizar, dirigir, organizar, orientar, ensinar, conduzir, treinar, administrar, implantar, implementar, ministrar analisar, avaliar, e executar atividades, estudos, trabalhos, programas, planos, projetos e pesquisas.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Executar treinamentos especializados;
-
-• Prestar serviços de auditoria, consultoria e assessoria;
-
-• Participar de equipes multidisciplinares e interdisciplinares;
-
-• Elaborar informes técnicos, científicos e pedagógicos;
-
-• Prestar assistência e educação corporal a indivíduos ou coletividades, em instituições privadas ou públicas;
-
-• Prestar assistência e treinamento especializado;
-
-• Coordenar, organizar, supervisionar, executar e ministrar cursos orientação, reciclagem e atividades de o treinamento profissional nas áreas da atividade física e desportiva.
 
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
@@ -2459,58 +1943,6 @@ Preparar, avaliar e dirigir programas de saúde na área de nutrição e dietét
 
 • Desempenhar outras tarefas semelhantes.
 
-**Cargo: Pedagogo Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Atividades relativas à planejamento, coordenação, parecer; supervisão, programação e execução de trabalhos relativos a levantamento, avaliação, desenvolvimento de projetos, estudos e pesquisas das atividades executivas e dos fatores sócio-culturais que influem nos programas de saúde pública.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Programar o levantamento das características sócio - culturais e econômicas da região em que atua;
-
-• Planejar programas dos órgãos de educação em saúde com vistas à educação em saúde;
-
-• Estimular, planejar e supervisionar programas de treinamento de educação em saúde;
-
-• Apresentar relatórios periódicos;
-
-• Coordenar e orientar sua equipe auxiliar;
-
-• Assessorar tecnicamente, a equipe de saúde, adequando a utilização de métodos educativos, propondo a elaboração de material de apoio, verificando e analisando aspectos relevantes de sua utilização;
-
-• Participar junto à equipe multiprofissional de diagnóstico de saúde local, analisando os dados epidemiológicos e sócio-econômico-culturais da comunidade, para definição de prioridades educativas que visem contribuir para a melhoria das condições de saúde da população;
-
-• Colaborar no diagnóstico de saúde local, analisando os dados epidemiológicos e sócios econômicos-culturais da comunidade para definição de prioridades educativas que visem para a melhoria das condições de saúde;
-
-• Ministrar treinamentos, quando necessário, na área específica;
-
-• Participar de programas de saúde a nível comunitário, visando contribuir na qualidade de saúde da população;
-
-• Realizar estudos e pesquisas sobre os fatos sócio culturais que influem nos programas de educação em saúde e a eficiência dos métodos e materiais educativos utilizados nos programas de saúde;
-
-• Avaliar os programas dos órgãos de saúde e de educação em termos de seus aspectos de Educação em Saúde;
-
-• Assessorar superiores hierárquicos e emitir parecer;
-
-• Prestar orientação aos responsáveis pela educação a nível regional e local, fornecendo subsídios para os conteúdos programáticos de educação em saúde, repassando material didático, adaptando à linguagem do escolar;
-
-• Planejar e desenvolver projetos especiais de experimentação, visando a recomendação de normas adequadas ao eficiente desenvolvimento das atividades educativas dos programas em saúde;
-
-• Supervisionar, executar e avaliar, junto à equipe multiprofissional as atividades de educação em saúde, acompanhando os diversos níveis de atuação e propondo redirecionamento das atividades sempre que necessário;
-
-• Desenvolver pesquisas de campo, promovendo visitas, consultas e debates de sentido sócio - econômico para cientificar-se dos recursos, problemas e necessidades da área educacional sob sua responsabilidade;
-
-• Executar outras tarefas, semelhantes que contribuem para o bom andamento dos serviços na Instituição.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 **Cargo: Psicólogo Classe: III**
@@ -2583,203 +2015,11 @@ Planejar coordenar, supervisionar, dirigir e proceder ao estudo e avaliação do
 
 • Desempenhar outras tarefas semelhantes.
 
-**Cargo: Sociólogo Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Planejar, coordenar, executar estudos e pesquisas sócias - econômicas a nível regional e municipal, visando subsidiar a elaboração de planos, programas e projetos voltados para atendimento das comunidades urbanas e rurais; desenvolver programas de caráter social e difusão dos valores que devem ser respeitados pôr aqueles que estão à frente de grupos sociais; promover programas de assistência aos menos, assistidos na sociedade, realizando assistência a creches e alimentação escolar, bem como outras que divulguem a valorização do homem em seu contexto social.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Aplicar a metodologia e técnicas específicas de investigação social relacionadas com a saúde e demais áreas de atuação humana;
-
-• Efetuar análise de dinâmica social e entidades públicas relacionadas com a saúde e o bem-estar da comunidade.
-
-• Realizar levantamentos e pesquisas, delimitando aspectos relevantes aos fenômenos sócios-econômicos e culturais, ordenando, tabulando e analisando dados;
-
-• Obter e elaborar pareceres técnicos, para orientar a tornada de decisões em processos de planejamento e organização;
-
-• Elaborar metodologia e técnicas específicas de investigação social aplicada à saúde, habilitação e outra área de atuação humana, baseando-se em projetos experimentais ou pesquisas anteriores, para possibilitar a formulação.
-
-• E/ou aperfeiçoamento de modelos de pesquisas;
-
-• Elaborar projetos de estudos e pesquisas sócio-econômicas e coordenar sua execução; Participar de equipe multiprofissional na elaboração e implantação de projetos, levantando dados, analisando o relacionamento de aspectos sociais, econômica e cultural, visando diagnosticar necessidades da população;
-
-• Treinar e supervisionar pessoal nos trabalhos de coleta de dados;
-
-• Planejar e executar pesquisas sobre as condições sócio-econômicas, culturais e organizacionais da sociedade e instituições comunitárias, efetuando levantamento sistemático de dados e utilizando recursos disponíveis para fornecer subsídios necessários à realização de diagnóstico e análise de problema relacionados à saúde, educação e promoção social;
-
-• Proceder a análise de dados e elaborar diagnóstico sócio-econômico atinente à realidade social;
-
-• Assessorar e prestar consultoria a órgãos públicos;
-
-• Desenvolver outras atividades semelhantes.
+[(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
-**Cargo: Técnico em Saneamento Ambiental Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Atividades de planejamento, coordenação, supervisão e execução de trabalhos específicos de saúde, junto às comunidades, com vistas a identificação dos fatores sócio - econômico / biológicos que interferem no processo saúde / doença participando de tarefas de investigações e bloqueios epidemiológicos.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Coordenar e participar de equipe multiprofissional, nas ações de planejamento, organização e controle das atividades de saneamento básico e ambiental;
-
-• Tomar medidas profiláticas a todos os tipos de poluição e epidemias do ambiente;
-
-• Fazer inspeções sanitárias especiais ou em casos de calamidade pública;
-
-• Desenvolver pesquisas nas áreas de atuação, utilizando instrumentos para identificar a análise dos condicionamentos negativos da saúde e saneamento ambiental;
-
-• Cadastrar, coordenar e fiscalizar fontes de poluição da água, do ar e do solo;
-
-• Efetuar a coleta de dados bioestatístico;
-
-• Participar do controle de doenças transmissíveis;
-
-• Coordenar e supervisionar operações de estações de tratamento da água a esgotos sanitários;
-
-• Participar de atividades educativas promovidas pelas unidades de saúde, na área de Jurisdição, objetivando a prevenção, promoção e recuperação da saúde, de acordo com planos de ação e diretrizes institucionais para o saneamento básico e ambiente;
-
-• Organizar, área de abrangências, os estabelecimentos que manipulem gêneros alimentícios assistidos pelo pessoal auxiliar;
-
-• Ministrar treinamento, quando necessário, na sua área específicas;
-
-• Planejar, organizar e controlar as atividades de saneamento básico ambiental, assegurando tecnicamente na execução, operação e manutenção de obras, elaborando normas técnicas de serviços, para o desenvolvimento de programas institucionais referentes à área de atuação;
-
-• Analisar projetos na implantação de loteamento, núcleos habitacionais e demais estabelecimentos de interesse de saúde pública, observando a infraestrutura sanitária e ambiente, para garantir condições de habilidade e prevenir possíveis causas que venham afetar a saúde e o meio ambiente;
-
-• Promover a integração intra e interinstitucional das ações de saneamento básico e ambiental, facilitando o acesso e o atendimento à população;
-
-• Elaborar relatórios pareceres técnicos e outros instrumentos de controle informando resultados e demonstrando a adequação destes às diretrizes estabelecidas;
-
-• Assessorar autoridades de nível hierárquico superior em assuntos de sua competência;
-
-• Promover a participação comunitária das atividades relacionadas à saúde e ao saneamento;
-
-• Executar outras tarefas semelhantes que contribuem para o bom andamento dos serviços da Instituição.
-
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
-
-**Cargo: Terapeuta Ocupacional Classe: III**
-
-**Grupo Ocupacional:** Especialista em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional.
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Supervisionar, coordenar e dirigir atividades de prevenção, tratamento e reabilitação de indivíduos corri disfunções de origens físicas, mentais, sociais e do desenvolvimento, através de relação terapêutica entre cliente / grupo, terapeuta e atividades; programar a prestação do serviço de terapia ocupacional prestar assessoria a autoridades de nível hierárquico superior.
-
-**b) Tarefas Típicas /Aglomeradas**
-
-• Tratar o cliente, através de atividades terapêuticas, entrevistando-o, avaliando suas condições ocupacionais, trocando os objetivos do tratamento, esclarecendo material e atividade a ser desenvolvida durante a programação aplicando métodos e técnicas específicas a cada casam e reavaliando periodicamente a resposta para reintegrá-lo ao meio;
-
-• Fornecer oportunidades ao cliente de conhecer e desenvolver seus interesses, explorar seu potencial, desenvolver capacidade e aprender através de seus próprios recursos e do meio em que vive;
-
-• Participar de programas de teoria ocupacional, desenvolver capacidades e aprender através de seus próprios recursos e do meio em que vive;
-
-• Desenvolver as capacidades remanescentes e me orar seu estado psicológico;
-
-• Dedicar-se ao tratamento, desenvolvimento e reabilitação de pacientes portadores de deficiência física e/ou psíquicas, promovendo atividades corri fins específicos, para ajudá-los na sua recuperação e integração social;
-
-• Executar o programa de tratamento ocupacional, preenchendo as necessidades do indivíduo, para alcançar seu nível funcional máximo e sua autonomia no trabalho e no ambiente doméstico social;
-
-• Participar de equipe multiprofissional na realização de pesquisas na área de saúde;
-
-• Ministrar treinamento na sua área específica;
-
-• Preparar os programas ocupacionais destinados a pacientes confinados em hospitais e outras Instituições, baseando-se nos casos a serem tratados, para propiciar a esses pacientes uma terapêutica que possa desenvolver trabalhos;
-
-• Propor a modificação, permanência ou alta do tratamento de acordo com os aspectos ocupacionais de trabalho, lazer e autonomia;
-
-• Facilitar e estimular a participação e colaboração do paciente no processo de habilitação ou reabilitação;
-
-• Produzir, se necessário, programas recreativos;
-
-• Planejar trabalhos individuais ou em pequenos grupos, como trabalhos criativos, manuais, de mecanografia, horticultura e outros, estabelecendo a tarefas de acordo com prescrições médicas, para possibilitar a redução ou cura das deficiências do paciente;
-
-• Avaliar os efeitos da terapia, sua evolução e quando necessário, redefinir objetivos, reformar programas e dar prosseguimento à terapia;
-
-• Dirigir os trabalhos, supervisionando os pacientes na execução das tarefas prescritas, para ajudar o desenvolvimento dos programas e apressar a reabilitação;
-
-• Assessorar autoridades de nível hierárquico superior;
-
-• Analisar aspectos cinesiológico, anátono-fisiológico, psicossocial e cultural, objetivando o uso adequado de tempo, energia, atenção e interesse do indivíduo, auxiliando-o a atingir a independência no ambiente social, doméstico, no trabalho e no lazer;
-
-• Prevenir, tratar e reabilitar indivíduo com disfunções de origens físicas, mentais, sociais e do desenvolvimento, promovendo sua integração com o meio;
-
-• Participar de programas de terapia ocupacional, assessorando tecnicamente os órgãos públicos;
-
-• Desempenhar outras tarefas semelhantes.
-
-[(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
-
-**Cargo: Auditor De Controle E Avaliação Classe: IV**
-
-**Grupo Ocupacional:** Auditor em Saúde
-
-**Requisitos para atribuição:**
-
-Superior completo, registro profissional e especialização em auditoria.
-
-**“É vedada a participação como proprietário, dirigente, acionista ou sócio-cotista em qualquer entidade que preste serviço no âmbito do SUS. ”**
-
-**Descrição das atividades:**
-
-**a) Sumária**
-
-Atividades de verificação analítica e in loco, aferindo de modo contínuo, os aspectos técnico científicos, financeiros, contábeis, legais e estruturais das diversas instituições prestadoras de serviços e nos gestores municipais do Sistema único de Saúde.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Executar auditorias analíticas e/ou operativas integradas ou não com os níveis Federal e/ou Municipais;
-
-• Executar auditorias nos municípios habilitados em qualquer condição de gestão;
-
-• Autorizar e fiscalizar, AIH (Autorização de Internação Hospitalar), APAC (Autorização de Procedimento Ambulatórias de Alto Custo / Complexidade) e demais procedimentos que se façam necessários, rotineiramente ou quando solicitado, em consonância com os demais setores competentes;
-
-• Examinar fichas clínicas, prontuários, exames e demais documentos do paciente, que demonstrem e comprovem a necessidade efetiva da realização do procedimento, conforme normas vigentes do SUS,
-
-• Apurar qualquer tipo de denúncia relacionada à prestação de serviços ao SUS e propor abertura de processo de sindicância na conformidade da legislação correlata;
-
-• Analisar contratos, convênios e documentos congêneres que orientem repasses de verbas do Sistema às entidades públicas ou privadas, contratadas ou conveniadas, verificando sua legalidade e observância às normas do SUS;
-
-• Apreciar a legalidade, a legitimidade, a economicidade e a razoabilidade de contratos, convênios e outros instrumentos congêneres que envolvam a prestação de serviços de responsabilidade do SUS;
-
-• Analisar relatórios do SIA/SIH/SUS, e com base nos indicativos, emitir parecer técnico, com propostas de alteração de teto financeiro de municípios e/ou prestadores de serviços ao Sistema, quando detectada a necessidade;
-
-• Estimular a discussão e contribuir para a criação de mecanismos que possibilitem a avaliação de qualidade dos serviços de saúde, prestados no âmbito do SUS, com vistas a estabelecer parâmetros de resolutividade, eficiência e eficácia;
-
-• Manter-se atualizado, no que diz respeito ao avanço das técnicas, procedimentos e normas aplicáveis, participando, ainda, de processos de capacitação, quando convocados;
-
-• Orientar as entidades integrantes ou que participem do Sistema, pôr convênio, contrato ou outro ajuste, sobre a legislação específica do SUS, bem como examinar o cumprimento das orientações;
-
-• Atuar em conjunto com outras áreas da Secretaria de Estado da Saúde, em acompanhamento e orientações aos municípios sob qualquer tipo de gestão;
-
-• Realizar outras atividades pertinentes.
 
 [(Extinto pela Lei Complementar nº 145, de 17 de dezembro de 2018)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116043/lei-complementar-145)
 
@@ -3633,8 +2873,6 @@ Proceder ao estudo e avaliação dos mecanismos de comportamento humano, elabora
 
 **Requisitos para atribuição:**
 
-Diploma devidamente registrado de conclusão do Ensino Médio completo, fornecido por instituição credenciada pelo MEC; ser aprovado em teste de capacidade física.
-
 Ensino Fundamental Incompleto; aprovação em teste de capacidade física.
 
 **Descrição das atividades:**
@@ -4299,8 +3537,6 @@ Diagnosticar e tratar doenças infecciosas e parasitárias, aplicando recursos d
 
 • Desempenhar outras tarefas semelhantes.
 
-**Cargo: Médico Psiquiátrico**
-
 **Cargo: Médico Psiquiatra**
 
 **Requisitos para atribuição:**
@@ -4441,8 +3677,6 @@ Realizar, supervisionar e interpretar exames radiológicos e de imagens em geral
 
 **Requisitos para atribuição:**
 
-2º Grau completo + habilitação CNH categoria C ou D.
-
 2º Grau completo + habilitação CNH categoria D + habilitação profissional como motorista de veículos de transporte de pacientes, de acordo com a legislação em vigor (Código Nacional de Trânsito).
 
 **Descrição das atividades:**
@@ -4450,66 +3684,6 @@ Realizar, supervisionar e interpretar exames radiológicos e de imagens em geral
 **a) Sumária**
 
 Conduzir veículos automotores, ambulâncias, caminhões e ônibus destinados ao transporte de passageiros e cargas; recolher o veículo à garagem ou local destinado quando concluída a jornada do dia, comunicando qualquer defeito porventura existente, conforme as regras de trânsito e as instruções recebidas.
-
-**b) Tarefas Típicas / Aglomeradas**
-
-• Dirigir com documentação necessária;
-
-• Manter o veículo abastecido de combustível e lubrificante;
-
-• Completar água do radiador e verificar o grau de densidade e nível de bateria;
-
-• Verificar o funcionamento e manter em perfeitas condições, o sistema elétrico do veículo sob sua responsabilidade;
-
-• Verificar e manter a pressão dos pneus, testando-os quando em serviço, e substituindo quando necessário;
-
-• Executar pequenos reparos de emergência;
-
-• Respeitar as leis do trânsito e as ordens de serviço recebido;
-
-• Recolher o veículo à garagem quando concluir o serviço e/ou terminar seu expediente de trabalho,
-
-• Submeter-se a exames legais quando forem exigidos;
-
-• Zelar pela limpeza e conservação do veículo sob sua guarda;
-
-• Cumprir com a regulamentação do setor de transporte;
-
-• Examinar as ordens de serviço verificando o itinerário a ser seguido para programar sua tarefa;
-
-• Quando em viagem, zelar pelo bom andamento, adotando medidas cabíveis na prevenção ou solução de qualquer anomalia para garantir a segurança dos passageiros, transeuntes e outros veículos;
-
-• Zelar pela documentação de carga e do veículo, verificando a sua legalidade e correspondência aos volumes para apresentá-la às autoridades competentes, quando solicitada, nos postos de fiscalização;
-
-• Auxiliar e participar da catalogação e classificação de material bibliográfico;
-
-• Receber, registrar e encaminhar documentos em geral;
-
-• Registrar e distribuir documentos;
-
-• Verificar e encaminhar documentos;
-
-• Desempenhar outras tarefas semelhantes.
-
-• Manter os veículos em perfeitas condições de funcionamento;
-
-• Fazer reparos de emergência;
-
-• Zelar pela conservação do veículo que lhe for entregue;
-
-• Encarregar-se do transporte e da entrega de correspondência ou de pacotes, pequenas cargas que lhe forem confiadas;
-
-• Providenciar a lubrificação quando indicada; verificar o grau de densidade e nível de água da bateria, bem como, a calibração dos pneus;
-
-• Auxiliar médicos e enfermeiros na assistência a pacientes, conduzindo caixas de medicamentos, tubos de oxigênio e macas; operar rádio transceptor;
-
-• Proceder ao mapeamento de viagens, identificando o usuário, tipo de carga, seu destino, quilometragem, horários de saída e chegada;
-
-• Auxiliar na carga e descarga do material ou equipamento;
-
-• Tratar os passageiros com respeito e urbanidade; manter atualizado o documento de habilitação profissional e do veículo;
-
-• Executar outras tarefas afins.
 
 **b) Tarefas Típicas / Aglomeradas**
 
@@ -4723,8 +3897,6 @@ Avaliar alterações das funções cognitivas, buscando diagnóstico ou detecç�
 
 **Requisitos para atribuição:**
 
-Ensino Médio completo; curso de Técnico de Enfermagem completo reconhecido pelo MEC; inscrição no órgão de classe; habilitação específica em saúde da família com comprovação do exercício de atividade profissional na Administração Pública em empregos/cargos, conforme o cargo a que concorre.
-
 Ensino Médio completo; curso de Técnico de Enfermagem completo reconhecido pelo MEC; inscrição no órgão de classe; habilitação específica em saúde da família e comprovação do exercício da atividade profissional na Administração Pública ou Privada por no mínimo 06 meses, a ser comprovada na forma e nos termos exigidos no edital do concurso.
 
 **Descrição das atividades:**
@@ -4766,8 +3938,6 @@ Desenvolver atividades auxiliares e técnicos nos serviços de enfermagem, atrav
 **Cargo: Técnico em Enfermagem Plantonista**
 
 **Requisitos para atribuição:**
-
-Ensino Médio completo; curso de Técnico de Enfermagem completo reconhecido pelo MEC; inscrição no órgão de classe; habilitação específica hospital, urgência e emergência, com comprovação do exercício de atividade profissional na Administração Pública em empregos/cargos, conforme o cargo a que concorre.
 
 Ensino Médio completo; curso de Técnico de Enfermagem completo reconhecido pelo MEC; inscrição no órgão de classe; habilitação específica em hospital, urgência e emergência, e comprovação do exercício da atividade profissional na Administração Pública ou Privada por no mínimo 06 meses, a ser comprovada na forma e nos termos exigidos no edital do concurso.
 
@@ -5068,10 +4238,6 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Técnico em Necropsia | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
 | Técnico em Prótese Dentária | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
 | Terapeuta Ocupacional Saúde Mental | R$ 2.126,25 | R$ 2.232,56 | R$ 2.344,19 | R$ 2.461,40 | R$ 2.584,47 | R$ 2.713,69 | R$ 2.849,37 | R$ 2.991,84 |
-
-**ANEXO VII**
-
-**TABELA DE REFERÊNCIAS – PROGRESSÃO HORIZONTAL DOS CARGOS DO QUADRO PERMANENTE DE AGENTE COMUNITÁRIO DE SAÚDE, AGENTE DE COMBATE A ENDEMIAS E TÉCNICO EM RADIOLOGIA**
 
 | **CARGO** | **A** **(Estágio Probatório)** | **B** **(3 a 6 anos)** | **C** **(6 a 9 anos)** | **D** **(9 a 12)** | **E** **(12 a 15)** | **F** **(15 a 18)** | **G** **(18 a 21)** | **H** **(21 a 24)** | **I** **(24 a 27)** | **J** **(27 a 30)** | **K** **(30 a 33)** | **L** **(33 a 36)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
