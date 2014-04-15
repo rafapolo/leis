@@ -1376,6 +1376,10 @@ Art. 175. A licença para tratar de saúde será concedida de ofício ou a pedid
 
 § 3º No caso de não ser homologada a licença, o funcionário será obrigado a reassumir o cargo, sendo considerado como falta o período que exceder a 03 (três) dias em que deixou de comparecer ao serviço por haver alegado doença.
 
+§ 4º A licença para tratamento de saúde será remunerada pelo ente ao qual estiver subordinado o servidor, pelo prazo previsto no “caput” do art. 175 ou pelo prazo de até 15 (quinze) dias, em se tratando de servidor exclusivamente comissionado.
+
+§ 6º A partir do 31º dia, no caso de servidor de cargo efetivo, ou a partir do 16º dia, no caso de servidor de cargo exclusivamente comissionado, o licenciado ficará afastado e perceberá o auxílio-doença ou auxílio-acidente, a cargo do Instituto de Previdência correspondente, nos termos da legislação previdenciária própria.
+
 Art. 176. O funcionário acidentado no exercício de suas atribuições, ou acometido de doença profissional, terá direito a licença com vencimento e vantagens do cargo pelo prazo de até 30 (trinta) dias, podendo, porém, o Médico Oficial do IPARV concluir, desde logo, pela aposentadoria.
 
 §1º Entende-se por acidente aquele que acarrete dano físico ou mental e tenha relação mediata ou imediata com o exercício do cargo, inclusive o:
