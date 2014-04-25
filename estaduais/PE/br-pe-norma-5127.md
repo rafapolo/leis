@@ -318,7 +318,7 @@ Art. 28. As licenças e afastamentos dos Procuradores do Estado reger-se-ão pel
 
 § 1º Os afastamentos para exercício em entidades públicas, missão ou estudo serão autorizados por ato do Governador do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Excetuadas as hipóteses de afastamento automático para exercício de cargo de Secretário de Estado, Secretário Adjunto de Estado, dirigente máximo de órgãos da administração indireta estadual ou de presidente da respectiva associação, o afastamento somente poderá ocorrer com prévia anuência do Conselho Superior da Procuradoria Geral do Estado.
 
 Art. 29. São prerrogativas dos Procuradores do Estado:
 
