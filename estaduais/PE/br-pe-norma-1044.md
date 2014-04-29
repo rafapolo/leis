@@ -1576,6 +1576,8 @@ V - estabelecer, até que lei disponha sobre a matéria, normas relativas à adm
 
 VI - estabelecer as demais normas relativas à transformação, liquidação e à extinção do IPSEP, inclusive, quanto à nomeação do seu liquidante.
 
+Parágrafo único. Excetua-se do disposto no inciso II do _caput,_ quanto à obrigatoriedade de transferência para um dos Fundos criados por esta Lei, o imóvel registrado no 1º Ofício de Registro de Imóveis da Comarca de Caruaru, sob a matrícula nº 17.921, Livro 02-BN, fl.197, em 01 de julho de 1985, localizado à Rua Martins Júnior, n° 58, Centro, Caruaru, neste Estado, que poderá ter destinação diversa, inclusive ser objeto de alienação, desde que cumpridas as exigências constantes do § 1º do art. 4º da [Constituição do Estado de Pernambuco](https://legis.alepe.pe.gov.br/?ce19891989).
+
 Art. 98. Lei específica autorizará a abertura ou movimentação de créditos do Orçamento Fiscal do Estado para o Exercício Financeiro de 2000, necessárias à implementação do objeto desta Lei Complementar, observado o disposto em lei.
 
 Art. 99. Salvo quando expressamente posto de maneira diversa nesta Lei Complementar, a menção nela contida ao Estado compreende, indistintamente, todos os Poderes e órgãos do Estado de Pernambuco, inclusive os autônomos.
