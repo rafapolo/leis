@@ -54,6 +54,8 @@ XIII - prêmio de produtividade pelo efetivo exercício na Fundação de Aposent
 
 XIV - gratificação de exercício na Agência de Regulação dos Serviços Públicos Delegados do Estado de Pernambuco - ARPE, instituída pelo § 4º do art. 14 da [Lei nº 12.524, de 30 de dezembro de 2003](https://legis.alepe.pe.gov.br/?lo125242003); e
 
+XV - (REVOGADO) ](https://legis.alepe.pe.gov.br/?lc2732014)
+
 Art. 4º Para efeito do disposto no art. 4º da [Lei Complementar nº 193, de 9 de dezembro de 2011](https://legis.alepe.pe.gov.br/?lc1932011), será adotado exclusivamente o critério de avaliação de desempenho, não se admitindo critério automático por decurso de prazo, exceto quando da permanência do servidor, por lapso temporal superior a 10 (dez) anos, na mesma classe na qual fora enquadrado, hipótese em que passará a ocupar faixa salarial inicial da classe imediatamente superior.
 
 Art. 5º Os valores nominais de vencimento base e da gratificação de risco em regime de plantão, atribuídos aos ocupantes dos cargos públicos de Auxiliar em Saúde, de Assistente em Saúde, e de Analista em Saúde, ficam reajustados, a partir do dia 1º de setembro de 2012, com a aplicação linear dos índices adiante indicados:
