@@ -770,6 +770,8 @@
 
 **IV -** serviços públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria, reforma e transferência de integrantes da Polícia Militar do Estado para a inatividade;
 
+**IV -** servidores públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria, reforma e transferência de integrantes da Polícia Militar do Estado, para a inatividade,
+
 **V -** organização do Ministério Público e da Procuradoria-Geral do Estado;
 
 **VI -** criação, estruturação e atribuições das Secretarias de Estado e órgãos do Poder Executivo.
