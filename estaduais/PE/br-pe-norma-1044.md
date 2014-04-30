@@ -514,13 +514,19 @@ Art. 25. Lei específica instituirá o Plano de Cargos, Carreira e Vencimentos p
 
 Art. 25-A. O quadro inicial de pessoal da FUNAPE poderá ser formado por servidores públicos titulares de cargo efetivo, servidores das autarquias e das fundações públicas titulares de cargo efetivo, membros de Poder, Militares e empregados públicos, a ela cedidos.
 
-Art. 25-B [redação anterior não preservada na fonte]
+Art. 25-B - Fica a FUNAPE autorizada a aplicar parcela das suas receitas no fomento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização dos seus serviços, inclusive sob a forma de prêmio de produtividade a ser concedido aos servidores e empregados públicos a ela cedidos e em efetivo exercício.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O prêmio de produtividade de que trata o _caput_ será devido a todos os servidores e empregados públicos cedidos à FUNAPE, na forma prevista no _caput_, cumulativamente à sua remuneração, observado o limite máximo de 208 (duzentos e oito) beneﬁciários, já incluído o atual quadro da instituição.
 
 § 2º (REVOGADO)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O valor nominal do prêmio de produtividade de que trata o _caput_ será de R$ 514,21 (quinhentos e quatorze reais e vinte e um centavos) para os servidores ocupantes de cargos de nível administrativo ou médio, e de R$ 923,23 (novecentos e vinte e três reais e vinte e três centavos), para os de nível superior, só sendo reajustável por lei especíﬁca ou que disponha sobre revisão geral de remuneração dos agentes públicos estaduais, ﬁcando expressamente vedada a sua vinculação ou incidência para cálculos de quaisquer outras vantagens remuneratórias, parcelas ou acréscimos pecuniários posteriores, exceto as relativas a férias e à gratiﬁcação natalina.
+
+I - (SUPRIMIDO) (Revogado)
+
+II - (SUPRIMIDO) (Revogado)
+
+§ 4º (REVOGADO)
 
 § 5º Até 31 de agosto de 2005, o prêmio de produtividade a que se refere o _caput_ será devido, também, aos ocupantes de cargos de provimento em comissão.
 
