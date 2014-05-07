@@ -1474,6 +1474,8 @@ IV – Defensor Público de Classe Especial.
 
 § 1º – O quantitativo de cargos de Defensor Público e sua distribuição nas classes da carreira são os estabelecidos no Anexo desta lei complementar, já considerados os cargos providos pelos membros da Defensoria Pública que integram a carreira na data da publicação desta Lei Complementar.
 
+§ 2º – (Revogado)
+
 Dispositivo Revogado:
 
 “§ 2º – A Classe I da carreira de Defensor Público é dividida em Níveis I e II.”
