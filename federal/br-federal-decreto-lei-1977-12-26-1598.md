@@ -164,6 +164,10 @@ I - em 90% (noventa por cento), quando o livro for apresentado em até 30 (trint
 
 II - em 75% (setenta e cinco por cento), quando o livro for apresentado em até 60 (sessenta) dias após o prazo;
 
+III - à metade, quando o livro for apresentado depois do prazo, mas antes de qualquer procedimento de ofício; e
+
+IV - em 25% (vinte e cinco por cento), se houver a apresentação do livro no prazo fixado em intimação.
+
 § 3º A multa de que trata o inciso II do caput:
 
 I - não será devida se o sujeito passivo corrigir as inexatidões, incorreções ou omissões antes de iniciado qualquer procedimento de ofício; e
@@ -440,6 +444,8 @@ IV - o prazo de 2 (dois) meses de que trata o inciso I do caput aplica-se aos ba
 
 V - o valor do investimento do contribuinte será determinado mediante a aplicação sobre o valor de patrimônio líquido ajustado de acordo com os números anteriores da porcentagem da participação do contribuinte na investida; e
 
+VI - no caso de filiais, sucursais, controladas e coligadas, domiciliadas no exterior, aplicam-se as normas da legislação correspondente do país de domicílio.
+
 Ajuste do valor do investimento e dividendos
 
 Art. 22. O valor do investimento na data do balanço, conforme o disposto no inciso I do caput do art. 20, deverá ser ajustado ao valor de patrimônio líquido determinado de acordo com o disposto no art. 21, mediante lançamento da diferença a débito ou a crédito da conta de investimento.
@@ -701,6 +707,8 @@ Art. 38-B. A remuneração, os encargos, as despesas e demais custos, ainda que 
 § 1º No caso das entidades de que trata o § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, a remuneração e os encargos mencionados no caput poderão, para fins de determinação da base de cálculo das contribuições para o PIS/Pasep e Cofins, ser excluídos ou deduzidos como despesas de operações de intermediação financeira.
 
 § 2º O disposto neste artigo não se aplica aos instrumentos previstos no art. 15 da Lei nº 6.404, de 15 de dezembro de 1976.
+
+§ 3º Na hipótese de estorno por qualquer razão, em contrapartida de conta de patrimônio líquido, os valores mencionados no caput e anteriormente deduzidos deverão ser adicionados nas respectivas bases de cálculo.
 
 Seção IV
 
