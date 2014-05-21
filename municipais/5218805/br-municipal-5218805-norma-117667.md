@@ -298,27 +298,15 @@ Das Alíquotas
 
 Art. 13. As alíquotas aplicáveis ao valor venal do imóvel para cálculo do IPTU são as seguintes:
 
-Art. 13. Na fixação das alíquotas para cálculo do imposto será levado em conta: a destinação do imóvel; as características da via ou do logradouro público onde ele está localizado; o cumprimento da legislação de parcelamento do solo urbano e das posturas municipais por parte do contribuinte e se o imóvel é utilizado ou subutilizado na forma da legislação que define os fins sociais da propriedade, principalmente o Estatuto da Cidade e Plano Diretor Municipal, Lei nº. 5.318 /07.
-
-§ 1º As alíquotas aplicáveis no cálculo do imposto são:
-
 I - para imóveis de uso comercial, industrial e prestacional:
 
 a) alíquota de 0,1680% para imóveis com valor venal de até R$ 250.000,00;
 
-a) em via ou logradouro público com asfalto ou calçamento, com muro e com calçada, 1,0% (um) por cento;
-
 b) alíquota de 0,2800% para imóveis com valor venal de R$ 250.000,01 até R$ 500.000,00;
-
-b) em via ou logradouro público com asfalto ou calçamento, sem muro ou sem calçada, 2% (dois) por cento;
 
 c) alíquota de 0,3500% para imóveis com valor venal de R$ 500.000,01 até R$ R$ 1.000.000,00;
 
-c) em via ou logradouro público sem asfalto ou calçamento, com muro e com calçada, 0,8% (zero virgula oito) por cento;
-
 d) alíquota de 0,4200% para imóveis com valor venal de R$ 1.000.000,01 até R$ 1.500.000,00;
-
-d) em via ou logradouro público sem asfalto ou calçamento, sem muro ou sem calçada, 0,9% (zero virgula nove) por cento.
 
 e) alíquota de 0,4900% para imóveis com valor venal acima de R$ 1.500.000,00.
 
@@ -326,41 +314,25 @@ II - para imóveis de uso residencial:
 
 a) alíquota de 0,1200% para imóveis com valor venal de até R$ 250.000,00;
 
-a) em via ou logradouro público com asfalto ou calçamento, com muro e com calçada, 0,7% (zero virgula sete) por cento;
-
 b) alíquota de 0,2000% para imóveis com valor venal de R$ 250.000,01 até R$ 500.000,00;
-
-b) em via ou logradouro público com asfalto ou calçamento, sem muro ou sem calçada, 1% (um) por cento;
 
 c) alíquota de 0,2500% para imóveis com valor venal de R$ 500.000,01 até R$ 1.000.000,00;
 
-c) em via ou logradouro público sem asfalto ou calçamento, com muro e com calçada, 0,5% (zero virgula cinco) por cento;
-
 d) alíquota de 0,3000% para imóveis com valor venal de R$ 1.000.000,01 até R$ 1.500.000,00;
-
-d) em via ou logradouro público sem asfalto ou calçamento, sem muro ou sem calçada, 0,6% (zero virgula seis) por cento.
 
 e) alíquota de 0,3500% para imóveis com valor venal acima de R$ 1.500.000,00.
 
 III - para imóveis de uso misto residencial e comercial, residencial e industrial ou residencial e prestacional:
 
-III - para imóveis não edificados, assim considerados os definidos no § 2º do artigo 20 deste código:
+III - para imóveis não edificados, assim considerados os definidos no § 2° do artigo 21 deste código:
 
 a) alíquota de 0,1440% para imóveis com valor venal de até R$ 250.000,00;
 
-a) em via ou logradouro público com asfalto ou calçamento, com muro e com calçada, 3% (três) por cento;
-
 b) alíquota de 0,2400% para imóveis com valor venal de R$ 250.000,01 até R$ 500.000,00;
-
-b) em via ou logradouro público com asfalto ou calçamento, sem muro ou sem calçada, 5% (cinco) por cento;
 
 c) alíquota de 0,3000% para imóveis com valor venal de R$ 500.000,01 até R$ 1.000.000,00;
 
-c) em via ou logradouro público sem asfalto ou calçamento, com muro e com calçada, 1% (um) por cento;
-
 d) alíquota de 0,3600% para imóveis com valor venal de R$ 1.000.000,01 até R$ 1.500.000,00;
-
-d) em via ou logradouro público sem asfalto ou calçamento, sem muro ou sem calçada, 2% (dois) por cento.
 
 e) alíquota de 0,4200% para imóveis com valor venal acima de R$ 1.500.000,00.
 
@@ -400,17 +372,7 @@ g) alíquota de 0,9100% para imóveis com valor venal acima de R$ 3.000.000,00.
 
 VI - para as glebas, em conformidade com o inciso III do art. 12, aplicar-se-á a alíquota de 0,2400%.
 
-§ 2º A progressividade classifica-se em ordinária e extraordinária e será aplicada no exercício seguinte à notificação do contribuinte, pessoalmente por funcionário competente, ou por edital quando frustradas tentativas de localização do mesmo.
-
-I - a progressividade ordinária será aplicada aos imóveis não utilizados ou subutilizados, edificados ou não, constantes dos setores determinados em Lei específica.
-
-II - a progressividade extraordinária será aplicada aos imóveis não edificados, não utilizados ou subutilizados, que não estejam localizados nos setores discriminados não compreendidos pelo Plano Diretor Municipal Lei 5.318 /07.
-
 III - as progressividades deixarão de viger somente quando o imóvel estiver atendendo as exigências legais de parcelamento do solo urbano;
-
-IV – quando nele for construído muro ou gradil e calçada, estiver limpo e for dada destinação social à propriedade, como definida em Lei.
-
-§ 3º A progressividade no tempo partirá da alíquota a que estiver enquadrado o imóvel e não excederá a duas vezes o valor referente ao ano anterior, respeitada a alíquota máxima de quinze por cento.
 
 § 4º A progressividade terá duração máxima de 5 (cinco) anos.
 
@@ -433,10 +395,6 @@ Art. 14. O lançamento do imposto é anual e será feito em nome do proprietári
 § 5º Nos inventários ou arrolamentos o lançamento será feito em nome do espólio e, feita a partilha, será em nome dos sucessores, os quais têm 20 (vinte) dias de prazo para procederem às alterações cadastrais pertinentes junto ao Município.
 
 § 6º O lançamento do imposto de imóveis pertencentes à massa falida, empresas em liquidação, insolventes, será feito em seus nomes, entretanto, a notificação do lançamento será endereçada aos respectivos representantes legais, anotando-se seus nomes e endereços no cadastro.
-
-§ 7º Considera se regularmente efetuado o lançamento com a entrega da notificação a qualquer das pessoas e formas indicadas nos artigos 237 e 238, ou a seus prepostos.
-
-§ 8º Comprovada a impossibilidade de entrega da notificação, ou no caso de recusa de recebimento, pelo sujeito passivo ou preposto, esta será feita por edital.
 
 § 9º A notificação poderá ser individual ou coletiva.
 
@@ -465,12 +423,6 @@ Subseção II
 Da Reclamação contra lançamento
 
 Art. 16. A reclamação ou impugnação quanto ao lançamento do imposto seguirá a tramitação prevista no Livro Quatro desta Lei.
-
-Art. 16. A reclamação será feita, por escrito, pelo sujeito passivo ou seu representante legal, protocolada na Secretária da Fazenda, dirigida ao seu titular, dentro do prazo de 15 (quinze) dias, contados da notificação.
-
-§ 1º A reclamação apresentada dentro do prazo, terá efeito suspensivo, entretanto, sendo indeferida o contribuinte ficará sujeito à multa, juros e correção monetária.
-
-§ 2º Da decisão de primeira instância administrativa, proferida pelo Diretor do Departamento da Receita caberá recurso voluntário, no prazo de 10 (dez) dias contados da ciência, ao Conselho de Contribuintes, que proferirá decisão final.
 
 Seção VII
 
@@ -591,8 +543,6 @@ Art. 22. Pelo descumprimento de obrigação principal e acessória o contribuint
 I - por faltas relativas ao recolhimento do imposto:
 
 a) aplica-se a multa prevista no art. 199, IV desta Lei.
-
-a) 10% (dez) por cento do valor do imposto, aos que recolherem, o imposto, após o vencimento, estabelecido no Calendário Fiscal;
 
 II - por faltas relacionadas à obrigação acessória:
 
@@ -898,33 +848,7 @@ Subseção II
 
 Pauta de Valores
 
-Art. 32. A base de cálculo do imposto nas transmissões administrativas será apurada através de Pauta de Valores Gerais Mínimos de Imóveis Urbanos e Rurais e de Direitos Reais sobre Imóveis, exceto os de garantia, ou através de avaliação específica.
-
-§ 1º A Pauta de Valores será elaborada por uma Comissão de Avaliação designada pelo Chefe do Poder Executivo, composta de 05 (cinco) servidores com conhecimento do mercado imobiliário, podendo a critério do Presidente da Comissão de Valores Imobiliários incorporar à comissão membros atuantes do mercado imobiliário deste município para um período de vigência máximo de 12 (doze) meses.
-
-§ 2º O Diretor da Receita será o presidente nato da Comissão de Avaliação.
-
-§ 3º Na elaboração da Pauta de Valores serão considerados os seguintes elementos:
-
-I - preço corrente das transações e das ofertas de vendas no mercado, apurados através de pesquisa em processo específico;
-
-II - custos unitário das construções existentes no imóvel;
-
-III - zona ou região em que se situe o imóvel;
-
-IV - fatores de valorização ou depreciação em razão das características do imóvel ou de sua localização, conforme for definido por Ato Normativo expedido pelo Secretário da Fazenda;
-
-V - características do imóvel;
-
-VI - estado de conservação;
-
-VII - equipamentos públicos;
-
-VIII - outros critérios técnicos, definidos em regulamento.
-
-§ 4º A Pauta de Valores será revista total ou parcialmente, sempre que ocorrer alterações substanciais, gerais ou localizadas, nos preços de mercado dos imóveis urbanos ou rurais, inclusive nas construções, independentemente de ter transcorrido o período previsto no caput deste artigo.
-
-§ 5º Quando a inflação semestral for superior a 5% (cinco por cento) a Pauta de Valores deverá ser atualizada com base em índice de correção monetária, legalmente permitido.
+§ 4º A Pauta de Valores será revista total ou parcialmente, sempre que ocorrer alterações substanciais, gerais ou localizadas, nos preços de mercado dos imóveis urbanos ou rurais, inclusive nas construções, independentemente de ter transcorrido o período previsto no §1º deste artigo.
 
 Art. 33. Se o imóvel estiver localizado na zona urbana ou de expansão urbana, o valor venal do imóvel não poderá ser inferior ao da Planta de Valores Genéricos de Imóveis do Município de Rio Verde, atualizada; sendo menor a avaliação deverá ser, obrigatoriamente, referendada pelo Secretário da Fazenda, sob pena de responsabilidade funcional do avaliador.
 
@@ -934,11 +858,7 @@ Subseção III
 
 Revisão da Base de Cálculo e Lançamento
 
-Art. 35. O contribuinte em caso específico, poderá pedir revisão da base de cálculo e lançamento do imposto, mediante impugnação, cujo processo terá a tramitação prevista nesta Lei.
-
-Seção VII
-
-Do Pagamento Do Imposto, Local, Forma E Prazos.
+Art. 35. O contribuinte em caso específico, poderá pedir revisão da base de cálculo e lançamento do imposto, mediante impugnação, cujo processo terá a tramitação prevista no Livro Quatro desta Lei.
 
 Art. 36. O pagamento do imposto será efetuado:
 
@@ -1036,21 +956,13 @@ Art. 50. As pessoas físicas e jurídicas que explorarem atividades imobiliária
 
 Parágrafo único. A falta de escrituração nos livros fiscais e controles instituídos em regulamento importa no enquadramento do contribuinte no caput deste artigo.
 
-Art. 51. As multas aplicadas terão as seguintes reduções:
-
-I - de 60% (sessenta por cento), se o pagamento for efetuado dentro de 15 (quinze) dias, contados da data da intimação do Auto de Infração ou da representação, desde que o contribuinte renuncie ao direito de defesa
-
-II - de 40% (quarenta por cento), se havendo impugnação, o pagamento se efetivar antes da decisão de segunda instância
-
-III - de 30% (trinta por cento), sendo julgado o recurso, o pagamento for efetuado antes de ajuizamento da Ação de Execução
-
 SEÇÃO XIII
 
 DAS DISPOSIÇÕES GERAIS
 
 Art. 52-A. O Secretário da Fazenda e o Procurador-Geral, no que couber, adotarão as providências administrativas necessárias a instrumentalizar a apuração do imposto de que trata este Capítulo.
 
-Art. 52. O Chefe do Poder Executivo, visando uma melhor e mais eficiente arrecadação do tributo, poderá celebrar convênios com órgãos e instituições públicas.
+Art. 52. O Chefe do Poder Executivo, visando uma melhor e mais eficiente arrecadação do tributo, poderá celebrar convênios com órgãos e instituições públicas e privadas.
 
 Art. 53. Fica o Chefe do Poder Executivo autorizado a regulamentar, no todo ou em parte, inclusive instituindo livros e formulários de escrituração e preenchimento obrigatório pelo contribuinte.
 
@@ -1922,8 +1834,6 @@ Impugnação da Estimativa
 
 Art. 74. O contribuinte estimado poderá impugnar o valor da estimativa a partir da data da publicação do Ato Normativo que a instituir, se geral, ou a partir da ciência da notificação se individual, sendo que a tramitação e os prazos serão os previstos no Livro Quatro desta Lei.
 
-Art. 74. O contribuinte estimado poderá impugnar o valor da estimativa no prazo de 15 (quinze) dias, contados da data de publicação do Ato Normativo que a instituir, se geral ou individual a partir da ciência da notificação correspondente.
-
 § 1º A impugnação não terá efeito suspensivo e mencionará obrigatoriamente o valor que o interessado reputar justo, assim como os elementos para a sua aferição.
 
 § 2º Julgada procedente a reclamação, a diferença a maior do imposto recolhido, no decurso de prazo da decisão, será compensada nos recolhimentos futuros. Item IV Arbitramento
@@ -2257,10 +2167,6 @@ Art. 96. Os livros fiscais poderão ser impressos tipograficamente, com folhas n
 § 2º A impressão de livro fiscal através de recursos da informática dependerá de prévia autorização do Secretário da Fazenda, conforme estabelecer o regulamento.
 
 Art. 97. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos neles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram.
-
-Art. 97. Os livros fiscais e comerciais são de exibição obrigatória ao fisco, devendo ser conservados por quem deles fizer uso, durante o prazo de 05 (cinco) anos, contados do encerramento.
-
-Parágrafo único. Para os efeitos deste artigo, não tem aplicação quaisquer disposições legais excludentes ou limitativas dos direitos do fisco de examinar livros, arquivos, documentos, papéis e efeitos comerciais, ou fiscais dos prestadores de serviços, de acordo com o disposto no artigo 195 da Lei Federal 5172, de 25 de outubro, de 1966.
 
 § 1º Os comprovantes da escrituração comercial e fiscal relativos a fatos que repercutem em lançamentos contábeis de exercícios futuros serão conservados até que se opere a decadência do direito de a Fazenda Pública constituir os créditos tributários relativos a esses exercícios
 
@@ -3204,8 +3110,6 @@ IV - determinação da parcela do custo da obra, ou do fator de valorização pa
 
 § 3º A impugnação seguirá a tramitação prevista no Livro Quatro desta Lei, porém, não caberá recurso, salvo quanto ao rateio do valor entre os imóveis beneficiados, que poderá ser impetrado recurso voluntário, sem efeito suspensivo.
 
-§ 3º A impugnação será decidida em despacho fundamentado pelo Diretor do Departamento da Receita, não cabendo recurso ou pedido de reconsideração, salvo quanto ao rateio do valor entre os imóveis beneficiados, que poderá ser impetrado recurso voluntário para o Secretário da Fazenda, sem efeito suspensivo.
-
 Seção IV
 
 Do Custo da Obra
@@ -3238,29 +3142,7 @@ Do Lançamento e da Notificação
 
 Art. 160. O lançamento da contribuição de melhoria compete ao Superintendente Executivo da Receita Municipal, que administrará a sua cobrança, devendo a notificação de lançamento seguir as determinações previstas no art. 242 desta Lei.
 
-Art. 160. O lançamento da contribuição de melhoria compete ao Diretor do Departamento da Receita, que administrará a sua cobrança, inclusive quando for o caso, a inscrição em dívida ativa.
-
-Parágrafo único. A notificação de lançamento conterá:
-
-I - qualificação do contribuinte;
-
-II - descrição do imóvel beneficiado;
-
-III - narração—do—fato—imponível, ou obra—realizada;
-
-IV - valor da contribuição;
-
-V - prazo para impugnar o lançamento;
-
-VI - prazos, condições, descontos, número de parcelas e vencimento para pagamento;
-
-VII - local para pagamento.
-
 Art. 161. A impugnação ou recurso contra o lançamento da contribuição seguirá a tramitação prevista no Livro Quatro desta Lei.
-
-Art. 161. Contra o lançamento caberá impugnação à autoridade julgadora de primeira instância administrativa, no prazo de 10 (dez) dias, contados da data da notificação pessoal ou da publicação do edital correspondente.
-
-Parágrafo único. Da decisão de primeira instância caberá recurso para o Conselho de Contribuintes, a quem compete a decisão em segunda instancia, no prazo de 10 (dez) dias contados da intimação, sendo obrigatório recurso de ofício, quando o valor desconstituído for superior a R$100,00 (cem reais) corrigidos até a data de decisão.
 
 Art. 162. Julgada procedente a impugnação será revisto a lançamento e reaberto o prazo para pagamento do débito, sem acréscimo de penalidades.
 
@@ -3289,10 +3171,6 @@ Seção IX
 Das Penalidades
 
 Art. 164. Ao sujeito passivo aplica-se a multa prevista no art. 199. IV desta Lei.
-
-Art. 164. O sujeito passivo ficará sujeito à multa de: 10% (dez), 20% (vinte) e 30% (trinta) por cento, do valor do débito se antes do ajuizamento da cobrança, recolher o que for devido, conforme o recolhimento se efetive, respectivamente, até 30 (trinta), 60 (sessenta) e após 60 (sessenta) dias do prazo previsto para sua realização, sem prejuízo das demais penalidades previstas no art. 200 deste código, juros de mora e correção monetária.
-
-Parágrafo único. Aos débitos ajuizados além dos acréscimos do “caput” deste artigo, serão adicionadas as custas processuais.
 
 Seção X
 
@@ -3528,7 +3406,7 @@ Art. 190. Poderá ser concedido parcelamento de débitos fiscais provenientes de
 
 § 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados:
 
-§ 2º Os valores das parcelas serão atualizados até a data do vencimento e acrescidos de juros compensatórios de 1% (um) por cento ao mês, salvo se o parcelamento for de no máximo 04 (quatro) parcelas.
+§ 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei, e a partir de então serão aplicados juros compensatórios de 1% (um por cento) ao mês, caso o parcelamento seja superior a 4 (quatro) parcelas.
 
 I - em até 04 (quatro) parcelas, não haverá acréscimo;
 
@@ -3536,19 +3414,19 @@ II - acima de 4 (quatro) parcelas, correção pela taxa referencial do Sistema E
 
 III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e cinco centésimos por cento), por dia de atraso, até o limite de 20% (vinte por cento).
 
-§ 3º As reduções previstas no “caput” do artigo 102 serão de 40% (quarenta) por cento, quando o parcelamento for requerido dentro do prazo previsto para defesa e 30% (trinta) por cento se for depois, mas antes de ser ajuizado. Serão excluídos os benefícios do artigo 207 para os parcelamentos de multas provenientes de descumprimento de obrigações acessórias.
-
 § 4º O número de parcelas não será superior a 60 (sessenta).
 
 § 4º O número de parcelas não será superior a 120 (cento e vinte)
 
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
-§ 5º O não pagamento de duas ou mais parcelas consecutivas determina o vencimento antecipado das parcelas vincendas, neste caso deverá ser excluído os juros compensatórios e a atualização monetária, que compuseram os valores das parcelas vencidas por antecipação, relativas ao período entre a data da inscrição em dívida ativa e a de seus vencimentos.
+§ 5º O não pagamento de duas ou mais parcelas determina o vencimento antecipado das vincendas, devendo ser excluído os juros compensatórios sobre estas, voltando a incidir atualização monetária e juros moratórios desde a data do parcelamento.
 
 § 8º Ocorrendo o vencimento antecipado previsto no §5º deste artigo, o contribuinte perderá o benefício da redução da multa, ou se for o caso da espontaneidade, aplicando-se em ambos os casos o valor integral da multa que fora reduzida ou exonerada.
 
 § 9º A adesão ao parcelamento por parte do contribuinte, mediante termo próprio, implica de forma irrevogável e irretratável na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesas ou impugnações administrativas ou judiciais.
+
+§ 9º A adesão ao parcelamento por parte do contribuinte implica de forma irrevogável e irretratável, na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesas ou impugnações administrativas ou judiciais.
 
 § 10. O remanescente de crédito tributário de acordo de parcelamento inadimplido e de parcelas consideradas antecipadamente vencidas, nos termos do §5º deste artigo, deverá ser encaminhado para inscrição em dívida ativa ou cobrança judicial, conforme o caso.
 
@@ -3644,13 +3522,15 @@ Art. 199. O contribuinte que deixar de pagar o tributo, o preço público ou ren
 
 IV - multa de mora, calculada à taxa de 0,25% (vinte e cinco centésimos por cento), por dia de atraso; e
 
-IV - multas moratórias.
+IV - multa.
 
 V - juros de mora, calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), a partir do primeiro dia do mês subsequente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês de pagamento.
 
 § 4º A multa de que trata este artigo será calculada a partir do primeiro dia subsequente do vencimento, até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento).
 
-§ 4º O valor da multa de que trata este artigo, será limitado ao percentual de 10% (dez por cento), sendo calculado a partir do primeiro dia subsequente ao do vencimento do prazo previsto para o pagamento do débito e até o dia em que ocorrer o pagamento.
+§ 4º A multa de que trata este artigo será de 0,33% (trinta e três centésimos por cento) por dia de atraso, calculada a partir do primeiro dia subsequente do vencimento, até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento).
+
+§ 5º No caso de IPTU, quando o contribuinte efetuar o pagamento do imposto após o prazo de vencimento, terá uma redução de 50% no valor da multa prevista neste artigo, caso o recolhimento seja integral.
 
 Art. 199-A. Sobre as multas por descumprimento de obrigações acessórias aplicam- se os acréscimos legais previstos no artigo anterior, exceto a multa do inciso IV.
 
@@ -3718,17 +3598,13 @@ Art. 205. As multas serão cumulativas quando resultarem concomitantemente do n�
 
 Art. 206. A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento ou parcelamento do tributo devido e dos acréscimos previstos nesta Lei, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 
-Art. 206. O contribuinte que, antes de qualquer procedimento fiscal, fizer a denúncia espontânea da infração, acompanhada de confissão expressa do tributo devido, acrescido de juros de mora e correção monetária, fica dispensado da incidência de multa.
-
 § 1º O documento de arrecadação, quitado pelo órgão arrecadador, antes de qualquer ação fiscal, para recebimento do tributo, formaliza a denúncia espontânea, dispensando requerimento e formalização de processo.
 
 § 2º Não se considera espontânea a denúncia apresentada após a ciência do início de qualquer procedimento administrativo fiscal relacionado com a infração.
 
-§ 2º Não se considera espontânea a denúncia apresentada depois do início de qualquer procedimento fiscal ou administrativo, relacionado com a infração.
-
 Art. 207. Serão concedidas reduções no valor da multa por descumprimento de obrigação principal e acessória, observado o disposto no Art. 215, exceto da multa prevista no art. 199, IV, das seguintes formas:
 
-Art. 207. O valor da multa será reduzido de 40% (quarenta por cento) quando o contribuinte, conformando se com o procedimento fiscal, determinado em alto de infração efetuar o pagamento das importâncias exigidas, no prazo previsto para apresentação da defesa.
+Art. 207. Serão concedidas reduções no valor da multa por descumprimento de obrigação principal e acessória, exceto da multa prevista no Art. 199, IV, das seguintes formas:
 
 I - no prazo previsto para apresentar a impugnação:
 
@@ -3742,13 +3618,9 @@ a) 30% (trinta por cento) para pagamento integral ou compensação do débito;
 
 b) 20% (vinte por cento) para pagamento parcelado.
 
-§ 1º A redução prevista neste artigo será de 30% (trinta por cento) quando o infrator, conformando se com a decisão de primeira instancia efetuar o pagamento das quantias no prazo previsto para a interposição de recurso.
-
 § 2º Quando se tratar de multa por descumprimento de obrigação acessória, lançada de ofício, a redução será de 20% (vinte) por cento se o recolhimento for efetuado antes do julgamento de 1ª instância; se depois, mas antes do ajuizamento, a redução será de 10% (dez) por cento.
 
 § 3º No caso de reincidência o sujeito passivo perde o benefício da redução da multa prevista no caput.
-
-§ 3º No caso de reincidência o sujeito passivo perde o benefício da redução da multa prevista no caput e parágrafos primeiro e segundo.
 
 Art. 208. O pagamento da multa não exime o infrator da obrigação de reparar os danos resultantes da infração, nem do cumprimento das exigências regulamentares que a tiver determinado.
 
@@ -3789,8 +3661,6 @@ Subseção VI
 Reincidência e Circunstâncias Agravantes
 
 Art. 214. Considera-se reincidência o cometimento da mesma infração, pelo mesmo contribuinte, dentro do decurso de 12 (doze meses) entre a dala que passou em julgado, administrativamente, a decisão condenatória da infração anterior e a data da repetição
-
-Art. 214. Considera se reincidência o cometimento da mesma infração pelo mesmo contribuinte, dentro do decurso de 02 (dois) anos, entre a data que passou em julgado, administrativamente, a decisão condenatória da infração anterior e a data da repetição.
 
 Parágrafo único. A cada reincidência em infração da mesma natureza, a multa será acrescida de 30% (trinta) por cento.
 
@@ -3938,8 +3808,6 @@ DO PROCESSO ADMINISTRATIVO TRIBUTÁRIO
 
 Art. 232. Este título rege o processo administrativo de determinação e exigência dos créditos e penalidades tributárias do Município de Rio Verde - GO, e o de consulta sobre a aplicação da legislação tributária municipal.
 
-Art. 232. Este título regula a fase contraditória do procedimento administrativo de determinação e exigência do crédito fiscal do Município decorrente de impostos, taxas, contribuição de melhoria e consultas para esclarecimento de dúvidas ao entendimento e aplicação deste Código e da Legislação Tributária e supletiva, e da execução administrativa das respectivas decisões.
-
 Parágrafo único. No que couber, este título também será aplicado ao processo administrativo de determinação e exigência dos créditos provenientes das multas administrativas do município.
 
 Art. 233. Para os efeitos deste título, entende-se:
@@ -3962,8 +3830,6 @@ Parágrafo único. Os prazos só se iniciam ou vencem em dia de expediente norma
 
 Art. 235. A autoridade julgadora, atendendo a circunstância especial, poderá, em despacho fundamentado:
 
-I - acrescer de metade o prazo para impugnação da exigência;
-
 II - prorrogar pelo tempo necessário o prazo para realização de diligencia.
 
 Seção II
@@ -3972,27 +3838,17 @@ Da Intimação
 
 Art. 236. A ciência dos despachos e decisões dos órgãos preparadores e julgadores dar-se-á nas formas previstas no art. 237 desta Lei.
 
-Art. 236. A ciência dos despachos e decisões dos órgãos preparadores e julgadores dar se á por intimação pessoal.
-
-§ 1º Não sendo possível a intimação pessoal do contribuinte, poderá ser ela feita na pessoa de seu mandatário com poderes suficientes, ou preposto idôneo.
-
 § 2º Os despachos interlocutórios que não afetem a defesa do contribuinte independem de intimação.
 
 § 3º Quando, em um mesmo processo for interessado mais de um contribuinte, em relação a cada um deles serão atendidos os requisitos fixados nesta seção para as intimações.
 
 Art. 237. Far-se-á a intimação:
 
-Art. 237. A intimação far-se-á:
-
 I - pessoal, pelo autor do procedimento ou por agente do órgão preparador, na repartição ou fora dela, provada com a assinatura do sujeito passivo, seu mandatário ou preposto, ou, no caso de recusa, com certificação de quem o intimar.
 
-I - pela ciência direta ao contribuinte, seu mandatário ou preposto, provada com sua assinatura ou, no caso de recusa, certificada pelo funcionário competente, com duas testemunhas;
+I - pessoal, pelo autor do procedimento ou por agente do órgão preparador, na repartição ou fora dela, provada com a assinatura do contribuinte, seu mandatário ou preposto, sendo que, se houver recusa, o autor do procedimento cientificará por escrito tal fato, porem esta declaração não valerá como intimação.
 
 II - por via postal, telegráfica ou por qualquer outro meio ou via, com prova de recebimento no domicílio tributário do contribuinte.
-
-II - por carta registrada, com recibo de volta;
-
-III - por edital.
 
 IV - por meio eletrônico, com prova de recebimento, mediante:
 
@@ -4002,11 +3858,7 @@ b) registro em meio magnético ou equivalente utilizado pelo contribuinte, seu m
 
 § 1º Os meios de intimação previstos nos incisos do caput deste artigo não estão sujeitos a ordem de preferência, salvo previsão expressa em contrário.
 
-§ 1º A intimação atenderá sucessivamente ao previsto nos incisos deste artigo, na ordem da possibilidade de sua efetivação.
-
 § 2º Quando resultar improfícuo um dos meios previstos nos incisos do caput deste artigo, a intimação poderá ser feita por edital publicado:
-
-§ 2º Far-se-á a intimação por edital por publicação no órgão oficial do Município ou por qualquer jornal da imprensa local, no caso de encontrar se o contribuinte em lugar incerto e não sabido.
 
 I - no endereço da administração tributária na internet;
 
@@ -4036,13 +3888,7 @@ IV - 15 (quinze) dias após a publicação do edital, se este for o meio utiliza
 
 § 6º O endereço eletrônico será implementado com as informações apresentadas pelo contribuinte, seu mandatário ou preposto com poderes específicos, sendo as normas e condições de sua utilização e manutenção estabelecidas neste Código.
 
-Art. 238. Considera se feita à intimação:
-
-I - se direta, na data do respectivo "ciente";
-
-II - se por carta, na data do recibo de volta ou, se for omitida, 15 (quinze) dias após a data de entrega da carta à agencia postal;
-
-III - se por edital, 15 (quinze) dias após sua publicação.
+§ 6º O endereço eletrônico será implementado com expresso consentimento do contribuinte, seu mandatário ou preposto com poderes específicos, e a administração tributária informar lhes á as normas e condições de sua utilização e manutenção.
 
 Seção III
 
@@ -4066,8 +3912,6 @@ f) comprovação da ciência do contribuinte nos termos do inciso I do art. 237 
 
 II - a apreensão de mercadorias, documentos ou livros.
 
-a) o contribuinte depois de notificado terá que apresentar ao fisco as documentações solicitadas no prazo de 07 (sete dias).
-
 § 1º A conclusão da ação fiscal deverá ocorrer no prazo de 60 (sessenta) dias contados da ciência do início do procedimento fiscal ou da data da apreensão de mercadorias, documentos ou livros.
 
 § 2º A requerimento do fiscal tributário feito a seu superior hierárquico imediato, este através de despacho fundamentado, poderá prorrogar pelo tempo necessário o prazo para a conclusão da ação fiscal, devendo intimar o contribuinte deste ato.
@@ -4084,11 +3928,7 @@ a) o contribuinte depois de notificado terá que apresentar ao fisco as document
 
 Art. 240. A exigência do crédito tributário será formalizada em auto de infração ou notificação de lançamento, que poderá abranger mais de um tributo e ou penalidade, desde que os cálculos e fundamentações sejam demonstrados isoladamente.
 
-Art. 240. A exigência do crédito tributário será formalizada em auto de infração ou notificação de lançamento, que poderá abranger mais de um tributo, desde que os cálculos sejam demonstrados isoladamente.
-
 Parágrafo único. Quando mais de uma infração à legislação tributária decorrer do mesmo fato, e a comprovação do ilícito depender dos mesmos elementos de convicção, a exigência será formalizada em um só instrumento e alcançará todas as infrações e infratores.
-
-Parágrafo único. Quando ocorrer mais de uma infração à legislação de um tributo decorrer do mesmo fato, e a comprovação do ilícito depender dos mesmos elementos de convicção, a exigência será formalizada em um só instrumento e alcançará todas as infrações e infratores.
 
 Seção IV
 
@@ -4100,8 +3940,6 @@ I- a qualificação do autuado e, quando existir, o número de inscrição no Ca
 
 II - a atividade geradora da obrigação tributária e respectivo ramo de negócio;
 
-II - a atividade geradora do tributo, e respectivo ramo de negócio;
-
 III - o local, data e hora da lavratura;
 
 IV - a descrição do fato;
@@ -4111,10 +3949,6 @@ V - a disposição legal infringida e a penalidade aplicável;
 VI - a determinação da exigência e a intimação para cumpri-la ou impugná-la no prazo previsto;
 
 VII - nome, indicação do cargo ou função, número da matrícula e assinatura do autuante.
-
-VII - a assinatura do atuante e a indicação do seu cargo ou função, aposta sobre carimbo.
-
-Parágrafo único. O contribuinte poderá antes da lavratura do auto de infração, fazer o recolhimento do crédito tributário apurado, sob orientação fiscal, aplicando neste caso a redução de 80% (oitenta) da multa própria, prevista na alínea “b”, do inciso I, do art. 102.
 
 § 1º O autor do procedimento fiscal realizará a intimação pessoal do auto de infração, na forma prevista no inciso I do art. 237 desta Lei.
 
@@ -4128,13 +3962,9 @@ I - a qualificação do notificado e as características do imóvel, quando for 
 
 II - o valor do crédito tributário, o prazo para o recolhimento, condições e descontos, quando for o caso, e o prazo para impugnação;
 
-II - o valor do crédito tributário e o prazo para recolhimento ou impugnação;
-
 III - a disposição legal infringida se for o caso, e o valor da penalidade;
 
 IV - assinatura do chefe do órgão expedidor ou do servidor autorizado e a indicação do seu cargo ou função, e o número da matrícula;
-
-IV - a assinatura do chefe do órgão expedidor ou do servidor autorizado e a indicação do seu cargo ou função;
 
 V - a natureza e a origem do crédito;
 
@@ -4142,19 +3972,11 @@ VI - a narração do fato imponível ou obra realizada, nos casos de contribuiç
 
 § 1º Prescinde de assinatura a notificação de lançamento, emitida por processo mecanográfico, eletrônico ou informatizado.
 
-§ 2º A notificação do autuado sobre o auto de infração será feita na sua pessoa, ou na de seu representante legal, devidamente qualificado pelo autor do procedimento fiscal, ressalvado a hipótese do parágrafo seguinte.
-
-§ 3º A recusa verbal pelo autuado de assinar a notificação será obrigatoriamente declarada pelo autor da peça fiscal lavrada, encaminhando a ao órgão competente, que notificará o sujeito passivo, na forma prevista.
-
-§ 4º Configura se recusa de assinatura da notificação, a retirada ou ausência do contribuinte de seu domicílio fiscal, com a finalidade inequívoca de deixar de apor sua ciência nas peças fiscais lavradas.
-
 § 5º A notificação de lançamento será efetuada pelo departamento de arrecadação, por qualquer uma das formas previstas no Art. 237 desta Lei, salvo previsão em contrário.
 
 § 6º A remessa ao endereço do contribuinte, do carnê de pagamento do IPTU e do DUAM das taxas municipais é ato suficiente para a notificação do lançamento tributário.
 
 § 7º Nos casos de IPTU incidente sobre terreno sem cadastro de edificação, e não tendo a municipalidade outro endereço válido para que possa remeter o carnê de pagamento, as notificações e intimações serão efetuadas diretamente por edital, nos termos do §2º do Art. 237 desta Lei.
-
-Art. 243. A peça fiscal será encaminhada pelo emitente ao órgão arrecadador a que estiver jurisdicionado o contribuinte, no prazo máximo de 03 (três) dias, contados da data de sua emissão.
 
 Art. 244. O servidor que verificar a ocorrência de infração à legislação tributária do município e não for competente para formalizar a exigência, comunicará o fato em representação circunstanciada a seu chefe imediato que adotará as providências necessárias.
 
@@ -4167,10 +3989,6 @@ Do Contraditório
 Art. 246. A impugnação de exigência instaura a fase litigiosa do procedimento.
 
 Art. 247. A impugnação, que lerá efeito suspensivo, formalizada por escrito e instruída com os documentos em que se fundamentar, será apresentada ao órgão preparador do processo administrativo, no prazo de 30 dias, contados da data em que for feita a intimação da exigência.
-
-Art. 247. A impugnação, que terá efeito suspensivo, será apresentada pelo contribuinte, sob pena de perempção, no prazo de 10 (dez) dias da intimação da exigência.
-
-Parágrafo único. Ao contribuinte é facultada "vista" do processo no órgão preparador, dentro do prazo fixado neste artigo.
 
 § 1º Eventual petição, apresentada fora do prazo, não caracteriza impugnação, não instaura a fase litigiosa do procedimento, não suspende a exigibilidade do crédito tributário nem comporta julgamento de primeira instância, salvo se caracterizada ou suscitada a tempestividade, como preliminar.
 
@@ -4186,19 +4004,13 @@ II - No caso de cópia, seja emitida a taxa de expediente, cabendo ao contribuin
 
 Art. 248. A impugnação mencionará:
 
-Art. 248. A impugnação será formulada em petição escrita que indicará:
-
 I - a autoridade julgadora a quem é dirigida;
 
 II - a qualificação do impugnante e o número da Inscrição no Cadastro Fiscal do Município se houver;
 
 III - os motivos de fato e de direito em que se fundamenta os pontos de discordância e as razões e provas que possuir;
 
-III - os motivos de fato e de direito em que se fundamenta;
-
 IV - as diligências, ou perícias que o impugnante pretenda sejam efetuadas, expostos os motivos que as justifiquem com a formulação dos quesitos referentes aos exames desejados, assim como, no caso de perícia, o nome, o endereço e a qualificação profissional do seu perito.
-
-IV - as diligências que o impugnante pretende sejam efetuadas, expostos os motivos que as justifiquem.
 
 V - se a matéria impugnada foi submetida à apreciação judicial, devendo ser juntada cópia da petição.
 
@@ -4224,13 +4036,7 @@ c) destine-se a contrapor fatos ou razões posteriormente trazidas aos autos.
 
 § 8º Considerar-se-á não impugnada a matéria que não tenha sido expressamente contestada pelo impugnante.
 
-Art. 249. A impugnação será apresentada ao órgão de julgamento de 1ª instância, já instruída com os documentos em que se fundar.
-
-Parágrafo único. O servidor que receber a petição dará respectivo recibo ao apresentante.
-
 Art. 250. O órgão preparador ao receber a impugnação, deverá juntá-la ao processo, com os documentos que a acompanham, encaminhando-o ao autor do procedimento fiscal no prazo de 05 dias.
-
-Art. 250. O órgão arrecadador, ao receber a petição, deverá juntá-la ao processo, com os documentos que a acompanham, encaminhando o ao autor do procedimento, no prazo de 03 (três) dias.
 
 Art. 251. Admitir-se-á a devolução dos documentos anexados ao processo, mediante recibo, desde que fique cópia autenticada e a medida não prejudique a instrução.
 
@@ -4240,15 +4046,11 @@ Art. 252. Serão recusadas de pleno, sob pena de responsabilidade funcional, as 
 
 Art. 253. Recebido o processo, o autor do ato impugnado apresentará réplica às razões da impugnação, o encaminhando para julgamento no prazo de 15 (quinze) dias, sob pena de responsabilidade funcional.
 
-Art. 253. Recebido o processo, o autor do ato impugnado apresentará réplica às razões da impugnação, o encaminhado para julgamento no prazo de 05 (cinco) dias, sob pena de responsabilidade funcional.
-
 § 1º Sendo o funcionário do fisco o autor ou seu substituto designado, poderá, independentemente de determinação, realizar os exames e diligencias que julgar convenientes para esclarecimento do processo.
 
 § 2º Ocorrendo à apuração de fatos novos, revisão no lançamento ou juntada de documentos pelo fiscal replicante, o autuado será notificado do fato, reabrindo lhe novo prazo para se manifestar nos autos.
 
 Art. 254. Não sendo cumprida nem impugnada a exigência, o contribuinte será considerado revel, e o órgão preparador do processo lavrará o respectivo termo de revelia, e permanecerá com o processo pelo prazo de 30 dias para cobrança amigável.
-
-Art. 254. Decorrido o prazo para impugnação sem que o contribuinte a tenha feito, será ele considerado revel, lavrando se o respectivo termo e, prestada a informação sobre os antecedentes fiscais, será o processo encaminhado a julgamento, no prazo de 03 (três) dias.
 
 § 1º No caso de impugnação parcial, não cumprida a exigência relativa à parte não litigiosa do crédito, o órgão preparador, antes da remessa dos autos a julgamento, providenciará a formação de autos apartados para a imediata cobrança da parte não contestada, consignando essa circunstância no processo original.
 
@@ -4264,11 +4066,7 @@ Da Competência
 
 Art. 256. O preparo do processo será feito pelo órgão da Assessoria do Contencioso Administrativo Fiscal, competindo-lhe:
 
-Art. 256. O preparo do processo será feito pelo órgão encarregado do lançamento e administração do tributo, ou obrigação acessória, competindo lhe:
-
 I - determinar a intimação do contribuinte para dar cumprimento das exigências ou para apresentação de defesa nos casos previstos no art. 241 §3º;
-
-I - determinar a intimação para apresentação de defesa, no caso de recusa de assinatura declarada nas peças fiscais, ou ao cumprimento de exigências necessárias, que couber;
 
 II - determinar informação sobre os antecedentes fiscais do infrator;
 
@@ -4282,11 +4080,7 @@ Art. 257. O julgamento do processo compete:
 
 I - em primeira instância, o Superintendente Executivo da Receita.
 
-I - em 1ª (primeira) instância, o Diretor da Receita.
-
 II - em segunda instância, ao Conselho Administrativo de Recursos Fiscais, órgão colegiado e vinculado ao gabinete do prefeito, com atribuição de julgar recursos de oficio e voluntários de decisão de primeira instância.
-
-II - em 2ª (segunda) instância, Conselho de Contribuintes.
 
 Parágrafo único. No impedimento ou suspeição da autoridade referida no inciso í, será competente para o julgamento o Secretário Municipal da Fazenda ou a quem este designar.
 
@@ -4300,7 +4094,7 @@ Do Julgamento em Primeira Instância
 
 Art. 259-A. A autoridade julgadora de primeira instância determinará de ofício ou a requerimento do impugnante, a realização de diligências ou perícias, quando entendê-las necessárias, indeferindo as que considerar prescindíveis ou impraticáveis, fundamentando na decisão este indeferimento.
 
-Art. 259. O processo será julgado no prazo de 20 (vinte) dias, a partir da data da entrega no órgão incumbido do julgamento.
+Art. 259. O processo será julgado no prazo 30 (trinta) dias, a partir da data da entrega no órgão incumbido do julgamento. Podendo ser prorrogando conforme art. 235, II, nos casos em que solicitar diligências.
 
 § 1º Deferido o pedido de perícia, ou determinada de oficio sua realização, a autoridade designará servidor para, como perito do Município, a ela proceder e intimará o perito do sujeito passivo a realizar o exame requerido, cabendo a ambos apresentar os respectivos laudos em prazo que será fixado segundo o grau de complexidade dos trabalhos a serem executados, conforme previsão contida no art. 235, II.
 
@@ -4310,29 +4104,21 @@ Art. 259. O processo será julgado no prazo de 20 (vinte) dias, a partir da data
 
 Art. 260. Na decisão em que for julgada questão preliminar será também julgado o mérito, salvo quando incompatíveis, e dela constará o indeferimento fundamentado do pedido de diligência ou perícia, se for o caso.
 
-Art. 260. Na decisão em que for julgada questão preliminar, será julgado o mérito, salvo quando incompatíveis.
-
 Art. 261. Na apreciação da prova, a autoridade julgadora formará livremente sua convicção, podendo determinar as diligências que entenderem necessárias.
 
 Art. 262. A decisão conterá relatório resumido do processo, fundamentos legais, conclusão e ordem de intimação.
 
 Parágrafo único. O órgão encarregado pelo preparo do processo, dentro de 05 dias contados da decisão, intimará o contribuinte da decisão a ele favorável ou, sendo lhe desfavorável, o intimará para cumpri-la no prazo de 15 dias ou apresentar o recurso voluntário.
 
-Parágrafo único. O órgão encarregado pelo controle do processo, dentro de 05 (cinco) dias contados da decisão, quando for o caso, intimará o contribuinte a cumpri-la no prazo de 10 (dez) dias contados da ciência, ou o notificará no mesmo prazo, quando a decisão lhe for favorável, na forma dos artigos 236 e 237, desta Lei.
-
 Art. 263. As inexatidões materiais devidas a lapso manifesto e os erros de escrita ou de cálculo existentes na decisão poderão ser corrigidos de ofício ou a requerimento do contribuinte, pela própria autoridade julgadora, ou por quem a substituir, não prevalecendo para este efeito o disposto no artigo 265.
 
 Art. 264. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior ao fixado na Tabela XVII, que será corrigido anualmente através do índice oficial adotado pelo Município.
 
-Art. 264. A autoridade de Primeira Instância recorrerá de ofício, sempre que a decisão exonerar o contribuinte do pagamento de crédito tributário de valor superior a R$100,00 (cem reais) corrigidos até a data da decisão.
+Art. 264. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior ao fixado na Tabela XVII anexa, que será corrigido anualmente através do índice oficial adotado pelo Município.
 
 § 1º O recurso será interposto mediante declaração na própria decisão, que deverá ser protocolizada perante o órgão de segunda instância no prazo de 15 (quinze) dias.
 
-§1º O recurso será interposto mediante declaração na própria decisão.
-
 § 2º Não sendo interposto o recurso, o servidor que verificar o fato representará à autoridade julgadora de segunda instância, por intermédio de seu chefe imediato, no prazo improrrogável de 15 (quinze) dias, no sentido de que seja observada aquela formalidade.
-
-§ 2º Não sendo interposto o recurso, o servidor que verificar o fato representará a autoridade imediata, no sentido de que seja observada aquela formalidade.
 
 Art. 265. Da decisão de Primeira Instância não caberá pedido de reconsideração.
 
@@ -4344,25 +4130,15 @@ Do Recurso Voluntário
 
 Art. 266. Da decisão de primeira instância caberá recurso voluntário ao órgão de segunda instância dentro do praza de 15 (quinze) dias contados da ciência da decisão.
 
-Art. 266. Da decisão de Primeira Instância caberá recurso ao Conselho de Contribuintes dentro do prazo de 10 (dez) dias contados da ciência da intimação.
-
 § 1º Com o recurso somente poderá ser apresentada prova documental nos casos previstos no art. 248 §5º.
-
-§ 1º Com o recurso somente poderá ser apresentada prova documental quando contrária ou não produzida na Primeira Instância.
 
 § 2º O recurso poderá versar sobre parte da quantia exigida, desde que o recorrente pague ou parcele, no prazo recursal, a parte não litigiosa.
 
 § 3º Se, dentro do prazo legal, não for apresentada petição de recurso, será pelo órgão preparador lavrada certidão de trânsito em julgado.
 
-§ 3º Se, dentro do prazo legal, não for apresentada petição de recurso, será pelo órgão preparador lavrado o termo de perempção.
-
 § 4º O recurso, mesmo intempestivo, será encaminhado ao órgão de segunda instância, que julgará a admissibilidade recursal.
 
-§ 4º Os recursos em geral, mesmo os peremptos, serão encaminhados a Instância Superior que julgará a perempção.
-
 Art. 267. Apresentado o recurso, o órgão preparador encaminhará o processo, no prazo de 05 (cinco) dias, ao órgão de segunda instância.
-
-Art. 267. Apresentado o recurso, o processo será encaminhado pelo órgão preparador, no prazo de 03 (três) dias, para o Conselho de Contribuintes.
 
 **CAPÍTULO III**
 
@@ -4370,21 +4146,19 @@ Art. 267. Apresentado o recurso, o processo será encaminhado pelo órgão prepa
 
 Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos, permitida a recondução, sendo, 04 (quatro) servidores municipais efetivos, de notório conhecimento da legislação municipal representando o Município e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
 
-Art. 268. O Conselho de Contribuintes, é órgão de deliberação coletiva não remunerado encarregado de julgar em 2ª instância os procedimentos fiscais administrativos, será composta por câmaras de 07 (sete) membros efetivos e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos.
+Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes nomeados pelo prefeito e para um mandato de 02 (dois) anos, permitida uma recondução, sendo, 04 (quatro) representantes do Município, de notório conhecimento de legislação municipal e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
 
 I - Conselho Regional de Contabilidade (CRC-GO), Delegacia Regional de Rio Verde, Goiás;
+
+I - Conselho Regional de Contabilidade;
+
+II - Associação Comercial e Industrial de Rio Verde;
 
 II - Associação Comercial e Industrial de Rio Verde;
 
 III - Conselho Regional de Engenharia e Agronomia de Goiás (CREA-GO), Inspetoria de Rio Verde, Goiás.
 
-§ 1º A quantidade de câmaras será definida por ato do Prefeito, devendo em cada uma ter 04 (quatro) membros do Município, de notório conhecimento de legislação municipal, pela ordem: tributária; de posturas; de obras; sanitária e de meio ambiente; escolhidos pelo Secretário da Fazenda, e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
-
-I - Conselho Regional de Contabilidade;
-
-II – Associação Comercial e Industrial de Rio Verde.
-
-III - Sindicato Rural de Rio Verde;
+III - Ordem dos Advogados do Brasil, Subseção de Rio Verde GO;
 
 § 1º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
 
@@ -4400,9 +4174,9 @@ III - Sindicato Rural de Rio Verde;
 
 Art. 269. O Conselho Administrativo de Recursos Fiscais deverá ter obrigatoriamente como membros, pelo menos um titular e um suplente, representantes da Secretaria da Fazenda.
 
-Art. 269. A Presidência e Vice-Presidência do Conselho de Contribuintes e a Presidência de cada Câmara serão exercidas pelos representantes do Município, eleitos, respectivamente, em voto secreto entre os respectivos membros.
-
 § 1º O Conselho será presidido por um dos representantes da Secretaria da Fazenda, cabendo ao Prefeito indicar qual deles assumirá esse cargo.
+
+§ 1º O Conselho será sempre presidido por um dos representantes da Secretaria da Fazenda, cabendo ao prefeito indicar qual deles assumirá esse cargo.
 
 § 2º A vice-presidência do Conselho será exercida por um representante do município, eleito em voto secreto entre os demais membros.
 
@@ -4412,39 +4186,19 @@ Art. 270. Ao Presidente do Conselho de Contribuintes compete sua representação
 
 Art. 271. O Conselho será assistido por um procurador municipal, e um representante das fiscalizações de notório conhecimento da matéria discutida no processo, sem direito a voto e convocados pelo Presidente do Conselho, indicados respectivamente pelo Procurador Geral do Município e pelo Secretário da pasta envolvida no julgamento.
 
-Art. 271. As Câmaras serão assistidas por um Procurador Jurídico Municipal, para defender os interesses da Fazenda Pública Municipal, sem direito a voto; designado juntamente com os demais membros.
-
 Art. 272-A. O Conselho Administrativo de Recursos Fiscais somente poderá deliberar estando presente a maioria absoluta de seus membros.
 
-Art. 272. O conselho terá um Secretário Geral, designado pelo Prefeito entre funcionários do Município.
+Art. 272. O Conselho terá uma Secretaria Executiva, sendo o Secretário Geral designado pelo prefeito, dentre os funcionários do Município.
 
 Parágrafo único. Decisões do Conselho serão tomados por maioria dos votos dos presentes, cabendo ao Presidente o voto de qualidade, no caso de empate.
 
 Art. 273. As disposições relativas ao funcionamento, turmas de deliberação e demais normas pertinentes, ao desempenho das atribuições do Conselho Administrativo de Recursos Fiscais e das Câmaras porventura criadas, constarão do seu regimento interno a ser elaborado por seus membros e aprovado mediante decreto.
 
-Art. 273. As disposições relativas ao funcionamento, formas de deliberação e demais normas pertinentes, ao desempenho das atribuições do Conselho de Contribuintes, constarão do seu regimento interno a ser elaborado e aprovado por seus membros.
-
 Art. 274. O acórdão proferido pelo Conselho Administrativo de Recursos Fiscais, no que tiver sido objeto de recurso, substituirá a decisão proferida.
 
 Art. 274. O Acórdão proferido pelo Conselho de Contribuintes, no que tiver sido objeto de recurso, substituirá a decisão proferida.
 
-Art. 275. Caberá pedido de reconsideração, com efeito, suspensivo das decisões proferidas pelo Conselho de Contribuintes, quando apresentado dentro do prazo de 10 (dez) dias, contados da intimação, desde que:
-
-I - a decisão do Conselho não seja unânime;
-
-II - contrariar a Legislação Tributária;
-
-III - houver manifesta divergência entre a decisão do Conselho de Contribuintes e a jurisprudência do país;
-
-IV - verificar a ocorrência de prevaricação, concussão, corrupção, dolo fraude, simulação ou excesso de exação em prejuízo da parte vencida.
-
-§ 1º Não se conhecerá do pedido de reconsideração, nos casos em que:
-
-I - a decisão do Conselho tenha sido por unanimidade;
-
-II - o pedido não estiver fundado em nenhum dos itens deste artigo.
-
-§ 2º No julgamento do pedido de reconsideração comporá a Câmara Julgadora, além dos membros efetivos, mais dois suplentes, sendo um representante do Município e outro dos contribuintes.
+Art. 275. Não caberá pedido de reconsideração da decisão de Segunda Instância.
 
 Art. 275-A. Caberá pedido de revisão no prazo de 10 (dez) dias, com efeito suspensivo, ao Colegiado Especial do Conselho Administrativo de Recursos Fiscais, de suas decisões não unânimes, quando o crédito municipal em litígio for superior a R$ 20.000,00 (vinte mil reais), constante da Tabela XVII anexa a este Código, atualizado anualmente pelo índice oficial do município, desde que atenda pelo menos um dos seguintes requisitos:
 
@@ -4462,27 +4216,15 @@ III - ocorrer prevaricação, concussão, desídia, corrupção, dolo, fraude, s
 
 Art. 276. A ciência do acórdão far-se-á pela Secretaria Executiva do Conselho Administrativo de Recursos Fiscais na forma prevista no art. 236 e 237 desta Lei.
 
-Art. 276. A ciência do Acórdão far-se-á:
-
-I - pelo órgão preparador;
-
-II - pelo Conselho de Contribuintes, na forma do seu Regimento Interno, estando presente o interessado ou seu representante.
-
 **CAPÍTULO IV**
 
 **DA EQUIDADE**
 
 Art. 277. A decisão por equidade poderá ser proposta pelo Superintendente Executivo da Receita ao Secretário da Fazenda, a quem compete o julgamento e se restringirá à dispensa total ou parcial das penalidades pecuniárias não compreendidas pelos juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic.
 
-Art. 277. A decisão por equidade poderá ser proposta pelo Diretor Geral da Receita ao Secretário da Fazenda, a quem compete o julgamento e se restringirá à dispensa total ou parcial das penalidades pecuniárias não compreendidas como tais os juros e a correção monetária.
-
 § 1º A proposta de aplicação da equidade, que só será feita em casos especiais, deverá ser encaminhada ao Secretário da Fazenda acompanhada da sugestão do Superintendente Executivo da Receita e das informações sobre os antecedentes do contribuinte relativas à observância de suas obrigações fiscais.
 
-§ 1º A proposta de aplicação da equidade, que só será feita em casos especiais, deverá ser encaminhada ao Secretário da Fazenda acompanhada da sugestão do Diretor Geral da Receita e das informações sobre os antecedentes do contribuinte relativas à observância de suas obrigações fiscais.
-
 § 2º O benefício da equidade não será concedido nos casos de reincidência específica, sonegação dolosa, fraude e conluio.
-
-§ 3º Para fins do parágrafo anterior considera se reincidência a pratica da mesma infração dentro de um ano.
 
 § 4º O pedido de equidade é extensivo aos débitos ajuizados, em qualquer fase do processo de execução, conforme estabelecer o regulamento.
 
@@ -4492,15 +4234,9 @@ Art. 277. A decisão por equidade poderá ser proposta pelo Diretor Geral da Rec
 
 Art. 278. São definitivas as decisões:
 
-Art. 278. São definitivas:
-
 I - de primeira instância, não sujeitas ao recurso de ofício, esgotado o prazo para recurso voluntário sem que tenha sido interposto;
 
-I - as decisões finais de 1ª instância não sujeitam o recurso de ofício, esgotado o prazo para recurso voluntário;
-
 II - de segunda instância, vencido o prazo de intimação.
-
-II - as decisões finais de 2ª Instância, vencido o prazo da intimação.
 
 § 1º As decisões de 1ª Instância, na parte em que forem sujeitas o recurso de ofício, não se tornarão definitivas.
 
@@ -4511,8 +4247,6 @@ Art. 279. O cumprimento das decisões consistirá:
 I - se favorável à Fazenda Municipal:
 
 a) no pagamento da importância da condenação no prazo para cobrança amigável fixada no art. 254, aplicando-se no caso de descumprimento, o disposto no §2º do mesmo artigo.
-
-a) no pagamento, pelo contribuinte, da importância da condenação;
 
 b) na satisfação, pelo contribuinte, da obrigação acessória, se for o caso;
 
@@ -4628,11 +4362,9 @@ Art. 293. Consideradas as circunstancias especiais em que foi praticada a omiss�
 
 Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza, não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos aos juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic, salvo regra especial prevista nesta Lei.
 
-Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos a juros de mora de 1% (um) por cento ao mês, multa de mora, e atualização monetária com base em índice legalmente permitido.
+Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos a juros de mora de 1% (um) por cento ao mês, e atualização monetária com base em índice legalmente permitido.
 
 Art. 295. O Conselho Administrativo de Recursos Fiscais elaborará o seu regimento interno, no prazo de 30 (trinta) dias, contados da nomeação dos seus membros.
-
-Art. 295. O Conselho de Contribuintes elaborará e aprovará o seu regimento interno, no prazo de 20 (vinte) dias, contados da sua publicação.
 
 Art. 296. O recolhimento dos tributos e multas estabelecidos nesta Lei poderão ser realizados em instituições financeiras ou em estabelecimentos que as represente, em espécie ou cheque visado, em caixa eletrônico de autoatendimento, ou ainda, pela rede mundial de computadores (internet) ou diretamente na Secretaria Municipal da Fazenda, através de cartão de crédito ou cartão de débito, conforme definido em regulamento.
 
