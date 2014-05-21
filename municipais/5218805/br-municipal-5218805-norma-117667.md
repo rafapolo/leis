@@ -116,8 +116,6 @@ Art. 4º O Município de Rio Verde, ressalvadas as limitações de competência 
 
 Parágrafo único. Observado o disposto no do artigo 7°, da Lei nº. 5.172, de 25 de outubro de 1966, Código Tributário Nacional, o Município de Rio Verde, através da Secretaria da Fazenda, poderá na forma que dispuser Decreto do Executivo, celebrar convênios, entre o Município e, a União, os Estados, o Distrito Federal, outros Municípios e demais pessoas jurídicas de Direito Público e Privado, através de administrações direta e indireta municipal, estadual e federal, inclusive suas empresas, bem como ainda, praticar quaisquer outros atos necessários, objetivando viabilizar a cobrança de tributos municipais, tanto na esfera administrativa como judicial.
 
-Parágrafo único. Observado o disposto no do artigo 7°, da Lei nº. 5.172, de 25 de outubro de 1966, Código Tributário Nacional, o Município de Rio Verde, através da Secretaria da Fazenda, poderá na forma que dispuser Decreto do Executivo, celebrar convênios, entre o Município e, a União, os Estados, o Distrito Federal, outros Municípios e demais pessoas jurídicas de Direito Público através de administrações direta e indireta municipal, estadual e federal, inclusive suas empresas, bem como ainda, praticar quaisquer outros atos necessários, objetivando viabilizar a cobrança de tributos municipais, tanto na esfera administrativa como judicial.
-
 Art. 5º A competência tributária é indelegável, salvo atribuições das funções de arrecadar ou fiscalizar, ou executar Leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos da constituição.
 
 § 1º A atribuição compreende as garantias e os privilégios processuais que competem a pessoa jurídica de direito público que a conferir.
@@ -2288,23 +2286,15 @@ I - por faltas relacionadas com o recolhimento do Imposto:
 
 a) aplica-se a multa prevista no Art. 199, IV desta Lei, não cumulativa com as multas das alíneas subsequentes;
 
-a) 5% (cinco por cento), 10% (dez por cento) e 20% (vinte por cento) do valor do imposto aos que, antes de qualquer procedimento fiscal recolherem espontaneamente o imposto devido, conforme o recolhimento se realize, respectivamente, até 15 (quinze), 30 (trinta) e após 30 (trinta) dias do prazo previsto para sua realização, respectivamente;
+a) aplica se a multa prevista no Art. 199, IV desta Lei.
 
 b) 60% (sessenta por cento) do valor do imposto aos que, recolherem o tributo devido em decorrência de ação fiscal;
 
-b) 100% (cem por cento) do valor do imposto aos que, recolherem o tributo devido em decorrência de ação fiscal;
-
 c) 70% (setenta por cento) do valor do imposto aos que, em decorrência de ação fiscal, quando obrigados, deixarem de efetuar a retenção de tributo devido por terceiros;
-
-c) 100% (cem por cento) do valor do imposto aos que, em decorrência de ação fiscal, quando obrigados, deixarem de efetuar a retenção de tributo devido por terceiros;
 
 d) 80% (oitenta por cento) do valor do imposto aos que, em decorrência de ação fiscal, não recolherem no prazo regulamentar o imposto retido do prestador de serviços;
 
-d) 200% (duzentos por cento) do valor do imposto aos que, em decorrência de ação fiscal, não recolherem no prazo regulamentar o imposto retido do prestador de serviços;
-
 e) 100% (cem por cento) do valor do imposto devido quando, em decorrência de ação fiscal, se configurar adulteração, falsificação ou emissão de documento fiscal com declaração falsa quando a espécie ou preço do serviço ou pela prática de qualquer outro meio fraudulento.
-
-e) 300% (trezentos por cento) do valor do imposto devido quando, em decorrência de ação fiscal, se configurar adulteração, falsificação ou emissão de documento fiscal com declaração falsa quando a espécie ou preço do serviço ou pela prática de qualquer outro meio fraudulento.
 
 II - por faltas relacionadas com a inscrição e alterações cadastrais:
 
@@ -2356,19 +2346,11 @@ j) por recibo de profissional autônomo, sem inscrição municipal, que o usuár
 
 k) aos que deixarem de fazer a necessária comunicação ao órgão fiscal competente, dentro do prazo previsto, quando ocorrerem inutilização ou extravio de documentos fiscais, utilizados ou não, por documento;
 
-m) aos que deixarem de fazer a necessária comunicação ao órgão fiscal competente, dentro do prazo previsto, quando ocorrerem inutilização ou extravio de documentos fiscais, utilizados ou não, por documento;
-
 l) aos que emitirem nota fiscal com prazo de validade vencido, por nota;
-
-n) aos que emitirem nota fiscal com prazo de validade vencido, por nota;
 
 m) nos casos em que houver sido recolhido integralmente o Imposto correspondente ao período da declaração: multa equivalente a 20% (vinte por cento) do valor do Imposto devido, referente aos serviços não declarados ou declarados com dados inexatos ou incompletos, na conformidade do regulamento, observada a imposição mínima a ser definida na tabela XIV anexa a esta Lei, por declaração, aos que deixarem de apresentá-la, ou ainda que a apresentem, o façam com dados inexatos ou incompletos;
 
-o) nos casos em que houver sido recolhido integralmente o Imposto correspondente ao período da declaração: multa equivalente a 20% (vinte por cento) do valor do Imposto devido, referente aos serviços não declarados ou declarados com dados inexatos ou incompletos, na conformidade do regulamento, observada a imposição mínima a ser definida na tabela XIV anexa a esta Lei, por declaração, aos que deixarem de apresentá-la, ou ainda que a apresentem, o façam com dados inexatos ou incompletos;
-
 n) aos que sujeito à devolução de notas fiscais vencidas, não promoverem a necessária substituição, por bloco de nota.
-
-p) aos que sujeito à devolução de notas fiscais vencidas, não promoverem a necessária substituição, por bloco de nota.
 
 V - por faltas relacionadas com a ação fiscal:
 
@@ -2378,15 +2360,9 @@ b) aos que recusarem a exibição de livros ou documentos fiscais, desacatarem o
 
 VI - por faltas relacionadas às declarações de serviços prestados ou tomados:
 
-VI -  por falta relacionado à Declaração Mensal de Serviços - DMS:
-
 a) por deixar de apresentar/transmitir à repartição fazendária competente declarações de serviços, na forma e prazos previstos na legislação tributária municipal, por declaração;
 
-a) por deixar de apresentar/transmitir à repartição fazendária competente a Declaração Mensal de Serviços—DMS, na forma e prazos previstos na legislação tributária municipal, por declaração;
-
 b) por deixar de informar ou informar incorretamente, indevidamente ou de forma incompleta qualquer dado ou informação exigida nas declarações de serviços, por informação incorreta, indevida, incompleta ou omitida.
-
-b) por deixar de informar ou informar incorretamente, indevidamente ou de forma incompleta qualquer dado ou informação exigida na Declaração Mensal de Serviços—DMS, por informação incorreta, indevida, incompleta ou omitida.
 
 VII - os valores das infrações acima determinada são as constantes da tabela XIV, anexa a este código e serão reajustadas anualmente através do índice oficial adotado pelo Município.
 
@@ -2399,8 +2375,6 @@ II - 1% (um por cento) do valor total dos serviços, declarados pelo sujeito pas
 § 2º Aplica-se em dobro, a cada reincidência, o limite previsto no § 1º deste artigo.
 
 **CAPÍTULO III-A**
-
-CAPÍTULO III
 
 **DAS TAXAS, PREÇO PÚBLICO OU RENDAS**
 
@@ -3566,7 +3540,7 @@ III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e
 
 § 4º O número de parcelas não será superior a 60 (sessenta).
 
-§ 4º O número de parcelas será definido por ato do Secretário da Fazenda, nunca superior a 120 (cento e vinte) parcelas, que levará em conta:
+§ 4º O número de parcelas não será superior a 120 (cento e vinte)
 
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
@@ -4413,6 +4387,8 @@ II – Associação Comercial e Industrial de Rio Verde.
 III - Sindicato Rural de Rio Verde;
 
 § 1º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
+
+§ 2º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
 
 § 2º A instalação das câmaras ocorrerá de acordo com as necessidades do Município, podendo haver câmara temporária, para atender demanda provisória de maior número de processos, vedada a participação de um membro em mais de uma câmara, mesmo como suplente.
 
