@@ -12,7 +12,15 @@ Art. 1º As grades de vencimento base dos cargos públicos de Auxiliar em Gestã
 
 Parágrafo único. Ficam igualmente reajustados, na mesma oportunidade e no mesmo índice percentual deﬁnidos no _caput_, os valores nominais do vencimento base do cargo público de Analista em Gestão Socioeducativa, de que trata a [Lei Complementar nº 225, de 14 de dezembro de 2012](https://legis.alepe.pe.gov.br/?lc2252012), nos termos do Anexo II.
 
+Art. 1º-A Os valores nominais de vencimento base dos cargos de que trata o art. 1º ficam reajustados, a partir de 1º de setembro de 2015, com a aplicação linear do índice de 6,19% (seis vírgula dezenove por cento).
+
+Parágrafo único. Ficam igualmente reajustados, na mesma oportunidade e no mesmo índice percentual definidos no _caput_, os valores nominais do vencimento base do cargo público de Analista em Gestão Socioeducativa, de que trata a [Lei Complementar nº 225, de 14 de dezembro de 2012](https://legis.alepe.pe.gov.br/?lc2252012).
+
+Art. 1º-B A partir da entrada em vigor desta Lei Complementar, a gratificação de risco de vida instituída nos termos do art. 14 da [Lei nº 11.216, de 20 de junho de 1995](https://legis.alepe.pe.gov.br/?lo112161995), com a redação dada pela [Lei nº 12.244, de 28 de junho de 2002](https://legis.alepe.pe.gov.br/?lo122442002), fica convertida em Parcela Autônoma de Vantagem Pessoal – PAVP, pelos valores nominais efetivamente percebidos no mês de maio de 2014.
+
 § 1º [redação anterior não preservada na fonte]
+
+§ 2º Aos servidores referidos no art. 1º, que venham eventualmente a ser alcançados, no curso do período mencionado no § 1º, pelos efeitos jurídicos da aposentadoria compulsória, fica assegurada a agregação da referida PAVP aos respectivos proventos de aposentação, independentemente do tempo de contribuição.
 
 Art. 2º A partir de 1º de junho de 2014, ﬁcam instituídas grades de vencimento base para os cargos públicos de que trata o _caput_ do art. 1º, com carga horária de 8 (oito) horas diárias ou 40 (quarenta) horas semanais e valores nominais de vencimento base correspondentes, nos termos do Anexo III.
 
