@@ -5276,7 +5276,7 @@ Art. 242. O princípio do art. 206, IV, não se aplica às instituições educac
 
 Art. 243. As propriedades rurais e urbanas de qualquer região do País onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo na forma da lei serão expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei. [__](http://www2.camara.leg.br/legin/fed/emecon/2014/emendaconstitucional-81-5-junho-2014-778863-publicacaooriginal-144327-pl.html)
 
 Art. 244. A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo atualmente existentes a fim de garantir acesso adequado às pessoas portadoras de deficiência, conforme o disposto no art. 227, § 2º.
 
