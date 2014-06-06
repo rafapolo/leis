@@ -324,6 +324,8 @@ Parágrafo único. No caso de utilização de veículos de aluguel e congêneres
 
 **DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
 
+Art. 35. (REVOGADO)
+
 Art. 36. Aplicam-se ao cargo de provimento efetivo da carreira de Regulação e Fiscalização de Serviços Públicos Delegados e aos seus ocupantes as disposições da [Lei nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/?lo61231968) – Estatuto dos Funcionários Públicos do Estado de Pernambuco.
 
 Art. 37. Compete à ARPE, após deliberação da Câmara de Política de Pessoal – CPP, autorizar realização de concurso para ingresso na carreira de que trata a presente Lei Complementar, fixando o quantitativo de vagas a serem preenchidas em cada certame.
