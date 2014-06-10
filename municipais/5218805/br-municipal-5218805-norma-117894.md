@@ -104,11 +104,7 @@ PAULO FARIA DO VALE
 
 Prefeito de Rio Verde
 
-ANEXO I
-
 [https://legisla.casacivil.go.gov.br/api/v1/arquivos/19137](https://legisla.casacivil.go.gov.br/api/v1/arquivos/19137)
-
-ANEXO I
 
 [https://legisla.casacivil.go.gov.br/api/v1/arquivos/19138](https://legisla.casacivil.go.gov.br/api/v1/arquivos/19138)
 
