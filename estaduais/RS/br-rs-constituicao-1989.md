@@ -1179,6 +1179,7 @@ complementar, observado o seguinte:
 
 Art. 46. Os integrantes da Brigada Militar e do Corpo
 de Bombeiros Militar são servidores públicos militares do Estado regidos por
+estatutos próprios, estabelecidos em lei complementar, observado o seguinte:
 
 jornada de quarenta horas semanais, bem como do trabalho noturno, e outras vantagens que a lei determinar;
 
@@ -1221,6 +1222,7 @@ a inconstitucionalidade do dispositivo na
 ADI n.º 5260/STF, DJE de 29/10/18)
 
 entre os integrantes da Brigada Militar, do Corpo de Bombeiros Militar e da
+Polícia Civil. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 5260/STF, DJE de 29/10/18)
 
 Art. 47. Aplicam-se aos servidores públicos militares
 do Estado as normas pertinentes da Constituição Federal e as gerais que a
@@ -1333,10 +1335,10 @@ Estado, arrecadação e distribuição das rendas;
 III - normas gerais
 sobre a alienação, cessão, permuta, arrendamento ou aquisição de bens públicos;
 
-IV - fixação e
 modificação do efetivo da Brigada Militar;
 
 IV - fixação e modificação do efetivo da Brigada Militar e do
+Corpo de Bombeiros Militar;
 
 V - dívida pública
 estadual e meios de solvê-la;
@@ -1725,10 +1727,10 @@ complementares serão aprovadas pela maioria absoluta dos Deputados.
 Art. 60. São de
 iniciativa privativa do Governador do Estado as leis que:
 
-I - fixem ou modifiquem os efetivos da Brigada
 Militar;
 
 I - fixem ou modifiquem os efetivos da Brigada Militar
+e do Corpo de Bombeiros Militar;
 
 II - disponham sobre:
 
@@ -2145,6 +2147,7 @@ superiores para as respectivas funções;
 XIII - exercer
 o comando supremo da Brigada Militar e do Corpo de Bombeiros Militar,
 prover-lhe os postos e nomear os oficiais superiores para as respectivas
+funções;
 
 Procurador-Geral de Justiça, na forma prevista nesta Constituição;
 
@@ -2792,6 +2795,7 @@ inconstitucionalidade do dispositivo na ADI n.º 4360/STF, DJE de 08/01/24)
 
 § 2.º A escolha dos Juízes militares será feita
 dentre coronéis da ativa pertencentes ao Quadro de Oficiais da Brigada Militar
+ou do Corpo de Bombeiros Militar.
 
 serão escolhidos dentre membros do Ministério Público, advogados de notório
 saber jurídico e ilibada conduta, com mais de dez anos de efetiva atividade
@@ -3211,12 +3215,11 @@ Brigada Militar;
 II -
 Polícia Civil;
 
-III - Instituto-Geral de Perícias. (Declarada a inconstitucionalidade da Emenda Constitucional n.º 19, de 16/07/97 na ADI n.º 2827/STF, DJE de 14/11/14)
-
 III - Coordenadoria-Geral de Perícias; (Redação retornou seus efeitos, nos termos da decisão na ADI n.º
 2827/STF, DJE de 14/11/14)
 
 IV - Corpo de
+Bombeiros Militar.
 
 V - Polícia Penal. (Incluído
 pela Emenda Constitucional n.º 82, de 10/08/22 )
@@ -3251,6 +3254,7 @@ policial civil ou militar, o bombeiro militar, e os integrantes dos quadros dos
 servidores penitenciários e do Instituto-Geral de Perícias, quando feridos em
 serviço, terão direito ao custeio integral, pelo Estado, das despesas médicas,
 hospitalares e de reabilitação para o exercício de atividades que lhes garantam
+a subsistência.
 
 único. Lei Complementar disporá sobre a
 promoção extraordinária do servidor integrante dos quadros da Polícia Civil, do
@@ -3283,8 +3287,6 @@ atividades de defesa civil.
 
 Seção II
 
-Da Brigada Militar
-
 Da
 Brigada Militar e do Corpo de Bombeiros Militar
 
@@ -3304,7 +3306,6 @@ Comandante-Geral, oficial da ativa do quadro da Polícia Militar, do último
 posto da carreira, de livre escolha, nomeação e exoneração pelo Governador do
 Estado, incumbem a polícia ostensiva, a preservação da ordem pública e a
 
-Art. 130. À Brigada Militar, através do Corpo de
 Bombeiros, que a integra, competem a prevenção e combate de incêndios, as
 buscas e salvamento, e a execução de atividades de defesa civil.
 
@@ -3313,21 +3314,19 @@ Corpo de Bombeiros Militar, dirigido pelo(a) Comandante-Geral, oficial(a) da
 ativa do quadro de Bombeiro Militar, do último posto da carreira, de livre
 escolha, nomeação e exoneração pelo(a) Governador(a) do Estado, competem a
 prevenção e o combate de incêndios, as buscas e salvamentos, as ações de defesa
+civil e a polícia judiciária militar, na forma definida em lei complementar.
 
 Parágrafo único. São autoridades bombeiros militares
 o(a) Comandante-Geral do Corpo de Bombeiros Militar, os(as) oficiais(las) e as
 praças em comando de fração destacada. (Redação dada
 pela Emenda Constitucional n.º 67, de 17/06/14 )
 
-Art. 131. A organização, efetivo, material bélico,
 garantias, convocação e mobilização da Brigada Militar serão regulados em lei,
 observada a legislação federal.
 
-§ 1.º A seleção, o preparo, o aperfeiçoamento, o
 treinamento e a especialização dos integrantes da Brigada Militar são de
 competência da Corporação.
 
-§ 2.º Incumbe à Corporação coordenar e executar
 projetos de estudos e pesquisas para o desenvolvimento da segurança pública, na
 área que lhe é afeta.
 
@@ -3343,6 +3342,7 @@ Bombeiros Militar são de competência das Corporações.
 
 § 2.º Incumbe às Corporações militares coordenar e
 executar projetos de estudos e pesquisas para o desenvolvimento da segurança
+pública na área que lhes for afeta.
 
 Art. 132. Os serviços de
 trânsito de competência do Estado serão realizados pela Brigada Militar.
@@ -7347,11 +7347,13 @@ cabos e soldados, a exemplo do previsto para as demais patentes da Corporação.
 Art. 57 - A. O Corpo de Bombeiros Militar, previsto nos
 arts. 46, 52, 60, 82, 104, 124, 127, 130 e 131 da Constituição do Estado do Rio
 Grande do Sul, fica constituído mediante o desmembramento do Corpo de Bombeiros
+Militar da Brigada Militar, na forma da lei complementar.
 
 § 1.º A forma e
 os prazos do desmembramento patrimonial, financeiro e orçamentário do Corpo de
 Bombeiros Militar da Brigada Militar serão definidos em lei, a qual
 estabelecerá cronograma para o término do processo com data limite de 2 de
+julho de 2016.
 
 § 2.º Em até
 120 (cento e vinte) dias, o Governador do Estado encaminhará à Assembleia
@@ -7360,6 +7362,7 @@ fixação de efetivo, forma de opção e os requisitos para que os(as)
 oficiais(las) e as praças da Brigada Militar passem a integrar o Corpo de
 Bombeiros Militar e demais regulamentos do Corpo de Bombeiros Militar,
 aplicando-se a esta Corporação a legislação vigente para a Brigada Militar até
+a publicação da nova legislação.
 
 § 3.º O prazo
 para que os(as) Oficiais(las) do Quadro de Oficiais de Estado Maior (QOEM)
@@ -7369,10 +7372,12 @@ QPM-2, as Praças da Qualificação Policial Militar 1 (QPM-1) possuidores(as) d
 curso de mergulho ou cinófilo, reconhecidos pelo Corpo de Bombeiros Militar e
 os atuais alunos(as)-oficiais(las) optem por integrar o Corpo de Bombeiros
 Militar será de até 90 (noventa) dias após publicação da legislação
+complementar que trate do assunto.
 
 § 4.º Fica
 assegurado o número de vagas necessárias para absorver todos(as) os(as)
 optantes por integrarem os Quadros do Corpo de Bombeiros Militar do Estado do
+Rio Grande do Sul.
 
 § 5.º Enquanto
 não forem elaboradas as leis de organização básica e de fixação de efetivo do
@@ -7380,6 +7385,7 @@ Corpo de Bombeiros Militar e demais leis que regulamentem as atividades da
 Corporação, o Corpo de Bombeiros Militar manterá a estrutura e o efetivo das
 unidades e frações de bombeiros previstos até a data da promulgação desta
 Emenda Constitucional, valendo-se das estruturas de saúde e de assistência
+social da Brigada Militar e demais serviços assegurados pelas leis em vigor.
 
 Art. 58.
 Aplicam-se aos servidores militares integrantes dos quadros de
@@ -7396,7 +7402,6 @@ a vantagem pecuniária prevista no art. 114, § 2.º e
 incisos, da Lei n.º 7.138, de
 30-01-78.
 
-Art. 60. No prazo de
 cento e vinte dias da promulgação da Constituição, a lei criará na Brigada
 Militar quadro de servidores civis. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 179/STF, DJE
