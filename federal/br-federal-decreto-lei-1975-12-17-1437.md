@@ -10,6 +10,8 @@ Art. 1º (Revogado)
 
 Art. 2º (Revogado)
 
+Art. 3º (Revogado)
+
 Art. 4º Não se considera compreendido pelo acréscimo a que se refere a parte final do artigo 4º do Decreto-Lei nº 1.133, de 16 de novembro de 1970, o imposto sobre produtos industrializados pago pelo importador ou dele exigível por ocasião do desembaraço aduaneiro.
 
 Art. 5º Fica acrescentado ao artigo 3º do Decreto-Lei nº 1.133, de 1970, o seguinte parágrafo:
@@ -27,6 +29,8 @@ b) projetos e atividades de interesse ou a cargo da Secretaria da Receita Federa
 Art. 6º\-A. A gratificação de presença a que se refere a alínea “a” do parágrafo único do art. 6º desta Lei também será devida aos conselheiros representantes dos contribuintes do Conselho Administrativo de Recursos Fiscais (Carf) nas seguintes hipóteses:
 
 I – impedimento, em razão de caso fortuito ou de força maior, de comparecer à reunião de julgamento, devidamente comprovado e homologado pelo Carf;
+
+Art. 7º (Revogado)
 
 Art. 8º Constituirão, também, recursos do FUNDAF:
 

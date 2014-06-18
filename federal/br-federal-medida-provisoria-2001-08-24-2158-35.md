@@ -768,7 +768,7 @@ Art. 79. Equiparam-se a estabelecimento industrial os estabelecimentos, atacadis
 
 Art. 80. A Secretaria da Receita Federal poderá:
 
-I - [redação anterior não preservada na fonte]
+I - estabelecer requisitos e condições para a atuação de pessoa jurídica importadora ou exportadora por conta e ordem de terceiro; e
 
 II - exigir prestação de garantia como condição para a entrega de mercadorias, quando o valor das importações for incompatível com o capital social ou o patrimônio líquido do importador ou do adquirente.
 
@@ -781,6 +781,8 @@ Art. 81-A. No caso de exportação por conta e ordem, considera-se, para efeitos
 § 2º Considera-se data de exportação a data de apresentação da declaração de exportação pela pessoa jurídica exportadora por conta e ordem.
 
 § 3º A pessoa jurídica exportadora e o produtor ou revendedor contratante da exportação por conta e ordem são solidariamente responsáveis pelos tributos devidos e pelas penalidades aplicáveis caso não seja observado o prazo estabelecido no § 1º.
+
+§ 4º Não se considera exportação por conta e ordem de terceiro a operação de venda de mercadorias para pessoa jurídica exportadora.
 
 Art. 82. Fica acrescentada ao § 1º do art. 29 da Lei nº 8.981, de 20 de janeiro de 1995, a alínea "d", com a seguinte redação:
 

@@ -12,7 +12,7 @@ Art. 1º [redação anterior não preservada na fonte]
 
 § 2º Na hipótese de expedição de laudo constitutivo após a data referida no § 1º, a fruição do benefício dar-se-á a partir do ano-calendário da expedição do laudo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O prazo de fruição do benefício fiscal será de 10 (dez) anos, contado a partir do ano-calendário de início de sua fruição.
 
 § 3º-A. No caso de projeto de que trata o § 1º-A que já esteja sendo utilizado para o benefício fiscal nos termos do caput, o prazo de fruição passa a ser de 10 (dez) anos contado a partir da data de publicação da Medida Provisória nº 540, de 2 de agosto de 2011.
 
