@@ -976,6 +976,8 @@ II - roubos ou outras espécies de violência física nas atividades profissiona
 
 § 3º Serão descontados ou compensados do adicional outros da mesma natureza eventualmente já concedidos ao vigilante por meio de acordo coletivo.
 
+§ 4º São também consideradas perigosas as atividades de trabalhador em motocicleta.
+
 Art. 194. O direito do empregado ao adicional de insalubridade ou de periculosidade cessará com a eliminação do risco à sua saúde ou integridade física, nos termos desta Seção e das normas expedidas pelo Ministério do Trabalho.
 
 Art. 195. A caracterização e a classificação da insalubridade e da periculosidade, segundo as normas do Ministério do Trabalho, far-se-ão através de perícia a cargo de Médico do Trabalho ou Engenheiro do Trabalho, registrados no Ministério do Trabalho.
