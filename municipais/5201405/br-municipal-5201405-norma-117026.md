@@ -22,7 +22,11 @@ Art. 1° - Fica instituído o Adicional de Produtividade para os ocupantes do Ca
 
 §4º. O adicional de produtividade de que trata este artigo incorpora-se ao vencimento do servidor que faça jus, de forma permanente,  para todos os efeitos legais, integrando, inclusive, os proventos de inatividade, incidindo a contribuição previdenciária mensal na medida da pontuação atingida.
 
+.
+
 §5º. Será recolhida a contribuição previdenciária sobre o adicional de produtividade de que trata este artigo, para que o servidor faça jus à incorporação.
+
+.
 
 Art. 2º – Serão proporcionalmente glosados os pontos obtidos pela lavratura de Auto de Infração julgado improcedente, no todo ou em parte, ou nulo, em última instância administrativa.
 
