@@ -5404,7 +5404,6 @@ Art. 213. As escolas públicas estaduais contarão com
 conselhos escolares, constituídos pela direção da escola e representantes dos
 segmentos da comunidade escolar, na forma da lei.
 
-§ 1.º Os diretores das escolas públicas estaduais
 serão escolhidos, mediante eleição direta e uninominal, pela comunidade
 escolar, na forma da lei. (Declarada a inconstitucionalidade do
 dispositivo na ADI n.º 578/STF, DJE de 18/05/01)
@@ -5412,7 +5411,6 @@ dispositivo na ADI n.º 578/STF, DJE de 18/05/01)
 § 2.º Os estabelecimento públicos de ensino estarão
 à disposição da comunidade, através de programações organizadas em comum.
 
-Art. 214. O Poder Público garantirá educação especial
 aos deficientes, em qualquer idade, bem como aos superdotados, nas modalidades
 que se lhes adequarem.
 
@@ -5422,14 +5420,13 @@ como às pessoas com altas habilidades, nas modalidades que se lhes adequarem. (
 dada pela Emenda Constitucional n.º 68, de
 24/06/14 )
 
-§ 1.º É assegurada a implementação de programas
 governamentais para a formação, qualificação e ocupação dos deficientes e
 superdotados.
 
 § 1.º É assegurada a
 implementação de programas governamentais para a formação, qualificação e
+ocupação dos sujeitos a que se refere o “caput” deste artigo.
 
-§ 2.º O Poder Público poderá complementar o
 atendimento aos deficientes e aos superdotados, através de convênios com
 entidades que preencham os requisitos do art. 213 da Constituição Federal.
 
@@ -5437,7 +5434,7 @@ entidades que preencham os requisitos do art. 213 da Constituição Federal.
 complementará o atendimento educacional através de convênios com entidades
 mantenedoras de escolas que ofertem educação básica na modalidade educação
 especial, com igualdade da oferta educacional especial, observado o disposto no
-art. 213 [redação anterior não preservada na fonte]
+art. 213 da Constituição Federal.
 
 § 3.º O órgão encarregado do atendimento ao
 excepcional regulará e organizará o trabalho das oficinas protegidas para
@@ -5448,6 +5445,7 @@ mercado de trabalho.
 constar, na lei orçamentária anual, os recursos financeiros para apoiar as
 entidades mantenedoras na consecução dos objetivos a que se refere o § 2.º
 deste artigo, inclusive para a cobertura de despesas de custeio parametrizadas
+pelo número de alunos matriculados.
 
 Art. 215.
 O Poder Público garantirá, com recursos específicos que não os
