@@ -3768,13 +3768,27 @@ Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
 
 Parágrafo único. A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
 
+Descaminho
+
 Art. 334. Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria:
 
-§ 1º [redação anterior não preservada na fonte]
+Pena - reclusão, de 1 (um) a 4 (quatro) anos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º Incorre na mesma pena quem:
+
+I - pratica navegação de cabotagem, fora dos casos permitidos em lei;
+
+II - pratica fato assimilado, em lei especial, a descaminho;
+
+III - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira que introduziu clandestinamente no País ou importou fraudulentamente ou que sabe ser produto de introdução clandestina no território nacional ou de importação fraudulenta por parte de outrem;
+
+IV - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira, desacompanhada de documentação legal ou acompanhada de documentos que sabe serem falsos.
+
+§ 2º Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
 
 § 3º A pena aplica-se em dobro se o crime de descaminho é praticado em transporte aéreo, marítimo ou fluvial.
+
+Contrabando
 
 Art. 334-A. Importar ou exportar mercadoria proibida:
 
@@ -3793,6 +3807,8 @@ IV - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza
 V - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira.
 
 § 2º Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
+
+§ 3º A pena aplica-se em dobro se o crime de contrabando é praticado em transporte aéreo, marítimo ou fluvial.
 
 Impedimento, perturbação ou fraude de concorrência
 
