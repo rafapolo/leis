@@ -394,6 +394,8 @@ LXVII - exercer outras atribuições compatíveis e necessárias ao desempenho d
 
 .
 
+§ 2º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 2º - Resolução do Procurador-Geral de Justiça disciplinará o pagamento da indenização decorrente da designação prevista no inciso XLIV do caput deste artigo."
@@ -651,6 +653,8 @@ XXIII - exercer outras atribuições previstas em lei ou no regimento interno.
 § 4º - Na indicação para promoção ou remoção voluntária por merecimento, os votos serão fundamentados, atendidos os critérios estabelecidos no art. 177.
 
 § 5º - Das decisões referentes aos incisos VI, VII e VIII do caput, caberá recurso à Câmara de Procuradores de Justiça no prazo de dez dias úteis contados da publicação do ato no órgão oficial.
+
+§ 6º - (Revogado)
 
 Dispositivo revogado:
 
@@ -975,6 +979,8 @@ I - Promotoria de Justiça com atuação perante o Juízo da Fazenda Pública;
 II - Promotoria de Justiça com atuação perante o Juízo de Família;
 
 III - Promotoria de Justiça com atuação perante o Juízo Empresarial;
+
+;
 
 IV - Promotoria de Justiça com atuação perante o Juízo de Sucessões;
 
@@ -2626,6 +2632,8 @@ Dispositivo revogado:
 
 Art. 171 - O membro do Ministério Público encaminhará à Corregedoria-Geral do Ministério Público relatórios de atividades, na forma que dispuser o regulamento respectivo.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - O Corregedor-Geral do Ministério Público, o Procurador de Justiça e o Promotor de Justiça designados na forma determinada pelo art. 170 poderão requisitar ao membro do Ministério Público em estágio probatório cópias de trabalhos referidos nos relatórios trimestrais e não encaminhados."
@@ -3166,6 +3174,8 @@ Dispositivo revogado:
 
 "Art. 216 - Decretada a remoção compulsória, o membro do Ministério Público ficará em disponibilidade, com vedações, vencimentos e vantagens do cargo, até oportuna designação do Procurador-Geral de Justiça."
 
+Parágrafo único - (Revogado)
+
 Dispositivo revogado:
 
 "Parágrafo único - A vaga decorrente de remoção compulsória será provida, obrigatoriamente, por promoção."
@@ -3189,6 +3199,8 @@ Dispositivo revogado:
 Dispositivo revogado:
 
 "§ 2º - Consideram-se dependentes as pessoas referidas nos arts. 148, 150, 151, 152 e 157."
+
+§ 3º - (Revogado)
 
 Dispositivo revogado:
 
