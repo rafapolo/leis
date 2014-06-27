@@ -60,6 +60,8 @@ II - para a instalação de comarca:
 
 a) edifício público de domínio do Estado com capacidade e condições para a instalação de fórum, delegacia de polícia, cadeia pública e quartel do destacamento policial;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) concurso público homologado, para provimento dos cargos que comporão a Secretaria do Juízo."
@@ -116,6 +118,8 @@ Art. 8º-A - São instituídas nas comarcas do Estado as Centrais de Conciliaç�
 
 (Expressão "Corte Superior do Tribunal de Justiça" substituída pela expressão "órgão competente do Tribunal de Justiça" pelo art. 111 da Lei Complementar nº 135, de 27/6/2014.)
 
+§ 2º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 2º - As Centrais de Conciliação funcionarão sob a coordenação de Juiz de Direito designado pelo Presidente do Tribunal de Justiça."
@@ -131,6 +135,8 @@ Art. 9º - O Poder Judiciário é exercido pelos seguintes órgãos:
 I - Tribunal de Justiça;
 
 II - Tribunal de Justiça Militar;
+
+III (Revogado)
 
 Dispositivo revogado:
 
@@ -348,6 +354,8 @@ Art. 14-A - O Presidente do Tribunal de Justiça poderá designar até quatro Ju
 
 Art. 15 - A competência e as atribuições do Presidente, dos Vice-Presidentes e do Corregedor-Geral de Justiça serão estabelecidas no Regimento Interno do Tribunal de Justiça.
 
+Parágrafo único - (Revogado)
+
 Dispositivo revogado:
 
 "Parágrafo único - O Presidente do Tribunal de Justiça poderá convocar, mediante sorteio, Juiz de Direito de Entrância Especial para completar, como vogal, o quórum de julgamento, quando, por suspeição ou impedimento de Desembargador, não for possível a substituição por outro Desembargador."
@@ -364,9 +372,13 @@ II - o Órgão Especial do Tribunal de Justiça;
 
 III - a Corregedoria-Geral de Justiça;
 
+IV - (Revogado)
+
 Dispositivo revogado:
 
 "IV - o Conselho da Magistratura;"
+
+V (Revogado)
 
 Dispositivo revogado:
 
@@ -620,6 +632,8 @@ Art. 31 - A correição consiste na fiscalização dos serviços do foro judicia
 
 § 2º - O Juiz de Direito da comarca fiscalizará o cumprimento das determinações do Corregedor-Geral ou do Juiz Auxiliar da Corregedoria, prestando-lhes as informações devidas.
 
+Art. 32 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 32 - Mensalmente, até o décimo dia útil do mês seguinte, o Juiz de Direito, o de Juizado Especial inclusive, remeterá à Secretaria de Planejamento e Coordenação do Tribunal de Justiça, em impresso próprio, mapa do movimento forense de seu Juízo, cujos dados serão processados e repassados à Corregedoria-Geral de Justiça.
@@ -660,6 +674,8 @@ Capítulo IX
 
 Do Conselho da Magistratura
 
+Art. 36 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 36 - O Conselho da Magistratura é constituído pelo Presidente e pelos Vice-Presidentes do Tribunal de Justiça, pelo Corregedor-Geral de Justiça e por cinco Desembargadores não integrantes do órgão competente do Tribunal de Justiça, e será presidido pelo Presidente do Tribunal.
@@ -671,6 +687,8 @@ Dispositivo revogado:
 § 2º - No impedimento de membro do Conselho da Magistratura, será convocado para substituí-lo o Desembargador mais antigo que não integrar o órgão competente do Tribunal de Justiça."
 
 (Expressão "Corte Superior" substituída pela expressão "órgão competente do Tribunal de Justiça" pelo art. 111 da Lei Complementar nº 135, de 27/6/2014.)
+
+Art. 37 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1470,6 +1488,8 @@ XI - não ser cônjuge, companheiro ou parente em linha reta, colateral ou por a
 
 Art. 86-E - A renúncia ao cargo de Juiz de Paz ou de suplente eleitos será feita por meio de comunicação à Justiça Eleitoral e à Corregedoria-Geral de Justiça, ao passo que aquele nomeado ad hoc comunicará a renúncia ao Diretor do Foro.
 
+Art. 86 F - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 86-F - Nas sedes de comarca, servirão como preparadores dos processos do Juizado de Paz servidores designados pelo Diretor do Foro.
@@ -2266,29 +2286,43 @@ V - violar as proibições contidas na Constituição da República e nas leis.
 
 Parágrafo único - Dar-se-á a demissão, com automático afastamento das funções, ainda que o ato respectivo seja publicado após o biênio.
 
+Art. 154 A - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 154-A. Dar-se-á a exoneração, com automático afastamento das funções, ainda que o ato respectivo seja publicado após o biênio."
+
+Art. 154 B - (Revogado)
 
 Dispositivo revogado:
 
 "Art. 154-B - O recebimento da acusação pela Corte Superior do Tribunal de Justiça suspenderá o curso do prazo para o vitaliciamento."
 
+Art. 154 C - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 154-C - Poderá a Corte Superior do Tribunal de Justiça, entendendo não ser o caso de pena de perda do cargo, aplicar as de remoção por interesse público, censura ou advertência, vedada a disponibilidade por interesse público."
+
+Art. 154 D - (Revogado)
 
 Dispositivo revogado:
 
 "Art. 154-D - No caso de aplicação das penas de censura ou de remoção por interesse público, o Juiz não vitalício ficará impedido de ser promovido ou removido enquanto não decorrer o prazo de um ano da punição imposta."
 
+Art. 154 E - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 154-E - O procedimento de vitaliciamento obedecerá às normas aprovadas pela Corte Superior do Tribunal de Justiça."
 
+Art. 154 F - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 154-F - Somente pelo voto da maioria absoluta dos integrantes da Corte Superior do Tribunal de Justiça será negada a confirmação do magistrado na carreira."
+
+Art. 154 G - (Revogado)
 
 Dispositivo revogado:
 
@@ -2313,6 +2347,8 @@ II - do Tribunal de Justiça, mediante:
 a) representação fundamentada do Governador do Estado, da Mesa da Assembleia Legislativa, do Conselho Seccional da Ordem dos Advogados do Brasil, do Procurador-Geral de Justiça e do Defensor Público-Geral do Estado, nos casos de magistrado de primeiro grau e de Desembargador;
 
 b) proposta do Corregedor-Geral de Justiça, no caso de magistrado de primeiro grau, ou do Presidente do Tribunal respectivo, quando se tratar de Desembargador.
+
+Subseção I (Revogado)
 
 Dispositivo suprimido:
 
@@ -2419,6 +2455,8 @@ Art. 161 -. (Revogado)
 Dispositivo revogado:
 
 "Concluída a sindicância, se apurados o descumprimento de dever ou o cometimento de falta funcional por parte do magistrado, o Corregedor-Geral de Justiça, em despacho, resumirá a acusação, mencionando e classificando os fatos, e encaminhará os autos ao Presidente da Corte Superior para instauração de processo administrativo, de conformidade com o que dispõe o Regimento Interno do Tribunal de Justiça"
+
+Subseção II (Revogado)
 
 Dispositivo suprimido:
 
@@ -3788,6 +3826,8 @@ Dispositivo revogado:
 
 "II - pelo Presidente do Tribunal de Alçada, quando se tratar de demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão, destituição de função comissionada, suspensão ou advertência impostas aos servidores da Secretaria do Tribunal de Alçada;"
 
+III - (Revogado)
+
 Dispositivo revogado:
 
 "III - pelo Presidente do Tribunal de Justiça, quando se tratar de advertência ou suspensão impostas a servidor da Secretaria do Tribunal de Justiça;"
@@ -3929,6 +3969,8 @@ Art. 296 - Como medida cautelar e a fim de que o servidor processado não venha 
 Dispositivo revogado:
 
 "§ 1º - O afastamento poderá ser prorrogado por igual prazo, cujo o término implicará a cessação dos seus efeitos, ainda que não esteja concluído o processo."
+
+§ 2º - (Revogado)
 
 Dispositivo revogado:
 
@@ -4222,6 +4264,8 @@ Art. 313 - Haverá expediente nos tribunais e nos órgãos da Justiça de primei
 
 § 1º - Nos fins de semana, feriados ou em qualquer outro dia ou horário em que não houver expediente forense, haverá, nos tribunais e nos órgãos da Justiça de primeiro grau, magistrado e servidor em plantão, designados para apreciar e processar as medidas de natureza urgente, conforme dispuserem os respectivos regimentos internos, com direito a compensação ou indenização.
 
+§ 2º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 2º - O plantonista é autorizado a avaliar urgência que mereça atendimento, mesmo fora do rol que se tenha estabelecido das matérias passíveis de apreciação no plantão, necessariamente consistentes em tutelas ou medidas prementes, e, logo que examinadas, serão remetidas ao Juiz natural."
@@ -4252,6 +4296,8 @@ Parágrafo único - A matéria de que trata o caput será regulamentada por ato 
 
 Art. 315 - A Comissão Estadual Judiciária de Adoção, órgão que compõe a organização do Tribunal de Justiça e regulamentado no seu regimento interno, fica reconhecida como órgão de atuação permanente no que se refere a adoções internacionais.
 
+Art. 316 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 316 - Para os fins previstos na Lei Federal nº 8.935, de 18 de novembro de 1994, o juízo competente é o do Diretor do Foro da comarca em que for sediado o serviço notarial ou de registro.
@@ -4270,11 +4316,15 @@ Dispositivo revogado:
 
 Parágrafo único - Compete ao Diretor do Foro fiscalizar a pronta inscrição no sistema de previdência social federal dos prepostos contratados nos termos do art. 20 da Lei Federal nº 8.935, de 18 de novembro de 1994, bem como o regular recolhimento das contribuições devidas, para os fins do art. 40 da referida lei."
 
+Art. 318 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 318 - Aplicam-se aos titulares de serviços notariais e de registro, no que não colidir com as disposições da Lei Federal nº 8.935, de 18 de novembro de 1994, e da Lei Federal nº 9.784, de 29 de janeiro de 1999, as normas contidas nos Títulos V e VI do Livro V desta lei.
 
 Parágrafo único - Em qualquer hipótese de extinção de delegação, o Diretor do Foro declarará a vacância do serviço, designará o substituto e comunicará o fato ao 2º-Vice-Presidente do Tribunal de Justiça, para os fins do disposto no art. 5º, § 3º, da Lei nº 12.919, de 29 de junho de 1998."
+
+Art. 319 - (Revogado)
 
 Dispositivo revogado:
 
@@ -4365,6 +4415,8 @@ Art. 338 - Fica assegurado aos servidores do Poder Judiciário nas especialidade
 (Parágrafo vetado pelo Governador. Veto rejeitado pela ALMG em 22/5/2001.)
 
 Art. 339 - (Vetado).
+
+Art. 340 - (Revogado)
 
 Dispositivo revogado:
 

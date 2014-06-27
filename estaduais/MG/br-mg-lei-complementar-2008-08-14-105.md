@@ -1116,6 +1116,8 @@ Art. 61 – As custas processuais ou emolumentos recolhidos pelo jurisdicionado 
 
 Art. 62 – O Tribunal de Justiça proporá ao Poder Legislativo do Estado projeto de lei que atualize o subsídio do Desembargador, sempre que houver modificação de subsídio de Ministro do Supremo Tribunal Federal.
 
+Art. 63 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 63. Na Lei que tratar do plano de carreira dos servidores do Poder Judiciário, o Tribunal de Justiça garantirá a equivalência de vencimentos dos ocupantes do cargo de que trata o art. 255-A da Lei Complementar nº 59, de 2001, que, na data da publicação desta Lei Complementar, não tenham a formação acadêmica exigida.”
