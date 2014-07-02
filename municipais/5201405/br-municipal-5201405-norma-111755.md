@@ -1154,7 +1154,7 @@ VIII – não possua pessoa jurídica como sócio.
 
 Parágrafo único. Em caso do não atendimento a qualquer dos requisitos previstos neste artigo, fica descaracterizada a sociedade profissional e a mesma recolherá o imposto com base no preço do serviço, observada a alíquota aplicável para a atividade exercida.
 
-Parágrafo único. Ocorrendo qualquer das hipóteses previstas neste artigo, fica descaracterizada a sociedade profissional, e a mesma recolherá o imposto com base no preço do serviço, observada a alíquota aplicável para a atividade exercida.
+.
 
 Art. 84. Na prestação dos serviços a que se refere os subitens 7.02, 7.05 e 7.15 do item 7, da lista de serviços do Anexo I deste Código, o imposto será calculado sobre o preço cobrado, deduzidas das parcelas correspondentes:
 
@@ -1496,7 +1496,7 @@ a) 100,00 UVFA’s: pelo exercício de atividade, sem inscrição no Cadastro de
 
 b) 50,00 UVFA’s por exercício, em se tratando de pessoa jurídica, e 20 UVFA's por exercícios, em se tratando de pessoa física, pela falta de comunicação no prazo legal à repartição competente, da venda, transferência ou encerramento da atividade, ainda que temporariamente, bem como pela paralisação temporária ou encerramento da atividade econômica do estabelecimento, mudança de endereço ou qualquer alteração de dados cadastrais;
 
-b) 100,00 UVFA’s: por exercício, pela falta de comunicação no prazo legal à repartição competente, da venda, transferência ou encerramento da atividade, ainda que temporariamente, bem como pela paralisação temporária ou encerramento da atividade econômica do estabelecimento, mudança de endereço ou qualquer alteração de dados cadastrais;
+.
 
 c) 20,00 UVFA’s: por outras faltas relacionadas ao Cadastro Municipal, não previstas neste Código.
 
@@ -1526,7 +1526,7 @@ k) 100,00 UVFA’s: aplicável às operações de prestação de serviço, mensa
 
 l) 20,00 UVFA’s: aos que, sujeitos a escrita fiscal, deixarem de lançar no livro próprio, o imposto devido, ou ainda escriturarem com atraso superior ao permitido, inclusive as declarações eletrônicas de serviços prestados e/ou contratados, ainda que por falta de movimento econômico, aplicável a cada mês;
 
-l) 100,00 UVFA’s: aos que, sujeitos a escrita fiscal, deixarem de lançar no livro próprio, o imposto devido, ou ainda escriturarem com atraso superior ao permitido, inclusive as declarações eletrônicas de serviços prestados e/ou contratados, ainda que por falta de movimento econômico, aplicável a cada mês;
+.
 
 m) 20,00 UVFA’s: aos que utilizarem e/ou emitirem documentos fiscais, nota fiscal de serviço e recibo temporário de serviço, sem a prévia autorização ou autenticação mecânica ou eletrônica da repartição competente, e ainda aos que utilizarem tais documentos com data de validade vencida, aplicável a cada documento não autorizado, não autenticado ou vencido;
 
@@ -1556,7 +1556,7 @@ r) 100,00 UVFAs, pela utilização de equipamento adquirido para uma pessoa fís
 
 § 6º Em caso de reincidência, e observando o caput do artigo 245 desta Lei, a multa prevista na alínea "l" do inciso IV será de 100,00 UVFAs, e a prevista na alínea "q", será sempre o dobro da multa aplicada anteriormente.
 
-§ 6º  Em caso de reincidência, e observado o caput do artigo 245 desta Lei, a multa prevista na alínea "l" do inciso III, será de 100,00 UVFA's.
+.
 
 SEÇÃO IX
 
@@ -2834,7 +2834,7 @@ IV – E os previstos nas Leis Federais nºs: 4.729, de 14.07.1965 e 8.137, de 2
 
 Art. 245 – Considera-se reincidência a mesma infração cometida pelo mesmo contribuinte dentro de 05 (cinco) anos da data em que passou em julgado, administrativamente, a decisão condenatória referente à infração anterior.
 
-Art. 245 – Considera-se reincidência a mesma infração cometida pelo mesmo contribuinte dentro de 1 (um) ano da data em que passou em julgado, administrativamente, a decisão condenatória referente à infração anterior.
+.
 
 Parágrafo único. A reincidência em infração da mesma natureza, punir-se-á com multa em dobro e, a cada reincidência, aplicar-se-á pena acrescida de 20% (vinte por cento).
 
