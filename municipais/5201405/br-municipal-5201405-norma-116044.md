@@ -314,6 +314,8 @@ Parágrafo único – A assinatura do contribuinte ou infrator, exigida no incis
 
 Art. 26 - O Auto de Infração será expedido para apuração de infrações às legislações tributária, de postura, de meio ambiente, de obras, do consumidor e de vigilância Sanitária bem como o lançamento de créditos delas decorrentes.
 
+.
+
 §1º - O Auto de infração, expedido na forma deste artigo, será encaminhado pelo seu expedidor ao órgão da Secretaria responsável pela preparação do processo.
 
 .
@@ -776,12 +778,6 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 
 .
 
-.
-
-.
-
-.
-
 Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tributários – CRT será de 02 (dois) anos.
 
 § 1º A vigência do mandato será contada a partir do primeiro dia seguinte à data do término do mandato anterior.
@@ -800,39 +796,33 @@ Art. 72. O mandato dos Membros/Membros/Conselheiros do Colegiado de Recursos Tri
 
 .
 
+.
+
 Art. 73 Os Membros/Membros/Conselheiros, representantes da Fazenda Pública Municipal, exercerão normalmente suas funções, reunindo-se nas sessões das Câmaras Julgadoras, bem como, nas sessões do Pleno, quando convocados.
 
-Art. 73 – Os Membros/Conselheiros e os Suplentes, representantes da Fazenda Pública Municipal, exercerão normalmente suas funções administrativas, reunindo-se nas sessões das Câmaras Julgadoras, bem como, nas sessões do Pleno, quando convocados pelos (as) Presidentes das Câmaras e/ou pelo Presidente do Colegiado de Recursos Tributários – CRT.
-
-Art. 73 – Os membros e os suplentes, representantes da Fazenda Pública Municipal, exercerão suas funções normais, reunindo-se em câmara quando convocados pelo Presidente do Colegiado de Recursos Tributários – CRT.
+.
 
 Paragrafo Único – O previsto no caput deste artigo não se aplica ao Presidente do Colegiado de Recursos Tributários – CRT. que ficará a disposição do mesmo, para cumprimento das obrigações inerente ao cargo.
 
-§ 3º O Presidente do Colegiado de Recursos Tributários poderá participar de sessões nas Câmaras Julgadoras, a fim de acompanhar seu funcionamento.
+.
 
-§ Único – Excetua-se das concisões previstas neste o Presidente do Colegiado.
+§ 3º O Presidente do Colegiado de Recursos Tributários poderá participar de sessões nas Câmaras Julgadoras, a fim de acompanhar seu funcionamento.
 
 Art. 74 A sessão de julgamento na câmera contará com 07 (sete) Membros/Conselheiros, sendo o Presidente, 03 (três) representantes da Fazenda Pública e 03 (três) representantes dos contribuintes, que serão convocados, observando-se:
 
-Art. 74 – A nomeação dos Membros/Conselheiros deste Colegiado obedecerá aos seguintes critérios:
-
-Art. 74 – A nomeação dos membros do Colegiado de Recursos Tributários – CRT obedecerá o seguinte critério:
+.
 
 I - A convocação dos Membros/Conselheiros da Fazenda Pública dar-se-á mediante o critério de alternância, seguindo a ordem alfabética, garantindo, sempre que possível, a participação igualitária de todos os Membros/Conselheiros nomeados.
 
-I – Quando representantes da Fazenda Publica Municipal, 04 (quatro) e/ou 03 (três) vagas para Membros/Conselheiros efetivos e 03 (três) e/ou 02 (duas) para suplentes, indicados para cada Câmara Julgadora, em lista simples pelo Secretário da Fazenda Municipal;
-
-I – 3 (três) efetivos e 2 (dois) suplentes, representantes dos contribuintes da Fazenda Pública Municipal indicados, em lista simples, pelo Secretário de Finanças;
+.
 
 II - Na sessão será obrigatória a participação de, no mínimo, 01 (um) conselheiro representante da Secretaria de origem do processo, salvo quando este for o signatário do auto de infração ou, de alguma outra forma, estiver suspeito ou impedido, situação que deverá ser devidamente justificada.
 
-II – Quando representantes dos Contribuintes, 02 (dois) e/ou 01 (uma) vaga para Membros/Conselheiros efetivos e 02 (dois) vagas e/ou 01 (uma) vaga para suplentes, sendo estes pertencentes aos quadros da OAB, CRC e/ou ACIAG, indicados para cada Câmara Julgadora, em lista simples pelo seu órgão representativo municipal.
-
-II – 2 (dois) efetivos e 2 (dois) suplentes, representantes da Fazenda Pública Municipal indicados, em lista simples, da seguinte forma: - uma vaga de efetivo e suplente, à Associação Comercial e Industrial de Aparecida de Goiânia; - uma vaga de efetivo e suplente, à Câmara Municipal.
+.
 
 III - Os representantes dos contribuintes serão convocados conforme indicação da entidade.
 
-III – Quando representantes do Poder Legislativo, membros da Câmara de Vereadores de Aparecida de Goiânia e ou o Chefe da Procuradoria, 01 (uma) vaga para Membros/Conselheiros efetivos e 01 (uma) vaga para suplentes, indicados para cada Câmara Julgadora, em lista simples pelo Presidente da Câmara Municipal.
+.
 
 IV - O conselheiro convocado poderá ser substituído em casos de licença, férias e outras situações devidamente justificadas, devendo ser convocado outro conselheiro em até 72 (setenta e duas) horas antes da sessão.
 
@@ -840,23 +830,23 @@ IV - O conselheiro convocado poderá ser substituído em casos de licença, fér
 
 Art. 75. São incompatíveis para o exercício da função de Membro/Conselheiro na mesma Câmara Julgadora do Colegiado de Recursos Tributários, os parentes entre si, consanguíneos ou afins, até o segundo grau civil, e os que forem sócios de uma mesma empresa.
 
-Art. 75 – São incompatíveis para o exercício da função de Membro/Conselheiro deste Colegiado, os parentes entre si, consanguíneos ou afins, até o segundo grau civil, e os que forem sócios de uma mesma empresa.
-
-Art. 75 – São incompatíveis para o exercício da função de Membro do Colegiado de Recursos Tributários – CRT, os parentes entre si, consangüíneos ou afins, até o terceiro grau civil, e os que forem sócios de uma mesma empresa.
+.
 
 § Único – A incompatibilidade resolve-se a favor do primeiro membro nomeado ou empossado, ou por títulos se a nomeação ou posse for na mesma data, caso não haja desistência de um dos incompatíveis.
 
 Art. 76 – O Presidente do Colegiado de Recursos Tributários – CRT, bem como os Presidentes das Câmaras Julgadoras, serão escolhidos e nomeados dentre os Membros/Conselheiros efetivos integrantes da Fazenda Pública Municipal.
 
-Parágrafo único. Havendo necessidade, e a pedido do Presidente do Colegiado de Recursos Tributários, o Secretário da Fazenda nomeará mais de um(a) secretário(a).
+.
 
-Art. 76 – O Presidente do Colegiado de Recursos Tributários – CRT será escolhido e nomeado dentre os seus membros efetivos, integrantes da representação da Fazenda Pública Municipal.
+Parágrafo único. Havendo necessidade, e a pedido do Presidente do Colegiado de Recursos Tributários, o Secretário da Fazenda nomeará mais de um(a) secretário(a).
 
 Art. 77 – O Colegiado de Recursos Tributários – CRT funcionará através de suas Câmaras Julgadoras e ainda pelo Colegiado Pleno, e seus presidentes terão direito a voto somente de decisão, quando ocorrer empate na votação.
 
 § 1º - As Câmaras Julgadoras serão conduzidas pelos seus Presidentes e o Colegiado Pleno pelo Presidente do Colegiado de Recursos Tributários – CRT, que nomearão dentre os Membros/Conselheiros um relator para cada Processo Administrativo Tributário e Fiscal.
 
 § 2º - O Conselho Pleno e/ou Sessão Plena, será composto pela junção das Câmaras Julgadoras.
+
+.
 
 § 3º É competência do Conselho Pleno a apreciação:
 
@@ -870,10 +860,6 @@ IV – de prova inconteste, cuja existência se ignorava na ocasião do julgamen
 
 V – quanto à atribuição de caráter normativo às decisões reiteradas das Câmaras Julgadoras.
 
-Art. 77 – O Colegiado de Recursos Tributários – CRT funcionará em câmara única composta de todos os seus membros, e o seu Presidente terá direito a voto somente de decisão, quando ocorrer empate na votação.
-
-§ Único – A câmara será presidida pelo Presidente do Colegiado que nomeará, dentre os membros, o seu relator.
-
 DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 Art. 78 – O impugnante ou recorrente, em Processo Administrativo Contencioso Tributário, poderá depositar, em moeda corrente, a totalidade do valor atualizado em litígio, nos termos da legislação vigente, para elidir a incidência da correção monetária.
@@ -881,6 +867,8 @@ Art. 78 – O impugnante ou recorrente, em Processo Administrativo Contencioso T
 § Único – A correção monetária não incidirá, também, sobre o valor discutido, quando houver depósito em moeda corrente, para efeito de liberação de documentos, livros ou objetos apreendidos.
 
 Art. 79 – Os Membros/Conselheiros do Colegiado de Recursos Tributários – CRT não serão remunerados, porém, cada um deles fará jus a jetons equivalentes a 100 (cem) UVFA’s - Unidades de Valor Fiscal de Aparecida de Goiânia, por cada sessão realizada, limitando seu recebimento a 10 (dez) sessões mensais.
+
+.
 
 § 1º Os integrantes da Secretaria Geral, quando assessorarem as Câmaras Julgadoras e/ou o Conselho Pleno, farão jus ao recebimento de jetons nos valores estabelecidos no caput deste artigo.
 
