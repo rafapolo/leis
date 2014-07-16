@@ -18,6 +18,8 @@ c)    A Área 2-B, com 375,00m², existente entre a Área “D” e lotes 17 
 
 Parágrafo único. São declarados de utilidade pública, os imóveis particulares nos termos do Decreto-Lei n. º 3.365, de 21 de junho de 1941 e legislações posteriores, para abertura de via pública que circundará a escola a ser construída na Cidade Vera Cruz, sendo os lotes 17 e 18, da quadra 254; 18 da quadra 284; e 18 da quadra 285, os quais serão afetados de via pública, e são desapropriados, incluindo benfeitorias, autorizada a aquisição por compra ou permuta para a finalidade aludida.
 
+.
+
 Art. 2º - O Estado de Goiás, utilizará dos imóveis caracterizados no art. 1º, desta Lei, para a construção de escolas.
 
 Parágrafo único – Se por qualquer motivo não for edificada as unidades escolares, no prazo de 03 (três) anos, o donatário devolverá os imóveis ao Município.
