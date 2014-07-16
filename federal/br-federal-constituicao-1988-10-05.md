@@ -3256,6 +3256,8 @@ IV - exercer, com exclusividade, as funções de polícia judiciária da União.
 
 I - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e
 
+II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei. [__](http://www2.camara.leg.br/legin/fed/emecon/2014/emendaconstitucional-82-16-julho-2014-779069-publicacaooriginal-144608-pl.html)
+
 TÍTULO VI
 
 DA TRIBUTAÇÃO E DO ORÇAMENTO
