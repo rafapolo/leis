@@ -4678,8 +4678,8 @@ ordenação referidos no “caput”.
 XIII
 - promover, em conjunto com o órgão a que se refere o art. 235 desta
 Constituição, a inclusão social, inclusive a disponibilização de acesso
+gratuito e livre à Internet.
 
-Art.
 177. Os planos diretores, obrigatórios
 para as cidades com população de mais de vinte mil habitantes e para todos os
 Municípios integrantes da região metropolitana e das aglomerações urbanas, além
