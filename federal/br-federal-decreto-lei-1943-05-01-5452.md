@@ -5997,9 +5997,15 @@ II - das decisões das Turmas que divergirem entre si ou das decisões proferida
 
 Parágrafo único. (Revogado)
 
+§ 2º A divergência apta a ensejar os embargos deve ser atual, não se considerando tal a ultrapassada por súmula do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal, ou superada por iterativa e notória jurisprudência do Tribunal Superior do Trabalho.
+
 § 3º O Ministro Relator denegará seguimento aos embargos:
 
 I - se a decisão recorrida estiver em consonância com súmula da jurisprudência do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal, ou com iterativa, notória e atual jurisprudência do Tribunal Superior do Trabalho, cumprindo-lhe indicá-la;
+
+II - nas hipóteses de intempestividade, deserção, irregularidade de representação ou de ausência de qualquer outro pressuposto extrínseco de admissibilidade.
+
+§ 4º Da decisão denegatória dos embargos caberá agravo, no prazo de 8 (oito) dias.
 
 Art. 895. Cabe recurso ordinário para a instância superior:
 
@@ -6021,19 +6027,41 @@ IV - terá acórdão consistente unicamente na certidão de julgamento, com a in
 
 Art. 896. Cabe Recurso de Revista para Turma do Tribunal Superior do Trabalho das decisões proferidas em grau de recurso ordinário, em dissídio individual, pelos Tribunais Regionais do Trabalho, quando:
 
-a) [redação anterior não preservada na fonte]
+a) derem ao mesmo dispositivo de lei federal interpretação diversa da que lhe houver dado outro Tribunal Regional do Trabalho, no seu Pleno ou Turma, ou a Seção de Dissídios Individuais do Tribunal Superior do Trabalho, ou contrariarem súmula de jurisprudência uniforme dessa Corte ou súmula vinculante do Supremo Tribunal Federal;
 
 b) derem ao mesmo dispositivo de lei estadual, Convenção Coletiva de Trabalho, Acordo Coletivo, sentença normativa ou regulamento empresarial de observância obrigatória em área territorial que exceda a jurisdição do Tribunal Regional prolator da decisão recorrida, interpretação divergente, na forma da alínea “a”;
 
 c) proferidas com violação literal de disposição de lei federal ou afronta direta e literal à Constituição Federal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O recurso de revista, dotado de efeito apenas devolutivo, será interposto perante o Presidente do Tribunal Regional do Trabalho, que, por decisão fundamentada, poderá recebê-lo ou denegá-lo.
+
+§ 1º-A. Sob pena de não conhecimento, é ônus da parte:
+
+I - indicar o trecho da decisão recorrida que consubstancia o prequestionamento da controvérsia objeto do recurso de revista;
+
+II - indicar, de forma explícita e fundamentada, contrariedade a dispositivo de lei, súmula ou orientação jurisprudencial do Tribunal Superior do Trabalho que conflite com a decisão regional;
+
+III - expor as razões do pedido de reforma, impugnando todos os fundamentos jurídicos da decisão recorrida, inclusive mediante demonstração analítica de cada dispositivo de lei, da Constituição Federal, de súmula ou orientação jurisprudencial cuja contrariedade aponte;
 
 § 2º Das decisões proferidas pelos Tribunais Regionais do Trabalho ou por suas Turmas, em execução de sentença, inclusive em processo incidente de embargos de terceiro, não caberá Recurso de Revista, salvo na hipótese de ofensa direta e literal de norma da Constituição Federal.
 
 § 5º
 
 § 6º
+
+§ 7º A divergência apta a ensejar o recurso de revista deve ser atual, não se considerando como tal a ultrapassada por súmula do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal, ou superada por iterativa e notória jurisprudência do Tribunal Superior do Trabalho.
+
+§ 8º Quando o recurso fundar-se em dissenso de julgados, incumbe ao recorrente o ônus de produzir prova da divergência jurisprudencial, mediante certidão, cópia ou citação do repositório de jurisprudência, oficial ou credenciado, inclusive em mídia eletrônica, em que houver sido publicada a decisão divergente, ou ainda pela reprodução de julgado disponível na internet, com indicação da respectiva fonte, mencionando, em qualquer caso, as circunstâncias que identifiquem ou assemelhem os casos confrontados.
+
+§ 9º Nas causas sujeitas ao procedimento sumaríssimo, somente será admitido recurso de revista por contrariedade a súmula de jurisprudência uniforme do Tribunal Superior do Trabalho ou a súmula vinculante do Supremo Tribunal Federal e por violação direta da Constituição Federal.
+
+§ 10. Cabe recurso de revista por violação a lei federal, por divergência jurisprudencial e por ofensa à Constituição Federal nas execuções fiscais e nas controvérsias da fase de execução que envolvam a Certidão Negativa de Débitos Trabalhistas (CNDT), criada pela Lei no 12.440, de 7 de julho de 2011.
+
+§ 11. Quando o recurso tempestivo contiver defeito formal que não se repute grave, o Tribunal Superior do Trabalho poderá desconsiderar o vício ou mandar saná-lo, julgando o mérito.
+
+§ 12. Da decisão denegatória caberá agravo, no prazo de 8 (oito) dias.
+
+§ 13. Dada a relevância da matéria, por iniciativa de um dos membros da Seção Especializada em Dissídios Individuais do Tribunal Superior do Trabalho, aprovada pela maioria dos integrantes da Seção, o julgamento a que se refere o § 3o poderá ser afeto ao Tribunal Pleno.
 
 Art. 896-A. O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica.
 
@@ -6044,6 +6072,8 @@ I – econômica, o elevado valor da causa;
 II – política, o desrespeito da instância recorrida à jurisprudência sumulada do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal;
 
 III – social, a postulação, por reclamante-recorrente, de direito social constitucionalmente assegurado;
+
+Art. 896-B. Aplicam-se ao recurso de revista, no que couber, as normas da Lei no 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), relativas ao julgamento dos recursos extraordinário e especial repetitivos.
 
 Art. 896-C. Quando houver multiplicidade de recursos de revista fundados em idêntica questão de direito, a questão poderá ser afetada à Seção Especializada em Dissídios Individuais ou ao Tribunal Pleno, por decisão da maioria simples de seus membros, mediante requerimento de um dos Ministros que compõem a Seção Especializada, considerando a relevância da matéria ou a existência de entendimentos divergentes entre os Ministros dessa Seção ou das Turmas do Tribunal.
 
@@ -6083,6 +6113,8 @@ II - serão novamente examinados pelo Tribunal de origem na hipótese de o acór
 
 § 16. A decisão firmada em recurso repetitivo não será aplicada aos casos em que se demonstrar que a situação de fato ou de direito é distinta das presentes no processo julgado sob o rito dos recursos repetitivos.
 
+§ 17. Caberá revisão da decisão firmada em julgamento de recursos repetitivos quando se alterar a situação econômica, social ou jurídica, caso em que será respeitada a segurança jurídica das relações firmadas sob a égide da decisão anterior, podendo o Tribunal Superior do Trabalho modular os efeitos da decisão que a tenha alterado.
+
 Art. 897. Cabe agravo, no prazo de 8 (oito) dias:
 
 a) de petição, das decisões do Juiz ou Presidente, nas execuções;
@@ -6113,6 +6145,10 @@ Art. 897-A. Caberão embargos de declaração da sentença ou acórdão, no praz
 
 § 1º Os erros materiais poderão ser corrigidos de ofício ou a requerimento de qualquer das partes.
 
+§ 2º Eventual efeito modificativo dos embargos de declaração somente poderá ocorrer em virtude da correção de vício na decisão embargada e desde que ouvida a parte contrária, no prazo de 5 (cinco) dias.
+
+§ 3º Os embargos de declaração interrompem o prazo para interposição de outros recursos, por qualquer das partes, salvo quando intempestivos, irregular a representação da parte ou ausente a sua assinatura.
+
 Art. 898. Das decisões proferidas em dissídio coletivo que afete empresa de serviço público, ou, em qualquer caso, das proferidas em revisão, poderão recorrer, além dos interessados, o Presidente do Tribunal e a Procuradoria da Justiça do Trabalho.
 
 Art. 899. Os recursos serão interpostos por simples petição e terão efeito meramente devolutivo, salvo as exceções previstas neste Título, permitida a execução provisória até a penhora. e [art. 40 da Lei nº 8.177, de 1/3/1991)](http://www2.camara.leg.br/legin/fed/lei/1991/lei-8177-1-marco-1991-365113-publicacaooriginal-1-pl.html)
@@ -6130,6 +6166,8 @@ Art. 899. Os recursos serão interpostos por simples petição e terão efeito m
 § 6º Quando o valor da condenação, ou o arbitrado para fins de custas, exceder o limite de 10 (dez) vezes o salário-mínimo da região, o depósito para fins de recursos será limitado a este valor.
 
 § 7º No ato de interposição do agravo de instrumento, o depósito recursal corresponderá a 50% (cinquenta por cento) do valor do depósito do recurso ao qual se pretende destrancar.
+
+§ 8º Quando o agravo de instrumento tem a finalidade de destrancar recurso de revista que se insurge contra decisão que contraria a jurisprudência uniforme do Tribunal Superior do Trabalho, consubstanciada nas suas súmulas ou em orientação jurisprudencial, não haverá obrigatoriedade de se efetuar o depósito referido no § 7º deste artigo.
 
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
