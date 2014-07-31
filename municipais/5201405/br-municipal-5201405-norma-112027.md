@@ -793,23 +793,19 @@ Da Contribuição Previdenciária
 
 Art. 80 - A alíquota de contribuição previdenciária total deverá ser de 22,50%, sendo 11,50% a parte total do Ente e a parte total contributiva do Servidor de 11,00% revistas de acordo com as reavaliações atuariais anuais e, havendo manutenção ou aumento da alíquota do Ente, a alteração poderá ser efetuada por Decreto Municipal.
 
+.
+
 § 1º -    O Poder Executivo deverá, mediante Lei alterar os percentuais de contribuições  previstos no § 2º deste artigo, desde que o  custo  total dos benefícios previdenciários assim o exija, com base em estudo atuarial, observado como limite o estabelecido na Lei Federal nº 9.717, de 27 de novembro de 1998.
 
 § 2º. A contribuição previdenciária será de 19,24% (alíquota normal) incidente sobre a totalidade da remuneração de contribuição, incluída nesse percentual a fonte de financiamento para as despesas administrativas definida na avaliação atuarial.
 
 I – o produto da arrecadação referente às contribuições de caráter compulsório, dos servidores ativos de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento) sobre a remuneração de contribuição;
 
-.
-
 II – o produto da arrecadação referente às contribuições dos aposentados e pensionistas de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento), incidentes sobre a parcela dos benefícios que supere o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social de que trata o Art. 201 da Constituição Federal;
-
-.
 
 III. A contribuição previdenciária de responsabilidade do Município, incluidas suas autarquias e fundações, denominada de contribuição patronal, será de 14,50% (quatorze inteiros e cinco décimos percentuais – alíquota do custo normal + Custo Adicional Mensal de Insuficiência Financeira ou Suplementar – Patronal) calculada sobre a totalidade da remuneração de contribuição dos servidores efetivos.
 
 a)    No custo normal previsto no inciso III, já está incluído o percentual de 2,00% (dois por cento) para as despesas administrativas necessárias à organização e funcionamento da unidade gestora, calculada sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos e das folhas de benefícios dos aposentados e pensionistas, conforme definida na reavaliação atuarial de 2024.
-
-.
 
 IV – A contribuição previdenciária para o APARECIDAPREV será de 11% (onze por cento) do que ultrapassar o teto estabelecido pelo regime geral de previdência, como remuneração de contribuição mensal, para o servidores segurados inativos e os pensionistas, e serão exigidas a partir do primeiro dia do mês seguinte ao da publicação desta lei.
 
@@ -873,11 +869,15 @@ II -    aos benefícios previdenciários de responsabilidade do regime pagos 
 
 § 13. Para custeio do déficit atuarial fica instituída, também, a contribuição a cargo do ente o percentual de alíquota do custo suplementar, conforme tabela abaixo discriminada, incidente sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos, para o período de 2014 a 2045.
 
+.
+
 <table><tbody><tr><td colspan="3">**Período**</td><td>**Custo Suplementar (%)**</td></tr><tr><td>2014</td><td>a</td><td>2018</td><td>2,00%</td></tr><tr><td>2019</td><td>a</td><td>2023</td><td>4,00%</td></tr><tr><td>2024</td><td>a</td><td>2028</td><td>4,50%</td></tr><tr><td>2029</td><td>a</td><td>2033</td><td>5,50%</td></tr><tr><td>2034</td><td>a</td><td>2038</td><td>6,50%</td></tr><tr><td>2039</td><td>a</td><td>2045</td><td>7,50%</td></tr></tbody></table>
 
 . (Revogado)
 
 §14. A participação de responsabilidade total do Ente Federativo, já incluído o Custo Normal de 7,00%, o Custo Suplementar de 2,00% e a Taxa de Administração de 2% será de: 11,00% e a participação de responsabilidade total do servidor ativo efetivo será de: 11,00%.
+
+.
 
 . (Revogado)
 
