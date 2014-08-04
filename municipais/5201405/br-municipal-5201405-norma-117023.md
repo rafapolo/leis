@@ -20,17 +20,19 @@ II - estabelecer mecanismos ágeis e eficientes que resultem na prevenção, min
 
 Art. 3º. Esta Lei estabelece as condições que o Município de Aparecida de Goiânia, por meio da Procuradoria Geral do Município, Secretaria da Fazenda e os devedores de crédito tributários e não tributários devem observar para celebrarem transação ou aderirem ao parcelamento que consignarem em Semana de Conciliação do Município, realizado em parceria e com apoio do Tribunal de Justiça do Estado de Goiás.
 
-Art. 3º. Esta Lei estabelece as condições que o Município de Aparecida de Goiânia, por meio da Procuradoria Geral do Município, Secretaria Municipal da Fazenda e os devedores de créditos tributários e não tributários devem observar para celebrarem transação ou aderirem ao parcelamento que consignarem no Período de Conciliação do Município.
+.
 
 Parágrafo único. A Semana Municipal de Conciliação será realizada na primeira semana do mês de setembro do ano de 2014, podendo ser prorrogada conforme entendimento do Chefe do Poder Executivo.
 
-Parágrafo único. O Período de Conciliação no Município de Aparecida de Goiânia abrangerá os meses de setembro, outubro, novembro e até dia10 do mês de dezembro do ano de 2014, realizado em parceria e com apoio do Tribunal de Justiça do Estado de Goiás.
+.
 
 Art. 4º As medidas conciliadoras, instituídas por esta Lei para quitação de débitos ajuizados ou não, compreendem redução da multa moratória e dos juros de mora, quer seja na forma de pagamentos à vista ou parcelado.
 
-Art. 4º. As medidas conciliadoras, instituídas por esta Lei, para quitação de débitos fiscais ajuizados, compreendem redução da multa moratória e dos juros de mora, quer seja na forma de pagamento à vista ou de forma parcelada.
+.
 
 Parágrafo único. Os débitos não ajuizados devem ser negociados junto às unidades de atendimento da Secretaria da Fazenda Municipal.
+
+.
 
 CAPÍTULO II
 
@@ -46,7 +48,7 @@ Art. 7º. A transação e/ou adesão ao parcelamento implicam, por parte do cont
 
 Art. 8º. O percentual de redução das multas moratórias e dos juros de mora, para pagamento do crédito tributário estabelecido nesta Lei, será de:
 
-Art. 8º. O percentual de redução das multas moratórias e dos juros de mora, para pagamento do crédito tributário estabelecido nesta Lei, terá percentuais diferenciados prescritos para o Período da Conciliação e para pagamento à vista e parcelado.
+.
 
 I - à vista: com dispensa da multa moratória e dos juros de mora no percentual de 90% (noventa por cento);
 
@@ -56,21 +58,11 @@ a) em até 06 (seis) parcelas mensais e consecutivas: dispensa da multa moratór
 
 b) de 07 (sete) até 12 (doze) parcelas mensais e consecutivas: dispensa da multa moratória e dos juros de mora no percentual de 50% (cinqüenta por cento);
 
-§ 1º. O contribuinte que comparecer no mês de setembro de 2014 do Período de Conciliação e efetuar o pagamento à vista do débito terá dispensa da multa moratória e dos juros de mora no percentual de 90% (noventa por cento).
-
-§ 2º. O contribuinte que comparecer no mês de outubro de 2014 do Período de Conciliação e efetuar o pagamento à vista terá dispensa da multa moratória e dos juros de mora no percentual de 80% (noventa por cento).
-
 .
 
-§ 3º. O contribuinte que comparecer no mês de novembro e nos dez primeiros dias do mês de dezembro de 2014 do Período de Conciliação e efetuar o pagamento à vista terá dispensa da multa moratória e dos juros de mora no percentual de 70% (noventa por cento).
+. (Revogado)
 
-§ 4º. O contribuinte que comparecer e efetuar parcelamento do débito terá dispensa da multa moratória e dos juros de mora nos seguintes termos:
-
-a) parcelamento em até 06 (seis) meses: 60% (sessenta por cento), sobre os valores da multa moratória e dos juros;
-
-b) parcelamento de 07 (sete) a 12 (doze) meses: 50% (cinquenta por cento), sobre os valores da multa moratória e dos juros.
-
-.
+. (Revogado)
 
 Art. 9º. Concomitantemente ao pagamento à vista ou da primeira parcela do tributo, o sujeito passivo deverá efetuar o pagamento das custas processuais e demais verbas de sucumbência, na forma da Lei Processual Civil.
 
@@ -110,7 +102,7 @@ Art. 15. Aplica-se, no que couber, ao parcelamento concedido nos termos desta Le
 
 Art. 16.  O não cumprimento pelo devedor de créditos tributário e não tributários ao acordado na Semana da Conciliação, implicará o retorno da multa moratória e dos juros de mora e demais cominações legais aplicadas ao débito fiscal anterior, ressalvadas as efetivas deduções do valor já pago, quando houver, independente de notificação.
 
-Art. 16. O não cumprimento pelo contribuinte ao acordado no Período de Conciliação, implicará o retorno da multa moratória e dos juros de mora e demais cominações legais ao débito fiscal anterior, ressalvadas as efetivas deduções do valor já pago, quando houver.
+.
 
 Art. 17. Fica vedada a concessão do beneficio de que trata esta Lei àqueles contribuintes envolvidos em fraudes tributárias não atingidas pelos institutos da decadência e prescrição.
 
