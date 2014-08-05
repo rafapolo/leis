@@ -6060,6 +6060,8 @@ Art. 91. __
 
 Art. 92. São acrescidos dez anos ao prazo fixado no art. 40 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
 
+Art. 92-A. São acrescidos 50 (cinquenta) anos ao prazo fixado pelo art. 92 deste Ato das Disposições Constitucionais Transitórias. [__](http://www2.camara.leg.br/legin/fed/emecon/2014/emendaconstitucional-83-5-agosto-2014-779143-publicacaooriginal-144690-pl.html)
+
 Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.
 
 § 1º Para assegurar o disposto no _caput_, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.
