@@ -22,11 +22,23 @@ II - ao cumprimento de obrigações trabalhistas e previdenciárias, inclusive o
 
 III - ao acesso a crédito e ao mercado, inclusive quanto à preferência nas aquisições de bens e serviços pelos Poderes Públicos, à tecnologia, ao associativismo e às regras de inclusão.
 
+IV - ao cadastro nacional único de contribuintes a que se refere o inciso IV do parágrafo único do [art. 146, in fine, da Constituição Federal](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm#art146). [](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art1)
+
 IV - [redação anterior não preservada na fonte]
 
 § 1º Cabe ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
 
 § 2º (VETADO).
+
+§ 3º Ressalvado o disposto no Capítulo IV, toda nova obrigação que atinja as microempresas e empresas de pequeno porte deverá apresentar, no instrumento que a instituiu, especificação do tratamento diferenciado, simplificado e favorecido para cumprimento.
+
+§ 4º Na especificação do tratamento diferenciado, simplificado e favorecido de que trata o § 3º, deverá constar prazo máximo, quando forem necessários procedimentos adicionais, para que os órgãos fiscalizadores cumpram as medidas necessárias à emissão de documentos, realização de vistorias e atendimento das demandas realizadas pelas microempresas e empresas de pequeno porte com o objetivo de cumprir a nova obrigação.
+
+§ 5º Caso o órgão fiscalizador descumpra os prazos estabelecidos na especificação do tratamento diferenciado e favorecido, conforme o disposto no § 4º, a nova obrigação será inexigível até que seja realizada visita para fiscalização orientadora e seja reiniciado o prazo para regularização.
+
+§ 6º A ausência de especificação do tratamento diferenciado, simplificado e favorecido ou da determinação de prazos máximos, de acordo com os §§ 3º e 4º, tornará a nova obrigação inexigível para as microempresas e empresas de pequeno porte.
+
+§ 7º A inobservância do disposto nos §§ 3º a 6º resultará em atentado aos direitos e garantias legais assegurados ao exercício profissional da atividade empresarial.
 
 Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
 
@@ -55,6 +67,20 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 § 8º Os membros dos Comitês de que tratam os incisos I e III do caput deste artigo serão designados, respectivamente, pelos Ministros de Estado da Fazenda e do Desenvolvimento, Indústria e Comércio Exterior, mediante indicação dos órgãos e entidades vinculados.
 
 § 8º Os membros dos Comitês de que tratam os incisos I e III do caput deste artigo serão designados, respectivamente, pelos Ministros de Estado da Fazenda e da Secretaria da Micro e Pequena Empresa da Presidência da República, mediante indicação dos órgãos e entidades vinculados. [(Redação pela Lei Complementar nº 147, de 2014)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art1)
+
+§ 9º O CGSN poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo Simples Nacional, a forma, a periodicidade e o prazo:
+
+I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e
+
+II - do recolhimento das contribuições descritas no inciso I e do FGTS.
+
+§ 10. O recolhimento de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do Simples Nacional.
+
+§ 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo CGSN, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao recolhimento do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de Empregados e Desempregados.
+
+§ 12. Na hipótese de recolhimento do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador.
+
+§ 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas.
 
 CAPÍTULO II
 
@@ -94,6 +120,8 @@ IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembrame
 
 X - constituída sob a forma de sociedade por ações.
 
+XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade.
+
 § 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
 
 § 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
@@ -114,9 +142,17 @@ X - constituída sob a forma de sociedade por ações.
 
 § 13. O impedimento de que trata o § 11 não retroagirá ao início das atividades se o excesso verificado em relação à receita bruta não for superior a 20% (vinte por cento) dos respectivos limites referidos naquele parágrafo, hipótese em que os efeitos do impedimento ocorrerão no ano-calendário subsequente.
 
-§ 14. Para fins de enquadramento como empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de receita bruta anual.
+§ 14. Para fins de enquadramento como microempresa ou empresa de pequeno porte, poderão ser auferidas receitas no mercado interno até o limite previsto no inciso II do caput ou no § 2º, conforme o caso, e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços, inclusive quando realizada por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar, desde que as receitas de exportação também não excedam os referidos limites de receita bruta anual.
 
-§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, será considerada a receita bruta total da empresa nos mercados interno e externo.
+§ 15. Na hipótese do § 14, para fins de determinação da alíquota de que trata o § 1º do art. 18, da base de cálculo prevista em seu § 3º e das majorações de alíquotas previstas em seus §§ 16, 16-A, 17 e 17-A, serão consideradas separadamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação.
+
+§ 16. O disposto neste artigo será regulamentado por resolução do CGSN.
+
+Art. 3º-A. Aplica-se ao produtor rural pessoa física e ao agricultor familiar conceituado na [Lei nº 11.326, de 24 de julho de 2006](https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11326.htm), com situação regular na Previdência Social e no Município que tenham auferido receita bruta anual até o limite de que trata o inciso II do caput do art. 3º o disposto nos arts. 6º e 7º, nos Capítulos V a X, na Seção IV do Capítulo XI e no Capítulo XII desta Lei Complementar, ressalvadas as disposições da [Lei nº 11.718, de 20 de junho de 2008](https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2008/Lei/L11718.htm).
+
+Parágrafo único. A equiparação de que trata o caput não se aplica às disposições do Capítulo IV desta Lei Complementar.
+
+Art. 3º-B. Os dispositivos desta Lei Complementar, com exceção dos dispostos no Capítulo IV, são aplicáveis a todas as microempresas e empresas de pequeno porte, assim definidas pelos incisos I e II do caput e § 4º do art. 3º, ainda que não enquadradas no regime tributário do Simples Nacional, por vedação ou por opção.
 
 CAPÍTULO III
 
@@ -124,15 +160,25 @@ DA INSCRIÇÃO E DA BAIXA
 
 Art. 4º Na elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, deverão considerar a unicidade do processo de registro e de legalização de empresários e de pessoas jurídicas, para tanto devendo articular as competências próprias com aquelas dos demais membros, e buscar, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, da perspectiva do usuário.
 
-§ 1º O processo de abertura, registro, alteração e baixa do Microempreendedor Individual (MEI) de que trata o art. 18-A desta Lei Complementar, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor na forma a ser disciplinada pelo CGSIM, observado o seguinte:
+§ 1º O processo de abertura, registro, alteração e baixa da microempresa e empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter trâmite especial e simplificado, preferencialmente eletrônico, opcional para o empreendedor, observado o seguinte:
 
 I - poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas ao estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM; e
 
-II - o cadastro fiscal estadual ou municipal poderá ser simplificado ou ter sua exigência postergada, sem prejuízo da possibilidade de emissão de documentos fiscais de compra, venda ou prestação de serviços, vedada, em qualquer hipótese, a imposição de custos pela autorização para emissão, inclusive na modalidade avulsa.
+II - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 § 2º (REVOGADO)
 
-§ 3º Ficam reduzidos a 0 (zero) os valores referentes a taxas, emolumentos e demais custos relativos à abertura, à inscrição, ao registro, ao alvará, à licença, ao cadastro e aos demais itens relativos ao disposto nos §§ 1º e 2º deste artigo.
+§ 3º Ressalvado o disposto nesta Lei Complementar, ficam reduzidos a 0 (zero) todos os custos, inclusive prévios, relativos à abertura, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento e aos demais itens relativos ao Microempreendedor Individual, incluindo os valores referentes a taxas, a emolumentos e a demais contribuições relativas aos órgãos de registro, de licenciamento, sindicais, de regulamentação, de anotação de responsabilidade técnica, de vistoria e de fiscalização do exercício de profissões regulamentadas.
+
+§ 3º-A. O agricultor familiar, definido conforme a [Lei nº 11.326, de 24 de julho de 2006](https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11326.htm), e identificado pela Declaração de Aptidão ao Pronaf - DAP física ou jurídica, bem como o MEI e o empreendedor de economia solidária ficam isentos de taxas e outros valores relativos à fiscalização da vigilância sanitária.
+
+§ 4º No caso do MEI, de que trata o art. 18-A desta Lei Complementar, a cobrança associativa ou oferta de serviços privados relativos aos atos de que trata o § 3º deste artigo somente poderá ser efetuada a partir de demanda prévia do próprio MEI, firmado por meio de contrato com assinatura autógrafa, observando-se que:
+
+I - para a emissão de boletos de cobrança, os bancos públicos e privados deverão exigir das instituições sindicais e associativas autorização prévia específica a ser emitida pelo CGSIM;
+
+II - o desrespeito ao disposto neste parágrafo configurará vantagem ilícita pelo induzimento ao erro em prejuízo do MEI, aplicando-se as sanções previstas em lei.
+
+§ 5º (VETADO).
 
 Art. 5º Os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, no âmbito de suas atribuições, deverão manter à disposição dos usuários, de forma presencial e pela rede mundial de computadores, informações, orientações e instrumentos, de forma integrada e consolidada, que permitam pesquisas prévias às etapas de registro ou inscrição, alteração e baixa de empresários e pessoas jurídicas, de modo a prover ao usuário certeza quanto à documentação exigível e quanto à viabilidade do registro ou inscrição.
 
@@ -150,17 +196,45 @@ Art. 6º Os requisitos de segurança sanitária, metrologia, controle ambiental 
 
 § 2º Os órgãos e entidades competentes definirão, em 6 (seis) meses, contados da publicação desta Lei Complementar, as atividades cujo grau de risco seja considerado alto e que exigirão vistoria prévia.
 
+§ 3º Na falta de legislação estadual, distrital ou municipal específica relativa à definição do grau de risco da atividade aplicar-se-á resolução do CGSIM.
+
+§ 4º A classificação de baixo grau de risco permite ao empresário ou à pessoa jurídica a obtenção do licenciamento de atividade mediante o simples fornecimento de dados e a substituição da comprovação prévia do cumprimento de exigências e restrições por declarações do titular ou responsável.
+
+§ 5º O disposto neste artigo não é impeditivo da inscrição fiscal.
+
 Art. 7º Exceto nos casos em que o grau de risco da atividade seja considerado alto, os Municípios emitirão Alvará de Funcionamento Provisório, que permitirá o início de operação do estabelecimento imediatamente após o ato de registro.
 
 Parágrafo único. Nos casos referidos no caput deste artigo, poderá o Município conceder Alvará de Funcionamento Provisório para o microempreendedor individual, para microempresas e para empresas de pequeno porte:
 
-I - instaladas em áreas desprovidas de regulação fundiária legal ou com regulamentação precária; ou
+I - instaladas em área ou edificação desprovidas de regulação fundiária e imobiliária, inclusive habite-se; ou
 
 II - em residência do microempreendedor individual ou do titular ou sócio da microempresa ou empresa de pequeno porte, na hipótese em que a atividade não gere grande circulação de pessoas.
 
-Art. 8º Será assegurado aos empresários entrada única de dados cadastrais e de documentos, resguardada a independência das bases de dados e observada a necessidade de informações por parte dos órgãos e entidades que as integrem.
+Art. 8º Será assegurado aos empresários e pessoas jurídicas:
 
-Art. 9º O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão envolvido no registro empresarial e na abertura da empresa, dos 3 (três) âmbitos de governo, ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção.
+I - entrada única de dados e documentos;
+
+II - processo de registro e legalização integrado entre os órgãos e entes envolvidos, por meio de sistema informatizado que garanta:
+
+a) sequenciamento das seguintes etapas: consulta prévia de nome empresarial e de viabilidade de localização, registro empresarial, inscrições fiscais e licenciamento de atividade;
+
+b) criação da base nacional cadastral única de empresas;
+
+III - identificação nacional cadastral única que corresponderá ao número de inscrição no Cadastro Nacional de Pessoas Jurídicas - CNPJ.
+
+§ 1º O sistema de que trata o inciso II do caput deve garantir aos órgãos e entidades integrados:
+
+I - compartilhamento irrestrito dos dados da base nacional única de empresas;
+
+II - autonomia na definição das regras para comprovação do cumprimento de exigências nas respectivas etapas do processo.
+
+§ 2º A identificação nacional cadastral única substituirá para todos os efeitos as demais inscrições, sejam elas federais, estaduais ou municipais, após a implantação do sistema a que se refere o inciso II do caput, no prazo e na forma estabelecidos pelo CGSIM.
+
+§ 3º É vedado aos órgãos e entidades integrados ao sistema informatizado de que trata o inciso II do caput o estabelecimento de exigências não previstas em lei.
+
+§ 4º A coordenação do desenvolvimento e da implantação do sistema de que trata o inciso II do caput ficará a cargo do CGSIM.
+
+Art. 9º O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção.
 
 § 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações são dispensados das seguintes exigências:
 
@@ -170,27 +244,27 @@ II - prova de quitação, regularidade ou inexistência de débito referente a t
 
 § 2º Não se aplica às microempresas e às empresas de pequeno porte o disposto no [§ 2º do art. 1º da Lei nº 8.906, de 4 de julho de 1994](https://www.planalto.gov.br/ccivil_03/leis/L8906.htm#art1§2).
 
-§ 3º No caso de existência de obrigações tributárias, previdenciárias ou trabalhistas referidas no caput, o titular, o sócio ou o administrador da microempresa e da empresa de pequeno porte que se encontre sem movimento há mais de 12 (doze) meses poderá solicitar a baixa nos registros dos órgãos públicos federais, estaduais e municipais independentemente do pagamento de débitos tributários, taxas ou multas devidas pelo atraso na entrega das respectivas declarações nesses períodos, observado o disposto nos §§ 4º e 5º.
+§ 3º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
-§ 4º A baixa referida no § 3º não impede que, posteriormente, sejam lançados ou cobrados impostos, contribuições e respectivas penalidades, decorrentes da simples falta de recolhimento ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas microempresas, pelas empresas de pequeno porte ou por seus titulares, sócios ou administradores.
+§ 4º A baixa do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
 
 § 5º A solicitação de baixa na hipótese prevista no § 3º deste artigo importa responsabilidade solidária dos titulares, dos sócios e dos administradores do período de ocorrência dos respectivos fatos geradores.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A solicitação de baixa do empresário ou da pessoa jurídica importa responsabilidade solidária dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores.
 
 § 6º Os órgãos referidos no caput deste artigo terão o prazo de 60 (sessenta) dias para efetivar a baixa nos respectivos cadastros.
 
 § 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, presumir-se-á a baixa dos registros das microempresas e a das empresas de pequeno porte.
 
-§ 8º Excetuado o disposto nos §§ 3º a 5º deste artigo, na baixa de microempresa ou de empresa de pequeno porte aplicar-se-ão as regras de responsabilidade previstas para as demais pessoas jurídicas.
+§ 8º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
-§ 9º Para os efeitos do § 3º deste artigo, considera-se sem movimento a microempresa ou a empresa de pequeno porte que não apresente mutação patrimonial e atividade operacional durante todo o ano-calendário.
+§ 9º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
-§ 10. No caso de existência de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, o MEI poderá, a qualquer momento, solicitar a baixa nos registros independentemente do pagamento de débitos tributários, taxas ou multas devidas pelo atraso na entrega das respectivas declarações nesses períodos, observado o disposto nos §§ 1º e 2º.
+§ 10. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
-§ 11. A baixa referida no § 10 não impede que, posteriormente, sejam lançados ou cobrados do titular impostos, contribuições e respectivas penalidades, decorrentes da simples falta de recolhimento ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pela empresa ou por seu titular.
+§ 11. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
-§ 12. A solicitação de baixa na hipótese prevista no § 10 importa assunção pelo titular das obrigações ali descritas.
+§ 12. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 Art. 10. Não poderão ser exigidos pelos órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo:
 
@@ -256,7 +330,7 @@ XII - Contribuição para o PIS/Pasep, Cofins e IPI incidentes na importação d
 
 XIII - ICMS devido:
 
-a) nas operações ou prestações sujeitas ao regime de substituição tributária;
+a) nas operações sujeitas ao regime de substituição tributária, tributação concentrada em uma única etapa (monofásica) e sujeitas ao regime de antecipação do recolhimento do imposto com encerramento de tributação, envolvendo combustíveis e lubrificantes; energia elétrica; cigarros e outros produtos derivados do fumo; bebidas; óleos e azeites vegetais comestíveis; farinha de trigo e misturas de farinha de trigo; massas alimentícias; açúcares; produtos lácteos; carnes e suas preparações; preparações à base de cereais; chocolates; produtos de padaria e da indústria de bolachas e biscoitos; sorvetes e preparados para fabricação de sorvetes em máquinas; cafés e mates, seus extratos, essências e concentrados; preparações para molhos e molhos preparados; preparações de produtos vegetais; rações para animais domésticos; veículos automotivos e automotores, suas peças, componentes e acessórios; pneumáticos; câmaras de ar e protetores de borracha; medicamentos e outros produtos farmacêuticos para uso humano ou veterinário; cosméticos; produtos de perfumaria e de higiene pessoal; papéis; plásticos; canetas e malas; cimentos; cal e argamassas; produtos cerâmicos; vidros; obras de metal e plástico para construção; telhas e caixas d’água; tintas e vernizes; produtos eletrônicos, eletroeletrônicos e eletrodomésticos; fios; cabos e outros condutores; transformadores elétricos e reatores; disjuntores; interruptores e tomadas; isoladores; para-raios e lâmpadas; máquinas e aparelhos de ar-condicionado; centrifugadores de uso doméstico; aparelhos e instrumentos de pesagem de uso doméstico; extintores; aparelhos ou máquinas de barbear; máquinas de cortar o cabelo ou de tosquiar; aparelhos de depilar, com motor elétrico incorporado; aquecedores elétricos de água para uso doméstico e termômetros; ferramentas; álcool etílico; sabões em pó e líquidos para roupas; detergentes; alvejantes; esponjas; palhas de aço e amaciantes de roupas; venda de mercadorias pelo sistema porta a porta; nas operações sujeitas ao regime de substituição tributária pelas operações anteriores; e nas prestações de serviços sujeitas aos regimes de substituição tributária e de antecipação de recolhimento do imposto com encerramento de tributação;
 
 b) por terceiro, a que o contribuinte se ache obrigado, por força da legislação estadual ou distrital vigente;
 
@@ -297,6 +371,10 @@ XV - demais tributos de competência da União, dos Estados, do Distrito Federal
 I - disciplinará a forma e as condições em que será atribuída à microempresa ou empresa de pequeno porte optante pelo Simples Nacional a qualidade de substituta tributária; e
 
 II - poderá disciplinar a forma e as condições em que será estabelecido o regime de antecipação do ICMS previsto na alínea g do inciso XIII do § 1º deste artigo.
+
+§ 7º O disposto na alínea a do inciso XIII do § 1º será disciplinado por convênio celebrado pelos Estados e pelo Distrito Federal, ouvidos o CGSN e os representantes dos segmentos econômicos envolvidos.
+
+§ 8º Em relação às bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção e detergentes, aplica-se o disposto na alínea a do inciso XIII do § 1º aos fabricados em escala industrial relevante em cada segmento, observado o disposto no § 7º.
 
 Art. 14. Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
 
@@ -360,7 +438,7 @@ IV - (REVOGADO)
 
 V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
 
-VI - que preste serviço de transporte intermunicipal e interestadual de passageiros;
+VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
 
 VII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
 
@@ -376,17 +454,17 @@ b) bebidas a seguir descritas:
 
 1 - alcoólicas;
 
-2 - refrigerantes, inclusive águas saborizadas gaseificadas;
+2\. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
-3 - preparações compostas, não alcoólicas (extratos concentrados ou sabores concentrados), para elaboração de bebida refrigerante, com capacidade de diluição de até 10 (dez) partes da bebida para cada parte do concentrado;
+3\. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
 4 - cervejas sem álcool;
 
-XI - que tenha por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, bem como a que preste serviços de instrutor, de corretor, de despachante ou de qualquer tipo de intermediação de negócios;
+XI - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
 XII - que realize cessão ou locação de mão-de-obra;
 
-XIII - que realize atividade de consultoria;
+XIII - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
 XIV - que se dedique ao loteamento e à incorporação de imóveis.
 
@@ -462,29 +540,47 @@ Seção III
 
 Das Alíquotas e Base de Cálculo
 
-Art. 18. O valor devido mensalmente pela microempresa e empresa de pequeno porte comercial, optante pelo Simples Nacional, será determinado mediante aplicação da tabela do Anexo I desta Lei Complementar.
-
-§ 1º Para efeito de determinação da alíquota, o sujeito passivo utilizará a receita bruta acumulada nos 12 (doze) meses anteriores ao do período de apuração.
+Art. 18. O valor devido mensalmente pela microempresa ou empresa de pequeno porte, optante pelo Simples Nacional, será determinado mediante aplicação das alíquotas constantes das tabelas dos Anexos I a VI desta Lei Complementar sobre a base de cálculo de que trata o § 3º deste artigo, observado o disposto no § 15 do art. 3º.
 
 § 1º [redação anterior não preservada na fonte]
 
 RBT12xAliq-PD, em que: RBT12
 
-§ 2º Em caso de início de atividade, os valores de receita bruta acumulada constantes das tabelas dos Anexos I a V desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período.
+§ 2º Em caso de início de atividade, os valores de receita bruta acumulada constantes das tabelas dos Anexos I a VI desta Lei Complementar devem ser proporcionalizados ao número de meses de atividade no período.
 
 § 3º Sobre a receita bruta auferida no mês incidirá a alíquota determinada na forma do caput e dos §§ 1º e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário.
 
-§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento:
+§ 4º O contribuinte deverá considerar, destacadamente, para fim de pagamento, as receitas decorrentes da:
 
-I - as receitas decorrentes da revenda de mercadorias;
+I - revenda de mercadorias, que serão tributadas na forma do Anexo I desta Lei Complementar;
 
-II - as receitas decorrentes da venda de mercadorias industrializadas pelo contribuinte;
+II - venda de mercadorias industrializadas pelo contribuinte, que serão tributadas na forma do Anexo II desta Lei Complementar;
 
-III - as receitas decorrentes da prestação de serviços, bem como a de locação de bens móveis;
+III - prestação de serviços de que trata o § 5º-B deste artigo e dos serviços vinculados à locação de bens imóveis e corretagem de imóveis desde que observado o disposto no inciso XV do art. 17, que serão tributados na forma do Anexo III desta Lei Complementar;
 
-IV - as receitas decorrentes da venda de mercadorias sujeitas a substituição tributária e tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, antecipação tributária com encerramento de tributação;
+IV - prestação de serviços de que tratam os §§ 5º-C a 5º-F e 5º-I deste artigo, que serão tributadas na forma prevista naqueles parágrafos;
 
-V - as receitas decorrentes da exportação de mercadorias para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar.
+V - locação de bens móveis, que serão tributadas na forma do Anexo III desta Lei Complementar, deduzida a parcela correspondente ao ISS;
+
+VI - atividade com incidência simultânea de IPI e de ISS, que serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar;
+
+VII - comercialização de medicamentos e produtos magistrais produzidos por manipulação de fórmulas:
+
+a) sob encomenda para entrega posterior ao adquirente, em caráter pessoal, mediante prescrições de profissionais habilitados ou indicação pelo farmacêutico, produzidos no próprio estabelecimento após o atendimento inicial, que serão tributadas na forma do Anexo III desta Lei Complementar;
+
+b) nos demais casos, quando serão tributadas na forma do Anexo I desta Lei Complementar.
+
+§ 4º-A. O contribuinte deverá segregar, também, as receitas:
+
+I - decorrentes de operações ou prestações sujeitas à tributação concentrada em uma única etapa (monofásica), bem como, em relação ao ICMS, que o imposto já tenha sido recolhido por substituto tributário ou por antecipação tributária com encerramento de tributação;
+
+II - sobre as quais houve retenção de ISS na forma do § 6º deste artigo e § 4º do art. 21 desta Lei Complementar, ou, na hipótese do § 22-A deste artigo, seja devido em valor fixo ao respectivo município;
+
+III - sujeitas à tributação em valor fixo ou que tenham sido objeto de isenção ou redução de ISS ou de ICMS na forma prevista nesta Lei Complementar;
+
+IV - decorrentes da exportação para o exterior, inclusive as vendas realizadas por meio de comercial exportadora ou da sociedade de propósito específico prevista no art. 56 desta Lei Complementar;
+
+V - sobre as quais o ISS seja devido a Município diverso do estabelecimento prestador, quando será recolhido no Simples Nacional.
 
 § 5º As atividades industriais serão tributadas na forma do Anexo II desta Lei Complementar..
 
@@ -504,7 +600,7 @@ VII - (REVOGADO).
 
 § 5º-A As atividades de locação de bens móveis serão tributadas na forma do Anexo III desta Lei Complementar, deduzindo-se da alíquota o percentual correspondente ao ISS previsto nesse Anexo.
 
-§ 5º-A [redação anterior não preservada na fonte]
+§ 5º-A. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 § 5º-B Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
 
@@ -538,6 +634,10 @@ XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e
 
 XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
 
+XVI - fisioterapia;
+
+XVII - corretagem de seguros.
+
 § 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no Simples Nacional a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
 
 I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
@@ -552,9 +652,11 @@ V - (REVOGADO)
 
 VI - serviço de vigilância, limpeza ou conservação.
 
+VII - serviços advocatícios.
+
 § 5º-D Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo V desta Lei Complementar:
 
-I - cumulativamente administração e locação de imóveis de terceiros;
+I - administração e locação de imóveis de terceiros;
 
 II - academias de dança, de capoeira, de ioga e de artes marciais;
 
@@ -582,17 +684,45 @@ XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gr�
 
 XIV - serviços de prótese em geral.
 
-§ 5º-E Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I.
+§ 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I.
 
 § 5º-F As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar.
 
-§ 5º-G. As atividades com incidência simultânea de IPI e de ISS serão tributadas na forma do Anexo II desta Lei Complementar, deduzida a parcela correspondente ao ICMS e acrescida a parcela correspondente ao ISS prevista no Anexo III desta Lei Complementar.
+§ 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV, V ou VI desta Lei Complementar.
+
+§ 5º-G. [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 § 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
 
+§ 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo VI desta Lei Complementar:
+
+I - medicina, inclusive laboratorial e enfermagem;
+
+II - medicina veterinária;
+
+III - odontologia;
+
+IV - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite;
+
+V - serviços de comissaria, de despachantes, de tradução e de interpretação;
+
+VI - arquitetura, engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia;
+
+VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros;
+
+VIII - perícia, leilão e avaliação;
+
+IX - auditoria, economia, consultoria, gestão, organização, controle e administração;
+
+X - jornalismo e publicidade;
+
+XI - agenciamento, exceto de mão de obra;
+
+XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III, IV ou V desta Lei Complementar.
+
 § 6º No caso dos serviços previstos no [§ 2º do art. 6º da Lei Complementar nº 116, de 31 de julho de 2003](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116.htm#art6§2), prestados pelas microempresas e pelas empresas de pequeno porte, o tomador do serviço deverá reter o montante correspondente na forma da legislação do município onde estiver localizado, observado o disposto no §4º do art. 21 desta Lei Complementar.
 
-§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de microempresa ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias de empresa optante pelo Simples Nacional, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação que rege a cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora.
+§ 7º A sociedade de propósito específico de que trata o art. 56 desta Lei Complementar que houver adquirido mercadorias de microempresa ou empresa de pequeno porte que seja sua sócia, bem como a empresa comercial exportadora que houver adquirido mercadorias ou serviços de empresa optante pelo Simples Nacional, com o fim específico de exportação para o exterior, que, no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal pela vendedora, não comprovar o seu embarque para o exterior ficará sujeita ao pagamento de todos os impostos e contribuições que deixaram de ser pagos pela empresa vendedora, acrescidos de juros de mora e multa, de mora ou de ofício, calculados na forma da legislação relativa à cobrança do tributo não pago, aplicável à sociedade de propósito específico ou à própria comercial exportadora.
 
 § 8º Para efeito do disposto no § 7º deste artigo, considera-se vencido o prazo para o pagamento na data em que a empresa vendedora deveria fazê-lo, caso a venda houvesse sido efetuada para o mercado interno.
 
@@ -602,29 +732,15 @@ XIV - serviços de prótese em geral.
 
 § 11. Na hipótese do § 7º deste artigo, a sociedade de propósito específico ou a empresa comercial exportadora deverão pagar, também, os impostos e contribuições devidos nas vendas para o mercado interno, caso, por qualquer forma, tenham alienado ou utilizado as mercadorias.
 
-§ 12. Na apuração do montante devido no mês relativo a cada tributo, o contribuinte que apure receitas mencionadas nos incisos IV e V do § 4o deste artigo terá direito a redução do valor a ser recolhido na forma do Simples Nacional calculada nos termos dos §§ 13 e 14 deste artigo.
+§ 12. Na apuração do montante devido no mês relativo a cada tributo, para o contribuinte que apure receitas mencionadas nos incisos I a III e V do § 4º-A deste artigo, serão consideradas as reduções relativas aos tributos já recolhidos, ou sobre os quais tenha havido tributação monofásica, isenção, redução ou, no caso do ISS, que o valor tenha sido objeto de retenção ou seja devido diretamente ao Município.
 
-§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços na forma dos Anexos I, II, III, IV e V desta Lei Complementar.
+§ 13. Para efeito de determinação da redução de que trata o § 12 deste artigo, as receitas serão discriminadas em comerciais, industriais ou de prestação de serviços na forma dos Anexos I, II, III, IV, V e VI desta Lei Complementar.
 
-§ 14. A redução no montante a ser recolhido do Simples Nacional no mês relativo aos valores das receitas de que tratam os incisos IV e V do § 4º deste artigo corresponderá:
+§ 14. A redução no montante a ser recolhido no Simples Nacional relativo aos valores das receitas decorrentes da exportação de que trata o inciso IV do § 4º-A deste artigo corresponderá tão somente aos percentuais relativos à Cofins, à Contribuição para o PIS/Pasep, ao IPI, ao ICMS e ao ISS, constantes dos Anexos I a VI desta Lei Complementar.
 
-I - no caso de revenda de mercadorias:
+I - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
-a) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo I desta Lei Complementar, relativo à COFINS, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-b) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo I desta Lei Complementar, relativo à Contribuição para o PIS/PASEP, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-c) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo I desta Lei Complementar, relativo ao ICMS, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-II - no caso de venda de mercadorias industrializadas pelo contribuinte:
-
-a) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo II desta Lei Complementar, relativo à COFINS, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-b) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo II desta Lei Complementar, relativo à Contribuição para o PIS/PASEP, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-c) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo II desta Lei Complementar, relativo ao ICMS, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso;
-
-d) ao percentual que incidiria sobre o montante total de receita, caso não houvesse nenhuma redução, previsto no Anexo II desta Lei Complementar, relativo ao IPI, aplicado sobre a respectiva parcela de receita referida nos incisos IV ou V do § 4º deste artigo, conforme o caso.
+II - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 § 15. Será disponibilizado sistema eletrônico para realização do cálculo simplificado do valor mensal devido referente ao Simples Nacional.
 
@@ -634,15 +750,17 @@ I - têm caráter declaratório, constituindo confissão de dívida e instrument
 
 II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o vencimento do prazo para pagamento dos tributos devidos no Simples Nacional em cada mês, relativamente aos fatos geradores ocorridos no mês anterior.
 
-§ 16. Na hipótese do § 12 do art. 3º, a parcela de receita bruta que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).
+§ 16. Na hipótese do § 12 do art. 3º, a parcela de receita bruta que exceder o montante determinado no § 10 daquele artigo estará sujeita às alíquotas máximas previstas nos Anexos I a VI desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).
 
 § 16-A. O disposto no § 16 aplica-se, ainda, às hipóteses de que trata o § 9º do art. 3º, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos da exclusão.
 
-§ 17. Na hipótese do § 13 do art. 3º, a parcela de receita bruta que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a V desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).
+§ 17. Na hipótese do § 13 do art. 3º, a parcela de receita bruta que exceder os montantes determinados no § 11 daquele artigo estará sujeita, em relação aos percentuais aplicáveis ao ICMS e ao ISS, às alíquotas máximas correspondentes a essas faixas previstas nos Anexos I a VI desta Lei Complementar, proporcionalmente conforme o caso, acrescidas de 20% (vinte por cento).
 
 § 17-A. O disposto no § 17 aplica-se, ainda, à hipótese de que trata o § 1º do art. 20, a partir do mês em que ocorrer o excesso do limite da receita bruta anual e até o mês anterior aos efeitos do impedimento.
 
-§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito de suas respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até R$ 120.000,00 (cento e vinte mil reais), ficando a microempresa sujeita a esses valores durante todo o ano-calendário.
+§ 18. Os Estados, o Distrito Federal e os Municípios, no âmbito das respectivas competências, poderão estabelecer, na forma definida pelo Comitê Gestor, independentemente da receita bruta recebida no mês pelo contribuinte, valores fixos mensais para o recolhimento do ICMS e do ISS devido por microempresa que aufira receita bruta, no ano-calendário anterior, de até o limite máximo previsto na segunda faixa de receitas brutas anuais constantes dos Anexos I a VI, ficando a microempresa sujeita a esses valores durante todo o ano-calendário, ressalvado o disposto no § 18-A.
+
+§ 18-A. A microempresa que, no ano-calendário, exceder o limite de receita bruta previsto no § 18 fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos na forma das demais empresas optantes pelo Simples Nacional.
 
 § 19. Os valores estabelecidos no § 18 deste artigo não poderão exceder a 50% (cinqüenta por cento) do maior recolhimento possível do tributo para a faixa de enquadramento prevista na tabela do caput deste artigo, respeitados os acréscimos decorrentes do tipo de atividade da empresa estabelecidos no § 5º deste artigo.
 
@@ -653,6 +771,8 @@ II - deverão ser fornecidas à Secretaria da Receita Federal do Brasil até o v
 I - mediante deliberação exclusiva e unilateral do Estado, do Distrito Federal ou do Município concedente;
 
 II - de modo diferenciado para cada ramo de atividade.
+
+§ 20-B. A União, os Estados e o Distrito Federal poderão, em lei específica destinada à ME ou EPP optante pelo Simples Nacional, estabelecer isenção ou redução de COFINS, Contribuição para o PIS/PASEP e ICMS para produtos da cesta básica, discriminando a abrangência da sua concessão.
 
 § 21. O valor a ser recolhido na forma do disposto no § 20 deste artigo, exclusivamente na hipótese de isenção, não integrará o montante a ser partilhado com o respectivo Município, Estado ou Distrito Federal.
 
@@ -672,7 +792,7 @@ III - promover eventos de orientação fiscal, contábil e tributária para as m
 
 § 23. Da base de cálculo do ISS será abatido o material fornecido pelo prestador dos serviços previstos nos [itens 7.02 e 7.05 da lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116.htm#anexo).
 
-§ 24. Para efeito de aplicação do Anexo V desta Lei Complementar, considera-se folha de salários, incluídos encargos, o montante pago, nos 12 (doze) meses anteriores ao do período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, incluídas retiradas de pró-labore, acrescidos do montante efetivamente recolhido a título de contribuição patronal previdenciária e para o FGTS.
+§ 24. Para efeito de aplicação dos Anexos V e VI desta Lei Complementar, considera-se folha de salários, incluídos encargos, o montante pago, nos 12 (doze) meses anteriores ao do período de apuração, a título de remunerações a pessoas físicas decorrentes do trabalho, incluídas retiradas de pró-labore, acrescidos do montante efetivamente recolhido a título de contribuição patronal previdenciária e para o FGTS.
 
 § 25. Para efeito do disposto no § 24 deste artigo, deverão ser consideradas tão somente as remunerações informadas na forma prevista no [inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991](https://www.planalto.gov.br/ccivil_03/leis/L8212cons.htm#art32iv).
 
@@ -712,7 +832,7 @@ VI - sem prejuízo do disposto nos §§ 1º a 3º do art. 13, o MEI terá isenç
 
 § 4º Não poderá optar pela sistemática de recolhimento prevista no caput deste artigo o MEI:
 
-I - cuja atividade seja tributada pelos Anexos IV ou V desta Lei Complementar, salvo autorização relativa a exercício de atividade isolada na forma regulamentada pelo Comitê Gestor;
+I - cuja atividade seja tributada na forma dos Anexos V ou VI desta Lei Complementar, salvo autorização relativa a exercício de atividade isolada na forma regulamentada pelo CGSN;
 
 II - que possua mais de um estabelecimento;
 
@@ -772,6 +892,10 @@ III - declarar ausência de fato gerador para a Caixa Econômica Federal para em
 
 § 15. A inadimplência do recolhimento do valor previsto na alínea “a” do inciso V do § 3º tem como consequência a não contagem da competência em atraso para fins de carência para obtenção dos benefícios previdenciários respectivos.
 
+§ 15-A. Ficam autorizados os Estados, o Distrito Federal e os Municípios a promover a remissão dos débitos decorrentes dos valores previstos nas alíneas b e c do inciso V do § 3º, inadimplidos isolada ou simultaneamente.
+
+§ 15-B. O MEI poderá ter sua inscrição automaticamente cancelada após período de 12 (doze) meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+
 § 16. O CGSN estabelecerá, para o MEI, critérios, procedimentos, prazos e efeitos diferenciados para desenquadramento da sistemática de que trata este artigo, cobrança, inscrição em dívida ativa e exclusão do Simples Nacional.
 
 § 17. A alteração de dados no CNPJ informada pelo empresário à Secretaria da Receita Federal do Brasil equivalerá à comunicação obrigatória de desenquadramento da sistemática de recolhimento de que trata este artigo, nas seguintes hipóteses:
@@ -782,11 +906,25 @@ II - inclusão de atividade econômica não autorizada pelo CGSN;
 
 III - abertura de filial.
 
+§ 18. Os Municípios somente poderão realizar o cancelamento da inscrição do MEI caso tenham regulamentação própria de classificação de risco e o respectivo processo simplificado de inscrição e legalização, em conformidade com esta Lei Complementar e com as resoluções do CGSIM.
+
+§ 19. Fica vedada aos conselhos representativos de categorias econômicas a exigência de obrigações diversas das estipuladas nesta Lei Complementar para inscrição do MEI em seus quadros, sob pena de responsabilidade.
+
+§ 20. Os documentos fiscais das microempresas e empresas de pequeno porte poderão ser emitidos diretamente por sistema nacional informatizado e pela internet, sem custos para o empreendedor, na forma regulamentada pelo Comitê Gestor do Simples Nacional.
+
+§ 21. Assegurar-se-á o registro nos cadastros oficiais ao guia de turismo inscrito como MEI.
+
+§ 22. Fica vedado às concessionárias de serviço público o aumento das tarifas pagas pelo MEI por conta da modificação da sua condição de pessoa física para pessoa jurídica.
+
+§ 23. (VETADO).
+
+§ 24. Aplica-se ao MEI o disposto no inciso XI do § 4º do art. 3º.
+
 Art. 18-B. A empresa contratante de serviços executados por intermédio do MEI mantém, em relação a esta contratação, a obrigatoriedade de recolhimento da contribuição a que se refere o inciso III do caput e o [§ 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991](https://www.planalto.gov.br/ccivil_03/leis/L8212cons.htm#art22§1), e o cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
 
 § 1º Aplica-se o disposto no caput em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Aplica-se o disposto neste artigo exclusivamente em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
 
 § 2º O disposto no caput e no § 1º não se aplica quando presentes os elementos da relação de emprego, ficando a contratante sujeita a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
 
@@ -812,7 +950,21 @@ II - do recolhimento dos tributos previstos nos arts. 18-A e 18-C, bem como do F
 
 § 5º Na hipótese de recolhimento do FGTS na forma do inciso II do § 3º, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador.
 
-Art. 19. Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na forma do Simples Nacional em seus respectivos territórios, da seguinte forma:
+§ 6º O documento de que trata o inciso I do § 3º deste artigo tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas.
+
+Art. 18-D. A tributação municipal do imposto sobre imóveis prediais urbanos deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir, mediante aplicação da menor alíquota vigente para aquela localidade, seja residencial ou comercial, nos termos da lei, sem prejuízo de eventual isenção ou imunidade existente.
+
+Art. 18-E. O instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária.
+
+§ 1º A formalização de MEI não tem caráter eminentemente econômico ou fiscal.
+
+§ 2º Todo benefício previsto nesta Lei Complementar aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
+
+§ 3º O MEI é modalidade de microempresa.
+
+§ 4º É vedado impor restrições ao MEI relativamente ao exercício de profissão ou participação em licitações, em função da sua respectiva natureza jurídica.
+
+Art. 19. Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a VI desta Lei Complementar, os Estados poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na forma do Simples Nacional em seus respectivos territórios, da seguinte forma:
 
 I - os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação, em seus respectivos territórios, das faixas de receita bruta anual até 35% (trinta e cinco por cento), ou até 50% (cinquenta por cento), ou até 70% (setenta por cento) do limite previsto no inciso II do caput do art. 3º;
 
@@ -832,7 +984,7 @@ Art. 20. A opção feita na forma do art. 19 desta Lei Complementar pelos Estado
 
 § 2º O disposto no § 1º deste artigo não se aplica na hipótese de o Estado ou de o Distrito Federal adotarem, compulsoriamente ou por opção, a aplicação de faixa de receita bruta superior à que vinha sendo utilizada no ano-calendário em que ocorreu o excesso da receita bruta.
 
-§ 3º Na hipótese em que o recolhimento do ICMS ou do ISS não esteja sendo efetuado por meio do Simples Nacional por força do disposto neste artigo e no art. 19 desta Lei Complementar, as faixas de receita do Simples Nacional superiores àquela que tenha sido objeto de opção pelos Estados ou pelo Distrito Federal sofrerão, para efeito de recolhimento do Simples Nacional, redução na alíquota equivalente aos percentuais relativos a esses impostos constantes dos Anexos I a V desta Lei Complementar, conforme o caso.
+§ 3º Na hipótese em que o recolhimento do ICMS ou do ISS não esteja sendo efetuado por meio do Simples Nacional por força do disposto neste artigo e no art. 19 desta Lei Complementar, as faixas de receita do Simples Nacional superiores àquela que tenha sido objeto de opção pelos Estados ou pelo Distrito Federal sofrerão, para efeito de recolhimento do Simples Nacional, redução na alíquota equivalente aos percentuais relativos a esses impostos constantes dos Anexos I a VI desta Lei Complementar, conforme o caso.
 
 § 4º O Comitê Gestor regulamentará o disposto neste artigo e no art. 19 desta Lei Complementar.
 
@@ -858,15 +1010,15 @@ IV - em banco integrante da rede arrecadadora do Simples Nacional, na forma regu
 
 § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no [art. 3º da Lei Complementar nº 116, de 31 de julho de 2003](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp116.htm#art3), e deverá observar as seguintes normas:
 
-I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá ao percentual de ISS previsto nos Anexos III, IV ou V desta Lei Complementar para a faixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação;
+I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá ao percentual de ISS previsto nos Anexos III, IV, V ou VI desta Lei Complementar para a faixa de receita bruta a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês anterior ao da prestação;
 
-II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota correspondente ao percentual de ISS referente à menor alíquota prevista nos Anexos III, IV ou V desta Lei Complementar;
+II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota correspondente ao percentual de ISS referente à menor alíquota prevista nos Anexos III, IV, V ou VI desta Lei Complementar;
 
 III - na hipótese do inciso II deste parágrafo, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à microempresa ou empresa de pequeno porte prestadora dos serviços efetuar o recolhimento dessa diferença no mês subseqüente ao do início de atividade em guia própria do Município;
 
 IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, não caberá a retenção a que se refere o caput deste parágrafo;
 
-V - na hipótese de a microempresa ou empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota correspondente ao percentual de ISS referente à maior alíquota prevista nos Anexos III, IV ou V desta Lei Complementar;
+V - na hipótese de a microempresa ou empresa de pequeno porte não informar a alíquota de que tratam os incisos I e II deste parágrafo no documento fiscal, aplicar-se-á a alíquota correspondente ao percentual de ISS referente à maior alíquota prevista nos Anexos III, IV, V ou VI desta Lei Complementar;
 
 VI - não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
 
@@ -917,6 +1069,10 @@ VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto
 I - de 3 (três) parcelas, consecutivas ou não; ou
 
 II - de 1 (uma) parcela, estando pagas todas as demais.
+
+Art. 21-A. A inscrição de microempresa ou empresa de pequeno porte no Cadastro Informativo dos créditos não quitados do setor público federal - CADIN, somente ocorrerá mediante notificação prévia com prazo para contestação.
+
+Art. 21-B. Os Estados e o Distrito Federal deverão observar, em relação ao ICMS, o prazo mínimo de 60 (sessenta) dias, contado a partir do primeiro dia do mês do fato gerador da obrigação tributária, para estabelecer a data de vencimento do imposto devido por substituição tributária, tributação concentrada em uma única etapa (monofásica) e por antecipação tributária com ou sem encerramento de tributação, nas hipóteses em que a responsabilidade recair sobre operações ou prestações subsequentes, na forma regulamentada pelo Comitê Gestor.
 
 Seção V
 
@@ -978,6 +1134,8 @@ Art. 25. A microempresa ou empresa de pequeno porte optante pelo Simples Naciona
 
 § 4º A declaração de que trata o caput deste artigo, relativa ao MEI definido no art. 18-A desta Lei Complementar, conterá, para efeito do disposto no [art. 3º da Lei Complementar nº 63, de 11 de janeiro de 1990](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp63.htm#art3), tão-somente as informações relativas à receita bruta total sujeita ao ICMS, sendo vedada a instituição de declarações adicionais em decorrência da referida Lei Complementar.
 
+§ 5º A declaração de que trata o caput, a partir das informações relativas ao ano-calendário de 2012, poderá ser prestada por meio da declaração de que trata o § 15-A do art. 18 desta Lei Complementar, na periodicidade e prazos definidos pelo CGSN.
+
 Art. 26. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional ficam obrigadas a:
 
 I - emitir documento fiscal de venda ou prestação de serviço, de acordo com instruções expedidas pelo Comitê Gestor;
@@ -996,7 +1154,17 @@ III - (REVOGADO)
 
 § 3º A exigência de declaração única a que se refere o caput do art. 25 desta Lei Complementar não desobriga a prestação de informações relativas a terceiros.
 
-§ 4º As microempresas e empresas de pequeno porte referidas no § 2º deste artigo ficam sujeitas a outras obrigações acessórias a serem estabelecidas pelo Comitê Gestor, com características nacionalmente uniformes, vedado o estabelecimento de regras unilaterais pelas unidades políticas partícipes do sistema.
+§ 4º É vedada a exigência de obrigações tributárias acessórias relativas aos tributos apurados na forma do Simples Nacional além daquelas estipuladas pelo CGSN e atendidas por meio do Portal do Simples Nacional, bem como, o estabelecimento de exigências adicionais e unilaterais pelos entes federativos, exceto os programas de cidadania fiscal.
+
+§ 4º-A. A escrituração fiscal digital ou obrigação equivalente não poderá ser exigida da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo se, cumulativamente, houver:
+
+I - autorização específica do CGSN, que estabelecerá as condições para a obrigatoriedade;
+
+II - disponibilização por parte da administração tributária estipulante de aplicativo gratuito para uso da empresa optante.
+
+§ 4º-B. A exigência de apresentação de livros fiscais em meio eletrônico aplicar-se-á somente na hipótese de substituição da entrega em meio convencional, cuja obrigatoriedade tenha sido prévia e especificamente estabelecida pelo CGSN.
+
+§ 4º-C. Até a implantação de sistema nacional uniforme estabelecido pelo CGSN com compartilhamento de informações com os entes federados, permanece válida norma publicada por ente federado até o primeiro trimestre de 2014 que tenha veiculado exigência vigente de a microempresa ou empresa de pequeno porte apresentar escrituração fiscal digital ou obrigação equivalente.
 
 § 5º As microempresas e empresas de pequeno porte ficam sujeitas à entrega de declaração eletrônica que deva conter os dados referentes aos serviços prestados ou tomados de terceiros, na conformidade do que dispuser o Comitê Gestor.
 
@@ -1007,6 +1175,22 @@ I - deverão ser anexados ao registro de vendas ou de prestação de serviços, 
 II - será obrigatória a emissão de documento fiscal nas vendas e nas prestações de serviços realizadas pelo MEI para destinatário cadastrado no Cadastro Nacional da Pessoa Jurídica (CNPJ), ficando dispensado desta emissão para o consumidor final.
 
 § 7º Cabe ao CGSN dispor sobre a exigência da certificação digital para o cumprimento de obrigações principais e acessórias por parte da microempresa, inclusive o MEI, ou empresa de pequeno porte optante pelo Simples Nacional, inclusive para o recolhimento do FGTS.
+
+§ 8º O CGSN poderá disciplinar sobre a disponibilização, no portal do SIMPLES Nacional, de documento fiscal eletrônico de venda ou de prestação de serviço para o MEI, microempresa ou empresa de pequeno porte optante pelo Simples Nacional.
+
+§ 9º O desenvolvimento e a manutenção das soluções de tecnologia, capacitação e orientação aos usuários relativas ao disposto no § 8º, bem como as demais relativas ao Simples Nacional, poderão ser apoiadas pelo Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - SEBRAE.
+
+§ 10. O ato de emissão ou de recepção de documento fiscal por meio eletrônico estabelecido pelas administrações tributárias, em qualquer modalidade, de entrada, de saída ou de prestação, na forma estabelecida pelo CGSN, representa sua própria escrituração fiscal e elemento suficiente para a fundamentação e a constituição do crédito tributário.
+
+§ 11. Os dados dos documentos fiscais de qualquer espécie podem ser compartilhados entre as administrações tributárias da União, Estados, Distrito Federal e Municípios e, quando emitidos por meio eletrônico, na forma estabelecida pelo CGSN, a microempresa ou empresa de pequeno porte optante pelo Simples Nacional fica desobrigada de transmitir seus dados às administrações tributárias.
+
+§ 12. As informações a serem prestadas relativas ao ICMS devido na forma prevista nas alíneas a, g e h do inciso XIII do § 1º do art. 13 serão fornecidas por meio de aplicativo único.
+
+§ 13. Fica estabelecida a obrigatoriedade de utilização de documentos fiscais eletrônicos estabelecidos pelo Confaz nas operações e prestações relativas ao ICMS efetuadas por microempresas e empresas de pequeno porte nas hipóteses previstas nas alíneas a, g e h do inciso XIII do § 1º do art. 13.
+
+§ 14. Os aplicativos necessários ao cumprimento do disposto nos §§ 12 e 13 deste artigo serão disponibilizados, de forma gratuita, no portal do Simples Nacional.
+
+§ 15. O CGSN regulamentará o disposto neste artigo.
 
 Art. 27. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional poderão, opcionalmente, adotar contabilidade simplificada para os registros e controles das operações realizadas, conforme regulamentação do Comitê Gestor.
 
@@ -1228,6 +1412,18 @@ II - de R$ 20,00 (vinte reais) para cada grupo de 10 (dez) informações incorre
 
 § 4º O CGSN poderá estabelecer data posterior à prevista no inciso I do caput e no § 1º.
 
+Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando em valor fixo ou mínimo, e na ausência de previsão legal de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
+
+I - 90% (noventa por cento) para os MEI;
+
+II - 50% (cinquenta por cento) para as microempresas ou empresas de pequeno porte optantes pelo Simples Nacional.
+
+Parágrafo único. As reduções de que tratam os incisos I e II do caput não se aplicam na:
+
+I - hipótese de fraude, resistência ou embaraço à fiscalização;
+
+II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação.
+
 Seção XII
 
 Do Processo Administrativo Fiscal
@@ -1278,15 +1474,9 @@ III - as ações promovidas na hipótese de celebração do convênio de que tra
 
 IV - o crédito tributário decorrente de auto de infração lavrado exclusivamente em face de descumprimento de obrigação acessória, observado o disposto no § 1º-D do art. 33;
 
-V - o crédito tributário relativo ao ICMS e ao ISS de que trata o § 16 do art. 18-A.
+V - o crédito tributário relativo ao ICMS e ao ISS de que tratam as alíneas b e c do inciso V do § 3º do art. 18-A desta Lei Complementar.
 
 CAPÍTULO V
-
-DO ACESSO AOS MERCADOS
-
-Seção única
-
-Das Aquisições Públicas
 
 DO ACESSO AOS MERCADOS
 
@@ -1298,7 +1488,7 @@ Art. 42. Nas licitações públicas, a comprovação de regularidade fiscal das 
 
 Art. 43. As microempresas e empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal, mesmo que esta apresente alguma restrição.
 
-§ 1º Havendo alguma restrição na comprovação da regularidade fiscal, será assegurado o prazo de 2 (dois) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame, prorrogáveis por igual período, a critério da Administração Pública, para a regularização da documentação, pagamento ou parcelamento do débito, e emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.
+§ 1º Havendo alguma restrição na comprovação da regularidade fiscal, será assegurado o prazo de 5 (cinco) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame, prorrogável por igual período, a critério da administração pública, para a regularização da documentação, pagamento ou parcelamento do débito e emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.
 
 § 2º A não-regularização da documentação, no prazo previsto no § 1º deste artigo, implicará decadência do direito à contratação, sem prejuízo das sanções previstas no art. 81 da Lei nº 8.666, de 21 de junho de 1993, sendo facultado à Administração convocar os licitantes remanescentes, na ordem de classificação, para a assinatura do contrato, ou revogar a licitação.
 
@@ -1324,25 +1514,27 @@ III - no caso de equivalência dos valores apresentados pelas microempresas e em
 
 Art. 46. A microempresa e a empresa de pequeno porte titular de direitos creditórios decorrentes de empenhos liquidados por órgãos e entidades da União, Estados, Distrito Federal e Município não pagos em até 30 (trinta) dias contados da data de liquidação poderão emitir cédula de crédito microempresarial.
 
-Parágrafo único. A cédula de crédito microempresarial é título de crédito regido, subsidiariamente, pela legislação prevista para as cédulas de crédito comercial, tendo como lastro o empenho do poder público, cabendo ao Poder Executivo sua regulamentação no prazo de 180 (cento e oitenta) dias a contar da publicação desta Lei Complementar.
+Art. 47. Nas contratações públicas da administração direta e indireta, autárquica e fundacional, federal, estadual e municipal, deverá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica.
 
-Art. 47. Nas contratações públicas da União, dos Estados e dos Municípios, poderá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica, desde que previsto e regulamentado na legislação do respectivo ente.
+Parágrafo único. No que diz respeito às compras públicas, enquanto não sobrevier legislação estadual, municipal ou regulamento específico de cada órgão mais favorável à microempresa e empresa de pequeno porte, aplica-se a legislação federal.
 
-Art. 48. Para o cumprimento do disposto no art. 47 desta Lei Complementar, a administração pública poderá realizar processo licitatório:
+Art. 48. Para o cumprimento do disposto no art. 47 desta Lei Complementar, a administração pública:
 
-I - destinado exclusivamente à participação de microempresas e empresas de pequeno porte nas contratações cujo valor seja de até R$ 80.000,00 (oitenta mil reais);
+I - deverá realizar processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até R$ 80.000,00 (oitenta mil reais);
 
-II - em que seja exigida dos licitantes a subcontratação de microempresa ou de empresa de pequeno porte, desde que o percentual máximo do objeto a ser subcontratado não exceda a 30% (trinta por cento) do total licitado;
+II - poderá, em relação aos processos licitatórios destinados à aquisição de obras e serviços, exigir dos licitantes a subcontratação de microempresa ou empresa de pequeno porte;
 
-III - em que se estabeleça cota de até 25% (vinte e cinco por cento) do objeto para a contratação de microempresas e empresas de pequeno porte, em certames para a aquisição de bens e serviços de natureza divisível.
+III - deverá estabelecer, em certames para aquisição de bens de natureza divisível, cota de até 25% (vinte e cinco por cento) do objeto para a contratação de microempresas e empresas de pequeno porte.
 
-§ 1º O valor licitado por meio do disposto neste artigo não poderá exceder a 25% (vinte e cinco por cento) do total licitado em cada ano civil.
+§ 1º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16).
 
 § 2º Na hipótese do inciso II do caput deste artigo, os empenhos e pagamentos do órgão ou entidade da administração pública poderão ser destinados diretamente às microempresas e empresas de pequeno porte subcontratadas.
 
+§ 3º Os benefícios referidos no caput deste artigo poderão, justificadamente, estabelecer a prioridade de contratação para as microempresas e empresas de pequeno porte sediadas local ou regionalmente, até o limite de 10% (dez por cento) do melhor preço válido.
+
 Art. 49. Não se aplica o disposto nos arts. 47 e 48 desta Lei Complementar quando:
 
-I - os critérios de tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte não forem expressamente previstos no instrumento convocatório;
+I - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art16);
 
 II - não houver um mínimo de 3 (três) fornecedores competitivos enquadrados como microempresas ou empresas de pequeno porte sediados local ou regionalmente e capazes de cumprir as exigências estabelecidas no instrumento convocatório;
 
@@ -1350,11 +1542,15 @@ III - o tratamento diferenciado e simplificado para as microempresas e empresas 
 
 IV - a licitação for dispensável ou inexigível, nos termos dos [arts. 24](https://www.planalto.gov.br/ccivil_03/leis/L8666cons.htm#art24) e [25 da Lei nº 8.666, de 21 de junho de 1993.](https://www.planalto.gov.br/ccivil_03/leis/L8666cons.htm#art25)
 
-IV - [redação anterior não preservada na fonte]
+IV - a licitação for dispensável ou inexigível, nos termos dos [arts. 24 e 25 da Lei nº 8.666, de 21 de junho de 1993](https://www.planalto.gov.br/ccivil_03/leis/L8666cons.htm#art24), excetuando-se as dispensas tratadas pelos incisos I e II do art. 24 da mesma Lei, nas quais a compra deverá ser feita preferencialmente de microempresas e empresas de pequeno porte, aplicando-se o disposto no inciso I do art. 48.
 
-Seção II [redação anterior não preservada na fonte]
+Seção II
 
 Acesso ao Mercado Externo
+
+Art. 49-A. A microempresa e a empresa de pequeno porte beneficiárias do SIMPLES usufruirão de regime de exportação que contemplará procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento.
+
+Parágrafo único. As pessoas jurídicas prestadoras de serviço de logística internacional quando contratadas por beneficiários do SIMPLES estão autorizadas a realizar atividades relativas a licenciamento administrativo, despacho aduaneiro, consolidação e desconsolidação de carga, bem como a contratação de seguro, câmbio, transporte e armazenagem de mercadorias, objeto da prestação do serviço, na forma do regulamento.
 
 CAPÍTULO VI
 
@@ -1406,7 +1602,7 @@ CAPÍTULO VII
 
 DA FISCALIZAÇÃO ORIENTADORA
 
-Art. 55. A fiscalização, no que se refere aos aspectos trabalhista, metrológico, sanitário, ambiental e de segurança, das microempresas e empresas de pequeno porte deverá ter natureza prioritariamente orientadora, quando a atividade ou situação, por sua natureza, comportar grau de risco compatível com esse procedimento.
+Art. 55. A fiscalização, no que se refere aos aspectos trabalhista, metrológico, sanitário, ambiental, de segurança e de uso e ocupação do solo das microempresas e empresas de pequeno porte deverá ter natureza prioritariamente orientadora, quando a atividade ou situação, por sua natureza, comportar grau de risco compatível com esse procedimento.
 
 § 1º Será observado o critério de dupla visita para lavratura de autos de infração, salvo quando for constatada infração por falta de registro de empregado ou anotação da Carteira de Trabalho e Previdência Social – CTPS, ou, ainda, na ocorrência de reincidência, fraude, resistência ou embaraço à fiscalização.
 
@@ -1416,6 +1612,16 @@ Art. 55. A fiscalização, no que se refere aos aspectos trabalhista, metrológi
 
 § 4º O disposto neste artigo não se aplica ao processo administrativo fiscal relativo a tributos, que se dará na forma dos arts. 39 e 40 desta Lei Complementar.
 
+§ 5º O disposto no § 1º aplica-se à lavratura de multa pelo descumprimento de obrigações acessórias relativas às matérias do caput, inclusive quando previsto seu cumprimento de forma unificada com matéria de outra natureza, exceto a trabalhista.
+
+§ 6º A inobservância do critério de dupla visita implica nulidade do auto de infração lavrado sem cumprimento ao disposto neste artigo, independentemente da natureza principal ou acessória da obrigação.
+
+§ 7º Os órgãos e entidades da administração pública federal, estadual, distrital e municipal deverão observar o princípio do tratamento diferenciado, simplificado e favorecido por ocasião da fixação de valores decorrentes de multas e demais sanções administrativas.
+
+§ 8º A inobservância do disposto no caput deste artigo implica atentado aos direitos e garantias legais assegurados ao exercício profissional da atividade empresarial.
+
+§ 9º O disposto no caput deste artigo não se aplica a infrações relativas à ocupação irregular da reserva de faixa não edificável, de área destinada a equipamentos urbanos, de áreas de preservação permanente e nas faixas de domínio público das rodovias, ferrovias e dutovias ou de vias e logradouros públicos.
+
 CAPÍTULO VIII
 
 DO ASSOCIATIVISMO
@@ -1424,7 +1630,7 @@ Seção Única
 
 Da Sociedade de Propósito Específico formada por Microempresas e Empresas de pequeno porte optantes pelo Simples Nacional
 
-Art. 56. As microempresas ou as empresas de pequeno porte optantes pelo Simples Nacional poderão realizar negócios de compra e venda de bens, para os mercados nacional e internacional, por meio de sociedade de propósito específico nos termos e condições estabelecidos pelo Poder Executivo federal.
+Art. 56. As microempresas ou as empresas de pequeno porte poderão realizar negócios de compra e venda de bens e serviços para os mercados nacional e internacional, por meio de sociedade de propósito específico, nos termos e condições estabelecidos pelo Poder Executivo federal.
 
 § 1º Não poderão integrar a sociedade de que trata o caput deste artigo pessoas jurídicas não optantes pelo Simples Nacional.
 
@@ -1486,9 +1692,11 @@ Art. 57. O Poder Executivo federal proporá, sempre que necessário, medidas no 
 
 Art. 58. Os bancos comerciais públicos e os bancos múltiplos públicos com carteira comercial e a Caixa Econômica Federal manterão linhas de crédito específicas para as microempresas e para as empresas de pequeno porte, devendo o montante disponível e suas condições de acesso ser expressos nos respectivos orçamentos e amplamente divulgadas.
 
-Parágrafo único. As instituições mencionadas no caput deste artigo deverão publicar, juntamente com os respectivos balanços, relatório circunstanciado dos recursos alocados às linhas de crédito referidas no caput deste artigo e aqueles efetivamente utilizados, consignando, obrigatoriamente, as justificativas do desempenho alcançado.
-
 § 1º [redação anterior não preservada na fonte]
+
+§ 2º O acesso às linhas de crédito específicas previstas no caput deste artigo deverá ter tratamento simplificado e ágil, com divulgação ampla das respectivas condições e exigências.
+
+Art. 58-A. Os bancos públicos e privados não poderão contabilizar, para cumprimento de metas, empréstimos realizados a pessoas físicas, ainda que sócios de empresas, como disponibilização de crédito para microempresas e empresas de pequeno porte.
 
 Art. 59. As instituições referidas no caput do art. 58 desta Lei Complementar devem se articular com as respectivas entidades de apoio e representação das microempresas e empresas de pequeno porte, no sentido de proporcionar e desenvolver programas de treinamento, desenvolvimento gerencial e capacitação tecnológica.
 
@@ -1497,6 +1705,10 @@ Art. 60. (VETADO).
 Art. 60-A. Poderá ser instituído Sistema Nacional de Garantias de Crédito pelo Poder Executivo, com o objetivo de facilitar o acesso das microempresas e empresas de pequeno porte a crédito e demais serviços das instituições financeiras, o qual, na forma de regulamento, proporcionará a elas tratamento diferenciado, favorecido e simplificado, sem prejuízo de atendimento a outros públicos-alvo.
 
 Parágrafo único. O Sistema Nacional de Garantias de Crédito integrará o Sistema Financeiro Nacional.
+
+Art. 60-B. Os fundos garantidores de risco de crédito empresarial que possuam participação da União na composição do seu capital atenderão, sempre que possível, as operações de crédito que envolvam microempresas e empresas de pequeno porte, definidas na forma do art. 3º desta Lei.
+
+Art. 60-C. (VETADO).
 
 Art. 61. Para fins de apoio creditício às operações de comércio exterior das microempresas e das empresas de pequeno porte, serão utilizados os parâmetros de enquadramento ou outros instrumentos de alta significância para as microempresas, empresas de pequeno porte exportadoras segundo o porte de empresas, aprovados pelo Mercado Comum do Sul - MERCOSUL.
 
@@ -1516,7 +1728,7 @@ Seção II
 
 Das Responsabilidades do Banco Central do Brasil
 
-Art. 62. O Banco Central do Brasil poderá disponibilizar dados e informações para as instituições financeiras integrantes do Sistema Financeiro Nacional, inclusive por meio do Sistema de Informações de Crédito - SCR, visando a ampliar o acesso ao crédito para microempresas e empresas de pequeno porte e fomentar a competição bancária.
+Art. 62. O Banco Central do Brasil disponibilizará dados e informações das instituições financeiras integrantes do Sistema Financeiro Nacional, inclusive por meio do Sistema de Informações de Crédito - SCR, de modo a ampliar o acesso ao crédito para microempresas e empresas de pequeno porte e fomentar a competição bancária.
 
 § 1º O disposto no caput deste artigo alcança a disponibilização de dados e informações específicas relativas ao histórico de relacionamento bancário e creditício das microempresas e das empresas de pequeno porte, apenas aos próprios titulares.
 
@@ -1550,6 +1762,8 @@ IV - núcleo de inovação tecnológica: núcleo ou órgão constituído por uma
 
 V - instituição de apoio: instituições criadas sob o amparo da [Lei nº 8.958, de 20 de dezembro de 1994](https://www.planalto.gov.br/ccivil_03/leis/L8958.htm), com a finalidade de dar apoio a projetos de pesquisa, ensino e extensão e de desenvolvimento institucional, científico e tecnológico.
 
+VI - instrumentos de apoio tecnológico para a inovação: qualquer serviço disponibilizado presencialmente ou na internet que possibilite acesso a informações, orientações, bancos de dados de soluções de informações, respostas técnicas, pesquisas e atividades de apoio complementar desenvolvidas pelas instituições previstas nos incisos II a V deste artigo.
+
 Seção II Do Apoio à Inovação
 
 Art. 65. A União, os Estados, o Distrito Federal e os Municípios, e as respectivas agências de fomento, as ICT, os núcleos de inovação tecnológica e as instituições de apoio manterão programas específicos para as microempresas e para as empresas de pequeno porte, inclusive quando estas revestirem a forma de incubadoras, observando-se o seguinte:
@@ -1562,7 +1776,7 @@ II - o montante disponível e suas condições de acesso deverão ser expressos 
 
 § 2º As pessoas jurídicas referidas no caput deste artigo terão por meta a aplicação de, no mínimo, 20% (vinte por cento) dos recursos destinados à inovação para o desenvolvimento de tal atividade nas microempresas ou nas empresas de pequeno porte.
 
-§ 3º Os órgãos e entidades integrantes da administração pública federal atuantes em pesquisa, desenvolvimento ou capacitação tecnológica terão por meta efetivar suas aplicações, no percentual mínimo fixado no § 2º deste artigo, em programas e projetos de apoio às microempresas ou às empresas de pequeno porte, transmitindo ao Ministério da Ciência e Tecnologia, no primeiro trimestre de cada ano, informação relativa aos valores alocados e a respectiva relação percentual em relação ao total dos recursos destinados para esse fim.
+§ 3º Os órgãos e entidades integrantes da administração pública federal, estadual e municipal atuantes em pesquisa, desenvolvimento ou capacitação tecnológica terão por meta efetivar suas aplicações, no percentual mínimo fixado neste artigo, em programas e projetos de apoio às microempresas ou às empresas de pequeno porte, transmitindo ao Ministério da Ciência, Tecnologia e Inovação, no primeiro trimestre de cada ano, informação relativa aos valores alocados e a respectiva relação percentual em relação ao total dos recursos destinados para esse fim.
 
 § 4º Ficam autorizados a reduzir a 0 (zero) as alíquotas dos impostos e contribuições a seguir indicados, incidentes na aquisição, ou importação, de equipamentos, máquinas, aparelhos, instrumentos, acessórios, sobressalentes e ferramentas que os acompanhem, na forma definida em regulamento, quando adquiridos, ou importados, diretamente por microempresas ou empresas de pequeno porte para incorporação ao seu ativo imobilizado:
 
@@ -1571,6 +1785,8 @@ I - a União, em relação ao IPI, à Cofins, à Contribuição para o PIS/Pasep
 II - os Estados e o Distrito Federal, em relação ao ICMS.
 
 § 5º A microempresa ou empresa de pequeno porte, adquirente de bens com o benefício previsto no § 4º deste artigo, fica obrigada, nas hipóteses previstas em regulamento, a recolher os impostos e contribuições que deixaram de ser pagos, acrescidos de juros e multa, de mora ou de ofício, contados a partir da data da aquisição, no mercado interno, ou do registro da declaração de importação - DI, calculados na forma da legislação que rege a cobrança do tributo não pago.
+
+§ 6º Para efeito da execução do orçamento previsto neste artigo, os órgãos e instituições poderão alocar os recursos destinados à criação e ao custeio de ambientes de inovação, incluindo incubadoras, parques e centros vocacionais tecnológicos, laboratórios metrológicos, de ensaio, de pesquisa ou apoio ao treinamento, bem como custeio de bolsas de extensão e remuneração de professores, pesquisadores e agentes envolvidos nas atividades de apoio tecnológico complementar.
 
 Art. 66. No primeiro trimestre do ano subseqüente, os órgãos e entidades a que alude o art. 67 desta Lei Complementar transmitirão ao Ministério da Ciência e Tecnologia relatório circunstanciado dos projetos realizados, compreendendo a análise do desempenho alcançado.
 
@@ -1632,6 +1848,8 @@ IV - para os fins do disposto no caput e nos incisos I, II e III do caput deste 
 
 V - quando o pagamento do título ocorrer com cheque sem a devida provisão de fundos, serão automaticamente suspensos pelos cartórios de protesto, pelo prazo de 1 (um) ano, todos os benefícios previstos para o devedor neste artigo, independentemente da lavratura e registro do respectivo protesto.
 
+Art. 73-A. São vedadas cláusulas contratuais relativas à limitação da emissão ou circulação de títulos de crédito ou direitos creditórios originados de operações de compra e venda de produtos e serviços por microempresas e empresas de pequeno porte.
+
 CAPÍTULO XII
 
 DO ACESSO À JUSTIÇA
@@ -1641,6 +1859,8 @@ Seção I
 Do Acesso aos Juizados Especiais
 
 Art. 74. Aplica-se às microempresas e às empresas de pequeno porte de que trata esta Lei Complementar o disposto no [§ 1º do art. 8º da Lei nº 9.099, de 26 de setembro de 1995](https://www.planalto.gov.br/ccivil_03/leis/L9099.htm#art8§1), e no [inciso I do caput do art. 6º da Lei nº 10.259, de 12 de julho de 2001](https://www.planalto.gov.br/ccivil_03/leis/LEIS_2001/L10259.htm#art6i), as quais, assim como as pessoas físicas capazes, passam a ser admitidas como proponentes de ação perante o Juizado Especial, excluídos os cessionários de direito de pessoas jurídicas.
+
+Art. 74-A. O Poder Judiciário, especialmente por meio do Conselho Nacional de Justiça - CNJ, e o Ministério da Justiça implementarão medidas para disseminar o tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte em suas respectivas áreas de competência.
 
 Seção II
 
@@ -1665,6 +1885,8 @@ DO APOIO E DA REPRESENTAÇÃO
 Art. 76. Para o cumprimento do disposto nesta Lei Complementar, bem como para desenvolver e acompanhar políticas públicas voltadas às microempresas e empresas de pequeno porte, o poder público, em consonância com o Fórum Permanente das Microempresas e Empresas de Pequeno Porte, sob a coordenação da Secretaria da Micro e Pequena Empresa da Presidência da República, deverá incentivar e apoiar a criação de fóruns com participação dos órgãos públicos competentes e das entidades vinculadas ao setor.
 
 Parágrafo único. A Secretaria da Micro e Pequena Empresa da Presidência da República coordenará com as entidades representativas das microempresas e empresas de pequeno porte a implementação dos fóruns regionais nas unidades da federação.
+
+Art. 76-A. As instituições de representação e apoio empresarial deverão promover programas de sensibilização, de informação, de orientação e apoio, de educação fiscal, de regularidade dos contratos de trabalho e de adoção de sistemas informatizados e eletrônicos, como forma de estímulo à formalização de empreendimentos, de negócios e empregos, à ampliação da competitividade e à disseminação do associativismo entre as microempresas, os microempreendedores individuais, as empresas de pequeno porte e equiparados.
 
 CAPÍTULO XIV
 
@@ -1802,7 +2024,9 @@ I - residir na área da comunidade em que atuar;
 
 II - haver concluído, com aproveitamento, curso de qualificação básica para a formação de Agente de Desenvolvimento; e
 
-III - haver concluído o ensino fundamental.
+III - possuir formação ou experiência compatível com a função a ser exercida;
+
+IV - ser preferencialmente servidor efetivo do Município.
 
 § 3º A Secretaria da Micro e Pequena Empresa da Presidência da República juntamente com as entidades municipalistas e de apoio e representação empresarial prestarão suporte aos referidos agentes na forma de capacitação, estudos e pesquisas, publicações, promoção de intercâmbio de informações e experiências.
 
@@ -1820,6 +2044,8 @@ II - nas hipóteses de tributação simplificada a que se refere o parágrafo ú
 
 ...................................................................................” (NR)
 
+Art. 87-A. Os Poderes Executivos da União, Estados, Distrito Federal e Municípios expedirão, anualmente, até o dia 30 de novembro, cada um, em seus respectivos âmbitos de competência, decretos de consolidação da regulamentação aplicável relativamente às microempresas e empresas de pequeno porte.
+
 Art. 88. Esta Lei Complementar entra em vigor na data de sua publicação, ressalvado o regime de tributação das microempresas e empresas de pequeno porte, que entra em vigor em 1º de julho de 2007.
 
 Art. 89. Ficam revogadas, a partir de 1º de julho de 2007, a [Lei nº 9.317, de 5 de dezembro de 1996](https://www.planalto.gov.br/ccivil_03/leis/L9317.htm), e a [Lei nº 9.841, de 5 de outubro de 1999.](https://www.planalto.gov.br/ccivil_03/leis/L9841.htm)
@@ -1827,346 +2053,6 @@ Art. 89. Ficam revogadas, a partir de 1º de julho de 2007, a [Lei nº 9.317, de
 LUIZ INÁCIO LULA DA SILVA Guido Mantega Luiz Marinho Luiz Fernando Furlan Dilma Rousseff
 
 Este texto não substitui o publicado no DOU de 15.12.2006, republicado em 31.1.2009, republicado em 31.1.2012 e republicado em 6.3.2012.
-
-ANEXO I DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
-
-Alíquotas e Partilha do Simples Nacional – Comércio
-
-Receita Bruta em 12 meses (em R$)
-
-ALÍQUOTA
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-CPP
-
-ICMS
-
-Até 180.000,00
-
-4,00%
-
-0,00%
-
-0,00%
-
-0,00%
-
-0,00%
-
-2,75%
-
-1,25%
-
-De 180.000,01 a 360.000,00
-
-5,47%
-
-0,00%
-
-0,00%
-
-0,86%
-
-0,00%
-
-2,75%
-
-1,86%
-
-De 360.000,01 a 540.000,00
-
-6,84%
-
-0,27%
-
-0,31%
-
-0,95%
-
-0,23%
-
-2,75%
-
-2,33%
-
-De 540.000,01 a 720.000,00
-
-7,54%
-
-0,35%
-
-0,35%
-
-1,04%
-
-0,25%
-
-2,99%
-
-2,56%
-
-De 720.000,01 a 900.000,00
-
-7,60%
-
-0,35%
-
-0,35%
-
-1,05%
-
-0,25%
-
-3,02%
-
-2,58%
-
-De 900.000,01 a 1.080.000,00
-
-8,28%
-
-0,38%
-
-0,38%
-
-1,15%
-
-0,27%
-
-3,28%
-
-2,82%
-
-De 1.080.000,01 a 1.260.000,00
-
-8,36%
-
-0,39%
-
-0,39%
-
-1,16%
-
-0,28%
-
-3,30%
-
-2,84%
-
-De 1.260.000,01 a 1.440.000,00
-
-8,45%
-
-0,39%
-
-0,39%
-
-1,17%
-
-0,28%
-
-3,35%
-
-2,87%
-
-De 1.440.000,01 a 1.620.000,00
-
-9,03%
-
-0,42%
-
-0,42%
-
-1,25%
-
-0,30%
-
-3,57%
-
-3,07%
-
-De 1.620.000,01 a 1.800.000,00
-
-9,12%
-
-0,43%
-
-0,43%
-
-1,26%
-
-0,30%
-
-3,60%
-
-3,10%
-
-De 1.800.000,01 a 1.980.000,00
-
-9,95%
-
-0,46%
-
-0,46%
-
-1,38%
-
-0,33%
-
-3,94%
-
-3,38%
-
-De 1.980.000,01 a 2.160.000,00
-
-10,04%
-
-0,46%
-
-0,46%
-
-1,39%
-
-0,33%
-
-3,99%
-
-3,41%
-
-De 2.160.000,01 a 2.340.000,00
-
-10,13%
-
-0,47%
-
-0,47%
-
-1,40%
-
-0,33%
-
-4,01%
-
-3,45%
-
-De 2.340.000,01 a 2.520.000,00
-
-10,23%
-
-0,47%
-
-0,47%
-
-1,42%
-
-0,34%
-
-4,05%
-
-3,48%
-
-De 2.520.000,01 a 2.700.000,00
-
-10,32%
-
-0,48%
-
-0,48%
-
-1,43%
-
-0,34%
-
-4,08%
-
-3,51%
-
-De 2.700.000,01 a 2.880.000,00
-
-11,23%
-
-0,52%
-
-0,52%
-
-1,56%
-
-0,37%
-
-4,44%
-
-3,82%
-
-De 2.880.000,01 a 3.060.000,00
-
-11,32%
-
-0,52%
-
-0,52%
-
-1,57%
-
-0,37%
-
-4,49%
-
-3,85%
-
-De 3.060.000,01 a 3.240.000,00
-
-11,42%
-
-0,53%
-
-0,53%
-
-1,58%
-
-0,38%
-
-4,52%
-
-3,88%
-
-De 3.240.000,01 a 3.420.000,00
-
-11,51%
-
-0,53%
-
-0,53%
-
-1,60%
-
-0,38%
-
-4,56%
-
-3,91%
-
-De 3.420.000,01 a 3.600.000,00
-
-11,61%
-
-0,54%
-
-0,54%
-
-1,60%
-
-0,38%
-
-4,60%
-
-3,95%
 
 ANEXO I DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
 
@@ -2325,388 +2211,6 @@ ICMS
 42,10%
 
 -
-
-ANEXO II DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
-
-Alíquotas e Partilha do Simples Nacional – Indústria
-
-Receita Bruta em 12 meses (em R$)
-
-ALÍQUOTA
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-CPP
-
-ICMS
-
-IPI
-
-Até 180.000,00
-
-4,50%
-
-0,00%
-
-0,00%
-
-0,00%
-
-0,00%
-
-2,75%
-
-1,25%
-
-0,50%
-
-De 180.000,01 a 360.000,00
-
-5,97%
-
-0,00%
-
-0,00%
-
-0,86%
-
-0,00%
-
-2,75%
-
-1,86%
-
-0,50%
-
-De 360.000,01 a 540.000,00
-
-7,34%
-
-0,27%
-
-0,31%
-
-0,95%
-
-0,23%
-
-2,75%
-
-2,33%
-
-0,50%
-
-De 540.000,01 a 720.000,00
-
-8,04%
-
-0,35%
-
-0,35%
-
-1,04%
-
-0,25%
-
-2,99%
-
-2,56%
-
-0,50%
-
-De 720.000,01 a 900.000,00
-
-8,10%
-
-0,35%
-
-0,35%
-
-1,05%
-
-0,25%
-
-3,02%
-
-2,58%
-
-0,50%
-
-De 900.000,01 a 1.080.000,00
-
-8,78%
-
-0,38%
-
-0,38%
-
-1,15%
-
-0,27%
-
-3,28%
-
-2,82%
-
-0,50%
-
-De 1.080.000,01 a 1.260.000,00
-
-8,86%
-
-0,39%
-
-0,39%
-
-1,16%
-
-0,28%
-
-3,30%
-
-2,84%
-
-0,50%
-
-De 1.260.000,01 a 1.440.000,00
-
-8,95%
-
-0,39%
-
-0,39%
-
-1,17%
-
-0,28%
-
-3,35%
-
-2,87%
-
-0,50%
-
-De 1.440.000,01 a 1.620.000,00
-
-9,53%
-
-0,42%
-
-0,42%
-
-1,25%
-
-0,30%
-
-3,57%
-
-3,07%
-
-0,50%
-
-De 1.620.000,01 a 1.800.000,00
-
-9,62%
-
-0,42%
-
-0,42%
-
-1,26%
-
-0,30%
-
-3,62%
-
-3,10%
-
-0,50%
-
-De 1.800.000,01 a 1.980.000,00
-
-10,45%
-
-0,46%
-
-0,46%
-
-1,38%
-
-0,33%
-
-3,94%
-
-3,38%
-
-0,50%
-
-De 1.980.000,01 a 2.160.000,00
-
-10,54%
-
-0,46%
-
-0,46%
-
-1,39%
-
-0,33%
-
-3,99%
-
-3,41%
-
-0,50%
-
-De 2.160.000,01 a 2.340.000,00
-
-10,63%
-
-0,47%
-
-0,47%
-
-1,40%
-
-0,33%
-
-4,01%
-
-3,45%
-
-0,50%
-
-De 2.340.000,01 a 2.520.000,00
-
-10,73%
-
-0,47%
-
-0,47%
-
-1,42%
-
-0,34%
-
-4,05%
-
-3,48%
-
-0,50%
-
-De 2.520.000,01 a 2.700.000,00
-
-10,82%
-
-0,48%
-
-0,48%
-
-1,43%
-
-0,34%
-
-4,08%
-
-3,51%
-
-0,50%
-
-De 2.700.000,01 a 2.880.000,00
-
-11,73%
-
-0,52%
-
-0,52%
-
-1,56%
-
-0,37%
-
-4,44%
-
-3,82%
-
-0,50%
-
-De 2.880.000,01 a 3.060.000,00
-
-11,82%
-
-0,52%
-
-0,52%
-
-1,57%
-
-0,37%
-
-4,49%
-
-3,85%
-
-0,50%
-
-De 3.060.000,01 a 3.240.000,00
-
-11,92%
-
-0,53%
-
-0,53%
-
-1,58%
-
-0,38%
-
-4,52%
-
-3,88%
-
-0,50%
-
-De 3.240.000,01 a 3.420.000,00
-
-12,01%
-
-0,53%
-
-0,53%
-
-1,60%
-
-0,38%
-
-4,56%
-
-3,91%
-
-0,50%
-
-De 3.420.000,01 a 3.600.000,00
-
-12,11%
-
-0,54%
-
-0,54%
-
-1,60%
-
-0,38%
-
-4,60%
-
-3,95%
-
-0,50%
 
 ANEXO II DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
 
@@ -2879,346 +2383,6 @@ ICMS
 35,00%
 
 -
-
-ANEXO III DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
-
-Alíquotas e Partilha do Simples Nacional - Receitas de Locação de Bens Móveis e de Prestação de Serviços não relacionados nos §§ 5º-C e 5º-D do art. 18 desta Lei Complementar.
-
-Receita Bruta em 12 meses (em R$)
-
-ALÍQUOTA
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-CPP
-
-ISS
-
-Até 180.000,00
-
-6,00%
-
-0,00%
-
-0,00%
-
-0,00%
-
-0,00%
-
-4,00%
-
-2,00%
-
-De 180.000,01 a 360.000,00
-
-8,21%
-
-0,00%
-
-0,00%
-
-1,42%
-
-0,00%
-
-4,00%
-
-2,79%
-
-De 360.000,01 a 540.000,00
-
-10,26%
-
-0,48%
-
-0,43%
-
-1,43%
-
-0,35%
-
-4,07%
-
-3,50%
-
-De 540.000,01 a 720.000,00
-
-11,31%
-
-0,53%
-
-0,53%
-
-1,56%
-
-0,38%
-
-4,47%
-
-3,84%
-
-De 720.000,01 a 900.000,00
-
-11,40%
-
-0,53%
-
-0,52%
-
-1,58%
-
-0,38%
-
-4,52%
-
-3,87%
-
-De 900.000,01 a 1.080.000,00
-
-12,42%
-
-0,57%
-
-0,57%
-
-1,73%
-
-0,40%
-
-4,92%
-
-4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-12,54%
-
-0,59%
-
-0,56%
-
-1,74%
-
-0,42%
-
-4,97%
-
-4,26%
-
-De 1.260.000,01 a 1.440.000,00
-
-12,68%
-
-0,59%
-
-0,57%
-
-1,76%
-
-0,42%
-
-5,03%
-
-4,31%
-
-De 1.440.000,01 a 1.620.000,00
-
-13,55%
-
-0,63%
-
-0,61%
-
-1,88%
-
-0,45%
-
-5,37%
-
-4,61%
-
-De 1.620.000,01 a 1.800.000,00
-
-13,68%
-
-0,63%
-
-0,64%
-
-1,89%
-
-0,45%
-
-5,42%
-
-4,65%
-
-De 1.800.000,01 a 1.980.000,00
-
-14,93%
-
-0,69%
-
-0,69%
-
-2,07%
-
-0,50%
-
-5,98%
-
-5,00%
-
-De 1.980.000,01 a 2.160.000,00
-
-15,06%
-
-0,69%
-
-0,69%
-
-2,09%
-
-0,50%
-
-6,09%
-
-5,00%
-
-De 2.160.000,01 a 2.340.000,00
-
-15,20%
-
-0,71%
-
-0,70%
-
-2,10%
-
-0,50%
-
-6,19%
-
-5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-15,35%
-
-0,71%
-
-0,70%
-
-2,13%
-
-0,51%
-
-6,30%
-
-5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-15,48%
-
-0,72%
-
-0,70%
-
-2,15%
-
-0,51%
-
-6,40%
-
-5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-16,85%
-
-0,78%
-
-0,76%
-
-2,34%
-
-0,56%
-
-7,41%
-
-5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-16,98%
-
-0,78%
-
-0,78%
-
-2,36%
-
-0,56%
-
-7,50%
-
-5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-17,13%
-
-0,80%
-
-0,79%
-
-2,37%
-
-0,57%
-
-7,60%
-
-5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-17,27%
-
-0,80%
-
-0,79%
-
-2,40%
-
-0,57%
-
-7,71%
-
-5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-17,42%
-
-0,81%
-
-0,79%
-
-2,42%
-
-0,57%
-
-7,83%
-
-5,00%
 
 ANEXO III DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
 
@@ -3432,304 +2596,6 @@ Percentual de ISS fixo em 5%
 
 ANEXO IV DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
 
-Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-C do art. 18 desta Lei Complementar.
-
-Receita Bruta em 12 meses (em R$)
-
-Alíquota
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-ISS
-
-Até 180.000,00
-
-4,50%
-
-0,00%
-
-1,22%
-
-1,28%
-
-0,00%
-
-2,00%
-
-De 180.000,01 a 360.000,00
-
-6,54%
-
-0,00%
-
-1,84%
-
-1,91%
-
-0,00%
-
-2,79%
-
-De 360.000,01 a 540.000,00
-
-7,70%
-
-0,16%
-
-1,85%
-
-1,95%
-
-0,24%
-
-3,50%
-
-De 540.000,01 a 720.000,00
-
-8,49%
-
-0,52%
-
-1,87%
-
-1,99%
-
-0,27%
-
-3,84%
-
-De 720.000,01 a 900.000,00
-
-8,97%
-
-0,89%
-
-1,89%
-
-2,03%
-
-0,29%
-
-3,87%
-
-De 900.000,01 a 1.080.000,00
-
-9,78%
-
-1,25%
-
-1,91%
-
-2,07%
-
-0,32%
-
-4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-10,26%
-
-1,62%
-
-1,93%
-
-2,11%
-
-0,34%
-
-4,26%
-
-De 1.260.000,01 a 1.440.000,00
-
-10,76%
-
-2,00%
-
-1,95%
-
-2,15%
-
-0,35%
-
-4,31%
-
-De 1.440.000,01 a 1.620.000,00
-
-11,51%
-
-2,37%
-
-1,97%
-
-2,19%
-
-0,37%
-
-4,61%
-
-De 1.620.000,01 a 1.800.000,00
-
-12,00%
-
-2,74%
-
-2,00%
-
-2,23%
-
-0,38%
-
-4,65%
-
-De 1.800.000,01 a 1.980.000,00
-
-12,80%
-
-3,12%
-
-2,01%
-
-2,27%
-
-0,40%
-
-5,00%
-
-De 1.980.000,01 a 2.160.000,00
-
-13,25%
-
-3,49%
-
-2,03%
-
-2,31%
-
-0,42%
-
-5,00%
-
-De 2.160.000,01 a 2.340.000,00
-
-13,70%
-
-3,86%
-
-2,05%
-
-2,35%
-
-0,44%
-
-5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-14,15%
-
-4,23%
-
-2,07%
-
-2,39%
-
-0,46%
-
-5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-14,60%
-
-4,60%
-
-2,10%
-
-2,43%
-
-0,47%
-
-5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-15,05%
-
-4,90%
-
-2,19%
-
-2,47%
-
-0,49%
-
-5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-15,50%
-
-5,21%
-
-2,27%
-
-2,51%
-
-0,51%
-
-5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-15,95%
-
-5,51%
-
-2,36%
-
-2,55%
-
-0,53%
-
-5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-16,40%
-
-5,81%
-
-2,45%
-
-2,59%
-
-0,55%
-
-5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-16,85%
-
-6,12%
-
-2,53%
-
-2,63%
-
-0,57%
-
-5,00%
-
-ANEXO IV DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
-
 Alíquotas e Partilha do Simples Nacional – Receitas decorrentes da prestação de serviços relacionados no § 5º-C do art. 18 desta Lei Complementar
 
 Receita Bruta em 12 Meses (em R$)
@@ -3900,706 +2766,6 @@ Percentual de ISS fixo em 5%
 
 ANEXO V DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006.
 
-Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-D do art. 18 desta Lei Complementar.
-
-1) Será apurada a relação (r) conforme abaixo:
-
-(r) = Folha de Salários incluídos encargos (em 12 meses)
-
-Receita Bruta (em 12 meses)
-
-2) Nas hipóteses em que (r) corresponda aos intervalos centesimais da Tabela V-A, onde “\<” significa menor que, “\>” significa maior que, “\<=” significa igual ou menor que e “\>=” significa maior ou igual que, as alíquotas do Simples Nacional relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP corresponderão ao seguinte:
-
-TABELA V-A
-
-Receita Bruta em 12 meses (em R$)
-
-(r)\<0,10
-
-0,10\<= (r)
-
-e
-
-(r) \< 0,15
-
-0,15\<= (r)
-
-e
-
-(r) \< 0,20
-
-0,20\<= (r)
-
-e
-
-(r) \< 0,25
-
-0,25\<= (r)
-
-e
-
-(r) \< 0,30
-
-0,30\<= (r)
-
-e
-
-(r) \< 0,35
-
-0,35\<= (r)
-
-e
-
-(r) \< 0,40
-
-(r) \>= 0,40
-
-Até 180.000,00
-
-17,50%
-
-15,70%
-
-13,70%
-
-11,82%
-
-10,47%
-
-9,97%
-
-8,80%
-
-8,00%
-
-De 180.000,01 a 360.000,00
-
-17,52%
-
-15,75%
-
-13,90%
-
-12,60%
-
-12,33%
-
-10,72%
-
-9,10%
-
-8,48%
-
-De 360.000,01 a 540.000,00
-
-17,55%
-
-15,95%
-
-14,20%
-
-12,90%
-
-12,64%
-
-11,11%
-
-9,58%
-
-9,03%
-
-De 540.000,01 a 720.000,00
-
-17,95%
-
-16,70%
-
-15,00%
-
-13,70%
-
-13,45%
-
-12,00%
-
-10,56%
-
-9,34%
-
-De 720.000,01 a 900.000,00
-
-18,15%
-
-16,95%
-
-15,30%
-
-14,03%
-
-13,53%
-
-12,40%
-
-11,04%
-
-10,06%
-
-De 900.000,01 a 1.080.000,00
-
-18,45%
-
-17,20%
-
-15,40%
-
-14,10%
-
-13,60%
-
-12,60%
-
-11,60%
-
-10,60%
-
-De 1.080.000,01 a 1.260.000,00
-
-18,55%
-
-17,30%
-
-15,50%
-
-14,11%
-
-13,68%
-
-12,68%
-
-11,68%
-
-10,68%
-
-De 1.260.000,01 a 1.440.000,00
-
-18,62%
-
-17,32%
-
-15,60%
-
-14,12%
-
-13,69%
-
-12,69%
-
-11,69%
-
-10,69%
-
-De 1.440.000,01 a 1.620.000,00
-
-18,72%
-
-17,42%
-
-15,70%
-
-14,13%
-
-14,08%
-
-13,08%
-
-12,08%
-
-11,08%
-
-De 1.620.000,01 a 1.800.000,00
-
-18,86%
-
-17,56%
-
-15,80%
-
-14,14%
-
-14,09%
-
-13,09%
-
-12,09%
-
-11,09%
-
-De 1.800.000,01 a 1.980.000,00
-
-18,96%
-
-17,66%
-
-15,90%
-
-14,49%
-
-14,45%
-
-13,61%
-
-12,78%
-
-11,87%
-
-De 1.980.000,01 a 2.160.000,00
-
-19,06%
-
-17,76%
-
-16,00%
-
-14,67%
-
-14,64%
-
-13,89%
-
-13,15%
-
-12,28%
-
-De 2.160.000,01 a 2.340.000,00
-
-19,26%
-
-17,96%
-
-16,20%
-
-14,86%
-
-14,82%
-
-14,17%
-
-13,51%
-
-12,68%
-
-De 2.340.000,01 a 2.520.000,00
-
-19,56%
-
-18,30%
-
-16,50%
-
-15,46%
-
-15,18%
-
-14,61%
-
-14,04%
-
-13,26%
-
-De 2.520.000,01 a 2.700.000,00
-
-20,70%
-
-19,30%
-
-17,45%
-
-16,24%
-
-16,00%
-
-15,52%
-
-15,03%
-
-14,29%
-
-De 2.700.000,01 a 2.880.000,00
-
-21,20%
-
-20,00%
-
-18,20%
-
-16,91%
-
-16,72%
-
-16,32%
-
-15,93%
-
-15,23%
-
-De 2.880.000,01 a 3.060.000,00
-
-21,70%
-
-20,50%
-
-18,70%
-
-17,40%
-
-17,13%
-
-16,82%
-
-16,38%
-
-16,17%
-
-De 3.060.000,01 a 3.240.000,00
-
-22,20%
-
-20,90%
-
-19,10%
-
-17,80%
-
-17,55%
-
-17,22%
-
-16,82%
-
-16,51%
-
-De 3.240.000,01 a 3.420.000,00
-
-22,50%
-
-21,30%
-
-19,50%
-
-18,20%
-
-17,97%
-
-17,44%
-
-17,21%
-
-16,94%
-
-De 3.420.000,01 a 3.600.000,00
-
-22,90%
-
-21,80%
-
-20,00%
-
-18,60%
-
-18,40%
-
-17,85%
-
-17,60%
-
-17,18%
-
-3) Somar-se-á a alíquota do Simples Nacional relativa ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP apurada na forma acima a parcela correspondente ao ISS prevista no Anexo IV a esta Lei Complementar.
-
-4) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B, onde:
-
-(I) = pontos percentuais da partilha destinada à CPP;
-
-(J) = pontos percentuais da partilha destinada ao IRPJ, calculados após o resultado do fator (I);
-
-(K) = pontos percentuais da partilha destinada à CSLL, calculados após o resultado dos fatores (I) e (J);
-
-(L) = pontos percentuais da partilha destinada à COFINS, calculados após o resultado dos fatores (I), (J) e (K);
-
-(M) = pontos percentuais da partilha destinada à contribuição para o PIS/Pasep, calculados após os resultados dos fatores (I), (J), (K) e (L);
-
-(I) + (J) + (K) + (L) + (M) = 100
-
-N = relação (r) dividida por 0,004, limitando-se o resultado a 100;
-
-P = 0,1 dividido pela relação (r), limitando-se o resultado a 1.
-
-TABELA V-B:
-
-Receita Bruta em 12 meses (em R$)
-
-CPP
-
-IRPJ
-
-CSLL
-
-COFINS
-
-PIS/PASEP
-
-I
-
-J
-
-K
-
-L
-
-M
-
-Até 180.000,00
-
-N x 0,9
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 180.000,01 a 360.000,00
-
-N x 0,875
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 360.000,01 a 540.000,00
-
-N x 0,85
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 540.000,01 a 720.000,00
-
-N x 0,825
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 720.000,01 a 900.000,00
-
-N x 0,8
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 900.000,01 a 1.080.000,00
-
-N x 0,775
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.080.000,01 a 1.260.000,00
-
-N x 0,75
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.260.000,01 a 1.440.000,00
-
-N x 0,725
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.440.000,01 a 1.620.000,00
-
-N x 0,7
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.620.000,01 a 1.800.000,00
-
-N x 0,675
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.800.000,01 a 1.980.000,00
-
-N x 0,65
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 1.980.000,01 a 2.160.000,00
-
-N x 0,625
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 2.160.000,01 a 2.340.000,00
-
-N x 0,6
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 2.340.000,01 a 2.520.000,00
-
-N x 0,575
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 2.520.000,01 a 2.700.000,00
-
-N x 0,55
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 2.700.000,01 a 2.880.000,00
-
-N x 0,525
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 2.880.000,01 a 3.060.000,00
-
-N x 0,5
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 3.060.000,01 a 3.240.000,00
-
-N x 0,475
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 3.240.000,01 a 3.420.000,00
-
-N x 0,45
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-De 3.420.000,01 a 3.600.000,00
-
-N x 0,425
-
-0,75 X (100 - I) X P
-
-0,25 X (100 - I) X P
-
-0,75 X (100 - I - J - K)
-
-100 - I - J - K - L
-
-ANEXO V DA LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006.
-
 Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-I do art. 18 desta Lei Complementar
 
 Receita Bruta em 12 Meses (em R$)
@@ -4756,187 +2922,7 @@ ISS
 
 -
 
-Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no § 5º-I do art. 18 desta Lei Complementar.
-
-1) Será apurada a relação (r) conforme abaixo:
-
-(r) = Folha de Salários incluídos encargos (em 12 meses)
-
-Receita Bruta (em 12 meses)
-
-2) A partilha das receitas relativas ao IRPJ, PIS/Pasep, CSLL, Cofins e CPP arrecadadas na forma deste Anexo será realizada com base nos parâmetros definidos na Tabela V-B do Anexo V desta Lei Complementar.
-
-3) Independentemente do resultado da relação (r), as alíquotas do Simples Nacional corresponderão ao seguinte:
-
-TABELA VI
-
-Receita Bruta em 12 meses (em R$)
-
-Alíquota
-
-IRPJ, PIS/Pasep, CSLL, Cofins e CPP
-
-ISS
-
-Até 180.000,00
-
-16,93%
-
-14,93%
-
-2,00%
-
-De 180.000,01 a 360.000,00
-
-17,72%
-
-14,93%
-
-2,79%
-
-De 360.000,01 a 540.000,00
-
-18,43%
-
-14,93%
-
-3,50%
-
-De 540.000,01 a 720.000,00
-
-18,77%
-
-14,93%
-
-3,84%
-
-De 720.000,01 a 900.000,00
-
-19,04%
-
-15,17%
-
-3,87%
-
-De 900.000,01 a 1.080.000,00
-
-19,94%
-
-15,71%
-
-4,23%
-
-De 1.080.000,01 a 1.260.000,00
-
-20,34%
-
-16,08%
-
-4,26%
-
-De 1.260.000,01 a 1.440.000,00
-
-20,66%
-
-16,35%
-
-4,31%
-
-De 1.440.000,01 a 1.620.000,00
-
-21,17%
-
-16,56%
-
-4,61%
-
-De 1.620.000,01 a 1.800.000,00
-
-21,38%
-
-16,73%
-
-4,65%
-
-De 1.800.000,01 a 1.980.000,00
-
-21,86%
-
-16,86%
-
-5,00%
-
-De 1.980.000,01 a 2.160.000,00
-
-21,97%
-
-16,97%
-
-5,00%
-
-De 2.160.000,01 a 2.340.000,00
-
-22,06%
-
-17,06%
-
-5,00%
-
-De 2.340.000,01 a 2.520.000,00
-
-22,14%
-
-17,14%
-
-5,00%
-
-De 2.520.000,01 a 2.700.000,00
-
-22,21%
-
-17,21%
-
-5,00%
-
-De 2.700.000,01 a 2.880.000,00
-
-22,21%
-
-17,21%
-
-5,00%
-
-De 2.880.000,01 a 3.060.000,00
-
-22,32%
-
-17,32%
-
-5,00%
-
-De 3.060.000,01 a 3.240.000,00
-
-22,37%
-
-17,37%
-
-5,00%
-
-De 3.240.000,01 a 3.420.000,00
-
-22,41%
-
-17,41%
-
-5,00%
-
-De 3.420.000,01 a 3.600.000,00
-
-22,45%
-
-17,45%
-
-5,00%
+ANEXO VI
 
 Brasília, 14 de dezembro de 2006; 185º da Independência e 118º da República.
 
