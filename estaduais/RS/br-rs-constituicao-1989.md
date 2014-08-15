@@ -3803,6 +3803,7 @@ Art. 148-A. As
 receitas recebidas da União pelo Estado, decorrentes da participação no
 resultado ou da compensação financeira pela exploração de petróleo e gás
 natural de que trata o § 1.º do art. 20 da Constituição Federal, constituirão
+um Fundo Estadual para o Desenvolvimento Social, na forma da lei.
 
 Parágrafo
 único. O Estado aplicará os recursos do
