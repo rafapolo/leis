@@ -962,8 +962,6 @@ DAS DISPOSIÇÕES GERAIS
 
 Art. 52-A. O Secretário da Fazenda e o Procurador-Geral, no que couber, adotarão as providências administrativas necessárias a instrumentalizar a apuração do imposto de que trata este Capítulo.
 
-Art. 52. O Chefe do Poder Executivo, visando uma melhor e mais eficiente arrecadação do tributo, poderá celebrar convênios com órgãos e instituições públicas e privadas.
-
 Art. 53. Fica o Chefe do Poder Executivo autorizado a regulamentar, no todo ou em parte, inclusive instituindo livros e formulários de escrituração e preenchimento obrigatório pelo contribuinte.
 
 **CAPÍTULO III**
@@ -4094,8 +4092,6 @@ Do Julgamento em Primeira Instância
 
 Art. 259-A. A autoridade julgadora de primeira instância determinará de ofício ou a requerimento do impugnante, a realização de diligências ou perícias, quando entendê-las necessárias, indeferindo as que considerar prescindíveis ou impraticáveis, fundamentando na decisão este indeferimento.
 
-Art. 259. O processo será julgado no prazo 30 (trinta) dias, a partir da data da entrega no órgão incumbido do julgamento. Podendo ser prorrogando conforme art. 235, II, nos casos em que solicitar diligências.
-
 § 1º Deferido o pedido de perícia, ou determinada de oficio sua realização, a autoridade designará servidor para, como perito do Município, a ela proceder e intimará o perito do sujeito passivo a realizar o exame requerido, cabendo a ambos apresentar os respectivos laudos em prazo que será fixado segundo o grau de complexidade dos trabalhos a serem executados, conforme previsão contida no art. 235, II.
 
 § 2º Quando em exames posteriores, diligências ou perícias, realizados no curso do processo, forem verificadas incorreções, omissões ou inexatidões de que resultem agravamento da existência inicial, inovação ou alteração da fundamentação legal da exigência, será lavrado auto de infração ou emitida notificação de lançamento complementar, devolvendo-se, ao sujeito passivo, prazo para impugnação no concernente à matéria modificada.
@@ -4187,8 +4183,6 @@ Art. 270. Ao Presidente do Conselho de Contribuintes compete sua representação
 Art. 271. O Conselho será assistido por um procurador municipal, e um representante das fiscalizações de notório conhecimento da matéria discutida no processo, sem direito a voto e convocados pelo Presidente do Conselho, indicados respectivamente pelo Procurador Geral do Município e pelo Secretário da pasta envolvida no julgamento.
 
 Art. 272-A. O Conselho Administrativo de Recursos Fiscais somente poderá deliberar estando presente a maioria absoluta de seus membros.
-
-Art. 272. O Conselho terá uma Secretaria Executiva, sendo o Secretário Geral designado pelo prefeito, dentre os funcionários do Município.
 
 Parágrafo único. Decisões do Conselho serão tomados por maioria dos votos dos presentes, cabendo ao Presidente o voto de qualidade, no caso de empate.
 
