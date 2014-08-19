@@ -1270,6 +1270,8 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 Art. 162-A. Os membros da Comissão de Processo Disciplinar farão jus à gratificação, entendidos os seus trabalhos como atividades extras, no valor correspondente à 15% dos vencimentos dos cargos que têm por requisito o 3º Grau, Referência “A”, da Tabela de Vencimentos do pessoal do Município, por processo concluído.
 
+Parágrafo único. A gratificação de que trata o caput deste artigo aplicar-se-á ao servidor designado pela autoridade para proceder à sindicância preliminar para apuração do fato e descoberta da autoria em Processo Disciplinar de que trata o art. 243, § 2º da Lei 3.968/2000 –Estatuto dos Funcionários do Município de Rio Verde.
+
 **SUBSEÇÃO X**
 
 **DA GRATIFICAÇÃO POR ATUAÇÃO EM COMISSÃO DE CONCURSO PÚBLICO OU PROCESSO SELETIVO**
