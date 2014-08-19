@@ -82,15 +82,9 @@ III - Apoio à família no caso de morte da mãe.
 
 Art. 9º O alcance do benefício eventual na forma de funeral será o custeio da urna funerária, carneiro, taxas de sepultamento e traslado.
 
-Art. 9º - O alcance do benefício eventual na forma de auxílio funeral será o custeio da urna funerária, taxas de sepultamento e traslado, visando minimizar as vulnerabilidades causadas por situações de morte.
-
-Parágrafo único - As despesas de traslado de que trata o caput deste artigo serão custeadas até o limite de 440 km (quatrocentos e quarenta quilômetros) de distância da sede administrativa do município de Rio Verde, considerando os trajetos de ida e volta.
-
 § 1º Para os efeitos desta Lei, conceitua-se como “Carneiro” a porção de terreno destinada à cova com a finalidade de inumação, com as paredes laterais revestidas de tijolos ou material similar, tendo internamente o máximo de dois metros e cinquenta centímetros de largura; o fundo será sempre constituído pelo terreno natural.
 
 § 2º As despesas de traslado de que trata o caput deste artigo serão custeadas até o limite de 1.500km (hum mil e quinhentos quilômetros) da sede administrativa do município de Rio Verde, considerando os trajetos de ida e volta.
-
-§ 2º As despesas de traslado de que trata o caput deste artigo serão custeadas até o limite de 440 km (quatrocentos e quarenta quilômetros) da sede administrativa do município de Rio Verde, considerando os trajetos de ida e volta.
 
 Art. 10. O alcance do benefício eventual na forma de alimentação será concedido em caráter emergencial, nas modalidades de:
 
