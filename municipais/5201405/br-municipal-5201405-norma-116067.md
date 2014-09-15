@@ -454,10 +454,6 @@ IX – 03 (três) representantes que compõem o Poder Legislativo Municipal.
 
 § 10. O CGPPP terá Regimento próprio, aprovado por Decreto.
 
-Art. 26. O órgão ou a entidade da Administração Pública, nas suas respectivas áreas de competência, interessada em participar do Programa Municipal de Parceria Público-Privada encaminhará o respectivo projeto, nos termos e nos prazos previstos em regulamento, à apreciação do CGPPP.
-
-Parágrafo único. Os projetos aprovados pelo CGPPP integrarão o Programa Municipal de Parceria Público-Privada.
-
 .
 
 Art. 27. O Município somente poderá contratar parceria público-privada quando a soma das despesas de caráter continuado, derivadas do conjunto de parcerias já contratadas, não tiver excedido, no ano anterior, a 1% (um por cento) da receita corrente líquida do exercício e quando as despesas anuais dos contratos vigentes, nos 10 (dez) anos subsequentes, não excedam a 1% (um por cento) da receita corrente líquida projetada para os respectivos exercícios.
@@ -514,7 +510,7 @@ DAS DISPOSIÇÕES FINAIS
 
 Art. 32. Os projetos de parcerias público-privadas serão objeto de consulta pública, com antecedência mínima de 37 (trinta e sete) dias da publicação do edital da respectiva licitação, mediante publicação de aviso no órgão oficial de divulgação dos atos do Município, em jornais de grande circulação e por meio eletrônico, no qual serão informadas as justificativas para a contratação, a identificação do objeto, o prazo de duração do contrato e seu valor estimado, fixando-se prazo de 30 (trinta) dias para o fornecimento de sugestões, cujo termo dar-se-á pelo menos com 07 (sete) dias de antecedência da data prevista para a publicação do edital.
 
-Art. 33. A Administração Pública somente poderá contratar Parceria Público-Privada quando a soma das despesas de caráter continuado derivadas do conjunto das parcerias já contratadas não tiver excedido, no ano anterior, a três por cento da receita corrente líquida do exercício e as despesas anuais dos contratos vigentes, nos dez anos subsequentes, não excedam a três por cento da receita corrente líquida projetada para os respectivos exercícios.
+. (Revogado)
 
 Art. 34. A Administração Pública deverá declarar, de utilidade pública, área, local ou bem que sejam adequados ao desenvolvimento de atividades inerentes, acessórias ou complementares ao objeto do contrato de parceria público-privada e à implementação de projeto associado, bem como promover diretamente a sua desapropriação.
 
