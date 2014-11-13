@@ -28,6 +28,8 @@ Art. 4º  Os bens móveis adjudicados à Fazenda Nacional ou por ela arrematado
 
 Art. 5º  Sem prejuízo da incidência da atualização monetária e dos juros de mora, bem como da exigência da prova de quitação para com a Fazenda Nacional, o Ministro da Fazenda poderá determinar a não inscrição como Dívida Ativa da União ou a sustação da cobrança judicial dos débitos de comprovada inexequibilidade e de reduzido valor.
 
+Parágrafo único. (Revogado)
+
 Art. 6º  Este Decreto-Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Brasília, 8 de agosto de 1977; 156º da Independência e 89º da República.
