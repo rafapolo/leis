@@ -336,7 +336,9 @@ II - ser 2º Sargento com o Curso Aperfeiçoamento de Sargento, 1º Sargento ou 
 
 III - concluir com aproveitamento o Curso de Formação de Oficiais de Administração (CFOA), com especialidade em Gestão Pública.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O requisito inserto no inciso I do _caput_, no que diz respeito a possuir Curso Superior, será exigido a partir de 2011.
+
+§ 2º No Curso de Formação de Oficiais de Administração, 50% das vagas destinar-se-ão aos Subtenentes, através do critério da antiguidade; e 50% destinar-se-ão à seleção interna entre os Segundos Sargentos com o Curso de Aperfeiçoamento de Sargento, os Primeiros Sargentos e os Subtenentes.
 
 Art. 37. É vedada aos Oficiais do QOA e QOE a transferência de um para o outro Quadro ou desses para qualquer outro da Polícia Militar e do Corpo de Bombeiros Militar.
 
