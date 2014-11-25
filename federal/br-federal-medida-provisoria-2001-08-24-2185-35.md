@@ -158,6 +158,8 @@ IV - as operações de crédito destinadas ao financiamento de infraestrutura pa
 
 V - [(VETADO na Lei nº 12.348, de 15/12/2010)](http://www2.camara.gov.br/legin/fed/lei/2010/lei-12348-15-dezembro-2010-609683-publicacaooriginal-130998-pl.html)
 
+VI -
+
 § 2º Os efeitos da exclusão a que se refere o inciso III do § 1º deste artigo retroagem a 29 de junho de 2000.
 
 Art. 9º O limite de comprometimento da RLR de que trata o inciso V do art. 2º será elevado em dois pontos percentuais para os Municípios que, a partir de 1º de janeiro de 2000:
