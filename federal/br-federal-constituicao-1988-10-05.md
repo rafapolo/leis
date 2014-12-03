@@ -3876,6 +3876,8 @@ c) três por cento, para aplicação em programas de financiamento ao setor prod
 
 d) um por cento ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de dezembro de cada ano; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=559897&seqTexto=82343&PalavrasDestaque=)
 
+e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho de cada ano; [__](http://www2.camara.leg.br/legin/fed/emecon/2014/emendaconstitucional-84-2-dezembro-2014-779653-publicacaooriginal-145516-pl.html)
+
 II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
