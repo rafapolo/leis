@@ -524,6 +524,8 @@ V - licença-paternidade, nos termos fixados em lei;
 
 VI - (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucio- nalidade n° 3555, DJe de 8 de maio de 2009).
 
+§ 12. O concurso público para ingresso na Polícia Militar e no Corpo de Bombeiros Militares será realizado anualmente com número de vagas correspondente a, pelo menos, as dos militares falecidos, transferidos para reserva e as dos que, de qualquer modo, tenham disso transferidos à inatividade no ano anterior.
+
 Seção IV Das Regiões
 
 Art. 25. O Estado poderá, mediante Lei Complementar, instituir regiões metropolitanas, aglomerações urbanas, microrre- giões e regiões geoeconômicas, constituídas por agrupamento de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.
