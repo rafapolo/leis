@@ -76,11 +76,11 @@ III - recebimento de informações de interesse fiscal oriundas de órgãos e en
 
 **CARREIRAS DO GOATE - ESTRUTURA, INGRESSO E MOVIMENTAÇÃO**
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º O Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE é composto de:
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - 23 (vinte e três) cargos de Julgador Administrativo-Tributário do Tesouro Estadual - JATTE.
 
 § 1º A distribuição do quantitativo de cargos previsto no inciso I será efetivada por Região Fiscal e Município, conforme o caso, nos termos e condições previstos em decreto. ](https://legis.alepe.pe.gov.br/?lc2122012)
 
