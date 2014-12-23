@@ -594,6 +594,20 @@ Art. 50. A concessão de diárias aos titulares de cargos do GOATE obedecerá ao
 
 Parágrafo único. A partir de 1º de setembro de 2012, a concessão de que trata o _caput_ equivalerá, em termos de valor monetário, ao disposto no inciso II do artigo 26 da [Lei Complementar nº 2, de 20 de agosto de 1990](https://legis.alepe.pe.gov.br/?lc21990).
 
+Art. 50-A. O AFTE ou JATTE, pelo exercício das atividades privativas do GOATE abaixo discriminadas, perceberá indenização correspondente aos seguintes percentuais incidentes sobre o vencimento-base do AFTE, Classe II - Referência 16, do Quadro do Grupo Ocupacional da Administração Tributária - GOATE:
+
+I - 40% (quarenta por cento) para Coordenação da Administração Tributária Estadual e Coordenação de Controle do Tesouro Estadual;
+
+II - 30% (trinta por cento) para Contadoria Geral do Estado, Superintendência Jurídica da Fazenda, Superintendência de Planejamento Estratégico, Presidência do Tribunal Administrativo-Tributário do Estado e Direção Geral;
+
+III - 25% (vinte e cinco por cento) para Corregedoria Geral da Fazenda, Ouvidoria Geral e Direção Executiva;
+
+IV - 15% (quinze por cento) para Assessoria e Gerência; e
+
+V - 6,5% (seis e meio por cento) para Chefia.
+
+Parágrafo único. A verba de que trata o caput não será computada para efeito da aposentadoria do servidor.
+
 **CAPÍTULO VI**
 
 **DISPOSIÇÕES TRANSITÓRIAS E FINAIS**
