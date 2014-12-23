@@ -1160,13 +1160,9 @@ Art. 84. Na prestação dos serviços a que se refere os subitens 7.02, 7.05 e 7
 
 I – os materiais empregados produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência de ICMS;
 
-I - o valor dos materiais fornecidos pelo prestador dos serviços;
-
 II - o valor das subempreitadas já tributadas pelo imposto neste município.
 
 § 1º-A  A norma prevista no inciso I deste artigo vigorará a partir de 1º de julho de 2026.
-
-§ 1º. Considera-se materiais, para efeitos do inciso I deste artigo, aqueles que incorporam diretamente à obra, na condição de elemento necessário à sua construção.
 
 § 2º. Equipara-se à construção civil e obras de construção hidráulicas, para efeitos de incidência do imposto, o fornecimento de concreto preparado para as obras e as mercadorias produzidas pelo prestador do serviço dentro do canteiro de obras.
 
@@ -1180,21 +1176,15 @@ II - o valor das subempreitadas já tributadas pelo imposto neste município.
 
 § 7º. Na impossibilidade da aplicação do disposto no parágrafo anterior a base de cálculo do imposto será estipulada em 30% (trinta por cento) do preço da construção.
 
-Art. 84 – Na prestação dos serviços a que se refere os subitens 7.02, 7.05 e 7.15 do item 7, da lista de serviços do Anexo I deste Código, quando as obras ou serviços forem executados em regime de administração, a receita bruta corresponderá à remuneração do administrador, abrangendo honorários, fornecimento de mão-de-obra, pagamento das obrigações previdenciárias, sociais e outros encargos trabalhistas, mesmo que tais pagamentos venham a ser reembolsados pelo proprietário da obra administrada, acrescido do percentual de 20%.
-
-§ 1º. Equipara-se à construção civil e obras de construção hidráulicas, para efeitos de incidência do imposto, o fornecimento de concreto preparado para as obras e as mercadorias produzidas pelo prestador do serviço dentro do canteiro de obras.
-
-§ 2º. Quando as obras ou serviços de construção civil forem executados sob a forma de incorporação imobiliária, a base de cálculo do imposto será o preço de construção das unidades compromissadas à venda, deduzido o valor das subempreitadas já tributadas pelo imposto no Município.
-
-§ 3º. Poderá ainda ser deduzido do preço do serviço o valor da fração ideal do terreno, quando incluído no valor da unidade compromissado à venda.
-
-§ 4º. Na impossibilidade da aplicação do disposto no parágrafo anterior a base de cálculo do imposto será estipulada em 30% (trinta por cento) do preço da construção.
+.
 
 Art. 85 – Quando se tratar dos serviços descritos no subitem 3.03 da lista de serviços do Anexo I deste Código, forem prestados em mais de um Município, a base de cálculo será proporcional à extensão da ferrovia, rodovia, dutos e condutos, cabos de qualquer natureza ou ao número de postos existentes neste Município.
 
 Art. 86 – Na prestação dos serviços constantes dos subitens 4.22 e 4.23, quando prestados por cooperativas, a base de cálculo do imposto será calculada excluindo-se do preço do serviço os valores pagos aos serviços executados por hospitais, laboratórios, clínicas, médicos, odontologos e demais profissionais de saúde, desde que inscritos no Cadastro de Contribuintes do Município – CCM.
 
 Art. 86-A. Quando se tratar dos serviços de exploração de rodovia mediante cobrança de preço ou pedágio dos usuários, envolvendo execução de serviços de conservação, manutenção, melhoramentos para adequação de capacidade  e segurança de trânsito, operação, monitoração, assistência aos usuários e outros serviços definidos em contratos, atos de concessão ou de permissão ou em normas oficiais, forem prestados em mais de um Município, a base de cálculo será proporcional à extensão da ferrovia, rodovia, dutos e condutos, cabos de qualquer natureza no território do Município.
+
+.
 
 Art. 87 – Integra a base de cálculo do imposto o valor correspondente:
 
@@ -1302,6 +1292,8 @@ IV - A utilização do Custo Unitário Básico da Construção - CUB ou do preç
 
 Parágrafo único. Outros critérios para a fixação da base de cálculo do imposto a ser lançado por arbitramento poderão ser definidos por ato baixado pelo Chefe do Executivo.
 
+.
+
 Subseção III
 
 Da Omissão de Receita
@@ -1330,6 +1322,8 @@ Art. 93- C. A omissão de receita poderá, também, ser determinada a partir de 
 
 § 2º Considera-se receita omitida, nesse caso, o valor resultante da multiplicação das diferenças de quantidades de produtos pelos respectivos valores dos serviços praticados, em cada período de apuração abrangido pelo levantamento."
 
+.
+
 SEÇÃO V
 
 DAS ALÍQUOTAS
@@ -1350,11 +1344,7 @@ Art. 96-A. alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é 
 
 § 3º. A nulidade a que se refere o § 2º deste artigo gera, para o prestador do serviço, perante o Município ou o Distrito Federal que não respeitar as disposições deste artigo, o direito à restituição do valor efetivamente pago do Imposto sobre Serviços de Qualquer Natureza calculado sob a égide da lei nula.
 
-Art. 96-A. Enquanto lei complementar não fixar as alíquotas mínimas do Imposto Sobre Serviços - ISS, bem como regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados, nos termos da Emenda Constitucional nº 037, de 12 de junho de 2002, que acrescentou o artigo 88 ao Ato das Disposições Constitucionais Transitórias, o referido imposto:
-
-I – terá alíquota mínima de dois por cento;
-
-II – não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I.
+.
 
 SEÇÃO VI
 
@@ -1447,6 +1437,8 @@ Art. 106 – Os livros fiscais e comerciais, eletrônicos ou não, são de exibi
 Parágrafo único. Para os efeitos deste artigo, não tem aplicação, disposições legais excludentes ou limitativas dos direitos do fisco de examinar livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais dos contribuintes, de acordo com o disposto no art. 195, da Lei Federal nº. 5.172, de 25 de outubro de 1966.
 
 Art. 106-A. Constituem documentos fiscais os impressos ou arquivos digitais fornecidos pelas pessoas físicas ou jurídicas indicadas no art. 347 desta lei.
+
+.
 
 Art. 106-B. Considera-se inidôneo, para todos os efeitos fiscais, o documento que:
 
@@ -3811,6 +3803,8 @@ VI – os síndicos, comissários e liquidatários;
 VII – quaisquer outras entidades ou pessoas que a lei designe, em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
 
 VIII - as empresas administradoras de cartões de crédito ou débito, relativamente às prestações de serviço realizadas por contribuinte do Imposto Sobre Serviços - ISS.
+
+.
 
 IX - As pessoas físicas ou jurídicas que contratarem serviços das Cooperativas Médicas, Operadoras de Leasing e Administradoras de Cartão de Crédito.
 
