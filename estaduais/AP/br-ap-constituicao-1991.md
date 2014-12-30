@@ -202,7 +202,11 @@ TÍTULO IV Da Segurança Pública
 
 CAPÍTULO I Disposições Gerais
 
+Art. 75 [redação anterior não preservada na fonte]
+
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 33
+
+Parágrafo único [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 34
 
