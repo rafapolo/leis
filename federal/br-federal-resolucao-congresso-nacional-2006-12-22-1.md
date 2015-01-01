@@ -190,11 +190,11 @@ e) Relator do projeto de lei do plano plurianual.
 
 Art. 17. O Relator-Geral, o Relator da Receita e os Relatores Setoriais do projeto de lei orçamentária anual, os Relatores dos projetos de lei do plano plurianual e da lei de diretrizes orçamentárias e o Relator das contas de que trata o art. 56, caput, da Lei Complementar nº 101, de 2000, serão indicados no prazo de até 5 (cinco) dias após a instalação da CMO.
 
-§ 1º Dentre as relatorias setoriais do projeto de lei orçamentária anual, caberá ao Senado Federal 4 (quatro) relatorias, observando - se o seguinte:
+§ 1º Dentre as relatorias setoriais do projeto de lei orçamentária anual, caberão ao Senado Federal 6 (seis) relatorias, observando-se o seguinte:
 
-I - quando o Relator-Geral pertencer à Câmara dos Deputados, caberá ao Senado Federal a primeira, terceira, quinta e sétima escolhas e à Câmara dos Deputados as demais;
+I - quando o Relator-Geral pertencer à Câmara dos Deputados, caberão ao Senado Federal a primeira, a quarta, a sétima, a décima, a décima-terceira e a décima-quinta escolhas, e à Câmara dos Deputados as demais;
 
-II - quando o Relator-Geral pertencer ao Senado Federal, caberá ao Senado Federal a segunda, quarta, sexta e oitava escolhas e à Câmara dos Deputados as demais;
+II - quando o Relator-Geral pertencer ao Senado Federal, caberão ao Senado Federal a segunda, a quinta, a oitava, a décima, a décima-segunda e a décima-quarta escolhas, e à Câmara dos Deputados as demais.
 
 § 2º Não havendo indicação de relator no prazo definido no caput, o Presidente designará como relator o membro do partido na CMO, obedecida:
 
@@ -320,99 +320,37 @@ Das Áreas Temáticas
 
 Art. 26. O projeto será dividido nas seguintes áreas temáticas, cujos relatórios ficarão a cargo dos respectivos Relatores Setoriais:
 
-I - [redação anterior não preservada na fonte]
+I - Transporte;
 
-II - [redação anterior não preservada na fonte]
+II - Saúde;
 
-III - [redação anterior não preservada na fonte]
+III - Educação e Cultura;
 
-IV - [redação anterior não preservada na fonte]
+IV - Integração Nacional;
 
-V - [redação anterior não preservada na fonte]
+V - Agricultura, Pesca e Desenvolvimento Agrário;
 
-VI - [redação anterior não preservada na fonte]
+VI - Desenvolvimento Urbano;
 
-VII - [redação anterior não preservada na fonte]
+VII - Turismo;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - Ciência e Tecnologia e Comunicações;
 
-IX - [redação anterior não preservada na fonte]
+IX - Minas e Energia;
 
-X - [redação anterior não preservada na fonte]
+X - Esporte;
 
-§ 1º As áreas e subáreas temáticas, bem como as Comissões Permanentes do Senado Federal e da Câmara dos Deputados correspondentes, estão definidas em Anexo a esta Resolução.
+XI - Meio Ambiente;
 
-§ 2º O Parecer Preliminar poderá atualizar o Anexo de que trata o § 1º com o objetivo de adequá-lo a alterações que ocorrerem na estrutura de órgãos do Poder Executivo.
+XII - Fazenda e Planejamento;
 
-§ 3º A Comissão de Ciência, Tecnologia, Inovação, Comunicação e Informática do Senado Federal, criada após a entrada em vigência desta Resolução, terá direito a 3 (três) emendas de apropriação e a 3 (três) emendas de remanejamento:
+XIII - Indústria, Comércio e Micro e Pequenas Empresas;
 
-I - a área temática da referida Comissão será:
+XIV - Trabalho, Previdência e Assistência Social;
 
-a) Infra-Estrutura;
+XV - Defesa e Justiça; e
 
-b) Educação, Cultura, Ciência e Tecnologia e Esporte;
-
-c) Justiça e Defesa;
-
-d) Saúde;
-
-e) Agricultura;
-
-II - as subáreas temáticas serão:
-
-a) Ministério das Comunicações;
-
-b) Ministério da Ciência e Tecnologia;
-
-c) Ministério da Defesa;
-
-d) Ministério da Educação;
-
-e) Ministério da Saúde;
-
-f) Ministério da Agricultura.
-
-§ 4º A Comissão de Educação e a Comissão de Cultura criadas por desmembramento da Comissão de Educação e Cultura da Câmara dos Deputados após a entrada em vigência desta Resolução, farão jus, cada colegiado, a 3 (três) emendas de apropriação e a 3 (três) emendas de remanejamento:
-
-I - as áreas temáticas da Comissão de Educação serão:
-
-a) Educação, Cultura, Ciência e Tecnologia e Esporte;
-
-b) Justiça e Defesa;
-
-c) Trabalho, Previdência e Assistência Social;
-
-II - as áreas temáticas da Comissão de Cultura serão:
-
-a) Educação, Cultura, Ciência e Tecnologia e Esporte;
-
-b) Justiça e Defesa;
-
-III - as subáreas temáticas da Comissão de Educação serão:
-
-a) Ministério da Educação;
-
-b) Ministério da Cultura;
-
-c) Ministério da Ciência, Tecnologia e Inovação;
-
-d) Ministério do Esporte;
-
-e) Ministério do Trabalho e Emprego;
-
-f) Ministério da Defesa;
-
-IV - as subáreas temáticas da Comissão de Cultura serão:
-
-a) Ministério da Cultura;
-
-b) Ministério da Educação;
-
-c) Ministério da Ciência, Tecnologia e Inovação;
-
-d) Ministério do Esporte;
-
-e) Ministério da Justiça.
+XVI - Presidência, Poder Legislativo, Poder Judiciário, MPU, DPU e Relações Exteriores.
 
 SEÇÃO II
 
@@ -510,10 +448,6 @@ Da Participação das Comissões
 
 Art. 35. A participação das Comissões Permanentes do Senado Federal e da Câmara dos Deputados no processo de apreciação do projeto dar-se-á na forma do disposto no art. 90 do Regimento Comum e das disposições desta Resolução.
 
-Art. 36. As Comissões Permanentes do Senado Federal e da Câmara dos Deputados cujas competências materiais sejam correlatas poderão, em conjunto, sugerir ao Relator-Geral a inclusão, no Relatório Preliminar, de até 3 (três) programas ou ações, por subárea temática, para integrar a programação prioritária passível de ser objeto de emendas, de que trata o art. 53, III.
-
-Parágrafo único. As sugestões deverão observar as prioridades e metas estabelecidas na lei de diretrizes orçamentárias e ser encaminhadas ao Relator-Geral por intermédio da Secretaria da CMO, acompanhadas de cópia da ata de deliberação, no prazo de até 5 (cinco) dias antes da data de apresentação do Relatório Preliminar.
-
 SUBSEÇÃO II
 
 Da Classificação e Diretrizes Gerais sobre as Emendas à Despesa
@@ -558,7 +492,7 @@ SUBSEÇÃO III
 
 Das Emendas de Comissão
 
-Art. 43. As Comissões Permanentes do Senado Federal e da Câmara dos Deputados, relacionadas em Anexo a esta Resolução, cujas competências estejam direta e materialmente relacionadas à área de atuação pertinente à estrutura da administração pública federal, poderão apresentar emendas ao projeto.
+Art. 43. As comissões permanentes do Senado Federal e da Câmara dos Deputados e as comissões mistas permanentes do Congresso Nacional, no âmbito de suas competências regimentais, poderão apresentar emendas ao projeto.
 
 Art. 44. As emendas de Comissão deverão:
 
@@ -568,13 +502,9 @@ II - ter caráter institucional e representar interesse nacional, observado o di
 
 III - conter, na sua justificação, elementos, critérios e fórmulas que determinem a aplicação dos recursos, em função da população beneficiada pela respectiva política pública, quando se tratar de transferências voluntárias de interesse nacional.
 
-§ 1º Poderão ser apresentadas:
+§ 1º Poderão ser apresentadas, por comissão, até 8 (oito) emendas, sendo 4 (quatro) de apropriação e 4 (quatro) de remanejamento.
 
-I - até 4 (quatro) emendas, sendo 2 (duas) de apropriação e 2 (duas) de remanejamento, para as comissões cuja competência esteja restrita a uma única subárea temática, conforme definido no § 1º do art. 26 desta Resolução, e observados os quantitativos constantes do Anexo a esta Resolução;
-
-II - até 8 (oito) emendas, sendo 4 (quatro) de apropriação e 4 (quatro) de remanejamento, para aquelas cuja competência abranja mais de uma subárea temática, observados os quantitativos constantes do Anexo a esta Resolução.
-
-Art. 45. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações de caráter institucional e de interesse nacional, no âmbito da mesma subárea temática e mesmo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos.
+Art. 45. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações de caráter institucional e de interesse nacional, no âmbito do mesmo órgão orçamentário e do mesmo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos.
 
 SUBSEÇÃO IV
 
@@ -632,29 +562,21 @@ SUBSEÇÃO V
 
 Das Emendas Individuais
 
-Art. 49. Cada parlamentar poderá apresentar até 25 (vinte e cinco) emendas ao projeto, cabendo ao Parecer Preliminar fixar o valor total do conjunto das emendas a serem apresentadas, por mandato parlamentar, nos termos do art. 52, II, i.
+Art. 49. As emendas individuais ao projeto de lei orçamentária terão como montante 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, distribuído pela quantidade de parlamentares no exercício do mandato.
 
-Art. 50. As emendas individuais:
+Parágrafo único. Cada parlamentar poderá apresentar até 25 (vinte e cinco) emendas ao projeto de lei orçamentária anual.
 
-I - que destinarem recursos a entidades de direito público, deverão observar a programação passível de ser objeto de emendas, definida pelo Parecer Preliminar;
+Art. 50. As emendas individuais deverão:
 
-II - que destinarem recursos a entidades privadas, deverão observar a programação passível de ser objeto de emendas, definida no Parecer Preliminar e, cumulativamente:
+I - atender às disposições contidas na lei de diretrizes orçamentárias e na legislação aplicável;
 
-a) atender às disposições contidas na lei de diretrizes orçamentárias;
-
-b) estipular as metas que a entidade beneficiária deverá cumprir, demonstrando a sua compatibilidade com o valor da emenda;
-
-c) identificar a entidade beneficiada, seu endereço e o nome dos responsáveis pela direção;
-
-III - deverão, no caso de projetos, resultar, em seu conjunto, em dotação suficiente para conclusão da obra ou da etapa do cronograma de execução a que se refere.
-
-Parágrafo único. O Parecer Preliminar especificará os elementos que deverão constar da justificativa das emendas individuais.
+II - no caso de projetos, resultar, em seu conjunto, em dotação suficiente para conclusão da obra ou da etapa do cronograma de execução a que se refere.
 
 SUBSEÇÃO VI
 
 Do Parecer Preliminar
 
-Art. 51. O Relator-Geral apresentará Relatório Preliminar que, aprovado pelo Plenário da CMO, estabelecerá os parâmetros e critérios que deverão ser obedecidos na apresentação de emendas e na elaboração do relatório do projeto pelo Relator-Geral e pelos Relatores Setoriais.
+Art. 51. O Relator-Geral apresentará Relatório Preliminar que, aprovado pelo Plenário da CMO, estabelecerá os parâmetros e critérios que deverão ser obedecidos na elaboração do relatório do projeto pelo Relator-Geral e pelos Relatores Setoriais.
 
 Art. 52. O Relatório Preliminar será composto de duas partes:
 
@@ -686,27 +608,19 @@ e) as competências temáticas dos Relatores Setoriais e do Relator-Geral e a es
 
 f) os critérios a serem observados para a redução das desigualdades inter-regionais, em conformidade com o art. 165, § 7º, da Constituição;
 
-g) as orientações específicas referentes à apresentação e apreciação de emendas, inclusive as de Relator;
+g) as orientações específicas referentes à apresentação e à apreciação de emendas de Relator;
 
 h) a classificação das emendas de Relator quanto à finalidade;
 
-i) o limite global de valor para apresentação e aprovação de emendas individuais por mandato parlamentar, bem como a origem dos recursos destinados a seu atendimento;
-
 j) o valor mínimo por Bancada Estadual para atendimento das emendas de apropriação, nos termos do art. 57;
 
-k) a programação passível de ser objeto de emendas individuais de que trata o art. 50, I e II, que deverá estar relacionada com o desenvolvimento econômico-social e com a implantação de políticas públicas;
-
 l) as medidas saneadoras necessárias para a correção de eventuais erros, omissões ou inconsistências detectadas no projeto;
-
-m) as sugestões apresentadas pelas Comissões Permanentes da Câmara dos Deputados e do Senado Federal sobre a programação passível de emendas, nos termos do art. 36.
 
 Art. 53. O Parecer Preliminar poderá:
 
 I - determinar o remanejamento de dotações em nível de função, subfunção, programa, ação, órgão ou área temática;
 
 II - definir outras alterações e limites que contribuam para adequar a estrutura, a composição e a distribuição de recursos às necessidades da programação orçamentária;
-
-III - estabelecer a programação prioritária passível de ser objeto de emendas coletivas.
 
 § 1º O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os § 11 e § 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144. (Renumerado do parágrafo único pela Resolução nº 1, de 2022).
 
@@ -914,37 +828,39 @@ SUBSEÇÃO III
 
 Dos Prazos
 
-Art. 82. Na tramitação do projeto serão observados os seguintes prazos:
+Art. 82. Na tramitação do projeto, serão observados os seguintes prazos:
 
 I - até 5 (cinco) dias para publicação e distribuição em avulsos, a partir do recebimento do projeto;
 
-II - até 30 (trinta) dias para a realização de audiências públicas, a partir do término do prazo definido no inciso I;
+II - até 30 (trinta) dias para realização de audiências públicas, a partir do recebimento do projeto;
 
-III - até 15 (quinze) dias para apresentação de emendas à receita e de renúncia de receitas ao projeto, a partir do prazo definido no inciso I;
+III - de 1º a 20 de outubro para apresentação de emendas à despesa e à receita, inclusive renúncia de receita;
 
-IV - até 3 (três) dias para publicação e distribuição de avulsos das emendas à receita e de renúncia de receitas, a partir do prazo definido no inciso III;
+IV - até 3 (três) dias para publicação e distribuição de avulsos das emendas, a partir do término do prazo definido no inciso III;
 
-V - até 20 (vinte) dias para apresentação, publicação e distribuição do Relatório da Receita, a partir do prazo definido no inciso III;
+V - até 10 (dez) dias para apresentação, publicação e distribuição do Relatório da Receita, a partir do prazo definido no inciso III;
 
 VI - até 3 (três) dias para votação do Relatório da Receita e suas emendas, a partir do prazo definido no inciso V;
 
-VII - até 5 (cinco) dias para apresentação, publicação e distribuição do Relatório Preliminar, a partir do término do prazo definido no inciso VI;
+VII - até 2 (dois) dias para apresentação, publicação e distribuição do Relatório Preliminar, a partir do término do prazo definido no inciso VI;
 
-VIII - até 3 (três) dias para a apresentação de emendas ao Relatório Preliminar, a partir do término do prazo definido no inciso VII;
+VIII - até 3 (três) dias para apresentação de emendas ao Relatório Preliminar, a partir do término do prazo definido no inciso VII;
 
-IX- até 3 (três) dias para votação do Relatório Preliminar e suas emendas, a partir do término do prazo definido no inciso VIII;
+IX - até 3 (três) dias para votação do Relatório Preliminar e suas emendas, a partir do término do prazo definido no inciso VIII;
 
-X - até 10 (dez) dias para a apresentação de emendas ao projeto, a partir do término do prazo definido no inciso IX;
+X - até 10 (dez) dias para apresentação, publicação e distribuição dos relatórios setoriais, a partir do término do prazo definido no inciso IX;
 
-XI - até 5 (cinco) dias para publicação e distribuição de avulsos das emendas, a partir do término do prazo definido no inciso X;
+XI - até 10 (dez) dias para votação dos relatórios setoriais, a partir do término do prazo definido no inciso X;
 
-XII - até 24 (vinte e quatro) dias para a apresentação, publicação, distribuição e votação dos relatórios setoriais, a partir do término do prazo definido no inciso X;
+XII - até 8 (oito) dias para apresentação, publicação e distribuição do relatório do Relator-Geral, a partir do término do prazo definido no inciso XI;
 
-XIII - até 17 (dezessete) para a apresentação, publicação, distribuição e votação do relatório do Relator-Geral, a partir do término do prazo definido no inciso XII;
+XIII - até 5 (cinco) dias para votação do relatório do Relator-Geral, a partir do término do prazo definido no inciso XII;
 
-XIV - até 5 (cinco) dias para o encaminhamento do Parecer da CMO à Mesa do Congresso Nacional, a partir do término do prazo definido no inciso XIII;
+XIV - até 2 (dois) dias para encaminhamento do Parecer da CMO à Mesa do Congresso Nacional, a partir do término do prazo definido no inciso XIII;
 
-XV - até 3 (três) dias para a implantação das decisões do Plenário do Congresso Nacional e geração dos autógrafos, a partir da aprovação do parecer pelo Congresso Nacional.
+XV - até 4 (quatro) dias para votação no Congresso Nacional, a partir do término do prazo definido no inciso XIV;
+
+XVI - até 3 (três) dias para implantação das decisões do Plenário do Congresso Nacional e geração dos autógrafos, a partir da aprovação do parecer pelo Congresso Nacional.
 
 CAPÍTULO VI
 
@@ -1370,7 +1286,29 @@ IV - não será concedida vista de relatório, parecer, projeto ou emenda.
 
 Art. 131. As deliberações da CMO iniciar-se-ão pelos representantes da Câmara dos Deputados, sendo que o voto contrário da maioria dos representantes de uma das Casas importará em rejeição da matéria.
 
-Art. 132. O parecer da CMO sobre emenda será conclusivo e final, salvo requerimento para que a emenda seja submetida a votos, assinado por 1/10 (um décimo) dos congressistas, apresentado à Mesa do Congresso Nacional até o dia anterior ao estabelecido para a discussão da matéria no Plenário do Congresso Nacional.
+Art. 132. O parecer da CMO sobre as emendas à receita e à despesa será conclusivo e final, salvo requerimento para que emenda seja submetida a votos, assinado por 1/10 (um décimo) dos congressistas e apresentado à Mesa do Congresso Nacional até o início da ordem do dia da sessão do Congresso Nacional.
+
+Art. 132-A. Ressalvado o art. 132, poderão ser apresentados, até o início da ordem do dia, 10 (dez) destaques, em cada Casa, de dispositivos individuais ou conexos, a requerimento de líderes, que independerão de aprovação pelo Plenário, observada a seguinte proporcionalidade:
+
+I - na Câmara dos Deputados:
+
+a) de 5 (cinco) até 24 (vinte e quatro) Deputados: 1 (um) destaque;
+
+b) de 25 (vinte e cinco) até 49 (quarenta e nove) Deputados: 2 (dois) destaques;
+
+c) de 50 (cinquenta) até 74 (setenta e quatro) Deputados: 3 (três) destaques;
+
+d) 75 (setenta e cinco) ou mais Deputados: 4 (quatro) destaques;
+
+II - no Senado Federal:
+
+a) de 3 (três) até 5 (cinco) Senadores: 1 (um) destaque;
+
+b) de 6 (seis) até 11 (onze) Senadores: 2 (dois) destaques;
+
+c) de 12 (doze) até 17 (dezessete) Senadores: 3 (três) destaques;
+
+d) 18 (dezoito) ou mais Senadores: 4 (quatro) destaques.
 
 Art. 133. O relatório aprovado em definitivo pela CMO constitui o Parecer da CMO.
 
