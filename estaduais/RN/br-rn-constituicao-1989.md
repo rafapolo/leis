@@ -1950,7 +1950,33 @@ na forma e com as atribuições previstas no respectivo Regimento ou no ato de q
 
 § 9º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de orçamento anual, ficarem sem despesas correspondentes, podem ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
+§ 10. As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de cinco décimos por cento da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo.
+
+§ 11. É obrigatória a equitativa execução orçamentária e financeira das programações a que se refere o § 10 deste artigo, em montante correspondente a cinco décimos por cento da receita corrente líquida realizada no exercício anterior.
+
+§ 12. As programações orçamentárias previstas no § 10 deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica.
+
+§ 13. Quando a transferência obrigatória do Estado, para a execução da programação prevista no § 11 deste artigo, for destinada a Municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 110.
+
+§ 14. No caso de impedimento de ordem técnica, no empenho de despesa que integre a programação, na forma do § 11 deste artigo, serão adotadas as seguintes medidas:
+
+I – até cento e vinte dias após a publicação da lei orçamentária, o Poder Executivo, o Poder Legislativo, o Poder Judiciário, o Ministério Público e a Defensoria Pública enviarão ao Poder Legislativo as justificativas do impedimento;
+
+II – até trinta dias após o término do prazo previsto no inciso I, o Poder Legislativo indicará ao Poder Executivo o remanejamento da programação cujo impedimento seja insuperável;
+
+III – até 30 de setembro, ou até trinta dias após o prazo previsto no inciso II, o Poder Executivo encaminhará projeto de lei sobre o remanejamento da programação cujo impedimento seja insuperável;
+
+IV – se, até 20 de novembro, ou até trinta dias após o término do prazo previsto no inciso III, a Assembleia Legislativa não deliberar sobre o projeto, o remanejamento será implementado por ato do Poder Executivo, nos termos previstos na lei orçamentária.
+
+§ 15. Após o prazo previsto no inciso IV do § 14, as programações orçamentárias previstas no § 11 não serão de execução obrigatória nos casos dos impedimentos justificados na notificação prevista no inciso I do § 14.
+
+§ 16. Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 11 deste artigo, até o limite de vinte e cinco décimos por cento da receita corrente líquida realizada no exercício anterior.
+
 § 17. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes
+
+orçamentárias, o montante previsto no § 11 deste artigo poderá ser reduzido em até a mesma proporção da limitação incidente sobre o conjunto das despesas discricionárias.
+
+§ 18. Considera-se equitativa a execução das programações de caráter obrigatório que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
 Art. 108. São vedados:
 
