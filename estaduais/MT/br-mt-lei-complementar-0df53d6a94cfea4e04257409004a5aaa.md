@@ -16,6 +16,8 @@ Autor: Poder Executivo
 
 **Da Criação**
 
+**Art. 1º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 1º** Fica criada a Superintendência da Escola de Governo do Estado de Mato Grosso – EGO/MT, no âmbito da Secretaria de Estado de Administração – SAD.
@@ -23,6 +25,8 @@ Autor: Poder Executivo
 **Seção II**
 
 **Das Finalidades**
+
+**Art. 2º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 
@@ -32,6 +36,8 @@ Autor: Poder Executivo
 
 **Do Pessoal**
 
+**Art. 3º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 3º** O lotacionograma da Superintendência da Escola de Governo do Estado de Mato Grosso será composto por cargos de provimento em comissão e de provimento efetivo, da Carreira dos Profissionais da Área Instrumental.
@@ -39,6 +45,8 @@ Autor: Poder Executivo
 § 1º Os cargos de provimento em comissão, bem como as funções de confiança da autarquia Escola de Governo serão revertidos para estrutura organizacional da Secretaria de Estado de Administração – SAD.
 
 § 2º Os atuais servidores dos cargos de provimento efetivo da autarquia Escola de Governo do Estado de Mato Grosso, serão lotados na Superintendência da Escola de Governo do Estado de Mato Grosso.
+
+**Art. 4º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original**.
 
@@ -48,9 +56,13 @@ Autor: Poder Executivo
 
 **Das Disposições Finais e Transitórias**
 
+**Art. 5º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 5º** Fica extinta a autarquia Escola de Governo do Estado de Mato Grosso.
+
+**Art. 6º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação origina.l**
 

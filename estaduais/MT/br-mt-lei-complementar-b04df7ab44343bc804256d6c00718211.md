@@ -12,9 +12,13 @@
 
 **O GOVERNADOR DO ESTADO DE MATO GROSSO,** tendo em vista o que dispõe o art. 45 da Constituição Estadual, sanciona a seguinte lei complementar:
 
+**Art. 1°** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 1°** A Secretaria de Estado de Indústria, Comércio e Mineração - SICM passa a denominar-se Secretaria de Estado de Indústria, Comércio, Minas e Energia – SICME.
+
+**Art. 2º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 

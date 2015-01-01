@@ -496,6 +496,8 @@ Parágrafo único. As atividades operacionais podem ser executadas de forma indi
 
 XVII - representar judicial e extrajudicialmente e exercer as funções de consultoria e assessoramento jurídico às Autarquias, Fundações, bem como proceder à orientação jurídico-normativa a essas entidades.”
 
+**Art. 10** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 10** Altera na da [Lei Complementar nº 14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/cf8540bb5e37c0f304256c7e0064d1dd?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20114%2C%20DE%2025%20DE), de 16 de janeiro de 1992, o _caput_ do art. 29, e acrescenta-lhe os §§ 1ª e 2º, com a seguinte redação:
@@ -505,6 +507,8 @@ XVII - representar judicial e extrajudicialmente e exercer as funções de consu
 § 1º Compete à unidade de desenvolvimento organizacional, propor novos modelos ou técnicas de gestão que possibilitem o aperfeiçoamento e a racionalização das estruturas organizacionais dos órgãos e entidades do Poder Executivo Estadual, assegurando a padronização das estruturas organizacionais.
 
 § 2º Compete, ainda, à Secretaria de Estado de Administração - SAD o gerenciamento das locações dos bens imóveis do Poder Executivo Estadual, sendo as receitas provenientes destes aluguéis destinados ao Fundo de Previdência Estadual - FUNPREV.”
+
+**Art. 11** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação Original**
 
@@ -549,6 +553,8 @@ VI - Sistema de Gestão de Pessoas;
 VII - Sistema jurídico-normativo e de assessoria e orientação legal da Procuradoria Geral do Estado.”
 
 **Art. 12** Fica o Chefe do Poder Executivo autorizado a, mediante decreto, sem aumento de despesa, executar todos os atos necessários à implantação da reestruturação administrativa prevista nesta lei complementar, bem como a redistribuição de servidores, transformações e remanejamentos de cargos em comissão e funções de confiança dentro da estrutura administrativa estadual.
+
+**Art. 13** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 

@@ -14,9 +14,13 @@ Autor: Poder Executivo
 
 **DAS DISPOSIÇÕES PRELIMINARES**
 
+**Art. 1º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 1º** A Secretaria de Estado de Transporte – SEET passa a ser denominada Secretaria de Estado de Infra-Estrutura – SINFRA, que absorverá as atribuições, competências, patrimônio, acervos e encargos da SEET, outrora cabíveis ao Departamento de Viação e Obras Públicas – DVOP, extinto pela Lei Complementar nº 90, de 1º de agosto de 2001.
+
+**Art. 2º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 
@@ -37,6 +41,8 @@ VI – atuar como titular do Poder Concedente e / ou Permitente das rodovias est
 VII – executar, diretamente ou mediante delegação, as obras de construção, manutenção, e operação das rodovias pavimentadas e/ou não pavimentadas, obras de arte especiais, bem como outras obras públicas de interesse de outros órgãos do Estado;
 
 VIII – atuar como órgão gestor dos convênios de rodovias, constituídos por associações, Municípios e outras entidades que neles integrarem, buscando alternativas para a melhoria da malha viária e dos serviços de transporte coletivo intermunicipal de passageiros no Estado de Mato Grosso.
+
+**Art. 3º** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 
@@ -164,9 +170,13 @@ Parágrafo único. Perdera o mandato o conselheiro ou suplente que não mais rep
 
 **DA ESTRUTURA ORGANIZACIONAL**
 
+**Art. 17** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 17** Fica criada a Secretaria Adjunta de Obras Públicas, competindo-lhe a coordenação execução, acompanhamento e controle de todas obras públicas realizadas no Estado de Mato Grosso.
+
+**Art. 18** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 
@@ -212,6 +222,8 @@ IV - Grupo de Direção e Assistência Intermediária–DAI:
 
 \- 30 (trinta) cargos de Assistente de Direção; Nível DAI;
 
+**Art. 19** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
+
 **Redação original.**
 
 **Art. 19** Ficam criados e incluídos na estrutura organizacional da Secretária de Estado de Infra-Estrutura – SINFRA, os cargos adiante indicados:
@@ -239,6 +251,8 @@ III - Grupo de Direção e Assessoramento Superior-DAS:
 \-02 (dois) cargos de Assistente Técnico de Imprensa, Nível DAS-2;
 
 \-28 (vinte e oito) cargos de Gerente, Nível DAS-2.
+
+**Art. 20** _(revogado)_ **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/6e38eb02a381283584257e4c0043b2a0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20566%2C%20DE%2020%20DE)
 
 **Redação original.**
 
