@@ -556,12 +556,14 @@ interesse particular, desde que, neste caso, o afastamento não ultrapassar cent
 por sessão legislativa.
 III - licenciado para assumir na condição de suplente de cargo ou mandato público eletivo
 estadual ou federal, pelo tempo em que durar o afastamento ou a licença do titular.
+
 §2° O suplente será convocado nos casos de vaga, de investidura em funções previstas neste
 artigo, ou de licença superior a cento e vinte (120) dias.
 §3° Ocorrendo vaga, e não havendo suplente, far-se-á eleição para preenchê-la, se faltarem mais
 de quinze (15) meses para o término do mandato.
 § 4º Na hipótese do inciso I, o Vereador poderá optar pela remuneração do mandato; na
 hipótese do inciso III, fica suspenso o recebimento da sua remuneração de Vereador.
+
 SEÇÃO IV
 Das Reuniões
 Art. 25 A Câmara Municipal de João Pessoa reunir-se-á, na sede do Município, anualmente de
