@@ -4641,6 +4641,7 @@ Catarinense de Letras, à Academia Catarinense de Letras e Artes, ao
 Instituto Histórico e Geográfico de Santa Catarina, à Orquestra
 Sinfônica de Santa Catarina, à Associação Cultural Cinemateca
 Catarinense, à Federação Catarinense de Teatro e ao Instituto Escola do
+Teatro Bolshoi no Brasil;.
 
 VII – concessão de incentivos, nos termos da lei, para a produção e difusão
 de bens e valores culturais, como forma de garantir a preservação das
