@@ -184,13 +184,13 @@ IV - comprovante de recolhimento da Taxa de Licenciamento de Atividades agro-pec
 
 V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato deverá ser averbado à margem da matrícula do imóvel.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A aprovação do PMFS pelo órgão ambiental confere ao seu detentor a Licença Florestal e respectiva AUTEX para exploração do volume previsto no Plano Operacional Anual - POA. **__**
 
 **Redação original.**
 
 § 1º Protocolizado o pedido de aprovação do plano de manejo, a SEMA realizará análise prévia e autorizará a exploração de até 30% (trinta por cento) do estoque da unidade de produção anual, delimitando no projeto a área inicial de exploração, sendo que o remanescente a ser explorado somente poderá ser liberado após vistoria e parecer técnico.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Poderá o setor técnico competente, durante a análise do projeto, solicitar vistoria prévia para esclarecimento de informações e dados apresentados, desde que devidamente justificado e fundamentado. **__**
 
 **Redação original.**
 
@@ -206,9 +206,15 @@ V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato
 
 § 5º O plano de manejo florestal aprovado pela SEMA será consignado na Licença Ambiental Única correspondente.
 
+§ 6º São de inteira responsabilidade do responsável técnico pelo PMFS as informações, dados e declarações apresentados no projeto, podendo responder administrativa, civil e penalmente em caso de falsidade ou fraude. **__**
+
+**Art. 18-A** A vigência da AUTEX será de 12 (doze) meses, podendo ser prorrogada por mais 12 (doze) meses, desde que devidamente justificada **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a02ecbb7dbad2d684257e58003fe6ff?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20567%2C%20DE%2001)
+
 **Redação original**, art. 18-A acrescentado pela LC [311/08](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/c18cc2dd5f805fe3042574190047d6a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20311%2C%20DE%2026).
 
 **Art.18-A** A Autorização de Exploração – AUTEX terá validade de 5 (cinco) anos, podendo ser renovada por igual período, mediante apresentação de relatório técnico, emitido por engenheiro florestal habilitado, acompanhado da ART, na hipótese em que o volume anual autorizado não seja ultrapassado.
+
+**Art. 19** Os manejos autorizados serão vistoriados durante o prazo de vigência da AUTEX, devendo o detentor do PMFS apresentar, anualmente, relatório da unidade de produção. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a02ecbb7dbad2d684257e58003fe6ff?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20567%2C%20DE%2001)
 
 **Redação original.**
 
@@ -223,6 +229,8 @@ V - Termo de Responsabilidade de Manutenção de Floresta Manejada, cujo extrato
 § 2º VETADO. **__**
 
 § 3º O não cumprimento do disposto neste artigo implicará na suspensão do CC-SEMA do projeto. **__**
+
+§ 4º As vistorias pós-exploratórias serão realizadas, por amostragem, em intervalo não superior a 02 (dois) anos por PMFS. **__**
 
 **Art. 20** As obrigações assumidas pelo titular do plano de manejo, expressas no Termo de Responsabilidade de Manutenção de Floresta Manejada, são pessoais, por elas respondendo o titular, pessoa física ou jurídica, sem prejuízo da responsabilização solidária do proprietário da área manejada e de terceiros.
 
