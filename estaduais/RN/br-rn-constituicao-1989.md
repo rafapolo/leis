@@ -2296,6 +2296,8 @@ VI – oferta de ensino noturno regular, adequado às condições do educando;
 
 VII – atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde;
 
+VIII – prover meios para que, progressivamente, seja oferecido horário integral aos alunos do ensino fundamental.
+
 § 1º Os Municípios atuarão prioritariamente no ensino fundamental e na educação infantil.
 
 § 2º Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
