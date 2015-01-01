@@ -2184,7 +2184,7 @@ c) aos 30 (trinta) anos de serviço, se homem e aos 25 (vinte e cinco) se mulher
 
 d) aos 65 (sessenta o cinco) anos de idade, se homem, e aos 60 (sessenta), se mulher, com proventos proporcionais ao tempo de serviço.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Consideram-se doenças graves, contagiosas ou incuráveis, a que se refere o inciso I deste artigo, tuberculose ativa, alienação mental, neoplasia maligna, cegueira posterior ao ingresso no serviço público, hanseníase, cardiopatia grave, esclerose múltipla, hepatopatia grave, doença de Parkinson, paralisia irreversível e incapacitante, expondiloartrose anquilorante, nefropatia grave, estado avançado do mal de Paget, osteíte deformante, síndrome da imunodeficiência adquirida, AIDS; no caso de magistério, surdez permanente, anomalia da fala e outros que a lei indicar com base na medicina especializada. **__**
 
 **Redação original.**
 
