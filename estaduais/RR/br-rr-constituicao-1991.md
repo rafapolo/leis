@@ -252,6 +252,8 @@ forma prevista em Lei Complementar editada com fundamento no art. 155, §2º, in
 
 Seção VII Compensação Financeira aos Municípios
 
+Art. 110-A. O Estado compensará financeiramente o Município no qual houver exploração de recursos hídricos para fins de geração de energia elétrica que, nos termos da Lei Federal n° 7.990/1989, tenha instalações isentas de pagamento de royalities;. § 1º A compensação do caput será operada, preferencialmente, via repasse ao Município de 5% (cinco por cento) do montante recolhido a título de ICMS sobre o faturamento da produção proveniente da geração de energia elétrica pela concessionária em seu território.. § 2º O Estado poderá se utilizar de outra fórmula compensatória mais benéfica ao Município, sendo possível, ademais, a compensação de contas, inclusive a de natureza tributária.. § 3º É condição a compensação, o respeito as postulações legais vigentes, sobretudo as de ordem tributária, financeira e orçamentária.. § 4º Os recursos serão repassados mensalmente aos Municípios devidos, salvo outra fórmula previamente acordada entre os entes políticos interessados.. § 5º A compensação tem o caráter de. I - Indenizar o Município pelas agressões ambientais e sociais sofridas;. II – Ajudar no emprego de políticas públicas nas áreas ambientais e de geração de renda e empregos;. III – Proporcionar investimentos em infraestrutura voltados a defesa do patrimônio ambiental, municipal, estadual e;. IV – Impulsionar o desenvolvimento socioeconômico da região, sobretudo por intermédio do implemento de políticas sustentáveis;.
+
 Capítulo II Das Finanças Públicas
 
 Seção I Disposições Gerais
