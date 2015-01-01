@@ -3048,6 +3048,7 @@ no mínimo há um ano.
 
 SEÇÃO VII
 Da Segurança do Trabalho e Saúde do Trabalhador
+
 Art. 231-A O Município, coordenando sua ação com a União, o Estado e as entidades
 representativas dos trabalhadores, desenvolverá ações visando a promoção, proteção,
 recuperação e reabilitação da saúde dos trabalhadores submetidos aos riscos e agravos
@@ -3073,6 +3074,7 @@ decisões em todos os níveis em que a segurança do trabalho e a saúde do trab
 objeto de discussão e deliberação.
 SEÇÃO VIII
 DA DEFESA DOS DIREITOS HUMANOS
+
 Câmara Municipal | Lei Orgânica do Município 95
 Art. 231-C Compete ao Município, em consonância com a Constituição Federal, tratados e
 convenções internacionais, criar mecanismos de incentivo à defesa e promoção dos Direitos
