@@ -188,7 +188,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 § 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 184-1, julgada em 25/06/1993, publicada no DJ em 27/08/1993) § 3º § 4º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 98-5, julgada em 07/08/1997, publicada no DJ em 31/10/1997) (Revogado)
 
-Art. 52 [redação anterior não preservada na fonte]
+Art. 52 Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de: I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado; II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da Administração Estadual, bem como da aplicação de recursos públicos por entidades de direito privado; III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado; IV - apoiar o controle externo no exercício de sua missão institucional. § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dele darão ciência ao Tribunal de Contas, sob pena de responsabilidade solidária. § 2º A Controladoria Geral do Estado constitui-se em órgão superior de Controle Interno do Poder Executivo Estadual.
 
 Art. 53 O Tribunal de Contas prestará suas contas, anualmente, à Assembleia Legislativa, no prazo de sessenta dias da abertura da sessão legislativa.
 
