@@ -10,7 +10,7 @@ Parágrafo único. Os recursos resultantes do financiamento autorizado neste art
 
 Art. 2º Fica o Poder Executivo autorizado a ceder e/ou vincular em garantia dos pagamentos de principal e encargos da operação de crédito, em caráter irrevogável e irretratável, a modo pro solvendo, por todo o tempo de vigência da operação de crédito e até sua liquidação, as receitas de transferência previstas na Constituição Federal do Imposto Sobre Operações Relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações – ICMS de sua titularidade, de que trata o art. 158, IV e do Fundo de Participação dos Municípios  - FPM, de que trata o art. 159, I, b.
 
-Art. 2º Fica o Poder Executivo autorizado a ceder e/ou vincular em garantia dos pagamentos de principal e encargos, em caráter irrevogável e irretratável, a modo pro solvendo, por todo o tempo de vigência da operação de crédito e até sua liquidação, as receitas tributárias municipais das formas seguintes:
+.
 
 I – Cessão como meio de pagamento do crédito concedido, das receitas de transferência do Imposto Sobre Operações Relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações – ICMS de sua titularidade, de que trata o art. 158, IV da Constituição Federal;
 
@@ -18,23 +18,21 @@ II – Vinculação em garantia do pagamento dos débitos vencidos e não pagos,
 
 § 1º Para efetivação da cessão e/ou vinculação em garantia dos recursos previstos no “caput” deste artigo, fica(m) o(s) Banco(s) Depositário(s) do(s) mesmo(s) autorizados a transferir os recursos cedidos e/ou vinculados à conta e ordem do Banco Nacional de Desenvolvimento Econômico e Social – BNDES, nos montantes necessários à amortização da dívida, nos prazos contratualmente estipulados, em caso de cessão, ou ao pagamento dos débitos vencidos e não pagos, em caso de vinculação.
 
-§ 1º Na hipótese de insuficiência dos recursos previstos nos incisos do caput, fica o Poder Executivo Municipal autorizado a vincular, mediante prévia aceitação do BNDES, outros recursos para assegurar o pagamento das obrigações financeiras decorrentes do contrato celebrado.
+.
 
 § 2º Na hipótese de insuficiência dos recursos previstos no _caput_, fica o Poder Executivo Municipal autorizado a vincular, mediante prévia aceitação do BNDES, outros recursos para assegurar o pagamento das obrigações financeiras decorrentes do contrato celebrado.
 
-§ 2º Fica o Poder Executivo obrigado a promover o empenho das despesas nos montantes necessários à amortização da dívida nos prazos contratualmente estipulados, para cada um dos exercícios financeiros em que se efetuar as amortizações de principal, juros e encargos da dívida, até o seu pagamento final.
+.
 
 § 3º Fica o Poder Executivo obrigado a promover o empenho das despesas nos montantes necessários à amortização da dívida nos prazos contratualmente estipulados, para cada um dos exercícios financeiros em que se efetuar as amortizações de principal, juros e encargos da dívida, até o seu pagamento final.
 
-§ 3º As receitas indicadas nos incisos do caput serão alteradas, em caso de extinção, pelas receitas que vierem a ser estabelecidas constitucionalmente em sua substituição, independentemente de nova autorização.
+.
 
 § 4º  As receitas indicadas no _caput_ serão alteradas, em caso de extinção, pelas receitas que vierem a ser estabelecidas constitucionalmente em sua substituição, independentemente de nova autorização.
 
-Art. 3º O chefe do Poder Executivo fica autorizado a constituir o BNDES em mandatário do Município, com poderes irrevogáveis e irretratáveis para receber junto às fontes pagadoras das receitas de transferências mencionadas nos incisos I e II do artigo anterior, os recursos vinculados, podendo o BNDES utilizar esses recursos no pagamento do que lhe for devido por força da operação de crédito de que trata esta lei.
+.
 
-§ 1º As receitas de que tratam os incisos do artigo anterior serão exigidas nos vencimentos das obrigações pactuadas pelo Poder Executivo, ficando o BNDES autorizado a requerer as transferências dos referidos recursos para quitação dos débitos diretamente às instituições financeiras depositárias.
-
-§ 2º Em se tratando do recebimento dos recursos referidos no inciso II do artigo anterior, os poderes mencionados no caput deste artigo se limitam aos casos de inadimplemento do Município e se restringem às parcelas vencidas e não pagas da dívida.
+. (Revogado)
 
 Art. 4º Os recursos provenientes da operação de crédito objeto do financiamento serão consignados como receita no orçamento ou em créditos adicionais.
 
