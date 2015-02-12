@@ -50,6 +50,8 @@ Art. 7º O militar do Estado que possuir a graduação de soldado, somente poder
 
 Art. 8º [redação anterior não preservada na fonte]
 
+§ 2º Durante o ano de 2015, 100% (cem por cento) das vagas para os Cursos de Formação de Sargentos (CFS) serão destinadas aos Cabos, observando os critérios do § 1º.
+
 **Seção II**
 
 **Da promoção por antigüidade de sargentos**
