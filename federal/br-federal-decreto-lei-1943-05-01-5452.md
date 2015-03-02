@@ -848,6 +848,10 @@ b) complementares.
 
 § 5º O resultado dos exames médicos, inclusive o exame complementar, será comunicado ao trabalhador, observados os preceitos da ética médica.
 
+§ 6º Serão exigidos exames toxicológicos, previamente à admissão e por ocasião do desligamento, quando se tratar de motorista profissional, assegurados o direito à contraprova em caso de resultado positivo e a confidencialidade dos resultados dos respectivos exames.
+
+§ 7º Para os fins do disposto no § 6º, será obrigatório exame toxicológico com janela de detecção mínima de 90 (noventa) dias, específico para substâncias psicoativas que causem dependência ou, comprovadamente, comprometam a capacidade de direção, podendo ser utilizado para essa finalidade o exame toxicológico previsto na Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, desde que realizado nos últimos 60 (sessenta) dias.
+
 Art. 169 Será obrigatória a notificação das doenças profissionais e das produzidas em virtudes de condições especiais de trabalho, comprovadas ou objeto de suspeita, de conformidade com as instruções expedidas pelo Ministério do Trabalho.
 
 Art. 169-A. É obrigação das empresas disponibilizar a seus empregados informações sobre campanhas oficiais de vacinação, sobre o papilomavírus humano (HPV) e sobre os cânceres de mama, de colo do útero e de próstata, em conformidade com as orientações e recomendações do Ministério da Saúde, bem como promover ações afirmativas de conscientização sobre essas doenças e orientar seus empregados sobre o acesso aos serviços de diagnósticos.
@@ -1170,6 +1174,10 @@ Do Serviço do Motorista Profissional Empregado
 
 Art. 235-A. Os preceitos especiais desta Seção aplicam-se ao motorista profissional empregado:
 
+I - de transporte rodoviário coletivo de passageiros;
+
+II - de transporte rodoviário de cargas.
+
 Art. 235-B. São deveres do motorista profissional empregado:
 
 I - estar atento às condições de segurança do veículo;
@@ -1208,6 +1216,20 @@ Art. 235-C. A jornada diária de trabalho do motorista profissional será de 8 (
 
 § 9º As horas relativas ao tempo de espera serão indenizadas na proporção de 30% (trinta por cento) do salário-hora normal. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
 
+§ 10. Em nenhuma hipótese, o tempo de espera do motorista empregado prejudicará o direito ao recebimento da remuneração correspondente ao salário-base diário.
+
+§ 11. Quando a espera de que trata o § 8º for superior a 2 (duas) horas ininterruptas e for exigida a permanência do motorista empregado junto ao veículo, caso o local ofereça condições adequadas, o tempo será considerado como de repouso para os fins do intervalo de que tratam os §§ 2º e 3º, sem prejuízo do disposto no § 9º.
+
+§ 12. Durante o tempo de espera, o motorista poderá realizar movimentações necessárias do veículo, as quais não serão consideradas como parte da jornada de trabalho, ficando garantido, porém, o gozo do descanso de 8 (oito) horas ininterruptas aludido no § 3º. [(Expressão “as quais não serão consideradas como parte da jornada de trabalho, ficando garantido, porém, o gozo do descanso de 8 (oito) horas ininterruptas aludido no § 3º” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 13. Salvo previsão contratual, a jornada de trabalho do motorista empregado não tem horário fixo de início, de final ou de intervalos.
+
+§ 14. O empregado é responsável pela guarda, preservação e exatidão das informações contidas nas anotações em diário de bordo, papeleta ou ficha de trabalho externo, ou no registrador instantâneo inalterável de velocidade e tempo, ou nos rastreadores ou sistemas e meios eletrônicos, instalados nos veículos, normatizados pelo Contran, até que o veículo seja entregue à empresa.
+
+§ 15. Os dados referidos no § 14 poderão ser enviados a distância, a critério do empregador, facultando-se a anexação do documento original posteriormente.
+
+§ 16. Aplicam-se as disposições deste artigo ao ajudante empregado nas operações em que acompanhe o motorista.
+
 Art. 235-D. Nas de longa distância viagens com duração superior a 7 (sete) dias, o repouso semanal será de 24 (vinte e quatro) horas por semana ou fração trabalhada, sem prejuízo do intervalo de repouso diário de 11 (onze) horas, totalizando 35 (trinta e cinco) horas, usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso. [(Expressão “usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
 
 I -
@@ -1216,7 +1238,29 @@ II -
 
 III -
 
+§ 1º É permitido o fracionamento do repouso semanal em 2 (dois) períodos, sendo um destes de, no mínimo, 30 (trinta) horas ininterruptas, a serem cumpridos na mesma semana e em continuidade a um período de repouso diário, que deverão ser usufruídos no retorno da viagem. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 2º A cumulatividade de descansos semanais em viagens de longa distância de que trata o caput fica limitada ao número de 3 (três) descansos consecutivos. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 3º O motorista empregado, em viagem de longa distância, que ficar com o veículo parado após o cumprimento da jornada normal ou das horas extraordinárias fica dispensado do serviço, exceto se for expressamente autorizada a sua permanência junto ao veículo pelo empregador, hipótese em que o tempo será considerado de espera.
+
+§ 4º Não será considerado como jornada de trabalho, nem ensejará o pagamento de qualquer remuneração, o período em que o motorista empregado ou o ajudante ficarem espontaneamente no veículo usufruindo dos intervalos de repouso.
+
+§ 5º Nos casos em que o empregador adotar 2 (dois) motoristas trabalhando no mesmo veículo, o tempo de repouso poderá ser feito com o veículo em movimento, assegurado o repouso mínimo de 6 (seis) horas consecutivas fora do veículo em alojamento externo ou, se na cabine leito, com o veículo estacionado, a cada 72 (setenta e duas) horas. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
+
+§ 6º Em situações excepcionais de inobservância justificada do limite de jornada de que trata o art. 235-C, devidamente registradas, e desde que não se comprometa a segurança rodoviária, a duração da jornada de trabalho do motorista profissional empregado poderá ser elevada pelo tempo necessário até o veículo chegar a um local seguro ou ao seu destino.
+
+§ 7º Nos casos em que o motorista tenha que acompanhar o veículo transportado por qualquer meio onde ele siga embarcado e em que o veículo disponha de cabine leito ou a embarcação disponha de alojamento para gozo do intervalo de repouso diário previsto no § 3º do art. 235-C, esse tempo será considerado como tempo de descanso.
+
+§ 8º Para o transporte de cargas vivas, perecíveis e especiais em longa distância ou em território estrangeiro poderão ser aplicadas regras conforme a especificidade da operação de transporte realizada, cujas condições de trabalho serão fixadas em convenção ou acordo coletivo de modo a assegurar as adequadas condições de viagem e entrega ao destino final.
+
 Art. 235-E. Para o transporte de passageiros, serão observados os seguintes dispositivos:
+
+I - é facultado o fracionamento do intervalo de condução do veículo previsto na Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, em períodos de no mínimo 5 (cinco) minutos;
+
+II - será assegurado ao motorista intervalo mínimo de 1 (uma) hora para refeição, podendo ser fracionado em 2 (dois) períodos e coincidir com o tempo de parada obrigatória na condução do veículo estabelecido pela Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, exceto quando se tratar do motorista profissional enquadrado no § 5º do art. 71 desta Consolidação;
+
+III - nos casos em que o empregador adotar 2 (dois) motoristas no curso da mesma viagem, o descanso poderá ser feito com o veículo em movimento, respeitando-se os horários de jornada de trabalho, assegurado, após 72 (setenta e duas) horas, o repouso em alojamento externo ou, se em poltrona correspondente ao serviço de leito, com o veículo estacionado. [(Inciso declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
 
 § 1º
 
