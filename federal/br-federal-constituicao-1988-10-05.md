@@ -754,7 +754,7 @@ III - proteger os documentos, as obras e outros bens de valor histórico, artís
 
 IV - impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico ou cultural;
 
-V - [redação anterior não preservada na fonte]
+V - proporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 VI - proteger o meio ambiente e combater a poluição em qualquer de suas formas;
 
@@ -790,7 +790,7 @@ VII - proteção ao patrimônio histórico, cultural, artístico, turístico e p
 
 VIII - responsabilidade por dano ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico;
 
-IX - [redação anterior não preservada na fonte]
+IX - educação, cultura, ensino, desporto, ciência, tecnologia, pesquisa, desenvolvimento e inovação; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 X - criação, funcionamento e processo do juizado de pequenas causas;
 
@@ -4120,6 +4120,8 @@ XI \- a utilização dos recursos provenientes das contribuições sociais de qu
 
 § 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do _caput_ do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. _
 
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
 Art. 167-A. Apurado que, no período de 12 (doze) meses, a relação entre despesas correntes e receitas correntes supera 95% (noventa e cinco por cento), no âmbito dos Estados, do Distrito Federal e dos Municípios, é facultado aos Poderes Executivo, Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do ente, enquanto permanecer a situação, aplicar o mecanismo de ajuste fiscal de vedação da:
 
 I - concessão, a qualquer título, de vantagem, aumento, reajuste ou adequação de remuneração de membros de Poder ou de órgão, de servidores e empregados públicos e de militares, exceto dos derivados de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas de que trata este artigo;
@@ -4632,7 +4634,7 @@ III - ordenar a formação de recursos humanos na área de saúde;
 
 IV - participar da formulação da política e da execução das ações de saneamento básico;
 
-V - [redação anterior não preservada na fonte]
+V - incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a inovação; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 VI - fiscalizar e inspecionar alimentos, compreendido o controle de seu teor nutricional, bem como bebidas e águas para consumo humano;
 
@@ -4858,7 +4860,7 @@ II - assegurem a destinação de seu patrimônio a outra escola comunitária, fi
 
 § 1º Os recursos de que trata este artigo poderão ser destinados a bolsas de estudo para o ensino fundamental e médio, na forma da lei, para os que demonstrarem insuficiência de recursos, quando houver falta de vagas e cursos regulares da rede pública na localidade da residência do educando, ficando o poder público obrigado a investir prioritariamente na expansão de sua rede na localidade.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As atividades de pesquisa, de extensão e de estímulo e fomento à inovação realizadas por universidades e/ou por instituições de educação profissional e tecnológica poderão receber apoio financeiro do Poder Público. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 Art. 214. A lei estabelecerá o plano nacional de educação, de duração decenal, com o objetivo de articular o sistema nacional de educação em regime de colaboração e definir diretrizes, objetivos, metas e estratégias de implementação para assegurar a manutenção e desenvolvimento do ensino em seus diversos níveis, etapas e modalidades por meio de ações integradas dos poderes públicos das diferentes esferas federativas que conduzam a: [_("__Caput__" do artigo com redação dada pela Emenda Constitucional nº 59, de 2009)_](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=592136&seqTexto=117213&PalavrasDestaque=)
 
@@ -5002,23 +5004,35 @@ IV - a proteção e o incentivo às manifestações desportivas de criação nac
 
 DA CIÊNCIA, TECNOLOGIA E INOVAÇÃO
 
+[__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
 Art. 218. O Estado promoverá e incentivará o desenvolvimento científico, a pesquisa, a capacitação científica e tecnológica e a inovação. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 85, de 2015, republicada no DOU de 3/3/2015)_](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A pesquisa científica básica e tecnológica receberá tratamento prioritário do Estado, tendo em vista o bem público e o progresso da ciência, tecnologia e inovação. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 § 2º A pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas brasileiros e para o desenvolvimento do sistema produtivo nacional e regional.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa, tecnologia e inovação, inclusive por meio do apoio às atividades de extensão tecnológica, e concederá aos que delas se ocupem meios e condições especiais de trabalho. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 § 4º A lei apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao País, formação e aperfeiçoamento de seus recursos humanos e que pratiquem sistemas de remuneração que assegurem ao empregado, desvinculada do salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho.
 
 § 5º É facultado aos Estados e ao Distrito Federal vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica.
 
+§ 6º O Estado, na execução das atividades previstas no _caput_, estimulará a articulação entre entes, tanto públicos quanto privados, nas diversas esferas de governo. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
+§ 7º O Estado promoverá e incentivará a atuação no exterior das instituições públicas de ciência, tecnologia e inovação, com vistas à execução das atividades previstas no _caput_. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
 Art. 219. O mercado interno integra o patrimônio nacional e será incentivado de modo a viabilizar o desenvolvimento cultural e sócio-econômico, o bem-estar da população e a autonomia tecnológica do País, nos termos de lei federal.
+
+Parágrafo único. O Estado estimulará a formação e o fortalecimento da inovação nas empresas, bem como nos demais entes, públicos ou privados, a constituição e a manutenção de parques e polos tecnológicos e de demais ambientes promotores da inovação, a atuação dos inventores independentes e a criação, absorção, difusão e transferência de tecnologia. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
+Art. 219-A. A União, os Estados, o Distrito Federal e os Municípios poderão firmar instrumentos de cooperação com órgãos e entidades públicos e com entidades privadas, inclusive para o compartilhamento de recursos humanos especializados e capacidade instalada, para a execução de projetos de pesquisa, de desenvolvimento científico e tecnológico e de inovação, mediante contrapartida financeira ou não financeira assumida pelo ente beneficiário, na forma da lei. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 Art. 219-B. O Sistema Nacional de Ciência, Tecnologia e Inovação será organizado em regime de colaboração entre entes, tanto públicos quanto privados, com vistas a promover o desenvolvimento científico e tecnológico e a inovação.
 
 § 1º Lei federal disporá sobre as normas gerais do Sistema Nacional de Ciência, Tecnologia e Inovação.
+
+§ 2º Os Estados, o Distrito Federal e os Municípios legislarão concorrentemente sobre suas peculiaridades. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
 
 CAPÍTULO V
 
