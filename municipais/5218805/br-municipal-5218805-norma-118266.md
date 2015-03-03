@@ -24,23 +24,9 @@ Art. 1º Cria o PROGRAMA BOLSA UNIVERSITÁRIA COMPLEMENTAR, nas modalidades bols
 
 Art. 2º Para o cumprimento das disposições do artigo anterior, fica o Poder Executivo autorizado a conceder bolsas de estudo complementares de graduação, a título de auxílio financeiro para estudantes em situação de vulnerabilidade social que estejam regularmente matriculados em instituições de ensino superior localizadas no Município de Rio Verde.
 
-Art. 2º Para o cumprimento das disposições do artigo anterior, fica o Poder Executivo autorizado a conceder bolsas de estudo complementares de graduação, a título de auxílio financeiro para estudantes carentes que estejam matriculados em instituições de ensino superior de Rio Verde, sendo esta a modalidade interna e para estudantes carentes que estejam matriculados em cursos de graduação inexistentes no município de Rio Verde, ministrados por instituições de ensino superior da rede privada, localizadas em outras cidades.
-
-§ 1º O repasse do valor das bolsas de estudo interna e externa será efetuado diretamente à instituição de ensino superior.
-
-§ 1º Para os efeitos desta Lei a Bolsa interna poderá se apresentar como BOLSA INTERNA, BOLSA INTERNA MONITORIA e BOLSA INTERNA DOAÇÃO DE SANGUE.
-
 § 2º O repasse das bolsas de estudo será efetuado diretamente à instituição de ensino superior.
 
-§ 2º Excluído.
-
-§ 2º O repasse das bolsas de estudo interna e externa será efetuado diretamente à instituição de ensino superior.
-
 § 3º As bolsas serão concedidas em valores variáveis, fixados em regulamento, limitados ao máximo de R$ 1.500,00 (hum mil e quinhentos reais).
-
-§ 3º As bolsas serão concedidas em valores variáveis, fixados no regulamento, limitados ao máximo de R$ 500,00 (quinhentos reais).
-
-§ 3º - As bolsas serão concedidas em valores variáveis, fixados no regulamento, limitados ao máximo de R$ 650,00 (seiscentos e cinquenta reais).
 
 Art. 3º Fica criada a Comissão de Controle e Avaliação, a ser nomeada pela Secretaria Municipal de Assistência Social, para o cadastramento, avaliação e seleção dos alunos requerentes do benefício de que trata esta Lei.
 
@@ -80,8 +66,6 @@ II. aceitar a visita domiciliar como parte da avaliação socioeconômica, a qua
 
 III. não reprovar em mais de uma disciplina por insuficiência de média ou frequência no semestre em que foi beneficiado;
 
-III. comprovar frequência não inferior a 75% (setenta e cinco) por cento nas disciplinas em que estiver matriculado, não podendo reprovar em nenhuma disciplina no semestre em que foi beneficiado;
-
 IV. realizar a matrícula para o período em que está cadastrado no Programa Bolsa Universitária Complementar às próprias expensas;
 
 V. comprovar a quitação do saldo a ser pago à instituição de ensino superior onde é matriculado, a cada recadastramento.
@@ -89,8 +73,6 @@ V. comprovar a quitação do saldo a ser pago à instituição de ensino superio
 Art. 7º Será excluído do Programa Bolsa Universitária Complementar, automaticamente, o bolsista que incorrer em quaisquer das situações relacionadas abaixo:
 
 I. reprovação em mais de uma disciplina no semestre em que foi beneficiado;
-
-I. reprovação em razão de faltas ou insuficiência de média, exceto por motivo de doença grave, devidamente comprovada;
 
 II. transferência da instituição em que estuda;
 
@@ -100,11 +82,9 @@ IV. falta de assinatura do Termo de Compromisso que firmará com o Município, t
 
 V. não se apresentar ao Programa Bolsa Universitária Complementar para o recadastramento semestral.
 
+Parágrafo único. Não ensejará exclusão do Programa Bolsa Universitária Complementar o beneficiário reprovado em razão do acometimento de doença grave, devidamente comprovada pelos meios legais.
+
 Art. 8º O estudante beneficiário da bolsa universitária deverá assumir as seguintes obrigações ante o Município, de forma alternativa:
-
-Art. 8º O beneficiário da bolsa interna deverá assumir o compromisso de prestar serviço gratuito ao Município ou em entidade que este indicar, imediatamente após a concessão do benefício, devolvendo à comunidade, em forma de trabalho, o valor investido pelo Poder Público na sua formação.
-
-Art. 8º O beneficiário da bolsa interna deverá assumir obrigações ante o Município, dependendo da modalidade de bolsa que o beneficiou.
 
 I - prestação de 60 (sessenta) horas semestrais de serviço em órgãos, entidades e instituições definidos pelo Município, em horários que não interfiram nas atividades escolares ou no vínculo empregatício que porventura mantenha com terceiros;
 
@@ -112,15 +92,7 @@ II - 02 (duas) doações de sangue por semestre.
 
 Parágrafo único. A doação de sangue disposta no inciso II desde artigo abrange a doação própria de sangue ou a doação de sangue de terceiros indicados pelo beneficiário.
 
-Parágrafo único. Será de 20 (vinte) horas mensais a carga horária de trabalho a que se refere o caput deste artigo, em horários que não interfiram nas atividades escolares ou no vínculo empregatício que porventura mantenha com terceiros.
-
 Art. 8º-A A bolsa universitária prevista por esta lei é concedida a estudantes que assumam o compromisso de auxiliar o Município ou entidade que este indicar, devolvendo ao setor social o valor investido pelo Poder Público na sua formação, ou a estudantes que assumam o compromisso de doar sangue ao órgão público responsável pela coleta em Rio Verde, devolvendo à comunidade, em forma de colaboração ao setor de saúde, o valor investido pelo Poder Público em sua formação.
-
-Art. 8º-A Denomina-se BOLSA INTERNA e BOLSA INTERNA MONITORIA aquela concedida a estudantes que assumam o compromisso de auxiliar o Município ou entidade que este indicar, no cumprimento de seus encargos, imediatamente após a concessão do benefício, devolvendo ao setor social, o valor investido pelo Poder Público na sua formação.
-
-Art. 8º-B Denomina-se BOLSA INTERNA DOAÇÃO DE SANGUE aquela concedida a estudantes que assumam o compromisso de doar sangue ao órgão público instalado em Rio Verde, que tem por atribuição a coleta de sangue, imediatamente após a concessão do benefício, devolvendo à comunidade, em forma de colaboração ao setor de saúde o valor investido pelo Poder Público em sua formação.
-
-Art. 8º-C Caberá ao órgão gestor do Programa Bolsa Universitária Complementar, a opção da modalidade de Bolsa a ser concedida aos beneficiários do Programa.
 
 Art. 9º O beneficiário da bolsa externa deverá também assumir o compromisso de prestar os mesmos serviços a que se refere o artigo anterior, porém, nos períodos de férias do ano letivo.
 
