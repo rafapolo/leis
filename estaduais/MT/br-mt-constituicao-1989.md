@@ -168,7 +168,13 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 § 1º Não serão objeto de delegação os atos competência exclusiva da Assembleia Legislativa, a matéria reservada à lei complementar, nem a legislação sobre: I - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros; II - planos plurianuais, diretrizes orçamentárias e orçamentos. § 2º A delegação ao Governador do Estado terá a forma de resolução da Assembleia Legislativa, que especificará seu conteúdo e os termos de seu exercício. § 3º Se a resolução determinar a apreciação do projeto pela Assembleia Legislativa, esta a fará em votação única, vedada qualquer emenda.
 
+Seção VI-A Da Procuradoria da Assembleia Legislativa
+
+Art. 45-A A representação judicial, extrajudicial e a Consultoria Jurídica do Poder Legislativo, na defesa de sua independência frente aos demais Poderes, bem como a supervisão dos serviços de assessoramento jurídico serão exercidas pela Procuradoria Geral da Assembleia Legislativa, vinculada à Presidência. § 1º Os Procuradores da Assembleia Legislativa oficiarão perante os atos e procedimentos administrativos no que respeita ao controle interno da legalidade dos atos emanados pelo Poder Legislativo e promoverão a defesa de seus interesses legítimos, incluídos os de natureza financeiro-orçamentária. § 2º Lei específica de iniciativa do Poder Legislativo organizará a Procuradoria da Assembleia Legislativa, observados os princípios e regras pertinentes da Constituição Federal e desta Constituição, disciplinará sua competência e disporá sobre o ingresso na classe inicial, mediante concurso público de provas e títulos, com exame oral e público dos candidatos, realizado com a participação da Ordem dos Advogados do Brasil, Seção do Estado de Mato Grosso, em todas as suas fases.
+
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
+
+§ 3º Os subsídios dos ocupantes dos cargos da carreira de Procurador da Assembleia Legislativa serão fixados conforme o disposto na parte final do Art. 37, inciso XI, da Constituição da República, cujos valores serão previstos em lei específica de iniciativa do Poder Legislativo. § 4º Os membros integrantes da Procuradoria da Assembleia Legislativa serão julgados e processados, nas infrações penais comuns e de responsabilidade, perante o Tribunal de Justiça.
 
 Seção VII Da Fiscalização Contábil, Financeira e Orçamentária
 
@@ -436,7 +442,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 VIII - federação sindical ou entidade de classe de âmbito estadual; IX - o Prefeito, a Mesa da Câmara de Vereadores ou partido político com representação nesta, quando se tratar de lei ou ato normativo municipal.
 
-Art. 125 [redação anterior não preservada na fonte]
+Art. 125 Somente pelo voto da maioria absoluta dos seus membros ou dos membros do respectivo órgão especial poderá o Tribunal de Justiça declarar a inconstitucionalidade de lei ou ato normativo do Poder Público. § 1º O Procurador-Geral de Justiça será previamente ouvido nas ações de inconstitucionalidade. § 2º Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual, citará, previamente, a Procuradoria-Geral do Estado e a Procuradoria da Assembleia Legislativa para defender o ato ou o texto impugnado, ou o Procurador Municipal, para o mesmo fim, quando se tratar de norma legal ou ato normativo municipal.
 
 Art. 126 Declarada a inconstitucionalidade por decisão definitiva, esta será comunicada à Assembleia Legislativa ou à Câmara Municipal de Vereadores para a suspensão da execução, no todo ou em parte, da lei ou do ato normativo do Poder Público. Parágrafo único Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma desta Constituição, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias.
 
