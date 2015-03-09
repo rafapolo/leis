@@ -1102,9 +1102,15 @@ IV - à traição, de emboscada, ou mediante dissimulação ou outro recurso que
 
 V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime;
 
+Feminicídio
+
+VI -
+
 VIII - com emprego de arma de fogo de uso restrito ou proibido: [(Inciso vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
 Pena - reclusão, de doze a trinta anos.
+
+§ 2º\-A.
 
 § 2º-C. A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de:
 
@@ -1125,6 +1131,8 @@ Aumento de pena
 § 5º Na hipótese de homicídio culposo, o juiz poderá deixar de aplicar a pena, se as conseqüências da infração atingiram o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
 
 § 6º A pena é aumentada de 1/3 (um terço) até a metade se o crime for praticado por milícia privada, sob o pretexto de prestação de serviço de segurança, ou por grupo de extermínio.
+
+§ 7º
 
 § 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:
 
