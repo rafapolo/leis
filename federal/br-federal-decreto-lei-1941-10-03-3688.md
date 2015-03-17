@@ -488,6 +488,8 @@ Bebidas alcoólicas
 
 Art. 63. Servir bebidas alcoólicas:
 
+I - (Revogado)
+
 II - a quem se acha em estado de embriaguez;
 
 III - a pessoa que o agente sabe sofrer das faculdades mentais;
