@@ -4016,6 +4016,8 @@ I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração
 
 II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta, bem como condições para a instituição e funcionamento de fundos;
 
+III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
 § 11. O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias:
 
 I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais;
@@ -4059,6 +4061,32 @@ b) com os dispositivos do texto do projeto de lei.
 § 7º Aplicam-se aos projetos mencionados neste artigo, no que não contrariar o disposto nesta Seção, as demais normas relativas ao processo legislativo.
 
 § 8º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
+
+§ 9º As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 11. É obrigatória a execução orçamentária e financeira das programações oriundas de emendas individuais, em montante correspondente ao limite a que se refere o § 9º deste artigo, conforme os critérios para a execução equitativa da programação definidos na lei complementar prevista no § 9º do art. 165 desta Constituição, observado o disposto no § 9º-A deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 12. A garantia de execução de que trata o § 11 deste artigo aplica-se também às programações incluídas por todas as emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal, no montante de até 1% (um por cento) da receita corrente líquida realizada no exercício anterior. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+§ 13. As programações orçamentárias previstas nos §§ 11 e 12 deste artigo não serão de execução obrigatória nos casos dos impedimentos de ordem técnica. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+§ 14. Para fins de cumprimento do disposto nos §§ 11 e 12 deste artigo, os órgãos de execução deverão observar, nos termos da lei de diretrizes orçamentárias, cronograma para análise e verificação de eventuais impedimentos das programações e demais procedimentos necessários à viabilização da execução dos respectivos montantes. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+I - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+II - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+III - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+IV - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+§ 15. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+§ 16. Quando a transferência obrigatória da União para a execução da programação prevista nos §§ 11 e 12 deste artigo for destinada a Estados, ao Distrito Federal e a Municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o _caput_ do art. 169. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
+§ 17. Os restos a pagar provenientes das programações orçamentárias previstas nos §§ 11 e 12 deste artigo poderão ser considerados para fins de cumprimento da execução financeira até o limite de 1% (um por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto de lei orçamentária, para as programações das emendas individuais, e até o limite de 0,5% (cinco décimos por cento), para as programações das emendas de iniciativa de bancada de parlamentares de Estado ou do Distrito Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 18. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
 
 Art. 166-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de:
 
