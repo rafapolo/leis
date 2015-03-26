@@ -138,6 +138,8 @@ IX – Secretaria de Estado de Trabalho e Desenvolvimento Social:
 
 a) Subsecretaria de Assistência Social;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Subsecretaria de Direitos Humanos;"
@@ -310,13 +312,19 @@ XXII – Secretário de Estado de Esportes;
 
 § 2º – O cargo de Secretário de Estado Adjunto referido no § 1º tem como atribuição auxiliar o titular na direção do órgão, substituindo-o em suas ausências, impedimentos e sempre que necessário, sem prejuízo de outras atribuições que lhe forem delegadas pelo titular.
 
+§ 3º – (Revogado)
+
 Dispositivo revogado:
 
 "§ 3º – A cada Subsecretaria referida no art. 5º corresponde um cargo de Subsecretário."
 
+§ 4° – (Revogado)
+
 Dispositivo revogado:
 
 "§ 4º – Ao Centro de Serviços Compartilhados, a que se refere a alínea “d” do inciso XV do art. 5°, corresponde um cargo de provimento em comissão de Gestor."
+
+§ 5° – (Revogado)
 
 Dispositivo revogado:
 
@@ -371,6 +379,8 @@ a) Advocacia-Geral do Estado – AGE;
 b) Controladoria-Geral do Estado – CGE;
 
 c) Corpo de Bombeiros Militar do Estado de Minas Gerais – CBMMG;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -555,6 +565,8 @@ Dispositivo revogado:
 CAPÍTULO III
 
 DISPOSIÇÕES FINAIS
+
+Art. 13 – (Revogado)
 
 Dispositivo revogado:
 

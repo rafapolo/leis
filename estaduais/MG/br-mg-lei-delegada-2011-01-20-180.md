@@ -76,6 +76,8 @@ VI - Conselhos de Políticas Setoriais;
 
 VII - Portais Institucionais, integrantes de sistemas oficiais, sistemas de informações e base de indicadores da governança;
 
+VIII - (Revogado)
+
 Dispositivo revogado:
 
 "VIII - Agenda de Melhorias;"
@@ -416,6 +418,8 @@ Art. 29 - Subordinam-se diretamente ao Governador:
 
 I - os órgãos colegiados:
 
+a) (Revogado)
+
 Dispositivo revogado:
 
 "a) Conselho de Governo;"
@@ -439,6 +443,8 @@ a) Advocacia-Geral do Estado - AGE;
 b) Controladoria-Geral do Estado - CGE;
 
 c) Corpo de Bombeiros Militar do Estado de Minas Gerais - CBMMG;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -1124,6 +1130,8 @@ I - por subordinação administrativa, os seguintes conselhos:
 
 a) Conselho Estadual de Política Agrícola - CEPA;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS;" e
@@ -1135,6 +1143,8 @@ II - por vinculação:
 a) a Empresa de Assistência Técnica e Extensão Rural do Estado de Minas Gerais - EMATERMG;
 
 b) a Empresa de Pesquisa Agropecuária de Minas Gerais - EPAMIG;
+
+c) (Revogado)
 
 Dispositivo revogado:
 
@@ -3520,6 +3530,8 @@ IV - apoiar a iniciativa privada nas ações voltadas para a responsabilidade so
 
 V - manter cadastro atualizado das entidades de cunho social com atuação no Estado;
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - elaborar e divulgar, de forma articulada, as diretrizes das políticas estaduais de atendimento, promoção e defesa de direitos e, no limite de sua competência, executar, de forma direta ou indireta, as ações relativas aos seguintes direitos:
@@ -3538,9 +3550,13 @@ f) da diversidade sexual;
 
 g) outros que se enquadrem na abrangência das políticas públicas de promoção e proteção de direitos;"
 
+VII - (Revogado)
+
 Dispositivo revogado:
 
 "VII - promover e divulgar ações que garantam a eficácia das normas vigentes de defesa dos direitos humanos estabelecidas na Constituição da República, na Declaração Americana dos Direitos e Deveres Fundamentais do Homem, na Declaração Universal dos Direitos Humanos e em acordos dos quais o Brasil seja signatário;"
+
+VIII - (Revogado)
 
 Dispositivo revogado:
 
@@ -3581,6 +3597,8 @@ V - Assessoria de Planejamento;
 VI - Assessoria de Projetos Especiais;
 
 VII - Assessoria de Assuntos Sociais para Vilas e Favelas;
+
+VIII - (Revogado)
 
 Dispositivo revogado:
 
@@ -3628,29 +3646,43 @@ I - por subordinação administrativa:
 
 a) o Conselho Estadual de Assistência Social - Ceas;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) o Conselho Estadual de Promoção de Igualdade Racial - Conepir;"
+
+c) (Revogado)
 
 Dispositivo revogado:
 
 "c) o Conselho Estadual do Idoso - CEI;"
 
+d) (Revogado)
+
 Dispositivo revogado:
 
 "d) o Conselho Estadual da Mulher - CEM;"
+
+e) (Revogado)
 
 Dispositivo revogado:
 
 "e) o Conselho Estadual da Criança e do Adolescente - Cedca;"
 
+f) (Revogado)
+
 Dispositivo revogado:
 
 "f) o Conselho Estadual de Defesa dos Portadores de Deficiência - Cedpo;"
 
+g) (Revogado)
+
 Dispositivo revogado:
 
 "g) o Conselho Estadual de Defesa dos Direitos Humanos - Conedh;"
+
+h) (Revogado)
 
 Dispositivo revogado:
 
@@ -3659,6 +3691,8 @@ Dispositivo revogado:
 i) o Conselho Estadual de Trabalho, Emprego e Geração de Renda - Ceter;
 
 j) o Conselho Estadual da Economia Popular Solidária - Ceeps;
+
+k) (Revogado)
 
 Dispositivo revogado:
 
@@ -3676,9 +3710,13 @@ I - como Órgão Gestor:
 
 a) Fundo Estadual de Assistência Social - FEAS;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Fundo Estadual de Defesa de Direitos Difusos - FUNDIF;" e
+
+c (Revogado)
 
 Dispositivo revogado:
 
@@ -3688,9 +3726,13 @@ II - compondo o Grupo Coordenador:
 
 a) Fundo Estadual de Assistência Social - FEAS;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) Fundo Estadual de Defesa de Direitos Difusos - FUNDIF;"
+
+c) (Revogado)
 
 Dispositivo revogado:
 
@@ -4390,9 +4432,13 @@ I - por subordinação, os seguintes órgãos autônomos:
 
 a) o Escritório de Representação do Governo do Estado de Minas Gerais em Brasília;
 
+b) (Revogado)
+
 Dispositivo revogado:
 
 "b) o Escritório de Representação do Governo do Estado de Minas Gerais em São Paulo;" e
+
+c) (Revogado)
 
 Dispositivo revogado:
 
@@ -4401,6 +4447,8 @@ Dispositivo revogado:
 II - por subordinação administrativa:
 
 a) o Conselho Estadual de Comunicação Social;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
