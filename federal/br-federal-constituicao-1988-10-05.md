@@ -3542,9 +3542,17 @@ b) fixar alíquotas máximas nas mesmas operações para resolver conflito espec
 
 VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, _g_, as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
 
-VII - [redação anterior não preservada na fonte]
+VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
 
-VIII - [redação anterior não preservada na fonte]
+a) [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html) (Revogado)
+
+b) [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html) (Revogado)
+
+VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
+
+a) ao destinatário, quando este for contribuinte do imposto; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
 
 IX - incidirá também:
 
@@ -6249,6 +6257,8 @@ II - para o ano de 2016: 40% (quarenta por cento) para o Estado de destino e 60%
 III - para o ano de 2017: 60% (sessenta por cento) para o Estado de destino e 40% (quarenta por cento) para o Estado de origem;
 
 IV - para o ano de 2018: 80% (oitenta por cento) para o Estado de destino e 20% (vinte por cento) para o Estado de origem;
+
+V - a partir do ano de 2019: 100% (cem por cento) para o Estado de destino. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
 
 Art. 101. Os Estados, o Distrito Federal e os Municípios que, em 25 de março de 2015, se encontravam em mora no pagamento de seus precatórios quitarão, até 31 de dezembro de 2029, seus débitos vencidos e os que vencerão dentro desse período, atualizados pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E), ou por outro índice que venha a substituí-lo, depositando mensalmente em conta especial do Tribunal de Justiça local, sob única e exclusiva administração deste, 1/12 (um doze avos) do valor calculado percentualmente sobre suas receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento, em percentual suficiente para a quitação de seus débitos e, ainda que variável, nunca inferior, em cada exercício, ao percentual praticado na data da entrada em vigor do regime especial a que se refere este artigo, em conformidade com plano de pagamento a ser anualmente apresentado ao Tribunal de Justiça local. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 94, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-94-15-dezembro-2016-784026-publicacaooriginal-151554-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 109, de 2021)_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
