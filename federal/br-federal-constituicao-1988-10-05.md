@@ -1242,7 +1242,7 @@ Art. 40. O regime próprio de previdência social dos servidores titulares de ca
 
 I - [redação anterior não preservada na fonte]
 
-II - [redação anterior não preservada na fonte]
+II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-88-7-maio-2015-780696-publicacaooriginal-146836-pl.html)
 
 III - [redação anterior não preservada na fonte]
 
@@ -6259,6 +6259,8 @@ III - para o ano de 2017: 60% (sessenta por cento) para o Estado de destino e 40
 IV - para o ano de 2018: 80% (oitenta por cento) para o Estado de destino e 20% (vinte por cento) para o Estado de origem;
 
 V - a partir do ano de 2019: 100% (cem por cento) para o Estado de destino. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-87-16-abril-2015-780548-publicacaooriginal-146682-pl.html)
+
+Art. 100. Até que entre em vigor a lei complementar de que trata o inciso II do § 1º do art. 40 da Constituição Federal, os Ministros do Supremo Tribunal Federal, dos Tribunais Superiores e do Tribunal de Contas da União aposentar-se-ão, compulsoriamente, aos 75 (setenta e cinco) anos de idade, nas condições do art. 52 da Constituição Federal. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-88-7-maio-2015-780696-publicacaooriginal-146836-pl.html)
 
 Art. 101. Os Estados, o Distrito Federal e os Municípios que, em 25 de março de 2015, se encontravam em mora no pagamento de seus precatórios quitarão, até 31 de dezembro de 2029, seus débitos vencidos e os que vencerão dentro desse período, atualizados pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E), ou por outro índice que venha a substituí-lo, depositando mensalmente em conta especial do Tribunal de Justiça local, sob única e exclusiva administração deste, 1/12 (um doze avos) do valor calculado percentualmente sobre suas receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento, em percentual suficiente para a quitação de seus débitos e, ainda que variável, nunca inferior, em cada exercício, ao percentual praticado na data da entrada em vigor do regime especial a que se refere este artigo, em conformidade com plano de pagamento a ser anualmente apresentado ao Tribunal de Justiça local. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 94, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-94-15-dezembro-2016-784026-publicacaooriginal-151554-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 109, de 2021)_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
