@@ -456,11 +456,17 @@ Parágrafo único. Lei, de iniciativa do Poder Executivo, disporá sobre o proce
 
 Art. 25. O Servidor Público, salvo se exercente de cargo comissionado sem outro vinculo funcional com o Estado, será contribuinte obrigatório do sistema próprio de previdência estadual.
 
-Art. 26 [redação anterior não preservada na fonte]
+Art. 26. É vedada a cessão de servidores públicos civis, integrantes de quadros de carreiras exclusivas de Estado, dos quadros de pessoal da administração direta, autárquica ou fundacional, para terem exercício junto a outros Poderes do próprio Estado, da União, Estados e Municípios, seus órgãos e entidades, salvo para:
 
 I - o exercício de cargo em comissão, ou função gratificada, de direção e assessoramento superior, constante dos quadros funcionais do órgão ou entidade interessada, a critério do Governador do Estado;
 
 II - o desempenho de atividades correlatas às funções do cargo que ocupa.
+
+Parágrafo único. Em qualquer dos casos previstos nos incisos I e II, a cessão só deve ser autorizada, após ouvida a Câmara de Política de Pessoal - CPP:
+
+I - sem ônus para o cedente; ou
+
+II - com ônus para o cedente, mediante ressarcimento integral da remuneração.
 
 **Subseção II**
 
@@ -470,11 +476,19 @@ Art. 27. O exercício das funções públicas exclusivas, de natureza policial m
 
 Art. 28. O Militar do Estado afastado pela prática de falta grave, nos termos da legislação que lhe for aplicável, não poderá participar de concurso público para provimento de cargo, emprego ou função na administração pública estadual, direta ou indireta. (Declarado inconstitucional por decisão do STF, proferida na ADI nº 2893/2003, no dia 17 de junho de 2024, publicada no dia 3 de julho de 2024, no DJE, com trânsito em julgado, no dia 9 de agosto de 2024.)
 
-Art. 29 [redação anterior não preservada na fonte]
+Art. 29. É vedada a cessão de militares do Estado para terem exercício junto a outros Poderes do próprio Estado, da União, Estados e Municípios, seus órgãos e entidades, salvo para:
 
 I - o exercício de cargo em comissão, ou função gratificada, de direção e assessoramento superior, constante dos quadros funcionais do órgão ou entidade interessada, a critério do Governador do Estado;
 
 II - o desempenho de atividades correlatas às funções que lhe são próprias, respeitadas, quando houver, as condições e quantitativos fixados em lei.
+
+§ 1º Em qualquer dos casos previstos nos incisos I e II, a cessão só deve ser autorizada:
+
+I - sem ônus para o cedente; ou
+
+II - com ônus para o cedente, mediante ressarcimento integral da remuneração.
+
+§ 2º A cessão para o exercício de Assistência Policial Militar e Civil, prevista na [Lei nº 12.341, de 27 de janeiro de 2003](https://legis.alepe.pe.gov.br/?lo123412003), deve ser com ônus para o órgão de origem.
 
 Art. 30. O Militar do Estado é contribuinte obrigatório do sistema próprio de previdência estadual.
 
