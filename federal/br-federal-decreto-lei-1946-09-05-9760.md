@@ -98,7 +98,17 @@ Art. 10. A determinação será feita à vista de documentos e plantas de autent
 
 Art. 11 [redação anterior não preservada na fonte]
 
-Art. 12 [redação anterior não preservada na fonte]
+§ 1º A Secretaria de Coordenação e Governança do Patrimônio da União notificará o Município sobre a abertura do processo demarcatório e a apresentação de documentos históricos, cartográficos e institucionais, informando a respeito da realização da audiência e da cooperação na execução de procedimentos técnicos, inclusive quanto à publicidade perante a população local.
+
+§ 2º A Secretaria de Coordenação e Governança do Patrimônio da União fará o convite para a audiência pública, por meio de publicação em seu sítio eletrônico institucional e no Diário Oficial da União em até 30 (trinta) dias de sua realização, não descartados outros meios de publicidade.
+
+§ 3º Na audiência pública, além de colher documentos históricos, cartográficos e institucionais relativos ao trecho a ser demarcado, a Secretaria de Coordenação e Governança do Patrimônio da União apresentará à população interessada informações e esclarecimentos sobre o processo demarcatório, recebendo os referidos documentos em até 30 (trinta) dias após a sua realização.
+
+§ 4º
+
+Art. 12. Após a realização dos trabalhos técnicos que se fizerem necessários, o Superintendente do Patrimônio da União no Estado determinará a posição da linha demarcatória por despacho.
+
+Parágrafo único. (Revogado)
 
 Art. 12-A. A Secretaria do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão fará notificação pessoal dos interessados certos alcançados pelo traçado da linha demarcatória para, no prazo de 60 (sessenta) dias, oferecerem quaisquer impugnações.
 
@@ -110,9 +120,13 @@ Art. 12-A. A Secretaria do Patrimônio da União do Ministério do Planejamento,
 
 § 4º A relação dos imóveis constantes dos cadastros referidos nos §§ 1º e 2º deverá ser fornecida pelo Município e pelo Incrano prazo de 30 (trinta) dias contado da solicitação da Secretariado Patrimônio da União.
 
-Art. 13 [redação anterior não preservada na fonte]
+§ 5º A atribuição da qualidade de interessado certo independe da existência de título registrado no Cartório de Registro de Imóveis.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Art. 12-B. A Secretaria do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão fará notificação por edital, por meio de publicação em jornal de grande circulação no local do trecho demarcado e no Diário Oficial da União, dos interessados incertos alcançados pelo traçado da linha demarcatória para, no prazo de 60 (sessenta) dias, apresentarem quaisquer impugnações, que poderão ser dotadas de efeito suspensivo nos termos do parágrafo único do art. 61 da Lei no 9.784, de 29 de janeiro de 1999.
+
+Art. 13. Tomando conhecimento das impugnações eventualmente apresentadas, o Superintendente do Patrimônio da União no Estado reexaminará o assunto e, se confirmar sua decisão, notificará os recorrentes que, no prazo improrrogável de 20 (vinte) dias contado da data de sua ciência, poderão interpor recurso, que poderá ser dotado de efeito suspensivo, dirigido ao Secretário do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão.
+
+Parágrafo único. O efeito suspensivo de que tratam o caput e o art. 12-B aplicar-se-á apenas à demarcação do trecho impugnado, salvo se o fundamento alegado na impugnação ou no recurso for aplicável a trechos contíguos, hipótese em que o efeito suspensivo, se deferido, será estendido a todos eles.
 
 Art. 14 [redação anterior não preservada na fonte]
 
@@ -724,13 +738,17 @@ Art. 105. Tem preferência ao aforamento:
 
 § 1º As divergências sobre propriedade, servidão ou posse devem ser decididas pelo Poder Judiciário. [(Parágrafo único renumerado § 1º e com redação dada pela Lei nº 13.139, de 26/6/2015, publicada no DOU de 29/6/2015, em vigor 120 dias após sua publicação)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13139-26-junho-2015-781099-publicacaooriginal-147364-pl.html)
 
+§ 2º A decisão da Secretaria do Patrimônio da União quanto ao pedido formulado com fundamento no direito de preferência previsto neste artigo constitui ato vinculado e somente poderá ser desfavorável, de forma fundamentada, caso haja algum impedimento, entre aqueles já previstos em lei, informado em consulta formulada entre aquelas previstas na legislação em vigor, ou nas hipóteses previstas no inciso II do art. 9o da Lei no 9.636, de 15 de maio de 1998.
+
 Art. 106. Os pedidos de aforamento serão dirigidos ao Chefe do órgáo local do S.P.U., acompanhados dos documentos comprobatorios dos direitos alegados pelo interessado e de planta ou croquis que identifique o terreno.
 
 Art. 107. (Revogado)
 
-Art. 108 [redação anterior não preservada na fonte]
+Art. 108. O Superintendente do Patrimônio da União no Estado apreciará a documentação e, deferindo o pedido, calculará o foro, com base no art. 101, e concederá o aforamento, devendo o foreiro comprovar sua regularidade fiscal perante a Fazenda Nacional até o ato da contratação.
 
-Art. 109 [redação anterior não preservada na fonte]
+Parágrafo único. O Ministério do Planejamento, Orçamento e Gestão estabelecerá diretrizes e procedimentos simplificados para a concessão do aforamento de que trata o caput.
+
+Art. 109. Concedido o aforamento, será lavrado em livro próprio da Superintendência do Patrimônio da União o contrato enfitêutico de que constarão as condições estabelecidas e as características do terreno aforado.
 
 Art. 110. Expirado o prazo de que trata o art. 104 e não havendo interesse do serviço público na manutenção do imóvel no domínio pleno da União, a SPU promoverá a venda do domínio útil dos terrenos sem posse, ou daqueles que se encontrem na posse de quem não tenha atendido à notificação a que se refere o mesmo artigo ou de quem, tendo requerido, não tenha preenchido as condições necessárias para obter a concessão do aforamento.
 
@@ -774,7 +792,7 @@ Da Remissão
 
 Art. 122. Autorizada, na forma do disposto no art. 103, a remissão do aforamento dos terrenos compreendidos em determinada zona, o S.P.U. notificará os foreiros, na forma do parágrafo único do art. 104, da autorização concedida.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A decisão da Secretaria do Patrimônio da União sobre os pedidos de remissão do aforamento de terreno de marinha e/ou acrescido de marinha localizado fora da faixa de segurança constitui ato vinculado.
 
 Art. 123 [redação anterior não preservada na fonte]
 
@@ -798,7 +816,15 @@ Art. 127. Os atuais ocupantes de terrenos da União, sem título outorgado por e
 
 § 2º (Revogado)
 
-Art. 128 [redação anterior não preservada na fonte]
+Art. 128. O pagamento da taxa será devido a partir da inscrição de ocupação, efetivada de ofício ou a pedido do interessado, não se vinculando ao cadastramento do imóvel.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º Caso o imóvel objeto do pedido de inscrição de ocupação não se encontre cadastrado, a Secretaria do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão efetuará o cadastramento.
 
 Art. 129. (Revogado)
 

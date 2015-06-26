@@ -8,6 +8,12 @@ DECRETA:
 
 Art. 1º [redação anterior não preservada na fonte]
 
+§ 1º
+
+§ 2º
+
+§ 3º
+
 Art. 2º O Ministro da Fazenda, mediante portaria estabelecerá os prazos para o recolhimento de foros e taxas de ocupação relativos a terrenos da União, podendo autorizar o parcelamento em até oito cotas mensais.
 
 Art. 3º [redação anterior não preservada na fonte]
@@ -20,7 +26,7 @@ I - sem certidão da Secretaria do Patrimônio da União - SPU que declare:
 
 a) ter o interessado recolhido o laudêmio devido, nas transferências onerosas entre vivos;
 
-b) [redação anterior não preservada na fonte]
+b) estar o transmitente em dia, perante o Patrimônio da União, com as obrigações relativas ao imóvel objeto da transferência; e
 
 c) estar autorizada a transferência do imóvel, em virtude de não se encontrar em área de interesse do serviço público;
 
@@ -66,7 +72,17 @@ II - mediante leilão público ou concorrência, observado o disposto no art. 99
 
 Parágrafo único. Considera-se de interesse do serviço público todo imóvel necessário ao desenvolvimento de projetos públicos, sociais ou econômicos de interesse nacional, à preservação ambiental, à proteção dos ecossistemas naturais e à defesa nacional, independentemente de se encontrar situado em zona declarada de interesse do serviço público, mediante portaria do Secretário do Patrimônio da União.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Considera-se infração administrativa contra o patrimônio da União toda ação ou omissão que viole o adequado uso, gozo, disposição, proteção, manutenção e conservação dos imóveis da União.
+
+I - (Revogado)
+
+II - (Revogado)
+
+§ 1º Incorre em infração administrativa aquele que realizar aterro, construção, obra, cercas ou outras benfeitorias, desmatar ou instalar equipamentos, sem prévia autorização ou em desacordo com aquela concedida, em bens de uso comum do povo, especiais ou dominiais, com destinação específica fixada por lei ou ato administrativo.
+
+§ 2º O responsável pelo imóvel deverá zelar pelo seu uso em conformidade com o ato que autorizou sua utilização ou com a natureza do bem, sob pena de incorrer em infração administrativa.
+
+§ 3º Será considerado infrator aquele que, diretamente ou por interposta pessoa, incorrer na prática das hipóteses previstas no caput.
 
 § 4º Sem prejuízo da responsabilidade civil, as infrações previstas neste artigo serão punidas com as seguintes sanções:
 
@@ -76,7 +92,25 @@ II - aplicação de multa;
 
 III - desocupação do imóvel; e
 
+IV - demolição e/ou remoção do aterro, construção, obra, cercas ou demais benfeitorias, bem como dos equipamentos instalados, à conta de quem os houver efetuado, caso não sejam passíveis de regularização.
+
+§ 5º A multa será no valor de R$ 73,94 (setenta e três reais e noventa e quatro centavos) para cada metro quadrado das áreas aterradas ou construídas ou em que forem realizadas obras, cercas ou instalados equipamentos.
+
+§ 6º O valor de que trata o § 5º deste artigo será atualizado no mês de janeiro de cada ano com base na variação anual do Índice Nacional de Preços ao Consumidor (INPC) do exercício anterior, apurada pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), e o novo valor será divulgado no mês de janeiro em ato do Secretário de Coordenação e Governança do Patrimônio da União.
+
+§ 7º Verificada a ocorrência de infração, a Secretaria do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão aplicará multa e notificará o embargo da obra, quando cabível, intimando o responsável para, no prazo de 30 (trinta) dias, comprovar a regularidade da obra ou promover sua regularização.
+
 § 8º [(VETADO na Lei nº 13.139, de 26/6/2015)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13139-26-junho-2015-781099-veto-147367-pl.html)
+
+§ 9º A multa de que trata o inciso II do § 4º deste artigo será mensal, sendo automaticamente aplicada pela Superintendência do Patrimônio da União sempre que o cometimento da infração persistir.
+
+§ 10. A multa será cominada cumulativamente com o disposto no parágrafo único do art. 10 da Lei nº 9.636, de 15 de maio de 1998.
+
+§ 11. Após a notificação para desocupar o imóvel, a Superintendência do Patrimônio da União verificará o atendimento da notificação e, em caso de desatendimento, ingressará com pedido judicial de reintegração de posse no prazo de 60 (sessenta) dias.
+
+§ 12. Os custos em decorrência de demolição e remoção, bem como os respectivos encargos de qualquer natureza, serão suportados integralmente pelo infrator ou cobrados dele a posteriori, quando efetuados pela União.
+
+§ 13. Ato do Secretário do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão disciplinará a aplicação do disposto neste artigo, sendo a tramitação de eventual recurso administrativo limitada a 2 (duas) instâncias.
 
 § 14. [(VETADO na Lei nº 13.347, de 10/10/2016)](http://www2.camara.leg.br/legin/fed/lei/2016/lei-13347-10-outubro-2016-783731-veto-151208-pl.html)
 
