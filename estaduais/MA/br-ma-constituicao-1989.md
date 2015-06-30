@@ -2192,7 +2192,13 @@ Art. 144-A. A denominação do Município poderá ser alterada
 
 por lei estadual, observando os seguintes requisitos prévios: (In- cluído pela Emenda Constitucional n° 72, de 30 de junho de 2015)
 
+I - resolução da Câmara Municipal, aprovada por, no mínimo, dois terços de seus membros e encaminhada a Mesa Diretora da Assembleia Legislativa;
+
 II - aprovação da população interessada mediante plebiscito, solicitado pela Assembleia Legislativa ao Tribunal Regional Eleito- ral, com manifestação favorável de, no mínimo, mais da metade dos votos validos, dos eleitores que comparecerem à votação. (In- cluído pela Emenda Constitucional n° 72, de 30 de junho de 2015)
+
+III - informação do órgão técnico competente sobre a ine- xistência de topônimo correlato no Estado ou em outra unidade da federação.
+
+Parágrafo único. Sendo o resultado do plebiscito favorável, o órgão competente para realização do plebiscito encaminhará à Assembleia Legislativa para a elaboração da lei estadual mencio- nada no “caput”.
 
 Art. 145.. (Revogado)
 
