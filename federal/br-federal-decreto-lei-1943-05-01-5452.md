@@ -2160,6 +2160,8 @@ Art. 428. Contrato de aprendizagem é o contrato de trabalho especial, ajustado 
 
 § 7º Nas localidades onde não houver oferta de ensino médio para o cumprimento do disposto no § 1º deste artigo, a contratação do aprendiz poderá ocorrer sem a freqüência à escola, desde que ele já tenha concluído o ensino fundamental.
 
+§ 8º Para o aprendiz com deficiência com 18 (dezoito) anos ou mais, a validade do contrato de aprendizagem pressupõe anotação na CTPS e matrícula e frequência em programa de aprendizagem desenvolvido sob orientação de entidade qualificada em formação técnico-profissional metódica.
+
 Art. 429. Os estabelecimentos de qualquer natureza são obrigados a empregar e matricular nos cursos dos Serviços Nacionais de Aprendizagem número de aprendizes equivalente a cinco por cento, no mínimo, e quinze por cento, no máximo, dos trabalhadores existentes em cada estabelecimento, cujas funções demandem formação profissional.
 
 a) (Revogado)
