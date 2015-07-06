@@ -1106,6 +1106,8 @@ Feminicídio
 
 VI -
 
+VII - contra:
+
 VIII - com emprego de arma de fogo de uso restrito ou proibido: [(Inciso vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
 Pena - reclusão, de doze a trinta anos.
@@ -1287,6 +1289,8 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 § 10. Nos casos previstos nos §§ 1º a 3º deste artigo, se as circunstâncias são as indicadas no § 9º deste artigo, aumenta-se a pena em 1/3 (um terço).
 
 § 11. Na hipótese do § 9º deste artigo, a pena será aumentada de um terço se o crime for cometido contra pessoa portadora de deficiência.
+
+§ 12. Aumenta-se a pena de:
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
