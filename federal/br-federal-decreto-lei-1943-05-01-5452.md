@@ -1230,6 +1230,8 @@ Art. 235-C. A jornada diária de trabalho do motorista profissional será de 8 (
 
 § 16. Aplicam-se as disposições deste artigo ao ajudante empregado nas operações em que acompanhe o motorista.
 
+§ 17. O disposto no caput deste artigo aplica-se também aos operadores de automotores destinados a puxar ou a arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou pavimentação e aos operadores de tratores, colheitadeiras, autopropelidos e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas.
+
 Art. 235-D. Nas de longa distância viagens com duração superior a 7 (sete) dias, o repouso semanal será de 24 (vinte e quatro) horas por semana ou fração trabalhada, sem prejuízo do intervalo de repouso diário de 11 (onze) horas, totalizando 35 (trinta e cinco) horas, usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso. [(Expressão “usufruído no retorno do motorista à base (matriz ou filial) ou ao seu domicílio, salvo se a empresa oferecer condições adequadas para o efetivo gozo do referido repouso” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.322, publicada no DOU de 12/7/2023, Seção 1, p. 3)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=4778925)
 
 I -
