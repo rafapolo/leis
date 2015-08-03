@@ -36,6 +36,8 @@ III - aprovar normas sobre a concessão dos atos autorizativos ambientais, no â
 
 IV - compatibilizar planos, programas e projetos potencialmente modificadores do meio ambiente com as normas e padrões estabelecidos pela legislação ambiental vigente, visando à garantia da qualidade de vida e dos direitos fundamentais da sociedade e do indivíduo;
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 "V - estabelecer diretrizes para a integração dos municípios, mediante convênio, na aplicação das normas de licenciamento e fiscalização ambiental;"
