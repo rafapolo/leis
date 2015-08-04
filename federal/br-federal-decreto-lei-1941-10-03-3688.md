@@ -380,7 +380,7 @@ Pena - prisão simples, de três meses a um ano, e multa, de dois a quinze conto
 
 § 1º A pena é aumentada de um terço, se existe entre os empregados ou participa do jogo pessoa menor de dezoito anos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Incorre na pena de multa, de R$ 2.000,00 (dois mil reais) a R$ 200.000,00 (duzentos mil reais), quem é encontrado a participar do jogo, ainda que pela internet ou por qualquer outro meio de comunicação, como ponteiro ou apostador.
 
 § 3º Consideram-se jogos de azar:
 
