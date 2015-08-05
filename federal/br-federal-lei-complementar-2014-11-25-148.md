@@ -8,7 +8,7 @@ Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Comple
 
 Art. 1º (VETADO).
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º A União adotará, nos contratos de refinanciamento de dívidas celebradas entre a União, os Estados, o Distrito Federal e os Municípios, com base, respectivamente, na Lei nº 9.496, de 11 de setembro de 1997, e na Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e nos contratos de empréstimos firmados com os Estados e o Distrito Federal ao amparo da Medida Provisória nº 2.192-70, de 24 de agosto de 2001, as seguintes condições, aplicadas a partir de 1º de janeiro de 2013:
 
 I - juros calculados e debitados mensalmente, à taxa nominal de 4% a.a. (quatro por cento ao ano) sobre o saldo devedor previamente atualizado; e
 
@@ -22,9 +22,11 @@ II - atualização monetária calculada mensalmente com base na variação do Í
 
 § 4º (VETADO).
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º A União concederá descontos sobre os saldos devedores dos contratos referidos no art. 2º, em valor correspondente à diferença entre o montante do saldo devedor existente em 1o de janeiro de 2013 e aquele apurado utilizando-se a variação acumulada da taxa Selic desde a assinatura dos respectivos contratos, observadas todas as ocorrências que impactaram o saldo devedor no período.
 
 Art. 4º Os efeitos financeiros decorrentes das condições previstas nos arts. 2º e 3º serão aplicados ao saldo devedor, mediante aditamento contratual.
+
+Parágrafo único. A União terá até 31 de janeiro de 2016 para promover os aditivos contratuais, independentemente de regulamentação, após o que o devedor poderá recolher, a título de pagamento à União, o montante devido, com a aplicação da Lei, ficando a União obrigada a ressarcir ao devedor os valores eventualmente pagos a maior.
 
 Art. 7º É a União autorizada a formalizar aditivo aos contratos de refinanciamento de dívidas dos Municípios das capitais efetuados no âmbito da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, para incluir a regra de que trata o inciso VI do § 1º do art. 8º da Medida Provisória nº 2.185-35, de 24 de agosto de 2001.
 
