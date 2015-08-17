@@ -436,6 +436,8 @@ III - a cada ano, para os serviços a que se refere o inciso III do caput deste 
 
 § 4º Na ocorrência de modalidades de serviços qualificadas na forma do inciso II do art. 32 não presentes no Anexo I desta Medida Provisória, será devida pela prestadora a Contribuição referente ao item "a" do Anexo I, até que lei fixe seu valor.
 
+§ 5º Os valores da Condecine poderão ser atualizados monetariamente pelo Poder Executivo federal, até o limite do valor acumulado do Índice Nacional de Preços ao Consumidor Amplo (IPCA) correspondente ao período entre a sua última atualização e a data de publicação da lei de conversão da Medida Provisória nº 687, de 17 de agosto de 2015, na forma do regulamento.
+
 Art. 33-A. Para efeito de interpretação da alínea ‘e’ do inciso I do caput do art. 33 desta Medida Provisória, a oferta de vídeo por demanda, independentemente da tecnologia utilizada, a partir da vigência da contribuição de que trata o inciso I do caput do art. 32 desta Medida Provisória, não se inclui na definição de ‘outros mercados’.” [(Artigo vetado pelo Presidente da República na Lei nº 14.173, de 15/6/2021,](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-veto-pl.pdf) [mantido pelo Congresso Nacional e publicado no DOU de 8/10/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14173-15-junho-2021-791476-promulgacaodevetos-163561-pl.html)
 
 Art. 34. O produto da arrecadação da Condecine será destinado ao Fundo Nacional da Cultura - FNC e alocado em categoria de programação específica denominada Fundo Setorial do Audiovisual, para aplicação nas atividades de fomento relativas aos Programas de que trata o art. 47 desta Medida Provisória.
@@ -532,11 +534,13 @@ Art. 40. Os valores da CONDECINE ficam reduzidos a:
 
 I - vinte por cento, quando se tratar de obra cinematográfica ou videofonográfica não publicitária brasileira;
 
-II - [redação anterior não preservada na fonte]
+II - 20% (vinte por cento), quando se tratar de:
 
 a) obras audiovisuais destinadas ao segmento de mercado de salas de exibição que sejam exploradas com até 6 (seis) cópias;
 
 b) obras cinematográficas e videofonográficas destinadas à veiculação em serviços de radiodifusão de sons e imagens e cuja produção tenha sido realizada mais de vinte anos antes do registro do contrato no ANCINE;
+
+c) obras cinematográficas destinadas à veiculação em serviços de radiodifusão de sons e imagens e de comunicação eletrônica de massa por assinatura, quando tenham sido previamente exploradas em salas de exibição com até 6 (seis) cópias ou quando tenham sido exibidas em festivais ou mostras, com autorização prévia da Ancine, e não tenham sido exploradas em salas de exibição com mais de 6 (seis) cópias;
 
 d) [(VETADA na Lei nº 13.196, de 1/12/2015)](http://www2.camara.leg.br/legin/fed/lei/2015/lei-13196-1-dezembro-2015-781983-veto-148792-pl.html)
 
