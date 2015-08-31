@@ -684,6 +684,8 @@ d) das Prefeituras Municipais, quando se tratar de terreno situado em zona que e
 
 § 6º Nos casos de aplicação do regime de aforamento gratuito com vistas à regularização fundiária de interesse social, ficam dispensadas as audiências previstas neste artigo, ressalvados os bens imóveis sob administração do Ministério da Defesa e dos Comandos do Exército, da Marinha e da Aeronáutica.
 
+§ 7º Quando se tratar de imóvel situado em áreas urbanas consolidadas e fora da faixa de segurança de que trata o § 3º do art. 49 do Ato das Disposições Constitucionais Transitórias, serão dispensadas as audiências previstas neste artigo e o procedimento será estabelecido em norma da Secretaria do Patrimônio da União.
+
 Art. 101. Os terrenos aforados pela União ficam sujeitos ao foro de 0,6% (seis décimos por cento) do valor do respectivo domínio pleno, que será anualmente atualizado.
 
 Parágrafo único. O não-pagamento do foro durante três anos consecutivos, ou quatro anos intercalados, importará a caducidade do aforamento. [(Primitivo § 2º transformado em Parágrafo único pela Lei nº 9.636, de 15/5/1998)](http://www2.camara.leg.br/legin/fed/lei/1998/lei-9636-15-maio-1998-367785-norma-pl.html)
