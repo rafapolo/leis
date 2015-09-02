@@ -474,9 +474,7 @@ Art.59. A intensidade do som ou ruído, medida em decibéis, não poderá ser su
 
 § 1º O nível máximo de som ou ruído permitido para veículos é de 85 dB (oitenta e cinco decibéis), medidos na curva "B", do respectivo aparelho, à distância de 7,00 m (sete metros), do veículo, ao ar livre, engatado na primeira marcha, no momento da saída.
 
-§ 2º [redação anterior não preservada na fonte]
-
-§ 2º O nível máximo de som ou ruído permitido para a produção por pessoas ou qualquer tipo de aparelho sonoro, orquestras, instrumentos, utensílios ou engenhos, máquinas, compressores, geradores estacionários ou equipamentos de qualquer natureza é 70 dB (setenta decibéis), das 07:00 às 22:00 e de 65 dB (sessenta e cinco decibéis), das 22:00 às 07:00, medidos na vizinhança, onde permaneçam pessoas que possam ser incomodadas.
+§ 2º O nível máximo de som ou ruído permitido em área predominantemente residencial, produzido por qualquer tipo de aparelho sonoro, orquestras, instrumentos, utensílios ou engenhos, máquinas, compressores, geradores estacionários ou equipamentos de qualquer natureza é 55 dB (cinquenta e cinco decibéis) das 07:00 ás 22:00 e de 50 dB (cinquenta decibéis) das 22:00 ás 07:00, medidos externamente aos limites da propriedade que contém a fonte. Seguindo a tabela abaixo para as demais localizações. Tabela- Nível de critério de avaliação NCA para ambientes externos, em dB (A)
 
 | Tipos de áreas | Diurno | Noturno |
 | --- | --- | --- |
