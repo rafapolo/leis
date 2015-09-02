@@ -6561,6 +6561,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Agente Comunitário | 90 |
 | Agente Comunitário de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
 | Agente de Combate às Endemias (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
+| Analista Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 20 |
 | Apontador | 15 |
 | Arquiteto(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023) | 02 |
 | Assistente Social | 05 |
@@ -7195,6 +7196,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VI - A | R$ 1.205,38 |
 | 2 | ALMOXARIFE | R$ 898,63 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | ANALISTA AMBIENTAL [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- | I | XV | \- |
 | II | XVI-A |
 | III | XVII-A |
 | IV | XVIII-A |
