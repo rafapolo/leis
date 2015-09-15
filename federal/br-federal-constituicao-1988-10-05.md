@@ -5690,9 +5690,11 @@ Art. 41. Os Poderes Executivos da União, dos Estados, do Distrito Federal e dos
 
 Art. 42. Durante 40 (quarenta) anos, a União aplicará dos recursos destinados à irrigação: [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 89, de 2015)_](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-89-15-setembro-2015-781519-publicacaooriginal-148097-pl.html)
 
-I - [redação anterior não preservada na fonte]
+I - 20% (vinte por cento) na Região Centro-Oeste; [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-89-15-setembro-2015-781519-publicacaooriginal-148097-pl.html)
 
-II - [redação anterior não preservada na fonte]
+II - 50% (cinquenta por cento) na Região Nordeste, preferencialmente no Semiárido. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-89-15-setembro-2015-781519-publicacaooriginal-148097-pl.html)
+
+Parágrafo único. Dos percentuais previstos nos incisos I e II do _caput_, no mínimo 50% (cinquenta por cento) serão destinados a projetos de irrigação que beneficiem agricultores familiares que atendam aos requisitos previstos em legislação específica. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-89-15-setembro-2015-781519-publicacaooriginal-148097-pl.html)
 
 Art. 43. Na data da promulgação da lei que disciplinar a pesquisa e a lavra de recursos e jazidas minerais, ou no prazo de um ano, a contar da promulgação da Constituição, tornar-se-ão sem efeito as autorizações, concessões e demais títulos atributivos de direitos minerários, caso os trabalhos de pesquisa ou de lavra não hajam sido comprovadamente iniciados nos prazos legais ou estejam inativos.
 
