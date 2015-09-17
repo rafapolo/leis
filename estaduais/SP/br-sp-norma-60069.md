@@ -1,10 +1,10 @@
 # LEI Nº 12.237, DE 23 DE JANEIRO DE 2006
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 660, de 2002, do Deputado Campos Machado - PTB)
 
 ### _Dá nova redação ao inciso I do artigo 2.º da Lei n. 9.884, de 31 de outubro de 1967_
-
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA:
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo, nos termos do artigo 28, § 8º, da Constituição do Estado, a seguinte lei:
 
