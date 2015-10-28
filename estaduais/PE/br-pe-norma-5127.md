@@ -262,7 +262,11 @@ V - maior idade;
 
 Art. 19. O Conselho Superior da Procuradoria Geral do Estado encaminhará ao Governador do Estado, através do Procurador Geral do Estado, para provimento dos cargos em concurso, a lista dos candidatos classificados, contendo, no tocante à promoção por merecimento, tantos nomes quantas forem as vagas, mais 02 (dois).
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° Terá direito à promoção por merecimento o Procurador do Estado que tiver sido classificado na lista pela terceira vez consecutiva ou não.
+
+§ 2º Na hipótese de haver mais de um Procurador do Estado na situação prevista no § 1º, o Conselho Superior fará votação específica para definir qual deles terá direito à promoção por merecimento.
+
+§ 3º O Procurador do Estado que não for promovido por merecimento na situação prevista no § 2º, terá direito à promoção por merecimento quando surgir a próxima vaga, independentemente de nova votação pelo Conselho Superior.
 
 Art. 20. O reingresso na carreira de Procurador do Estado dar-se-á somente por reintegração, reversão e aproveitamento.
 
