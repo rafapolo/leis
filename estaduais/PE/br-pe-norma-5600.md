@@ -100,6 +100,8 @@ XII - não esteja na condição de aluno do Curso de Formação de Oficiais ou d
 
 XIII - transferido para a reserva remunerada ou reformado e o pensionista, nas hipóteses previstas nos §§ 1º e 2º do art. 8º e nos §§ 1º e 2º do art. 12 da presente Lei Complementar.
 
+XIV - mobilizado na Força Nacional de Segurança Pública, relativamente às gratificações decorrentes do exercício das atividades descritas nos arts. 2º e 3º.
+
 Parágrafo único. Na hipótese de que trata o inciso VII, é vedada a percepção de quaisquer das gratificações instituídas pela presente Lei Complementar, ainda que o militar cedido esteja exercendo atividades de natureza assemelhada às descritas nos arts. 2º a 6º.
 
 Art. 16. Na hipótese de eventual e imperiosa necessidade dos respectivos comandos militares para emprego de um efetivo superior ao definido nos Anexos II-A e II-B, o militar apenas fará jus à percepção da diferença da gratificação de maior valor quando designado para o exercício da atividade correlata por prazo superior a 30 (trinta) dias.
