@@ -1478,6 +1478,8 @@ Retratação
 
 Art. 143. O querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação, fica isento de pena.
 
+Parágrafo único. Nos casos em que o querelado tenha praticado a calúnia ou a difamação utilizando-se de meios de comunicação, a retratação dar-se-á, se assim desejar o ofendido, pelos mesmos meios em que se praticou a ofensa.
+
 Art. 144. Se, de referências, alusões ou frases, se infere calúnia, difamação ou injúria, quem se julga ofendido pode pedir explicações em juízo. Aquele que se recusa a dá-las ou, a critério do juiz, não as dá satisfatórias, responde pela ofensa.
 
 Art. 145. Nos crimes previstos neste capítulo somente se procede mediante queixa, salvo, quando no caso do art. 140, § 2º, da violência resulta lesão corporal.
