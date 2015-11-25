@@ -172,7 +172,7 @@ Art. 32. A Constituição poderá ser emendada mediante proposta: I – um terç
 
 Subseção III Das Leis
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. A iniciativa das leis complementares e ordinárias cabe a qualquer membro ou comissão da Assembleia Legislativa, ao Governador do Estado, ao Tribunal de Justiça, ao Procurador-Geral de Justiça, ao Defensor Público-Geral, ao Tribunal de Contas do Estado e aos cidadãos, na forma e nos casos previstos nesta Constituição. § 1º São de iniciativa privativa do Governador do Estado as leis que: I – fixem ou modifiquem os efetivos da Polícia Militar e do Corpo de Bombeiros Militar; II – disponham sobre: a) criação, transformação e extinção de cargos, empregos e funções públicas na administração direta, autárquica e nas funções instituídas pelo Poder Público e fixação de sua remuneração; b) organização administrativa e matéria orçamentária; c) servidores públicos e militares do Estado e seu regime jurídico; d) organização da Procuradoria-Geral do Estado; e) criação, estruturação e atribuições dos Órgãos da administração direta, das empresas públicas, das sociedades de economia mista, das autarquias e das fundações instituídas pelo Poder Público. § 2º A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído pelo menos em vinte e cinco por cento dos Municípios existentes no Estado, com não menos de três décimos por cento dos eleitores de cada um deles, respeitada a iniciativa privativa estabelecida nesta Constituição.
 
 Art. 34. Não serão admitidas emendas que aumentem a despesa prevista:
 
