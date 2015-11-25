@@ -880,7 +880,11 @@ I - o dobro do valor do prêmio, quando este for definido na legislação aplic�
 
 II - nos demais casos, o que for maior entre 10% (dez por cento) da importância segurável ou R$ 1.000,00 (mil reais).
 
-Art. 113 [redação anterior não preservada na fonte]
+Art. 113. As pessoas naturais ou jurídicas que realizarem operações de capitalização, seguro, cosseguro ou resseguro sem a devida autorização estão sujeitas às penalidades administrativas previstas no art. 108, aplicadas pelo órgão fiscalizador de seguros, aumentadas até o triplo.
+
+§ 1º Caso a penalidade de multa seja aplicada à pessoa natural, responderá solidariamente a pessoa jurídica, assegurado o direito de regresso, e a penalidade poderá ser cumulada com aquelas constantes dos incisos I, II, III e V do caput do art. 108.
+
+§ 2º A multa prevista no caput será fixada com base na importância segurada ou em outro parâmetro a ser definido pelo órgão regulador de seguros.
 
 Art. 114. (Revogado)
 
