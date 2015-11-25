@@ -200,6 +200,8 @@ Art. 62. Tratando-se de viagem oficial, o Governador, no prazo de quinze dias, a
 
 Art. 63. Perderá o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observadas as disposições desta Constituição. Parágrafo único. Não perderá o mandato o Governador quando decretar a Justiça Eleitoral ou quando sofrer condenação criminal, enquanto não transitado o respectivo processo. (ADI 5007 – Inconstitucional – DJe 26/06/2019)
 
+Art. 64. REVOGADO Dispositivo revogado: Art. 64. Lei definirá concessão de pensão para os ex-governadores do Estado de Rondônia, estendendo-se o benefício aos ex-governadores do Território Federal de Rondônia.
+
 SEÇÃO II DAS ATRIBUIÇÕES DO GOVERNADOR DO ESTADO
 
 Art. 65. Compete privativamente ao Governador do Estado: I - representar o Estado perante o Governo da União e as Unidades da Federação, bem como em suas relações jurídicas, políticas e administrativas, exercendo com o auxílio dos Secretários de Estado a direção superior da administração estadual; II - nomear e exonerar:
