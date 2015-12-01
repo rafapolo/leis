@@ -664,7 +664,7 @@ Art. 49. O abatimento do imposto de renda na fonte, de que o trata art. 3º da L
 
 Parágrafo único. A opção pelo benefício previsto no caput afasta a incidência do disposto no § 2º do art. 33 desta Medida Provisória.
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. As deduções previstas no art. 1º da Lei no 8.685, de 20 de julho de 1993, são prorrogadas até o exercício de 2017, inclusive, devendo os projetos que serão beneficiados por esses incentivos ser previamente aprovados pela Ancine.
 
 Art. 51. (Revogado)
 
