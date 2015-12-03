@@ -8,6 +8,8 @@ Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei Comple
 
 Art. 1º O servidor público policial será aposentado:
 
+I - (Revogado)
+
 II - voluntariamente, com proventos integrais, independentemente da idade:
 
 a) após 30 (trinta) anos de contribuição, desde que conte, pelo menos, 20 (vinte) anos de exercício em cargo de natureza estritamente policial, se homem;
