@@ -56,6 +56,8 @@ XIII - custos de sua própria gestão, excetuando-se despesas de pessoal relativ
 
 XIV - manutenção de casas de abrigo destinadas a acolher vítimas de violência doméstica;
 
+XV - implantação e manutenção de berçário, creche e seção destinada à gestante e à parturiente nos estabelecimentos penais, nos termos do § 2º do art. 83 e do art. 89 da Lei nº 7.210, de 11 de julho de 1984 - Lei de Execução Penal;
+
 § 1º [redação anterior não preservada na fonte]
 
 § 3º Os saldos verificados no final de cada exercício serão obrigatoriamente transferidos para crédito do FUNPEN no exercício seguinte.
