@@ -800,6 +800,8 @@ Art. 68. Os cargos de provimento em comissão e as funções gratificadas no âm
 
 Parágrafo único. Os cargos e funções, de que trata este artigo, serão alocados às Secretarias de Estado e órgãos equivalentes, Autarquias e Fundações através de regulamentos aprovados por decreto, por proposta da Secretária de Administração do Estado.
 
+Art. 68-A. As Funções Gratificadas de Direção e Assessoramento do Quadro de Cargos Comissionados e Funções Gratificadas do Poder Executivo devem ser designadas e dispensadas por Ato do Governador do Estado e estão sujeitas ao regime de tempo integral com dedicação exclusiva, salvo nas hipóteses previstas no inciso XVI do art. 37 da Constituição Federal.
+
 Art. 69. Ficam criados nos quadros de empregos públicos da administração direta do Poder Executivo os empregos públicos de Gestor Público I, II, III e IV, constantes dos anexos desta Lei, nos quantitativos, nomenclatura, nível salarial e atribuições ali indicados.
 
 Art. 70. (REVOGADO)
@@ -837,6 +839,18 @@ III - a alterar a nomenclatura e a vinculação dos cargos em comissão e das fu
 IV - a alterar a vinculação das entidades da administração indireta em relação às Secretarias de Estado, respeitado o objeto e finalidade estabelecidas nas normas legais e estatutárias de cada entidade.
 
 Art. 78. A cessão de pessoal para as organizações sociais dar-se-á com ou sem ônus para o Estado, na forma que dispuser o contrato de gestão a ser celebrado entre as partes.
+
+Art. 78-A Na hipótese de intervenção do Estado de Pernambuco em Município, nos termos do art. 91 da [Constituição Estadual](https://legis.alepe.pe.gov.br/?ce19891989), poderá ocorrer a cessão de servidores, empregados e militares do Estado, da administração direta e indireta estadual, sem prejuízo dos direitos e vantagens do cargo, enquanto perdurar a medida interventiva.
+
+§ 1º O disposto no _caput_ abrange os servidores públicos e militares do Estado, ainda que estejam cumprindo estágio probatório.
+
+§ 2º A cessão de que trata o _caput_ poderá ocorrer com ônus para o Estado de Pernambuco.
+
+§ 3º O servidor, empregado ou militar do Estado que, mesmo não cedido, for designado para integrar a equipe de assessoramento do Interventor, conservará os direitos e vantagens do cargo.
+
+§ 4º Os direitos e vantagens que o servidor, militar do Estado ou empregado designado estiver percebendo, quando publicado o ato de designação, ficam garantidos durante o período de intervenção.
+
+§ 5º Na hipótese prevista no _caput_, a cessão de servidores integrantes das carreiras de que tratam as [Leis Complementares nº 117](https://legis.alepe.pe.gov.br/?lc1172008), [118](https://legis.alepe.pe.gov.br/?lc1182008) e [119](https://legis.alepe.pe.gov.br/?lc1192008), de 26 de junho de 2008, poderá ocorrer independentemente dos limites máximos fixados nas respectivas leis.
 
 Art. 79. A presente Lei entra em vigor nesta data e somente produzirá efeitos:
 
