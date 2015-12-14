@@ -4728,6 +4728,7 @@ DE EDIFICAÇÕES E EXPEDIÇÃO DE ALVARÁ. | PREÇOS |
 | 04.11 | Projeto de fundação. | 92,15 |   |
 | 04.12 | Registro do projeto na Prefeitura. | 92,15 |   |
 | 04.13 | Expedição do Alvará de Construção. |   | 92,15 |
+| NOTA Para prédio com mais  de  três  pavimentos  será  cobrada  as  vistorias  e  os  exames próprios dos itens 04.01 a 04.11 supra, acrescentando-se a partir do quarto pavimento, em cada um dos referidos itens, para cada pavimento que exceder, o  valor  correspon dente a 100% (cem) por cento do valor da tabela. Para prédio com mais  de  três  pavimentos  será  cobrada  as  vistorias  e  os  exames próprios dos itens 04.01 a 04.11 supra, acrescentando-se a partir do quarto pavimento, em cada um dos referidos itens, para cada pavimento que exceder, o  valor  correspon dente a 50% (cinqüenta) por cento do valor da tabela. |
 | ITEM II | ANÁLISES E VISTORIAS DE PROJETO DE CONSTRUÇÃO DE OBRAS DIVERSAS E EXPEDIÇÃO DE ALVARÁ. | PREÇOS |
 | SERVIÇO | ALVARÁ |
 | 01.01 | Por cada espécie de projeto. | 76,11 |   |
@@ -4739,6 +4740,7 @@ DE EDIFICAÇÕES E EXPEDIÇÃO DE ALVARÁ. | PREÇOS |
 
 700,00
 
+352,81 |
 | 02 | Análise e exame do projeto elétrico. | 183,83 |
 | 03 | Análise e exame do projeto, quantos aos espaços destinados a equipamentos públicos e áreas verdes. | 137,73 |
 | 04 | Verificar se todos documentos exigidos para execução do loteamento estão anexos ao processo. | 76,11 |
@@ -4752,6 +4754,10 @@ DE EDIFICAÇÕES E EXPEDIÇÃO DE ALVARÁ. | PREÇOS |
 | 12 | Análise e exame de outros elementos e documentos. | 76,11 |
 | 13 | Registro do loteamento na Prefeitura, por lote. | 12,87
 
+7,40 |
+| 14 | Análise e exame do projeto de infraestrutura (Pavimentação e meio fio com sarjeta) | 246,00 |
+| 15 | Análise e exame do projeto de redes Água, e Esgotos | 246,00 |
+| 16 | Análise e exame do projeto de rede de Galeria Pluviais | 246,00 |
 | ITEM IV | SERVIÇOS DIVERSOS RELACIONADOS COM A LICENÇA DE EXECUÇÃO DE OBRAS E LOTEAMENTOS | PREÇO |
 | 01 | Renovação do Alvará. | 1.075,77 |
 | 02 | Transferência de Alvará. | 106,89 |
@@ -4911,6 +4917,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 04.08 | Troca de Permissão em Ponto de Veículo de Aluguel, inclusive Táxi. | 45,43 | (Revogado)
 | 04.09 | Transferência de Permissão (somente em caso de espólio) | 122,94 | (Revogado)
 | 04.10 | Transferência de ponto para exploração de veículo de aluguel, dependente de autorização. | 61,47 | (Revogado)
+| 04.11 | Registro e Transferência de permissão de Táxi | 2.538,25 |
 | **05.** | **OUTROS ATOS** |
 | 05.01 | Transferência de outros privilégios. |   | (Revogado)
 | 05.02 | Troca de taxímetro | 30,69 | (Revogado)
@@ -4918,6 +4925,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 05.04 | Postular em nome do permissionário. | 14,75 | (Revogado)
 | 05.05 | Desarquivamento de processo. | 40,00 14,75 |
 | 05.06 | Autorização para corte de asfalto, por metro quadrado. | 30,69 | (Revogado)
+| 05.07 | Autorização para fechamento de rua Autorização para fechamento de rua para lazer | 50,00 [ 22,14 20,14 72,00 |
 | 05.08 | **Autorização para colocar de caçamba em via pública, por semana.**   | **6,00** | (Revogado)
 | 05.09 | Emissão de 2ª via de documento em geral, por lauda. | 5,00 6,15 |
 | 05.10 | Expedição de Certidão, declaração e autorização. | 18,44 |
@@ -4929,6 +4937,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 05.11.05 | Estadia Veiculo de Carga acima de 4.500 kg ou reboques | 72,00 |
 | 05.12 | Análise de relatório de impacto de trânsito | 135,00 [(Redação dada Lei Complementar n.º 6.202, de 26 de novembro de 2012)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/118139/lei-complementar-6202) 80,00 |
 | 05.13 | Instrução de Trânsito por condutor | 40,00 |
+| 05.14 | Fornecimento de cópia de Relatório ou Boletim de Ocorrência de Acidente de Trânsito | 30,00 |
 | **6.** | **ATOS PRÓPRIOS DA SMT – RECEITA PRÓPRIA** |
 | 06.01 | Multas aplicadas a condutor e proprietário de veículo |   |
 | 06.03 | Serviço de produção, reparação e manutenção de sinalização, realizado para a Prefeitura ou para terceiros, conforme regulamento | Preço do regulamento |
@@ -4941,6 +4950,8 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 02 | Renovação de matrícula de animais. | 6,15 |
 | 03 | Guarda e tratamento de animais apreendidos, por cabeça e por dia. | 7,40 |
 | 04 | Liberação de animais apreendidos | 7,40 |
+| 05 | Taxa de Análise de Projetos Arquitetônicos | 450,00 |
+| 06 | Taxa de Reanálise de Projetos Arquitetônicos | 130,00 |
 | **ITEMVIII** | **ATOS DA SECRETARIA DE OBRAS** | **P R E Ç O** |
 | **01.** | **DIVERSOS:** |
 | 01.01 | Expedição de habite-se, por m² (metro quadrado) de área edificada. | 1,46 |
@@ -4953,6 +4964,9 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 01.08 | Extinção de formigueiros | 14,75 |
 | 01.09 | Alinhamento e nivelamento, por metro linear. | 1,46 |
 | 01.11 | Remembramento de lote, por unidade remembrada. | 153,67 |
+| 01.12 | Desmembramento de lote, por unidade desmembrada Desmembramento de lote | 205,50 162,00 |
+| 01.13 | Desarquivamento de processos de desmembramento/remembramento, loteamentos e edificações | 22,00 |
+| 02.15 | Título de perpetuidade (terreno jazigo 3,00 x 2,80m) | 658,00 |
 
 | TABELA XII
 
@@ -4984,24 +4998,28 @@ Os preços deste item (03.) é para o máximo de 20m³ (vinte) metros cúbicos p
 
 38,09
 
+|
 | 04.02 | Remoção de lixo seco por m³ (metro cúbico)
 
 | 4,90
 
 40,15
 
+|
 | 04.03 | Remoção de lixo úmido por tonelada
 
 | 22,14
 
 51,17
 
+|
 | 04.04 | Remoção de expurgos de poda de árvore por m³ (metro cúbico)
 
 | 3,70
 
 38,09
 
+|
 | **05.** | **OUTROS SERVIÇOS** |
 | 05.01 | Capinação e roçagem, por m² (metro quadrado) de área trabalhada. | 0,43 |
 | 05.02 | Construção e reparo de calçada e muro, por m² (metro quadrado). | 45,43 |
@@ -5196,6 +5214,9 @@ Taxa de Vistoria e Inspeção Sanitária, Para Concessão de Alvará De Localiza
 | --- |
 | III - Profissionais autônomos, como definidos no inciso II, do artigo 76. |
 | --- |
+| a) habilitados de nível superior. | 197,00 55,27 |
+| b) habilitados de nível médio. | 118,20 35,74 |
+| c) outros profissionais não habilitados. | 59,10 23,45 |
 
 | --- |
 | --- |
