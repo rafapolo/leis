@@ -963,8 +963,6 @@ Art. 106. São considerados veículos de divulgação, para os efeitos deste Có
 
 I - veículos de porte simples: mural, letreiro, equipamento eólico, balão, mobiliário urbano, muro, parede e veículo automotor;
 
-I - veículos de porte simples: mural, letreiro, equipamento eólico, balão, mobiliário urbano e veículo automotor, painel rodoviário, outdoor e painel empena;
-
 II - veículos de porte complexo: painel ou placa, sendo elas, estruturas iluminadas em uma ou duas faces, triedro, topo de prédio e led;
 
 Parágrafo único. São considerados ainda veículos de divulgação de porte complexo, aqueles de dimensão e forma que exijam conhecimento técnico estrutural e que ofereçam risco potencial a população.
@@ -993,8 +991,6 @@ X - meios-fios, calçadas, canteiros   centrais, áreas remanescentes e refúgi
 
 XI - nos pilares externos e internos, no teto e interior de galerias e túneis, em passeios de uso público, nas paredes e muros de bens públicos, salvo as informações de interesse público, em muros e paredes de particulares, dependem de expressa autorização do proprietário, desde de que, 30% (por cento da publicidade sejam destinados à divulgação de interesse social (antidrogas, educação e saúde), patrocinada pelo anunciante e os  textos serão produzidos pelas Secretarias de Ação Urbana e de Comunicação;
 
-XI - nos pilares externos e internos, no teto e interior de galerias, em passeios de uso público, nas paredes voltadas para área pública, excetuando-se o letreiro;
-
 XII - material publicitário ou vinhetas que contenham informações ou imagens imorais, obscenas, pornográficas, injuriosas, preconceituosas, ilícitas, ilegais ou contrárias à ordem pública, ofensivos a moral ou contenham dizeres desfavoráveis a indivíduos, crenças e instituições;
 
 XIII - quando, pela sua forma, dimensões e localização, vierem a configurar situações que ponham em risco o estado físico dos deficientes, ou dificulte o seu acesso a localidades, muito especificamente os portadores de deficiência visual;
@@ -1011,8 +1007,6 @@ DO MURAL**
 
 Art. 108. É considerado mural o veículo de divulgação formado pela execução de "pintura artística” realizada diretamente sobre o muro e/ou fachada de edificação.
 
-Parágrafo único. Nos anos eleitorais e, em conformidade com o calendário do Tribunal Regional Eleitoral, será permitida a veiculação de propaganda eleitoral nos muros particulares, sendo fixado prazo de 60 (sessenta) dias após o término do pleito para limpeza e/ou pintura.
-
 Art. 109. O mural será permitido, obedecendo as seguintes disposições:
 
 I - não prejudicar a numeração do imóvel onde estiver pintado;
@@ -1026,8 +1020,6 @@ IV - ser autorizado pelo proprietário do imóvel;
 V - possuir dimensão mínima de 4 m2 (quatro metros);
 
 VI - o espaço publicitário destinado ao patrocinador, não poderá exceder à 30% (trinta por cento) da área total do mural.
-
-VI - não ter espaço para anúncio do patrocinador superior a 10% (dez   por cento) da área total.
 
 **SEÇÃO IV
 
