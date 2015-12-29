@@ -566,19 +566,15 @@ I – quanto à fração ou totalidade, cedidos gratuitamente para uso da União
 
 II – pertencentes à sociedade civil reconhecidas por lei municipal de utilidade pública, templos religiosos, entidades filantrópicas, agremiação desportiva licenciada, sem fins lucrativos, e quando edificados e utilizados como sede destinada ao exercício de atividades culturais, recreativas, esportivas, religiosas, assistenciais, desde que utilizado na suas finalidade institucionais, e ainda, os pertencentes a entidades credenciadas/habilitadas no Projeto Minha Casa Minha Vida – PMCMV, Faixa I, desde que tais situações estejam devidamente reconhecida pela Secretaria Municipal da Fazenda, mediante regular processo administrativo;
 
-II – pertencentes à sociedade civil reconhecidas por lei municipal de utilidade pública, templos religiosos, entidades filantrópicas, agremiação desportiva licenciada, sem fins lucrativos, e quando edificados e utilizados como sede destinada ao exercício de atividades culturais, recreativas, esportivas, religiosas, assistenciais, desde que utilizado nas suas finalidades institucionais, e desde que tal situação esteja devidamente reconhecida pela Secretaria Municipal da Fazenda, mediante processo administrativo regular;
-
 III – declarados de utilidade pública para fins de desapropriação a partir da parcela correspondente ao período de arrecadação do imposto em que ocorrer a emissão de posse ou a ocupação efetiva pelo poder desapropriante.
 
 IV – Os imóveis pertencentes a aposentados, pensionistas e amparados pelo Benefício de Prestação Continuada, que possuam tão somente um único imóvel e que este seja destinado à sua residência, cuja área do terreno seja inferior ou igual a 500 m² (quinhentos metros quadrados), e a área construída seja igual ou inferior a 120 m² (cento e vinte metros quadrados), e desde que a única renda mensal auferida pela família não ultrapasse a dois salários mínimos.
-
-IV – Os imóveis pertencentes a aposentados e pensionistas, que possuam tão somente um único imóvel e que este seja destinado à sua residência, cuja área do terreno seja inferior ou igual a 500 m² (quinhentos metros quadrados), e a área construída seja igual ou inferior a 120 m² (cento e vinte metros quadrados), e desde que a única renda mensal auferida pela família, não ultrapasse a dois salários mínimos oriunda do benefício da aposentadoria ou pensão.
 
 V – As áreas que constituem reserva florestal, e aquelas consideradas como de proteção ambiental, desde que devidamente designadas pelo órgão municipal competente.
 
 § 1º. A concessão do benefício de isenção a que se refere o inciso IV, deste artigo dependerá de prévio requerimento e mediante processo administrativo regular, onde serão analisadas as informações contidas em pesquisa sócio econômica, podendo ser realizada diligência “in loco”, nos termos definidos em instrução normativa do Secretário Municipal da Fazenda.
 
-§ 1º - A concessão do benefício de isenção a que se refere o inciso IV, deste artigo dependerá de prévio requerimento e mediante processo administrativo regular, onde serão analisadas as informações contidas em pesquisa sócio-econômica, obtida com diligência “in loco” pela assistência social, nos termos definidos em instrução normativa do Secretário Municipal da Fazenda.
+.
 
 § 2º - As concessões das isenções mencionadas neste artigo deverão ser formalizadas por intermédio de processo administrativo, e dependerão de prévio reconhecimento do Secretário da Fazenda Municipal.
 
@@ -1112,7 +1108,7 @@ Art. 80 – Ressalvadas as hipóteses previstas nesta Lei, a base de cálculo do
 
 Parágrafo único. Na falta do preço do serviço, ou não sendo este informado, será adotado o corrente na praça e apurado com base em estimativa ou arbitramento na forma deste Código.
 
-Parágrafo único. Não falta do preço do serviço, ou não sendo este informado, será adotado o corrente na praça e apurado com base em estimativa ou arbitramento na forma deste Código.
+.
 
 SEÇÃO IV
 
@@ -1453,6 +1449,8 @@ IV - discriminar mercadoria ou serviço que não corresponda ao objeto da opera�
 V - resulte na consignação de valor, quantidade, qualidade, espécie, origem ou destino diferentes nas suas vias;
 
 Art. 106-C. A inidoneidade de que trata o artigo anterior poderá ser afastada, mediante processo administrativo tributário, em que o sujeito passivo comprove, de forma inequívoca, que a irregularidade não importou em falta de pagamento, total ou parcial do imposto.
+
+.
 
 SEÇÃO VIII
 
@@ -1808,11 +1806,7 @@ I - exclusivamente em propriedade privada própria ou de terceiros consensuais, 
 
 II - em zona urbana adequada, nos termos da lei municipal.
 
-Art. 128 – As taxas serão calculadas de acordo com as Tabelas 1 (um) e 2 (dois), e subdivisões, do Anexo III, que fazem parte integrante e indissociável deste Código.
-
-§ 1°. Para cálculo da Taxa de Licença para Funcionamento considera-se o número médio de empregados existentes no estabelecimento, relativamente ao ano base.
-
-§  2° Para efeito de cálculo da taxa de licença para funcionamento em horário especial, considera-se o número de empregados naquele horário.
+.
 
 Subseção IV
 
@@ -2738,25 +2732,9 @@ III – 80,00 UVFAs para as unidades consumidoras industriais.
 
 § 4º Nos casos de produção própria de energia ou fornecimento por pessoa diversa da concessionária, o município poderá arbitrar o consumo de energia elétrica para fins de lançamento e cobrança da COSIP.
 
-Art. 234 – Os valores mensais da COSIP serão atualizados monetariamente no início de cada exercício, na forma indicada nesta Lei, e a partir do próximo exercício fiscal da data de publicação deste Código, será de:
+.
 
-I – 29,78 (vinte e nove inteiros e setenta e oito centésimos) UVFA's, para o contribuinte não residencial e para os imóveis não edificados;
-
-II – 20,66 (vinte inteiros e sessenta e seis centésimos) UVFA’s, para o contribuinte residencial.
-
-I – 18,76 (dezoito vírgula setenta e seis centésimos) UVFA’s, para o contribuinte não residencial.
-
-II – 13,02 (doze vírgula setenta e seis centésimos) UVFA’s, para o contribuinte residencial.
-
-§ 1º. Os valores mensais da COSIP não poderão exceder a 10% (dez por cento) do valor líquido da conta de consumo da energia elétrica do contribuinte no respectivo mês, excluído o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicações – ICMS, PIS e COFINS.
-
-§ 2º. Para os fins do disposto no §1º deste artigo, entende-se como consumo de energia elétrica o consumo ativo, o consumo reativo excedente, demanda ativa e demanda excedente.
-
-§ 3º. Nos casos de imóveis não edificados, a COSIP será lançada juntamente com o ITU – Imposto Territorial Urbano.
-
-§ 4º. Em caso de acionamento das bandeiras tarifárias, instituídas pelo Decreto Federal nº 8.401, de 04 de fevereiro de 2015, ou norma que o substituir, e em se tratando de imóveis não edificados, o valor da COSIP será rateado ao final da cada exercício sendo a diferença devida lançada no exercício seguinte.
-
-§ 5º. As regulamentações referentes à COSIP serão feitas por ato do Chefe do Poder Executivo.
+.
 
 Art. 235 – É contribuinte da COSIP a pessoa que usufrua do sistema de fornecimento de energia elétrica, residencial ou não residencial, beneficiária, direta ou indiretamente do serviço de iluminação pública.
 
