@@ -6,7 +6,11 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 55, it
 
 DECRETA:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A taxa de ocupação de terrenos da União será de 2% (dois por cento) do valor do domínio pleno do terreno, excluídas as benfeitorias, anualmente atualizado pela Secretaria do Patrimônio da União.
+
+I - (Revogado)
+
+II - (Revogado)
 
 § 1º
 
@@ -115,6 +119,12 @@ IV - demolição e/ou remoção do aterro, construção, obra, cercas ou demais 
 § 14. [(VETADO na Lei nº 13.347, de 10/10/2016)](http://www2.camara.leg.br/legin/fed/lei/2016/lei-13347-10-outubro-2016-783731-veto-151208-pl.html)
 
 § 15.  [(VETADO na Lei nº 13.347, de 10/10/2016)](http://www2.camara.leg.br/legin/fed/lei/2016/lei-13347-10-outubro-2016-783731-veto-151208-pl.html)
+
+Art. 6º\-A. São dispensados de lançamento e cobrança as taxas de ocupação, os foros e os laudêmios referentes aos terrenos de marinha e seus acrescidos inscritos em regime de ocupação, quando localizados em ilhas oceânicas ou costeiras que contenham sede de Município, desde a data da publicação da Emenda Constitucional nº 46, de 5 de maio de 2005, até a conclusão do processo de demarcação, sem cobrança retroativa por ocasião da conclusão dos procedimentos de demarcação.
+
+Art. 6º\-B. A União repassará 20% (vinte por cento) dos recursos arrecadados por meio da cobrança de taxa de ocupação, foro e laudêmio aos Municípios e ao Distrito Federal onde estão localizados os imóveis que deram origem à cobrança.
+
+Parágrafo único. Os repasses de que trata o caput deste artigo serão realizados até o quinto dia útil do mês de abril do ano subsequente ao do recebimento dos recursos.
 
 Art. 7º O Poder Executivo expedirá o regulamento deste Decreto-Lei, que disporá sobre os procedimentos administrativos de medição, demarcação, identificação e avaliação de imóveis de propriedade da União, e promoverá a consolidação, mediante decreto, da legislação relativa a patrimônio imobiliário da União.
 

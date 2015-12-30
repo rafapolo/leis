@@ -796,7 +796,7 @@ Art. 122. Autorizada, na forma do disposto no art. 103, a remissão do aforament
 
 Parágrafo único. A decisão da Secretaria do Patrimônio da União sobre os pedidos de remissão do aforamento de terreno de marinha e/ou acrescido de marinha localizado fora da faixa de segurança constitui ato vinculado.
 
-Art. 123 [redação anterior não preservada na fonte]
+Art. 123. A remição do aforamento será feita pela importância correspondente a 17% (dezessete por cento) do valor do domínio pleno do terreno, excluídas as benfeitorias.
 
 Art. 124. Efetuado o resgate, o órgão local do S.P.U. expedirá certificado de remissão, para averbação no Registro de Imóveis.
 
