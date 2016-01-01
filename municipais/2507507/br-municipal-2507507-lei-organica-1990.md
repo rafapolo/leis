@@ -2634,6 +2634,7 @@ II - ensino público gratuito nos estabelecimentos oficiais, sem cobrança de ma
 qualquer natureza;
 III - Atendimento Educacional Especializado aos estudantes com deficiência, transtornos globais
 do desenvolvimento, e com altas habilidades ou superdotação;
+
 IV - ensino noturno regular, adequado às condições do educando;
 V - atendimento ao educando, no ensino fundamental, por meio de programas suplementares de
 fornecimento de material didático, alimentação, assistência à saúde e transporte;
