@@ -595,6 +595,7 @@ serão elas automaticamente incluídas na pauta da convocação.
 
 § 8º Não se considera recondução a eleição para o mesmo cargo em legislaturas diferentes,
 ainda que sucessivas.
+
 SEÇÃO V
 Das Comissões
 Art. 26 A Câmara terá comissões permanentes e especiais.
