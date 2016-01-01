@@ -4252,6 +4252,7 @@ das despesas com saúde nas esferas estadual e municipal. (Redação do § 3º, 
 4º Os montantes a que se referem os incisos I e II do § 2º, serão
 aplicados por meio do Fundo Estadual de Saúde, sob acompanhamento e
 fiscalização do Conselho Estadual de Saúde, sem prejuízo do disposto no
+art. 62..
 
 ADI STF 5897/2018 - Julgada procedente no art. 155 na redação dada pela EC 72, de 2016. 24/04/2019.
 
