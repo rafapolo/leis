@@ -6,10 +6,6 @@ Institui o Fundo Estadual de Assistência Social – FEAS e dá outras providên
 
 Faço saber a todos os habitantes deste Estado que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei complementar:
 
-V – rendas financeiras;
-
-X – saldos apurados no exercícios anterior;
-
 **PAULO AFONSO EVENGELISTA VIEIRA**
 
 Governador do Estado
