@@ -1082,6 +1082,7 @@ livremente escolhidos e nomeados dentre brasileiros maiores de vinte e um anos e
 dos direitos políticos, ficando vedada a nomeação por aqueles que forem considerados
 inelegíveis nos termos da Lei Complementar nº 135, de 04 de junho de 2010, sob pena de
 nulidade do ato de nomeação.
+
 Parágrafo único. Compete ao Secretário do Município, além de outras atribuições estabelecidas
 nesta lei:
 I - exercer a orientação, coordenação e supervisão dos órgãos e entidades da administração
@@ -1147,6 +1148,7 @@ efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreir
 condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção,
 chefia e assessoramento, sendo vedada a ocupação por aqueles considerados inelegíveis nos
 termos da Lei Complementar nº 135, de 04 de junho de 2010;
+
 XII - é garantido ao servidor público civil o direito à associação sindical;
 XIII - o direito de greve será exercido nos termos e nos limites definidos em lei federal
 específica;
