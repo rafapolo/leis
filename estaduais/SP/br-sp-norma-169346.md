@@ -1,10 +1,10 @@
 # LEI Nº 14.948, DE 31 DE JANEIRO DE 2013
 
+# __ (Revogado)
+
 ## (Projeto de Lei nº 1.237, de 2011, dos Deputados Hélio Nishimoto - PSDB e Samuel Moreira - PSDB)
 
 ### _Dispõe sobre a comercialização de banana "in natura" no Estado de São Paulo, e dá outras providências correlatas_
-
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
