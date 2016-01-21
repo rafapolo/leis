@@ -182,6 +182,8 @@ b) Subsecretaria de Comunicação Social;
 
 c) Subsecretaria de Assuntos Parlamentares;
 
+XIV – (Revogado)
+
 Dispositivo revogado:
 
 “XIV – Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável:
@@ -501,6 +503,8 @@ a) Caixa de Amortização da Dívida – CADIV;
 b) Loteria do Estado de Minas Gerais – LEMG;
 
 c) Minas Gerais Participações S.A – MGI;
+
+XI – (Revogado)
 
 Dispositivo revogado:
 

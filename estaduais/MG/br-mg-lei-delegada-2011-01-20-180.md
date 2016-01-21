@@ -4462,6 +4462,8 @@ CAPÍTULO XVII
 
 DA SECRETARIA DE ESTADO DE MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL
 
+Art. 199 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 199 A Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável - SEMAD -, a que se refere o inciso XIV do art. 5º da Lei Delegada nº 179, de 2011, tem por finalidade planejar, organizar, dirigir, coordenar, executar, controlar, fiscalizar e avaliar as ações setoriais a cargo do Estado, relativas à proteção e à defesa do meio ambiente, ao gerenciamento dos recursos hídricos e à articulação das políticas de gestão dos recursos ambientais, visando ao desenvolvimento sustentável, competindo-lhe:
@@ -4538,6 +4540,8 @@ XXVII - exercer o poder de polícia no âmbito de sua competência.
 
 § 3º - A SEMAD exercerá suas competências em articulação com as entidades a ela vinculadas, na forma estabelecida em regulamento."
 
+Art. 200 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 200 - A Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável tem a seguinte estrutura orgânica básica:
@@ -4596,6 +4600,8 @@ d) Núcleos Regionais de Fiscalização, até o limite de cinquenta e seis unida
 
 Parágrafo único - As Superintendências Regionais de Regularização Ambiental e os Núcleos Regionais de Regularização Ambiental terão sua subordinação, sede e área de abrangência estabelecidas em decreto."
 
+Art. 201 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 201 - Integram a área de competência da Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável:
@@ -4619,6 +4625,8 @@ b) as autarquias:
 § 1º - As atividades de polícia administrativa exercidas pelas entidades previstas no inciso II deste artigo, para fins de fiscalização, de aplicação de sanções administrativas, de cobrança e de arrecadação de tributos e multas, serão compartilhadas com a Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável.
 
 § 2º - O compartilhamento das atividades a que se refere o § 1º - deste artigo implica a assunção pela Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável das atividades de coordenação e execução da fiscalização e da cobrança das multas e tributos e o apoio logístico necessário para o desenvolvimento dessas atividades será prestado pelas entidades previstas no inciso II deste artigo."
+
+Art. 202 - (Revogado)
 
 Dispositivo revogado:
 
@@ -4650,6 +4658,8 @@ Seção I
 
 Da Fundação Estadual de Meio Ambiente
 
+Art. 203 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 203 - A Fundação Estadual de Meio Ambiente - FEAM -, a que se refere a alínea "a" do inciso XI do art. 12 da Lei Delegada nº 179, de 2011, tem a finalidade de executar a política de proteção, conservação e melhoria da qualidade ambiental, no que concerne à gestão do ar, do solo e dos resíduos sólidos, bem como de prevenção e de correção da poluição ou da degradação ambiental provocada pelas atividades industriais, minerárias e de infraestrutura; promover e realizar ações, projetos e programas de pesquisa para o desenvolvimento de tecnologias ambientais; e apoiar tecnicamente as instituições do SISEMA, visando à preservação e à melhoria da qualidade ambiental no Estado; competindo-lhe:
@@ -4675,6 +4685,8 @@ IX - atuar junto à SEMAD e ao COPAM, como órgão seccional de apoio, nas maté
 X - estabelecer cooperação técnica, financeira e institucional com organismos nacionais e internacionais, visando à adoção de medidas preventivas e corretivas da poluição ou degradação ambiental, com a interveniência da SEMAD; e
 
 XI - exercer atividades correlatas."
+
+Art. 204 - (Revogado)
 
 Dispositivo revogado:
 
@@ -4716,6 +4728,8 @@ Seção II
 
 Do Instituto Estadual de Florestas
 
+Art. 205 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 205 - A autarquia Instituto Estadual de Florestas - IEF -, a que se refere a alínea "b" do inciso XI do art. 12 da Lei Delegada nº 179, de 2011, tem por finalidade executar a política florestal do Estado e promover a preservação e a conservação da fauna e da flora, o desenvolvimento sustentável dos recursos naturais renováveis e da pesca, bem como a realização de pesquisas em biomassa e biodiversidade, competindo-lhe:
@@ -4739,6 +4753,8 @@ Dispositivo revogado:
 VII - apoiar a SEMAD no processo de regularização ambiental, de fiscalização e na aplicação de sanções administrativas no âmbito de sua atuação; e
 
 VIII - exercer atividades correlatas."
+
+Art. 206 - (Revogado)
 
 Dispositivo revogado:
 
@@ -4786,6 +4802,8 @@ Seção III
 
 Do Instituto Mineiro de Águas
 
+Art. 207 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 207 - A autarquia Instituto Mineiro de Águas - IGAM -, a que se refere a alínea "c" do inciso XI do art. 12 da Lei Delegada nº 179, de 2011, tem por finalidade executar a política estadual de recursos hídricos e de meio ambiente formulada pela SEMAD, pelo CERH e pelo COPAM, competindo-lhe:
@@ -4831,6 +4849,8 @@ XVIII - exercer atividades correlatas.
 § 2º - As ações descentralizadas do IGAM serão feitas de forma integrada com as demais instituições do SISEMA e em articulação com os comitês de bacias hidrográficas e suas respectivas agências de bacias ou entidades a elas equiparadas, nos termos da Lei nº 13.199, de 1999, e de normas complementares.
 
 § 3º - O IGAM poderá celebrar contrato de gestão com entidades qualificadas como organizações civis de recursos hídricos, reconhecidas por ato do CERH como unidades executivas descentralizadas e equiparadas às agências de bacias hidrográficas."
+
+Art. 208 - (Revogado)
 
 Dispositivo revogado:
 
