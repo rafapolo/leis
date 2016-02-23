@@ -529,6 +529,7 @@ acionário, cisão, incorporação, fusão ou extinção da Companhia Estadual d
 Energia Elétrica – CEEE –, Companhia Rio-grandense de Mineração – CRM – e da
 Companhia de Gás do Estado do Rio Grande do Sul – SULGÁS – somente poderão ser
 realizadas após manifestação favorável da população expressa em consulta
+plebiscitária.
 
 alienação ou transferência do controle acionário, bem como a extinção, fusão,
 incorporação ou cisão da Companhia de Processamento de Dados do Estado do Rio
