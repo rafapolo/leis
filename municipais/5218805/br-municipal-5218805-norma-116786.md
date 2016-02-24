@@ -52,11 +52,7 @@ c) despesas com a aquisição, implantação, instalação, expansão, manutenç
 
 Art. 5º É facultada a cobrança da Contribuição na fatura de consumo de energia elétrica, emitida pela empresa concessionária ou permissionária local, condicionada à celebração de contrato ou convênio.
 
-Parágrafo único. O Poder Executivo fica autorizado a celebrar contrato ou convênio com a empresa concessionária ou permissionária de energia elétrica local, para promover a arrecadação da Contribuição de Iluminação Pública – CIP.
-
 § 1º O Poder Executivo fica autorizado a celebrar contrato ou convênio com a empresa concessionária ou permissionária de energia elétrica local, para promover a arrecadação da Contribuição para o Custeio do Serviço de Iluminação Pública e de Sistemas de Monitoramento para a Segurança e Preservação de Logradouros Públicos.
-
-§ 1º O Poder Executivo fica autorizado a celebrar contrato ou convênio com a empresa concessionária ou permissionária de energia elétrica local, para promover a arrecadação da Contribuição de Iluminação Pública – CIP.
 
 § 2º O convênio ou contrato autorizado no § 1º deverá, obrigatoriamente, prever o repasse imediato do valor arrecado pela concessionaria ou permissionária ao Município, admitida, exclusivamente a retenção dos montantes necessários ao pagamento da energia fornecida para a iluminação pública e dos valores fixados para remuneração dos custos da arrecadação.
 
