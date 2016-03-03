@@ -48,7 +48,9 @@ Art. 6º O militar do Estado que possuir a graduação de soldado, ao completar 
 
 Art. 7º O militar do Estado que possuir a graduação de soldado, somente poderá ser promovido à graduação de Cabo após concluir, com aproveitamento, o Curso de Habilitação de Cabos.
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º A promoção à graduação de 3º Sargento dar-se-á, até 5 de março de 2022, exclusivamente, pelo critério de antiguidade, para os cabos que possuírem  o Curso de Formação e Habilitação de Praças - CFHP, ou concluírem, com aproveitamento, o curso de formação previsto no parágrafo único, do art. 6º, da [Lei Complementar nº 320, de 23 de dezembro de 2015](https://legis.alepe.pe.gov.br/?lc3202015), desde que preenchidos os requisitos previstos no art. 17 desta Lei Complementar.
+
+§ 1º (REVOGADO)
 
 § 2º Durante o ano de 2015, 100% (cem por cento) das vagas para os Cursos de Formação de Sargentos (CFS) serão destinadas aos Cabos, observando os critérios do § 1º.
 
@@ -69,6 +71,10 @@ Art. 10. A promoção por merecimento se baseia no conjunto de qualidades e atri
 Parágrafo único. A ficha de promoção de que trata o caput deste artigo deverá ser preenchida pela Comissão de Promoção de Praças-CPP, segundo modelo estabelecido em regulamento.
 
 Art. 11. A promoção por merecimento será feita com base no Quadro de Acesso por Merecimento em lista ordenada pela classificação dos graduados até o triplo da quantidade de vagas para promoção por merecimento.
+
+Art. 12. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 **CAPÍTULO III**
 
