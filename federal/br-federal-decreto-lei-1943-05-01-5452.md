@@ -2500,6 +2500,10 @@ VIII - pelo tempo que se fizer necessário, quando tiver que comparecer a juízo
 
 IX - pelo tempo que se fizer necessário, quando, na qualidade de representante de entidade sindical, estiver participando de reunião oficial de organismo internacional do qual o Brasil seja membro;
 
+X - pelo tempo necessário para acompanhar sua esposa ou companheira em até 6 (seis) consultas médicas, ou em exames complementares, durante o período de gravidez;
+
+XI - por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consulta médica;
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.

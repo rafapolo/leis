@@ -148,6 +148,8 @@ VIII - ordenar a identificação do indiciado pelo processo datiloscópico, se p
 
 IX - averiguar a vida pregressa do indiciado, sob o ponto de vista individual, familiar e social, sua condição econômica, sua atitude e estado de ânimo antes e depois do crime e durante ele, e quaisquer outros elementos que contribuírem para a apreciação do seu temperamento e caráter;
 
+X - colher informações sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa.
+
 Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública.
 
 Art. 8º Havendo prisão em flagrante, será observado o disposto no Capítulo II do Título IX deste Livro.
@@ -1116,6 +1118,8 @@ IV - responder à gravíssima questão de ordem pública.
 
 § 9º Na hipótese do § 8º deste artigo, fica garantido o acompanhamento do ato processual pelo acusado e seu defensor.
 
+§ 10. Do interrogatório deverá constar a informação sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa.
+
 Art. 186. Depois de devidamente qualificado e cientificado do inteiro teor da acusação, o acusado será informado pelo juiz, antes de iniciar o interrogatório, do seu direito de permanecer calado e de não responder perguntas que lhe forem formuladas.
 
 Parágrafo único. O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa.
@@ -1734,6 +1738,8 @@ Art. 304. Apresentado o preso à autoridade competente, ouvirá esta o condutor 
 
 § 3º Quando o acusado se recusar a assinar, não souber ou não puder fazê-lo, o auto de prisão em flagrante será assinado por duas testemunhas, que tenham ouvido sua leitura na presença deste.
 
+§ 4º Da lavratura do auto de prisão em flagrante deverá constar a informação sobre a existência de filhos, respectivas idades e se possuem alguma deficiência e o nome e o contato de eventual responsável pelos cuidados dos filhos, indicado pela pessoa presa.
+
 Art. 305. Na falta ou no impedimento do escrivão, qualquer pessoa designada pela autoridade lavrará o auto, depois de prestado o compromisso legal.
 
 Art. 306. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada.
@@ -1837,6 +1843,10 @@ II - extremamente debilitado por motivo de doença grave;
 III - imprescindível aos cuidados especiais de pessoa menor de 6 (seis) anos de idade ou com deficiência;
 
 IV - gestante;
+
+V - mulher com filho de até 12 (doze) anos de idade incompletos;
+
+VI - homem, caso seja o único responsável pelos cuidados do filho de até 12 (doze) anos de idade incompletos.
 
 Parágrafo único. Para a substituição, o juiz exigirá prova idônea dos requisitos estabelecidos neste artigo.
 
