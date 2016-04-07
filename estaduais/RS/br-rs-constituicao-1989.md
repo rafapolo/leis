@@ -3373,12 +3373,9 @@ Art. 135. São assegurados
 aos Delegados de Polícia de carreira vencimentos de conformidade com os arts.
 135 e 241 da Constituição Federal.
 
-Seção IV
-
 Da
 Coordenadoria-Geral de Perícias
 
-Do Instituto-Geral de
 Perícias
 
 (Redação dada
@@ -3439,11 +3436,14 @@ pela Emenda Constitucional n.º 72, de 07/04/16 )
 conhecimento científico e experiência funcional, de livre escolha, nomeação e
 exoneração pelo Governador do Estado, tem seu pessoal organizado em carreira,
 através de estatuto próprio. (Redação retornou seus efeitos, nos termos
+da decisão na ADI n.º 2827/STF, DJE de 14/11/14) (Revogado)
 
 pessoal da Coordenadoria-Geral de Perícias terão regime de trabalho de tempo
 integral e dedicação exclusiva. (Redação retornou seus efeitos, nos termos
+da decisão na ADI n.º 2827/STF, DJE de 14/11/14) (Revogado)
 
 Coordenadoria-Geral de Perícias. (Redação retornou seus efeitos, nos termos
+da decisão na ADI n.º 2827/STF, DJE de 14/11/14) (Revogado)
 
 Seção V
 
@@ -3555,14 +3555,17 @@ pela Emenda Constitucional n.º 72, de
 Art. 139-A. Ao
 Instituto-Geral de Perícias incumbem as perícias médico-legais e
 criminalísticas, os serviços de identificação e o desenvolvimento de estudos e
+pesquisas em sua área de atuação.
 
 § 1.º O
 Instituto-Geral de Perícias, dirigido por Perito, com notório conhecimento
 científico e experiência funcional, de livre escolha, nomeação e exoneração
 pelo Governador do Estado, tem seu pessoal organizado em carreira, através de
+estatuto próprio.
 
 § 2.º Os integrantes
 das carreiras do quadro de pessoal do Instituto-Geral de Perícias terão regime
+de trabalho de tempo integral.
 
 § 3.º Lei Complementar
 organizará o Instituto-Geral de Perícias. (Incluído
@@ -15448,8 +15451,6 @@ Seção II - Da Brigada Militar e do Corpo de Bombeiros Militar (arts.
 132)
 
 Seção III - Da Polícia Civil (arts. 133 a 135)
-
-Seção IV - Da Coordenadoria-Geral de Perícias (art. 136)
 
 Seção V - Da Polícia Penal (art. 136-A)
 
