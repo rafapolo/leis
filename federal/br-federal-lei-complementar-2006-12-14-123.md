@@ -920,6 +920,8 @@ III - abertura de filial.
 
 § 24. Aplica-se ao MEI o disposto no inciso XI do § 4º do art. 3º.
 
+§ 25. O MEI poderá utilizar sua residência como sede do estabelecimento, quando não for indispensável a existência de local próprio para o exercício da atividade.
+
 Art. 18-B. A empresa contratante de serviços executados por intermédio do MEI mantém, em relação a esta contratação, a obrigatoriedade de recolhimento da contribuição a que se refere o inciso III do caput e o [§ 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991](https://www.planalto.gov.br/ccivil_03/leis/L8212cons.htm#art22§1), e o cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
 
 § 1º Aplica-se o disposto no caput em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
