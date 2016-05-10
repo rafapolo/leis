@@ -2374,6 +2374,8 @@ III - sumaríssimo, para as infrações penais de menor potencial ofensivo, na f
 
 § 5º Aplicam-se subsidiariamente aos procedimentos especial, sumário e sumaríssimo as disposições do procedimento ordinário.
 
+Art. 394-A. Os processos que apurem a prática de crime hediondo ou violência contra a mulher terão prioridade de tramitação em todas as instâncias.
+
 Art. 395. A denúncia ou queixa será rejeitada quando:
 
 I - for manifestamente inepta;
