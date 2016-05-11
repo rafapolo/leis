@@ -16,7 +16,7 @@ Art. 3º Os efeitos financeiros decorrentes do enquadramento previsto no art. 18
 
 Art. 4º Fica o Poder Executivo Estadual autorizado a conceder, a partir de 1º de abril de 2009, vale refeição aos empregados públicos que integram o quadro de pessoal permanente da Agência Estadual de Meio Ambiente e Recursos Hídricos, na forma prevista em decreto.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º Fica instituída a Bolsa-Auxílio de Formação Profissional, destinada aos participantes de Curso de Formação de Agente de Segurança Penitenciária - CFASP, no valor mensal correspondente a 60% (sessenta por cento) do vencimento do cargo de Agente Penitenciário em atividade, nível ASP I-A.
 
 § 1º Será vedada a acumulação da Bolsa de que trata o _caput_ deste artigo com outros valores pagos por órgão ou entidade pública estadual.
 
@@ -25,6 +25,10 @@ Art. 5º [redação anterior não preservada na fonte]
 § 3º A concessão da Bolsa-Auxílio de Formação será precedida de autorização expressa da Câmara de Política de Pessoal.
 
 § 4º Ao servidor público estadual e ao militar do Estado de Pernambuco, inclusive aos que se encontram em estágio probatório, será concedido afastamento para participação em curso de formação de que trata o _caput_ deste artigo, devendo haver, no ato da matrícula, a opção, pelo servidor público ou militar do Estado, entre a sua remuneração e a Bolsa-Auxílio.
+
+§ 5º O estágio probatório ficará suspenso na hipótese de servidor ou militar do Estado participar de curso de formação na forma do § 4º, e será retomado a partir do término do afastamento.
+
+§ 6º Ao servidor público estadual e ao militar do Estado, afastado na forma do § 4º, será assegurado o retorno à situação anterior, observada a legislação pertinente.
 
 Art. 6º As despesas com a execução da presente Lei Complementar correrão à conta das dotações orçamentárias próprias.
 

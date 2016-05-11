@@ -132,9 +132,31 @@ Parágrafo único. Será atribuída ao cargo de que trata a presente Lei Complem
 
 Art. 10. O ingresso no cargo que compõe o Grupo Ocupacional de Segurança Penitenciária dar-se-á na faixa e classe iniciais do respectivo cargo, mediante concurso público.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O concurso público de que trata o _caput_ realizar-se-á em 2 (duas) etapas:
 
-§ 2º [redação anterior não preservada na fonte]
+I - 1ª Etapa, destinada à admissão ao Curso de Formação de Agente de Segurança Penitenciária - CFASP, constará das seguintes fases:
+
+a) Exame de habilidades e conhecimentos aferidos por meio de aplicação de provas ou provas e títulos, de caráter eliminatório e classificatório;
+
+b) Exames Médicos, de caráter eliminatório;
+
+c) Exames de aptidão física, de caráter eliminatório;
+
+d) Avaliação psicológica, de caráter eliminatório; e
+
+e) Investigação Social, de caráter eliminatório;
+
+II - 2ª Etapa, que consistirá de Curso de Formação de Agente de Segurança Penitenciária - CFASP, de caráter eliminatório e classificatório, o qual será Coordenado pela Escola Penitenciária de Pernambuco – EPPE, e a execução das aulas serão preferencialmente ministradas por servidores do quadro de pessoal da Secretaria Executiva de Ressocialização.
+
+§ 2º O Exame de habilidades e conhecimentos compreende provas escritas que versem sobre os assuntos estabelecidos no Edital do concurso, podendo ser aplicadas provas orais ou prático-orais, conforme dispuser o Edital.
+
+§ 3º Os Exames Médicos abrangerão exames, testes clínicos e exames laboratoriais, estabelecidos no Edital do concurso, em quantidade que permita uma avaliação precisa das condições de sanidade física e mental dos candidatos, devendo o candidato arcar com o respectivo ônus.
+
+§ 4º Os Exames de Aptidão Física serão constituídos de exercícios variados, estabelecidos no Edital do Concurso, tais que permitam avaliar a capacidade de realização de esforços e a resistência à fadiga física dos candidatos, visando a selecionar aqueles que apresentam condições de suportar os rigores da atividade de segurança penitenciária nos graus hierárquicos iniciais e subsequentes da carreira a que se destina o concurso.
+
+§ 5º A Avaliação Psicológica consistirá em processo de avaliação objetiva e padronizada de características cognitivas e de personalidade dos candidatos, mediante o emprego de técnicas científicas, podendo ser utilizados instrumentos como testes, inventários, questionários, anamnese, entrevistas e dinâmicas de grupo, testes situacionais e procedimentos complementares, observando-se o constante no Edital do Concurso, destinados a avaliar o nível de inteligência, a capacidade de raciocínio e os traços de personalidade que constituem o perfil profissional, de forma que permitam identificar sua aptidão psicológica para o serviço de Segurança Penitenciária.
+
+§ 6º A investigação social de que trata a alínea “e” do inciso II verificará a conduta irrepreensível e a idoneidade moral necessária ao exercício do cargo, observando-se antecedentes criminais, sociais, familiares e profissionais, será de caráter eliminatório e se realizará durante o processo seletivo, até o prazo de 120 (cento e vinte) dias, contados a partir da data da matrícula no respectivo Curso de Formação.
 
 Art. 11. Somente poderão concorrer ao cargo de que trata esta Lei Complementar os portadores de diploma de curso superior ou habilitação legal equivalente, reconhecido pelo órgão competente, facultada a exigência de qualificação específica no edital do concurso.
 
