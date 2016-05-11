@@ -2002,6 +2002,8 @@ Art. 393. Durante o período a que se refere o art. 392, a mulher terá direito 
 
 Art. 394. Mediante atestado médico, à mulher grávida é facultado romper o compromisso resultante de qualquer contrato de trabalho, desde que este seja prejudicial à gestação.
 
+Art. 394-A. Sem prejuízo de sua remuneração, nesta incluído o valor do adicional de insalubridade, a empregada deverá ser afastada de:
+
 §1º [(Parágrafo único VETADO na Lei nº 13.287, de 11/5/2016,](http://www2.camara.leg.br/legin/fed/lei/2016/lei-13287-11-maio-2016-783089-veto-150353-pl.html) [transformado em 1º pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
 
 Art. 395. Em caso de aborto não criminoso, comprovado por atestado médico oficial, a mulher terá um repouso remunerado de 2 (duas) semanas, ficando-lhe assegurado o direito de retornar à função que ocupava antes de seu afastamento.
