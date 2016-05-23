@@ -478,7 +478,7 @@ III - o valor a ser percebido será considerado de forma isolada e autônoma, ve
 
 IV - fica assegurado aos inativos o direito à sua percepção mensal, sendo o valor a ser percebido determinado pela aplicação do percentual médio auferido pelos servidores em atividade, sobre os valores relativos ao vencimento-base, respeitada a respectiva referência salarial.
 
-Art. 44 [redação anterior não preservada na fonte]
+Art. 44. A GRG será decorrente da combinação dos resultados obtidos nos seguintes níveis de desempenho:
 
 I - Nível Institucional - consecução dos resultados governamentais de responsabilidade da Secretaria da Fazenda - SEFAZ, relacionados com o seu objetivo institucional;
 
@@ -498,17 +498,17 @@ V - a obtenção dos resultados será apurada em cada bimestre, de forma cumulat
 
 VI - [redação anterior não preservada na fonte]
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os valores a serem percebidos a título de GRG, no Nível Institucional e no Nível Gerencial, serão calculados em função da média ponderada dos percentuais de obtenção do resultado em cada indicador de desempenho, observando-se o seguinte:
 
 I - cada indicador de desempenho terá um peso em relação ao respectivo Nível de Desempenho, se Institucional ou Gerencial, para efeito de cálculo da média ponderada referida neste parágrafo;
 
 II - os valores a serem percebidos serão apurados no primeiro mês subseqüente ao bimestre de referência e serão pagos até o segundo mês subseqüente ao mencionado bimestre;
 
-III - [redação anterior não preservada na fonte]
+III - o valor a ser percebido a cada bimestre, em função da obtenção de resultados, será calculado sobre o vencimento-base e será obtido pela interpolação ou extrapolação, conforme o caso, tomando-se como parâmetros a meta piso e a meta de referência, que corresponderão:
 
 a) do bimestre de julho e agosto de 2011 ao bimestre de maio e junho de 2012: a primeira a zero por cento e a segunda a 72% (setenta e dois por cento) do vencimento-base; e
 
-b) [redação anterior não preservada na fonte]
+b) observado o disposto no § 4º, do bimestre de julho e agosto de 2012 ao bimestre de janeiro e fevereiro de 2016: a primeira a 18% (dezoito por cento) e a segunda a 20% (vinte por cento) do vencimento-base, não podendo a sua percepção, independentemente do alcance da extrapolação de metas, ultrapassar 22% (vinte e dois por cento) do vencimento-base; e:
 
 c) [redação anterior não preservada na fonte]
 
