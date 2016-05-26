@@ -3719,6 +3719,7 @@ a) será
 reservado por ocasião dos concursos públicos e seleções públicas simplificadas
 o percentual de 5% (cinco por cento) para preenchimento por pessoas com
 deficiência, observando-se a habilitação técnica e outros critérios previstos
+em edital público;
 
 b) a lei
 determinará a criação de órgãos específicos que permitam ao deficiente o seu
