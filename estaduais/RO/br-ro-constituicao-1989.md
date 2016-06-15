@@ -274,6 +274,8 @@ SUBSEÇÃO I DO CONTROLE DE CONSTITUCIONALIDADE
 
 § 1° O Procurador-Geral de Justiça será sempre ouvido nas ações diretas de inconstitucionalidade. § 2° Declarada a inconstitucionalidade, a decisão será comunicada à Assembleia Legislativa ou à Câmara Municipal para suspensão da execução da lei ou ato impugnado. § 3° Reconhecida a inconstitucionalidade por omissão de medida para tornar efetiva norma desta Constituição, a decisão será comunicada ao poder competente para adoção das providências necessárias à prática do ato ou início do processo legislativo e, em se tratando de órgão administrativo, para emiti-lo em trinta dias, sob pena de responsabilidade.
 
+§ 4° Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual, citará previamente o Procurador-Geral do Estado ou o Procurador-Geral da Assembleia Legislativa, que defenderá o ato ou texto impugnado ou, em se tratando de norma municipal, o Prefeito, para a mesma finalidade. § 5° Somente pelo voto da maioria absoluta de seus membros, ou de seu órgão especial, poderão os Tribunais declarar a inconstitucionalidade de lei ou ato normativo estadual ou municipal, incidentalmente ou como objeto de ação direta. § 6º É de competência exclusiva dos órgãos do Poder Judiciário o controle difuso ou concreto de constitucionalidade de lei ou ato normativo estadual ou municipal.
+
 Art. 89. Pode o Tribunal de Justiça estabelecer seções especializadas, integradas por órgão fracionário da área de sua especialização, na forma que dispuser seu regimento interno.
 
 SEÇÃO IV DOS JUÍZES DE DIREITO
