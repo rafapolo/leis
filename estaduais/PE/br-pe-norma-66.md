@@ -20,7 +20,7 @@ Art. 5º Aos ocupantes do cargo de Professor Universitário fica assegurada a re
 
 (Regulamentado pelo [Decreto n° 38.297, de 12 de junho de 2012](https://legis.alepe.pe.gov.br/?de382972012).)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O servidor ocupante do cargo referido no _caput_, cujo respectivo desempenho satisfaça aos critérios definidos no decreto nele mencionado, terá progressão, ou promoção anual na carreira, conforme o caso, nos termos definidos na [Lei Complementar nº 101, de 23 de novembro de 2007](https://legis.alepe.pe.gov.br/?lc1012007), e alterações, exceto quanto ao limite previsto em seu art. 40.
 
 § 2º A progressão de que tratam o _caput_ e o §1º será de duas faixas salariais, exclusivamente para os servidores que integram o rol dos 20% (vinte por cento) melhor avaliados.
 
