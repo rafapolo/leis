@@ -266,7 +266,7 @@ Art. 23. Para os servidores lotados e em efetivo exercício na APEVISA, até 30 
 
 § 1º Na primeira etapa, o servidor será enquadrado, a partir de 1º de junho de 2012, na matriz inicial da respectiva grade do cargo, e na classe e faixa salarial cujo valor nominal de vencimento-base seja igual ou imediatamente superior ao valor percebido a este título 30 (trinta) dias antes da data aqui referida.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Observado o disposto no § 1º, o servidor será enquadrado, na segunda etapa, a partir de 1º de dezembro de 2012, na respectiva faixa salarial da classe, observada a correspondência abaixo definida, pelo critério objetivo de efetivo tempo de serviço público, computado até 30 de setembro de 2012:
 
 I - Servidor com até 10 (dez) anos, inclusive: classe I, faixa salarial "a";
 
