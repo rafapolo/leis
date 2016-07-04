@@ -168,6 +168,8 @@ Parágrafo único. A declaração de "Alimento Dietético" deverá ser acompanha
 
 Art. 19-A. Os rótulos de alimentos que contenham lactose deverão indicar a presença da substância, conforme as disposições do regulamento.
 
+Parágrafo único. Os rótulos de alimentos cujo teor original de lactose tenha sido alterado deverão informar o teor de lactose remanescente, conforme as disposições do regulamento.
+
 Art. 20. As declarações superlativas de qualidade de um alimento só poderão ser mencionadas na respectiva rotulagem, em consonância com a classificação constante do respectivo padrão de identidade e qualidade.
 
 Art. 21. Não poderão constar da rotulagem denominações, designações, nomes geográficos, símbolos, figuras, desenhos ou indicações que possibilitem interpretação falsa, erro ou confusão quanto à origem, procedência, natureza, composição ou qualidade do alimento, ou que lhe atribuam qualidades ou características nutritivas superiores àquelas que realmente possuem.
