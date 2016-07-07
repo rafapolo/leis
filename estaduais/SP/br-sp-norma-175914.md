@@ -1,8 +1,8 @@
 # LEI Nº 15.914, DE 07 DE OUTUBRO DE 2015
 
-### _Autoriza o Poder Executivo a realizar operações de crédito com o Banco Internacional para Reconstrução e Desenvolvimento - BIRD e dá providências correlatas_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Autoriza o Poder Executivo a realizar operações de crédito com o Banco Internacional para Reconstrução e Desenvolvimento - BIRD e dá providências correlatas_
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei:
 
