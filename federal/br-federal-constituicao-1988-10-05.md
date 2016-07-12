@@ -2178,6 +2178,8 @@ I-A - o Conselho Nacional de Justiça; [__](https://www2.camara.leg.br/legin/fed
 
 II - o Superior Tribunal de Justiça;
 
+II-A - o Tribunal Superior do Trabalho; [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-92-12-julho-2016-783352-publicacaooriginal-150764-pl.html)
+
 III - os Tribunais Regionais Federais e Juízes Federais;
 
 IV - os Tribunais e Juízes do Trabalho;
@@ -2710,6 +2712,8 @@ Parágrafo único_._ Nos Territórios Federais, a jurisdição e as atribuiçõe
 
 **Do Tribunal Superior do Trabalho, dos Tribunais Regionais do Trabalho e dos Juízes do Trabalho**
 
+[__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-92-12-julho-2016-783352-publicacaooriginal-150764-pl.html)
+
 Art. 111. São órgãos da Justiça do Trabalho:
 
 I - o Tribunal Superior do Trabalho;
@@ -2737,6 +2741,8 @@ II - os demais dentre juízes dos Tribunais Regionais do Trabalho, oriundos da m
 I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalho, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira;
 
 II - o Conselho Superior da Justiça do Trabalho, cabendo-lhe exercer, na forma da lei, a supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de primeiro e segundo graus, como órgão central do sistema, cujas decisões terão efeito vinculante. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
+
+§ 3º Compete ao Tribunal Superior do Trabalho processar e julgar, originariamente, a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-92-12-julho-2016-783352-publicacaooriginal-150764-pl.html)
 
 Art. 112. A lei criará varas da Justiça do Trabalho, podendo, nas comarcas não abrangidas por sua jurisdição, atribuí-la aos juízes de direito, com recurso para o respectivo Tribunal Regional do Trabalho. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
