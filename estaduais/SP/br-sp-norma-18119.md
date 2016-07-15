@@ -1,8 +1,8 @@
 # LEI Nº 7.862, DE 01 DE JUNHO DE 1992
 
-### _Estabelece normas de funcionamento do Fundo de Melhoria das Estâncias e fixa critérios para transferência e aplicação de seus recursos_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Estabelece normas de funcionamento do Fundo de Melhoria das Estâncias e fixa critérios para transferência e aplicação de seus recursos_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
