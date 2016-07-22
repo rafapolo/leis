@@ -6,7 +6,7 @@ Faço saber que a CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA aprovou e eu, PREFE
 
 Art. 1° Para atender a necessidade temporária de excepcional interesse público, os órgãos da administração direta, autárquica e fundacional do Poder Executivo poderão contratar pessoal por tempo determinado, pelo prazo máximo de 03 (três) anos, podendo ser prorrogado por necessidade de conveniência e oportunidade da administração pública, sendo ainda permitida a recontratação na mesma ou em outra função.
 
-Art. 1º - Para atender a necessidade temporária de excepcional interesse publico, os órgãos da administração direta, autárquica e fundacional do Poder Executivo poderão contratar pessoal por tempo determinado, pelo prazo máximo de 02 (dois) anos, dentro do qual será permitida a recontratação na mesma ou em outra função.
+.
 
 Art. 2º - Considera-se necessidade temporária de excepcional interesse público aquela que comprometa a prestação contínua e eficiente dos serviços próprios da administração pública, nos seguintes casos:
 
@@ -30,9 +30,11 @@ IX – vigilância e inspeção, relacionadas com a defesa agropecuária, no âm
 
 X – admissão de profissional de assistência social, de acordo com a NOB-SUAS/RH, bem como outros recursos humanos na área da assistência social, também em regime de substituição, necessários ao desenvolvimento de atividades e de programas sociais de convênios e/ou de contratos firmados com a União e Estado, suas autarquias e fundações.
 
+.
+
 Parágrafo único - A contratação de professor e de profissional de saúde substitutos, bem como de outros recursos humanos na área de saúde, também em regime de substituição, aos quais se referem o inciso IV e V, far-se-á exclusivamente para suprir a falta de profissionais da carreira, decorrente de exoneração ou demissão, falecimento, aposentadoria, afastamento para capacitação e afastamento ou licença obrigatória, não se aplicando este dispositivo ao profissional da assistência social, mencionado no inciso X do artigo 2º, o previsto no Art.10, III.
 
-Parágrafo único - A contratação de professor e de profissional de saúde substitutos, bem como de outros recursos humanos na área de saúde, também em regime de substituição, aos quais se referem o inciso IV e V, far-se-á exclusivamente para suprir a falta de profissionais da carreira, decorrente de exoneração ou demissão, falecimento, aposentadoria, afastamento para capacitação e afastamento ou licença obrigatória.
+.
 
 Art. 3º - O recrutamento de pessoal a ser contratado, nos termos desta Lei, será feito mediante processo seletivo simplificado, dentro de critérios estipulados pelo órgão interessado no ajuste e sujeito a ampla e prévia divulgação.
 
@@ -78,15 +80,11 @@ I – receber atribuições, funções ou encargos não previstos no respectivo 
 
 II – ser nomeado ou designado, ainda que a título precário ou em substituição, para o exercício de cargo em comissão ou função de confiança;
 
-III – ser novamente contratado, com fundamento nesta Lei, antes de decorrido 02 (dois) anos do encerramento de seu contrato anterior, salvo na hipótese prevista no inciso I do art. 2°, mediante prévia autorização.
+.
 
-§1º - A inobservância do disposto neste artigo importará na rescisão do contrato nos casos dos incisos I e II, ou na declaração da sua insubsistência, no caso do inciso III, sem prejuízo da responsabilidade administrativa das autoridades envolvidas na transgressão.
-
-§2º - Não se aplica o estabelecido no inciso III, ao profissional de assistência social, tendo em vista o vínculo afetivo criado entre o servidor e o usuário do Sistema Único de Assistência Social – SUAS, no desenvolvimento do Programa Social, podendo ser reconduzido, de acordo com a conveniência e oportunidade da administração pública municipal, após prévia avaliação e aprovação da Secretaria de Assistência Social.
+.
 
 Parágrafo único – A inobservância do disposto neste artigo importará na rescisão do contrato nos casos dos incisos I e II, ou na declaração da sua insubsistência.
-
-Parágrafo único – A inobservância do disposto neste artigo importará na rescisão do contrato nos casos dos incisos I e II, ou na declaração da sua insubsistência, no caso do inciso III, sem prejuízo da responsabilidade administrativa das autoridades envolvidas na transgressão.
 
 Art. 11 – Ao pessoal contratado, nos termos desta lei:
 
