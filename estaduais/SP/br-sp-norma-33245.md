@@ -1,8 +1,8 @@
 # LEI Nº 2.781, DE 10 DE ABRIL DE 1981
 
-### _Fixa idade limite para inscrição em concurso público destinado ao ingresso no Quadro de Oficiais de Saúde da Polícia Militar do Estado de São Paulo_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Fixa idade limite para inscrição em concurso público destinado ao ingresso no Quadro de Oficiais de Saúde da Polícia Militar do Estado de São Paulo_
 
 Faço saber que a Assembléia Legislativa decreta e eu promulgo a seguinte lei:
 
