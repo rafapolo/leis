@@ -24,11 +24,15 @@ Art. 2º Fica revogado o § 2º do art. 6º da Lei nº 15.464, de 13 de janeiro 
 
 Parágrafo único. O servidor cedido para o exercício de cargo de provimento em comissão ou função gratificada poderá perceber a remuneração a que faria jus no exercício de seu cargo efetivo e as gratificações a qualquer título, incluída aquela prevista no artigo 1º da Lei 16.765, de 12 de julho de 2007, com ônus para o órgão de origem, mediante manifestação expressa do seu titular.”
 
+Art. 3º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 3º Fica acrescido o seguinte art. 28-A na Lei Delegada nº 180, de 20 de janeiro de 2011:
 
 “Art. 28-A. Compete à Assessoria de Assuntos Econômicos prestar, direta ou indiretamente, assessoramento técnico especializado ao Governador para a instrução e análise da política econômica no âmbito nacional e internacional, para a formulação das políticas públicas econômicas e para a avaliação dos impactos de planos e programas nacionais, estaduais, regionais e setoriais nos cenários micro e macroeconômico, com vistas a dar suporte à estabilidade financeira do Estado, à geração de empregos e ao desenvolvimento humano.””
+
+Art. 4º (Revogado)
 
 Dispositivo revogado:
 
@@ -42,6 +46,8 @@ XIII - requisitar aos órgãos da Administração Pública do Poder Executivo ap
 
 XIV – coordenar o Sistema Estadual de Defesa Civil, nas ações de prevenção, preparação, socorro e reconstrução de áreas atingidas por desastres, em consonância com o Sistema Nacional de Defesa Civil.””
 
+Art. 5º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 5º O art. 48 da Lei Delegada nº 180, de 2011, fica acrescido do seguinte § 3º:
@@ -51,6 +57,8 @@ Dispositivo revogado:
 (...)
 
 “§ 3º As Unidades Regionais de Defesa Civil são aquelas criadas até 20 de janeiro de 2011, sem prejuízo do disposto no § 2º deste artigo.””
+
+Art. 6º (Revogado)
 
 Dispositivo revogado:
 
@@ -64,6 +72,8 @@ VIII – (...)
 
 e) Superintendência do Pessoal dos Serviços Notariais e de Registro e de Concessão Cartorial.””
 
+Art. 7º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 7º O inciso IV do art. 74 da Lei Delegada nº180, de 2011, passa a vigorar com a seguinte redação:
@@ -74,6 +84,8 @@ Dispositivo revogado:
 
 IV - formular, coordenar, implementar, no âmbito da Política Agrícola Estadual, a política estadual de florestas plantadas com finalidade econômica, de espécies nativas ou exóticas, excluídas as florestas vinculadas à reposição florestal, bem como promover, coordenar, supervisionar, disciplinar, fomentar e executar, direta, supletivamente ou em cooperação com instituições públicas ou privadas, projetos, programas e ações que propiciem o desenvolvimento da cadeia produtiva de base florestal;””
 
+Art. 8º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 8º O inciso XIX do art. 84 da Lei Delegada nº 180, de 2011, passa a vigorar com a seguinte redação:
@@ -83,6 +95,8 @@ Dispositivo revogado:
 (...)
 
 XIX – apoiar a modernização dos serviços notariais e de registro e o relacionamento do Poder Executivo com o segmento cartorial e gerir as relações funcionais e delegatárias na forma da legislação específica;””
+
+Art. 9º (Revogado)
 
 Dispositivo revogado:
 
@@ -100,6 +114,8 @@ IV - planejar, coordenar, produzir e comercializar edições de documentos ofici
 
 V – editar e imprimir outras publicações de interesse público, notadamente revistas, livros, coleções de leis e decretos e demais impressos de interesse dos Poderes do Estado e, supletivamente, de Municípios e demais entidades;””
 
+Art. 10 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 10 O inciso VI do art. 100 da Lei Delegada nº 180, de 2011, passa a vigorar com a seguinte redação:
@@ -110,11 +126,15 @@ Dispositivo revogado:
 
 VI – manter serviços de produção e comercialização de produtos agrícolas;””
 
+Art. 11 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 11 O caput do art. 102 da Lei Delegada nº 180, de 2011 passa a vigorar com a seguinte redação:
 
 “Art.102 O Instituto de Geociências Aplicadas - IGA -, a que se refere a alínea “e” do inciso III do art. 12 da Lei Delegada nº 179, de 2011, tem por finalidade coordenar e executar pesquisas e trabalhos técnico-científicos nas áreas de geografia, cartografia e geologia, excetuados os de mapeamento básico para fins de geologia econômica, observada a política formulada pela SECTES, competindo-lhe:””
+
+Art. 12 (Revogado)
 
 Dispositivo revogado:
 
@@ -128,11 +148,15 @@ Dispositivo revogado:
 
 § 7º Compete à Secretaria de Estado de Defesa Social o monitoramento e o acompanhamento da execução e da prestação de contas dos contratos, dos convênios, dos acordos e de outras modalidades de ajustes referidos no §6º.””
 
+Art. 13 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 13 O art. 135 da Lei Delegada nº 180, de 2011, passa a vigorar com a seguinte redação:
 
 “Art.135 A Secretaria de Estado de Defesa Social é o órgão gestor do Fundo Penitenciário Estadual e do Fundo Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes – FUNPREN.”.”
+
+Art. 14 (Revogado)
 
 Dispositivo revogado:
 
@@ -152,6 +176,8 @@ II – por subordinação administrativa, o Conselho Estadual de Comunicação S
 
 Parágrafo único. Os Escritórios de Representação a que se refere o inciso I deste artigo, criados por leis específicas, exercerão as atividades de representação e de defesa dos interesses governamentais do Estado de Minas Gerais, de modo integrado às ações da Secretaria de Estado de Governo e nos limites territoriais de sua respectiva competência.””
 
+Art. 15 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 15 O inciso III do art.205 da Lei Delegada nº 180, de 2011, passa a vigorar com a seguinte redação:
@@ -162,9 +188,13 @@ Dispositivo revogado:
 
 III - fomentar, apoiar e incentivar, em articulação com instituições afins, o florestamento e o reflorestamento com finalidade múltipla, exceto a de exploração econômica, bem como desenvolver ações que favoreçam o suprimento de matéria prima de origem vegetal mediante assistência técnica prestação de serviços, produção, distribuição e alienação de mudas;””
 
+Art. 16 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 16 Fica revogado o inciso VI do art. 205 da Lei Delegada nº 180, de 2011.”
+
+Art. 17 (Revogado)
 
 Dispositivo revogado:
 
@@ -176,9 +206,13 @@ Dispositivo revogado:
 
 § 1º As UAIs, até o limite de trinta unidades, e as Coordenadorias Regionais, até o limite de vinte e cinco unidades, subordinam-se à Coordenadoria Especial de Gestão das UAIs e à Superintendência de Coordenação Regional, respectivamente, e têm sede nos Municípios definidos em decreto.””
 
+Art. 18 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 18 Fica revogado o inciso XXI do art. 215 da Lei Delegada nº 180, de 2011.”
+
+Art. 19 (Revogado)
 
 Dispositivo revogado:
 
@@ -196,6 +230,8 @@ d) Assessoria de Políticas e Regulação em Saúde;
 
 “§ 2º A Diretoria Executiva, prevista na alínea “d” do inciso I deste artigo é composta pelo Presidente, Vice-Presidente, Secretário-Geral, Assessor-Chefe da Assessoria de Políticas e Regulação em Saúde, Diretor de Previdência, Diretor de Saúde e Diretor de Planejamento, Gestão e Finanças e exercerá suas atividades de forma colegiada.””
 
+Art. 20 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 20 A alínea “a” do inciso XII do art. 223 da Lei Delegada nº 180, de 2011, passa a vigorar com a seguinte redação:
@@ -208,9 +244,13 @@ XII – (...)
 
 a) Superintendências Regionais de Saúde, até o limite de dezoito unidades:””
 
+Art. 21 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 21 Fica revogado o § 4º do art. 13 da Lei Delegada nº 180, de 2011.”
+
+Art. 22 (Revogado)
 
 Dispositivo revogado:
 
@@ -230,6 +270,8 @@ XI - exercer atividades correlatas; e
 
 XII - exercer o poder de polícia no âmbito de sua competência.””
 
+Art. 23 (Revogado)
+
 Dispositivo revogado:
 
 "Art. 23 Fica revogado o inciso IX do art. 247 da Lei Delegada nº 180, de 2011.”
@@ -247,6 +289,8 @@ I – o cargo de Auditor Fiscal, código EX-12, passa a ser denominado Assessor 
 Art. 26 Fica criado o cargo de provimento em comissão de Diretor-Geral da Escola de Saúde Pública do Estado de Minas Gerais.
 
 Parágrafo único. O vencimento do cargo de que trata o caput é fixado em R$ 8.000,00 (oito mil reais).
+
+Art. 27 (Revogado)
 
 Dispositivo revogado:
 

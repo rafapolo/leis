@@ -282,6 +282,8 @@ II - pela remuneração de seu cargo efetivo ou função pública acrescida de 5
 
 Art. 28 - Os cargos de provimento em comissão de Secretário-Geral, Chefe do Gabinete Militar do Governador, Advogado-Geral do Estado, Comandante-Geral da Polícia Militar, Comandante-Geral do Corpo de Bombeiros Militar, Chefe da Polícia Civil, Controlador-Geral do Estado e Ouvidor-Geral do Estado têm as prerrogativas, as vantagens e o mesmo padrão remuneratório do cargo de Secretário de Estado.
 
+Art. 29 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 29 - Os cargos de provimento em comissão de Auditor-Geral do Estado, Ouvidor-Geral do Estado, Defensor Público-Geral e Chefe do Escritório de Representação do Governo do Estado de Minas Gerais em Brasília têm as vantagens e a mesma sistemática remuneratória do cargo de Secretário de Estado."
@@ -460,6 +462,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-1 87 GTED-2 24 GTED-3 29 GTED-4 59
 
+IV.2.4.1 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.4.1 - UNIDADES PRISIONAIS
@@ -475,6 +479,8 @@ Espécie/nível Quantitativo de Cargos FGD-1 92 FGD-2 179 FGD-3 54 FGD-4 16
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-1 66 GTED-2 83 GTED-3 138"
+
+IV.2.4.2 - (Revogado)
 
 Dispositivo revogado:
 
@@ -515,6 +521,8 @@ Espécie /Nível Quantitativo de Cargos FGD-1 59 FGD-2 151 FGD-3 54 FGD-4 19 FGD
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie /Nível Quantitativo de Cargos GTED-1 60 GTED-2 83 GTED-3 135
+
+IV.2.5 - (Revogado)
 
 Dispositivo revogado:
 
@@ -831,6 +839,8 @@ Espécie/nível Quantitativo de Cargos FGD-1 23 FGD-2 18 FGD-3 2 FGD-4 42 FGD-5 
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-1 10 GTED-2 18 GTED-3 31 GTED-4 55
+
+IV.2.13.1 - (Revogado)
 
 Dispositivo revogado:
 

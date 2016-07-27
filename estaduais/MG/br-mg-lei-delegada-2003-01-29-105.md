@@ -164,17 +164,25 @@ Dispositivo revogado:
 
 § 4º – O Secretário pode solicitar ao Conselho, no prazo previsto no § 2º, reexame do ato levado à homologação.””
 
+Art. 5º – (Revogado)
+
 Dispositivo revogado:
 
 "Art. 5º – Os órgãos colegiados integrantes da Administração Pública Estadual do Poder Executivo, nos quais constem atribuições relativas a ações de políticas públicas destinadas às regiões dos Vales do Jequitinhonha e Mucuri e do Norte de Minas terão a participação, na condição de membro nato, do Secretário de Estado Extraordinário para o Desenvolvimento dos Vales do Jequitinhonha e Mucuri e do Norte de Minas, ou o representante que ele indicar.”
+
+Art. 6º – (Revogado)
 
 Dispositivo revogado:
 
 "Art. 6º – Os órgãos colegiados integrantes da Administração Pública Estadual do Poder Executivo, nos quais constem atribuições relativas a ações de políticas públicas destinadas à reforma agrária terão a participação, na condição de membro nato, do Secretário de Estado Extraordinário para Assuntos de Reforma Agrária, ou o representante que ele indicar.”
 
+Art. 7º – (Revogado)
+
 Dispositivo revogado:
 
 "Art. 7º – Ficam extintos o Conselho de Informática do Estado de Minas Gerais – CIEMG, criado pela Lei nº 9.523, de 29 de dezembro de 1987, o Conselho Superior de Segurança Pública, de que trata o Decreto nº 17.825, de 2 de abril de 1976, e o Conselho Estadual da Pesca e da Aqüicultura, criado pela Lei nº 14.181, de 17 de janeiro de 2002.”
+
+Art. 8º – (Revogado)
 
 Dispositivo revogado:
 

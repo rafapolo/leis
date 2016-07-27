@@ -2,6 +2,8 @@ Atribui competência ao Secretário de Estado da Fazenda, e dá outras providên
 
 O Governador do Estado de Minas Gerais, no uso da delegação de poderes que lhe foi conferida pela Resolução nº 3.432, de 27 de novembro de 1984, da Assembléia Legislativa do Estado, promulga a seguinte Lei Delegada:
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Fica atribuída ao Secretário de Estado da Fazenda competência para:

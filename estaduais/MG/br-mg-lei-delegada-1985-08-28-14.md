@@ -6,13 +6,19 @@ CAPÍTULO I
 
 DA COMPOSIÇÃO DO SISTEMA
 
+Art. 1º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – As atividades fazendárias compõem o Sistema Estadual de Administração Fazendária, Crédito e Financiamento.”
 
+Art. 2º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – O Sistema Estadual de Administração Fazendária, Crédito e Financiamento tem por finalidade a consecução de objetivos e metas setoriais inseridos na estratégia global da política do Governo do Estado, visando a obtenção de recursos, observada a política de desenvolvimento econômico e social do Estado.”
+
+Art. 3º – (Revogado)
 
 Dispositivo revogado:
 
@@ -32,9 +38,13 @@ b) de órgãos autônomos e de órgãos não integrados em estrutura administrat
 
 c) de autarquias.”
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – O Sistema Estadual de Administração Fazendária, Crédito e Financiamento é dirigido pelo Secretário de Estado da Fazenda.”
+
+Art. 5º – (Revogado)
 
 Dispositivo revogado:
 
@@ -48,6 +58,8 @@ CAPÍTULO II
 
 UNIDADES SETORIAIS
 
+Art. 6º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 6º – Às unidades setoriais do Sistema Estadual de Administração Fazendária, Crédito e Financiamento, observadas as diretrizes da Secretaria de Estado da Fazenda, compete, no âmbito do órgão ou autarquia a que pertença:
@@ -59,6 +71,8 @@ II – assegurar à Secretaria de Estado da Fazenda os elementos necessários, r
 CAPÍTULO III
 
 VINCULAÇÃO
+
+Art. 7º – (Revogado)
 
 Dispositivo revogado:
 
@@ -81,6 +95,8 @@ VII – Minas Gerais Participações S.A. – MGI.”
 CAPÍTULO IV
 
 SECRETARIA DE ESTADO DA FAZENDA
+
+Art. 8º – (Revogado)
 
 Dispositivo revogado:
 
@@ -117,6 +133,8 @@ XIV – desenvolver outras atividades correlatas no âmbito de suas finalidades 
 CAPÍTULO V
 
 ESTRUTURA DA SECRETARIA DE ESTADO DA FAZENDA
+
+Art. 9º – (Revogado)
 
 Dispositivo revogado:
 

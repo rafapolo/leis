@@ -16,6 +16,8 @@ CAPÍTULO II
 
 DA FINALIDADE
 
+Art. 2º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 2º A Escola de Saúde Pública do Estado de Minas Gerais tem por finalidade planejar, coordenar, executar e avaliar as atividades relacionadas ao ensino, à educação, à pesquisa e ao desenvolvimento institucional e de recursos humanos, no âmbito do Sistema Único de Saúde.
@@ -26,6 +28,8 @@ Dispositivo revogado:
 
 § 3º As metas anuais da ESP-MG deverão ser pactuadas com a Secretaria de Estado de Saúde na forma do Acordo de Resultados.”
 
+Art. 3º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 3º Ficam transferidas para a ESP-MG as atribuições da Diretoria da Escola de Saúde Pública de Minas Gerais da Fundação Ezequiel Dias - FUNED - e as atividades de Formação Profissional da Diretoria de Pesquisa e Ensino da Fundação Hospitalar do Estado de Minas Gerais - FHEMIG, ressalvadas as atividades de residência médica.”
@@ -33,6 +37,8 @@ Dispositivo revogado:
 CAPITULO III
 
 DA ESTRUTURA ORGÂNICA BÁSICA
+
+Art. 4º (Revogado)
 
 Dispositivo revogado:
 
@@ -70,17 +76,25 @@ DISPOSIÇÕES FINAIS
 
 Art. 5º A jornada de trabalho dos servidores da ESP-MG será de quarenta horas semanais.
 
+Art. 6º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 6º O Estado, por meio da ESP-MG, assumirá todos os encargos, direitos, obrigações e responsabilidades inerentes às atividades desenvolvidas pela Diretoria da Escola de Saúde Pública de Minas Gerais da Fundação Ezequiel Dias - FUNED, sucedendo essa fundação em virtude da transferência a que se refere o art. 3º desta Lei Delegada.”
+
+Art. 7º (Revogado)
 
 Dispositivo revogado:
 
 "Art. 7º O Estado, por meio da ESP-MG, assumirá todos os encargos, direitos, obrigações e responsabilidades inerentes às atividades de Formação Profissional da Diretoria de Pesquisa e Ensino da Fundação Hospitalar do Estado de Minas Gerais - FHEMIG, ressalvadas as atividades de residência médica, sucedendo essa fundação em virtude da transferência a que se refere o art. 3º desta Lei Delegada.”
 
+Art. 8º (Revogado)
+
 Dispositivo revogado:
 
 "Art. 8º O Poder Executivo alocará na ESP-MG o acervo patrimonial da Diretoria da Escola de Saúde Pública de Minas Gerais FUNED e da Escola de Formação Profissional da Diretoria de Pesquisa e Ensino da FHEMIG, que compreende bens móveis e imóveis disponibilizados pelo Estado de Minas Gerais, pelo Ministério da Saúde e pelo Ministério da Educação.”
+
+Art. 9º (Revogado)
 
 Dispositivo revogado:
 
