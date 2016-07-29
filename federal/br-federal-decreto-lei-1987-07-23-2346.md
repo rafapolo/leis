@@ -20,11 +20,17 @@ Art. 2º Os ocupantes dos cargos das categorias funcionais integrantes do Grupo 
 
 Art. 3º O processo seletivo mencionado no art. 2º terá início no prazo de 60 (sessenta) dias contados do regulamento deste decreto-lei.
 
+Art. 4º (Revogado)
+
+Art. 5º (Revogado)
+
 Art. 6º Poderão concorrer aos cargos de que trata este decreto-lei:
 
 I - para Analista de Finanças e Controle, os portadores de diploma de curso superior ou habilitação legal equivalente;
 
 II - para Técnico de Finanças e Controle, os portadores de certificado de curso de 2º grau ou habilitação legal equivalente.
+
+Art. 7º (Revogado)
 
 Art. 8º Este decreto-lei entrará em vigor na data de sua publicação.
 
