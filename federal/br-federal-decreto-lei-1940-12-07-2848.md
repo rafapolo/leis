@@ -1780,6 +1780,8 @@ I - aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado 
 
 § 5º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.
 
+§ 6º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
+
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
 I - com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;
@@ -2170,7 +2172,11 @@ Pena - detenção, de um mês a um ano, ou multa, ou ambas as penas.
 
 § 6º Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.
 
+Receptação de animal
+
 Art. 180-A. Adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou de comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime:
+
+Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
 
 CAPÍTULO VIII
 
