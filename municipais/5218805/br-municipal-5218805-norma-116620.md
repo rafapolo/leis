@@ -28,24 +28,6 @@ Art. 1º Esta Lei define as obrigações pequeno valor, oriundas de sentenças j
 
 Art. 2º Fica definido como de pequeno valor, para fins de pagamento sem a necessidade de expedição de precatório, as obrigações da Fazenda Pública Municipal decorrentes de sentença judicial transitada em julgado que não ultrapassem a importância de R$ 10.000,00 (dez mil reais).
 
-Art. 2º Ficam definidas como obrigações de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal, oriundas de sentença judicial, aquelas que não ultrapassem a R$ 5000,00 (cinco mil reais).
-
-Art. 2º Ficam definidas como obrigações de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal, oriundas de sentença judicial, aquelas que não ultrapassem a R$ 5.500,00 (cinco mil e quinhentos reais).
-
-Art. 2º Ficam definidas como obrigações de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal, oriundas de sentença judicial, aquelas que não ultrapassem a R$ 5.600,00 (cinco mil e seiscentos reais).
-
-Art. 2º Fica definido como obrigação de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal oriundas de sentença judicial, aquelas que não ultrapassem a R$ 5.700,00 (cinco mil e setecentos reais).
-
-Art. 2º Fica definido como obrigação de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal oriundas de sentença judicial, aquelas que não ultrapassem a R$ 5.900,00 (cinco mil e novecentos reais).
-
-Art. 2º Ficam definidas como obrigações de pequeno valor, para efeito de pagamento, sem precatório, de dívidas da Fazenda Pública Municipal, oriundas de sentença judicial, aquelas que não ultrapassem a R$ 6.200,00 (seis mil e duzentos reais).
-
-Art. 2º Fica definido como de pequeno valor, para fins de pagamento sem a necessidade de expedição de precatório, as obrigações da Fazenda Pública Municipal decorrentes de sentença judicial transitada em julgado que não ultrapassem a importância de R$6.400,00 (seis mil e quatrocentos reais).
-
-Art. 2º Fica definido como de pequeno valor, para fins de pagamento sem a necessidade de expedição de precatório, as obrigações da Fazenda Pública Municipal decorrentes de sentença judicial transitada em julgado que não ultrapassem a importância de R$ 8.000,00 (oito mil reais).
-
-Art. 2º Fica definido como de pequeno valor, para fins de pagamento sem a necessidade de expedição de precatório, as obrigações da Fazenda Pública Municipal decorrentes de sentença judicial transitada em julgado que não ultrapassem a importância de R$ 8.300,00 (oito mil e trezentos reais).
-
 Art. 3º O valor definido no art. 2º desta Lei deverá ser revisto de forma a garantir que sua expressão monetária não fique inferior ao valor do maior benefício do regime geral de previdência social.
 
 Art. 4º Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
