@@ -5966,7 +5966,19 @@ II - receitas que pertencem aos Municípios decorrentes de transferências previ
 
 III - receitas de contribuições previdenciárias e de assistência à saúde dos servidores;
 
+IV - demais transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; V - fundos instituídos pelo Poder Judiciário, pelos Tribunais de Contas, pelo Ministério Público, pelas Defensorias Públicas e pelas Procuradorias-Gerais dos Estados e do Distrito Federal. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)
+
 Art. 76-B. São desvinculadas de órgão, fundo ou despesa, até 31 de dezembro de 2032, as receitas dos Municípios relativas a impostos, contribuições, taxas e multas, já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes, de acordo com os seguintes percentuais: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 93, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 136, de 2025)_](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)
+
+§ 1º Excetuam-se das desvinculações de que trata o _caput_ deste artigo: [__](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)
+
+I - recursos destinados ao financiamento das ações e serviços públicos de saúde e à manutenção e desenvolvimento do ensino de que tratam, respectivamente, o inciso III do § 2º do art. 198 e o art. 212 da Constituição Federal; [__](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)
+
+II - receitas de contribuições previdenciárias e de assistência à saúde dos servidores; [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)
+
+III - transferências obrigatórias e voluntárias entre entes da Federação com destinação especificada em lei; [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)
+
+IV - fundos instituídos pelo Tribunal de Contas do Município. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html)
 
 Art. 77. Até o exercício financeiro de 2004, os recursos mínimos aplicados nas ações e serviços públicos de saúde serão equivalentes:
 
