@@ -120,9 +120,15 @@ III - executar atividades relacionadas à área da SEPLAG, especialmente quanto 
 
 IV - executar outras atividades correlatas que lhes sejam atribuídas.
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º A cessão de servidores ocupantes de cargos integrantes da Carreira de Planejamento, Orçamento e Gestão da Secretaria de Planejamento e Gestão dependerá sempre de prévia anuência do Secretário de Planejamento e Gestão e ainda observado o disposto na alínea "i" do inciso I e no inciso III do art. 36.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º (REVOGADO)
+
+§ 2º Quando do retorno do Gestor Governamental - Especialidade Planejamento, Orçamento e Gestão ao seu órgão de origem, o período em que esteve cedido será computado, para todos os efeitos legais, notadamente para efeito de desenvolvimento funcional.
+
+§ 3º A cessão de que trata o _caput_ fica condicionada ao exercício das atribuições do cargo de origem previstas no art. 7º, exceto quando for para ocupar cargo comissionado de direção ou assessoramento de nível superior.
+
+§ 4º A cessão para outras esferas de Poder, que não o Executivo Estadual, fica limitada a 5% do quantitativo dos cargos de que trata esta Lei Complementar.
 
 **Seção III**
 
@@ -358,7 +364,7 @@ g) licença para exercício de candidatura a cargo eletivo, nos termos da legisl
 
 h) freqüência como docente ou discente em curso de interesse da SEPLAG;
 
-i) [redação anterior não preservada na fonte]
+i) cessão dos integrantes da Carreira de Planejamento, Orçamento e Gestão no âmbito do Poder Executivo Estadual ou para órgãos e entidades de outros poderes ou outras esferas de governo.
 
 II - os valores a serem percebidos serão considerados de forma isolada e autônoma, vedada a sua utilização para cômputo de qualquer vantagem ou indenização, independentemente de sua natureza ou denominação, exceto para cálculo de gratificação natalina e de abono de férias;
 

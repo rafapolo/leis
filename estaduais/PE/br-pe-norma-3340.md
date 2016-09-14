@@ -130,9 +130,15 @@ II - requisitar quaisquer processos, documentos, livros, registros ou informaç�
 
 § 4º Quando a documentação ou informação prevista neste artigo envolver assunto de caráter sigiloso, o titular do cargo efetivo de Analista de Controle Interno, se necessário, assinará termo de responsabilidade pelo acesso às informações sigilosas, com vistas a transferir-lhe a responsabilidade pelo sigilo.
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º A cessão de servidores ocupantes de cargos integrantes da Carreira de Controle Interno da Secretaria da Controladoria Geral do Estado dependerá sempre de prévia anuência do Secretário da Controladoria Geral do Estado e ainda observado o disposto na alínea "i" do inciso I e no inciso III do art. 37.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1° (REVOGADO)
+
+§ 2º Quando do retorno do Gestor Governamental - Especialidade Controle Interno ao seu órgão de origem, o período em que esteve cedido será computado, para todos os efeitos legais, notadamente para efeito de desenvolvimento funcional.
+
+§ 3º A cessão de que trata o _caput_ fica condicionada ao exercício das atribuições do cargo de origem previstas no art.7º, exceto quando for para ocupar cargo comissionado de direção ou assessoramento de nível superior.
+
+§ 4º A cessão para outras esferas de Poder, que não o Executivo Estadual, fica limitada a 5% do quantitativo dos cargos de que trata esta Lei Complementar.
 
 Art. 10.  É vedada a nomeação para o exercício do cargo de Analista de Controle Interno integrante do Quadro Permanente de Pessoal da Secretaria Especial da Controladoria Geral do Estado, criado pela presente Lei Complementar, de pessoas que, nos últimos 05 (cinco) anos, tenham sido:
 
@@ -372,7 +378,7 @@ g) licença para exercício de candidatura a cargo eletivo, nos termos da legisl
 
 h) freqüência como docente ou discente em curso de interesse da SECGE;
 
-i) [redação anterior não preservada na fonte]
+i) cessão dos integrantes da Carreira de Controle Interno no âmbito do Poder Executivo Estadual ou para órgãos e entidades de outros poderes ou outras esferas de governo.
 
 II - o valor a ser percebido será considerado de forma isolada e autônoma, vedada a sua utilização para cômputo de qualquer vantagem ou indenização, independentemente de sua natureza ou denominação, exceto para cálculo de gratificação natalina e de abono de férias;
 
