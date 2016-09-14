@@ -542,6 +542,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTEI-1 8 GTEI-2 6 GTEI-3 3 GTEI-4 4
 
+V.6 - (Revogado)
+
 Dispositivo revogado:
 
 "V.6 - INSTITUTO DE GEOINFORMAÇÃO E TECNOLOGIA - IGTEC
