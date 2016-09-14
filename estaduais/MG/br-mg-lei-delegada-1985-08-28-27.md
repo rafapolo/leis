@@ -36,6 +36,8 @@ XI – gerenciar, através de convênio, sistemas de telecomunicação de outros
 
 XII – firmar, por delegação, convênios, contratos, acordos e ajustes.
 
+Art. 3º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 3º – O Departamento Estadual de Telecomunicações de Minas Gerais – DETEL-MG – tem na sua estrutura uma Diretoria-Geral integrada por:
@@ -78,6 +80,8 @@ c)- Diretoria de Telefonia Rural.
 
 Parágrafo único- A competência e a descrição das unidades de que trata o artigo serão definidas em Decreto.”
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – Serão estabelecidas em Regulamento aprovado em decreto:
@@ -109,6 +113,8 @@ V – examinar relatórios, controles, pareceres e informações da unidades, de
 VI – exercer outras atividades correlatas que lhe forem delegadas.
 
 Parágrafo único – O Diretor Geral é substituído em seus impedimentos legais pelo Diretor-Adjunto, a quem compete, ainda, o exercício de atribuições que lhe forem delegadas.
+
+Art. 6º – (Revogado)
 
 Dispositivo revogado:
 
