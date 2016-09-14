@@ -744,6 +744,8 @@ GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTED-2 1 GTED-3 1 GTED-4 7
 
+IV.2.11.10 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.10 - ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DE MINAS GERAIS EM SÃO PAULO
@@ -754,6 +756,8 @@ Espécie/nível Quantitativo de Cargos DAD-1 2 DAD-2 1 DAD-4 2 DAD-8 1 DAD-9 1
 
 "
 
+IV.2.11.11 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.11.11 - ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DE MINAS GERAIS EM BRASÍLIA
@@ -763,6 +767,8 @@ CARGOS DE PROVIMENTO EM COMISSÃO
 Espécie/nível Quantitativo de Cargos DAD-1 8 DAD-2 2 DAD-4 4 DAD-6 1 DAD-8 1
 
 "
+
+IV.2.11.12 - (Revogado)
 
 Dispositivo revogado:
 
