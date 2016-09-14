@@ -662,6 +662,8 @@ Dispositivo revogado:
 
 DENOMINAÇÃO QUANTITATIVO VALOR (R$) JORNADA DE TRABALHO DAI-AS - Coordenador 14 5,500.00 40 horas semanais DAI-AS - Médico Plantonista 21 3,300.00 24 horas semanais DAI-AS - Especialista 9 3,300.00 30 horas semanais"
 
+V.12 - (Revogado)
+
 Dispositivo revogado:
 
 "V.12 - IMPRENSA OFICIAL DE MINAS GERAIS - IO/MG
