@@ -1056,6 +1056,8 @@ V.33.1 - CARGOS EM COMISSÃO DA ADMINISTRAÇÃO SUPERIOR
 
 Denominação do Cargo Quantitativo Código Vencimento (R$) Presidente 1 PR-TV 9.000,00 Vice-Presidente 1 VP-TV 8.000,00 Diretor Executivo 1 DE-TV 8.900,00 Diretor 5 DR-TV 8.000,00
 
+V.33.2 - (Revogado)
+
 Dispositivo revogado:
 
 "V.33.2 - QUANTITATIVO DE CARGOS DE PROVIMENTO EM COMISSÃO DO GRUPO DE DIREÇÃO E ASSESSORAMENTO - DAI
