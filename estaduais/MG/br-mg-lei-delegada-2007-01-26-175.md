@@ -84,6 +84,8 @@ II - para os cargos de níveis 19 a 40, preferencialmente nível superior de esc
 
 § 7º - Nas entidades para as quais a lei preveja jornada de trinta e quarenta horas semanais, poderá haver redução da jornada de trabalho dos ocupantes dos cargos de níveis 3 a 40, em caráter excepcional, para trinta horas semanais, condicionada ao interesse da administração da entidade de lotação, mediante pagamento de vencimento proporcional a essa jornada.
 
+§ 8º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 8º - O requisito de escolaridade estabelecido para o exercício do cargo previsto no inciso III do § 3º poderá ser dispensado nos casos de comprovada capacitação funcional específica, qualificação e experiência para a função a ser exercida."
@@ -955,6 +957,8 @@ Espécie/nível Quantitativo de Cargos DAI-4 49 DAI-8 14 DAI-9 25 DAI-13 12 DAI-
 GRATIFICAÇÕES TEMPORÁRIAS ESTRATÉGICAS
 
 Espécie/nível Quantitativo de Cargos GTEI-1 20 GTEI-2 9 GTEI-4 4
+
+V.28 (Revogado)
 
 Dispositivo revogado:
 
