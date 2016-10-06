@@ -1590,6 +1590,8 @@ I - contra criança ou adolescente;
 
 II - por motivo de preconceito de raça, cor, etnia, religião ou origem.
 
+Tráfico de pessoas
+
 Art. 149-A. Agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de:
 
 I - remover-lhe órgãos, tecidos ou partes do corpo;
@@ -1613,6 +1615,8 @@ II - o crime for cometido contra criança, adolescente ou pessoa idosa ou com de
 III - o agente se prevalecer de relações de parentesco, domésticas, de coabitação, de hospitalidade, de dependência econômica, de autoridade ou de superioridade hierárquica inerente ao exercício de emprego, cargo ou função; ou
 
 IV - a vítima do tráfico de pessoas for retirada do território nacional.
+
+§ 2º A pena é reduzida de um a dois terços se o agente for primário e não integrar organização criminosa.
 
 Seção II
 
@@ -2657,6 +2661,8 @@ Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa.
 Pena - reclusão, de 2 (dois) a 8 (oito) anos, sem prejuízo da pena correspondente à violência.
 
 Tráfico internacional de pessoa para fim de exploração sexual
+
+Art. 231. (Revogado)
 
 Tráfico interno de pessoa para fim de exploração sexual
 
