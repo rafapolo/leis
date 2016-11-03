@@ -170,6 +170,8 @@ IX - condomínios de proprietários de imóveis residenciais ou comerciais; e
 
 X - a Organização das Cooperativas Brasileiras - OCB e as Organizações Estaduais de Cooperativas previstas no art. 105 e seu § 1º da Lei nº 5.764, de 16 de dezembro de 1971.
 
+Art. 13-A. São isentos da contribuição para o PIS/Pasep de que trata o art. 13 desta Medida Provisória a Academia Brasileira de Letras, a Associação Brasileira de Imprensa e o Instituto Histórico e Geográfico Brasileiro.
+
 Art. 14. Em relação aos fatos geradores ocorridos a partir de 1º de fevereiro de 1999, são isentas da COFINS as receitas:
 
 I - dos recursos recebidos a título de repasse, oriundos do Orçamento Geral da União, dos Estados, do Distrito Federal e dos Municípios, pelas empresas públicas e sociedades de economia mista;

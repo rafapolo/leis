@@ -30,6 +30,8 @@ II - as sociedades civis de que trata o art. 1º, do Decreto-Lei nº 2.397, de 2
 
 III - (Revogado)
 
+IV - a Academia Brasileira de Letras, a Associação Brasileira de Imprensa e o Instituto Histórico e Geográfico Brasileiro.
+
 Art. 7º (Revogado)
 
 Art. 8º (VETADO).
