@@ -2494,6 +2494,8 @@ Art. 145 – Ficam transferidos para a Defensoria Pública os contratos, convên
 
 Art. 145-A – Considera-se também publicação oficial aquela realizada pela Defensoria Pública em sítio institucional próprio na internet, na forma regulamentada por resolução do Defensor Público-Geral.
 
+Art. 146 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 146 – Os honorários de sucumbência devidos aos Defensores Públicos, quando no exercício de suas atribuições institucionais, serão partilhados igualitariamente entre os membros da Defensoria Pública em atividade.
