@@ -72,18 +72,6 @@ IV - se, até 20 de novembro ou até 30 (trinta) dias após o término do prazo 
 
 .............................................................................................."(NR)
 
-Art. 2º O disposto no [inciso I do § 2º do art. 198 da Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#cfart198§2i) será cumprido progressivamente, garantidos, no mínimo:
-
-I - 13,2% (treze inteiros e dois décimos por cento) da receita corrente líquida no primeiro exercício financeiro subsequente ao da promulgação desta Emenda Constitucional;
-
-II - 13,7% (treze inteiros e sete décimos por cento) da receita corrente líquida no segundo exercício financeiro subsequente ao da promulgação desta Emenda Constitucional;
-
-III - 14,1% (quatorze inteiros e um décimo por cento) da receita corrente líquida no terceiro exercício financeiro subsequente ao da promulgação desta Emenda Constitucional;
-
-IV - 14,5% (quatorze inteiros e cinco décimos por cento) da receita corrente líquida no quarto exercício financeiro subsequente ao da promulgação desta Emenda Constitucional;
-
-V - 15% (quinze por cento) da receita corrente líquida no quinto exercício financeiro subsequente ao da promulgação desta Emenda Constitucional.
-
 Art. 3º As despesas com ações e serviços públicos de saúde custeados com a parcela da União oriunda da participação no resultado ou da compensação financeira pela exploração de petróleo e gás natural, de que trata o § 1º do art. 20 da Constituição Federal, serão computadas para fins de cumprimento do disposto no [inciso I do § 2º do art. 198 da Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#cfart198§2i).
 
 Art. 4º Esta Emenda Constitucional entra em vigor na data de sua publicação e produzirá efeitos a partir da execução orçamentária do exercício de 2014.
