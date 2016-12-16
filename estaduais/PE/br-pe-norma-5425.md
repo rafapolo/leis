@@ -332,6 +332,8 @@ II - para os valores descontados da folha de pagamento dos servidores incidentes
 
 III - [redação anterior não preservada na fonte]
 
+§ 8º Excepcionalmente para o exercício de 2016 fica o Poder Executivo autorizado a contribuir com o equivalente a até três vezes os valores das contribuições mensais previstas no inciso III deste artigo. ](https://legis.alepe.pe.gov.br/?lc3372016)
+
 § 10 [redação anterior não preservada na fonte]
 
 § 12 [redação anterior não preservada na fonte]
