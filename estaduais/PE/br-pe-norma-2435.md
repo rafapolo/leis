@@ -94,6 +94,8 @@ Art. 14. Compete ao Secretário de Defesa Social, ouvido o Corregedor Geral, det
 
 ........................................................................................................................"
 
+Art. 2º (REVOGADO)
+
 Art. 3º A [Lei nº 12.483, de 9 de dezembro de 2003](https://legis.alepe.pe.gov.br/?lo124832003), e alterações, passa a vigorar com as seguintes modificações:
 
 "Art. 1º Aos servidores e militares do Estado em exercício no Grupo Tático de Assuntos Correicionais, nas Comissões de Disciplina e na chefia dos departamentos da Corregedoria Geral da Secretaria de Defesa Social, será concedida Gratificação de Atividade Correicional (GAC), observados os termos estabelecidos na [Lei nº 11.929, de 2 de janeiro de 2001](https://legis.alepe.pe.gov.br/?lo119292001), e alterações.
