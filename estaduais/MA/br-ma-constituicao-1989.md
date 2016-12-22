@@ -2274,7 +2274,7 @@ Art. 155. O Poder Executivo Municipal é exercido pelo Pre- feito, auxiliado pel
 
 Art. 156. O Prefeito e o Vice-Prefeito, eleitos para um manda- to de quatro anos, serão empossados em sessão solene da Câmara Municipal, no dia 1° de janeiro do ano subsequente ao da eleição.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° No prazo de trinta dias após a proclamação do resultado da eleição municipal pelo Juiz Eleitoral da respectiva Zona, o Prefei- to Municipal deverá entregar ao sucessor, com dados atualizados até o dia anterior à sua entrega e sob pena de responsabilidade, relatório da situação administrativa municipal, que conterá obri- gatoriamente:
 
 I - relação das dívidas do Município por credor, com as datas dos respectivos vencimentos;
 
@@ -2286,25 +2286,87 @@ IV - relação dos contratos para execução de obras já em andamento ou apenas
 
 V - transferências a serem recebidas da União e do Estado, referentes a convênios;
 
-VI - [redação anterior não preservada na fonte]
+VI - relação dos servidores municipais efetivos, comissiona- dos e contratados, com a respectiva lotação e remuneração, dis- criminando-os em face do seu regime jurídico e quadro de pessoal regularmente aprovado por lei, agrupados em:
+
+a) servidores estáveis, assim considerados por força do art. 19 do Ato das Disposições Constitucionais Transitórias da Consti- tuição Federal, se houver;
+
+b) servidores pertencentes ao quadro suplementar, por força do não enquadramento no art. 19 do Ato das Disposições Consti- tucionais Transitórias da Constituição Federal, se houver;
+
+c) servidores admitidos através de concurso público, indican- do seus vencimentos e data de admissão, bem como o protocolo de sua remessa ao Tribunal de Contas;
+
+d) pessoal admitido mediante contratos temporários por prazo determinado, informando a data de início e vigência dos contratos; e
+
+e) eventuais contratados como autorizados ou prestado- res de serviço, e similares.
+
+VII - Lei do Plano Plurianual - PPA, com as alterações, se houver;
 
 VIII - Lei de Diretrizes Orçamentárias - LDO, para o exercício seguinte, contendo, se for o caso, os Anexos de Metas Fiscais e de
 
 124 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+Riscos Fiscais, previstos nos arts. 4° e 5° da Lei Complementar Federal n° 101, de 2000;
+
+IX - Lei Orçamentária Anual - LOA, ou projeto de lei relati- vo ao assunto, para o exercício seguinte;
+
+X - demonstrativo dos saldos disponíveis, da seguinte forma:
+
+a) termo de conferência de saldos em caixa, onde se firmará valor em moeda corrente encontrado nos cofres municipais na data da prestação das informações e, ainda, os cheques em poder da Tesouraria;
+
+b) termo de conferência de saldos em bancos, onde serão anotados os saldos de todas as contas mantidas pelo Poder Exe- cutivo, acompanhado de extratos que indiquem expressamente o valor existente na data da prestação das informações;
+
+c) conciliação bancária, contendo data, número do cheque, banco e valor; e
+
+d) relação de valores pertencentes a terceiros e regular- mente confiados à guarda da Tesouraria;
+
+XI - demonstrativos da Dívida Fundada Interna, bem como de operações de créditos por antecipação de receitas;
+
 XII - relações dos documentos financeiros, decorrentes de contratos de execução de obras, consórcios, parcelamentos,
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 125
 
+convênios e outros que não serão concluídos até o término do mandato atual, contendo as seguintes informações:
+
 a) identificação das partes;
+
+b) data de início e término do ato;
 
 c) valor pago e saldo a pagar;
 
+d) posição da meta alcançada; e
+
+e) posição quanto à prestação de contas junto aos órgãos fiscalizadores;
+
+XIII - termos de ajuste de conduta e de gestão firmados;
+
+XIV - relação atualizada dos bens móveis e imóveis que com- põem o patrimônio do Poder Executivo;
+
+XV - relação dos bens de consumo existentes em almo- xarifado;
+
+XVI - cópia dos relatórios da Lei de Responsabilidade Fiscal referentes ao exercício findo, devendo apresentar o Relatório Re- sumido da Execução Orçamentária (RREO) do 4° bimestre e o Rela- tório de Gestão Fiscal (RGF) do 2° quadrimestre/1° semestre, bem como cópia das atas das audiências públicas realizadas;
+
 126 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+XVII - relação dos precatórios judiciários inscritos e penden- tes de inscrição;
+
+XVIII - relação dos sistemas eletrônicos (softwares) utilizados pela administração pública;
+
+XIX - demonstrativo das obras em andamento, com resu- mo dos saldos a pagar e percentual que indique o seu estágio de execução;
+
+XX - relatório circunstanciado da situação atuarial e patrimo- nial do órgão previdenciário.
+
+§ 2° Ao prefeito eleito é garantido, a qualquer tempo após a proclamação do resultado das eleições, o direito de instituir uma Comissão de Transição, com até oito membros, sendo um coordenador, com o objetivo de inteirar-se do funcionamento do Município e preparar os atos de iniciativa da nova gestão.
+
+§ 3° O exercício das funções pela Comissão de Transição de que trata o §2° será honorífico, sem direito a qualquer tipo de remuneração, exceto ao indicado que for servidor ou empregado público, efetivo, estável ou ocupante de cargo em comissão ou função de confiança, ao qual se garantirá a remuneração do cargo ou emprego que ocupa, com ou sem afastamento de suas funções, a seu critério, sendo-lhe garantidos todos os direitos estatutários ou legais, vedada a sua exoneração ou demissão após a indicação, exceto decorrente de regular processo disciplinar.
 
 § 4° O prefeito eleito e o coordenador da Comissão de Tran- sição de que trata o §2° terão poderes de solicitar informações junto aos órgãos e entidades da administração pública municipal,
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 127
+
+que deverão ser atendidas em até dez dias, sob pena de respon- sabilidade, e perante órgãos públicos estaduais e federais, inclu- sive no âmbito dos Tribunais de Contas, relativas ao respectivo Município.
+
+§ 5° No prazo de cinco dias após ser notificado da consti- tuição de Comissão de Transição pelo prefeito eleito, o prefeito em fim de mandato poderá indicar representantes de sua equipe de governo para receber e responder a todas as solicitações de informações de que trata o §4°, e apresentar toda a estrutura municipal.
+
+§ 6° Leis municipais poderão dispor sobre a transição repu- blicana de governo, desde que não exclua a aplicação de qualquer disposição contida no presente artigo.
 
 Art. 157. Substituirá o Prefeito no caso de impedimento e suceder-lhe-á no de vaga, o Vice-Prefeito, observado, no que couber, o disposto nos arts. 60 e 61 desta Constituição.
 
