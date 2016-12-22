@@ -120,6 +120,10 @@ Art. 13. Da sentença que fixar o preço da indenização caberá apelação com
 
 § 2º No julgamento dos recursos decorrentes da ação desapropriatória não haverá revisor.
 
+Art. 14. (Revogado)
+
+Art. 15. (Revogado)
+
 Art. 16. A pedido do expropriado, após o trânsito em julgado da sentença, será levantada a indenização ou o depósito judicial, deduzidos o valor de tributos e multas incidentes sobre o imóvel, exigíveis até a data da imissão na posse pelo expropriante.
 
 Art. 17. Efetuado ou não o levantamento, ainda que parcial, da indenização ou do depósito judicial, será expedido em favor do expropriante, no prazo de quarenta e oito horas, mandado translativo do domínio para o Cartório de Registro de Imóveis competente, sob a forma e para os efeitos da Lei de Registros Públicos.

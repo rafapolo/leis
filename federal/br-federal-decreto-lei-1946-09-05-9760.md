@@ -766,7 +766,7 @@ Art. 116. Efetuada a transação e transcrito o título no Registro de imóveis,
 
 § 1º A transferência das obrigações será feita mediante averbação, no órgão local do S.P.U., do título de aquisição devidamente transcrito no Registro de Imóveis, ou, em caso de transmissão parcial do terreno mediante têrmo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O adquirente estará sujeito à multa de 0,50% (cinquenta centésimos por cento), por mês ou fração, sobre o valor do terreno, caso não requeira a transferência no prazo estabelecido no caput deste artigo.
 
 Art. 117. (Revogado)
 
