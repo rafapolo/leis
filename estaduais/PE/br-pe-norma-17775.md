@@ -30,7 +30,7 @@ Art. 4º Após a entrada em vigor desta Lei Complementar, o pagamento da indeniz
 
 I - ao Agente de Segurança Penitenciária, no caso de acidente; ou
 
-II - [redação anterior não preservada na fonte]
+II - aos seus dependentes previdenciários habilitados na data do óbito, no caso de morte, independentemente de alvará.
 
 § 1° Compete ao Secretário de Administração a homologação e autorização do pagamento da indenização de que trata o _caput_.
 
@@ -40,7 +40,11 @@ II - [redação anterior não preservada na fonte]
 
 Art. 5º O pagamento da indenização aos dependentes previdenciários do Agente de Segurança Penitenciária deve ser realizado em cotas partes iguais.
 
+Parágrafo único. Aos novos dependentes previdenciários, habilitados após o óbito do segurado, não será devido o pagamento de indenização por morte do Agente de Segurança Penitenciária, prevista no art. 2º desta Lei.
+
 Art. 6º Os servidores que integram o cargo público efetivo de Agente de Segurança Penitenciária, pertencente ao Grupo Ocupacional Segurança Penitenciária do Estado de Pernambuco de que trata a [Lei Complementar nº 150, 15 de dezembro de 2009](https://legis.alepe.pe.gov.br/?lc1502009), serão aposentados:
+
+I - (REVOGADO)
 
 II - voluntariamente, com proventos integrais, independentemente da idade:
 
