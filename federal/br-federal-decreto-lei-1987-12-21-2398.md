@@ -20,7 +20,7 @@ II - (Revogado)
 
 Art. 2º O Ministro da Fazenda, mediante portaria estabelecerá os prazos para o recolhimento de foros e taxas de ocupação relativos a terrenos da União, podendo autorizar o parcelamento em até oito cotas mensais.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º A transferência onerosa, entre vivos, do domínio útil e da inscrição de ocupação de terreno da União ou de cessão de direito a eles relativos dependerá do prévio recolhimento do laudêmio pelo vendedor, em quantia correspondente a 5% (cinco por cento) do valor atualizado do domínio pleno do terreno, excluídas as benfeitorias.
 
 § 1° As transferências parciais de aforamento ficarão sujeitas a novo foro para a parte desmembrada.
 
@@ -40,7 +40,7 @@ II - sem a observância das normas estabelecidas em regulamento.
 
 § 4º [redação anterior não preservada na fonte]
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A não observância do prazo estipulado no § 4º deste artigo sujeitará o adquirente à multa de 0,50% (cinquenta centésimos por cento), por mês ou fração, sobre o valor do terreno, excluídas as benfeitorias.
 
 § 6º É vedado o loteamento ou o desmembramento de áreas objeto de ocupação sem preferência ao aforamento, nos termos dos arts. 105 e 215 do Decreto-Lei nº 9.760, de 1946, exceto quando:
 
@@ -125,6 +125,16 @@ Art. 6º\-A. São dispensados de lançamento e cobrança as taxas de ocupação,
 Art. 6º\-B. A União repassará 20% (vinte por cento) dos recursos arrecadados por meio da cobrança de taxa de ocupação, foro e laudêmio aos Municípios e ao Distrito Federal onde estão localizados os imóveis que deram origem à cobrança.
 
 Parágrafo único. Os repasses de que trata o caput deste artigo serão realizados até o quinto dia útil do mês de abril do ano subsequente ao do recebimento dos recursos.
+
+Art. 6º-C. Os créditos relativos a receitas patrimoniais, passíveis de restituição ou reembolso, serão restituídos, reembolsados ou compensados com base nos critérios definidos em legislação específica referente aos tributos administrados pela Secretaria da Receita Federal do Brasil.
+
+Art. 6º-D. Quando liquidados no mesmo exercício, poderá ser concedido desconto de 10% (dez por cento) para pagamento à vista das taxas de ocupação e foro, na fase administrativa de cobrança, mediante os critérios e as condições a serem fixados em ato do Secretário de Patrimônio da União do Ministério do Planejamento, Desenvolvimento e Gestão.
+
+Art. 6º-E. Fica o Poder Executivo federal autorizado, por intermédio da Secretaria do Patrimônio da União (SPU), a contratar instituições financeiras oficiais ou a Empresa Gestora de Ativos (Emgea), empresa pública federal, independentemente de processo licitatório, para a realização de atos administrativos relacionados à prestação de serviços de cobrança administrativa e à arrecadação de receitas patrimoniais sob gestão da referida Secretaria, incluída a prestação de apoio operacional aos referidos processos, de forma a viabilizar a satisfação consensual dos valores devidos àquela Secretaria.
+
+§ 1º Ato da Secretaria do Patrimônio da União (SPU) regulamentará o disposto neste artigo, inclusive quanto às condições do contrato, à forma de atuação das instituições financeiras ou da EMGEA, aos mecanismos e aos parâmetros de remuneração.
+
+§ 2º Por ocasião da celebração do contrato com a instituição financeira oficial ou com a EMGEA, a Secretaria do Patrimônio da União (SPU) determinará os créditos que poderão ser enquadrados no disposto no caput deste artigo, inclusive estabelecer as alçadas de valor, observado o limite fixado para a dispensa de ajuizamento de execuções fiscais de débitos da Fazenda Nacional.
 
 Art. 7º O Poder Executivo expedirá o regulamento deste Decreto-Lei, que disporá sobre os procedimentos administrativos de medição, demarcação, identificação e avaliação de imóveis de propriedade da União, e promoverá a consolidação, mediante decreto, da legislação relativa a patrimônio imobiliário da União.
 
