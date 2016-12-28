@@ -28,6 +28,8 @@ Art. 4º Os efeitos financeiros decorrentes das condições previstas nos arts. 
 
 Parágrafo único. A União terá até 31 de janeiro de 2016 para promover os aditivos contratuais, independentemente de regulamentação, após o que o devedor poderá recolher, a título de pagamento à União, o montante devido, com a aplicação da Lei, ficando a União obrigada a ressarcir ao devedor os valores eventualmente pagos a maior.
 
+Art. 5º\-A.
+
 Art. 7º É a União autorizada a formalizar aditivo aos contratos de refinanciamento de dívidas dos Municípios das capitais efetuados no âmbito da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, para incluir a regra de que trata o inciso VI do § 1º do art. 8º da Medida Provisória nº 2.185-35, de 24 de agosto de 2001.
 
 Art. 8º O § 5º do art. 3º da Lei nº 9.496, de 11 de setembro de 1997, passa a vigorar com a seguinte redação:
