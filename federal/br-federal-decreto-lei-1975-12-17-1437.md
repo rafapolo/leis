@@ -26,9 +26,13 @@ a) o funcionamento dos Conselhos de Contribuintes e da Câmara Superior de Recur
 
 b) projetos e atividades de interesse ou a cargo da Secretaria da Receita Federal, inclusive quando desenvolvidos por pessoa jurídica de direito público interno, organismo internacional ou administração fiscal estrangeira.
 
+c) o Bônus de Eficiência e Produtividade na Atividade Tributária e Aduaneira, destinado à carreira Tributária e Aduaneira da Receita Federal do Brasil.
+
 Art. 6º\-A. A gratificação de presença a que se refere a alínea “a” do parágrafo único do art. 6º desta Lei também será devida aos conselheiros representantes dos contribuintes do Conselho Administrativo de Recursos Fiscais (Carf) nas seguintes hipóteses:
 
 I – impedimento, em razão de caso fortuito ou de força maior, de comparecer à reunião de julgamento, devidamente comprovado e homologado pelo Carf;
+
+II – cancelamento ou suspensão de sessão de julgamento por iniciativa do Carf.
 
 Art. 7º (Revogado)
 
