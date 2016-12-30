@@ -8,6 +8,20 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
+Art. 1º (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
 Art. 2º Fica revogado o § 2º do art. 19 da [Lei Complementar nº 85, de 31 de março de 2006](https://legis.alepe.pe.gov.br/?lc852006), e alterações.
 
 Art. 3º O _caput_ do art. 4º, da [Lei Complementar nº 85, de 31 de março de 2006](https://legis.alepe.pe.gov.br/?lc852006), alterado pelo art. 7º da [Lei Complementar nº 99, de 5 de novembro de 2007](https://legis.alepe.pe.gov.br/?lc992007), passa a vigorar com a seguinte redação:
