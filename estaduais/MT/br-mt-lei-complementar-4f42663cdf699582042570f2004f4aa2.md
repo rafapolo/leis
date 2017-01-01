@@ -394,7 +394,7 @@ V - nome dos agentes responsáveis pela apreciação dos pedidos.
 
 **Art. 26** É obrigatória a inscrição no Cadastro de Consumidores de Matéria-Prima de Origem Florestal – CC – SEMA, junto à SEMA, das pessoas físicas e jurídicas que extraiam, coletem, beneficiem, transformem, industrializem, comercializem, armazenem e consumam produtos, subprodutos ou matéria-prima originária de qualquer formação florestal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A inscrição do CC-SEMA é condição obrigatória para o exercício de suas atividades no Estado de Mato Grosso. **__**
 
 **Redação anterior**, renumerado de paragráfo único para § 1º pela LC [312/08](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/24f9d114b6fccc22042574270053db39?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20312%2C%20DE).
 
@@ -403,6 +403,8 @@ V - nome dos agentes responsáveis pela apreciação dos pedidos.
 **Redação original.**
 
 **Parágrafo único.** A inscrição do CC-SEMA, e sua renovação anual, é condição obrigatória para o exercício de suas atividades no Estado de Mato Grosso, não os desobrigando do cumprimento da legislação ambiental e demais exigências legais.
+
+§ 2º A renovação do CC-SEMA dar-se-á nos termos do regulamento. **__**
 
 § 3º Entende-se por vegetação primária aquela de máxima expressão local com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos ou ausentes a ponto de não afetar significativamente suas características originais de estrutura e espécie. **__**
 
