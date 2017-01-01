@@ -2718,6 +2718,8 @@ Art. 261 A assistência a saúde do servidor e de sua família, compreende assis
 
 **Art. 263** Para atender a necessidade temporária de excepcional interesse público, poderão ser efetuadas contratações de pessoal por tempo determinado.
 
+**Art. 264** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 264** Consideram-se como de necessidade temporária de excepcional interesse público as contratações que visem a:
@@ -2752,6 +2754,8 @@ VI - Atender a outras situações de urgência que vierem a ser definidas em lei
 
 § 2º O recrutamento, será feito mediante processos seletivos simplificado, sujeito a ampla divulgação em jornal de grande circulação e observará os critérios definidos em regulamento, exceto na hipótese prevista nos incisos III e IV deste artigo, quando se tratar de situação emergencial.
 
+**Art. 265** _(revogado)_ **__**
+
 **Redação anterior** dada pela LC [12/92](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/4765933319b77d1d032567be006c7c22?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%2012%2F92).
 
 **Art. 265**. É vedado o desvio de função de pessoa contratada, na forma deste Título, sob pena de nulidade do contrato e responsabilidade administrativa e civil da autoridade contratante.
@@ -2759,6 +2763,8 @@ VI - Atender a outras situações de urgência que vierem a ser definidas em lei
 **Redação original.**
 
 Artigo 265 É vedado o desvio de função de pessoa contratada, na forma deste titulo, bem como sua recontratação, sob pena de nulidade do contrato e responsabilidade administrativa e civil da autoridade contratante.
+
+**Art. 266**_(revogado)_ **__**
 
 **Redação original.**
 
