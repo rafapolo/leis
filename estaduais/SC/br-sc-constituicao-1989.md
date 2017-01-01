@@ -1021,7 +1021,7 @@ Art. 51. Em caso de relevância e urgência, o Governador do Estado poderá adot
 
 Art. 52. Não será admitido aumento da despesa prevista:
 
-I – nos projetos de iniciativa exclusiva do Governador do Estado, ressalvado o disposto no art. 122, §§ 3º e 4º;
+I – nos projetos de iniciativa exclusiva do Governador do Estado, ressalvado o disposto no art. 120, §§ 9º e 10 e art. 122, §§ 3º e 4º;.
 
 II – nos projetos sobre organização dos serviços administrativos da Assembleia Legislativa, do Poder Judiciário e do Ministério Público.
 
