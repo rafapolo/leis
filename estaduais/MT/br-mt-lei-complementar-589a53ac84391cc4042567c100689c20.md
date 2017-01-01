@@ -534,6 +534,8 @@ Parágrafo único. Os pedidos de licenciamento serão objeto de publicação res
 
 Parágrafo único. Os pedidos de licenciamento serão objeto de publicação resumida no Diário Oficial do Estado e na imprensa local ou regional.
 
+**Art. 19** _(revogado)_ **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 **Art. 19** A SEMA, no exercício de sua competência, expedirá as seguintes licenças, de caráter obrigatório:
@@ -677,6 +679,8 @@ III - superveniência de graves riscos ambientais e à saúde.
 **Redação original**, § 11 acrescentado pela LC [523/13](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/621aa8b3ec62fe7a84257c5f006404aa?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20523%2C%20DE%2030%20DE).
 
 § 11 O Plano de Manejo Florestal Sustentável-PMFS e a sua Autorização de Exploração Florestal-AUTEX serão autorizados mediante aprovação do Cadastro Ambiental Rural, com a expedição da Licença Florestal prevista no inciso VI do c_aput_.
+
+**Art. 20** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -980,6 +984,8 @@ Art. 51 Cabe ao Poder Público e à coletividade o combate a incêndios floresta
 
 **Art. 52** A explosão ods remanescentes de florestas nativas do Estado de Mato Grosso se dará preferencialmente, através de técnicas de manejo que garantam sua sutentabilidade.
 
+**Art. 53** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 53** O desmatamento no Estado de Mato Grosso fica condicionado à obtenção da Licença Ambiental Única - LAU, expedida pela SEMA.
@@ -1223,6 +1229,8 @@ V - as fitofisionomias de floresta e de cerrado em área de contato, quando ocor
 Art. 63 O desmatamento ou alteração indevida da cobertura vegetal situada na área de reserva legal das propriedades constitui infração considerada gravíssima, ficando o proprietário do imóvel obrigado a recompor a vegetação alterada, de acordo com exigências do órgão ambiental, além de sujeitá-lo a outras sanções cabíveis.
 
 Parágrafo único. Tratando-se de posse à renúncia a que se refere o _caput_ deste artigo, assegura ao titular o direito à isenção no pagamento da parte da área objeto da renúncia permanente, quando de sua regularização fundiária, junto ao órgão competente. **__**
+
+**Art. 64** _(revogado)_ **__**
 
 **Redação anterior** dada pela LC [232/05.](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
