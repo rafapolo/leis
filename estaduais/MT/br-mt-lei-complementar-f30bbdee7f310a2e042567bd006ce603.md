@@ -1514,6 +1514,8 @@ XIII - transgressão dos incisos IX a XVI, XIX e XXII a XXVII, todos do art. 144
 
 XIII - transgressão do artigo 144, incisos X a XVII.
 
+**Art. 160** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 160**. Verificada em processo disciplinar acumulação proibida, e provada a boa fé, o servidor optará por um dos cargos.
@@ -1594,13 +1596,19 @@ II - em 2 (dois) anos, quanto à representação e suspensão;
 
 § 2º Os prazos de prescrição previstos na lei penal aplicam-se às infrações disciplinares capituladas também como crime.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original.**
 
 § 3º A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição, até a decisão final proferida por autoridade competente.
 
+§ 4º _(revogado)_ **__**
+
 **Redação original.**
 
 § 4º Interrompido o curso da prescrição, este recomeçará a correr pelo prazo restante, à partir do dia em que cessar a interrupção.
+
+§ 5º _(revogado)_ **__**
 
 **Redação original.**
 
