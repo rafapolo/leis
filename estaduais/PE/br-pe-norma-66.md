@@ -10,6 +10,8 @@ Art. 1º Os valores nominais de vencimento base atribuídos aos cargos públicos
 
 Art. 2º Os valores nominais da Gratificação por Regime de Dedicação Exclusiva serão os constantes do Anexo “V” da presente Lei Complementar, a partir das datas nele indicadas.
 
+Art. 3° (REVOGADO)
+
 Art. 4º A Gratificação por Regime de Dedicação Exclusiva integra a remuneração utilizada como base de cálculo para a contribuição de que trata o § 3º do art. 40 da Constituição Federal.
 
 § 1º Os servidores que se aposentem com fundamento nos arts. 2º e 6º da Emenda Constitucional nº 41, e no art. 3º da Emenda Constitucional nº 47, ambas à Constituição Federal, poderão vir a incorporar a Gratificação por Regime de Dedicação Exclusiva, de que trata o art. 2º, de maneira proporcional ao tempo de incidência da contribuição previdenciária sobre a referida gratificação.
