@@ -20,6 +20,8 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º A presente Lei Complementar institui a Defensoria Pública do Estado de Pernambuco, por transformação da Assistência Judiciária do Estado, fixa as suas competências, atribuições e disciplina a carreira dos Defensores Públicos.
 
+Art. 2° (REVOGADO)
+
 Art. 3º São princípios institucionais da Defensoria Pública do Estado a unidade, a indivisibilidade e a autonomia administrativa.
 
 Art. 4º A Defensoria Pública do Estado tem por finalidade a execução das seguintes competências, atividades e funções:
@@ -81,6 +83,8 @@ b) Diretoria de Planejamento e Apoio Técnico.
 **Seção I**
 
 **Da Defensoria Pública Geral do Estado**
+
+Art. 7° (REVOGADO)
 
 Art. 8º Compete ao Defensor Público-Geral do Estado da Defensoria Pública:
 
@@ -220,6 +224,8 @@ Parágrafo único. O regulamento disporá sobre a estruturação interna e sobre
 
 Art. 15. As Subdefensorias Públicas Gerais do Estado constituem-se em órgãos executivos estruturados e organizados segundo critérios de especialização técnica ou de regionalização, incumbindo aos mesmos as atividades de coordenação operacional e de prestação dos serviços de advocacia e assessoramento jurídico as pessoas que demandem a necessária representação gratuita, judicial e extrajudicial.
 
+Parágrafo único. (REVOGADO)
+
 Art. 16. No âmbito da competência genérica, cada Subdefensoria da Defensoria Pública deverá atender e desempenhar as seguintes funções:
 
 I _\-_ coordenar e uniformizar as atividades desenvolvidas pelos Defensores Públicos do Estado que atuam na sua respectiva área de competência ou atuação;
@@ -257,6 +263,8 @@ VI _\-_ prestar, quando determinado, apoio as atividades de representação judi
 VII _\-_ realizar todos os atos e procedimentos próprios inerentes a defesa penal das pessoas de baixa renda, nas fases do inquérito policial, do processo criminal e do cumprimento da pena, assegurando aos acusados e aos apenados em geral o direito a ampla defesa e a garantia dos direitos individuais.
 
 Art. 18. Os Núcleos da Defensoria Pública serão dirigidos por um Defensor Público Chefe, designado pelo Defensor Público-Geral da Defensoria Pública, subordinado diretamente a respectiva Subdefensoria, e escolhido entre os integrantes da carreira, para o exercício de função gratificada.
+
+Art. 19. (REVOGADO)
 
 **Seção III**
 
@@ -332,6 +340,20 @@ d) [redação anterior não preservada na fonte]
 
 **Do Ingresso**
 
+Art. 26. (REVOGADO)
+
+§ 1° (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+§ 2° (REVOGADO)
+
 Art. 27. O edital aprovado pelo Defensor Público-Geral da Defensoria Pública do Estado fixará às condições gerais do Concurso Público de Defensor Público do Estado, especificando as matérias, programas, critérios de avaliação dos títulos e notas mínimas para aprovação.
 
 Parágrafo único. Na avaliação dos títulos, cuja nota não poderá ser superior a 20% (vinte por cento) do máximo atribuível as provas, somente serão admitidos:
@@ -362,6 +384,22 @@ Art. 29 Os cargos iniciais da carreira de Defensor Público do Estado serão pro
 
 § 2º O nomeado que não atender a convocação a que se refere este artigo, perderá o direito a escolha de vaga.
 
+Art. 30. (REVOGADO)
+
+§ 1° (REVOGADO)
+
+§ 2° (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
 Art. 31. Os Defensores Públicos do Estado, uma vez empossados, deverão entrar em exercício no prazo de 30 (trinta) dias, sob pena de perda do cargo.
 
 § 1º O prazo de que trata este artigo poderá ser prorrogado por igual período, a critério do Defensor Público-Geral da Defensoria Pública do Estado.
@@ -375,6 +413,8 @@ Art. 32. Os dois primeiros anos de exercício do Defensor Público do Estado, se
 § 1º Verificado o não cumprimento dos requisitos de que trata este artigo, o Procurador-Geral da Defensoria Pública do Estado remeterá ao Conselho Superior da Defensoria Pública do Estado, até 90 (noventa) dias antes do término do estágio, relatório circunstanciado sobre a conduta profissional do Defensor Público do Estado, concluindo, fundamentadamente, sobre sua confirmação, ou não, no cargo.
 
 § 2º O Conselho Superior da Defensoria Pública do Estado abrirá o prazo de 10 (dez) dias para a defesa do interessado e decidirá pelo voto da maioria absoluta dos seus membros.
+
+§ 3° (REVOGADO)
 
 Art. 33. Os Defensores Públicos integrantes do quadro da Defensoria Pública Geral do Estado obrigam-se pela prestação, no local do trabalho, de 30 (trinta) horas semanais, sem prejuízo dos serviços forenses.
 
@@ -464,7 +504,13 @@ III _\-_ salário-família;
 
 IV _\-_ gratificação de magistério por hora/aula proferida em cursos ou seminários destinados ao aperfeiçoamento dos membros da instituição.
 
+V - gratificação por acumulação; e,
+
+VI - auxílio alimentação.
+
 § 1º [redação anterior não preservada na fonte]
+
+§ 2º O auxílio alimentação será regulamentado por Resolução do Conselho Superior da Defensoria Pública.
 
 **Seção II**
 
@@ -847,46 +893,6 @@ R$ 5.000,00
 **ANEXO II**
 
 **VENCIMENTOS E QUANTIDADE DE CARGO PÚBLICO DE DEFENSOR PÚBLICO DO ESTADO**
-
-Categoria
-
-Quantidade de Cargos vagos e ocupados
-
-DPE-IN
-
-130
-
-DPE-I
-
-21
-
-DPE-F
-
-29
-
-DPE-E
-
-197
-
-Categoria
-
-Valor Unit
-
-DPE-IN
-
-R$ 22.548,59
-
-DPE-I
-
-R$ 24.945,32
-
-DPE-F
-
-R$ 27.596,79
-
-DPE-E
-
-R$ 30.530,10
 
 **ANEXO II**
 
