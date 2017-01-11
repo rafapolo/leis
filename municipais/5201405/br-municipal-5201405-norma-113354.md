@@ -1,16 +1,10 @@
 LEI MUNICIPAL N.º 2.555, DE 23 DE DEZEMBRO DE 2005.
 
-Dispõe sobre a Estrutura Organizacional da Prefeitura Municipal de Aparecida de Goiânia/GO., e dá outras providências
-
-FAÇO SABER QUE A CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU E EU, PREFEITO MUNICIPAL, SANCIONO A SEGUINTE LEI:
-
-CAPÍTULO I
+. (Revogado)
 
 Da Estruturação de Secretarias
 
 Das Atribuições e Estrutura dos Órgãos Municipais
-
-.
 
 DA REMUNERAÇÃO
 

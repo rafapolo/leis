@@ -624,8 +624,6 @@ V - adicional por tempo de serviço;
 
 VI – gratificação pelo exercício de atividades insalubres, perigosas e/ou penosas
 
-VI – gratificação pelo exercício de atividades insalubres ou perigosas.
-
 VII - adicional pela prestação de serviço extraordinário;
 
 VIII - adicional noturno;
@@ -634,9 +632,7 @@ IX - abono de férias;
 
 X – gratificação por produtividade;
 
-X – gratificação por produtividade;
-
-X - gratificação de produtividade fiscal;
+.
 
 XI - gratificação de incentivo à produção.
 
@@ -659,8 +655,6 @@ I - previstas nos incisos I, II e VII do caput deste artigo;
 II - previstas nos incisos X, XI e XII do caput deste artigo;
 
 III - previstas nos incisos III e XIII do caput deste artigo.
-
-§ 4° - São inacumuláveis as gratificações previstas nos incisos I, II, e VII.
 
 §5º. As gratificações dos incisos I, II, III, V, VII, X e XI do caput deste artigo são passíveis de concessão exclusivamente para servidores efetivos.
 
@@ -842,13 +836,7 @@ Art. 97 - A gratificação por produtividade, em qualquer das carreiras regulame
 
 Parágrafo único – A percepção de gratificação pelo exercício de função ou cargo em comissão pelo servidor efetivo não prejudica o direito à gratificação por produtividade prevista neste artigo, desde que o mesmo esteja no desempenho de atividades ou atribuições compatíveis com o seu cargo efetivo e dentro do seu órgão de origem.
 
-Art. 97 - A gratificação por produtividade, em qualquer das carreiras regulamentadas por lei, somente será devida ao servidor ocupante de cargo de provimento efetivo, na forma e condições determinadas em regulamento próprio.
-
-Parágrafo único – A percepção de gratificação pelo exercício de função ou cargo em comissão pelo servidor efetivo não prejudica o direito à gratificação por produtividade prevista neste artigo, desde que o mesmo esteja no desempenho de atividades ou atribuições compatíveis com o seu cargo efetivo e dentro do seu órgão de origem.
-
-Art. 97 - A gratificação de produtividade fiscal somente é devida ao servidor ocupante de cargo integrante do Grupo Ocupacional Fiscalização, com atribuição inerente ou vinculada à fiscalização urbana municipal, na forma da lei e condições determinadas em regulamento.
-
-Parágrafo único. Os critérios de concessão da gratificação de que trata este artigo deverão privilegiar o fiel cumprimento dos programas de fiscalização, a eficácia da ação fiscalizadora e seu retorno financeiro efetivo para o Município.
+.
 
 SUBSEÇÃO X
 

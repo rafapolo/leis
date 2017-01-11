@@ -40,7 +40,7 @@ I – cargo ou função de chefia ou assessoramento, quando o titular do cargo e
 
 II – Cargo de membro da JARI ou Defesa Prévia.
 
-III – cargo ou função de chefia ou assessoramento dentro ou fora da SMTA, no interesse da Administração.
+. (Revogado)
 
 Parágrafo Único – O Presidente da SMTA, tendo em vista a necessidade do serviço e a relevância da tarefa, no interesse da administração, poderá designar funcionário fiscal para sua execução, hipótese em que lhe será atribuindo o número de pontos previsto neste artigo.
 

@@ -70,9 +70,7 @@ c.1- Núcleo Trabalhista;
 
 IV – assessor jurídico;
 
-V - órgão de administração:
-
-a) Secretaria Geral.
+. (Revogado)
 
 § 1º. As Subprocuradorias Gerais serão dirigidas por Procuradores Chefes, escolhidos entre os Procuradores em atividade, que serão indicados pelo Procurador Geral do Município e nomeados em comissão pelo Prefeito Municipal.
 
@@ -444,8 +442,6 @@ XV - elaborar peças judiciais em ações;
 
 XVI - exercer outras atividades que lhe forem atribuídas pelo chefe imediato.
 
-TÍTULO VI
-
 DO ÓRGÃO DE ADMINISTRAÇÃO
 
 .
@@ -672,8 +668,6 @@ CAPÍTULO IX
 
 DA PROMOÇÃO
 
-Art. 35. Ultrapassado o estágio probatório os Procuradores do Município ficam submetidos ao regime próprio de acesso em cada carreira, observados os critérios estabelecidos no regulamento de promoções que será baixado mediante resolução do Conselho de Procuradores.
-
 .
 
 Art 36. promoção dos integrantes da carreira de Procurador do Município far-se-á alternadamente por antiguidade e merecimento, com a observância, no caso de merecimento, de critérios objetivos de aferição, considerando-se, inclusive, a freqüência e o aproveitamento em cursos reconhecidos de aperfeiçoamento.
@@ -693,10 +687,6 @@ Art 36. promoção dos integrantes da carreira de Procurador do Município far-s
 I – o desempenho, produtividade e presteza e a segurança no desempenho da função;
 
 II – a freqüência e o aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento, atribuindo-se respectiva gradação, observados, para efeito de participação nesses cursos, critérios de isonomia e razoabilidade, respeitando sempre o interesse público.
-
-Art. 37. As promoções serão processadas semestralmente, nos meses de janeiro e julho de cada ano.
-
-Parágrafo único. Para as promoções com vigência a partir de 1º de fevereiro e de 1º de agosto serão consideradas vagas ocorridas até 31 de dezembro e até 30 de junho imediatamente anteriores.
 
 .
 
@@ -758,20 +748,6 @@ Art. 49. Entende-se por Progressão Horizontal a passagem do servidor de um padr
 
 Parágrafo único. A progressão horizontal de que trata este artigo é aplicável aos Procuradores do Município e os padrões são os constantes no Anexo II desta Lei.
 
-Art. 50. Terá direito à progressão horizontal o servidor que satisfazer, simultaneamente, as seguintes condições:
-
-I – houver completado 02 (dois) anos de efetivo exercício no padrão, após o cumprimento do estágio probatório;
-
-II – tiver obtido resultado favorável na Avaliação de Desempenho ocorrida no último ano, no cargo e nível que ocupe.
-
-§ 1º. Os afastamentos e as licenças considerados como de efetivo exercício previstos no Estatuto dos Servidores Municipais serão computados para o período de que trata o inciso I.
-
-§ 2º. A contagem de tempo para um novo período será sempre iniciada no dia seguinte àquele em que o servidor houver completado o período anterior.
-
-§ 3º. Não fará jus à progressão horizontal o Procurador do Município que, no último ano, houver sofrido pena disciplinar.
-
-§ 4º. A Administração concederá a progressão horizontal a cada 02 (dois) anos, de forma coletiva, após formalização do resultado da avaliação de desempenho realizada pelo Conselho Superior, e observando a disponibilidade de recursos orçamentários e financeiros, bem assim os dispositivos legais e constitucionais em vigor.
-
 .
 
 TÍTULO VII
@@ -785,8 +761,6 @@ Art. 52. Terão fé pública, para todos os efeitos legais, os exemplares decorr
 Art. 53. Poderão ser estendidos aos inativos, mediante opção expressa, os benefícios e vantagens decorrentes da transformação dos cargos previstos nesta Lei Complementar, nos termos da Constituição Federal.
 
 Parágrafo único. Entende-se por extensão dos benefícios e vantagens decorrentes desta lei, a conversão de todos os valores percebidos pelos inativos a título de remuneração fixada nos termos do art. 22, § 2º desta Lei.
-
-Art. 54. Os vencimentos, proventos ou outra espécie remuneratória dos servidores ativos e inativos de que trata a presente Lei Complementar, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer natureza, não poderão exceder o subsídio mensal, em espécie do Prefeito Municipal.
 
 .
 
