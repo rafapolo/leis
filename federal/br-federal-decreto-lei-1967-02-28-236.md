@@ -270,7 +270,11 @@ Art. 16. O CONTEL baixará normas determinando a obrigatoriedade de transmissão
 
 § 1º A duração máxima obrigatória dos programas educacionais será de 5 (cinco) horas semanais.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os programas educacionais obrigatórios deverão ser transmitidos em horários compreendidos entre as sete e as vinte e uma horas.
+
+§ 3º O Ministério da Educação poderá celebrar convênios com entidades representativas do setor de radiodifusão, que visem ao cumprimento do disposto no caput, para a divulgação gratuita dos programas e ações educacionais do Ministério da Educação, bem como à definição da forma de distribuição dos programas relativos à educação básica, profissional, tecnológica e superior e a outras matérias de interesse da educação.
+
+§ 4º As inserções previstas no caput destinam-se exclusivamente à veiculação de mensagens do Ministério da Educação, com caráter de utilidade pública ou de divulgação de programas e ações educacionais.
 
 Art. 17. As infrações ao disposto nos artigos 4, 6, 7, 8, 9, 10, 11, 12, 13, 14 e 16 desta Lei, ressalvadas as cominações previstas em Leis Especiais, serão punidas com as seguintes penas, de acordo com o artigo 59 do Código Brasileiro de Telecomunicações: [(“Caput” do artigo retificado no DOU de 9/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-236-28-fevereiro-1967-376046-retificacao-28464-pe.html)
 

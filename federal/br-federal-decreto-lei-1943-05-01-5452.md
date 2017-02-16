@@ -1518,7 +1518,7 @@ Parágrafo único. Para os efeitos do cumprimento deste artigo deverão os preju
 
 Art. 317. O exercício remunerado do magistério, em estabelecimentos particulares de ensino, exigirá apenas habilitação legal e registro no Ministério da Educação.
 
-Art. 318 [redação anterior não preservada na fonte]
+Art. 318. O professor poderá lecionar em um mesmo estabelecimento por mais de um turno, desde que não ultrapasse a jornada de trabalho semanal estabelecida legalmente, assegurado e não computado o intervalo para refeição.
 
 Art. 319. Aos professores é vedado, aos domingos, a regência de aulas e o trabalho em exames.
 
