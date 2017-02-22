@@ -624,6 +624,8 @@ V - adicional por tempo de serviço;
 
 VI – gratificação pelo exercício de atividades insalubres, perigosas e/ou penosas
 
+.
+
 VII - adicional pela prestação de serviço extraordinário;
 
 VIII - adicional noturno;
@@ -632,15 +634,19 @@ IX - abono de férias;
 
 X – gratificação por produtividade;
 
-.
-
 XI - gratificação de incentivo à produção.
 
 XII – bônus por metas alcançadas;
 
+.
+
 XIII - gratificação por fator diferenciador das atividades prestadas;
 
+.
+
 XIV – gratificação por encargos pessoais, nos termos da lei.
+
+.
 
 § 1° - O Chefe do Poder Executivo regulamentará por decreto, no que couber, a concessão das gratificações e dos adicionais previstos neste artigo.
 
@@ -656,11 +662,19 @@ II - previstas nos incisos X, XI e XII do caput deste artigo;
 
 III - previstas nos incisos III e XIII do caput deste artigo.
 
+.
+
 §5º. As gratificações dos incisos I, II, III, V, VII, X e XI do caput deste artigo são passíveis de concessão exclusivamente para servidores efetivos.
+
+.
 
 §6º. Os bônus, gratificações e adicionais cuja vedação de inacumulatividade não consta do §4º deste artigo, poderão ser acumuláveis, desde que o fato gerador seja distinto.
 
+.
+
 §7º. Poderá ser concedida, a título de gratificação por encargos pessoais, aos servidores efetivos e comissionados, gratificação prevista em legislação específica, desde que preenchidos os respectivos requisitos legais.
+
+.
 
 SUBSEÇÃO I
 
@@ -770,15 +784,11 @@ Art. 87. Os servidores, efetivos ou comissionados, que trabalham com habitualida
 
 §2º O servidor que fizer jus às gratificações de insalubridade e periculosidade deverá optar por uma delas, não sendo acumuláveis estas vantagens.
 
-Art. 87. Os servidores, efetivos ou comissionados, que trabalham com habitualidade em locais insalubres, ou em contato permanente com substâncias tóxicas, radioativas, ou com risco de vida e/ou em condições penosas fazem jus à gratificação sobre o vencimento do cargo ocupado, conforme dispuser o regulamento.
-
-§ 1º O direito ao adicional de insalubridade ou periculosidade cessa com a eliminação das condições ou dos riscos que deram causa à sua concessão.
-
-§2º O servidor que fizer jus aos adicionais de insalubridade e periculosidade deverá optar por um deles, não sendo acumuláveis estas vantagens.
+.
 
 Art. 88. A gratificação de periculosidade será paga à proporção de trinta por cento do vencimento do cargo ocupado pelo servidor, enquanto que a gratificação de insalubridade será paga à proporção de trinta, vinte ou dez por cento do vencimento, conforme os graus máximo, médio e mínimo, respectivamente, nas situações elencada em legislação própria.
 
-Art. 88 - O adicional de periculosidade será pago à proporção de trinta por cento do vencimento do cargo efetivo do servidor, enquanto que o adicional de insalubridade será pago à proporção de trinta, vinte e dez por cento do vencimento, segundo se classifiquem nos graus máximo, médio e mínimo, respectivamente.
+.
 
 Art. 89 - Haverá permanente controle da atividade do servidor em operações consideradas insalubres ou perigosas, ou em locais assim considerados.
 
@@ -786,11 +796,15 @@ Parágrafo único. A servidora gestante ou lactante será afastada, enquanto dur
 
 Art. 89-A. Poderá ser concedida gratificação por penosidade aos servidores, efetivos ou comissionados, que desempenhem serviços e atividades comuns em condições anormais ou adversas, que provoquem pena e sofrimento, em que se exige atenção constante e vigilância acima do comum, desde que diferentes daquelas situações previstas como insalubres e perigosas.
 
+.
+
 Art. 89-B. A condição de penosidade deverá ser comprovada e reavaliada periodicamente, conforme dispuser regulamento.
+
+.
 
 Art. 90 – Na concessão das gratificações de insalubridade e periculosidade serão observadas as situações específicas na legislação própria.
 
-Art. 90 - Na concessão dos adicionais de insalubridade e periculosidade serão observadas as situações específicas na legislação própria
+.
 
 Art. 91 - Os locais de trabalho e os servidores que operam com raios-X ou substâncias radioativas devem ser mantidos sob controle permanente, de modo que as doses de radiação ionizantes não ultrapassem ao nível máximo previsto na legislação própria.
 
@@ -856,6 +870,8 @@ Art. 98-A. O bônus por metas alcançadas poderá ser concedido aos servidores, 
 
 §3º. As metas a serem alcançadas terão seus resultados aferidos periodicamente, sendo devido o bônus proporcionalmente em função do desempenho.
 
+.
+
 SUBSEÇÃO XII
 
 DA GRATIFICAÇÃO POR FATOR DIFERENCIADOR DAS ATIVIDADES PRESTADAS
@@ -873,6 +889,8 @@ IV – relevante experiência na área específica da atividade a qual foi desig
 V – outros fatores que não sejam pré-requisitos legais para provimento do cargo.
 
 Parágrafo único. A gratificação por fator diferenciador será valorada, observados os limites previstos em lei.
+
+.
 
 SUBSEÇÃO XI
 
@@ -1470,7 +1488,7 @@ Art. 156 - A autoridade que tiver ciência de irregularidade no serviço públic
 
 §1º. A sindicância será promovida por uma comissão especialmente constituída por ato de autoridade competente, composta por servidores em número mínimo de três e máximo de cinco, dentre eles ao menos um estável, isentos de quaisquer penalidades transitadas em julgado e não prescritas, devendo constar do ato a designação do presidente e do secretário da referida comissão.
 
-§ 1º - A sindicância será promovida por uma comissão especialmente designada pela autoridade que a houver determinado e será composta por servidores estáveis, em número mínimo de três e máximo de cinco servidores, escolhidos dentre aqueles isentos de quaisquer penalidades, devendo constar do ato a indicação do presidente e do secretário da referida comissão.
+.
 
 § 2º - O prazo para conclusão da sindicância será de 30 (trinta) dias, podendo ser prorrogado por igual período, a critério da autoridade instauradora.
 
@@ -1484,11 +1502,15 @@ Art. 156 - A autoridade que tiver ciência de irregularidade no serviço públic
 
 §7º. No caso de falta a ser apurada em processo disciplinar, será o procedimento instaurado pelo titular da Pasta no qual se deu a sindicância e processado na Procuradoria Geral do Município, assegurada ao acusado a ampla defesa.
 
-§ 7º - No caso de falta a ser apurada em processo disciplinar, será o procedimento instaurado pelo Secretário Municipal de Administração, assegurada ao acusado ampla defesa.
+.
 
 §8º. Sendo os indícios de irregularidades verificados pelo órgão central de controle interno, a sindicância será por ele instaurada.
 
+.
+
 §9º. Verificada pela sindicância materialidade passível de responsabilização, sendo inerte o titular da Pasta que a apurou em instaura o processo administrativo disciplinar, compete a Procuradoria Geral do Município sua instauração.
+
+.
 
 Art. 157 - Da sindicância poderá resultar:
 
