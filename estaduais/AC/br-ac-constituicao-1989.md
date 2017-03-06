@@ -2090,6 +2090,8 @@
 
 **I -** promover assistência à saúde, mediante serviços próprios ou complementarmente pela iniciativa privada, prioriza não as instituições filantrópicas e as sem fins lucrativos, assegurando gratuidade aos que não possam retribuir a prestação;
 
+**I -** promover assistência à saúde, mediante serviços próprios ou complementarmente, pela iniciativa privada, priorizando as instituições filantrópicas e as instituições sem fins lucrativos, assegurando a todos a gratuidade e saúde.
+
 **II -** dar especial atenção à capacitação e ao aperfeiçoamento dos recursos humanos da saúde, à pesquisa, à educação em saúde, à assistência à saúde da mulher e da criança, do idoso, do trabalhador e aos carentes de cuidados especiais;
 
 **III -** fiscalizar as instituições privadas que, de qualquer forma, exerçam atividades relativas à saúde;
