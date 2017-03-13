@@ -2186,13 +2186,19 @@ I - Escolas Técnicas de Educação;
 
 II - entidades sem fins lucrativos, que tenham por objetivo a assistência ao adolescente e à educação profissional, registradas no Conselho Municipal dos Direitos da Criança e do Adolescente;
 
+III - entidades de prática desportiva das diversas modalidades filiadas ao Sistema Nacional do Desporto e aos Sistemas de Desporto dos Estados, do Distrito Federal e dos Municípios.
+
 § 1º As entidades mencionadas neste artigo deverão contar com estrutura adequada ao desenvolvimento dos programas de aprendizagem, de forma a manter a qualidade do processo de ensino, bem como acompanhar e avaliar os resultados.
 
 § 2º Aos aprendizes que concluírem os cursos de aprendizagem, com aproveitamento, será concedido certificado de qualificação profissional.
 
 § 3º O Ministério do Trabalho fixará normas para avaliação da competência das entidades mencionadas nos incisos II e III deste artigo.
 
-Art. 431 [redação anterior não preservada na fonte]
+§ 4º As entidades mencionadas nos incisos II e III deste artigo deverão cadastrar seus cursos, turmas e aprendizes matriculados no Ministério do Trabalho.
+
+§ 5º As entidades mencionadas neste artigo poderão firmar parcerias entre si para o desenvolvimento dos programas de aprendizagem, conforme regulamento.
+
+Art. 431. A contratação do aprendiz poderá ser efetivada pela empresa onde se realizará a aprendizagem ou pelas entidades mencionadas nos incisos II e III do art. 430, caso em que não gera vínculo de emprego com a empresa tomadora dos serviços.
 
 a) (Revogado)
 
