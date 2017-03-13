@@ -2366,7 +2366,23 @@ Art. 457. Compreendem-se na remuneração do empregado, para todos os efeitos le
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Considera-se gorjeta não só a importância espontaneamente dada pelo cliente ao empregado, como também o valor cobrado pela empresa, como serviço ou adicional, a qualquer título, e destinado à distribuição aos empregados.
+
+§ 4º Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de desempenho superior ao ordinariamente esperado no exercício de suas atividades.
+
+§ 5º
+
+§ 6º
+
+§ 7º
+
+§ 8º
+
+§ 9º
+
+§ 10.
+
+§ 11.
 
 Art. 458. Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações in natura que a empresa, por força do contrato ou do costume, fornecer habitualmente ao empregado. Em caso algum será permitido o pagamento com bebidas alcoólicas ou drogas nocivas.
 
