@@ -1238,6 +1238,8 @@ Art. 45 Parágrafo único (Revogado)
 
 Art. 46 Os cargos de Auditor e de Membros do Ministério Público junto ao Tribunal de Contas constantes do Art. 49, I, estão sujeitos ao cumprimento dos requisitos estabelecidos nos Arts. 95 e 128 da Constituição Federal. § 1º I - II - III - IV - § 2º Os membros do Ministério Público junto ao Tribunal de Contas, bem como o seu Procurador-Chefe, serão nomeados pelo Presidente do Tribunal de Contas.
 
+Art. 46-A Parágrafo único (Revogado)
+
 Art. 48 Anualmente, a Defensoria Pública deverá encaminhar a sua proposta orçamentária ao Poder Executivo Estadual que deverá guardar estrita conformidade com a política econômico-financeira do Governo.
 
 Art. 49 Para efeito do disposto nos incisos VI, VI-A e VI-B do § 2º do art. 153 desta Constituição, o imposto correspondente à diferença entre a alíquota interna e a interestadual será partilhado entre os Estados de origem e de destino, na seguinte proporção:
