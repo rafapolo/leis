@@ -98,7 +98,13 @@ Art. 9º A cláusula de revogação deverá enumerar, expressamente, as leis ou 
 
 Parágrafo único. É vedado o uso da expressão “revogam-se as disposições em contrário”.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. As leis de autoria de Deputado, de Comissão da Assembleia Legislativa e de Cidadãos (iniciativa popular) deverão identificar o autor do projeto logo abaixo da assinatura da Lei, com a expressão “O PROJETO QUE ORIGINOU ESTA LEI É DE AUTORIA:
+
+I - DO DEPUTADO (NOME PARLAMENTAR);
+
+II - DA COMISSÃO (RESPECTIVO NOME) DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO; ou,
+
+III - POPULAR, SEGUIDA DOS NOMES DOS 10 (DEZ) PRIMEIROS SIGNATÁRIOS.
 
 **Seção III**
 
