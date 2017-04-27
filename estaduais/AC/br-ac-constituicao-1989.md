@@ -1942,6 +1942,14 @@
 
 **d.** correção de erros ou omissões ou sobre os dispositivos do texto do projeto de lei.
 
+**§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante de vinte por cento da reserva de contingência prevista no Projeto de Lei Orçamentária encaminhado pelo Poder Executivo, sendo que cem por cento deste Percentual poderá ser destinado às ações e serviços públicos de saúde ou de segurança pública, respeitadas as proibições descritas no § 3º deste artigo.
+
+**§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
+
+**§ 6º** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo, até o limite de dez por cento da reserva de contingência realizada no exercício anterior.
+
+**§ 7º** Os critérios para execução equitativa, os procedimentos que deverão ser adotados quando houver impedimentos legais ou de ordem técnica, o cumprimento de restos a pagar e as limitações de caráter obrigatório serão definidos em Lei Complementar.
+
 **Art. 161.** São vedados:
 
 **I -** o início de programas ou projetos não incluídos na Lei Orçamentária anual;
