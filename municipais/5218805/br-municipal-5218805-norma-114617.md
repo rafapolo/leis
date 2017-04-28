@@ -200,20 +200,20 @@ b) vias coletoras I: são as primeiras vias paralelas a ambos os lados das vias 
 | 300m a 800m | 15 | 2,5 | 10 | 2,5 |
 | \> 800m | 18 | 3 | 12 | 3 |
 
-VI- os projetos das vias de circulação de loteamento deverão obedecer às dimensões mínimas estabelecidas na tabela abaixo, ou salvo quando determinada maior largura em função de prolongamentos de vias existentes no sistema viário:
-
-a) vias de circulação de pista simples:
-
 | Extensão | Total (m) | Passeio esquerda (m) | Pista (m) | Passeio Dir. (m) |
 | --- | --- | --- | --- | --- |
 | Vias de até 800 m | 15,00 | 2,50 | 10,00 | 2,50 |
 | Vias > 800m | 18,00 | 3,00 | 12,00 | 3,00 |
 
-b) vias de circulação de pista dupla:
-
 |   | Total (m) | Passeio esquerda (m) | Pista (m) | Passeio Dir. (m) |
 | --- | --- | --- | --- | --- |
 | Canteiro Central | 30,00 | 3,00 | 9,00 | 6,00 |
+
+VI- os projetos das vias de circulação de loteamentos deverão obedecer às dimensões totais mínimas estabelecidas abaixo, a fim de que se dê cumprimento às diretrizes traçadas pelo planejamento urbano, dentre as quais, articulação com outras vias e favorecimento da mobilidade urbana e serão classificadas conforme disposições do art. 65 da Lei Complementar n. 5.318, de 10.09.2007, que dispõe sobre o Plano Diretor e o processo de planejamento do Município e art. 60, I, da Lei n. 9.503, de 23.09.1997, que institui o Código de Trânsito Brasileiro:
+
+a) vias de circulação de pista simples: 18,00 m;
+
+b) vias de circulação de pista dupla: 36,00 m.
 
 c) vias coletoras II: são as primeiras vias paralelas a ambos os lados das vias expressas, faixas de servidão de linhas de alta tensão e vias arteriais II.
 
@@ -495,8 +495,6 @@ II - o prazo de execução da infraestrutura constante nesta Lei conforme Art. 1
 
 III - a condição de que os lotes somente poderão receber construções após a execução das obras referidas no inciso IX do art. 6º desta lei e, quando aplicável, após o respectivo recebimento e início de operação pelas prestadoras de serviços de abastecimento de água, esgotamento sanitário, drenagem urbana e de fornecimento de energia elétrica;
 
-III - a condição de que os lotes só poderão receber construções depois de executadas as obras previstas no Inciso IX do Art. 6 desta Lei;
-
 IV - a possibilidade de suspensão do pagamento das prestações pelo comprador, vencido o prazo e não executadas as obras, que passará a depositá-las, em juízo, mensalmente, de acordo com a Lei Federal;
 
 V - o enquadramento do lote no Mapa de Zoneamento de Uso e Ocupação do Solo Urbano, definindo a zona de uso e os parâmetros urbanísticos incidentes.
@@ -510,8 +508,6 @@ II - Certidões Negativas de Tributos Municipais;
 III - Certidão Negativa de Ônus do Cartório do Registro de Imóveis.
 
 § 10 O prazo máximo para aprovação do projeto de loteamento, após cumpridas pelo interessado todas as exigências do Município será de 90 (noventa) dias.
-
-§ 10 O prazo máximo para aprovação do Projeto de Loteamento, após cumpridas pelo interessado todas as exigências da Prefeitura Municipal, será de 60 (sessenta) dias.
 
 **CAPÍTULO VII
 
