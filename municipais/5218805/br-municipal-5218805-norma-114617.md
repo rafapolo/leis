@@ -211,10 +211,6 @@ b) vias coletoras I: são as primeiras vias paralelas a ambos os lados das vias 
 
 VI- os projetos das vias de circulação de loteamentos deverão obedecer às dimensões totais mínimas estabelecidas abaixo, a fim de que se dê cumprimento às diretrizes traçadas pelo planejamento urbano, dentre as quais, articulação com outras vias e favorecimento da mobilidade urbana e serão classificadas conforme disposições do art. 65 da Lei Complementar n. 5.318, de 10.09.2007, que dispõe sobre o Plano Diretor e o processo de planejamento do Município e art. 60, I, da Lei n. 9.503, de 23.09.1997, que institui o Código de Trânsito Brasileiro:
 
-a) vias de circulação de pista simples: 18,00 m;
-
-b) vias de circulação de pista dupla: 36,00 m.
-
 c) vias coletoras II: são as primeiras vias paralelas a ambos os lados das vias expressas, faixas de servidão de linhas de alta tensão e vias arteriais II.
 
 | Largura total (metros) | Calçada (metros) | Pista (metros) | Calçada (metros) |
@@ -285,7 +281,7 @@ d) ordenamento e direcionamento da expansão urbana;
 
 e) implantação de equipamentos urbanos e comunitários;
 
-e) implantação de equipamentos urbanos e comunitários;
+e) implantação e recuperação de equipamentos urbanos e comunitários;
 
 f) criação de espaços públicos de lazer e áreas verdes;
 
