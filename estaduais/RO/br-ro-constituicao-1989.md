@@ -672,6 +672,8 @@ Art. 228. São áreas de permanente interesse ecológico do Estado, cujos atribu
 
 Art. 229. O Poder Público criará o Conselho Estadual de Política Ambiental, cujas atribuições, organização e forma de funcionamento serão definidas em lei.
 
+Art. 230. REVOGADO Dispositivo Revogado: Art. 230. Fica preservada e conservada, com todas as características naturais nativas, a faixa de cinco quilômetros ao longo da margem direita do rio Guaporé em todo o seu curso no Estado de Rondônia. Parágrafo único. REVOGADO Dispositivo Revogado: Parágrafo único. É vedada, na faixa territorial prevista neste artigo, a exploração agropecuária e industrial.
+
 Art. 231. Fica terminantemente proibido o uso, o consumo e a venda de qualquer produto ou substância cujo consumo ou fabricação tenha sido proibido no país de origem, seja para utilização humana, seja para utilização agrícola, pecuária ou silvícola.
 
 Art. 232. Fica vedado o depósito de todo e qualquer resíduo ou lixo atômico, ou similar, no território do Estado de Rondônia. (Inconstitucional – ADI 6905 – DJe 209 21/10/2021)
