@@ -6,7 +6,7 @@ O PRESIDENTE DA REPÚBLICA
 
 Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituído, no âmbito do Ministério da Justiça e Segurança Pública, o Fundo Penitenciário Nacional (Funpen), a ser gerido pelo Departamento Penitenciário Nacional (Depen), com a finalidade de proporcionar recursos e meios para financiar e apoiar as atividades e os programas de modernização e aprimoramento do sistema penitenciário nacional.
 
 Art. 2º Constituirão recursos do FUNPEN:
 
@@ -22,6 +22,8 @@ V - multas decorrentes de sentenças penais condenatórias com trânsito em julg
 
 VI - fianças quebradas ou perdidas, em conformidade com o disposto na lei processual penal;
 
+VII – (Revogado)
+
 IX - rendimentos de qualquer natureza, auferidos como remuneração, decorrentes de aplicação do patrimônio do FUNPEN;
 
 X - outros recursos que lhe forem destinados por lei.
@@ -30,17 +32,17 @@ Art. 3º Os recursos do FUNPEN serão aplicados em:
 
 I - construção, reforma, ampliação e aprimoramento de estabelecimentos penais;
 
-II - [redação anterior não preservada na fonte]
+II - manutenção dos serviços e realização de investimentos penitenciários, inclusive em informação e segurança;
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - aquisição de material permanente, equipamentos e veículos especializados, imprescindíveis ao funcionamento e à segurança dos estabelecimentos penais;
 
 V - implantação de medidas pedagógicas relacionadas ao trabalho profissionalizante do preso e do internado;
 
 VI - formação educacional e cultural do preso e do internado;
 
-VII - [redação anterior não preservada na fonte]
+VII - elaboração e execução de projetos destinados à reinserção social de presos, internados e egressos, inclusive por meio da realização de cursos técnicos e profissionalizantes;
 
 VIII - programas de assistência jurídica aos presos e internados carentes;
 
@@ -58,17 +60,61 @@ XIV - manutenção de casas de abrigo destinadas a acolher vítimas de violênci
 
 XV - implantação e manutenção de berçário, creche e seção destinada à gestante e à parturiente nos estabelecimentos penais, nos termos do § 2º do art. 83 e do art. 89 da Lei nº 7.210, de 11 de julho de 1984 - Lei de Execução Penal;
 
-§ 1º [redação anterior não preservada na fonte]
+XVI - programas de alternativas penais à prisão com o intuito do cumprimento de penas restritivas de direitos e de prestação de serviços à comunidade, executados diretamente ou mediante parcerias, inclusive por meio da viabilização de convênios e acordos de cooperação; e
+
+XVII - financiamento e apoio a políticas e atividades preventivas, inclusive da inteligência policial, vocacionadas à redução da criminalidade e da população carcerária.
+
+§ 1º Os recursos do Funpen poderão, ressalvado o disposto no art. 3º-A desta Lei, ser repassados mediante convênio, acordos ou ajustes que se enquadrem nas atividades previstas neste artigo.
+
+§ 2º (Revogado)
 
 § 3º Os saldos verificados no final de cada exercício serão obrigatoriamente transferidos para crédito do FUNPEN no exercício seguinte.
 
 § 4º Os entes federados integrantes do Sistema Nacional de Informações de Segurança Pública, Prisionais, de Rastreabilidade de Armas e Munições, de Material Genético, de Digitais e de Drogas (Sinesp) que deixarem de fornecer ou atualizar seus dados no Sistema não poderão receber recursos do Funpen.
+
+§ 5º No mínimo, 30% (trinta por cento) dos recursos do Funpen serão aplicados nas atividades previstas no inciso I do caput deste artigo.
+
+§ 6º É vedado o contingenciamento de recursos do FUNPEN.
+
+Art. 3º-A. A União deverá repassar aos fundos dos Estados, do Distrito Federal e dos Municípios, a título de transferência obrigatória e independentemente de convênio ou instrumento congênere, os seguintes percentuais da dotação orçamentária do Funpen:
+
+I - até 31 de dezembro de 2017, até 75% (setenta e cinco por cento);
+
+II - no exercício de 2018, até 45% (quarenta e cinco por cento);
+
+III - no exercício de 2019, até 25% (vinte e cinco por cento); e
+
+IV -  nos exercícios subsequentes, no mínimo, 40% (quarenta por cento).
+
+§ 2º Os repasses a que se refere o caput deste artigo serão aplicados nas atividades previstas no art. 3º desta Lei, no financiamento de programas para melhoria do sistema penitenciário nacional, no caso dos Estados e do Distrito Federal, e no financiamento de programas destinados à reinserção social de presos, internados e egressos, ou de programas de alternativas penais, no caso dos Municípios.
+
+§ 3º O repasse previsto no caput deste artigo fica condicionado, em cada ente federativo, à:
+
+I - existência de fundo penitenciário, no caso dos Estados e do Distrito Federal, e de fundo específico, no caso dos Municípios;
+
+II - existência de órgão ou de entidade específica responsável pela gestão do fundo de que trata o inciso I deste parágrafo;
+
+III - apresentação de planos associados aos programas a que se refere o § 2º deste artigo, dos quais constarão a contrapartida do ente federativo, segundo critérios e condições definidos, quando exigidos em ato do Ministro de Estado da Justiça e Segurança Pública;
+
+IV - habilitação do ente federativo nos programas instituídos;
+
+V - aprovação de relatório anual de gestão, o qual conterá dados sobre a quantidade de presos, com classificação por sexo, etnia, faixa etária, escolaridade, exercício de atividade de trabalho, estabelecimento penal, motivo, regime e duração da prisão, entre outros a serem definidos em regulamento; e
+
+§ 4º A não utilização dos recursos transferidos, nos prazos definidos em ato do Ministro de Estado da Justiça e Segurança Pública, obrigará o ente federativo à devolução do saldo remanescente devidamente atualizado.
+
+§ 5º Ato do Ministro de Estado da Justiça e Segurança Pública poderá dispor sobre a prorrogação do prazo a que se refere o § 4º deste artigo.
+
+§ 6º Os recursos financeiros transferidos, enquanto não utilizados, serão obrigatoriamente aplicados em conta bancária em instituição financeira oficial, conforme previsto em ato normativo do Ministro de Estado da Justiça e Segurança Pública.
+
+§ 7º Os repasses serão partilhados conforme as seguintes regras:
 
 I - 90% (noventa por cento) dos recursos serão destinados aos fundos penitenciários dos Estados e do Distrito Federal, desta forma:
 
 a) 30% (trinta por cento) distribuídos conforme as regras do Fundo de Participação dos Estados;
 
 b) 30% (trinta por cento) distribuídos proporcionalmente à respectiva população carcerária; e
+
+Art. 3º-B. Fica autorizada a transferência de recursos do Funpen à organização da sociedade civil que administre estabelecimento penal destinado a receber condenados a pena privativa de liberdade, observadas as vedações estabelecidas na legislação correlata, e desde que atenda aos seguintes requisitos:
 
 I - apresentação de projeto aprovado pelo Tribunal de Justiça e pelo Tribunal de Contas da unidade federativa em que desenvolverá suas atividades; [(Expressão “e pelo Tribunal de Contas” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 7.002/2021, publicada no DOU de 4/5/2023)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6259314)
 
