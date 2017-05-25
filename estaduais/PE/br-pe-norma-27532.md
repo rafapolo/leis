@@ -6,7 +6,7 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Nas operações realizadas por estabelecimento beneficiário dos incentivos a seguir relacionados e cujo fato gerador tenha ocorrido nos respectivos períodos indicados, fica concedida dispensa parcial do pagamento do crédito tributário relativo ao ICMS, desde que atendidas as condições e os requisitos previstos nesta Lei Complementar:
 
 I - crédito presumido e diferimento do recolhimento do imposto, previsto no Programa de Desenvolvimento do Estado de Pernambuco - Prodepe, estabelecido nos termos da [Lei nº 11.675, de 11 de outubro de 1999](https://legis.alepe.pe.gov.br/?lo116751999), relativamente aos fatos geradores ocorridos no período de 1º de janeiro de 2014 a 31 de março de 2017;
 
@@ -16,15 +16,23 @@ III - crédito presumido do imposto, relativamente às operações de aquisiçã
 
 IV - crédito presumido e diferimento do recolhimento do imposto, previsto no Programa de Desenvolvimento do Setor Vitivinícola do Estado de Pernambuco, estabelecido nos termos da [Lei nº 13.830, de 29 de junho de 2009](https://legis.alepe.pe.gov.br/?lo138302009), relativamente aos fatos geradores ocorridos no período de 1º de janeiro de 2010 até a data em que esta Lei Complementar entrar em vigor.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A dispensa parcial do pagamento do crédito tributário, a que se refere o caput, deve observar o seguinte:
 
-I - [redação anterior não preservada na fonte]
+I - alcança os seguintes percentuais do montante do crédito tributário relativo à parcela do imposto, multa e juros, em substituição às reduções previstas na [Lei nº 10.654, de 27 de novembro de 1991](https://legis.alepe.pe.gov.br/?lo106541991), observado o disposto nos §§ 2º e 4º:
 
-a) [redação anterior não preservada na fonte]
+a) no caso de pagamento integral e à vista:
 
-b) [redação anterior não preservada na fonte]
+1. 90% (noventa por cento), até 31 de maio de 2017; e
 
-II - [redação anterior não preservada na fonte]
+2\. 80% (oitenta por cento), no período de 1º a 30 de junho de 2017; e
+
+b) no caso de pagamento parcelado em até 24 (vinte e quatro) prestações mensais e sucessivas, vedado o reparcelamento:
+
+1\. 80% (oitenta por cento), até 31 de maio de 2017; e
+
+2\. 70% (setenta por cento), no período de 1º a 30 de junho de 2017;
+
+II - aplica-se ainda ao crédito tributário que não tenha sido constituído por meio de procedimento de ofício, nos termos da [Lei nº 10.654, de 1991](https://legis.alepe.pe.gov.br/?lo106541991), devendo o interessado, neste caso, confessar a dívida por meio do instrumento da Regularização de Débito, até 30 de junho de 2017; e
 
 III - limita-se exclusivamente às obrigações tributárias do ICMS resultantes da prática de condutas que importem a impossibilidade de utilização dos respectivos incentivos, conforme o disposto a seguir:
 
@@ -44,15 +52,17 @@ c) no caso do benefício previsto no inciso VII do art. 36 do [Decreto nº 14.87
 
 d) no caso dos incentivos previstos na [Lei nº 13.830, de 2009](https://legis.alepe.pe.gov.br/?lo138302009), em face do recolhimento a menor do imposto pela utilização dos respectivos benefícios fora do prazo normal de apuração e recolhimento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Em substituição aos percentuais de que trata o inciso I do § 1º, a dispensa do pagamento do crédito tributário relativo à parcela das multas deve ser de 100% (cem por cento) do respectivo valor, no caso de infrações alcançadas por esta Lei Complementar:
 
-I - [redação anterior não preservada na fonte]
+I - à legislação do Prodepe, nos termos da alínea “a” do inciso III do referido § 1º, e relativas a fatos geradores ocorridos no período de 1º de janeiro de 2014 a 31 de março de 2017; e
 
 II - à legislação prevista no Programa de Desenvolvimento do Setor Vitivinícola do Estado de Pernambuco, relativamente aos fatos geradores ocorridos no período de 1º de janeiro de 2010 até a data em que esta Lei Complementar entrar em vigor.
 
 § 3º As disposições gerais relativas ao parcelamento de débitos do ICMS, previstas no [Decreto nº 27.772, de 30 de março de 2005](https://legis.alepe.pe.gov.br/?de277722005), com exceção da exigência de garantias, aplicam-se, no que couber, ao parcelamento de que trata a presente Lei Complementar.
 
-Art. 2º [redação anterior não preservada na fonte]
+§ 4º Fica dispensado integralmente o pagamento do crédito tributário, no caso da infração à legislação do Prodepe descrita no subitem 1.1 da alínea “a” do inciso III do § 1º, relativo aos períodos fiscais subsequentes àqueles em que tenham se verificado a referida causa de impedimento, desde que nesses períodos fiscais subsequentes não tenha ocorrido nenhuma hipótese de impedimento prevista na legislação do Prodepe.
+
+Art. 2º A dispensa parcial do pagamento do crédito tributário, de que trata o art. 1º, somente se aplica ao contribuinte que promova, até 30 de junho de 2017, o cumprimento das seguintes exigências:
 
 I - regularização da entrega dos arquivos eletrônicos previstos na Portaria SF nº 073, de 30 de maio de 2003, contendo dados relativos ao Sistema de Escrituração Fiscal - SEF, bem como daqueles previstos na Portaria SF nº 190, de 30 de novembro de 2011, que trata do Sistema de Escrituração Contábil e Fiscal - SEF e do Sistema Emissor de Documentos Fiscais - eDoc, referentes ao período contemplado com os benefícios desta Lei Complementar, somente se considerando regular os arquivos entregues com todas as informações obrigatórias, conforme legislação específica; e
 
