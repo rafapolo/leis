@@ -1268,6 +1268,12 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 **DA GRATIFICAÇÃO POR ATIVIDADE EXTRA**
 
+Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal e da Comissão de Penalidades Administrativas da Central de Compras e Licitações farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 300,00 (trezentos reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
+
+Parágrafo único. A gratificação em questão aplicar-se-á também ao servidor designado pela autoridade para proceder à sindicância preliminar para apuração do fato e descoberta da autoria em processo disciplinar, observando-se a limitação prevista no caput deste artigo.
+
+Art. 162-C. O valor previsto no caput do artigo anterior será reajustado na data-base e pelo mesmo índice de reajuste dos servidores municipais.
+
 **SUBSEÇÃO X**
 
 **DA GRATIFICAÇÃO POR ATUAÇÃO EM COMISSÃO DE CONCURSO PÚBLICO OU PROCESSO SELETIVO**
