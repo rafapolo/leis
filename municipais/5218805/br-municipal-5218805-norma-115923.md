@@ -200,25 +200,11 @@ Art. 12. Denomina-se conjunto residencial fechado, aquele por unidades habitacio
 
 Art. 13. O conjunto residencial fechado somente pode ser implantado em lotes ou glebas com área igual ou inferior a 150.000 m2 (cento e cinquenta mil quadrados), devendo ainda atender as seguintes disposições:
 
-Art. 13. O conjunto residencial fechado somente pode ser implantado em lotes ou glebas com área igual ou inferior a (vinte mil metros quadrados), devendo ainda atender as seguintes disposições:
-
 I - o número máximo de unidades unifamiliar permitido com até dois pavimentos é o resultado da divisão da área total do terreno, excluída a área da via particular de circulação de veículos, por 125 m2 (cento e vinte e cinco metros quadrados); unidades coletivas deverão observar as disposições da Lei Complementar n. 5.478/2008, Lei de Uso e Ocupação do Solo;
-
-I – o número máximo de unidades permitido é o resultado da divisão da área total do terreno, excluída a área da via particular de circulação de veículos, por 90 (noventa) m2;
-
-I – o número máximo de unidades unifamiliar permitido com até dois pavimentos é o resultado da divisão da área total do terreno, excluída a área da via particular de circulação de veículos, por 90 m2 (noventa metros quadrados). Unidades coletivas deverão observar as disposições da Lei Complementar n. 5.478/2008, Lei de Uso e Ocupação do Solo.
 
 II - previsão de, no mínimo, uma vaga de estacionamento por unidade, dentro do próprio terreno do conjunto, atendendo as disposições constantes da tabela III da Lei Municipal 5.478/2008 (Uso e Ocupação do Solo);
 
 III - os projetos das vias de circulação do conjunto residencial fechado deverão obedecer às dimensões mínimas estabelecidas na tabela abaixo e ainda o disposto nas alíneas subsequentes:
-
-III - acesso independente a cada unidade habitacional, e através de via particular de circulação de veículos, ou de pedestres, internos ao conjunto, sendo que:
-
-III – tratando-se de unidade unifamiliar com até dois pavimentos, o acesso será independente a cada unidade habitacional, e através de via particular de circulação de veículos, ou de pedestres, internos ao conjunto, sendo que:
-
-a) a via de circulação de pedestres deverá ter largura mínima de (três metros);
-
-b) a via particular de circulação de veículos deverá ter largura mínima de (sete metros) de via e (um metro e cinquenta centímetros) de calçada.
 
 Extensão
 
@@ -278,15 +264,9 @@ IX - só podem ser implantados em lotes ou glebas que tenham frente e acesso par
 
 X - a área verde corresponderá a 10% do empreendimento, sendo 50% dentro e 50% fora, estes distribuídos linearmente ao muro de fechamento, mediante a aprovação do órgão municipal competente;
 
-X - Os muros ou fechamentos voltados diretamente para as vias públicas deverão contar com uma faixa destinada à área verde com largura mínima de (dois metros) entre o passeio e o muro, a qual poderá ser computada como parte do total exigido para o loteamento.
-
 XI - os conjuntos residenciais fechados situados ao longo das rodovias federais, estaduais ou municipais, deverão conter espaço para implantação de futuras vias circulação de veículos, paralelas à faixa de domínio das referidas estradas com largura mínima de 18,00 m (dezoito metros), fora dos limites da área delimitada por muro ou outro tipo de tapagem admitido pelo Poder Executivo, não sendo computados dentro do limite máximo de área prevista no caput deste artigo;
 
-XI – os conjuntos residenciais fechados situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter espaço para implantação de futuras vias circulação de veículos, paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), fora dos limites da área delimitada por muro ou outro tipo de tapagem, admitido pelo Poder Executivo, não sendo computados dentro do limite máximo de área prevista no caput deste artigo.
-
 XII - será destinada ao Município o total de 7% (sete por cento) da gleba para implantação de equipamentos públicos, fora dos limites do sistema de tapagem, que poderá ser substituída por execução de obra pública, desde que:
-
-XII - será destinada ao Município o total de 15 % (quinze por cento) da gleba para implantação de equipamentos públicos, fora dos limites do sistema de tapagem, que poderá ser substituída por execução de obra pública, desde que:
 
 a) o órgão municipal responsável pelo desenvolvimento urbano comprove a conveniência e interesse público, indicando o imóvel público onde deverá ser edificada a obra, fornecendo ao empreendedor o respectivo projeto, cuja execução ocorrerá às expensas deste, sendo fiscalizado pelo mesmo órgão municipal;
 
