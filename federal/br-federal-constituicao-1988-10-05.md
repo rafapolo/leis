@@ -5176,6 +5176,8 @@ VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que col
 
 § 6º As usinas que operem com reator nuclear deverão ter sua localização definida em lei federal, sem o que não poderão ser instaladas.
 
+§ 7º Para fins do disposto na parte final do inciso VII do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o § 1º do art. 215 desta Constituição Federal, registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos. [__](http://www2.camara.leg.br/legin/fed/emecon/2017/emendaconstitucional-96-6-junho-2017-785026-publicacaooriginal-152970-pl.html)
+
 ##### CAPÍTULO VII
 
 DA FAMÍLIA, DA CRIANÇA, DO ADOLESCENTE, DO JOVEM E DO IDOSO
