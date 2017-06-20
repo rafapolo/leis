@@ -6659,6 +6659,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Psicólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 03 08 18 18 |
 | Psicólogo de Família | 05 |
 | Recepcionista | 10 |
+| Recreador (a) [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 25 65 135 185 345 613 |
 | Recuperador de Pontes [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
 | Relações Públicas | 03 |
 | Secretário (a) | 25 |
