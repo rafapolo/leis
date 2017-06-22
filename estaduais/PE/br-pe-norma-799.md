@@ -510,7 +510,11 @@ a) do bimestre de julho e agosto de 2011 ao bimestre de maio e junho de 2012: a 
 
 b) observado o disposto no § 4º, do bimestre de julho e agosto de 2012 ao bimestre de janeiro e fevereiro de 2016: a primeira a 18% (dezoito por cento) e a segunda a 20% (vinte por cento) do vencimento-base, não podendo a sua percepção, independentemente do alcance da extrapolação de metas, ultrapassar 22% (vinte e dois por cento) do vencimento-base; e:
 
-c) [redação anterior não preservada na fonte]
+c) do bimestre de março e abril de 2016 ao bimestre de maio e junho de 2017, a primeira a 16% (dezesseis por cento) e a segunda a 30% (trinta por cento) do vencimento-base, não podendo a sua percepção, independentemente do alcance da extrapolação de metas, ultrapassar 36% (trinta e seis por cento) do vencimento-base;
+
+d) do bimestre de julho e agosto de 2017 ao bimestre de setembro e outubro de 2017, a primeira a 28% (vinte e oito por cento) e a segunda a 42% (quarenta e dois por cento) do vencimento-base, não podendo a sua percepção, independentemente do alcance da extrapolação de metas, ultrapassar 48% (quarenta e oito por cento) do vencimento-base; e
+
+e) a partir do bimestre de novembro e dezembro de 2017, a primeira a 36% (trinta e seis por cento) e a segunda a 50% (cinquenta por cento) do vencimento-base, não podendo a sua percepção, independentemente do alcance da extrapolação de metas, ultrapassar 56% (cinquenta e seis por cento) do vencimento-base;
 
 IV - do valor devido nos termos do inciso III, 50% (cinqüenta por cento) serão pagos com base na obtenção dos resultados estabelecidos no Nível Institucional e 50% (cinqüenta por cento) no Nível Gerencial.
 
