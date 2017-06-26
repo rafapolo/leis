@@ -68,10 +68,6 @@ Art. 156 (...)
 
 §9º. Verificada pela sindicância materialidade passível de responsabilização, sendo inerte o titular da Pasta que a apurou em instaura o processo administrativo disciplinar, compete a Procuradoria Geral do Município sua instauração.”
 
-Art. 3º Ficam acrescidos na Lei Complementar nº 003/2001 os arts. 89-A, 89-B, 98-A e 98-B, bem como as Subseções XI e XII, com a seguinte redação:
-
-“Art. 89-A. Poderá ser concedida gratificação por penosidade aos servidores, efetivos ou comissionados, que desempenhem serviços e atividades comuns em condições anormais ou adversas, que provoquem pena e sofrimento, em que se exige atenção constante e vigilância acima do comum, desde que diferentes daquelas situações previstas como insalubres e perigosas.
-
 Art. 89-B. A condição de penosidade deverá ser comprovada e reavaliada periodicamente, conforme dispuser regulamento. (...)
 
 SUBSEÇÃO XI
@@ -89,20 +85,6 @@ Art. 98-A. O bônus por metas alcançadas poderá ser concedido aos servidores, 
 SUBSEÇÃO XII
 
 DA GRATIFICAÇÃO POR FATOR DIFERENCIADOR DAS ATIVIDADES PRESTADAS
-
-Art. 98-B. A gratificação por fator diferenciador da atividade prestada poderá ser concedida aos servidores, efetivos ou comissionados, desde que seja verificado atendimento dos seguintes critérios diferenciadores, não constantes dos requisitos mínimos legais para o provimento do cargo em exercício:
-
-I – nível de escolaridade, exigida para o exercício da atividade;
-
-II – registro em conselho competente, para atividades técnicas privativas de profissões regulamentadas;
-
-III – notório saber na área específica da atividade a qual foi designado;
-
-IV – relevante experiência na área específica da atividade a qual foi designado;
-
-V – outros fatores que não sejam pré-requisitos legais para provimento do cargo.
-
-Parágrafo único. A gratificação por fator diferenciador será valorada, observados os limites previstos em lei.”
 
 Art. 4º As gratificações previstas nos incisos II, XII e XIII do art. 73 da Lei Complementar nº 003/2001 respeitarão o limite de R$ 2.000,00 (dois mil reais).
 
