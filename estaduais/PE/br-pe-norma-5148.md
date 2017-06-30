@@ -8,23 +8,23 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica criado, no âmbito do Poder Executivo, o Programa de Educação Integral, que tem por objetivo o desenvolvimento de políticas direcionadas à melhoria da qualidade do Ensino Fundamental e do Ensino Médio e à qualificação profissional dos estudantes da Rede Pública de Educação do Estado de Pernambuco.
 
 Parágrafo único [redação anterior não preservada na fonte]
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º São finalidades do Programa de Educação Integral:
 
-I - [redação anterior não preservada na fonte]
+I - executar a Política Estadual do Ensino Fundamental e Ensino Médio, em consonância com as diretrizes das políticas educacionais fixadas pela Secretaria de Educação;
 
 II - sistematizar e difundir inovações pedagógicas e gerenciais;
 
 III - difundir o modelo de educação integral no Estado, com foco na interiorização das ações do governo e na adequação da capacitação de mão de obra, conforme a vocação econômica da região;
 
-IV - [redação anterior não preservada na fonte]
+IV - integrar as ações desenvolvidas nas Escolas de Educação Integral, oferecendo atividades que influenciem no processo de aprendizagem e enriquecimento cultural;
 
-V - [redação anterior não preservada na fonte]
+V - promover e garantir a expansão do ensino integral para todas as microrregiões do Estado;
 
-VI - [redação anterior não preservada na fonte]
+VI - consolidar o modelo de gestão por resultados nas Escolas de Referência e Escolas Técnicas do Estado, com o aprimoramento dos instrumentos gerenciais de planejamento, acompanhamento e avaliação;
 
 VII - estimular a participação coletiva da comunidade escolar na elaboração do projeto político-pedagógico da Escola;
 
@@ -36,13 +36,13 @@ X - [redação anterior não preservada na fonte]
 
 XI - [redação anterior não preservada na fonte]
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Compete à Secretaria de Educação do Estado, planejar e executar as ações do referido Programa de Educação Integral, em especial:
 
-I - [redação anterior não preservada na fonte]
+I - estabelecer diretrizes para o desenvolvimento das ações pedagógicas e gerenciais das Escolas de Referência e Escolas Técnicas Estaduais;
 
-II - [redação anterior não preservada na fonte]
+II - gerenciar o processo de organização e funcionamento das Escolas de Referência e Escolas Técnicas, visando à melhoria da qualidade do Ensino Fundamental e do Ensino Médio, a preparação para o trabalho e a inclusão social;
 
-III - [redação anterior não preservada na fonte]
+III - assegurar unidade gerencial das Escolas de Referência e Escolas Técnicas Estaduais;
 
 IV - planejar e executar programas de formação continuada de professores e demais profissionais vinculados ao Programa;
 
@@ -50,27 +50,29 @@ V - implantar o Projeto de Protagonismo Juvenil nas escolas vinculadas ao Progra
 
 VI - disseminar as experiências exitosas para as demais Escolas da Rede Estadual de Ensino;
 
-VII - [redação anterior não preservada na fonte]
+VII - promover o planejamento para a expansão das Escolas de Referência e Escolas Técnicas Estaduais e definir padrões básicos de funcionamento;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - assegurar a interiorização das Escolas de Referência e Escolas Técnicas Estaduais;
 
 IX - assegurar a implantação de educação profissional, de acordo com as demandas local e regional;
 
-X - [redação anterior não preservada na fonte]
+X - gerenciar o processo de definição, institucionalização e funcionamento das Escolas de Educação Integral, associando a qualidade do ensino e a inclusão social;
 
 XI - articular e coordenar novas parcerias com instituições de ensino e pesquisa, empresas públicas ou privadas, organizações civis sem fins lucrativos e institutos, visando ao fortalecimento do Programa, sua ampliação e melhoria do ensino;
 
-XII - [redação anterior não preservada na fonte]
+XII - assegurar, observada a compatibilidade de espaço físico e de horários, Educação de Jovens e Adultos no âmbito das Escolas de Referência; e
+
+XIII - redenominar, por meio de portaria do Secretário de Educação, as Escolas da Rede Estadual, transformando-as em Escolas de Referência, porém preservando os nomes atuais das unidades de ensino.
 
 Art. 4º Os atuais Centros de Ensino Experimental ficam redenominados "Escolas de Referência em Ensino Médio".
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º O Programa de Educação Integral funcionará em jornada integral de no mínimo 35 (trinta e cinco) horas-aula semanais e em até 45 (quarenta e cinco) horas-aula semanais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Diretores, Assistentes de Gestão, Secretários Escolares, Educadores de Apoio, Coordenadores Administrativos, Coordenadores de Biblioteca, Chefes de Núcleos de Laboratório e Coordenadores Socioeducacionais lotados e com exercício nas Escolas de Referência e Escolas Técnicas cumprirão jornada de trabalho em regime integral, com carga horária de 40 (quarenta) horas semanais, distribuídas em 5 (cinco) dias.
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os professores que exerçam as funções de Diretor, Assistente de Gestão e Secretário Escolar nas Escolas de Referência, cumprirão jornada de trabalho em regime integral, com dedicação exclusiva.
 
 § 4º [redação anterior não preservada na fonte]
 
@@ -78,7 +80,11 @@ Art. 5º [redação anterior não preservada na fonte]
 
 Art. 6º Atribuir-se-á aos diretores e secretários das Escolas de Referência a gratificação de representação prevista na [Lei nº 12.242, de 28 de junho de 2002](https://legis.alepe.pe.gov.br/?lo122422002), e alterações.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para fins do disposto no _caput_, as Escolas de Referência e as Escolas Técnicas Estaduais ficam enquadradas como escolas de grande porte.
+
+Art. 7º (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 Art. 8º Ficam extintos, no Quadro de Cargos em Comissão e Funções Gratificadas do Poder Executivo, constante da [Lei nº 13.205, de 19 de janeiro de 2007](https://legis.alepe.pe.gov.br/?lo132052007), e alterações, os cargos comissionados discriminados no Anexo II desta Lei Complementar.
 
