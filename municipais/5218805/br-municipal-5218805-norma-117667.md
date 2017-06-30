@@ -990,11 +990,7 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 1.03. Processamento, armazenamento ou hospedagem de dados, textos, imagens, vídeos, páginas eletrônicas, aplicativos e sistemas de informação, entre outros formatos, e congêneres.
 
-1.03. Processamento de dados e congêneres.
-
 1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos, independentemente da arquitetura construtiva da máquina em que o programa será executado, incluindo tablets, smartphones e congêneres.
-
-1.04. Elaboração de programas de computadores, inclusive de jogos eletrônicos.
 
 1.05. Licenciamento ou cessão de direito de uso de programas de computação.
 
@@ -1012,19 +1008,11 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 3\. Serviços prestados mediante locação, cessão de direito de uso e congêneres.
 
-3.01. Cessão de direito de uso de marcas e de sinais de propaganda.
-
 3.02. Cessão de direito de uso de marcas e de sinais de propaganda.
-
-3.02. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza.
 
 3.03. Exploração de salões de festas, centro de convenções, escritórios virtuais, stands, quadras esportivas, estádios, ginásios, auditórios, casas de espetáculos, parques de diversões, canchas e congêneres, para realização de eventos ou negócios de qualquer natureza.
 
-3.03. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza.
-
 3.04. Locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não, de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza.
-
-3.04. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.
 
 3.05. Cessão de andaimes, palcos, coberturas e outras estruturas de uso temporário.
 
@@ -1075,8 +1063,6 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 4.22. Planos de medicina de grupo ou individual e convênios para prestação de assistência médica, hospitalar, odontológica e congênere.
 
 4.23. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.
-
-4.23. Outros planos de saúde que se cumpram através de serviços de terceiros contratados, aos cooperados e aos credenciados, pela prestação de serviços compreendidos nos planos de saúde, serão excluídos da base de cálculo, desde que os prestadores de serviços sejam contribuintes diretos e obrigatórios do tributo.
 
 5\. Serviços de medicina e assistência veterinária e congênere.
 
@@ -1140,29 +1126,15 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 7.13. Dedetização, desinfecção, desintetização, imunização, higienização, desratização, pulverização e congêneres.
 
-7.14. Florestamento, reflorestamento, semeadura, adubação e congêneres.
-
-7.15. Escoramento, contenção de encostas e serviços congêneres.
-
 7.16. Florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte e descascamento de árvores, silvicultura, exploração florestal e dos serviços congêneres indissociáveis da formação, manutenção e colheita de florestas, para quaisquer fins e por quaisquer meios.
-
-7.16. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres.
 
 7.17. Escoramento, contenção de encostas e serviços congêneres.
 
-7.17. Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo.
-
 7.18. Limpeza e dragagem de rios, portos, canais, baías, lagos, lagoas, represas, açudes e congêneres.
-
-7.18. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres.
 
 7.19. Acompanhamento e fiscalização da execução de obras de engenharia, arquitetura e urbanismo.
 
-7.19. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais.
-
 7.20. Aerofotogrametria (inclusive interpretação), cartografia, mapeamento, levantamentos topográficos, batimétricos, geográficos, geodésicos, geológicos, geofísicos e congêneres.
-
-7.20. Nucleação e bombardeamento de nuvens e congêneres.
 
 7.21. Pesquisa, perfuração, cimentação, mergulho, perfilagem, concretação, testemunhagem, pescaria, estimulação e outros serviços relacionados com a exploração e explotação de petróleo, gás natural e de outros recursos minerais.
 
@@ -1210,8 +1182,6 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 11.02. Vigilância, segurança ou monitoramento de bens, pessoas e semoventes.
 
-11.02. Vigilância, segurança ou monitoramento de bens e pessoas.
-
 11.03. Escolta, inclusive de veículos e cargas.
 
 11.04. Armazenamento, depósito, carga, descarga, arrumação e guarda de bens de qualquer espécie.
@@ -1256,19 +1226,11 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 13\. Serviços relativos a fonografia, fotografia, cinematografia e reprografia.
 
-13.01. Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres.
-
 13.02. Fonografia ou gravação de sons, inclusive trucagem, dublagem, mixagem e congêneres.
-
-13.02. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres.
 
 13.03. Fotografia e cinematografia, inclusive revelação, ampliação, cópia, reprodução, trucagem e congêneres.
 
-13.03. Reprografia, microfilmagem e digitalização.
-
 13.04. Reprografia, microfilmagem e digitalização.
-
-13.04. Composição gráfica, fotocomposição, clicheria, zincografia, litografia, fotolitografia.
 
 13.05. Composição gráfica, inclusive confecção de impressos gráficos, fotocomposição, clicheria, zincografia, litografia e fotolitografia, exceto se destinados a posterior operação de comercialização ou industrialização, ainda que incorporados, de qualquer forma, a outra mercadoria que deva ser objeto de posterior circulação, tais como bulas, rótulos, etiquetas, caixas, cartuchos, embalagens e manuais técnicos e de instrução, quando ficarão sujeitos ao ICMS.
 
@@ -1283,8 +1245,6 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 14.04. Recauchutagem ou regeneração de pneus.
 
 14.05. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, plastificação, costura, acabamento, polimento e congêneres de objetos quaisquer.
-
-14.05. Restauração, recondicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos quaisquer.
 
 14.06. Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, exclusivamente com material por ele fornecido.
 
@@ -1346,8 +1306,6 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 16.01. Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.
 
-16.01. Serviços de transporte de natureza municipal.
-
 16.02. Outros serviços de transporte de natureza municipal.
 
 17\. Serviços de apoio técnico, administrativo, jurídico, contábil, comercial e congêneres. 17.01 Assessoria ou consultoria de qualquer natureza, não contida em outros itens desta lista; análise, exame, pesquisa, coleta, compilação e fornecimento de dados e informações de qualquer natureza, inclusive cadastro e similares.
@@ -1362,71 +1320,37 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 
 17.06. Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários.
 
-17.07. Franquia (franchising).
-
 17.08. Franquia (franchising).
-
-17.08. Perícias, laudos, exames técnicos e análises técnicas.
 
 17.09. Perícias, laudos, exames técnicos e análises técnicas.
 
-17.09. Planejamento, organização e administração de feiras, exposições, congressos e congêneres.
-
 17.10. Planejamento, organização e administração de feiras, exposições, congressos e congêneres.
-
-17.10. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS).
 
 17.11. Organização de festas e recepções; bufê (exceto o fornecimento de alimentação e bebidas, que fica sujeito ao ICMS).
 
-17.11. Administração em geral, inclusive de bens e negócios de terceiros.
-
 17.12. Administração em geral, inclusive de bens e negócios de terceiros.
-
-17.12. Leilão e congêneres.
 
 17.13. Leilão e congêneres.
 
-17.13. Advocacia.
-
 17.14. Advocacia.
-
-17.14. Arbitragem de qualquer espécie, inclusive jurídica.
 
 17.15. Arbitragem de qualquer espécie, inclusive jurídica.
 
-17.15. Auditoria.
-
 17.16. Auditoria.
-
-17.16. Análise de Organização e Métodos.
 
 17.17. Análise de Organização e Métodos.
 
-17.17. Atuária e cálculos técnicos de qualquer natureza.
-
 17.18. Atuária e cálculos técnicos de qualquer natureza.
-
-17.18. Contabilidade, inclusive serviços técnicos e auxiliares.
 
 17.19. Contabilidade, inclusive serviços técnicos e auxiliares.
 
-17.19. Consultoria e assessoria econômica ou financeira.
-
 17.20. Consultoria e assessoria econômica ou financeira.
-
-17.20. Estatística.
 
 17.21. Estatística.
 
-17.21. Cobrança em geral.
-
 17.22. Cobrança em geral.
 
-17.22. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).
-
 17.23. Assessoria, análise, avaliação, atendimento, consulta, cadastro, seleção, gerenciamento de informações, administração de contas a receber ou a pagar e em geral, relacionados a operações de faturização (factoring).
-
-17.23. Apresentação de palestras, conferências, seminários e congêneres.
 
 17.24. Apresentação de palestras, conferências, seminários e congêneres.
 
@@ -1469,8 +1393,6 @@ Art. 55. O imposto incide na prestação dos seguintes serviços:
 25.01. Funerais, inclusive fornecimento de caixão, urna ou esquifes; aluguel de capela; transporte do corpo cadavérico; fornecimento de flores, coroas e outros paramentos; desembaraço de certidão de óbito; fornecimento de véu, essa e outros adornos; embalsamento, embelezamento, conservação ou restauração de cadáveres.
 
 25.02. Traslado intramunicipal e cremação de corpos e partes de corpos cadavéricos.
-
-25.02. Cremação de corpos e partes de corpos cadavéricos.
 
 25.03. Planos ou convênio funerários.
 
@@ -2640,21 +2562,13 @@ Seção VI
 
 Do Preço Público e Rendas pela Ocupação e Uso de Áreas em Bens Integrantes do Patrimônio Público
 
-Seção VI
-
-Do Preço Público e Rendas pela Ocupação e Uso de Áreas em Vias e Logradouros Públicos; Espaço Aéreo e Solo Subterrâneo de Domínio Municipal
-
 Subseção I
 
 Da Incidência
 
 Art. 130. O preço público ou renda, sem prejuízo do Alvará e vistorias próprias, tem como objetivo a cobrança pecuniária pelo uso, por pessoas físicas e jurídicas de bens integrantes do Patrimônio Público sob a gestão e responsabilidade do Município, de uso comum, especiais ou dominicais; espaço aéreo e subterrâneo e o solo de domínio municipal.
 
-Art. 130. O preço público ou renda, sem prejuízo do Alvará e vistorias próprias, tem como objeto à cobrança pecuniária, pelo uso e ocupação, por empresas e pessoas físicas de bens de uso comum do povo sob a gestão e responsabilidade do Município, tais como: via; logradouro público; espaço aéreo e subterrâneo e o solo de domínio municipal.
-
 Parágrafo único. As utilizações geradoras do preço público ou rendas são as que ocorrerem na via pública ou bens integrantes do Patrimônio Público sob a gestão e responsabilidade do Município, independentemente de sua categoria, para exploração comercial e prestacional; no espaço aéreo, com apoio no solo, (excluído o aeronáutico); no espaço subterrâneo (excluído o aspecto geológico); ambos espaços, enquanto no domínio do Município, ou seja, quando utilizados, para posteamento, fiação, fundações, construção de galerias, sala de visita com distribuição de fiação de energia elétrica, de esgoto sanitário e de água e outros, para atividades exploração de econômicas; ou utilização de bens destinados à atividades culturais, sociais ou recreativas.
-
-Parágrafo único. As utilizações geradoras do preço público ou rendas são as que ocorrerem na via ou logradouro público para exploração comercial e prestacional; no espaço aéreo, com apoio no solo, (excluído o aeronáutico); no espaço subterrâneo, (excluído o aspecto geológico); ambos espaços, enquanto no domínio do município, ou seja, quando utilizados, para posteamento, fiação, fundações, construção de galerias, sala de visita com distribuição de fiação de energia elétrica, de esgoto sanitário e de água e outros, para exploração de atividades econômicas.
 
 Subseção II
 
@@ -2662,13 +2576,9 @@ Do Sujeito Passivo
 
 Art. 131. O sujeito passivo do preço público ou das rendas é a pessoa física ou jurídica que faz uso dos bens relacionados no artigo 130 desta Lei.
 
-Art. 131.O sujeito passivo do preço público ou das rendas é a pessoa física ou jurídica que ocupar área em via ou logradouro público, o espaço aéreo e subterrâneo, mediante licença prévia da repartição municipal competente.
-
 Subseção III
 
 Do Cálculo do Preço Público e da Arrecadação
-
-Art. 132. O preço público ou as rendas poderão ser lançadas de ofício e serão calculadas de acordo com a tabela anexa a esta Lei.
 
 Art. 132. O preço público ou as rendas poderão ser lançadas de ofício e serão calculadas de acordo com a tabela anexa a esta Lei.
 
@@ -5103,7 +5013,9 @@ A prefeitura fará, também, coleta do lixo produzido por lotes vagos, com redu�
 | 09.01 | Capinação e roçagem, por m² (metro quadrado) de área trabalhada. | 0,93 |
 | 09.02 | Construção e reparo de calçada e muro, por m² (metro quadrado). | 115,59 |
 
+| **TABELA XIIIPREÇO PÚBLICO E RENDAS PELA OCUPAÇÃO E USO DE ÁREAS EM BENS INTEGRANTES DO PATRIMÔNIO PÚBLICO** **PREÇO PÚBLICO PELA OCUPAÇÃO E USO DE ÁREA EM VIA ELOGRADOURO PÚBLICO; ESPAÇO AÉREO E SOLOSUBTERRÂNEO DE DOMÍNIO MUNICIPAL.** |
 | --- |
+| O Poder Público Municipal na condição de gestor e administrador dos bens integrantes do Patrimônio Público e responsável pelo ordenamento da ocupação do solo urbano, como previsto no inciso VIII, do art. 30, da Constituição Federal e do art. 99 e incisos, do Código Civil Brasileiro, deve cobrar preço público de quem utiliza estes bens parafins artísticos, culturais econômicos, decorrente das diligências e vistorias empreendidas para definir o local e as condições urbanísticas dessa utilização, principalmente quanto à preservação; à estética; à arborização; o trânsito; a segurança das pessoas; a poluição; etc; bem como a necessária e prévia licença. Para isso o usuário deverá pagar pelo uso dos bens e pelas inspeções realizadas na forma da tabela que se segue: O Poder Público Municipal na condição de gestor e administrador dos bens públicos de uso comum do povo e responsável pelo ordenamento da ocupação do solo urbano, como previsto no inciso VIII, do art. 30, da Constituição Federal e no inciso I, do art. 66, do Código Civil BrasiLeiro, deve cobrar preço público de quem utiliza estes bens para fins econômicos, decorrente das diligências e vistorias empreendidas para definir o local e as condições urbanísticas dessa utilização, principalmente quanto à preservação; à estética; à arborização; o trânsito; a segurança das pessoas; a poluição; etc; bem como a a necessária e prévia licença. Para isso o usuário deverá pagar pelo uso dos bens e pe- lãs inspeções realizadas na forma da tabela que se segue: |
 | **ITEMÚNICO** | **ESPECIFICAÇÃO DE USO E CATEGORIA DE USUÁRIO** | **P R E Ç O S** |
 | **POR DIA** | **POR MÊS** | **POR ANO** | **ALVARÁ** |
 | 01 | Ambulantes | 1,46 | 30,74 | 229,93 | 30,69 |
@@ -5118,6 +5030,12 @@ A prefeitura fará, também, coleta do lixo produzido por lotes vagos, com redu�
 | 10 | Uso do solo subterrâneo de domínio municipal, para galerias de fiação em geral, por metro linear. | \- | 0,36 | 3,96 | 1.383,20 |
 | 11 | Uso do solo subterrâneo, de domínio municipal, para salas de visita e distribuição de fiação em geral e de rede de esgoto e d´água, por unidade. | \- | 14,75 | 165,96 | 614,77 |
 | 12 | Uso do solo subterrâneo de domínio municipal, para galerias de esgotos sanitários e de distribuição d´água, por metro linear e por tipo de galeria. | \- | 0,36 | 3,96 | 1.383,10 |
+| 13 | Uso de bens destinados à atividades culturais, sociais, recreativas esportivas: |   |   |   |   |
+| a) uso por entidades assistenciais; | 2.000,00 |   |   |   |
+| b) uso por entidades com finalidade voltada ao interesse público; | 4.000,00 |   |   |   |
+| c) uso por entidades para fins recreativos particulares; | 6.000.00 |   |   |   |
+| d) mobilização e desmobilização de infraestrutura para a realização de evento; | 1.000,00 |   |   |   |
+| NOTAS: 01 – O preço público supra é devido por pessoa física ou jurídica usuária dos bens, e, havendo mais de uma empresa utilizando entre si e simultaneamente os mesmos equipamentos e instalações para exploração de seus respectivos ramos de atividade, cada qual deverá pagar o preço pelo próprio uso da via pública ou de bens integrantes do Patrimônio Público; 01 – O preço público supra, é por empresa usuária dos bens, havendo mais de uma empresa, utilizando entre si e simultaneamente os mesmos equipamentos e instalações para exploração de seus respectivos ramos de atividade, cada qual deverá pagar o preço pelo próprio uso da via ou do logradouro público. 02 – O Alvará das atividades dos itens 08 (oito) a 13 (treze) será outorgado para a cidade de Rio Verde e por distrito; 02 – O Alvará das atividades dos itens 08 (oito) a 12 (doze) será outorgado para a cidade de Rio Verde e por Distrito. 03 – O Alvará para uso de vias e logradouro público não alcança o estabelecimento da empresa; 03 – O Alvará para o uso de vias e logradouro público não alcança o estabelecimento da empresa. 04 – Para o uso de via ou de bem público que demande a mobilização e desmobilização de infraestrutura terá, quem dele fizer uso, um dia antes e um dia depois do evento para as providências cabíveis. Se este prazo não for bastante, a pessoa que pretender fazer uso da via ou de bem público deverá recolher o preço público de mobilização e desmobilização prevista no item “d”, item 13, desta Tabela para cada dia a mais que se fizer necessário. |
 
 | **TABELA XIVPENALIDADES POR DESCUMPRIMENTO DE OBRIGAÇÃO ACESSÓRIA**. |
 | --- |
