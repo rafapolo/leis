@@ -22,6 +22,10 @@ Do Fundo de Desenvolvimento do Nordeste
 
 Art. 3º [redação anterior não preservada na fonte]
 
+I - em infraestrutura e serviços públicos e em empreendimentos produtivos com grande capacidade germinativa de novos negócios e de novas atividades produtivas;
+
+II - em financiamento a estudantes regularmente matriculados em cursos superiores e de educação profissional, técnica e tecnológica não gratuitos.
+
 Parágrafo único. (Revogado)
 
 I - (Revogado)
@@ -31,6 +35,14 @@ II - (Revogado)
 § 1º O Conselho Deliberativo disporá sobre as prioridades de aplicação dos recursos do FDNE, bem como sobre os critérios adotados no estabelecimento de contrapartida dos Estados e dos Municípios nos investimentos.
 
 § 2º A parcela de 1,5% (um inteiro e cinco décimos por cento) do valor a que se refere o inciso VI do caput do art. 4º desta Medida Provisória será destinada para apoio de atividades em pesquisa, desenvolvimento e tecnologia de interesse do desenvolvimento regional, a ser custodiado e operacionalizado pelo Banco do Nordeste S.A. e aplicado na forma regulamentada pelo Conselho Deliberativo.
+
+§ 3º O Conselho Monetário Nacional definirá os critérios e as condições gerais do financiamento de que trata o inciso II do caput deste artigo.
+
+§ 4º As dotações para o financiamento de que trata o inciso II do caput deste artigo não excederão 20% (vinte por cento) do orçamento do FDNE, conforme definido em regulamento, pelo prazo de 5 (cinco) anos, contado da data de entrada em vigor da Medida Provisória nº 785, de 6 de julho de 2017, nos termos do § 4º do art. 118 da Lei nº 13.408, de 26 de dezembro de 2016.
+
+§ 5º Os recursos de que trata o § 4º deste artigo não aplicados no financiamento de que trata o inciso II do caput deste artigo serão direcionados para as demais finalidades previstas nesta Medida Provisória, conforme disposto em regulamento.
+
+§ 6º O financiamento de que trata o inciso II do caput deste artigo atenderá aos requisitos previstos na Lei nº 10.260, de 12 de julho de 2001, e terá sua aplicação orientada pelo CG-Fies.
 
 Art. 4º Constituem recursos do Fundo de Desenvolvimento do Nordeste - FDNE:
 
@@ -71,6 +83,8 @@ III - fiscalização e comprovação da regularidade dos projetos sob sua condu�
 IV - proposição da liberação de recursos financeiros para os projetos em implantação sob sua responsabilidade.
 
 Parágrafo único. (Revogado)
+
+Art. 6º-A. No caso do financiamento a estudantes de que trata o inciso II do caput do art. 3º desta Medida Provisória, o FDNE poderá ter como agentes operadores as instituições financeiras de que trata o parágrafo único do art. 15-L da Lei nº 10.260, de 12 de julho de 2001.
 
 Art. 7º A participação do Fundo de Desenvolvimento do Nordeste nos projetos de investimento será realizada conforme dispuser o regulamento a ser aprovado pelo Conselho Deliberativo.
 
