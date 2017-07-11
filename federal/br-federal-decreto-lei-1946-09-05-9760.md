@@ -124,6 +124,10 @@ Art. 12-A. A Secretaria do Patrimônio da União do Ministério do Planejamento,
 
 Art. 12-B. A Secretaria do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão fará notificação por edital, por meio de publicação em jornal de grande circulação no local do trecho demarcado e no Diário Oficial da União, dos interessados incertos alcançados pelo traçado da linha demarcatória para, no prazo de 60 (sessenta) dias, apresentarem quaisquer impugnações, que poderão ser dotadas de efeito suspensivo nos termos do parágrafo único do art. 61 da Lei no 9.784, de 29 de janeiro de 1999.
 
+Art. 12-C. Fica a Secretaria do Patrimônio da União autorizada a concluir, até 31 de dezembro de 2028, a identificação dos terrenos marginais dos rios federais navegáveis, dos terrenos de marinha e seus acrescidos, de que tratam os arts. 2º, 3º e 4º deste Decreto-Lei.
+
+Parágrafo único. A conclusão de que trata este artigo refere-se ao disposto no caput do art. 12 deste Decreto-Lei.
+
 Art. 13. Tomando conhecimento das impugnações eventualmente apresentadas, o Superintendente do Patrimônio da União no Estado reexaminará o assunto e, se confirmar sua decisão, notificará os recorrentes que, no prazo improrrogável de 20 (vinte) dias contado da data de sua ciência, poderão interpor recurso, que poderá ser dotado de efeito suspensivo, dirigido ao Secretário do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão.
 
 Parágrafo único. O efeito suspensivo de que tratam o caput e o art. 12-B aplicar-se-á apenas à demarcação do trecho impugnado, salvo se o fundamento alegado na impugnação ou no recurso for aplicável a trechos contíguos, hipótese em que o efeito suspensivo, se deferido, será estendido a todos eles.
@@ -762,11 +766,15 @@ Seção III
 
 Art. 112 a 115. [(Revogados pelo Decreto-Lei nº 2.398, de 21/12/1987)](http://www2.camara.leg.br/legin/fed/declei/1980-1987/decreto-lei-2398-21-dezembro-1987-365221-norma-pe.html)
 
+Art. 115-A. Efetuada a transação e transcrito o título no registro de imóveis, o antigo foreiro, exibindo os documentos comprobatórios, deverá comunicar a transferência à Superintendência do Patrimônio da União, no prazo de até sessenta dias, sob pena de permanecer responsável pelos débitos que vierem a incidir sobre o imóvel até a data da comunicação.
+
 Art. 116. Efetuada a transação e transcrito o título no Registro de imóveis, o adquirente, exibindo os documentos comprobatórios, deverá requerer, no prazo de 60 (sessenta) dias, que para o seu nome se transfiram as obrigações enfitêuticas.
 
 § 1º A transferência das obrigações será feita mediante averbação, no órgão local do S.P.U., do título de aquisição devidamente transcrito no Registro de Imóveis, ou, em caso de transmissão parcial do terreno mediante têrmo.
 
 § 2º O adquirente estará sujeito à multa de 0,50% (cinquenta centésimos por cento), por mês ou fração, sobre o valor do terreno, caso não requeira a transferência no prazo estabelecido no caput deste artigo.
+
+§ 3º Para fatos geradores anteriores a 22 de dezembro de 2016, a cobrança da multa de que trata o § 2º deste artigo será efetuada de forma proporcional, regulamentada por intermédio de ato específico da Secretaria do Patrimônio da União (SPU).
 
 Art. 117. (Revogado)
 
@@ -841,6 +849,8 @@ Art. 132. A União poderá, em qualquer tempo que necessitar do terreno, imitir-
 § 2º Do julgamento proferido na forma do parágrafo anterior, cabe recurso para o C.T.U., no prazo de 30 (trinta) dias da ciência dada ao ocupante.
 
 § 3º O preço das benfeitorias serão, depositado em Juizo pelo S.P.U., desde que a parte interessada não se proponha a recebê-lo.
+
+Art. 132-A. Efetuada a transferência do direito de ocupação, o antigo ocupante, exibindo os documentos comprobatórios, deverá comunicar a transferência à Superintendência do Patrimônio da União, no prazo de até sessenta dias, sob pena de permanecer responsável pelos débitos que vierem a incidir sobre o imóvel até a data da comunicação.
 
 Art. 133. (Revogado)
 
@@ -1069,6 +1079,10 @@ Art. 205. A pessoa estrangeira, física ou jurídica, não serão alienadas, con
 § 1º Fica dispensada a autorização quando se tratar de unidade autônoma de condomínios, regulados pela Lei nº 4.591, de 16 de dezembro de 1964, desde que o imóvel esteja situado em zona urbana, e as frações ideais pretendidas, em seu conjunto, não ultrapassem 1/3 (um terço) de sua área total.
 
 § 2º A competência prevista neste artigo poderá ser delegada ao Ministro de Estado do Planejamento, Orçamento e Gestão, permitida a subdelegação ao Secretário do Patrimônio da União do Ministério do Planejamento, Orçamento e Gestão.
+
+§ 3º Exclusivamente para pessoas físicas, fica dispensada a autorização quando se tratar de transferência de titularidade de terrenos de até mil metros quadrados, situados dentro da faixa de cem metros ao longo da costa marítima.
+
+§ 4º A dispensa de que trata o § 3º deste artigo aplica-se, também, aos processos de transferência protocolados na Secretaria do Patrimônio da União (SPU) até 22 de dezembro de 2016.
 
 Art. 206. Os pedidos de aforamento de terrenos da União, já formulados ao S. P U., deverão prosseguir em seu processamento, observadas, porém, as disposições dêste Decreto-Lei, no que fôr aplicável.
 

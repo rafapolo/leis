@@ -18,6 +18,14 @@ II - (Revogado)
 
 § 3º
 
+§ 4º
+
+§ 5º
+
+§ 6º
+
+§ 7º
+
 Art. 2º O Ministro da Fazenda, mediante portaria estabelecerá os prazos para o recolhimento de foros e taxas de ocupação relativos a terrenos da União, podendo autorizar o parcelamento em até oito cotas mensais.
 
 Art. 3º A transferência onerosa, entre vivos, do domínio útil e da inscrição de ocupação de terreno da União ou de cessão de direito a eles relativos dependerá do prévio recolhimento do laudêmio pelo vendedor, em quantia correspondente a 5% (cinco por cento) do valor atualizado do domínio pleno do terreno, excluídas as benfeitorias.
@@ -47,6 +55,8 @@ II - sem a observância das normas estabelecidas em regulamento.
 a) realizado pela própria União, em razão do interesse público;
 
 b) solicitado pelo próprio ocupante, comprovada a existência de benfeitoria suficiente para caracterizar, nos termos da legislação vigente, o aproveitamento efetivo e independente da parcela a ser desmembrada.
+
+§ 7º Para fatos geradores anteriores a 22 de dezembro de 2016, a cobrança da multa de que trata o § 5º deste artigo será efetuada de forma proporcional, regulamentada em ato específico da Secretaria do Patrimônio da União (SPU).
 
 Art. 3º-A. Os oficiais deverão informar as operações imobiliárias anotadas, averbadas, lavradas, matriculadas ou registradas nos cartórios de notas ou de registro de imóveis, títulos e documentos que envolvam terrenos da União sob sua responsabilidade, mediante a apresentação de Declaração sobre Operações Imobiliárias em Terrenos da União (Doitu) em meio magnético, nos termos que serão estabelecidos, até 31 de dezembro de 2020, pela Secretaria do Patrimônio da União (SPU).
 

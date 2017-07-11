@@ -12,11 +12,17 @@ Art. 1º Ficam isentas do pagamento de foros, taxas de ocupação e laudêmios, 
 
 § 2º Considera-se carente ou de baixa renda, para fins da isenção disposta neste artigo, o responsável por imóvel da União que esteja devidamente inscrito no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), ou aquele responsável, cumulativamente:
 
+I – cuja renda familiar mensal seja igual ou inferior ao valor correspondente a cinco salários mínimos; e
+
+II – que não detenha posse ou propriedade de bens ou direitos em montante superior ao limite estabelecido pela Receita Federal do Brasil, para obrigatoriedade de apresentação da Declaração de Ajuste Anual do Imposto de Renda Pessoa Física.
+
 § 3º A União poderá delegar aos Estados, Distrito Federal ou Municípios a comprovação da situação de carência de que trata o § 2º deste artigo, por meio de convênio.
 
 § 4º A isenção de que trata este artigo aplica-se desde o início da efetiva ocupação do imóvel e alcança os débitos constituídos e não pagos, inclusive os inscritos em dívida ativa, bem como multas, juros de mora e atualização monetária.
 
-Art. 2º [redação anterior não preservada na fonte]
+§ 5º A exigência de que trata o inciso II do § 2º deste artigo, não se aplica aos beneficiários da Reurb-S.
+
+Art. 2º São isentas do pagamento de laudêmio as transferências de bens imóveis dominiais pertencentes à União:
 
 I - quando os adquirentes forem:
 
