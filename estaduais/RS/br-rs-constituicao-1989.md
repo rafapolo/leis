@@ -3291,13 +3291,11 @@ Seção II
 Da
 Brigada Militar e do Corpo de Bombeiros Militar
 
-Art. 129. À Brigada
 Militar, dirigida pelo Comandante-Geral, oficial do quadro da Polícia Militar,
 do último posto da carreira, de livre escolha, nomeação e exoneração pelo
 Governador do Estado, incumbem a polícia ostensiva, a preservação da ordem
 pública, a guarda externa dos presídios e a polícia judiciária militar.
 
-Parágrafo único. São autoridades policiais militares o
 Comandante-Geral da Brigada Militar, os oficiais e as praças em comando de
 fração destacada.
 
@@ -3306,6 +3304,7 @@ Art.
 Comandante-Geral, oficial da ativa do quadro da Polícia Militar, do último
 posto da carreira, de livre escolha, nomeação e exoneração pelo Governador do
 Estado, incumbem a polícia ostensiva, a preservação da ordem pública e a
+polícia judiciária militar.
 
 Bombeiros, que a integra, competem a prevenção e combate de incêndios, as
 buscas e salvamento, e a execução de atividades de defesa civil.
