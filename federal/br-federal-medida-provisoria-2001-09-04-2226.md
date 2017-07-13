@@ -8,6 +8,8 @@ Art. 1º A Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.
 
 "Art. 896-A. O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica." (NR)
 
+Art. 2º (Revogado)
+
 Art. 3º O art. 6º da Lei nº 9.469, de 10 de julho de 1997, passa a vigorar acrescido do seguinte parágrafo, renumerando-se o atual parágrafo único para § 1º:
 
 "§ 2º O acordo ou a transação celebrada diretamente pela parte ou por intermédio de procurador para extinguir ou encerrar processo judicial, inclusive nos casos de extensão administrativa de pagamentos postulados em juízo, implicará sempre a responsabilidade de cada uma das partes pelo pagamento dos honorários de seus respectivos advogados, mesmo que tenham sido objeto de condenação transitada em julgado." (NR)

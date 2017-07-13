@@ -30,7 +30,9 @@ Art. 2º Considera-se empregador a empresa individual ou coletiva, que, assumind
 
 § 1º Equiparam-se ao empregador, para os efeitos exclusivos da relação de emprego, os profissionais liberais, as instituições de beneficência, as associações recreativas ou outras instituições sem fins lucrativos, que admitirem trabalhadores como empregados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Sempre que uma ou mais empresas, tendo, embora, cada uma delas, personalidade jurídica própria, estiverem sob a direção, controle ou administração de outra, ou ainda quando, mesmo guardando cada uma sua autonomia, integrem grupo econômico, serão responsáveis solidariamente pelas obrigações decorrentes da relação de emprego.
+
+§ 3º Não caracteriza grupo econômico a mera identidade de sócios, sendo necessárias, para a configuração do grupo, a demonstração do interesse integrado, a efetiva comunhão de interesses e a atuação conjunta das empresas dele integrantes.
 
 Art. 3º Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário.
 
@@ -56,6 +58,8 @@ VI - atividades de relacionamento social;
 
 VII - higiene pessoal;
 
+VIII - troca de roupa ou uniforme, quando não houver obrigatoriedade de realizar a troca na empresa.
+
 Art. 5º A todo trabalho de igual valor corresponderá salário igual sem distinção de sexo.
 
 Art. 6º Não se distingue entre o trabalho realizado no estabelecimento do empregador, o executado no domicílio do empregado e o realizado a distância, desde que estejam caracterizados os pressupostos da relação de emprego.
@@ -80,6 +84,10 @@ Art. 8º As autoridades administrativas e a Justiça do Trabalho, na falta de di
 
 § 1º O direito comum será fonte subsidiária do direito do trabalho. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
 
+§ 2º Súmulas e outros enunciados de jurisprudência editados pelo Tribunal Superior do Trabalho e pelos Tribunais Regionais do Trabalho não poderão restringir direitos legalmente previstos nem criar obrigações que não estejam previstas em lei.
+
+§ 3º No exame de convenção coletiva ou acordo coletivo de trabalho, a Justiça do Trabalho analisará exclusivamente a conformidade dos elementos essenciais do negócio jurídico, respeitado o disposto no art. 104 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e balizará sua atuação pelo princípio da intervenção mínima na autonomia da vontade coletiva.
+
 Art. 9º Serão nulos de pleno direito os atos praticados com o objetivo de desvirtuar, impedir ou fraudar a aplicação dos preceitos contidos na presente Consolidação.
 
 Art. 10. Qualquer alteração na estrutura jurídica da empresa não afetará os direitos adquiridos por seus empregados.
@@ -92,7 +100,9 @@ II - os sócios atuais; e
 
 III - os sócios retirantes.
 
-Art. 11 [redação anterior não preservada na fonte]
+Parágrafo único. O sócio retirante responderá solidariamente com os demais quando ficar comprovada fraude na alteração societária decorrente da modificação do contrato.
+
+Art. 11. A pretensão quanto a créditos resultantes das relações de trabalho prescreve em cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho.
 
 I -
 
@@ -100,9 +110,15 @@ II -
 
 § 1º O disposto neste artigo não se aplica às ações que tenham por objeto anotações para fins de prova junto à Previdência Social.
 
+§ 2º Tratando-se de pretensão que envolva pedido de prestações sucessivas decorrente de alteração ou descumprimento do pactuado, a prescrição é total, exceto quando o direito à parcela esteja também assegurado por preceito de lei.
+
+§ 3º A interrupção da prescrição somente ocorrerá pelo ajuizamento de reclamação trabalhista, mesmo que em juízo incompetente, ainda que venha a ser extinta sem resolução do mérito, produzindo efeitos apenas em relação aos pedidos idênticos.
+
 Art. 11-A. Ocorre a prescrição intercorrente no processo do trabalho no prazo de dois anos.
 
 § 1º A fluência do prazo prescricional intercorrente inicia-se quando o exequente deixa de cumprir determinação judicial no curso da execução.
+
+§ 2º A declaração da prescrição intercorrente pode ser requerida ou declarada de ofício em qualquer grau de jurisdição.
 
 Art. 12. Os preceitos concernentes ao regime de seguro social são objeto de lei especial.
 
@@ -252,9 +268,13 @@ Art. 45. (Revogado)
 
 Art. 46. (Revogado)
 
-Art. 47 [redação anterior não preservada na fonte]
+Art. 47. O empregador que mantiver empregado não registrado nos termos do art. 41 desta Consolidação ficará sujeito a multa no valor de R$ 3.000,00 (três mil reais) por empregado não registrado, acrescido de igual valor em cada reincidência.
 
 § 1º Especificamente quanto à infração a que se refere o caput deste artigo, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado não registrado, quando se tratar de microempresa ou empresa de pequeno porte.
+
+§ 2º A infração de que trata o caput deste artigo constitui exceção ao critério da dupla visita.
+
+Art. 47-A. Na hipótese de não serem informados os dados a que se refere o parágrafo único do art. 41 desta Consolidação, o empregador ficará sujeito à multa de R$ 600,00 (seiscentos reais) por empregado prejudicado.
 
 Art. 48. As multas previstas nesta Seção serão aplicadas pela autoridade de primeira instância no Distrito Federal, e pelas autoridades regionais do Ministério do Trabalho, Indústria e Comércio, nos Estados e no Território do Acre.
 
@@ -310,9 +330,19 @@ Art. 58-A. Considera-se trabalho em regime de tempo parcial aquele cuja duraçã
 
 § 2º Para os atuais empregados, a adoção do regime de tempo parcial será feita mediante opção manifestada perante a empresa, na forma prevista em instrumento decorrente de negociação coletiva.
 
-Art. 59 [redação anterior não preservada na fonte]
+§ 3º As horas suplementares à duração do trabalho semanal normal serão pagas com o acréscimo de 50% (cinquenta por cento) sobre o salário-hora normal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 4º Na hipótese de o contrato de trabalho em regime de tempo parcial ser estabelecido em número inferior a vinte e seis horas semanais, as horas suplementares a este quantitativo serão consideradas horas extras para fins do pagamento estipulado no § 3º, estando também limitadas a seis horas suplementares semanais.
+
+§ 5º As horas suplementares da jornada de trabalho normal poderão ser compensadas diretamente até a semana imediatamente posterior à da sua execução, devendo ser feita a sua quitação na folha de pagamento do mês subsequente, caso não sejam compensadas.
+
+§ 6º É facultado ao empregado contratado sob regime de tempo parcial converter um terço do período de férias a que tiver direito em abono pecuniário.
+
+§ 7º As férias do regime de tempo parcial são regidas pelo disposto no art. 130 desta Consolidação.
+
+Art. 59. A duração diária do trabalho poderá ser acrescida de horas extras, em número não excedente de duas, por acordo individual, convenção coletiva ou acordo coletivo de trabalho.
+
+§ 1º A remuneração da hora extra será, pelo menos, 50% (cinquenta por cento) superior à da hora normal.
 
 § 2º Poderá ser dispensado o acréscimo de salário se, por força de acordo ou convenção coletiva de trabalho, o excesso de horas em um dia for compensado pela correspondente diminuição em outro dia, de maneira que não exceda, no período máximo de um ano, à soma das jornadas semanais de trabalho previstas, nem seja ultrapassado o limite máximo de dez horas diárias.
 
@@ -320,15 +350,25 @@ Art. 59 [redação anterior não preservada na fonte]
 
 § 4º
 
+§ 5º O banco de horas de que trata o § 2º deste artigo poderá ser pactuado por acordo individual escrito, desde que a compensação ocorra no período máximo de seis meses.
+
+§ 6º É lícito o regime de compensação de jornada estabelecido por acordo individual, tácito ou escrito, para a compensação no mesmo mês.
+
 Art. 59-A. Em exceção ao disposto no art. 59 desta Consolidação, é facultado às partes, mediante acordo individual escrito, convenção coletiva ou acordo coletivo de trabalho, estabelecer horário de trabalho de doze horas seguidas por trinta e seis horas ininterruptas de descanso, observados ou indenizados os intervalos para repouso e alimentação.
+
+Parágrafo único. A remuneração mensal pactuada pelo horário previsto no caput deste artigo abrange os pagamentos devidos pelo descanso semanal remunerado e pelo descanso em feriados, e serão considerados compensados os feriados e as prorrogações de trabalho noturno, quando houver, de que tratam o art. 70 e o § 5º do art. 73 desta Consolidação.
 
 Art. 59-B. O não atendimento das exigências legais para compensação de jornada, inclusive quando estabelecida mediante acordo tácito, não implica a repetição do pagamento das horas excedentes à jornada normal diária se não ultrapassada a duração máxima semanal, sendo devido apenas o respectivo adicional.
 
+Parágrafo único. A prestação de horas extras habituais não descaracteriza o acordo de compensação de jornada e o banco de horas.
+
 Art. 60. Nas atividades insalubres, assim consideradas as constantes dos quadros mencionados no capítulo "Da Segurança e da Medicina do Trabalho", ou que neles venham a ser acrescidas por ato do Ministro do Trabalho, Indústria e Comércio, quaisquer prorrogações só poderão ser acordadas mediante licença prévia das autoridades competentes em matéria de higiene do trabalho, as quais, para esse efeito, procederão aos necessários exames locais e à verificação dos métodos e processos de trabalho, quer diretamente, quer por intermédio de autoridades sanitárias federais, estaduais e municipais, com quem entrarão em entendimento para tal fim. [(Expressão "Higiene e Segurança do Trabalho" substituída por “Da Segurança e da Medicina do Trabalho” pela Lei nº 6.514, de 22/12/1977)](http://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6514-22-dezembro-1977-366528-publicacaooriginal-1-pl.html)
+
+Parágrafo único. Excetuam-se da exigência de licença prévia as jornadas de doze horas de trabalho por trinta e seis horas ininterruptas de descanso.
 
 Art. 61. Ocorrendo necessidade imperiosa, poderá a duração do trabalho exceder do limite legal ou convencionado, seja para fazer face a motivo de força maior, seja para atender à realização ou conclusão de serviços inadiáveis ou cuja inexecução possa acarretar prejuízo manifesto.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O excesso, nos casos deste artigo, pode ser exigido independentemente de convenção coletiva ou acordo coletivo de trabalho.
 
 § 2º Nos casos de excesso de horário por motivo de força maior, a remuneração da hora excedente não será inferior à da hora normal. Nos demais casos de excesso previstos neste artigo, a remuneração será, pelo menos, 25% (vinte e cinco por cento) superior à da hora normal, e o trabalho não poderá exceder de 12 (doze) horas, desde que a lei não fixe expressamente outro limite.
 
@@ -339,6 +379,8 @@ Art. 62. Não são abrangidos pelo regime previsto neste capítulo:
 I - os empregados que exercem atividade externa incompatível com a fixação de horário de trabalho, devendo tal condição ser anotada na Carteira de Trabalho e Previdência Social e no registro de empregados;
 
 II - os gerentes, assim considerados os exercentes de cargos de gestão, aos quais se equiparam, para efeito do disposto neste artigo, os diretores e chefes de departamento ou filial;
+
+III - os empregados em regime de teletrabalho que prestam serviço por produção ou tarefa.
 
 Parágrafo único. O regime previsto neste capítulo será aplicável aos empregados mencionados no inciso II deste artigo, quando o salário do cargo de confiança, compreendendo a gratificação de função, se houver, for inferior ao valor do respectivo salário efetivo acrescido de 40% (quarenta por cento).
 
@@ -420,9 +462,25 @@ CAPÍTULO II-A
 
 DO TELETRABALHO
 
+Art. 75-A. A prestação de serviços pelo empregado em regime de teletrabalho observará o disposto neste Capítulo.
+
+Art. 75-B. Considera-se teletrabalho ou trabalho remoto a prestação de serviços fora das dependências do empregador, de maneira preponderante ou não, com a utilização de tecnologias de informação e de comunicação, que, por sua natureza, não configure trabalho externo.
+
+§ 1º O comparecimento, ainda que de modo habitual, às dependências do empregador para a realização de atividades específicas que exijam a presença do empregado no estabelecimento não descaracteriza o regime de teletrabalho ou trabalho remoto.
+
+Art. 75-C. A prestação de serviços na modalidade de teletrabalho deverá constar expressamente do instrumento de contrato individual de trabalho.
+
+§ 1º Poderá ser realizada a alteração entre regime presencial e de teletrabalho desde que haja mútuo acordo entre as partes, registrado em aditivo contratual.
+
+§ 2º Poderá ser realizada a alteração do regime de teletrabalho para o presencial por determinação do empregador, garantido prazo de transição mínimo de quinze dias, com correspondente registro em aditivo contratual.
+
 Art. 75-D. As disposições relativas à responsabilidade pela aquisição, manutenção ou fornecimento dos equipamentos tecnológicos e da infraestrutura necessária e adequada à prestação do trabalho remoto, bem como ao reembolso de despesas arcadas pelo empregado, serão previstas em contrato escrito.
 
+Parágrafo único. As utilidades mencionadas no caput deste artigo não integram a remuneração do empregado.
+
 Art. 75-E. O empregador deverá instruir os empregados, de maneira expressa e ostensiva, quanto às precauções a tomar a fim de evitar doenças e acidentes de trabalho.
+
+Parágrafo único. O empregado deverá assinar termo de responsabilidade comprometendo-se a seguir as instruções fornecidas pelo empregador.
 
 # CAPÍTULO III
 
@@ -462,7 +520,11 @@ Art. 83. É devido o salário mínimo ao trabalhador em domicílio, considerado 
 
 # Das Regiões e Sub-regiões
 
+Art. 84. (Revogado)
+
 Art. 85. (Revogado)
+
+Art. 86. (Revogado)
 
 # Seção III
 
@@ -579,6 +641,8 @@ Art. 134. As férias serão concedidas por ato do empregador, em um só período
 § 1º Desde que haja concordância do empregado, as férias poderão ser usufruídas em até três períodos, sendo que um deles não poderá ser inferior a quatorze dias corridos e os demais não poderão ser inferiores a cinco dias corridos, cada um.
 
 § 2º
+
+§ 3º É vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado.
 
 § 4º
 
@@ -1048,9 +1112,21 @@ TÍTULO II-A
 
 DO DANO EXTRAPATRIMONIAL
 
+Art. 223-A. Aplicam-se à reparação de danos de natureza extrapatrimonial decorrentes da relação de trabalho apenas os dispositivos deste Título.
+
+Art. 223-B. Causa dano de natureza extrapatrimonial a ação ou omissão que ofenda a esfera moral ou existencial da pessoa física ou jurídica, as quais são as titulares exclusivas do direito à reparação.
+
+Art. 223-C. A honra, a imagem, a intimidade, a liberdade de ação, a autoestima, a sexualidade, a saúde, o lazer e a integridade física são os bens juridicamente tutelados inerentes à pessoa física.
+
+Art. 223-D. A imagem, a marca, o nome, o segredo empresarial e o sigilo da correspondência são bens juridicamente tutelados inerentes à pessoa jurídica.
+
+Art. 223-E. São responsáveis pelo dano extrapatrimonial todos os que tenham colaborado para a ofensa ao bem jurídico tutelado, na proporção da ação ou da omissão.
+
 Art. 223-F. A reparação por danos extrapatrimoniais pode ser pedida cumulativamente com a indenização por danos materiais decorrentes do mesmo ato lesivo.
 
 § 1º Se houver cumulação de pedidos, o juízo, ao proferir a decisão, discriminará os valores das indenizações a título de danos patrimoniais e das reparações por danos de natureza extrapatrimonial.
+
+§ 2º A composição das perdas e danos, assim compreendidos os lucros cessantes e os danos emergentes, não interfere na avaliação dos danos extrapatrimoniais.
 
 Art. 223-G. Ao apreciar o pedido, o juízo considerará:
 
@@ -1089,6 +1165,8 @@ III - ofensa de natureza grave, até vinte vezes o último salário contratual d
 IV - ofensa de natureza gravíssima, até cinquenta vezes o último salário contratual do ofendido.
 
 § 2º Se o ofendido for pessoa jurídica, a indenização será fixada com observância dos mesmos parâmetros estabelecidos no § 1º deste artigo, mas em relação ao salário contratual do ofensor.
+
+§ 3º Na reincidência entre partes idênticas, o juízo poderá elevar ao dobro o valor da indenização.
 
 # TÍTULO III
 
@@ -1858,6 +1936,8 @@ Da Duração, Condições do Trabalho e da Discriminação contra a Mulher
 
 Art. 372. Os preceitos que regulam o trabalho masculino são aplicáveis ao trabalho feminino, naquilo em que não colidirem com a proteção especial instituída por este Capítulo.
 
+Parágrafo único. (Revogado)
+
 Art. 373. A duração normal de trabalho da mulher será de 8 (oito) horas diárias, exceto nos casos para os quais for fixada duração inferior.
 
 Art. 373-A. Ressalvadas as disposições legais destinadas a corrigir as distorções que afetam o acesso da mulher ao mercado de trabalho e certas especificidades estabelecidas nos acordos trabalhistas, é vedado:
@@ -1907,6 +1987,8 @@ Art. 381. O trabalho noturno das mulheres terá salário superior ao diurno.
 Art. 382. Entre 2 (duas) jornadas de trabalho, haverá um intervalo de 11 (onze) horas consecutivas, no mínimo, destinado ao repouso.
 
 Art. 383. Durante a jornada de trabalho, será concedido à empregada um período para refeição e repouso não inferior a 1 (uma) hora nem superior a 2 (duas) horas salvo a hipótese prevista no art. 71, § 3º.
+
+Art. 384. (Revogado)
 
 Art. 385. O descanso semanal será de 24 (vinte e quatro) horas consecutivas e coincidirá no todo ou em parte com o domingo, salvo motivo de conveniência pública ou necessidade imperiosa de serviço, a juízo da autoridade competente, na forma das disposições gerais, caso em que recairá em outro dia.
 
@@ -2004,13 +2086,25 @@ Art. 394. Mediante atestado médico, à mulher grávida é facultado romper o co
 
 Art. 394-A. Sem prejuízo de sua remuneração, nesta incluído o valor do adicional de insalubridade, a empregada deverá ser afastada de:
 
+I - atividades consideradas insalubres em grau máximo, enquanto durar a gestação;
+
+II - atividades consideradas insalubres em grau médio ou mínimo, quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento durante a gestação; [(Expressão “quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.938, publicada no DOU de 4/6/2019, p. 1)](http://portal.stf.jus.br/processos/detalhe.asp?incidente=5447065)
+
+III - atividades consideradas insalubres em qualquer grau, quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento durante a lactação. [(Expressão “quando apresentar atestado de saúde, emitido por médico de confiança da mulher, que recomende o afastamento” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.938, publicada no DOU de 4/6/2019, p. 1)](http://portal.stf.jus.br/processos/detalhe.asp?incidente=5447065)
+
 §1º [(Parágrafo único VETADO na Lei nº 13.287, de 11/5/2016,](http://www2.camara.leg.br/legin/fed/lei/2016/lei-13287-11-maio-2016-783089-veto-150353-pl.html) [transformado em 1º pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
+
+§ 2º Cabe à empresa pagar o adicional de insalubridade à gestante ou à lactante, efetivando-se a compensação, observado o disposto no art. 248 da Constituição Federal, por ocasião do recolhimento das contribuições incidentes sobre a folha de salários e demais rendimentos pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço.
+
+§ 3º Quando não for possível que a gestante ou a lactante afastada nos termos do caput deste artigo exerça suas atividades em local salubre na empresa, a hipótese será considerada como gravidez de risco e ensejará a percepção de salário-maternidade, nos termos da Lei nº 8.213, de 24 de julho de 1991, durante todo o período de afastamento.
 
 Art. 395. Em caso de aborto não criminoso, comprovado por atestado médico oficial, a mulher terá um repouso remunerado de 2 (duas) semanas, ficando-lhe assegurado o direito de retornar à função que ocupava antes de seu afastamento.
 
 Art. 396 [redação anterior não preservada na fonte]
 
 §1º Quando o exigir a saúde do filho, o período de 6 (seis) meses poderá ser dilatado, a critério de autoridade competente. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada  no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
+
+§ 2º Os horários dos descansos previstos no caput deste artigo deverão ser definidos em acordo individual entre a mulher e o empregador.
 
 Art. 397. O SESI, o SESC, a LBA, e outras entidades públicas destinadas à assistência à infância manterão ou subvencionarão, de acordo com suas possibilidades financeiras, escolas maternais e jardins de infância, distribuídos nas zonas de maior densidade de trabalhadores, destinados especialmente aos filhos das mulheres empregadas.
 
@@ -2276,7 +2370,9 @@ Art. 442. Contrato individual de trabalho é o acordo tácito ou expresso, corre
 
 Art. 442-A. Para fins de contratação, o empregador não exigirá do candidato a emprego comprovação de experiência prévia por tempo superior a 6 (seis) meses no mesmo tipo de atividade.
 
-Art. 443 [redação anterior não preservada na fonte]
+Art. 442-B. A contratação do autônomo, cumpridas por este todas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado prevista no art. 3º desta Consolidação.
+
+Art. 443. O contrato individual de trabalho poderá ser acordado tácita ou expressamente, verbalmente ou por escrito, por prazo determinado ou indeterminado, ou para prestação de trabalho intermitente.
 
 § 1º Considera-se como de prazo determinado o contrato de trabalho cuja vigência dependa de termo prefixado ou da execução de serviços especificados ou ainda da realização de certo acontecimento suscetível de previsão aproximada. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
@@ -2288,7 +2384,11 @@ b) de atividades empresariais de caráter transitório;
 
 c) de contrato de experiência.
 
+§ 3º Considera-se como intermitente o contrato de trabalho no qual a prestação de serviços, com subordinação, não é contínua, ocorrendo com alternância de períodos de prestação de serviços e de inatividade, determinados em horas, dias ou meses, independentemente do tipo de atividade do empregado e do empregador, exceto para os aeronautas, regidos por legislação própria.
+
 Art. 444. As relações contratuais de trabalho podem ser objeto de livre estipulação das partes interessadas em tudo quanto não contravenha às disposições de proteção ao trabalho, aos contratos coletivos que lhes sejam aplicáveis e às decisões das autoridades competentes.
+
+Parágrafo único. A livre estipulação a que se refere o caput deste artigo aplica-se às hipóteses previstas no art. 611-A desta Consolidação, com a mesma eficácia legal e preponderância sobre os instrumentos coletivos, no caso de empregado portador de diploma de nível superior e que perceba salário mensal igual ou superior a duas vezes o limite máximo dos benefícios do Regime Geral de Previdência Social.
 
 Art. 445. O contrato de trabalho por prazo determinado não poderá ser estipulado por mais de 2 (dois) anos, observada a regra do art. 451.
 
@@ -2301,6 +2401,8 @@ Art. 447. Na falta de acordo ou prova sobre condição essencial ao contrato ver
 Art. 448. A mudança na propriedade ou na estrutura jurídica da empresa não afetará os contratos de trabalho dos respectivos empregados.
 
 Art. 448-A. Caracterizada a sucessão empresarial ou de empregadores prevista nos arts. 10 e 448 desta Consolidação, as obrigações trabalhistas, inclusive as contraídas à época em que os empregados trabalhavam para a empresa sucedida, são de responsabilidade do sucessor.
+
+Parágrafo único. A empresa sucedida responderá solidariamente com a sucessora quando ficar comprovada fraude na transferência.
 
 Art. 449. Os direitos oriundos da existência do contrato de trabalho subsistirão em caso de falência, concordata ou dissolução da empresa.
 
@@ -2342,6 +2444,8 @@ V - adicionais legais.
 
 § 8º O empregador efetuará o recolhimento da contribuição previdenciária e o depósito do Fundo de Garantia do Tempo de Serviço, na forma da lei, com base nos valores pagos no período mensal e fornecerá ao empregado comprovante do cumprimento dessas obrigações.
 
+§ 9º A cada doze meses, o empregado adquire direito a usufruir, nos doze meses subsequentes, um mês de férias, período no qual não poderá ser convocado para prestar serviços pelo mesmo empregador.
+
 Art. 453. No tempo de serviço do empregado, quando readmitido, serão computados os períodos, ainda que não contínuos, em que tiver trabalhado anteriormente na empresa, salvo se houver sido despedido por falta grave, recebido indenização legal ou se aposentado espontaneamente.
 
 § 1º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADIN N.º 1.770-4, publicada no DO de 20/10/2006)
@@ -2362,15 +2466,17 @@ Parágrafo único. À falta de prova ou inexistindo cláusula expressa a tal res
 
 Art. 456-A. Cabe ao empregador definir o padrão de vestimenta no meio ambiente laboral, sendo lícita a inclusão no uniforme de logomarcas da própria empresa ou de empresas parceiras e de outros itens de identificação relacionados à atividade desempenhada.
 
+Parágrafo único. A higienização do uniforme é de responsabilidade do trabalhador, salvo nas hipóteses em que forem necessários procedimentos ou produtos diferentes dos utilizados para a higienização das vestimentas de uso comum.
+
 # CAPÍTULO II
 
 # DA REMUNERAÇÃO
 
 Art. 457. Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador como contraprestação do serviço, as gorjetas que receber.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Integram o salário a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
 
 § 3º Considera-se gorjeta não só a importância espontaneamente dada pelo cliente ao empregado, como também o valor cobrado pela empresa, como serviço ou adicional, a qualquer título, e destinado à distribuição aos empregados.
 
@@ -2416,21 +2522,27 @@ VIII - o valor correspondente ao vale-cultura.
 
 § 4º Tratando-se de habitação coletiva, o valor do salário-utilidade a ela correspondente será obtido mediante a divisão do justo valor da habitação pelo número de co-ocupantes, vedada, em qualquer hipótese, a utilização da mesma unidade residencial por mais de uma família.
 
+§ 5º O valor relativo à assistência prestada por serviço médico ou odontológico, próprio ou não, inclusive o reembolso de despesas com medicamentos, óculos, aparelhos ortopédicos, próteses, órteses, despesas médico-hospitalares e outras similares, mesmo quando concedido em diferentes modalidades de planos e coberturas, não integram o salário do empregado para qualquer efeito nem o salário de contribuição, para efeitos do previsto na alínea q do § 9º do art. 28 da Lei nº 8.212, de 24 de julho de 1991.
+
 Art. 459. O pagamento do salário, qualquer que seja a modalidade do trabalho, não deve ser estipulado por período superior a 1 (um) mês, salvo no que concerne a comissões, percentagens e gratificações.
 
 § 1º Quando o pagamento houver sido estipulado por mês, deverá ser efetuado, o mais tardar, até o quinto dia útil do mês subseqüente ao vencido.
 
 Art. 460. Na falta de estipulação do salário ou não havendo prova sobre a importância ajustada, o empregado terá direito a perceber salário igual ao daquele que, na mesma empresa, fizer serviço equivalente, ou do que for habitualmente pago para serviço semelhante.
 
-Art. 461 [redação anterior não preservada na fonte]
+Art. 461. Sendo idêntica a função, a todo trabalho de igual valor, prestado ao mesmo empregador, no mesmo estabelecimento empresarial, corresponderá igual salário, sem distinção de sexo, etnia, nacionalidade ou idade.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Trabalho de igual valor, para os fins deste Capítulo, será o que for feito com igual produtividade e com a mesma perfeição técnica, entre pessoas cuja diferença de tempo de serviço para o mesmo empregador não seja superior a quatro anos e a diferença de tempo na função não seja superior a dois anos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os dispositivos deste artigo não prevalecerão quando o empregador tiver pessoal organizado em quadro de carreira ou adotar, por meio de norma interna da empresa ou de negociação coletiva, plano de cargos e salários, dispensada qualquer forma de homologação ou registro em órgão público.
 
 § 3º No caso do § 2º deste artigo, as promoções poderão ser feitas por merecimento e por antiguidade, ou por apenas um destes critérios, dentro de cada categoria profissional.
 
 § 4º O trabalhador readaptado em nova função, por motivo de deficiência física ou mental atestada pelo órgão competente da Previdência Social, não servirá de paradigma para fins de equiparação salarial.
+
+§ 5º A equiparação salarial só será possível entre empregados contemporâneos no cargo ou na função, ficando vedada a indicação de paradigmas remotos, ainda que o paradigma contemporâneo tenha obtido a vantagem em ação judicial própria.
+
+§ 6º Na hipótese de discriminação por motivo de sexo, raça, etnia, origem ou idade, o pagamento das diferenças salariais devidas ao empregado discriminado não afasta seu direito de ação de indenização por danos morais, consideradas as especificidades do caso concreto.
 
 Art. 462. Ao empregador é vedado efetuar qualquer desconto nos salários do empregado, salvo quando este resultar de adiantamentos, de dispositivos de lei ou de contrato coletivo.
 
@@ -2469,6 +2581,8 @@ Parágrafo único. O disposto no caput não se aplica à União, aos Estados, ao
 Art. 468. Nos contratos individuais de trabalho só é lícita a alteração das respectivas condições por mútuo consentimento, ainda assim, desde que não resultem, direta ou indiretamente, prejuízos ao empregado, sob pena de nulidade da cláusula infringente desta garantia.
 
 §1º Não se considera alteração unilateral a determinação do empregador para que o respectivo empregado reverta ao cargo efetivo, anteriormente ocupado, deixando o exercício de função de confiança. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
+
+§ 2º A alteração de que trata o § 1º deste artigo, com ou sem justo motivo, não assegura ao empregado o direito à manutenção do pagamento da gratificação correspondente, que não será incorporada, independentemente do tempo de exercício da respectiva função.
 
 Art. 469. Ao empregador é vedado transferir o empregado, sem a sua anuência, para localidade diversa da que resultar do contrato, não se considerando transferência a que não acarretar necessariamente a mudança do seu domicílio.
 
@@ -2558,7 +2672,7 @@ Art. 476-A. O contrato de trabalho poderá ser suspenso, por um período de dois
 
 # DA RESCISÃO
 
-Art. 477 [redação anterior não preservada na fonte]
+Art. 477. Na extinção do contrato de trabalho, o empregador deverá proceder à anotação na Carteira de Trabalho e Previdência Social, comunicar a dispensa aos órgãos competentes e realizar o pagamento das verbas rescisórias no prazo e na forma estabelecidos neste artigo.
 
 § 1º
 
@@ -2567,6 +2681,10 @@ Art. 477 [redação anterior não preservada na fonte]
 § 3º
 
 § 4º O pagamento a que fizer jus o empregado será efetuado:
+
+I - em dinheiro, depósito bancário ou cheque visado, conforme acordem as partes; ou
+
+II - em dinheiro ou depósito bancário quando o empregado for analfabeto.
 
 § 5º Qualquer compensação no pagamento de que trata o parágrafo anterior não poderá exceder o equivalente a um mês de remuneração do empregado.
 
@@ -2581,6 +2699,12 @@ b)
 § 8º A inobservância do disposto no § 6º deste artigo sujeitará o infrator à multa de 160 BTN, por trabalhador, bem assim ao pagamento da multa a favor do empregado, em valor equivalente ao seu salário, devidamente corrigido pelo índice de variação do BTN, salvo quando, comprovadamente, o trabalhador der causa à mora.
 
 § 9º [(VETADO na Lei nº 7.855, de 24/10/1989)](http://www2.camara.leg.br/legin/fed/lei/1989/lei-7855-24-outubro-1989-372158-veto-27420-pl.html)
+
+§ 10º A anotação da extinção do contrato na Carteira de Trabalho e Previdência Social é documento hábil para requerer o benefício do seguro-desemprego e a movimentação da conta vinculada no Fundo de Garantia do Tempo de Serviço, nas hipóteses legais, desde que a comunicação prevista no caput deste artigo tenha sido realizada.
+
+Art. 477-A. As dispensas imotivadas individuais, plúrimas ou coletivas equiparam-se para todos os fins, não havendo necessidade de autorização prévia de entidade sindical ou de celebração de convenção coletiva ou acordo coletivo de trabalho para sua efetivação.
+
+Art. 477-B. Plano de Demissão Voluntária ou Incentivada, para dispensa individual, plúrima ou coletiva, previsto em convenção coletiva ou acordo coletivo de trabalho, enseja quitação plena e irrevogável dos direitos decorrentes da relação empregatícia, salvo disposição em contrário estipulada entre as partes.
 
 Art. 478. A indenização devida pela rescisão de contrato por prazo indeterminado será de 1 (um) mês de remuneração por ano de serviço efetivo, ou por ano e fração igual ou superior a 6 (seis) meses.
 
@@ -2632,6 +2756,8 @@ k) ato lesivo da honra ou da boa fama ou ofensas físicas praticadas contra o em
 
 l) prática constante de jogos de azar;
 
+m) perda da habilitação ou dos requisitos estabelecidos em lei para o exercício da profissão, em decorrência de conduta dolosa do empregado.
+
 Parágrafo único. Constitui igualmente justa causa para dispensa de empregado, a prática, devidamente comprovada em inquérito administrativo, de atos atentatórios à segurança nacional.
 
 Art. 483. O empregado poderá considerar rescindido o contrato e pleitear a devida indenização quando:
@@ -2669,6 +2795,8 @@ b) a indenização sobre o saldo do Fundo de Garantia do Tempo de Serviço, prev
 II - na integralidade, as demais verbas trabalhistas.
 
 § 1º A extinção do contrato prevista no caput deste artigo permite a movimentação da conta vinculada do trabalhador no Fundo de Garantia do Tempo de Serviço na forma do inciso I‑A do art. 20 da Lei nº 8.036, de 11 de maio de 1990, limitada até 80% (oitenta por cento) do valor dos depósitos.
+
+§ 2º A extinção do contrato por acordo prevista no caput deste artigo não autoriza o ingresso no Programa de Seguro-Desemprego.
 
 Art. 485. Quando cessar a atividade da empresa, por morte do empregador, os empregados terão direito, conforme o caso, à indenização a que se referem os artigos 477 e 497.
 
@@ -2782,7 +2910,11 @@ Art. 507. As disposições do Capítulo VII do presente Título não serão apli
 
 Parágrafo único. (Revogado)
 
+Art. 507-A. Nos contratos individuais de trabalho cuja remuneração seja superior a duas vezes o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social, poderá ser pactuada cláusula compromissória de arbitragem, desde que por iniciativa do empregado ou mediante a sua concordância expressa, nos termos previstos na Lei nº 9.307, de 23 de setembro de 1996.
+
 Art. 507-B. É facultado a empregados e empregadores, na vigência ou não do contrato de emprego, firmar o termo de quitação anual de obrigações trabalhistas, perante o sindicato dos empregados da categoria.
+
+Parágrafo único. O termo discriminará as obrigações de dar e fazer cumpridas mensalmente e dele constará a quitação anual dada pelo empregado, com eficácia liberatória das parcelas nele especificadas.
 
 Art. 508. (Revogado)
 
@@ -2804,6 +2936,8 @@ II - nas empresas com mais de três mil e até cinco mil empregados, por cinco m
 
 III - nas empresas com mais de cinco mil empregados, por sete membros.
 
+§ 2º No caso de a empresa possuir empregados em vários Estados da Federação e no Distrito Federal, será assegurada a eleição de uma comissão de representantes dos empregados por Estado ou no Distrito Federal, na mesma forma estabelecida no § 1º deste artigo.
+
 Art. 510-B. A comissão de representantes dos empregados terá as seguintes atribuições:
 
 I - representar os empregados perante a administração da empresa;
@@ -2822,6 +2956,8 @@ VII - acompanhar o cumprimento das leis trabalhistas, previdenciárias e das con
 
 § 1º As decisões da comissão de representantes dos empregados serão sempre colegiadas, observada a maioria simples.
 
+§ 2º A comissão organizará sua atuação de forma independente.
+
 Art. 510-C. A eleição será convocada, com antecedência mínima de trinta dias, contados do término do mandato anterior, por meio de edital que deverá ser fixado na empresa, com ampla publicidade, para inscrição de candidatura.
 
 § 1º Será formada comissão eleitoral, integrada por cinco empregados, não candidatos, para a organização e o acompanhamento do processo eleitoral, vedada a interferência da empresa e do sindicato da categoria.
@@ -2834,6 +2970,8 @@ Art. 510-C. A eleição será convocada, com antecedência mínima de trinta dia
 
 § 5º Se não houver candidatos suficientes, a comissão de representantes dos empregados poderá ser formada com número de membros inferior ao previsto no art. 510-A desta Consolidação.
 
+§ 6º Se não houver registro de candidatura, será lavrada ata e convocada nova eleição no prazo de um ano.
+
 Art. 510-D. O mandato dos membros da comissão de representantes dos empregados será de um ano.
 
 § 1º O membro que houver exercido a função de representante dos empregados na comissão não poderá ser candidato nos dois períodos subsequentes.
@@ -2841,6 +2979,8 @@ Art. 510-D. O mandato dos membros da comissão de representantes dos empregados 
 § 2º O mandato de membro de comissão de representantes dos empregados não implica suspensão ou interrupção do contrato de trabalho, devendo o empregado permanecer no exercício de suas funções.
 
 § 3º Desde o registro da candidatura até um ano após o fim do mandato, o membro da comissão de representantes dos empregados não poderá sofrer despedida arbitrária, entendendo-se como tal a que não se fundar em motivo disciplinar, técnico, econômico ou financeiro.
+
+§ 4º Os documentos referentes ao processo eleitoral devem ser emitidos em duas vias, as quais permanecerão sob a guarda dos empregados e da empresa pelo prazo de cinco anos, à disposição para consulta de qualquer trabalhador interessado, do Ministério Público do Trabalho e do Ministério do Trabalho.
 
 # TÍTULO V
 
@@ -3182,7 +3322,7 @@ VIII -
 
 IX - na concessão de bolsas de estudos para si ou para seus filhos, obedecida a legislação que regule a matéria.
 
-Art. 545 [redação anterior não preservada na fonte]
+Art. 545. Os empregadores ficam obrigados a descontar da folha de pagamento dos seus empregados, desde que por eles devidamente autorizados, as contribuições devidas ao sindicato, quando por este notificados.
 
 Parágrafo único. O recolhimento à entidade sindical beneficiária do importe descontado deverá ser feito até o (10º) décimo dia subseqüente ao do desconto, sob pena de juros de mora no valor de 10% (dez por cento) sobre o montante retido, sem prejuízo da multa prevista no [art. 553](https://normas.leg.br/api/Meus%2520documentos/clt-10.htm#Artigo%20553) e das cominações penais relativas à apropriação indébita.
 
@@ -3424,9 +3564,9 @@ Da Fixação e do Recolhimento da Contribuição Sindical
 
 [(Expressão “imposto sindical” substituída por “Contribuição Sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
-Art. 578 [redação anterior não preservada na fonte]
+Art. 578. As contribuições devidas aos sindicatos pelos participantes das categorias econômicas ou profissionais ou das profissões liberais representadas pelas referidas entidades serão, sob a denominação de contribuição sindical, pagas, recolhidas e aplicadas na forma estabelecida neste Capítulo, desde que prévia e expressamente autorizadas.
 
-Art. 579 [redação anterior não preservada na fonte]
+Art. 579. O desconto da contribuição sindical está condicionado à autorização prévia e expressa dos que participarem de uma determinada categoria econômica ou profissional, ou de uma profissão liberal, em favor do sindicato representativo da mesma categoria ou profissão ou, inexistindo este, na conformidade do disposto no art. 591 desta Consolidação.
 
 Art. 580. A contribuição sindical será recolhida, de uma só vez, anualmente e consistirá:
 
@@ -3477,7 +3617,7 @@ Art. 581. Para os fins do item III do artigo anterior, as empresas atribuirão p
 
 § 2º Entende-se por atividade preponderante a que caracterizar a unidade de produto, operação ou objetivo final, para cuja obtenção todas as demais atividades convirjam, exclusivamente, em regime de conexão funcional.
 
-Art. 582 [redação anterior não preservada na fonte]
+Art. 582. Os empregadores são obrigados a descontar da folha de pagamento de seus empregados relativa ao mês de março de cada ano a contribuição sindical dos empregados que autorizaram prévia e expressamente o seu recolhimento aos respectivos sindicatos.
 
 § 1º Considera-se um dia de trabalho, para efeito de determinação da importância a que alude o item I do art. 580, o equivalente:
 
@@ -3487,7 +3627,7 @@ b) a 1/30 (um trinta avos) da quantia percebida no mês anterior, se a remunera�
 
 § 2º Quando o salário for pago em utilidades, ou nos casos em que o empregado receba, habitualmente, gorjetas, a contribuição sindical corresponderá a 1/30 (um trinta avos) da importância que tiver servido de base, no mês de janeiro, para a contribuição do empregado à Previdência Social.
 
-Art. 583 [redação anterior não preservada na fonte]
+Art. 583. O recolhimento da contribuição sindical referente aos empregados e trabalhadores avulsos será efetuado no mês de abril de cada ano, e o relativo aos agentes ou trabalhadores autônomos e profissionais liberais realizar-se-á no mês de fevereiro, observada a exigência de autorização prévia e expressa prevista no art. 579 desta Consolidação.
 
 § 1º O recolhimento obedecerá ao sistema de guias, de acordo com as instruções expedidas pelo Ministro do Trabalho.
 
@@ -3507,7 +3647,7 @@ Art. 586. A contribuição sindical será recolhida, nos meses fixados no presen
 
 § 3º A contribuição sindical devida pelos empregados e trabalhadores avulsos será recolhida pelo empregador e pelo sindicato, respectivamente.
 
-Art. 587 [redação anterior não preservada na fonte]
+Art. 587. Os empregadores que optarem pelo recolhimento da contribuição sindical deverão fazê-lo no mês de janeiro de cada ano, ou, para os que venham a se estabelecer após o referido mês, na ocasião em que requererem às repartições o registro ou a licença para o exercício da respectiva atividade.
 
 Art. 588. A Caixa Econômica Federal manterá conta corrente intitulada "Depósitos da Arrecadação da Contribuição Sindical", em nome de cada uma das entidades sindicais beneficiadas, cabendo ao Ministério do Trabalho cientificá-la das ocorrências pertinentes à vida administrativa dessas entidades.
 
@@ -3727,11 +3867,15 @@ c) à confederação respectiva, inexistindo federação.
 
 # Disposições Gerais
 
-Art. 602 [redação anterior não preservada na fonte]
+Art. 601. (Revogado)
+
+Art. 602. Os empregados que não estiverem trabalhando no mês destinado ao desconto da contribuição sindical e que venham a autorizar prévia e expressamente o recolhimento serão descontados no primeiro mês subsequente ao do reinício do trabalho.
 
 Parágrafo único. De igual forma se procederá com os empregados que forem admitidos depois daquela data e que não tenham trabalhado anteriormente nem apresentado a respectiva quitação.
 
 Art. 603. Os empregadores são obrigados a prestar aos encarregados da fiscalização os esclarecimentos necessários ao desempenho de sua missão e a exibir-lhes, quando exigidos, na parte relativa ao pagamento de empregados, os seus livros, folhas de pagamento e outros documentos comprobatórios desses pagamentos, sob pena da multa cabível.
+
+Art. 604. (Revogado)
 
 Art. 605. As entidades sindicais são obrigadas a promover a publicação de editais concernentes ao recolhimento da contribuição sindical, durante 3 (três) dias, nos jornais de maior circulação local e até 10 (dez) dias da data fixada para depósito bancário. [(Expressão “imposto sindical” substituída por “contribuição sindical” pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
@@ -3803,6 +3947,8 @@ XV - participação nos lucros ou resultados da empresa.
 
 § 4º Na hipótese de procedência de ação anulatória de cláusula de convenção coletiva ou de acordo coletivo de trabalho, quando houver a cláusula compensatória, esta deverá ser igualmente anulada, sem repetição do indébito.
 
+§ 5º Os sindicatos subscritores de convenção coletiva ou de acordo coletivo de trabalho deverão participar, como litisconsortes necessários, em ação individual ou coletiva, que tenha como objeto a anulação de cláusulas desses instrumentos.
+
 Art. 611-B. Constituem objeto ilícito de convenção coletiva ou de acordo coletivo de trabalho, exclusivamente, a supressão ou a redução dos seguintes direitos:
 
 I - normas de identificação profissional, inclusive as anotações na Carteira de Trabalho e Previdência Social;
@@ -3865,6 +4011,8 @@ XXIX - tributos e outros créditos de terceiros;
 
 XXX - as disposições previstas nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 desta Consolidação.
 
+Parágrafo único. Regras sobre duração do trabalho e intervalos não são consideradas como normas de saúde, higiene e segurança do trabalho para os fins do disposto neste artigo.
+
 Art. 612. Os Sindicatos só poderão celebrar Convenções ou Acordos Coletivos de Trabalho, por deliberação de Assembléia Geral especialmente convocada para esse fim, consoante o disposto nos respectivos Estatutos, dependendo a validade da mesma do comparecimento e votação, em primeira convocação, de 2/3 (dois terços) dos associados da entidade, se se tratar de Convenção, e dos interessados, no caso de Acordo e, em segunda, de 1/3 (um terço) dos membros.
 
 Parágrafo único. O quorum de comparecimento e votação será de 1/8 (um oitavo) dos associados em segunda convocação, nas entidades sindicais que tenham mais de 5.000 (cinco mil) associados.
@@ -3923,7 +4071,7 @@ Art. 618. As empresas e instituições que não estiverem acrescidas no enquadra
 
 Art. 619. Nenhuma disposição de contrato individual de trabalho que contrarie normas de Convenção ou Acordo Coletivo de Trabalho poderá prevalecer na execução do mesmo, sendo considerada nula de pleno direito.
 
-Art. 620 [redação anterior não preservada na fonte]
+Art. 620. As condições estabelecidas em acordo coletivo de trabalho sempre prevalecerão sobre as estipuladas em convenção coletiva de trabalho.
 
 Art. 621. As Convenções e os Acordos poderão incluir, entre suas cláusulas, disposição sobre a constituição e funcionamento de comissões mistas de consulta e colaboração, no plano da empresa e sobre participação nos lucros. Estas disposições mencionarão a forma de constituição, o modo de funcionamento e as atribuições das comissões, assim como plano de participação, quando for o caso.
 
@@ -4059,6 +4207,8 @@ Art. 634. Na falta de disposição especial, a imposição das multas incumbe à
 
 §1º A aplicação da multa não eximirá o infrator da responsabilidade em que incorrer por infração das leis penais. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
 
+§ 2º Os valores das multas administrativas expressos em moeda corrente serão reajustados anualmente pela Taxa Referencial (TR), divulgada pelo Banco Central do Brasil, ou pelo índice que vier a substituí-lo.
+
 # CAPÍTULO II
 
 # DOS RECURSOS
@@ -4189,7 +4339,7 @@ Art. 651. A competência das Juntas de Conciliação e Julgamento é determinada
 
 § 3º Em se tratando de empregador que promova realização de atividades fora do lugar do contrato de trabalho, é assegurado ao empregado apresentar reclamação no foro da celebração do contrato ou no da prestação dos respectivos serviços.
 
-Art. 652 [redação anterior não preservada na fonte]
+Art. 652. Compete às Varas do Trabalho:
 
 a) conciliar e julgar:
 
@@ -4210,6 +4360,8 @@ c) julgar os embargos opostos às suas próprias decisões;
 d) impor multas e demais penalidades relativas aos atos de sua competência;
 
 e) (Revogado)
+
+f) decidir quanto à homologação de acordo extrajudicial em matéria de competência da Justiça do Trabalho.
 
 Parágrafo único. Terão preferência para julgamento os dissídios sobre pagamento de salário e aqueles que derivarem da falência do empregador, podendo o Presidente da Junta, a pedido do interessado, constituir processo em separado, sempre que a reclamação também versar sobre outros assuntos.
 
@@ -4722,6 +4874,10 @@ c) julgar os agravos de instrumento dos despachos que denegarem a interposição
 d) julgar os embargos de declaração opostos aos seus acórdãos;
 
 e) julgar as habilitações incidentes e argüições de falsidade, suspeição e outras, nos casos pendentes de sua decisão.
+
+§ 3º As sessões de julgamento sobre estabelecimento ou alteração de súmulas e outros enunciados de jurisprudência deverão ser públicas, divulgadas com, no mínimo, trinta dias de antecedência, e deverão possibilitar a sustentação oral pelo Procurador-Geral do Trabalho, pelo Conselho Federal da Ordem dos Advogados do Brasil, pelo Advogado-Geral da União e por confederações sindicais ou entidades de classe de âmbito nacional. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 6.188, publicada no DOU de 4/9/2023)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5731024)
+
+§ 4º O estabelecimento ou a alteração de súmulas e outros enunciados de jurisprudência pelos Tribunais Regionais do Trabalho deverão observar o disposto na alínea f do inciso I e no § 3º deste artigo, com rol equivalente de legitimados para sustentação oral, observada a abrangência de sua circunscrição judiciária. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 6.188, publicada no DOU de 4/9/2023)](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5731024)
 
 # Seção IV
 
@@ -5263,9 +5419,15 @@ Art. 774. Salvo disposição em contrário, os prazos previstos neste Título co
 
 Parágrafo único. Tratando-se de notificação postal, no caso de não ser encontrado o destinatário, ou no de recusa de recebimento, o Correio ficará obrigado, pena de responsabilidade do servidor, a devolvê-la, no prazo de 48 horas, ao tribunal de origem.
 
-Art. 775 [redação anterior não preservada na fonte]
+Art. 775. Os prazos estabelecidos neste Título serão contados em dias úteis, com exclusão do dia do começo e inclusão do dia do vencimento.
 
 § 1º Os prazos podem ser prorrogados, pelo tempo estritamente necessário, nas seguintes hipóteses: [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=416811&seqTexto=1&PalavrasDestaque=)
+
+I - quando o juízo entender necessário;
+
+II - em virtude de força maior, devidamente comprovada.
+
+§ 2º Ao juízo incumbe dilatar os prazos processuais e alterar a ordem de produção dos meios de prova, adequando-os às necessidades do conflito de modo a conferir maior efetividade à tutela do direito.
 
 Art. 775-A. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
 
@@ -5311,7 +5473,7 @@ Art. 788. Feita a distribuição, a reclamação será remetida pelo distribuido
 
 #
 
-Art. 789 [redação anterior não preservada na fonte]
+Art. 789. Nos dissídios individuais e nos dissídios coletivos do trabalho, nas ações e procedimentos de competência da Justiça do Trabalho, bem como nas demandas propostas perante a Justiça Estadual, no exercício da jurisdição trabalhista, as custas relativas ao processo de conhecimento incidirão à base de 2% (dois por cento), observado o mínimo de R$ 10,64 (dez reais e sessenta e quatro centavos) e o máximo de quatro vezes o limite máximo dos benefícios do Regime Geral de Previdência Social, e serão calculadas:
 
 I - quando houver acordo ou condenação, sobre o respectivo valor;
 
@@ -5373,6 +5535,8 @@ Art. 790. Nas Varas do Trabalho, nos Juízos de Direito, nos Tribunais e no Trib
 
 § 3º É facultado aos juízes, órgãos julgadores e presidentes dos tribunais do trabalho de qualquer instância conceder, a requerimento ou de ofício, o benefício da justiça gratuita, inclusive quanto a traslados e instrumentos, àqueles que perceberem salário igual ou inferior a 40% (quarenta por cento) do limite máximo dos benefícios do Regime Geral de Previdência Social.
 
+§ 4º O benefício da justiça gratuita será concedido à parte que comprovar insuficiência de recursos para o pagamento das custas do processo.
+
 Art. 790-A. São isentos do pagamento de custas, além dos beneficiários de justiça gratuita:
 
 I - a União, os Estados, o Distrito Federal, os Municípios e respectivas autarquias e fundações públicas federais, estaduais ou municipais que não explorem atividade econômica;
@@ -5382,6 +5546,14 @@ II - o Ministério Público do Trabalho.
 Parágrafo único. A isenção prevista neste artigo não alcança as entidades fiscalizadoras do exercício profissional, nem exime as pessoas jurídicas referidas no inciso I da obrigação de reembolsar as despesas judiciais realizadas pela parte vencedora.
 
 Art. 790-B. A responsabilidade pelo pagamento dos honorários periciais é da parte sucumbente na pretensão objeto da perícia, ainda que beneficiária da justiça gratuita.
+
+§ 1º Ao fixar o valor dos honorários periciais, o juízo deverá respeitar o limite máximo estabelecido pelo Conselho Superior da Justiça do Trabalho.
+
+§ 2º O juízo poderá deferir parcelamento dos honorários periciais.
+
+§ 3º O juízo não poderá exigir adiantamento de valores para realização de perícias.
+
+§ 4º Somente no caso em que o beneficiário da justiça gratuita não tenha obtido em juízo créditos capazes de suportar a despesa referida no caput, ainda que em outro processo, a União responderá pelo encargo.
 
 # Seção IV
 
@@ -5415,11 +5587,17 @@ IV - o trabalho realizado pelo advogado e o tempo exigido para o seu serviço.
 
 § 4º Vencido o beneficiário da justiça gratuita, desde que não tenha obtido em juízo, ainda que em outro processo, créditos capazes de suportar a despesa, as obrigações decorrentes de sua sucumbência ficarão sob condição suspensiva de exigibilidade e somente poderão ser executadas se, nos dois anos subsequentes ao trânsito em julgado da decisão que as certificou, o credor demonstrar que deixou de existir a situação de insuficiência de recursos que justificou a concessão de gratuidade, extinguindo-se, passado esse prazo, tais obrigações do beneficiário. [(Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 5.766, publicada no DOU de 5/11/2021)](http://portal.stf.jus.br/processos/detalhe.asp?incidente=5250582)
 
+§ 5º São devidos honorários de sucumbência na reconvenção.
+
+Art. 792. (Revogado)
+
 Art. 793. A reclamação trabalhista do menor de 18 anos será feita por seus representantes legais e, na falta destes, pela Procuradoria da Justiça do Trabalho, pelo sindicato, pelo Ministério Público estadual ou curador nomeado em juízo.
 
 Seção IV-A
 
 Da Responsabilidade por Dano Processual
+
+Art. 793-A. Responde por perdas e danos aquele que litigar de má-fé como reclamante, reclamado ou interveniente.
 
 Art. 793-B. Considera-se litigante de má-fé aquele que:
 
@@ -5435,13 +5613,19 @@ V - proceder de modo temerário em qualquer incidente ou ato do processo;
 
 VI - provocar incidente manifestamente infundado;
 
+VII - interpuser recurso com intuito manifestamente protelatório.
+
 Art. 793-C. De ofício ou a requerimento, o juízo condenará o litigante de má-fé a pagar multa, que deverá ser superior a 1% (um por cento) e inferior a 10% (dez por cento) do valor corrigido da causa, a indenizar a parte contrária pelos prejuízos que esta sofreu e a arcar com os honorários advocatícios e com todas as despesas que efetuou.
 
 § 1º Quando forem dois ou mais os litigantes de má-fé, o juízo condenará cada um na proporção de seu respectivo interesse na causa ou solidariamente aqueles que se coligaram para lesar a parte contrária.
 
 § 2º Quando o valor da causa for irrisório ou inestimável, a multa poderá ser fixada em até duas vezes o limite máximo dos benefícios do Regime Geral de Previdência Social.
 
+§ 3º O valor da indenização será fixado pelo juízo ou, caso não seja possível mensurá-lo, liquidado por arbitramento ou pelo procedimento comum, nos próprios autos.
+
 Art. 793-D. Aplica-se a multa prevista no art. 793-C desta Consolidação à testemunha que intencionalmente alterar a verdade dos fatos ou omitir fatos essenciais ao julgamento da causa.
+
+Parágrafo único. A execução da multa prevista neste artigo dar-se-á nos mesmos autos.
 
 # Seção V
 
@@ -5475,7 +5659,15 @@ Art. 799. Nas causas de jurisdição da Justiça do Trabalho, somente podem ser 
 
 § 2º Das decisões sobre exceções de suspeição e incompetência, salvo, quanto a estas, se terminativas do feito, não caberá recurso, podendo, no entanto, as partes alegá-las novamente no recurso que couber da decisão final.
 
-Art. 800 [redação anterior não preservada na fonte]
+Art. 800. Apresentada exceção de incompetência territorial no prazo de cinco dias a contar da notificação, antes da audiência e em peça que sinalize a existência desta exceção, seguir-se-á o procedimento estabelecido neste artigo.
+
+§ 1º Protocolada a petição, será suspenso o processo e não se realizará a audiência a que se refere o art. 843 desta Consolidação até que se decida a exceção.
+
+§ 2º Os autos serão imediatamente conclusos ao juiz, que intimará o reclamante e, se existentes, os litisconsortes, para manifestação no prazo comum de cinco dias.
+
+§ 3º Se entender necessária a produção de prova oral, o juízo designará audiência, garantindo o direito de o excipiente e de suas testemunhas serem ouvidos, por carta precatória, no juízo que este houver indicado como competente.
+
+§ 4º Decidida a exceção de incompetência territorial, o processo retomará seu curso, com a designação de audiência, a apresentação de defesa e a instrução processual perante o juízo competente.
 
 Art. 801. O juiz, presidente ou vogal, é obrigado a dar-se por suspeito, e pode ser recusado, por algum dos seguintes motivos, em relação à pessoa dos litigantes:
 
@@ -5577,7 +5769,17 @@ Parágrafo único. Do registro das audiências poderão ser fornecidas certidõe
 
 # Das Provas
 
-Art. 818 [redação anterior não preservada na fonte]
+Art. 818. O ônus da prova incumbe:
+
+I - ao reclamante, quanto ao fato constitutivo de seu direito;
+
+II - ao reclamado, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do reclamante.
+
+§ 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir o encargo nos termos deste artigo ou à maior facilidade de obtenção da prova do fato contrário, poderá o juízo atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído.
+
+§ 2º A decisão referida no § 1º deste artigo deverá ser proferida antes da abertura da instrução e, a requerimento da parte, implicará o adiamento da audiência e possibilitará provar os fatos por qualquer meio em direito admitido.
+
+§ 3º A decisão referida no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte seja impossível ou excessivamente difícil.
 
 Art. 819. O depoimento das partes e testemunhas que não souberem falar a língua nacional será feito por meio de intérprete nomeado pelo juiz ou presidente.
 
@@ -5671,15 +5873,19 @@ b) por intermédio das Procuradorias Regionais da Justiça do Trabalho.
 
 Art. 840. A reclamação poderá ser escrita ou verbal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Sendo escrita, a reclamação deverá conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos de que resulte o dissídio, o pedido, que deverá ser certo, determinado e com indicação de seu valor, a data e a assinatura do reclamante ou de seu representante.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se verbal, a reclamação será reduzida a termo, em duas vias datadas e assinadas pelo escrivão ou secretário, observado, no que couber, o disposto no § 1º deste artigo.
+
+§ 3º Os pedidos que não atendam ao disposto no § 1º deste artigo serão julgados extintos sem resolução do mérito.
 
 Art. 841. Recebida e protocolada a reclamação, o escrivão ou secretário, dentro de 48 horas, remeterá a segunda via da petição, ou do termo, ao reclamado, notificando-o, ao mesmo tempo, para comparecer à audiência do julgamento, que será a primeira desimpedida, depois de cinco dias.
 
 § 1º A notificação será feita em registro postal com franquia. Se o reclamado criar embaraços ao seu recebimento, ou não for encontrado, far-se-á a notificação por edital, inserto no jornal oficial ou no que publicar o expediente forense, ou, na falta, afixado na sede da Junta ou Juízo.
 
 § 2º O reclamante será notificado no ato da apresentação da reclamação ou na forma do parágrafo anterior.
+
+§ 3º Oferecida a contestação, ainda que eletronicamente, o reclamante não poderá, sem o consentimento do reclamado, desistir da ação.
 
 Art. 842. Sendo várias as reclamações e havendo identidade de matéria, poderão ser acumuladas num só processo, se se tratar de empregados da mesma empresa ou estabelecimento.
 
@@ -5693,9 +5899,15 @@ Art. 843. Na audiência de julgamento deverão estar presentes o reclamante e o 
 
 § 2º Se por doença ou qualquer outro motivo poderoso, devidamente comprovado, não for possível ao empregado comparecer pessoalmente, poderá fazer-se representar por outro empregado que pertença à mesma profissão, ou pelo seu sindicato.
 
+§ 3º O preposto a que se refere o § 1º deste artigo não precisa ser empregado da parte reclamada.
+
 Art. 844. O não-comparecimento do reclamante à audiência importa o arquivamento da reclamação, e o não-comparecimento do reclamado importa revelia, além de confissão quanto à matéria de fato.
 
 § 1º Ocorrendo motivo relevante, poderá o juiz suspender o julgamento, designando nova audiência. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
+
+§ 2º Na hipótese de ausência do reclamante, este será condenado ao pagamento das custas calculadas na forma do art. 789 desta Consolidação, ainda que beneficiário da justiça gratuita, salvo se comprovar, no prazo de quinze dias, que a ausência ocorreu por motivo legalmente justificável.
+
+§ 3º O pagamento das custas a que se refere o § 2º é condição para a propositura de nova demanda.
 
 § 4º A revelia não produz o efeito mencionado no caput deste artigo se:
 
@@ -5704,6 +5916,10 @@ I - havendo pluralidade de reclamados, algum deles contestar a ação;
 II - o litígio versar sobre direitos indisponíveis;
 
 III -a petição inicial não estiver acompanhada de instrumento que a lei considere indispensável à prova do ato;
+
+IV - as alegações de fato formuladas pelo reclamante forem inverossímeis ou estiverem em contradição com prova constante dos autos.
+
+§ 5º Ainda que ausente o reclamado, presente o advogado na audiência, serão aceitos a contestação e os documentos eventualmente apresentados.
 
 Art. 845. O reclamante e o reclamado comparecerão à audiência acompanhados das suas testemunhas, apresentando, nessa ocasião, as demais provas.
 
@@ -5714,6 +5930,8 @@ Art. 846. Aberta a audiência, o juiz ou presidente proporá a conciliação.
 § 2º Entre as condições a que se refere o parágrafo anterior, poderá ser estabelecida a de ficar a parte que não cumprir o acordo obrigada a satisfazer integralmente o pedido ou pagar uma indenização convencionada, sem prejuízo do cumprimento do acordo.
 
 Art. 847. Não havendo acordo, o reclamado terá vinte minutos para aduzir sua defesa, após a leitura da reclamação, quando esta não for dispensada por ambas as partes.
+
+Parágrafo único. A parte poderá apresentar defesa escrita pelo sistema de processo judicial eletrônico até a audiência.
 
 Art. 848. Terminada a defesa, seguir-se-á a instrução do processo, podendo o presidente, ex officio ou a requerimento de qualquer juiz temporário, interrogar os litigantes.
 
@@ -5813,6 +6031,8 @@ II - na fase de execução, cabe agravo de petição, independentemente de garan
 
 III - cabe agravo interno se proferida pelo relator em incidente instaurado originariamente no tribunal.
 
+§ 2º A instauração do incidente suspenderá o processo, sem prejuízo de concessão da tutela de urgência de natureza cautelar de que trata o art. 301 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+
 CAPÍTULO III-A
 
 DO PROCESSO DE JURISDIÇÃO VOLUNTÁRIA PARA
@@ -5823,7 +6043,15 @@ Art. 855-B. O processo de homologação de acordo extrajudicial terá início po
 
 § 1º As partes não poderão ser representadas por advogado comum.
 
+§ 2º Faculta-se ao trabalhador ser assistido pelo advogado do sindicato de sua categoria.
+
+Art. 855-C. O disposto neste Capítulo não prejudica o prazo estabelecido no § 6º do art. 477 desta Consolidação e não afasta a aplicação da multa prevista no § 8º art. 477 desta Consolidação.
+
+Art. 855-D. No prazo de quinze dias a contar da distribuição da petição, o juiz analisará o acordo, designará audiência se entender necessário e proferirá sentença.
+
 Art. 855-E. A petição de homologação de acordo extrajudicial suspende o prazo prescricional da ação quanto aos direitos nela especificados.
+
+Parágrafo único. O prazo prescricional voltará a fluir no dia útil seguinte ao do trânsito em julgado da decisão que negar a homologação do acordo.
 
 CAPÍTULO IV
 
@@ -5939,7 +6167,9 @@ Art. 877. É competente para a execução das decisões o Juiz ou Presidente do 
 
 Art. 877-A. É competente para a execução de título executivo extrajudicial o juiz que teria competência para o processo de conhecimento relativo à matéria.
 
-Art. 878 [redação anterior não preservada na fonte]
+Art. 878. A execução será promovida pelas partes, permitida a execução de ofício pelo juiz ou pelo Presidente do Tribunal apenas nos casos em que as partes não estiverem representadas por advogado.
+
+Parágrafo único. (Revogado)
 
 Art. 878-A. Faculta-se ao devedor o pagamento imediato da parte que entender devida à Previdência Social, sem prejuízo da cobrança de eventuais diferenças encontradas na execução ex officio.
 
@@ -5961,6 +6191,8 @@ Art. 879. Sendo ilíquida a sentença exeqüenda, ordenar-se-á, previamente, a 
 
 § 6º Tratando-se de cálculos de liquidação complexos, o juiz poderá nomear perito para a elaboração e fixará, depois da conclusão do trabalho, o valor dos respectivos honorários com observância, entre outros, dos critérios de razoabilidade e proporcionalidade.
 
+§ 7º A atualização dos créditos decorrentes de condenação judicial será feita pela Taxa Referencial (TR), divulgada pelo Banco Central do Brasil, conforme a Lei nº 8.177, de 1º de março de 1991.
+
 # Seção II
 
 # Do Mandado e da Penhora
@@ -5977,9 +6209,11 @@ Art. 881. No caso de pagamento da importância reclamada, será este feito peran
 
 Parágrafo único. Não estando presente o exeqüente, será depositada a importância, mediante guia, em estabelecimento oficial de crédito ou, em falta deste, em estabelecimento bancário idôneo.
 
-Art. 882 [redação anterior não preservada na fonte]
+Art. 882. O executado que não pagar a importância reclamada poderá garantir a execução mediante depósito da quantia correspondente, atualizada e acrescida das despesas processuais, apresentação de seguro-garantia judicial ou nomeação de bens à penhora, observada a ordem preferencial estabelecida no art. 835 da Lei nº 13.105, de 16 de março de 2015 - Código de Processo Civil.
 
 Art. 883. Não pagando o executado, nem garantindo a execução, seguir-se-á penhora dos bens, tantos quantos bastem ao pagamento da importância da condenação, acrescida de custas e juros de mora, sendo estes, em qualquer caso, devidos a partir da data em que for ajuizada a reclamação inicial.
+
+Art. 883-A. A decisão judicial transitada em julgado somente poderá ser levada a protesto, gerar inscrição do nome do executado em órgãos de proteção ao crédito ou no Banco Nacional de Devedores Trabalhistas (BNDT), nos termos da lei, depois de transcorrido o prazo de quarenta e cinco dias a contar da citação do executado, se não houver garantia do juízo.
 
 # Seção III
 
@@ -5996,6 +6230,8 @@ Art. 884. Garantida a execução ou penhorados os bens, terá o executado 5 (cin
 § 4º Julgar-se-ão na mesma sentença os embargos e as impugnações à liquidação apresentadas pelos credores trabalhista e previdenciário.
 
 § 5º Considera-se inexigível o título judicial fundado em lei ou ato normativo declarados inconstitucionais pelo Supremo Tribunal Federal ou em aplicação ou interpretação tidas por incompatíveis com a Constituição Federal.
+
+§ 6º A exigência da garantia ou penhora não se aplica às entidades filantrópicas e/ou àqueles que compõem ou compuseram a diretoria dessas instituições.
 
 # Seção IV
 
@@ -6119,7 +6355,13 @@ II - indicar, de forma explícita e fundamentada, contrariedade a dispositivo de
 
 III - expor as razões do pedido de reforma, impugnando todos os fundamentos jurídicos da decisão recorrida, inclusive mediante demonstração analítica de cada dispositivo de lei, da Constituição Federal, de súmula ou orientação jurisprudencial cuja contrariedade aponte;
 
+IV - transcrever na peça recursal, no caso de suscitar preliminar de nulidade de julgado por negativa de prestação jurisdicional, o trecho dos embargos declaratórios em que foi pedido o pronunciamento do tribunal sobre questão veiculada no recurso ordinário e o trecho da decisão regional que rejeitou os embargos quanto ao pedido, para cotejo e verificação, de plano, da ocorrência da omissão.
+
 § 2º Das decisões proferidas pelos Tribunais Regionais do Trabalho ou por suas Turmas, em execução de sentença, inclusive em processo incidente de embargos de terceiro, não caberá Recurso de Revista, salvo na hipótese de ofensa direta e literal de norma da Constituição Federal.
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
 
 § 5º
 
@@ -6139,6 +6381,8 @@ III - expor as razões do pedido de reforma, impugnando todos os fundamentos jur
 
 § 13. Dada a relevância da matéria, por iniciativa de um dos membros da Seção Especializada em Dissídios Individuais do Tribunal Superior do Trabalho, aprovada pela maioria dos integrantes da Seção, o julgamento a que se refere o § 3o poderá ser afeto ao Tribunal Pleno.
 
+§ 14. O relator do recurso de revista poderá denegar-lhe seguimento, em decisão monocrática, nas hipóteses de intempestividade, deserção, irregularidade de representação ou de ausência de qualquer outro pressuposto extrínseco ou intrínseco de admissibilidade.
+
 Art. 896-A. O Tribunal Superior do Trabalho, no recurso de revista, examinará previamente se a causa oferece transcendência com relação aos reflexos gerais de natureza econômica, política, social ou jurídica.
 
 § 1º São indicadores de transcendência, entre outros:
@@ -6148,6 +6392,18 @@ I – econômica, o elevado valor da causa;
 II – política, o desrespeito da instância recorrida à jurisprudência sumulada do Tribunal Superior do Trabalho ou do Supremo Tribunal Federal;
 
 III – social, a postulação, por reclamante-recorrente, de direito social constitucionalmente assegurado;
+
+IV – jurídica, a existência de questão nova em torno da interpretação da legislação trabalhista.
+
+§ 2º Poderá o relator, monocraticamente, denegar seguimento ao recurso de revista que não demonstrar transcendência, cabendo agravo desta decisão para o colegiado.
+
+§ 3º Em relação ao recurso que o relator considerou não ter transcendência, o recorrente poderá realizar sustentação oral sobre a questão da transcendência, durante cinco minutos em sessão.
+
+§ 4º Mantido o voto do relator quanto à não transcendência do recurso, será lavrado acórdão com fundamentação sucinta, que constituirá decisão irrecorrível no âmbito do tribunal.
+
+§ 5º É irrecorrível a decisão monocrática do relator que, em agravo de instrumento em recurso de revista, considerar ausente a transcendência da matéria.
+
+§ 6º O juízo de admissibilidade do recurso de revista exercido pela Presidência dos Tribunais Regionais do Trabalho limita-se à análise dos pressupostos intrínsecos e extrínsecos do apelo, não abrangendo o critério da transcendência das questões nele veiculadas.
 
 Art. 896-B. Aplicam-se ao recurso de revista, no que couber, as normas da Lei no 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), relativas ao julgamento dos recursos extraordinário e especial repetitivos.
 
@@ -6244,6 +6500,12 @@ Art. 899. Os recursos serão interpostos por simples petição e terão efeito m
 § 7º No ato de interposição do agravo de instrumento, o depósito recursal corresponderá a 50% (cinquenta por cento) do valor do depósito do recurso ao qual se pretende destrancar.
 
 § 8º Quando o agravo de instrumento tem a finalidade de destrancar recurso de revista que se insurge contra decisão que contraria a jurisprudência uniforme do Tribunal Superior do Trabalho, consubstanciada nas suas súmulas ou em orientação jurisprudencial, não haverá obrigatoriedade de se efetuar o depósito referido no § 7º deste artigo.
+
+§ 9º O valor do depósito recursal será reduzido pela metade para entidades sem fins lucrativos, empregadores domésticos, microempreendedores individuais, microempresas e empresas de pequeno porte.
+
+§ 10. São isentos do depósito recursal os beneficiários da justiça gratuita, as entidades filantrópicas e as empresas em recuperação judicial.
+
+§ 11. O depósito recursal poderá ser substituído por fiança bancária ou seguro garantia judicial.
 
 Art. 900. Interposto o recurso, será notificado o recorrido para oferecer as suas razões, em prazo igual ao que tiver o recorrente.
 
