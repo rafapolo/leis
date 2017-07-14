@@ -2594,6 +2594,14 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Art. 37** Os servidores das secretarias, autarquias, fundações públicas, de empresas públicas e de economia mista, dos Poderes Executivo, Legislativo e Judiciário, que estão em exercício e não tenham sido admitidos na forma prevista no art. 27 da Constituição Estadual, estável ou não por efeito do art. 19 do ADCT da Constituição Federal, que ingressaram no serviço público até 31 de dezembro de 1994, ficam efetivados e passam a integrar quadro temporário em extinção à medida que os cargos ou empregos respectivos vagarem, proibida nova inclusão ou admissão, a qualquer título, assim como o acesso a quadro diverso ou a outros cargos, funções ou empregos.
 
+**Art. 38.** Será realizado um processo de revisão constitucional após vinte e cinco anos, contados da promulgação da Constituição Estadual.
+
+**§ 1º** Deverá ser instalada uma Comissão Especial de Revisão Constitucional, cuja composição levará em consideração a proporcionalidade partidária, nos termos regimentais, devendo ter, no mínimo, oito membros
+
+**§ 2º** O parlamentar mais idoso dirigirá os trabalhos, afim de eleger o Presidente e Vice-Presidente da Comissão Especial.
+
+**§ 3º** A revisão constitucional, consubstanciada em apenas um ato, será promulgada após a aprovação de seu texto, conforme rito definido para as emendas constitucionais, nos termos do art. 53 desta Constituição Estadual.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
