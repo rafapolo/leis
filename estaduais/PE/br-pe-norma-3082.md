@@ -18,7 +18,7 @@ Parágrafo único. Ficam igualmente reajustados, na mesma oportunidade e no mesm
 
 Art. 1º-B A partir da entrada em vigor desta Lei Complementar, a gratificação de risco de vida instituída nos termos do art. 14 da [Lei nº 11.216, de 20 de junho de 1995](https://legis.alepe.pe.gov.br/?lo112161995), com a redação dada pela [Lei nº 12.244, de 28 de junho de 2002](https://legis.alepe.pe.gov.br/?lo122442002), fica convertida em Parcela Autônoma de Vantagem Pessoal – PAVP, pelos valores nominais efetivamente percebidos no mês de maio de 2014.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os valores da PAVP referida no _caput_ não servirão de base de cálculo para a gratificação adicional de tempo de serviço, podendo, contudo, vir a integrar os futuros proventos de aposentadoria dos servidores beneficiários, desde que tenham contribuído sobre esses valores para o Regime Próprio de Previdência do Estado, pelo período mínimo de 3 (três) anos, computado a partir da entrada em vigor da presente Lei Complementar.
 
 § 2º Aos servidores referidos no art. 1º, que venham eventualmente a ser alcançados, no curso do período mencionado no § 1º, pelos efeitos jurídicos da aposentadoria compulsória, fica assegurada a agregação da referida PAVP aos respectivos proventos de aposentação, independentemente do tempo de contribuição.
 
@@ -26,7 +26,7 @@ Art. 2º A partir de 1º de junho de 2014, ﬁcam instituídas grades de vencime
 
 § 1º Ressalvadas eventuais manifestações formais em contrário, no prazo máximo de 30 (trinta) dias da vigência desta Lei Complementar, os servidores detentores dos cargos mencionados no art. 1º, em efetivo exercício de suas atividades, serão automaticamente enquadrados nas respectivas grades de vencimento do seu cargo, referidas no _caput_, mantidos os seus atuais níveis de enquadramento de faixa, classe e matriz.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Somente poderão vir a aposentar-se com os valores de vencimento base deﬁnidos no _caput_, os servidores que hajam contribuído sobre esses valores para o Regime Próprio de Previdência do Estado pelo período mínimo de 3 (três) anos, computado a partir da entrada em vigor desta Lei Complementar.
 
 § 3º Aos servidores referidos no _caput_ que venham eventualmente a ser alcançados, no curso do período mencionado no § 2º, pelos efeitos jurídicos da aposentadoria compulsória, ou por invalidez, ﬁca assegurada a aposentação com esses valores, independente do tempo de contribuição.
 
