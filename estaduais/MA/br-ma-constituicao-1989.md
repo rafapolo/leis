@@ -3110,6 +3110,8 @@ violência, crueldade e opressão.
 
 § 1º [redação anterior não preservada na fonte]
 
+§ 2° Para assegurar a equidade de acesso, caberá aos Mu- nicípios criar e manter uma estrutura que ofereça condições suficientes para o funcionamento regular dos Conselhos Tutela- res, observada, preferencialmente, a proporção mínima de um Conselho para cada cem mil habitantes.
+
 Art. 252-A. O Estado protegerá os direitos econômicos, sociais e culturais das juventudes mediante políticas específicas, visando assegurar-lhes:
 
 I - formação profissional e o desenvolvimento da cultura;
