@@ -10,8 +10,6 @@ Parágrafo Único – A doação autorizada por esta lei, tem por objetivo atend
 
 Art. 2º A edificação da obra deverá ser iniciada ainda no exercício de 2011 e concluída até o encerramento do exercício de 2013.
 
-.
-
 Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogando as disposições em contrário.
 
 Gabinete do Prefeito Municipal de Aparecida de Goiânia, Estado de Goiás, aos 08 dias do mês de abril de 2011.
