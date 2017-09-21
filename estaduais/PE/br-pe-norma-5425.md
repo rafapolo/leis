@@ -74,11 +74,11 @@ Art. 5º [redação anterior não preservada na fonte]
 
 § 2º Serão de livre escolha do Governador do Estado 04 (quatro) Conselheiros efetivos, representantes institucionais, e seus respectivos suplentes, de acordo com o estipulado no § 4º, deste artigo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Secretário de Administração, ouvidas as entidades representativas dos servidores, disciplinará, mediante portaria, a forma pela qual os beneficiários inscritos no SASSEPE indicarão, para nomeação pelo Governador do Estado, dentre si, seus representantes no CONDASPE, que obrigatoriamente, deverão estar regularmente inscritos no SASSEPE, observado ainda o disposto no § 4º, deste artigo.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os membros do Conselho deverão preencher, alternativamente, uma das seguintes condições:
 
-I - [redação anterior não preservada na fonte]
+I - serem servidores públicos estaduais titulares de cargo efetivo ou em comissão, ou membros de Poder, estando todos em atividade.
 
 II - terem sido servidores públicos estaduais titulares de cargo efetivo, na Administração Direta, Autárquica ou Fundacional ou membros de Poder;
 
@@ -170,6 +170,8 @@ II - dependentes: aqueles que, nesta qualidade, forem vinculados aos beneficiár
 
 III - beneficiários especiais: aqueles previstos no art. 12 desta Lei Complementar.
 
+IV - beneficiários suplementares: os filhos entre 21(vinte e um) e 29 (vinte e nove) anos que não preencham os requisitos de dependentes; os netos até 29 (vinte e nove) anos; os pais; e os irmãos.
+
 Art. 12 [redação anterior não preservada na fonte]
 
 § 1º A inscrição de beneficiário, titular ou dependente, é ato preliminar, constitutivo e indispensável ao exercício de quaisquer direitos perante o SASSEPE, decorrendo da efetivação da inscrição a assunção da qualidade de contribuinte-participante do SASSEPE.
@@ -212,17 +214,39 @@ VII - o descumprimento das normas contidas nesta Lei Complementar, apuradas em p
 
 § 13. O SASSEPE garante a prestação dos serviços por ele cobertos aos beneficiários especiais acima descritos, respeitadas as carências porventura já cumprida, imediatamente após a FUNAPE fornecer os dados cadastrais do grupo familiar a que pertencem e a quem será designada a pensão.
 
-Art. 13 [redação anterior não preservada na fonte]
+Art. 13.  Poderão ser inscritos no SASSEPE:
 
-I - [redação anterior não preservada na fonte]
+I - como dependentes dos beneficiários titulares do SASSEPE:
 
-II - [redação anterior não preservada na fonte]
+a) o cônjuge ou companheiro na constância, respectivamente, do casamento ou união estável; e
 
-a) [redação anterior não preservada na fonte]
+b) os filhos, desde que:
 
-b) [redação anterior não preservada na fonte]
+1\. menores de 21 (vinte e um) anos, sejam solteiros e não exerçam atividade remunerada;
 
-c) [redação anterior não preservada na fonte]
+2\. maiores de 21 (vinte e um) anos e menores de 25 (vinte e cinco) anos, sejam solteiros, não exerçam atividade remunerada e estejam regularmente matriculados em curso de graduação em estabelecimento de ensino superior oficial ou reconhecido; e
+
+3\. de qualquer idade: os que estejam temporariamente inválidos ou que o sejam permanentemente, e que a invalidez tenha se caracterizado antes do falecimento do beneficiário titular, e tenha sido determinada por eventos ocorridos antes de ter o inválido atingido os limites de idade referidos nos itens 1 e 2 da alínea “b” deste inciso, atendidas as demais condições estabelecidas nas alíneas “a” e “b”.
+
+II - como beneficiários suplementares:
+
+a) os filhos que tenham entre 21(vinte e um) e 29 (vinte e nove) anos de idade, que não preencham os requisitos de dependentes, tendo a sua contribuição determinada em tabela própria por valor nominal, conforme Anexo III;
+
+b) os netos, que tenham até 29 (vinte e nove) anos de idade, tendo a sua contribuição determinada em tabela própria por valor nominal, conforme Anexo III;
+
+c) os pais que estejam sob a dependência econômica e sustento alimentar do titular, tendo sua contribuição determinada em tabela própria, por valor nominal, conforme Anexo III;
+
+d) os irmãos que estejam sob a dependência econômica e sustento alimentar do titular, tendo sua contribuição determinada em tabela própria, por valor nominal, conforme Anexo III e que preencham, cumulativamente, os seguintes requisitos:
+
+1\. não exerçam atividade remunerada;
+
+2\. não sejam credores de alimentos;
+
+3\. não recebam benefícios previdenciários do Estado de Pernambuco ou de outro sistema de seguridade previdenciária, inclusive privado;
+
+4\. sejam menores de 18 (dezoito) anos, ou independentemente de idade, sejam, definitiva ou temporariamente, inválidos; e
+
+5\. desde que os titulares não tenham dependentes elencados nos incisos I e II.
 
 § 1º Para os efeitos desta Lei, equiparar-se-ão aos filhos:
 
@@ -234,7 +258,21 @@ II - os menores que, por determinação judicial, estejam sob tutela do benefici
 
 § 3º Equiparar-se-ão ao cônjuge ou ao companheiro de união estável o cônjuge separado, judicialmente ou de fato, e o divorciado, bem como o ex-companheiro de união estável aos quais tenha sido assegurada pensão alimentícia por decisão judicial.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 4º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+§ 5º A invalidez de que trata a alínea “d” do inciso II do art. 13 deverá ter sido caracterizada antes do falecimento do beneficiário titular e, antes que o dependente tenha atingido a idade limite de 18 (dezoito) anos.
 
 § 6º A inscrição de beneficiários dependentes, previstos nos incisos I e II, do § 4º, dar-se-á somente em uma das categorias nelas previstas, sendo tais categorias mutuamente excludentes.
 
@@ -256,9 +294,11 @@ V - a doença não seja preexistente, na forma definida em regulamento.
 
 § 10. Cada beneficiário titular poderá inscrever, com ônus adicionais para sua contribuição mensal, dependentes no SASSEPE, desde que observado sempre o disposto no § 3º, I e § 4º do art. 1º, desta Lei Complementar.
 
-§ 11 [redação anterior não preservada na fonte]
+§ 11. A inscrição do dependente e do beneficiário suplementar implicará acréscimo na contribuição mensal do beneﬁciário titular, em valor variável de acordo com a faixa etária do inscrito, na forma dos Anexos II e III, sendo o pagamento efetuado mediante desconto no contracheque do beneficiário titular, em favor do SASSEPE.
 
 § 12 [redação anterior não preservada na fonte]
+
+§ 13. Finda a situação descrita nos itens 1 e 2 da alínea “b” do inciso I do _caput_, caso o beneficiário queira continuar na condição de dependente, poderá fazê-lo nos moldes da alínea “a” do inciso II do _caput_.
 
 **CAPÍTULO IV**
 
@@ -290,7 +330,7 @@ III - tratamento hospitalar nas diversas especialidades.
 
 Art. 15. O SASSEPE será custeado pelas seguintes fontes de receita:
 
-I - [redação anterior não preservada na fonte]
+I - contribuição mensal dos beneﬁciários titulares participantes do Sistema de Assistência à Saúde dos Servidores do Estado de Pernambuco - SASSEPE, observada a faixa etária correspondente, em valor variável sobre o total da sua remuneração a qualquer título, inclusive a gratiﬁcação natalina (13º salário integral e/ou proporcional), subsídios, proventos ou pensão previdenciária, a ser descontada em folha de pagamento nos percentuais constantes do Anexo I;
 
 II - contribuição mensal dos Poderes Legislativo e Judiciário, bem como do Ministério Público e do Tribunal de Contas, em percentual idêntico ao previsto no inciso I, incidente sobre o total da remuneração a qualquer título, inclusive a gratificação natalina (13º salário integral e /ou proporcional), subsídios, proventos ou pensão previdenciária, dos beneficiários titulares e dos seus dependentes que aderirem ao SASSPE, integrantes da folha de pagamento do órgão, entidade ou Poder;
 
@@ -300,7 +340,7 @@ IV - recursos provenientes da renda de aplicações no mercado financeiro efetua
 
 V - os valores relativos ao pagamento dos débitos remanescentes de prefeituras municipais, decorrentes de convênios firmados com o antigo IPSEP, na parte relativa à assistência à saúde; e,
 
-VI - [redação anterior não preservada na fonte]
+VI - contribuição mensal dos dependentes e dos beneficiários suplementares, observada a faixa etária correspondente e o disposto no § 11 do art. 13, nos percentuais constantes do Anexo II e valores estabelecidos no Anexo III, sendo os percentuais incidentes sobre o total da remuneração percebida pelo titular, a qualquer título, inclusive a gratiﬁcação natalina (13º salário integral e/ou proporcional), subsídios, proventos ou pensão previdenciária, mediante desconto em folha de pagamento;
 
 VII - (REVOGADO)
 
@@ -322,7 +362,7 @@ a) no caso de servidor ou membro de Poder detentor de mais de um vínculo com o 
 
 b)      este servidor, membro de Poder ou pensionista somente será beneficiado pela isenção de que trata o art. 20 desta Lei Complementar, se o somatório das suas remunerações à qualquer título, subsídios ou pensões for inferior ao limite estabelecido naquele dispositivo legal.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º O CONDASPE fica autorizado a destinar a aplicação de 20% (vinte por cento) dos recursos provenientes da contribuição mensal dos servidores sobre a gratificação natalina para despesas de investimento na rede própria do SASSEPE.
 
 § 7º São os seguintes os termos ou prazos para recolhimento de contribuições e prestações ao SASSEPE:
 
@@ -333,6 +373,8 @@ II - para os valores descontados da folha de pagamento dos servidores incidentes
 III - [redação anterior não preservada na fonte]
 
 § 8º Excepcionalmente para o exercício de 2016 fica o Poder Executivo autorizado a contribuir com o equivalente a até três vezes os valores das contribuições mensais previstas no inciso III deste artigo. ](https://legis.alepe.pe.gov.br/?lc3372016)
+
+§ 9º A tabela de contribuição dos beneficiários suplementares, prevista no Anexo III, deverá ser reajustada anualmente, no mês de janeiro, de acordo com o Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE do período, ou outro que venha a substituí-lo oficialmente.
 
 § 10 [redação anterior não preservada na fonte]
 
@@ -382,7 +424,19 @@ b) da dotação orçamentária específica do Estado, de que trata o artigo 62, 
 
 Art. 23. Ficam dispensados, tão somente durante o Exercício Financeiro de 2000, exclusivamente das penalidades previstas no arts. 81 e 82, da [Lei Complementar Estadual nº 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), os órgãos, entidades e Poderes Estaduais, bem como seus respectivos ordenadores de despesas que deixaram de recolher, no prazo devido, as contribuições de que trata o art. 74, daquela Lei Complementar.
 
+Art. 23-A - Fica instituída a Gratificação de Auditoria e Controle - GAC, a ser atribuída a servidores públicos ocupantes dos cargos efetivos de Médico e de outros cargos nas funções de Odontólogo, Buco-Maxilo, Assistente Social, Enfermeiro, Farmacêutico, Fonoaudiólogo, Fisioterapeuta e Nutricionista, lotados e em efetivo exercício na Gerência Técnica do SASSEPE e Gerência da Rede Credenciada do SASSEPE, ambas vinculadas e subordinadas a Diretoria de Assistência à Saúde do Servidor.
+
+§ 1º A GAC poderá ser concedida aos servidores efetivos lotados e em exercício na Gerência Técnica do SASSEPE e Gerência da Rede Credenciada do SASSEPE, que desenvolvam atividades específicas de auditoria e controle, conforme valores definidos no Anexo IV, observado o quantitativo máximo de servidores previsto no Anexo V, e os procedimentos estabelecidos em Portaria.
+
 § 2º Os servidores que desenvolverem as atividades específicas de auditoria e controle poderão perceber a GAC, mediante Portaria do Diretor Presidente do IASSEPE. Redação alterada pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
+
+§ 3º A percepção da GAC não poderá ser cumulativa com:
+
+I - a gratificação de desempenho de que trata o art. 10 da [Lei Complementar nº 140, de 3 de julho de 2009](https://legis.alepe.pe.gov.br/?lc1402009);
+
+II - a gratificação pela participação no cadastro e na elaboração da folha de pagamento do Estado de Pernambuco, instituída pela [Lei Complementar nº 43, de 2 de maio de 2002](https://legis.alepe.pe.gov.br/?lc432002); ou
+
+III - a gratificação de incentivo pela participação na execução, processamento e controle orçamentário e financeiro, instituída pela [Lei Complementar nº 85, de 31 de março de 2006](https://legis.alepe.pe.gov.br/?lc852006).
 
 Art. 24. Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir do primeiro dia do segundo mês subseqüente ao da sua vigência.
 
