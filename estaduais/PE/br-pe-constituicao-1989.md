@@ -1001,7 +1001,6 @@ sobre a elaboração, redação, alteração e consolidação das leis.
 XVI –
 (SUPRIMIDO)
 
-Art. 19. A
 iniciativa das leis complementares e ordinárias cabe a qualquer membro ou
 Comissão da Assembléia Legislativa, ao Governador, ao Tribunal de Justiça, ao
 Tribunal de Contas, ao Procurador-Geral da Justiça e aos cidadãos, nos casos e
@@ -1011,11 +1010,11 @@ Art. 19. A
 iniciativa das leis complementares e ordinárias cabe a qualquer membro ou
 Comissão da Assembleia Legislativa, ao Governador, ao Tribunal de Justiça, ao
 Tribunal de Contas, ao Procurador-Geral da Justiça, ao Defensor Público-Geral
+do Estado e aos cidadãos, nos casos e formas previstos nesta Constituição.
 
 § 1º É da competência
 privativa do Governador a iniciativa das leis que disponham sobre:
 
-I - plano
 plurianual, diretrizes orçamentárias, orçamento e matéria tributária;
 
 I - plano
@@ -1023,7 +1022,6 @@ plurianual, diretrizes orçamentárias e orçamento; (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 57, de 12 de abril de 2023.)
 
-II - criação
 e extinção de cargos, funções, empregos públicos na administração direta,
 autárquica e fundacional, ou aumento de despesa pública, no âmbito do Poder
 Executivo;
@@ -1032,13 +1030,11 @@ II - criação e
 extinção de cargos, funções, empregos públicos na administração direta,
 autárquica e fundacional, ou aumento de sua remuneração;
 
-III -
 fixação ou alteração do efetivo da Polícia Militar;
 
 III - fixação ou
 alteração do efetivo da Polícia Militar e do Corpo de Bombeiros Militar.
 
-IV - servidores
 públicos do Estado, seu regime jurídico, provimento de cargos públicos,
 estabilidade e aposentadoria de funcionários civis, reforma e transferência de
 integrantes da Polícia Militar para a inatividade;
@@ -1056,7 +1052,6 @@ VI -
 criação, estruturação e atribuições das Secretarias de Estado, de órgãos e de
 entidades da administração pública.
 
-§ 2º
 A iniciativa popular pode ser exercida pela apresentação à Assembléia
 Legislativa, de projeto de lei, devidamente articulado e subscrito por, no
 mínimo, um por cento do eleitorado estadual, distribuído em, pelo menos, um
@@ -1090,7 +1085,6 @@ crédito, inclusive por antecipação de receita, não excedam a terça parte da
 receita total estimada para o exercício financeiro e, até trinta dias depois do
 encerramento deste, sejam obrigatoriamente liquidadas.
 
-§ 4º Também
 não serão admitidas emendas que impliquem aumento de despesa nos projetos de
 lei sobre organização dos serviços administrativos da Assembléia Legislativa,
 dos Tribunais e do Ministério Público.
@@ -1098,6 +1092,7 @@ dos Tribunais e do Ministério Público.
 § 4º Também não
 serão admitidas emendas que impliquem aumento de despesa nos projetos de lei
 sobre organização dos serviços administrativos da Assembleia Legislativa, dos
+Tribunais, do Ministério Público e da Defensoria Pública.
 
 § 5º A
 proposição legislativa que crie ou altere despesa obrigatória ou renúncia de
@@ -2281,12 +2276,10 @@ Compete ao Tribunal de Justiça:
 
 I - processar e julgar originariamente:
 
-a) o
 Vice-Governador, os Secretários de Estado, os Prefeitos, os Juízes Estaduais e
 os membros do Ministério Público, nos crimes comuns e de responsabilidade,
 ressalvada a competência da Justiça da União;
 
-a) o
 Vice-Governador, os Secretários de Estado, os Prefeitos, os Juízes Estaduais,
 os membros do Ministério Público, o Procurador Geral do Estado, o Defensor
 Público Geral, o Chefe Geral da Polícia Civil; o Comandante Geral da Polícia
@@ -2326,7 +2319,6 @@ e) os conflitos de
 atribuições entre autoridades administrativas do Estado e dos Municípios, não
 compreendidos na alínea anterior;
 
-f) os
 mandados de Segurança e os *habeas data* contra atos do próprio Tribunal,
 inclusive do seu Presidente, do Conselho da Magistratura, do Corregedor-Geral
 da Justiça, do Governador, da Mesa da Assembléia Legislativa, do Tribunal de
@@ -2340,13 +2332,12 @@ inclusive do seu Presidente, do Conselho da Magistratura, do Corregedor-Geral
 da Justiça, do Governador, da Mesa da Assembleia Legislativa, do Tribunal de
 Contas, inclusive do seu Presidente, do Procurador-Geral da Justiça, do
 Conselho Superior do Ministério Público, do Defensor Público-Geral do Estado,
+do Prefeito e da Mesa da Câmara de Vereadores da Capital;
 
-g) os
 mandados de segurança e os *habeas data* contra atos dos
 Secretários de Estado, do Comandante-Geral da Polícia Militar, dos Juízes de
 Direito e do Conselho de Justiça Militar.
 
-g) os
 mandados de segurança e os HABEAS DATA contra atos dos Secretários de Estado,
 do Comandante Geral da Polícia Militar, do Comandante do Corpo de Bombeiros
 Militar, dos Juízes de Direito e do Conselho de Justiça Militar;
@@ -2373,7 +2364,6 @@ j)
 a representação para assegurar a observância dos princípios indicados nesta
 Constituição;
 
-l)
 a ação direta de inconstitucionalidade de lei ou ato normativo estadual ou
 municipal, em face desta Constituição, ou de lei ou ato normativo municipal em
 face da Lei Orgânica respectiva; (Expressão “ou de lei
@@ -2416,7 +2406,6 @@ contra ato do Conselho da Magistratura;
 d) as demais causas
 sujeitas por lei à sua competência;
 
-Parágrafo único.
 As causas referidas no inciso I, à exceção das alíneas “c”, “g”, “i” e “p”, e
 no inciso II, à exceção das alíneas “a” e “d”, são da competência do Pleno,
 cabendo à Seção Cível o conhecimento das demais referidas no inciso I, enquanto
@@ -2775,6 +2764,7 @@ institucionais.
 princípios institucionais da Defensoria Pública do Estado a unidade, a
 indivisibilidade e a independência funcional, aplicando-se também, no que
 couber, o disposto no art. 93 e no inciso II do art. 96 da Constituição
+Federal.
 
 § 2º É
 assegurada à Defensoria Pública do Estado autonomia funcional e administrativa
@@ -2792,6 +2782,7 @@ pelo Governador do Estado, entre os membros estáveis na carreira e maiores de
 35 (trinta e cinco) anos de idade, escolhidos em lista tríplice formada pelo
 voto direito, secreto e plurinominal e obrigatório de seus membros, na forma
 prevista na Lei Complementar para o mandato de 2 (dois) anos, permitida uma
+recondução.
 
 § 4º Compete
 privativamente à Defensoria Pública do Estado: (Acrescido
@@ -2799,11 +2790,14 @@ pelo art. 2° da Emenda Constitucional n° 41, de 21
 de setembro de 2017.)
 
 I - a alteração
+do número de membros;
 
 II - a criação
 e a extinção de cargos e a remuneração dos serviços auxiliares que lhes forem
+vinculados, bem como a fixação do subsídio de seus membros; e,
 
 III - a criação
+ou extinção de unidades.
 
 Art. 73-A. Lei
 Complementar, de iniciativa do Defensor Público-Geral, conforme normas gerais e
@@ -2811,13 +2805,16 @@ princípios institucionais estabelecidos em Lei Complementar Federal, organizar�
 a Defensoria Pública do Estado em cargos de carreira, providos na classe
 inicial, assegurada a seus integrantes a garantia da inamovibilidade e vedado o
 exercício da advocacia fora das atribuições institucionais, observados os
+seguintes princípios:
 
 I - ingresso na
 carreira mediante concurso público de provas e títulos, com a participação da
 Ordem dos Advogados do Brasil em todas as fases, exigindo-se do bacharel em
 direito, no mínimo, três anos de atividade jurídica e obedecendo-se, nas
+nomeações, à ordem de classificação;
 
 II - remuneração
+fixada na forma do art. 39, § 4° da Constituição Federal;
 
 III - a
 aposentadoria dos defensores públicos e a pensão de seus dependentes observarão
@@ -2827,10 +2824,12 @@ de setembro de 2017.)
 
 IV - o defensor
 público residirá na respectiva comarca de atuação, salvo autorização especial
+da Defensoria Pública do Estado; e,
 
 V - a atividade
 da Defensoria Pública do Estado será ininterrupta, funcionando, nos dias em que
 não houver expediente forense normal, defensores públicos em plantão
+permanente.
 
 carreiras disciplinadas neste Titulo aplicam-se os princípios do art. 37, XII,
 e do art. 39, § 1º da Constituição da República.
@@ -8589,7 +8588,6 @@ Constituição da República.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 19.
 Aos atuais ocupantes dos cargos de Advogado de Ofício e de Curador e Defensor
 de Indiciados, investidos nas funções até a data de instalação da Assembléia
 Nacional Constituinte, é assegurado o direito de opção pela carreira de
@@ -9241,7 +9239,6 @@ Art. 60.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 61. Para a
 legislatura que se seguir à promulgação da Constituição, a sessão preparatória
 a que se refere o § 2º do art. 7º dar-se-á a partir de 15 de fevereiro.
 
