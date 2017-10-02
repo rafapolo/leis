@@ -1494,11 +1494,7 @@ Incidência Do Imposto No Local Do Estabelecimento Prestador
 
 Art. 58. O serviço considera-se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXIII, abaixo transcritos, quando o imposto será devido no local:
 
-Art. 58. O serviço considera se prestado e o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXII, abaixo transcritos, quando o imposto será devido no local:
-
 I - do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado, nas hipóteses do §1º do artigo 54 desta Lei Complementar;
-
-I - do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado, nas hipóteses do artigo 55 desta Lei Complementar;
 
 II - da instalação dos andaimes, palcos, coberturas e outras estruturas, no caso dos serviços descritos no subitem 3.05 da lista de serviços tributados;
 
@@ -1516,8 +1512,6 @@ VIII - da execução da decoração e jardinagem, do corte e poda de árvores, n
 
 IX - do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 da lista de serviço;
 
-X - do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.16 da lista de serviço;
-
 X - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios;
 
 XI - da execução dos serviços de escoramento, contenção de encostas e congêneres, no caso dos serviços descritos no subitem 7.17 da lista de serviço;
@@ -1528,15 +1522,11 @@ XIII - onde o bem estiver guardado ou estacionado, no caso dos serviços descrit
 
 XIV - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista anexa;
 
-XIV - dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista de serviço;
-
 XV - do armazenamento, depósito, carga, descarga, arrumação e guarda do bem, no caso dos serviços descritos no subitem 11.04 da lista de serviço;
 
 XVI - da execução dos serviços de diversão, lazer, entretenimento e congêneres, no caso dos serviços descritos nos subitens do item 12, exceto o 12.13, da lista serviço;
 
 XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 da lista anexa;
-
-XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista de serviço;
 
 XVIII - do estabelecimento do tomador da mão-de-obra ou, na falta de estabelecimento, onde ele estiver domiciliado, no caso dos serviços descritos pelo subitem da lista de serviço;
 
@@ -1546,7 +1536,7 @@ XX - do porto, aeroporto, ferroporto, terminal rodoviário, ferroviário ou metr
 
 XXI - do domicílio do tomador do serviço do subitem 15.09;
 
-XXI - do domicílio do arrendatário de bens móveis, conforme serviços descritos no subitem 15.09 da lista de serviços.
+XXI - do domicílio do tomador dos serviços, dos subitens 10.04 e 15.09;
 
 XXII - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
 
@@ -1942,8 +1932,6 @@ I - o tomador ou intermediário de serviço proveniente do exterior do País, ou
 
 II - a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista de serviços tributáveis, exceto:
 
-II - a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.14, 7.15, 7.16, 7.17, 11.02, 17.05 e 17.10 da lista de serviços tributáveis, exceto os órgãos públicos que possuam verbas de suprimento de fundo, destinados a adiantamento para pequenas despesas, que ficam dispensados de efetuar a retenção e o recolhimento ISSQN, na condição de substituto tributário, daqueles serviços cujo valor não exceda o limite de R$600,00 (seiscentos reais), atualizado anualmente pelo índice oficial do município, ficando a responsabilidade do imposto a cargo do prestador de serviço.
-
 a) os órgãos públicos que possuam verbas de suprimento de fundo, destinados a adiantamento para pequenas despesas, que ficam dispensados de efetuar a retenção e o recolhimento do ISSQN, na condição de substituto tributário, daqueles serviços cujo o valor não exceda o limite constante da Tabela XVII anexa a este Código, atualizados anualmente pelo índice oficial do município ficando a responsabilidade do imposto a cargo do prestador de serviço;
 
 b) na hipótese dos serviços do subitem 11.05 da lista de serviços tributáveis, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza;
@@ -1953,6 +1941,8 @@ IV - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune
 V- as pessoas referidas nos incisos II ou III do § 9° do art. 58 desta Lei Complementar, pelo imposto devido pelas pessoas a que se refere o inciso I do mesmo parágrafo, em decorrência dos serviços prestados na forma do subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar.
 
 § 3º No caso do vendedor ou intermediário da venda de bens móveis para arrendamento mercantil e o intermediário do contrato para este fim estarem estabelecidos no Município de Rio Verde - GO, caberá ao vendedor ou intermediário da venda a responsabilidade pela retenção do imposto devido.
+
+§ 4º No caso dos serviços descritos nos subitens 10.04 e 15.09 do artigo 55, o valor do imposto é devido ao Município de Rio Verde - GO, quando este for declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço;
 
 § 5º No caso dos serviços prestados pelas administradoras de cartão de crédito e débito, descritos no subitem 15.01 do artigo 55, os terminais eletrônicos ou as máquinas de operações efetivadas deverão ser registradas no local do domicílio do tomador de serviço.
 
