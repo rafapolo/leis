@@ -72,7 +72,7 @@ Art. 9º Consideram-se crimes militares, em tempo de paz:
 
 I - os crimes de que trata este Código, quando definidos de modo diverso na lei penal comum, ou nela não previstos, qualquer que seja o agente, salvo disposição especial;
 
-II - [redação anterior não preservada na fonte]
+II - os crimes previstos neste Código e os previstos na legislação penal, quando praticados:
 
 a) [redação anterior não preservada na fonte]
 
@@ -111,6 +111,8 @@ a) Lei nº 7.565, de 19 de dezembro de 1986 – Código Brasileiro de Aeronáuti
 b) Lei Complementar nº 97, de 9 de junho de 1999;
 
 c) Decreto-Lei nº 1.002, de 21 de outubro de 1969 - Código de Processo Penal Militar; e
+
+d) Lei nº 4.737, de 15 de julho de 1965 - Código Eleitoral.
 
 ### § 3º [(VETADO na Lei nº 14.688, de 20/9/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14688-20-setembro-2023-794728-veto-169360-pl.html)
 
