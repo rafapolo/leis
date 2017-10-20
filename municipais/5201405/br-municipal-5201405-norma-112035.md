@@ -14,15 +14,9 @@ Art. 2º Ficam criados os cargos em comissão de Presidente, Diretor Financeiro,
 
 I) Não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inciso I do caput do art. 1º da Lei Complementar nº 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar;
 
-I – gerir e representar, inclusive juridicamente, o APARECIDAPREV;
-
 II) Possuir certificação e habilitação comprovadas, nos termos definidos em parâmetros gerais;
 
-II – gerir os recursos do APARECIDAPREV.
-
 III) possuir comprovada experiência no exercício de atividade nas áreas financeiras, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria; Parágrafo único. Os requisitos a que se referem os incisos I e II do caput deste artigo aplicam-se aos membros dos conselhos deliberativos e fiscal e do comitê de investimentos da unidade gestora do regime próprio de previdência social.
-
-III - organizar administrativa, contábil e financeiramente o APARECIDAPREV;
 
 IV – assinar, em conjunto com Diretor Financeiro, todas as movimentações bancárias e financeiras;
 
@@ -40,15 +34,17 @@ IV - em conjunto com Presidente, assinar todas as movimentações bancárias e f
 
 V - pagar os benefícios previdenciários dos segurados e dos servidores do APARECIDAPREV.
 
+.
+
 §3º. Para ocupar o cargo de Diretor de Benefícios, o servidor deverá possuir Diploma ou Certificado de conclusão em curso superior em Direito, com experiência mínima comprovada de 03 (três) anos de exercício na área de atuação, competindo ao mesmo:
 
-I - pagar os benefícios previdenciários dos segurados e dos servidores do APARECIDAPREV;
+. (Revogado)
 
 II - operacionalizar e fazer tramitar dos processos administrativos de concessão de benefícios previdenciários;
 
 III - Gerenciar a Perícia Médica;
 
-III – Gerenciar a Perícia Médica;
+.
 
 IV – administrar a compensação financeira entre regimes;
 
@@ -76,13 +72,15 @@ IV - prestar contas perante os órgãos competentes;
 
 V - gerenciar o pessoal e as folhas de pagamento do APARECIDAPREV.
 
+.
+
 Art. 3º Ficam criados os cargos em comissão de Coordenador Previdenciário, Coordenador Administrativo, Coordenador de Contabilidade, Coordenador de TI, Coordenador Jurídico, Chefe de Benefícios, Chefe de Financeiro, Chefe de Recursos Humanos, Chefe Administrativo de Perícia Médica, Chefe de Gabinete, Assessor Especial I e II, na estrutura administrativa do APARECIDAPREV, com vencimentos, requisitos e atribuições constantes no Anexo II desta Lei.
 
 Parágrafo único. Quando a natureza do cargo exigir formação em nível superior, a referida formação deverá ser diretamente relacionada às atribuições dos cargos a serem ocupados.
 
 Art. 4º - Ficam criados os cargos de provimento efetivo de Médico Perito Previdenciário, Contador, Analista Previdenciário, Assessor Jurídico, Analista Financeiro, Analista de Tecnologia da Informação, Técnico Previdenciário, Assistente Administrativo, Auxiliar Administrativo, Motorista e Auxiliar de Serviços Gerais, na estrutura administrativa do APARECIDAPREV, com vencimentos, requisitos e atribuições constantes no Anexo III desta Lei.
 
-Art. 4º Ficam criados os cargos de provimento efetivo de Médico Perito Previdenciário, Contador, Analista Previdenciário, Assessor Jurídico, Assistente Administrativo e Financeiro, Analista de Tecnologia da Informação, Técnico Previdenciário, Assistente Administrativo, Auxiliar Administrativo, Motorista e Auxiliar de Serviços Gerais, na estrutura administrativa do APARECIDAPREV, com vencimentos, requisitos e atribuições constantes no Anexo III desta Lei.
+.
 
 Art. 5º As remunerações dos cargos previstos nos artigos 3º, 4º e 5º ficarão a cargo do APARECIDAPREV.
 
@@ -251,8 +249,6 @@ ATRIBUIÇÕES: Agendamento e atendimento ao servidor na perícia médica; assess
 CHEFE DE GABINETE
 
 Requisitos: Possuir Diploma, Certificado e/ ou Histórico Escolar que comprove a conclusão do 2º grau, nível médio;
-
-REQUISITOS: Diploma ou certificado de conclusão de nível superior em: Administração, Economia, Direito, Secretariado ou Gestão Pública.
 
 ATRIBUIÇÕES: Assistir à Presidência em suas representações política e social; revisar e encaminhar os atos administrativos e normativos da Presidência; encaminhar, revisar e controlar a documentação e a correspondência, no âmbito do Gabinete; Controlar a agenda diária da Presidência; Coordenar as atividades administrativas do Gabinete; zelar pela manutenção dos bens patrimoniais do Gabinete; responsabilizar-se pelo cerimonial e eventos da Presidência.
 
@@ -552,6 +548,8 @@ Auxiliar de Serviços Gerais
 
 937,00
 
+.
+
 MÉDICO PERITO PREVIDENCIÁRIO
 
 REQUISITOS: Diploma ou certificado de conclusão de curso de graduação em medicina inscrito do Conselho Federal de Medicina ou suas Regionais.
@@ -574,6 +572,8 @@ VI - desempenho de atividade e riscos para si e para terceiros.
 
 VII - O médico perito, através de competente inspeção médica, pode concluir se a pessoa portadora ou não de doença ou vítima de sequela resultante de acidente reúne condições para exercer determinada atividade (ocupação); é o denominado exame de aptidão/inaptidão física e/ou mental.
 
+.
+
 CONTADOR
 
 REQUISITOS: Diploma ou certificado de conclusão de curso de graduação em contabilidade inscrito no Conselho Regional de Contabilidade.
@@ -582,19 +582,23 @@ REFERÊNCIAS: Deve ter boa formação, manter-se atualizado com as diversas téc
 
 ATRIBUIÇÕES: Fechamento dos balancetes mensais do APARECIDAPREV para o Tribunal de Contas dos Municípios – TCM; Fechamento dos balancetes mensais do APARECIDAPREV para o Ministério da Previdência; Fornecimento dos dados contábeis para transmissão semestral do Relatório de Gestão Fiscal (RGF), em cumprimento a Leis Complementar 101/2000; Fornecimento dos dados contábeis para transmissão bimestral do Relatório Resumido de Execução Orçamentária (RREO), em cumprimento a Leis Complementar 101/2000; Elaboração do Plano Orçamentário do Instituto, facilitando a elaboração do Orçamento Geral; análise de registro de operações e rotinas contábeis.
 
+.
+
 ANALISTA PREVIDENCIÁRIO
 
 REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito.
 
 ATRIBUIÇÕES: Executar atividades de instrução e de análise de processos, de cálculos previdenciários, de manutenção e de revisão de direitos ao recebimento de benefícios previdenciários; proceder à orientação previdenciária e ao atendimento aos usuários; realizar estudos técnicos e estatísticos; executar, em caráter geral, as demais atividades inerentes às competências do APARECIDAPREV.
 
+.
+
 ASSESSOR JURÍDICO
 
 REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito, com inscrição na Ordem dos Advogados do Brasil, além da aprovação em concurso público de provas e títulos.
 
-REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito, com inscrição na Ordem dos Advogados do Brasil.
-
 ATRIBUIÇÕES: Executar as atividades jurídicas do RPPS; Opinar e executar atividades da área, em assuntos sobre questões judiciais e extrajudiciais; Emissão de pareceres relativos a processos administrativos de concessão de benefícios previdenciários e consultas jurídicas diversas relativas a área; Executar atividades específicas de acordo com as determinações da alta administração e do Coordenador Jurídico; Elaborar e acompanhar, junto com o Presidente, Diretor Jurídico e/ou Coordenador Jurídico, ações judiciais contra terceiros, defendendo os interesses do Instituto de Previdência de Aparecida de Goiânia - APARECIDAPREV; Assessorar o Diretor Jurídico e o Coordenador Jurídico em suas atribuições legais.
+
+.
 
 ANALISTA FINANCEIRO
 
@@ -602,17 +606,23 @@ REQUISITOS: Certificado ou Certificado de conclusão de curso de nível superior
 
 ATRIBUIÇÕES: Responsável por auxiliar nas atividades da Diretoria Administrativa Financeira do APARECIDAPREV; Preparar, organizar, analisar, controlar e arquivar documentos; Emissão de relatórios em geral, planilha, elaboração de gráficos e documentos para analise gerencial; Planejamento orçamentário com acompanhamento das receitas e despesas prevista; Preenchimento de cheques, realizar conciliação bancária, emissão de extratos; Prestação de contas perante aos órgãos competentes e seus segurados; Controlar e conferir os processos de pagamento (fornecedores, folha de pagamento, impostos, encargos, contribuições previdenciárias, etc.); Colaborar na redação, geração, conferência de cartas, ofícios e relatórios financeiros; Acompanhar as reuniões administrativas com os Conselhos: Suporte e atualização aos procedimentos e nos processos internos; Auxiliar em todas as fases do processo de compras; Controle de matérias de expedientes e contratos; Receber e respeitar orientações sobre ética, responsabilidade social e Princípios  Constitucionais aplicados ao Direito da Administração da atividade pública; Possuir domínio da matemática básica e financeira, domínio nas ferramentas de informática, ser proativo, organizado, paciente, ter espirito de liderança, saber gerir crises, ser concentrado e trabalhar em equipe.
 
+.
+
 ANALISTA DE TECNOLOGIA DA INFORMAÇÃO
 
 REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Ciências da Computação, Sistema de Informação, Análise e Desenvolvimento de Sistemas, Engenharia da Computação ou curso equivalente.
 
 ATRIBUIÇÕES: Apoio aos usuários em suas necessidades que envolvem o uso de serviços oferecidos pela autarquia, esclarecimento de dúvidas, respostas a consultas e atendimento de solicitações dos usuários; Administração de dados; Administração de bancos de dados; Projetos, desenvolvimento, implantação e manutenção de sistemas de informações; Administração, projeto e implantação da rede de comunicação de dados e serviços associados; implantação e suporte a sistemas operacionais; Manutenção técnica, monitoramento e operação dos equipamentos de informática; Manutenção técnica, monitoramento e operação da rede de comunicação de dados e serviços associados; Execução de rotinas de salvamento de dados.
 
+.
+
 TÉCNICO PREVIDENCIÁRIO
 
 REQUISITOS: Certificado de conclusão de curso de nível médio (antigo 2.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
 
 ATRIBUIÇÕES: Executar atividades de suporte e de apoio técnico especializado quanto a orientação previdenciária e ao atendimento aos usuários, abertura e tramitação de processos de benefícios previdenciários e pensões, inerentes às atividades previdenciárias de competência do APARECIDAPREV.
+
+.
 
 ASSISTENTE ADMINISTRATIVO
 
@@ -620,17 +630,15 @@ REQUISITOS: Certificado de conclusão de curso de nível médio (antigo 2º grau
 
 ATRIBUIÇÕES: Executar as atividades rotineiras e no controle de gestão da administração, organização de arquivos, gerência de informações, revisão de documentos entre outras atividades, atender telefonemas e esclarecer dúvidas sobre a administração, elaborar e apresentar relatório administrativo coordenando o departamento de compras e sempre manter organizados arquivos e cadastros da autarquia e atendimento ao público em geral.
 
+.
+
 MOTORISTA
 
 REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau), expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação e Carteira nacional de Habilitação - CNH, na categoria mínima “B”.
 
 ATRIBUIÇÕES: Conduzir os veículos da frota do APARECIDAPREV em deslocamentos municipais, intermunicipais e interestaduais, com ou sem passageiros, inclusive em finais de semana, feriados e horários fora do expediente, de acordo com as demandas administrativas do órgão.
 
-MOTORISTA
-
-REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
-
-ATRIBUIÇÕES: Possuir Carteira nacional de Habilitação - CNH, na categoria mínima “B”.
+.
 
 AUXILIAR ADMINISTRATIVO
 
@@ -638,182 +646,12 @@ REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.�
 
 ATRIBUIÇÕES: Auxiliar as atividades de suporte e de apoio técnico especializado quanto as rotinas administrativas e ao atendimento aos usuários, abertura e tramitação de processos de competência do APARECIDAPREV.
 
+.
+
 AUXILIAR DE SERVIÇOS GERAIS
 
 REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
 
 ATRIBUIÇÕES: Proceder a limpeza, conservação e arrumação dos locais de trabalho e instalações, mantendo limpos os equipamentos, materiais e maquinas da autarquia, de acordo com a necessidade; realizar trabalhos de natureza manual ou braçal.
 
-C.H.S.
-
-QUANT.
-
-CARGO
-
-VENCIMENTO
-
-20h
-
-03
-
-Médico Perito Previdenciário
-
-4.000,00
-
-40h
-
-01
-
-Contador
-
-4.000,00
-
-40h
-
-02
-
-Analista Previdenciário
-
-4.000,00
-
-40h
-
-02
-
-Assessor Jurídico
-
-4.000,00
-
-40H
-
-01
-
-Assistente Administrativo e Financeiro
-
-4.000,00
-
-40h
-
-01
-
-Analista de Tecnologia da Informação
-
-3.000,00
-
-40h
-
-04
-
-Técnico Previdenciário
-
-2.200,00
-
-40h
-
-06
-
-Assistente Administrativo
-
-2.200,00
-
-40h
-
-02
-
-Motorista
-
-1.600,00
-
-40h
-
-03
-
-Auxiliar Administrativo
-
-1.300,00
-
-40h
-
-04
-
-Auxiliar de Serviços Gerais
-
-937,00
-
-MÉDICO PERITO PREVIDENCIÁRIO
-
-REQUISITOS: Diploma ou certificado de conclusão de curso de graduação em medicina inscrito do Conselho Federal de Medicina ou suas Regionais.
-
-Deve ter boa formação médica, manter-se atualizado com as diversas técnicas utilizadas nas investigações médico-periciais, visando a conclusões seguras, e acompanhar a evolução da legislação que define os procedimentos nessa área.
-
-ATRIBUIÇÕES: Compete ao médico perito realizar exame médico-pericial visando definir o nexo de causalidade (causa e efeito) entre:
-
-I - doença ou lesão;
-
-II - doença ou sequela de acidente e a incapacidade ou invalidez física e/ou mental;
-
-III - o acidente e a lesão;
-
-IV - doença ou acidente e o exercício da atividade laboral;
-
-V - doença ou acidente e sequelas temporária ou permanente;
-
-VI - desempenho de atividade e riscos para si e para terceiros.
-
-VII - O médico perito, através de competente inspeção médica, pode concluir se a pessoa portadora ou não de doença ou vítima de sequela resultante de acidente reúne condições para exercer determinada atividade (ocupação); é o denominado exame de aptidão/inaptidão física e/ou mental.
-
-CONTADOR
-
-REQUISITOS: Diploma ou certificado de conclusão de curso de graduação em contabilidade inscrito no Conselho Regional de Contabilidade.
-
-Deve ter boa formação, manter-se atualizado com as diversas técnicas utilizadas, visando a conclusões seguras, e acompanhar a evolução da legislação que define os procedimentos nessa área.
-
-ATRIBUIÇÕES: Fechamento dos balancetes mensais do APARECIDAPREV para o Tribunal de Contas dos Municípios – TCM; Fechamento dos balancetes mensais do APARECIDAPREV para o Ministério da Previdência; Fornecimento dos dados contábeis para transmissão semestral do Relatório de Gestão Fiscal (RGF), em cumprimento a Leis Complementar 101/2000; Fornecimento dos dados contábeis para transmissão bimestral do Relatório Resumido de Execução Orçamentária (RREO), em cumprimento a Leis Complementar 101/2000; Elaboração do Plano Orçamentário do Instituto, facilitando a elaboração do Orçamento Geral; análise de registro de operações e rotinas contábeis.
-
-ANALISTA PREVIDENCIÁRIO
-
-REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito.
-
-ATRIBUIÇÕES: Executar atividades de instrução e de análise de processos, de cálculos previdenciários, de manutenção e de revisão de direitos ao recebimento de benefícios previdenciários; proceder à orientação previdenciária e ao atendimento aos usuários; realizar estudos técnicos e estatísticos; executar, em caráter geral, as demais atividades inerentes às competências do APARECIDAPREV.
-
-ASSESSOR JURÍDICO
-
-REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito, com inscrição na Ordem dos Advogados do Brasil.
-
-ATRIBUIÇÕES: Executar as atividades jurídicas do RPPS; Opinar e executar atividades da área, em assuntos sobre questões judiciais e extrajudiciais; Emissão de pareceres relativos a processos administrativos de concessão de benefícios previdenciários e consultas jurídicas diversas relativas a área; Executar atividades específicas de acordo com as determinações da alta administração e do Coordenador Jurídico; Elaborar e acompanhar, junto com o Presidente, Diretor Jurídico e/ou Coordenador Jurídico, ações judiciais contra terceiros, defendendo os interesses do Instituto de Previdência de Aparecida de Goiânia - APARECIDAPREV; Assessorar o Diretor Jurídico e o Coordenador Jurídico em suas atribuições legais.
-
-ASSISTENTE ADMINISTRATIVO E  FINANCEIRO
-
-REQUISITOS: Certificado ou Certificado de conclusão de curso de nível superior em Administração, Ciências Econômicas ou Ciências Contábeis.
-
-ATRIBUIÇÕES: Responsável por auxiliar nas atividades da Diretoria Administrativa Financeira do APARECIDAPREV; Preparar, organizar, analisar, controlar e arquivar documentos; Emissão de relatórios em geral, planilha, elaboração de gráficos e documentos para analise gerencial; Planejamento orçamentário com acompanhamento das receitas e despesas prevista; Preenchimento de cheques, realizar conciliação bancária, emissão de extratos; Prestação de contas perante aos órgãos competentes e seus segurados; Controlar e conferir os processos de pagamento (fornecedores, folha de pagamento, impostos, encargos, contribuições previdenciárias, etc.); Colaborar na redação, geração, conferência de cartas, ofícios e relatórios financeiros; Acompanhar as reuniões administrativas com os Conselhos: Suporte e atualização aos procedimentos e nos processos internos; Auxiliar em todas as fases do processo de compras; Controle de matérias de expedientes e contratos; Receber e respeitar orientações sobre ética, responsabilidade social e Princípios  Constitucionais aplicados ao Direito da Administração da atividade pública; Possuir domínio da matemática básica e financeira, domínio nas ferramentas de informática, ser proativo, organizado, paciente, ter espirito de liderança, saber gerir crises, ser concentrado e trabalhar em equipe.
-
-ANALISTA DE TECNOLOGIA DA INFORMAÇÃO
-
-REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Ciências da Computação.
-
-ATRIBUIÇÕES: Apoio aos usuários em suas necessidades que envolvem o uso de serviços oferecidos pela autarquia, esclarecimento de dúvidas, respostas a consultas e atendimento de solicitações dos usuários; Administração de dados; Administração de bancos de dados; Projetos, desenvolvimento, implantação e manutenção de sistemas de informações; Administração, projeto e implantação da rede de comunicação de dados e serviços associados; implantação e suporte a sistemas operacionais; Manutenção técnica, monitoramento e operação dos equipamentos de informática; Manutenção técnica, monitoramento e operação da rede de comunicação de dados e serviços associados; Execução de rotinas de salvamento de dados.
-
-TÉCNICO PREVIDENCIÁRIO
-
-REQUISITOS: Certificado de conclusão de curso de nível médio (antigo 2.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
-
-ATRIBUIÇÕES: Executar atividades de suporte e de apoio técnico especializado quanto a orientação previdenciária e ao atendimento aos usuários, abertura e tramitação de processos de benefícios previdenciários e pensões, inerentes às atividades previdenciárias de competência do APARECIDAPREV.
-
-MOTORISTA
-
-REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
-
-ATRIBUIÇÕES: Possuir Carteira nacional de Habilitação - CNH, na categoria mínima “B”.
-
-AUXILIAR ADMINISTRATIVO
-
-REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
-
-ATRIBUIÇÕES: Auxiliar as atividades de suporte e de apoio técnico especializado quanto as rotinas administrativas e ao atendimento aos usuários, abertura e tramitação de processos de competência do APARECIDAPREV.
-
-AUXILIAR DE SERVIÇOS GERAIS
-
-REQUISITOS: Certificado de conclusão de curso de nível fundamental (antigo 1.º grau) expedido por instituição oficial de ensino reconhecida pelo Ministério da Educação.
-
-ATRIBUIÇÕES: Proceder a limpeza, conservação e arrumação dos locais de trabalho e instalações, mantendo limpos os equipamentos, materiais e maquinas da autarquia, de acordo com a necessidade; realizar trabalhos de natureza manual ou braçal.
+.
