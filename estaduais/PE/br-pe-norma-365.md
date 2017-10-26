@@ -106,6 +106,16 @@ II - DA COMISSÃO (RESPECTIVO NOME) DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNA
 
 III - POPULAR, SEGUIDA DOS NOMES DOS 10 (DEZ) PRIMEIROS SIGNATÁRIOS.
 
+§ 1º As resoluções de autoria de Deputado, de Comissão ou da Mesa Diretora da Assembleia Legislativa deverão indicar o autor do projeto logo abaixo da assinatura da Resolução, com a expressão “O PROJETO QUE ORIGINOU ESTA RESOLUÇÃO É DE AUTORIA:
+
+I - DO DEPUTADO (NOME PARLAMENTAR);
+
+II - DA COMISSÃO (RESPECTIVO NOME) DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO; ou
+
+III - DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO.
+
+§ 2º A Assembleia Legislativa ao promover qualquer divulgação das leis e resoluções de que trata este artigo, divulgará também o nome do autor do projeto.
+
 **Seção III**
 
 **Da Articulação das Leis**
