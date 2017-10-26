@@ -76,6 +76,8 @@ XVII - financiamento e apoio a políticas e atividades preventivas, inclusive da
 
 § 6º É vedado o contingenciamento de recursos do FUNPEN.
 
+§ 7º A União deverá aplicar preferencialmente os recursos de que trata o § 5º deste artigo em estabelecimentos penais federais de âmbito regional.
+
 Art. 3º-A. A União deverá repassar aos fundos dos Estados, do Distrito Federal e dos Municípios, a título de transferência obrigatória e independentemente de convênio ou instrumento congênere, os seguintes percentuais da dotação orçamentária do Funpen:
 
 I - até 31 de dezembro de 2017, até 75% (setenta e cinco por cento);
@@ -85,6 +87,8 @@ II - no exercício de 2018, até 45% (quarenta e cinco por cento);
 III - no exercício de 2019, até 25% (vinte e cinco por cento); e
 
 IV -  nos exercícios subsequentes, no mínimo, 40% (quarenta por cento).
+
+§ 1º Os percentuais a que se referem os incisos I, II, III e IV do caput deste artigo serão auferidos excluindo as despesas de custeio e de investimento do Depen.
 
 § 2º Os repasses a que se refere o caput deste artigo serão aplicados nas atividades previstas no art. 3º desta Lei, no financiamento de programas para melhoria do sistema penitenciário nacional, no caso dos Estados e do Distrito Federal, e no financiamento de programas destinados à reinserção social de presos, internados e egressos, ou de programas de alternativas penais, no caso dos Municípios.
 
@@ -100,6 +104,8 @@ IV - habilitação do ente federativo nos programas instituídos;
 
 V - aprovação de relatório anual de gestão, o qual conterá dados sobre a quantidade de presos, com classificação por sexo, etnia, faixa etária, escolaridade, exercício de atividade de trabalho, estabelecimento penal, motivo, regime e duração da prisão, entre outros a serem definidos em regulamento; e
 
+VI - existência de conselhos estadual ou distrital penitenciários, de segurança pública, ou congênere, para apoio ao controle e à fiscalização da aplicação dos recursos do fundo de que trata o inciso I deste parágrafo, no caso dos Estados e do Distrito Federal.
+
 § 4º A não utilização dos recursos transferidos, nos prazos definidos em ato do Ministro de Estado da Justiça e Segurança Pública, obrigará o ente federativo à devolução do saldo remanescente devidamente atualizado.
 
 § 5º Ato do Ministro de Estado da Justiça e Segurança Pública poderá dispor sobre a prorrogação do prazo a que se refere o § 4º deste artigo.
@@ -113,6 +119,12 @@ I - 90% (noventa por cento) dos recursos serão destinados aos fundos penitenci�
 a) 30% (trinta por cento) distribuídos conforme as regras do Fundo de Participação dos Estados;
 
 b) 30% (trinta por cento) distribuídos proporcionalmente à respectiva população carcerária; e
+
+c) 30% (trinta por cento) distribuídos de forma igualitária;
+
+II - 10% (dez por cento) dos recursos serão destinados aos fundos específicos dos Municípios onde se encontrem estabelecimentos penais em sua área geográfica, distribuídos de forma igualitária.
+
+§ 8º A população carcerária de cada ente federativo previsto no § 7º deste artigo será apurada anualmente pelo Ministério da Justiça e Segurança Pública.
 
 Art. 3º-B. Fica autorizada a transferência de recursos do Funpen à organização da sociedade civil que administre estabelecimento penal destinado a receber condenados a pena privativa de liberdade, observadas as vedações estabelecidas na legislação correlata, e desde que atenda aos seguintes requisitos:
 
