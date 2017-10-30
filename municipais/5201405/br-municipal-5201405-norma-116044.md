@@ -114,11 +114,19 @@ I - pessoal, pelo autor do procedimento ou por agente do órgão preparador do p
 
 II - por via postal, telegráfica ou por qualquer outro meio ou via, com prova de recebimento no domicílio tributário eleito pelo sujeito passivo;
 
+.
+
 III - por meio eletrônico, com prova de recebimento, mediante:
+
+.
 
 a) envio ao domicílio tributário do sujeito passivo; ou
 
+.
+
 b) registro em meio magnético ou equivalente utilizado pelo sujeito passivo.
+
+.
 
 § 1º. Quando resultar improfícuo um dos meios previstos no caput deste artigo ou quando o sujeito passivo tiver sua inscrição suspensa, baixada ou cancelada, perante o cadastro de contribuintes, a intimação poderá ser feita por edital publicado:
 
@@ -152,15 +160,23 @@ V – na data da leitura do acórdão proferido pelo Colegiado de Recursos Tribu
 
 § 3º. Os meios de intimação previstos nos incisos do caput deste artigo não estão sujeitos a ordem de preferência.
 
+.
+
 § 4º. Para fins de intimação, considera-se domicílio tributário do sujeito passivo:
 
 I - o endereço postal por ele fornecido, para fins cadastrais, à administração municipal; e
 
 II - o endereço eletrônico a ele atribuído pela administração municipal, desde que autorizado pelo sujeito passivo
 
+.
+
 § 5º. O endereço eletrônico de que trata este artigo somente será implementado com expresso consentimento do sujeito passivo, e a administração municipal informar-lhe-á as normas e condições de sua utilização e manutenção.
 
+.
+
 § 6º. Quando, por 2 (duas) vezes, autor do procedimento ou por agente do órgão preparador do processo, houver procurado o sujeito passivo em seu domicílio, deverá, havendo suspeita de ocultação, intimar qualquer pessoa da família ou, em sua falta, qualquer vizinho de que, no dia útil imediato, voltará a fim de efetuar a intimação, na hora que designar.
+
+.
 
 SEÇÃO VI
 
@@ -300,9 +316,13 @@ II – local, hora e data de sua lavratura;
 
 III – descrição do fato e indicação do período de sua ocorrência, quando for o caso;
 
+.
+
 IV – indicação da disposição legal infringida e da penalidade aplicável;
 
 V – indicação do valor originário da obrigação e da base de cálculo e da alíquota, quando for o caso;
+
+.
 
 VI – intimação para cumprimento ou impugnação da exigência;
 
@@ -448,11 +468,11 @@ I – em primeira Instancia, ao titular da Coordenadoria do Contencioso Fiscal e
 
 II - Em Segunda Instância, às Câmaras Julgadoras do Colegiado de Recursos Tributários;
 
-.
-
 III - Em última Instância Administrativa, ao Conselho Pleno, nos casos previstos no § 4º, exceto o inciso V, do artigo 48 desta Lei.
 
 Parágrafo único. Caso seja necessário, o Secretário da Fazenda poderá indicar mais de um julgador de Primeira Instância.
+
+.
 
 Art. 41 – São considerados peremptos os recursos ao Colegiado de Recursos Tributários:
 
@@ -486,6 +506,8 @@ IV – ordem de intimação ou de recurso de ofício, conforme o caso.
 
 .
 
+. (Revogado)
+
 § 4º - Não se intimará o sujeito passivo da decisão que lhe for inteiramente favorável.
 
 Art. 43 – Das decisões condenatórias aos sujeitos passivos, caberá recurso voluntário para o Colegiado de Recursos Tributários – CRT, dentro do prazo previsto no inciso III, alínea “b”, do artigo 17 desta lei.
@@ -500,9 +522,7 @@ DO JULGAMENTO NO COLEGIADO DE RECURSOS TRIBUTÁRIOS
 
 Art. 44. O julgamento em Segunda Instância compete ao Colegiado de Recursos Tributários - CRT que funcionara com até 03 (três) Câmaras Julgadoras, de acordo com as prescrições desta lei e de seu regimento interno.
 
-Art. 44 – O julgamento em Segunda Instância compete ao Colegiado de Recursos Tributários – CRT que funcionará em câmara única, de acordo com as prescrições desta lei e de seu regimento interno.
-
-§ Único – Não são objeto de recursos as decisões proferidas, na hipótese deste artigo.
+.
 
 Art. 45 – Dar-se á prioridade de julgamento aos processos que se refiram a apreensão de documentos, livros ou objetos relacionado com o feito.
 
@@ -547,8 +567,6 @@ IV – os não previstos nesta Lei, mas que, pela sua natureza, comportem decis�
 .
 
 V – os pedidos de reconsideração.
-
-.
 
 § 1º - É de competência privativa do Secretário de Finanças, as decisões de equidade, referentes a multas moratórias cujo valor não ultrapasse o montante de 2.808 UVFA, as demais decisões restritas à dispensa de penalidade, serão proferidas mediante proposta de acordão do Colegiado de Recursos Tributários.
 
@@ -839,6 +857,8 @@ Art. 76 – O Presidente do Colegiado de Recursos Tributários – CRT, bem como
 .
 
 Parágrafo único. Havendo necessidade, e a pedido do Presidente do Colegiado de Recursos Tributários, o Secretário da Fazenda nomeará mais de um(a) secretário(a).
+
+.
 
 Art. 77 – O Colegiado de Recursos Tributários – CRT funcionará através de suas Câmaras Julgadoras e ainda pelo Colegiado Pleno, e seus presidentes terão direito a voto somente de decisão, quando ocorrer empate na votação.
 

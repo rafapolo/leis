@@ -254,7 +254,7 @@ Art. 19 – São considerados sujeitos passivos da obrigação tributária:
 
 I – o promitente comprador, os titulares de direito real sobre imóvel alheio e o fideicomissário;
 
-I – o promitente comprador imitido na posse, os titulares de direito real sobre imóvel alheio e o fideicomissário;
+.
 
 II – o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo “de cujus” até a data da partilha ou adjudicação, limitada esta responsabilidade ao montante do quinhão, do legado ou da meação;
 
@@ -272,11 +272,13 @@ III – o espólio, pelos tributos devidos pelo “de cujus” até a data da ab
 
 § 6º - Na hipótese de lançamento de unidade imobiliária, edificada ou não, decorrente de loteamento, desmembramento ou incorporação, os adquirentes das respectivas unidades respondem pelo débito porventura existente, ou que venha a ser administrativamente apurado, resguardada a responsabilidade do proprietário loteador ou incorporador.
 
-§ 6º - Na hipótese de lançamento de unidade imobiliária, edificada ou não, decorrente de loteamento ou desmembramento, os adquirentes das respectivas frações ideais respondem proporcionalmente pelo débito porventura existente, ou que venha a ser administrativamente apurado.
+.
 
 § 7º - Não será deferido por nenhuma autoridade administrativa, nenhum pedido de loteamento, desmembramento, Alvará de Construção, reforma, modificação, ampliação, acréscimo de área construída, ou Alvará de “Habite-se”, e a atualização do cadastro imobiliário, sem que o requerente comprove a inexistência de débitos de tributos incidentes sobre a unidade imobiliária.
 
 § 8º. Por possuidor a qualquer título, para fins de determinação do sujeito passivo de que trata o § 2º deste artigo, entende-se como aquele detentor de escritura pública do imóvel, contrato público ou particular de compra e venda, contrato público ou particular de promessa ou compromisso de compra e venda, contrato público ou particular de permuta imobiliária, contrato ou termo público ou particular de doação de bem imóvel, dentro outros, ainda que não registrados perante o cartório de registro de imóveis competente, desde que o vendedor ou promitente vendedor seja o proprietário do imóvel.
+
+.
 
 Art. 20 – São solidariamente responsáveis pelo pagamento do tributo a entidade da Administração e o servidor que deixarem de cumprir o quanto o estabelecido no parágrafo 7º do artigo anterior.
 
@@ -440,9 +442,7 @@ Art. 36 – O imposto será pago de uma só vez ou parceladamente na forma e pra
 
 § 4º. O Poder Executivo poderá conceder desconto de até 20% (vinte por cento) para o pagamento em cota única, até a data de vencimento da primeira cota, conforme previsto no Calendário Fiscal.
 
-Art. 36-A Nos casos de lançamento de unidade imobiliária, edificada ou não, decorrente de loteamento, desmembramento ou incorporação, o prazo para pagamento do imposto será o definido em Calendário Fiscal para o exercício posterior à data de início da comercialização dos imóveis, podendo o pagamento ser efetuado em até 02 (dois) anos, contados da referida data.
-
-Art. 36-A. Nos casos de lançamento de unidade imobiliária, edificada ou não, decorrente de loteamento, desmembramento ou incorporação, o prazo para pagamento do imposto será o definido no Calendário Fiscal para o exercício posterior ao do início da comercialização dos imóveis, não podendo este ser superior a 02 (dois) anos da data de aprovação do loteamento, desmembramento ou incorporação.
+.
 
 SEÇÃO VI
 
@@ -475,6 +475,8 @@ b) a falta de declaração do domicílio tributário para os proprietários de t
 c) a falta de recadastramento de imóvel, no cadastro imobiliário, quando determinado pelo Poder Executivo.
 
 IV – no valor de 500 UVFA pela apresentação de documentos inidôneos, para fins de alteração do sujeito passivo do imposto, cumulativamente com as demais infrações previstas nesse artigo.
+
+.
 
 § 1º – As infrações previstas nos incisos II e III deste artigo poderão ser reduzidas em 50% (cinqüenta por cento), limitadas ao valor do imposto do exercício, e no prazo máximo de 20 (vinte) dias da data da ciência, quando se tratar de imóvel pertencente a:
 
@@ -565,6 +567,8 @@ Art. 45 – São isentos do Imposto Sobre a Propriedade Predial e Territorial U
 I – quanto à fração ou totalidade, cedidos gratuitamente para uso da União, dos Estados, do Distrito Federal, dos Territórios, dos Municípios ou de suas autarquias e fundações, desde que utilizado nas suas finalidades institucionais e que não receba contraprestação pelos serviços prestados;
 
 II – pertencentes à sociedade civil reconhecidas por lei municipal de utilidade pública, templos religiosos, entidades filantrópicas, agremiação desportiva licenciada, sem fins lucrativos, e quando edificados e utilizados como sede destinada ao exercício de atividades culturais, recreativas, esportivas, religiosas, assistenciais, desde que utilizado na suas finalidade institucionais, e ainda, os pertencentes a entidades credenciadas/habilitadas no Projeto Minha Casa Minha Vida – PMCMV, Faixa I, desde que tais situações estejam devidamente reconhecida pela Secretaria Municipal da Fazenda, mediante regular processo administrativo;
+
+.
 
 III – declarados de utilidade pública para fins de desapropriação a partir da parcela correspondente ao período de arrecadação do imposto em que ocorrer a emissão de posse ou a ocupação efetiva pelo poder desapropriante.
 
@@ -718,7 +722,7 @@ IV – decorrente da incorporação ou da fusão de uma pessoa jurídica por out
 
 § 1º. A autoridade competente pode suspender a aplicação do benefício às entidades referidas no inciso II, deste artigo, na falta de cumprimento dos dispostos em suas alíneas.
 
-§ 2º. O imposto não incide sobre a transmissão aos mesmos alienantes, dos bens e direitos adquiridos na forma do inciso III, deste artigo, em decorrência da sua desincorporação do patrimônio da pessoa jurídica a que foram conferidos.
+. (Revogado)
 
 § 3º. As vedações do inciso I, deste artigo, não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
 
@@ -766,7 +770,11 @@ Art. 57 – A base de cálculo do imposto é o valor venal dos bens ou direitos 
 
 § 6º - Na primeira transação de compra e venda do imóvel, decorrente de loteamento ou incorporação, a base de cálculo do imposto será o valor da venda, sem os encargos de financiamento, devidamente corrigido pela UVFA, após homologação da autoridade fiscal.
 
+.
+
 § 7º - Nos casos previstos no parágrafo anterior, o vencimento do imposto poderá ocorrer no prazo máximo de 48 (quarenta e oito) meses da data da assinatura do contrato.
+
+.
 
 Subseção I
 
@@ -871,6 +879,8 @@ II – a indenização de benfeitorias feitas pelo locador ao locatário;
 III – os atos de transmissão de propriedade e de domínio útil de bens imóveis, que gozarem de isenção em virtude de dispositivos constitucionais e de leis complementares;
 
 IV - sobre a transação referente à primeira aquisição de unidade habitacional relativa a Programas de Habitação de Interesse Social do Município, do Estado, e da União quando destinadas a famílias com renda mensal que se enquadre no intervalo determinado pelo Programa Minha Casa Minha Vida (PMCMV) Faixa I.
+
+.
 
 SEÇÃO VIII
 
@@ -980,8 +990,6 @@ II – da instalação dos andaimes, palcos, coberturas e outras estruturas, no 
 
 III - da execução da obra, no caso dos serviços descritos no subitem 7.02, 7.17 e 14.14 da lista anexa;
 
-III – da execução da obra, no caso dos serviços descritos no subitem 7.02 e 7.17 da lista anexa;
-
 IV – da demolição, no caso dos serviços descritos no subitem 7.04 da lista anexa;
 
 V – das edificações em geral, estradas, pontes, portos e congêneres, no caso dos serviços descritos no subitem 7.05 da lista anexa;
@@ -996,7 +1004,7 @@ IX – do controle e tratamento do efluente de qualquer natureza e de agentes f�
 
 X - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios;
 
-X – do florestamento, reflorestamento, semeadura, adubação e congêneres, no caso dos serviços descritos no subitem 7.14 da lista anexa;
+.
 
 XI – da execução dos serviços de escoramento, contenção de encostas e congêneres, no caso dos serviços descritos no subitem 7.15 da lista anexa;
 
@@ -1006,7 +1014,7 @@ XIII – onde o bem estiver guardado ou estacionado, no caso dos serviços descr
 
 XIV - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista anexa;
 
-XIV – dos bens ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da lista anexa;
+.
 
 XV – do armazenamento, depósito, carga, descarga, arrumação e guarda do bem, no caso dos serviços descritos no subitem 11.04 da lista anexa;
 
@@ -1014,7 +1022,7 @@ XVI – da execução dos serviços de diversão, lazer, entretenimento e congê
 
 XVII - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 da lista anexa;
 
-XVII – do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo subitem 16.01 da lista anexa;
+.
 
 XVIII – da feira, exposição, congresso ou congênere a que se referir o planejamento, organização e administração, no caso dos serviços descritos pelo subitem 17.09 da lista anexa;
 
@@ -1022,9 +1030,15 @@ XIX – os serviços portuários, aeroportuários, ferroportuários, de terminai
 
 XX - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
 
+.
+
 XXI - do domicílio do tomador do serviço no caso dos serviços prestados pelas administradoras de cartão de crédito ou débito e demais descritos no subitem 15.01;
 
+.
+
 XXII - do domicílio do tomador dos serviços dos subitens 10.04 e 15.09.
+
+.
 
 § 2º. No caso dos serviços a que se refere o subitem 3.03 da lista anexa, considera-se ocorrido o fato gerador e devido o imposto em cada Município em cujo território haja extensão de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza, objetos de locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não.
 
@@ -1033,6 +1047,8 @@ XXII - do domicílio do tomador dos serviços dos subitens 10.04 e 15.09.
 § 4º. Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos no subitem 20.01.
 
 § 5º Na hipótese de descumprimento do disposto no art. 96-A desta Lei Complementar, o imposto será devido no local do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado.
+
+.
 
 Art. 75 – Considera-se estabelecimento prestador o local onde o contribuinte desenvolva a atividade de prestar serviços, de modo permanente ou temporário, e que configure unidade econômica ou profissional, sendo irrelevantes para caracterizá-lo as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas.
 
@@ -1634,7 +1650,7 @@ Parágrafo único. Para efeitos do inciso II deste artigo, equipara-se à empres
 
 Art. 113 – É obrigatória a comprovação de pagamento do imposto incidente sobre a obra:
 
-I – para expedição de “habite-se” ou “auto de vistoria”;
+. (Revogado)
 
 II – para pagamento de obras contratadas com o Município.
 
@@ -1692,7 +1708,7 @@ Art. 118 – As Taxas de Licença tem como fato gerador o exercício regular do 
 
 § 1º. Ao microempreendedor individual ficam asseguradas as isenções das taxas de licença referente à sua abertura, inscrição, e para a renovação fica garantido a cobrança das taxas de licenças descritas nas alíneas “a”, “b”, “c”, “g”, “h” e “i”, todas do inciso II do artigo 4º desta lei, de forma unificada, no valor unitário de 50,00 (cinquenta) UVFA’s.
 
-§ 1º. Ao microempreendedor individual ficam asseguradas as isenções das taxa de licença inicial, e para a renovação fica garantido a cobrança de todas as taxas de licenças unificadas para todas as situações de incidência elencadas no caput deste artigo, no valor unitário de 50,00 (cinqüenta) UVFA’s.
+.
 
 § 2º. Nenhuma licença prevista neste Código poderá ser concedida por período superior a 1 (um) ano, e ficará limitada à competência de cada exercício fiscal corrente.
 
@@ -1772,17 +1788,7 @@ I – os que, embora no mesmo local, ainda que com idêntico ramo de negócio, p
 
 II – os que embora sob as mesmas responsabilidades e ramo de negócio, estejam situados em locais diferentes.
 
-Art. 126 – A Taxa de Licença para Funcionamento tem como fato gerador o exercício do poder de polícia do Município, consubstanciado na vigilância constante e potencial, aos estabelecimentos licenciados, para efeito de verificar, quando necessário, ou por constatação fiscal de rotina:
-
-a) se a atividade atende às normas concernentes à saúde, à higiene, ao meio ambiente, à segurança, aos costumes, à moralidade e à ordem, emanadas do Poder de Polícia Municipal, legalmente instituído;
-
-b. se o estabelecimento e o local de exercício da atividade ainda atende às exigências mínimas de funcionamento, instituídas pelo Código de Posturas do Município de Aparecida de Goiânia;
-
-b) se o estabelecimento e o local de exercício da atividade ainda atende às exigências mínimas de funcionamento, instituídas pelo Código de Posturas do Município de Goiânia;
-
-c) se ocorreu ou não mudança da atividade ou ramo da atividade;
-
-d) se não houve violação a qualquer exigência legal ou regulamentar relativa ao exercício da atividade.
+.
 
 Subseção II
 
@@ -1976,7 +1982,7 @@ Art. 145 – O regulamento poderá definir as atividades relativamente ao comér
 
 Art. 146. O pagamento da Taxa de Licença para o Exercício de Comércio ou Atividade Eventual, Feirante, Feirante Especial e Ambulante é dispensada nos casos em que for devida a Taxa de Licença para Ocupação de Áreas em Vias e Logradouros Públicos.
 
-Art. 146 – O pagamento da Taxa de Licença para o Exercício de Comércio ou Atividade Eventual, Feirante, Feirante Especial e Ambulante não dispensa a cobrança da Taxa de Licença para Ocupação de Áreas em Vias e Logradouros Públicos.
+.
 
 Art. 147 – Serão definidas em lei especial ou regulamento, as atividades que podem ser exercidas em instalações removíveis colocadas na vias ou logradouros públicos.
 
@@ -2148,7 +2154,7 @@ Art. 167. Os valores das Taxas de Licença Sanitária são previstos na Tabela 8
 
 Parágrafo único. O enquadramento das atividades aos grupos a que se referem a tabela de que trata o caput dar-se-á segundo o grau de complexidade das atividades de fiscalização e será definido por ato do Secretário Municipal de Saúde.
 
-Art. 167 – Os valores das Taxas dos Atos de Vigilância Sanitária Municipal, Zoonoses e Epidemiologia, bem como das Penalidades as Infrações Sanitárias, são previstos na Tabela 8, e subdivisões, do Anexo III, que faz parte integrante e indissociável deste Código.
+.
 
 Subseção IV
 
@@ -2168,7 +2174,7 @@ II - até 30 (trinta) dias, contados a partir da data de alteração ou realiza�
 
 III - anualmente, de conformidade com o Calendário Fiscal, quando se referir a empresas ou estabelecimentos já licenciados ou não pela municipalidade.
 
-Art. 169 – A Taxa de Licença e os Atos de Vigilância Sanitária, Zoonoses e Epidemiologia será lançada e recolhida previamente, quando da inclusão para licenciamento, alteração ou realização de eventos ou procedimentos.
+.
 
 SEÇÃO VIII
 
@@ -3366,7 +3372,7 @@ X – a decisão judicial passada em julgado.
 
 XI - a dação em pagamento em bem imóvel, nas condições definidas nesta Lei.
 
-XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
+.
 
 Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parcial do crédito sobre a ulterior verificação da irregularidade da sua constituição, observado o disposto nos artigos 292 e 297 deste Código.
 
@@ -3474,9 +3480,7 @@ Art. 314. A compensação de créditos tributários com créditos líquidos e ce
 
 Parágrafo único. Sendo vincendo o crédito do sujeito passivo, o regulamento determinará, para os efeitos deste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento.
 
-Art. 314 – A lei municipal pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda pública.
-
-Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos deste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento.
+.
 
 Art. 315 – É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
 
