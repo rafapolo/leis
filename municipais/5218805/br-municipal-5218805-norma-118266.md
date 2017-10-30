@@ -40,8 +40,6 @@ II. no ato do cadastramento, estar matriculado em curso de graduação ministrad
 
 III. ser residente e domiciliado no município de Rio Verde há, no mínimo, 03 (três) anos;
 
-III. ser residente e domiciliado no municípío de Rio Verde, os candidatos a bolsa interna e domiciliados no município de Rio Verde, os candidatos a bolsa externa, há no mínimo 3 (três) anos;
-
 IV. não possuir diploma de graduação;
 
 V. não se encontrar matriculado em mais de um curso superior.;
