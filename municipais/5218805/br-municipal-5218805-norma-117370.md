@@ -268,10 +268,6 @@ III - Quadro de cargos comissionados.
 
 (Redação dada Lei Complementar nº. 188, de 21 de dezembro de 2020)
 
-CAPÍTULO II
-
-DAS CARACTERÍSTICAS E ATRIBUIÇÕES DO CARGO
-
 Art. 17. A Guarda Civil Municipal de Rio Verde - GO - GCMRV é uma corporação de caráter civil, fundamentada na hierarquia e disciplina, uniformizada e aparelhada, com treinamento e função específica.
 
 Art. 18. Os integrantes da GCMRV são considerados agentes de segurança, com jurisdição em todo o território do Município de Rio Verde, com autoridade institucional, para todos os fins legais, com base na sua Lei de criação.
@@ -388,8 +384,6 @@ b) doenças potencialmente incapacitantes: as que podem ou não eliminar o candi
 
 Art. 22. Serão exigidos para a posse, além de outros requisitos previstos em Regulamento e/ou Edital:
 
-Art. 22. Serão exigidos para a inscrição ao concurso público, além de outros requisitos previstos em Regulamento e/ou Edital:
-
 I - possuir nacionalidade brasileira;
 
 II - estar em pleno gozo dos direitos políticos;
@@ -397,10 +391,6 @@ II - estar em pleno gozo dos direitos políticos;
 III - estar quite com as obrigações militares e eleitorais;
 
 IV – nível superior completo de escolaridade, com graduação em qualquer área de formação em curso reconhecido pelo MEC;
-
-IV - possuir nível médio completo de escolaridade;
-
-IV - possuir nível superior completo de escolaridade em qualquer área de formação;
 
 V - possuir idade mínima de 18 (dezoito) anos e máxima de 35 (trinta e cinco) anos;
 
@@ -415,10 +405,6 @@ IX - possuir idoneidade moral comprovada por investigação social e certidões 
 X - atender as demais exigências para investidura previstas na Lei Municipal que rege os concursos públicos, bem como na lei de criação dos respectivos cargos.
 
 § 1º. O curso de formação será ministrado em período integral, podendo ocorrer, inclusive, aos sábados, domingos e feriados, custeado integralmente pela Administração, sendo que, neste período, o aluno perceberá mensalmente, a título de bolsa, o valor correspondente a 70% (setenta por cento) do vencimento inicial do cargo.
-
-§1º O curso de formação será ministrado em período integral, podendo ocorrer, inclusive, aos sábados, domingos e feriados, custeado integralmente pela Administração, sendo que, neste período, o aluno perceberá mensalmente o valor integral do vencimento inicial do cargo.
-
-§1º O curso de formação será ministrado em período integral, podendo ocorrer, inclusive, aos sábados, domingos e feriados, custeado integralmente pela Administração, sendo que, neste período, o aluno perceberá mensalmente 70% (setenta por cento) do vencimento inicial do cargo.
 
 § 2º Para a realização do curso de formação de que trata o inciso VIII, e também quando achar necessário, a Administração poderá celebrar convênios com organismos policiais ou com outras entidades públicas ou privadas voltadas à área de segurança e de acordo com a legislação vigente.
 
@@ -439,10 +425,6 @@ X - atender as demais exigências para investidura previstas na Lei Municipal qu
 **DA ESTRUTURA DA CARREIRA**
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
-
-CAPÍTULO IV
-
-DA ESTRUTURA DA CARREIRA
 
 Art. 23. O cargo de GCMRV criado por esta Lei, possui a seguinte estrutura de carreira, composta pelas Graduações e respectivos níveis:
 
@@ -534,10 +516,6 @@ DA AVALIAÇÃO DE DESEMPENHO
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
 
-SEÇÃO ÚNICA
-
-DA AVALIAÇÃO DE DESEMPENHO
-
 Art. 29. A avaliação de desempenho será realizada semestralmente, conforme dispositivos contidos na Lei Complementar Municipal n. 6.104/2012 e Regulamento próprio.
 
 §1º No processo de avaliação de desempenho deverão ser considerados, além dos critérios previstos na Lei Municipal n. 6.104/2012, os seguintes fatores específicos:
@@ -549,8 +527,6 @@ II - conduta moral e profissionalismo que se revelem compatíveis com suas atrib
 III - não ter cometido irregularidades administrativas, e,
 
 IV - não ter praticado ilícito penal doloso relacionado ou não com suas atribuições.
-
-§2º Caberá à Corregedoria da Corporação fornecer as informações necessárias à avaliação de desempenho do servidor, quanto às disposições do inciso IV deste artigo, nos casos de prática de ilícito penal culposo.
 
 Art. 29-A. O Guarda Municipal deverá comprovar capacidade técnica e de aptidão psicológica para o manuseio de arma de fogo, como requisito para o porte de arma nos termos da lei.
 
@@ -641,8 +617,6 @@ VIII - supervisionar a elaboração das escalas de serviço;
 IX - estudar, propor e desenvolver medidas para o aperfeiçoamento de seus subordinados;
 
 X - inspecionar o emprego de armamentos e equipamentos utilizados;
-
-XI - presidir e instaurar processo sumário quando tiver conhecimento de possíveis irregularidades funcionais, propondo as medidas que se fizerem necessárias;
 
 XII - distribuir as tarefas aos seus subordinados e/ou transmitir as ordens e orientações de seus superiores hierárquicos;
 
