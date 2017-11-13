@@ -22,7 +22,7 @@ Art. 9º. São permitidas as operações entre bancos, os quais poderão manter 
 
 Parágrafo Único. Tais operações serão feitas por simples troca de correspondência, independem de interferência de corretor e são isentas, bem como os seus respectivos documentos de quaisquer taxas e impostos, inclusive de selo.
 
-Art. 10 [redação anterior não preservada na fonte]
+Art. 10. É vedada a realização de compensação privada de créditos ou valores de qualquer natureza, exceto nas situações expressamente previstas em regulamento do Banco Central do Brasil, estando os responsáveis sujeitos às penalidades previstas em lei.
 
 Art. 11. As operações resultantes de intercâmbio e moeda compensada continuarão sujeitas ao regime a que as subordinar a Carteira de Câmbio do Banco do Brasil S.A.
 
