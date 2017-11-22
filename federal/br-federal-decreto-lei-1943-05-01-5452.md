@@ -2044,6 +2044,8 @@ Parágrafo único. Não serão permitidos em regulamentos de qualquer natureza, 
 
 Art. 391-A. A confirmação do estado de gravidez advindo no curso do contrato de trabalho, ainda que durante o prazo do aviso prévio trabalhado ou indenizado, garante à empregada gestante a estabilidade provisória prevista na alínea b do inciso II do art. 10 do Ato das Disposições Constitucionais Transitórias.
 
+Parágrafo único. O disposto no caput deste artigo aplica-se ao empregado adotante ao qual tenha sido concedida guarda provisória para fins de adoção.
+
 Art. 392. A empregada gestante tem direito à licença-maternidade de 120 (cento e vinte) dias, sem prejuízo do emprego e do salário.
 
 § 1º A empregada deve, mediante atestado médico, notificar o seu empregador da data do início do afastamento do emprego, que poderá ocorrer entre o 28º (vigésimo oitavo) dia antes do parto e ocorrência deste.
@@ -2100,7 +2102,7 @@ III - atividades consideradas insalubres em qualquer grau, quando apresentar ate
 
 Art. 395. Em caso de aborto não criminoso, comprovado por atestado médico oficial, a mulher terá um repouso remunerado de 2 (duas) semanas, ficando-lhe assegurado o direito de retornar à função que ocupava antes de seu afastamento.
 
-Art. 396 [redação anterior não preservada na fonte]
+Art. 396. Para amamentar seu filho, inclusive se advindo de adoção, até que este complete 6 (seis) meses de idade, a mulher terá direito, durante a jornada de trabalho, a 2 (dois) descansos especiais de meia hora cada um.
 
 §1º Quando o exigir a saúde do filho, o período de 6 (seis) meses poderá ser dilatado, a critério de autoridade competente. [(Parágrafo único transformado em § 1º pela Lei nº 13.467, de 13/7/2017, publicada  no DOU de 14/7/2017, em vigor 120 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-publicacaooriginal-153369-pl.html)
 
