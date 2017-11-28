@@ -473,6 +473,7 @@ Secretário de Saúde
 | Auxiliar de Farmácia | 15 | Auxiliar de Farmácia |
 | Auxiliar de Radiologia | 10 | Auxiliar de Radiologia |
 | Auxiliar de Saneamento | 10 | \- |
+| Agente Comunitário de Saúde | 150 250 | Agente Comunitário de Saúde |
 | Agente de Combate às Endemias | 150 | Agente de Combate às Endemias |
 | Laçador | 10 | Laçador |
 | Classe II Técnico em saúde | Motorista de ambulância | 25 | \- |
