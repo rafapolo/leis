@@ -30,6 +30,8 @@ Osvaldo Barreto Filho
 
 Secretário da Educação
 
+**<Revogado> ANEXO I** **
+
 **MAGISTÉRIO DO ENSINO FUNDAMENTAL E MÉDIO**
 
 **TABELA DE VENCIMENTOS (EM R$)**
