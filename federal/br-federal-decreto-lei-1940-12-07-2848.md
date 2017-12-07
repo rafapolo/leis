@@ -1932,7 +1932,7 @@ I - com violência a pessoa ou grave ameaça;
 
 II - com emprego de substância inflamável ou explosiva, se o fato não constitui crime mais grave;
 
-III - [redação anterior não preservada na fonte]
+III - contra o patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos;
 
 IV - por motivo egoístico ou com prejuízo considerável para a vítima:
 
