@@ -20,7 +20,7 @@ Seção II
 
 Do Fundo de Desenvolvimento do Nordeste
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º É criado o Fundo de Desenvolvimento do Nordeste (FDNE), de natureza contábil, a ser gerido pela Superintendência do Desenvolvimento do Nordeste (Sudene), com a finalidade de assegurar recursos para a realização, em sua área de atuação, de investimentos:
 
 I - em infraestrutura e serviços públicos e em empreendimentos produtivos com grande capacidade germinativa de novos negócios e de novas atividades produtivas;
 
