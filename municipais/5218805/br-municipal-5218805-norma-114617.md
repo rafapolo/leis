@@ -577,8 +577,6 @@ II - Exame de todos os elementos apresentados, conforme exigências constantes n
 
 § 1º A Prefeitura Municipal poderá exigir as modificações que se façam necessárias;
 
-§ 2º A Prefeitura Municipal disporá de 90 (noventa) dias para pronunciar-se, ouvidas as autoridades competentes, inclusive as sanitárias, ambientais, no que lhes disser respeito, importando o silêncio na aprovação, desde que o projeto satisfaça as exigências e não prejudique o interesse público.
-
 Art. 15. Aprovado o Projeto de Loteamento e deferido o processo, a Prefeitura baixará Decreto de Aprovação de Loteamento e expedirá o Alvará de Loteamento.
 
 Parágrafo único. No Decreto de Aprovação de Loteamento deverão constar as condições em que o Loteamento é autorizado e as obras a serem realizadas, o prazo de execução, bem como a indicação das áreas que passarão a integrar o domínio do Município no ato do seu Registro.
@@ -609,7 +607,7 @@ VI - utilizar modelo de Contrato de Compra e Venda, conforme exigência do §8º
 
 § 2º O prazo para execução das obras e serviços a que se referem os incisos I e II deste artigo será ajustado entre o loteador e o Município, quando da aprovação do loteamento, não podendo ser superior a 4 (quatro) anos, prorrogáveis por mais 4 (quatro) anos.
 
-§2º O prazo para execução das obras e serviços a que se referem os Incisos I e II deste Artigo será combinado, entre o loteador e Prefeitura, quando da aprovação do Projeto de Loteamento, não podendo ser este prazo superior a 2 (dois) anos.
+§ 2° O prazo para execução das obras e serviços a que se referem os incisos I e II deste artigo será combinado entre o loteador e o Município quando da aprovação do loteamento, não podendo ser superior a 4 (quatro) anos.
 
 Art. 18. No Termo de Compromisso deverão constar especificamente as obras e serviços que o loteador é obrigado a executar e prazo fixado para a sua execução.
 
@@ -724,8 +722,6 @@ e) R$ 2.000,00 (dois mil reais) por infração ao artigo 17, I a VI, §§ 1º e 
 § 9º Na lavratura o Auto de Infração será observada as exigências contidas no Código de Obras, inclusive quanto à denúncia, recusa de assinatura, intimação, local de protocola-lo, a autoridade julgadora, requisitos essenciais que dele devem conter, julgamento, prazos, fundamentação da exigência, anexação de documentos e rito do processo.
 
 § 10. As multas estabelecidas neste artigo serão corrigidas anualmente com base no índice de correção adotado pelo Município e passarão a integrar a Lei Complementar n. 5.727, de 11.12.2009, Código Tributário Municipal.
-
-§ 10 Os valores das multas estabelecidas neste artigo serão corrigidos no início do mês de janeiro e de julho de cada ano, por ato do Prefeito com base no índice de correção monetária adotado pelo Município, entretanto, se no decurso do semestre a inflação for superior a 5% a atualização deverá ser feita no mês seguinte ao da ocorrência do fato.
 
 Art. 26. Tão logo chegue ao conhecimento da Prefeitura Municipal, após a publicação desta Lei, a existência de arruamento, loteamento ou desmembramento de terreno, construídos sem autorização municipal, o responsável pela irregularidade será notificado pela Prefeitura Municipal para pagamento da multa prevista e terá o prazo de 90 (noventa) dias para regularizar a situação do imóvel, ficando proibida a continuação dos trabalhos.
 
