@@ -1598,12 +1598,6 @@ III - prestação de serviços em relação de emprego, dos trabalhadores avulso
 
 IV - o valor intermediado no mercado de títulos e valores mobiliários, o valor dos depósitos bancários, o principal, juros e acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras.
 
-V - serviços prestados pelos órgãos de classes excluídas as prestações de serviços que gerem concorrência com as empresas privadas;
-
-VI - serviços prestados pelas associações e clubes nas atividades específicas, culturais, teatrais, esportivas, recreativas ou beneficentes, excluídas as prestações que gerem concorrência com as empresas privadas;
-
-§ 1º A não incidência prevista nos incisos V e VI deste artigo, quanto à concorrência com empresas privadas, dependerá de reconhecimento pelo órgão competente, na forma estabelecida em Regulamento.
-
 § 2º Não se enquadram no disposto no inciso II, deste artigo, os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
 
 Seção IV
