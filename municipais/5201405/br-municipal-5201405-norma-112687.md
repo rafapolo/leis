@@ -224,6 +224,8 @@ III – exercício de cargo em Comissão e Função de Confiança, desde que des
 
 IV – enquanto cedido a outro órgão da Administração Pública Federal, Estadual ou Municipal, desde que com ônus ao cessionário.
 
+.
+
 Parágrafo único. Os afastamentos remunerados não previstos nos incisos deste artigo suspenderão a contagem do tempo de exercício no cargo para fins de Progressão Vertical.
 
 SEÇÃO ÚNICA
