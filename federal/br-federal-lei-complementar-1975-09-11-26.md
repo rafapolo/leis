@@ -12,6 +12,8 @@ Parágrafo único. A unificação de que trata este artigo não afetará os sald
 
 Art. 2º Ressalvado o disposto no parágrafo único deste artigo, são mantidos os critérios de participação dos empregados e servidores estabelecidos nos artigos 7º e 4º, respectivamente, das Leis Complementares números 7 e 8, referidas, passando a ser considerado, para efeito do cálculo dos depósitos efetuados nas contas individuais, o valor global dos recursos que passarem a integrar o PIS-PASEP.
 
+Parágrafo único. (Revogado)
+
 Art. 3º Após a unificação determinada no artigo 1º, as contas individuais dos participantes passarão a ser creditadas:
 
 a) pela correção monetária anual do saldo credor, obedecidos os índices aplicáveis às Obrigações Reajustáveis do Tesouro Nacional (ORTN);
@@ -24,11 +26,27 @@ Art. 4º As importâncias creditadas nas contas individuais dos participantes do
 
 § 1º [redação anterior não preservada na fonte]
 
+I -
+
+II -
+
+III -
+
+IV \-
+
+§ 4º Na hipótese de morte do titular da conta individual do PIS-Pasep, o saldo da conta será disponibilizado aos seus dependentes, de acordo com a legislação da Previdência Social e com a legislação específica relativa aos servidores civis e aos militares.
+
+§ 5º Os saldos das contas individuais do PIS-Pasep ficarão disponíveis aos participantes de que tratam o caput e o § 1º deste artigo ou, na hipótese de morte do titular da conta individual, aos seus dependentes ou sucessores, observado o disposto nos §§ 4º e 4º-A deste artigo, independentemente de solicitação.
+
+§ 6º A disponibilização dos saldos das contas individuais de que trata o § 1º deste artigo será efetuada conforme cronogramas de atendimento, critérios e forma estabelecidos pela Caixa Econômica Federal, quanto ao PIS, e pelo Banco do Brasil S.A., quanto ao Pasep.
+
 Art. 4º-A. A Caixa Econômica Federal e o Banco do Brasil S.A. ficam autorizados a disponibilizar o saldo da conta individual do participante do PIS/Pasep em folha de pagamento ou mediante crédito automático em conta de depósito, conta-poupança ou outro arranjo de pagamento de titularidade do participante, quando este estiver enquadrado nas hipóteses normativas para saque e não houver sua prévia manifestação contrária.
 
 § 1º Comprovada a morte do titular da conta individual do PIS/Pasep, aplica-se o disposto no caput deste artigo a seus dependentes, de acordo com a legislação da Previdência Social, quando não houver prévia manifestação contrária dos dependentes.
 
 § 2º Na hipótese do crédito automático de que tratam o caput e o § 1º deste artigo, o interessado poderá solicitar a transferência do valor para outra instituição financeira, em até 3 (três) meses após o depósito, sem pagamento de tarifa, conforme procedimento a ser definido pela Caixa Econômica Federal, quanto ao PIS, e pelo Banco do Brasil S.A., quanto ao Pasep.
+
+§ 3º O valor a ser disponibilizado nos termos deste artigo poderá ser emitido em unidades inteiras de moeda corrente, com a suplementação das partes decimais até a unidade inteira imediatamente superior.
 
 Art. 5º É mantido, para os recursos do PIS-PASEP, inclusive aqueles a que se refere o artigo 1º da Lei Complementar nº 17, de 12 de dezembro de 1973, o sistema de aplicação unificada estabelecido na Lei Complementar nº 19, de 25 de junho de 1974.
 
