@@ -172,6 +172,8 @@ Art. 11. A administração da movimentação dos recursos financeiros destinados
 
 Art. 12. Aplicam-se ao FUNRES e ao Grupo Executivo para Recuperação Econômica do Estado do Espírito Santo - GERES, no que couber, as disposições desta Medida Provisória.
 
+Art. 13. (Revogado)
+
 Art. 14. Fica estendido até:
 
 I - 30 de setembro de 2001, o prazo de que trata o § 2º do art. 3º da Lei nº 10.177, de 12 de janeiro de 2001, para manifestação dos mutuários;
