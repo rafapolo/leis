@@ -966,6 +966,8 @@ CARGOS DE PROVIMENTO EM COMISSÃO
 
 Espécie/nível Quantitativo de Cargos DAD-3 2 DAD-4 23 DAD-5 5
 
+IV.2.20 - (Revogado)
+
 Dispositivo revogado:
 
 "IV.2.20 - DEFENSORIA PÚBLICA DO ESTADO DE MINAS GERAIS
