@@ -100,6 +100,8 @@ d) Corregedoria-Geral da Defensoria Pública do Estado;
 
 e) Subcorregedorias-Gerais da Defensoria Pública do Estado; **__**
 
+f) _(revogada)_ **__**
+
 **Redação original,** _acrescentada pela LC_ [_398/10_](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
 f) Colégio de Defensores Públicos de 2° Instância;
@@ -118,41 +120,45 @@ a) Defensores Públicos de Segunda Instância; **__**
 
 a) Procuradores da Defensoria Pública;
 
-b) [redação anterior não preservada na fonte]
+b) Defensores Públicos de Classe Especial; **__**
 
 **Redação original.**
 
 b) Defensores Públicos de Entrância Especial;
 
-c) [redação anterior não preservada na fonte]
+c) Defensores Públicos de 3ª Classe; **__**
 
 **Redação original.**
 
 c) Defensores Públicos de 3ª Entrância;
 
-d) [redação anterior não preservada na fonte]
+d) Defensores Públicos de 2ª Classe; **__**
 
 **Redação original.**
 
 d) Defensores Públicos de 2ª Entrância;
 
-e) [redação anterior não preservada na fonte]
+e) Defensores Públicos de 1ª Classe; **__**
 
 **Redação original.**
 
 e) Defensores Públicos de 1ª Entrância;
 
+f) _(revogada)_ **__**
+
 **Redação original.**
 
 f) Defensores Públicos Substitutos.
 
-IV - [redação anterior não preservada na fonte]
+IV - Órgãos Auxiliares: **__**
 
 **Redação original,** acrescentada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 IV - Órgão Auxiliar:
 
 a) Ouvidoria-Geral da Defensoria Pública do Estado.
+
+b) Escola Superior da Defensoria Pública do Estado. **__**
 
 **CAPÍTULO II**
 
@@ -258,19 +264,19 @@ IV - planejar e executar a política da assistência jurídica e judiciária em 
 
 V - encaminhar expedientes para nomeação, exoneração, aposentadoria dos membros da Instituição, dentre outros;
 
-VI - [redação anterior não preservada na fonte]
+VI - efetuar a aplicação das sanções disciplinares aos membros da instituição, após o trânsito em julgado de processo administrativo disciplinar; **__**
 
 **Redação original.**
 
 VI - aplicar a sanção de remoção compulsória, aos membros da instituição, após a aprovação pelo voto de dois terços dos membros do Conselho Superior, assegurada a ampla defesa;
 
-VII - [redação anterior não preservada na fonte]
+VII - instaurar processo disciplinar contra servidores da Defensoria Pública, ao receber representação interna ou externa, bem como por recomendação do Corregedor-Geral ou do Conselho Superior; **__**
 
 **Redação original.**
 
 VII - propor ao Conselho Superior a aplicação das sanções de demissão e cassação de aposentadoria de membros da Instituição, submetendo a conclusão da votação ao Governador do Estado, para a aplicação das penas;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - editar ato de remoção, na forma desta Lei Complementar; **__**
 
 **Redação original.**
 
@@ -288,7 +294,7 @@ XIII - proferir decisões nas sindicâncias e procedimentos administrativos disc
 
 XIV - baixar o Regimento da instituição;
 
-XV - [redação anterior não preservada na fonte]
+XV - proferir decisão final em processo administrativo disciplinar instaurado para verificação de conduta dos servidores da Defensoria Pública; **__**
 
 **Redação original.**
 
@@ -305,6 +311,8 @@ XIX - declarar a ineficácia da nomeação do membro que, injustificadamente, n�
 XX - declarar a vacância dos cargos de membros da Defensoria Pública e dos servidores da Instituição;
 
 XXI - dar posse aos Defensores Públicos e lotá-los em seus respectivos órgãos de atuação;
+
+XXII - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -337,6 +345,14 @@ XXX - enviar a proposta orçamentária anual da Defensoria Púbica do Estado, ob
 XXXI - propor à Assembleia Legislativa a criação e a extinção de cargos da Defensoria Pública e de seus serviços auxiliares, a fixação e a revisão da remuneração dos seus membros e servidores; **__**
 
 XXXII - elaborar e propor ao Conselho Superior o Plano Anual da Defensoria Pública do Estado. **__**
+
+XXXIII - nomear o Diretor da Escola Superior da Defensoria Pública para um mandato de 2 (dois) anos, permitida uma recondução; **__**
+
+XXXIV - autorizar despesas relativas às atividades da Escola Superior, convocar procedimento licitatório ou justificar sua dispensa ou inexigibilidade, respeitadas as determinações legais; **__**
+
+XXXV - firmar contratos e decidir eventuais divergências sobre assuntos relativos aos procedimentos licitatórios convocados pela Escola Superior, bem como aplicar penalidade; **__**
+
+XXXVI - exercer outras atribuições previstas em lei ou no Regimento da Defensoria Pública, compatíveis com a chefia da instituição. **__**
 
 Parágrafo único. Para desempenho de suas funções, o Defensor Público-Geral poderá requisitar, na Capital, de órgão estadual, e no interior, de órgão municipal, transporte de qualquer natureza, para si, para qualquer membro da instituição ou para os servidores da Defensoria-Geral, à realização de serviço funcional da Defensoria.
 
@@ -408,6 +424,8 @@ Art. 17 Os membros do Conselho Superior serão escolhidos por voto secreto e obr
 
 Parágrafo único. É vedada a elegibilidade de Procuradores submetidos à aplicação de sanções disciplinares a menos de 02 (dois) anos das inscrições dos candidatos.
 
+**Art. 18** As eleições serão realizadas conforme instruções baixadas pelo Conselho Superior da Defensoria Pública sendo obrigatório o voto para os membros em atividade e facultativo para as hipóteses de férias, licença, afastamentos e inatividade. **__**
+
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)**_._**
 
 **Art. 18** As eleições serão realizadas conforme instruções baixadas pelo Conselho Superior da Defensoria Pública..
@@ -417,6 +435,8 @@ Parágrafo único. É vedada a elegibilidade de Procuradores submetidos à aplic
 **Art. 18** As eleições serão realizadas conforme instruções baixadas pelo Defensor Público-Geral.
 
 §1º. A eleição e a posse dos Conselheiros deverão ser realizadas na mesma data da eleição e posse do Defensor Público-Geral. **__**
+
+§ 2º Aplicam-se as regras do _caput_ deste artigo à eleição para formação da lista tríplice para escolha do Defensor Público-Geral. **__**
 
 **Art. 19** Caso haja vacância do cargo de Conselheiro, este será preenchido pelo Suplente que houver alcançado o maior número de votos dentre os não eleitos. **__**
 
@@ -430,6 +450,8 @@ Art. 19 Caso haja vacância do cargo de Conselheiro, este será preenchido pelo 
 
 Parágrafo único. O Procurador da Defensoria Pública que for nomeado para a vaga de Conselheiro que não terminou o mandato, apenas o completará.
 
+§ 2º Os casos de vacância, impedimentos e suspeição serão disciplinados no regimento interno do Conselho Superior, observado o disposto nesta Lei Complementar. **__**
+
 **Art. 20** O Conselho Superior será presidido pelo Defensor Público-Geral e, em sua falta, pelo Primeiro Subdefensor Público-Geral e, na ausência deste, pelo Segundo Subdefensor Público-Geral. **__**
 
 **Redação original.**
@@ -440,13 +462,13 @@ Parágrafo único. O Procurador da Defensoria Pública que for nomeado para a va
 
 I - exercer o poder normativo;
 
-II - [redação anterior não preservada na fonte]
+II - decidir sobre a instauração de procedimento administrativo disciplinar para a apuração de irregularidades contra membros da Defensoria Pública, observado o quórum de maioria absoluta para instauração; **__**
 
 **Redação original.**
 
 II - recomendar ao Defensor Público-Geral a instauração de procedimento administrativo para a apuração de irregularidades contra membros da Defensoria Pública, sem prejuízo das recomendações do Corregedor-Geral;
 
-III - [redação anterior não preservada na fonte]
+III - julgar procedimento administrativo disciplinar instaurado para a apuração de irregularidades contra membros da Defensoria Pública, observado o quórum de maioria absoluta para condenação; **__**
 
 **Redação original.**
 
@@ -454,7 +476,7 @@ III - votar as proposições de aplicação de remoção compulsória, demissão
 
 IV - opinar sobre as representações oferecidas pelo Defensor Público-Geral e pelo Corregedor-Geral, quando solicitado seu pronunciamento pelo Defensor Público-Geral;
 
-V - [redação anterior não preservada na fonte]
+V - decidir pelo afastamento de membro da instituição submetido a Processo Administrativo Disciplinar, nos termos desta Lei Complementar; **__**
 
 **Redação original.**
 
@@ -480,7 +502,7 @@ XIII - organizar a lista de antiguidade e a lista tríplice destinada à promoç
 
 XIII - organizar as listas anuais de promoção por antigüidade e as listas por merecimento;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - atualizar a lista de antiguidade dos membros da Defensoria Pública na data de ocorrência da vaga para promoção ou remoção; **__**
 
 **Redação original.**
 
@@ -488,11 +510,13 @@ XIV - atualizar as listas de antigüidade dos membros da Defensoria Pública na 
 
 XV - julgar recursos atinentes à formação das listas de antigüidade e de merecimento, interpostas pelos membros da Instituição;
 
-XVI - [redação anterior não preservada na fonte]
+XVI - julgar processo de revisão de sanção disciplinar dos seus julgados; **__**
 
 **Redação original.**
 
 XVI - conhecer e julgar recursos contra decisão em processo administrativo disciplinar, mantendo ou não a decisão imputada, por voto de dois terços de seus membros;
+
+XVII - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -502,7 +526,7 @@ XVIII - formar lista sêxtupla para a escolha do Corregedor-Geral;
 
 XIX - exercer outras atribuições compatíveis com suas funções consultivas, normativas e decisórias, previstas ou não em lei ou no Regimento da instituição.
 
-XX - [redação anterior não preservada na fonte]
+XX - indicar ao Defensor Público-Geral, em lista tríplice, os candidatos à promoção por merecimento, na forma do art. 65 desta Lei Complementar; **__**
 
 **Redação original.**
 
@@ -518,13 +542,13 @@ XXIII - opinar sobre o afastamento de membro da Defensoria Pública, nos casos d
 
 XXIII - autorizar o afastamento de membro da Defensoria Pública, nos casos em que se pretenda freqüentar curso de aperfeiçoamento e estudo, no País ou no exterior;
 
-XXIV - [redação anterior não preservada na fonte]
+XXIV - editar resolução definindo as normas relativas à realização do concurso público de provas e títulos para ingresso na carreira de Defensor Público de 1ª Classe bem como sobre a organização e o funcionamento da Comissão de Concurso; **__**
 
 **Redação original.**
 
 XXIV - decidir acerca da disponibilidade de membro da Defensoria Pública, por voto de 2/3 (dois terços) do Conselho Superior, mediante proposta do Defensor Público-Geral;
 
-XXV - [redação anterior não preservada na fonte]
+XXV - homologar a indicação dos Subcorregedores-Gerais, nos termos do art. 25, § 1º, desta Lei Complementar; **__**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -546,11 +570,19 @@ XXVIII - indicar os representantes da Defensoria Pública que integrarão a Comi
 
 XXIX - autorizar ao membro da Defensoria Pública o exercício de outro cargo, emprego ou função de nível equivalente ou superior na administração direta ou indireta; **__**
 
-XXX - [redação anterior não preservada na fonte]
+XXX - definir, com auxílio da Escola Superior da Defensoria Pública, os padrões mínimos de atendimento ao assistido da Defensoria Pública, respeitada a independência funcional dos membros da instituição; **__**
 
 **Redação original,** acrescentado pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 XXX - exercer outras atribuições compatíveis com suas funções consultivas, normativas e decisórias, previstas ou não em lei ou no Regimento da instituição.
+
+XXXI - eleger o Diretor da Escola Superior da Defensoria Pública; **__**
+
+XXXII - aprovar o regimento interno da Escola Superior da Defensoria Pública; **__**
+
+XXXIII - aprovar a prestação de contas da Escola Superior da Defensoria Pública; **__**
+
+XXXIV - exercer outras atribuições compatíveis com suas funções consultivas, normativas e decisórias, previstas ou não em lei, no regimento da instituição ou no regimento interno do Conselho. **__**
 
 **Art. 22** As decisões do Conselho Superior serão motivadas e publicadas, salvo os casos de sigilo previsto em lei. **_(__Redação dada pela_** [**_LC 608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_, passando a vigorar acrescentado dos §§ 1º a 5º)_**
 
@@ -602,29 +634,29 @@ Parágrafo único. Nos casos não previstos nesta lei complementar, a deliberaç
 
 **Art. 26** À Corregedoria-Geral da Defensoria Pública compete:
 
-I - [redação anterior não preservada na fonte]
+I - editar atos, normas e procedimentos, nos limites de suas atribuições, para a organização dos serviços e de desempenho das funções dos membros e servidores da Defensoria Pública; **__**
 
-II - [redação anterior não preservada na fonte]
+II - inspecionar, em caráter permanente, as atividades dos membros e servidores da Defensoria Pública, realizando correições ordinárias ou extraordinárias, bem como visitas de inspeção, recomendando as correções julgadas necessárias; **__**
 
-III - [redação anterior não preservada na fonte]
+III - requerer ao Defensor Público-Geral a designação de Defensor Público estável para realizar ou auxiliar nos trabalhos de correição e avaliação do estágio probatório; **__**
 
-IV - [redação anterior não preservada na fonte]
+IV - receber e processar as representações contra os membros e servidores da Defensoria Pública; **__**
 
-V - [redação anterior não preservada na fonte]
+V - receber e analisar os relatórios circunstanciados dos membros da Defensoria Pública, informando ou sugerindo ao Defensor Público-Geral o que for necessário; **__**
 
-VI - [redação anterior não preservada na fonte]
+VI - requisitar, de qualquer autoridade pública e de seus agentes ou de entidades privadas, certidões, exames, perícias, vistorias, diligências, processos, documentos, informações, esclarecimentos e outras providências necessárias à atuação da Corregedoria-Geral; **__**
 
-VII - [redação anterior não preservada na fonte]
+VII - controlar e acompanhar os registros referentes à vida funcional e a movimentação dos membros da Defensoria Pública e dos servidores, zelando para que os assentamentos funcionais de cada um dos membros da Defensoria Pública sejam mantidos atualizados para fins de apuração de merecimento; **__**
 
-VIII - [redação anterior não preservada na fonte]
+VIII - coordenar e acompanhar o desempenho funcional e institucional dos membros e servidores da Defensoria Pública, durante o período do estágio probatório; **__**
 
-IX - [redação anterior não preservada na fonte]
+IX - propor, fundamentadamente, ao Conselho Superior a suspensão do estágio probatório de membro e servidor da Defensoria Pública, bem como a exoneração daquele que não cumprir as condições de desempenho; **__**
 
-X - [redação anterior não preservada na fonte]
+X - prestar ao Conselho Superior da Defensoria Pública e ao Defensor Público-Geral, em caráter sigiloso, as informações que lhe forem solicitadas sobre a atuação funcional de membro da Defensoria Pública; **__**
 
-XI - [redação anterior não preservada na fonte]
+XI - opinar em procedimentos de pedidos de férias e licença especial dos membros da Defensoria Pública; **__**
 
-XII - [redação anterior não preservada na fonte]
+XII - instaurar sindicância para apurar indícios de infração disciplinar e sua autoria, imputáveis aos membros e servidores da Defensoria Pública; **__**
 
 **Redação original** (incisos I a XII).
 
@@ -652,7 +684,7 @@ XI - manter prontuário, permanentemente atualizado, de cada um dos membros da D
 
 XII - elaborar o Regimento da Corregedoria-Geral, submetendo-o à apreciação do Conselho Superior para a devida homologação;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - propor, fundamentadamente, ao Conselho Superior a instauração de processo administrativo disciplinar contra membro da Defensoria Pública para apuração de irregularidades das quais tenha conhecimento; **__**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
@@ -662,17 +694,27 @@ XIII - delegar atividades, compatíveis com suas atribuições, que lhe sejam co
 
 XIII - exercer outras atividades, compatíveis com suas atribuições, que lhe sejam conferidas por lei ou pelo Regimento da instituição.
 
-XIV - [redação anterior não preservada na fonte]
+XIV - propor, fundamentadamente, ao Defensor Público-Geral, a instauração de processo administrativo disciplinar contra servidor da instituição para apuração de irregularidades das quais tenha conhecimento; **__**
 
 **Redação original,** acrescentado pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 XIV - exercer outras atividades, compatíveis com suas atribuições, que lhe sejam conferidas por lei ou pelo Regimento Interno da instituição.
+
+XV - propor, fundamentadamente, o afastamento provisório de membro ou servidor da Defensoria Pública submetido à sindicância ou a processo administrativo disciplinar, quando cabível, ao Conselho Superior ou Defensor Público-Geral, respectivamente; **__**
 
 XVI - [redação anterior não preservada na fonte]
 
 **Redação original,** acrescentado pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)
 
 XVI - apresentar ao Defensor Público-Geral do Estado, em fevereiro de cada ano, relatório das atividades desenvolvidas no ano anterior;
+
+XVII - elaborar o regimento interno da Corregedoria-Geral e submetê-lo à homologação do Conselho Superior da Defensoria Pública; **__**
+
+XVIII - delegar atividades compatíveis com suas atribuições conferidas por lei ou regimento interno da Corregedoria aos Subcorregedores-Gerais; **__**
+
+XIX - exercer outras atividades compatíveis com suas atribuições conferidas por lei ou por regimento interno. **__**
+
+Parágrafo único A análise dos relatórios circunstanciados dos membros da Defensoria Pública em estágio probatório poderá ser realizada com auxílio da Escola Superior da Defensoria Pública. **__**
 
 **Seção III-A**
 
@@ -690,9 +732,13 @@ XVI - apresentar ao Defensor Público-Geral do Estado, em fevereiro de cada ano,
 
 **__**
 
+**Art. 26-C** _(revogado)_ **__**
+
 **Redação original**, acrescentado pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
 **Art. 26-C** O Colégio de Defensores Públicos, órgão colegiado de assessoramento e consultivo da administração superior da Defensoria Pública do Estado, presidido pelo Defensor Público-Geral do Estado, é integrado por todos os Defensores Públicos de Segunda Instância em efetivo exercício.
+
+**Art. 26-D** _(revogado)_ **__**
 
 **Redação original**, acrescentado pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
@@ -732,6 +778,10 @@ Parágrafo único. A estrutura da Ouvidoria-Geral será definida pelo Conselho S
 
 **Da Escola Superior da Defensoria Pública**
 
+**__**
+
+**Art. 26-J** A Escola Superior da Defensoria Pública tem por finalidade promover o aperfeiçoamento profissional e cultural dos membros da Instituição, de seus auxiliares, servidores e estagiários, bem como a educação em direitos da população alvo dos serviços da Defensoria Pública, competindo-lhe: **__**
+
 I - promover a atualização profissional e o aperfeiçoamento técnico dos membros, servidores e estagiários, realizando cursos, conferências, seminários e outras atividades científicas relativas às áreas de atuação e às atribuições institucionais da Defensoria Pública do Estado;
 
 II - promover a capacitação funcional dos membros e servidores, necessária ao exercício de cargos de coordenação, notadamente para a incorporação de técnicas de gestão, administração, relacionamento interpessoal e liderança;
@@ -762,6 +812,8 @@ XIV - organizar encontro anual dos Defensores Públicos para a definição de te
 
 XV - auxiliar a Corregedoria-Geral no acompanhamento e avaliação da qualidade das atividades executadas pelos Defensores Públicos em estágio probatório.
 
+**Art. 26-K** A Escola Superior da Defensoria Pública será dirigida por um Defensor Público, eleito pelo Conselho Superior da Defensoria Pública e nomeado pelo Defensor Público- Geral, dentre os membros estáveis da carreira, para um mandato de 2 (dois) anos, permitida uma recondução. **__**
+
 § 1º Ao Diretor da Escola Superior competirá:
 
 I - elaborar proposta orçamentária da Escola Superior, devidamente instruída e justificada quanto à sua aplicação e execução, submetendo-a a apreciação do Conselho Superior da Defensoria Pública;
@@ -777,6 +829,8 @@ III - praticar atos de gestão da Escola determinados por seu regimento interno 
 § 4º O Diretor nomeado para assumir no caso de vacância apenas completará o mandato.
 
 § 5º O Diretor da Escola Superior apresentará relatório anual ao Conselho Superior da Defensoria Pública, no mês de março, prestando contas das atividades e gastos realizados.
+
+**Art. 26-L** A Escola Superior terá recursos financeiros advindos do FUNADEP - Fundo de Aperfeiçoamento e Desenvolvimento das Atividades da Defensoria Pública do Estado de Mato Grosso, na forma a ser regulamentada pelo Conselho Superior. **__**
 
 Parágrafo único Os recursos oriundos exclusivamente das atividades desenvolvidas pela Escola Superior serão destinados ao FUNADEP - Fundo de Aperfeiçoamento e Desenvolvimento das Atividades da Defensoria Pública do Estado de Mato Grosso.
 
@@ -804,7 +858,7 @@ I - integrar e orientar as atividades desenvolvidas pelos Defensores Públicos q
 
 II - encaminhar ao Defensor Público-Geral a escala de férias dos membros da Defensoria Pública em atuação sob a sua coordenação;
 
-III - [redação anterior não preservada na fonte]
+III - representar a Defensoria Pública nos conselhos, reuniões e movimentos ligados à área de atuação da instituição, atuando como instrumento de intercâmbio das entidades da sociedade civil; **__**
 
 **Redação original.**
 
@@ -812,11 +866,15 @@ III - remeter, mensalmente, ao Corregedor-Geral, relatório de suas atividades e
 
 IV - zelar pela disciplina da realização dos serviços e fiel observância ao cumprimento do horário forense pelo Núcleo, informando à Administração Superior acerca da existência de quaisquer irregularidades que possam comprometer a qualidade e a boa condução dos trabalhos;
 
-V - [redação anterior não preservada na fonte]
+V - realizar e estimular o intercâmbio permanente entre os Defensores Públicos objetivando o aprimoramento das funções institucionais e a uniformidade dos entendimentos ou teses jurídicas; **__**
 
 **Redação original.**
 
 V - exercer as funções que forem delegadas pelo Defensor Público-Geral.
+
+VI - exercer outras funções que forem delegadas pelo Defensor Público-Geral. **__**
+
+§ 4º A representação especificada no inciso III do § 3º deste artigo poderá ser delegada a outro membro com atuação no núcleo. **__**
 
 **Seção VI**
 
@@ -829,6 +887,8 @@ V - exercer as funções que forem delegadas pelo Defensor Público-Geral.
 Seção VI
 
 Dos Procuradores da Defensoria Pública
+
+**Art. 29** Os Defensores Públicos de Segunda Instância ocupam a classe mais elevada da carreira**.__**
 
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398))
 
@@ -843,6 +903,8 @@ Dos Procuradores da Defensoria Pública
 **Redação original.**
 
 **Art. 30** O quadro de Procuradores da Defensoria Pública do Estado é composto por 20 (vinte) Procuradores.
+
+**Art. 31** O acesso ao cargo de Defensor Público de Segunda Instância ocorrerá entre os Defensores Públicos de Classe Especial. **__**
 
 § 1º Vagando o cargo de Defensor Público de Segunda Instância, os Defensores Públicos integrantes da Classe Especial poderão concorrer ao cargo vago, por antiguidade ou merecimento, observadas as instruções baixadas pelo Defensor Público-Geral.
 
@@ -944,6 +1006,8 @@ V - exercer a função de curador especial de que tratam os Códigos de Processo
 
 VI - exercer a função de curador nos processos em que ao juiz competir a nomeação, inclusive a de curador a lide do interditando quando a interdição for pedida pelo órgão do Ministério Público e na Comarca não houver tutor judicial;
 
+VII - _(revogado)_ **__**
+
 **Redação original.**
 
 VII - exercer a função de Defensor do vínculo matrimonial, em 1ª Instância;
@@ -984,6 +1048,8 @@ XXIV - interpor apresentar razões e contrarrazoar recursos para os Tribunais de
 
 XXV - promover revisão criminal e ação rescisória de decisões monocráticas, justificando ao Defensor Público-Geral, por escrito quando entendê-las incabíveis. **_(__Acrescentado pela LC_** [**_398/10_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)**_)_**
 
+XXVI - interpor, concorrentemente com os Defensores Públicos de Segunda Instância, recurso em _habeas corpus_ para os Tribunais Superiores. **__**
+
 § 1º O Defensor Público poderá deixar de promover a ação quando verificar não ser cabível ou não oferecer probabilidades de êxito, informando ao Defensor Público-Geral as razões de seu proceder.
 
 § 2º Os honorários advocatícios devidos ao Defensor Público, em razão de sua atuação funcional, serão recolhidos aos cofres públicos do Estado e constituirão receita vinculada ao Fundo Especial de que trata o art. 179 desta lei complementar.
@@ -1022,6 +1088,8 @@ IV - 40 (quarenta) cargos de Defensor Público de 2ª Classe, com atuação em p
 
 V - 50 (cinquenta) cargos Defensor Público de 1ª Classe, com atuação em primeira instância de jurisdição;
 
+VI - _(revogado)_ **__**
+
 § 1º O cargo de Defensor Público de 1ª Classe constitui a classe inicial da carreira, provido por concurso público de provas e títulos nos termos desta Lei Complementar.
 
 § 2º Enquanto em estágio probatório o Defensor Público nomeado para o cargo inicial da carreira receberá a denominação de Defensor Público Substituto.
@@ -1058,6 +1126,8 @@ VI - Defensor Público Substituto, com designação para exercer as funções pr
 
 **Do Concurso**
 
+**Art. 35** O concurso para ingresso na carreira, cujo cargo inicial será o de Defensor Público de 1ª Classe, mediante concurso público de provas e títulos, será promovido pela Defensoria Pública do Estado com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exigindo-se do bacharel em direito, no mínimo, 3 (três) anos de atividade jurídica, e terá validade de até 2 (dois) anos, prorrogável uma vez, por igual período. **__**
+
 § 1º O concurso público poderá ser realizado por meio de entidade específica contratada ou por outros órgãos ou entidades públicas, mediante convênio, após prévia aprovação do Conselho Superior da Defensoria Pública.
 
 § 2º Resolução do Conselho Superior da Defensoria Pública regulamentará o que vem a ser atividade jurídica para efeitos do caput deste artigo.
@@ -1065,6 +1135,8 @@ VI - Defensor Público Substituto, com designação para exercer as funções pr
 **Redação original.**
 
 **Art. 35** O concurso para ingresso na carreira de Defensor Público será promovido pela Defensoria Pública do Estado com a participação da Ordem dos Advogados do Brasil em todas as suas fases, e terá validade de até 02 (dois) anos, prorrogável uma vez, por igual período.
+
+**Art. 36** O Conselho Superior da Defensoria Pública, por resolução, definirá as normas relativas à realização do Concurso Público de Provas e Títulos, para ingresso na carreira de Defensor Público do Estado. **__**
 
 **Redação original.**
 
@@ -1075,6 +1147,8 @@ VI - Defensor Público Substituto, com designação para exercer as funções pr
 **Redação original.**
 
 Art. 37 Ainda que inscrito, e até julgamento final do concurso, qualquer candidato poderá ser excluído se verificado, pela Comissão de Concurso, desatendimento de exigência legal, cabendo pedido de reconsideração ao Conselho Superior da Defensoria Pública, com efeito suspensivo.
+
+**Art. 38** O Conselho Superior da Defensoria Pública, por resolução, elaborará o Regulamento do Concurso que conterá as instruções e requisitos para ingresso na carreira bem como todas as demais normas relativas à realização do concurso, em conformidade com as disposições constitucionais e legais aplicáveis. **__**
 
 **Redação original.**
 
@@ -1112,6 +1186,8 @@ Art. 37 Ainda que inscrito, e até julgamento final do concurso, qualquer candid
 
 § 3º As decisões da Comissão de Concurso serão tomadas por maioria de votos.
 
+**Art. 40** O Conselho Superior da Defensoria Pública, por resolução, disporá sobre a organização e o funcionamento da Comissão de Concurso, nos termos desta Lei Complementar. **__**
+
 **Redação original.**
 
 **Art. 40** O Regimento do Conselho Superior da Defensoria Pública disporá sobre a organização e o funcionamento da Comissão de Concurso, nos termos desta lei complementar.
@@ -1140,11 +1216,13 @@ Art. 41 A nomeação para a classe inicial da carreira de Defensor Público ser�
 
 § 2º A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A posse será dada pelo Defensor Público-Geral, em sessão solene perante o Conselho Superior, mediante assinatura do termo de compromisso que deverá conter o seguinte texto: “Prometo servir o povo do Estado de Mato Grosso, desempenhando com retidão as funções do cargo, cumprindo e fazendo cumprir a Constituição e as leis e prestando assistência jurídica integral e gratuita aos necessitados e vulneráveis, defendendo seus interesses em todos os graus de jurisdição, e visando construir uma sociedade livre, justa e solidária; erradicar a pobreza e a marginalização; reduzir as desigualdades sociais; e promover o bem de todos, sem preconceitos de origem, raça, sexo, cor e idade e combater quaisquer outras formas de discriminação. **__**
 
 **Redação original.**
 
 § 3º A posse será dada pelo Defensor Público-Geral, em sessão solene perante o Conselho Superior, mediante assinatura do termo de compromisso de desempenhar com retidão as funções do cargo e de cumprir as Constituições e as leis.
+
+**Art. 43** São condições indispensáveis para a posse dos Defensores Públicos nomeados para a classe inicial da carreira: **__**
 
 **Redação original.**
 
@@ -1154,7 +1232,7 @@ I - comprovar aptidão física e psíquica, através de inspeção médica do ó
 
 II - estar, até a data da posse, inscrito na Ordem dos Advogados do Brasil;
 
-III - [redação anterior não preservada na fonte]
+III - apresentar declaração: **__**
 
 a) de bens;
 
@@ -1164,19 +1242,23 @@ b) relativa à ocupação de outro cargo, função ou emprego públicos;c) relat
 
 III - apresentar declaração de bens.
 
+IV - estar em dia com o serviço militar; **__**
+
 V - estar em gozo dos direitos políticos. **_(__Acrescentado pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
 Parágrafo único. Em caso de candidato ocupante de cargo incompatível com o exercício da advocacia, a comprovação de que trata o inciso II deste artigo, poderá ser feita no prazo de 60 (sessenta) dias, mediante apresentação do pedido de inscrição nos quadros da Ordem dos Advogados do Brasil, sob pena de invalidação da posse.
 
 **Art. 44** Entende-se por lotação a específica distribuição dos membros da Defensoria Pública em seus órgãos de atuação.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O membro da Defensoria Pública terá lotação em órgão de atuação da instituição ao qual se vincula pela garantia da inamovibilidade. **__**
 
 **Redação original.**
 
 § 1º O membro da Defensoria Pública terá lotação em órgão de atuação da instituição, ao qual se vincula pela garantia da inamovibilidade, excetuando-se a situação do ocupante do cargo inicial da carreira em estágio probatório, e as demais previstas nesta lei complementar.
 
 § 2º Nos órgãos de atuação, os membros da Defensoria Pública regularmente lotados, ou expressamente designados, exercerão as funções como titular.
+
+§ 3º _(revogado)_ **__**
 
 **Redação original.**
 
@@ -1200,6 +1282,8 @@ Parágrafo único. Em caso de candidato ocupante de cargo incompatível com o ex
 
 § 6º É defeso ao Defensor Público ou Procurador, exercer as suas funções, quando cônjuge, parente, consangüíneo ou afim, em linha reta ou na colateral, até o terceiro grau, no mesmo Núcleo da Defensoria ou Câmara, respectivamente, em 1º ou 2º Grau de jurisdição.
 
+**Art. 44-A** Ao término do curso de preparação à carreira, o Defensor Público-Geral procederá a lotação dos Defensores Públicos Substitutos empossados, nas vagas previamente disponibilizadas, facultando-lhes a escolha de acordo com a ordem de classificação no concurso público. **__**
+
 § 1º Somente serão disponibilizadas para escolha dos Defensores Públicos Substitutos as vagas em órgãos de atuação que estejam prontas para a imediata entrada em exercício.
 
 § 2º É obrigatória a observância do processo de remoção a pedido, na forma do art. 57 desta Lei Complementar, antes do processo de lotação de que trata este artigo.
@@ -1210,11 +1294,13 @@ Parágrafo único. Em caso de candidato ocupante de cargo incompatível com o ex
 
 **Art. 45** O exercício é o efetivo desempenho das atribuições do cargo e seu início, a interrupção e reinício serão registrados nos assentamentos funcionais do membro da Defensoria Pública.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O curso de preparação à carreira terá início no dia da posse ou no primeiro dia útil subsequente e sua frequência é obrigatória, constituindo-se em efetivo exercício. **__**
 
 **Redação original.**
 
 § 1º No prazo de 05 (cinco) dias da posse, o Defensor Público-Geral designará o órgão de atuação junto ao qual o Defensor Público Substituto exercerá as suas funções.
+
+§ 2º (_revogado_) **__**
 
 **Redação original.**
 
@@ -1238,21 +1324,25 @@ I - da data da posse, para o Defensor Público Substituto;
 
 II - da data da publicação do ato de promoção ou remoção, independentemente de novo compromisso, para os demais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não fará jus ao período de trânsito, devendo assumir incontinenti suas novas funções, apenas interrompidas as anteriores, o Defensor Público designado, promovido ou removido dentro da mesma Comarca. **__**
 
 **Redação original.**
 
 § 1º Não fará jus ao período de trânsito, devendo assumir incontinenti suas novas funções, apenas interrompidas as anteriores, o Defensor Público promovido ou removido dentro da mesma Comarca.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O prazo para o membro da Defensoria Pública assumir suas funções, quando promovido, removido ou designado durante o gozo de férias, licença ou afastamentos, será contado de seu término. **__**
 
 **Redação original.**
 
 § 2º Quando promovido ou removido durante o gozo de férias ou licença, o prazo para o membro da Defensoria Pública entrar em exercício contar-se-á de seu término.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original.**
 
 § 3º No caso de promoção, remoção ou designação, com prejuízo das suas funções, o membro da Defensoria Pública comunicará imediatamente a interrupção de suas funções anteriores e o exercício do novo cargo ou funções ao Defensor Público-Geral.
+
+**Art. 47** O Defensor Público Substituto empossado na carreira que, sem justo motivo, deixar de entrar em exercício ou de assumir suas funções, dentro do prazo fixado nesta Lei Complementar, será exonerado. **__**
 
 **Redação original.**
 
@@ -1334,23 +1424,35 @@ V - assiduidade;
 
 VI - idoneidade moral.
 
+§ 1º _(revogado)_ **__**
+
 **Redação original.**
 
 § 1º Até 30 (trinta) dias anteriores ao término do estágio probatório, o Conselho Superior deverá pronunciar-se sobre o atendimento, pelo candidato, dos requisitos fixados para a confirmação na carreira.
+
+§ 2º _(revogado)_ **__**
 
 **Redação original.**
 
 § 2º Antes de completados os 03 (três) anos do estágio probatório, a decisão, proferida nos termos do § 1º, poderá ser revista, se comprovada a infringência dos requisitos para a confirmação na carreira.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original.**
 
 § 3º O Defensor Público Substituto não aprovado no estágio probatório será exonerado antes de completar 03 (três) anos de efetivo exercício.
+
+**Art. 50-A** O Conselho Superior regulamentará o estágio probatório, inclusive os casos de exoneração de ofício, assegurada a ampla defesa, cabendo à Corregedoria-Geral o acompanhamento da atuação do Defensor Público Substituto. **__**
+
+**Art. 50-B** A Corregedoria-Geral encaminhará semestralmente ao Conselho Superior relatório individualizado relativo a cada Defensor Público Substituto. **__**
 
 § 1º No quinto relatório, encaminhado 6 (seis) meses antes do término do estágio probatório, a Corregedoria-Geral opinará motivadamente pela confirmação ou exoneração do Defensor Público Substituto.
 
 § 2º Opinando pela exoneração o Corregedor-Geral poderá requerer ao Conselho Superior, mediante despacho motivado, o afastamento do Defensor Público Substituto de suas funções, em caráter cautelar e imediato, devendo o colegiado proferir decisão na primeira sessão subsequente.
 
 § 3º O afastamento previsto no § 2º deste artigo será sem prejuízo do subsídio, até decisão final a ser proferida pelo colegiado quanto a confirmação ou exoneração.
+
+**Art. 50-C** O Conselho Superior apreciará os relatórios para verificação do preenchimento dos requisitos necessários à confirmação do Defensor Público Substituto na carreira. **__**
 
 § 1º O Conselho Superior proferirá sua decisão até 1 (um) mês antes de o Defensor Público Substituto completar o prazo de 36 (trinta e seis) meses de efetivo exercício.
 
@@ -1363,6 +1465,8 @@ VI - idoneidade moral.
 **Seção IV**
 
 **Tempo de Serviço**
+
+**Art. 52** A apuração do tempo de serviço na classe e na carreira será feita em dias, convertidos em anos e meses, à razão de 365 (trezentos e sessenta e cinco) dias por ano e 30 (trinta) dias por mês. **__**
 
 **Redação original.**
 
@@ -1378,6 +1482,8 @@ Parágrafo único. O Defensor Público-Geral, anualmente, no mês de janeiro, pu
 
 **DA REMOÇÃO, PROMOÇÃO, SUBSTITUIÇÃO E DESIGNAÇÃO**
 
+**__**
+
 **Redação original.**
 
 **DA REMOÇÃO, PROMOÇÃO E SUBSTITUIÇÃO**
@@ -1386,13 +1492,19 @@ Parágrafo único. O Defensor Público-Geral, anualmente, no mês de janeiro, pu
 
 **Disposições Gerais**
 
+**Art. 53** Os cargos da carreira da Defensoria Pública serão providos pela posse ou promoção, conforme o estabelecido nesta Lei Complementar. **__**
+
 **Redação original.**
 
 **Art. 53 Os cargos da carreira da Defensoria Pública serão providos por nomeação, remoção ou promoção, conforme o estabelecido nesta lei complementar.**
 
+Parágrafo único. _(revogado)_ **__**
+
 **Redação original.**
 
 Parágrafo único. Na mesma entrância, a remoção precederá à promoção.
+
+**Art. 54** Verificada a vaga para promoção em cargo da carreira ou remoção em órgão de atuação, o Defensor Público-Geral fará publicar, no prazo máximo de 15 (quinze) dias, edital para preenchimento da vaga. **__**
 
 § 1º Sendo a vaga para promoção, o edital deverá fazer a indicação do critério de provimento.
 
@@ -1410,6 +1522,8 @@ Parágrafo único. Na mesma entrância, a remoção precederá à promoção.
 
 Parágrafo único. O Conselho Superior da Defensoria Pública, na forma do seu Regimento, apreciará e decidirá, nos termos desta lei complementar, os casos de provimento dos cargos de que trata este artigo.
 
+**Art. 55** O Conselho Superior da Defensoria Pública, na forma do seu regimento interno e nos termos desta Lei Complementar, apreciará e decidirá os casos de promoção e remoção. **__**
+
 **Redação original.**
 
 **Art. 55** A remoção e a promoção voluntária por antigüidade e merecimento, dependerão de prévia manifestação escrita do interessado.
@@ -1417,6 +1531,8 @@ Parágrafo único. O Conselho Superior da Defensoria Pública, na forma do seu R
 **Seção II**
 
 **Da Remoção**
+
+**Art. 56** A remoção de Defensor Público, de um órgão de atuação para outro, somente poderá ocorrer dentro da mesma instância jurisdicional de atuação e será:**__**
 
 I - a pedido, para órgão declarado vago;
 
@@ -1436,13 +1552,19 @@ III - compulsória.
 
 **Art. 57** A remoção de membro da Defensoria Pública que atua em 1º ou 2º grau de jurisdição será:
 
+I - _(revogado)_ **__**
+
 **Redação original.**
 
 I - a pedido, para cargo que se ache vago;
 
+II - _(revogado)_ **__**
+
 **Redação original.**
 
 II - por permuta entre membros da Defensoria Pública, para cargo de igual entrância;
+
+III - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -1488,27 +1610,45 @@ II - não possuir, no mínimo, 6 (seis) meses de atuação no órgão da anterio
 
 **§ 4º**
 
+§ 4º _(revogado)_ __
+
 **Redação original.**
 
 § 4º Enquanto a remoção compulsória não se efetivar por falta de vaga, o membro da Defensoria Pública ficará em disponibilidade.
+
+**Art. 58** A remoção por permuta se fará por ato do Defensor Público-Geral mediante pedido conjunto dos interessados, ouvido o Conselho Superior em sua primeira reunião e respeitada a antiguidade dos demais: **__**
 
 **Redação original.**
 
 **Art. 58** Será permitida a remoção por permuta entre membros da Defensoria Pública do mesmo grau de jurisdição, observado, além do disposto nos artigos anteriores, o seguinte:
 
+I - _(revogado)_ **__**
+
 **Redação original.**
 
 I - o pedido escrito e conjunto, formulado por ambos os pretendentes;
 
+II - _(revogado)_ **__**
+
 **Redação original.**
 
 II - a renovação de remoção por permuta só será permitida após o decurso de 02 (dois) anos, quando se tratar de pedido entre membros da Defensoria Pública que atua em 1º grau de jurisdição.
+
+§ 1º Será considerada nula a remoção por permuta quando o Defensor Público removido vier a ser aposentado nos 12 (doze) meses subsequentes a publicação do ato da remoção. **__**
+
+§ 2º O Conselho Superior da Defensoria Pública, mediante resolução, regulamentará o procedimento de observância da antiguidade previsto no caput deste artigo. **__**
+
+§ 3º A remoção por permuta não gera direito a qualquer tipo de ajuda de custo ou indenização. **__**
+
+**Art. 58-A** A remoção compulsória decorre da aplicação de sanção disciplinar. **__**
 
 Parágrafo único Em sendo a remoção compulsória para núcleo onde inexiste vaga, o removido ficará designado para atuar em auxílio ou substituição a titular de órgão de atuação no núcleo e será lotado no primeiro órgão que vagar independentemente de processo de remoção.
 
 **Seção III**
 
 **Da Promoção**
+
+**Art. 59** A ascensão na carreira, por promoção, se fará de classe a classe e da mais alta para Defensor Público de Segunda Instância por antiguidade e merecimento, alternadamente, atendidas as seguintes normas: **__**
 
 I - é obrigatória a promoção do Defensor Público que figure por três vezes consecutivas ou cinco alternadas em lista de merecimento;
 
@@ -1534,6 +1674,8 @@ IV - a antiguidade será apurada na classe e o merecimento pela atuação do mem
 
 Parágrafo único. A antigüidade será apurada na entrância e o merecimento pela atuação do membro da Defensoria Pública em toda a carreira, sendo obrigatória a promoção do membro da Defensoria Pública que figurar por 03 (três) vezes consecutivas ou 05 (cinco) alternadas em lista de merecimento.
 
+**Art. 60** Não poderá concorrer à promoção por merecimento o membro da Defensoria Pública: **__**
+
 I - em gozo de licença prevista nos incisos VII e X do artigo 88 desta Lei Complementar;
 
 II - que estiver afastado de suas funções nas hipóteses previstas nas alíneas “a” e “b” do inciso VI bem como aquelas previstas no inciso VII, ambos do art. 102-B desta Lei Complementar;
@@ -1550,11 +1692,15 @@ I - requerer sua inscrição no prazo de 10 (dez) dias, a contar da publicação
 
 II - não tenha sofrido pena disciplinar, no período de 02 (dois) anos anterior ao pedido de inscrição respectivo.
 
+**Art. 61** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 61** A promoção por antigüidade dos Defensores Públicos regular-se-á pela data na qual se iniciou o exercício; pela posse, se o exercício iniciou-se na mesma data; pelo maior tempo de efetivo exercício na carreira; pelo maior tempo de serviço público em geral e pela idade, sucessivamente.
 
 Parágrafo único. O membro da Defensoria Pública poderá interpor recurso ao Conselho Superior sobre sua posição no quadro respectivo, dentro de 10 (dez) dias da publicação da lista no _Diário Oficial_.
+
+**Art. 62** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -1562,7 +1708,7 @@ Parágrafo único. O membro da Defensoria Pública poderá interpor recurso ao C
 
 **Art. 63** A lista de merecimento, observado o disposto no § 3º, do art. 116, da Lei Orgânica Nacional da Defensoria Pública, resultará dos 03 (três) nomes mais votados pelo Conselho Superior, desde que obtida a maioria de votos, procedendo-se, para alcançá-la, a tantas votações quantas necessárias, vedado o voto de qualidade.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único Poderá ser indicado à promoção por merecimento um número inferior de candidatos, na impossibilidade da formação de lista tríplice, em razão da inexistência de mais de 02 (dois) Defensores Públicos na mesma Classe. **__**
 
 **Redação original.**
 
@@ -1590,6 +1736,8 @@ VI - a atuação em comarca que apresente peculiar dificuldade ao exercício das
 
 **Art. 66** Cabe ao Defensor Público-Geral efetivar a promoção, dentre os indicados pelo Conselho Superior, no prazo de 10 (dez) dias, a contar do recebimento do respectivo expediente.
 
+**Art. 67** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 67** Não poderá concorrer à promoção por merecimento o membro da Defensoria Pública:
@@ -1604,6 +1752,8 @@ III - que tiver sido removido compulsoriamente, enquanto a pena aplicada não fo
 
 **Da Substituição**
 
+**Art. 68** A substituição de membros da Defensoria Pública nos casos de impedimento, férias, licença ou afastamento dar-se-á conforme ato do Defensor Público-Geral. **__**
+
 Parágrafo único A substituição em Segunda Instância, quando necessária, somente se dará entre Defensores Públicos da Classe Especial.
 
 **Redação original.**
@@ -1617,6 +1767,8 @@ Parágrafo único. Excepcionalmente, os membros da Defensoria Pública poderão 
 **Da Designação**
 
 **_(__Acrescentada pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
+
+**Art. 68-A** A designação compreende ato do Defensor Público-Geral determinando a atuação de Defensor Público em órgão diverso ao qual possui lotação, de forma cumulativa ou não e desde que inexista titular no órgão ou este esteja afastado, possuindo caráter excepcional e temporário, exigindo fundamentação e obediência aos seguintes critérios: **__**
 
 I - a designação de membro da Defensoria Pública por prazo indeterminado ou superior a 180 (cento e oitenta) dias deverá ser precedida de procedimento administrativo específico no qual será oportunizado aos Defensores Públicos a manifestação formal de eventual interesse na designação;
 
@@ -1644,6 +1796,8 @@ V - toda designação, com ou sem prejuízo das atribuições oriundas da lotaç
 
 **Art. 72** O membro da Defensoria Pública representa a parte, exercendo a advocacia em feito administrativo ou judicial, independentemente de instrumento de mandato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
 
+**Art. 73** O membro da Defensoria Pública, após 36 (trinta e seis) meses de efetivo exercício, será considerado estável na carreira e somente poderá ser demitido em razão de processo administrativo no qual se lhe assegure a ampla defesa. **__**
+
 **Redação original.**
 
 **Art. 73** O membro da Defensoria Pública, após 03 (três) anos de efetivo exercício, será considerado estável na carreira e somente poderá ser demitido em razão de processo administrativo no qual se lhe assegure a ampla defesa.
@@ -1668,19 +1822,19 @@ V - ter nos edifícios dos fóruns, tribunais, delegacias de polícia e presídi
 
 VI - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo profissional, a inviolabilidade de seu gabinete e dos seus arquivos;
 
-VII - [redação anterior não preservada na fonte]
+VII - atuar nos estabelecimentos penais, de internação de adolescentes e aqueles destinados à custódia ou ao acolhimento de pessoas, visando ao atendimento jurídico permanente dos menores infratores, presos e sentenciados, pessoal e reservadamente, mesmo sem procuração, ainda que considerados incomunicáveis, competindo à administração do sistema penitenciário estadual reservar instalações seguras e adequadas aos seus trabalhos, franquear acesso a todas as dependências do estabelecimento, independentemente de prévio agendamento, fornecer apoio administrativo, prestar todas as informações solicitadas e assegurar o acesso à documentação dos menores, presos e internos, aos quais não poderá, sob fundamento algum, negar o direito de entrevista com os membros da Defensoria Pública do Estado; **__**
 
 **Redação original.**
 
 VII - comunicar-se, pessoal e reservadamente, com o preso ou com o menor internado, tendo livre acesso e trânsito em qualquer dependência onde se encontrarem, em especial nos estabelecimentos penais, policiais, civis ou militares;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - examinar, em qualquer repartição pública, inclusive policial ou judicial, autos de flagrante, inquérito, processo e outros, necessários à coleta de provas ou de informações úteis ao exercício de suas atribuições, assegurada a obtenção de cópias, podendo, ainda, tomar apontamentos; **__**
 
 **Redação original.**
 
 VIII - examinar, em qualquer repartição pública, inclusive policial ou judicial, autos de flagrante, inquérito, processo e outros, quando necessários à coleta de provas ou de informações úteis ao exercício de suas atribuições;
 
-IX - [redação anterior não preservada na fonte]
+IX - ser ouvido como testemunha, em qualquer processo ou inquérito, em dia, hora e local previamente ajustado com as autoridades competentes; **__**
 
 **Redação original.**
 
@@ -1727,6 +1881,8 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com dife
 **Redação original:**
 
 § 1º O subsídio do Defensor Público-Geral do Estado será o equivalente ao de Secretário de Estado.
+
+§ 2º _(revogado)_ **__**
 
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -1824,6 +1980,8 @@ Parágrafo único. Não terão direito a férias coletivas, mas gozarão férias
 
 **Art. 83** O Defensor Público-Geral, por portaria, organizará a escala de férias individuais, atendendo às exigências do serviço.
 
+Parágrafo único Ao requerer o gozo de férias o membro da Defensoria Pública fará as devidas comunicações ao Coordenador do núcleo e ao seu substituto, quando existentes. **__**
+
 **Art. 84** O pedido de férias não poderá ser efetuado com prazo inferior a 10 (dez) dias da data indicada para seu início, salvo casos de urgência devidamente justificados quando ficará a critério do Defensor Público-Geral o deferimento. **(_Nova redação dada pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
 **Redação original.**
@@ -1850,11 +2008,13 @@ II - endereço onde poderá ser encontrado.
 
 § 1º O Defensor Público a que competir oficiar perante o Tribunal do Júri não poderá gozar férias no mesmo período em que houver previsão de reunião do citado Tribunal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Defensor Público a que competir oficiar perante o Tribunal do Júri ou Justiça Militar não poderá gozar férias no mesmo período em que houver previsão de reunião do citado Tribunal ou pelo Conselho Permanente de Justiça, salvo quando houver substituto legal. **__**
 
 **Redação original.**
 
 § 2º O Defensor Público a que competir oficiar perante a Justiça Militar não poderá gozar férias no mesmo período em que houver previsão de julgamento pelo Conselho Permanente de Justiça.
+
+**Art. 86** O membro da Defensoria Pública, só após o primeiro ano de efetivo exercício, adquirirá direito às férias, facultado converter dois terços das férias em abono pecuniário, condicionado o pagamento à existência de disponibilidade orçamentária. **__**
 
 Parágrafo único No cálculo do abono pecuniário será considerado o valor do adicional de férias.
 
@@ -1908,15 +2068,19 @@ I - para tratamento de saúde;
 
 II - por motivo de doença em pessoa da família;
 
-III - [redação anterior não preservada na fonte]
+III - à gestante, ao adotante e paternidade; **__**
 
 **Redação original.**
 
 III - à gestante, à adotante e paternidade;
 
+IV - _(revogado)_ **__**
+
 **Redação original.**
 
 IV - para atividade política;
+
+V - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -1930,15 +2094,31 @@ VIII - para casamento;
 
 IX - por luto.
 
+X - por motivo de afastamento do cônjuge ou companheiro. **__**
+
+§ 1º É vedada a concessão das licenças previstas nos incisos VI, VII e X deste artigo durante o estágio probatório. **__**
+
+§ 2º Não poderá ser interrompido o gozo de férias para concessão de licenças previstas neste artigo. **__**
+
+§ 3º Não haverá suspensão de licença, no seu curso, para concessão de outra. **__**
+
+§ 4º As licenças previstas nos incisos VII e X do art. 88 desta Lei Complementar deverão ser submetidas à apreciação e autorização do Conselho Superior da Defensoria Pública. **__**
+
+**Art. 89** Ao membro da Defensoria Pública que entrar em gozo de licença aplica-se o disposto no art. 84 desta Lei Complementar. **__**
+
 **Redação original.**
 
 **Art. 89** Ao membro da Defensoria Pública que entrar em gozo de licença aplica-se o disposto no art. 84, § 1º, II, desta lei complementar.
 
 **Art. 90** O membro da Defensoria Pública licenciado não poderá exercer qualquer função inerente ao seu cargo; nem, em relação a este, e desde que incompatível, desempenhar qualquer atividade pública ou particular.
 
+**Art. 91** As licenças do Defensor Público-Geral serão concedidas pelo Primeiro Subdefensor Público-Geral e as dos membros da Defensoria Pública pelo Defensor Público-Geral. **__**
+
 **Redação original.**
 
 **Art. 91** As licenças do Defensor Público-Geral serão concedidas pelo Conselho Superior e as dos membros da Defensoria Pública pelo Defensor Público-Geral.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398)
 
@@ -1956,6 +2136,8 @@ Parágrafo único. A licença prevista nos incisos V, VI, VII e VIII, do art. 88
 
 Parágrafo único. A licença para tratamento de saúde, por tempo superior a trinta dias, dependerá de laudo passado por junta médica oficial.
 
+**Art. 93** Ao membro da Defensoria Pública poderá ser concedida licença por motivo de doença do cônjuge ou companheiro, dos pais, dos filhos, do padrasto ou madrasta e enteado, ou dependente que viva as suas expensas e conste do seu assentamento funcional, a vista de atestado médico. **__**
+
 § 1º A licença prevista no _caput_, por tempo superior a 15 (quinze) dias, dependerá de laudo médico específico e fundamentado.
 
 § 2º O Defensor Público, independentemente do período da licença, deverá firmar e apresentar declaração de que sua assistência direta é indispensável e não pode ser prestada simultaneamente com o exercício do cargo.
@@ -1967,6 +2149,8 @@ Parágrafo único. A licença para tratamento de saúde, por tempo superior a tr
 **Subseção III**
 
 **Da Licença à Gestante, ao Adotante e Licença Paternidade**
+
+**__**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -1984,23 +2168,29 @@ Da Licença à Gestante, Paternidade e Adoção.
 
 Art. 94 À gestante será concedida licença, com vencimentos integrais, pelo prazo de 120 (cento e vinte) dias.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A licença poderá ter início no primeiro dia do nono mês de gestação, salvo prescrição médica em contrário. **__**
 
 **Redação original.**
 
 § 1º A licença poderá ser concedida a partir do oitavo mês de gestação, salvo prescrição médica em contrário.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º No caso de parto prematuro, a licença terá início a partir do parto. **__**
 
 **Redação original.**
 
 § 2º No caso de parto anterior a concessão, o prazo da licença se contará desse evento.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º No caso de natimorto, a Defensora Pública terá direito a 20 (vinte) dias de licença, com vencimentos integrais. **__**
 
 **Redação original.**
 
 § 3º A licença de que trata este artigo será concedida à vista de atestado médico.
+
+§ 4º No caso de aborto atestado por laudo médico, a Defensora Pública terá direito a 10 (dez) dias de repouso, se ocorrido até o quarto mês de gestação, ou 20 (vinte) dias, se o aborto ocorrer a partir do quinto mês de gestação, com vencimentos integrais em ambos os casos. **__**
+
+§ 5º A licença de que trata este artigo será concedida à vista de atestado médico. **__**
+
+**Art. 95** Ao membro da Defensoria Pública será concedida licença-paternidade de 20 (vinte) dias, contados da data do nascimento do filho. **__**
 
 **Redação original.**
 
@@ -2008,37 +2198,45 @@ Art. 94 À gestante será concedida licença, com vencimentos integrais, pelo pr
 
 **Art. 96** Será concedida ao membro da Defensoria Pública adotante, a partir da concessão do termo de guarda ou da adoção, licença para afastamento em período que obedecerá a seguinte proporção em relação à idade do adotado:
 
-I - [redação anterior não preservada na fonte]
+I - de zero a dois anos, 180 (cento e oitenta) dias; **__**
 
 **Redação original.**
 
 I - de zero a dois anos, 120 (cento e vinte) dias;
 
-II - [redação anterior não preservada na fonte]
+II - de mais de dois até quatro anos, 120 (cento e vinte) dias; **__**
 
 **Redação original.**
 
 II - de mais de dois até quatro anos, 90 (noventa) dias;
 
-III - [redação anterior não preservada na fonte]
+III - de mais de quatro até seis anos, 90 (noventa) dias; **__**
 
 **Redação original.**
 
 III - de mais de quatro até seis anos, 60 (sessenta) dias;
 
-IV - [redação anterior não preservada na fonte]
+IV - de mais de seis até doze anos, 60 (sessenta) dias; **__**
 
 **Redação original.**
 
 IV - de mais de seis até doze anos, 30 (trinta) dias.
 
+V - acima de doze anos, 30 (trinta) dias. **__**
+
+Parágrafo único O benefício deste artigo será extensivo ao membro da Defensoria Pública do sexo masculino nos casos de solteiros, em relação homoafetiva e aos divorciados que formem família com a criança a ser adotada, sem a participação da figura materna. **__**
+
 **Subseção IV**
 
 **Da Licença para o Desempenho de Atividade Política e Exercício de Mandato Eletivo**
 
+**Art. 97** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 97** Será concedida ao membro da Defensoria Pública licença para concorrer a mandato público eletivo bem como para exercê-lo, nos termos das disposições da legislação eleitoral e das normas da legislação estadual aplicável aos servidores públicos em geral.
+
+**Art. 98** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2053,6 +2251,8 @@ IV - de mais de seis até doze anos, 30 (trinta) dias.
 **Subseção V**
 
 **Da Licença Especial**
+
+**Art. 99** Ao membro da Defensoria Pública, após 5 (cinco) anos ininterruptos de serviço público, é assegurado o direito de gozar licença especial por assiduidade de 3 (três) meses, com subsídios inerentes ao cargo, sendo permitida sua conversão em espécie parcial ou total, com natureza indenizatória, por opção do beneficiário. **__**
 
 § 1º Para fins da licença especial de que trata este artigo, será considerado o tempo de serviço desde seu ingresso no serviço público estadual.
 
@@ -2082,6 +2282,8 @@ Parágrafo único. A licença especial não pode ser gozada por período inferio
 
 **Da Licença para Casamento**
 
+**Art. 101** O membro da Defensoria Pública poderá afastar-se do serviço, em decorrência do casamento, pelo período de até 8 (oito) dias, devendo a data do casamento estar inserida dentro do período de gozo da licença. **__**
+
 **Redação original.**
 
 **Art. 101** O membro da Defensoria Pública poderá afastar-se do serviço, em decorrência do casamento, pelo período de 08 (oito) dias.
@@ -2098,6 +2300,10 @@ Parágrafo único. Ao afastar-se, o membro da Defensoria Pública comunicará ao
 
 **Da Licença por Motivo de Afastamento do Cônjuge**
 
+**__**
+
+**Art. 102-A** Poderá ser concedida licença ao Defensor Público para acompanhar cônjuge ou companheiro que, na condição de servidor público civil estatutário ou militar, de qualquer dos Poderes da União, dos Estados ou Municípios, foi deslocado para outro ponto do território nacional, para o exterior ou para o exercício de mandato eletivo dos Poderes Executivo e Legislativo. **__**
+
 § 1º É vedada a concessão da licença prevista no _caput_deste artigo para membro em estágio probatório ou que esteja respondendo a Processo Administrativo Disciplinar.
 
 § 2º A licença será por prazo indeterminado e sem remuneração, aplicando-se às restrições previstas em lei, descontando-se o tempo de licença para todos os efeitos.
@@ -2109,6 +2315,10 @@ Parágrafo único. Ao afastar-se, o membro da Defensoria Pública comunicará ao
 **Seção V-A**
 
 **Dos Afastamentos**
+
+**__**
+
+**Art. 102-B** O membro da Defensoria Pública poderá afastar-se do exercício de suas funções para: **__**
 
 I - frequentar curso ou seminário de aperfeiçoamento e estudo, no país ou no exterior, por prazo não superior a 2 (dois) anos;
 
@@ -2146,6 +2356,8 @@ IX - exercer a presidência da Escola Superior da Defensoria Pública.
 
 § 6º A hipótese de desistência ou não confirmação da candidatura em convenção partidária implicará na imediata interrupção do afastamento previsto no inciso VII deste artigo.
 
+**Art. 102-C** Os afastamentos previstos nos incisos I e II do art. 102-B desta Lei Complementar devem ser levados a conhecimento do Conselho Superior, devendo o interessado: **__**
+
 I - comprovar proficiência no idioma do país onde pretenda frequentar o curso ou empreender pesquisa, juntando certificado expedido por entidade idônea, especializada em exame para pós-graduação no exterior;
 
 II - justificar a utilidade da medida para a Defensoria Pública do Estado, demonstrando a excelência da instituição de ensino ou pesquisa;
@@ -2167,6 +2379,8 @@ VI - apresentar relatório circunstanciado sobre o curso e pesquisa realizados.
 I - a cumulação de qualquer tipo de bolsa com o subsídio do cargo de Defensor Público, facultada a opção pela percepção de bolsa de estudo em detrimento do subsídio;
 
 II - o recebimento de quaisquer verbas indenizatórias, no âmbito da Defensoria Pública.
+
+**Art. 102-D** A cessão prevista no inciso VI do artigo 102-B desta Lei Complementar será efetivada mediante o reembolso, pelo órgão ou entidade dos Poderes da União, Estados, Distrito Federal e Municípios, dos valores referentes à remuneração e encargos sociais do Defensor Público cedido à Defensoria Pública do Estado de Mato Grosso. **__**
 
 § 1º O valor a ser reembolsado será apresentado mensalmente ao cessionário pela Defensoria Pública, discriminado por parcela remuneratória e Defensor Público, e será efetuado no mês subsequente.
 
@@ -2208,7 +2422,7 @@ III - a pedido ou compulsoriamente, por invalidez comprovada.
 
 **Art. 105** A reintegração, que decorrerá de decisão administrativa ou sentença judicial transitada em julgado, é o retorno do membro da Defensoria Pública ao cargo, com ressarcimento dos subsídios, com seus respectivos reajustes, deixados de perceber em razão do afastamento, inclusive a contagem do tempo de serviço.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Achando-se provido o órgão de atuação no qual foi reintegrado o membro da Defensoria Pública, o seu ocupante ficará designado para atuar em auxílio ou substituição a titular de órgão de atuação no núcleo e será lotado no primeiro órgão que vagar independentemente de processo de remoção. **__**
 
 **Redação original.**
 
@@ -2222,7 +2436,7 @@ III - a pedido ou compulsoriamente, por invalidez comprovada.
 
 **Art. 106** A reversão é o reingresso na carreira da Defensoria Pública, a pedido ou de ofício, quando insubsistentes os motivos da aposentadoria.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A reversão far-se-á no cargo e órgão de atuação aos quais pertencia o aposentado. **__**
 
 **Redação original.**
 
@@ -2234,13 +2448,15 @@ III - a pedido ou compulsoriamente, por invalidez comprovada.
 
 § 4º Será cassada a aposentadoria se o aposentado não comparecer à inspeção de saúde na reversão _ex-officio_ ou não entrar em exercício no prazo legal.
 
+§ 5º Achando-se provido o órgão de atuação no qual foi revertido o membro da Defensoria Pública, o seu ocupante ficará designado para atuar em auxílio ou substituição a titular de órgão de atuação no núcleo e será lotado no primeiro órgão que vagar independentemente de processo de remoção. **__**
+
 **Subseção III**
 
 **Do Aproveitamento**
 
 **Art. 107** O aproveitamento é o retorno à carreira do membro da Defensoria Pública posto em disponibilidade.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O aproveitamento será voluntário ou por determinação do Defensor Público-Geral, no caso de provimento de vaga no mesmo órgão de atuação em que o membro da Defensoria Pública estava lotado. **__**
 
 **Redação original.**
 
@@ -2320,6 +2536,8 @@ X - receber, a qualquer título e sob qualquer pretexto, honorários, percentage
 
 **Dos Impedimentos e Suspeições**
 
+**Art. 111** Ao membro da Defensoria Pública é impedido exercer suas funções em processo ou procedimento em que: **__**
+
 I - seja parte ou, de qualquer forma, interessado;
 
 II - haja atuado como representante da parte, perito, Juiz de Direito, membro do Ministério Público, autoridade policial, escrivão de polícia, serventuário da justiça ou prestado depoimento como testemunha;
@@ -2342,11 +2560,21 @@ Parágrafo único Os membros da Defensoria Pública, quando se declararem impedi
 
 **Art. 112** Os membros da Defensoria Pública estão impedidos de servir conjuntamente com Juiz de Direito, Promotor de Justiça, Defensor Público ou escrivão que sejam parentes, consangüíneos ou afins, até o terceiro grau.
 
+**Art. 113** O membro da Defensoria Pública se dará por suspeito ou impedido nos casos previstos nesta Lei Complementar e na legislação processual e, se não o fizer, poderá tal circunstância ser arguida por qualquer interessado. **__**
+
 **Redação original.**
 
 **Art. 113** O membro da Defensoria Pública dar-se-á por suspeito ou impedido nos casos previstos na legislação processual e, se não o fizer, poderá tal circunstância ser argüida por qualquer interessado.
 
 § 1º Quando o membro da Defensoria Pública considerar-se suspeito por questão de foro íntimo, comunicará o fato ao Defensor Público-Geral. **_(Renumerado de parágrafo único para § 1º pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
+
+§ 2º A exceção de suspeição ou impedimento arguida por qualquer interessado obedecerá ao rito previsto no Código de Processo Penal, competindo ao Defensor Público-Geral decidir o incidente. **__**
+
+§ 3º O impedimento declarado de ofício, em razões fundamentadas, será submetido à decisão do Defensor Público-Geral. **__**
+
+§ 4º Da decisão proferida em procedimento de exceção ou impedimento caberá recurso ao Conselho Superior da Defensoria Pública, no prazo de 10 (dez) dias, sem efeito suspensivo. **__**
+
+§ 5º Compete ao Conselho Superior o processamento e julgamento de suspeição e impedimento de seus membros. **__**
 
 **TÍTULO IV**
 
@@ -2364,6 +2592,8 @@ Parágrafo único Os membros da Defensoria Pública, quando se declararem impedi
 
 **Art. 115** A atividade funcional dos membros da Defensoria Pública estará sujeita à fiscalização permanente, através de inspeções e correições realizadas na forma do regulamento e desta lei complementar.
 
+**Art. 116** A responsabilidade administrativa dos membros da Defensoria Pública apurar-se-á, sempre, por pedido de explicações, sindicância ou processo administrativo disciplinar. **__**
+
 **Redação original.**
 
 **Art. 116** A responsabilidade administrativa dos membros da Defensoria Pública apurar-se-á, sempre, através de sindicância ou processo disciplinar, promovidos pelo Defensor Público-Geral.
@@ -2374,7 +2604,7 @@ Parágrafo único Os membros da Defensoria Pública, quando se declararem impedi
 
 **Art. 117** A atividade funcional dos membros da Defensoria Pública está sujeita a:
 
-I - [redação anterior não preservada na fonte]
+I - fiscalização permanente; **__**
 
 **Redação original.**
 
@@ -2383,6 +2613,12 @@ I - inspeção permanente;
 II - correição ordinária;
 
 III - correição extraordinária.
+
+IV - visitas de inspeção. **__**
+
+Parágrafo único Qualquer pessoa poderá representar ao Corregedor-Geral sobre abusos, erros, omissões ou conduta incompatível dos membros da Defensoria Pública do Estado. **__**
+
+**Art. 118** A fiscalização permanente será procedida pela Corregedoria-Geral e pelos Defensores Públicos de Segunda Instância, ao examinarem os autos em que devam oficiar, no desempenho de suas funções, quando entenderem conveniente e oportuno. **__**
 
 Parágrafo único O Corregedor-Geral, de oficio ou à vista das apreciações sobre a atuação dos membros da instituição, enviadas pelos Defensores Públicos de Segunda Instância fará aos Defensores Públicos, oralmente ou por escrito, em caráter reservado, as recomendações, observações ou elogios que julgar cabíveis, dando-lhes ciência e mandando consignar em seus assentamentos as devidas anotações.
 
@@ -2397,6 +2633,10 @@ Parágrafo único. O Corregedor-Geral, de oficio ou à vista das apreciações s
 **Art. 118** A inspeção permanente será procedida pelos Procuradores da Defensoria Pública, ao examinar os autos em que devam oficiar, e pelo Corregedor-Geral, no desempenho de suas funções, quando entender conveniente e oportuno.
 
 Parágrafo único. O Corregedor-Geral, de ofício ou à vista das apreciações sobre a atuação dos membros da Instituição, enviadas pelos Procuradores da Defensoria Pública fará aos Defensores Públicos, oralmente ou por escrito, em caráter reservado, as recomendações ou observações que julgar cabíveis, dando-lhes ciência dos elogios e mandando consignar em seus assentamentos as devidas anotações.
+
+**Art. 118-A** As visitas de inspeção serão realizadas em caráter informal pelo Corregedor- Geral ou pelos Subcorregedores-Gerais, aplicando-se, no que couber, o parágrafo único do art. 118 desta Lei Complementar. **__**
+
+**Art. 119** A correição ordinária será efetuada pelo Corregedor-Geral, Subcorregedores-Gerais ou pelos auxiliares da Corregedoria-Geral, visando apurar: **__**
 
 I - a regularidade do serviço;
 
@@ -2422,6 +2662,8 @@ Parágrafo único**.** A Corregedoria-Geral realizará, obrigatória e anualment
 
 Art. 119 A correição ordinária será efetuada, pessoalmente, pelo Corregedor-Geral, para verificar a regularidade do serviço, a eficiência e a pontualidade dos membros da Defensoria Pública no exercício de suas funções bem como o cumprimento das obrigações legais e das determinações da Defensoria Pública-Geral, da Corregedoria-Geral e do Conselho Superior da Defensoria Pública.
 
+**Art. 120** A correição extraordinária será realizada pelo Corregedor-Geral ou pelos Subcorregedores-Gerais, de oficio ou por solicitação de Defensor Público-Geral ou do Conselho Superior da Defensoria Pública, para apuração de: **__**
+
 I - abusos, erros ou omissões que incompatibilizem o membro da Defensoria Pública para o exercício do cargo ou função;
 
 II - atos que comprometam o prestígio ou a dignidade da instituição;
@@ -2436,6 +2678,8 @@ III - descumprimento do dever funcional ou procedimento incorreto.
 
 Art. 120 A correição extraordinária será realizada, pessoalmente, pelo Corregedor-Geral, de ofício ou por solicitação do Defensor Público-Geral ou do Conselho Superior da Defensoria Pública.
 
+**Art. 121** Durante os trabalhos correicionais o correicionado deverá permanecer a disposição da autoridade fiscalizatória, acompanhando os trabalhos e solicitando ao juízo, se necessário, a redesignação de audiências bem como suspendendo o atendimento ao público. **__**
+
 **Redação original.**
 
 **Art. 121** Qualquer pessoa poderá reclamar ao Corregedor-Geral sobre os abusos, erros ou omissões dos membros da Defensoria Pública.
@@ -2444,13 +2688,21 @@ Art. 120 A correição extraordinária será realizada, pessoalmente, pelo Corre
 
 § 1° O relatório de correição será sempre levado ao conhecimento do Conselho Superior da Defensoria Pública. **_(Renumerado de parágrafo único para § 1º pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
+§ 2º Com base nas observações feitas nas correições, o Corregedor-Geral poderá propor ao Conselho Superior a edição de normas para orientar a conduta dos Defensores Públicos. **__**
+
+**Art. 123** O Corregedor-Geral poderá solicitar ao Defensor Público-Geral, para auxiliá-lo nas correições, a designação de membros estáveis da Defensoria Pública. **__**
+
 **Redação original.**
 
 Art. 123 Para auxiliá-lo nas correições, o Corregedor-Geral poderá requisitar outros membros da Defensoria Pública.
 
+**Art. 124** Sempre que, em correição ou visita de inspeção, o Corregedor-Geral verificar a violação dos deveres e proibições ou de falta passível de pena disciplinar, tomará as providências cabíveis nos limites de suas atribuições. **__**
+
 **Redação original.**
 
 **Art. 124** Sempre que, em correição ou visita de inspeção, o Corregedor-Geral verificar a violação dos deveres e proibições impostos aos membros da Defensoria Pública, tomará notas reservadas do que coligir examinando os autos, livros e papéis e das informações que obtiver.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2464,7 +2716,7 @@ Parágrafo único. Quando as acusações se basearem em documentos ou na investi
 
 I - falta de cumprimento do dever funcional previsto nas leis, nos regulamentos e nas determinações legítimas escritas ou verbalmente emanadas por superior hierárquico;
 
-II - [redação anterior não preservada na fonte]
+II - desrespeitar as determinações, instruções e decisões dos Órgãos da Administração Superior da instituição; **__**
 
 **Redação original.**
 
@@ -2516,7 +2768,7 @@ III - remoção compulsória;
 
 IV - demissão;
 
-V - [redação anterior não preservada na fonte]
+V - cassação de disponibilidade e de aposentadoria. **__**
 
 **Redação original.**
 
@@ -2527,6 +2779,8 @@ V - cassação da aposentadoria.
 § 2º Serão consideradas circunstâncias agravantes a negligência reiterada para com os deveres, proibições e impedimentos funcionais, e a reincidência.
 
 § 3º Serão consideradas circunstâncias atenuantes a ausência de antecedentes disciplinares, a prestação de relevantes serviços prestados à Defensoria Pública, bem como ter sido cometida a infração na defesa de garantia ou prerrogativa funcional.
+
+§ 4º _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2562,11 +2816,13 @@ III - ineficiência comprovada com caráter de habitualidade, no desempenho dos 
 
 IV - reincidência em infração punida com suspensão ou remoção compulsória.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único Para os fins previstos no inciso II deste artigo, consideram-se incompatíveis com o exercício do cargo, dentre outras, as infrações penais praticadas contra a administração e a fé pública e as que importem lesão aos cofres públicos e dilapidação do patrimônio público ou de bens confiados à sua guarda. **__**
 
 **Redação original.**
 
 Parágrafo único. A demissão será também aplicada na hipótese de prática, pelo membro da Defensoria Pública, de infração que constitua crime contra a administração pública ou ato de improbidade administrativa punível com a perda da função pública, na forma do disposto na lei penal.
+
+**Art. 131** A cassação de disponibilidade ou de aposentadoria terá lugar se ficar comprovado que o membro da Defensoria Pública praticou, quando em atividade, falta passível de demissão. **__**
 
 **Redação original.**
 
@@ -2574,7 +2830,11 @@ Parágrafo único. A demissão será também aplicada na hipótese de prática, 
 
 **Art. 132** Caracteriza a reincidência, para os efeitos previstos neste Capítulo, com o cometimento pelo membro da Defensoria Pública, de infração disciplinar após a aplicação de penalidade definitiva por outra infração administrativa.
 
+§ 1º Anterior firmamento de termo de ajustamento de conduta bem como termo circunstanciado administrativo não caracteriza a reincidência. **__**
+
 § 2º. Na hipótese em que haja transcorrido período igual ou superior a 2 (dois) anos, contados do cumprimento da penalidade pela infração anterior, a reincidência deixa de operar os efeitos previstos neste Capítulo. **_(Renumerado de parágrafo único para § 2º pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
+
+**Art. 133** As decisões referentes à imposição de sanção disciplinar, com menção dos fatos que lhe deram causa, constarão do prontuário do Defensor Público. **__**
 
 Parágrafo único Decorridos 2 (dois) anos da imposição de sanção disciplinar, sem cometimento de nova infração, não mais poderá ela ser considerada em prejuízo do Defensor Público.
 
@@ -2594,6 +2854,8 @@ Parágrafo único. Quando a infração constituir também crime contra a adminis
 
 Parágrafo único. O curso da prescrição suspende-se, continuando a correr no prazo restante, enquanto não resolvida em outro processo de qualquer natureza, questão de que dependa o reconhecimento da infração.
 
+**Art. 136** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 136** São competentes para aplicar as penas disciplinares:
@@ -2608,6 +2870,8 @@ II - o Defensor Público-Geral, nos demais casos.
 
 **Art. 137** Nenhuma sanção será aplicada a membro da Defensoria Pública sem que lhe seja facultado o direito à ampla defesa, obedecido o devido processo legal.
 
+**Art. 137-A** A apuração das infrações disciplinares será feita mediante: **__**
+
 I - pedido de explicações;
 
 II - sindicância;
@@ -2616,9 +2880,17 @@ III - processo administrativo disciplinar.
 
 Parágrafo único O pedido de explicações e a sindicância possuem natureza meramente informativa, sem caráter contraditório e punitivo.
 
+**Art. 137-B** O despacho de abertura dos procedimentos previstos no art. 137-A, incisos I e II, desta Lei Complementar inaugurará o procedimento investigatório ou de apuração. **__**
+
+**Art. 137-C** Na decisão de instauração do processo administrativo disciplinar, ou no seu curso, o Conselho Superior da Defensoria Pública poderá afastar ou remover o acusado do exercício do cargo, desde que demonstrada a necessidade da medida para a garantia da regular apuração dos fatos ou em atenção ao interesse público. **__**
+
 § 1º O afastamento não excederá ao prazo ordinário fixado nesta Lei Complementar para o processamento do processo administrativo disciplinar, podendo, excepcionalmente, ser prorrogado por até igual período mediante decisão do Conselho Superior, se mantida a necessidade referida no caput deste artigo.
 
 § 2**º** O afastamento dar-se-á sem prejuízo dos direitos e vantagens do acusado, constituindo medida acautelatória, sem caráter de sanção.
+
+**Art. 137-D** No processo administrativo disciplinar fica assegurado aos membros da Defensoria Pública do Estado o exercício de ampla defesa, pessoalmente ou por advogado, mediante intimação de todos os atos do procedimento. **__**
+
+**Art. 137-E** Considerando a obediência aos princípios da eficiência e do interesse público por meio da racionalização dos procedimentos administrativos, antes da instauração de processo administrativo disciplinar, o Corregedor-Geral poderá firmar termo de ajustamento de conduta bem como termo circunstanciado administrativo. **__**
 
 § 1º O termo de ajustamento de conduta poderá ser firmado nos casos em que a infração disciplinar recomendar a sanção de advertência e o membro da Defensoria Pública não seja reincidente bem como não tenha igualmente sido contemplado com igual medida nos 3 (três) anos anteriores a prática da infração disciplinar.
 
@@ -2636,17 +2908,25 @@ Parágrafo único O pedido de explicações e a sindicância possuem natureza me
 
 § 8º O firmamento de termo de ajustamento de conduta ou de termo circunstanciado administrativo suspende o curso do prazo prescricional previsto no art.134 desta Lei Complementar,ocorrendo a retomada da contagem do prazo na hipótese de descumprimento de medida imposta no termo e a partir da data em que se deveria implementar a condição descumprida.
 
+**Art. 137-F** Poderão ser concedidas diárias: **__**
+
 I - ao Defensor Público convocado para prestar depoimento, fora da sede da Comarca onde exerce suas atividades, na condição de sindicado, acusado, informante ou testemunha;
 
 II - aos membros da Comissão Processante, quando obrigados a se deslocarem da sede dos trabalhos para a realização de missão essencial ao esclarecimento dos fatos.
+
+**Art. 137-G** Nos casos de omissão desta Lei Complementar em relação aos procedimentos disciplinares, aplicam-se, subsidiariamente, as normas que dispõe sobre o Estatuto dos Funcionários Públicos Civis do Estado de Mato Grosso, do Código de Processo Penal e Código de Processo Civil. **__**
 
 **Seção I**
 
 **Da Sindicância**
 
+**Art. 138** A sindicância, sempre de caráter sigiloso, será processada pela Corregedoria-Geral como preliminar do processo administrativo disciplinar, quando necessário, por despacho motivado, devendo estar concluída no prazo de 90 (noventa) dias, a contar da instalação dos trabalhos, prorrogável por igual período, salvo motivo de força maior. **__**
+
 **Redação original.**
 
 **Art. 138** A Sindicância, sempre de caráter sigiloso, será promovida pela Corregedoria-Geral, ou de ofício pelo Defensor Público-Geral, como preliminar do processo administrativo disciplinar, quando for necessário.
+
+**Art. 139** Compete ao Corregedor-Geral a instauração de sindicância: **__**
 
 I - de ofício;
 
@@ -2662,6 +2942,8 @@ Parágrafo único No despacho de instauração da sindicância o Corregedor-Gera
 
 Parágrafo único. No despacho em que determinar abertura de Sindicância, o Corregedor-Geral poderá solicitar ao Defensor Público-Geral que designe membro da Defensoria Pública para procedê-la.
 
+**Art. 140** O sindicante deverá colher todas as informações necessárias, bem como proceder à juntada de quaisquer documentos capazes de esclarecer o ocorrido e identificar a autoria, quando necessário. **__**
+
 § 1º Colhidos os elementos necessários à comprovação do fato e da autoria, será imediatamente ouvido o sindicado, que deverá ser pessoalmente intimado com antecedência mínima de 2 (dois) dias.
 
 § 2º Se o sindicado não for encontrado, se furtar à intimação ou não comparecer para ser ouvido, será declarada encerrada a fase investigativa.
@@ -2672,11 +2954,15 @@ Parágrafo único. No despacho em que determinar abertura de Sindicância, o Cor
 
 Parágrafo único. As declarações do sindicado serão consideradas também como meio de defesa.
 
+**Art. 141** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 141** Encerrada a fase cognitiva, o Corregedor-Geral determinará diligências que entender cabíveis ou fará relatório conclusivo, facultando ao sindicado o prazo de 05 (cinco) dias para se pronunciar.
 
 Parágrafo único. Encerrada a Sindicância, o Corregedor-Geral encaminhará os autos ao Defensor Público-Geral, propondo as medidas cabíveis.
+
+**Art. 142** Concluída a fase investigativa, o sindicante, em 10 (dez) dias, elaborará relatório onde examinará os elementos da sindicância, remetendo os autos ao Conselho Superior que proferirá julgamento concluindo pela adoção de uma das seguintes medidas: **__**
 
 I - termo de ajustamento de conduta;
 
@@ -2696,6 +2982,8 @@ I - determinar o arquivamento da Sindicância na Corregedoria-Geral, se julgar i
 
 II - determinar a instauração de processo administrativo disciplinar, nas hipóteses de infração prevista no art.126, _caput_, desta lei complementar.
 
+**Art. 143** _(Revogado)_ **__**
+
 **Redação original.**
 
 **Art. 143** Da decisão proferida pelo Defensor Público-Geral caberá recurso ao Conselho Superior da Defensoria Pública, no prazo de 15 (quinze) dias, por uma única vez.
@@ -2704,11 +2992,17 @@ II - determinar a instauração de processo administrativo disciplinar, nas hip�
 
 **Do Pedido de Explicações**
 
+**__**
+
+**Art. 143** O Corregedor-Geral, antes da deflagração de sindicância ou processo administrativo disciplinar, poderá instaurar procedimento de pedido de explicações visando dar oportunidade ao interessado para se manifestar acerca de irregularidade que lhe tenha sido atribuída. **__**
+
 Parágrafo único O regimento interno da Corregedoria-Geral disporá sobre as regras de instauração e processamento do pedido de explicações, de caráter reservado.
 
 **Seção II**
 
 **Do Processo Administrativo Disciplinar**
+
+**Art. 144** Compete ao Conselho Superior da Defensoria Pública decidir pela instauração de processo administrativo disciplinar contra membro da Defensoria Pública, por proposição do Defensor Público-Geral ou da Corregedoria-Geral, para a apuração das infrações disciplinares previstas no artigo 125 desta Lei Complementar. **__**
 
 § 1º O Corregedor-Geral relatará a acusação perante o órgão colegiado, com direito a voto.
 
@@ -2724,11 +3018,15 @@ Parágrafo único O regimento interno da Corregedoria-Geral disporá sobre as re
 
 **Art. 144** Compete ao Defensor Público-Geral a instauração de Processo Administrativo Disciplinar contra membro da Defensoria Pública, por proposição da Corregedoria-Geral ou de ofício, para a apuração das faltas previstas no art.126, _caput_, desta lei complementar.
 
+**Art. 145** Decidindo o Conselho Superior pela instauração de processo administrativo disciplinar serão os autos encaminhados ao Defensor Público-Geral para que promova a publicação da portaria inaugural. **__**
+
 Parágrafo único A portaria indicará os membros da Comissão Processante e conterá a imputação dos fatos e a delimitação do teor da acusação.
 
 **Redação original.**
 
 **Art. 145** A portaria de instauração do processo administrativo disciplinar conterá exposição sucinta dos fatos imputados, sua capitulação legal e a indicação dos componentes da Comissão Processante.
+
+**Art. 146** A Comissão Processante será composta por 3 (três) Defensores Públicos estáveis na carreira, cabendo a presidência a um membro de categoria igual ou superior ao processado, por indicação e nomeação do Defensor Público-Geral. **__**
 
 § 1º A Comissão Processante terá como secretário servidor designado pelo seu presidente, podendo a indicação recair em um de seus membros.
 
@@ -2737,6 +3035,8 @@ Parágrafo único A portaria indicará os membros da Comissão Processante e con
 **Redação original.**
 
 **Art. 146** A Comissão Processante a que se refere o artigo anterior será composta pelo Corregedor-Geral da Defensoria, que a presidirá e por mais 02 (dois) membros da Defensoria Pública de entrância igual ou superior à do indiciado, os quais, quando necessário, poderão ser dispensados do exercício de suas funções na Defensoria Pública até a entrega do relatório.
+
+**Art. 147** Não poderá ser designado para integrar a Comissão Processante, mesmo como secretário desta, parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, do denunciante ou denunciado. **__**
 
 Parágrafo único O designado declinará desde logo, à autoridade competente, o impedimento que houver, observando-se o disposto no art. 113 desta Lei Complementar.
 
@@ -2748,27 +3048,37 @@ Parágrafo único O designado declinará desde logo, à autoridade competente, o
 
 Parágrafo único. Os órgãos estaduais e municipais deverão atender com a máxima presteza as solicitações da Comissão, inclusive requisição de técnicos e peritos.
 
+**Art. 149** A Comissão Processante exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário à elucidação do fato ou exigido pelo interesse da administração. **__**
+
 **Redação original.**
 
 **Art. 149** O presidente da Comissão Processante designará dia e hora para a audiência de interrogatório, determinando a citação do indiciado
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As reuniões e as audiências das comissões terão caráter reservado. **__**
 
 **Redação original.**
 
 § 1º A citação será feita pessoalmente, com a antecedência mínima de 48 (quarenta e oito) horas, devendo o mandado ser acompanhado de cópia da portaria inicial.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º Achando-se ausente do lugar em que se encontrar a Comissão Processante, o indiciado será citado por via postal, em carta registrada com aviso de recebimento, cujo comprovante se juntará ao processo.
+
+§3º _(revogado)_ **__**
 
 **Redação original.**
 
 § 3º Não encontrado o indiciado, e ignorado o seu paradeiro, a citação far-se-á por edital, com o prazo de 15 (quinze) dias, publicada por 02 (duas) vezes no _Diário Oficial do Estado_.
 
+§4º _(revogado)_ **__**
+
 **Redação original.**
 
 § 4º O prazo a que se refere o parágrafo anterior será contado da publicação do último edital, certificando o secretário da Comissão Processante a data da publicação e juntando exemplar do _Diário Oficial do Estado_.
+
+**Art. 150** A Comissão Processante deverá iniciar seus trabalhos dentro de 5 (cinco) dias úteis a contar de sua constituição, devendo concluí-los em até 120 (cento e vinte) dias, a partir da citação do acusado, prorrogáveis por iguais períodos mediante solicitação motivada do presidente, a critério do Defensor Público-Geral. **__**
 
 § 1º Compete à Comissão Processante arrolar as testemunhas, em número não superior a 08 (oito), podendo haver substituição na hipótese de não serem encontradas para prestarem depoimento.
 
@@ -2777,6 +3087,8 @@ Parágrafo único. Os órgãos estaduais e municipais deverão atender com a má
 **Redação original.**
 
 **Art. 150** O indiciado, ao mudar de residência, deverá comunicar à Comissão Processante o local onde poderá ser encontrado.
+
+**Art. 151** O acusado será citado para responder a acusação, por escrito, no prazo de 10 (dez) dias, por uma das seguintes formas: **__**
 
 I - pessoalmente, devendo ser enviada, junto à citação, cópia da decisão de instauração, da portaria e da ata de instalação que permita ao acusado conhecer o motivo do procedimento disciplinar e o enquadramento administrativo atribuído em seu desfavor bem como o rol de testemunhas, até o máximo de 8 (oito), apresentadas pela Comissão Processante;
 
@@ -2800,6 +3112,8 @@ II - se estiver em lugar certo e conhecido em município diverso daquele em que 
 
 § 3º O defensor do indiciado não poderá intervir ou influir de qualquer modo no interrogatório.
 
+**Art. 152** Na resposta o acusado poderá arguir preliminares e alegar tudo o que interesse à sua defesa, oferecer documentos e justificações, especificar provas pretendidas e arrolar testemunhas, até o máximo de 8 (oito), qualificando-as e requerendo sua intimação, se necessário. **__**
+
 § 1º Não apresentada a resposta no prazo legal o presidente da Comissão Processante solicitará ao Defensor Público-Geral a nomeação Defensor Público que deverá oferecê-la, concedendo-lhe vista dos autos por 10 (dez) dias.
 
 § 2º O Defensor Público nomeado somente poderá escusar-se da incumbência por suspeição ou impedimento.
@@ -2814,17 +3128,25 @@ II - se estiver em lugar certo e conhecido em município diverso daquele em que 
 
 Parágrafo único. Será assegurado ao indiciado o direito de participar, pessoalmente ou por seu defensor, dos atos procedimentais, podendo inclusive, requerer provas, contraditar e reinquirir testemunhas, oferecer quesitos e indicar assistentes técnicos.
 
+**Art. 153** Findo o prazo para responder à acusação, o presidente da Comissão Processante designará data para audiência de instrução, podendo indeferir fundamentadamente os pedidos impertinentes ou que tiverem intuito protelatório. **__**
+
 **Redação original.**
 
 **Art. 153** Findo o prazo do artigo anterior, o Presidente da Comissão Processante, dentro de 48 (quarenta e oito) horas, designará audiência para inquirição da vítima, se houver, e das testemunhas e informantes arrolados.
+
+§ 1º _(revogado)_ **__**
 
 **Redação original.**
 
 § 1º Se as testemunhas de defesa não forem encontradas, e o indiciado, no prazo de 03 (três) dias, não indicar outras em substituição, prosseguir-se-á nos demais termos do processo.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º No caso de mais de um indiciado, cada um deles será ouvido separadamente, podendo ser promovida acareação, sempre que divergirem em suas declarações.
+
+**Art. 154** As intimações do acusado e de seu defensor poderão ser efetuadas por via postal, com aviso de recebimento em mão própria, juntando-se o comprovante aos autos. **__**
 
 Parágrafo único Não sendo possível a intimação por via postal ou pessoalmente, proceder-se-á a intimação pela imprensa oficial.
 
@@ -2834,31 +3156,57 @@ Parágrafo único Não sendo possível a intimação por via postal ou pessoalme
 
 Parágrafo único. Se a testemunha for servidor público, a expedição do mandado será acompanhada de requisição ao chefe da repartição onde servir, com a indicação do dia, hora e local em que se procederá à inquirição.
 
+**Art. 155** O processo seguirá sem a presença do acusado que, intimado pessoalmente para ato procedimental, deixar de comparecer sem motivo justificado, ou, no caso de mudança de residência, não comunicar o novo endereço à Comissão Processante, resguardado, em qualquer caso, a obrigatoriedade da intimação do defensor constituído ou nomeado. **__**
+
 **Redação original.**
 
 **Art. 155** Quando a testemunha morar fora da Comarca na qual tramita o Processo Administrativo Disciplinar, poderá o Presidente da Comissão Processante solicitar a inquirição da mesma à autoridade policial competente do lugar de sua residência, expedindo-se para esse fim, carta precatória, com prazo razoável, questionando-a quanto à matéria a qual deva ser ouvida, e intimando dessa providência, o indiciado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Ocorrendo a hipótese prevista no _caput_ deste artigo, a Comissão Processante deverá decretar a revelia do acusado, deixando de intimá-lo para os atos subsequentes. **__**
 
 **Redação original.**
 
 § 1º Ante a expedição da precatória, o Presidente da Comissão poderá solicitar ao Defensor Público-Geral o sobrestamento do Processo Administrativo Disciplinar, no prazo marcado para a precatória, que decidirá sobre o pedido em 5 (cinco) dias.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º Findo o prazo marcado na carta precatória, o Presidente da Comissão dará prosseguimento ao Processo Administrativo Disciplinar, juntando aos autos a precatória, caso seja devolvida.
+
+**Art. 156** Serão intimados para comparecerem à audiência as testemunhas arroladas, o acusado e seu advogado: **__**
 
 **Redação original.**
 
 **Art. 156** Poderá ser concedido diárias:
 
+I - _(revogado)_ **__**
+
 **Redação original.**
 
 I - ao Defensor Público convocado para prestar depoimento, fora da sede da Comarca onde exerce suas atividades, na condição de indiciado, informante ou testemunha;
 
+II - _(revogado)_ **__**
+
 **Redação original.**
 
 II - aos membros da Comissão Processante e ao secretário da mesma, quando obrigados a se deslocarem da sede dos trabalhos para a realização de missão essencial ao esclarecimento dos fatos.
+
+§ 1º As testemunhas serão intimadas mediante mandado expedido pelo presidente da Comissão Processante, devendo apor seus cientes na segunda via, a qual será anexada ao processo. **__**
+
+§ 2º As testemunhas arroladas pela Comissão Processante serão obrigadas a comparecer às audiências quando regularmente intimadas e, se injustificadamente não o fizerem, poderão ser conduzidas pela autoridade policial, mediante requisição do presidente da Comissão. **__**
+
+§ 3º No caso de servidor público arrolado como testemunha, a expedição do mandado será acompanhada de requisição ao chefe da repartição onde servir, com a indicação do dia, hora e local em que se procederá à inquirição. **__**
+
+§ 4º No caso de ser arrolado como testemunha o Governador do Estado, o Vice- Governador do Estado, os Secretários de Estado, o Procurador-Geral do Estado, os Chefes das Casas Civil e Militar, bem como os presidentes ou diretores-presidentes das entidades da Administração Pública Estadual Direta e Indireta, e as autoridades federais, estaduais ou municipais de níveis hierárquicos a eles assemelhados, o depoimento será colhido em dia, hora e local previamente ajustado entre o presidente da Comissão e a autoridade arrolada. **__**
+
+§ 5º Se as testemunhas de defesa não forem encontradas e o acusado, intimado do ato, não indicar outras em substituição, no prazo de 3 (três) dias, prosseguir-se-á nos demais termos do processo. **__**
+
+§ 6º O cumprimento do mandado de intimação poderá ser efetuado por qualquer dos membros da Comissão Processante ou pelo secretário, servidor pertencente aos quadros da Corregedoria-Geral ou Oficial de Diligências. **__**
+
+§ 7º Não comparecendo à audiência o advogado do acusado, embora intimado, o presidente da Comissão Processante nomeará Defensor Público _ad hoc_ para o ato. **__**
+
+**Art. 157** As testemunhas serão inquiridas pelo presidente da Comissão Processante, facultado o direito de reperguntas, as quais poderão ser formuladas diretamente à testemunha pelo acusado ou seu advogado. **__**
 
 § 1º As testemunhas de defesa serão inquiridas após aquelas arroladas pela Comissão Processante, salvo expressa concordância do acusado e seu advogado.
 
@@ -2870,6 +3218,8 @@ II - aos membros da Comissão Processante e ao secretário da mesma, quando obri
 
 **Art. 157** O depoimento será prestado oralmente e reduzido a termo, não sendo lícito à testemunha trazê-lo por escrito, sendo-lhe, porém, facultada breve consulta a apontamentos.
 
+**Art. 158** Quando a testemunha residir fora da Comarca na qual tramita o processo administrativo disciplinar, poderá o presidente da Comissão Processante solicitar sua inquirição a Defensor Público ou autoridade policial com atuação no Núcleo local, expedindo-se para esse fim carta precatória, com prazo razoável, intimando dessa providência o acusado e seu defensor. **__**
+
 § 1º Ante a expedição da precatória o presidente da Comissão sobrestará o andamento do processo administrativo disciplinar, no prazo marcado para o ato, comunicando o fato ao Defensor Público-Geral.
 
 § 2º Findo o prazo marcado na carta precatória, o presidente da Comissão dará prosseguimento ao processo administrativo disciplinar, juntando aos autos a precatória, caso seja devolvida.
@@ -2878,35 +3228,49 @@ II - aos membros da Comissão Processante e ao secretário da mesma, quando obri
 
 **Art. 158** Ao ser inquirida uma testemunha, as demais não poderão estar presentes, a fim de evitar-se que uma ouça o depoimento da outra.
 
+**Art. 159** O depoimento será prestado oralmente e reduzido a termo, não sendo lícito à testemunha trazê-lo por escrito, sendo-lhe, porém, facultada breve consulta a apontamentos. **__**
+
 **Redação original.**
 
 **Art. 159** A testemunha somente poderá eximir-se de depor nos casos previstos na lei penal.
+
+§ 1º _(revogado)_ **__**
 
 **Redação original.**
 
 § 1º No caso de serem arrolados como testemunhas o Governador do Estado, o Vice-Governador do Estado, os Secretários de Estado, o Procurador-Geral do Estado, os Chefes das Casas Civil e Militar, bem como os Presidentes ou Diretores-Presidente das entidades da Administração Pública Estadual Direta e Indireta, e as autoridades federais, estaduais ou municipais de níveis hierárquicos a eles assemelhados, o depoimento será colhido em dia, hora e local previamente ajustado entre o Presidente da comissão e a autoridade arrolada.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º No caso em que pessoas estranhas ao serviço público se recusarem a depor perante a Comissão Processante, seu Presidente poderá solicitar à autoridade policial competente providências no sentido de serem elas ouvidas na polícia, encaminhando, para tanto, à autoridade policial solicitada, a matéria reduzida a itens, sobre o qual devam ser ouvidas.
+
+**Art. 160** Ao ser inquirida uma testemunha, as demais não poderão estar presentes, a fim de evitar-se que uma ouça o depoimento da outra. **__**
 
 **Redação original.**
 
 **Art. 160** Não sendo possível concluir a instrução na mesma audiência, o presidente marcará a continuação para outra data, intimando o indiciado e as testemunhas e informantes que devam depor.
 
+**Art. 161** A testemunha somente poderá eximir-se de depor nos casos previstos na lei penal. **__**
+
 **Redação original.**
 
 **Art. 161** Durante o processo, poderá o Presidente, ouvido os demais membros da Comissão Processante, ordenar qualquer diligência que seja requerida ou que julgue necessária ao esclarecimento do fato.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º No caso em que pessoas estranhas ao serviço público se recusarem a depor perante a Comissão Processante, seu presidente poderá solicitar à autoridade policial competente providências no sentido de serem elas ouvidas na polícia, encaminhando, para tanto, à autoridade policial solicitada, a matéria reduzida a itens, sobre os quais devam ser ouvidas. **__**
 
 **Redação original.**
 
 § 1º Quando houver dúvida sobre a sanidade mental do indiciado, a Comissão proporá ao Defensor Público-Geral que seja ele submetido a exame por junta médica, da qual participe, pelo menos, um médico psiquiatra, preferencialmente do quadro do órgão de perícia oficial do Estado.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º Na hipótese do parágrafo anterior, o Presidente da Comissão poderá solicitar ao Defensor Público-Geral, o sobrestamento do Processo Administrativo Disciplinar, até a conclusão da perícia.
+
+**Art. 162** Durante o processo, poderá o presidente, ouvido os demais membros da Comissão Processante, ordenar qualquer diligência que seja requerida ou que julgue necessária ao esclarecimento do fato. **__**
 
 § 1º Quando houver dúvida sobre a sanidade mental do acusado, a Comissão proporá ao Defensor Público-Geral a submissão daquele à exame por junta médica, da qual participe, pelo menos, um médico psiquiatra, preferencialmente do quadro do órgão de perícia oficial do Estado.
 
@@ -2917,6 +3281,8 @@ II - aos membros da Comissão Processante e ao secretário da mesma, quando obri
 **Art. 162** A Comissão poderá conhecer de acusações novas contra o indiciado ou de denúncia contra outro membro da Defensoria Pública que não figure na portaria.
 
 Parágrafo único. Neste caso, a Comissão Processante representará ao Defensor Público-Geral, sobre a necessidade de expedir aditamento à portaria, ou que determine a instauração de Processo Administrativo Disciplinar, contra o infrator.
+
+**Art. 163** Encerrada a colheita da prova testemunhal, o acusado será interrogado. **__**
 
 § 1º O interrogatório será realizado, preferencialmente, na audiência de instrução, após a oitiva das testemunhas.
 
@@ -2934,6 +3300,8 @@ Parágrafo único. Neste caso, a Comissão Processante representará ao Defensor
 
 **Art. 163** Constará dos autos a folha de serviço do indiciado.
 
+**Art. 164** A Comissão Processante poderá conhecer de acusações novas contra o acusado ou de denúncia contra outro membro da Defensoria Pública que não figure na portaria, ao que deverá representar ao Conselho Superior sobre a necessidade de decidir pelo aditamento à portaria ou que decida sobre a instauração de outro processo administrativo disciplinar contra o infrator. **__**
+
 Parágrafo único Decidindo o colegiado pelo aditamento, deverá o Defensor Público-Geral publicar a portaria, sendo o acusado intimado do ato, oportunidade em que poderá arrolar, no prazo de 5 (cinco) dias, até 3 (três) testemunhas, qualificando-as e requerendo a intimação pessoal para comparecerem em audiência, se necessário.
 
 **Redação original.**
@@ -2942,9 +3310,13 @@ Parágrafo único Decidindo o colegiado pelo aditamento, deverá o Defensor Púb
 
 Parágrafo único. Havendo mais de um indiciado, os prazos de defesa serão distintos e sucessivos.
 
+**Art. 165** Constará dos autos o prontuário do acusado. **__**
+
 **Redação original.**
 
 **Art. 165** Decorrido o prazo estabelecido no artigo anterior, a Comissão Processante, em 15 (quinze) dias, remeterá os autos do Processo Administrativo Disciplinar ao Defensor Público-Geral, com relatório conclusivo, o qual especificará, se for o caso, as disposições legais transgredidas e as sanções aplicáveis.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação original.**
 
@@ -2956,21 +3328,31 @@ Parágrafo único. Se houver divergência entre os membros da Comissão Processa
 
 **Art. 166** Ao Defensor Público-Geral, quando receber o processo, caberá então uma das seguintes medidas:
 
+I - _(revogado)_ **__**
+
 **Redação original.**
 
 I - julgar improcedente a imputação feita ao membro da Defensoria Pública, determinando o arquivamento do processo;
+
+II_\- (revogado)_ **__**
 
 **Redação original.**
 
 II - devolver o processo à Comissão para a realização de diligências que entender indispensáveis à decisão;
 
+III_\- (revogado)_ **__**
+
 **Redação original.**
 
 III - aplicar ao acusado a penalidade que entender cabível, quando de sua competência;
 
+IV_\- (revogado)_ **__**
+
 **Redação original.**
 
 IV - sendo a sanção cabível a de remoção compulsória, encaminhar ao Conselho Superior prévio parecer;
+
+V_\- (revogado)_ **__**
 
 **Redação original.**
 
@@ -2986,6 +3368,8 @@ Parágrafo único. Da decisão proferida caberá recurso ao Conselho Superior no
 
 § 3º Em não oferecendo, o acusado ou seu defensor, as alegações finais, o presidente da Comissão Processante nomeará Defensor Público ad hoc para o ato.
 
+**Art. 167** Oferecidas as alegações finais, a Comissão Processante fará relatório do apurado e declarará encerrados os trabalhos de instrução, encaminhando o processo administrativo disciplinar ao Conselho Superior para julgamento. **__**
+
 § 1º No relatório é vedado à Comissão Processante o ingresso no mérito dos fatos apurados.
 
 § 2º No colegiado, o processo administrativo disciplinar será distribuído a um relator que, no prazo de 30 (trinta) dias, deverá pedir inclusão em pauta para julgamento.
@@ -2997,6 +3381,8 @@ Parágrafo único. Da decisão proferida caberá recurso ao Conselho Superior no
 § 1º O afastamento será determinado pelo prazo de até sessenta dias, prorrogável, no mínimo, por igual período.
 
 § 2º O afastamento dar-se-á sem prejuízo dos direitos e vantagens do indiciado, constituindo medida acautelatória, sem caráter de sanção.
+
+**Art. 168** No julgamento em sessão pública, do qual deverá o acusado e seu advogado serem previamente intimados, o Conselho Superior proferirá decisão adotando uma das seguintes medidas: **__**
 
 I - propor o firmamento de termo de ajustamento de conduta ou termo circunstanciado administrativo;
 
@@ -3026,19 +3412,29 @@ IV - reconhecer a existência de vício insanável.
 
 **Art. 168** Aplica-se supletivamente ao procedimento disciplinar de que cuida este Capítulo, no que couber, as normas da legislação processual penal e as da legislação aplicável aos servidores civis do Estado.
 
+**Art. 168-A** Transitada em julgado a decisão condenatória serão os autos remetidos imediatamente ao Defensor Público-Geral para publicação do ato correspondente. **__**
+
 § 1º Aplicada a pena de demissão, a publicação do ato correspondente pelo Defensor Público-Geral impede a instauração de novos processos administrativos contra o demitido, resguardado o regular trâmite, até o encerramento, de processo administrativo já instaurado.
 
 § 2º A vedação contida no § 1º deste artigo deixa de existir em caso de reintegração, respeitado o prazo prescricional.
 
+**Art. 168-B** O membro da Defensoria Pública do Estado que responder a processo administrativo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada **__**
+
 **Seção II-A**
 
 **Do Recurso**
+
+**__**
+
+**Art. 168-C** Das decisões proferidas pelo Conselho Superior, em julgamento final de processo administrativo disciplinar, é cabível somente embargos declaratórios em casos de erro, omissão, contradição ou obscuridade, no prazo de 10 (dez) dias contados da intimação do acusado e seu defensor. **__**
 
 Parágrafo único Os embargos serão dirigidos ao relator do processo administrativo disciplinar e serão julgados na forma do regimento interno do colegiado, observado ainda o art. 168 desta Lei Complementar no que for cabível.
 
 **Seção III**
 
 **Da Revisão**
+
+**Art. 169** Admitir-se-á, a qualquer tempo, a revisão de punição disciplinar, sempre que forem alegados fatos novos, circunstâncias ainda não apreciadas ou vícios insanáveis de procedimento capazes de justificar, respectivamente, redução ou anulação da penalidade. **__**
 
 § 1º Não constitui fundamento para a revisão a simples alegação de injustiça da penalidade imposta.
 
@@ -3054,6 +3450,8 @@ Parágrafo único Os embargos serão dirigidos ao relator do processo administra
 
 § 2º Não será admitida a reiteração do pedido de revisão pelo mesmo motivo.
 
+**Art. 170** A revisão poderá ser requerida pelo próprio interessado ou, em caso de sua morte, ausência ou interdição, pelo cônjuge ou companheiro, ascendente, descendente ou irmãos. **__**
+
 § 1º O pedido de revisão, devidamente instruído, inclusive com o rol das testemunhas, será dirigido ao presidente do órgão colegiado.
 
 § 2º O presidente do órgão colegiado poderá indeferir, de plano, pedido de revisão que flagrantemente não atenda aos requisitos do art. 169 desta Lei Complementar, submetendo a decisão à homologação pelo Conselho Superior.
@@ -3061,6 +3459,8 @@ Parágrafo único Os embargos serão dirigidos ao relator do processo administra
 **Redação original.**
 
 **Art. 170** A revisão poderá ser requerida pelo membro da Defensoria Pública punido ou, em caso de sua morte, desaparecimento ou interdição, pelo cônjuge ou companheiro, filhos, pais ou irmãos.
+
+**Art. 171** Deferido o processamento do pedido, os autos da revisão serão apensados ao processo original, sorteando-se relator dentre os membros do órgão colegiado a quem incumbirá a instrução do pedido revisional no prazo de 120 (cento e vinte) dias, prorrogável por igual período, apresentando, ao final, relatório conclusivo para julgamento perante o órgão colegiado. **__**
 
 § 1º No processo revisional, o ônus da prova cabe ao requerente.
 
@@ -3078,23 +3478,31 @@ Parágrafo único Os embargos serão dirigidos ao relator do processo administra
 
 § 3º O Conselho Superior da Defensoria Pública, no prazo de 30 (trinta) dias, se pronunciará, encaminhando o processo ao Defensor Público-Geral do Estado para ser proferida decisão, no prazo de 10 (dez) dias.
 
+**Art. 172** Julgada procedente a revisão poderá ser cancelada ou modificada a pena imposta ou anulado o processo, restabelecendo-se todos os direitos atingidos pela sanção imposta. **__**
+
 **Redação original.**
 
 **Art. 172** Julgada procedente a revisão, poderá ser cancelada ou modificada a pena imposta ou anulado o processo.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Da revisão do processo não poderá resultar agravamento de penalidade. **__**
 
 **Redação original.**
 
 § 1º Procedente a revisão, o requerente será ressarcido dos prejuízos que tiver sofrido e terá restabelecido todos os direitos atingidos pela sanção imposta.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º Julgada improcedente a revisão, caberá recurso ao Conselho Superior da Defensoria Pública, no prazo de 15 (quinze) dias, por uma única vez.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original**
 
 § 3º Nas hipóteses de pedido de revisão de sanção imposta pelo Governador do Estado, o Defensor Público-Geral, ao receber a manifestação do Conselho Superior da Defensoria Pública do Estado encaminhará ao mesmo o processo para decisão.
+
+**Art. 173** _(revogado)_ **__**
 
 **Redação original**
 
@@ -3122,6 +3530,8 @@ Parágrafo único. O cancelamento será deferido se o procedimento do requerente
 
 Art. 175 O quadro da Defensoria Pública do Estado é composto de Procuradores, Defensores de Entrância Especial, Defensores de 3ª Entrância, Defensores de 2ª Entrância, Defensores de 1ª Entrância e Defensores Públicos Substitutos, que constituem a carreira, e estruturado da seguinte forma:
 
+I - _(revogado)_ **__**
+
 **Redação** anterior dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
 I - 20 (vinte) cargos de Defensores Públicos de Segunda Instância;
@@ -3130,21 +3540,31 @@ I - 20 (vinte) cargos de Defensores Públicos de Segunda Instância;
 
 I - 20 (vinte) cargos de Procuradores;
 
+II - _(revogado)_ **__**
+
 **Redação original.**
 
 II - 46 (quarenta e seis) cargos de Defensores de Entrância Especial;
+
+III - _(revogado)_ **__**
 
 **Redação original.**
 
 III \- 35 (trinta e cinco) cargos de Defensores de 3ª Entrância;
 
+IV - _(revogado)_ **__**
+
 **Redação original.**
 
 IV - 24 (vinte e quatro) cargos de Defensores de 2ª Entrância;
 
+V - _(revogado)_ **__**
+
 **Redação original.**
 
 V - 35 (trinta e cinco) cargos de Defensores de 1ª Entrância.
+
+Parágrafo único. _(revogado)_ **__**
 
 **Redação original.**
 
@@ -3227,6 +3647,8 @@ Parágrafo único [redação anterior não preservada na fonte]
 Parágrafo único. Na hipótese de não-preenchimento de 5% (cinco por cento) das vagas por deficientes físicos, poderá a Defensoria Pública convocar pessoas não portadoras de deficiência, desde que tenham sido aprovadas no referido concurso.
 
 **Art. 182** Ficam lotados, os atuais Procuradores da Defensoria Pública, nos termos do art. 44, § 5º, desta lei complementar, nas Procuradorias Cíveis e Criminais, obedecendo-se as disposições da Resolução nº 08/2003/CSDP, de 20 de junho de 2003 e Portaria nº 37/ DPDG de 20 de junho de 2003.
+
+**Art. 183** _(revogado)_ **__**
 
 **Redação original.**
 
