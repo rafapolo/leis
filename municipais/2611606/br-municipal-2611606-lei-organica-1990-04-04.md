@@ -1060,6 +1060,7 @@ de calamidade pública;
 ​
 b) as contratações serão feitas por tempo predeterminado, admitida a
 prorrogação, observados os prazos máximos estabelecidos em Lei.
+
 c) proibição de contratação de serviços para realização de atividades
 que possam ser, regularmente, exercidas por servidores públicos.
 
