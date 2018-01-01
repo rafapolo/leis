@@ -3160,29 +3160,59 @@ Parágrafo único. Enquanto não for preenchido os cargos de Defensores descrito
 
 **Art. 178** A Defensoria Pública elaborará sua proposta orçamentária, dentro dos limites estabelecidos na respectiva Lei de Diretrizes Orçamentárias, com liberação mensal dos seus recursos em duodécimo.
 
+**Art. 179** Fica criado, no âmbito da Defensoria Pública do Estado de Mato Grosso, o Fundo de Aperfeiçoamento e Desenvolvimento das Atividades da Defensoria Pública do Estado de Mato Grosso - FUNADEP, que será constituído dos seguintes recursos: **__**
+
 **Redação original.**
 
 **Art. 179** Fica autorizada a criação do Fundo de Aperfeiçoamento Jurídicos da Defensoria Pública do Estado - FUNADEP - que será constituído dos seguintes recursos:
 
 I - honorários de sucumbência pagos a favor da Defensoria Pública;
 
-II - [redação anterior não preservada na fonte]
+II - dotações orçamentárias próprias; **__**
 
 **Redação original.**
 
 II - recursos orçamentários;
 
-III - [redação anterior não preservada na fonte]
+III - recursos provenientes da transferência de outros Fundos; **__**
 
 **Redação original.**
 
 III - doações.
 
-Parágrafo único [redação anterior não preservada na fonte]
+IV - auxílios, subvenções, doações e contribuições de entidades públicas ou privadas, pessoas físicas, nacionais ou estrangeiras, destinadas a atender as finalidades previstas no art. 179-A desta Lei Complementar; **__**
+
+V - recursos provenientes de aluguéis ou permissões de uso de espaços livres para terceiros onde funcionem os órgãos da Defensoria Pública; **__**
+
+VI - recursos provenientes do produto da alienação de equipamentos, veículos, outros materiais permanentes ou material inservível ou dispensável; **__**
+
+VII - rendimentos dos depósitos bancários ou aplicações financeiras realizadas em conta do Fundo; **__**
+
+VIII - outros recursos que lhe forem expressamente atribuídos. **__**
+
+Parágrafo único O saldo positivo do FUNADEP, apurado em balanço no término de cada exercício, será transferido para o exercício seguinte, a crédito do mesmo Fundo. **__**
 
 **Redação original.**
 
 Parágrafo único. O Fundo de Aperfeiçoamento Jurídico da Defensoria Pública do Estado - FUNADEP - será administrado pelo Defensor Público-Geral, competindo ao Conselho Superior da Defensoria Pública regulamentar a utilização dos seus recursos.
+
+**Art. 179-A** O FUNADEP tem por finalidade complementar os recursos financeiros indispensáveis ao custeio e ao investimento da Defensoria Pública, voltados à consecução de sua finalidade institucional e ao aperfeiçoamento jurídico de membros e servidores. **__**
+
+Parágrafo único É vedada a aplicação das receitas do FUNADEP em despesas com pessoal. **__**
+
+**Art. 179-B** O FUNADEP terá como gestor o Defensor Público-Geral do Estado. **__**
+
+§ 1º O Defensor Público-Geral, por ato próprio, poderá delegar a função de gestão do FUNADEP a membro ou servidor. **__**
+
+§ 2º O Defensor Público-Geral do Estado designará equipe especial de trabalho na Defensoria Pública incumbida de organizar a contabilidade financeira e o plano de aplicação de recursos. **__**
+
+**Art. 179-C** Os bens adquiridos pelo FUNADEP serão incorporados ao patrimônio da Defensoria Pública do Estado de Mato Grosso. **__**
+
+**Art. 179-D** O FUNADEP terá escrituração contábil própria, observadas a legislação federal e estadual, bem como as normas emanadas do Tribunal de Contas do Estado de Mato Grosso. **__**
+
+Parágrafo único A prestação de contas da aplicação e da gestão financeira do FUNADEP será consolidada na Defensoria Pública, por ocasião do encerramento do correspondente exercício. **__**
+
+**Art. 179-E** O Conselho Superior da Defensoria Pública do Estado de Mato Grosso, por meio de resolução, editará os atos complementares necessários ao funcionamento do FUNADEP. **__**
 
 **Art. 180** No prazo de 90 (noventa) dias, contados da data da publicação desta lei complementar, o Poder Executivo encaminhará projeto de lei criando os cargos necessários a atender aos serviços administrativos da Defensoria Pública.
 
