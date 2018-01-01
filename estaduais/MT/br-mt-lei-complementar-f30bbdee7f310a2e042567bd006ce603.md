@@ -1062,6 +1062,8 @@ a) casamentos;
 
 b) falecimento do cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteado, menor sob guarda ou tutela, irmãos e avós.
 
+**Art. 124-A** Fica concedido ao servidor público que tenha cônjuge, filho ou dependente com deficiência, redução da jornada de trabalho da respectiva lei de carreira em 50% (cinquenta por cento), sem compensação de horário e sem prejuízo da remuneração, desde que observados os seguintes requisitos: **_
+
 I - ser titular de cargo efetivo;
 
 II - comprovar a dependência socioeducacional e econômica da pessoa com deficiência;
