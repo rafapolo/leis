@@ -28,6 +28,14 @@ Art. 2º As cooperativas de crédito destinam-se, precipuamente, a prover, por m
 
 § 5º As cooperativas de crédito, nos termos da legislação específica, poderão ter acesso a recursos oficiais para o financiamento das atividades de seus associados.
 
+§ 6º A captação de recursos dos Municípios, prevista no § 1º deste artigo, que supere o limite assegurado pelos fundos garantidores referidos no inciso IV do caput do art. 12 desta Lei, obedecerá aos requisitos prudenciais estabelecidos pelo Conselho Monetário Nacional.
+
+§ 7º Caso a cooperativa não atenda ao disposto no §6º deste artigo, incorrerá nas sanções previstas na Lei nº 7.492, de 16 de junho de 1986.
+
+§ 8º Além das hipóteses ressalvadas no § 1º deste artigo, as instituições referidas nesta Lei e os bancos por elas controlados, direta ou indiretamente, ficam autorizados a realizar a gestão das disponibilidades financeiras do Serviço Nacional de Aprendizagem do Cooperativismo.
+
+§ 9º A operação de que trata o inciso I do § 1º deste artigo somente poderá ser realizada com Município onde a cooperativa de crédito possua dependência instalada, com seus órgãos ou entidades e com empresas por eles controladas.
+
 Art. 2º-A. A área de atuação das cooperativas singulares de crédito compreende:
 
 I - área de ação: área constituída pelos Municípios nos quais sejam instaladas sua sede e demais dependências, na forma prevista no estatuto social; e
