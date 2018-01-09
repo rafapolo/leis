@@ -2002,6 +2002,8 @@ I - tenha promovido, após o início da ação fiscal e antes de oferecida a den
 
 II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
 
+§ 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+
 Apropriação de coisa havida por erro, caso fortuito ou força da natureza
 
 Art. 169. Apropriar-se alguém de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza:
