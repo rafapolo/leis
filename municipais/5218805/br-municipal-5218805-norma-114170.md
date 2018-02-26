@@ -1732,6 +1732,10 @@ Art. 217. Para que o funcionário possa ampliar sua capacidade profissional, a P
 
 Art. 218. A Prefeitura manterá em caráter permanente, no orçamento de cada exercício, dotação suficiente destinada a garantir a consecução dos objetivos dispostos neste artigo.
 
+§ 1º A Administração poderá conceder ajuda de custos para o servidor estável se capacitar em cursos correlatos com as atribuições do cargo ou inerentes a áreas de interesse da Administração Pública, incluídos custos de locomoção e alimentação
+
+§ 2º A ajuda de custo deferida com a finalidade prevista no § 1º deste artigo poderá ser creditada diretamente em conta bancária de titularidade do servidor, que prestará contas de seu uso regular até o último dia útil do mês subsequente ao recebimento, o que poderá ser regulamentado por ato do Poder Executivo.
+
 Art. 219. Os diplomas, certificados de aproveitamento e atestados de frequência fornecidos pelo órgão responsável pela administração de cursos influem como títulos nos concursos em geral e nas promoções e acessos e classe em que esteja interessado seu portador.
 
 Parágrafo único. O edital de que trata este parágrafo caracterizará a valorização de cada espécie dos títulos a que se refere este artigo, apreçando mais os obtidos mediante a apresentação de provas de conhecimentos, e considerando, inclusive, o conceito das instituições expedidoras do título.
