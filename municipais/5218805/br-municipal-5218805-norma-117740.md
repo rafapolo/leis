@@ -88,7 +88,9 @@ Reitor da Universidade de Rio Verde
 | --- |
 | **Carga Horária:**40 (quarenta) horas semanais |
 | --- |
+| **Quantitativo:**50 (cinquenta)75 (setenta e cinco)95 (noventa e cinco) |
 | --- |
+| **Vencimentos:**R$ 995,29 (novecentos e noventa e cinco reais e vinte e nove centavos)R$ 1.225,43  |
 | --- |
 
 | **Título do Cargo**: Técnico de Laboratório/Ciências |
