@@ -281,8 +281,6 @@ d) ordenamento e direcionamento da expansão urbana;
 
 e) implantação de equipamentos urbanos e comunitários;
 
-e) implantação e recuperação de equipamentos urbanos e comunitários;
-
 f) criação de espaços públicos de lazer e áreas verdes;
 
 g) criação de unidades de conservação ou proteção de outras áreas de interesse ambiental;
@@ -307,6 +305,12 @@ NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e s
 
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
 
+NL (1) – NL (2): 2 = contrapartida a ser recolhida aos cofres do Município.
+
+NL (1) = Número de lotes estimados na metragem proposta, abaixo de 360,00 m2 (trezentos e sessenta metros quadrados), porém, com metragem mínima de 180,00 m2 (cento e oitenta metros quadrados).
+
+NL (2) = Número de lotes possíveis na metragem de 360 m2 (trezentos e sessenta metros quadrados).
+
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
 I - quando destinados ao cumprimento dos encargos previstos nas alíneas a, b e c do inciso XII, deste artigo, serão administrados pelo Município mediante o Fundo Municipal de Habitação e Interesse Social, com prévia aprovação de seu Conselho Gestor;
@@ -323,7 +327,7 @@ IV - quando destinados ao cumprimento dos encargos previstos na alínea h, do in
 
 § 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) da área loteada como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
 
-§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 25% (vinte e cinco por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 250 m2 (duzentos e cinquenta metros quadrados), respeitada a testada mínima de 10 m2 (dez metros quadrados).
+§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 50% (cinquenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 180,00 m2 (cento e oitenta metros quadrados), respeitada a testada mínima de 7,5 m2 (sete metros quadrados e cinco centésimos de metros quadrados.
 
 § 9º As pistas, passeios públicos e canteiros centrais, estes, no caso de vias de circulação de pista dupla, serão dimensionados levando-se em conta a classificação a que se refere o inciso VI deste artigo.
 
