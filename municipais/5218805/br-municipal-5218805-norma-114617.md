@@ -267,7 +267,7 @@ X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Munici
 
 XI - as áreas mínimas dos lotes bem como as testadas, válidas para lotes em novos loteamentos e para desmembramentos e remembramentos, são estipuladas em função das Zonas, na Lei de Uso e Ocupação do Solo Urbano - Zoneamento, Tabela I.
 
-XII- o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área maior que 250,00 m2 (duzentos e cinquenta metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei e, mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, na forma expressa no § 4° deste artigo:
+XII - o município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área maior que 180,00 m2 (cento e oitenta metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
 XII - o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área igual ou maior que 125,00 m2 (cento e vinte e cinco metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
@@ -304,12 +304,6 @@ NL (1) – NL (2): 2 = contrapartida a ser recolhida aos cofres do Município.
 NL (1) = área somada dos lotes com metragem abaixo de 360,00 m² (trezentos e sessenta metros quadrados), porém, com metragem mínima de 125,00 m² (cento e vinte e cinco metros quadrados).
 
 NL (2) = área somada dos lotes com metragem igual ou superior a 360,00 m² (trezentos e sessenta metros quadrados).
-
-NL (1) – NL (2): 2 = contrapartida a ser recolhida aos cofres do Município.
-
-NL (1) = Número de lotes estimados na metragem proposta, abaixo de 360,00 m2 (trezentos e sessenta metros quadrados), porém, com metragem mínima de 180,00 m2 (cento e oitenta metros quadrados).
-
-NL (2) = Número de lotes possíveis na metragem de 360 m2 (trezentos e sessenta metros quadrados).
 
 § 5º Os recursos auferidos com a contrapartida a que se refere o § 4º deste artigo, serão utilizados da seguinte forma:
 
