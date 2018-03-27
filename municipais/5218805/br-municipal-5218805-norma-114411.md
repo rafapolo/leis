@@ -1863,8 +1863,6 @@ Art. 190. As multas serão judicialmente executadas se, impostas de forma regula
 
 Art. 191. Para a apuração do valor final da multa será levado em conta se o infrator é reincidente, assim considerado quem cometeu duas ou mais infrações a este Código com interstício inferior a 01 (um) ano e, neste caso, o valor da multa será acrescido de 50% (cinquenta por cento) a cada reincidência.
 
-§ 1º O desconto do inciso I supra, é concedido apenas nos casos em que o ilícito possa ser corrigido imediatamente, não se aplicando àqueles que pela sua natureza gera danos irreparáveis, bem como quando houver resistência ou desacato por parte do infrator.
-
 Parágrafo único. O valor da multa aplicada será corrigido monetariamente pelo índice de correção que se aplica aos tributos municipais e acrescido de juros de mora a contar do vencimento.
 
 Art. 192. As penalidades a que se refere este código não isentam o infrator da obrigação de reparar o dano resultante da infração, na forma do artigo 159 do Código Civil.
@@ -1919,8 +1917,6 @@ Art. 199. São competentes para lavrar o auto de infração, os fiscais ou outro
 
 Art. 200. O auto de infração deverá, no prazo máximo de 05 (cinco) dias contados de sua lavratura, sob pena de apuração de responsabilidade, ser entregue e protocolado pelo agente autuante na Secretaria Municipal da Fazenda e será julgado, após regular processamento, pela autoridade fazendária julgadora de 1ª instância administrativa da Secretaria Municipal da Fazenda.
 
-Art. 200. O Auto de Infração será protocolado na Secretaria da Fazenda e será julgado pela autoridade fazendária julgadora de 1ª instância administrativa.
-
 § 1º Com a entrega e protocolo do auto de infração na forma do caput deste artigo, a competência para o processamento do auto passa a ser da Secretaria Municipal da Fazenda, inclusive no se refere à notificação, caso ela já não tenha sido feito pessoalmente pelo fiscal autuante, e, neste caso, a notificação se dará por via postal ou por edital.
 
 § 2º A notificação por via postal deverá ser realizada com aviso de recebimento e será considerada efetivada pela entrega no endereço do domicílio tributário do infrator cadastrado junto à Secretaria Municipal da Fazenda.
@@ -1929,15 +1925,9 @@ Art. 200. O Auto de Infração será protocolado na Secretaria da Fazenda e ser�
 
 Art. 201. O auto de infração será lavrado e instruído com os elementos necessários à fundamentação da exigência, e, quando for o caso, com a anexação dos documentos próprios, e conterá obrigatoriamente:
 
-Art. 201. O auto de infração será lavrado e instruído com os elementos necessários à fundamentação da exigência, quando for o caso com a anexação dos documentos próprios e conterá obrigatoriamente:
-
 I - o nome e a qualificação do autuado;
 
-I - o nome e a qualificação do autuado e, quando existir o número de inscrição no Cadastro de Atividade Econômica da Prefeitura ou o número da Inscrição do Cadastro Imobiliário;
-
 II - o local, a data e a hora da lavratura;
-
-II-  o local, a data e hora da lavratura;
 
 III -  a descrição do fato;
 
@@ -1946,8 +1936,6 @@ IV - a disposição legal infringida e a pena aplicada, com a respectiva capitul
 V - a determinação da exigência e a intimação para cumpri-la no prazo previsto;
 
 VI- a indicação do número da matrícula do agente autuante e a sua assinatura;
-
-VI - assinatura do fiscal autuante, com indicação de seu cargo, aposta sob carimbo;
 
 VII - Assinatura do infrator ou representante legal.
 
@@ -1961,11 +1949,7 @@ Art. 202. Verificando infração às normas de posturas, o fiscal deverá lavrar
 
 § 1º Quando a autuação se der na presença do infrator, o fiscal deverá lavrar o auto de infração e notificá-lo pessoalmente, colhendo a sua assinatura e entregando-lhe uma cópia do auto, salvo se a notificação pessoal importar em comprometimento da segurança e da integridade física do fiscal, o que deverá ser certificado e imediatamente comunicado às autoridades policiais competentes, se o caso.
 
-§ 1º Havendo recusa de assinatura e recebimento do Auto de Infração por parte do infrator, este será encaminhado por AR, caso não seja encontrado será notificado por Edital, para defesa, sob pena de revelia.
-
 § 2º Na hipótese do parágrafo primeiro, ou recusando-se o infrator a assinar o auto, os fatos que importem em risco à segurança e integridade física, ou a recusa do infrator em assinar o auto, serão certificados pelo fiscal e a notificação se dará por via postal, na forma desta lei.
-
-§ 2º Configura-se recusa de assinatura a retirada ausência do infrator de seu domicílio, com a finalidade inequívoca de deixar de apor sua ciência no Auto de infração lavrado.
 
 § 3º A expedição da notificação da autuação, quando se der por via postal, deverá se dar no prazo máximo de 60 (sessenta) dias contados da autuação, sob pena de nulidade.
 
@@ -1975,19 +1959,13 @@ Art. 202. Verificando infração às normas de posturas, o fiscal deverá lavrar
 
 Art. 203. O infrator terá o prazo de 10 (dez) dias contados do recebimento da notificação para apresentar defesa devendo fazê-la na forma de impugnação dirigida à autoridade julgadora de 1ª instância administrativa da Secretaria da Fazenda.
 
-Art. 203. O infrator terá o prazo de 10 (dez) dias para apresentar defesa devendo faze-la na forma de impugnação dirigida a autoridade julgadora de 1ª instância administrativa da Secretaria da Fazenda.
-
 § 1º Se a defesa versar somente sobre matéria de direito, é dispensável a réplica do agente autuante.
 
 § 2º Se a defesa versar sobre matéria de direito e de fato, a réplica do agente autuante só acontecerá caso a autoridade julgadora entenda necessário.
 
 Art. 204. Julgada improcedente, ou não sendo apresentado defesa no prazo legal, ao infrator, será intimado, no prazo de 05 (cinco) dias, recolher a multa com os acréscimos legais.
 
-Art. 204. Julgada improcedente ou não sendo a defesa apresentada no prazo previsto, o infrator, será intimado a recolher a multa com os acréscimos legais, dentro do prazo de 05 (cinco) dias.
-
 Parágrafo único. A partir desta fase, o processo passa a ter o rito processual previsto no Código Tributário do Município, inclusive quanto a recursos, julgamentos de 2ª instância, inscrição em dívida ativa e cobrança judicial.
-
-Parágrafo único -A partir desta fase o processo terá o rito do processo administrativo do Código Tributário do Município, inclusive quanto a recursos e julgamento de 2ª instância, inscrição em dívida ativa e ajuizamento.
 
 **CAPÍTULO III
 
