@@ -20,21 +20,17 @@ QUADRAS/ ÁREAS INSTITUCIONAIS:
 
 Art. 3º - A doação dos terrenos de que trata o artigo 2º desta Lei destina-se à edificação de moradias para a população de menor renda que atender aos seguintes requisitos:
 
-Art. 3º - A doação dos terrenos de que trata o artigo 2º desta Lei destina-se à edificação de moradias para a população de menor renda, sob forma de financiamento residencial com opção de compra pelo arrendatário que atender aos seguintes requisitos:
-
 I - residir no Município de Aparecida de Goiânia, há mais de 5 (cinco) anos;
 
 II - possuir renda mensal familiar em conformidade com o disposto nas normas regulamentadoras do Fundo de Arrendamento Residencial - FAR;
 
-II - possuir renda mensal familiar até 3 (três) salários mínimos;
-
-II - possuir renda mensal familiar correspondente a 03 (três) salários mínimos;
+.
 
 III - que a unidade seja destinada à residência da pessoa mutuário e de seus dependentes diretos;
 
 IV – não ter sido beneficiado anteriormente em programas de habitação social do governo;
 
-IV - que preferencialmente atendidos os requisitos, sejam os imóveis destinados às pessoas que enquadram no programa (Minha Casa Minha Vida), senão vejamos:
+.
 
 a) que nunca foram beneficiadas anteriormente em programas de habitação social do governo;
 
@@ -44,7 +40,9 @@ c) que os mutuários(as) pagarão até 5% (cinco por cento), da renda durante 10
 
 V - não possuir casa própria ou financiamento em qualquer Unidade Federativa – UF.
 
-Parágrafo único. Os mutuários(as) pagarão até 10% (dez por cento) da renda durante 10 anos, corrigida pela TR e o registro do imóvel será feito preferencialmente em nome da mulher, quando os beneficiários forem casados ou viverem em regime de união estável.
+.
+
+.
 
 Art. 4º - Os arrendatários serão selecionados pelo Município de Aparecida de Goiânia-GO, mediante parecer social emitido pela Secretaria de Habitação e Regularização Fundiária que adotará critérios objetivos, dentre os quais devem constar do artigo 3º desta Lei, e serão indicados ao Fundo de Arrendamento Residencial - FAR, para o arrendamento de unidade edificada nos terrenos objeto da doação por este Município.
 
