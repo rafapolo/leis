@@ -1778,6 +1778,8 @@ III - com emprego de chave falsa;
 
 IV - mediante concurso de duas ou mais pessoas.
 
+§ 4º\-A. A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se houver emprego de explosivo ou de artefato análogo que cause perigo comum.
+
 § 4º\-C. A pena prevista no § 4º-B deste artigo, considerada a relevância do resultado gravoso:
 
 I - aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado mediante a utilização de servidor mantido fora do território nacional;
@@ -1785,6 +1787,8 @@ I - aumenta-se de 1/3 (um terço) a 2/3 (dois terços), se o crime é praticado 
 § 5º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de veículo automotor que venha a ser transportado para outro Estado ou para o exterior.
 
 § 6º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
+
+§ 7º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
 
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
@@ -1826,7 +1830,9 @@ Art. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave a
 
 § 1º Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, afim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A pena aumenta-se de 1/3 (um terço) até metade:
+
+I - (Revogado)
 
 II - se há o concurso de duas ou mais pessoas;
 
@@ -1836,13 +1842,21 @@ IV - se a subtração for de veículo automotor que venha a ser transportado par
 
 V - se o agente mantém a vítima em seu poder, restringindo sua liberdade;
 
+VI - se a subtração for de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;
+
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
 I - se a violência ou ameaça é exercida com emprego de arma de fogo;
 
+II - se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum.
+
 e) [(VETADA na Lei nº 15.517, de 22/9/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-veto-181459-pl.html)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Se da violência resulta:
+
+I - lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) anos, e multa;
+
+II - morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa.
 
 § 5º Se o crime previsto no inciso II do § 3º deste artigo é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, e da violência resulta morte:
 
