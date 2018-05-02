@@ -3262,8 +3262,6 @@ Art. 187. A revisão de lançamento somente poderá ser iniciada enquanto não e
 
 Art. 188. Os débitos não ajuizados, inscritos ou não em dívida ativa, legalmente prescritos serão cancelados de ofício ou a requerimento do interessado, conforme disposto em ato do Secretário da Fazenda, observado o disposto no § 30 do artigo 20 da Lei no 6.830 de 22 de setembro de 1980.
 
-Art. 188. Os débitos legalmente prescritos serão cancelados através de ato do Secretário da Fazenda ou com decisão judicial.
-
 § 1º Para o cancelamento previsto no caput, deverá ser observado, além do prazo prescricional, se o débito não foi objeto de:
 
 I - revisão de lançamento;
@@ -3298,7 +3296,7 @@ Art. 190. Poderá ser concedido parcelamento de débitos fiscais provenientes de
 
 § 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados:
 
-§ 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei, e a partir de então serão aplicados juros compensatórios de 1% (um por cento) ao mês, caso o parcelamento seja superior a 4 (quatro) parcelas.
+§ 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados juros compensatórios de 1% (um por cento) ao mês, mais correção monetária, caso o parcelamento seja superior a 4 (quatro) parcelas.
 
 I - em até 04 (quatro) parcelas, não haverá acréscimo;
 
@@ -3308,17 +3306,13 @@ III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e
 
 § 4º O número de parcelas não será superior a 60 (sessenta).
 
-§ 4º O número de parcelas não será superior a 120 (cento e vinte)
-
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
-§ 5º O não pagamento de duas ou mais parcelas determina o vencimento antecipado das vincendas, devendo ser excluído os juros compensatórios sobre estas, voltando a incidir atualização monetária e juros moratórios desde a data do parcelamento.
+§ 5º O não pagamento de 3 (três) ou mais parcelas determina o vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial, devendo ser excluído os juros compensatórios sobre estas, voltando a incidir atualização monetária e juros moratórios desde a data do parcelamento.
 
 § 8º Ocorrendo o vencimento antecipado previsto no §5º deste artigo, o contribuinte perderá o benefício da redução da multa, ou se for o caso da espontaneidade, aplicando-se em ambos os casos o valor integral da multa que fora reduzida ou exonerada.
 
 § 9º A adesão ao parcelamento por parte do contribuinte, mediante termo próprio, implica de forma irrevogável e irretratável na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesas ou impugnações administrativas ou judiciais.
-
-§ 9º A adesão ao parcelamento por parte do contribuinte implica de forma irrevogável e irretratável, na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesas ou impugnações administrativas ou judiciais.
 
 § 10. O remanescente de crédito tributário de acordo de parcelamento inadimplido e de parcelas consideradas antecipadamente vencidas, nos termos do §5º deste artigo, deverá ser encaminhado para inscrição em dívida ativa ou cobrança judicial, conforme o caso.
 
@@ -3337,8 +3331,6 @@ Art. 191. O parcelamento não será concedido:
 I - achando-se o contribuinte irregular quanto às obrigações tributárias acessórias;
 
 II - verificada a existência de outros débitos vencidos, parcelados ou não, salvo se autorizado pelo Secretário da Fazenda.
-
-II - verificada a existência de outros débitos vencidos, parcelados ou não;
 
 III - no caso de débitos oriundos de parcelamento anterior, salvo se autorizado pelo Secretário da Fazenda.
 
@@ -4036,27 +4028,19 @@ Art. 267. Apresentado o recurso, o órgão preparador encaminhará o processo, n
 
 Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos, permitida a recondução, sendo, 04 (quatro) servidores municipais efetivos, de notório conhecimento da legislação municipal representando o Município e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
 
-Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes nomeados pelo prefeito e para um mandato de 02 (dois) anos, permitida uma recondução, sendo, 04 (quatro) representantes do Município, de notório conhecimento de legislação municipal e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
+Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos, permitida uma recondução, sendo, 04 (quatro) servidores municipais efetivos, de notório conhecimento da legislação municipal representando o Município e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
 
 I - Conselho Regional de Contabilidade (CRC-GO), Delegacia Regional de Rio Verde, Goiás;
-
-I - Conselho Regional de Contabilidade;
-
-II - Associação Comercial e Industrial de Rio Verde;
 
 II - Associação Comercial e Industrial de Rio Verde;
 
 III - Conselho Regional de Engenharia e Agronomia de Goiás (CREA-GO), Inspetoria de Rio Verde, Goiás.
 
-III - Ordem dos Advogados do Brasil, Subseção de Rio Verde GO;
-
 § 1º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
 
-§ 2º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
-
-§ 2º A instalação das câmaras ocorrerá de acordo com as necessidades do Município, podendo haver câmara temporária, para atender demanda provisória de maior número de processos, vedada a participação de um membro em mais de uma câmara, mesmo como suplente.
-
 § 2º O prazo do mandato de que trata o caput é individual em relação a cada membro titular ou suplente e inicia-se no dia da posse.
+
+§ 2º Com vistas à continuidade dos trabalhos, será vedada a recondução integral dos membros, mantendo se, sempre que possível, 4 (quatro) membros, sendo 2 (dois) representantes do Município.
 
 § 3º Permitir-se-á nomeação para mandato consecutivo apenas uma vez para cargo de conselheiro titular ou suplente podendo, todavia, ser feita nova nomeação após de corrido o interstício de um mandato.
 
@@ -4066,13 +4050,9 @@ Art. 269. O Conselho Administrativo de Recursos Fiscais deverá ter obrigatoriam
 
 § 1º O Conselho será presidido por um dos representantes da Secretaria da Fazenda, cabendo ao Prefeito indicar qual deles assumirá esse cargo.
 
-§ 1º O Conselho será sempre presidido por um dos representantes da Secretaria da Fazenda, cabendo ao prefeito indicar qual deles assumirá esse cargo.
-
 § 2º A vice-presidência do Conselho será exercida por um representante do município, eleito em voto secreto entre os demais membros.
 
 Art. 270. Ao Presidente do Conselho Administrativo de Recursos Fiscais compete sua representação.
-
-Art. 270. Ao Presidente do Conselho de Contribuintes compete sua representação.
 
 Art. 271. O Conselho será assistido por um procurador municipal, e um representante das fiscalizações de notório conhecimento da matéria discutida no processo, sem direito a voto e convocados pelo Presidente do Conselho, indicados respectivamente pelo Procurador Geral do Município e pelo Secretário da pasta envolvida no julgamento.
 
@@ -4083,8 +4063,6 @@ Parágrafo único. Decisões do Conselho serão tomados por maioria dos votos do
 Art. 273. As disposições relativas ao funcionamento, turmas de deliberação e demais normas pertinentes, ao desempenho das atribuições do Conselho Administrativo de Recursos Fiscais e das Câmaras porventura criadas, constarão do seu regimento interno a ser elaborado por seus membros e aprovado mediante decreto.
 
 Art. 274. O acórdão proferido pelo Conselho Administrativo de Recursos Fiscais, no que tiver sido objeto de recurso, substituirá a decisão proferida.
-
-Art. 274. O Acórdão proferido pelo Conselho de Contribuintes, no que tiver sido objeto de recurso, substituirá a decisão proferida.
 
 Art. 275. Não caberá pedido de reconsideração da decisão de Segunda Instância.
 
