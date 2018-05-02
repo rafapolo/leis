@@ -267,8 +267,6 @@ X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Munici
 
 XI - as áreas mínimas dos lotes bem como as testadas, válidas para lotes em novos loteamentos e para desmembramentos e remembramentos, são estipuladas em função das Zonas, na Lei de Uso e Ocupação do Solo Urbano - Zoneamento, Tabela I.
 
-XII - o município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área maior que 180,00 m2 (cento e oitenta metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
-
 XII - o Município de Rio Verde, através de resolução própria do Sistema Municipal de Planejamento, poderá aprovar novos loteamentos, considerados especiais, cujos lotes possuam área igual ou maior que 125,00 m2 (cento e vinte e cinco metros quadrados) e menor que 360,00 m2 (trezentos e sessenta metros quadrados) e quadras com comprimento máximo de 250 m (duzentos e cinquenta metros), desde que atendidos os demais parâmetros desta lei, e mediante a concessão de outorga onerosa do direito de parcelar, com a prestação de contrapartida a ser oferecida em lotes, cujo produto de alienação pode ser utilizado em outras áreas do Município, com o objetivo de promover a:
 
 a) regularização fundiária;
@@ -321,7 +319,7 @@ IV - quando destinados ao cumprimento dos encargos previstos na alínea h, do in
 
 § 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) da área loteada como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
 
-§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 50% (cinquenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 180,00 m2 (cento e oitenta metros quadrados), respeitada a testada mínima de 7,5 m2 (sete metros quadrados e cinco centésimos de metros quadrados.
+§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 50% (cinquenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 180,00 m2 (cento e oitenta metros quadrados), respeitada a testada mínima de 7,50 m (sete metros e cinquenta centímetros).
 
 § 9º As pistas, passeios públicos e canteiros centrais, estes, no caso de vias de circulação de pista dupla, serão dimensionados levando-se em conta a classificação a que se refere o inciso VI deste artigo.
 
