@@ -5789,7 +5789,7 @@ Art. 819. O depoimento das partes e testemunhas que não souberem falar a língu
 
 § 1º Proceder-se-á da forma indicada neste artigo, quando se tratar de surdo-mudo, ou de mudo que não saiba escrever.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As despesas decorrentes do disposto neste artigo correrão por conta da parte sucumbente, salvo se beneficiária de justiça gratuita.
 
 Art. 820. As partes e testemunhas serão inquiridas pelo juiz ou presidente, podendo ser reinquiridas, por seu intermédio, a requerimento dos vogais, das partes, seus representantes ou advogados.
 
