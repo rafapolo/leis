@@ -236,6 +236,8 @@ Art. 20. O desenvolvimento funcional do servidor dar-se-á por progressão, nos 
 
 § 2º A progressão dar-se-á pelo critério de merecimento, aferido mediante avaliação do desempenho funcional do servidor, a ser disciplinada em decreto, e ao atendimento dos requisitos dos arts. 21 e 22.
 
+§ 3° (REVOGADO)
+
 Art. 21. O desenvolvimento funcional fica condicionado ao atendimento cumulativo dos seguintes requisitos por parte do servidor:
 
 I - estar em efetivo exercício funcional das atribuições do cargo, ou cedido nos termos do art. 8º desta Lei Complementar;
