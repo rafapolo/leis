@@ -20,6 +20,8 @@ QUADRAS/ ÁREAS INSTITUCIONAIS:
 
 Art. 3º - A doação dos terrenos de que trata o artigo 2º desta Lei destina-se à edificação de moradias para a população de menor renda que atender aos seguintes requisitos:
 
+.
+
 I - residir no Município de Aparecida de Goiânia, há mais de 5 (cinco) anos;
 
 II - possuir renda mensal familiar em conformidade com o disposto nas normas regulamentadoras do Fundo de Arrendamento Residencial - FAR;
@@ -43,6 +45,8 @@ V - não possuir casa própria ou financiamento em qualquer Unidade Federativa �
 .
 
 .
+
+. (Revogado)
 
 Art. 4º - Os arrendatários serão selecionados pelo Município de Aparecida de Goiânia-GO, mediante parecer social emitido pela Secretaria de Habitação e Regularização Fundiária que adotará critérios objetivos, dentre os quais devem constar do artigo 3º desta Lei, e serão indicados ao Fundo de Arrendamento Residencial - FAR, para o arrendamento de unidade edificada nos terrenos objeto da doação por este Município.
 
