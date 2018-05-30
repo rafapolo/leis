@@ -4028,8 +4028,6 @@ Art. 267. Apresentado o recurso, o órgão preparador encaminhará o processo, n
 
 Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos, permitida a recondução, sendo, 04 (quatro) servidores municipais efetivos, de notório conhecimento da legislação municipal representando o Município e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
 
-Art. 268. O Conselho Administrativo de Recursos Fiscais é órgão de deliberação coletiva, encarregado de julgar em 2ª instância os procedimentos administrativos fiscais, e será composto por 07 (sete) membros titulares e igual número de suplentes, nomeados pelo Prefeito, para um mandato de 03 (três) anos, permitida uma recondução, sendo, 04 (quatro) servidores municipais efetivos, de notório conhecimento da legislação municipal representando o Município e 03 (três) representantes dos contribuintes, indicados em lista tríplice, pelos órgãos de classe abaixo:
-
 I - Conselho Regional de Contabilidade (CRC-GO), Delegacia Regional de Rio Verde, Goiás;
 
 II - Associação Comercial e Industrial de Rio Verde;
@@ -4039,8 +4037,6 @@ III - Conselho Regional de Engenharia e Agronomia de Goiás (CREA-GO), Inspetori
 § 1º Por meio de ato do Prefeito, e para atender as necessidades do Município, o Conselho Administrativo de Recursos Fiscais poderá ser dividido em Câmaras Especializadas, ou serem criadas câmaras temporárias para atender à demanda provisória de maior número de processo.
 
 § 2º O prazo do mandato de que trata o caput é individual em relação a cada membro titular ou suplente e inicia-se no dia da posse.
-
-§ 2º Com vistas à continuidade dos trabalhos, será vedada a recondução integral dos membros, mantendo se, sempre que possível, 4 (quatro) membros, sendo 2 (dois) representantes do Município.
 
 § 3º Permitir-se-á nomeação para mandato consecutivo apenas uma vez para cargo de conselheiro titular ou suplente podendo, todavia, ser feita nova nomeação após de corrido o interstício de um mandato.
 
