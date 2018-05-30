@@ -1270,7 +1270,13 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal e da Comissão de Penalidades Administrativas da Central de Compras e Licitações farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 300,00 (trezentos reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
 
-Parágrafo único. A gratificação em questão aplicar-se-á também ao servidor designado pela autoridade para proceder à sindicância preliminar para apuração do fato e descoberta da autoria em processo disciplinar, observando-se a limitação prevista no caput deste artigo.
+§ 1º A gratificação prevista no caput deste artigo será devida também nos seguintes casos:
+
+I - servidor designado pela autoridade para proceder à sindicância preliminar para apuração do fato e descoberta da autoria em processo disciplinar, observando-se a limitação prevista no caput deste artigo;
+
+II - servidor designado como defensor dativo em processo disciplinar (art. 247, § 3º), observando-se a limitação prevista no caput deste artigo.
+
+§ 2º A designação de servidor, na forma dos incisos I ou II do § 1º deste artigo, que esteja participando de comissão nos termos do art. 3º deste Estatuto, não impede a percepção cumulativa das correspondentes gratificações previstas em lei.
 
 Art. 162-C. O valor previsto no caput do artigo anterior será reajustado na data-base e pelo mesmo índice de reajuste dos servidores municipais.
 
@@ -2052,13 +2058,13 @@ Art. 246. Sempre que necessário, a comissão dedicará todo o seu tempo de trab
 
 Art. 247. Recebida a denúncia, a comissão instaurará processo disciplinar dentro de 24 (vinte e quatro) horas, determinando a citação do acusado para interrogatório a ser realizado, no máximo até 5 (cinco) dias contados da citação.
 
-§ 1º Não sendo encontrado o acusado, por se achar em lugar incerto e não sabido, ou por se ocultar para não receber a citação, esta se fará por edital, com prazo de 15 (quinze) dias, publicado 3 (três) vezes.
+§ 1º Não sendo encontrado o acusado, por se achar em lugar incerto e não sabido, ou por se ocultar para não receber a citação, esta se fará por edital, com prazo de 15 (quinze) dias, publicado uma vez no Diário Oficial do Estado e em jornal de grande circulação, iniciando-se o prazo para o comparecimento do servidor a partir do término da última publicação.
 
 § 2º Após o interrogatório que deverá ser feito na presença das partes, abrir-se-á o prazo de 03 (três) dias para a apresentação de defesa prévia, na qual o acusado terá oportunidade de requerer as provas a serem produzidas na instrução que deverá êxitar concluída no prazo de 30 (trinta) dias.
 
-§ 3º Se o acusado não comparecer para interrogatório e se ver processar, ser-lhe-á nomeado defensor, à guisa do Processo Penal.
+§ 3º Se o acusado não comparecer para interrogatório, ser-lhe-á   designado servidor como defensor dativo, que deverá ser graduado em curso superior.
 
-§ 4º Igual providência tomará a comissão quando o acusado, embora presente, não tenha constituído defensor.
+§ 4º Igual providência tomará a Comissão quando o acusado, embora presente, não tenha constituído defensor e nem possa ou queira defender-se pessoalmente (art. 247, § 3º).
 
 § 5º Apresentada a defesa prévia, a comissão marcará sucessivamente audiência para a inquirição das testemunhas arroladas pela acusação e defesa, determinando posteriormente a produção de outras provas requeridas pelas partes.
 
