@@ -124,7 +124,7 @@ Art. 10. (Revogado)
 
 Art. 11. (Revogado)
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. Os cigarros destinados à exportação não poderão ser vendidos nem expostos à venda no País e deverão ser marcados, nas embalagens de cada maço ou carteira, pelos equipamentos de que trata o art. 27 da Lei nº 11.488, de 15 de junho de 2007, com códigos que possibilitem identificar sua legítima origem e reprimir a introdução clandestina desses produtos no território nacional.
 
 § 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão Somente para exportação - proibida a venda no Brasil, admitida sua substituição por dizeres com exata correspondência em outro idioma.
 
