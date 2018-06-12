@@ -1,8 +1,8 @@
 # LEI COMPLEMENTAR Nº 1.321, DE 09 DE ABRIL DE 2018
 
-### _Dispõe sobre a revalorização das Escalas de Classes e Vencimentos do Quadro da Secretaria da Assembleia Legislativa do Estado de São Paulo_
+# __ (Revogado)
 
-O GOVERNADOR DO ESTADO DE SÃO PAULO:
+### _Dispõe sobre a revalorização das Escalas de Classes e Vencimentos do Quadro da Secretaria da Assembleia Legislativa do Estado de São Paulo_
 
 Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte lei complementar:
 
