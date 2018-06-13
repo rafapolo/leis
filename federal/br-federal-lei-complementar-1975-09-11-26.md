@@ -34,11 +34,17 @@ III -
 
 IV \-
 
+V -
+
+VI -
+
 § 4º Na hipótese de morte do titular da conta individual do PIS-Pasep, o saldo da conta será disponibilizado aos seus dependentes, de acordo com a legislação da Previdência Social e com a legislação específica relativa aos servidores civis e aos militares.
 
 § 5º Os saldos das contas individuais do PIS-Pasep ficarão disponíveis aos participantes de que tratam o caput e o § 1º deste artigo ou, na hipótese de morte do titular da conta individual, aos seus dependentes ou sucessores, observado o disposto nos §§ 4º e 4º-A deste artigo, independentemente de solicitação.
 
 § 6º A disponibilização dos saldos das contas individuais de que trata o § 1º deste artigo será efetuada conforme cronogramas de atendimento, critérios e forma estabelecidos pela Caixa Econômica Federal, quanto ao PIS, e pelo Banco do Brasil S.A., quanto ao Pasep.
+
+§ 7º
 
 Art. 4º-A. A Caixa Econômica Federal e o Banco do Brasil S.A. ficam autorizados a disponibilizar o saldo da conta individual do participante do PIS/Pasep em folha de pagamento ou mediante crédito automático em conta de depósito, conta-poupança ou outro arranjo de pagamento de titularidade do participante, quando este estiver enquadrado nas hipóteses normativas para saque e não houver sua prévia manifestação contrária.
 
