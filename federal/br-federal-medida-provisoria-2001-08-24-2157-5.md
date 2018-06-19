@@ -66,7 +66,7 @@ Art. 5º São dedutíveis do repasse dos recursos de que trata o inciso I do cap
 
 Parágrafo único. (Revogado)
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º O FDA terá como agentes operadores o Banco da Amazônia S.A. e outras instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil, com as seguintes competências:
 
 I - fiscalizar os projetos sob sua condução e atestar sua regularidade;
 

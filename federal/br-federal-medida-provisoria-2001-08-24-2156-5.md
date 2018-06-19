@@ -72,7 +72,7 @@ Art. 5º São dedutíveis do repasse dos recursos de que trata o inciso I do cap
 
 Parágrafo único. (Revogado)
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º O FDNE terá como agentes operadores o Banco do Nordeste S.A. e outras instituições financeiras autorizadas a funcionar pelo Banco Central do Brasil, com as seguintes competências:
 
 I - identificação e orientação à preparação de projetos de investimentos a serem submetidos à aprovação da Sudene;
 
