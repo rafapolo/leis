@@ -4650,6 +4650,7 @@ do último posto de cada Corporação.
 Art. 105-A. Os
 municípios poderão constituir guardas municipais destinadas à prevenção,
 proteção e preservação de seus bens, serviços e instalações, observados os
+preceitos da Lei Federal.
 
 Art. 105-B. A
 segurança viária, exercida para a preservação da ordem pública e da
