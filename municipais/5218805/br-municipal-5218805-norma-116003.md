@@ -42,6 +42,8 @@ I - Orquestra Municipal de Violeiros;
 
 II - Banda Municipal “Filadelfo Jorge da Silva”
 
+III - Coral;
+
 IV - Corpo de Teatro;
 
 V - Grupos de Dança;
@@ -74,13 +76,9 @@ III - possuir habilidades artísticas, aferidas por audição de avaliação de 
 
 Art. 2º-B A Bolsa de Produção Cultural é eventual, temporária e perdurará pelo período de 2 (dois) anos enquanto o artista beneficiário atender às condições estabelecidas nesta Lei, podendo ser renovada por períodos iguais e sucessivos.
 
-Art. 2º-B A Bolsa de Produção Cultural é eventual, temporária e perdurará pelo período de um ano enquanto o artista beneficiário atender às condições estabelecidas nesta Lei, podendo ser renovada por períodos iguais e sucessivos.
-
 Parágrafo Único. São condições para a renovação da Bolsa de Produção Cultural:
 
 I - aprovação do beneficiário em nova audição de avaliação de desempenho;
-
-I - a aprovação do beneficiário em nova audição de avaliação de desempenho ao final de cada ano;
 
 II - o cumprimento pontual das contraprestações estipuladas nesta Lei e no termo de concessão da bolsa.
 
