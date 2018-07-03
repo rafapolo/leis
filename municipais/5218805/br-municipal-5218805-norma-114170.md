@@ -986,7 +986,7 @@ Art. 123. Ao servidor investido em cargo de provimento em comissão é dado opta
 
 Art. 124. O funcionário perderá:
 
-I - 1/3 (um terço) do vencimento ou da remuneração diária quando comparecer ao serviço até meia hora depois de encerrado o ponto ou quando se retirar até meia hora antes de findo o período de expediente, excetuados os casos previstos no art. 42.
+I - a parcela proporcional da remuneração diária quando comparecer ao serviço com mais de quinze minutos de atraso, excetuados os casos previstos no art. 42.
 
 II - 1/3 (um terço) do vencimento ou da remuneração:
 
@@ -1120,6 +1120,14 @@ Art. 138. Ao funcionário será concedida, por quinquênio de efetivo serviço p
 
 § 4º Quando da passagem do funcionário à inatividade, a incorporação da gratificação adicional será integral, se decretada a aposentadoria com proventos correspondentes à totalidade de remuneração e proporcional ao tempo de serviço, na hipótese de ser ela concedida, cessando a contagem de tempo a partir da data de inatividade.
 
+§ 5º Entende-se por serviço público, para efeito desse artigo, apenas o exercício no âmbito da Administração direta e indireta do Município de Rio Verde - Goiás, respeitado o direito adquirido e o ato jurídico perfeito.
+
+§ 6º Quando for necessária a averbação de tempo de serviço Municipal anterior ao do cargo atual do servidor, a gratificação adicional por tempo de serviço, surgida em decorrência da averbação, será devida a partir da data do requerimento.
+
+§ 7º Depois de averbado o tempo de serviço de que trata o § 6º deste artigo, observar-se-á o disposto no § 1º deste artigo.
+
+§ 8º O tempo de serviço do servidor Municipal cedido para prestar serviço fora do âmbito da Administração direta ou indireta também será computado para efeito da gratificação adicional por tempo de serviço.
+
 Art. 139. A concessão da gratificação adicional far-se-á a vista das informações prestadas pelo órgão de pessoal que centralizar o assentamento individual do funcionário, através de processo formal.
 
 Art. 140. O funcionário que exercer cumulativamente mais de um cargo terá direito a gratificação adicional em relação àquele de vencimento mais elevado.
@@ -1151,6 +1159,8 @@ III - por instituição de ensino mantido pelo Poder Público e destinada a trei
 § 4º A gratificação de que trata este artigo, será concedida sempre se procedendo os cálculos somente sobre o vencimento base, sendo vedada qualquer acumulação.
 
 § 5º Para efeito deste artigo, considera-se vencimento-base o vencimento do cargo efetivo do servidor, sem quaisquer acréscimos.
+
+§ 6º Somente serão aceitáveis cursos concluídos após a posse no cargo, respeitando-se o direito adquirido e o ato jurídico perfeito.
 
 Art. 144. Compete ao titular do órgão de lotação do funcionário o pedido da gratificação disciplinada nesta subseção, observados os seguintes critérios.
 
