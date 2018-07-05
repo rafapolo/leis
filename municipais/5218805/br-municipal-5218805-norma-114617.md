@@ -209,7 +209,7 @@ b) vias coletoras I: são as primeiras vias paralelas a ambos os lados das vias 
 | --- | --- | --- | --- | --- |
 | Canteiro Central | 30,00 | 3,00 | 9,00 | 6,00 |
 
-VI- os projetos das vias de circulação de loteamentos deverão obedecer às dimensões totais mínimas estabelecidas abaixo, a fim de que se dê cumprimento às diretrizes traçadas pelo planejamento urbano, dentre as quais, articulação com outras vias e favorecimento da mobilidade urbana e serão classificadas conforme disposições do art. 65 da Lei Complementar n. 5.318, de 10.09.2007, que dispõe sobre o Plano Diretor e o processo de planejamento do Município e art. 60, I, da Lei n. 9.503, de 23.09.1997, que institui o Código de Trânsito Brasileiro:
+VI - os projetos das vias de circulação de loteamentos deverão obedecer às dimensões totais mínimas nas alíneas abaixo, a fim de que se dê cumprimento às diretrizes traçadas pelo planejamento urbano, dentre as quais, articulação com outras vias e favorecimento da mobilidade urbana e serão classificadas como vias arteriais e demais, conforme disposições do art. 65 da Lei Complementar n.º 5.318, de 10 de novembro de 2007, que dispõe sobre o Plano Diretor e o processo de planejamento do Município e art. 60, I, da Lei n. º 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro:
 
 c) vias coletoras II: são as primeiras vias paralelas a ambos os lados das vias expressas, faixas de servidão de linhas de alta tensão e vias arteriais II.
 
@@ -253,11 +253,11 @@ VIII - a rampa máxima da pista de rolamento será 10% (dez porcento). A critér
 
 IX - todas as vias públicas constantes do loteamento deverão ser construídas pelo proprietário recebendo, no mínimo, rede de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venha lhe substituir, de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico, pavimentação asfáltica, meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos estes serviços especificados tecnicamente em regulamento, a ser aprovado através de decreto do Poder Executivo.
 
-IX- todas as vias públicas constantes do loteamento deverão ser construídas pelo proprietário recebendo, no mínimo, rede de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venha lhe substituir, de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico, pavimentação asfáltica, meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos estes serviços especificados tecnicamente em regulamento, a ser aprovado através de decreto do Poder Executivo;
+IX – todas as vias públicas constantes do loteamento deverão ser construídas pelo proprietário recebendo, no mínimo, rede de distribuição de energia elétrica, meio-fio e a marcação das quadrados e lotes com marcos de concreto.
 
 X - os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), conforme dimensões mínimas estabelecidas na tabela e no perfil de via abaixo:
 
-X- os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros);
+X - os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 17,50m (dezessete metros e cinquenta centímetros);
 
 | Largura total (metros) | Pista (metros) | Calçada (metros) |
 | --- | --- | --- |
@@ -613,8 +613,6 @@ Parágrafo único. O descumprimento das obrigações previstas no caput deste ar
 
 Art. 19. Antes da aprovação do loteamento, o loteador deverá garantir a execução das obras e serviços de infraestrutura, em valor correspondente ao custo dos serviços e obras, podendo se valer de:
 
-Art. 19. Para fins de garantia da execução das obras e serviços de infraestrutura urbana exigida para o loteamento, antes da sua aprovação, ficará caucionado um percentual da área total do loteamento, cujo valor corresponda ao custo dos serviços e obras.
-
 I - caução real, em percentual da área total do loteamento;
 
 II - pecúnia;
@@ -622,12 +620,6 @@ II - pecúnia;
 III - fiança bancária;
 
 IV - seguro.
-
-Parágrafo Único: O valor dos lotes será calculado, para efeito deste Artigo, pelo preço da área sem considerar as benfeitorias previstas no projeto aprovado.
-
-I- A Prefeitura poderá liberar proporcionalmente a garantia da execução, a medida que os serviços e obras forem concluídos;
-
-II- Concluídos todos os serviços e obras de infraestrutura exigidos para o loteamento, a Prefeitura liberará as garantias de sua execução.
 
 § 1º A caução real será devidamente averbada no Cartório de registro de imóveis com o valor dos lotes calculados pelo preço da área, sem considerar as benfeitorias previstas no projeto aprovado.
 
@@ -658,8 +650,6 @@ Art. 21. Uma vez realizadas todas as obras e serviços exigidos para o loteament
 § 3º O loteamento poderá ser liberado em etapas, desde que a parcela em questão esteja implantada e em perfeito funcionamento toda a infraestrutura exigida por esta Lei.
 
 Art. 22. Esgotados os prazos previstos, caso não tenham sido realizados as obras e serviços de infraestrutura exigidos para o loteamento, o Município executá-los-á e promoverá ação competente para se ressarcir dos custos, executando a garantia prestado pelo loteador, na forma do art. 19, desta Lei.
-
-Art. 22. Esgotados os prazos previstos, caso não tenham sido realizadas as obras e os serviços exigidos para o loteamento, a Prefeitura Municipal executá-los-á e promoverá ação competente para adjudicar ao seu patrimônio os lotes caucionados na forma do Art. 19 do que se constituirão em bem público do Município.
 
 Parágrafo único. Ocorrendo a hipótese prevista no caput deste artigo, tendo o loteador optado pela prestação de caução real, O Município promoverá ação para adjudicar ao seu patrimônio os lotes caucionados.
 
