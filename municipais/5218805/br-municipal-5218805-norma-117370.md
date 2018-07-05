@@ -78,8 +78,6 @@ Art. 8º Os cargos em comissão da Guarda Civil Municipal serão providos por me
 
 §1º Nos primeiros 4 (quatro) anos de funcionamento, a Presidência da Guarda Municipal, bem como a Ouvidoria e Corregedoria, órgãos integrantes de sua estrutura organizacional e administrativa, poderão ter como titulares profissionais estranhos a seu quadro de servidores.
 
-§1º Nos primeiros 4 (quatro) anos de funcionamento, a Guarda Municipal poderá ser dirigida por profissional estranho a seu quadro de servidores.
-
 §2º Para ocupação dos cargos da Guarda Civil Municipal fica estabelecido em 10% (dez por cento) o percentual mínimo para o sexo feminino. Não havendo candidatos aprovados do sexo feminino para provimento das vagas, estas poderão ser ocupadas por candidatos do sexo masculino.
 
 CAPÍTULO III
@@ -87,10 +85,6 @@ CAPÍTULO III
 DA DISCIPLINA, DA CONDUTA E DA ÉTICA
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
-
-CAPÍTULO V
-
-DA DISCIPLINA, DA CONDUTA E DA ÉTICA
 
 Art. 9º Além dos deveres previstos no Estatuto dos Servidores Públicos Municipais de Rio Verde, os servidores pertencentes aos quadros da Guarda Civil Municipal deverão observar também os seguintes preceitos:
 
