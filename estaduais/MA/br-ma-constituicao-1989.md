@@ -242,7 +242,7 @@ Parágrafo único. Cabe ao Estado o direito de explorar, dire- tamente, ou media
 
 Art. 14. É assegurado ao Estado o direito, nos termos da lei, a compensação financeira ou participação no resultado de exploração de petróleo ou de gás natural, de recursos hídricos e minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva.
 
-Art. 15 [redação anterior não preservada na fonte]
+Art. 15. É vedada, a qualquer título, a alienação ou cessão de bens pertencentes ao patrimônio estadual nos últimos 03 (três) meses de mandato do Governador do Estado.
 
 CAPÍTULO II DA INTERVENÇÃO
 
