@@ -3426,7 +3426,7 @@ II -. (Revogado)
 
 § 4°. (Revogado)
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. É instituído, para vigorar até o ano de 2030, no âm- bito do Poder Executivo Estadual, o Fundo Estadual de Combate ao Câncer, a ser regulado por Lei Complementar, com objetivo de garantir maior qualidade de vida e de saúde pública a todos os maranhenses portadores de câncer, cujos recursos serão exclusi- vamente aplicados em ações destinadas ao tratamento adequado da doença.
 
 Parágrafo único. O Fundo previsto neste artigo terá Conselho Consultivo e de Acompanhamento que contará com a participação de representantes da sociedade civil, nos termos da lei.
 
