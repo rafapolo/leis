@@ -376,7 +376,7 @@ seus interesses profissionais ou previdenciários sejam objeto de discussão e d
 
 § 8° O servidor público eleito para cargo de direção de órgão de representação profissional da categoria será automaticamente afastado de suas funções, na forma da lei, com direito à percepção de sua remuneração.
 
-§ 9° [redação anterior não preservada na fonte]
+§ 9° É proibida a denominação de obras e logradouros pú- blicos com nome de pessoas vivas.
 
 Art. 20. Ao servidor público em exercício de mandato eletivo aplicam-se as seguintes disposições:
 
