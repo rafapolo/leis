@@ -118,7 +118,7 @@ III - os irmãos não emancipados, menores de 18 (dezoito) anos ou inválidos.
 
 §3º - O cônjuge concorrerá em igualdade com os demais beneficiários habilitados sobre os proventos da pensão por morte, salvo disposições em contrário na norma previdenciária.
 
-§ 3º - O cônjuge é a exceção ao disposto no parágrafo anterior, visto que fará jus a 50% (cinqüenta por cento) dos proventos, deixando a outra metade para ser dividida entre os demais dependentes.
+. (Revogado)
 
 § 4º - Os filhos inválidos somente farão jus ao benefício após completarem a idade limite, se forem solteiros e não possuírem outra fonte de renda, desde que a invalidez seja anterior ao fato gerador do benefício e seja confirmada anualmente pela Perícia Médica Oficial do RPPS.
 
