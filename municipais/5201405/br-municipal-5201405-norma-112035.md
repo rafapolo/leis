@@ -596,6 +596,8 @@ ASSESSOR JURÍDICO
 
 REQUISITOS: Diploma ou certificado de conclusão em curso de graduação de nível superior em Direito, com inscrição na Ordem dos Advogados do Brasil, além da aprovação em concurso público de provas e títulos.
 
+.
+
 ATRIBUIÇÕES: Executar as atividades jurídicas do RPPS; Opinar e executar atividades da área, em assuntos sobre questões judiciais e extrajudiciais; Emissão de pareceres relativos a processos administrativos de concessão de benefícios previdenciários e consultas jurídicas diversas relativas a área; Executar atividades específicas de acordo com as determinações da alta administração e do Coordenador Jurídico; Elaborar e acompanhar, junto com o Presidente, Diretor Jurídico e/ou Coordenador Jurídico, ações judiciais contra terceiros, defendendo os interesses do Instituto de Previdência de Aparecida de Goiânia - APARECIDAPREV; Assessorar o Diretor Jurídico e o Coordenador Jurídico em suas atribuições legais.
 
 .
