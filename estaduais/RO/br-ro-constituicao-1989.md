@@ -372,6 +372,12 @@ SEÇÃO IV DA AUTONOMIA DOS MUNICÍPIOS
 
 Art. 115. Os Municípios poderão realizar obras, serviços e atividades de interesse comum, mediante convênios com entidades públicas ou particulares, bem como através de consórcios intermunicipais aprovados pelas respectivas Câmaras, utilizando-se dos meios e instrumentos adequados à sua execução.
 
+Art. 115-A. Os Municípios de Rondônia poderão constituir Brigadas Municipais através de convênio com Bombeiros Civis, destinados a executar atividades de defesa civil, realização exclusiva de prevenção e combate a incêndio. Parágrafo único. Entende-se como Bombeiros Civis a sociedade civil, privada, sem fins lucrativos, constituída para a atividade de bombeiros.
+
+Art. 115-B. No atendimento a sinistros em que atuem, em conjunto com os Bombeiros Civis e o Corpo de Bombeiros Militar, a coordenação e a direção das ações caberão, com exclusividade e em qualquer hipótese, à corporação militar.
+
+Art. 115-C. As empresas e demais entidades que se utilizem dos serviços de Bombeiro Civil poderão firmar convênios com os Corpos de Bombeiros Militares dos Estados, para assistência técnica a seus profissionais.
+
 Art. 116. Os Municípios poderão elaborar o estatuto de seus servidores, observados os princípios estabelecidos na Constituição Federal, nesta Constituição, em leis federais e estaduais pertinentes e na sua Lei Orgânica.
 
 Art. 117. Não será concedido pelo Estado auxílio a Município sem prévia entrega do plano de aplicação ao órgão estadual competente. Parágrafo único. O Município somente poderá receber novos auxílios do Estado se tiver apresentado, dentro dos prazos fixados, ao órgão estadual competente, as prestações de conta dos auxílios recebidos anteriormente.
