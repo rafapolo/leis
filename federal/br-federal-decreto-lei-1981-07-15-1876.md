@@ -22,6 +22,8 @@ II – que não detenha posse ou propriedade de bens ou direitos em montante sup
 
 § 5º A exigência de que trata o inciso II do § 2º deste artigo, não se aplica aos beneficiários da Reurb-S.
 
+§ 6º A isenção de que trata o caput deste artigo somente será concedida para um único imóvel em terreno da União, desde que seja utilizado como residência do ocupante ou do foreiro.
+
 Art. 2º São isentas do pagamento de laudêmio as transferências de bens imóveis dominiais pertencentes à União:
 
 I - quando os adquirentes forem:
