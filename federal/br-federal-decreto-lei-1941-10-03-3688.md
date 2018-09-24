@@ -476,6 +476,8 @@ Art. 60. (Revogado)
 
 Importunação ofensiva ao pudor
 
+Art. 61. (Revogado)
+
 Embriaguez
 
 Art. 62. Apresentar-se publicamente em estado de embriaguez, de modo que cause escândalo ou ponha em perigo a segurança própria ou alheia:

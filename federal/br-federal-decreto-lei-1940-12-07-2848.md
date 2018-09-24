@@ -2484,7 +2484,11 @@ Pena - reclusão, de 2 (dois) a 6 (seis) anos.
 
 Parágrafo único. Se o crime é cometido com o fim de obter vantagem econômica, aplica-se também multa.
 
+Importunação sexual
+
 Art. 215-A. Praticar contra alguém e sem a sua anuência ato libidinoso com o objetivo de satisfazer a própria lascívia ou a de terceiro:
+
+Pena - reclusão, de 1 (um) a 5 (cinco) anos, se o ato não constitui crime mais grave.
 
 Atentado ao pudor mediante fraude
 
@@ -2534,6 +2538,8 @@ Pena - reclusão, de 12 (doze) a 24 (vinte e quatro) anos, e multa.
 
 Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.
 
+§ 5º As penas previstas no caput e nos §§ 1º, 3º e 4º deste artigo aplicam-se independentemente do consentimento da vítima, de sua experiência sexual, do fato de ela ter mantido relações sexuais anteriormente ao crime ou da ocorrência de gravidez resultante da prática do crime.
+
 Corrupção de menores
 
 Art. 218. Induzir alguém menor de 14 (catorze) anos a satisfazer a lascívia de outrem:
@@ -2562,9 +2568,19 @@ II - o proprietário, o gerente ou o responsável pelo local em que se verifique
 
 §3º Na hipótese do inciso II do § 2º, constitui efeito obrigatório da condenação a cassação da licença de localização e de funcionamento do estabelecimento.
 
+Divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia
+
+Art. 218-C. Oferecer, trocar, disponibilizar, transmitir, vender ou expor à venda, distribuir, publicar ou divulgar, por qualquer meio - inclusive por meio de comunicação de massa ou sistema de informática ou telemática -, fotografia, vídeo ou outro registro audiovisual que contenha cena de estupro ou de estupro de vulnerável ou que faça apologia ou induza a sua prática, ou, sem o consentimento da vítima, cena de sexo, nudez ou pornografia:
+
+Pena - reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o fato não constitui crime mais grave.
+
 Aumento de pena
 
+§ 1º A pena é aumentada de 1/3 (um terço) a 2/3 (dois terços) se o crime é praticado por agente que mantém ou tenha mantido relação íntima de afeto com a vítima ou com o fim de vingança ou humilhação.
+
 Exclusão de ilicitude
+
+§ 2º Não há crime quando o agente pratica as condutas descritas no caput deste artigo em publicação de natureza jornalística, científica, cultural ou acadêmica com a adoção de recurso que impossibilite a identificação da vítima, ressalvada sua prévia autorização, caso seja maior de 18 (dezoito) anos.
 
 CAPÍTULO III
 
@@ -2600,7 +2616,9 @@ Art. 224. (Revogado)
 
 Ação penal
 
-Art. 225 [redação anterior não preservada na fonte]
+Art. 225. Nos crimes definidos nos Capítulos I e II deste Título, procede-se mediante ação penal pública incondicionada.
+
+Parágrafo único. (Revogado)
 
 Aumento de pena
 
@@ -2608,7 +2626,7 @@ Art. 226. A pena é aumentada:
 
 I - de quarta parte, se o crime é cometido com o concurso de 2 (duas) ou mais pessoas;
 
-II - [redação anterior não preservada na fonte]
+II -  de metade, se o agente é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela;
 
 III - (Revogado)
 
@@ -2619,6 +2637,8 @@ Estupro coletivo
 a) mediante concurso de 2 (dois) ou mais agentes;
 
 Estupro corretivo
+
+b) para controlar o comportamento social ou sexual da vítima.
 
 CAPÍTULO V
 
