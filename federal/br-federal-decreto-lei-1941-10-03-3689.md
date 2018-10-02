@@ -938,6 +938,8 @@ Parágrafo único. Dar-se-á prioridade à realização do exame de corpo de del
 
 I - violência doméstica e familiar contra mulher;
 
+II - violência contra criança, adolescente, idoso ou pessoa com deficiência.
+
 Art. 158-A. Considera-se cadeia de custódia o conjunto de todos os procedimentos utilizados para manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e manuseio a partir de seu reconhecimento até o descarte.
 
 § 1º O início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio.
