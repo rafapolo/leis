@@ -138,27 +138,39 @@ Art. 10 – Para o ingresso nos cargos que integram o Quadro Permanente dos Trab
 
 I- Merendeiro – Ensino Fundamental Completo.
 
-I – Agente Administrativo Educacional: Ensino Fundamental completo;
+.
 
 II- Agente de Serviços Diversos – Ensino Fundamental Completo.
 
-II – Agente de Apoio Educacional: Ensino Médio Completo na modalidade Magistério ou Ensino Médio Completo e certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) ou Ensino Médio Completo, certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove surdez; e
+.
 
 III- Auxiliar de Serviços Diversos – Ensino Fundamental Completo.
 
-III – Agente de Apoio Pedagógico: Curso Superior Completo em Biblioteconomia.
+.
 
 IV- Auxiliar de Secretaria – Ensino Médio Completo.
 
+.
+
 V- Agente Educativo – Ensino Médio Completo na modalidade Magistério.
+
+.
 
 VI- Intérprete de Libras – Ensino Médio Completo e Certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez).
 
+.
+
 VII- Instrutor Surdo - Ensino Médio Completo e Certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove a surdez.
+
+.
 
 VIII- Bibliotecário – Ensino Curso Superior em Biblioteconomia.
 
+.
+
 IX- Analista de Cultura e Desporto – Ensino Curso Superior em Biblioteconomia.
+
+.
 
 Art. 11 – O ingresso na Carreira dar-se-á no Nível e na Referência inicial do cargo.
 
@@ -408,22 +420,6 @@ Professor de Informática
 
 I
 
-**Denominação dos Cargos**
-
-**Nível Inicial do Cargo**
-
-Agente Administrativo Educacional
-
-I
-
-Agente de Apoio Educacional
-
-IV
-
-Agente de Apoio Pedagógico
-
-V
-
 ANEXO II – TABELA DE VENCIMENTOS
 
 TRABALHADORES ADMINISTRATIVOS DA EDUCAÇÃO – TAE
@@ -467,22 +463,6 @@ Bibliotecário
 Analista de Cultura e Desporto
 
 Professor de Informática
-
-**Lei nº 2.606/2006**
-
-**Nova Denominação**
-
-Merendeiro Agente de Serviços Diversos **(Lei nº 025/2010)** Auxiliar de Serviços Diversos **(Lei nº 2.229/2001)** Auxiliar de Secretaria
-
-Agente Administrativo Educacional
-
-Agente Educativo **(Lei nº 025/2010)** Intérprete de Libras Instrutor Surdo
-
-Agente de Apoio Educacional
-
-Bibliotecário Analista de Cultura e Desporto (Lei nº 2.229/2001)
-
-Agente de Apoio Pedagógico
 
 ANEXO IV – TABELA DE PROGRESSÃO VERTICAL
 
@@ -566,116 +546,4 @@ Curso Superior Completo na Área de Informática.
 
 Estimular o uso da tecnologia da informação; Treinar os alunos no uso de softwares aplicativos como editores de texto, planilhas eletrônicas e editores de imagens; Zelar pelos equipamentos, procurando manter sempre em bom estado de uso; Fazer uso de tecnologias multimídia no processo de ensino e aprendizagem de informática como: projetores de imagem e recursos de áudio; Possuir conhecimentos gerais de escritório, secretariado e rotinas administrativas diversas; Assessorar e acompanhar as unidades escolares na implementação de inovações e tecnologias educacionais, como: Robótica, Inteligência Artificial e Softwares Educacionais.
 
-**Cargo**
-
-**Escolaridade/Profissionalização**
-
-**Descrição Sumária**
-
-**Nível**
-
-**Merendeiro**
-
-Ensino Fundamental Completo
-
-Exerce atividades de preparo de lanches e refeições, de acordo com o cardápio e providencia sua adequada distribuição, na forma e nos horários estabelecidos; Executa procedimentos de armazenamento e higienização dos gêneros alimentícios.
-
-I a III
-
-**Agente de Serviços Diversos**
-
-Ensino Fundamental Completo
-
-Lava e passa roupas; Realiza serviços de conservação de bens permanentes, manutenção e limpeza em geral dos ambientes de trabalho, utensílios e equipamentos; Auxilia no controle da portaria e na execução de outros serviços de natureza braçal e manual.
-
-I a III
-
-**Auxiliar de Serviços Diversos**
-
-Ensino Fundamental Completo
-
-Exerce atividades de lavagem e passação de roupas, preparação de lanches e refeições e merendas, limpeza e conservação dos próprios públicos, estabelecimentos escolares, unidades de ensino, atendimento a crianças das creches públicas ou conveniadas.
-
-I a III
-
-**Auxiliar de Secretaria**
-
-Ensino Médio Completo e Certificado de Curso de Informática Básico
-
-Exerce atividades administrativas relacionadas com a gestão educacional, apoio técnico operacional e de secretariado escolar, tais como: escrituração, digitação, arquivo, documentação e protocolo, elaboração de planilhas, estatísticas e relatórios; Assistência e/ou administração dos serviços de almoxarifado, de planejamento, orçamento e finanças, de manutenção e controle da infraestrutura; controle e operação de multimeios didáticos, equipamentos audiovisuais e eletrônicos (computador, calculadora, fotocopiadora, projetor e outros recursos didáticos de uso especial), atuando, ainda, na organização e controle dos laboratórios, ambientes informatizados, salas de ciências e de leitura ou bibliotecas.
-
-I a III
-
-**Função**
-
-**Escolaridade/Profissionalização**
-
-**Descrição Sumária**
-
-**Nível**
-
-**Agente Educativo**
-
-Ensino Médio Completo na modalidade Magistério.
-
-Auxilia os professores nas atividades voltadas para o desenvolvimento integral das crianças e/ou educandos, responsabilizando-se pelo: cuidado com a alimentação, descanso e higienização dos alunos e dos utensílios de uso comum; Recebimento e entrega das crianças aos pais ou responsáveis; Organização de materiais Pedagógicos e equipamentos utilizados nas aulas e oficinas: acompanhamento de educando em traslados, quando for o caso e, de forma mais individualizada, cuidado aos alunos com necessidades de apoio nas atividades de higiene, alimentação e locomoção que exijam auxilio constante no cotidiano escolar.
-
-IV a V
-
-**Intérprete de Libras**
-
-Ensino Médio Completo e Certificado do Prolibas ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez).
-
-Intermedia a comunicação entre surdos e ouvintes, surdos e surdos, surdos e surdos cegos e ouvintes por meio da Língua Brasileira de Sinais; Interpreta o conteúdo exposto pelo professor regente, garantindo a mediação no processo de ensino e aprendizagem; Interpreta e participa de cursos, encontros, palestras, seminários, reuniões e demais eventos promovidos pela escola e/ou Secretaria Municipal da Educação.
-
-IV a V
-
-**Instrutor Surdo**
-
-Ensino Médio Completo e Certificado do Prolibas ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove a surdez.
-
-Acompanha e participa das atividades pedagógicas, esportivas, culturais e outras inerentes ao trabalho escolar; Favorece o aprendizado da Língua de Sinais pelo aluno surdo e sua família; Auxilia os professores na compreensão da diversidade lingüística e cultural dos surdos; favorece a comunicação dos alunos surdos com os professores, integra-se no processo ensino aprendizagem desenvolvido pela escola, mantendo-se informado sobre a metodologia e recursos utilizados pelos professores; Contribui com os profissionais da educação e comunidade em geral quanto ao aprendizado de um novo vocabulário.
-
-IV a V
-
-**Função**
-
-**Escolaridade/Profissionalização**
-
-**Descrição Sumária**
-
-**Nível**
-
-**Bibliotecário**
-
-Curso Superior Completo em Biblioteconomia
-
-Atende aos alunos, bem como a comunidade, orientando no uso da biblioteca; Elabora a desenvolve projetos de leitura e pesquisa, em parceria com os professores; Orienta na busca de material de pesquisa e leitura; Controla a entrada e saída de livros, bem como o empréstimo dos mesmos; Cuida da conservação e segurança do acervo; Dissemina informações; Cataloga o acervo e registra em livro próprio; Organiza e mantém arquivos fotográficos e/ou outros da história da escola; Mantém registrado e atualizado o arquivo eletrônico do acervo e movimento da biblioteca.
-
-V a VI
-
-**Analista de Cultura e Desporto**
-
-Curso Superior Completo em Biblioteconomia
-
-Atende aos alunos, bem como a comunidade, orientando no uso da biblioteca; Elabora a desenvolve projetos de leitura e pesquisa, em parceria com os professores; Orienta na busca de material de pesquisa e leitura; Controla a entrada e saída de livros, bem como o empréstimo dos mesmos; Cuida da conservação e segurança do acervo; Dissemina informações; Cataloga o acervo e registra em livro próprio; Organiza e mantém arquivos fotográficos e/ou outros da história da escola; Mantém registrado e atualizado o arquivo eletrônico do acervo e movimento da biblioteca.
-
-V a VI
-
-**\- Denominação do cargo: Agente Administrativo Educacional**
-
-\- Descrição sumária: Exerce atividades de preparo de lanches e refeições, de acordo com o cardápio e providencia sua adequada distribuição, na forma e nos horários estabelecidos; Executa procedimentos de armazenamento e higienização dos gêneros alimentícios; Lava e passa roupas; Realiza serviços de conservação de bens permanentes, manutenção e limpeza em geral dos ambientes de trabalho, utensílios e equipamentos; Auxilia no controle da portaria e na execução de outros serviços de natureza braçal e manual. Exerce atividades administrativas relacionadas com a gestão educacional, apoio técnico operacional e de secretariado escolar, tais como: escrituração, digitação, arquivo, documentação e protocolo, elaboração de planilhas, estatísticas e relatórios; Assistência e/ou administração  dos serviços de almoxarifado, de planejamento, orçamento e finanças, de manutenção e controle da infraestrutura; controle e operação de multimeios didáticos, equipamentos audiovisuais e eletrônicos (computador, calculadora, fotocopiadora, projetor e outros recursos didáticos de uso especial), atuando, ainda, na organização e controle dos laboratórios, ambientes informatizados, salas de ciências e de leitura ou bibliotecas.
-
-\- Requisitos para Ingresso no Cargo: Ensino Fundamental completo ou Ensino Médio completo e aprovação em concurso público.
-
-**\- Denominação do cargo: Agente de Apoio Educacional**
-
-\- Descrição sumária: Auxilia os professores nas atividades voltadas para o desenvolvimento integral das crianças e/ou educandos, responsabilizando-se pelo: cuidado com a alimentação, descanso e higienização dos alunos e dos utensílios de uso comum; Recebimento e entrega das crianças aos pais ou responsáveis; Organização dos materiais pedagógicos e equipamentos utilizados nas aulas e oficinas; Acompanhamento de educandos em traslados, quando for o caso e, de forma mais individualizada, cuidado aos alunos com necessidades de apoio nas atividades de higiene, alimentação e locomoção que exijam auxílio constante no cotidiano escolar. Intermedia a comunicação entre surdos e ouvintes, surdos e surdos, surdos e surdos cegos e ouvintes por meio da Língua Brasileira de Sinais; Interpreta as atividades didático-pedagógicas e culturais desenvolvidas nas instituições de ensino; Interpreta o conteúdo exposto pelo professor regente, garantindo a mediação no processo de ensino e aprendizagem; Interpreta e participa de cursos, encontros, palestras, seminários, reuniões e demais eventos promovidos pela escola e/ou Secretaria Municipal da educação. Acompanha e participa das atividades pedagógicas, esportivas, culturais e outras inerentes ao trabalho escolar; Favorece o aprendizado da Língua de Sinais pelo aluno surdo e sua família; Auxilia os professores na compreensão da diversidade linguística e cultural dos surdos; favorece a comunicação dos alunos surdos com os professores, integra-se no processo ensino aprendizagem desenvolvido pela escola, mantendo-se informado sobre a metodologia e recursos utilizados pelos professores; Contribui com os profissionais da educação e comunidade em geral quanto ao aprendizado de um novo vocabulário.
-
-\- Requisitos para Ingresso no Cargo: Ensino Médio Completo na modalidade Magistério ou Ensino Médio Completo e certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) ou Ensino Médio Completo, certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove surdez.
-
-\- **Denominação do cargo: Agente de Apoio Pedagógico**
-
-\- Descrição sumária: Atende aos alunos, bem como a comunidade, orientando no uso da biblioteca; Elabora a desenvolve projetos de leitura e pesquisa, em parceria com os professores; Orienta na busca de material de pesquisa e leitura; Controla a entrada e saída de livros, bem como o empréstimo dos mesmos; Cuida da conservação e segurança do acervo; Dissemina informações; Cataloga o acervo e registra em livro próprio; Organiza e mantém arquivos fotográficos e/ou outros da história da escola; Mantém registrado e atualizado o arquivo eletrônico do acervo e movimento da biblioteca.
-
-\- Requisitos para Ingresso no Cargo: Curso Superior completo em Biblioteconomia e aprovação em concurso público.
+.
