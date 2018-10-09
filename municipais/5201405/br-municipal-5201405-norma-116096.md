@@ -54,7 +54,7 @@ I - Secretaria Municipal de Regulação Urbana;
 
 II - Instituto de Planejamento Municipal;
 
-III-Conselho Municipal de Desenvolvimento Ambiental Sustentável;
+. (Revogado)
 
 IV - Cooperativas e Associações Habitacionais;
 

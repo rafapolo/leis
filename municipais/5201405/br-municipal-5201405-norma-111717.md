@@ -268,7 +268,7 @@ Parágrafo único. Havendo conflito entre as decisões dos conselhos o Chefe do 
 
 Art. 38. O Conselho será composto por 15 (quinze) membros titulares com direito a voto e por 15 (quinze) membros suplentes, respeitando a seguinte representação:
 
-Art. 38 - O Conselho será composto por 14 (quatorze) membros titulares com direito a voto e por 14 (quatorze) membros suplentes, respeitando a seguinte representação:
+****
 
 I - 6 (seis) representantes titulares e 6 (seis) suplentes do Poder Executivo Municipal, sendo, o Secretário de Planejamento, que o presidirá, 01 (um) indicado pelo Presidente do Conselho do Meio Ambiente, 01(um) indicado pelo Presidente do Conselho de Habitação e os titulares das pastas da Secretaria de Infraestrutura, Secretaria da Fazenda e Secretaria de Regulação Urbana e Rural;
 
@@ -280,7 +280,7 @@ IV - 2 (dois) representantes titulares e 2 (dois) suplentes do mercado imobiliá
 
 V - 02 (dois) representantes titular e 02 (dois) suplentes de Organizações Não Governamentais e entidadades religiosas com atuação no Município;
 
-V - 1 (um) representante titular e 1 (um) suplente de Organizações Não Governamentais com atuação no Município;
+****
 
 VI - 1 (um) representante titular e 1 (um) suplente de Entidades Acadêmicas, Profissionais e de Pesquisa;
 
@@ -328,11 +328,13 @@ X - zelar pela integração das políticas setoriais urbanísticas;
 
 XI - emitir parecer sobre medidas que possam comprometer a mobilidade em virtude de ocupação ou uso de imóveis urbanos ou rurais.
 
-XII – Deliberar sobre a delimitação de Áreas de Especial Interesse Social.
+****
 
 Parágrafo único. Em consonância com as resoluções a serem emitidas pelo CONCIAG, o Chefe do Poder Executivo disciplinará, no âmbito de suas competências, as matérias relativas à aplicação do Plano Diretor e dos demais atos normativos relacionados ao desenvolvimento urbano.
 
 Art. 48-A. Fica revogado o inciso III do  Art.6º da Lei Municipal nº 2.707/07.
+
+****
 
 Art. 49 - O Conselho da Cidade poderá convocar debates públicos de caráter excepcional quando for necessário a emissão de parecer em projetos de grande impacto urbano econômico e/ou social para o Município.
 
@@ -552,7 +554,7 @@ Art. 66 - A hierarquização das vias urbanas de Aparecida de Goiânia está ind
 
 Art. 67. As larguras das faixas a serem preservadas para implantação ou ampliação das vias indicadas no Mapa de Sistema Viário e demais parâmetros em anexo, com detalhamento do nome das vias, deverão respeitar a especificidade de cada tipologia de via, sendo que suas seções serão definidas no Projeto Geométrico, afim de garantir sua largura final.
 
-Art. 67 - As larguras das faixas a serem preservadas para implantação ou ampliação das vias indicadas no Mapa de Sistema Viário e demais parâmetros em anexo, com detalhamento do nome das vias, deverão respeitar a especificidade de cada tipologia de via, sendo que suas seções serão definidas no Projeto Geométrico.
+****
 
 Art. 68 - No ato de aprovação dos empreendimentos ou da edificação implantada voltada às vias que necessitem de ampliação, para adequação da largura prevista, a faixa adicionada deverá ser doada ao Município.
 
@@ -566,7 +568,7 @@ III - vias coletoras: largura total (pista de rolamento e calçada) de no mínim
 
 IV – vias locais: largura total (pista de rolamento e calçada) de no mínimo 12m, com calçadas laterais (nos dois lados) com largura mínima de 2,5m.
 
-IV - vias locais: largura total (pista de rolamento e calçada) de no mínimo 11m, com calçadas laterais (nos dois lados) com largura mínima de 2,5m.
+****
 
 Parágrafo único. Serão nominadas como alamedas as vias estruturais, arteriais, coletoras ou locais, contíguas e paralelas às Áreas de Preservação Permanente, respeitadas as classificações respectivas ao sistema viário, no que diz respeito à faixa de domínio e calçadas laterais.
 
@@ -589,6 +591,8 @@ II - nos casos em que o lote ocupado for atingido pela diretriz viária, a área
 III - nos casos em que a diretriz viária atingir porção do lote que o reduza para aquém dos 130m², o lote se tornará inviável para uso e ocupação, devendo haver permuta ou desapropriação total do lote.
 
 IV – para os lotes atingidos por alinhamento viário mantem-se os parâmetros urbanísticos do terreno original para fins de cálculo do número de unidades, desde que a fração no terreno remanescente nunca seja inferior a 130,00m².
+
+****
 
 Art. 76 - Para efeito desta Lei, a via urbana é composta de:
 
@@ -618,9 +622,15 @@ Art. 79 - A definição de novas vias, bem como suas funções serão estabeleci
 
 Art. 79-A. As vias arteriais e coletoras que faceiam a Zona Parque poderão sofrer alargamento progressivo de maneira a atingir a largura final prevista em lei, inclusive sobre a área da Zona Parque, em áreas já consolidadas.
 
+****
+
 Art. 79-B. A regularização do imóvel atingido por alinhamento viário se fará através de processo de desmembramento com projeto podendo ser desenvolvido pelo Município e/ou gravame de restrição de ocupação no projeto aprovado.
 
+****
+
 Parágafo único. Não incidirão taxas sobre o desmembramento que tiver a finalidade exclusiva para abertura do sistema viário definido no Plano Diretor como hierarquia viária mas incidirão as devidas taxas sobre as alterações no remanescente do imóvel.
+
+****
 
 Seção II
 
@@ -746,15 +756,7 @@ Art. 100 - Os usos do solo são classificados em categorias e subcategorias em f
 
 Art. 101 - Os usos do solo são classificados em categorias e subcategorias em função da natureza, do porte e do impacto da atividade e localidade.
 
-Art. 101 - Os usos são classificados em:
-
-I - residenciais;
-
-II - comerciais e de prestação de serviços;
-
-III - equipamentos de atendimento coletivo e serviços urbanos e institucionais;
-
-IV - industriais.
+****
 
 Art. 102 - Os usos residenciais compreendem edificações destinadas à habitação permanente e transitória e são classificados em:
 
@@ -912,7 +914,7 @@ III - em que há atendimento do cadastro de habitação de interesse social do M
 
 Parágrafo único. Quando a produção habitacional não atender ao cadastro municipal os parâmetros urbanísticos devem ser de ZUM I, ZUM II e /ou ZEPAs, de acordo com a localização dos terrenos.
 
-Parágrafo único. Quando a produção habitacional não atender ao cadastro municipal os parâmetros urbanísticos devem ser de ZUM I e/ou ZEPA, de acordo com a localização dos terrenos.
+****
 
 Art. 128 - As Zonas Especiais de Interesse Social – ZEIS - são porções do território destinadas, prioritariamente à produção de Habitação de Interesse Social – HIS nas áreas vazias, não utilizadas ou subutilizadas ou áreas de regularização fundiária.
 
@@ -950,25 +952,45 @@ Art. 137 - Vetado
 
 Art. 137-A. A Zona Especial de Proteção Ambiental I – ZEPA I corresponde às áreas de preservação permanente - APP ao longo dos cursos d'água superficiais, estabelecidas da seguinte forma:
 
+****
+
 I – as faixas bilaterais, com largura mínima de 100 m (cem metros), contíguas ao     Ribeirão Lajes, Rio Meia Ponte e Ribeirão Dourados, a partir de suas margens;
+
+****
 
 II – as faixas bilaterais, com largura mínima de 30 m (trinta metros), contíguas aos     córregos e demais cursos d’água não mencionados no inciso I deste artigo,     temporários ou permanentes,  a  partir  de  suas  margens,  para  unidades      imobiliárias  situadas  em  áreas  de loteamentos aprovados até a publicação da Lei     Complementar nº 2.250, de 30 de janeiro de 2002, desde que obedecido os critérios     da Lei Federal Lei Federal nº 12.651, de 25 de maio de 2012, ou sucedânea.
 
+****
+
 III - as  faixas  bilaterais,  com  largura  mínima  de  50  m  (cinquenta  metros),     contíguas  aos  córregos  e  demais  cursos  d’água  não  mencionados  no  inciso  I      deste  artigo, temporários ou permanentes, a partir de suas margens para  unidades      imobiliárias e/ ou glebas situadas  em  áreas  de loteamentos aprovados ou a serem     aprovados após a publicação da Lei Complementar nº 2.250, de 30 de janeiro de     2002, desde que obedecido os critérios da Lei Federal Lei Federal nº 12.651, de 25     de maio de 2012, ou sucedânea.
+
+****
 
 IV  -  as áreas circundantes das nascentes ou olhos d’águas permanentes, com um     raio de no mínimo 50 m (cinquenta metros) situadas  em  áreas  de loteamentos     aprovados até a publicação da Lei Complementar nº 2.250, de 30 de janeiro de     2002,     desde que obedecido os critérios da Lei Federal Lei Federal nº 12.651, de 25     de     maio de 2012, ou sucedânea.;
 
+****
+
 V  -  as áreas circundantes das nascentes ou olhos d’águas permanentes, com um     raio de no mínimo 100 m (cem metros) em parcelamentos aprovados ou a serem     aprovados após a publicação da Lei Complementar nº 2.250, de 30 de janeiro de     2002, desde que obedecido os critérios da Lei Federal nº 12.651, de 25 de maio de     2012, ou sucedânea.;
+
+****
 
 VI -  o  topo  de  morros,  montes,  montanhas  e  serras,  com  altura  mínima  de      100 (cem) metros e inclinação média maior que 25° (vinte e cinco graus),  conforme     delimitação estabelecida em legislação federal;
 
+****
+
 VII- as encostas ou partes destas com declividade superior a 45° (quarenta e cinco     graus), equivalente a 100% (cem por cento) na linha de maior declive;
+
+****
 
 VIII  -  as  faixas  de  50  m  (cinquenta  metros)  circundantes  aos  lagos,  lagoas      e reservatórios d’água naturais, a partir de suas margens;
 
+****
+
 IX  -  as  faixas  circundantes  aos  lagos,  lagoas  e  represas  artificiais,   na  faixa     definida na licença ambiental do empreendimento, observados os termos da Lei     Federal nº 12.651, de 25 de maio de 2012, ou sucedânea;
 
-Parágrafo único. Nos locais de captação de água para abastecimento da cidade deverão ser observados os padrões da concessionária de saneamento, com parecer favorável dos órgãos ambientais competentes.
+****
+
+****
 
 Parágrafo Único. Nos locais de capitação de água para abastecimento da cidade, deverá ser precedidos de parecer do órgão municipal o qual definirá as diretrizes ambientais mitigadoras.
 
@@ -984,11 +1006,19 @@ Parágrafo único. Vetado.
 
 Art. 140-A. A Zona Especial de Proteção Ambiental II - ZEPA II corresponde a uma faixa de amortecimento contígua à Zona Especial de Proteção Ambiental I - ZEPA I, com largura de 50 m (cinquenta metros), sobre as quais a ocupação é restrita a usos não poluentes e os parâmetros urbanísticos são voltados a:
 
+****
+
 I - tipologias construtivas horizontais;
+
+****
 
 II - baixas taxas de ocupação e densidade;
 
+****
+
 III - preservação do solo e das áreas permeáveis.
+
+****
 
 Art. 141 – A Zona Parque – ZP é a zona urbana correspondente:
 
@@ -1046,11 +1076,11 @@ Art. 150 - Os parâmetros urbanísticos permitem utilização integral do lote n
 
 Art.151 - Os critérios estabelecidos de uso e ocupação do solo são válidos somente para os imóveis que fazem frente para as vias classificadas como Eixo de Integração II, garantida sua largura final.
 
-Art. 151 - Os critérios estabelecidos de uso e ocupação do solo são válidos somente para os imóveis que fazem frente para as vias classificadas como Eixo de Integração II, considerada sua largura final consolidada, numa extensão de até 50m (cinquenta metros) ao longo da quadra.
+****
 
 Art. 152 - Excepcionalmente os parâmetros de Eixo de Integração II podem se estender ao longo da quadra lindeira ao Eixo desde que o mesmo já esteja com a largura final garantida e a via de acesso aos imóveis tenha largura mínima de 15m (quinze metros).
 
-Art. 152 - Excepcionalmente os parâmetros de Eixo de Integração II podem se estender até 100m (cem metros) ao longo da quadra, desde que o Eixo já esteja com a largura final consolidada e a via de acesso tenha largura mínima de 15m (quinze metros).
+****
 
 Art. 153 - Eixo de Integração III correspondente às vias arteriais e/ou coletoras existentes e projetadas que possuem a função de promover a continuidade das ligações transversais e longitudinais urbanas e metropolitanas.
 
@@ -1064,11 +1094,13 @@ II - de instrumentos como a outorga onerosa e a transferência do direito de con
 
 Art.156 - Os critérios estabelecidos de uso e ocupação do solo são válidos somente para os imóveis que fazem frente para as vias classificadas como Eixo de Integração III, garantida sua largura final.
 
-Art. 156 - Os critérios estabelecidos de uso e ocupação do solo são válidos somente para os imóveis que fazem frente para as vias classificadas como Eixo de Integração III, numa extensão de até 50m (cinquenta metros) ao longo da quadra.
+****
 
 Art. 157 – Vetado.
 
 Art. 157-A Excepcionalmente os parâmetros de Eixo de Integração III podem se estender ao longo da quadra lindeira ao Eixo desde que o mesmo já esteja com a largura final garantida e a via de acesso aos imóveis tenha largura mínima de 15m (quinze metros).
+
+****
 
 Parágrafo único. As glebas de uma mesma matrícula no Registro Imobiliário, que contiverem área de mais de 50% (cinquenta por cento) dentro do Perímetro Urbano de extensão do Eixo de Integração deverão ser consideradas como se estivessem integralmente dentro dele para todos os fins previstos em lei.
 
@@ -1120,7 +1152,11 @@ Art. 171 - A exceção da área mínima de 180m² para o lote ocorre na ZEIS, cu
 
 Art. 171-A As frações ideais para fim de habitação unifamiliar correspondem ao tamanho mínimo do terreno estabelecido para cada zoneamento, com exceção dos Eixos de Integração I, II e III, que deverão obedecer à fração ideal de 180,00m² e ZUM I que passa a ter fração ideal de 150,00m².
 
+****
+
 Parágrafo único. Para cálculo das frações ideais, assim como para os demais parâmetros urbanísticos, será considerada a área urbanizável do terreno.
+
+****
 
 Art. 172 - Os únicos usos de aprovação permitida em áreas de urbanização precária são:
 
@@ -1172,7 +1208,11 @@ Parágrafo único. Vetado.
 
 Art. 178-A Os imóveis atingidos por alargamento/melhoramento viário, assim como lotes lindeiros aos eixos de integração ficam isentos do cumprimento do recuo frontal obrigatório estabelecido na tabela de recuos e afastamentos, desde obedecido afastamento de no mínimo 5m (cinco metros), a partir do meio fio, garantindo a largura final da via.
 
+****
+
 Art. 178-B Não é permitido qualquer tipo de edificação sobre área do terreno atingida por alinhamento/melhoramento viário.
+
+****
 
 Art. 179 - Serão consideradas áreas impróprias para a ocupação e implantação de loteamentos, loteamentos de acesso restrito ou condomínios edilícios aquelas que apresentem uma ou mais características a seguir listadas:
 
@@ -1264,8 +1304,6 @@ VII - terminais de transporte;
 
 VIII- transportadoras, garagens de veículos de transporte de passageiros, concessionárias com área superior a 360,00m² (trezendo e sessenta metros quadrados);
 
-VIII - transportadoras, garagens de veículos de transporte de passageiros, concessionárias;
-
 IX - estabelecimento de saúde com área igual ou superior a 500m² (quinhentos metros quadrados);
 
 X - cemitérios;
@@ -1274,7 +1312,7 @@ XI - presídios;
 
 XII - Atacadista de combustível;
 
-XII - atacadistas e varejistas de combustível;
+****
 
 XIII - depósitos de inflamáveis, tóxicos e equiparáveis;
 
@@ -1302,9 +1340,11 @@ XXIV - aeroporto e aeródromo.
 
 §1º  Todas as atividades listadas nesta Lei, independentemente do porte, precisam de uso do solo específico para a construção e funcionamento.
 
+****
+
 §2° As atividades já previstas pelo licenciamento ambiental para instalação do loteamento ficam isentas de apresentação de EIV por estarem instaladas em zoneamento compatível com sua atividade.
 
-Parágrafo único. Todas as atividades listadas nesta Lei, independentemente do porte, precisam de uso do solo específico para a construção e funcionamento.
+****
 
 Art. 192 - A área construída de empreendimentos com atividade similar, considerando-se a soma de todas as unidades existentes ou a serem instaladas em um raio de 500 m(quinhentos metros) demandarão Estudo Urbanístico Simplificado ou Estudo de Impacto Ambiental.
 
@@ -1446,7 +1486,7 @@ XII - Lote é o terreno lindeiro à via de circulação destinado à edificaçã
 
 XIII - Infraestrutura Básica corresponde à rede pública de distribuição de energia elétrica, esgotamento sanitário, rede de abastecimento de água potável, redes coletoras de esgoto sanitário, sistema de escoamento das águas pluviais, pavimentação das vias de circulação e iluminação pública, conforme previsto em legislação municipal, todos de obrigação do loteador;
 
-XIII - Infraestrutura Básica corresponde à rede pública de distribuição de energia elétrica, esgotamento sanitário, rede de abastecimento de água potável, redes coletoras de esgoto sanitário, sistema de escoamento das águas pluviais, pavimentação das vias de circulação, iluminação pública e calçadas, conforme previsto em legislação municipal, todos de obrigação do loteador;
+****
 
 XIV - Via de Circulação é a faixa destinada à circulação de pedestres, ciclistas, veículos e adequada à portadores de necessidades especiais, caracterizada como bem de uso comum do povo e de domínio público;
 
@@ -1522,7 +1562,7 @@ IV - o condomínio edilício deverá apresentar acesso consolidado com via míni
 
 V - toda área a ser destinada a equipamento público não poderá ser inferior a 1.000m² (hum mil metros quadrados), exceto quando tratar-se de projetos de parcelamento com dimensões inferiores a 10.000m² (dez mil metros quadrados) sujeito à análise prévia do órgão de planejamento;
 
-VI - os parcelamentos de área igual ou superior a 48.400m² (quarenta e oito mil e quatrocentos metros quadrados) devem reservar 5% (cinco por cento) da área urbanizável para a área institucional para habitação de interesse social;
+**** (Revogado)
 
 VII - Vetado.
 
@@ -1540,8 +1580,6 @@ e) dutos (adutoras, gasodutos, oleodutos): conforme determinação do órgão co
 
 f) linhas de transmissão de energia elétrica: conforme determinação do órgão competente.
 
-§ 1º - É facultado ao Poder Público, mediante análise de conveniência e interesse público, receber área institucional prevista no inciso VII deste artigo em outro local, desde que sejam de valor equivalente, mediante Laudo de Avaliação elaborado pela Prefeitura, conforme o empreendimento finalizado, urbanização e acessibilidade.  **
-
 § 2º - Vetado.
 
 § 3º - Vetado.
@@ -1552,15 +1590,17 @@ I - Vetado;
 
 II - Vetado.
 
-Art. 224-A. Os projetos de parcelamentos do solo deverão reservar no mínimo 15% (quinze por cento) da área urbanizável para as áreas institucionais e 5% (cinco por cento) para as áreas verdes.
+****
 
 Artigo 224 A - Os projetos de parcelamento de solo, nas modalidades de loteamento, loteamento de acesso restrito, PUE e remanejamento para fins de novo loteamento deverão reservar, no mínimo 15% (quinze por cento) da área urbanizável para áreas públicas municipais, sendo no mínimo 10% (dez por cento) de área institucional e 5% (cinco por cento) para áreas verdes.
 
-Art. 224 A – Os projetos de parcelamento de solo deverão reservar, no mínimo 15% (quinze por cento) da área urbanizável para áreas publicas municipais, sendo no mínimo 10% (dez por cento) de área institucional e 5% (cinco por cento) para áreas verdes.
-
 Parágrafo único. Os parcelamento com área inferior a 48.400 m2 (quarenta e oito mil e quatrocentos metros quadrados) deverão reservar no mínimo 10% (dez por cento) da área urbanizável para as áreas institucionais e 5% (cinco por cento) para as áreas verdes.
 
+****
+
 Art. 224-B. É facultado ao poder público, mediante análise de conveniência e interesse público, receber área institucional, assim como área institucional de interesse social em outro local, desde que sejam de valor equivalente, mediante laudo de avaliação elaborado pela Prefeitura conforme o empreendimento finalizado, urbanização e acessibilidade.
+
+****
 
 Art. 224-C. A reserva da área urbanizável destinada para área institucional prevista no art. 224-A, a critério da administração municipal e mediante análise de conveniência, poderá ser substituída, no todo ou em parte, em contrapartida por obras civis e de infraestrutura urbana, atendida a demanda da região e do novo projeto de parcelamento por equipamentos públicos comunitários.
 
@@ -1584,7 +1624,7 @@ Art. 228 - Os parcelamentos deverão obedecer as diretrizes viárias e a localiz
 
 Art. 229 - Vetado.
 
-Art. 229-A. O fracionamento ou a urbanização de glebas com área superior a 5.000m² (cinco mil metros quadrados) obrigará a doação de áreas institucionais ao Município, respeitando no mínimo 10% (dez por cento) da área urbanizável.
+****
 
 Art. 229-B. O fracionamento ou a urbanização de glebas com área inferior a 20.000,00m² (vinte mil metros quadrados) obrigará a doação de áreas institucionais ao Município, respeitando no mínimo 10% (dez por cento) da área urbanizável.
 
@@ -1608,7 +1648,6 @@ Art. 230 A – As pessoas jurídicas de direito privado que estejam em funcionam
 
 Art. 231 - As glebas com área de até 10.000 m2 (dez mil metros quadrados) estão isentas da obrigatoriedade do parcelamento prévio e as acima de 10.000 m2 (dez mil metros quadrados) até 20.000 m2 (vinte mil metros quadrados) também estão isentas da obrigatoriedade do parcelamento prévio, desde que garantida a destinação de, no mínimo, 15% (quinze por cento) da área urbanizável como área pública municipal.
 
-Art. 232 - Os loteamentos industriais também estão adstritos à doação de área institucional de habitação de interesse social.
 ****
 
 Art. 233 - Todas as glebas deverão obedecer as diretrizes viárias do Município, independentemente da doação de áreas institucionais.
@@ -1651,11 +1690,11 @@ Art. 242 - As faces das quadras resultantes de parcelamentos com fins residencia
 
 Parágrafo único - Excepcionalmente é facultada a extensão máxima de quadra para até 500,00m (quinhentos metros) de face, desde que entrecortada por via de pedestres, respeitada a limitação de área de 24.000,00m².
 
-Parágrafo único. Excepcionalmente, é facultada a extensão máxima de quadra para até 400 m (quatrocentos metros) de face, desde que entrecortada por via de pedestres, respeitada a limitação de área de 20.000 m2 (vinte mil metros quadrados).
+****
 
 Art. 243 - A área das quadras residenciais deverá ser igual ou menor a 18.000,00m² (dezoito mil metros quadrados), independente da forma de seu polígono.
 
-Art. 243 - A área das quadras residenciais deverá ser igual ou menor a 12.500m² (doze mil e quinhentos metros quadrados), independente da forma de seu polígono.
+****
 
 Art. 244 - Consideradas as especificidades urbanísticas, ambientais e geométricas será facultada a variação de até 5% (cinco por cento) no tamanho da quadra, de acordo com avaliação do órgão de planejamento.
 
@@ -1680,6 +1719,8 @@ I – 12,00m (doze) nos lotes de esquina e no seu remanescente de meio de quadra
 II – 15,00m (quinze) para os lotes de meio de quadra;
 
 III – Em todos os casos os terrenos deverão apresentar área final 10% (dez por cento) superior à área mínima estabelecida para aquele zoneamento.
+
+****
 
 Parágrafo Único. Excepcionalmente para loteamentos aprovados anteriormente a janeiro de 2002, fica permitido o desmembramento de lotes, localizados em zona de uso misto I, que apresentarem testada inferior a 12,00m, desde que os novos terrenos garantam, no mínimo:
 
@@ -1729,11 +1770,9 @@ Parágrafo único: É facultado ao empreendedor a substituição de até 50% (ci
 
 Art. 257. É facultada a execução de portaria de acesso ao parcelamento de acesso     restrito, junto aos eixos e vias arteriais, desde que apresente faixa de desaceleração     e extensão máxima de 100m (cem metros).
 
-Art. 257 - É facultada a execução de portaria de acesso ao parcelamento de acesso restrito, junto aos eixos e vias arteriais, desde que apresente faixa de desaceleração e extensão máxima de 20m (vinte metros).
+**.**
 
 § 1º. Admitir-se-á construção de guarita de segurança sobre ilha de no máximo 10,00m² (dez metros quadrados), associada ou não à cobertura de proteção sobre via pública de até 400,00m² (quatrocentros metros quadrados).
-
-Parágrafo único. Admiter-se-á construção de guarita de segurança sobre ilha de no     máximo 10,00m² (dez metros quadrados), associada ou não à cobertura de proteção     sobre via pública de até 300,00m² (trezentos metros quadrados).
 
 § 2º. Os lotes destinados/ocupados exclusivamente por complexo de portaria e administração terão parâmetros urbanísticos flexibilizados exceto quanto à atividade, índice de ocupação, coeficiente de aproveitamento, permeabilidade e, desde que a estrutura seja executada integralmente dentro dos limites dos lotes.
 
@@ -1773,9 +1812,13 @@ VIII - não poderão conflitar com o interesse de proteção dos aspectos paisag
 
 Art. 258-A Os loteamentos de acesso restrito devem fazer a reserva de, ao menos, 50% (cinquenta por cento) do seu perímetro ocupado por edificações de uso público ou particular, porém, fazendo às vezes de um loteamento urbano convencional, excluídos os acidentes naturais e áreas de preservação permanente, preferencialmente com a quadra contígua ao limite do fechamento.
 
+****
+
 Art. 259 - Vetado.
 
 Art. 259-A Os loteamentos de acesso restrito devem observar os parâmetros e condicionantes estabelecidos para os Eixos de Integração I, II, III e de Desenvolvimento Econômico, considerada a obrigatoriedade de lotes voltados para a via pública.
+
+****
 
 Art. 260 - As redes de infraestrutura devem estar próximas à gleba para sua expansão aos lotes do loteamento de acesso restrito.
 
@@ -1809,9 +1852,11 @@ Art. 271 - Os condomínios edilícios horizontais estão adstritos à construç�
 
 Art. 272 - Vetado.
 
+Art. 272-A Nos Eixos de Integração I, II, III e de Desenvolvimento Econômico, os Condomínios Edilícios deverão respeitar uma faixa de 30m (trinta metros) de afastamento para cada lado considerada a largura final do mesmo, não sendo permitido arruamento nesta faixa. ****
+
 Art. 273. É facultada a execução de portaria de acesso aos condomínios edilícios horizontais, junto aos eixos de integração, desde que apresente faixa de desaceleração e extensão máxima de 100 m (cem metros).
 
-Art. 273 - É facultada a execução de portaria de acesso aos condomínios edilícios horizontais, junto aos Eixos de Integração, desde que apresente faixa de desaceleração e extensão máxima de 20m (vinte metros).
+****
 
 Art. 274 - A fração ideal mínima em condomínios edilícios horizontais respeitará a zona onde está localizado, com exceção de loteamentos já regularizados.
 
@@ -1957,9 +2002,15 @@ VII - laudos/atestados de viabilidade técnica para execução das redes de sane
 
 VIII - Laudos de Engenharia conforme Lei Federal nº 6.766 de 31 de dezembro de 1979, acompanhados do registro no Conselho de Arquitetura e Urbanismo e/ou Conselho Regional e Engenharia e Agronomia do Estado de Goiás;
 
+****
+
 IX – Licenciamento Ambiental;
 
+****
+
 X – Laudos de Viabilidade Técnica de água, esgotamento sanitário e energia elétrica emitidos pelas concessionárias.
+
+****
 
 Art. 293 - Todas as plantas conterão informações de topografia, curvas de nível de metro em metro, indicação e perfis das declividades, das áreas não parceláveis e de toda as linhas de escoamento das águas pluviais.
 
@@ -2064,6 +2115,8 @@ VI - do sistema de coleta e destinação de esgotos sanitários, indicando o loc
 Art. 304 - O alvará de implantação do loteamento será concedido ao interessado acompanhado de uma cópia do projeto devidamente autenticada.
 
 Art. 304-A É proibida a comercialização de terrenos antes do registro do decreto de aprovação  do loteamento, sob pena de aplicação de multa e revogação do decreto de aprovação do mesmo.
+
+****
 
 Art. 305 - O alvará de Implantação do loteamento referente a todas as obras de implantação e de infraestrutura terá validade de 2 (dois) anos e vencido esse prazo, sem que tenham sido iniciadas as obras, será revogada a licença para implantação do mesmo.
 
@@ -2181,8 +2234,6 @@ XI - Certidão Negativa de Débitos Municipais (CNDM);
 
 XII - Anotação de Responsabilidade Técnica dos profissionais responsáveis pelo Projeto de Desmembramento/Remembramento, junto ao CREA do Estado de Goiás ou ao CAU.
 
-Art. 315 - O desmembramento de faixa ou porção de terreno, para incorporação a outro lote somente será aceito quando todos os novos lotes gerados respeitarem os dispositivos do Zoneamento, Uso e Ocupação do Solo quanto aos parâmetros urbanísticos estabelecidos para a zona ou eixo de adensamento onde se encontra a área.
-
 .
 
 Art. 316 - Vetado.
@@ -2200,12 +2251,6 @@ I - nome do proprietário;
 II - localização - bairro, rua, quadra e lote - e planta de situação - mapa;
 
 III - tabela de áreas do terreno anteriormente e após o Desmembramento/Remembramento.
-
-Art. 321 - Embora satisfazendo as exigências desta Lei, qualquer projeto de parcelamento pode ser recusado ou alterado, total ou parcialmente, pelo Município, tendo em vista:
-
-I - as diretrizes para o Uso do Solo Municipal, estabelecidas em eventual revisão do Zoneamento e de Uso e Ocupação do Solo ou de projetos urbanísticos específicos;
-
-II - a defesa dos recursos naturais ou paisagísticos e do Patrimônio Natural do Município.
 
 .
 
@@ -2913,13 +2958,23 @@ Art. 428 – As restrições de potencial construtivo, resultantes da transferê
 
 Art. 428-A. Para que os imóveis receptores estejam aptos a atingir o coeficiente do Eixo de Integração III, a transferência do direito de construir oriundo da Zona Parque deve corresponder a, no mínimo, 50% da área receptora e nunca inferior a 1.000 m² (hum mil metros quadrados).
 
+****
+
 Art. 428-B. O proprietário pode complementar o índice através do pagamento de Licença Onerosa para Construir.
+
+****
 
 Art. 428-C. A TDC isenta o pagamento de licença onerosa.
 
+****
+
 Art. 428-D. O controle e autorização da aplicação da transferência de direito de construir será feita pelo órgão de planejamento em consonância com os princípios do Plano Diretor, conforme normatização específica.
 
+****
+
 Art. 428-E. Os imóveis arrecadados através de TDC que passarem à propriedade do Município poderão ser empregados diretamente pela Administração ou serem objeto de concessão de direito real de uso especialmente para fins de programas habitacionais ou para permuta para a manutenção de áreas verdes.
+
+****
 
 Seção V
 
@@ -3083,7 +3138,7 @@ Art. 470 – Ficam garantidas as condições, obrigatoriedades e coeficiente de 
 
 Art. 471 – Fica concedido o prazo de até 180 (cento e oitenta dias) dias após a aprovação desta Lei de Plano Diretor para protocolo de projetos na legislação anterior, desde que o mesmo não comprometa a instalação dos Eixos e Zona Parque.
 
-Art. 471 – Fica concedido o prazo de até 30 (trinta) dias após a aprovação desta Lei de Plano Diretor para protocolo de projetos na legislação anterior, desde que o mesmo não comprometa a instalação dos Eixos e Zona Parque.
+****
 
 Art. 472 – No caso de instalação do aeródromo, todos os imóveis urbanos ou rurais de seu respectivo entorno deverão observar os limites de altura e atividades estabelecidos na legislação federal.
 
