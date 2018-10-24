@@ -74,7 +74,13 @@ Art. 5º A epígrafe propiciará identificação numérica singular à lei e ser
 
 Art. 6º A ementa explicitará, de modo conciso e sob a forma de título, o objeto da lei.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Se a lei for alteradora, a ementa deverá indicar:
+
+I - o número e o objeto da Lei alterada;
+
+II - o autor do projeto que originou a lei alterada, conforme estabelece o art. 10; e,
+
+III - de forma sucinta, a alteração que está sendo promovida.
 
 Art. 7º O preâmbulo indicará a autoridade ou o órgão legiferante e, quando necessário, o fundamento legal do ato.
 
