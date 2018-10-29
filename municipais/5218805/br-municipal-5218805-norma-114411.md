@@ -1877,8 +1877,6 @@ Art. 193. Nos casos de apreensão, o material apreendido será recolhido ao dep�
 
 Art. 194. No caso de não ser reclamado e retirado dentro de sessenta dias da apreensão, o material apreendido poderá tanto ser alienado através de leilão quanto doado às instituições de caridade, ainda que não se trate de bem perecível, podendo, o que for considerado inservível para qualquer finalidade, ser descartado da forma que melhor entender a Administração, ou destinado às instituições que tenham por atividade a reciclagem de resíduos sólidos.
 
-Art. 194. No caso de não ser reclamado e retirado dentro de sessenta dias, o material apreendido, mesmo que não se trate de perecível, será doado às instituições de caridade, podendo o que for considerado inservível para qualquer finalidade ser destinado ao aterro sanitário, às instituições que tenham por atividade reciclagem de resíduos sólido, desde que não visem lucros, ou incinerado.
-
 § 1º No auto de apreensão do material mencionado pelo dispositivo acima, deverá constar advertência expressa quanto ao prazo mencionado no caput deste artigo para reclamação pelo proprietário do bem apreendido, bem como as consequências em caso de não reclamação.
 
 § 2º Fica o Poder Executivo Municipal, através da Secretaria de Promoção Social, autorizado a promover a triagem e seleção das entidades legitimadas pelo caput deste artigo a receber os materiais não reclamados pelos proprietários.
