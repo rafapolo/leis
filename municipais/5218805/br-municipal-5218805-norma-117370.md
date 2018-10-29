@@ -536,10 +536,6 @@ DA PROGRESSÃO VERTICAL
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
 
-SEÇÃO II
-
-DA PROGRESSÃO VERTICAL
-
 Art. 30. A progressão vertical na carreira ocorrerá de um nível para outro subsequente ao que se encontra posicionado, mediante requerimento do servidor em atividade, em razão do tempo efetivo no cargo, aperfeiçoamento técnico profissional, avaliação de desempenho positiva no período e aprovação em processo seletivo interno e nas seguintes condições:
 
 I – o servidor deverá ter cumprido o estágio probatório;
@@ -1210,8 +1206,6 @@ CARGO: GUARDA CIVIL MUNICIPAL DE RIO VERDE-GO
 
 **ESCOLARIDADE:** Ensino superior completo em qualquer área de formação;
 
-**ESCOLARIDADE:** Ensino médio completo;
-
 **QUANTITATIVO:** 200
 
 **CARGA HORÁRIA:** 40 horas semanais/180 horas mensais, podendo ser adotada, a critério da Administração, jornada de trabalho de 12x36
@@ -1221,8 +1215,6 @@ CARGO: GUARDA CIVIL MUNICIPAL DE RIO VERDE-GO
 **REQUISITOS PARA INGRESSO NO CARGO:**
 
 a) Ensino superior completo em qualquer área de formação;
-
-a) Ensino médio completo;
 
 b) Carteira Nacional de Habilitação – Categoria AB;
 
@@ -1258,10 +1250,6 @@ d) Aprovação em concurso público.
 | SEÇÃO OPERACIONAL/PATRIMONIAL CHEFE DE SEÇÃO | 01 | R$ 3.855,15 |
 | CORREGEDOR | 01 | R$ 7.000,00 |
 | OUVIDOR | 01 | R$ 3.280,00 |
-
-**ANEXO IIII**
-
-**QUADRO DE CARGOS COMISSIONADOS**
 
 | **CARGOS COMISSIONADOS** | **QUANTITATIVO** | **VENCIMENTOS** |
 | --- | --- | --- |
