@@ -2206,6 +2206,8 @@ IV - Preço público pela ocupação e uso de área em via e logradouro público
 
 V - preço público pela utilização de serviços e áreas do aeroporto municipal.
 
+V - preço público pela utilização de serviços e áreas do aeroporto municipal.
+
 § 2º As taxas classificam-se em:
 
 I - pelo exercício regular do poder de polícia;
@@ -2215,8 +2217,6 @@ II - pela utilização de serviço.
 § 3º São taxas e vistorias pelo exercício regular do poder de polícia:
 
 a) taxa de vistorias urbanística, de postura, de vigilância sanitária, de meio ambiente para concessão de Alvará de Localização a estabelecimento comercial, prestacionas, industrial, circos, parques de diversões públicas, palanques, shows e similares, ocupação de áreas em vias e logradouros públicos, ou atividade decorrente de profissão, arte ou ofício;
-
-a) taxa de vistorias urbanística, de postura, de vigilância sanitária e de meio ambiente, Serviço Municipal de Transito para concessão de Alvará de Localização a estabelecimento comercial, prestacionas, industrial, circos, parques de diversões públicas, palanques, shows e similares, ocupação de áreas em vias e logradouros públicos, ou atividade decorrente de profissão, arte ou ofício;
 
 b) taxa de vistorias urbanística, de posturas, de vigilância sanitária e de meio ambiente, para renovação de Alvará de Localização de estabelecimento comercial, prestacional, industrial, circos, parques de diversões públicas, palanques, shows e similares, ocupação de áreas em vias e logradouros públicos, ou atividade decorrente de profissão, arte ou ofício;
 
@@ -2236,19 +2236,11 @@ i) taxa de Vistoria de Imóvel objeto de Regularização Fundiária, cujo fato g
 
 j) taxa de serviços e vistorias da Agência Municipal de Trânsito.
 
-§ 4º São Taxas pela utilização de serviços:
-
-a) taxa de expediente;
-
 § 5º São preços públicos cobrados pela utilização de bens públicos:
 
 a) preço público pela utilização de serviços e espaços do aeroporto municipal;
 
-a) preço público ou rendas pela utilização do serviço público de coleta de lixo domiciliar;
-
 b) Taxa de Certidão e/ou Título de Regularização Fundiária - CRF: cujo fato gerador é a expedição do documento pelo Município ao final do procedimento da REURB.
-
-b) preço público ou rendas pela ocupação e uso de áreas em vias e logradouros públicos, espaço aéreo e solo subterrâneo de domínio municipal;
 
 § 6º O fato gerador geral das taxas pelo exercício do poder de polícia, relativamente ao desempenho de atividades econômicas e profissionais, dependentes de licenciamento é caracterizado pelas vistorias, exames, diligências e outros procedimentos da administração municipal para limitar, disciplinar direitos e interesses ou liberdades concernentes à segurança, à higiene, ao meio ambiente, à vigilância sanitária, ao uso do solo urbano, à ordem, aos costumes, à tranquilidade pública, ao respeito à propriedade e aos direitos individuais e coletivos, à disciplina da produção e do mercado e a observância das Leis.
 
