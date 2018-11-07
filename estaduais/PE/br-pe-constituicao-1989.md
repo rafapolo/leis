@@ -2690,7 +2690,6 @@ autarquias, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei
 complementar que dispuser sobre sua organização e seu funcionamento, as
 atividades de consultoria jurídica do Poder Executivo.
 
-§ 1º Procuradoria-Geral
 do Estado tem por chefe o Procurador-Geral do Estado, de livre nomeação pelo
 Governador, dentre cidadãos maiores de trinta e cinco anos de idade, de notável
 saber jurídico e ilibada reputação, com mais de dez anos de efetiva atividade
@@ -2701,6 +2700,7 @@ Procuradoria-Geral do Estado tem por chefe o Procurador-Geral do Estado, de
 livre nomeação pelo Governador, dentre os Procuradores integrantes da carreira,
 ativos estáveis ou inativos, maiores de trinta e cinco anos de idade, de
 notável saber jurídico e ilibada reputação, com mais de dez anos de efetiva
+atividade profissional.
 
 § 2º A Procuradoria-Geral do Estado será integrada pelos
 Procuradores do Estado, organizados em carreira, por nomeação dos aprovados em
