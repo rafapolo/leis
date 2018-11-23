@@ -574,16 +574,6 @@ Parágrafo único. Em caso de parto antecipado, o período de carência a que se
 
 Art. 66 Concedida à aposentadoria ou pensão, através de portaria do Presidente do APARECIDAPREV, será o ato publicado no Diário Oficial Eletrônico do Município e encaminhado à apreciação do Tribunal de Contas dos Municípios do Estado de Goiás - TCM/GO.
 
-Art. 66 - Concedida à aposentadoria ou pensão, através de Decreto do Chefe do Executivo, será o ato publicado e encaminhado à apreciação do Tribunal de Contas dos Municípios do Estado de Goiás (TCM/GO).
-
-§ 1º - Caso o ato de concessão não seja aprovado pelo TCM/GO, o processo do benefício será imediatamente revisto e promovidas às medidas jurídicas pertinentes.
-
-§ 2º - O benefício será pago a partir da entrada em vigor do seu ato concessório.
-
-§ 3º - Caso não seja homologado definitivamente a concessão do benefício, por parte do TCM/GO, deverá ser feita a reversão do segurado ao seu cargo de origem e descontado da sua remuneração o equivalente ao valor dos proventos percebidos indevidamente, de acordo com o determinado pelo gestor do Regime Próprio de Previdência Social de Aparecida de Goiânia.
-
-§ 4º - Solicitando o TCM/GO a revisão do valor dos proventos, o responsável do Regime Próprio de Previdência Social de Aparecida de Goiânia descontará nos proventos, de forma parcelada, os valores percebidos indevidamente.
-
 Art. 67 - Fica vedada à celebração de convênio, consórcio ou outra forma de associação para a concessão dos benefícios previdenciários de que trata esta lei com a União, Estado, Distrito Federal ou outros Municípios.
 
 CAPÍTULO XIII
