@@ -18,17 +18,27 @@ II - a mencionada solicitação implica a aceitação plena das condições esta
 
 III - na hipótese de existência de depósito judicial vinculado ao débito objeto do parcelamento, o respectivo valor será automaticamente convertido em renda para o Estado, concedendo-se o parcelamento sobre o saldo remanescente;
 
-IV - [redação anterior não preservada na fonte]
+IV - poderá ser concedido:
+
+a) até os termos finais estabelecidos no § 2º, em até 120 (cento e vinte) parcelas mensais e sucessivas, na forma e condições estabelecidas na presente Lei Complementar e em decreto do Poder Executivo; e
+
+b) em até 84 (oitenta e quatro) parcelas mensais e sucessivas, após os termos finais estabelecidos no § 2º, conforme previsto no Convênio ICMS 59/2012.
 
 V - fica dispensada, para a respectiva concessão, a indicação de bens suficientes para garantia dos débitos exequendos, bem como a apresentação de fiança bancária.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° Relativamente ao parcelamento previsto no _caput_:
 
 I - ficará sujeito à condição resolutória da decretação da falência do devedor; e
 
 II - o contribuinte deverá apresentar à SEFAZ, a cada período de 6 (seis) meses, contados do vencimento da primeira quota do parcelamento, certidão de andamento do processo, em que conste a informação de que a empresa permanece em recuperação judicial, sob pena de perda do parcelamento.
 
+§ 2º Os termos finais de fruição do benefício fiscal previsto na alínea “a” do inciso IV do _caput_ são os seguintes, conforme a respectiva natureza do estabelecimento do contribuinte em recuperação judicial:
+
+I - 31 de dezembro de 2032, produtor ou industrial;
+
 II - [redação anterior não preservada na fonte]
+
+III - 31 de dezembro de 2018, demais estabelecimentos.
 
 Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.
 
