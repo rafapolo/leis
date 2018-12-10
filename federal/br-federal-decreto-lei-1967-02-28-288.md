@@ -90,6 +90,8 @@ b) processo produtivo básico é o conjunto mínimo de operações, no estabelec
 
 § 12. O disposto no § 11 não se aplica no caso de alteração da classificação fiscal do produto decorrente de incorreção na classificação adotada à época da aprovação do projeto respectivo.
 
+§ 13. O tratamento tributário estabelecido no caput e nos §§ 4º e 9º deste artigo, aplicáveis às posições 8711 a 8714, estende-se aos quadriciclos e triciclos e às respectivas partes e peças, independentemente do código da Nomenclatura Comum do Mercosul (NCM).
+
 § 14. [(VETADO na Lei nº 13.755, de 10/12/2018)](http://www2.camara.leg.br/legin/fed/lei/2018/lei-13755-10-dezembro-2018-787430-veto-156921-pl.html)
 
 Art. 8º As mercadorias de origem nacional destinadas à Zona Franca com a finalidade de serem reexportadas para outros pontos do território nacional serão estocadas em armazéns, ou embarcações, sob controle da Superintendência e pagarão todos os impostos em vigor para a produção e circulação de mercadorias no país.
