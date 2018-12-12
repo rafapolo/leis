@@ -24,6 +24,8 @@ Parágrafo único. As Caixas Econômicas Federais, na execução dos serviços r
 
 Art. 3º A Loteria Federal subordinar-se-á as seguintes regras:
 
+I) - (Revogado)
+
 II) - 2 (duas) extrações por semana, no mínimo;
 
 III) - emissão máxima de 100.000 (cem mil) bilhetes, em cada série, devendo as mesmas obedecer ao plano aprovado e mediante um único sorteio para todas as séries; [(Inciso retificado no DOU de 8/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-204-27-fevereiro-1967-373407-retificacao-37004-pe.html)
@@ -33,6 +35,10 @@ IV) - emissão máxima de 6.000 (seis mil) bilhetes por milhão de habitantes do
 V) - pagamento de cota de previdência prevista no artigo 4º e seu parágrafo único;
 
 VI) - recolhimento do imposto de renda na forma estabelecida pelo artigo 5º e seus parágrafos.
+
+Art. 4º (Revogado)
+
+Art. 5º (Revogado)
 
 Art. 6º O bilhete de loteria, ou sua fração, será considerado nominativo e intransferível quando contiver o nome e endereço do possuidor. A falta desses elementos será tido como ao portador, para todos os efeitos.
 

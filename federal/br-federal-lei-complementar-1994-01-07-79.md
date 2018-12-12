@@ -24,6 +24,8 @@ VI - fianças quebradas ou perdidas, em conformidade com o disposto na lei proce
 
 VII – (Revogado)
 
+VIII - (Revogado)
+
 IX - rendimentos de qualquer natureza, auferidos como remuneração, decorrentes de aplicação do patrimônio do FUNPEN;
 
 X - outros recursos que lhe forem destinados por lei.

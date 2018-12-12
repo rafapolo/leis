@@ -10,7 +10,11 @@ Art. 1º Fica instituída a Loteria Esportiva Federal, para a exploração, em q
 
 Art. 2º Fica o Conselho Superior das Caixas Econômicas Federais, através da Administração do serviço de Loteria Federal, com a colaboração das Caixas Econômicas Federais, incumbido de dar execução aos serviços relacionados com concursos de prognósticos esportivos.
 
+Art. 3º (Revogado)
+
 Art. 4º O Conselho Superior das Caixas Econômicas Federais, dentro do prazo de 90 (noventa) dias a partir da sua vigência, deverá apresentar ao Ministro da Fazenda anteprojeto de regulamentação do presente Decreto-lei, para ser submetido ao Presidente da República.
+
+Art. 5º (Revogado)
 
 Art. 6º Considera-se renda líquida, para os efeitos dêste Decreto-lei a que resultar da renda bruta, deduzidas exclusivamente as despesas de custeio e manutenção dos serviços da Loteria Esportiva Federal, que se deverão manter dentro dos limites fixados pelo Poder Executivo.
 
