@@ -2,7 +2,7 @@ LEI Nº 3.436, DE 02 DE OUTUBRO DE 2018
 
 Institui a obrigatoriedade de estabelecimentos públicos voltados ao ensino ou recreação infantil e fundamental a capacitarem seu corpo docente e funcional em noções básicas de primeiros socorros.
 
-Institui a obrigatoriedade de estabelecimentos públicos e privados voltados ao ensino ou recreação infantil e fundamental a capacitarem seu corpo docente e funcional em noções básicas de primeiros socorros.
+.
 
 FAÇO SABER QUE A CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU E EU, PREFEITO MUNICIPAL, SANCIONO A SEGUINTE LEI:
 
@@ -20,13 +20,7 @@ II – intervir no socorro imediato do(s) acidentado(s) até que o suporte médi
 
 §2º. As unidades de ensino ou recreação da rede pública e particular poderão disponibilizar kits de primeiros socorros, conforme orientação das entidades especializadas em atendimento emergencial à população.
 
-Art. 3º O não cumprimento dos dispositivos desta Lei implicará às instituições de ensino inadimplentes:
-
-I – Advertência;
-
-II – Multa de 1000 reais, aplicada em dobro em caso de advertência reincidente;
-
-III – Cassação de Alvará de Funcionamento, quando tratar-se de creche ou estabelecimento particular, ou responsabilização funcional e patrimonial, quando tratar-se de creche ou estabelecimento público.
+. (Revogado)
 
 Art. 4º Cabe ao Poder Executivo definir no prazo de 120 (cento e vinte) dias a partir da data de publicação da presente lei, os critérios para implementação dos cursos de primeiros socorros.
 
