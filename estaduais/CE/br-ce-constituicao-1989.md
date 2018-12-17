@@ -1198,6 +1198,10 @@ IV – do Ministério Público do Estado;.166
 
 146 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
+§ 9º Não se incluem na base de cálculo e nos limites estabelecidos II – Presidente da Assembleia Legislativa; nesta Lei:.. III – Presidente do Tribunal de Justiça; I – despesas relativas à saúde, inclusive as aplicações mínimas de. recursos, no caso do Estado do Ceará, do produto de arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam IV – Procurador-Geral de Justiça; os arts. 157 e 159, inciso I, alínea “a”, e inciso II, da Constituição. Federal, deduzidas as parcelas que foram transferidas aos res- pectivos Municípios, bem como os critérios de rateio de recursos V – Presidente do Tribunal de Contas do Estado; da União vinculados à saúde destinados ao Estado do Ceará, e do. Estado aos seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais; VI – Defensor Público-Geral...
+
+II – despesas relativas à Educação, inclusive as aplicações mínimas § 1º Compete ao Conselho de Governança Fiscal do Estado: de recursos a que se refere o art. 212 da Constituição Federal e art.. 216 da Constituição Estadual do Ceará..
+
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 147
 
 § 4º Ouvido o Conselho de Governança Fiscal do Estado, o Governador Parágrafo único. Será admitida apenas uma alteração do método do Estado poderá propor projeto de lei complementar para alteração de correção dos limites por mandato governamental. do método de correção dos limites a que se refere o inciso II do § 1º do. art. 43 deste Ato das Disposições Constitucionais Transitórias.
