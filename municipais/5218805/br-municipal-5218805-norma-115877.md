@@ -124,11 +124,7 @@ Anexo I - Quadro Permanente e Correlação com Carga Horária;
 
 Anexo II - Tabela de Vencimentos dos Cargos do Quadro em Extinção;
 
-Anexo II - Tabela de Vencimentos;
-
 Anexo III - Tabela de Cargos e Quantitativos do Quadro em Extinção;
-
-Anexo III - Tabela de Enquadramento e Correlação de Cargos do Quadro Permanente;
 
 Anexo IV - Descrição Sumária dos Cargos e Requisitos de Ingresso.
 
@@ -146,21 +142,7 @@ Parágrafo único. A descrição detalhada dos cargos do quadro permanente será
 
 Art. 7º Integram a estrutura da carreira prevista neste Plano os cargos previstos no Anexo V - Tabela de Cargos, Quantitativos, Vencimentos e Carga Horária do Quadro Permanente.
 
-Art. 7º Integram a estrutura da carreira prevista neste Plano os seguintes Grupos Ocupacionais, respectivas Classes e Referências:
-
-I - Auxiliar em Saúde - Classe I, Referências A a L;
-
-II - Técnico em Saúde - Classe II, Referências A a L;
-
-III - Especialista em Saúde - Classe III, Referências A a L;
-
-IV – Auditor em saúde – Classe IV, Referência A a L;
-
 §1º O vencimento inicial da carreira é o fixado no Anexo V, correspondente à referência inicial, com progressão horizontal de uma referência para a subsequente, nos termos do art. 12 e Anexos VI e VII desta Lei.
-
-§1º Os vencimentos de início de carreira obedecerão aos níveis de escolaridade e habilitações nas classes I, II, III e IV, conforme Anexo II e III.
-
-§ 2º A distribuição dos cargos públicos dentro dos grupos ocupacionais, classes e referências são as constantes dos Anexos I, II III e IV desta Lei Complementar.
 
 **CAPÍTULO III**
 
@@ -174,8 +156,6 @@ Art. 8º Os cargos do Quadro Permanente serão providos mediante concurso públi
 
 §3º O ingresso na carreira dar-se-á na referência inicial do cargo.
 
-§3º O ingresso na Carreira dar-se-á na Classe e na Referência inicial do cargo.
-
 **CAPÍTULO IV**
 
 **DA JORNADA DE TRABALHO**
@@ -187,8 +167,6 @@ Art. 9º A jornada de trabalho dos ocupantes dos cargos de que trata esta lei se
 §2º Em caso de cargos criados para o atendimento de programas federais, observar-se-á a jornada prevista em tais normas.
 
 §3º Para os cargos de plantonistas serão adotadas escalas de trabalho definidas pela Administração, que não poderá ultrapassar a carga horária prevista no Anexo V desta lei.
-
-§3º A jornada de trabalho dos especialistas em saúde, titulares do cargo de médico, será de 20 (vinte) horas semanais, podendo o servidor médico ser enquadrado, de forma definitiva, no regime de 40 (quarenta) horas semanais.
 
 §4º O titular do cargo de médico que estiver no regime de 20 horas semanais não poderá ser enquadrado no regime de 40 horas semanais sem sua expressa anuência.
 
@@ -208,11 +186,7 @@ Art. 11. O desenvolvimento funcional é a movimentação do servidor na carreira
 
 Art. 12. A Progressão Horizontal do servidor na carreira dar-se-á a cada 5 (cinco) anos de uma referência para a subsequente, nos termos do Anexo VI desta Lei, em virtude do tempo de exercício no cargo e avaliação de desempenho positiva.
 
-Art. 12. A Progressão Horizontal do servidor na carreira dar-se-á a cada 3 (três) anos de uma Referência para a subsequente, dentro da mesma Classe, em virtude do tempo de exercício do cargo e avaliação de desempenho positiva.
-
 §1º A primeira mudança de referência ocorrerá imediatamente após a aprovação no estágio probatório. Após a promoção horizontal pelo fim do estágio probatório, as futuras ocorrerão observando-se o espaço de tempo previsto no caput deste artigo.
-
-§1º O servidor que completar 3 (três) anos de efetivo exercício na referência em que for enquadrado conforme esta Lei manterá o mesmo interstício para as progressões horizontais subsequentes.
 
 §2º Considerar-se-á resultado positivo nas avaliações de desempenho ocorridas no período média não inferior a 7.0 (sete) conforme Regulamento a ser elaborado pela comissão paritária e aprovado por ato do Chefe do Poder Executivo.
 
@@ -276,11 +250,7 @@ VII - as condições precárias ou adversas de trabalho não poderão prejudicar
 
 Art. 16. Vencimento é a retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo público correspondente à referência em que se encontra.
 
-Art. 16. Vencimento é a retribuição pecuniária mensal devida ao servidor pelo efetivo exercício do cargo público correspondente à Classe e Referência em que se encontra.
-
 Parágrafo único. O vencimento atribuído a cada cargo será devido pelo cumprimento da carga horária mensal prevista para o mesmo, conforme o Anexo V desta lei.
-
-Parágrafo único. O vencimento atribuído a cada cargo será devido pelo cumprimento da carga horária mensal prevista para o mesmo, conforme o Anexo I e II desta Lei.
 
 Art. 17. Os servidores de que trata esta Lei farão jus aos direitos e vantagens pecuniárias, previstas no Estatuto dos Servidores Públicos Municipais de Rio Verde - Goiás, sem prejuízo de outros adicionais relacionados com indenização, gratificações, auxílios, previdência ou assistência social previstos em legislação específica.
 
@@ -351,8 +321,6 @@ Art. 26. Nenhuma redução de vencimento acrescido de vantagens pecuniárias per
 Parágrafo único. Feito o enquadramento do servidor, constatando que seu vencimento ou sua remuneração total tenha ficado inferior a que este percebia anteriormente, o mesmo fará jus a um enquadramento na referência imediatamente superior.
 
 Art. 27. Este Plano de Carreira deverá respeitar os requisitos de habilitação instituídos pelas leis reguladoras específicas do exercício de profissões.
-
-Art. 27. Este Plano de Carreira deverá respeitar os direitos instituídos pelas leis reguladoras especificas do exercício de profissões.
 
 Art. 28. O Chefe do Poder Executivo regulamentará esta Lei no que couber, no prazo de 60 (sessenta) dias, contados da data de sua publicação.
 
