@@ -206,9 +206,7 @@ Art. 26 A jornada normal de trabalho do servidor público municipal, exceto os c
 
 §6º A compensação do saldo do banco de horas mensais deverá ser efetivada no prazo máximo de dois meses subsequentes, sob pena de perda das horas acumuladas ou desconto financeiro do equivalente em horas devidas.
 
-Art. 26 - A jornada normal de trabalho do servidor público municipal, exceto os casos previstos em lei, será de 40 (quarenta) horas semanais ou 08 (oito) horas diárias.
-
-Parágrafo único. Além do cumprimento da jornada normal de trabalho, o exercício de cargo em comissão ou função de confiança exigirá do seu ocupante dedicação integral ao serviço, podendo ser convocado sempre que houver interesse da administração, sem direito ao pagamento de adicional pela prestação de serviços extraordinários.
+.
 
 Art. 26-A A jornada de trabalho do servidor público municipal efetivo que desenvolve atividades administrativas nas unidades de Urgência e Emergência vinculadas à Secretaria Municipal de Saúde será de 30 (trinta) horas, em forma de escalas.
 
@@ -232,11 +230,7 @@ Art. 27 - Poderá haver prorrogação da duração normal do trabalho, por neces
 
 §2º A compensação referida §1º se dará pela correspondente diminuição da jornada em outro dia, a pedido do servidor e por conveniência da administração, ou pelo regime de banco de horas.
 
-Art. 27 - Poderá haver prorrogação da duração normal do trabalho, por necessidade do serviço, ou por motivo de força maior.
-
-§ 1º - A prorrogação de que trata o "caput" deste artigo será remunerada ou compensada, não podendo exceder o limite máximo de duas horas diárias, salvo nos casos de jornada especial.
-
-§ 2º - A compensação referida no parágrafo anterior se dará pela correspondente diminuição da jornada em outro dia, a pedido do servidor e por conveniência da administração.
+.
 
 Art. 28 - Será concedido horário especial de trabalho ao servidor que participar em programas de treinamento sistemático para atletas, bem como estudante, pessoa com deficiência, lactante, observadas a legislação específica e nos termos do regulamento do Chefe do Poder Executivo.
 
@@ -258,29 +252,17 @@ II - apresentação de atestado de frequência mensal, fornecido pela instituiç
 
 §7º A não comprovação da efetiva participação na competição, de que trata o §6º, implicará em imputação de falta ao serviço durante o período do afastamento.
 
-Art. 28 - Será concedido horário especial de trabalho ao servidor que seja estudante ou deficiente físico, observadas as seguintes condições:
-
-I - comprovação da incompatibilidade dos horários das aulas com o do serviço, mediante atestado fornecido pela instituição de ensino onde esteja matriculado.
-
-II - apresentação de atestado de freqüência mensal, fornecido pela instituição de ensino.
-
-III - também será concedido horário especial de trabalho ao servidor portador de deficiência, quando comprovada a necessidade por Junta Médica Oficial, independentemente de compensação de horário.
-
-IV - as disposições do inciso anterior são extensivas ao servidor que tenha cônjuge, filho ou dependente portador de deficiência física, exigindo-se, porém, neste caso, compensação de horário.
-
-Parágrafo único. O horário especial do estudante não dá ao servidor o direito à diminuição da jornada semanal de trabalho.
+.
 
 Art. 29 - Não haverá expediente nas repartições públicas do Município aos sábados e domingos, salvo em órgão ou entidade cujos serviços, pela sua natureza, exijam plantão permanente ou escala.
 
 Parágrafo único. Poderá ser compensado o trabalho prestado aos sábados e domingos, com o correspondente descanso em dias úteis da semana, garantindo-se, pelo menos, o descanso em um domingo ao mês.
 
-Art. 29 - Não haverá expediente nas repartições públicas do Município aos sábados e domingos, salvo em órgão ou entidade cujos serviços, pela sua natureza, exijam plantão permanente.
-
-Parágrafo único. Poderá ser compensado o trabalho prestado aos sábados e domingos, com o correspondente descanso em dias úteis da semana, garantindo-se, pelo menos, o descanso em um domingo ao mês.
+.
 
 Art. 30 - A frequência dos servidores será apurada através de registro, a ser definido pela administração, pelo qual se verificarão, diariamente, as entradas e saídas, ou relatórios próprios quando de serviços externos.
 
-Art. 30 - A freqüência dos servidores será apurada através de registro, a ser definido pela administração, pelo qual se verificarão, diariamente, as entradas e saídas.
+.
 
 Art. 31 - Compete ao chefe imediato do servidor o controle e a fiscalização de sua freqüência, sob pena de responsabilidade funcional.
 
@@ -1342,19 +1324,13 @@ Art. 134.  Ressalvados os casos previstos na Constituição Federal, é vedada 
 
 §3° O servidor não poderá exercer mais de um cargo em comissão, nem ser remunerado pela participação em mais de um órgão de deliberação coletiva municipal, ressalvado a comprovação do interesse público e compatibilidade de horário.
 
-Art. 134 - Ressalvados os casos previstos na Constituição Federal, é vedada a acumulação remunerada de cargos públicos.
-
-§ 1° - A proibição de acumular estende-se a cargos, empregos e funções em autarquias, fundações públicas, empresas públicas, sociedades de economia mista da União, dos Estados, dos Municípios, do Distrito Federal e dos Territórios.
-
-§ 2° - A acumulação de cargos, ainda que lícita, fica condicionada à comprovação da compatibilidade de horários.
-
-§ 3° - O servidor não poderá exercer mais de um cargo em comissão, nem ser remunerado pela participação em mais de um órgão de deliberação coletiva.
+.
 
 Art. 135.  O servidor que acumular licitamente 02 (dois) cargos efetivos, quando investido em cargo de provimento em comissão, ficará afastado de um dos cargos efetivos, salvo na hipótese em que houver compatibilidade de horário e local com o exercício de um deles, desde a carga horária semanal total não ultrapasse 72 (setenta e duas) horas, declarada a necessidade do serviço pela autoridade máxima do órgão de exercício do cargo em comissão.
 
 Parágrafo único. Excepcionalmente, quando a acumulação constitucionalmente permitida implicar em carga horária semanal de 80 (oitenta) horas, o servidor poderá optar por requer a redução da carga horária de um dos cargos efetivos, sendo obrigatoriamente do qual não se encontrar afastado quando se tratar da hipótese do caput deste artigo, com redução proporcional do vencimento base, com vistas ao enquadramento nos limite supra estabelecidos neste artigo ou no §2º do art. 134, conforme o caso.
 
-Art. 135 - O servidor vinculado ao regime desta lei, que acumular licitamente dois cargos de carreira, quando investido em cargo de provimento em comissão, ficará afastado de ambos os cargos efetivos.
+.
 
 Art. 136 - Verificada em processo administrativo a acumulação ilícita e provada a boa-fé, o servidor optará por um dos cargos, empregos ou funções públicas.
 
