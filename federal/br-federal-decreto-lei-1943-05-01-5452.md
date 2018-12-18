@@ -2644,6 +2644,8 @@ X - pelo tempo necessário para acompanhar sua esposa ou companheira em até 6 (
 
 XI - por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consulta médica;
 
+XII - até 3 (três) dias, em cada 12 (doze) meses de trabalho, em caso de realização de exames preventivos de câncer devidamente comprovada.
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
