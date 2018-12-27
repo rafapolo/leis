@@ -5246,6 +5246,7 @@ orçamentária previstas na legislação específica sobre a matéria.
 Aplicam-se aos créditos decorrentes das emendas parlamentares de que trata o
 caput as mesmas normas e obrigações acessórias de execução orçamentária
 previstas na legislação específica sobre a matéria, sendo vedada a imposição de
+exigências que não se apliquem igualmente ao Poder Executivo.
 
 Poder Executivo inscreverá em Restos a Pagar os valores dos saldos
 orçamentários, referentes às emendas parlamentares de que trata o *caput*,
@@ -5262,11 +5263,14 @@ de repartição e para o cálculo dos limites de despesa com pessoal ativo e ina
 
 § 3º As
 programações orçamentárias previstas neste artigo não serão de execução
+obrigatória nos casos dos impedimentos de ordem técnica.
 
 § 4º O Poder
 Executivo inscreverá em restos a pagar os valores das emendas parlamentares
+empenhadas e não pagas que se verifiquem no final de cada exercício.
 
 restos a pagar poderão ser considerados para fins de cumprimento da execução
+financeira prevista neste artigo.
 
 § 5º
 Ressalvado o disposto no § 3º, os restos a pagar deverão ser integralmente
@@ -5274,6 +5278,7 @@ Ressalvado o disposto no § 3º, os restos a pagar deverão ser integralmente
 § 6º
 Considera-se equitativa a execução das programações de caráter obrigatório que
 atenda de forma igualitária e impessoal às emendas apresentadas,
+independentemente da autoria.
 
 (Vide art. 2º da Emenda Constitucional nº
 36, de 20 de junho de 2013.)
