@@ -1952,6 +1952,8 @@ V - licença-prêmio de 03 (três) meses, adquirida em cada período de 05 (cinc
 
 VI - auxílio funeral. **__**
 
+VII - gratificação pelo exercício cumulativo de função. **__**
+
 § 1º A ajuda de custo, para atender as despesas de mudança de transporte, em virtude de designação, promoção ou remoção, será de 30% (trinta por cento) sobre o subsídio do cargo efetivo. **_(__Nova redação dada pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
 **Redação anterior** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
@@ -2037,6 +2039,12 @@ Parágrafo único. Se o Defensor Público falecer no desempenho de suas funçõe
 **Seção IV-B**
 
 **Da Gratificação pelo Exercício Cumulativo de Função**
+
+**__**
+
+**Art. 87-B** O Defensor Público que cumular, com o exercício pleno de suas funções, outro órgão de atuação da carreira da Defensoria Pública do Estado, perceberá a gratificação de acumulação. **__**
+
+**Art. 87-C** A gratificação pelo exercício cumulativo de funções será devida aos membros da Defensoria Pública do Estado que forem designados em substituição, observado o disposto nos arts. 68 e 68-A desta Lei Complementar, desde que importe acumulação de funções em órgãos de atuação diversos. **__**
 
 § 1º O valor da gratificação de que trata este artigo corresponderá a um terço do subsídio do membro designado em substituição para cada trinta dias de exercício cumulativo de funções e será pago proporcionalmente à duração do acúmulo_._
 
