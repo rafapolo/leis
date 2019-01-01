@@ -98,7 +98,7 @@ Art. 7º Quem não receber, no prazo de dez (10) dias, informações de seu inte
 
 CAPÍTULO II DOS DIREITOS SOCIAIS
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º São direitos sociais a educação, a saúde, a alimentação, a moradia, o trabalho, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, consoante definidos no art. 6º da Constituição Federal e assegurados pelo Estado.
 
 Art. 9º O Estado garante, nos limites de sua competência, a inviolabilidade dos direitos assegurados pela Constituição Federal aos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social.
 
@@ -208,7 +208,7 @@ III – proteger os documentos, as obras e outros bens de valor histórico, art�
 
 IV – impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico ou cultural;
 
-V – [redação anterior não preservada na fonte]
+V – proporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação;
 
 VI – proteger o meio ambiente e combater a poluição em qualquer de suas formas;
 
@@ -242,7 +242,7 @@ VII – proteção ao patrimônio histórico, cultural, artístico, turístico e
 
 VIII – responsabilidade por dano ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico;
 
-IX – [redação anterior não preservada na fonte]
+IX – educação, cultura, ensino, desporto, ciência, tecnologia, pesquisa, desenvolvimento e inovação;
 
 X – criação, funcionamento e processo dos Juizados Especiais;
 
@@ -606,6 +606,30 @@ Art. 33. A Assembleia Legislativa se compõe de Deputados, representantes do pov
 
 § 4º A eleição dos Deputados Estaduais realiza-se simultaneamente com a dos Deputados Federais e Senadores.
 
+Art. 33-A. São órgãos da Assembleia Legislativa do Estado do Rio Grande do Norte:
+
+I – Plenário;
+
+II – Mesa;
+
+III – Colégio de Líderes;
+
+IV – Comissões;
+
+V – Gabinetes Parlamentares;
+
+VI – Procuradoria-Geral; e
+
+VII – outros órgãos instituídos em Resolução.
+
+§ 1º A Resolução, instrumento próprio da Assembleia Legislativa, terá força de lei quando editada no âmbito de sua competência interna.
+
+§ 2º A Assembleia Legislativa poderá funcionar de maneira itinerante, com a realização de sessões e demais atividades legislativas, nos limites territoriais do Estado.
+
+§ 3º Os Gabinetes Parlamentares são unidades autônomas em relação à estrutura administrativa da Assembleia Legislativa, constituindo-se como a extensão do mandato, dotados de servidores ocupantes de cargos de provimento em comissão, de livre nomeação e exoneração, observadas as regras dispostas na Constituição Federal e nesta Constituição, a fim de viabilizar o exercício da atividade político-parlamentar.
+
+§ 4º Poderão os Gabinetes Parlamentares funcionar de forma descentralizada, com dotação orçamentária própria, através de Unidades de Representação Parlamentar, regulamentadas por Resolução, a fim de assegurar o exercício da atividade político- parlamentar do Deputado Estadual.
+
 Art. 34. Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas Comissões são tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
 Seção II Das Atribuições da Assembleia Legislativa
@@ -638,6 +662,8 @@ XII – aprovar iniciativas do Poder Executivo referentes a atividades nucleares
 
 XIII – autorizar referendo e convocar plebiscito;
 
+XIV – (Revogado)
+
 XV – proceder à tomada de contas do Governador do Estado, quando não apresentadas dentro de sessenta (60) dias após a abertura da sessão legislativa;
 
 XVI – dar posse ao Governador e ao Vice-Governador;
@@ -652,7 +678,7 @@ a) os decretos e outros atos expedidos pelo Governador, “ad referendum” da A
 
 b) os convênios intermunicipais de fixação de limites;
 
-c) [redação anterior não preservada na fonte]
+c) previamente, por voto secreto, a indicação de três (3) Conselheiros do Tribunal de Contas, feita pelo Governador;
 
 XX – expedir decretos legislativos e resoluções;
 
@@ -665,6 +691,8 @@ XXIII – determinar o sobrestamento da execução dos atos a que se referem os 
 XXIV – (Revogado)
 
 XXV – aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral de Justiça;
+
+XXVI – Organizar as Unidades de Representação Parlamentar e os serviços e cargos necessários à sua administração.
 
 Art. 36. A Assembleia Legislativa, ou qualquer de suas Comissões, podem convocar Secretário de Estado, Procurador-Geral do Estado, Comandantes da Polícia Militar e do Corpo de Bombeiros Militar, ou quaisquer titulares de órgãos diretamente subordinados ao Governador do Estado, para prestarem, pessoalmente, informações sobre
 
@@ -729,6 +757,8 @@ Art. 38. Os Deputados Estaduais são invioláveis, civil e penalmente, por quais
 § 6º A incorporação de Deputado às Forças Armadas, embora militar e ainda que em tempo de guerra, depende de prévia licença da Assembleia Legislativa.
 
 § 7º As imunidades dos Deputados subsistem durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços (2/3) dos membros da Assembleia Legislativa, nos casos de atos praticados fora do recinto da Casa, que sejam incompatíveis com a execução da medida.
+
+§ 8º Os Deputados que forem demandados judicialmente podem requerer à Mesa que a consultoria jurídica e a representação judicial sejam feitas pela Procuradoria-Geral da Assembleia Legislativa, caso a ação judicial se refira ao exercício da atividade parlamentar ou dela decorra, observadas as atribuições, competências e forma que serão regulamentadas por Resolução.
 
 Art. 39. Os Deputados não podem:
 
@@ -798,6 +828,8 @@ II – receber o compromisso do Governador e do Vice-Governador;
 
 III – conhecer de veto e sobre ele deliberar.
 
+§ 4º [redação anterior não preservada na fonte]
+
 § 5º Por motivo de conveniência pública e mediante deliberação da maioria absoluta dos seus membros, pode a Assembleia Legislativa reunir-se, temporariamente, em qualquer cidade do Estado.
 
 § 6º A convocação extraordinária da Assembleia Legislativa faz-se:
@@ -830,9 +862,19 @@ VI – apreciar programas de obras, planos estaduais, regionais e setoriais de d
 
 § 3º As Comissões Parlamentares de Inquérito têm poderes de investigação, próprios das autoridades judiciais, além de outros previstos no regimento, são criadas pela Assembleia Legislativa, mediante requerimento de um terço (1/3) de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
+Seção VI Da Procuradoria-Geral da Assembleia Legislativa
+
 Art. 43-A [redação anterior não preservada na fonte]
 
+§ 1º A representação judicial, extrajudicial e a consultoria jurídica do Poder Legislativo, na defesa de sua independência, bem como a supervisão dos serviços de assessoramento jurídico serão exercidas pela Procuradoria-Geral da Assembleia Legislativa, sem prejuízo das atribuições da Procuradoria-Geral do Estado.
+
 § 2º [redação anterior não preservada na fonte]
+
+§ 3º Resolução de iniciativa da Mesa da Assembleia Legislativa disporá sobre a organização e o funcionamento da Procuradoria-Geral, estendendo-se aos seus integrantes os direitos, os deveres e as vedações atinentes aos Procuradores do Estado.
+
+§ 4º O subsídio dos ocupantes dos cargos de carreira de Procurador da Assembleia Legislativa será fixado conforme o disposto na parte final do art. 37, inciso XI, da Constituição da República e art. 26, inciso XI, desta Constituição, cujo valor será previsto em lei específica de iniciativa do Poder Legislativo.
+
+Art. 43-B. Compete à Procuradoria-Geral da Assembleia Legislativa exercer a representação judicial do Poder Legislativo, nas ações em que for parte ativa ou passiva, na forma do § 8º do art. 38 desta Constituição, sem prejuízo das atribuições da Procuradoria-Geral do Estado.
 
 CAPÍTULO II DO PROCESSO LEGISLATIVO Seção I Disposição Geral Art. 44. O processo legislativo estadual compreende a elaboração de:
 
@@ -930,7 +972,7 @@ Art. 49. O projeto de lei aprovado pela Assembleia Legislativa é enviado à san
 
 § 6º Se o veto não for mantido, é o projeto enviado, para promulgação, ao Governador do Estado.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Se a lei não for promulgada dentro de quarenta e oito (48) horas pelo Governador do Estado, nos casos dos §§ 3º e 6º, o Presidente da Assembleia Legislativa a promulga, e, se este não o fizer em igual prazo, cabe ao Vice-Presidente da Assembleia Legislativa fazê-lo.
 
 Art. 50. A matéria constante de projeto de lei rejeitado somente pode constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Assembleia Legislativa.
 
@@ -992,11 +1034,17 @@ X – representar ao Poder competente sobre irregularidades ou abusos apurados, 
 
 § 2º Se a Assembleia Legislativa ou o Poder Executivo, no prazo de noventa (90) dias, não efetivarem as medidas previstas no parágrafo anterior, o Tribunal decide a respeito.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º As decisões do Tribunal de Contas, de que resulte imputação de débito ou multa, têm eficácia de título executivo, devendo observar os parâmetros de razoabilidade e de proporcionalidade estabelecida em lei.
 
 § 4º O Tribunal de Contas encaminha à Assembleia Legislativa, relativamente às suas atividades, trimestral e anualmente, relatório operacional.
 
 § 5º O julgamento da regularidade das contas, pelo Tribunal de Contas, baseia- se em levantamentos realizados através de inspeções e auditorias, e em pronunciamentos dos administradores, emitindo os respectivos certificados.
+
+§ 6º (Revogado)
+
+§ 7º (Revogado)
+
+§ 8º No exercício do controle externo, a Assembleia Legislativa poderá, por aprovação de 2/3 (dois terços) de seus membros, sustar os efeitos das decisões cautelares, inclusive as que versarem sobre imposição de multa, proferidas pelo Tribunal de Contas do Estado e por seus membros, até o julgamento do mérito do processo, a fim de resguardar sua missão constitucional, operando, sempre, sob a orientação da razoabilidade e da proporcionalidade e sem prejuízo do controle judicial dos atos administrativos já realizado pelo Poder Judiciário.
 
 Art. 54. A Comissão Permanente de Finanças da Assembleia Legislativa, diante de indícios de despesa não autorizada, ainda que sob forma de investimentos não programados ou de subsídios não aprovados, pode solicitar à autoridade governamental responsável que, no prazo de cinco (5) dias, preste os esclarecimentos necessários.
 
@@ -1013,6 +1061,8 @@ II – comprovar a legalidade e avaliar os resultados, quanto à eficácia e efi
 III – exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;
 
 IV – apoiar o controle externo, no exercício de sua missão institucional.
+
+§ 1º (Revogado)
 
 § 2º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela dão ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária.
 
@@ -1138,7 +1188,7 @@ XII – julgar recursos administrativos legalmente previstos;
 
 XIII – exercer o comando supremo da Polícia Militar, promover seus Oficiais e nomeá-los para os cargos públicos que lhes são privativos;
 
-XIV – [redação anterior não preservada na fonte]
+XIV – nomear os Desembargadores do Tribunal de Justiça para as vagas destinadas a membros do Ministério Público e advogados, e outros servidores, quando determinado em lei;
 
 XV – nomear, observado o disposto no art. 56, § 2º, I, os Conselheiros do Tribunal de Contas do Estado;
 
@@ -1160,11 +1210,13 @@ Seção III Da Responsabilidade do Governador do Estado
 
 Art. 65. São crimes de responsabilidade do Governador os definidos em lei federal, que estabelece as normas de processo e julgamento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Governador é submetido a julgamento perante o Superior Tribunal de Justiça, nos crimes comuns, ou perante tribunal especial, nos crimes de responsabilidade, e, quando conexos com aqueles, os Secretários de Estado.
 
 § 2º O Tribunal Especial a que se refere o parágrafo anterior se constitui de cinco (5) Deputados eleitos pela Assembleia e cinco (5) Desembargadores, sorteados pelo Presidente do Tribunal de Justiça, que o preside.
 
 § 3º O Governador fica suspenso de suas funções:
+
+I – (Revogado)
 
 II – nos crimes de responsabilidade, após a instauração do processo pelo Tribunal Especial.
 
@@ -1188,21 +1240,33 @@ Art. 67. A lei disporá sobre a criação e extinção de Secretarias e órgãos
 
 Seção V Da Consultoria-Geral do Estado
 
+Art. 68. (Revogado)
+
+I – (Revogado)
+
+II – (Revogado)
+
+III – (Revogado)
+
+IV – (Revogado)
+
+Art. 69. (Revogado)
+
 CAPÍTULO VI DO PODER JUDICIÁRIO
 
 Art. 70. São órgãos do Poder Judiciário do Estado:
 
-I – [redação anterior não preservada na fonte]
+I – o Tribunal de Justiça do Estado do Rio Grande do Norte;
 
-II – [redação anterior não preservada na fonte]
+II – os Tribunais de Júri;
 
-III – [redação anterior não preservada na fonte]
+III – os Juízes de Direito;
 
-IV – [redação anterior não preservada na fonte]
+IV – os Juizados Especiais;
 
-V – [redação anterior não preservada na fonte]
+V – o Conselho de Justiça Militar;
 
-VI – [redação anterior não preservada na fonte]
+VI – os Juízes de Paz.
 
 Parágrafo único. O Tribunal de Justiça compõe-se de 15 (quinze) desembargadores.
 
@@ -1214,15 +1278,17 @@ a) a arguição de descumprimento de preceito fundamental decorrente desta Const
 
 b) a ação direta de inconstitucionalidade de lei ou ato normativo, estadual ou municipal, em face desta Constituição, bem como medida cautelar para a suspensão imediata dos efeitos de lei ou ato;
 
-c) [redação anterior não preservada na fonte]
+c) nas infrações penais comuns cometidas no exercício do cargo e em razão das funções a ele relacionadas, o Vice-Governador e os Deputados Estaduais, e os Secretários de Estado nestas e nos crimes de responsabilidade, ressalvada a competência do Tribunal Especial previsto no art. 65, e a da Justiça Eleitoral;
 
-d) [redação anterior não preservada na fonte]
+d) nas infrações penais comuns cometidas no exercício do cargo e em razão das funções a ele relacionadas e nos crimes de responsabilidade, os Juízes de Primeiro Grau, os membros do Ministério Público e os Prefeitos Municipais, ressalvada a competência da Justiça Eleitoral;
 
 e) os mandados de segurança e os “habeas-data” contra atos do Governador, da Assembleia Legislativa, seu Presidente, Mesa ou Comissões, do próprio Tribunal, de suas Câmaras ou Seção, e respectivos Presidentes, bem como de qualquer de seus membros, do Tribunal de Contas, do seu Plenário ou suas Câmaras, e respectivos Presidentes, dos Juízes de Primeiro Grau, do Conselho de Justiça Militar, dos Secretários de Estado,
 
-f) [redação anterior não preservada na fonte]
+Procuradores-Gerais e Comandante da Polícia Militar, Comandante do Corpo de Bombeiros Militar e Defensor Público-Geral;
 
-g) [redação anterior não preservada na fonte]
+f) os “habeas-corpus”, sendo coator qualquer das autoridades referidas na alínea anterior, ou agentes cujos atos estejam sujeitos diretamente à jurisdição do próprio Tribunal, ressalvada a competência dos Tribunais Superiores da União;
+
+g) o mandado de injunção, quando a elaboração da norma regulamentadora competir à Assembleia Legislativa, sua Mesa ou Comissões, ao Governador do Estado, ao próprio Tribunal de Justiça, ao Tribunal de Contas ou à órgão, entidade ou autoridade estadual, da administração direta ou indireta;
 
 h) as revisões criminais e ações rescisórias de julgados seus e dos Juízos que lhe são vinculados;
 
@@ -1232,7 +1298,7 @@ j) a representação para assegurar, pela intervenção em Município a observâ
 
 l) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições a Juízo de Primeiro Grau para a prática de atos processuais;
 
-m) [redação anterior não preservada na fonte]
+m) os conflitos de competência entre suas Câmaras e Turmas, Desembargadores, ou entre Juízos do Primeiro Grau a ele vinculados;
 
 n) os conflitos de atribuições entre autoridades administrativas estaduais ou municipais e autoridades judiciárias do Estado;
 
@@ -1248,7 +1314,7 @@ IV – as demais questões sujeitas, por lei, à sua competência.
 
 § 1º Somente pelo voto da maioria absoluta de seus membros pode o Tribunal de Justiça declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Podem propor ações de controle concentrado de constitucionalidade:
 
 I – o Governador do Estado;
 
@@ -1276,6 +1342,10 @@ X – federação sindical ou entidade de classe de âmbito estadual.
 
 § 5º Quando o Tribunal de Justiça apreciar, em tese, a inconstitucionalidade de norma legal ou ato normativo, estadual ou municipal, em face desta Constituição, citará,
 
+previamente, o Procurador-Geral do Estado e o Procurador-Geral da Assembleia Legislativa ou, conforme o caso, o Prefeito ou Câmara Municipal, que poderão defender a norma ou ato impugnado.
+
+§ 6º (Revogado)
+
 Art. 72. Compete privativamente ao Tribunal de Justiça:
 
 I – eleger seus dirigentes e elaborar seu regimento interno, com observância das normas de processo e das garantias processuais das partes, dispondo sobre a competência e o funcionamento dos órgãos jurisdicionais e administrativos;
@@ -1284,7 +1354,7 @@ II – organizar sua secretaria e serviços auxiliares e os dos Juízos que lhe 
 
 III – prover, na forma prevista nesta Constituição, os cargos de Juiz de carreira;
 
-IV – [redação anterior não preservada na fonte]
+IV – prover, por concurso público de provas, ou de provas e títulos, obedecido o disposto no art. 110, os cargos necessários à administração da Justiça, exceto os de confiança, assim definidos em lei;
 
 V – conceder férias, licenças e outros afastamentos a seus membros, Juízes e servidores que lhe forem imediatamente vinculados;
 
@@ -1294,7 +1364,7 @@ a) a Lei de Organização e Divisão Judiciárias do Estado e sua alteração;
 
 b) a criação e a extinção de Comarcas, Termos, Distritos e Varas Judiciárias;
 
-c) [redação anterior não preservada na fonte]
+c) a criação ou extinção das Turmas Recursais dos Juizados Especiais, bem como a alteração do número dos membros desses órgãos;
 
 d) a criação e a extinção de cargos e a remuneração dos seus serviços auxiliares e dos juízos que lhes forem vinculados, bem como a fixação do subsídio de seus membros e dos Juízes;
 
@@ -1320,7 +1390,7 @@ d) apuração de antiguidade, na qual só pode o Tribunal recusar o Juiz mais an
 
 e) não promoção do Juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão;
 
-III – [redação anterior não preservada na fonte]
+III – acesso ao Tribunal de Justiça por antiguidade e merecimento, alternadamente, apurados na última entrância;
 
 IV – previsão de cursos oficiais de preparação, aperfeiçoamento e promoção de magistrados, constituindo etapa obrigatória do processo de vitaliciamento a participação em curso oficial ou reconhecido por escola nacional de formação e aperfeiçoamento de magistrados;
 
@@ -1370,7 +1440,7 @@ d) recebimento, a qualquer título ou pretexto, de auxílios ou contribuições 
 
 e) exercício da advocacia no juízo ou tribunal do qual se afastou, antes de decorridos três anos do afastamento do cargo por aposentadoria ou exoneração.
 
-Art. 74 [redação anterior não preservada na fonte]
+Art. 74. Os Desembargadores do Tribunal de Justiça, nas vagas destinadas aos membros do Ministério Público ou da Advocacia, serão nomeados pelo Governador do Estado, em até 10 (dez) dias contados do recebimento da lista tríplice enviada pelo Tribunal de Justiça.
 
 I – (Revogado)
 
@@ -1378,7 +1448,7 @@ II – (Revogado)
 
 § 1º (Revogado)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Ministério Público, conforme dispõe o estatuto próprio, bem como o Conselho Seccional da Ordem dos Advogados do Brasil organizam listas sêxtuplas indicando membros das categorias respectivas ao Tribunal de Justiça, que delas forma listas tríplices, enviando-as ao Governador.
 
 § 3º (Revogado)
 
@@ -1386,17 +1456,17 @@ II – (Revogado)
 
 Art. 75. Cabe ao Presidente do Tribunal de Justiça prover os cargos de magistrado de carreira.
 
-Art. 76 [redação anterior não preservada na fonte]
+Art. 76. O Conselho de Justiça Militar, com a participação de Juiz Auditor, organizado nos termos de lei complementar, tem sede na Capital e jurisdição em todo o território do Estado, com competência para processar e julgar os servidores militares nos crimes militares e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao Tribunal de Justiça decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças, quando condenados na Justiça Comum ou Militar à pena privativa de liberdade superior a 02 (dois) anos, com decisão transitada em julgado.
 
 § 1º O Tribunal de Justiça é a instância recursal da Justiça Militar Estadual.
 
 § 2º Compete aos Juízes Auditores do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares, cabendo ao Conselho de Justiça Militar, sob a presidência de Juiz Auditor, processar e julgar os demais crimes militares.
 
-Art. 77 [redação anterior não preservada na fonte]
+Art. 77. São criados Juizados Especiais em todas as Comarcas do Estado tendo, como titulares, Juízes de Direito designados pelo Tribunal de Justiça, competentes para a conciliação, o julgamento e a execução das causas cíveis de menor complexidade e infrações penais de menor potencial ofensivo, mediante os procedimentos oral e sumaríssimo, permitida a transação nas hipóteses previstas em lei.
 
 § 1º O Juiz designado para titular de Juizado Especial acumula essas atribuições com as de sua Comarca ou Vara, dispondo a lei sobre a remuneração dessas funções.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Lei regulará a competência dos Juizados Especiais, sua organização e o processo a ser obedecido no julgamento das causas a eles submetidas, incluída a participação de representante do Ministério Público nos julgamentos, com oferecimento de parecer oral.
 
 I – (Revogado)
 
@@ -1404,11 +1474,11 @@ II – (Revogado)
 
 III – (Revogado)
 
-Art. 78 [redação anterior não preservada na fonte]
+Art. 78. Fica criada a Justiça de Paz, remunerada, composta de cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro (4) anos, e competência definida em lei, para celebrar casamentos, verificar, de ofício ou em face de impugnação apresentada, o processo de habilitação e exercer atribuições conciliatórias, sem caráter jurisdicional.
 
 Parágrafo único. As custas e emolumentos serão destinados exclusivamente ao custeio dos serviços afetos às atividades específicas da Justiça.
 
-Art. 79 [redação anterior não preservada na fonte]
+Art. 79. O Tribunal de Justiça designará Juízes de Direito para dirimir conflitos fundiários, com competência exclusiva para questões agrárias.
 
 Art. 80. Ao Poder Judiciário é assegurada autonomia administrativa e financeira.
 
@@ -1428,7 +1498,7 @@ Art. 81. Os pagamentos devidos pelas Fazendas Públicas Estadual e Municipal, em
 
 § 1º Os débitos de natureza alimentícia compreendem aqueles decorrentes de salários, vencimentos, proventos, pensões e suas complementações, benefícios previdenciários e indenizações por morte ou por invalidez, fundadas em responsabilidade civil, em virtude de sentença judicial transitada em julgado, e serão pagos com preferência sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os débitos de natureza alimentícia cujos titulares, originários ou por sucessão hereditária, tenham 60 (sessenta) anos de idade, ou sejam portadores de doença grave, ou pessoas com deficiência, assim definidos na forma da lei, serão pagos com preferência sobre todos os demais débitos, até o valor equivalente ao triplo fixado em lei para os fins do disposto no § 3º deste artigo, admitido o fracionamento para essa finalidade, sendo que o restante será pago na ordem cronológica de apresentação do precatório.
 
 § 3º O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de obrigações definidas em leis como de pequeno valor que as Fazendas Públicas devam fazer em virtude de sentença judicial transitada em julgado.
 
@@ -1442,15 +1512,31 @@ Art. 81. Os pagamentos devidos pelas Fazendas Públicas Estadual e Municipal, em
 
 § 8º É vedada a expedição de precatórios complementares ou suplementares de valor pago, bem como o fracionamento, repartição ou quebra do valor da execução para fins de enquadramento de parcela do total ao que dispõe o § 3º deste artigo.
 
+§ 9º (Revogado)
+
+§ 10. (Revogado)
+
 § 11. É facultada ao credor, conforme estabelecido em lei estadual ou municipal, a entrega de créditos em precatórios para compra de imóveis públicos do Estado ou do respectivo Município.
 
-§ 12 [redação anterior não preservada na fonte]
+§ 12. A atualização de valores de requisitórios, inclusive os tributários, após sua expedição, até o efetivo pagamento, será feita pelos índices aplicáveis pela União, e, para fins de compensação da mora, incidirão juros simples, ficando excluída a incidência de juros compensatórios.
 
 § 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º.
 
 § 14. A cessão de precatórios somente produzirá efeitos após comunicação, por meio de petição protocolizada, ao Tribunal de Justiça.
 
+§ 15. O Estado do Rio Grande do Norte aferirá mensalmente, em base anual, o comprometimento de suas respectivas receitas correntes líquidas com o pagamento de precatórios e obrigações de pequeno valor.
+
+§ 16. Entende-se como receita corrente líquida, para os fins de que trata o § 17, o somatório das receitas tributárias, patrimoniais, industriais, agropecuárias, de contribuições e de serviços, de transferências correntes e outras receitas correntes, incluindo as oriundas do § 1º do art. 20 da Constituição Federal, verificado no período compreendido pelo segundo mês imediatamente anterior ao de referência e os 11 (onze) meses precedentes, excluídas as duplicidades, e deduzidas:
+
+I – as parcelas entregues aos Municípios por determinação constitucional; e
+
+II – a contribuição dos servidores para custeio de seu sistema de previdência e assistência social e as receitas provenientes da compensação financeira referida no § 9º do art. 201 da Constituição Federal.
+
+§ 17. Caso o montante total de débitos decorrentes de condenações judiciais em precatórios e obrigações de pequeno valor, em período de 12 (doze) meses, ultrapasse a média do comprometimento percentual da receita corrente líquida nos 5 (cinco) anos imediatamente anteriores, a parcela que exceder esse percentual poderá ser financiada, excetuada dos limites de endividamento previstos na lei, não se aplicando a esse financiamento a vedação de vinculação de receita prevista no inciso IV do art. 167 da Constituição Federal.
+
 § 18. Caso haja precatório com valor superior a 15% (quinze por cento) do montante dos precatórios apresentados nos termos do § 5º deste artigo, 15% (quinze por
+
+cento) do valor deste precatório serão pagos até o final do exercício seguinte e o restante em parcelas iguais nos cinco exercícios subsequentes, acrescidas de juros de mora e correção monetária, ou mediante acordos diretos, perante a Câmara de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito não penda recurso ou defesa judicial e que sejam observados os requisitos definidos na regulamentação editada pelo Estado.
 
 CAPÍTULO VII DAS FUNÇÕES ESSENCIAIS À JUSTIÇA Seção I Do Ministério Público
 
@@ -1538,7 +1624,7 @@ Art. 85. Ao Ministério Público junto ao Tribunal de Contas aplicam-se, no que 
 
 Seção II Da Procuradoria-Geral do Estado
 
-Art. 86 [redação anterior não preservada na fonte]
+Art. 86. A Procuradoria-Geral do Estado, instituição composta pelos Procuradores do Estado, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerá a representação judicial, extrajudicial e a consultoria jurídica do Estado, das autarquias e das fundações públicas, cabendo-lhe, ainda, as atividades de assessoramento jurídico ao Poder Executivo.
 
 Parágrafo único. Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado da corregedoria.
 
@@ -1547,6 +1633,8 @@ Art. 87. A Procuradoria-Geral do Estado tem por chefe o Procurador-Geral do Esta
 § 1º Lei complementar estabelece a organização, as atribuições e o estatuto da Procuradoria-Geral, observando, quanto ao ingresso na classe inicial da carreira da instituição, concurso público de provas e títulos e o disposto nos arts. 26, § 6º, e 110, desta Constituição, e 135, da Constituição Federal.
 
 § 2º Os vencimentos dos Procuradores do Estado são fixados com diferença não superior a dez por cento (10%) de uma para outra das classes da carreira, observado o disposto no art. 28, § 8º, desta Constituição.
+
+§ 3º O subsídio dos Procuradores do Estado será revisto nas mesmas datas das demais carreiras essenciais à Justiça previstas nas Seções I e III deste Capítulo, e observará o disposto na parte final do art. 37, inciso XI, da Constituição da República e art. 26, inciso XI, desta Constituição.
 
 Art. 88. Para assessoramento jurídico auxiliar aos órgãos da administração direta, indireta, fundacional e autárquica, o Estado organiza nos termos da lei, em cargos de carreira, providos, na classe inicial mediante concurso público de provas e títulos,
 
@@ -1597,6 +1685,12 @@ III – Corpo de Bombeiros Militar; e
 § 10. Cabe ao Corpo de Bombeiros Militar, além das atribuições previstas em lei complementar, a coordenação, o controle e a execução das atividades de defesa civil e de atendimento pré-hospitalar.
 
 § 11. O Corpo de Bombeiros Militar é comandado por Oficial da ativa, ocupante do último posto do Quadro de Oficiais combatentes da Corporação.
+
+§ 12. A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas:
+
+I – compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e
+
+II – compete, no âmbito do Estado e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.
 
 Art. 90-A. O Estado aplicará, anualmente, 9,5% (nove inteiros e cinco décimos por cento), no mínimo, da receita corrente orçamentária nos órgãos integrantes do Sistema de Segurança Pública do Estado, podendo estender estes recursos assegurados ao Fundo Penitenciário do Rio Grande do Norte.
 
@@ -1728,9 +1822,15 @@ V – as alíquotas aplicáveis às operações internas não podem ser inferior
 
 VI – as alíquotas nas operações internas não podem ser inferiores às previstas para operações interestaduais, salvo deliberação em contrário dos Estados e Distrito Federal, nos termos de lei complementar federal;
 
-VII – [redação anterior não preservada na fonte]
+VII – nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual:
 
-VIII – [redação anterior não preservada na fonte]
+a) b) (Revogado)
+
+VIII – a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída:
+
+a) ao destinatário, quando este for contribuinte do imposto;
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto;
 
 IX – incide também sobre:
 
@@ -2008,6 +2108,8 @@ X – a transferência voluntária de recursos e a concessão de empréstimos, i
 
 § 4º É permitida a vinculação de receitas próprias geradas pelos impostos a que se referem os arts. 98 e 99, desta Constituição, e dos recursos de que tratam os arts. 157, 158 e 159, I, “a” e “b”, e II, da Constituição Federal, para a prestação de garantia ou contragarantia à União e para pagamento de débitos para com esta.
 
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo.
+
 Art. 109. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar.
 
 Art. 110. A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal.
@@ -2047,6 +2149,8 @@ justiça social, observados os princípios previstos na Constituição Federal, 
 § 2º A intervenção do Estado na economia é, sempre, precedida de consulta às entidades de classe interessadas na atividade objeto da intervenção.
 
 § 3º A exploração pelo Estado ou Município de atividade econômica só é permitida quando necessária à segurança pública ou para atender relevante interesse social, nos termos da lei.
+
+§ 4º (Revogado)
 
 Art. 112. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.
 
@@ -2192,9 +2296,9 @@ IV – valorização dos profissionais de saúde, garantida, na forma da lei, po
 
 § 3º O Estado e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre:
 
-I – [redação anterior não preservada na fonte]
+I – no caso do Estado, o produto da arrecadação dos impostos a que se refere o art. 155 da Constituição Federal e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea “a”, e inciso II, da Constituição Federal, deduzidas as parcelas que forem transferidas aos respectivos Municípios;
 
-II – [redação anterior não preservada na fonte]
+II – no caso dos Municípios, o produto da arrecadação dos impostos a que se refere o art. 156 da Constituição Federal e dos recursos de que tratam os arts. 158 e 159, inciso I, alínea “b” e § 3º, da Constituição Federal.
 
 Art. 129. As instituições privadas, prioritariamente, as entidades filantrópicas sem fins lucrativos, podem participar do sistema estadual de saúde, mediante contrato de Direito Público ou convênio.
 
@@ -2266,6 +2370,8 @@ VIII – adequação do ensino à realidade estadual e, circunstancialmente, loc
 
 IX – piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal.
 
+Parágrafo único. (Revogado)
+
 Art. 136. O ensino é livre à iniciativa privada, atendidas as seguintes condições:
 
 I – cumprimento das normas gerais da educação nacional;
@@ -2328,7 +2434,7 @@ II – assegurem a destinação de seu patrimônio a outra escola comunitária, 
 
 § 1º Os recursos de que trata este artigo podem ser destinados a bolsas de estudo para ensino fundamental e médio, na forma da lei, para os que demonstrem insuficiência de recursos, quando houver falta de vagas em cursos regulares da rede pública na localidade da residência do educando, ficando o Poder Público obrigado a investir, prioritariamente, na expansão de sua rede na localidade.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As atividades de pesquisa, de extensão e de estímulo e fomento à inovação realizadas por universidades e/ou por instituições de educação profissional e tecnológica poderão receber apoio financeiro do Poder Público.
 
 Art. 141. As universidades estaduais gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, obedecido o princípio de indissociabilidade entre ensino, pesquisa e extensão, na forma da lei.
 
@@ -2466,15 +2572,27 @@ Parágrafo único. O Poder Público incentiva o lazer, como forma de promoção 
 
 CAPÍTULO IV DA CIÊNCIA E TECNOLOGIA
 
-Art. 147 [redação anterior não preservada na fonte]
+Art. 147. O Estado promoverá e incentivará o desenvolvimento científico, a pesquisa, a capacitação científica e tecnológica e a inovação.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A pesquisa científica e tecnológica receberá tratamento prioritário do Estado, tendo em vista o bem público e o progresso da ciência, tecnologia e inovação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas do Estado e para o desenvolvimento do sistema produtivo de suas regiões.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa, tecnologia e inovação, inclusive por meio do apoio às atividades de extensão tecnológica, e concederá aos que delas se ocupem meios e condições especiais de trabalho.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A lei apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao Estado, formação e aperfeiçoamento de seus recursos humanos e que pratiquem sistemas de remuneração que assegurem ao empregado, desvinculada do salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho.
+
+§ 5º É facultado ao Estado vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica.
+
+§ 6º O Estado, na execução das atividades previstas no caput, estimulará a articulação entre entes, tanto públicos quanto privados, nas diversas esferas de governo.
+
+§ 7º O Estado promoverá e incentivará a atuação no país e no exterior das instituições públicas de ciência, tecnologia e inovação, com vistas à execução das atividades previstas no caput.
+
+Art. 147-A. O mercado interno será incentivado de modo a viabilizar o desenvolvimento cultural e socioeconômico, o bem-estar da população e a autonomia tecnológica do Estado.
+
+Parágrafo único. O Estado estimulará a formação e o fortalecimento da inovação nas empresas, bem como nos demais entes, públicos ou privados, a constituição e a manutenção de parques e polos tecnológicos e de demais ambientes promotores da inovação, a atuação dos inventores independentes e a criação, absorção, difusão e transferência de tecnologia.
+
+Art. 147-B. O Estado e seus Municípios poderão firmar instrumentos de cooperação com órgãos e entidades públicos e com entidades privadas, inclusive para o compartilhamento de recursos humanos especializados e capacidade instalada, para a execução de projetos de pesquisa, de desenvolvimento científico e tecnológico e de inovação, mediante contrapartida financeira ou não financeira assumida pelo ente beneficiário, na forma da lei.
 
 Art. 148. O Estado cria o Fundo de Desenvolvimento Científico-Tecnológico, ao qual destina, anualmente, percentual de sua receita orçamentária, a ser gerida conforme dispuser a lei.
 
@@ -2533,6 +2651,8 @@ VIII – proteger a fauna e a flora, vedadas, na forma da lei, as práticas que 
 § 12. A lei disciplina a utilização de agrotóxicos e defensivos agrícolas no território do Estado, vedada a concessão de qualquer benefício fiscal a produtos potencialmente causadores de poluição ou degradação do meio ambiente.
 
 § 13. O processamento de petróleo e gás natural, o complexo químico- metalúrgico, a expansão e modernização do parque salineiro estadual, a agricultura irrigada e a agroindústria, entre outras que a lei define, são atividades econômicas do mais elevado interesse ao desenvolvimento socioeconômico do Estado.
+
+§ 14. Para fins do disposto na parte final do inciso VIII do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o § 1º do art. 215 da Constituição Federal, registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos.
 
 Art. 151. O Pico do Cabugi, a Mata da Estrela e o Parque das Dunas são patrimônio comum de todos os rio-grandenses do norte, merecendo, na forma da lei, especial tutela do Estado, dentro de condições que assegurem a preservação e o manejo racional dos ecossistemas.
 
@@ -2686,7 +2806,7 @@ Art. 12. Fica extinta a vinculação à remuneração do Ministério Público do
 
 Art. 13. A legislação que cria a Justiça de Paz mantém os atuais Juízes de Paz até a posse dos novos titulares, assegurando-lhes os direitos e atribuições conferidos a estes, e designa o dia para eleição, prevista no art. 78, da Constituição.
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. Os servidores públicos civis do Estado e dos Municípios do Rio Grande do Norte, da administração direta, das autarquias e das fundações públicas, em exercício a 5 de outubro de 1988, há pelo menos cinco (5) anos continuados e que não tenham sido admitidos na forma do art. 26 da Constituição, são considerados estáveis no serviço público, a eles se aplicando o disposto no § 1º do art. 30 da Constituição.
 
 Art. 15. Art. 16. O Estado, ao instituir o regime jurídico único e planos de carreira, cria o seu Grupo Técnico de Nível Superior, enquadrando os servidores desse nível, nos termos da lei. (Revogado)
 
