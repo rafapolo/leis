@@ -92,11 +92,15 @@ V – decidir sobre demais matérias no âmbito do seu controle interno.
 
 VI – propor ao Poder Legislativo a instituição e alteração de sua lei orgânica e a fixação de remuneração dos conselheiros e servidores do Tribunal de Contas;
 
-VII - [redação anterior não preservada na fonte]
+VII - encaminhar à Assembleia Legislativa, trimestral e anualmente, relatório de suas atividades; **__**
 
 **Redação original.**
 
 VII – encaminhar à Assembléia Legislativa as contas anuais e relatórios de suas atividades.
+
+VIII - prestar suas contas ao Poder Legislativo, mensalmente e anualmente, por meio de balancetes encaminhados nos trinta dias seguintes ao encerramento do mês e balanço geral no prazo de sessenta dias da abertura da sessão legislativa. **__**
+
+Parágrafo único No relatório anual, o Tribunal apresentará análise da evolução dos custos do controle e da sua eficiência, eficácia e economicidade. **__**
 
 **CAPÍTULO II**
 
