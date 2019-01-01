@@ -748,7 +748,7 @@ Art. 97. O servidor fará jus, anualmente, a 30 (trinta) dias consecutivos de f�
 
 § 4º Para gozo das férias previstas neste artigo, deverá ser observada a escala a a ser organizada pela repartição.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º As férias poderão ser parceladas em até 03 (três) etapas, se assim requeridas pelo servidor, com período mínimo de 10 (dez) dias em cada, sendo que o terço constitucional será correspondente ao período usufruído. **__**
 
 **Redação original,** acrescentado pela LC [141/03](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/15fa6b4fec67512304256e00004a620d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20141%2C%20DE%2016).
 
@@ -1009,6 +1009,8 @@ II - em casos previstos em leis específicas.
 **Redação original.**
 
 § 2º Mediante autorização do Governador do Estado, o servidor do Poder Executivo poderá ter exercício em outro órgão da Administração Pública Estadual, que não tenha quadro próprio de pessoal, para fim determinado e a prazo certo.
+
+§ 3º O afastamento previsto neste artigo será de até 05 (cinco) anos, prorrogáveis por interesse da Administração Pública. **__**
 
 **SEÇÃO II**
 
