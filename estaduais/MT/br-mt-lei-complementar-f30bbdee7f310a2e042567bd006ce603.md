@@ -1004,7 +1004,7 @@ II - em casos previstos em leis específicas.
 
 § 1º Nas hipóteses do inciso I deste artigo, o ônus da remuneração será do órgão ou entidade cessionária.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Mediante autorização da Secretaria de Estado de Planejamento e Gestão, o servidor do Poder Executivo poderá ter exercício em outro órgão da Administração Pública Estadual, que não tenha quadro próprio de pessoal, para fim determinado e a certo prazo **__**
 
 **Redação original.**
 
