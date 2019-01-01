@@ -3936,7 +3936,7 @@ VIII – a assistência técnica e extensão rural;
 IX – o incentivo ao cooperativismo, ao sindicalismo
 e ao associativismo;
 
-X – a eletrificação, telefonia e irrigação;
+X – a eletrificação, telefonia, internet e irrigação;
 
 XI – o estímulo a produção de alimentos para o
 mercado interno;
