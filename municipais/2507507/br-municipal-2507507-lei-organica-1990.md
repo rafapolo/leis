@@ -2201,6 +2201,7 @@ igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 empreendimentos, devem contemplar a totalidade de seus custos ou servir para a suplementação
 do orçamento de obra ou empreendimento já iniciado ou já programado pelo Poder Executivo.
 Câmara Municipal | Lei Orgânica do Município 69
+
 Art. 128 O Prefeito Municipal fará publicar, até 30 (trinta) dias após o encerramento de cada
 bimestre, relatório resumido da execução orçamentária.
 Art. 129 As alterações orçamentárias durante o exercício se representarão:
