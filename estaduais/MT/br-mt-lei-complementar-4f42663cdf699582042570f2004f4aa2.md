@@ -1090,6 +1090,8 @@ Parágrafo único Nos casos em que o órgão ambiental atestar a inexistência d
 
 **Art. 68** Excetua-se do disposto no § 1º do art. 41 os débitos relativos a reposição florestal anteriores à publicação desta lei complementar que estejam em vias de regularização.
 
+**Art. 69** O corte e a comercialização da espécie _Myracrodruon urundeuva Fr. All_ e sinonímias (aroeira) são permitidos apenas na modalidade de Plano de Manejo Florestal Sustentável - PMFS, devidamente aprovado pela Secretaria de Estado de Meio Ambiente. **__**
+
 Parágrafo único O disposto no _caput_ não se aplica à floresta plantada.
 
 **Redação original.**
