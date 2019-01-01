@@ -462,7 +462,9 @@ CÂMARA MUNICIPAL DO RECIFE
 RUA PRINCESA ISABEL, 410, BOA VISTA – CEP 50.050-450 RECIFE – PERNAMBUCO
 § 1º A legislação municipal será, obrigatoriamente, publicada no Diário
 Oficial do Município e disponibilizada na rede mundial de computadores
+(Internet).
 § 2º Lei complementar disporá sobre a legística e a consolidação das leis
+municipais.
 Subseção I
 Das Emendas à Lei Orgânica
 Art. 25 - A Lei Orgânica poderá ser emendada mediante proposta:
