@@ -292,6 +292,8 @@ X - estimular a concientização ambiental;
 
 XI - cooperar com os órgãos federais na fiscalização ambiental das terras indígenas.
 
+**Art. 7º** Compete à Polícia Militar especializada e ao Corpo de Bombeiros Militar, em conjunto com a SEMA, exercer a fiscalização e a autuação por infração à legislação de proteção ambiental, nos termos do art. 96. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 **Art. 7º** Compete à Polícia Militar especializada, em conjunto com a SEMA, exercer a fiscalização e a autuação por infração à legislação de proteção ambiental.
@@ -1488,6 +1490,8 @@ Parágrafo único. Respondem pela infração, conjunta ou separadamente, todos a
 
 Parágrafo único. Respondem pela infração, conjunta ou separadamente, todos aqueles que, de qualquer forma, concorrerem para sua prática ou deixarem de adotar medidas preventivas destinadas a evitar a sua ocorrência.
 
+**Art. 96** São autoridades competentes para lavrar auto de infração ambiental e instaurar processo administrativo: **__**
+
 I - os agentes de fiscalização do órgão estadual do meio ambiente;
 
 II - a Polícia Militar especializada - Batalhão de Polícia Militar de Proteção Ambiental;
@@ -1521,6 +1525,8 @@ a) autores diretos, quando, por qualquer forma, se beneficiarem da prática da i
 b) autores indiretos, assim compreendidos aqueles que, de qualquer forma, concorrerem, por ação ou omissão, para a prática da infração ou dela se beneficiarem;
 
 c) autoridades que facilitarem ou se omitirem, por consentimento ilegal, na prática do ato.
+
+**Art. 99** Os autos de infração ambiental serão processados junto à SEMA, incluindo aqueles lavrados pelos agentes do Batalhão de Polícia Militar de Proteção Ambiental e do Corpo de Bombeiros Militar. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
