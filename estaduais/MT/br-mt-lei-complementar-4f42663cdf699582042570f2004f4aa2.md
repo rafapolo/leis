@@ -748,6 +748,8 @@ XVI - carvão.
 
 § 4º Para os empreendimentos isentos na forma do inciso III, Art. 27, deverá conter na nota fiscal em seu campo de observação a isenção instituída por esta lei complementar. **__**
 
+**Art. 41-A** Fica dispensado de emissão de Guias Florestais - GF o transporte de produtos e/ou subprodutos florestais provenientes de: **__**
+
 I - plantio ou reflorestamento de espécies exóticas, bem como dos produtos e subprodutos beneficiados desta mesma origem;
 
 II - madeira usada em geral, exceto de espécies constantes nos anexos da Convenção sobre o Comércio Internacional das Espécies da Flora e Fauna Selvagens em Perigo de Extinção - CITES;
@@ -837,6 +839,8 @@ III - para outras áreas: 30 (trinta) m³ por hectare.
 § 1º Aqueles que atenderem ao prazo de 120 (cento e vinte) dias, para cumprimento da reposição florestal decorrente de desmatamento ilegal, poderão realizar o parcelamento em até 02 (dois) anos, nos termos do regulamento.
 
 § 2º O não atendimento ao prazo do § 1º deste artigo ensejará na lavratura de auto de infração e adoção das medidas cabíveis para exigência da obrigação.
+
+**Art. 47** A pessoa, física ou jurídica, que por sua natureza tenha o consumo superior a 24.000 st/ano (vinte e quatro mil metros estéreos por ano), ou 8.000 mdc/ano (oito mil metros de carvão vegetal por ano), ou 49.500 m³/ano (quarenta e nove mil e quinhentos metros cúbicos de toras por ano), fica obrigada a manter ou formar, diretamente ou em participação com terceiros, florestas destinadas a assegurar a sustentabilidade de sua atividade por meio de Plano de Suprimento Sustentável - PSS. **__**
 
 **Redação original.**
 
@@ -1060,6 +1064,8 @@ Parágrafo único. Constatada a infração, mediante imagens digitais, e identif
 
 **DAS DISPOSIÇÕES FINAIS**
 
+**Art. 65** Fica proibido o corte e a comercialização da castanheira (_Bertholetia excelsa_), da seringueira (_Hevea spp_) e das demais espécies com restrição de corte em áreas nativas, primitivas e regeneradas **__**
+
 **Redação anterior** dada pela LC [333/08](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/83eb27e522088be3042574e5003a6438?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20333%2C%20DE%2016)
 
 **Art. 65** Fica proibido o corte e a comercialização da castanheira (Bertholetia excelsa), seringueira (Hevea spp), pequizeiro (Caryocar brasiliense) e demais espécies com restrição de corte em áreas nativas, primitivas e regeneradas.
@@ -1068,11 +1074,13 @@ Parágrafo único. Constatada a infração, mediante imagens digitais, e identif
 
 Art. 65 Fica proibido o corte e a comercialização da castanheira (_Bertholetia excelsa_), seringueira (_Hevea spp_), e demais espécies com restrição de corte em florestas nativas, primitivas ou regeneradas.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único Excetua-se do disposto no _caput_ deste artigo o desmatamento autorizado em obra devidamente licenciada, desde que adotadas medidas mitigadoras e compensatórias que assegurem a conservação das espécies, a serem definidas pelo órgão ambiental, bem como o corte de seringueiras (_Hevea spp_) plantadas quando comprovado o fim do ciclo produtivo de látex **__**
 
 **Redação original.**
 
 Parágrafo único. Excetua-se do disposto no _caput_ deste artigo, o desmatamento autorizado em obra devidamente licenciada, bem como o corte de seringueiras (_Hevea spp_) plantadas quando comprovado o fim do ciclo produtivo de látex.
+
+**Art. 65-A** Fica proibido o corte do pequizeiro (_Caryocar spp_) em áreas situadas fora dos limites do bioma Amazônia no âmbito do Estado de Mato Grosso, exceto nos casos de exemplares plantados. **__**
 
 Parágrafo único Nos casos em que o órgão ambiental atestar a inexistência de alternativa técnica e locacional para implantação de empreendimento que acarrete o corte de que trata esta Lei, a supressão poderá ser autorizada mediante a adoção de medidas mitigadoras e compensatórias que assegurem a conservação da espécie, a serem definidas pelo referido órgão.
 
