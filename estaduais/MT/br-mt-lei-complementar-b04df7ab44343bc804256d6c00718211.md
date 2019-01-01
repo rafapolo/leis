@@ -42,6 +42,8 @@ VIII - coordenar a execução de políticas estaduais que estejam articuladas co
 
 **Art. 3º** Fica criado, no âmbito da Secretaria de Estado de Indústria, Comércio, Minas e Energia, o Conselho Estadual de Desenvolvimento Empresarial – CEDEM, órgão colegiado de deliberação coletiva.
 
+**Art. 4º** No exercício de suas atribuições, o Conselho Estadual de Desenvolvimento Empresarial - CEDEM, colegiado consultivo da Secretaria de Estado de Desenvolvimento Econômico - SEDEC e do Conselho Deliberativo dos Programas de Desenvolvimento do Estado de Mato Grosso - CONDEPRODEMAT, não estará sujeito a qualquer subordinação hierárquica, e terá por finalidade estudar, propor e opinar sobre o planejamento, as políticas, as diretrizes e as estratégias do desenvolvimento econômico do Estado, nos setores de indústria, comércio, minas, energia e agropecuária e atividades equiparadas. **__**
+
 Parágrafo único Compete, ainda, ao CEDEM promover a análise, com natureza deliberativa, das cartas consultas do FCO; das cartas consultas do FUNDEIC; das solicitações de reservas, de cancelamentos, e de transferências de áreas e dos demais temas relacionados aos Distritos Integrados Industriais e Comerciais que estão sob a égide do Estado de Mato Grosso; bem como de todos os demais atos que não os de aprovação e/ou concessão de benefícios fiscais.
 
 **Redação original.**
