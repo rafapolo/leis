@@ -1788,8 +1788,6 @@ I – os que, embora no mesmo local, ainda que com idêntico ramo de negócio, p
 
 II – os que embora sob as mesmas responsabilidades e ramo de negócio, estejam situados em locais diferentes.
 
-.
-
 Subseção II
 
 Do Sujeito Passivo
@@ -2090,33 +2088,23 @@ Subseção I
 
 Do Sujeito Passivo
 
-.
-
-.
-
 Subseção II
 
 Da Incidência
-
-.
 
 Subseção III
 
 Da Base de Cálculo e Alíquotas
 
-.
-
 Subseção IV
 
 Da Inscrição
-
-.
 
 Subseção V
 
 Do Lançamento e Arrecadação
 
-Art. 164 – A Taxa de Licença Para Exploração de Veículos de Aluguel em Geral será lançada e recolhida previamente, quando da inclusão para licenciamento, alteração ou realização de eventos ou procedimentos, e conforme Calendário Fiscal da Secretaria da Fazenda, que observará cada exercício fiscal.
+. (Revogado)
 
 SEÇÃO VII
 
