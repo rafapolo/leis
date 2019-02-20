@@ -1548,23 +1548,25 @@ Art. 195. Em caso de acumulação legal de cargos, a licença prêmio será conc
 
 Art. 196 - Suspende a contagem do tempo de serviço para efeito de apuração do quinquênio:
 
-I - Licença por motivo de doença de pessoa da família até 30 (trinta) dias, consecutivos ou não.
+I - licença em razão de doença de pais, filhos, cônjuge ou companheiro do servidor até 30 (trinta) dias, consecutivos ou não;
 
-II - falta injustificada não superior a 30 (trinta) dias no quinquênio.
+II - licença em razão de doença em pessoa em família do servidor por tempo superior a 30 dias;
+
+III - licença para tratamento de doença do próprio servidor.
 
 Parágrafo único. Para os efeitos deste artigo, suspensão é a cessação temporária da computação do tempo, e reiniciando-se a sua contagem a partir do cumprimento do disposto nos itens acima.
 
 Art. 197. Interrompe a contagem do tempo de serviço para efeito de apuração de quinquênio:
 
-I - licença para tratamento da própria saúde por prazo superior a 60 (sessenta) dias, consecutivos ou não.
+I - licença em razão de doença de pais, filhos, cônjuge ou companheiro do servidor por tempo superior a 30 (trinta) dias, consecutivos ou não;
 
-II - licença por motivo de doença da esposa e filhos por prazo superior a 20 (vinte) dias consecutivos ou não.
+II - licença para tratar de interesse particular;
 
-III - licença para tratar de interesses particulares.
+III - falta injustificada superior a 30 (trinta) dias no período aquisitivo do quinquênio;
 
-IV - licença para atividade política.
+IV - pena de suspensão aplicada ao servidor, por decisão irrecorrível;
 
-V - falta injustificada superior a 30 (trinta) dias no quinquênio.
+V - licença para atividade política.
 
 VI - pena de suspensão.
 
