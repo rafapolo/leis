@@ -214,7 +214,7 @@ Art. 45. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma int
 
 Seção VII Da Procuradoria-Geral da Assembleia Legislativa
 
-Art. 46 [redação anterior não preservada na fonte]
+Art. 46. A representação judicial e a consultoria jurídica do Poder Legislativo, bem como sua supervisão dos serviços de assessoramento jurídico são exercidas pelos Procuradores da Assembleia Legislativa, vinculada à Mesa Diretora. § 1º Os Procuradores da Assembleia oficiarão nos atos e procedimentos administrativos, no que respeite ao controle interno da legalidade dos atos do Poder Legislativo, e promoverão a defesa dos interesses legítimos deste, incluídos os de natureza financeiro-orçamentária, sem prejuízo das atribuições do Ministério Público. § 2º O Procurador-Geral da Assembleia Legislativa será nomeado, em comissão, pelo Presidente do Poder Legislativo Estadual, dentre os Procuradores ativos ou inativos da Assembleia Legislativa, maiores de 30 (trinta) anos, que tenham, pelo menos, 5 (cinco) anos de carreira, aplicados os mesmos critérios para nomeação do Procurador-Geral Adjunto.
 
 CAPÍTULO IV DO PODER EXECUTIVO
 
