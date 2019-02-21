@@ -86,57 +86,7 @@ c) 35 (trinta e cinco) bolsas de 20 horas de atividades semanais;
 
 d) 10 (dez) bolsas de 10 horas de atividades semanais.
 
-I - 70 (setenta) bolsas para o Campus Rio Verde divididas em:
-
-I - 115 (cento e quinze) bolsas para o campus Rio Verde divididas em:
-
-a) 40 (quarenta) bolsas de 40 horas de atividades semanais;
-
-a) 55 (cinquenta e cinco) de 40 horas de atividades semanais;
-
-b) 10 (dez) bolsas de 30 horas de atividades semanais;
-
-b) 25 (vinte e cinco) bolsas de 30 horas de atividades semanais;
-
-c) 10 (dez) bolsas de 20 horas de atividades semanais;
-
-c) 25 (vinte e cinco) bolsas de 20 horas de atividades semanais;
-
 d) 10 (dez) bolsas de 10 horas de atividades semanais.
-
-II - 70 (setenta) bolsas para o Campus Aparecida de Goiânia divididas em:
-
-II - 115 (cento e quinze) bolsas para o Campus Aparecida de Goiânia divididas em:
-
-a) 40 (quarenta) bolsas de 40 horas de atividades semanais;
-
-a) 55 (cinquenta e cinco) bolsas de 40 horas de atividades semanais;
-
-b) 10 (dez) bolsas de 30 horas de atividades semanais;
-
-b) 25 (vinte e cinco) bolsas de 30 horas de atividades semanais;
-
-c) 10 (dez) bolsas de 20 horas de atividades semanais;
-
-c) 25 (vinte e cinco) bolsas de 20 horas de atividades semanais;
-
-d) 10 (dez) bolsas de 10 horas de atividades semanais.
-
-III - 70 (setenta) bolsas para o Campus Goianésia divididas em:
-
-III - 115 (cento e quinze) bolsas para o Campus de Goianésia divididas em:
-
-a) 40 (quarenta) bolsas de 40 horas de atividades semanais;
-
-a) 55 (cinquenta e cinco) bolsas de 40 horas de atividades semanais;
-
-b) 10 (dez) bolsas de 30 horas de atividades semanais;
-
-b) 25 (vinte e cinco) bolsas de 30 horas de atividades semanais;
-
-c) 10 (dez) bolsas de 20 horas de atividades semanais;
-
-c) 25 (vinte e cinco) bolsas de 20 horas de atividades semanais;
 
 d) 10 (dez) bolsas de 10 horas de atividades semanais.
 
