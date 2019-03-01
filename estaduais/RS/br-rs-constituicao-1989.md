@@ -857,10 +857,12 @@ exercício, o direito ao afastamento, por meio de licença para participar de
 curso de capacitação profissional que guarde pertinência com seu cargo ou
 função, com a respectiva remuneração, sem prejuízo de sua situação funcional,
 por até 3 (três) meses, não acumuláveis, conforme disciplina legal, vedada a
+conversão em pecúnia para aquele servidor que não a requerer, na forma da lei.
 
 § 5.º A
 Administração terá o prazo de 3 (três) anos, contado da data de requerimento do
 pedido pelo servidor, para a concessão da licença capacitação, sendo que, em
+caso de descumprimento do prazo, haverá a conversão em pecúnia.
 
 vedado atribuir aos servidores da administração pública qualquer gratificação
 de equivalência superior à remuneração fixada para os cargos ou funções de
@@ -869,12 +871,14 @@ confiança criados em lei.
 § 6.º Fica
 vedado atribuir aos servidores da administração pública qualquer gratificação
 de equivalência superior à remuneração fixada para os cargos ou funções de
+confiança criados em lei.
 
 a participação dos servidores públicos no produto da arrecadação de multas,
 inclusive da dívida ativa.
 
 § 7.º É vedada
 a participação dos servidores públicos no produto da arrecadação de multas,
+inclusive da dívida ativa.
 
 fixado como limite único, no âmbito de qualquer dos Poderes, do Tribunal de
 Contas e do Ministério Público do Estado, para fins do disposto no art. 37, XI,
