@@ -948,6 +948,7 @@ dada pela Emenda Constitucional n.º 76, de 01/03/19 )
 
 Parágrafo único. A lei não poderá estabelecer qualquer
 forma de contagem de tempo de contribuição fictício, ressalvado o direito
+adquirido.
 
 permanente, sendo os proventos integrais quando decorrente de acidente em
 serviço, moléstia profissional ou doença grave, contagiosa ou incurável,
