@@ -438,9 +438,9 @@ Seção II
 
 Das Vedações ao Ingresso no Simples Nacional
 
-Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou a empresa de pequeno porte:
+Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
 
-I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management), compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring);
+I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito;
 
 II - que tenha sócio domiciliado no exterior;
 
@@ -899,6 +899,8 @@ II - que possua mais de um estabelecimento;
 III - que participe de outra empresa como titular, sócio ou administrador; ou
 
 IV - que contrate empregado. (Revogado)
+
+V - constituído na forma de startup.
 
 § 4º-A. Observadas as demais condições deste artigo, poderá optar pela sistemática de recolhimento prevista no caput o empresário individual que exerça atividade de comercialização e processamento de produtos de natureza extrativista.
 
@@ -1894,7 +1896,7 @@ V - instituição de apoio: instituições criadas sob o amparo da [Lei nº 8.95
 
 VI - instrumentos de apoio tecnológico para a inovação: qualquer serviço disponibilizado presencialmente ou na internet que possibilite acesso a informações, orientações, bancos de dados de soluções de informações, respostas técnicas, pesquisas e atividades de apoio complementar desenvolvidas pelas instituições previstas nos incisos II a V deste artigo.
 
-Seção II Do Apoio à Inovação
+Seção II Do Apoio à Inovação e do Inova Simples da Empresa Simples de Inovação
 
 Art. 65. A União, os Estados, o Distrito Federal e os Municípios, e as respectivas agências de fomento, as ICT, os núcleos de inovação tecnológica e as instituições de apoio manterão programas específicos para as microempresas e para as empresas de pequeno porte, inclusive quando estas revestirem a forma de incubadoras, observando-se o seguinte:
 
@@ -1917,6 +1919,44 @@ II - os Estados e o Distrito Federal, em relação ao ICMS.
 § 5º A microempresa ou empresa de pequeno porte, adquirente de bens com o benefício previsto no § 4º deste artigo, fica obrigada, nas hipóteses previstas em regulamento, a recolher os impostos e contribuições que deixaram de ser pagos, acrescidos de juros e multa, de mora ou de ofício, contados a partir da data da aquisição, no mercado interno, ou do registro da declaração de importação - DI, calculados na forma da legislação que rege a cobrança do tributo não pago.
 
 § 6º Para efeito da execução do orçamento previsto neste artigo, os órgãos e instituições poderão alocar os recursos destinados à criação e ao custeio de ambientes de inovação, incluindo incubadoras, parques e centros vocacionais tecnológicos, laboratórios metrológicos, de ensaio, de pesquisa ou apoio ao treinamento, bem como custeio de bolsas de extensão e remuneração de professores, pesquisadores e agentes envolvidos nas atividades de apoio tecnológico complementar.
+
+Art. 65-A. É criado o Inova Simples, regime especial simplificado que concede às iniciativas empresariais de caráter incremental ou disruptivo que se autodeclarem como startups ou empresas de inovação tratamento diferenciado com vistas a estimular sua criação, formalização, desenvolvimento e consolidação como agentes indutores de avanços tecnológicos e da geração de emprego e renda.
+
+§ 1º Para os fins desta Lei Complementar, considera-se startup a empresa de caráter inovador que visa a aperfeiçoar sistemas, métodos ou modelos de negócio, de produção, de serviços ou de produtos, os quais, quando já existentes, caracterizam startups de natureza incremental, ou, quando relacionados à criação de algo totalmente novo, caracterizam startups de natureza disruptiva.
+
+§ 2º As startups caracterizam-se por desenvolver suas inovações em condições de incerteza que requerem experimentos e validações constantes, inclusive mediante comercialização experimental provisória, antes de procederem à comercialização plena e à obtenção de receita.
+
+§ 3º O tratamento diferenciado a que se refere o caput deste artigo consiste na fixação de rito sumário para abertura e fechamento de empresas sob o regime do Inova Simples, que se dará de forma simplificada e automática, no mesmo ambiente digital do portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios (Redesim), em sítio eletrônico oficial do governo federal, por meio da utilização de formulário digital próprio, disponível em janela ou ícone intitulado Inova Simples.
+
+§ 4º Os titulares de empresa submetida ao regime do Inova Simples preencherão cadastro básico com as seguintes informações:
+
+I - qualificação civil, domicílio e CPF;
+
+II - descrição do escopo da intenção empresarial inovadora e definição da razão social, que deverá conter obrigatoriamente a expressão “Inova Simples (I.S.)”;
+
+III - autodeclaração, sob as penas da lei, de que o funcionamento da empresa submetida ao regime do Inova Simples não produzirá poluição, barulho e aglomeração de tráfego de veículos, para fins de caracterizar baixo grau de risco, nos termos do § 4º do art. 6º desta Lei Complementar;
+
+IV - definição do local da sede, que poderá ser comercial, residencial ou de uso misto, sempre que não proibido pela legislação municipal ou distrital, admitindo-se a possibilidade de sua instalação em locais onde funcionam parques tecnológicos, instituições de ensino, empresas juniores, incubadoras, aceleradoras e espaços compartilhados de trabalho na forma de coworking; e
+
+V - em caráter facultativo, a existência de apoio ou validação de instituto técnico, científico ou acadêmico, público ou privado, bem como de incubadoras, aceleradoras e instituições de ensino, nos parques tecnológicos e afins.
+
+§ 5º Realizado o correto preenchimento das informações, será gerado automaticamente número de CNPJ específico, em nome da denominação da empresa Inova Simples, em código próprio Inova Simples.
+
+§ 6º A empresa submetida ao regime do Inova Simples constituída na forma deste artigo deverá abrir, imediatamente, conta bancária de pessoa jurídica, para fins de captação e integralização de capital, proveniente de aporte próprio de seus titulares ou de investidor domiciliado no exterior, de linha de crédito público ou privado e de outras fontes previstas em lei.
+
+§ 7º No portal da Redesim, no espaço destinado ao preenchimento de dados do Inova Simples, deverá ser criado campo ou ícone para comunicação automática ao Instituto Nacional da Propriedade Industrial (INPI) do conteúdo inventivo do escopo da inciativa empresarial, se houver, para fins de registro de marcas e patentes, sem prejuízo de o titular providenciar os registros de propriedade intelectual e industrial diretamente, de moto próprio, no INPI.
+
+§ 8º O INPI deverá criar mecanismo que concatene desde a recepção dos dados ao processamento sumário das solicitações de marcas e patentes de empresas Inova Simples.
+
+§ 9º Os recursos capitalizados não constituirão renda e destinar-se-ão exclusivamente ao custeio do desenvolvimento de projetos de startup de que trata o § 1º deste artigo.
+
+§ 10. É permitida a comercialização experimental do serviço ou produto até o limite fixado para o MEI nesta Lei Complementar.
+
+§ 11. Na eventualidade de não lograr êxito no desenvolvimento do escopo pretendido, a baixa do CNPJ será automática, mediante procedimento de autodeclaração no portal da Redesim.
+
+§ 12. (VETADO).
+
+§ 13. O disposto neste artigo será regulamentado pelo Comitê Gestor do Simples Nacional.
 
 Art. 66. No primeiro trimestre do ano subseqüente, os órgãos e entidades a que alude o art. 67 desta Lei Complementar transmitirão ao Ministério da Ciência e Tecnologia relatório circunstanciado dos projetos realizados, compreendendo a análise do desempenho alcançado.
 
