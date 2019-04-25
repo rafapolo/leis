@@ -2226,7 +2226,7 @@ VII - promover, no que couber, o adequado ordenamento territorial, mediante plan
 
 VIII - zelar pelo patrimônio municipal, incluindo-se o histó- rico-cultural, observada a legislação e a ação fiscalizadora federal e estadual;
 
-IX - [redação anterior não preservada na fonte]
+IX - publicar no sítio eletrônico oficial do ente municipal, as leis, decretos, editais ou outros atos administrativos cuja publici- dade seja condição de eficácia, sem prejuízo de afixação em lugar visível ao povo;
 
 X - elaborar o estatuto dos seus servidores;
 
