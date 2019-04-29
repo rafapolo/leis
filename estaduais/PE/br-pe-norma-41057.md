@@ -14,7 +14,7 @@ II - [Lei nº 14.721, de 4 de julho de 2012](https://legis.alepe.pe.gov.br/?lo14
 
 § 1º O disposto no _caput_ somente alcança o crédito tributário originado do estorno do benefício fiscal do crédito presumido, decorrente da penalidade pela prática de condutas que importem a impossibilidade de utilização dos incentivos previstos nos mencionados atos normativos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A dispensa parcial do pagamento do crédito tributário, de que trata o _caput_, somente se aplica ao contribuinte que promova ou inicie o recolhimento, durante os períodos a seguir estabelecidos, do valor correspondente à diferença entre o montante original do crédito tributário e aquele resultante da aplicação dos seguintes percentuais de dispensa:
 
 I - [redação anterior não preservada na fonte]
 
