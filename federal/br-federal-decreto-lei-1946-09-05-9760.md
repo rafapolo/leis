@@ -684,7 +684,7 @@ d) das Prefeituras Municipais, quando se tratar de terreno situado em zona que e
 
 § 4º O aforamento, à vista de ponderações dos órgãos consultados, poderá subordinar-se a condições especiais.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Considerada improcedente a impugnação, a autoridade submeterá o recurso à autoridade superior, nos termos estabelecidos em regulamento.
 
 § 6º Nos casos de aplicação do regime de aforamento gratuito com vistas à regularização fundiária de interesse social, ficam dispensadas as audiências previstas neste artigo, ressalvados os bens imóveis sob administração do Ministério da Defesa e dos Comandos do Exército, da Marinha e da Aeronáutica.
 

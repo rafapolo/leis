@@ -26,6 +26,8 @@ I - [redação anterior não preservada na fonte]
 
 II - Evitar evasão de divisas, pelo equilíbrio do balanço dos resultados do intercâmbio, de negócios com o exterior;
 
+III - (Revogado)
+
 IV - [redação anterior não preservada na fonte]
 
 V - [redação anterior não preservada na fonte]
@@ -209,6 +211,8 @@ VII - Estabelecer as diretrizes gerais das operações de resseguro;
 VIII - disciplinar as operações de co-seguro;
 
 IX - (Revogado)
+
+X - (Revogado)
 
 XI - [redação anterior não preservada na fonte]
 
