@@ -6,6 +6,8 @@ O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 62 da 
 
 Art. 1º As disponibilidades de caixa da União depositadas no Banco Central do Brasil serão remuneradas, a partir de 18 de janeiro de 1999, pela taxa média aritmética ponderada da rentabilidade intrínseca dos títulos da Dívida Pública Mobiliária Federal interna de emissão do Tesouro Nacional em poder do Banco Central do Brasil.
 
+Art. 2º (Revogado)
+
 Art. 3º O balanço do Banco Central do Brasil será semestral e considerará o período de 1º de janeiro a 30 de junho e 1º de julho a 31 de dezembro.
 
 Art. 4º A União transferirá ao Banco Central do Brasil, até 31 de março de 1999, o valor correspondente ao saldo da rubrica "Resultado a Compensar", existente no balanço do Banco Central do Brasil ao final do exercício de 1997, acrescido de remuneração idêntica àquela aplicada às disponibilidades de caixa da União depositadas no Banco Central do Brasil, computada até a data da efetiva transferência.
