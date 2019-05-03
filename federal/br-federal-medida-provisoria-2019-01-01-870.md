@@ -1058,6 +1058,8 @@ IV - a Comissão Nacional de Autoridades Aeroportuárias;
 
 V - o Conselho Nacional de Trânsito;
 
+VI \- (Revogado)
+
 VII - até quatro Secretarias.
 
 Parágrafo único. Ao Conselho de Aviação Civil, presidido pelo Ministro de Estado da Infraestrutura, com composição e funcionamento estabelecidos em ato do Poder Executivo federal, compete estabelecer as diretrizes da política relativa ao setor de aviação civil.
