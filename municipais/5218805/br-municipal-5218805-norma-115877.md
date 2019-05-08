@@ -2538,8 +2538,6 @@ Realizar assistência integral (promoção e proteção da saúde, prevenção d
 
 **Requisitos para atribuição:**
 
-Diploma devidamente registrado, de conclusão de curso de graduação de nível superior em Enfermagem ou Farmácia ou Medicina ou Biologia ou Biomedicina ou Nutrição ou Medicina Veterinária ou Fisioterapia ou Odontologia, fornecido por instituição de ensino superior reconhecido pelo Ministério da Educação (MEC), Registro no Conselho de Classe. Diploma devidamente registrado de conclusão de curso de graduação de nível superior em Enfermagem ou Farmácia ou Medicina ou Biologia ou Biomedicina ou Nutrição ou Medicina Veterinária ou Fisioterapia ou Odontologia ou Zootecnia, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), Registro no Conselho de Classe.
-
 Diploma devidamente registrado de conclusão de curso de graduação de nível superior em Enfermagem ou Farmácia ou Medicina ou Biologia ou Biomedicina ou Nutrição ou Medicina Veterinária ou Fisioterapia ou Odontologia ou Zootecnia ou Engenharia de Alimentos, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação (MEC), Registro no Conselho de Classe.
 
 **Descrição das atividades:**
@@ -3647,6 +3645,8 @@ Realizar, supervisionar e interpretar exames radiológicos e de imagens em geral
 **Cargo: Motorista Da Saúde**
 
 **Requisitos para atribuição:**
+
+2º Grau completo + habilitação CNH categoria D.
 
 2º Grau completo + habilitação CNH categoria D + habilitação profissional como motorista de veículos de transporte de pacientes, de acordo com a legislação em vigor (Código Nacional de Trânsito).
 
