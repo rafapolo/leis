@@ -550,6 +550,7 @@ no mínimo, 51% (cinquenta e um por cento) do total do capital votante e 51%
 empresas, de forma direta na empresa controladora e através desta, nas
 controladas; (Incluído
 pela Emenda Constitucional n.º 53, de
+12/09/06 ) (Revogado)
 
 jurídica em qualquer das empresas referidas no inciso anterior;
 
@@ -4399,10 +4400,13 @@ públicos, diretamente ou, através de licitação, sob regime de concessão ou
 permissão, devendo garantir-lhes a qualidade.
 
 públicas e sociedades de economia mista, os empregados terão preferência em
+assumi-las sob forma de cooperativas. (Revogado)
 
 2.º Os serviços públicos considerados
+essenciais não poderão ser objeto de monopólio privado. (Revogado)
 
 3.º A distribuição e comercialização do
+gás canalizado é monopólio do Estado. (Revogado)
 
 §
 4.º Será assegurado o equilíbrio
