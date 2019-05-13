@@ -2993,6 +2993,7 @@ de maio de 2024.)
 atribuições da Procuradoria Municipal poderão ser exercidas, isolada ou
 concomitantemente, através da instituição de quadro de pessoal composto por
 procuradores em cargos permanentes efetivos ou da contratação de advogados ou
+sociedades de advogados. (Declarado
 inconstitucional, tendo em vista que, feita a opção municipal pela criação de
 um corpo próprio de procuradores, a realização de concurso público é a única
 forma constitucionalmente possível de provimento desses cargos (art. 37, II, da
@@ -3005,13 +3006,16 @@ de maio de 2024.)
 
 § 2º No caso de
 opção pela instituição de quadro de pessoal serão observadas as seguintes
+regras:
 
 I - os
 procuradores municipais serão organizados em carreira, cujo ingresso dependerá
 de aprovação em concurso público de provas e títulos, com a participação da
+Ordem dos Advogados do Brasil em todas as suas fases; e,
 
 II - A
 Procuradoria Municipal terá por chefe o Procurador-Geral do Município, cuja
+forma e requisitos de investidura serão definidos em lei municipal.
 
 § 3º A
 contratação de advogados ou sociedades de advogados pelos entes municipais
@@ -3032,11 +3036,13 @@ de 2024.)
 § 4º As Câmaras
 Municipais poderão instituir Procuradorias Legislativas, nos moldes previstos
 no § 1º, para o desempenho das funções de assessoramento e consultoria
+jurídica, bem como p ara a representação judicial e extrajudicial.
 
 § 5º A
 representação judicial da Câmara Municipal pela Procuradoria Legislativa
 ocorrerá nos casos em que seja necessário praticar em juízo, em nome próprio,
 atos processuais na defesa de sua autonomia e independência frente aos demais
+Poderes e órgãos constitucionais.
 
 **Seção II**
 
