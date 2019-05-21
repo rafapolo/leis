@@ -2238,6 +2238,8 @@
 
 **V -** ensinamentos de espanhol nas escolas de primeiro e segundo graus, em caráter facultativo, que deverão ser regulamentados pelo Conselho Estadual de Educação;
 
+**V -** a oferta de língua espanhola nas escolas de ensino fundamental e médio, como segunda língua estrangeira, em caráter preferencial.
+
 **VI -** obrigatoriedade, no ensino de primeiro grau, em todas as escolas públicas e privadas, dentro da área de educação para a saúde, de ensinamento de primeiros socorros e prevenção de acidentes e doenças ocupacionais, que deverão ser regulamentados pelo Conselho Estadual de Educação.
 
 **VII -** O Estado implantará em todos os municípios acreanos, onde houver escola de 2º grau, dentro das possibilidades financeiras do Tesouro Estadual, o ensino profissional em nível técnico.
