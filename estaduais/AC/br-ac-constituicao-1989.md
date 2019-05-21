@@ -576,6 +576,8 @@
 
 **XXXIII -** apreciar e julgar, anualmente, as contas do Tribunal de Contas do Estado.
 
+**XXXIV -** requisitar informações aos secretários de Estado, presidentes e diretores de empresas públicas, sociedade de economia mista, autarquias e fundações estaduais.
+
 **Art. 45.** Além de outros casos previstos nesta Constituição, compete à Assembleia Legislativa, com a sanção do Governador do Estado, legislar sobre:
 
 **I -** matérias de competência do Estado;
@@ -615,6 +617,12 @@
 **XVIII -** ratificação de convênios que, por motivo de urgência ou interesse público relevante, forem efetivados sem a prévia autorização, desde que encaminhados à Assembleia Legislativa nos dez dias subsequentes à sua celebração.
 
 **Art. 46.** A convocação de que trata o art. 44, incisos XV e XVI, deverá ser encaminhada, por escrito, através da Mesa Diretora da Assembléia Legislativa.
+
+**Art. 46.** A convocação de que trata o art. 44, incisos XV, XVI e a requisição de informações de que trata o inciso XXXIV, do art. 44 deverão, ser encaminhadas por escrito, através da Mesa Diretora da Assembleia Legislativa.
+
+**§ 1º** Importa em crime de responsabilidade a recusa ou não atendimento da convocação, no prazo de trinta dias, bem como deixar de prestar as informações requisitadas no prazo de vinte dias ou fornecer informações falsas.
+
+**§ 2º** O prazo previsto no § 2º, referente ao pedido de informações poderá ser prorrogado por dez dias mediante justificativa expressa, da qual será cientificado o requerente.
 
 **Art. 47.** Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
@@ -1069,6 +1077,12 @@
 **XXII -** delegar, na forma da lei, aos Secretários de Estado, ao Procurador-Geral da Justiça e ao Procurador-Geral do Estado atribuições de sua competência previstas nos incisos VI e XIX deste artigo.
 
 **XXII -** decretar os atos de vacância do cargo público;
+
+**§ 1º** O governador do Estado poderá delegar as atribuições mencionadas nos incisos VI, XI, XIX e XXII, aos secretários de Estado, procurador-geral do Estado e procurador-geral de Justiça, que observarão os limites traçados nas expectativas delegações.
+
+**§ 2º** Importa em crime de responsabilidade a recusa ou a não prestação de informações no prazo previsto no inciso XV do **caput**, bem como o fornecimento de informações falsas.
+
+**§ 3º** O prazo previsto no inciso XV do **caput** deverá ser prorrogado por mais dez dias mediante justificativa expressa, da qual será cientificado o requerente.
 
 **Art. 79.** Em caso de relevância e urgência, o Governador do Estado poderá adotar medidas provisórias, com força de Lei, devendo submetê-las de imediato à Assembleia Legislativa que, se estiver em recesso, será convocada extraordinariamente para se reunir no prazo de cinco dias.
 
