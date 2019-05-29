@@ -118,7 +118,7 @@ Art. 20. O Poder Legislativo é exercido pela Assembleia Legislativa composta de
 
 § 1º São condições de elegibilidade para a Assembleia Legislativa: I – nacionalidade brasileira; II – pleno exercício dos direitos políticos; III – alistamento eleitoral; IV – domicílio eleitoral na circunscrição; V – filiação partidária; VI – idade mínima de vinte e um anos. § 2º O número de Deputados corresponderá ao triplo da representação do Estado na Câmara Federal e, atingido o número de trinta e seis, será acrescido de tantos quanto forem os Deputados Federais acima de doze.
 
-Art. 21 [redação anterior não preservada na fonte]
+Art. 21. O Poder Legislativo tem autonomia administrativa e financeira. § 1º Sua proposta orçamentária será elaborada dentro dos limites estipulados conjuntamente com os demais Poderes na Lei de Diretrizes Orçamentárias, encaminhando-a ao Poder Executivo. § 2º No decorrer da execução orçamentária, o montante correspondente ao Poder Legislativo será repassado em duodécimos, até o dia vinte de cada mês, corrigidas as parcelas na mesma proporção do excesso de arrecadação apurado em relação à previsão orçamentária. § 3º A Assembleia Legislativa é administrada por uma Mesa Diretora, composta por dez cargos, com denominação e atribuições estabelecidas no Regimento Interno do Parlamento, permitida a recondução de membro da Mesa para idêntico cargo, na mesma legislatura.
 
 Art. 22. Os Deputados são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. § 1º Desde a expedição do diploma até a inauguração da legislatura seguinte, os Deputados não poderão ser presos,
 
