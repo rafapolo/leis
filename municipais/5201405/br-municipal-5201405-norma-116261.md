@@ -4,21 +4,9 @@ Cria a função pública de Colaborador Eventual e altera os Anexos II e III da 
 
 FAÇO SABER QUE A CÂMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU, E EU, PREFEITO MUNICIPAL, SANCIONO A SEGUINTE LEI:
 
-Art. 1º - Fica acrescentado o inciso VII ao art. 2º da Lei Complementar nº 125, de 11 de janeiro de 2017, com a seguinte redação:
+. (Revogado)
 
-Art. 2º (...)
-
-(...)
-
-VII. Colaborador Eventual: pessoa que presta serviço à Administração Direta, em caráter eventual, sem vínculo com nenhum órgão público.
-
-Art. 2º - Ficam acrescentados os §§ 6º, 7º e 8º ao art. 3º da Lei Complementar nº 125, de 11 de janeiro de 2017, com a seguinte redação:
-
-§6º. Fica instituída a função de Colaborador Eventual, sob a forma de prestação de serviços à Administração Pública Municipal, diretamente vinculada ao Gabinete do Prefeito, com o objetivo de representar o Município junto aos órgãos federais, estaduais e organismos internacionais, com vistas à captação de recursos, convênios ou benefícios de qualquer natureza, bem como auxiliar o Prefeito em missão institucional, reuniões, conferências, simpósios, congressos e eventos similares.
-
-§7º. O Colaborar Eventual será designado por meio de decreto, para exercer sua função em caráter episódico, sem vínculo de qualquer espécie com o Município de Aparecida de Goiânia, ressalvando-se apenas a percepção de diárias, nos termos do art. 70 da Lei Complementar Municipal nº 003, de 28 de dezembro de 2001, limitada ao valor fixado para os servidores ocupantes dos cargos de classe de vencimento “DS-.
-
-§8º. A estrutura mínima necessária ao desempenho das atividades do Colaborador Eventual será estabelecida no decreto de sua designação.
+. (Revogado)
 
 Art. 3º - Fica alterado o Anexo II – Descrição dos Cargos, da Lei Complementar n° 125, de 11 de janeiro de 2017, especificamente em relação aos cargos de Diretor, Coordenador, Assessor Especial IV e Assessor de Planejamento e Administração, passando a vigorar conforme o Anexo I desta Lei.
 
