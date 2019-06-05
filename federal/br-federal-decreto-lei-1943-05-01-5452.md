@@ -2276,6 +2276,8 @@ b) (Revogado)
 
 § 2º Os estabelecimentos de que trata o caput ofertarão vagas de aprendizes a adolescentes usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os estabelecimentos e os gestores dos Sistemas de Atendimento Socioeducativo locais.
 
+§ 3º Os estabelecimentos de que trata o caput poderão ofertar vagas de aprendizes a adolescentes usuários do Sistema Nacional de Políticas Públicas sobre Drogas - SISNAD nas condições a serem dispostas em instrumentos de cooperação celebrados entre os estabelecimentos e os gestores locais responsáveis pela prevenção do uso indevido, atenção e reinserção social de usuários e dependentes de drogas.
+
 Art. 430. Na hipótese de os Serviços Nacionais de Aprendizagem não oferecerem cursos ou vagas suficientes para atender à demanda dos estabelecimentos, esta poderá ser suprida por outras entidades qualificadas em formação técnico-profissional metódica, a saber:
 
 I - Escolas Técnicas de Educação;
