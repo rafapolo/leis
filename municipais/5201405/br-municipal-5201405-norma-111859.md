@@ -902,15 +902,7 @@ Art. 99 Havendo concordância do servidor, as férias poderão ser usufruídas e
 
 § 9º Os assuntos referente a férias de servidores deverão ser regulamentados por decreto
 
-Art. 99 - O servidor gozará trinta dias consecutivos de férias por ano, concedidas de acordo com escala organizada pela chefia imediata e aprovada por decreto do Chefe do Executivo.
-
-§ 1° - Somente depois de doze meses de exercício o servidor terá direito a férias.
-
-§ 2º - É vedado levar à conta de férias qualquer falta ao serviço.
-
-§ 3° - A escala de férias somente poderá ser alterada por autoridade superior, ouvida a chefia imediata do servidor, por imperiosa necessidade do serviço, ou a requerimento do servidor, devidamente justificado.
-
-§ 4º - Nenhuma unidade administrativa poderá ter mais de um terço de servidores em gozo de férias, salvo nas hipóteses de férias coletivas, observando-se sempre o interesse do serviço.
+.
 
 Art. 100 - É proibida a acumulação de férias, salvo por imperiosa necessidade do serviço e pelo máximo de dois períodos, atestada a necessidade pelo chefe imediato do servidor.
 
