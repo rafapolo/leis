@@ -224,15 +224,17 @@ Seção II
 
 Da Estrutura
 
-Art. 8º [redação anterior não preservada na fonte]
+Art. 8º A Ancine será dirigida por Diretoria Colegiada composta de 1 (um) Diretor-Presidente e 3 (três) Diretores, com mandatos não coincidentes de 5 (cinco) anos, vedada a recondução, nos termos da Lei nº 9.986, de 18 de julho de 2000.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os membros da Diretoria Colegiada serão nomeados nos termos da Lei nº 9.986, de 18 de julho de 2000.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Diretor-Presidente da Ancine será nomeado pelo Presidente da República e investido na função pelo prazo de 5 (cinco) anos, vedada a recondução, observado o disposto na Lei nº 9.986, de 18 de julho de 2000.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Em caso de vaga no curso do mandato de membro da Diretoria Colegiada, esse será completado por sucessor investido na forma prevista no § 1º deste artigo e exercido pelo prazo remanescente.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Integrarão a estrutura da Ancine, além da Diretoria Colegiada, uma Procuradoria, que a representará em juízo, uma Ouvidoria e uma Auditoria.
+
+§ 5º (Revogado)
 
 Art. 9º Compete à Diretoria Colegiada da ANCINE:
 
@@ -258,7 +260,7 @@ X - autorizar a contratação de serviço de terceiros na forma da legislação 
 
 XI - autorizar a celebração de contratos, convênios e acordos;
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A Diretoria Colegiada reunir-se-á com a presença de, pelo menos, 3 (três) diretores, entre eles o Diretor-Presidente, e deliberará por maioria absoluta de votos.
 
 Art. 10. Compete ao Diretor-Presidente da ANCINE:
 
@@ -276,7 +278,7 @@ VI - prover os cargos em comissão e as funções de confiança;
 
 VII - aprovar editais de licitação e homologar adjudicações;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - encaminhar ao Ministério da Economia a proposta de orçamento da Ancine;
 
 IX - assinar contratos, acordos e convênios, previamente aprovados pela Diretoria Colegiada;
 
