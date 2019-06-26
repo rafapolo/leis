@@ -4118,6 +4118,8 @@ IV - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-
 
 § 18. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
 
+§ 19. Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. _
+
 Art. 166-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de:
 
 I - transferência especial; ou
