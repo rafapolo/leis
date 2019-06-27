@@ -428,7 +428,7 @@ XIV - aprovar o regimento interno.
 
 Art. 20. A Diretoria de Administração e Finanças é o órgão responsável pela execução das atividades administrativas, financeiras e orçamentárias da agência e pela avaliação e acompanhamento do seu desempenho econômico e financeiro.
 
-Art. 20. A Diretoria Administrativo-Financeira, composta pelas Coordenações de Administração e Recursos Humanos, de Tarifas e Subsídios e de Finanças, Orçamento e Contabilidade é o órgão responsável pela coordenação das atividades administrativas e financeiras da Agência e do desempenho econômico e financeiro das atividades reguladas.
+Art. 20. A Diretoria Administrativo-Financeira é o órgão responsável pela coordenação das atividades administrativas e financeiras da Agência e do desempenho econômico e financeiro das atividades reguladas.
 
 § 1º Ao Diretor de Administração e Finanças da AMAE compete exercer a chefia e coordenação superior das atividades da respectiva diretoria e atividades subordinadas.
 
@@ -1030,11 +1030,21 @@ Parágrafo Único. O prazo de vigência da declaração de inidoneidade não ser
 
 **CAPÍTULO IX-A DO QUADRO DE SERVIDORES**
 
+)
+
 Art. 51-A. O quadro de cargos de provimento em comissão, o quadro de cargos de provimento efetivo da Agência de Regulação dos Serviços Públicos de Saneamento Básico – AMAE e a sua remuneração estão previstos nos Anexos I a VII desta Lei Complementar.
+
+Art. 51-A. O quadro de cargos de provimento em comissão e o quadro de cargos de provimento efetivo da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE estão previstos nos Anexos I, II, III, IV e V, desta Lei Complementar.
 
 Parágrafo Único. A carga horária para os cargos comissionados criados por esta Lei Complementar é a prevista para cargos desta natureza no Estatuto dos Servidores do Município de Rio Verde - GO.
 
+)
+
+Art. 51-B. Os cargos do quadro de provimento efetivo da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE são cargos singulares.
+
 Art. 51-C. Os Servidores Públicos da AMAE são, em regra geral, regidos pelo Estatuto dos Servidores Públicos do Município de Rio Verde, pelo Plano de Cargos e Vencimentos dos Funcionários do Município, por esta lei, e, no que couber, pela Lei Complementar nº 182, de 06 de maio de 2020.
+
+Art. 51-C. O regime jurídico dos servidores da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE é o estatutário, com observância, no que couber, do Plano de Cargos e Vencimentos dos Servidores em geral.
 
 **CAPÍTULO IX-B DAS NORMAS PROCEDIMENTAIS**
 
@@ -1138,7 +1148,7 @@ Art. 56. O Quadro de Pessoal da AMAE submeter-se-á ao regime estatutário, nos 
 
 Art. 56. O Quadro de Pessoal da AMAE-RIO VERDE submeter-se-á ao regime estatutário, nos termos da Lei Municipal nº 3.968/2000.
 
-Art. 57. A estrutura administrativa, o plano de cargos e salários, o quantitativo de pessoal e o processo seletivo público serão objeto de lei específica de iniciativa do Chefe do Poder Executivo.
+) (Revogado)
 
 Art. 58. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
@@ -1153,8 +1163,6 @@ VINÍCIUS FONSÊCA CAMPOS
 Procurador-Geral
 
 **ANEXO I**
-
-**QUADRO DE CARGOS COMISSIONADOS**
 
 | **CARGO COMISSSIONADO** | **QUANTITATIVO** | **VENCIMENTO** **(Padrão de vencimentos da LC nº 6.279/2013)** |
 | --- | --- | --- |
@@ -1176,8 +1184,6 @@ Procurador-Geral
 | Coordenador de Regulação | 01 | DAS-4 |
 | Ouvidor | 01 | DAS-7 |
 
-Os cargos previstos neste Anexo são os que se encontram igualmente dispostos no Anexo VIII da Lei Complementar nº 182, de 06 de maio de 2020.
-
 **ANEXO I**
 
 **QUADRO DE QUANTITATIVO E VALORES DO CARGO DE CONFIANÇA DO PRESIDENTE DA AMAE (CPA) E DOS CARGOS DE DIREÇÃO E ASSESSORAMENTO (CDA) DA AGÊNCIA DE REGULAÇÃO DOS SERVIÇOS PÚBLICOS DE SANEAMENTO BÁSICO – AMAE**
@@ -1189,45 +1195,29 @@ Os cargos previstos neste Anexo são os que se encontram igualmente dispostos no
 
 **ATRIBUIÇÕES DOS CARGOS COMISSIONADOS**
 
+)
+
 **CARGO: PRESIDENTE**
 
 **SÍNTESE DAS ATRIBUIÇÕES:**
 
 I - dirigir as atividades da AMAE, praticando todos os atos de gestão necessários;
 
-I - dirigir as atividades da AMAE/RIO VERDE, praticando todos os atos de gestão necessários;
-
 II - nomear, em conjunto com o Prefeito Municipal, profissionais de notório conhecimento para o exercício dos cargos de direção, chefia e assessoramento superior integrantes da estrutura do órgão, respeitando os requisitos específicos constantes nesta lei ou no regimento interno da agência;
-
-II - nomear, em conjunto com o Prefeito Municipal, profissionais de notório conhecimento para o exercício dos cargos de direção, chefia e assessoramento superior integrantes da estrutura do órgão;
 
 III – encaminhar ao Conselho Municipal de Saneamento Básico toda e qualquer matéria sobre a qual desejar o parecer daquele colegiado, em caráter consultivo;
 
-III - encaminhar ao Conselho Municipal de Saneamento Básico todas as matérias cuja competência para análise e decisão sejam daquele Conselho e toda e qualquer matéria sobre a qual desejar o parecer daquele colegiado, em caráter consultivo;
-
 IV - representar o poder de regulação, planejamento, controle e fiscalização do Município perante os prestadores e usuários dos serviços, solicitando informações, determinando procedimentos, e orientações decorrentes da inobservância ou transgressão de qualquer dispositivo normativo, legal ou contratual;
-
-IV - representar o poder de regulação, planejamento, controle e fiscalização do Município perante os prestadores e usuários dos serviços, solicitando informações, determinando procedimentos, orientações e a aplicação de penalidades decorrentes da inobservância ou transgressão de qualquer dispositivo legal ou contratual;
 
 V – analisar e decidir sobre os conflitos de interesse e disputas entre o titular e os prestadores desses serviços;
 
-V - analisar e decidir sobre os conflitos de interesse e disputas entre o poder concedente e prestadores desses serviços;
-
-VI - cumprir e fazer cumprir as decisões do Conselho Municipal de Saneamento Básico;
-
 VII - representar a AMAE em todas as instâncias dos Poderes Executivo, Legislativo e Judiciário;
-
-VII - representar a AMAE/RIO VERDE em todas as instâncias dos Poderes Executivo, Legislativo e Judiciário;
-
-VIII - submeter à apreciação do Conselho Municipal de Saneamento Básico as propostas de alteração ao regulamento da Agência;
 
 IX - sugerir ao Prefeito Municipal alterações às políticas de saneamento do Município;
 
 X - resolver sobre a aquisição e alienação de bens, bem como sobre os procedimentos licitatórios, observadas as exigências legais;
 
 XI - solicitar à Administração Pública Direta do Município, caso necessário ao regular desempenho das atividades atribuídas à AMAE, a cessão de servidores para o desempenho de atividades técnicas ou administrativas na Agência, com ônus para esta ou para o órgão de origem;
-
-XI - solicitar à Administração Pública Direta do Município, caso necessário ao regular desempenho das atividades atribuídas à AMAE/RIO VERDE, a cessão de servidores para o desempenho de atividades técnicas ou administrativas na Agência, com ônus para esta ou para o órgão de origem;
 
 XII - autorizar a contratação de serviços de terceiros, na forma da legislação em vigor;
 
@@ -1237,23 +1227,15 @@ XIII - submeter, anualmente, à Câmara Municipal e à coletividade, por meio de
 
 XIV - propor ao Poder Executivo o regimento interno da agência;
 
-XIV - aprovar o regimento interno;
-
 XV - outras atribuições de direção inerentes ao cargo e as previstas em Regimento Interno;
-
-XV - outras atribuições de direção inerentes ao cargo.
 
 XVI - exercer a gestão do Fundo Municipal de Saneamento Básico do Município.
 
 **CARGO: DIRETOR DE ADMINISTRAÇÃO E FINANÇAS**
 
-CARGO: DIRETORIA DE PLANEJAMENTO, GESTÃO, ADMINISTRATIVA E FINANCEIRA
-
 **SÍNTESE DAS ATRIBUIÇÕES:**
 
 I - orientação e/ou execução de ações para compor e controlar o planejamento estratégico da AMAE;
-
-I - orientação e/ou execução de ações para compor e controlar o planejamento estratégico da AMAE/RV
 
 II - planejar, organizar, coordenar e orientar as atividades de execução de atos concernentes à administração orçamentária e financeira, bem como efetuar pagamentos em geral, autorizados pelo ordenador de despesas da AMAE;
 
@@ -1265,23 +1247,17 @@ IV - otimização de recursos, fechamento de contratos que viabilizem operaciona
 
 V - manter contatos com órgãos públicos para tratar de registros, inscrições, prestações de contas, renovação de certificados, controle de direitos autorais e outros compromissos relacionados à atividade da AMAE;
 
-V - manter contatos com órgãos públicos para tratar de registros, inscrições, prestações de contas, renovação de certificados, controle de direitos autorais e outros compromissos relacionados à atividade da AMAE/RV;
-
 VI - atender fiscalizações e auditorias diversas, zelando pela qualidade das informações prestadas ou atuação para ações de correção de eventuais irregularidades;
 
 VII - avaliar mensalmente o desempenho de resultados da área em conformidade com o planejamento definido anualmente, participando, fazendo apresentações em reuniões com a Diretoria, Presidência e Conselho;
 
 VIII - atuar na participação de editais de interesse da AMAE avaliando os projetos submetendo-os à Decisão das Diretorias e Presidência, incluindo os devidos estudos de viabilização;
 
-VIII - atuar na participação de editais de interesse da AMAE/RV avaliando os projetos submetendo-os à Decisão das Diretorias e Presidência, incluindo os devidos estudos de viabilização;
-
 IX - distribuir, compilar e condensar informações das várias áreas, preparando planilhas e relatórios para posterior discussão e aprovação da Diretoria, Presidência e Conselho;
 
 X - responsabilizar-se pela divulgação internamente, das informações descritas no ítem III, zelando pelo cumprimento das metas estabelecidas;
 
 XI - atuar no desenvolvimento de políticas para a administração dos recursos humanos e regimento interno da AMAE envolvendo questões salariais, benefícios, aspectos sindicais e outras da mesma natureza, podendo orientar e executar ações ou, ainda, sugerir a contratação de serviços terceirizados para tal fim;
-
-XI - atuar no desenvolvimento de políticas para a administração dos recursos humanos e regimento interno da AMAE/RV envolvendo questões salariais, benefícios, aspectos sindicais e outras da mesma natureza, podendo orientar e executar ações ou, ainda, sugerir a contratação de serviços terceirizados para tal fim;
 
 XII - elaborar relatório das atividades desenvolvidas;
 
@@ -1291,35 +1267,7 @@ XIV - redigir e emitir informações, ofícios, memorandos, relatórios e demais
 
 XV - outras atribuições de direção inerentes ao cargo e as previstas em Regimento Interno;
 
-XV - outras atribuições de direção inerentes ao cargo.
-
 XVI - exercer atribuições na Diretoria Colegiada.
-
-**CARGO: DIRETOR DE NORMATIZAÇÃO, FISCALIZAÇÃO E CONTROLE**
-
-**SÍNTESE DAS ATRIBUIÇÕES:**
-
-I - dirigir as ações voltadas para a normatização e resoluções complementares, no que diz respeito às áreas de engenharia de água e esgoto, objetivando facilitar a boa execução dos serviços prestados;
-
-II - elaborar normas, instruções e resoluções para a concessão dos serviços de água e esgoto com padrões mínimos de exigência de acordo com as boas práticas de engenharia;
-
-III - dirigir a elaboração dos editais de delegação dos serviços de água e esgoto para o município, relatórios mensais de atividades desenvolvidas, auxiliando no planejamento e controle das atividades da área de atuação;
-
-IV - redigir e emitir informações, ofícios, memorandos e demais expedientes;
-
-V - acompanhamento e coordenação da fiscalização de projetos e obras, zelando pela regularidade da documentação relativa ao atendimento das normas de segurança e da legislação pertinente, vistorias nas edificações, instalações de equipamentos das empresas prestadoras dos serviços de água e esgoto;
-
-VI - julgar autos de infração e outros documentos de acordo com a legislação vigente;
-
-VII - atender as diligências e emitir relatórios das visitas realizadas;
-
-VIII - atender empresas, profissionais e público externo, prestando informações e solucionando problemas rotineiros;
-
-IX - ministrar treinamentos aos agentes de fiscalização sempre que necessário;
-
-X - elaborar relatório mensal das atividades desenvolvidas, auxiliando no planejamento e controle das atividades da área de atuação;
-
-XI - outras atribuições de direção inerentes ao cargo.
 
 **CARGO: DIRETOR DE REGULAÇÃO**
 
@@ -1329,19 +1277,13 @@ XI - outras atribuições de direção inerentes ao cargo.
 
 I - exercer a chefia e coordenação superior da Diretoria de Regulação, incluída a Coordenação de Regulação e demais atividades vinculadas à diretoria;
 
-I - exercer a chefia e coordenação superior da Diretoria de Regulação e Fiscalização, incluídas as Coordenações de Regulação e de Fiscalização, e, demais atividades vinculadas à diretoria;
-
 II - planejar, dirigir e coordenar as atividades de regulação contratual, regulação econômica, regulação normativa, de responsabilidade da agência, quanto aos serviços e obras de saneamento básico em todos os municípios que delegaram à AMAE tais competências;
-
-II - planejar, dirigir e coordenar as atividades de regulação contratual, regulação econômica, regulação normativa e as fiscalizações, de responsabilidade da agência, quanto aos serviços e obras de saneamento básico em todos os municípios que delegaram à AMAE tais competências;
 
 III - integrar o planejamento estratégico das atividades de sua diretoria ao planejamento estratégico da AMAE;
 
 IV - exercer as atribuições da Diretoria Colegiada;
 
 V - dirigir as atividades que visem o cumprimento das condições e metas estabelecidas nos contratos de prestação de serviços e o atendimento ao estabelecido nos planos municipais ou regionais de saneamento básico;
-
-VI - julgar, em primeira instância administrativa, impugnações aos autos de infração lavrados pela Coordenação de Fiscalização;
 
 VII - dirigir e promover, juntamente com a equipe da diretoria, as pesquisas e estudos técnicos de responsabilidade da AMAE, inclusive para fins de reajuste, revisão e demais procedimentos inerentes à regulação econômica;
 
@@ -1352,8 +1294,6 @@ IX - elaborar e propor resoluções e demais normas técnicas aplicáveis aos se
 X - coordenar as atividades de pesquisa e de consultoria técnica para fornecer à Diretoria Colegiada os elementos necessários para a elaboração de normas, decisão de processos e outras atribuições;
 
 XI - requisitar informações de interesse das atividades de regulação aos prestadores de serviços regulados;
-
-XI - requisitar informações de interesse das atividades de regulação e/ou fiscalização, aos prestadores de serviços regulados;
 
 XII - propor à Presidência da AMAE a elaboração de normas que estabeleçam regras e procedimentos internos da agência;
 
@@ -1415,8 +1355,6 @@ IX - orientar e coordenar as Secretárias da Agência;
 
 X - outras atividades afins e as previstas em Regimento Interno.
 
-X - outras atividades afins.
-
 **Requisitos:**
 
 Diploma devidamente registrado de conclusão do Ensino Médio, fornecido por instituição credenciada pelo MEC.
@@ -1441,8 +1379,6 @@ IV - zelar pela regularidade da documentação relativa ao atendimento das norma
 
 V – elaborar o planejamento de vistorias nas edificações, instalações e equipamentos das empresas delegatárias dos serviços regulados;
 
-V - elaborar o planejamento de vistorias nas edificações, instalações e equipamentos das empresas delegatárias dos serviços de água e esgoto;
-
 VI - verificar e coordenar a montagem e o registro de processos e/ou documentos, observando sua numeração, protocolo e documentos em geral, visando sua organização e coerência;
 
 VII - atender empresas, profissionais e público externo, prestando informações e solucionando problemas rotineiros;
@@ -1455,11 +1391,7 @@ X - auxiliar no planejamento e controle das atividades da área de atuação;
 
 XI - redigir e emitir informações, ofícios, memorandos, relatórios, notas técnicas, pareceres, recomendações e demais expedientes;
 
-XI - redigir e emitir informações, ofícios, memorandos, relatórios e demais expedientes;
-
 XII - outras atribuições de coordenação inerentes ao cargo e as previstas em Regimento Interno.
-
-XII - outras atribuições de coordenação inerentes ao cargo.
 
 **CARGO: COORDENADOR DE REGULAÇÃO**
 
@@ -1473,11 +1405,7 @@ I - assessorar a Diretoria de Normatização, Fiscalização e Controle na coord
 
 II - coordenar a regulação dos serviços de saneamento básico no âmbito dos Municípios regulados e fiscalizados;
 
-II - coordenar e orientar no cumprimento das normas relativas às atividades reguladas pela AMAE/RV;
-
 III – propor normas, instruções e resoluções em manutenção de equipamentos e em demais itens pertinentes à área de sua coordenação;
-
-III - propor normas, instruções e resoluções complementares em manutenção de equipamentos e em demais itens pertinentes área de sua coordenação;
 
 IV - manter atualizado os arquivos relacionados às normas, instruções, resoluções, decretos e leis concernentes ao escopo da AMAE/RV
 
@@ -1485,19 +1413,13 @@ V - atender empresas, profissionais e público externo, prestando informações 
 
 VI - coordenar a elaboração dos editais de delegação dos serviços regulados para o município no âmbito da AMAE;
 
-VI - coordenar a elaboração dos editais de delegação dos serviços de água e esgoto para o município no âmbito da AMAE-RV;
-
 VII - elaborar relatório mensal das atividades desenvolvidas;
 
 VIII - auxiliar no planejamento e controle das atividades da área de atuação;
 
 IX – redigir e emitir resoluções normativas, informações, pareceres, ofícios, memorando, relatórios e demais expedientes;
 
-IX - redigir e emitir informações, ofícios, memorandos, relatórios e demais expedientes;
-
 X - outras atribuições de coordenação inerentes ao cargo e as previstas em Regimento Interno.
-
-X - outras atribuições de coordenação inerentes ao cargo.
 
 XI - julgar, em primeira instância administrativa, as impugnações aos autos de infração e aos lançamentos tributários.
 
@@ -1526,8 +1448,6 @@ VIII - receber as sugestões apresentadas pelos usuários dos serviços público
 IX - consolidar as reclamações e sugestões dos usuários e encaminhá-las ao Presidente, Diretorias e Coordenações para as devidas providências;
 
 X - outras atividades afins e inclusive as previstas em Regimento Interno.
-
-X - exercer outras atividades estabelecidas no Regulamento da AMAE/RV.
 
 XI - monitorar as providências adotadas encaminhadas pelos departamentos da AMAE a partir das demandas encaminhadas pelos cidadãos, efetuando o registro e o controle dos resultados.
 
@@ -1573,6 +1493,8 @@ XV - outras atribuições de coordenação inerentes ao cargo e as previstas em 
 
 **QUADRO DE CARGOS, CARGA HORÁRIA E QUANTITATIVO DO QUADRO EFETIVO**
 
+)
+
 | **CARGO** | **CARGA HORÁRIA SEMANAL** | **QUANTITATIVO** |
 | --- | --- | --- |
 | Analista de Planejamento, Gestão, Orçamento e Financeiro | 40h | 01 |
@@ -1594,6 +1516,8 @@ XV - outras atribuições de coordenação inerentes ao cargo e as previstas em 
 
 **QUADRO DE PADRÃO DE VENCIMENTOS DO QUADRO PERMANENTE**
 
+)
+
 | **Cargo/Nome** | **Padrão Originário** **(Anexo IX da LC nº 3.853/1999)** |
 | --- | --- |
 | Analista de Planejamento, Gestão, Orçamento e Financeiro | XV |
@@ -1607,61 +1531,7 @@ XV - outras atribuições de coordenação inerentes ao cargo e as previstas em 
 
 **ATRIBUIÇÕES E REQUISITOS DOS CARGOS EFETIVOS**
 
-**Cargo: Analista de Planejamento, Gestão, Orçamento e Financeiro**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Promover, analisar e acompanhar o planejamento estratégico, orçamentário e plurianual da AMAE/RV; auxiliar e monitorar os programas especiais, externos e internos; promover a cooperação técnica com órgãos nacionais e internacionais; elaborar e acompanhar o orçamento anual e avaliar o desempenho dos projetos, submetendo-se às orientações da Presidência e Diretoria; analisar a execução de despesa, balancetes patrimoniais econômicos e financeiros; prestar todos e quaisquer esclarecimentos da área quando solicitado.
-
-**Sumário:**
-
-**Tarefas:**
-
-● auxiliar na elaboração do planejamento global e estratégico da AMAE/RV, com ênfase nos projetos associados e especiais;
-
-● auxiliar na elaboração da proposta orçamentária da AMAE/RV, acompanhar sua efetivação e respectiva execução financeira;
-
-● auxiliar na elaboração, fiscalização e controle das atividades relativas a convênios de cooperação técnica e financeira, acompanhar sua efetivação e respectiva prestação de contas;
-
-● zelar pela preservação de dados, séries históricas e informação institucional e produzir publicações de interesse da AMAE/RV;
-
-● orientar, auxiliar e realizar a implantação de normas, sistemas e métodos de simplificação e racionalização de trabalho;
-
-● ordenar, articular e apoiar a elaboração dos planejamentos setoriais de curto, médio e longo prazo;
-
-● apoiar a Diretoria na análise e aprovação dos projetos básicos e termos de referência;
-
-● criar, coordenar e executar eventos institucionais da AMAE/RV e a participação e/ou representação da Agência em outros eventos;
-
-● executar serviços relativos à incorporação e baixa patrimonial;
-
-● acompanhar e avaliar as atividades de gestão de pessoas, gestão orçamentária, financeira, patrimonial, despesas de pessoal, política de investimentos financeiros e gestão da tecnologia e sistemas de informação;
-
-● elaborar análises econômico-financeiras e patrimoniais;
-
-● acompanhar a execução orçamentária;
-
-● examinar processos e emitir pareceres conclusivos de matéria orçamentária;
-
-● auxiliar a elaboração da prestação de contas a ser enviada ao Tribunal de Contas;
-
-● preparar relatórios informativos ou fornecer dados estatísticos sobre a situação econômico-financeira da Agência;
-
-● preparar relatórios de acompanhamento da despesa e da receita com vistas ao controle da execução orçamentária, em consonância com a legislação vigente;
-
-● executar a conciliação bancária, promovendo os acertos pertinentes;
-
-● executar sistemática que envolve a efetivação dos estágios da receita e da despesa públicas;
-
-● supervisionar o arquivamento de documentos contábeis;
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Ciências Contábeis e/ou Administração em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
+)
 
 **Cargo: Analista de Planejamento, Gestão, Orçamento e Financeiro**
 
@@ -1721,271 +1591,9 @@ Concurso público: habilitação de nível superior completo de bacharelado em C
 
 Além dos requisitos previstos acima, poderá ser exigido formação específica, registro profissional, experiência na área do cargo ou na área de formação específica, a serem definidos em regulamento ou especificados em edital de concurso.
 
-**Cargo: Analista de Educação Sanitária e Ambiental**
-
 [(Extinto pela Lei Complementar nº. 254, de 27 de junho de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/115745/lei-complementar-254)
 
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Promover um sistema de gestão pública de prestação de serviços de saneamento básico que deve procurar a cooperação e participação conjunta de autoridades locais, setores privados e a comunidade de maneira a incorporar as variantes sanitárias e ambientais na expansão e melhoria da qualidade de vida da população; atuar como suporte aos processos de decisão do desenvolvimento integrado sustentado; coordenar e/ou orientar atividades de promoção do ser humano e do meio ambiente.
-
-**Sumário:**
-
-**Tarefas:**
-
-● implementar políticas públicas educativas voltadas ao Saneamento Básico e Ambiental;
-
-● consolidar as políticas públicas educativas voltadas ao Saneamento Básico e Ambiental, e de melhoria da qualidade de vida da população.
-
-● elaborar programas de educação sanitária e ambiental, e de cidadania, planos de ações, projetos, encontros, palestras, cursos, minicursos, oficinas, mesas redondas, manuais, cartilhas, folders informativos e/ou educativos;
-
-● planejar e desenvolver processos de articulações intra e interinstitucional, e com segmentos da sociedade civil, através de ações de integração, de sensibilização, de conscientização, de comprometimento, de atividades educativas de Educação Sanitária e Ambiental e de cidadania;
-
-● viabilizar a participação de instituições afins e da sociedade, visando a melhoria da oferta de serviços e da qualidade de vida das populações;
-
-● promover o fortalecimento de parcerias entre a Agência Reguladora e os fatores facilitadores públicos e/ou privados, dentro do contexto da Educação Formal e Não Formal, voltados estrategicamente para a formação de agentes multiplicadores de conhecimento;
-
-● viabilizar concretamente a participação da população na gestão e controle social das ações, e serviços ambientais existentes, motivando e capacitando por meio de cursos, minicursos, oficinas, palestras e formações, as lideranças comunitárias para uso racional dos recursos naturais, em especial os recursos hídricos;
-
-● promover e desenvolver estudos e pesquisas voltadas para a educação e comunicação sobre saneamento e meio ambiente, visando criar, produzir, testar, validar e veicular materiais educativos e instrucionais, impressos e audiovisuais, inclusive campanhas educativas e promocionais;
-
-● supervisionar e acompanhar, no plano qualitativo, as práticas educativas, sanitárias e ambientais, seguidas de avaliações periódicas.
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Biologia, Engenharia Ambiental e/ou Sanitária, em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
-**Cargo: Analista de Tarifas e Subsídios**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Analisar e emitir pareceres referentes às tarifas cobradas por coleta, transporte, tratamento e abastecimento de água, bem como, a coleta, transporte e tratamento de esgotos; exame e emissão de pareceres sobre pedidos de reajustes e/ou revisão tarifária em serviços de água e esgoto.
-
-**Sumário:**
-
-**Tarefas:**
-
-● executar as atividades relacionadas aos processos de fixação de tarifas, de reajustes e revisão tarifária dos serviços de abastecimento de água e esgotamento sanitário, incluindo o monitoramento de custos, bem como a definição de metas que estimulem a eficiência na prestação dos serviços;
-
-● elaborar relatórios e propor diretrizes e procedimentos para disciplinar os regimes tarifários relativos a evolução dos custos de investimentos, de forma a assegurar a eficiência, a equidade e o equilíbrio econômico-financeiro da sua prestação;
-
-● realizar estudos para o estabelecimento dos padrões de custos dos serviços em regime de eficiência e estabelecer os respectivos indicadores de monitoramento;
-
-● estabelecer metodologia de regime tarifário, de forma a garantir a modicidade das tarifas e o equilíbrio econômico-financeiro da prestação dos serviços;
-
-● velar para que as tarifas assegurem tanto o equilíbrio econômico e financeiro dos contratos quanto a modicidade tarifária, mediante mecanismos que induzam a eficiência e eficácia dos serviços públicos e que permitam a apropriação social dos ganhos de produtividade;
-
-● propor mediante estudos, reajustes anuais das tarifas e novas pautas tarifárias derivadas de revisões periódicas ou extraordinárias;
-
-● propor critérios para a gestão de subsídios tarifários e não tarifários para usuários e localidades que não tenham capacidade de pagamento ou escala econômica suficiente para cobrir o custo integral dos serviços;
-
-● fiscalizar e analisar a prestação de contas mensais e anuais dos prestadores dos serviços, assim como os demonstrativos financeiros e contábeis relacionados;
-
-● promover a fiscalização da aplicação de tarifas e preços pela entidade regulada;
-
-● aplicar penalidades previstas na legislação às entidades reguladas por infrações pela adoção de tarifas e preços não autorizados e pelo descumprimento de normas contábeis aplicáveis, observado o devido processo legal;
-
-● elaborar em conjunto com a coordenação pertinente, estudos para aprimorar as modalidades tarifárias, aplicadas aos grupos residenciais, comerciais e industriais;
-
-● colaborar na elaboração de convênios e contratos com órgãos e entidades internacionais,2020 federais, estaduais e municipais e com pessoas jurídicas de direito privado, no âmbito da área de atuação da coordenação de tarifas e subsídios;
-
-● acompanhar a evolução de práticas tarifárias pelos agentes atuantes no setor, a fim de identificar modelos e custos de referência para a comparação das condições de serviços dos agentes regulados;
-
-● fiscalizar e acompanhar o atendimento aos requisitos de regularidade, continuidade, eficiência, qualidade, segurança, atualidade, generalidade e cortesia na prestação dos serviços;
-
-● fiscalizar as exigências e metas previstas nos contratos de programa e na legislação pertinente;
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Ciências Contábeis e/ou Administração em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
-**Cargo: Analista de Tarifas e Subsídios**
-
 [(Extinto pela Lei Complementar nº. 335, de 22 de dezembro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/115773/lei-complementar-335)
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Analisar e emitir pareceres referentes às tarifas cobradas pelos serviços regulados; exame e emissão de pareceres sobre pedidos de reajustes e/ou revisão tarifária dos serviços regulados; realizar o acompanhamento contábil-financeiro e a regulação econômica dos serviços regulados pela AMAE.
-
-**Sumário:**
-
-**Tarefas:**
-
-● executar as atividades relacionadas aos processos de fixação de tarifas, de reajustes e revisão tarifária dos serviços regulados, incluindo o monitoramento de custos, bem como a definição de metas que estimulem a eficiência na prestação dos serviços;
-
-● elaborar relatórios e propor diretrizes e procedimentos para disciplinar os regimes tarifários relativos a evolução dos custos de investimentos, de forma a assegurar a eficiência, a equidade e o equilíbrio econômico-financeiro da sua prestação;
-
-● realizar estudos para o estabelecimento dos padrões de custos dos serviços em regime de eficiência e estabelecer os respectivos indicadores de monitoramento;
-
-● estabelecer metodologia de regime tarifário, de forma a garantir a modicidade das tarifas e o equilíbrio econômico-financeiro da prestação dos serviços;
-
-● velar para que as tarifas assegurem tanto o equilíbrio econômico e financeiro dos contratos quanto a modicidade tarifária, mediante mecanismos que induzam a eficiência e eficácia dos serviços públicos e que permitam a apropriação social dos ganhos de produtividade;
-
-● propor mediante estudos, reajustes anuais das tarifas e novas pautas tarifárias derivadas de revisões periódicas ou extraordinárias;
-
-● propor critérios para a gestão de subsídios tarifários e não tarifários para usuários e localidades que não tenham capacidade de pagamento ou escala econômica suficiente para cobrir o custo integral dos serviços;
-
-● fiscalizar e analisar a prestação de contas mensais e anuais dos prestadores dos serviços, assim como os demonstrativos financeiros e contábeis relacionados;
-
-● promover a fiscalização da aplicação de tarifas e preços pela entidade regulada;
-
-● aplicar penalidades previstas na legislação às entidades reguladas por infrações pela adoção de tarifas e preços não autorizados e pelo descumprimento de normas contábeis aplicáveis, observado o devido processo legal;
-
-● elaborar em conjunto com a coordenação pertinente, estudos para aprimorar as modalidades tarifárias, aplicadas aos grupos residenciais, comerciais e industriais;
-
-● colaborar na elaboração de convênios e contratos com órgãos e entidades internacionais, federais, estaduais e municipais e com pessoas jurídicas de direito privado, no âmbito da área de atuação da coordenação de tarifas e subsídios;
-
-● acompanhar a evolução de práticas tarifárias pelos agentes atuantes no setor, a fim de identificar modelos e custos de referência para a comparação das condições de serviços dos agentes regulados;
-
-● fiscalizar e acompanhar o atendimento aos requisitos de regularidade, continuidade, eficiência, qualidade, segurança, atualidade, generalidade e cortesia na prestação dos serviços;
-
-● fiscalizar as exigências e metas previstas nos contratos de programa e na legislação pertinente;
-
-● trabalhar em conjunto com o departamento de fiscalização no acompanhamento dos indicadores econômicos dos serviços regulados.
-
-● acompanhar a evolução da amortização de ativos dos serviços regulados com vistas a composição tarifária e promoção de indenizações.
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Ciências Contábeis e/ou Economia, em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
-**Cargo: Analista de Normatização e Regulação**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Atuação na regulação da prestação dos serviços de água e esgotamento sanitário, atualizar estudos, projetos, bem como classificar as operações de acordo com a legislação, auxiliando na elaboração de normas, procedimentos, instruções, notas técnicas e resoluções na organização e controle dos serviços regulados pela AMAE/RV.
-
-**Sumário:**
-
-**Tarefas:**
-
-● planejar, implantar e avaliar as ações voltadas à efetiva regulação e fiscalização dos serviços públicos concedidos, do Município, propondo as adequações necessárias;
-
-● atuar no planejamento, implantação e avaliação das ações voltadas ao atendimento e orientação aos usuários dos serviços públicos concedidos, do Município;
-
-● acompanhar a implementação da Política Ambiental Municipal em relação ao Plano Municipal de Saneamento Básico, em sua área de atuação, e dos respectivos Planos Estadual e Federal de Saneamento Básico;
-
-● zelar pela qualidade, universalidade e modicidade dos mesmos;
-
-● atuar na implantação e avaliação das ações e medidas voltadas ao monitoramento e controle dos serviços públicos concedidos, do Município, zelando pelo efetivo
-
-● acompanhamento e gestão dos contratos envolvidos;
-
-● realizar estudos técnicos para o desenvolvimento de elementos e fundamento para definição e/ou modificação dos padrões de operação e de prestação dos serviços concedidos;
-
-● definir, estruturar e gerir os sistemas para a gestão das informações sobre as atividades de interesse, para o planejamento e monitoramento dos serviços regulados;
-
-● analisar e se manifestar sobre todas e quaisquer solicitações de usuários, concessionários ou permissionários, quanto à realização e remuneração dos serviços concedidos, particularmente nos casos de pedidos de revisão, visando à manutenção do equilíbrio econômico-financeiro dos serviços regulados;
-
-● realizar o conjunto de procedimentos e técnicas aplicadas à regulação e fiscalização dos serviços públicos de saneamento básico, especialmente a elaboração de normas, regulamentos e indicadores voltados ao acompanhamento do desempenho das entidades reguladas e a análise técnica, financeira e operacional dos indicadores e relatórios produzidos pelos operadores regulados pela AMAE/RV;
-
-● propor normas, instruções, resoluções complementares;
-
-● regular e orientar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, bem como editar normas de ordem técnica, econômica e social para a sua regulação;
-
-● elaborar e submeter à aprovação da Presidência propostas de normas, regulamentos e demais instruções técnicas necessárias à definição de padrões para a prestação dos serviços de abastecimento de água e esgotamento sanitário e para a segurança das instalações;
-
-● Desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo;
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Engenharia Ambiental e/ou Sanitária, em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
-**Cargo: Analista de Normatização e Regulação**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Atuação na regulação da prestação dos serviços regulados, análise de estudos, projetos e licenciamentos, bem como classificar as operações de acordo com a legislação, auxiliando na elaboração de normas, procedimentos, instruções, notas técnicas e resoluções para atendimento dos aspectos legais, técnicos e operacionais dos serviços regulados pela AMAE, e ainda, na promoção da educação sanitária e ambiental.
-
-**Sumário:**
-
-**Tarefas:**
-
-● Planejar, implantar e avaliar as ações voltadas à efetiva regulação e fiscalização dos serviços públicos concedidos, do Município, propondo as adequações necessárias;
-
-● Atuar no planejamento, implantação e avaliação das ações voltadas ao atendimento e orientação aos usuários dos serviços públicos concedidos, do Município;
-
-● Acompanhar a implementação da Política Ambiental Municipal em relação ao Plano Municipal de Saneamento Básico, em sua área de atuação, e dos respectivos Planos Estadual e Federal de Saneamento Básico;
-
-● Zelar pela qualidade, universalidade e modicidade tarifária dos serviços regulados;
-
-● Atuar na implantação e avaliação das ações e medidas voltadas ao monitoramento e controle dos serviços públicos concedidos, do Município, zelando pelo efetivo acompanhamento e gestão dos contratos envolvidos;
-
-● Realizar estudos técnicos para o desenvolvimento de elementos e fundamentos para definição e/ou modificação dos padrões de operação e de prestação dos serviços concedidos;
-
-● Definir, estruturar e gerir os sistemas para a gestão das informações sobre as atividades de interesse, para o planejamento e monitoramento dos serviços regulados;
-
-● Analisar e se manifestar sobre todas e quaisquer solicitações de usuários, concessionários ou permissionários, quanto à realização e remuneração dos serviços concedidos, particularmente nos casos de pedidos de revisão, visando à manutenção do equilíbrio econômico-financeiro dos serviços regulados;
-
-●Realizar o conjunto de procedimentos e técnicas aplicadas à regulação e fiscalização dos serviços públicos de saneamento básico, especialmente a elaboração de normas, regulamentos e indicadores voltados ao acompanhamento do desempenho das entidades reguladas e a análise técnica, financeira e operacional dos indicadores e relatórios produzidos pelos operadores regulados pela AMAE;
-
-● Propor normas, instruções, resoluções complementares;
-
-● Regular e orientar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, bem como editar normas de ordem técnica, econômica e social para a sua regulação;
-
-● Elaborar e submeter à aprovação da Presidência propostas de normas, regulamentos e demais instruções técnicas necessárias à definição de padrões para a prestação dos serviços de abastecimento de água e esgotamento sanitário e para a segurança das instalações;
-
-● Promover o acompanhamento e a avaliação de índices de desempenho e de controle da qualidade dos serviços públicos regulados pela AMAE;
-
-●Garantir que os serviços prestados sejam realizados em condições adequadas, atendendo aos princípios básicos de regularidade, continuidade, eficiência, segurança, universalidade e modicidade;
-
-●Atuar nas diversas áreas do Saneamento Ambiental, na avaliação dos projetos de tratamento e controle de qualidade de água e de efluentes, coordenando e monitorando os processos de tratamento de água e esgoto em todas as suas etapas (captação, tratamento, distribuição e coleta) visando a sua adequada gestão;
-
-●Comunicar com órgãos fiscalizadores e entidades afins da área ambiental;
-
-●Desenvolver, implementar e validar métodos analíticos de dados dos sistemas;
-
-●Validar os estudos e programas ambientais dentro do processo de licenciamento ambiental dos empreendimentos;
-
-●Acompanhar os processos de licenciamento ambiental das atividades reguladas junto aos órgãos ambientais;
-
-●Analisar e validar o plano de emergência e contingências para controle de acidentes com cargas perigosas nos mananciais de abastecimento público;
-
-●Gerenciar, supervisionar e treinar equipes;
-
-●Formular e elaborar estudo, projeto ou pesquisa científica básica e aplicada aos serviços regulados, executando direta ou indiretamente as atividades resultantes desses trabalhos;
-
-●Vistoriar, fiscalizar e dar assistência técnica à direção de obras e serviços inerentes à área de formação e/ou especialização profissional;
-
-●Consolidar e implementar as políticas públicas educativas voltadas ao Saneamento Básico e Ambiental, e de melhoria da qualidade de vida da população.
-
-●Elaborar programas de educação sanitária e ambiental, e de cidadania, planos de ações, projetos, encontros, palestras, cursos, minicursos, oficinas, mesas redondas, manuais, cartilhas, folders informativos e/ou educativos;
-
-●Planejar e desenvolver processos de articulações intra e interinstitucional, e com segmentos da sociedade civil, através de ações de integração, de sensibilização, de conscientização, de comprometimento, de atividades educativas de Educação Sanitária e Ambiental e de cidadania;
-
-●Viabilizar a participação de instituições afins e da sociedade, visando a melhoria da oferta de serviços e da qualidade de vida das populações;
-
-●Promover o fortalecimento de parcerias entre a Agência Reguladora e os fatores facilitadores públicos e/ou privados, dentro do contexto da Educação Formal e Não Formal, voltados estrategicamente para a formação de agentes multiplicadores de conhecimento;
-
-●Viabilizar concretamente a participação da população na gestão e controle social das ações, e serviços ambientais existentes, motivando e capacitando por meio de cursos, minicursos, oficinas, palestras e formações, as lideranças comunitárias para uso racional dos recursos naturais, em especial os recursos hídricos;
-
-●Promover e desenvolver estudos e pesquisas voltadas para a educação e comunicação sobre saneamento e meio ambiente, visando criar, produzir, testar, validar e veicular materiais educativos e instrucionais, impressos e audiovisuais, inclusive campanhas educativas e promocionais;
-
-●Supervisionar e acompanhar, no plano qualitativo, as práticas educativas, sanitárias e ambientais, seguidas de avaliações periódicas;
-
-●Analisar e validar projetos relativos a coleta, transporte, tratamento e destinação final de resíduos sólidos;
-
-●Desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Gestão ambiental, Engenharia Ambiental e/ou Sanitária, ou tecnólogo em Saneamento Ambiental em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
 
 **Cargo: Analista de Regulação**
 
@@ -2097,8 +1705,6 @@ Realizar atividades inerentes à regulação dos serviços públicos de saneamen
 
 Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Gestão ambiental, Química, Química Industrial, Engenharia Química, Engenharia Ambiental e/ou Sanitária, Ciências Contábeis ou Ciências Econômicas, ou tecnólogo em Saneamento Ambiental e/ou Química Industrial em curso reconhecido pelo MEC.
 
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Gestão ambiental, Química, Química Industrial, Engenharia Química, Engenharia Ambiental e/ou Sanitária, ou tecnólogo em Saneamento Ambiental e/ou Química Industrial em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
 Além dos requisitos previstos acima, poderão ser exigidos formação específica, experiência na área do cargo ou na área de formação específica, e registro profissional a serem definidos em regulamento ou especificados em edital de concurso. As atividades do cargo de Analista de Regulação poderão ser estruturadas por área de atuação comum e especializada, compreendendo a execução de atividades para as quais se exija dos titulares o devido registro nos órgãos fiscalizadores do exercício de profissões ou o domínio de habilidades específicas, a critério da Administração.
 
 O concurso público para ingresso no cargo poderá, a critério da Presidência, ser realizado por área de atuação específica, podendo-se exigir, no edital, formação específica dentre as previstas para o cargo.
@@ -2106,68 +1712,6 @@ O concurso público para ingresso no cargo poderá, a critério da Presidência,
 No caso da realização do concurso por área de atuação específica, o cargo de Analista de Regulação será acrescido da expressão correspondente à formação exigida (ex.: Analista de Regulação – Economista)
 
 O Analista de Regulação aprovado em concurso que exija formação específica atuará nas atividades próprias do cargo que exigem essa formação ou o domínio de habilidades específicas, bem como nas áreas de atuação comum.
-
-**Cargo: Analista de Fiscalização**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Fiscalizar e orientar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, quanto aos seus aspectos legais, técnicos e operacionais,
-
-**Sumário:**
-
-**Tarefas:**
-
-● fiscalizar o atendimento aos requisitos relativos à prestação dos serviços públicos sujeitos à regulação e o cumprimento dos contratos de concessão ou de programa da AMAE/RV previstos na legislação pertinente, nas normas técnicas e regulamentares;
-
-● lavrar autos de infração e aplicação de penalidade na forma da lei;
-
-● fornecer elementos técnicos para definição e modificação dos padrões de operação e de qualidade da prestação de serviços de abastecimento de água e esgotamento sanitário;
-
-● promover estudos para subsidiar a tomada de decisão quanto à proposição de alocação de recursos financeiros para empreendimentos relativos a abastecimento de água e de esgotamento sanitário;
-
-● fiscalizar os contratos de concessão, permissão e autorização, dos regulamentos técnicos e comerciais estabelecidos pela AMAE/RV e da legislação setorial.
-
-● propor regulamento sobre procedimentos de fiscalização e penalidades pelo descumprimento de normas técnicas relativas aos padrões de prestação dos serviços por parte das entidades reguladas, observada a gradação constante na legislação vigente;
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Engenharia Ambiental e/ou Sanitária, em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
-**Cargo: Analista de Fiscalização**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Fiscalizar e orientar a prestação dos serviços públicos regulados pela AMAE quanto aos seus aspectos legais, técnicos e operacionais,
-
-**Sumário:**
-
-**Tarefas:**
-
-● Fiscalizar o atendimento aos requisitos relativos à prestação dos serviços públicos sujeitos à regulação e o cumprimento dos contratos de concessão ou de programa da AMAE previstos na legislação pertinente, nas normas técnicas e regulamentares;
-
-● Lavrar peças fiscais e aplicar penalidades na forma da lei;
-
-● Fornecer elementos técnicos para definição e modificação dos padrões de operação e de qualidade da prestação de serviços de abastecimento de água e esgotamento sanitário;
-
-● Promover estudos para subsidiar a tomada de decisão quanto à proposição de alocação de recursos financeiros para empreendimentos relativos aos serviços regulados
-
-● Fiscalizar os contratos de concessão, permissão e autorização, os regulamentos técnicos e comerciais estabelecidos pela AMAE e legislação setorial.
-
-● Propor regulamento sobre procedimentos de fiscalização e penalidades pelo descumprimento de normas técnicas relativas aos padrões de prestação dos serviços por parte das entidades reguladas, observada a gradação constante na legislação vigente;
-
-● Realizar vistorias, entrevistas, coleta e análises de provas e evidências para subsidiar a atividade regulatória e a produção de peças fiscais.
-
-● Desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Biologia, Gestão ambiental, Engenharia Química, Engenharia Ambiental e/ou Sanitária, ou tecnólogo em Saneamento Ambiental em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
 
 **Cargo: Analista de Fiscalização**
 
@@ -2211,117 +1755,17 @@ No caso da realização do concurso por área de atuação específica, o cargo 
 
 O Analista de Fiscalização aprovado em concurso que exija formação específica atuará nas atividades próprias do cargo que exigem essa formação ou o domínio de habilidades específicas, bem como nas áreas de atuação comum.
 
-**Cargo: Analista de Abastecimento de Água e Esgotamento Sanitário**
-
 [(Extinto pela Lei Complementar nº. 254, de 27 de junho de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/115745/lei-complementar-254)
 
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Atua na análise dos projetos e/ou de licenciamentos, a fim de regular, fiscalizar e orientar a prestação dos serviços públicos de abastecimento de água e de esgotamento sanitário, quanto aos aspectos legais, técnicos e operacionais dos sistemas.
-
-**Sumário:**
-
-**Tarefas:**
-
-● promover o acompanhamento e a avaliação de índices de desempenho e de controle da qualidade dos serviços públicos de abastecimento de água e de esgotamento sanitário regulados pela AMAE/RV;
-
-● garantir que os serviços prestados de saneamento (água e esgoto) sejam realizados em condições adequadas, atendendo aos princípios básicos de regularidade, continuidade, eficiência, segurança e modicidade;
-
-● atuar nas diversas áreas do Saneamento Ambiental, na avaliação dos projetos de tratamento e controle de qualidade de água e de efluentes, coordenando e monitorando os processos de tratamento de água e esgoto em todas as suas etapas (captação, tratamento, distribuição e coleta) visando a sua gestão;
-
-● orientação dos entes regulados na otimização da utilização de recursos, operação, manutenção e controle dos sistemas, e demais atividades circunscritas ao âmbito de sua respectiva formação;
-
-● comunicar com órgãos fiscalizadores e entidades afins da área ambiental;
-
-● desenvolver, implementar e validar métodos analíticos de dados dos sistemas;
-
-● validar os estudos e programas ambientais dentro do processo de licenciamento ambiental dos empreendimentos;
-
-● gerir os processos de licenciamento ambiental junto aos órgãos ambientais estaduais e municipais;
-
-● analisar a destinação adequada de resíduos sólidos provenientes de estações de tratamento de água e esgoto, laboratórios e da construção civil destes empreendimentos;
-
-● elaborar conjuntamente com outros técnicos o plano de emergência e contingências para controle de acidentes com cargas perigosas nos mananciais de abastecimento público;
-
-● criar e estabelecer padrões para execução de metodologias analíticas laboratoriais de água, esgoto e dos procedimentos de coleta;
-
-● fazer estudos e pesquisas para fins de diagnósticos e fiscalização de projetos e processos;
-
-● analisar projetos de estações de tratamento de água e esgoto na avaliação destes sistemas;
-
-● gerenciar, supervisionar e treinar equipes;
-
-● formular e elaborar estudo, projeto ou pesquisa científica básica e aplicada no saneamento ambiental, executando direta ou indiretamente as atividades resultantes desses trabalhos;
-
-● vistoriar, fiscalizar e dar assistência técnica à direção de obras e serviços inerentes à área de formação e/ou especialização profissional;
-
-● desempenhar outras atividades correlatas e compatíveis com as funções de seu cargo.
-
-**Requisitos:**
-
-Concurso público: habilitação de nível superior completo de bacharelado em Engenharia Civil, Engenharia Ambiental e/ou Sanitária, em curso reconhecido pelo MEC, com registro profissional no respectivo conselho da classe.
-
 **Cargo: Analista Jurídico**
 
-**Categoria: Operacional**
-
 **Descrição da Função:**
-
-Prestar o assessoramento e a consultoria jurídica da AMAE, sob a coordenação de um Procurador do Município, bem como assessorar o Procurador do Município na representação judicial da AMAE.
 
 **Sumário:**
 
 **Tarefas:**
 
-● elaborar pareceres jurídicos quanto a assuntos de interesse da AMAE/RV, bem como petições relativas a processos envolvendo a AMAE/RV em âmbito administrativo ou judicial, assinando-os junto com um Procurador do Município;
-
-● elaborar ofícios, requerimentos, contratos e outros documentos que lhe forem solicitados;
-
-● coordenar as ações necessárias em ações judiciais de interesse da AMAE/RV, sob a orientação de Procurador do Município;
-
-● coordenar as ações inerentes à relação de diversos prestadores de serviços de saneamento básico do Município;
-
-● coordenar e acompanhar a execução de contratos de concessão sob a vigilância da AMAE/RV, em seus aspectos jurídicos;
-
-● outras atividades inerentes à assessoria jurídica.
-
 **Requisitos:**
-
-Concurso público de provas e títulos (voltados para aferir experiência na área do cargo), cujos critérios serão definidos no edital do concurso; bacharel em Direito, com inscrição na Ordem dos Advogados do Brasil.
-
-**Cargo: Analista Jurídico**
-
-**Categoria: Operacional**
-
-**Descrição da Função:**
-
-Prestar o assessoramento e a consultoria jurídica da AMAE, sob a coordenação de um Procurador, bem como assessorar o Procurador na representação judicial da AMAE.
-
-**Sumário:**
-
-**Tarefas:**
-
-● Elaborar pareceres jurídicos quanto a assuntos de interesse da AMAE, bem como petições relativas a processos envolvendo a AMAE em âmbito administrativo ou judicial, assinando-os junto com um Procurador da AMAE;
-
-● Elaborar ofícios, requerimentos, contratos e outros documentos que lhe forem solicitados;
-
-● Coordenar as ações necessárias em ações judiciais de interesse da AMAE, sob a orientação de Procurador da AMAE;
-
-● Coordenar as ações inerentes à relação de diversos prestadores de serviços de saneamento básico do Município;
-
-● Coordenar e acompanhar a execução de contratos de concessão sob a vigilância da AMAE, em seus aspectos jurídicos;
-
-● Elaborar em relação aos serviços regulados pareceres jurídicos de caráter interno, instrutivo ou na forma de recomendação aos municípios conveniados, assinando-os junto com um procurador.
-
-● Elaborar pareceres jurídicos nos processos administrativos regulatórios e fiscalizatórios da AMAE.
-
-● Assessorar na confecção, revisão de normas e documentos expedidos pela AMAE Outras atividades inerentes à assessoria jurídica.
-
-**Requisitos:**
-
-Concurso público de provas e títulos (voltados para aferir experiência na área do cargo), cujos critérios serão definidos no edital do concurso; bacharel em Direito, com inscrição na Ordem dos Advogados do Brasil.
 
 **Cargo: Analista Jurídico**
 
@@ -2363,37 +1807,9 @@ Concurso público de provas e títulos (voltados para aferir experiência na ár
 
 **Descrição da Função:**
 
-Exercer a representação judicial, ativa e passivamente, e a consultoria jurídica da Agência de Regulação dos Serviços Públicos de Saneamento Básico - AMAE.
-
 **Sumário:**
 
 **Tarefas:**
-
-● Exercer a representação judicial, ativa e passivamente, e a consultoria jurídica da Agência de Regulação dos Serviços Públicos de Saneamento Básico - AMAE Promover as ações judiciais necessárias à defesa dos interesses da Agência de Regulação dos Serviços Públicos de Saneamento Básico - AMAE;
-
-● Zelar pela observância do princípio da legalidade da Administração Pública;
-
-● Atuar extrajudicialmente em defesa dos interesses da AMAE;
-
-● Emitir parecer sobre consultas formuladas relativamente a quaisquer matérias da área jurídica da AMAE;
-
-● Emitir parecer escrito sobre editais, minutas de contratos e sobre casos de afastamento de licitação, relativamente a processos de interesse da AMAE;
-
-● Prestar orientação na elaboração de contratos, inclusive quanto à documentação exigível;
-
-● Redigir minuta padrão de contratos e editais, quando solicitado;
-
-● Redigir as informações em mandados de segurança a serem prestadas por agentes públicos da AMAE e interpor os recursos necessários;
-
-● Exercer outras funções jurídicas inerentes às atribuições do cargo, determinadas pelo superior hierárquico ou previstas em regulamento;
-
-● Exercer as funções necessárias à instrumentalização da Dívida Ativa da AMAE judicial e extrajudicialmente.
-
-**Requisitos:**
-
-Registro profissional na OAB e certidão negativa do respectivo Conselho;
-
-Experiência profissional mínima de 02 (dois) anos na área jurídica, conforme edital.
 
 **Cargo: Procurador Autárquico**
 
