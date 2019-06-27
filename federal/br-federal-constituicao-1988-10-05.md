@@ -4046,6 +4046,8 @@ II - estabelecer normas de gestão financeira e patrimonial da administração d
 
 III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
 
+§ 10. A administração tem o dever de executar as programações orçamentárias, adotando os meios e as medidas necessários, com o propósito de garantir a efetiva entrega de bens e serviços à sociedade. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
+
 § 11. O disposto no § 10 deste artigo, nos termos da lei de diretrizes orçamentárias:
 
 I - subordina-se ao cumprimento de dispositivos constitucionais e legais que estabeleçam metas fiscais ou limites de despesas e não impede o cancelamento necessário à abertura de créditos adicionais;
@@ -4119,6 +4121,8 @@ IV - [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-
 § 18. Se for verificado que a reestimativa da receita e da despesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na lei de diretrizes orçamentárias, os montantes previstos nos §§ 11 e 12 deste artigo poderão ser reduzidos em até a mesma proporção da limitação incidente sobre o conjunto das demais despesas discricionárias. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
 
 § 19. Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria, observado o disposto no § 9º-A deste artigo. _
+
+§ 20. As programações de que trata o § 12 deste artigo, quando versarem sobre o início de investimentos com duração de mais de 1 (um) exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda pela mesma bancada estadual, a cada exercício, até a conclusão da obra ou do empreendimento. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-100-26-junho-2019-788600-publicacaooriginal-158484-pl.html)
 
 Art. 166-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de:
 
