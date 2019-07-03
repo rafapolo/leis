@@ -250,6 +250,8 @@ CHEFE DE GABINETE
 
 Requisitos: Possuir Diploma, Certificado e/ ou Histórico Escolar que comprove a conclusão do 2º grau, nível médio;
 
+.
+
 ATRIBUIÇÕES: Assistir à Presidência em suas representações política e social; revisar e encaminhar os atos administrativos e normativos da Presidência; encaminhar, revisar e controlar a documentação e a correspondência, no âmbito do Gabinete; Controlar a agenda diária da Presidência; Coordenar as atividades administrativas do Gabinete; zelar pela manutenção dos bens patrimoniais do Gabinete; responsabilizar-se pelo cerimonial e eventos da Presidência.
 
 ASSESSOR ESPECIAL I
