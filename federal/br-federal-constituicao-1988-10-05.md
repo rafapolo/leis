@@ -1340,6 +1340,8 @@ Art. 42 Os membros das Polícias Militares e Corpos de Bombeiros Militares, inst
 
 § 2º Aos pensionistas dos militares dos Estados, do Distrito Federal e dos Territórios, aplica-se o que for fixado em lei específica do respectivo ente estatal. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-41-19-dezembro-2003-497025-publicacaooriginal-1-pl.html)
 
+§ 3º Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-101-3-julho-2019-788699-publicacaooriginal-158597-pl.html)
+
 #### Seção IV
 
 ##### Das Regiões
