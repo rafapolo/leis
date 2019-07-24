@@ -24,7 +24,7 @@ c) pelo resultado líquido adicional das operações realizadas com recursos do 
 
 Art. 4º As importâncias creditadas nas contas individuais dos participantes do PIS-PASEP são inalienáveis, impenhoráveis e, ressalvado o disposto nos parágrafos deste artigo, indisponíveis por seus titulares.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Fica disponível a qualquer titular da conta individual dos participantes do PIS-Pasep o saque integral do seu saldo a partir de 19 de agosto de 2019.
 
 I -
 
@@ -38,13 +38,21 @@ V -
 
 VI -
 
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
 § 4º Na hipótese de morte do titular da conta individual do PIS-Pasep, o saldo da conta será disponibilizado aos seus dependentes, de acordo com a legislação da Previdência Social e com a legislação específica relativa aos servidores civis e aos militares.
+
+§ 4º-A. Na hipótese prevista no § 4º deste artigo, quando o titular da conta individual do PIS-Pasep não possuir dependentes, o saldo da conta será disponibilizado aos seus sucessores, nos termos estabelecidos em lei.
 
 § 5º Os saldos das contas individuais do PIS-Pasep ficarão disponíveis aos participantes de que tratam o caput e o § 1º deste artigo ou, na hipótese de morte do titular da conta individual, aos seus dependentes ou sucessores, observado o disposto nos §§ 4º e 4º-A deste artigo, independentemente de solicitação.
 
 § 6º A disponibilização dos saldos das contas individuais de que trata o § 1º deste artigo será efetuada conforme cronogramas de atendimento, critérios e forma estabelecidos pela Caixa Econômica Federal, quanto ao PIS, e pelo Banco do Brasil S.A., quanto ao Pasep.
 
 § 7º
+
+§ 8º Na hipótese de conta individual de titular já falecido, as pessoas referidas nos §§ 4º e 4º-A deste artigo poderão solicitar o saque do saldo existente na conta do titular independentemente de inventário, sobrepartilha ou autorização judicial, desde que haja consenso entre os dependentes ou sucessores e que estes atestem por escrito a autorização do saque e declarem não haver outros dependentes ou sucessores conhecidos.
 
 Art. 4º-A. A Caixa Econômica Federal e o Banco do Brasil S.A. ficam autorizados a disponibilizar o saldo da conta individual do participante do PIS/Pasep em folha de pagamento ou mediante crédito automático em conta de depósito, conta-poupança ou outro arranjo de pagamento de titularidade do participante, quando este estiver enquadrado nas hipóteses normativas para saque e não houver sua prévia manifestação contrária.
 
