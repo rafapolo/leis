@@ -802,6 +802,8 @@ II - do Governador do Estado;
 
 III - de mais da metade das Câmaras Municipais do Esta- do, manifestando-se, cada uma delas, pela maioria relativa de seus membros.
 
+IV - dos cidadãos, por iniciativa popular, exercida pela apre- sentação à Assembleia Legislativa de Projeto de Emenda à Cons- tituição subscrito por, no mínimo, dois por cento do eleitorado estadual, distribuído em pelo menos dezoito por cento dos muni- cípios, com não menos de três décimos por cento dos eleitores de cada um deles, estando as subscrições firmadas preferencialmente por meio eletrônico, conforme estabelecido em lei ordinária, e que deverá ser apreciada no prazo máximo de sessenta dias.
+
 § 1° A Constituição não poderá ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
 
 § 2° A proposta será discutida e votada em dois turnos, considerando-se aprovada se obtiver em ambos três quintos dos votos dos membros da Assembleia Legislativa.
