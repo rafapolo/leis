@@ -342,6 +342,8 @@ b) a de um cargo de professor com outro de natureza técnica ou científica;
 
 c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas;
 
+d) um cargo de militar com um de professor ou outro cargo ou emprego privativos de profissionais de saúde, com profissões regulamentadas.
+
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público; (Reda- ção dada pela Emenda Constitucional n° 100, de 1° de novembro de 2024)
 
 XVIII - [redação anterior não preservada na fonte]
@@ -490,11 +492,13 @@ Art. 24. São servidores militares os integrantes da Polícia Militar e do Corpo
 
 § 2° As patentes dos oficiais da Polícia Militar e do Corpo de Bombeiros Militares são conferidas pelo Governador do Estado.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° O militar em atividade que aceitar cargo público civil permanente será transferido para a reserva, ressalvados os casos previstos na alínea “d”, do inciso XVI, do art. 19.
 
 § 4° O militar da ativa que aceitar cargo, emprego ou função pública temporária, não eletiva, ainda que da administração in- direta, ficará agregado ao respectivo quadro e, somente poderá, enquanto permanecer nessa situação, ser promovido por anti- guidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a reserva, sendo, depois de dois
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 33
+
+anos de afastamento, contínuos ou não, transferido para a reserva, ressalvados os casos previstos no parágrafo anterior.
 
 § 5° Ao militar são proibidas a sindicalização e a greve.
 
