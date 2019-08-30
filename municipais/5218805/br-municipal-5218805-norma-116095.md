@@ -7402,3 +7402,8 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 
 | **CARGO EM EXTINÇÃO** | **QUANTITATIVO** |
 | --- | --- |
+| Eletricista | 02 |
+| Guarda | 64 |
+| Pedreiro | 03 |
+| Recuperador de pontes | 02 |
+| Soldador | 01 |
