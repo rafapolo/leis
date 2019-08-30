@@ -586,8 +586,6 @@ VI - na arrematação judicial ou administrativa, adjudicação, remição ou le
 
 VII - nas transferências de domínio em ação judicial;
 
-VII - nas transferências de domínio, em ação judicial, inclusive declaratória de usucapião;
-
 VIII - nas dações em pagamento;
 
 IX - nas permutas;
@@ -595,8 +593,6 @@ IX - nas permutas;
 X - no resgate de enfiteuse;
 
 XI - a diferença entre o valor atribuído em contrato social e o valor venal do respectivo bem em relação à transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital;
-
-XI - qualquer ato judicial ou extrajudicial “inter vivos”, não especificado neste artigo, que importe ou se resolva em transferência da propriedade, ou transmissão, a título oneroso, de bens imóveis, por natureza ou acessão física, ou de direitos reais sobre imóveis, exceto os de garantia.
 
 XII - sobre a cota parte material ou percentual excedente do quinhão hereditário ou da meação em bem imóvel, independente de outros valores partilhados ou adjudicados, ou ainda dívida do espólio;
 
@@ -618,7 +614,7 @@ II - nas transmissões em que figurem como adquirentes os partidos políticos, i
 
 III - sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica;
 
-III - sobre as transmissões de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de Capital, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica;
+III - sobre as transmissões de bens ou direitos incorporados ao património de pessoa jurídica em realização de integralização de capital social, independentemente do valor atribuído em contrato social, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica;
 
 IV - nas transmissões em que figurem como adquirentes templos de qualquer culto.
 
@@ -653,8 +649,6 @@ Art. 28. São isentos do pagamento do imposto:
 I - os atos traslativos de propriedade e do domínio útil do imóvel ou dos direitos a eles relativos que gozarem de isenção, em virtude de disposições constitucionais;
 
 II - os atos que importarem na divisão de bens imóveis, para extinção de condomínio, ou partilha efetuada em virtude de dissolução da sociedade conjugal, desde que não haja diferença entre as quotas ou na meação, caracterizando-se transmissão por ato oneroso;
-
-III - a indenização de benfeitorias, feitas pelo locador ao locatário; IV a transmissão de gleba rural de área não excedente a 25 (vinte e cinco) hectares e que se destine ao cultivo, pelo proprietário e sua família, desde que o adquirente não possua outro imóvel no município.
 
 V - a dação em pagamento feita pelo Município quando da transferência de domínio de imóveis em pagamento de desapropriações ou permuta.
 
@@ -696,11 +690,7 @@ Disposições Gerais
 
 Art. 30. A base de cálculo do imposto é o valor venal do bem ou direito transmitido ou cedido assim entendido como o valor pelo qual seria ele negociado em condições normais de mercado.
 
-Art. 30. A base de cálculo do imposto é o valor venal dos bens ou direitos transferidos ou transmitidos, conforme for apurado pela administração tributária, mesmo que o atribuído no contrato seja menor do que aquele.
-
 § 1º No leilão ou praça judicial, a base de cálculo será o valor da arrematação.
-
-§ 1º Na arrematação ou leilão, na remissão, na adjudicação de bens imóveis ou de direitos a eles relativos, a base de cálculo será o valor estabelecido pela avaliação judicial ou administrativa, ou o preço pago, se este for maior.
 
 § 2º Nas tornas ou reposições, a base de cálculo será o valor venal da fração ideal excedente.
 
@@ -2096,8 +2086,6 @@ I - por faltas relacionadas com o recolhimento do Imposto:
 
 a) aplica-se a multa prevista no Art. 199, IV desta Lei, não cumulativa com as multas das alíneas subsequentes;
 
-a) aplica se a multa prevista no Art. 199, IV desta Lei.
-
 b) 60% (sessenta por cento) do valor do imposto aos que, recolherem o tributo devido em decorrência de ação fiscal;
 
 c) 70% (setenta por cento) do valor do imposto aos que, em decorrência de ação fiscal, quando obrigados, deixarem de efetuar a retenção de tributo devido por terceiros;
@@ -3230,8 +3218,6 @@ b) para imóvel edificado que não seja destinada a residência do proprietário
 
 § 3º A Comissão Julgadora da Remissão será composta pelo Secretário da Fazenda, pelo Procurador Geral do Município e pelo Superintendente Executivo da Receita.
 
-§ 3º A Comissão Julgadora da Remissão será composta pelo Secretário da Fazenda, Pelo Procurador Geral do Município e pelo Diretor do Departamento da Receita.
-
 § 4º Para ser concedida a remissão deverá ter previsão orçamentária nos termos da § 1º do art. 14, da Lei Complementar nº. 101 de 04/05/2000 - Lei de Responsabilidade Fiscal.
 
 Art. 185. O despacho que conceder a remissão não gera direito adquirido e será revogado de ofício sempre que se apure que o beneficiário deixou de satisfazer as condições exigidas, ou não cumpriu os requisitos para concessão do favor, cobrando-se o crédito com acréscimo de multas e juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic.
@@ -3480,8 +3466,6 @@ Art. 206. A responsabilidade é excluída pela denúncia espontânea da infraç�
 
 Art. 207. Serão concedidas reduções no valor da multa por descumprimento de obrigação principal e acessória, observado o disposto no Art. 215, exceto da multa prevista no art. 199, IV, das seguintes formas:
 
-Art. 207. Serão concedidas reduções no valor da multa por descumprimento de obrigação principal e acessória, exceto da multa prevista no Art. 199, IV, das seguintes formas:
-
 I - no prazo previsto para apresentar a impugnação:
 
 a) 50% (cinquenta por cento) para pagamento integral ou compensação do débito;
@@ -3550,18 +3534,6 @@ II - o evidente intuito de fraude;
 
 III - o conluio.
 
-Art. 216. Em caso de sonegação fiscal, praticada pelo contribuinte ou responsável, como definida na Legislação Criminal, as multas previstas neste código para cada tributo ou obrigação acessória, serão aplicadas em triplo, quando assim não estiver estipulado, sem prejuízo da ação criminal que couber.
-
-Parágrafo único. Para os efeitos desta Lei, considera se sonegação fiscal a ação ou omissão dolosa do contribuinte, com ou sem concurso de terceiro em benefício próprio ou daqueles:
-
-I - tendente a impedir ou retardar, total ou parcialmente, o conhecimento por parte da autoridade fazendária:
-
-a) da ocorrência do fato gerador da obrigação tributária principal, sua natureza ou circunstancias materiais;
-
-b) das condições pessoais do contribuinte, suscetíveis de afastar a obrigação tributária principal ou crédito tributário correspondente.
-
-II - tendente a impedir ou retardar, total ou parcialmente, a ocorrência do fato gerador da obrigação tributária principal, ou a excluir ou modificar as suas características essenciais de modo a reduzir o montante do imposto devido, ou a evitar ou deferir o seu pagamento.
-
 **CAPÍTULO II**
 
 **DA DÍVIDA ATIVA**
@@ -3569,8 +3541,6 @@ II - tendente a impedir ou retardar, total ou parcialmente, a ocorrência do fat
 Art. 217. Constituem dívida ativa do Município os créditos tributários provenientes dos tributos e multas de qualquer natureza prevista neste Código, ou das taxas de serviços industriais e tarifas de serviços públicos, cuja arrecadação ou regulamentação se processe pelos órgãos de administração descentralizada do Município, desde que regularmente inscritos na repartição competente, depois de esgotados os prazos estabelecidos para pagamento ou de decisão proferida em processo regular transitada em julgado.
 
 § 1º A incidência de juros de mora não exclui para os efeitos deste artigo à liquidez do crédito.
-
-§ 2º Os débitos tributários vinculados ao Imposto Sobre Serviço de Qualquer Natureza, quando inscritos em dívida ativa terão acréscimo de 20% (vinte por cento) para custear os procedimentos judiciais da execução fiscal.
 
 Art. 218. Para todos os efeitos legais, considera-se como inscrita a dívida registrada em livros e impressos especiais da Secretaria da Fazenda ou do órgão a que competir a arrecadação.
 
@@ -5031,6 +5001,9 @@ A prefeitura fará, também, coleta do lixo produzido por lotes vagos, com redu�
 | **V - por faltas relacionadas com a ação fiscal:** |   |
 | a) aos que sonegarem documentos para a apuração do preço dos serviços ou da fixação da estimativa ou arbitramento; | R$ 183,31 |
 | b) Aos que recusarem a exibição de livros ou documentos fiscais, desacatarem os funcionários do fisco, embaraçarem ou iludirem a ação fiscal. | R$ 221,31 |
+| **VI – por faltas relacionadas à Declaração de Serviços:** **VI – por faltas relacionadas à Declaração Mensal de Serviços - DMS:** |   |
+| a) Por deixar de apresentar/transmitir à repartição fazendária competente as declarações de serviços, na forma e prazos previstos na legislação tributária municipal, por declaração; a) Por deixar de apresentar/transmitir à repartição fazendária competente a Declaração Mensal de Serviços – DMS, na forma e prazos previstos na legislação tributária municipal, por declaração; | R$ 200,00 |
+| b) por deixar de informar ou informar incorretamente, indevidamente ou de forma incompleta qualquer dado ou informação exigida nas declarações de serviços, por informação incorreta, indevida, incompleta ou omitida; b) por deixar de informar ou informar incorretamente, indevidamente ou de forma incompleta qualquer dado ou informação exigida na Declaração Mensal de Serviços DMS, por informação incorreta, indevida, incompleta ou omitida, limitado a R$2.000,00 (dois mil reais) por declaração; | R$ 100,00 Limitado por declaração a R$ 2.000,00 |
 | **VII – Por falta relacionada com a prática de ato ou omissão, próprios de suas funções, os servidores, os serventuários da justiça, as autoridades, respondem pelo prejuízo perante o erário municipal e por multa:** |   |
 | quando o servidor, ou autoridade deixar de praticar, ou omitir ato de sua função; ou praticá-lo em desacordo com as normas; dificultar o trabalho fiscal no exame de livros e documentos fiscais; não consignar nos documentos lavrados às informações necessárias sobre o recolhimento de tributos e cumprimento de obrigações acessórias. | R$210,78 |
 
