@@ -1632,6 +1632,8 @@ Pena - detenção, de um a três meses, ou multa.
 
 Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.
 
+§ 2º (Revogado)
+
 § 3º Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências:
 
 I - durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência;
@@ -4129,6 +4131,8 @@ Art. 349-A. Ingressar, promover, intermediar, auxiliar ou facilitar a entrada de
 Pena: detenção, de 3 (três) meses a 1 (um) ano.
 
 Exercício arbitrário ou abuso de poder
+
+Art. 350. (Revogado)
 
 Fuga de pessoa presa ou submetida a medida de segurança
 
