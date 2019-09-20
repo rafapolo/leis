@@ -5903,6 +5903,10 @@ Art. 832. Da decisão deverão constar o nome das partes, o resumo do pedido e d
 
 I - ao salário-mínimo, para as competências que integram o vínculo empregatício reconhecido na decisão cognitiva ou homologatória; ou
 
+II - à diferença entre a remuneração reconhecida como devida na decisão cognitiva ou homologatória e a efetivamente paga pelo empregador, cujo valor total referente a cada competência não será inferior ao salário-mínimo.
+
+§ 3º-B. Caso haja piso salarial da categoria definido por acordo ou convenção coletiva de trabalho, o seu valor deverá ser utilizado como base de cálculo para os fins do § 3º-A deste artigo.
+
 § 4º A União será intimada das decisões homologatórias de acordos que contenham parcela indenizatória, na forma do art. 20 da Lei nº 11.033, de 21 de dezembro de 2004, facultada a interposição de recurso relativo aos tributos que lhe forem devidos.
 
 § 5º Intimada da sentença, a União poderá interpor recurso relativo à discriminação de que trata o § 3º deste artigo.
