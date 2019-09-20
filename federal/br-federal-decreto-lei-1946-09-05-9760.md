@@ -132,7 +132,7 @@ Art. 13. Tomando conhecimento das impugnações eventualmente apresentadas, o Su
 
 Parágrafo único. O efeito suspensivo de que tratam o caput e o art. 12-B aplicar-se-á apenas à demarcação do trecho impugnado, salvo se o fundamento alegado na impugnação ou no recurso for aplicável a trechos contíguos, hipótese em que o efeito suspensivo, se deferido, será estendido a todos eles.
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. Da decisão proferida pelo Secretário de Coordenação e Governança do Patrimônio da União da Secretaria Especial de Desestatização, Desinvestimento e Mercados do Ministério da Economia será dado conhecimento aos recorrentes que, no prazo de 20 (vinte) dias, contado da data de sua ciência, poderão interpor recurso, sem efeito suspensivo, dirigido ao superior hierárquico, em última instância.
 
 Seção III
 
@@ -1118,7 +1118,7 @@ Art. 214. No caso do artigo anterior, sendo, porém, necessário o imóvel aos f
 
 Art. 2l5. Os direitos peremptos por fôrça do disposto nos arts. 20, 28 e 35 do Decreto-Lei n° 3.438, de 17 de Julho de 1941, e 7º do Decreto-Lei n° 5.666, de 15 da Julho de 1943, ficam revigorados correndo os prazos para o seu exercício da data da notificação de que trata o art. 104 dêste Decreto-Lei.
 
-Art. 216 [redação anterior não preservada na fonte]
+Art. 216. O Ministro de Estado da Economia, diretamente ou por ato do Secretário Especial de Desestatização, Desinvestimento e Mercados do Ministério da Economia, ouvido previamente o Secretário de Coordenação e Governança do Patrimônio da União, editará os atos necessários à execução do disposto neste Decreto-Lei.
 
 Art. 217. O presente Decreto-Lei entra em vigor na data de sua publicação.
 

@@ -152,13 +152,19 @@ Seção II
 
 Da Emissão da Carteira de Trabalho e Previdência Social
 
-Art. 14 [redação anterior não preservada na fonte]
+Art. 14. A CTPS será emitida pelo Ministério da Economia preferencialmente em meio eletrônico.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Excepcionalmente, a CTPS poderá ser emitida em meio físico, desde que:
 
-Art. 15 [redação anterior não preservada na fonte]
+I - nas unidades descentralizadas do Ministério da Economia que forem habilitadas para a emissão;
 
-Art. 16 [redação anterior não preservada na fonte]
+II - mediante convênio, por órgãos federais, estaduais e municipais da administração direta ou indireta;
+
+III - mediante convênio com serviços notariais e de registro, sem custos para a administração, garantidas as condições de segurança das informações.
+
+Art. 15. Os procedimentos para emissão da CTPS ao interessado serão estabelecidos pelo Ministério da Economia em regulamento próprio, privilegiada a emissão em formato eletrônico.
+
+Art. 16. A CTPS terá como identificação única do empregado o número de inscrição no Cadastro de Pessoas Físicas (CPF).
 
 I -
 
@@ -174,15 +180,25 @@ a)
 
 b)
 
+Art. 17. (Revogado)
+
 Art. 18. (Revogado)
 
 Art. 19. (Revogado)
+
+Art. 20. (Revogado)
+
+Art. 21. (Revogado)
 
 Arts. 22 a 24. [(Revogados pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
 # Seção III
 
 # Da Entrega das Carteiras de Trabalho e Previdência Social
+
+Art. 25. (Revogado)
+
+Art. 26. (Revogado)
 
 Art. 27. (Revogado)
 
@@ -192,7 +208,7 @@ Art. 28. (Revogado)
 
 ### Das Anotações
 
-Art. 29 [redação anterior não preservada na fonte]
+Art. 29. O empregador terá o prazo de 5 (cinco) dias úteis para anotar na CTPS, em relação aos trabalhadores que admitir, a data de admissão, a remuneração e as condições especiais, se houver, facultada a adoção de sistema manual, mecânico ou eletrônico, conforme instruções a serem expedidas pelo Ministério da Economia.
 
 § 1º As anotações concernentes à remuneração devem especificar o salário, qualquer que seja sua forma de pagamento, seja ele em dinheiro ou em utilidades, bem como a estimativa da gorjeta.
 
@@ -212,9 +228,25 @@ d) necessidade de comprovação perante a Previdência Social.
 
 § 5º O descumprimento do disposto no § 4º deste artigo submeterá o empregador ao pagamento de multa prevista no art. 52 deste Capítulo.
 
+§ 6º A comunicação pelo trabalhador do número de inscrição no CPF ao empregador equivale à apresentação da CTPS em meio digital, dispensado o empregador da emissão de recibo.
+
+§ 7º Os registros eletrônicos gerados pelo empregador nos sistemas informatizados da CTPS em meio digital equivalem às anotações a que se refere esta Lei.
+
+§ 8º O trabalhador deverá ter acesso às informações da sua CTPS no prazo de até 48 (quarenta e oito) horas a partir de sua anotação.
+
 Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29 desta Consolidação ficará sujeito a multa no valor de R$ 3.000,00 (três mil reais) por empregado prejudicado, acrescido de igual valor em cada reincidência.
 
 § 1º No caso de microempresa ou de empresa de pequeno porte, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado prejudicado.
+
+Art. 30. (Revogado)
+
+Art. 31. (Revogado)
+
+Art. 32. (Revogado)
+
+Art. 33. (Revogado)
+
+Art. 34. (Revogado)
 
 Art. 35. (Revogado)
 
@@ -242,7 +274,7 @@ Art. 39. Verificando-se que as alegações feitas pelo reclamado versam sobre a 
 
 ### Do Valor das Anotações
 
-Art. 40 [redação anterior não preservada na fonte]
+Art. 40. A CTPS regularmente emitida e anotada servirá de prova:
 
 I - nos casos de dissídio na Justiça do Trabalho entre a empresa e o empregado por motivo de salário, férias, ou tempo de serviço;
 
@@ -300,7 +332,13 @@ Art. 51. Incorrerá em multa de valor igual a 3 (três) vezes o salário-mínimo
 
 Art. 52. O extravio ou inutilização da Carteira de Trabalho e Previdência Social por culpa da empresa sujeitará esta à multa de valor igual à metade do salário-mínimo regional.
 
+Art. 53. (Revogado)
+
+Art. 54. (Revogado)
+
 Art. 55. Incorrerá na multa de valor igual a 1 (um) salário-mínimo regional a empresa que infringir o art. 13 e seus parágrafos.
+
+Art. 56. (Revogado)
 
 ### CAPÍTULO II
 
@@ -444,11 +482,15 @@ Art. 73. Salvo nos casos de revezamento semanal ou quinzenal, o trabalho noturno
 
 # Do Quadro de Horário
 
-Art. 74 [redação anterior não preservada na fonte]
+Art. 74. O horário de trabalho será anotado em registro de empregados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º (Revogado)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 2º Para os estabelecimentos com mais de 20 (vinte) trabalhadores será obrigatória a anotação da hora de entrada e de saída, em registro manual, mecânico ou eletrônico, conforme instruções expedidas pela Secretaria Especial de Previdência e Trabalho do Ministério da Economia, permitida a pré-assinalação do período de repouso.
+
+§ 3º Se o trabalho for executado fora do estabelecimento, o horário dos empregados constará do registro manual, mecânico ou eletrônico em seu poder, sem prejuízo do que dispõe o caput deste artigo.
+
+§ 4º Fica permitida a utilização de registro de ponto por exceção à jornada regular de trabalho, mediante acordo individual escrito, convenção coletiva ou acordo coletivo de trabalho.
 
 # Seção VI
 
@@ -654,6 +696,8 @@ Art. 135. A concessão das férias será participada, por escrito, ao empregado,
 
 § 2º A concessão das férias será, igualmente, anotada no livro ou nas fichas de registro dos empregados.
 
+§ 3º Nos casos em que o empregado possua a CTPS em meio digital, a anotação será feita nos sistemas a que se refere o § 7º do art. 29 desta Consolidação, na forma do regulamento, dispensadas as anotações de que tratam os §§ 1º e 2º deste artigo.
+
 Art. 136. A época da concessão das férias será a que melhor consulte os interesses do empregador.
 
 § 1º Os membros de uma família, que trabalharem no mesmo estabelecimento ou empresa, terão direito a gozar férias no mesmo período, se assim o desejarem e se disto não resultar prejuízo para o serviço.
@@ -683,6 +727,8 @@ Art. 139. Poderão ser concedidas férias coletivas a todos os empregados de uma
 § 3º Em igual prazo o empregador enviará cópia da aludida comunicação aos sindicatos representativos da respectiva categoria profissional, e providenciará a afixação de aviso nos locais de trabalho.
 
 Art. 140. Os empregados contratados há menos de 12 (doze) meses gozarão, na oportunidade, férias proporcionais, iniciando-se, então, novo período aquisitivo.
+
+Art. 141. (Revogado)
 
 # Seção IV
 
@@ -2222,9 +2268,21 @@ Da Admissão em Emprego e da Carteira de Trabalho e Previdência Social
 
 Art. 415. Haverá a Carteira de Trabalho e Previdência Social para todos os menores de 18 anos, sem distinção de sexo, empregados em empresas ou estabelecimentos de fins econômicos e daqueles que lhes forem equiparados. [(Expressão “carteira de trabalho do menor” substituída por “Carteira de Trabalho e Previdência Social” pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
+Parágrafo único. (Revogado)
+
 Art. 416. Os menores de 18 anos só poderão ser admitidos, como empregados, nas empresas ou estabelecimentos de fins econômicos e naqueles que lhes forem equiparados, quando possuidores da carteira a que se refere o artigo anterior, salvo a hipótese do art. 422.
 
+Art. 417. (Revogado)
+
 Art. 418. (Revogado)
+
+Art. 419. (Revogado)
+
+Art. 420. (Revogado)
+
+Art. 421. (Revogado)
+
+Art. 422. (Revogado)
 
 Art. 423. O empregador não poderá fazer outras anotações na Carteira de Trabalho e Previdência Social além das referentes ao salário, data da admissão, férias e saída. [(Expressão “carteira de trabalho do menor” substituída por “Carteira de Trabalho e Previdência Social” pelo Decreto-Lei nº 926, de 10/10/1969)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-926-10-outubro-1969-375307-publicacaooriginal-1-pe.html)
 
@@ -4208,6 +4266,8 @@ Art. 631. Qualquer funcionário público federal, estadual ou municipal, ou repr
 Parágrafo único. De posse dessa comunicação, a autoridade competente procederá desde logo às necessárias diligências, lavrando os autos de que haja mister.
 
 Art. 632. Poderá o autuado requerer a audiência de testemunhas e as diligências que lhe parecerem necessárias à elucidação do processo, cabendo, porém, à autoridade, julgar da necessidade de tais provas.
+
+Art. 633. (Revogado)
 
 Art. 634. Na falta de disposição especial, a imposição das multas incumbe às autoridades regionais competentes em matéria de trabalho, na forma estabelecida por este Título.
 
