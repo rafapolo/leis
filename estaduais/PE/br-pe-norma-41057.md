@@ -16,7 +16,13 @@ II - [Lei nº 14.721, de 4 de julho de 2012](https://legis.alepe.pe.gov.br/?lo14
 
 § 2º A dispensa parcial do pagamento do crédito tributário, de que trata o _caput_, somente se aplica ao contribuinte que promova ou inicie o recolhimento, durante os períodos a seguir estabelecidos, do valor correspondente à diferença entre o montante original do crédito tributário e aquele resultante da aplicação dos seguintes percentuais de dispensa:
 
-I - [redação anterior não preservada na fonte]
+I - no caso de pagamento integral e à vista:
+
+a) no período de 15 de setembro a 15 de outubro de 2019, 80% (oitenta por cento);
+
+b) no período de 16 de outubro a 15 de novembro de 2019, 77% (setenta e sete por cento); e
+
+c) no período de 16 a 30 de novembro de 2019, 75% (setenta e cinco por cento);
 
 II - [redação anterior não preservada na fonte]
 
