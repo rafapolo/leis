@@ -26,27 +26,15 @@ Lei nº. 6.896, de 1 de outubro de 2018
 
 Art. 1º Esta Lei institui o Programa Municipal de Desenvolvimento Econômico de Rio Verde - PRODEN-RV que tem por objetivo incentivar a instalação de empresas de médio e grande porte com propósito de promover o desenvolvimento econômico e social e estimular a geração de empregos diretos e indiretos no território do Município de Rio Verde - GO.
 
-Art. 1º Esta Lei institui o Programa Municipal de Desenvolvimento Econômico de Rio Verde-GO - PRODEN-RV que tem por objetivo incentivar a instalação de empreendimentos industriais de grande porte no território do município de Rio Verde-GO, promover o desenvolvimento econômico e social e estimular a geração de empregos diretos e indiretos no Município de Rio Verde - GO.
-
-Art. 1º Esta Lei institui o Programa Municipal de Desenvolvimento Econômico de Rio Verde – PRODEN-RV que tem por objetivo incentivar a instalação de empreendimentos industriais de médio e grande porte, promover o desenvolvimento econômico e social e estimular a geração de empregos diretos e indiretos no território do Município de Rio Verde - GO.
-
 Parágrafo único. Os empreendimentos já instalados no Município poderão participar do programa desde que se proponham a promover os acréscimos mínimos de investimentos previstos no art. 2º desta Lei e atenda aos demais requisitos do PRODEN-RV.
 
 Art. 2º Para os efeitos desta Lei, considera-se como empreendimento de médio e grande porte aquele que demande investimento mínimo de R$ 1.550.000,00 (um milhão e quinhentos e cinquenta mil reais) e que seja capaz de gerar, no mínimo, 10 (dez) empregos formais diretos.
 
-Art. 2º Para efeitos desta Lei, considera-se como empreendimento de grande porte a instalação de novo empreendimento industrial que demande investimento mínimo de R$ 50.000.000,00 (cinquenta milhões de reais) e que seja capaz de gerar, ao menos, 100 (cem) empregos formais diretos.
-
-Art. 2º Para os efeitos desta Lei, considera-se como empreendimento de médio e grande porte aquele que demande investimento mínimo de R$ 1.000.000,00 (um milhão de reais) e que seja capaz de gerar, no mínimo, 10 (dez) empregos formais diretos.
-
 Parágrafo único. As condições de investimento mínimo e de geração de empregos formais diretos previstos no caput deste artigo terão redução de 80% (oitenta por cento) e de 40% (quarenta por cento), respectivamente, para a instalação de empreendimentos em áreas localizadas a até 5km (cinco quilômetros) da sede dos distritos de Lagoa do Bauzinho, Riverlândia ou Ouroana, observada a proporcionalidade prevista no art. 11 - A desta Lei.
-
-Parágrafo único. As condições de investimento mínimo e de geração de empregos formais diretos previstos no caput deste artigo terão redução de 80% (oitenta por cento) e de 30% (trinta por cento), respectivamente, para a instalação de empreendimentos em áreas localizadas a até 5km (cinco quilômetros) da sede dos distritos de Lagoa do Bauzinho, Riverlândia ou Ouroana, observada a proporcionalidade prevista no art. 11 - A desta Lei.
 
 Art. 3º Para a consecução dos fins previstos no PRODEN-RV, o Município fica autorizado a realizar a concessão de direito real de uso de áreas públicas de seu patrimônio disponível para pessoas jurídicas que se enquadrarem nas condições previstas nesta Lei.
 
 § 1º A doação com encargo também poderá ser utilizada quando, justificadamente, a concessão de direito real de uso não viabilizar a realização do investimento ou, ainda, na hipótese do empreendedor necessitar dar o imóvel em garantia hipotecária a fim de obter financiamento para aplicação no próprio empreendimento, caso em que o Município figurará necessariamente como segundo hipotecário, sendo vedada a instituição de outras hipotecas senão a tratada por esta lei ou por legislação específica.
-
-§ 1º A doação com encargo também poderá ser utilizada quando, justificadamente, a concessão de direito real de uso não viabilizar a realização do investimento ou, ainda, na hipótese do empreendedor necessitar dar o imóvel em garantia hipotecária a instituições financeiras a fim de obter financiamento exclusivamente para a instalação e construção de edificações do próprio empreendimento, caso em que o Município figurará necessariamente como segundo hipotecário, sendo vedada a instituição de outras hipotecas senão a tratada por esta lei ou por legislação específica.
 
 § 2º A doação de que trata o §1º desta Lei será gravada com as cláusulas de inalienabilidade e reversibilidade ao patrimônio público municipal.
 
@@ -104,8 +92,6 @@ I - potencialidade de geração de empregos diretos e indiretos e a possibilidad
 
 II - proposta de criação de, no mínimo, 10 (dez) empregos formais diretos, de natureza permanente, sendo que, destes, pelo menos 70% (setenta por cento) dos trabalhadores empregados deverão ser residentes no Município de Rio Verde há pelo menos 1 (um) ano;
 
-II - proposta de criação de, no mínimo, de 100 (cem) empregos formais diretos, de natureza permanente, sendo que, destes, pelo menos 70% (setenta por cento) dos trabalhadores empregados deverão ser residentes no Município de Rio Verde-GO há pelo menos 01 (um) ano;
-
 III - regularidade jurídica e fiscal, nos termos legais;
 
 IV - os objetivos da empresa e sua relevância na conjuntura socioeconômica do município;
@@ -128,8 +114,6 @@ I - requerimento em formulário próprio;
 
 II - comprovação de, no mínimo, 3 (três) anos de atividade empresarial.
 
-II - comprovação de, no mínimo, 05 (cinco) anos de constituição;
-
 III - documentação comprobatória da regularidade jurídica e fiscal;
 
 IV - declaração, por escrito, de conhecimento desta lei, aceitando-a em todos os seus termos;
@@ -138,21 +122,11 @@ V - formulário com os dados cadastrais da empresa e informações gerais sobre 
 
 VI - estudo de viabilidade do empreendimento, descrevendo o projeto, investimentos previstos, projeção de valores de tributos a serem gerados, impactos socioeconômicos e a capacidade de geração de empregos diretos e indiretos;
 
-VI - estudo de viabilidade do empreendimento, indicando a capacidade da geração de empregos diretos e indiretos;
-
 VII - apresentação do cronograma físico-financeiro da implantação do estabelecimento;
 
 VIII - compromisso do empreendedor de comprovar, anualmente, através da cópia da RAIS, o número de empregos formais diretos gerados;
 
 IX - outros documentos complementares, eventualmente exigidos pela Secretaria Municipal de Desenvolvimento Econômico Sustentável.
-
-Parágrafo único. A empresa aprovada para receber o incentivo previsto nesta Lei deverá, antes da efetivação da concessão de direito real de uso ou da doação com encargos, apresentar:
-
-I - anteprojeto de arquitetura (ocupação do solo) das edificações a serem construídas;
-
-II - cronograma físico-financeiro para implantação do empreendimento;
-
-III - outros documentos exigidos pela Secretaria Municipal de Desenvolvimento Econômico.
 
 § 1º A empresa aprovada para receber o incentivo previsto nesta Lei, antes da efetivação da concessão de direito real de uso ou da doação com encargos, deverá apresentar:
 
