@@ -322,6 +322,8 @@ VIGÊNCIA A PARTIR DE 1º DE JULHO DE 2015
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td valign="top"> CLASSE </td><td colspan="3" valign="top"> **NÍVEL** </td></tr><tr><td valign="top"> &nbsp; </td><td valign="top"> 1 </td><td valign="top"> 2 </td><td valign="top"> 3 </td></tr><tr><td valign="top"> I </td><td valign="top"> **1.217,41** </td><td valign="top"> 1.264,91 </td><td valign="top"> 1.314,74 </td></tr><tr><td valign="top"> **II** </td><td valign="top"> **1.365,92** </td><td valign="top"> 1.470,37 </td><td valign="top"> 1.585,30 </td></tr><tr><td valign="top"> **III** </td><td valign="top"> **1.774,90** </td><td valign="top"> 1.913,86 </td><td valign="top"> 2.066,64 </td></tr><tr><td valign="top"> **IV** </td><td valign="top"> **2.310,48** </td><td valign="top"> 2.495,25 </td><td valign="top"> 2.698,51 </td></tr><tr><td valign="top"> **V** </td><td valign="top"> **3.012,80** </td><td valign="top"> 3.258,55 </td><td valign="top"> 3.528,87 </td></tr></tbody></table>
 
+**revogadoANEXO III  **
+
 **Quantitativo de Cargos**
 
 **Analista Técnico**
