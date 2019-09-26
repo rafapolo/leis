@@ -6400,6 +6400,8 @@ III - despesas não recorrentes da Justiça Eleitoral com a realização de elei
 
 IV - despesas com aumento de capital de empresas estatais não dependentes. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
+V - transferências a Estados, Distrito Federal e Municípios de parte dos valores arrecadados com os leilões dos volumes excedentes ao limite a que se refere o § 2º do art. 1º da Lei nº 12.276, de 30 de junho de 2010, e a despesa decorrente da revisão do contrato de cessão onerosa de que trata a mesma Lei; [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-102-26-setembro-2019-789165-publicacaooriginal-159100-pl.html)
+
 § 6º-A Não se incluem no limite estabelecido no inciso I do _caput_ deste artigo, a partir do exercício financeiro de 2023:
 
 I - despesas com projetos socioambientais ou relativos às mudanças climáticas custeadas com recursos de doações, bem como despesas com projetos custeados com recursos decorrentes de acordos judiciais ou extrajudiciais firmados em função de desastres ambientais;
