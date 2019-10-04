@@ -3058,6 +3058,8 @@ III - (Vetado).
 
 § 5º - (Vetado).
 
+§ 6º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 6º - Não poderão servir nos Conselhos de Justiça:
@@ -3070,9 +3072,13 @@ III - os oficiais que tenham participado de fatos como vítima, testemunha, ou m
 
 IV - o oficial que tiver parentesco com o acusado ou com a vítima, em linha reta ou colateral, até o terceiro grau."
 
+§ 7º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 7º - Os oficiais que cumpriram pena, desde que transcorridos cinco anos da extinção da punibilidade, poderão servir em Conselho de Justiça, a não ser que o ilícito praticado não o recomende."
+
+§ 8º - (Revogado)
 
 Dispositivo revogado:
 
