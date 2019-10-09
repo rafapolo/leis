@@ -46,7 +46,7 @@ III – Carreira: é a trajetória proposta ao servidor no cargo que ocupa, desd
 
 IV - Nível: o conjunto de Referências que compõem uma mesma faixa de vencimentos, identificados por algarismos romanos (I, II e III), previstos no Anexo II – Tabela de Vencimentos.
 
-IV – Nível: o conjunto de Referências que compõem uma mesma faixa de vencimentos, identificados por algarismos romanos (I, II, III, IV, V e VI), previstos no Anexo
+.
 
 II – Tabela de Vencimentos.
 
@@ -104,29 +104,43 @@ Art. 8º - Integram o Quadro Permanente dos Trabalhadores Administrativos da Sec
 
 I – Merendeiro (Níveis I, II e III / Referências A até J);
 
-I – Agente Administrativo Educacional (Níveis I, II e III / Referências A até J);
+.
 
 II – Agente de Serviços Diversos (Níveis I, II e III / Referências A até J);
 
-II – Agente de Apoio Educacional (Níveis IV e V / Referências A até J);
+.
 
 III – Auxiliar de Serviços Diversos (Níveis I, II e III / Referências A até J);
 
-III – Agente de Apoio Pedagógico (Níveis V e VI / Referências A até J);
+.
 
 IV – Auxiliar de Secretaria (Níveis I, II e III / Referências A até J);
 
+.
+
 V – Agente Educativo (Níveis I, II e III / Referências A até J);
+
+.
 
 VI – Intérprete de Libras (Níveis I, II, III / Referências A até J);
 
+.
+
 VII – Instrutor Surdo (Níveis I, II e III / Referências A até J);
+
+.
 
 VIII – Bibliotecário (Níveis I, II e III / Referências A até J);
 
+.
+
 IX – Analista de Cultura e Desporto (Níveis I, II e III / Referências A até J);
 
+.
+
 X – Professor de Informática (Níveis I e III / Referências A até J).
+
+.
 
 Art. 9º - Os cargos criados por esta Lei serão providos mediante concurso público de provas ou de provas e títulos, conforme disposições do Estatuto dos Servidores Públicos Municipais de Aparecida de Goiânia e legislação complementar pertinente.
 
@@ -218,7 +232,7 @@ I – o servidor que evoluir na escolaridade e/ou profissionalização exigida p
 
 II - Após uma Progressão Vertical, o servidor poderá solicitar uma nova Progressão Vertical no prazo de 02 (dois) anos.
 
-II – após uma Progressão Vertical, o servidor não poderá solicitar uma nova Progressão Vertical no prazo de 3 (três) anos;
+.
 
 III – o servidor promovido por escolaridade e/ou profissionalização manterá a mesma Referência, em que se encontrava no Nível anterior.
 
@@ -280,7 +294,7 @@ VI – 30,0% (trinta por cento) para curso ou cursos de duração total igual ou
 
 § 3º - O(s) curso(s) apresentado(s) para fins de concessão do Adicional de Titulação, Formação e Aperfeiçoamento deverá(ão) ter relação com as atribuições do cargo, e devidamente reconhecido pelos órgãos competentes (Conselhos Municipais, Estaduais e Federais de educação), para fim de comprovação de validade do certificado.
 
-§3º - O(s) curso(s) apresentado(s) para fins de concessão do Adicional de Titulação, Formação e Aperfeiçoamento deverá(ão) ter relação com as atribuições do cargo ou função desempenhados pelo servidor.
+.
 
 §4º -Os totais de horas de que tratam os incisos I e II, deste Artigo, poderão ser alcançados em um só curso ou pela soma de duração de vários cursos, desde que observado o limite mínimo previsto no §2º, deste Artigo.
 
@@ -300,7 +314,7 @@ DO ENQUADRAMENTO
 
 Art. 26 Servidores lotados e prestando serviço na Secretaria Municipal de Educação, ocupantes dos cargos de Merendeiro, Agente de Serviços Diversos, Auxiliar de Serviços Diversos, Auxiliar de Secretaria, Agente Educativo, Intérprete de Libras, Instrutor Surdo, Bibliotecário, Analista de Cultura e Desporto e Professor de Informática poderão ser enquadrados nesta Lei, mantidas as funções/atribuições dos respectivos cargos que exercem, o Grau/Nível correspondente e a Referência, computada a partir da data de admissão, para fins de enquadramento, resguardando ao servidor todos os seus direitos e benefícios.
 
-Art. 26 – Os servidores lotados e prestando serviço na Secretaria Municipal de Educação, ocupantes de cargos de Auxiliar de Serviços Diversos, Intérprete de Libras, Instrutor Surdo e Analista de Cultura e Desporto poderão ser enquadrados, respectivamente, nos cargos de Agente Administrativo Educacional, Agente de Apoio Educacional e Agente de Apoio Pedagógico, mantidas as funções/atribuições dos respectivos cargos que exercem, o Grau/Nível correspondente e a Referência, computada a partir da data de admissão, para fins de enquadramento, resguardando ao servidor todos os seus direitos e benefícios adquiridos.
+.
 
 Parágrafo único. O enquadramento a que se refere o caput deste artigo dar-se-á mediante opção expressa do servidor, em caráter definitivo, por meio de um Termo de Opção, no prazo máximo de 120 (cento e vinte) dias, a partir da data de publicação desta Lei.
 
@@ -324,19 +338,19 @@ Art. 33 – A função de Secretário-Geral de instituição educacional deverá
 
 Art. 34 - Os servidores ocupantes dos cargos de Agente Educativo, Intérprete de Libras, Instrutor Surdo, Bibliotecário, Analista de Cultura e Desporto e Professor de Informática, em decorrência da função que exercem, farão jus, anualmente, a 30 (trinta) dias consecutivos de férias e de 15 (quinze) dias de recesso escolar.
 
-Art. 34 – O servidor ocupante dos cargos de Agente de Apoio Educacional e Agente de Apoio Pedagógico, em decorrência da função que exercem, farão jus, anualmente, a 30 (trinta) dias consecutivos de férias e 15 (quinze) dias de recesso escolar.
+.
 
 §1º - Os servidores enquadrados nesta Lei deverão gozar férias coletivas anuais no mês de julho, desde que lotados em uma das Instituições de Ensino da Rede.
 
-§1º - Desde que, no exercício exclusivo de atividades de apoio e auxílio à docência nas Instituições de Ensino da Rede, o Agente de Apoio Educacional e o Agente de Apoio Pedagógico deverão gozar férias anuais no mês de julho.
+.
 
 §2º - Só fará jus ao recesso escolar previsto no caput deste artigo, o Agente Educativo, Intérprete de Libras, Instrutor Surdo, Bibliotecário, Analista de Cultura e Desporto e Professor de Informática que estiverem em efetivo exercício de atividades de apoio e de auxílio à docência nas Escolas Municipais, nos Centros Municipais de Educação Infantil, bem como, nas Unidades de Ensino Conveniadas ao Município.
 
-§2º - Só fará jus ao recesso escolar previsto no caput deste artigo, o Agente de Apoio Educacional e o Agente de Apoio Pedagógico que estiverem em efetivo exercício de atividades de apoio e de auxílio à docência nas Escolas Municipais, nos Centros Municipais de Educação Infantil, bem como, nas Unidades de Ensino Conveniadas ao Município.
+.
 
 §3º - O recesso escolar do Agente Educativo, Intérprete de Libras, Instrutor Surdo, Bibliotecário, Analista de Cultura e Desporto e Professor de Informática deverá ocorrer entre os meses de dezembro e janeiro, antes do início de um novo período letivo; podendo o servidor ser convocado ao trabalho a qualquer momento.
 
-§3º - O recesso escolar do Agente de Apoio Educacional e do Agente de Apoio Pedagógico deverá ocorrer no mês de janeiro, antes do início de um novo período letivo.
+.
 
 Art. 35 – Nenhuma redução de vencimento acrescido de vantagens pecuniárias permanentes, provento ou pensão poderá resultar da aplicação desta Lei.
 
@@ -350,7 +364,7 @@ Art. 38 – É vedado o remanejamento ou a cessão de servidor ocupante de cargo
 
 Art. 39 - As despesas decorrentes da aplicação desta Lei serão custeadas à conta do Orçamento Geral do Município, ficando o Chefe do Poder Executivo autorizado a abrir créditos adicionais de natureza suplementar ou especial e remanejar as dotações orçamentárias necessárias ao cumprimento desta Lei.
 
-Art. 39 – As despesas decorrentes da aplicação desta Lei serão custeadas à conta do Orçamento Geral do Município, ficando o Chefe do Poder Executivo autorizado a abrir os créditos adicionais de natureza suplementar ou especial e remanejar as dotações orçamentárias do exercício de 2014 necessários ao cumprimento desta Lei.
+.
 
 Art. 40 – Esta Lei Complementar entrará em vigor na data de sua publicação, ficando revogadas as disposições contrárias.
 
@@ -420,6 +434,8 @@ Professor de Informática
 
 I
 
+.
+
 ANEXO II – TABELA DE VENCIMENTOS
 
 TRABALHADORES ADMINISTRATIVOS DA EDUCAÇÃO – TAE
@@ -435,6 +451,8 @@ Carga Horária - 30 horas semanais
 !
 
 <table><tbody><tr><td rowspan="2"><s>**Cargo**</s></td><td rowspan="2"><s>**Nível**</s></td><td colspan="10"><s>**Referências**</s></td></tr><tr><td><s>**A**</s></td><td><s>**B**</s></td><td><s>**C**</s></td><td><s>**D**</s></td><td><s>**E**</s></td><td><s>**F**</s></td><td><s>**G**</s></td><td><s>**H**</s></td><td><s>**I**</s></td><td><s>**J**</s></td></tr><tr><td rowspan="3"><s>**Merendeiro**</s> <s>(Escolaridade exigida: Fundamental completo)</s></td><td><s>I</s></td><td><s>928,68</s></td><td><s>947,25</s></td><td><s>966,2</s></td><td><s>985,52</s></td><td><s>1.005,23</s></td><td><s>1.025,34</s></td><td><s>1.045,84</s></td><td><s>1.066,76</s></td><td><s>1.088,10</s></td><td><s>1.109,86</s></td></tr><tr><td><s>II</s></td><td><s>1.020,05</s></td><td><s>1.040,45</s></td><td><s>1.061,26</s></td><td><s>1.082,49</s></td><td><s>1.104,13</s></td><td><s>1.126,22</s></td><td><s>1.148,74</s></td><td><s>1.171,72</s></td><td><s>1.195,15</s></td><td><s>1.219,05</s></td></tr><tr><td><s>III</s></td><td><s>1.233,83</s></td><td><s>1.258,51</s></td><td><s>1.283,68</s></td><td><s>1.309,35</s></td><td><s>1.335,54</s></td><td><s>1.362,25</s></td><td><s>1.389,49</s></td><td><s>1.417,28</s></td><td><s>1.445,63</s></td><td><s>1.474,54</s></td></tr><tr><td rowspan="3"><s>**Agente de Serviços Diversos**</s> <s>(Escolaridade exigida: Fundamental completo)</s></td><td><s>I</s></td><td><s>928,68</s></td><td><s>947,25</s></td><td><s>966,2</s></td><td><s>985,52</s></td><td><s>1.005,23</s></td><td><s>1.025,34</s></td><td><s>1.045,84</s></td><td><s>1.066,76</s></td><td><s>1.088,10</s></td><td><s>1.109,86</s></td></tr><tr><td><s>II</s></td><td><s>1.020,05</s></td><td><s>1.040,45</s></td><td><s>1.061,26</s></td><td><s>1.082,49</s></td><td><s>1.104,13</s></td><td><s>1.126,22</s></td><td><s>1.148,74</s></td><td><s>1.171,72</s></td><td><s>1.195,15</s></td><td><s>1.219,05</s></td></tr><tr><td><s>III</s></td><td><s>1.233,83</s></td><td><s>1.258,51</s></td><td><s>1.283,68</s></td><td><s>1.309,35</s></td><td><s>1.335,54</s></td><td><s>1.362,25</s></td><td><s>1.389,49</s></td><td><s>1.417,28</s></td><td><s>1.445,63</s></td><td><s>1.474,54</s></td></tr><tr><td rowspan="3"><s>**Auxiliar de Serviços Diversos**</s> <s>(Escolaridade exigida: Fundamental completo)</s></td><td><s>I</s></td><td><s>928,68</s></td><td><s>947,25</s></td><td><s>966,2</s></td><td><s>985,52</s></td><td><s>1.005,23</s></td><td><s>1.025,34</s></td><td><s>1.045,84</s></td><td><s>1.066,76</s></td><td><s>1.088,10</s></td><td><s>1.109,86</s></td></tr><tr><td><s>II</s></td><td><s>1.020,05</s></td><td><s>1.040,45</s></td><td><s>1.061,26</s></td><td><s>1.082,49</s></td><td><s>1.104,13</s></td><td><s>1.126,22</s></td><td><s>1.148,74</s></td><td><s>1.171,72</s></td><td><s>1.195,15</s></td><td><s>1.219,05</s></td></tr><tr><td><s>III</s></td><td><s>1.233,83</s></td><td><s>1.258,51</s></td><td><s>1.283,68</s></td><td><s>1.309,35</s></td><td><s>1.335,54</s></td><td><s>1.362,25</s></td><td><s>1.389,49</s></td><td><s>1.417,28</s></td><td><s>1.445,63</s></td><td><s>1.474,54</s></td></tr><tr><td rowspan="3"><s>**&nbsp;Auxiliar de Secretaria**</s> <s>(Escolaridade exigida: Ensino Médio completo)</s></td><td><s>I</s></td><td><s>**1.350,61**</s></td><td><s>**1.377,62**</s></td><td><s>**1.405,17**</s></td><td><s>**1.433,28**</s></td><td><s>**1.461,94**</s></td><td><s>**1.491,18**</s></td><td><s>**1.521,01**</s></td><td><s>**1.551,43**</s></td><td><s>**1.582,45**</s></td><td><s>**1.614,10**</s></td></tr><tr><td><s>II</s></td><td><s>**1.553,20**</s></td><td><s>**1.584,26**</s></td><td><s>**1.615,95**</s></td><td><s>**1.648,27**</s></td><td><s>**1.681,23**</s></td><td><s>**1.714,86**</s></td><td><s>**1.749,16**</s></td><td><s>**1.784,14**</s></td><td><s>**1.819,82**</s></td><td><s>**1.856,22**</s></td></tr><tr><td><s>III</s></td><td><s>**1.786,18**</s></td><td><s>**1.821,90**</s></td><td><s>**1.858,34**</s></td><td><s>**1.895,51**</s></td><td><s>**1.933,42**</s></td><td><s>**1.972,09**</s></td><td><s>**2.011,53**</s></td><td><s>**2.051,76**</s></td><td><s>**2.092,79**</s></td><td><s>**2.134,65**</s></td></tr><tr><td rowspan="3"><s>**Agente Educativo**</s> <s>(Escolaridade: Ensino Médio completo na modalidade Magistério ou Ensino Médio completo)</s></td><td><s>I</s></td><td><s>1.681,17</s></td><td><s>1.714,79</s></td><td><s>1.749,09</s></td><td><s>1.784,07</s></td><td><s>1.819,75</s></td><td><s>1.856,15</s></td><td><s>1.893,27</s></td><td><s>1.931,14</s></td><td><s>1.969,76</s></td><td><s>2.009,15</s></td></tr><tr><td><s>II</s></td><td><s>1.933,35</s></td><td><s>1.972,01</s></td><td><s>2.011,45</s></td><td><s>2.051,68</s></td><td><s>2.092,72</s></td><td><s>2.134,57</s></td><td><s>2.177,26</s></td><td><s>2.220,81</s></td><td><s>2.265,22</s></td><td><s>2.310,53</s></td></tr><tr><td><s>III</s></td><td><s>2.223,35</s></td><td><s>2.267,81</s></td><td><s>2.313,17</s></td><td><s>2.359,43</s></td><td><s>2.406,62</s></td><td><s>2.454,76</s></td><td><s>2.503,85</s></td><td><s>2.553,93</s></td><td><s>2.605,01</s></td><td><s>2.657,11</s></td></tr><tr><td rowspan="3"><s>**&nbsp;Intérprete de Libras**</s> <s>(Escolaridade exigida: Ensino Médio completo)</s></td><td><s>I</s></td><td><s>1.681,17</s></td><td><s>1.714,79</s></td><td><s>1.749,09</s></td><td><s>1.784,07</s></td><td><s>1.819,75</s></td><td><s>1.856,15</s></td><td><s>1.893,27</s></td><td><s>1.931,14</s></td><td><s>1.969,76</s></td><td><s>2.009,15</s></td></tr><tr><td><s>II</s></td><td><s>1.933,35</s></td><td><s>1.972,01</s></td><td><s>2.011,45</s></td><td><s>2.051,68</s></td><td><s>2.092,72</s></td><td><s>2.134,57</s></td><td><s>2.177,26</s></td><td><s>2.220,81</s></td><td><s>2.265,22</s></td><td><s>2.310,53</s></td></tr><tr><td><s>III</s></td><td><s>2.223,35</s></td><td><s>2.267,81</s></td><td><s>2.313,17</s></td><td><s>2.359,43</s></td><td><s>2.406,62</s></td><td><s>2.454,76</s></td><td><s>2.503,85</s></td><td><s>2.553,93</s></td><td><s>2.605,01</s></td><td><s>2.657,11</s></td></tr><tr><td rowspan="3"><s>**Instrutor Surdo**</s> <s>(Escolaridade exigida: Ensino Médio completo)</s></td><td><s>I</s></td><td><s>1.681,17</s></td><td><s>1.714,79</s></td><td><s>1.749,09</s></td><td><s>1.784,07</s></td><td><s>1.819,75</s></td><td><s>1.856,15</s></td><td><s>1.893,27</s></td><td><s>1.931,14</s></td><td><s>1.969,76</s></td><td><s>2.009,15</s></td></tr><tr><td><s>II</s></td><td><s>1.933,35</s></td><td><s>1.972,01</s></td><td><s>2.011,45</s></td><td><s>2.051,68</s></td><td><s>2.092,72</s></td><td><s>2.134,57</s></td><td><s>2.177,26</s></td><td><s>2.220,81</s></td><td><s>2.265,22</s></td><td><s>2.310,53</s></td></tr><tr><td><s>III</s></td><td><s>2.223,35</s></td><td><s>2.267,81</s></td><td><s>2.313,17</s></td><td><s>2.359,43</s></td><td><s>2.406,62</s></td><td><s>2.454,76</s></td><td><s>2.503,85</s></td><td><s>2.553,93</s></td><td><s>2.605,01</s></td><td><s>2.657,11</s></td></tr><tr><td rowspan="3"><s>**Bibliotecário**</s> <s>(Escolaridade exigida: Curso Superior completo)</s></td><td><s>I</s></td><td><s>1.932,67</s></td><td><s>1.971,32</s></td><td><s>2.010,75</s></td><td><s>2.050,96</s></td><td><s>2.091,98</s></td><td><s>2.133,82</s></td><td><s>2.176,50</s></td><td><s>2.220,03</s></td><td><s>2.264,43</s></td><td><s>2.309,72</s></td></tr><tr><td><s>II</s></td><td><s>2.222,57</s></td><td><s>2.267,02</s></td><td><s>2.312,36</s></td><td><s>2.358,61</s></td><td><s>2.405,78</s></td><td><s>2.453,90</s></td><td><s>2.502,98</s></td><td><s>2.553,03</s></td><td><s>2.604,10</s></td><td><s>2.656,18</s></td></tr><tr><td><s>III</s></td><td><s>2.555,96</s></td><td><s>2.607,08</s></td><td><s>2.659,22</s></td><td><s>2.712,40</s></td><td><s>2.766,65</s></td><td><s>2.821,98</s></td><td><s>2.878,42</s></td><td><s>2.935,99</s></td><td><s>2.994,71</s></td><td><s>3.054,60</s></td></tr><tr><td rowspan="3"><s>**Analista de Cultura e Desporto**</s> <s>(Escolaridade exigida: Curso Superior completo)</s></td><td><s>I</s></td><td><s>1.932,67</s></td><td><s>1.971,32</s></td><td><s>2.010,75</s></td><td><s>2.050,96</s></td><td><s>2.091,98</s></td><td><s>2.133,82</s></td><td><s>2.176,50</s></td><td><s>2.220,03</s></td><td><s>2.264,43</s></td><td><s>2.309,72</s></td></tr><tr><td><s>II</s></td><td><s>2.222,57</s></td><td><s>2.267,02</s></td><td><s>2.312,36</s></td><td><s>2.358,61</s></td><td><s>2.405,78</s></td><td><s>2.453,90</s></td><td><s>2.502,98</s></td><td><s>2.553,03</s></td><td><s>2.604,10</s></td><td><s>2.656,18</s></td></tr><tr><td><s>III</s></td><td><s>2.555,96</s></td><td><s>2.607,08</s></td><td><s>2.659,22</s></td><td><s>2.712,40</s></td><td><s>2.766,65</s></td><td><s>2.821,98</s></td><td><s>2.878,42</s></td><td><s>2.935,99</s></td><td><s>2.994,71</s></td><td><s>3.054,60</s></td></tr><tr><td rowspan="3"><s>**Professor de Informática**</s> <s>(Escolaridade exigida: Curso Superior completo)</s></td><td><s>I</s></td><td><s>**1.698,84**</s></td><td><s>**1.732,82**</s></td><td><s>**1.767,47**</s></td><td><s>**1.802,82**</s></td><td><s>**1.838,88**</s></td><td><s>**1.875,66**</s></td><td><s>**1.913,17**</s></td><td><s>**1.951,43**</s></td><td><s>**1.990,46**</s></td><td><s>**2.030,27**</s></td></tr><tr><td><s>II</s></td><td><s>**1.953,66**</s></td><td><s>**1.992,73**</s></td><td><s>**2.032,59**</s></td><td><s>**2.073,24**</s></td><td><s>**2.114,70**</s></td><td><s>**2.157,00**</s></td><td><s>**2.200,14**</s></td><td><s>**2.244,14**</s></td><td><s>**2.289,02**</s></td><td><s>**2.334,80**</s></td></tr><tr><td><s>III</s></td><td><s>**2.246,71**</s></td><td><s>**2.291,64**</s></td><td><s>**2.337,48**</s></td><td><s>**2.384,23**</s></td><td><s>**2.431,91**</s></td><td><s>**2.480,55**</s></td><td><s>**2.530,16**</s></td><td><s>**2.580,76**</s></td><td><s>**2.632,38**</s></td><td><s>**2.685,03**</s></td></tr></tbody></table>
+
+.
 
 ANEXO III – ENQUADRAMENTO/CORRELAÇÃO DE CARGOS
 
@@ -464,6 +482,8 @@ Analista de Cultura e Desporto
 
 Professor de Informática
 
+.
+
 ANEXO IV – TABELA DE PROGRESSÃO VERTICAL
 
 TRABALHADORES ADMINISTRATIVOS DA EDUCAÇÃO – TAE
@@ -471,6 +491,8 @@ TRABALHADORES ADMINISTRATIVOS DA EDUCAÇÃO – TAE
 TABELA DE PROGRESSÃO VERTICAL
 
 <table><tbody><tr><td>Denominação dos Cargos</td><td>Escolaridade/Profissionalização</td><td>Nível</td></tr><tr><td rowspan="3">Merendeiro</td><td>Ensino Fundamental Completo.</td><td>I</td></tr><tr><td>Ensino Médio.</td><td>II</td></tr><tr><td>Curso Técnico de Formação em área afim, com duração mínima de 200 horas, com certificado reconhecido por órgão competente.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Agente de Serviços Diversos</td><td>Ensino Fundamental Completo.</td><td>I</td></tr><tr><td>Ensino Médio.</td><td>II</td></tr><tr><td>Curso Técnico de Formação em área afim, com duração mínima de 200 horas, com certificado reconhecido por órgão competente.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Auxiliar de Serviços Diversos</td><td>Ensino Fundamental Completo.</td><td>I</td></tr><tr><td>Ensino Médio.</td><td>II</td></tr><tr><td>Curso Técnico de Formação em área afim, com duração mínima de 200 horas, com certificado reconhecido por órgão competente.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Auxiliar de Secretaria</td><td>Ensino Médio Completo e Certificado de Informática Básica.</td><td>I</td></tr><tr><td>Curso Superior Completo ou Curso Superior Tecnólogo Completo, com duração mínima de 1.600 horas, com certificado reconhecido pelo MEC. Em áreas afins com o cargo.</td><td>II</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em áreas afins com o cargo, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Agente Educativo</td><td>Ensino Médio Completo e Certificado de Curso de Extensão na área da educação, especialmente na área da Educação Infantil com duração mínima 120 horas.</td><td>I</td></tr><tr><td>Curso Superior Completo na área da Educação (licenciatura), com duração mínima de 1.600 horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em áreas afins com o cargo, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Intérprete de Libras</td><td>Ensino Médio Completo e Certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez).</td><td>I</td></tr><tr><td>Curso Superior Completo em área afim, com duração mínima de 1.600 horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em áreas afins com o cargo, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Instrutor Surdo</td><td>Ensino Médio Completo e Certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove a surdez.</td><td>I</td></tr><tr><td>Curso Superior Completo em área afim, com duração mínima de 1.600 horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em áreas afins com o cargo, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Bibliotecário</td><td>Curso Superior Completo em Biblioteconomia.</td><td>I</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em Biblioteconomia, Educação ou áreas afins, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Mestrado Stricto Sensu – em Biblioteconomia, Educação ou áreas afins, com certificado do MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Analista de Cultura e Desporto</td><td>Curso Superior Completo em Biblioteconomia.</td><td>I</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização em Biblioteconomia, Educação ou áreas afins, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Mestrado Stricto Sensu – em Biblioteconomia, Educação ou áreas afins, com certificado do MEC.</td><td>III</td></tr><tr><td colspan="3">&nbsp;</td></tr><tr><td rowspan="3">Professor de Informática</td><td>Curso Superior Completo na Área de Informática.</td><td>I</td></tr><tr><td>Curso de Pós-Graduação Lato Sensu – Especialização na área de atuação, com duração de no mínimo 360 (trezentos e sessenta) horas, com certificado reconhecido pelo MEC.</td><td>II</td></tr><tr><td>Curso de Mestrado Stricto Sensu – Especialização em nível de mestrado na área de atuação, com certificado do MEC.</td><td>III</td></tr></tbody></table>
+
+.
 
 <table><tbody><tr><td><s>**Denominação dos Cargos**</s></td><td><s>**Escolaridade/Profissionalização**</s></td><td><s>**Nível**</s></td></tr><tr><td rowspan="3"><s>Agente Administrativo Educacional</s></td><td><s>Ensino Fundamental Completo</s></td><td><s>I</s></td></tr><tr><td><s>Ensino Médio Completo</s></td><td><s>II</s></td></tr><tr><td><s>Curso Técnico de Formação em área afim, com duração mínima de 360 horas, com certificado reconhecido pelo MEC.</s></td><td><s>III</s></td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td rowspan="2"><s>Agente de Apoio Educacional</s></td><td><s>Ensino Médio Completo na modalidade Magistério **ou** Ensino Médio Completo e certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) **ou **Ensino Médio Completo, certificado do Prolibras ou CAS (Centro de Capacitação de Profissionais da Educação e Atendimento às Pessoas com Surdez) e laudo médico (audiometria) que comprove surdez.</s></td><td><s>IV</s></td></tr><tr><td><s>Curso Superior completo em área da Educação.</s></td><td><s>V</s></td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td rowspan="2"><s>Agente de Apoio Pedagógico</s></td><td><s>Curso Superior completo em Biblioteconomia.</s></td><td><s>V</s></td></tr><tr><td><s>Curso de Pós-Graduação *Lato Sensu* – Especialização em Biblioteconomia, Educação ou áreas afins, com duração de, no mínimo, 360 (trezentos e sessenta) horas.</s></td><td><s>VI</s></td></tr></tbody></table>
 
