@@ -224,6 +224,8 @@ V-    Centro de Atenção Integral à Saúde Colina Azul;
 
 VI-    Maternidade Marlene Teixeira.
 
+.
+
 Art. 27 - Poderá haver prorrogação da duração normal do trabalho, por necessidade do serviço, ou por motivo de força maior, sujeita autorização ou validação do chefe imediato ou do titular da Pasta ou entidade da administração indireta.
 
 §1º A prorrogação de que trata o caput deste artigo, desde que autorizada em ato do titular da Pasta ou órgão e convalidada pelo Conselho de Eficácia de Gestão, será remunerada ou compensada, não podendo exceder o limite máximo de duas horas diárias.
