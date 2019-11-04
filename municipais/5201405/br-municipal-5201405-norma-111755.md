@@ -442,8 +442,6 @@ Art. 36 – O imposto será pago de uma só vez ou parceladamente na forma e pra
 
 § 4º. O Poder Executivo poderá conceder desconto de até 20% (vinte por cento) para o pagamento em cota única, até a data de vencimento da primeira cota, conforme previsto no Calendário Fiscal.
 
-.
-
 SEÇÃO VI
 
 DAS INFRAÇÕES E PENALIDADES
@@ -573,6 +571,8 @@ II – pertencentes à sociedade civil reconhecidas por lei municipal de utilida
 III – declarados de utilidade pública para fins de desapropriação a partir da parcela correspondente ao período de arrecadação do imposto em que ocorrer a emissão de posse ou a ocupação efetiva pelo poder desapropriante.
 
 IV – Os imóveis pertencentes a aposentados, pensionistas e amparados pelo Benefício de Prestação Continuada, que possuam tão somente um único imóvel e que este seja destinado à sua residência, cuja área do terreno seja inferior ou igual a 500 m² (quinhentos metros quadrados), e a área construída seja igual ou inferior a 120 m² (cento e vinte metros quadrados), e desde que a única renda mensal auferida pela família não ultrapasse a dois salários mínimos.
+
+.
 
 V – As áreas que constituem reserva florestal, e aquelas consideradas como de proteção ambiental, desde que devidamente designadas pelo órgão municipal competente.
 
@@ -1104,7 +1104,7 @@ X – o tomador ou intermediário de serviço proveniente do exterior do Pais ou
 
 XI – a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.04, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.14, 7.15, 7.16, 7.17, 7.19, 11.02, 12.07, 17.05 e 17.10 da lista a que se refere o Anexo I deste Código.
 
-XI – a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.04, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.14, 7.15, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da lista a que se refere o Anexo I deste Código.
+.
 
 § 1º. A responsabilidade de que trata este artigo será satisfeita mediante o pagamento do imposto retido das pessoas físicas e jurídicas, com base no preço do serviço prestado, aplicando-se a alíquota correspondente à atividade exercida.
 
@@ -1776,17 +1776,7 @@ IV - Se não houve violação a qualquer exigência legal ou regulamentar relati
 
 Parágrafo único. Inclui-se na incidência da taxa o exercício de atividades decorrentes de profissão, arte, ofício ou função.
 
-Art. 125 – A Taxa de Licença para Localização tem como fato gerador a concessão de licença obrigatória para a localização de estabelecimentos pertencentes a quaisquer pessoas físicas ou jurídicas, comerciais, industriais, profissionais, prestadores de serviços e outro que venham a exercer atividades no Município, ainda que em recinto ocupado por outro estabelecimento.
-
-§ 1°. Inclui-se na incidência da taxa o exercício de atividades decorrentes de profissão, arte, ofício ou função.
-
-§ 2°. Para efeito de aplicação deste artigo, considera-se estabelecimento o local, ainda que residencial, do exercício de qualquer das atividades nele abrangidas.
-
-§ 3°. Consideram-se estabelecimentos distintos, para efeito de incidência da taxa:
-
-I – os que, embora no mesmo local, ainda que com idêntico ramo de negócio, pertençam a diferentes pessoas físicas ou jurídicas;
-
-II – os que embora sob as mesmas responsabilidades e ramo de negócio, estejam situados em locais diferentes.
+.
 
 Subseção II
 
@@ -1828,21 +1818,7 @@ III - Anualmente, em conformidade com o Calendário Fiscal.
 
 § 2º O período de validade das licenças mensais ou diárias constará do recibo de pagamento da taxa, feito por antecipação.
 
-Art. 129 – As taxas, que independem de lançamento de ofício, serão devidas e arrecadadas nos seguintes prazos:
-
-I – Em se tratando da Taxa de Licença para Localização:
-
-a) no ato de licenciamento ou antes do início da atividade;
-
-b) cada vez que se verificar mudança de local do estabelecimento, a taxa será paga até 30 (trinta) dias, contados a partir da data de alteração;
-
-II – Em se tratando de Taxa de Licença para Funcionamento:
-
-a) anualmente, de conformidade com o Calendário Fiscal, quando se referir a empresas ou estabelecimentos já licenciados ou não pela municipalidade;
-
-b) até 30 (trinta) dias, contados da alteração, quando ocorrer mudança de atividade ou de ramo da atividade.
-
-Art. 130 – A Taxa de Licença para Localização será devida no ato de licenciamento ou antes do início da atividade e toda vez que se verificar mudança de local do estabelecimento, da atividade ou do ramo da atividade.
+.
 
 Subseção V
 
@@ -1898,13 +1874,7 @@ I – Os que, embora no mesmo local, ainda que com idêntico ramo de negócio, p
 
 II – Os que, embora com idêntico ramo de negócio e sob a mesma responsabilidade, estejam situados em prédios distintos ou locais diversos.
 
-Art. 134 – Para efeito da Taxa de Licença para Localização, considerar-se-ão estabelecimentos distintos:
-
-I – Os que, embora no mesmo local, ainda que com idêntico ramo de negócio, pertençam a diferentes pessoas físicas ou jurídicas;
-
-II – Os que, embora com idêntico ramo de negócio e sob a mesma responsabilidade, estejam situados em prédios distintos ou locais diversos.
-
-III – os locais onde sejam planejados, organizados, contratados, administrados, fiscalizados ou executados qualquer serviço sujeito à tributação municipal, ainda que parcial, de modo permanente ou temporário, sendo irrelevante para sua caracterização a denominação de sede, filial, agência, sucursal, escritório de representação ou de contato, loja, oficina ou quaisquer outras que venham a ser utilizadas.
+.
 
 Subseção VII
 
@@ -1926,11 +1896,11 @@ DA TAXA DE LICENÇA PARA FUNCIONAMENTO DE ESTABELECIMENTO EM HORÁRIO ESPECIAL
 
 Art. 139 A Taxa de Licença para Funcionamento em Horário Especial tem como fato gerador o exercício do poder de polícia do Município fora do horário normal de funcionamento dos estabelecimentos.
 
-Art. 139 – Poderá ser concedida licença para funcionamento de estabelecimentos comerciais, industriais, profissionais, de prestação de serviços e similares, fora do horário normal de abertura e fechamento.
+.
 
 Art. 140 A Taxa de Licença para Funcionamento em Horário Especial será cobrada mediante acréscimo à Taxa de Localização e Funcionamento de acordo com a Tabela 3.A, do Anexo III deste Código.
 
-Art. 140 – A taxa de licença para funcionamento em horário especial, será cobrada de acordo com a Tabela 3 (três) do Anexo III deste Código.
+.
 
 § 1º. A taxa independe de lançamento de ofício e sua arrecadação será feita antecipadamente.
 
@@ -2375,38 +2345,6 @@ IV - A cobrança da taxa de serviços urbanos não incidirá sobre os imóveis l
 V – A taxa decorrente da prestação dos serviços previstos no inciso II do artigo 193, é devida por ocasião pela prestação do serviço, tendo seu custo apurado e definido no item 5 da Tabela I do Anexo IV desta Lei.
 
 VI – A taxa devida em razão dos serviços previstos no inciso III do artigo 193, o valor é o constante do item 2 da Tabela I do Anexo IV desta Lei, apurada com base no custo no serviço.
-
-Art. 195 – A Taxa de Serviços Urbanos será apurada com base no custo efetivo ou presumido pelo Município, em cálculo divulgado periodicamente, conforme dispuser Regulamento.
-
-§ 1º. O custo dos serviços previstos nos incisos I e III do artigo 193 deste Código serão apurados da seguinte forma:
-
-I – O valor do custo do lixo é apurado por seu peso em quilograma (kg), e será convertido em Unidade de Valor Fiscal de Aparecida de Goiânia (UVFA), e terá os valores fixados na Tabela I do Anexo IV deste Código.
-
-II – O valor do custo dos serviços prestados com o lixo será atualizado sempre que este sofrer alteração por Lei, conforme planilha de cálculo por este aprovada, e na forma do Regulamento.
-
-III – Os custos globais anuais a que refere este artigo, não poderão ser superiores às dotações específicas do orçamento geral do Município, incluídos os créditos suplementares, se houver.
-
-IV – As pessoas físicas e jurídicas de direito público e privado, desde que previamente notificados pela fiscalização competente, que produzirem lixo extraordinário, poderão ser enquadrados em regime de estimativa e recolherão mensalmente a taxa de serviços urbanos, referente ao lixo, conforme a Tabela II do Anexo IV, deste Código, considerando o valor apurado na forma do caput e dos §§1º e 2º do deste artigo. -- A taxa referente aos imóveis onde se desenvolverem atividades com risco de periculosidade de vida, como hospitais, casas de saúde e sanatórios, poderá corresponder ao dobro do valor previsto na Tabela II do Anexo IV, deste Código.
-
-V – O Poder Executivo, até o vigésimo quinto dia do primeiro mês do exercício fiscal de cada ano, fará o enquadramento do contribuinte na tabela a que se refere o inciso IV.
-
-VI – Havendo alterações na quantidade de lixo, de forma que haja mudança na faixa da tabela, tanto o contribuinte quanto o Poder Executivo poderá promover o reajustamento em qualquer época do exercício.
-
-§ 2º. Para os serviços previstos nos incisos IV, V e VI a taxa será apurada levando-se em consideração:
-
-I – o custo efetivo do serviço prestado no período, convertido em UVFA, pela quantidade dos imóveis edificados ou não, na forma da Tabela I do Anexo IV deste Código.
-
-II – Quando no mesmo terreno houver mais de uma unidade autônoma edificada, será calculada a testada ideal, conforme dispuser em regulamento.
-
-§ 3º. A cobrança da taxa de serviços urbanos previsto no inciso II e VII do artigo 193 deste Código, será apurada na forma da Tabela I do Anexo IV que é parte integrante e indissociável desta Lei.
-
-§ 4º. A cobrança da taxa de serviços urbanos não incidirá sobre os imóveis localizados em bairros ou setores onde não ocorrer a coleta regular do lixo, cabendo ao Poder Executivo, tecnicamente, definir e determinar a regularidade do serviço de coleta de lixo nos bairros e setores, para efeito deste benefício.
-
-§ 5º. O Poder Executivo fará a apuração mensal, dos dispêndios feitos com a execução desses serviços e de seus beneficiários.
-
-§ 6º. A Prefeitura disponibilizará e tornará público o custo com os serviços elencados no artigo 193 deste Código, que serviram de base de cálculo da Taxa de Serviços Urbanos.
-
-§ 7º. Os prestadores de serviços, individualizados, como escritórios e consultórios, se equiparam, para efeito da cobrança da Taxa de Serviços Urbanos, às residências.
 
 SEÇÃO IV
 
@@ -3370,7 +3308,7 @@ Pagamento
 
 Art. 306 O pagamento de tributos municipais será efetuado em moeda corrente, em cheque e por meio de cartão de crédito ou débito, dentro dos prazos previstos neste Código e/ou em regulamento.
 
-Art. 306 – O pagamento de tributos municipais será efetuado em moeda corrente ou em cheque, dentro dos prazos previsto neste Código e/ou no regulamento.
+.
 
 § 1º. O pagamento em cheque condiciona-se ao atendimento das exigências estabelecidas em regulamento.
 
@@ -3417,6 +3355,8 @@ II – poderá o devedor desistir de parcelamento em curso e solicitar o process
 III – é causa de rescisão do parcelamento a não concessão da recuperação judicial de que trata o art. 58 da Lei nº 11.101, de 9 de fevereiro de 2005, bem como a decretação da falência do devedor;
 
 IV – a concessão do parcelamento não implica a liberação dos bens e direitos do devedor ou de seus responsáveis que tenham sido constituídos em garantia dos respectivos créditos.
+
+.
 
 Art. 310 – O pedido de parcelamento, formalizado em requerimento, será apreciado e decidido:
 
@@ -3638,7 +3578,7 @@ Art. 326  – O direito de pleitear a restituição extingue-se com o decurso 
 
 I – nas hipóteses dos incisos I e II do artigo 323, da data da extinção do crédito tributário.
 
-I – nas hipóteses dos incisos I e II do artigo 323, da data do vencimento do crédito tributário.
+.
 
 II – da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória, na hipótese do inciso III do artigo 323, deste Código.
 
@@ -3894,25 +3834,19 @@ Art. 366 Compete à Secretaria da Fazenda a inscrição, a cobrança amigável, 
 
 § 1º. A cobrança amigável poderá ocorrer mediante inscrição do débito em sistemas de proteção ao crédito, e cadastro de inadimplentes, e ainda, com o protesto da certidão de dívida ativa, cujo valor mínimo e regras de procedimento serão definidos por ato normativo do Secretário da Fazenda.
 
-§ 1º A cobrança amigável poderá ocorrer mediante protesto da certidão de dívida ativa, cujo valor mínimo e regras de procedimento serão definidos por ato normativo do Secretário da Fazenda.
-
 § 2º Compete à Procuradoria Geral do Município, através da Subprocuradoria da Fazenda Municipal, a coordenação geral da cobrança executiva, como legítima representante da Fazenda Municipal.”
 
-Art. 366 – Compete à Secretaria da Fazenda, a inscrição, a cobrança amigável, a expedição da Certidão da Dívida Ativa e, à Procuradoria Geral do Município, o acompanhamento e a cobrança executiva.
-
-§ 1º. Compete à Procuradoria Geral do Município, através da Subprocuradoria da Fazenda Municipal, a coordenação geral da cobrança executiva, como legítima representante da Fazenda Municipal.
-
-§ 2º. Enquanto não ocorrida a prescrição, comprovada a existência de erro administrativo de lançamento do tributo, a certidão de dívida ativa poderá ser emendada ou substituída.
+.
 
 § 3º. A cobrança judicial da Dívida Ativa Municipal deverá respeitar o valor mínimo de alçada de 1000 (um mil) UVFAs por ação de execução fiscal.
-
-§ 3º A cobrança judicial da Dívida Ativa Municipal deverá respeitar o valor mínimo de alçada de 300 (trezentas) UVFAs por ação de execução fiscal.
 
 § 4º O valor mínimo de alçada fixado no § 3º não impede a cobrança da dívida ativa por outros meios porventura existentes, notadamente, protesto ou meios judiciais e extrajudiciais de solução de conflitos.
 
 § 5º As ações de execução fiscal cujo valor da causa tenha sido inferior ao fixado neste artigo poderão ser objeto de transação, conciliação ou mediação, pela Procuradoria Geral do Município, através do Centro Judiciário de Solução de Conflitos e Cidadania (CEJUSC) do Tribunal de Justiça do Estado de Goiás, ou outro meio existente, devendo os critérios de negociação ser fixados em lei.
 
 § 6º Enquanto não ocorrida à prescrição, comprovada a existência de erro administrativo de lançamento do tributo, a certidão de dívida ativa poderá ser emendada ou substituída.
+
+.
 
 SEÇÃO V
 
