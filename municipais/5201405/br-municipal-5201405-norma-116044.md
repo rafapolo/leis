@@ -250,6 +250,8 @@ j) - apresentação de contra-arrazoamento de impugnação ou recurso;
 
 k – as hipóteses de recursos previstas no artigo 48 desta Lei.
 
+.
+
 § 1º – Não havendo prazo expressamente previsto, o ato será praticado considerando o que for fixado pelos julgadores de primeira e segunda instâncias e pela representação fazendária.
 
 .
@@ -468,7 +470,11 @@ I – em primeira Instancia, ao titular da Coordenadoria do Contencioso Fiscal e
 
 II - Em Segunda Instância, às Câmaras Julgadoras do Colegiado de Recursos Tributários;
 
+.
+
 III - Em última Instância Administrativa, ao Conselho Pleno, nos casos previstos no § 4º, exceto o inciso V, do artigo 48 desta Lei.
+
+.
 
 Parágrafo único. Caso seja necessário, o Secretário da Fazenda poderá indicar mais de um julgador de Primeira Instância.
 
@@ -524,13 +530,11 @@ Art. 44. O julgamento em Segunda Instância compete ao Colegiado de Recursos Tri
 
 .
 
+. (Revogado)
+
 Art. 45 – Dar-se á prioridade de julgamento aos processos que se refiram a apreensão de documentos, livros ou objetos relacionado com o feito.
 
 Art. 46 Os processos encaminhados à segunda instância, com recurso de ofício, em que o representante da Fazenda Pública se manifestar pela confirmação da sentença recorrida, não comportarão julgamento, sendo arquivados mediante despacho do Presidente do Colegiado de Recursos Tributários.
-
-Art. 46 – Os processos encaminhados ao Colegiado de Recursos Tributários – CRT, com recurso de ofício, em que o representante da Fazenda Pública se manifestar pela confirmação da sentença recorrida, não comportarão julgamento por parte deste, sendo arquivados mediante despachos do seu Presidente.
-
-§ Único – O Presidente do Colegiado de Recursos Tributários – CRT poderá manifestar-se pela reforma da decisão recorrida, devendo, neste caso o processo ser submetido a julgamento.
 
 .
 
@@ -538,7 +542,7 @@ Parágrafo único. O Presidente do Colegiado de Recursos Tributários - CRT, com
 
 Art. 47 Nos processos com recurso de ofício a serem apreciados pelas Câmaras Julgadoras deverá ser cientificado o sujeito passivo, facultando-lhe oportunidade para, no prazo legal, contraditar o pedido.
 
-Art. 47 – Nos processos com recurso de ofício quando, pelo representante da Fazenda Pública Municipal ou pelo Presidente do Colegiado de Recursos Tributários – CRT, houver pedido de reforma da decisão recorrida, deste deverá ser cientificado o sujeito passivo, facultando-lhe oportunidade para, no prazo legal, contraditar o pedido.
+.
 
 CAPÍTULO III
 
@@ -549,6 +553,8 @@ SEÇÃO I
 DAS DECISÕES
 
 Art. 48 Os processos especiais a serem decididos em instância única pelo Secretário da Fazenda após manifestação do órgão competente da Secretaria ao qual for dirigido o processo, na forma desta Lei, compreendem:
+
+.
 
 I – os pedidos de equidade;
 
@@ -567,6 +573,8 @@ IV – os não previstos nesta Lei, mas que, pela sua natureza, comportem decis�
 .
 
 V – os pedidos de reconsideração.
+
+.
 
 § 1º - É de competência privativa do Secretário de Finanças, as decisões de equidade, referentes a multas moratórias cujo valor não ultrapasse o montante de 2.808 UVFA, as demais decisões restritas à dispensa de penalidade, serão proferidas mediante proposta de acordão do Colegiado de Recursos Tributários.
 
@@ -640,7 +648,7 @@ Art. 56 – No caso de recursos parciais, tornar-se-á definitiva e exeqüível 
 
 Art. 57 Quando houver reiteradas decisões das Câmaras Julgadoras do Colegiado de Recursos Tributários sobre um determinado tema, cabe ao Conselho Pleno, por maioria absoluta, atribuir caráter normativo às decisões proferidas.
 
-Art. 57 – Quando o julgamento pelo Colegiado de Recursos Tributários – CRT obter a totalidade dos votos de seus membros, poderá, o seu Presidente, propor ao Secretário de Finanças a atribuição de caráter normativo à decisão proferida.
+.
 
 § 1º - O efeito normativo da decisão poderá ser revogado por acórdão subseqüente ao que o decretou, observando-se o mesmo quorum na votação.
 
@@ -692,7 +700,7 @@ DA SOLUÇÃO DO PROCESSO DE CONSULTA
 
 Art. 64 As consultas serão apreciadas, em instância única, pelo Secretário da Fazenda, que proferirá a solução e determinará a ciência ao consulente.
 
-Art. 64 – As consultas serão solucionadas, em instância única, pelo Secretário de Finanças, que proferirá o despacho e encaminhará o processo ao Protocolo Geral do Município para que o consulente seja cientificado da solução dada.
+.
 
 § 1º - Da decisão contrária ao consulente caberá pedido de reconsideração.
 
@@ -704,11 +712,13 @@ Art. 65- Terão prioridades as consultas formuladas por órgão da administraç�
 
 Art. 66 A solução dada à consulta terá efeito normativo e constituirá prejulgamento da tese, mas não do fato ou do caso concreto, e será adotada em circular expedida pelo Secretário da Fazenda.
 
-Art 66 – A solução dada à consulta terá efeito normativo, quando adotada em circular expedida pelo Secretário de Finanças.
+.
 
 Parágrafo único. O Secretário da Fazenda não conhecerá de consulta que verse apenas sobre caso concreto, devendo o processo ser arquivado após ciência ao consulente.
 
-Parágrafo único. O Secretário da Fazenda não conhecerá de consulta que verse apenas sobre caso concreto, devendo o processo ser arquivado após ciência ao consulente.
+.
+
+.
 
 SEÇÃO III
 
@@ -760,9 +770,15 @@ III – Secretaria Geral.
 
 § 1º O Conselho Pleno e/ou Sessão Plena, será composto pela junção das Câmaras Julgadoras.
 
+.
+
 § 2º As Câmaras Julgadoras serão conduzidas pelos seus Presidentes e o Conselho Pleno pelo Presidente do Colegiado de Recursos Tributários – CRT, que terão direito a voto somente de decisão, quando ocorrer empate na votação.
 
+.
+
 § 3º As câmaras de julgamento serão assessoradas por um integrante da Secretaria Geral.
+
+.
 
 SEÇÃO II
 
@@ -826,6 +842,8 @@ Paragrafo Único – O previsto no caput deste artigo não se aplica ao Presiden
 
 § 3º O Presidente do Colegiado de Recursos Tributários poderá participar de sessões nas Câmaras Julgadoras, a fim de acompanhar seu funcionamento.
 
+.
+
 Art. 74 A sessão de julgamento na câmera contará com 07 (sete) Membros/Conselheiros, sendo o Presidente, 03 (três) representantes da Fazenda Pública e 03 (três) representantes dos contribuintes, que serão convocados, observando-se:
 
 .
@@ -843,6 +861,8 @@ III - Os representantes dos contribuintes serão convocados conforme indicação
 .
 
 IV - O conselheiro convocado poderá ser substituído em casos de licença, férias e outras situações devidamente justificadas, devendo ser convocado outro conselheiro em até 72 (setenta e duas) horas antes da sessão.
+
+.
 
 § Único – O Chefe do Poder Executivo poderá recusar nomear dentre os nomes constantes da lista apresentada, caso em que deverá solicitar nova indicação.
 
@@ -880,6 +900,8 @@ IV – de prova inconteste, cuja existência se ignorava na ocasião do julgamen
 
 V – quanto à atribuição de caráter normativo às decisões reiteradas das Câmaras Julgadoras.
 
+.
+
 DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 Art. 78 – O impugnante ou recorrente, em Processo Administrativo Contencioso Tributário, poderá depositar, em moeda corrente, a totalidade do valor atualizado em litígio, nos termos da legislação vigente, para elidir a incidência da correção monetária.
@@ -891,6 +913,8 @@ Art. 79 – Os Membros/Conselheiros do Colegiado de Recursos Tributários – CR
 .
 
 § 1º Os integrantes da Secretaria Geral, quando assessorarem as Câmaras Julgadoras e/ou o Conselho Pleno, farão jus ao recebimento de jetons nos valores estabelecidos no caput deste artigo.
+
+.
 
 § 2º O Presidente do CRT fará jus ao recebimento mensal de jetons no limite de sessões estabelecido no caput.
 
