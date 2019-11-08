@@ -1174,6 +1174,8 @@ XIV - fazer, anualmente, em formulário próprio disponibilizado pela Secretaria
 
 XV - praticar ato não especificado neste artigo, mas decorrente de disposição legal ou regulamentar.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º -Na Comarca de Belo Horizonte, o Diretor do Foro regulamentará o funcionamento dos serviços administrativos, definindo as atribuições dos servidores, e indicará ao Presidente do Tribunal os nomes daqueles que podem ser nomeados para os cargos de provimento em comissão."
@@ -3408,9 +3410,13 @@ Da Secretaria do Tribunal de Justiça
 
 Art. 239 - A organização e as atribuições da Secretaria do Tribunal de Justiça serão fixadas em regulamento expedido pelo Tribunal.
 
+Art. 240 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 240 - O Quadro dos Servidores da Secretaria é fixado em lei de iniciativa do Tribunal de Justiça."
+
+Art. 241 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3421,6 +3427,8 @@ Capítulo II
 Da Secretaria da Corregedoria-Geral de Justiça
 
 Art. 242 - O Tribunal de Justiça estabelecerá, por meio de regulamento, a organização e as atribuições da Secretaria da Corregedoria-Geral de Justiça, que será integrada administrativa e financeiramente à Secretaria do Tribunal de Justiça e funcionará sob a superintendência do Corregedor-Geral de Justiça.
+
+Art. 243 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3470,6 +3478,8 @@ Disposição Geral
 
 Art. 249-B - A organização dos órgãos auxiliares dos Juízos será fixada em regulamento expedido pelo Tribunal de Justiça.
 
+Art. 250 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 250 - O Quadro de Pessoal dos Servidores da Justiça de Primeira Instância é integrado:
@@ -3500,13 +3510,19 @@ Dos Serviços Auxiliares da Justiça
 
 Art. 252 - São Serviços Auxiliares da Justiça os Serviços Auxiliares do Diretor do Foro.
 
+Art. 253 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 253 - Os quadros de lotação dos Serviços Auxiliares da Justiça serão fixados em ato normativo do órgão indicado no Regimento Interno do Tribunal de Justiça."
 
+Art. 254 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 254 - O provimento efetivo dos cargos far-se-á por ato do Presidente do Tribunal de Justiça e dependerá de aprovação prévia em concurso público de provas, ou de provas e títulos, realizado nos termos dos arts. 258 e 259 desta lei, respeitando-se a ordem de classificação."
+
+Art. 255 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3587,6 +3603,8 @@ Art. 260 - Poderá ocorrer movimentação de servidores do Quadro de Cargos de P
 § 1º - O requerimento a que se refere o caput deverá conter manifestação dos superiores de maior grau hierárquico das áreas de lotação envolvidas.
 
 § 2º - Será motivada a manifestação mencionada no § 1º contrária ao pedido de movimentação de que trata o caput.
+
+Art. 261 - (Revogado)
 
 Dispositivo revogado:
 
