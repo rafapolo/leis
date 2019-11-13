@@ -26,8 +26,6 @@ Lei nº. 6.896, de 1 de outubro de 2018
 
 Art. 1º Esta Lei institui o Programa Municipal de Desenvolvimento Econômico de Rio Verde - PRODEN-RV que tem por objetivo incentivar a instalação de empresas de médio e grande porte com propósito de promover o desenvolvimento econômico e social e estimular a geração de empregos diretos e indiretos no território do Município de Rio Verde - GO.
 
-Art. 1º Esta Lei institui o Programa Municipal de Desenvolvimento Econômico de Rio Verde – PRODEN-RV que tem por objetivo incentivar a instalação de empreendimentos industriais de médio e grande porte, promover o desenvolvimento econômico e social e estimular a geração de empregos diretos e indiretos no território do Município de Rio Verde - GO.
-
 Parágrafo único. Os empreendimentos já instalados no Município poderão participar do programa desde que se proponham a promover os acréscimos mínimos de investimentos previstos no art. 2º desta Lei e atenda aos demais requisitos do PRODEN-RV.
 
 Art. 2º Para os efeitos desta Lei, considera-se como empreendimento de médio e grande porte aquele que demande investimento mínimo de R$ 1.550.000,00 (um milhão e quinhentos e cinquenta mil reais) e que seja capaz de gerar, no mínimo, 10 (dez) empregos formais diretos.
