@@ -22,6 +22,8 @@ Autoriza o Poder Executivo a contratar operação de crédito denominada Financi
 
 **IV –** amortização ou restruturação da dívida; e
 
+**V -** financiamento de novos investimentos estruturantes, inclusive seus projetos.
+
 **Parágrafo único.** Os recursos provenientes da operação de crédito autorizada no _caput_, serão, obrigatoriamente, aplicados viabilização de despesas de capital constantes no Plano Plurianual – PPA e dos Orçamentos Anuais do Estado – OGE’s, vedada a aplicação de tais recursos em despesas correntes.
 
 **Art. 2º** O Poder Executivo está autorizado a ceder ou vincular em contragarantia da operação de crédito de que trata esta lei, as cotas de repartição constitucional, previstas nos arts. 157 e 159, complementadas pela receita tributária estabelecidas no art. 155 da Constituição Federal, nos termos do § 4º do art. 167, bem como outras garantias em direito admitidas, até o limite suficiente para o pagamento das prestações e demais encargos decorrentes desta lei.
