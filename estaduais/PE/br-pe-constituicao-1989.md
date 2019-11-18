@@ -145,15 +145,14 @@ XI - registrar,
 acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de
 recursos hídricos e minerais em seu território;
 
-XII -
 estabelecer e implantar política de educação para a segurança de trânsito.
 
-XII -
+estabelecer e implantar política de educação para segurança de trânsito; e,
 
 XII -
 
-XIII -
 combater todas as formas de violência contra a mulher e as causas de sua
+discriminação.
 
 XIII - combater
 todas as formas de violência contra a mulher; e, (Redação
@@ -8427,7 +8426,6 @@ Art. 4º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 5º Promulgada
 a Constituição do Estado, caberá as Câmaras Municipais, no prazo de seis meses,
 votar, em dois turnos de discussão e votação, as Leis Orgânicas respectivas,
 respeitado o disposto na Constituição da República e na Constituição do Estado.
