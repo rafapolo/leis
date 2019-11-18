@@ -5228,6 +5228,7 @@ consignados na reserva parlamentar instituída com a finalidade de dar cobertura
 Orçamentária Anual, resultantes de emendas parlamentares, financiadas
 exclusivamente com recursos consignados na reserva parlamentar, no montante de
 0,5% (cinco décimos por cento) da receita corrente líquida realizada no
+exercício anterior ao do encaminhamento do Projeto de Lei Orçamentária Anual.
 
 É obrigatória a execução, de forma equitativa, dos créditos constantes da Lei
 Orçamentária Anual, resultantes de emendas parlamentares, financiadas
@@ -5279,6 +5280,7 @@ financeira prevista neste artigo.
 
 § 5º
 Ressalvado o disposto no § 3º, os restos a pagar deverão ser integralmente
+pagos até o final do exercício financeiro seguinte ao de sua inscrição.
 
 § 6º
 Considera-se equitativa a execução das programações de caráter obrigatório que
@@ -5291,11 +5293,14 @@ independentemente da autoria.
 § 7º A Lei de
 Diretrizes Orçamentárias disporá sobre mecanismos institucionais de
 aprimoramento e racionalização de execução dos créditos de que trata o caput,
+especialmente:
 
 I - limites às
 alterações propostas, pelo autor da emenda, em razão de critérios de
+conveniência e oportunidade; e,
 
 II - prazos e
+condições para indicação e saneamento dos impedimentos de que trata o § 3º.
 
 § 8º Ao menos
 50% (cinquenta por cento) dos créditos decorrentes das emendas parlamentares de
@@ -9288,14 +9293,14 @@ Pernambuco S.A - BANDEPE.
 
 Art. 65. O
 disposto no art. 123-A da Constituição do Estado de Pernambuco será cumprido
+progressivamente nos seguintes percentuais da receita corrente líquida:
 
-I - 0,4%
 (quatro décimos por cento), para o projeto de lei orçamentária apresentado no
+exercício financeiro de 2019;
 
 I - 0,7% (sete
 décimos por cento), para o projeto de lei orçamentária apresentado no exercício
 
-II - 0,43%
 (quarenta e três centésimos por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2020; (Acrescido
 pelo art. 2º da Emenda Constitucional nº 47, de 18
@@ -9304,7 +9309,6 @@ de novembro de 2019.)
 II - 0,8% (oito
 décimos por cento), para o projeto de lei orçamentária apresentado no exercício
 
-III - 0,5%
 (cinco décimos por cento), para o projeto de lei orçamentária apresentado no
 exercício financeiro de 2021 e nos seguintes. (Acrescido
 pelo art. 2º da Emenda Constitucional nº 47, de 18
@@ -9316,7 +9320,6 @@ III - 0,9 %
 IV - 1,0 % (um
 por cento), para o projeto de lei orçamentária apresentado no exercício
 
-V - 1,1 %
 (um inteiro e um décimo por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2027. (Acrescido
 pelo art. 2º da Emenda Constitucional nº 58, de 12
@@ -9325,7 +9328,6 @@ de abril de 2023.)
 V - 1,3% (um
 inteiro e três décimos por cento), para o projeto de lei orçamentária
 
-VI - 1,2 %
 (um inteiro e dois décimo por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2028. (Acrescido
 pelo art. 2º da Emenda Constitucional nº 58, de 12
