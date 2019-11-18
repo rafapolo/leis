@@ -1062,6 +1062,7 @@ iniciativa popular pode ser exercida pela apresentação à Assembleia
 Legislativa, de projeto de lei, devidamente articulado e subscrito por, no
 mínimo, meio por cento do eleitorado estadual, distribuído em, pelo menos, um
 décimo dos Municípios do Estado, com não menos de um décimo por cento dos
+eleitores de cada um deles.
 
 § 3º
 Não será permitido aumento de despesa nos projetos de iniciativa privativa do
