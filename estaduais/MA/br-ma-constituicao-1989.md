@@ -552,6 +552,8 @@ Parágrafo único. O número de parlamentares a que se refere este artigo corres
 
 Art. 28. Ao Poder Legislativo fica assegurada autonomia funcional, administrativa e financeira.
 
+Art. 28-A. A consultoria jurídica e a representação judicial, no que couber, do Poder Legislativo, bem como a supervisão dos seus serviços de assessoramento jurídico são exercidas pelos procuradores que integram a Procuradoria Geral da Assembleia Legislativa, vinculada à Mesa Diretora.
+
 Art. 28-B [redação anterior não preservada na fonte]
 
 Art. 28-C. A Direção Superior da Assembleia Legislativa
@@ -1496,6 +1498,8 @@ VI - os partidos políticos com representação na Assembleia Legislativa ou, qu
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 83
 
+citará previamente o Procurador-Geral do Estado e o Procura- dor-Geral da Assembleia Legislativa, que defenderão o ato ou texto impugnado, ou, no caso de norma legal ou ato normativo municipal, o Prefeito e o Presidente da Câmara, para a mesma finalidade.
+
 Art. 93. Somente pelo voto da maioria absoluta de seus membros poderá o Tribunal declarar a inconstitucionalidade de lei ou ato normativo estadual ou municipal.
 
 CAPÍTULO IV DAS FUNÇÕES ESSENCIAIS À JUSTIÇA
@@ -1631,6 +1635,8 @@ I - a unificação da jurisprudência administrativa do Estado;
 II - a realização de processos administrativos disciplinares nos casos previstos em lei;
 
 III - a representação dos interesses da administração pública estadual perante o Tribunal de Contas do Estado.
+
+Art. 104-A. No processo judicial que versar sobre ato pra- ticado pelo Poder Legislativo ou por sua administração, a repre- sentação do Estado incumbe ao Procurador-Geral da Assembleia Legislativa, na forma do art.28-A desta Constituição.
 
 Art. 105. As atividades da Procuradoria Geral do Estado se- rão exercidas exclusivamente por seus Procuradores, organizados em carreira e regidos por estatuto próprio.
 
