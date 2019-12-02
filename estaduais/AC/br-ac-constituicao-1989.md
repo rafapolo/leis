@@ -304,33 +304,83 @@
 
 **Parágrafo único.** Para efeito do disposto neste artigo, a apuração do tempo de serviço far-se-á a partir da data do emprego inicial, em qualquer órgão público municipal, estadual ou federal. (Revogado)
 
+**Art. 33.** Fica assegurada aos servidores estaduais e municipais, detentores de cargos em comissão, para efeito de aposentadoria ou pensão, a remuneração percebida sob quaisquer títulos relativa a esses cargos. (Revogado)
+
 **Art. 34.** O servidor público estadual e municipal ser aposentado:
 
-**b)** aos trinta anos de efetivo exercício, em funções de magistério, se professor, e aos vinte e cinco, se professora, com proventos integrais;
+**Art. 34.** O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 
-**c)** aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionais a esse tempo;
+**I -** por invalidez permanente, decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificadas em lei, com proventos integrais; (Revogado)
 
-**d)** aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher, com proventos proporcionais ao tempo de serviço.
+**II -** compulsoriamente, aos setenta anos de idade, com proventos proporcionais ao tempo de serviço; (Revogado)
+
+**III -** voluntariamente: (Revogado)
+
+**a)** aos trinta e cinco anos de serviço, se homem, e aos trinta, se mulher, com proventos integrais; (Revogado)
 
 **§ 1º** Lei Complementar poderá estabelecer exceções ao disposto no inciso III, "a" e "c", no caso de exercício de atividades consideradas penosas, insalubres ou perigosas.
 
+**§ 1º** O servidor abrangido pelo regime próprio de previdência social será aposentado:
+
+**I -** por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei;
+
+**II -** compulsoriamente, na forma do disposto no inciso II do § 1º do art. 40 da Constituição Federal.
+
+**III -** voluntariamente, no âmbito do Estado, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar.
+
 **§ 2º** A lei disporá sobre a aposentadoria em cargos ou empregos temporários, na ocorrência das hipóteses previstas no inciso I, deste artigo.
+
+**§ 2º** Os proventos de aposentadoria não poderão ser inferiores ao valor mínimo a que se refere o § 2º do art. 201 da Constituição Federal ou superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ 14 a 16 da Constituição Federal.
 
 **§ 3º** O tempo de serviço público federal, estadual ou municipal será computado integralmente para todos os efeitos legais, ressalvado o disposto no inciso IV, do art. 29.
 
 **§ 3º.** O tempo de serviço público federal, estadual ou municipal será computado integralmente para efeito de aposentadoria e disponibilidade, ressalvado o disposto no inciso IV, do art. 29.
 
+**§ 3º** As regras para cálculo de proventos de aposentadoria serão disciplinadas em lei.
+
 **§ 4º** O tempo de serviço prestado à iniciativa privada será computado única e exclusivamente para efeito de aposentadoria por tempo de serviço.
+
+**§ 4º** É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C e 5º.
+
+**§ 4º-A** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos à avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar.
+
+**§ 4º-B** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de agente penitenciário, de agente socioeducativo ou de policial civil.
+
+**§ 4º-C** Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes nocivos químicos, físicos, biológicos e ruídos prejudiciais à saúde, ou associação destes agentes, vedados a caracterização por categoria profissional ou ocupação e o enquadramento por periculosidade.
 
 **§ 5º** Os proventos da aposentadoria serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
 
+**§ 5º** Os ocupantes do cargo de professor terão idade mínima reduzida em cinco anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 1º, desde que comprovem tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar.
+
 **§ 6º** O benefício da pensão por morte corresponderá à totalidade dos vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei, observado o disposto no parágrafo anterior.
+
+**§ 6º** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
 
 **§ 7º** A proibição de acumular cargos ou funções públicas não se aplica aos aposentados quanto ao exercício de mandato eletivo, aos de um cargo em comissão e à prestação de serviços técnicos ou especializados.
 
+**§ 7º** Observado o disposto no § 2º do art. 201 da Constituição Federal quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos da lei, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou em razão da função.
+
 **§ 8º** O funcionário, após dois anos de efetivo serviço público, poderá obter licença, sem vencimentos ou remuneração, por prazo não superior a dois anos, para tratar de assuntos particulares.
 
+**§ 8º** É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
+
+**§ 9º** O tempo de contribuição federal, estadual ou municipal será contado para efeito de aposentadoria e o tempo de serviço correspondente para efeito de disponibilidade.
+
+**§ 10.** A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício.
+
+**§ 11.** Além do disposto neste artigo, serão observados, no regime próprio de previdência social, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social.
+
+**§ 12.** Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive aos detentores de mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social.
+
+**§ 13.** Observados critérios a serem estabelecidos em lei, o servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória.
+
+**§ 14.** É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar federal.
+
+**§ 15.** O rol de benefícios do regime próprio de previdência social fica limitado às aposentadorias e à pensão por morte.
+
 **Art. 35.** São estáveis, após dois anos de efetivo, exercício, os servidores nomeados em virtude de concurso público.
+
+**Art. 35.** São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
 **§ 1º** O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada a ampla defesa.
 
@@ -362,17 +412,31 @@
 
 **Art. 37.** São servidores públicos militares estaduais os integrantes da Polícia Militar e do Corpo de Bombeiros Militar do Estado.
 
+**Art. 37.** Os membros da Polícia Militar e do Corpo de Bombeiros Militar, instituições organizadas com base na hierarquia e disciplina, são militares do Estado.
+
 **§ 1º** As patentes, com prerrogativas, direitos e deveres a elas inerentes são asseguradas, em sua plenitude, aos oficiais da ativa, da reserva ou reformados, da Polícia Militar e do Corpo de Bombeiros Militar do Estado, sendo-lhes privativos os títulos, uniforme militares e postos até coronel, cujo soldo não será inferior o dos servidores militares federais.
+
+**§ 1º** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas, em sua plenitude, aos oficiais da ativa, da reserva ou reformados, da Polícia Militar e do Corpo de Bombeiros Militar do Estado, sendo-lhes privativos os títulos, uniformes militares e postos até coronel.
 
 **§ 2º** As patentes dos oficiais da Polícia Militar e do Corpo de Bombeiros Militar do Estado são conferidas pelo Governador do Estado.
 
 **§ 3º** O servidor público militar ou bombeiro militar em atividade, que aceitar cargo ou emprego público civil permanente, será transferido para a reserva.
 
+**§ 3º** O militar em atividade que tomar posse em cargo ou emprego público civil permanente, ressalvada as hipóteses previstas no art. 37, inciso XVI, da Constituição Federal, será transferido para a reserva, nos termos da lei.
+
 **§ 4º** os servidores da Polícia Militar e do Corpo de Bombeiros Militar do Estado são proibidas a sindicalização e a greve.
+
+**§ 4º** Aos membros da Polícia Militar e do Corpo de Bombeiros Militar do Estado são proibidas a sindicalização e a greve.
 
 **§ 5º** O servidor público militar, enquanto em efetivo exercício, não pode estar filiado a partidos políticos.
 
+**§ 5º** O militar, enquanto em efetivo exercício, não pode estar filiado a partidos políticos.
+
 **§ 6º** A lei disporá sobre:
+
+**§ 6º** Lei específica disporá sobre o ingresso na Polícia Militar e no Corpo de Bombeiros Militar do Estado, os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade, os direitos, os deveres, a remuneração, as prerrogativas e outras situações especiais dos militares, consideradas as peculiaridades de suas atividades, inclusive aquelas cumpridas por força de compromissos internacionais e de guerra.
+
+**a)** direitos e garantias, promoções, vantagens, obrigações e tempo de serviço do servidor militar; (Revogado)
 
 **b)** a estabilidade, os limites de permanência no serviço ativo e as condições de transferência do servidor militar para a inatividade, assegurando-se-lhes proventos não inferiores aos da atividade, aos trinta anos de serviço, e ao reformado por invalidez permanente.
 
@@ -380,9 +444,13 @@
 
 **§ 7º** Aplica-se aos servidores a que se refere este artigo o disposto no art. 7º, incisos VIII, XII, XVII, XVIII e XLX, da Constituição Federal.
 
+**§ 7º** Aplica-se aos militares o disposto no art. 7º, incisos VIII, XII, XVII, XVIII, XIX e XXV, e no art. 37, incisos XI, XIII, XIV e XV, bem como, com prevalência da atividade militar, o art. 37, inciso XVI, todos da Constituição Federal.
+
 **§ 8º** Aplica-se, no que couber, aos servidores a que se refere este artigo e a seus pensionistas o disposto no art. art. 34, §§ 5º e 6º e art. 36, §§ 1º, 2º, 3º e 4º desta Constituição.
 
 **§ 8º -** Aplica-se, no que couber, aos servidores a que se refere este artigo e a seus pensionistas o disposto no Art. 27, incisos XXII e XXIII, Art. 34, §§ 5º e 6º e Art. 36, §§ 1º, 2º, 3º e 4º desta constituição.
+
+**§ 8º** Aos pensionistas dos militares aplica-se o que for fixado em lei específica.
 
 **§ 9º** A Polícia Militar e o Corpo de Bombeiros Militar do Estado do Acre terão por comandantes oficiais de carreira destas corporações, que gozarão das prerrogativas de Secretário de Estado.
 
@@ -510,6 +578,8 @@
 
 **II -** elaborar e votar o seu Regimento Interno, dispor sobre sua organização, política, criação, extinção e provimento de cargos, fixando- lhes os respectivos vencimentos e vantagens;
 
+**II -** elaborar e votar o seu Regimento Interno;
+
 **III -** originariamente, legislar sobre matéria previdenciária em relação aos Deputados e aos servidores do Poder Legislativo, seguindo a determinação do art. 24, da Constituição Federal;
 
 **IV -** julgar as contas do Poder Legislativo, apresentadas, obrigatoriamente, pela Mesa Diretora, até sessenta dias após o início de cada ano legislativo;
@@ -577,6 +647,8 @@
 **XXXIII -** apreciar e julgar, anualmente, as contas do Tribunal de Contas do Estado.
 
 **XXXIV -** requisitar informações aos secretários de Estado, presidentes e diretores de empresas públicas, sociedade de economia mista, autarquias e fundações estaduais.
+
+**XXXIV -** dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias.
 
 **Art. 45.** Além de outros casos previstos nesta Constituição, compete à Assembleia Legislativa, com a sanção do Governador do Estado, legislar sobre:
 
@@ -936,6 +1008,8 @@
 
 **II -** quatro pela Assembléia Legislativa do Estado do Acre.
 
+**§ 3º** Os Conselheiros do Tribunal de Contas terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Desembargadores do Tribunal de Justiça do Estado, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 34 desta Constituição e do art. 40 da Constituição Federal.
+
 **Art. 64.** Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:
 
 **I -** avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;
@@ -1212,6 +1286,8 @@
 
 **VI -** a aposentadoria com vencimentos integrais é compulsória por invalidez ou aos setentas anos de idade e será facultativa aos trinta anos de Serviços, após cinco anos de exercício efetivo na judicatura;
 
+**VI -** a aposentadoria dos magistrados e a pensão de seus dependentes observarão o disposto no art. 34 desta Constituição e no art. 40 da Constituição Federal;
+
 **VII -** o Juiz Titular residirá na respectiva Comarca;
 
 **VIII -** o ato de remoção, disponibilidade e aposentadoria do Magistrado, por interesse, fundar-se-á em decisão por voto de dois terços do Tribunal de Justiça do Estado, assegurada ampla defesa;
@@ -1441,6 +1517,8 @@
 **VIII -** pelos Promotores de Justiça Substitutos.
 
 **Art. 115.** Fica assegurada aos membros do Ministério Público a aposentadoria com vencimentos integrais: compulsória, por invalidez permanente ou aos setenta anos de idade; facultativa, aos trinta anos de serviços, após cinco anos de efetivo exercício na carreira.
+
+**Art. 115.** A aposentadoria dos membros do Ministério Público e a pensão de seus dependentes observarão o disposto no art. 34 desta Constituição e no art. 40 da Constituição Federal.
 
 **Art. 116.** As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que deverão residir na Comarca da respectiva lotação.
 
