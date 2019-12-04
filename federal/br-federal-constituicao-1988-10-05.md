@@ -656,7 +656,7 @@ f) os portos marítimos, fluviais e lacustres;
 
 XIII - organizar e manter o Poder Judiciário, o Ministério Público do Distrito Federal e dos Territórios e a Defensoria Pública dos Territórios; [__](http://www2.camara.gov.br/legin/fed/emecon/2012/emendaconstitucional-69-29-marco-2012-612629-publicacaooriginal-135665-pl.html)
 
-XIV - [redação anterior não preservada na fonte]
+XIV - organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal, bem como prestar assistência financeira ao Distrito Federal para a execução de serviços públicos, por meio de fundo próprio; [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-104-4-dezembro-2019-789512-publicacaooriginal-159550-pl.html)
 
 XV - organizar e manter os serviços oficiais de estatística, geografia, geologia e cartografia de âmbito nacional;
 
@@ -1024,7 +1024,7 @@ Art. 32. O Distrito Federal, vedada sua divisão em Municípios, reger-se-á por
 
 § 3º Aos Deputados Distritais e à Câmara Legislativa aplica-se o disposto no art. 27.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Lei federal disporá sobre a utilização, pelo Governo do Distrito Federal, da polícia civil, da polícia penal, da polícia militar e do corpo de bombeiros militar. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-104-4-dezembro-2019-789512-publicacaooriginal-159550-pl.html)
 
 **Seção II**
 
@@ -3264,6 +3264,8 @@ IV - polícias civis;
 
 V - polícias militares e corpos de bombeiros militares;
 
+VI - polícias penais federal, estaduais e distrital. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-104-4-dezembro-2019-789512-publicacaooriginal-159550-pl.html)
+
 § 1º A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a: [_(“__Caput__” do parágrafo com redação dada pela Emenda Constitucional nº 19, de 1998)_](https://www2.camara.leg.br/legin/fed/emecon/1998/emendaconstitucional-19-4-junho-1998-372816-publicacaooriginal-1-pl.html)
 
 I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei;
@@ -3282,7 +3284,9 @@ IV - exercer, com exclusividade, as funções de polícia judiciária da União.
 
 § 5º Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 5º-A. Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-104-4-dezembro-2019-789512-publicacaooriginal-159550-pl.html)
+
+§ 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-104-4-dezembro-2019-789512-publicacaooriginal-159550-pl.html)
 
 § 7º A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades.
 
