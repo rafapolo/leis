@@ -694,9 +694,13 @@
 
 **Art. 46.** A convocação de que trata o art. 44, incisos XV, XVI e a requisição de informações de que trata o inciso XXXIV, do art. 44 deverão, ser encaminhadas por escrito, através da Mesa Diretora da Assembleia Legislativa.
 
+**Art. 46.** A convocação e a requisição de informações de que tratam o art. 44, incisos XV, XVI e XXXIV, deverão ser encaminhadas, por escrito, através da Mesa Diretora da Assembleia Legislativa, no prazo de vinte dias.
+
 **§ 1º** Importa em crime de responsabilidade a recusa ou não atendimento da convocação, no prazo de trinta dias, bem como deixar de prestar as informações requisitadas no prazo de vinte dias ou fornecer informações falsas.
 
 **§ 2º** O prazo previsto no § 2º, referente ao pedido de informações poderá ser prorrogado por dez dias mediante justificativa expressa, da qual será cientificado o requerente.
+
+**§ 2º** O prazo previsto no **caput** deste artigo, referente ao pedido de informações, poderá ser prorrogado por dez dias mediante justificativa expressa, da qual será cientificado o requerente.
 
 **Art. 47.** Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
