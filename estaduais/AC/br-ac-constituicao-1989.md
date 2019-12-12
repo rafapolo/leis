@@ -674,6 +674,8 @@
 
 **XI -** fixação dos efetivos da Polícia Militar e do Corpo de Bombeiros Militar do Estado;
 
+**XI -** fixação dos efetivos da Polícia Civil, da Polícia Penal, da Polícia Militar e do Corpo de Bombeiros Militar do Estado;
+
 **XII -** planos e programas estaduais, regionais e setoriais de desenvolvimento;
 
 **XIII -** transferência temporária da sede do Governo;
@@ -846,6 +848,8 @@
 
 **II -** fixação ou modificação dos efetivos da Polícia Militar e do Corpo de Bombeiros Militar do Estado;
 
+**II -** fixação ou modificação dos efetivos da Polícia Civil, da Polícia Penal, da Militar e do Corpo de Bombeiros Militar do Estado;
+
 **III -** organização administrativa, matéria tributária e orçamentária;
 
 **IV -** serviços públicos do Estado, seu regime jurídico, provimento de cargos, estabilidade e aposentadoria, reforma e transferência de integrantes da Polícia Militar do Estado para a inatividade;
@@ -900,7 +904,13 @@
 
 **XIII -** o Estatuto dos Funcionários Públicos Civis do Estado;
 
+**XIII -** Lei Orgânica da Polícia Penal;
+
 **XIV -** outras leis de caráter estrutural, incluídas nesta categoria pelo voto preliminar da maioria absoluta dos membros da Assembleia Legislativa;
+
+**XIV -** o Estatuto dos Funcionários Públicos Civis do Estado;
+
+**XV -** outras leis de caráter estrutural, incluídas nesta categoria pelo voto preliminar da maioria absoluta dos membros da Assembleia Legislativa.
 
 **Art. 57.** As leis delegadas serão elaboradas pelo Governador do Estado ou por Comissão da Assembleia Legislativa.
 
@@ -1682,9 +1692,13 @@
 
 **II -** Polícia Militar e Corpo de Bombeiros Militar do Estado;
 
+**III -** Polícia Penal;
+
 **Art. 132.** A Polícia Civil, Polícia Militar e o Corpo de Bombeiros Militar do Estado subordinam-se diretamente ao Governador do Estado.
 
 **Art. 132** A Polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao Governador do Estado, sob a orientação operacional da Secretaria de Estado responsável pela Segurança Pública.
+
+**Art. 132.** A Polícia Civil, a Polícia Penal, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao governador do Estado, sob orientação operacional da secretaria de Estado responsável pela segurança pública.
 
 **Seção II**
 
@@ -1702,6 +1716,8 @@
 
 **IV -** licenciamento de porte de armas.
 
+**Art. 133-A.** À Polícia Penal, instituição permanente do poder público, dirigida por integrante da carreira de polícia penal, incumbe a segurança dos estabelecimentos penais do Estado.
+
 **Art. 134.** A Polícia Civil é estruturada em carreira, verificando-se as promoções pelo critério alternado de antiguidade e merecimento.
 
 **§ 1º** O ingresso na Polícia Civil dar-se-á na classe inicial das carreiras, mediante concurso público de provas e títulos, realizado pela Polícia Civil, com a participação da Ordem dos Advogados do Brasil em todas as suas fases.
@@ -1709,6 +1725,8 @@
 **§ 2º** O exercício dos cargos policiais civis é privativo dos integrantes das respectivas carreiras.
 
 **§ 3º** Os cargos da carreira de Delegado de Polícia serão providos por concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, seção do Acre, em todas as suas fases, dentre bacharéis em direito que possuam bons antecedentes e gozem de conceito social incontestável.
+
+**Art. 134-A.** A Polícia Penal é estruturada em carreira, cujo ingresso dar-se-á mediante aprovação em concurso público de provas e títulos.
 
 **Art. 135.** Os Municípios poderão constituir Guardas Municipais, destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei federal.
 
