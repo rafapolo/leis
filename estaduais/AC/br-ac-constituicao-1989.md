@@ -2058,11 +2058,23 @@
 
 **§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante de vinte por cento da reserva de contingência prevista no Projeto de Lei Orçamentária encaminhado pelo Poder Executivo, sendo que cem por cento deste Percentual poderá ser destinado às ações e serviços públicos de saúde ou de segurança pública, respeitadas as proibições descritas no § 3º deste artigo.
 
+**§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante global de R$ 12.000.000,00 (doze milhões de reais) na previsão de recursos da receita tributária estimada no projeto de lei orçamentária anual encaminhado pelo Poder Executivo, sendo que cinquenta por cento, R$ 6.000.000,00 (seis milhões de reais), serão destinadas as ações e serviços públicos de educação, saúde e segurança pública e o restante destinados em quaisquer áreas.
+
 **§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
+
+**§ 5º** É obrigatória a execução, orçamentária e financeira das programações a que se refere o § 4º deste artigo.
 
 **§ 6º** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo, até o limite de dez por cento da reserva de contingência realizada no exercício anterior.
 
+**§ 6º** os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo
+
 **§ 7º** Os critérios para execução equitativa, os procedimentos que deverão ser adotados quando houver impedimentos legais ou de ordem técnica, o cumprimento de restos a pagar e as limitações de caráter obrigatório serão definidos em Lei Complementar.
+
+**§ 7º** Os critérios para a execução equitativa, os procedimentos que deverão ser adotados quando houver impedimentos legais ou de ordem técnica, o cumprimento de restos a pagar e as limitações das programações de caráter obrigatório serão definidos em Lei Complementar
+
+**§ 8º** Considera-se equitativa a execução das programações de caráter obrigatório que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
+
+**§ 9º** O valor global das emendas parlamentares será de R$ 12.000.000,00 (doze milhões de reais), cabendo a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre definir a quantidade e o valor das emendas individuais, bem como o limite para cada parlamentar.
 
 **Art. 161.** São vedados:
 
