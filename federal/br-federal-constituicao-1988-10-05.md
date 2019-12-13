@@ -4190,6 +4190,8 @@ I - vinculados à programação estabelecida na emenda parlamentar; e
 
 II - aplicados nas áreas de competência constitucional da União.
 
+§ 5º Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso I do _caput_ deste artigo deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o inciso II do § 1º deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-105-12-dezembro-2019-789566-publicacaooriginal-159622-pl.html)
+
 Art. 167. São vedados:
 
 I - o início de programas ou projetos não incluídos na lei orçamentária anual;
