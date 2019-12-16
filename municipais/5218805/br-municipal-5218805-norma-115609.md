@@ -184,6 +184,8 @@ XIII - uma gleba de terras com área total de 55,5467 hectares de terras de camp
 
 XIV - uma gleba de terras com área total de 53,1620 hectares de terras de campos, campos-cerrados, culturas e cerrados, denominada Fazenda São Tomaz Douradinho, neste Município, inscrito no CRI local na matrícula nº. 89.778;
 
+XV - um quinhão de terras com a área de 49,3029 hectares a ser desmembrado de uma área maior de 12 alqueires de culturas, correspondentes a 58 hectares e 08 ares, denominado Fazendo São Tomaz - Douradinho, neste Município, inscrito no CRI local na matrícula nº. 2.398;
+
 XVI - um quinhão de terras com a área de 32,1704 hectares a ser desmembrado de uma área maior de 08 (oito) alqueires e 2.245 braças quadradas, denominado Fazenda São Tomaz - Douradinho, neste Município, inscrito no CRI local na matrícula nº. 3.995;
 
 XVII - uma parte de terras com a área de 1,9558 hectares a ser desmembrado de uma área maior de 5.000 braças quadradas em terras de cerrados na 3a gleba, denominada Fazenda São Tomaz - Douradinho, neste Município, inscrita no CRI local na matrícula nº. 37.738;
