@@ -82,6 +82,8 @@ VI - adicional de permanência - parcela remuneratória mensal devida ao militar
 
 VII - gratificação de localidade especial - parcela remuneratória mensal devida ao militar, quando servindo em regiões inóspitas, conforme regulamentação;
 
+VIII \- (Revogado)
+
 IX - diária - direito pecuniário devido ao militar que se afastar de sua sede, em serviço de caráter eventual ou transitório, para outro ponto do território nacional, destinado a cobrir as correspondentes despesas de pousada, alimentação e locomoção urbana, conforme regulamentação;
 
 X - transporte - direito pecuniário devido ao militar da ativa, quando o transporte não for realizado por conta da União, para custear despesas nas movimentações por interesse do serviço, nelas compreendidas a passagem e a translação da respectiva bagagem, para si, seus dependentes e um empregado doméstico, da localidade onde residir para outra, onde fixará residência dentro do território nacional;
@@ -172,6 +174,8 @@ CAPÍTULO III
 
 DOS PROVENTOS NA INATIVIDADE
 
+Art. 10. (Revogado)
+
 Art. 11. Além dos direitos previstos no art. 10, o militar na inatividade remunerada faz jus a:
 
 I - adicional-natalino;
@@ -208,15 +212,21 @@ Art. 14. Descontos são os abatimentos que podem sofrer a remuneração ou os pr
 
 § 3º Na aplicação dos descontos, o militar não pode receber quantia inferior a trinta por cento da sua remuneração ou proventos.
 
+Art. 15. (Revogado)
+
 Art. 16. Descontos autorizados são os efetuados em favor de entidades consignatárias ou de terceiros, conforme regulamentação de cada Força.
 
 CAPÍTULO V
 
 DOS LIMITES DA REMUNERAÇÃO E DOS PROVENTOS
 
+Art. 17. (Revogado)
+
 Art. 18. Nenhum militar ou beneficiário de pensão militar pode receber, como remuneração, proventos mensais ou pensão militar, valor inferior ao do salário mínimo vigente, sendo-lhe paga, como complemento, a diferença encontrada.
 
 § 1º A pensão militar de que trata o caput deste artigo é a pensão militar tronco e não as cotas partes resultantes das subdivisões aos beneficiários.
+
+§ 2º (Revogado)
 
 § 3º O complemento previsto no caput deste artigo constituirá parcela de proventos na inatividade, além das previstas no art. 10 desta Medida Provisória, até que seja absorvido por ocasião de futuros reajustes.
 
@@ -381,6 +391,8 @@ Parágrafo único. A vantagem pessoal nominalmente identificada prevista no capu
 Art. 30. Fica extinto o adicional de tempo de serviço previsto na alínea "c" do inciso II do art. 1º desta Medida Provisória, assegurado ao militar o percentual correspondente aos anos de serviço a que fizer jus em 29 de dezembro de 2000.
 
 Art. 31. Fica assegurada aos atuais militares, mediante contribuição específica de um vírgula cinco por cento das parcelas constantes do art. 10 desta Medida Provisória, a manutenção dos benefícios previstos na Lei nº 3.765, de 1960, até 29 de dezembro de 2000.
+
+§ 1º (Revogado)
 
 § 2º Os beneficiários diretos ou por futura reversão das pensionistas são também destinatários da manutenção dos benefícios previstos na Lei nº 3.765, de 1960, até 29 de dezembro de 2000.
 
