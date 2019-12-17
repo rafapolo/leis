@@ -450,6 +450,8 @@ I – de ofício, por comprovada necessidade do serviço;
 
 II – a pedido, a critério da administração, por meio de processo seletivo promovido com base no critério da antigüidade, na hipótese de o número de interessados ser superior ao número de vagas;
 
+III – (Revogado)
+
 Dispositivo revogado:
 
 “III – a pedido, para outro Município do Estado em que haja unidade de execução da AGE, independentemente do interesse da administração, para acompanhar cônjuge ou companheiro de união estável, nos termos do § 3º do art. 226 da Constituição Federal, também servidor público civil ou militar, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.”
@@ -465,6 +467,8 @@ II – em Município da Região Metropolitana de Belo Horizonte – RMBH.
 III – em Município localizado na área de competência da mesma Advocacia Regional do Estado.
 
 § 4º – O Procurador do Estado que for removido por permuta, nos termos do inciso IV do § 1º, fica impedido, pelo prazo de um ano, de concorrer à remoção a pedido para a unidade de origem.
+
+§ 5º – (Revogado)
 
 Dispositivo revogado:
 

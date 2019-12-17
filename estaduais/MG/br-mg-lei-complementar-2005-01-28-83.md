@@ -408,6 +408,8 @@ Art. 7º – A – As Procuradorias das autarquias e fundações da administraç
 
 Art. 7º – B – A Consultoria Jurídica da AGE exerce a supervisão técnica das unidades jurídicas das Secretarias de Estado e dos órgãos das administrações direta e indireta que exerçam a advocacia consultiva do Estado.
 
+Art. 8º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 8º – A Procuradoria Regional do Estado no Distrito Federal passa a denominar-se Advocacia Regional do Estado no Distrito Federal.”

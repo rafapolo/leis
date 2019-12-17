@@ -44,6 +44,8 @@ Art. 4º Ficam criadas, no âmbito da Advocacia-Geral do Estado, 20 (vinte) Fun�
 
 § 3º A gratificação pelo exercício das funções de que trata este artigo será paga cumulativamente à remuneração do cargo efetivo do servidor designado para exercê-las e não se incorporará, para qualquer efeito, à remuneração do servidor nem constituirá base para o cálculo de qualquer vantagem remuneratória, salvo a decorrente de adicional por tempo de serviço adquirido até a data da promulgação da Emenda à Constituição Federal nº 19, de 4 de junho de 1998, de gratificação natalina e de adicional de férias.
 
+Art. 5º (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º A remuneração do cargo de Corregedor da Advocacia-Geral do Estado é a fixada na forma do Anexo IV desta Lei Delegada.”

@@ -76,6 +76,8 @@ Capítulo Único
 
 Da Estrutura Orgânica
 
+Art. 4º – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 4º – A Procuradoria-Geral do Estado compreende:
@@ -151,6 +153,8 @@ Art. 5º – Subordina-se à Procuradoria-Geral do Estado o Conselho de Administ
 Seção I
 
 Do Procurador-Geral do Estado
+
+Art. 6º – (Revogado)
 
 Dispositivo revogado:
 
@@ -339,6 +343,8 @@ VII – (Revogado)
 Dispositivo revogado:
 
 “VII – à Assessoria Técnico-Legislativa compete preparar a redação final dos projetos de lei de iniciativa do Governador do Estado e elaborar as mensagens a serem encaminhadas à Assembléia Legislativa; fazer pesquisa para fundamentar a elaboração dos projetos de lei, dos decretos, dos regulamentos e de outros atos do Governador do Estado; fazer estudo técnico determinado pelo Governador do Estado para esclarecer matéria a ser objeto de lei ou de decreto; acompanhar a discussão de projeto de lei em tramitação na Assembléia Legislativa e sugerir as providências indicadas; preparar as razões de veto a proposição de lei; e incumbir-se de qualquer trabalho de natureza técnico-legislativa determinado pelo Governador do Estado ou por sua ordem.”
+
+§ 1º – (Revogado)
 
 Dispositivo revogado:
 
