@@ -318,15 +318,15 @@ Art. 23. O Defensor Público do Estado atuará junto a todos os Juízos de 1º G
 
 Art. 24. A Carreira da Defensoria Pública do Estado de Pernambuco e integrada pelo cargo efetivo de Defensor Público do Estado, necessário ao cumprimento de suas funções institucionais, na forma da presente Lei Complementar.
 
-Art. 25 [redação anterior não preservada na fonte]
+Art. 25. Os cargos de Defensor Público são organizados em níveis escalonados, que constituem a carreira, observada a seguinte estrutura:
 
-a) [redação anterior não preservada na fonte]
+a) Defensor Público de Classe Inicial;
 
-b) [redação anterior não preservada na fonte]
+b) Defensor Público de Classe Intermediária;
 
-c) [redação anterior não preservada na fonte]
+c) Defensor Público de Classe Final; e,
 
-d) [redação anterior não preservada na fonte]
+d) Defensor Público de Classe Especial.
 
 § 1º As funções de Defensor Público do Estado são privativas dos ocupantes do cargo de Defensor Público, integrantes da Carreira da Defensoria Pública do Estado.
 

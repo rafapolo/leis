@@ -16,7 +16,31 @@ Parágrafo único. Em decorrência do disposto no _caput_ deste artigo, aos ocup
 
 Art. 3º A partir de 1º de setembro de 2011, fica cometida ao cargo de que trata o art. 1º, a jornada laborativa de 8 (oito) horas diárias, ou 40 (quarenta) horas semanais.
 
-Art. 4° [redação anterior não preservada na fonte]
+Art. 4° O desenvolvimento na Carreira de Defensor Público ocorrerá mediante progressão funcional e promoção.
+
+Parágrafo único. (SUPRIMIDO) (Revogado)
+
+§ 1º Para os fins do disposto no _caput_, progressão é a passagem do Defensor Público para o nível de vencimento imediatamente superior dentro de uma mesma classe e promoção, a passagem do Defensor Público de uma classe para outra subsequente.
+
+§ 2º A progressão na Carreira de Defensor Público ocorrerá com base nos critérios gerais estabelecidos nesta Lei e observará, cumulativamente:
+
+I - o cumprimento do interstício de 12 (doze) meses de efetivo exercício em cada nível; e,
+
+II - aprovação em avaliação de desempenho.
+
+§ 3º A promoção ocorrerá observados o interstício mínimo de 24 (vinte e quatro) meses no último nível de cada Classe antecedente àquela para a qual se dará a promoção e, ainda, as seguintes condições:
+
+I - para a Classe Defensor Público Intermediário, ser aprovado em estagio probatório e em processo de avaliação de desempenho;
+
+II - para a Classe Defensor Público Final, ser aprovado em processo de avaliação de desempenho;
+
+III - para a Classe Defensor Público Especial:
+
+a) ter exercido o cargo de Defensor Público-Geral; e/ou
+
+b) ser aprovado em processo de avaliação de desempenho;
+
+§ 4º As diretrizes gerais para o processo de avaliação de desempenho para fins de progressão e de promoção serão estabelecidas em Resolução do Conselho Superior da Defensoria Pública.
 
 Art. 5º Ficam transformados os cargos de Curador e Defensor de Indiciados no cargo de Defensor Público do Estado e enquadrados na Classe IV, na Faixa de vencimento base cujo valor nominal seja igual ou imediatamente superior à soma algébrica do seu respectivo vencimento base atual e a sua gratificação adicional por tempo de serviço, aplicando-se ainda o disposto no parágrafo único do art. 2º desta Lei Complementar.
 
