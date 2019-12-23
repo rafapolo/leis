@@ -56,7 +56,7 @@ X - Hemonúcleos, Hemocentros, Agências Transfusionais, Hospital e sede do HEMO
 
 Art. 4º Para fins de percepção da Gratificação de Desempenho de que trata o art. 2º, os profissionais de saúde beneficiados ficam assim classificados:
 
-I - [redação anterior não preservada na fonte]
+I - Grupo 1: Médico, Hemo-Médico e Cirurgião Buco maxilo facial.
 
 II - Grupo 2: Profissionais de saúde ocupantes de cargos ou funções de nível superior;
 
