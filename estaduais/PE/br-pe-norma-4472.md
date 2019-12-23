@@ -80,6 +80,8 @@ II - contribuição para o FUNAFIN: 27% (vinte e sete inteiros por cento). (AC)
 
 Parágrafo único. As penalidades previstas nos arts. 78 e 81 não são aplicáveis em caso de mora no recolhimento da contribuição prevista no art. 63.” (NR)
 
+Art. 2° (REVOGADO)
+
 Art. 3º O Poder Executivo, através de decreto, deve expedir as instruções necessárias à ﬁel execução desta Lei Complementar.
 
 Art. 4º As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias próprias.

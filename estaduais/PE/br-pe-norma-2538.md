@@ -24,7 +24,7 @@ IV - os membros de Poder do Estado; e
 
 V - os servidores titulares de cargos efetivos e os membros de órgãos autônomos do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A participação no regime de previdência complementar observará a legislação e as normas regulamentares e disciplinadoras dos planos de benefícios previdenciários complementares.
 
 § 3º As condições para a adesão de que trata o § 2º devem ser estabelecidas em regulamento.
 
@@ -44,7 +44,21 @@ VI - regulamento: o conjunto de normas disciplinadoras dos planos de benefícios
 
 VII - saldo de conta: o valor acumulado em nome do participante, com o resultado das contribuições vertidas pelo participante e pelo patrocinador, acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma ﬁxada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Aplica-se o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal às aposentadorias e pensões a serem concedidas pelo regime próprio de previdência social de que trata o art. 40 da Constituição Federal aos servidores e membros de Poder elencados no § 1º do art. 1º, independentemente de sua adesão ao regime de previdência complementar instituído.
+
+Parágrafo único. Excetuam-se do disposto no _caput_ os servidores e membros de Poder, elencados no § 1º do art. 1º, que ingressarem em cargo efetivo estadual e forem oriundos, sem solução de continuidade, de cargo efetivo de outro ente da federação, no qual não se encontravam submetidos ao limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal.
+
+Art. 3º-A. Os servidores e membros de Poder, elencados no § 1º do art. 1º, observada a exceção prevista no parágrafo único do art. 3º, serão automaticamente inscritos no respectivo plano de previdência complementar a partir da data de entrada em exercício no cargo ou da data em que passem a receber remuneração superior ao limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal.
+
+§ 1º Fica assegurado ao participante o direito de requerer, a qualquer tempo, o cancelamento de sua inscrição, nos termos do regulamento dos planos de benefícios.
+
+§ 2º Na hipótese de o cancelamento ser requerido no prazo de até noventa dias da data da inscrição, fica assegurado o direito à restituição integral das contribuições vertidas, a ser paga em até sessenta dias do pedido de cancelamento, corrigidas de acordo com o índice adotado pelo plano de benefícios.
+
+§ 3º O cancelamento da inscrição previsto no § 2º não constitui resgate.
+
+§ 4º A contribuição aportada pelo patrocinador será devolvida à respectiva fonte pagadora no mesmo prazo da devolução da contribuição aportada pelo participante, deduzidas as despesas administrativas e as relativas aos benefícios de risco, referentes ao patrocinador e ao participante.
+
+Art. 3º-B. Fica autorizado o Estado de Pernambuco a instituir o Regime de Previdência Complementar de que trata o art. 1º por meio da criação de Entidade Fechada de Previdência Complementar - EFPC, a qual deverá comprovar a sua viabilidade econômica junto ao órgão de fiscalização das EFPC, ou por meio de adesão a planos de benefícios administrados por Entidade de Previdência Complementar.
 
 **CAPÍTULO II**
 
@@ -58,7 +72,7 @@ Art. 4º Os planos de benefícios do regime de previdência complementar de que 
 
 § 1º A distribuição das contribuições nos planos de benefícios e nos planos de custeio deve ser revista sempre que necessário à manutenção do permanente equilíbrio dos planos de benefícios.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Sem prejuízo do disposto no § 3º do art. 18 da Lei Complementar Federal nº 109, de 2001, o valor do benefício programado deve ser calculado de acordo com o montante do saldo da conta acumulado pelo participante, assegurando-se que o valor do benefício esteja permanentemente ajustado ao referido saldo.
 
 § 3º Os benefícios não programados devem ser deﬁnidos no regulamento dos respectivos planos de benefícios previdenciários complementares, assegurando-se, no mínimo, os benefícios decorrentes dos eventos de invalidez e de morte, que podem ser contratados externamente ou assegurados pelos próprios planos de benefícios previdenciários complementares.
 
@@ -66,9 +80,13 @@ Art. 4º Os planos de benefícios do regime de previdência complementar de que 
 
 Art. 5º Os requisitos para aquisição, manutenção e perda da qualidade de participante, assim como os requisitos de elegibilidade, forma de concessão, cálculo e pagamento dos benefícios devem constar do regulamento dos planos de benefícios, observadas as disposições das Leis Complementares Federais nºs 108 e 109, ambas de 2001, e a regulamentação do órgão regulador das entidades fechadas de previdência complementar.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Poderá aderir aos planos de benefícios de previdência complementar de que trata esta Lei Complementar, sem contrapartida do patrocinador, cuja base de cálculo deverá ser definida no regulamento:
+
+I - o servidor elencado no § 1º do art. 1º cuja remuneração seja inferior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social;
 
 II - [redação anterior não preservada na fonte]
+
+III - o ocupante de cargo de livre nomeação e exoneração, o contratado por tempo determinado e o empregado público da administração direta e indireta do patrocinador.
 
 Art. 7º Pode permanecer ﬁ liado aos respectivos planos de benefícios o participante:
 
@@ -90,9 +108,9 @@ Art. 8º Os planos de benefícios não poderão receber aportes patronais a tít
 
 **Das Contribuições**
 
-Art. 9º [redação anterior não preservada na fonte]
+Art. 9º As contribuições do patrocinador e do participante devem incidir sobre a parcela da base de cálculo da contribuição que exceder o limite máximo a que se refere o art. 3º, observado o disposto no inciso XI do art. 37 da Constituição Federal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para efeitos desta Lei Complementar, considera-se base de cálculo da contribuição aquela definida no art. 70 da [Lei Complementar nº 28, de 14 de janeiro de 2000](https://legis.alepe.pe.gov.br/?lc282000), podendo o participante optar pela inclusão de parcelas remuneratórias percebidas em decorrência do exercício de cargo em comissão, função de confiança ou gratificada, parcelas remuneratórias pagas em decorrência de local de trabalho, gratificações e adicionais não incorporáveis à remuneração, nem aos proventos de aposentadoria.
 
 § 2º Na hipótese de contribuição do participante sobre parcelas remuneratórias de que trata o § 1º, não haverá contrapartida do patrocinador.
 
@@ -106,7 +124,13 @@ Art. 10. Os patrocinadores são responsáveis pelo aporte de contribuições e p
 
 § 1º As contribuições devidas pelos patrocinadores devem ser pagas de forma centralizada pelos respectivos Poderes, pelo Ministério Público e pelo Tribunal de Contas do Estado de Pernambuco.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O pagamento ou a transferência das contribuições deve ser realizado no prazo definido no regulamento dos respectivos planos de benefícios.
+
+I (REVOGADO)
+
+II (REVOGADO)
+
+§ 3º Sem prejuízo de responsabilização e das demais penalidades previstas na legislação aplicável, as contribuições recolhidas com atraso estarão sujeitas à atualização e aos acréscimos, nos termos do regulamento dos respectivos planos de benefícios.
 
 **CAPÍTULO III**
 
@@ -115,6 +139,8 @@ Art. 10. Os patrocinadores são responsáveis pelo aporte de contribuições e p
 Art. 11. O plano de custeio previsto no art. 18 da Lei Complementar Federal nº 109, de 2001, deve discriminar o percentual da contribuição do participante e do patrocinador, conforme o caso, para cada um dos benefícios previstos nos planos de benefícios previdenciários complementares, observado o disposto no art. 6º da Lei Complementar Federal nº 108, de 2001 e no § 3º do art. 4º desta Lei Complementar.
 
 Art. 12. Os recursos previdenciários oriundos da compensação ﬁnanceira de que trata a Lei Federal nº 9.796, de 5 de maio de 1999, devem pertencer exclusivamente ao Regime Próprio de Previdência Social.
+
+Parágrafo único. (REVOGADO)
 
 Art. 14. Cabe à Secretaria de Administração do Estado – SAD e à Fundação de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco – FUNAPE prover os meios necessários para articular as gestões e providências pertinentes à implementação e ao funcionamento do regime de previdência complementar de que trata esta Lei Complementar.
 

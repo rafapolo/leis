@@ -82,7 +82,7 @@ Art. 3º A FUNAPE é entidade fundacional com personalidade jurídica de direito
 
 Art. 4º Para fins do disposto nesta Lei Complementar, entender-se-á como:
 
-I - [redação anterior não preservada na fonte]
+I - elegíveis: os beneﬁciários referidos no § 1º do art. 1º, excetuados os Militares do Estado, que vierem a ingressar no serviço público do Estado a partir do funcionamento do FUNAPREV, sendo todos vinculados ao FUNAPREV, permanecendo esta vinculação inclusive com o advento da sua inatividade e estendendo-se aos seus pensionistas, até a total extinção dos seus direitos;
 
 a) (SUPRIMIDO) (Revogado)
 
@@ -90,11 +90,13 @@ b) (SUPRIMIDO) (Revogado)
 
 II - inelegíveis os beneficiários referidos no § 1º, do art. 1º:
 
-a) [redação anterior não preservada na fonte]
+a) os inativos ou reformados que tenham ingressado na inatividade antes do funcionamento do FUNAPREV, sendo todos vinculados ao FUNAFIN e estendendo-se esta vinculação aos seus pensionistas, até a total extinção dos seus direitos;
 
-b) [redação anterior não preservada na fonte]
+b) os que forem pensionistas do Sistema de Previdência Social dos Servidores do Estado de Pernambuco antes do funcionamento do FUNAPREV, sendo todos vinculados ao FUNAFIN;
 
-c) [redação anterior não preservada na fonte]
+c) os ativos que ingressarem no serviço público estadual antes do funcionamento do FUNAPREV e que vierem a atender todos os requisitos necessários à aposentadoria, transferência para inatividade ou reforma, na forma desta Lei Complementar, sendo todos vinculados ao FUNAFIN, permanecendo esta vinculação inclusive com o advento da sua inatividade ou reforma e estendendo-se aos seus pensionistas, até a total extinção dos seus direitos;
+
+d) (REVOGADA)
 
 III - Regime Financeiro de Repartição de capital de cobertura: aquele em que deverão estar integralizadas as reservas matemáticas dos benefícios já concedidos;
 
@@ -398,7 +400,7 @@ IV - (SUPRIMIDO) (Revogado)
 
 V - (SUPRIMIDO) (Revogado)
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. A representação judicial e extrajudicial da FUNAPE e dos fundos criados por esta Lei Complementar, bem como o controle do passivo judicial das ações propostas contra a fundação e os fundos, será exercida privativamente pela Procuradoria Geral do Estado de Pernambuco, competindo ao Procurador Geral do Estado receber citações em nome da FUNAPE e dos fundos criados por esta Lei Complementar.
 
 I - (SUPRIMIDO) (Revogado)
 
@@ -560,9 +562,9 @@ I - o cônjuge ou o companheiro na constância, respectivamente, do casamento ou
 
 II - os filhos, desde que:
 
-a) [redação anterior não preservada na fonte]
+a) menores de 21 (vinte e um) anos e não emancipados;
 
-b) [redação anterior não preservada na fonte]
+b) de qualquer idade: o forem definitivamente ou estiverem temporariamente inválidos, ou que tenham deficiência intelectual ou mental ou deficiência grave, tendo a invalidez ou a deficiência se caracterizado antes do falecimento do segurado e havendo a invalidez ou deficiência sido determinada por eventos ocorridos antes de ter o inválido atingido o limite de idade referido na alínea “a” deste inciso.
 
 c) (SUPRIMIDA) (Revogado)
 
@@ -596,7 +598,7 @@ c) (SUPRIMIDA) (Revogado)
 
 d) (SUPRIMIDA) (Revogado)
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A dependência prevista no parágrafo anterior será caracterizada quando a renda bruta do genitor não for superior a duas vezes o valor da menor remuneração paga pelo Estado de Pernambuco aos seus servidores.
 
 § 6º A dependência do menor que, por determinação judicial, estiver sob tutela do segurado, somente será caracterizada, quando cumulativamente:
 
@@ -684,9 +686,13 @@ e) aposentadoria especial do professor;
 
 f) transferência do militar do Estado para a inatividade; e
 
+g) (REVOGADA)
+
 II - quanto ao dependente:
 
 a) pensão por morte; e
+
+b) (REVOGADA)
 
 III - (SUPRIMIDO) (Revogado)
 
@@ -732,7 +738,7 @@ Art. 34. Ao segurado será garantida aposentadoria por invalidez permanente, sen
 
 # Da Aposentadoria Compulsória
 
-Art. 35 [redação anterior não preservada na fonte]
+Art. 35. O segurado será aposentado, compulsoriamente, aos 75 (setenta e cinco) anos de idade, com proventos proporcionais ao tempo de contribuição, observado o disposto no §1º do art. 44.
 
 **Subseção III**
 
@@ -850,7 +856,7 @@ Parágrafo único. Verificada a inobservância do disposto no _caput_ deste arti
 
 Art. 44. As aposentadorias previstas no art. 40, § 1º da Constituição Federal, serão calculadas considerando-se as remunerações utilizadas como base para as contribuições do servidor aos regimes de previdência de que trata o § 3° do mesmo artigo, na forma da Lei.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Exclusivamente nos casos em que a aposentadoria do segurado for calculada com base na média da sua remuneração de contribuição, incluir-se-ão, para efeito de cálculo e percepção do benefício, as parcelas remuneratórias previstas nos incisos IX a XI do § 1º do art. 70, quando integrantes da base de cálculo das contribuições por ele efetuadas durante o período considerado para efeito de concessão do benefício.
 
 § 2º Fica vedada, em qualquer caso, a inclusão, nos benefícios, para efeito de cálculo e percepção destes, do abono de permanência de que trata o art. 2º da Lei Complementar Estadual nº 56, de 30 dezembro de 2003.
 
@@ -874,7 +880,7 @@ Art. 44. As aposentadorias previstas no art. 40, § 1º da Constituição Federa
 
 § 12\. (REVOGADO)
 
-§ 13 [redação anterior não preservada na fonte]
+§ 13. No caso de beneﬁciários do FUNAPREV, o valor das aposentadorias de que trata o _caput_ não poderá exceder o limite máximo estabelecido para os benefícios do regime geral de previdência social, de que cuida o art. 201 da Constituição Federal, para aqueles que ingressarem no serviço público do Estado após o início do funcionamento do regime de previdência complementar estadual.
 
 Art. 45. Será computado, integralmente, o tempo de contribuição no serviço público federal, estadual, distrital e municipal, prestado sob a égide de qualquer regime jurídico, bem como as contribuições feitas para instituições oficiais de previdência social brasileira na forma da lei.
 
@@ -882,9 +888,83 @@ Art. 46. Concedida a aposentadoria, transferência para a inatividade, reforma o
 
 Parágrafo único. Caso o ato de concessão não seja aprovado pelo Tribunal de Contas, o processo do benefício será imediatamente revisto, sendo promovidas pela FUNAPE as medidas administrativas pertinentes, inclusive, se couber, recurso junto ao órgão de controle externo, sem prejuízo do disposto no art. 17 desta Lei Complementar.
 
+Art. 47. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
 # Seção II - A
 
 # Do Salário-Família
+
+Art. 47-A. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+§ 6º (REVOGADO)
+
+§ 7º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+§ 8º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+§ 9º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+§ 10. (REVOGADO)
+
+Art. 47-B. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 47-C. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 47-D. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 47-E. (REVOGADO)
+
+Art. 47-F. (REVOGADO)
+
+Art. 47-G. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
+Art. 47-H. (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
 
 **Seção III**
 
@@ -910,7 +990,9 @@ II - caso o segurado falecido estiver em atividade na data anterior a do óbito,
 
 § 1º A pensão será rateada em cotas-partes iguais entre os dependentes.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Excetuam-se do disposto no §1º os dependentes credores de alimentos previstos no § 3º do art. 27, caso em que farão jus à pensão por morte em percentuais iguais ao da pensão alimentícia que recebiam do segurado.
+
+§ 2º-A Caso a pensão alimentícia, de que trata o § 2º, esteja expressa em valor nominal, este deverá ser convertido no percentual correspondente.
 
 § 3º No caso do parágrafo anterior, o valor do benefício destinado aos demais dependentes, será calculado mediante o abatimento do valor da pensão devida aos dependentes credores de alimentos, dividindo-se o valor remanescente em cotas-partes iguais.
 
@@ -928,7 +1010,7 @@ II - (SUPRIMIDO) (Revogado)
 
 § 8º O pensionista de que trata o parágrafo único do art. 48 desta Lei Complementar deverá, anualmente, declarar que o segurado permanece desaparecido ou ausente, ficando obrigado a comunicar imediatamente à FUNAPE o reaparecimento deste, sob pena de ser responsabilizado civil e penalmente pelo ilícito cometido.
 
-§ 9º [redação anterior não preservada na fonte]
+§ 9º O pensionista menor de 21 anos, se filho ou enteado, ou menor de 18 anos, se tutelado, cuja invalidez ou deficiência tenha sido caracterizada após o falecimento do segurado, terá seus direitos assegurados na condição de inválido ou com deficiência, conforme o caso.
 
 Art. 51. A cota da pensão será extinta, dentre outros motivos:
 
@@ -936,7 +1018,9 @@ I - pela morte do dependente;
 
 II - pelo implemento da idade de 18 (dezoito) anos para o tutelado e de 21 (vinte e um) anos para o filho ou enteado;
 
-IV - [redação anterior não preservada na fonte]
+III - (REVOGADO)
+
+IV - pela cessação da invalidez ou da deficiência, respectivamente, para o pensionista inválido ou com deficiência.
 
 V - (REVOGADO)
 
@@ -947,6 +1031,30 @@ Parágrafo único. Com a extinção do direito do último pensionista, cessará 
 **Seção IV**
 
 **Do Auxílio Reclusão**
+
+Art. 52. (REVOGADO)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
+§ 3º (REVOGADO)
+
+§ 4º (REVOGADO)
+
+§ 5º (REVOGADO)
+
+§ 6º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+§ 7º (REVOGADO)
+
+§ 8º (REVOGADO)
+
+§ 9º (REVOGADO)
 
 **Seção V**
 
@@ -1055,6 +1163,10 @@ IV - mais de uma pensão deixada por companheiro ou companheira, salvo as acumul
 V - mais de uma pensão deixada por segurados distintos, na condição de cônjuge, companheiro ou companheira.
 
 Parágrafo único. No caso dos incisos III, IV e V deste artigo é facultado ao dependente optar pela pensão mais vantajosa.
+
+59-C. Ao Diretor-Presidente da FUNAPE competirá a edição dos atos de concessão e anulação de aposentadoria, reforma, transferência para reserva remunerada, pensão por morte e auxílio-reclusão.
+
+Parágrafo único. O extrato dos atos referidos no _caput_ será publicado na Imprensa Oficial do Estado de Pernambuco e a portaria, na íntegra, no sítio eletrônico da FUNAPE.
 
 **TÍTULO IV**
 
@@ -1236,11 +1348,11 @@ II - a concessão de empréstimos ou financiamentos de qualquer natureza aos res
 
 Art. 69. Constituirá fato gerador das contribuições dos segurados e dos pensionistas para os fundos criados nesta Lei Complementar a percepção efetiva ou a aquisição por estes da disponibilidade econômica ou jurídica:
 
-I - [redação anterior não preservada na fonte]
+I - de vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios, oriundos dos cofres públicos;
 
 II - de proventos ou de pensões, cujos montantes excedam o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Caberá, nos termos desta Lei Complementar, ao órgão ou à entidade que pagar ao segurado ou pensionista ou puser à disposição destes vencimentos, acrescidos das vantagens pessoais permanentes, ou subsídios, proventos ou pensões de que trata o _caput_, na qualidade de responsável tributário e contribuinte substituto do segurado ou pensionista, a retenção na fonte das contribuições do segurado bem como seu posterior recolhimento.
 
 § 2º O encarregado de ordenar ou de supervisionar a retenção e o recolhimento das contribuições dos segurados e pensionistas devidas aos Fundos criados por esta Lei Complementar que deixar de as reter ou de as recolher, no prazo legal, será objetiva e pessoalmente responsável, na forma prevista no art. 135, incisos II e III, do Código Tributário Nacional, pelo pagamento dessas contribuições e das penalidades cabíveis, sem prejuízo da sua responsabilidade administrativa, civil e penal, pelo ilícito que eventualmente tiver praticado e da responsabilidade do Poder, órgão autônomo, autarquias ou fundações públicas estaduais a que for vinculados por essas mesmas contribuições e penalidades.
 
@@ -1254,11 +1366,15 @@ II - de proventos ou de pensões, cujos montantes excedam o limite máximo estab
 
 Art. 70. A base de cálculo das contribuições dos segurados e pensionistas para os fundos criados por esta Lei Complementar será:
 
-I - [redação anterior não preservada na fonte]
+I - no caso dos beneficiários vinculados ao FUNAFIN, o montante total dos vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios, oriundos dos cofres públicos estaduais, percebido efetivamente pelo segurado ou cuja disponibilidade econômica ou jurídica foi por este adquirida;
 
 II - no caso dos proventos e das pensões, apenas o montante que exceder o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal;
 
-III - [redação anterior não preservada na fonte]
+III - no caso dos beneﬁciários vinculados ao FUNAPREV, o montante de que trata o inciso I para aqueles que ingressarem no serviço público do Estado antes do início do funcionamento do regime de previdência complementar estadual.
+
+IV - no caso dos beneﬁciários vinculados ao FUNAPREV, o montante de que trata o inciso I que não exceder o limite máximo estabelecido para os benefícios do regime geral de previdência social, de que cuida o art. 201 da Constituição Federal, para aqueles que ingressarem no serviço público do Estado a partir do início do funcionamento do regime de previdência complementar estadual.
+
+V - nos casos de cessão, licenciamento com remuneração ou afastamento de servidor, o montante total dos vencimentos, acrescidos das vantagens pessoais permanentes, do cargo efetivo, ou de subsídios.
 
 § 1º Não integrarão a base de cálculo das contribuições previstas no _caput_ deste artigo, as importâncias pagas, disponibilizadas ou antecipadas aos segurados do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, relativas:
 
@@ -1278,21 +1394,27 @@ VII - às verbas de natureza meramente indenizatória;
 
 VIII - ao abono de permanência de que trata o art. 2º da Lei Complementar Estadual n° 56, de 30 de dezembro de 2003;
 
-IX - a parcela percebida em decorrência do exercício de cargo em comissão ou de função gratificada.
+IX - a parcela percebida em decorrência do exercício de cargo em comissão ou de função de confiança ou gratificada;
+
+X - as parcelas remuneratórias pagas em decorrência de local de trabalho; e
+
+XI - as gratificações e adicionais não incorporáveis à remuneração, nem aos proventos de aposentadoria.
 
 § 2º As parcelas remuneratórias de cargos comissionados ou funções gratificadas, quando percebidas por servidor público ocupante de cargo efetivo, a partir do mês de abril de 2006, não integrarão a base de incidência da contribuição previdenciária devida.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O servidor de que trata o §2º poderá optar pela inclusão na base de contribuição de parcelas remuneratórias previstas nos incisos IX a XI, para efeito de cálculo de benefício a ser concedido com base nas remunerações de contribuição.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Na hipótese de acumulação legal de cargos ou funções, a base de cálculo da contribuição ou contribuições do segurado, previstas neste artigo será aquela resultante do somatório dos vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios, auferidos pelo segurado.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A base de cálculo das contribuições de que trata o §3º do art. 72 será o montante dos vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios e da gratificação natalina, que seria pago pelo órgão ou entidade de origem ao segurado como se em efetivo exercício permanecesse, excluídas as vantagens não incorporáveis para fins de aposentação.
+
+§ 6º Para os devidos efeitos desta Lei Complementar, entende-se como vencimentos, o valor correspondente às parcelas inerentes ao exercício do cargo efetivo, objeto da garantia da irredutibilidade prevista no inciso XV do art. 37 da Constituição Federal.
 
 Art. 71. As alíquotas das contribuições mensais dos segurados e pensionistas para os Fundos criados por esta Lei Complementar serão, excludentemente, conforme o caso, em função da vinculação do segurado e do pensionista a cada um dos Fundos criados por esta Lei Complementar, as seguintes:
 
-I - [redação anterior não preservada na fonte]
+I - contribuição para o FUNAPREV: 14% (catorze por cento); e
 
-II - [redação anterior não preservada na fonte]
+II - contribuição para o FUNAFIN: 14% (catorze por cento).
 
 §1º (REVOGADO)
 
@@ -1304,7 +1426,7 @@ II - [redação anterior não preservada na fonte]
 
 Art. 72. Os contribuintes das contribuições dos segurados e dos pensionistas para os fundos, criados por esta Lei Complementar, serão os titulares da percepção efetiva ou da disponibilidade econômica ou jurídica:
 
-I - [redação anterior não preservada na fonte]
+I - de vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios, oriundos dos cofres públicos estaduais, das autarquias e das fundações públicas, bem como, nos termos dos §§ 3º e 4º do art. 1º, oriundos dos órgãos ou entidades aos quais os segurados estejam cedidos, observado o seguinte:
 
 a) contribuirão para o FUNAPREV: as pessoas naturais mencionadas no inciso II, do art. 61, desta Lei Complementar; e
 
@@ -1330,19 +1452,47 @@ II - erro na identificação do sujeito passivo, na determinação da alíquota 
 
 # DAS CONTRIBUIÇÕES DO ESTADO
 
-Art. 74 [redação anterior não preservada na fonte]
+Art. 74. Constituirá fato gerador das contribuições do Estado, das contribuições das suas autarquias e fundações públicas, bem como, na forma prevista nos §§ 3º e 4º do art. 1º, das contribuições dos órgãos e entidades cessionários, para os fundos por ela criados, o pagamento ou a disponibilização econômica ou jurídica, por eles, aos segurados do Sistema de Previdência Social dos Servidores do Estado de Pernambuco, em atividade, de vencimentos, acrescidos das vantagens pessoais permanentes, ou de subsídios, oriundos dos cofres públicos.
 
 Parágrafo único. Para os efeitos deste artigo, com relação à gratificação natalina, será observado o disposto no § 6º, do art. 69.
 
-Art. 75 [redação anterior não preservada na fonte]
+Art. 75. A base de cálculo das contribuições do Estado, das suas autarquias e fundações públicas, bem como dos órgãos e entidades cessionários, para os fundos criados por esta Lei Complementar, corresponderá, quanto aos segurados em atividade, àquela definida no art. 70.
 
 Parágrafo único. (SUPRIMIDO) (Revogado)
 
+§ 1º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+a) (REVOGADA)
+
+b) (REVOGADA)
+
+c) (REVOGADA)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII (REVOGADO)
+
+IX - (REVOGADO)
+
+§ 2º (REVOGADO)
+
 Art. 76. As alíquotas das contribuições mensais do Estado, das suas autarquias e fundações públicas, bem como dos órgãos ou entidades cessionários, nos termos dos §§ 3º e 4º do art. 1º, para os Fundos criados por esta Lei Complementar, serão, excludentemente, conforme o caso, em função da vinculação do segurado a cada um dos Fundos criados por esta Lei Complementar:
 
-I - [redação anterior não preservada na fonte]
+I - contribuição para o FUNAPREV: 14% (catorze por cento); e
 
-II - [redação anterior não preservada na fonte]
+II - contribuição para o FUNAFIN: 28% (vinte e oito por cento).
 
 § 1º Caberá, na forma prevista no _caput_ do art. 67, desta Lei Complementar, à fonte pagadora ou disponibilizadora da remuneração, a qualquer título, inclusive de subsídios, oriunda dos cofres públicos estaduais, das autarquias e das fundações públicas estaduais, bem como oriunda dos órgãos ou entidades cessionários, o recolhimento das contribuições por esta devidas, na forma desta Lei Complementar, aos fundos por ela criados.
 
