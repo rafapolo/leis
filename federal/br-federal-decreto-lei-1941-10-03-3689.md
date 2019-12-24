@@ -36,6 +36,10 @@ Art. 2º A lei processual penal aplicar-se-á desde logo, sem prejuízo da valid
 
 Art. 3º A lei processual penal admitirá interpretação extensiva e aplicação analógica, bem como o suplemento dos princípios gerais de direito.
 
+Juiz das Garantias
+
+Art. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.
+
 Art. 3º-B. O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário, competindo-lhe especialmente:
 
 I - receber a comunicação imediata da prisão, nos termos do inciso LXII do caput do art. 5º da Constituição Federal;
@@ -86,6 +90,8 @@ XVIII - outras matérias inerentes às atribuições definidas no caput deste ar
 
 § 1º O preso em flagrante ou por força de mandado de prisão provisória será encaminhado à presença do juiz competente para celebração da audiência de custódia no prazo de 24 (vinte e quatro) horas, momento em que se realizará, por videoconferência, audiência com a presença do Ministério Público e da Defensoria Pública ou de advogado constituído, na forma estabelecida no art. 310 deste Código. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html), [e com redação dada pela Lei nº 15.358, de 24/3/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15358-24-marco-2026-798846-publicacaooriginal-178585-pl.html)
 
+§ 2º Se o investigado estiver preso, o juiz das garantias poderá, mediante representação da autoridade policial e ouvido o Ministério Público, prorrogar, uma única vez, a duração do inquérito por até 15 (quinze) dias, após o que, se ainda assim a investigação não for concluída, a prisão será imediatamente relaxada.
+
 Art. 3º-C. A competência do juiz das garantias abrange todas as infrações penais, exceto as de menor potencial ofensivo, e cessa com o recebimento da denúncia ou queixa na forma do art. 399 deste Código.
 
 § 1º Recebida a denúncia ou queixa, as questões pendentes serão decididas pelo juiz da instrução e julgamento.
@@ -94,9 +100,17 @@ Art. 3º-C. A competência do juiz das garantias abrange todas as infrações pe
 
 § 3º Os autos que compõem as matérias de competência do juiz das garantias ficarão acautelados na secretaria desse juízo, à disposição do Ministério Público e da defesa, e não serão apensados aos autos do processo enviados ao juiz da instrução e julgamento, ressalvados os documentos relativos às provas irrepetíveis, medidas de obtenção de provas ou de antecipação de provas, que deverão ser remetidos para apensamento em apartado.
 
+§ 4º Fica assegurado às partes o amplo acesso aos autos acautelados na secretaria do juízo das garantias.
+
 Art. 3º-D. O juiz que, na fase de investigação, praticar qualquer ato incluído nas competências dos arts. 4º e 5º deste Código ficará impedido de funcionar no processo. (“Caput” do artigo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pelas ADIs nºs [6.298](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840274), [6.299](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840373), [6.300](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840552) e [6.305](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5844852), cuja Decisão foi publicada no DOU de 4/9/2023)
 
+Parágrafo único. Nas comarcas em que funcionar apenas um juiz, os tribunais criarão um sistema de rodízio de magistrados, a fim de atender às disposições deste Capítulo. (Parágrafo único declarado formalmente inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pelas ADIs nºs [6.298](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840274), [6.299](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840373), [6.300](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840552) e [6.305](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5844852), cuja Decisão foi publicada no DOU de 4/9/2023)
+
+Art. 3º-E. O juiz das garantias será designado conforme as normas de organização judiciária da União, dos Estados e do Distrito Federal, observando critérios objetivos a serem periodicamente divulgados pelo respectivo tribunal.
+
 Art. 3º-F. O juiz das garantias deverá assegurar o cumprimento das regras para o tratamento dos presos, impedindo o acordo ou ajuste de qualquer autoridade com órgãos da imprensa para explorar a imagem da pessoa submetida à prisão, sob pena de responsabilidade civil, administrativa e penal.
+
+Parágrafo único. Por meio de regulamento, as autoridades deverão disciplinar, em 180 (cento e oitenta) dias, o modo pelo qual as informações sobre a realização da prisão e a identidade do preso serão, de modo padronizado e respeitada a programação normativa aludida no caput deste artigo, transmitidas à imprensa, assegurados a efetividade da persecução penal, o direito à informação e a dignidade da pessoa submetida à prisão.
 
 TÍTULO II
 
@@ -218,6 +232,8 @@ Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas n
 
 § 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses dos investigados nos procedimentos de que trata este artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
+§ 6º As disposições constantes deste artigo se aplicam aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem.
+
 Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial.
 
 Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia.
@@ -256,7 +272,11 @@ Art. 26. A ação penal, nas contravenções, será iniciada com o auto de pris�
 
 Art. 27. Qualquer pessoa do povo poderá provocar a iniciativa do Ministério Público, nos casos em que caiba a ação pública, fornecendo-lhe, por escrito, informações sobre o fato e a autoria e indicando o tempo, o lugar e os elementos de convicção.
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.
+
+§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.
+
+§ 2º Nas ações penais relativas a crimes praticados em detrimento da União, Estados e Municípios, a revisão do arquivamento do inquérito policial poderá ser provocada pela chefia do órgão a quem couber a sua representação judicial.
 
 Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente:
 
@@ -303,6 +323,8 @@ IV - nos crimes praticados no âmbito de violência doméstica ou familiar, ou p
 § 12. A celebração e o cumprimento do acordo de não persecução penal não constarão de certidão de antecedentes criminais, exceto para os fins previstos no inciso III do § 2º deste artigo.
 
 § 13. Cumprido integralmente o acordo de não persecução penal, o juízo competente decretará a extinção de punibilidade.
+
+§ 14. No caso de recusa, por parte do Ministério Público, em propor o acordo de não persecução penal, o investigado poderá requerer a remessa dos autos a órgão superior, na forma do art. 28 deste Código.
 
 Art. 29. Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal.
 
@@ -746,11 +768,15 @@ Art. 120. A restituição, quando cabível, poderá ser ordenada pela autoridade
 
 Art. 121. No caso de apreensão de coisa adquirida com os proventos da infração, aplica-se o disposto no art. 133 e seu parágrafo.
 
-Art. 122 [redação anterior não preservada na fonte]
+Art. 122. Sem prejuízo do disposto no art. 120, as coisas apreendidas serão alienadas nos termos do disposto no art. 133 deste Código.
+
+Parágrafo único. (Revogado)
 
 Art. 123. Fora dos casos previstos nos artigos anteriores, se dentro no prazo de 90 dias, a contar da data em que transitar em julgado a sentença final, condenatória ou absolutória, os objetos apreendidos não forem reclamados ou não pertencerem ao réu, serão vendidos em leilão, depositando-se o saldo à disposição do juízo de ausentes.
 
 Art. 124. Os instrumentos do crime, cuja perda em favor da União for decretada, e as coisas confiscadas, de acordo com o disposto no artigo 100 do Código Penal, serão inutilizados ou recolhidos a museu criminal, se houver interesse na sua conservação.
+
+Art. 124-A. Na hipótese de decretação de perdimento de obras de arte ou de outros bens de relevante valor cultural ou artístico, se o crime não tiver vítima determinada, poderá haver destinação dos bens a museus públicos.
 
 CAPÍTULO VI
 
@@ -784,9 +810,11 @@ III - se for julgada extinta a punibilidade ou absolvido o réu, por sentença t
 
 Art. 132. Proceder-se-á ao seqüestro dos bens móveis se, verificadas as condições previstas no art. 126, não for cabível a medida regulada no Capítulo XI do Título VII deste Livro.
 
-Art. 133 [redação anterior não preservada na fonte]
+Art. 133. Transitada em julgado a sentença condenatória, o juiz, de ofício ou a requerimento do interessado ou do Ministério Público, determinará a avaliação e a venda dos bens em leilão público cujo perdimento tenha sido decretado.
 
 § 1º Do dinheiro apurado, será recolhido aos cofres públicos o que não couber ao lesado ou a terceiro de boa-fé. [(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 13.964, de 24/12/2019, publicada na Edição Extra do DOU de 24/12/2019, em vigor 30 dias após a publicação)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-publicacaooriginal-159754-pl.html)
+
+§ 2º O valor apurado deverá ser recolhido ao Fundo Penitenciário Nacional, exceto se houver previsão diversa em lei especial.
 
 Art. 133-A. O juiz poderá autorizar, constatado o interesse público, a utilização de bem sequestrado, apreendido ou sujeito a qualquer medida assecuratória pelos órgãos de segurança pública previstos no art. 144 da Constituição Federal, do sistema prisional, do sistema socioeducativo, da Força Nacional de Segurança Pública e do Instituto Geral de Perícia, para o desempenho de suas atividades.
 
@@ -795,6 +823,8 @@ Art. 133-A. O juiz poderá autorizar, constatado o interesse público, a utiliza
 § 2º Fora das hipóteses anteriores, demonstrado o interesse público, o juiz poderá autorizar o uso do bem pelos demais órgãos públicos.
 
 § 3º Se o bem a que se refere o caput deste artigo for veículo, embarcação ou aeronave, o juiz ordenará à autoridade de trânsito ou ao órgão de registro e controle a expedição de certificado provisório de registro e licenciamento em favor do órgão público beneficiário, o qual estará isento do pagamento de multas, encargos e tributos anteriores à disponibilização do bem para a sua utilização, que deverão ser cobrados de seu responsável.
+
+§ 4º Transitada em julgado a sentença penal condenatória com a decretação de perdimento dos bens, ressalvado o direito do lesado ou terceiro de boa-fé, o juiz poderá determinar a transferência definitiva da propriedade ao órgão público beneficiário ao qual foi custodiado o bem.
 
 Art. 134. A hipoteca legal sobre os imóveis do indiciado poderá ser requerida pelo ofendido em qualquer fase do processo, desde que haja certeza da infração e indícios suficientes da autoria.
 
@@ -926,6 +956,8 @@ Art. 157. São inadmissíveis, devendo ser desentranhadas do processo, as provas
 
 § 4º [(VETADO na Lei nº 11.690, de 9/6/2008)](https://www2.camara.leg.br/legin/fed/lei/2008/lei-11690-9-junho-2008-576211-veto-99463-pl.html)
 
+§ 5º O juiz que conhecer do conteúdo da prova declarada inadmissível não poderá proferir a sentença ou acórdão. (Parágrafo declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pelas ADIs nºs [6.298](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840274), [6.299](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840373), [6.300](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5840552) e [6.305](https://portal.stf.jus.br/processos/detalhe.asp?incidente=5844852), cuja Decisão foi publicada no DOU de 4/9/2023)
+
 # CAPÍTULO II
 
 DO EXAME DE CORPO DE DELITO, DA CADEIA DE CUSTÓDIA
@@ -945,6 +977,8 @@ Art. 158-A. Considera-se cadeia de custódia o conjunto de todos os procedimento
 § 1º O início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio.
 
 § 2º O agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial fica responsável por sua preservação.
+
+§ 3º Vestígio é todo objeto ou material bruto, visível ou latente, constatado ou recolhido, que se relaciona à infração penal.
 
 Art. 158-B. A cadeia de custódia compreende o rastreamento do vestígio nas seguintes etapas:
 
@@ -966,9 +1000,13 @@ VIII - processamento: exame pericial em si, manipulação do vestígio de acordo
 
 IX - armazenamento: procedimento referente à guarda, em condições adequadas, do material a ser processado, guardado para realização de contraperícia, descartado ou transportado, com vinculação ao número do laudo correspondente;
 
+X - descarte: procedimento referente à liberação do vestígio, respeitando a legislação vigente e, quando pertinente, mediante autorização judicial.
+
 Art. 158-C. A coleta dos vestígios deverá ser realizada preferencialmente por perito oficial, que dará o encaminhamento necessário para a central de custódia, mesmo quando for necessária a realização de exames complementares.
 
 § 1º Todos vestígios coletados no decurso do inquérito ou processo devem ser tratados como descrito nesta Lei, ficando órgão central de perícia oficial de natureza criminal responsável por detalhar a forma do seu cumprimento.
+
+§ 2º É proibida a entrada em locais isolados bem como a remoção de quaisquer vestígios de locais de crime antes da liberação por parte do perito responsável, sendo tipificada como fraude processual a sua realização.
 
 Art. 158-D. O recipiente para acondicionamento do vestígio será determinado pela natureza do material.
 
@@ -980,6 +1018,8 @@ Art. 158-D. O recipiente para acondicionamento do vestígio será determinado pe
 
 § 4º Após cada rompimento de lacre, deve se fazer constar na ficha de acompanhamento de vestígio o nome e a matrícula do responsável, a data, o local, a finalidade, bem como as informações referentes ao novo lacre utilizado.
 
+§ 5º O lacre rompido deverá ser acondicionado no interior do novo recipiente.
+
 Art. 158-E. Todos os Institutos de Criminalística deverão ter uma central de custódia destinada à guarda e controle dos vestígios, e sua gestão deve ser vinculada diretamente ao órgão central de perícia oficial de natureza criminal.
 
 § 1º Toda central de custódia deve possuir os serviços de protocolo, com local para conferência, recepção, devolução de materiais e documentos, possibilitando a seleção, a classificação e a distribuição de materiais, devendo ser um espaço seguro e apresentar condições ambientais que não interfiram nas características do vestígio.
@@ -988,7 +1028,11 @@ Art. 158-E. Todos os Institutos de Criminalística deverão ter uma central de c
 
 § 3º Todas as pessoas que tiverem acesso ao vestígio armazenado deverão ser identificadas e deverão ser registradas a data e a hora do acesso.
 
+§ 4º Por ocasião da tramitação do vestígio armazenado, todas as ações deverão ser registradas, consignando-se a identificação do responsável pela tramitação, a destinação, a data e horário da ação.
+
 Art. 158-F. Após a realização da perícia, o material deverá ser devolvido à central de custódia, devendo nela permanecer.
+
+Parágrafo único. Caso a central de custódia não possua espaço ou condições de armazenar determinado material, deverá a autoridade policial ou judiciária determinar as condições de depósito do referido material em local diverso, mediante requerimento do diretor do órgão central de perícia oficial de natureza criminal.
 
 Art. 159. O exame de corpo de delito e outras perícias serão realizados por perito oficial, portador de diploma de curso superior.
 
@@ -1600,7 +1644,7 @@ II - adequação da medida à gravidade do crime, circunstâncias do fato e cond
 
 § 6º A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, observado o art. 319 deste Código, e o não cabimento da substituição por outra medida cautelar deverá ser justificado de forma fundamentada nos elementos presentes do caso concreto, de forma individualizada.
 
-Art. 283 [redação anterior não preservada na fonte]
+Art. 283. Ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da autoridade judiciária competente, em decorrência de prisão cautelar ou em virtude de condenação criminal transitada em julgado.
 
 § 1º As medidas cautelares previstas neste Título não se aplicam à infração a que não for isolada, cumulativa ou alternativamente cominada pena privativa de liberdade.
 
@@ -1624,7 +1668,7 @@ e) será dirigido a quem tiver qualidade para dar-lhe execução.
 
 Art. 286. O mandado será passado em duplicata, e o executor entregará ao preso, logo depois da prisão, um dos exemplares com declaração do dia, hora e lugar da diligência. Da entrega deverá o preso passar recibo no outro exemplar; se recusar, não souber ou não puder escrever, o fato será mencionado em declaração, assinada por duas testemunhas.
 
-Art. 287 [redação anterior não preservada na fonte]
+Art. 287. Se a infração for inafiançável, a falta de exibição do mandado não obstará a prisão, e o preso, em tal caso, será imediatamente apresentado ao juiz que tiver expedido o mandado, para a realização de audiência de custódia.
 
 Art. 288. Ninguém será recolhido à prisão, sem que seja exibido o mandado ao respectivo diretor ou carcereiro, a quem será entregue cópia assinada pelo executor ou apresentada a guia expedida pela autoridade competente, devendo ser passado recibo da entrega do preso, com declaração de dia e hora.
 
@@ -1772,6 +1816,12 @@ III - conceder liberdade provisória, com ou sem fiança.
 
 § 1º Se o juiz verificar, pelo auto de prisão em flagrante, que o agente praticou o fato em qualquer das condições constantes dos incisos I, II ou III do caput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), poderá, fundamentadamente, conceder ao acusado liberdade provisória, mediante termo de comparecimento obrigatório a todos os atos processuais, sob pena de revogação.
 
+§ 2º Se o juiz verificar que o agente é reincidente ou que integra organização criminosa armada ou milícia, ou que porta arma de fogo de uso restrito, deverá denegar a liberdade provisória, com ou sem medidas cautelares.
+
+§ 3º A autoridade que deu causa, sem motivação idônea, à não realização da audiência de custódia no prazo estabelecido no caput deste artigo responderá administrativa, civil e penalmente pela omissão.
+
+§ 4º Transcorridas 24 (vinte e quatro) horas após o decurso do prazo estabelecido no caput deste artigo, a não realização de audiência de custódia sem motivação idônea ensejará também a ilegalidade da prisão, a ser relaxada pela autoridade competente, sem prejuízo da possibilidade de imediata decretação de prisão preventiva.
+
 § 5º São circunstâncias que, sem prejuízo de outras, recomendam a conversão da prisão em flagrante em preventiva:
 
 I - haver provas que indiquem a prática reiterada de infrações penais pelo agente;
@@ -1792,11 +1842,13 @@ CAPÍTULO III
 
 ## DA PRISÃO PREVENTIVA
 
-Art. 311 [redação anterior não preservada na fonte]
+Art. 311. Em qualquer fase da investigação policial ou do processo penal, caberá a prisão preventiva decretada pelo juiz, a requerimento do Ministério Público, do querelante ou do assistente, ou por representação da autoridade policial.
 
-Art. 312 [redação anterior não preservada na fonte]
+Art. 312. A prisão preventiva poderá ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal, quando houver prova da existência do crime e indício suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado.
 
 § 1º A prisão preventiva também poderá ser decretada em caso de descumprimento de qualquer das obrigações impostas por força de outras medidas cautelares (art. 282, § 4º).
+
+§ 2º A decisão que decretar a prisão preventiva deve ser motivada e fundamentada em receio de perigo e existência concreta de fatos novos ou contemporâneos que justifiquem a aplicação da medida adotada.
 
 § 3º Devem ser considerados na aferição da periculosidade do agente, geradora de riscos à ordem pública:
 
@@ -1818,9 +1870,13 @@ IV -
 
 § 1º Também será admitida a prisão preventiva quando houver dúvida sobre a identidade civil da pessoa ou quando esta não fornecer elementos suficientes para esclarecê-la, devendo o preso ser colocado imediatamente em liberdade após a identificação, salvo se outra hipótese recomendar a manutenção da medida.
 
+§ 2º Não será admitida a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de pena ou como decorrência imediata de investigação criminal ou da apresentação ou recebimento de denúncia.
+
 Art. 314. A prisão preventiva em nenhum caso será decretada se o juiz verificar pelas provas constantes dos autos ter o agente praticado o fato nas condições previstas nos incisos I, II e III do caput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
 
-Art. 315 [redação anterior não preservada na fonte]
+Art. 315. A decisão que decretar, substituir ou denegar a prisão preventiva será sempre motivada e fundamentada.
+
+§ 1º Na motivação da decretação da prisão preventiva ou de qualquer outra cautelar, o juiz deverá indicar concretamente a existência de fatos novos ou contemporâneos que justifiquem a aplicação da medida adotada.
 
 § 2º Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, que:
 
@@ -1834,7 +1890,11 @@ IV - não enfrentar todos os argumentos deduzidos no processo capazes de, em tes
 
 V - limitar-se a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem demonstrar que o caso sob julgamento se ajusta àqueles fundamentos;
 
-Art. 316 [redação anterior não preservada na fonte]
+VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a existência de distinção no caso em julgamento ou a superação do entendimento.
+
+Art. 316. O juiz poderá, de ofício ou a pedido das partes, revogar a prisão preventiva se, no correr da investigação ou do processo, verificar a falta de motivo para que ela subsista, bem como novamente decretá-la, se sobrevierem razões que a justifiquem.
+
+Parágrafo único. Decretada a prisão preventiva, deverá o órgão emissor da decisão revisar a necessidade de sua manutenção a cada 90 (noventa) dias, mediante decisão fundamentada, de ofício, sob pena de tornar a prisão ilegal. ](http://portal.stf.jus.br/processos/detalhe.asp?incidente=6027729)
 
 CAPÍTULO IV
 
@@ -3000,9 +3060,17 @@ c) imporá, se for o caso, a medida de segurança cabível.
 
 § 2º Em caso de desclassificação, o crime conexo que não seja doloso contra a vida será julgado pelo juiz presidente do Tribunal do Júri, aplicando-se, no que couber, o disposto no § 1º deste artigo.
 
+§ 3º O presidente poderá, excepcionalmente, deixar de autorizar a execução provisória das penas de que trata a alínea e do inciso I do caput deste artigo, se houver questão substancial cuja resolução pelo tribunal ao qual competir o julgamento possa plausivelmente levar à revisão da condenação.
+
+§ 4º A apelação interposta contra decisão condenatória do Tribunal do Júri a uma pena igual ou superior a 15 (quinze) anos de reclusão não terá efeito suspensivo.
+
 § 5º Excepcionalmente, poderá o tribunal atribuir efeito suspensivo à apelação de que trata o § 4º deste artigo, quando verificado cumulativamente que o recurso:
 
 I - não tem propósito meramente protelatório; e
+
+II - levanta questão substancial e que pode resultar em absolvição, anulação da sentença, novo julgamento ou redução da pena para patamar inferior a 15 (quinze) anos de reclusão.
+
+§ 6º O pedido de concessão de efeito suspensivo poderá ser feito incidentemente na apelação ou por meio de petição em separado dirigida diretamente ao relator, instruída com cópias da sentença condenatória, das razões da apelação e de prova da tempestividade, das contrarrazões e das demais peças necessárias à compreensão da controvérsia.
 
 Art. 493. A sentença será lida em plenário pelo presidente antes de encerrada a sessão de instrução e julgamento.
 
@@ -3368,6 +3436,8 @@ p) no Supremo Tribunal Federal e nos Tribunais de Apelação, o quorum legal par
 
 IV - por omissão de formalidade que constitua elemento essencial do ato;
 
+V - em decorrência de decisão carente de fundamentação.
+
 Parágrafo único. Ocorrerá ainda a nulidade, por deficiência dos quesitos ou das suas respostas, e contradição entre estas.
 
 Art. 565. Nenhuma das partes poderá argüir nulidade a que haja dado causa, ou para que tenha concorrido, ou referente a formalidade cuja observância só à parte contrária interesse.
@@ -3503,6 +3573,8 @@ XXII - que revogar a medida de segurança;
 XXIII - que deixar de revogar a medida de segurança, nos casos em que a lei admita a revogação;
 
 XXIV - que converter a multa em detenção ou em prisão simples;
+
+XXV - que recusar homologação à proposta de acordo de não persecução penal, previsto no art. 28-A desta Lei.
 
 Art. 582. Os recursos serão sempre para o Tribunal de Apelação, salvo nos casos dos ns. V, X e XIV.
 
@@ -3752,7 +3824,7 @@ Arts. 632 a 636. [(Revogados pela Lei nº 3.396, de 2/6/1958)](http://www2.camar
 
 Art. 637. O recurso extraordinário não tem efeito suspensivo, e uma vez arrazoados pelo recorrido os autos do traslado, os originais baixarão à primeira instância, para a execução da sentença.
 
-Art. 638 [redação anterior não preservada na fonte]
+Art. 638. O recurso extraordinário e o recurso especial serão processados e julgados no Supremo Tribunal Federal e no Superior Tribunal de Justiça na forma estabelecida por leis especiais, pela lei processual civil e pelos respectivos regimentos internos.
 
 CAPÍTULO IX
 

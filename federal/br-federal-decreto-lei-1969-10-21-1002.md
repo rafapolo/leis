@@ -274,6 +274,8 @@ Art. 16-A. Nos casos em que servidores das polícias militares e dos corpos de b
 
 § 5º Na hipótese de não atuação da Defensoria Pública, os custos com o patrocínio dos interesses do investigado nos procedimentos de que trata esse artigo correrão por conta do orçamento próprio da instituição a que este esteja vinculado à época da ocorrência dos fatos investigados. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
+§ 6º As disposições constantes deste artigo aplicam-se aos servidores militares vinculados às instituições dispostas no art. 142 da Constituição Federal, desde que os fatos investigados digam respeito a missões para a Garantia da Lei e da Ordem.
+
 Incomunicabilidade do indiciado. Prazo.
 
 Art. 17. O encarregado do inquérito poderá manter incomunicável o indiciado, que estiver legalmente preso, por três dias no máximo.

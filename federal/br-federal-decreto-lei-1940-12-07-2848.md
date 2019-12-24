@@ -230,6 +230,8 @@ Art. 24. Considera-se em estado de necessidade quem pratica o fato para salvar d
 
 Art. 25. Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.
 
+Parágrafo único. Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.
+
 TÍTULO III
 
 DA IMPUTABILIDADE PENAL
@@ -482,7 +484,7 @@ c) concedida a suspensão condicional da pena.
 
 Conversão da multa e revogação
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. Transitada em julgado a sentença condenatória, a multa será executada perante o juiz da execução penal e será considerada dívida de valor, aplicáveis as normas relativas à dívida ativa da Fazenda Pública, inclusive no que concerne às causas interruptivas e suspensivas da prescrição.
 
 § 1º (Revogado)
 
@@ -660,9 +662,9 @@ Art. 74. Fora dos casos do artigo anterior, quando, por acidente ou erro na exec
 
 Limite das penas
 
-Art. 75 [redação anterior não preservada na fonte]
+Art. 75. O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 (quarenta) anos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Quando o agente for condenado a penas privativas de liberdade cuja soma seja superior a 40 (quarenta) anos, devem elas ser unificadas para atender ao limite máximo deste artigo.
 
 § 2º Sobrevindo condenação por fato posterior ao início do cumprimento da pena, far-se-á nova unificação, desprezando-se, para esse fim, o período de pena já cumprido.
 
@@ -740,7 +742,15 @@ I - cumprida mais de um terço da pena se o condenado não for reincidente em cr
 
 II - cumprida mais da metade se o condenado for reincidente em crime doloso;
 
-III - [redação anterior não preservada na fonte]
+III - comprovado:
+
+a) bom comportamento durante a execução da pena;
+
+b) não cometimento de falta grave nos últimos 12 (doze) meses;
+
+c) bom desempenho no trabalho que lhe foi atribuído; e
+
+d) aptidão para prover a própria subsistência mediante trabalho honesto;
 
 IV - tenha reparado, salvo efetiva impossibilidade de fazê-lo, o dano causado pela infração;
 
@@ -798,9 +808,21 @@ b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferi
 
 § 2º Na hipótese do § 1º, as medidas assecuratórias previstas na legislação processual poderão abranger bens ou valores equivalentes do investigado ou acusado para posterior decretação de perda.
 
+Art. 91-A. Na hipótese de condenação por infrações às quais a lei comine pena máxima superior a 6 (seis) anos de reclusão, poderá ser decretada a perda, como produto ou proveito do crime, dos bens correspondentes à diferença entre o valor do patrimônio do condenado e aquele que seja compatível com o seu rendimento lícito.
+
 § 1º Para efeito da perda prevista no caput deste artigo, entende-se por patrimônio do condenado todos os bens:
 
 I - de sua titularidade, ou em relação aos quais ele tenha o domínio e o benefício direto ou indireto, na data da infração penal ou recebidos posteriormente; e
+
+II - transferidos a terceiros a título gratuito ou mediante contraprestação irrisória, a partir do início da atividade criminal.
+
+§ 2º O condenado poderá demonstrar a inexistência da incompatibilidade ou a procedência lícita do patrimônio.
+
+§ 3º A perda prevista neste artigo deverá ser requerida expressamente pelo Ministério Público, por ocasião do oferecimento da denúncia, com indicação da diferença apurada.
+
+§ 4º Na sentença condenatória, o juiz deve declarar o valor da diferença apurada e especificar os bens cuja perda for decretada.
+
+§ 5º Os instrumentos utilizados para a prática de crimes por organizações criminosas e milícias deverão ser declarados perdidos em favor da União, do Estado ou do Distrito Federal, dependendo da Justiça onde tramita a ação penal, ainda que não ponham em perigo a segurança das pessoas, a moral ou a ordem pública, nem ofereçam sério risco de ser utilizados para o cometimento de novos crimes.
 
 Art. 92. São também efeitos da condenação:
 
@@ -1034,7 +1056,11 @@ Art. 116. Antes de passar em julgado a sentença final, a prescrição não corr
 
 I - enquanto não resolvida, em outro processo, questão de que dependa o reconhecimento da existência do crime;
 
-II - [redação anterior não preservada na fonte]
+II - enquanto o agente cumpre pena no exterior;
+
+III - na pendência de embargos de declaração ou de recursos aos Tribunais Superiores, quando inadmissíveis; e
+
+IV - enquanto não cumprido ou não rescindido o acordo de não persecução penal.
 
 Parágrafo único. Depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está preso por outro motivo.
 
@@ -1846,6 +1872,8 @@ V - se o agente mantém a vítima em seu poder, restringindo sua liberdade;
 
 VI - se a subtração for de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;
 
+VII -  se a violência ou grave ameaça é exercida com emprego de arma branca;
+
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
 I - se a violência ou ameaça é exercida com emprego de arma de fogo;
@@ -1853,6 +1881,8 @@ I - se a violência ou ameaça é exercida com emprego de arma de fogo;
 II - se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum.
 
 e) [(VETADA na Lei nº 15.517, de 22/9/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-veto-181459-pl.html)
+
+§ 2º-B. Se a violência ou grave ameaça é exercida com emprego de arma de fogo de uso restrito ou proibido, aplica-se em dobro a pena prevista no caput deste artigo.
 
 § 3º Se da violência resulta:
 
@@ -2079,6 +2109,8 @@ VI - emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe
 Estelionato contra idoso ou vulnerável
 
 § 4º A pena aumenta-se de 1/3 (um terço) ao dobro, se o crime é cometido contra idoso ou vulnerável, considerada a relevância do resultado gravoso.
+
+§ 5º
 
 Art. 171-A. Organizar, gerir, ofertar ou distribuir carteiras ou intermediar operações que envolvam ativos virtuais, valores mobiliários ou quaisquer ativos financeiros com o fim de obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil ou qualquer outro meio fraudulento.
 
@@ -3677,6 +3709,8 @@ Pena - detenção, de um a três meses, ou multa.
 Concussão
 
 Art. 316. Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
 
 Excesso de exação
 
