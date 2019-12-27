@@ -522,7 +522,7 @@ III - entra em vigor o disposto no Anexo integrante desta Lei Complementar.
 
 Art. 33. Na aplicação do art. 20 observar-se-á o seguinte:
 
-I - [redação anterior não preservada na fonte]
+I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento nele entradas a partir de 1º de janeiro de 2033;
 
 II - somente dará direito a crédito a entrada de energia elétrica no estabelecimento:
 
@@ -542,7 +542,7 @@ a) ao qual tenham sido prestados na execução de serviços da mesma natureza;
 
 b) quando sua utilização resultar em operação de saída ou prestação para o exterior, na proporção desta sobre as saídas ou prestações totais; e
 
-c) [redação anterior não preservada na fonte]
+c) a partir de 1º de janeiro de 2033, nas demais hipóteses.
 
 Art. 34. (VETADO)
 
