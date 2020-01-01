@@ -1590,6 +1590,8 @@ II - não possuir, no mínimo, 6 (seis) meses de atuação no órgão da anterio
 
 **§ 2º**
 
+§ 2º _(revogado) _
+
 **Redação anterior** dada pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE).
 
 § 2º O período de 6 (seis) meses exigido no inciso II do § 1º deste artigo deve, obrigatoriamente, estar contemplado dentro do prazo de 1 (um) ano previsto no inciso I do § 1º deste artigo.
@@ -1599,6 +1601,8 @@ II - não possuir, no mínimo, 6 (seis) meses de atuação no órgão da anterio
 § 2º A remoção por permuta far-se-á por ato do Defensor Público-Geral, a pedido dos interessados, ouvido o Conselho Superior em sua primeira reunião, observando-se o disposto no art. 60 desta lei complementar.
 
 **§ 3º**
+
+§ 3º _(revogado) _
 
 **Redação anterior** dada pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE).
 
@@ -1969,6 +1973,8 @@ VII - gratificação pelo exercício cumulativo de função. **__**
 **Redação original.**
 
 § 2º Na hipótese em que a remoção ou a promoção não implique mudança na sede de atuação do membro da Defensoria Pública, não será devida a ajuda de custo.
+
+§ 3º O pagamento da ajuda de custo para despesa com mudança não é devido quando a designação, remoção ou promoção ocorrer a menos de 12 (doze) meses da última mudança, contada das respectivas publicações do Diário Oficial. **__**
 
 **Seção IV**
 
