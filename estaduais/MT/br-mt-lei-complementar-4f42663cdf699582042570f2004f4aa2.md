@@ -686,6 +686,8 @@ V - propor normas e mecanismos legais para a comercialização de créditos de f
 
 **Art. 37** A fiscalização do cumprimento desta lei complementar será exercida pela SEMA e SEDER.
 
+**Art. 38** A pessoa física ou jurídica, em débito com a reposição florestal, anteriormente à edição desta Lei Complementar, fica obrigada a comprovar a reposição florestal, observadas as disposições desta Lei Complementar. **__**
+
 **Redação original.**
 
 **Art. 38** A pessoa física ou jurídica, em débito com a reposição florestal, anteriormente à edição desta lei complementar, fica obrigada a quitá-lo, observadas as disposições desta lei complementar.
@@ -846,11 +848,15 @@ III - para outras áreas: 30 (trinta) m³ por hectare.
 
 **Art. 47** A pessoa física ou jurídica, que por sua natureza tenha o consumo superior a 24.000 st/ano (vinte e quatro mil metros estéreos por ano), ou 8.000 mdc/ano (oito mil metros de carvão vegetal por ano), ou 12.000 m3/ano (doze mil metros cúbicos de toras por ano), fica obrigada a manter ou formar diretamente ou em participação com terceiros, florestas destinadas a assegurar a sustentabilidade de sua atividade.
 
+**Art. 48** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 48** A reposição florestal será calculada sobre volumes da matéria-prima explorada, suprimida, utilizada, transformada ou consumida.
 
 Parágrafo único. Serão estabelecidas normas e procedimentos pela SEMA para as pessoas físicas ou jurídicas isentas da obrigação da reposição florestal.
+
+**Art. 49** _(revogado)_ **__**
 
 **Redação original.**
 
@@ -888,6 +894,8 @@ VIII - palmito _Orbignya oleifera_ Bur (babaçu, aguaçu). **__**
 
 Parágrafo único. A isenção não desobriga o interessado da comprovação junto ao órgão ambiental da origem e legitimidade da matéria-prima florestal ou dos resíduos.
 
+**Art. 51-A** Fica desobrigado de cumprir a reposição florestal o agricultor familiar e o empreendedor familiar rural, elencados no art. 3º da Lei Federal nº 11.326, de 24 de julho de 2006. **__**
+
 **Redação original.**
 
 **Art. 52** Poderão ser contabilizados como crédito de reposição florestal:
@@ -907,6 +915,8 @@ II - o reflorestamento efetuado para efeito de recuperação de área de reserva
 III - o reflorestamento com espécies frutíferas nativas perenes, definidas em regulamento.
 
 IV - o reflorestamento com espécies nativas e exóticas madeiráveis.
+
+Parágrafo único _(revogado)_ **__**
 
 **Redação original.**
 
