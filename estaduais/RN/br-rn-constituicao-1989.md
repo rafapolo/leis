@@ -422,6 +422,12 @@ III – a remuneração do pessoal.
 
 § 11. Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório previstas em lei.
 
+§ 12. O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem.
+
+§ 13. A aposentadoria concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição.
+
+§ 14. É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 16 a 18 do art. 29 desta Constituição, ou que não seja prevista em lei que extinga regime próprio de previdência social.
+
 Art. 27. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:
 
 I – tratando-se de mandato eletivo federal, estadual ou distrital, fica afastado de seu cargo, emprego ou função;
@@ -433,6 +439,8 @@ III – investido no mandato de Vereador, havendo compatibilidade de horários, 
 IV – em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço é contado para todos os efeitos legais, exceto para promoção por merecimento;
 
 V – para efeito de benefício previdenciário, no caso de afastamento, os valores são determinados como se no exercício estivesse;
+
+VI – na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem.
 
 Seção II Dos Servidores Públicos
 
@@ -470,7 +478,9 @@ a promoção na carreira, facultada, para isso, a celebração de convênios ou 
 
 § 12. A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do § 8º.
 
-Art. 29 [redação anterior não preservada na fonte]
+§ 13. É vedada a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de função de confiança ou de cargo em comissão à remuneração do cargo efetivo.
+
+Art. 29. O regime próprio de previdência social dos servidores titulares de cargos efetivos, excetuando-se os militares estaduais, terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 
 I – (Reposicionado pela Emenda Constitucional nº 13, de 2014)
 
@@ -488,35 +498,57 @@ d) (Revogado)
 
 § 1º (Revogado)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O servidor abrangido pelo regime próprio de previdência social será aposentado:
 
-I – [redação anterior não preservada na fonte]
+I – por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo;
 
-II – [redação anterior não preservada na fonte]
+II – compulsoriamente, aos 75 (setenta e cinco) anos de idade, com proventos proporcionais ao tempo de contribuição;
 
-III – [redação anterior não preservada na fonte]
+III – voluntariamente, aos 60 (sessenta) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo.
 
-§ 3º [redação anterior não preservada na fonte]
+a) (Revogado)
 
-§ 4º [redação anterior não preservada na fonte]
+b) (Revogado)
+
+§ 3º Os proventos de aposentadoria e pensões não poderão ser inferiores ao valor mínimo a que se refere o § 2º do art. 201 da Constituição Federal nem superiores ao limite máximo estabelecido para o Regime Geral de Previdência Social, observado o disposto nos §§ 16 a 18.
+
+§ 4º As regras para cálculo de proventos de aposentadoria serão disciplinadas em lei complementar do respectivo ente federativo.
 
 I – (Revogado)
 
 II – (Revogado)
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 5º- A, 5º-B, 5º-C e 6º.
+
+I – (Revogado)
+
+II – (Revogado)
+
+III – (Revogado)
+
+§ 5º-A Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos à avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar.
+
+§ 5º-B Poderão ser estabelecidos por lei complementar idade e tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de policial penal, de agente socioeducativo ou de policial civil, incluídos delegados, agentes e escrivães.
+
+§ 5º-C Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde ou à integridade física, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação.
 
 § 6º Os ocupantes do cargo de professor terão idade mínima reduzida em 7 (sete) anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 2º que, nos termos fixados em lei complementar, comprovem tempo de efetivo exercício das funções de magistério na educação infantil, no ensino fundamental e médio e nos cargos de direção e coordenação pedagógica, supervisores, orientadores e demais profissionais
 
-§ 7º [redação anterior não preservada na fonte]
+que atuem na ação pedagógica.
 
-§ 8º [redação anterior não preservada na fonte]
+§ 7º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, podendo a lei dispor sobre outras vedações de acumulação à conta de regime geral de previdência social.
+
+§ 8º A pensão por morte concedida a dependente de servidor público estadual ativo será calculada seguindo os critérios de concessão da aposentadoria por incapacidade permanente, excetuando-se os militares estaduais, bem como os servidores públicos estaduais que falecerem em razão de sua função ou em decorrência dela, nos termos de lei complementar.
+
+I – (Revogado)
+
+II – (Revogado)
 
 § 9º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
 
-§ 10 [redação anterior não preservada na fonte]
+§ 10. O tempo de contribuição federal, estadual, distrital ou municipal será contado para fins de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201 da Constituição Federal, e o tempo de serviço correspondente será contado para fins de disponibilidade.
 
-§ 11 [redação anterior não preservada na fonte]
+§ 11. Para fins de aposentadoria, é assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si, observada a compensação financeira, de acordo com os critérios estabelecidos em lei federal.
 
 § 12. A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício.
 
@@ -524,13 +556,13 @@ II – (Revogado)
 
 geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo.
 
-§ 14 [redação anterior não preservada na fonte]
+§ 14. Além do disposto neste artigo, serão observados, em regime próprio de previdência social, no que couber, os requisitos e critérios fixados para o Regime Geral de Previdência Social.
 
-§ 15 [redação anterior não preservada na fonte]
+§ 15. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social.
 
-§ 16 [redação anterior não preservada na fonte]
+§ 16. O Estado e os Municípios instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 18.
 
-§ 17 [redação anterior não preservada na fonte]
+§ 17. O regime de previdência complementar de que trata o § 16 oferecerá plano de benefícios somente na modalidade contribuição definida, observará o disposto no art. 202, da Constituição Federal, e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.
 
 § 18. Somente mediante sua prévia e expressa opção, o disposto nos §§ 16 e 17 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar.
 
@@ -538,9 +570,13 @@ geral de previdência social, e ao montante resultante da adição de proventos 
 
 § 20. Incidirá contribuição sobre os proventos de aposentadorias e pensões concedidas pelo regime de que trata este artigo que superem o limite máximo estabelecido para os benefícios do regime geral de previdência social, com percentual equivalente ao
 
-§ 21 [redação anterior não preservada na fonte]
+estabelecido para os servidores de cargos efetivos, ressalvada a hipótese prevista no artigo 94-B.
 
-§ 22 [redação anterior não preservada na fonte]
+§ 21. O servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária estabelecidas neste artigo e que opte por permanecer em atividade fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória.
+
+§ 22. É vedada a existência de mais de um regime próprio de previdência social e de mais de um órgão ou entidade gestora desse regime em cada ente federativo, abrangidos todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a natureza jurídica definidos na lei complementar de que trata o § 22 do art. 40 da Constituição Federal.
+
+§ 23. (Revogado)
 
 Art. 30. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
@@ -1738,6 +1774,10 @@ Art. 94-A. Os Municípios poderão instituir contribuição, na forma das respec
 
 Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica.
 
+Art. 94-B. O Estado e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+
+Parágrafo único. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas incidirá sobre o valor dos proventos de aposentadoria e de pensões que supere o valor equivalente a R$ 3.500,00 (três mil e quinhentos reais), corrigidos pelo índice do Regime Geral de Previdência Social.
+
 Seção II Das Limitações do Poder de Tributar
 
 Art. 95. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado ao Estado e aos Municípios:
@@ -2100,6 +2140,8 @@ IX – a instituição de fundos de qualquer natureza, sem prévia autorização
 
 X – a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelo Governo Estadual e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Municípios;
 
+XI – na forma estabelecida na lei complementar de que trata o § 22 do art. 40 da Constituição Federal, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249 da Constituição Federal, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento.
+
 § 1º Nenhum investimento cuja execução ultrapasse um (1) exercício financeiro pode ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
 
 § 2º Os créditos especiais e extraordinários têm vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro (4) meses daquele exercício, caso em que, reabertos nos limites dos seus saldos, são incorporados ao orçamento do exercício financeiro subsequente.
@@ -2258,7 +2300,7 @@ IV – irredutibilidade do valor dos benefícios;
 
 V – equidade na forma de participação no custeio;
 
-VI – [redação anterior não preservada na fonte]
+VI – diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social;
 
 VII – caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados.
 
