@@ -2851,10 +2851,6 @@ complementar de que trata o art. 163 da Constituição Federal. (NR)
 
 ADI STF 5274, de 2015 (art. 120-A e 120-B, com redação dada pela EC/70, de 2014) – julgado procedente o pedido formulado na ação direta para declarar a inconstitucionalidade do art. 120-B, 19.10.2021.
 
-Art. 120-C. Os repasses dos recursos financeiros aos Municípios contemplados com emendas parlamentares impositivas, previstas no § 9º do art. 120, serão considerados transferências especiais a partir da execução da Lei Orçamentária nº 17.447, de 28 de dezembro de 2017, ficando dispensada a celebração de convênio e a apresentação de plano de trabalho ou de instrumento congênere.
-
-§ 1º A transferência de recursos de que trata o caput será efetuada diretamente em conta bancária aberta pelo Município, exclusivamente para esta finalidade, devendo o Secretário de Estado da Fazenda editar e publicar portaria discriminando os Municípios beneficiados e os valores respectivamente repassados.
-
 Art. 120-C. Os repasses dos recursos financeiros aos Municípios contemplados com emendas parlamentares impositivas, previstas nos §§ 9º e 14 do art. 120 desta Constituição, serão considerados transferências especiais a partir da execução da Lei Orçamentária nº 17.447, de 28 de dezembro de 2017, ficando dispensada a celebração de convênio ou de instrumento congênere.
 
 § 1º A transferência de recursos de que trata o *caput* deste artigo será efetuada diretamente em conta bancária específica para cada emenda, devendo o Secretário de Estado da Fazenda editar e publicar portaria discriminando os Municípios beneficiados e os valores respectivamente repassados. (Redação do caput do Art. 120-C e seu § 1º, dada pela EC/101, de 2026)
@@ -2862,6 +2858,8 @@ Art. 120-C. Os repasses dos recursos financeiros aos Municípios contemplados co
 § 2º As emendas de que trata o *caput* poderão ser pagas de forma parcelada até o final de cada exercício financeiro.
 
 § 3º As emendas parlamentares impositivas constantes nas Leis Orçamentárias nºs 17.698, de 16 de janeiro de 2019 e 17.875, de 26 de dezembro de 2019, serão pagas até o final do exercício financeiro de 2020.
+
+§ 4º As emendas parlamentares impositivas constantes na Lei Orçamentária nº 17.447, de 28 de dezembro de 2017 serão reinseridas na lei orçamentária a ser executada em 2021 e serão pagas neste exercício financeiro. (NR)
 
 § 5º Os recursos transferidos na forma do *caput* deste artigo não integrarão a receita dos Municípios para fins de repartição e para o cálculo dos limites da despesa com pessoal ativo e inativo e de endividamento do ente federado, vedada, em qualquer caso, a aplicação dos recursos no pagamento de:
 
