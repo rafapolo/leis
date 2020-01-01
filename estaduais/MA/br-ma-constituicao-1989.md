@@ -2684,6 +2684,8 @@ VI- projetos agropecuários e industriais.
 
 § 1° Os contratos de titulação de domínio ou concessão real de uso de terras públicas do Estado, para assentamentos rurais e loteamentos populares urbanos, conterão cláusula proibitiva de alienação ou cessão pelo prazo de dez anos.
 
+§ 1°-A - A vedação à alienação ou cessão de que trata o §1° deste artigo não inviabiliza a alienação fiduciária do imóvel exclu- sivamente quando necessária ao financiamento da construção da unidade habitacional adquirida pelo beneficiário da alienação ou cessão.
+
 § 2° O título de domínio e a concessão de uso serão confe- ridos ao homem ou à mulher, ou a ambos, independentemente do estado civil, nos termos e condições previstos em lei.
 
 § 3° São isentas de impostos estaduais as operações de transferência de imóveis que tenham por fim o assentamento de trabalhadores rurais em programas desenvolvidos pelo Poder Público estadual.
