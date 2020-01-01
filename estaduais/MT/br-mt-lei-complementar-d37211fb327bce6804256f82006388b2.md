@@ -16,7 +16,7 @@ Autor: Poder Executivo
 
 **Art. 2º** As alíquotas relativas às contribuições mensais para o custeio do sistema previdenciário dos servidores públicos do Estado do Mato Grosso, por força do que estabelecem o § 18 do art. 40 e o § 1º do art. 149, da Constituição Federal e o art. 4º da Emenda Constitucional nº [41/03](https://app1.sefaz.mt.gov.br/Sistema/legislacao/constituicaof.nsf/9733a1d3f5bb1ab384256710004d4754/2b9a38e70e67f9e804256e150066258c?OpenDocument#EMENDA%20CONSTITUCIONAL%20N%C2%BA%2041), ficam fixadas nos seguintes percentuais:
 
-I - [redação anterior não preservada na fonte]
+I - 14% (quatorze por cento): **__**
 
 a) da remuneração total dos servidores civis em atividade, cujo ingresso no serviço público tenha se dado antes da aprovação do plano de benefícios da previdência complementar do Estado de Mato Grosso pelo órgão federal de supervisão da previdência complementar;
 
@@ -28,7 +28,7 @@ c) da parcela da remuneração dos servidores civis em atividade que não excede
 
 I - 11% (onze por cento) da remuneração total dos servidores civis e militares em atividade;
 
-II - [redação anterior não preservada na fonte]
+II - 14% (quatorze por cento) da parcela dos proventos de aposentadoria e pensão que supere o limite máximo estabelecido para os benefícios previdenciários do regime geral de previdência social de que trata o art. 201 da Constituição Federal. **__**
 
 **Redação anterior** dada pela LC [**_479/12_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/72066c99afb650af84257ae10061356c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20479%2C%20DE%2026%20DE)**_._**
 
@@ -81,6 +81,8 @@ Acima de 9.000,00
 **Redação original** acrescentado pela LC [524/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/f1e233450282f61c84257c5f00716d7d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20524%2C%20DE%2002%20DE).
 
 § 4° Para efeito do disposto no § 21 do Art. 40 da Constituição Federal, e deste artigo, consideram-se doenças incapacitantes, além daquelas constantes do Art. 6º, inciso XIV da Lei Federal nº 7.713, de 22 de dezembro de 1988, as que impeçam totalmente o desempenho de qualquer atividade laborativa, devidamente reconhecidas pela Perícia Médica Oficial do Estado de Mato Grosso.
+
+§ 5º Em razão do déficit atuarial do Regime Próprio de Previdência Social do Estado de Mato Grosso e enquanto esse persistir, a base de cálculo da contribuição prevista no inciso II do _caput_ deste artigo será a parcela dos proventos de aposentadoria, reserva remunerada ou reforma e pensão que supere 1 (um) salário mínimo. **__**
 
 **Redação original** acrescentado pela [654/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c6d07fab68ebadc0425851400511437?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20654%2C%20DE%2019)**_._**
 
