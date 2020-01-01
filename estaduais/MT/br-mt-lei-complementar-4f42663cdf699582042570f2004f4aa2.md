@@ -1000,7 +1000,7 @@ Parágrafo único A Taxa de Reposição Florestal é devida pelas pessoas físic
 
 **Art. 58** Fica instituída a taxa de controle de entrada e saída de produto florestal em função dos serviços de fiscalização, monitoramento e controle de entrada e saída de matéria-prima, produto e subproduto florestal a ser recolhida em conta específica do FEMAM, pelas pessoas físicas ou jurídicas, quando da emissão da Guia Florestal pela SEMA.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único O valor da taxa de controle de entrada e saída de produto florestal será definido por meio de lei específica. **__**
 
 **Redação original.**
 
