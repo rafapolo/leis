@@ -26,6 +26,8 @@ II - Comarca de Tapurah, desmembrada da Comarca de Lucas do Rio Verde, exercerá
 
 **Art. 4º** O quadro de servidores necessários ao atendimento das Comarcas é o constante da Lei nº 6.614, de 22 de dezembro de 1994.
 
+**Art. 5º** _(revogado)_ **__**
+
 **Redação original.**
 
 **Art. 5º** Aplica-se à Lei nº 7.603, de 27 de dezembro de 2001, o que dispõe o § 2º do art. 1º da Lei nº 7.550, de 03 de dezembro de 2001.
