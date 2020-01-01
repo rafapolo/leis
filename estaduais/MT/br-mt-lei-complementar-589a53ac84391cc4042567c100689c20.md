@@ -112,6 +112,8 @@ XV - estimular a criação dos Conselhos Municipais de Desenvolvimento e Meio Am
 
 XVI - elaborar e aprovar o seu Regimento Interno.
 
+**Art. 3º-A** O CONSEMA será composto paritariamente por 9 (nove) representantes do Poder Público, 9 (nove) representantes da sociedade civil organizada, e 9 (nove) representantes de entidades ambientalistas, não-governamentais, legalmente constituídas, tendo a seguinte estrutura: **__**
+
 I - Presidente do Conselho;
 
 II - Secretário Executivo;
@@ -138,7 +140,7 @@ III - Juntas de Julgamento de Recursos;
 
 IV - Comissões Especiais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os órgãos e instituições representativas do Poder Público serão definidos por meio de decreto, desde que tenham atuação em uma das seguintes áreas: Meio Ambiente, Saúde, Agropecuária, Indústria, Mineração, Infraestrutura, Ensino Superior e Advocacia Pública. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -156,7 +158,7 @@ II - um representante do segmento produtivo da agropecuária;
 
 III - um representante do segmento produtivo do comércio;
 
-IV- [redação anterior não preservada na fonte]
+IV- um representante da Federação dos Trabalhadores em Turismo e Hospitalidade do Estado de Mato Grosso - FETRATUH; **__**
 
 **Redação anterior** dada pela LC [86/01](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/0829dc8565e39ec504256a8c006c919b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%2086%2C%20DE%2013%20DE).
 
@@ -188,7 +190,7 @@ X - V E T A D O.
 
 § 3º A escolha das entidades a que se refere o parágrafo anterior far-se-á em audiência pública, por categoria, conforme dispuser o regulamento.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º As inscrições das entidades ambientalistas não governamentais interessadas em integrarem o CONSEMA serão feitas perante comissão composta por representantes da Procuradoria-Geral do Estado, da Secretaria de Estado do Meio Ambiente e da Ordem dos Advogados do Brasil, exigindo-se das organizações a comprovação de seu histórico de atuação anual, na forma do regulamento. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -206,7 +208,7 @@ X - V E T A D O.
 
 § 6º Serão competência da Presidência as decisões _ad referendum_ do Pleno, em matéria de vacância ou urgência de relevante interesse público. **__**
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Respeitadas as disponibilidades financeiro-orçamentárias, os membros das Juntas de Julgamento de Recursos do CONSEMA perceberão o jeton correspondente a 10% (dez por cento) do DGA-9, conforme a Tabela de subsídios de Cargos em Comissão do Poder Executivo da Lei Complementar nº 266, de 29 de dezembro de 2006, por cada processo analisado (relatório e voto, inclusive o de revisão) e protocolado no prazo regimental, bem como por reunião que comparecerem, sendo levada em consideração para pagamento do jeton a assinatura do voto e da ata da reunião. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -217,6 +219,8 @@ X - V E T A D O.
 § 7º Os integrantes do CONSEMA não receberão qualquer espécie de retribuição pecuniária, sendo sua participação no referido Conselho considerada de relevante interesse público.
 
 § 8º Os conselheiros terão direito ao pagamento de despesas com locomoção e ao recebimento de diárias, quando necessário, custeadas pelo FEMAM. **__**
+
+§ 9º O Ministério Público Estadual comporá o CONSEMA na condição de fiscal da Lei, com direito a voz. **__**
 
 **Art. 5º** As decisões do COSEMA serão formalizadas em resoluções, numeradas sequencialmente, que entrarão em vigor na data de sua publicação no Diário Oficial do Estado.
 
@@ -2021,6 +2025,8 @@ Art. 126 Verificado o não recolhimento da multa, a autoridade administrativa pr
 § 2º Os valores arrecadados em pagamentos de multas por infração ambiental serão revertidos ao FEMAM. **__**
 
 § 3º Verificado o não recolhimento da multa no prazo estabelecido no artigo anterior a autoridade administrativa providenciará o encaminhamento do processo para inscrição em Dívida Ativa e cobrança judicial. **__**
+
+**Art. 126-A** Será concedido o desconto de 30% (trinta por cento) para os pagamentos efetuados à vista no período que compreende a lavratura do auto de infração e o julgamento definitivo do processo administrativo, em qualquer das instâncias administrativas. **__**
 
 § 1º Após o julgamento definitivo do processo, por meio de decisão da SEMA ou do CONSEMA, o infrator será notificado para efetuar o pagamento no prazo de 20 (vinte) dias, com 30% (trinta por cento) de desconto da penalidade atualizada, caso seja à vista.
 
