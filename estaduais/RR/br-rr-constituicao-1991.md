@@ -380,7 +380,7 @@ Capítulo III Da Educação, Cultura e Desporto
 
 Seção I Da Educação
 
-Art. 145 [redação anterior não preservada na fonte]
+Art. 145. A Educação, direito de todos e dever da família e do Estado, será promovida e incentivada com a colaboração da sociedade, fundamentada na democracia, no respeito aos direitos humanos, ao meio ambiente e à cultura, visa preparar a pessoa para o trabalho e para os valores espirituais e o exercício pleno da cidadania. Art. 146. O Sistema Estadual de Educação, integrado por órgãos e estabelecimentos de ensino estaduais, municipais e escolas particulares, observará os princípios e garantias previstos na Constituição Federal. Art. 147. O Estado organizará, em colaboração com a União e os Municípios, o Sistema Estadual de Educação, abrangendo a educação especial, a pré-escolar, o ensino fundamental e médio e, ainda, o ensino superior na esfera de sua jurisdição. Parágrafo único. Os Sistemas de Ensino Estadual e Municipal promoverão a valorização dos profissionais da educação, garantindo-lhes condições dignas de trabalho, aperfeiçoamento e remuneração adequada às suas responsabilidades profissionais e níveis de formação, assegurados nos Planos de Carreira do magistério, com piso salarial profissional unificado fixado em Lei e ingresso exclusivamente por concurso público de provas e de provas e títulos.
 
 §1º [redação anterior não preservada na fonte]
 
