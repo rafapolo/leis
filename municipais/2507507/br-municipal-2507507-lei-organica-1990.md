@@ -749,6 +749,7 @@ sanção.
 contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de 30 (trinta) dias úteis,
 contados da data do recebimento, e comunicará, dentro de 48 (quarenta e oito) horas, ao
 Presidente da Câmara os motivos do veto.
+
 § 3° O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de
 alínea.
 § 4° O veto será apreciado no prazo de 15 (quinze) dias contados do seu recebimento, com
