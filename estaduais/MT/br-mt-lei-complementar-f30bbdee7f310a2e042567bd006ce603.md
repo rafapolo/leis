@@ -942,6 +942,8 @@ Parágrafo único. As faltas injustificadas ao serviço retardarão a concessão
 
 **De Licença para o Desempenho de Mandato Classista**
 
+**Art. 115** É assegurado ao servidor público efetivo o direito à licença remunerada, para o exercício de mandato eletivo em diretoria de entidade sindical ou associativa, ainda que de caráter nacional, desde que representativas das carreiras integrantes da Administração Pública Estadual, nos termos do art. 133 da Constituição Estadual. **__**
+
 Parágrafo único A licença terá duração igual à do mandato, podendo ser prorrogada no caso de reeleição.
 
 **Redação original.**
@@ -1000,7 +1002,7 @@ I - para exercício de cargo em comissão de confiança;
 
 II - em casos previstos em leis específicas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O ônus da remuneração será do órgão ou entidade cessionária, salvo disposição legal em contrário. **__**
 
 **Redação original.**
 
