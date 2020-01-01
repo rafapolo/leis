@@ -2118,6 +2118,34 @@ orçamentárias, o montante previsto no § 11 deste artigo poderá ser reduzido 
 
 § 18. Considera-se equitativa a execução das programações de caráter obrigatório que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
+Art. 107-A. As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos aos Municípios por meio de:
+
+I – transferência especial; ou
+
+II – transferência com finalidade definida.
+
+§ 1º Os recursos transferidos na forma do caput deste artigo não integrarão a receita dos Municípios para fins de cálculo dos limites da despesa com pessoal ativo e inativo e de endividamento do ente federado, vedada, em qualquer caso, a aplicação dos recursos no pagamento de:
+
+I – despesas com pessoal e encargos sociais relativas a ativos, inativos e pensionistas; e
+
+II – encargos referentes ao serviço da dívida.
+
+§ 2º Na transferência especial a que se refere o inciso I do caput deste artigo, os recursos:
+
+I – serão repassados diretamente ao Município beneficiado, independentemente de celebração de convênio ou de instrumento congênere;
+
+II – pertencerão ao Município no ato da efetiva transferência financeira; e
+
+III – serão aplicados em programações finalísticas das áreas de competência do Poder Executivo do Município beneficiado, observado o disposto no § 5º deste artigo.
+
+§ 3º O Município beneficiado da transferência especial a que se refere o inciso I do caput deste artigo poderá firmar contratos de cooperação técnica para fins de subsidiar o acompanhamento da execução orçamentária na aplicação dos recursos.
+
+§ 4º Na transferência com finalidade definida a que se refere o inciso II do caput deste artigo, os recursos serão vinculados à programação estabelecida na emenda parlamentar.
+
+§ 5º Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso I do caput deste artigo deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o inciso II do § 1º deste artigo.
+
+§ 6º A aplicação dos recursos transferidos nos termos deste artigo será fiscalizada pelos órgãos de controle interno dos Municípios beneficiados, pelo Tribunal de Contas do Estado e pela Controladoria-Geral do Estado.
+
 Art. 108. São vedados:
 
 I – o início de programas ou projetos não incluídos na lei orçamentária anual;
