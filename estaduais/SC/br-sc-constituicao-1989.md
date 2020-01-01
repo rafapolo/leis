@@ -5901,6 +5901,8 @@ Art. 56 [redação anterior não preservada na fonte]
 
 Art. 56-A. Na legislação estadual em vigor, onde se lê “Instituto Geral de Perícia”, leia-se “Polícia Científica”, especialmente na Lei Complementar nº 374, de 30 de janeiro de 2007, na Lei Complementar nº 741, de 12 de junho de 2019, e na Lei nº 15.156, de 11 de maio de 2010. (NR) (Redação do Art. 56-A, acrescida pela EC/084, de 2021).
 
+Art. 57. Enquanto vigente o estado de calamidade pública declarado no âmbito do Estado de Santa Catarina, em razão da pandemia da COVID-19, será de até 72 (setenta e duas) horas o prazo para resposta a pedidos de informação, previstos no § 2º do art. 41 da Constituição Estadual, originários de Comissão Especial da Assembleia Legislativa, especificamente constituída para o acompanhamento da situação fiscal e da execução orçamentária e financeira de medidas relacionadas ao enfrentamento da emergência de saúde pública dela decorrente..
+
 ADI STF 6489/20 - O Tribunal, por unanimidade, converteu o exame da liminar em julgamento de mérito, conheceu da ação direta e, no mérito, julgou procedente o pedido, para declarar a inconstitucionalidade da EC 77/2020. 14/09/2022.
 
 Art. 58. Em decorrência do disposto no art. 212 da Constituição da República e no art. 167 da Constituição do Estado, a partir do exercício de 2021 a remuneração mínima de que trata o inciso VIII-A do caput do art. 162 da Constituição do Estado fica definida como medida de valorização do profissional da educação e garantida ao integrante da carreira do magistério público estadual, tendo o seu valor definido em lei específica, observadas as seguintes condições:
