@@ -1342,6 +1342,8 @@ XIX - [redação anterior não preservada na fonte]
 
 XIX - assediar sexualmente ou moralmente outro servidor público.
 
+XX - violar prerrogativas e direitos dos advogados no exercício de sua função. **__**
+
 § 1º A vedação de que trata o inciso X do _caput_ deste artigo não se aplica nos seguintes casos: **_(Renumerado de parágrafo único, para § 1º, com nova redação dada pela Lei Complementar_** [**_845/2026_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c09c8c980124c8903258e12005e079a?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20845%2C%20DE%209)**_)_**
 
 I - participação nos conselhos de administração e fiscal de empresas ou entidades em que o Estado detenha, direta ou indiretamente, participação no capital social ou em sociedade cooperativa constituída para prestar serviços a seus membros;
