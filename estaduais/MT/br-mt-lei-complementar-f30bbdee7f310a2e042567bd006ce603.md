@@ -536,6 +536,8 @@ IV - 2/3 (dois terços) do vencimento ou da remuneração durante o período de 
 
 Parágrafo único A não-quitação do débito no prazo previsto implicará sua inscrição na dívida ativa.
 
+**Art. 67-A** Serão inscritos em dívida ativa pela Procuradoria-Geral do Estado os créditos constituídos pelo Estado de Mato Grosso em razão de benefícios previdenciários ou assistenciais pagos indevidamente ou além do devido, hipótese em que se aplica o disposto na Lei Federal nº 6.830, de 22 de setembro de 1980, para a execução judicial. **__**
+
 **Art. 68** O vencimento, a remuneração e o provento não serão objeto de arresto, seqüestro ou penhora, exceto nos casos de prestação de alimentos resultantes de decisão judicial.
 
 **Art. 69** O pagamento da remuneração dos servidores públicos dar-se-á até o dia 10 (dez) do mês seguinte ao que se refere.
