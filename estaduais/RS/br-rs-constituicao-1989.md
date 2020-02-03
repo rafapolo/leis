@@ -683,10 +683,10 @@ Art. 29. São direitos
 dos servidores públicos civis do Estado, além de outros previstos na
 Constituição Federal, nesta Constituição e nas leis:
 
-I - vencimento básico ou salário básico nunca inferior
 ao salário mínimo fixado pela União para os trabalhadores urbanos e rurais;
 
 I - remuneração total nunca inferior ao salário mínimo
+fixado pela União para os trabalhadores urbanos e rurais;
 
 II - irredutibilidade de vencimentos ou salários;
 
@@ -695,10 +695,10 @@ remuneração integral ou no valor dos proventos de aposentadoria;
 
 IV - remuneração do trabalho noturno superior à do diurno;
 
-V - salário-família ou abono familiar para seus
 dependentes;
 
 V - salário-família ou abono
+familiar para os dependentes do servidor de baixa renda, na forma da lei;
 
 VI - duração do trabalho normal não superior a oito
 horas diárias e quarenta semanais, facultada a compensação de horários e a
@@ -781,6 +781,7 @@ conveniência e oportunidade da Administração Pública, observados os limites
 estabelecidos pela lei de responsabilidade fiscal e a necessária previsão legal
 de cargo vago, produzindo efeitos a contar da respectiva publicação no Diário
 Oficial do Estado, vedada a retroação, ressalvados os casos de indenização por
+preterição, na forma da lei.
 
 § 7.º As progressões de nível dentro de uma mesma
 classe da carreira ocorrerão em momento definido mediante juízo de conveniência
@@ -846,6 +847,7 @@ para repor seu poder aquisitivo.
 
 gratificações e adicionais por tempo de serviço serão assegurados a todos os
 servidores estaduais e reger-se-ão por critérios uniformes quanto à incidência,
+ao número e às condições de aquisição, na forma da lei. (Revogado)
 
 4.º A lei assegurará ao servidor que,
 por um quinquênio completo, não houver interrompido a prestação de serviço ao
@@ -904,9 +906,11 @@ pela Emenda Constitucional n.º 75, de 01/03/19 )
 
 § 9.º Os acréscimos pecuniários percebidos por
 servidor público não serão computados nem acumulados para fins de concessão de
+acréscimos ulteriores.
 
 § 10. É vedada a incorporação de vantagens de caráter
 temporário ou vinculadas ao exercício de função de confiança ou de cargo em
+comissão à remuneração do cargo efetivo ou aos proventos de inatividade.
 
 Art. 34.
 Os servidores estaduais somente serão indicados para participar em
@@ -1018,14 +1022,17 @@ Art.
 Regime Próprio de Previdência Social do Estado do Rio Grande do Sul – RPPS/RS –
 serão aposentados aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65
 (sessenta e cinco) anos de idade, se homem, observados o tempo de contribuição
+e os demais requisitos estabelecidos em lei complementar.
 
 § 1.º É vedada
 a adoção de requisitos ou critérios diferenciados para concessão de benefícios
 pelo RPPS/RS, ressalvado o disposto nos §§ 4.º-A, 4.º-B, 4.º-C e 5.º do art. 40
+da Constituição Federal, conforme lei complementar.
 
 § 2.º Além do
 disposto neste artigo e no art. 40 da Constituição Federal, serão observados,
 para concessão de benefícios pelo RPPS/RS, no que couber, os requisitos e
+critérios fixados para o Regime Geral de Previdência Social.
 
 § 3.º
 Observado, no que couber, o disposto na Constituição Federal, lei
@@ -1038,14 +1045,13 @@ dada pela Emenda Constitucional n.º 78, de 03/02/20 )
 § 4.º Leis
 disciplinarão as regras para a concessão de aposentadoria, pensão por morte,
 abono de permanência, bem como disporão sobre as contribuições para o custeio
+do RPPS/RS e a forma de cálculo e de reajuste dos benefícios previdenciários.
 
-Art. 39. O professor ou professora que trabalhe no
 atendimento de excepcionais poderá, a pedido, após vinte e cinco anos ou vinte
 anos, respectivamente, de efetivo exercício em regência de classe, completar
 seu tempo de serviço em outras atividades pedagógicas no ensino público
 estadual, as quais serão consideradas como de efetiva regência.
 
-Parágrafo único. A gratificação concedida ao servidor público
 estadual designado exclusivamente para exercer atividades no atendimento a
 deficientes, superdotados ou talentosos será incorporada ao vencimento após
 percebida por cinco anos consecutivos ou dez intercalados.
@@ -1055,18 +1061,18 @@ comprovem tempo de efetivo exercício das funções de magistério na educação
 infantil e no ensino fundamental e médio, estabelecidos em lei complementar,
 terão idade mínima à aposentadoria reduzida em 5 (cinco) anos em relação às
 idades mínimas exigidas aos demais servidores públicos, observado o disposto na
+Constituição Federal.
 
-Art. 40. Decorridos trinta dias da data em que tiver
 sido protocolado o requerimento da aposentadoria, o servidor público será
 considerado em licença especial, podendo afastar-se do serviço, salvo se antes
 tiver sido cientificado do indeferimento do pedido.
 
-Parágrafo único. No período da licença de que trata este
 artigo, o servidor terá direito à totalidade da remuneração, computando-se o
 tempo como de efetivo exercício para todos os efeitos legais.
 
 Art. 40. Lei
 estabelecerá as normas e os prazos para análise dos requerimentos de
+aposentadoria.
 
 assistência médica, odontológica e hospitalar para seus servidores e
 dependentes, mediante contribuição, nos termos da lei.
@@ -1129,6 +1135,7 @@ de uma.
 Art. 41. O RPPS/RS tem caráter contributivo e
 solidário, mediante a contribuição do Estado e dos servidores civis e dos
 militares, ativos, inativos e pensionistas, observados critérios que preservem
+o equilíbrio financeiro e atuarial.
 
 § 1.º
 A gestão unificada do RPPS/RS abrange todos os ocupantes de cargo
@@ -1141,9 +1148,11 @@ dada pela Emenda Constitucional n.º 78, de
 
 § 2.º
 Os órgãos colegiados do órgão gestor único serão compostos
+paritariamente por representantes dos segurados e do Estado, na forma da lei.
 
 Art. 41-A. O
 Estado manterá órgão ou entidade de assistência à saúde aos seus servidores e
+dependentes, mediante contribuição, na forma da lei.
 
 Parágrafo único. O órgão ou a entidade de que trata o
 “caput” poderá, mediante a devida contrapartida, baseada em cálculo atuarial
@@ -1154,8 +1163,10 @@ e seus dependentes, das: (Incluído
 pela Emenda Constitucional n.º 78, de 03/02/20 )
 
 I - entidades ou dos órgãos integrantes da
+Administração Direta ou Indireta da União, do Estado e dos municípios; e
 
 II - entidades de registro e fiscalização
+profissional, inclusive as de natureza autárquica “sui generis”.
 
 Art. 42.
 Ao servidor público, quando adotante, ficam estendidos os direitos que
@@ -1211,6 +1222,7 @@ definidos em lei.
 § 1.º Lei
 complementar disporá, observado o disposto no art. 42, § 1.º, da Constituição
 Federal, sobre as matérias do art. 142, § 3.º, inciso X, da Constituição
+Federal.
 
 promovido “post mortem” ao posto ou graduação imediatamente superior.
 
@@ -1220,6 +1232,7 @@ em virtude de lesão sofrida em serviço, bem como, na mesma situação, pratica
 ato de bravura.
 
 Os servidores militares integrantes do Corpo de Bombeiros perceberão
+adicional de insalubridade. (Revogado)
 
 § 4.º É assegurado o direito de livre associação
 profissional.
@@ -1231,7 +1244,6 @@ ADI n.º 5260/STF, DJE de 29/10/18)
 entre os integrantes da Brigada Militar, do Corpo de Bombeiros Militar e da
 Polícia Civil. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 5260/STF, DJE de 29/10/18)
 
-Art. 47. Aplicam-se aos servidores públicos militares
 do Estado as normas pertinentes da Constituição Federal e as gerais que a
 União, no exercício de sua competência, editar, bem como o disposto nos arts.
 29, I, II, III, V, IX, X, XI, XII, e XIII; 32, § 1.º; 33 e §§ 1.º, 2.º, 3.º e 4.º;
@@ -1242,6 +1254,7 @@ as normas pertinentes da Constituição Federal e as gerais que a União, no
 exercício de sua competência, editar, bem como o disposto nos arts. 29, I, II,
 III, V, IX, X, XI, XII e XIII; 31, §§ 6.º e 7.º; 32, § 1.º; 33, “caput” e §§
 1.º, 2.º, 3.º, 4.º, 9.º e 10; 35; 36; 37; 38, § 3.º; 40; 41; 42; 43; 44 e 45
+desta Constituição.
 
 Art. 48. A
 lei poderá criar cargos em comissão privativos de servidores militares,
@@ -7001,7 +7014,6 @@ Barragens, para, junto com a sociedade em geral e com a comunidade científica,
 proceder a amplo debate público sobre o Projeto Energético Brasil ano 2001,
 suas repercussões para o Rio Grande do Sul e alternativas a sua implantação. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
-Art. 29. No prazo de cento e oitenta dias da
 promulgação da Constituição, o Poder Executivo elaborará e a Assembleia
 Legislativa apreciará projeto de implantação do seguro rural no Estado. (Declarada a inconstitucionalidade do dispositivo na ADI n.º 179/STF, DJE de 28/03/14)
 
