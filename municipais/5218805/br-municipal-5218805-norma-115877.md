@@ -3646,8 +3646,6 @@ Realizar, supervisionar e interpretar exames radiológicos e de imagens em geral
 
 **Requisitos para atribuição:**
 
-2º Grau completo + habilitação CNH categoria D.
-
 2º Grau completo + habilitação CNH categoria D + habilitação profissional como motorista de veículos de transporte de pacientes, de acordo com a legislação em vigor (Código Nacional de Trânsito).
 
 **Descrição das atividades:**
@@ -4158,6 +4156,7 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Fisioterapeuta Traumato-Ortopédica | 02 | 30 horas | R$ 2.126,25 |
 | Fonoaudiólogo Neurofuncional | 02 | 40 horas | R$ 2.835,00 |
 | Médico dermatologista | 02 | 20 horas | R$ 4.856,99 |
+| Médico do trabalho | 02 04 | 20 horas | R$ 4.856,99 |
 | Médico em Atenção Primária | 05 | 20 horas | R$ 4.856,99 |
 | Médico em família e comunidade | 03 | 40 horas | R$ 9.713,98 |
 | Médico endocrinologista | 02 | 20 horas | R$ 4.856,99 |
