@@ -348,6 +348,8 @@ exercício da justiça de paz, com a competência de: I – celebrar casamentos,
 
 CAPÍTULO VI DAS FUNÇÕES ESSENCIAIS À JUSTIÇA Seção I Das Disposições Preliminares
 
+Art. 83. A distribuição democrática da justiça a cargo do Poder Judiciário é assegurada a todos, independentemente de raça, cor, sexo, idade, credo, convicções filosóficas ou políticas e de situação econômica ou social, pela ação conjunta dos seguintes órgãos institucionais: I – o Ministério Público; II – a Advocacia-Geral do Estado; III – a Defensoria Pública; IV – a Advocacia. Parágrafo único. No exercício da relação processual, aos integrantes das instituições mencionadas neste artigo é assegurada igualdade de tratamento com a autoridade judiciária presidente do feito.
+
 Seção II Do Ministério Público
 
 Art. 84. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, responsável pela
@@ -405,6 +407,10 @@ Art. 102. A Defensoria Pública é instituição permanente, essencial à funç�
 Defensor Público-Geral, nomeado pelo Governador do Estado, dentre membros estáveis da Carreira e maiores de 35 (trinta e cinco) anos, escolhidos em lista tríplice formada pelo voto direto, secreto, plurinominal e obrigatório de seus membros, para mandato de 2 (dois) anos, permitida uma recondução. § 5º Caso o Governador não efetive a nomeação do Defensor Público-Geral nos 15 (quinze) dias que se seguirem ao recebimento da lista tríplice, será investido automaticamente no cargo o Defensor Público mais votado para exercício do mandato.
 
 Art. 103. É vedado aos membros da Defensoria Pública Estadual o exercício da advocacia privada, assegurando-lhes, dentre outras previstas em lei, as seguintes garantias: I – a independência funcional no desempenho de suas atribuições; II – a inamovibilidade; III – a irredutibilidade dos subsídios; e IV – a estabilidade, no termos do art. 112.
+
+Seção V Da Advocacia
+
+Art. 103-A. A advocacia é indispensável à administração da justiça, sendo o(a) advogado(a) inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
 
 CAPÍTULO VII DA ADMINISTRAÇÃO PÚBLICA
 
