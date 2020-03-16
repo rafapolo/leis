@@ -770,11 +770,11 @@ Art. 222 O Sistema único de Saúde terá Conselhos de Saúde Estadual e Municip
 
 Art. 223 Compete aos Conselhos de Saúde: I - propor a Política de Saúde elaborada por uma Conferência de Saúde, convocada pelo respectivo Conselho; II - propor, anualmente, com base nas políticas de saúde, o orçamento do Sistema único de Saúde, no nível respectivo; III - deliberar sobre questões de coordenação, gestão, normatização e acompanhamento das ações e serviços de saúde.
 
-Art. 224 [redação anterior não preservada na fonte]
+Art. 224 As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, segundo suas diretrizes, mediante contrato de direito público, convênio, termo de parceria, contratos de gestão e demais instrumentos congêneres, tendo preferência as entidades filantrópicas e sem fins lucrativos.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º São vedados quaisquer incentivos fiscais e a destinação de recursos públicos para auxílio ou subvenção às instituições privadas com fins lucrativos. § 2º As despesas decorrentes de convênio, termo de parceria, contratos de gestão e demais instrumentos congêneres, formalizadas entre a Administração Pública e as entidades filantrópicas e sem fins lucrativos, não deverão ser incluídas nas despesas de pessoal para fins de cálculo dos limites previstos na Lei Complementar Federal nº 101, de 4 de maio de 2000, quando da execução de programas, projetos ou atividades a serem executados em parcerias de fomento pelo Estado ou Municípios.
 
 Art. 225 O Estado é responsável pelos serviços de abrangência estadual ou regional, ou por programas, projetos ou atividades que não possam, por seu custo, especialização ou grau de complexidade, ser executados pelos Municípios.
 
