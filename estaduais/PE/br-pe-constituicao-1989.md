@@ -132,6 +132,7 @@ produção agropecuária e organizar o abastecimento;
 
 VIII-A -
 fomentar a agricultura familiar, a produção orgânica e a transição agroecológica
+dos sistemas de produção.
 
 IX - implantar
 programas de construção de moradias, bem como promover a melhoria das condições
