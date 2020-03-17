@@ -7100,7 +7100,6 @@ IV - a garantia, às
 pessoas portadoras de deficiência visual, da gratuidade nos transportes
 coletivos urbanos;
 
-V -
 executar, com a participação de entidades representativas da sociedade, ações
 de prevenção, tratamento e reabilitação de deficiências físicas, mentais e
 sensoriais.
@@ -7109,8 +7108,8 @@ V - executar,
 com a participação de entidades representativas da sociedade, ações de
 prevenção, tratamento e reabilitação de deficiências físicas, mentais e
 
-VI -
 promover políticas públicas de garantia da dignidade e cidadania da população
+em situação de rua, observada sua multiplicidade de contextos e realidades.
 
 VI - promover
 políticas públicas de garantia da dignidade e cidadania da população em
@@ -7957,7 +7956,6 @@ administração direta e indireta do Estado e as entidades que lidam, de alguma
 forma, com a criança e adolescente terão como exclusiva diretriz a proteção aos
 mesmos.
 
-Art. 226. O Estado
 incentivará entidades particulares e comunitárias atuantes na política de
 defesa dos direitos da criança, do adolescente, da pessoa portadora de
 deficiência e do idoso, devidamente registradas nos órgãos competentes,
@@ -7967,13 +7965,13 @@ Art. 226. O Estado
 incentivará entidades particulares e comunitárias atuantes na política de
 defesa dos direitos da criança, do adolescente, da pessoa com deficiência, do
 idoso e da população em situação de rua, devidamente registradas nos órgãos
+competentes, subvencionando-as com amparo técnico e com auxílio financeiro.
 
 Art. 227. O
 Estado e os Municípios promoverão programas de assistência integral à criança e
 ao adolescente, com a participação deliberativa e operacional de entidades
 não-governamentais, através das seguintes ações estratégicas:
 
-I - criação
 e implementação de programas especializados para o atendimento a crianças e
 adolescentes em situação de risco e/ou envolvidos em atos infracionais;
 
@@ -8005,6 +8003,7 @@ provocam dependências físicas e psíquicas em crianças e adolescentes.
 
 VI - criação e
 implementação de programas especializados para o atendimento a crianças e
+adolescentes em situação de risco, inclusive em situação de rua.
 
 Parágrafo
 único. Para o atendimento e desenvolvimento dos programas e ações
