@@ -24,6 +24,10 @@ b) no período de 16 de outubro a 15 de novembro de 2019, 77% (setenta e sete po
 
 c) no período de 16 a 30 de novembro de 2019, 75% (setenta e cinco por cento);
 
+d) no período de 1º a 31 de março de 2020, 80% (oitenta por cento); e
+
+e) no período de 1º a 30 de abril de 2020, 75% (setenta e cinco por cento);
+
 II - [redação anterior não preservada na fonte]
 
 § 3º O parcelamento de que trata o inciso II do § 2º é permitido em até 12 (doze) prestações mensais e sucessivas, vedado o reparcelamento.
