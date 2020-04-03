@@ -14,7 +14,7 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei C
 
 **Da Definição e Objetivos**
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º A Região Metropolitana do Recife - RMR constitui uma unidade organizacional, geoeconômica, social e cultural constituída pelo agrupamento dos Municípios de Abreu e Lima, Araçoiaba, Cabo de Santo Agostinho, Camaragibe, Igarassu, Ilha de Itamaracá, Ipojuca, Itapissuma, Jaboatão dos Guararapes, Moreno, Olinda, Paulista, Recife e São Lourenço da Mata para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.
 
 Art. 2º O Sistema Gestor Metropolitano - SGM da Região Metropolitana do Recife respeitará os seguintes princípios:
 
@@ -171,6 +171,8 @@ l) Prefeito de Paulista, com peso 4 (quatro);
 m) Prefeito do Recife, com peso 17 (dezessete);
 
 n) Prefeito de São Lourenço da Mata, com peso 1 (um); e
+
+o) (REVOGADA)
 
 III - 5 (cinco) Representantes da sociedade civil, com peso 1 (um) para cada.
 
