@@ -110,6 +110,8 @@ b) responsabilidade civil do proprietário de aeronaves e do transportador aére
 
 c) responsabilidade civil do construtor de imóveis em zonas urbanas por danos a pessoas ou coisas;
 
+d) (Revogado)
+
 e) garantia do cumprimento das obrigações do incorporador e construtor de imóveis;
 
 f) garantia do pagamento a cargo de mutuário da construção civil, inclusive obrigação imobiliária;

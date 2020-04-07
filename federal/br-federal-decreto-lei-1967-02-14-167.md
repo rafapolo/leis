@@ -86,6 +86,10 @@ III - a forma de pagamento ajustada no título;
 
 IV - os aditamentos, as ratificações e as retificações de que trata o art. 12 deste Decreto-Lei;
 
+V - a inclusão de notificações, de cláusulas contratuais, de informações ou de outras declarações referentes à cédula de crédito rural; e
+
+VI - as ocorrências de pagamento, se houver.
+
 Parágrafo único. Na hipótese de serem constituídos garantias e quaisquer outros gravames e ônus, tais ocorrências serão informadas no sistema de que trata o art. 10-A deste Decreto-Lei.
 
 Art. 11\. Importa vencimento de cédula de crédito rural independentemente de aviso ou interpelação judicial ou extrajudicial, a inadimplência de qualquer obrigação convencional ou legal do emitente do título ou, sendo o caso, do terceiro prestante da garantia real.
@@ -126,6 +130,14 @@ IX - assinatura do emitente ou de representante com poderes especiais, admitida 
 
 § 2º A descrição dos bens vinculados à garantia poderá ser feita em documento à parte, em duas vias, assinadas pelo emitente e autenticadas pelo credor, fazendo-se, na cédula, menção a essa circunstância, logo após a indicação do grau do penhor e de seu valor global.
 
+§ 3º Além dos requisitos previstos neste artigo, é vedado ao registrador exigir qualquer outro documento complementar, como avaliação do bem ofertado em garantia, anotação de responsabilidade técnica, reconhecimento de firma ou sinal público.
+
+§ 4º É inexigível, para o registro de operações financeiras, a apresentação de Certidão Negativa de Débito (CND) para comprovação da quitação de créditos tributários, de contribuições federais e de outras imposições pecuniárias compulsórias.
+
+§ 5º É vedado negar o registro do título na hipótese em que o valor da garantia seja inferior ao crédito liberado.
+
+§ 6º As disposições dos §§ 3º, 4º e 5º deste artigo aplicam-se às demais cédulas e instrumentos vinculados a financiamentos rurais.
+
 Art. 15\. Podem ser objeto, do penhor cedular, nas condições deste Decreto-lei, os bens suscetíveis de penhor rural e de penhôr mercantil.
 
 Art. 16\. (Revogado)
@@ -134,7 +146,7 @@ Art. 17\. Os bens apenhados continuam na posse imediata do emitente ou do tercei
 
 Art. 18\. Antes da liquidação da cédula, não poderão os bens apenhados ser removidos das propriedades nela mencionadas, sob qualquer pretexto e para onde quer que seja, sem prévio consentimento escrito do credor.
 
-Art. 19 [redação anterior não preservada na fonte]
+Art. 19\. Aplicam-se ao penhor constituído pela cédula rural pignoratícia as disposições das Leis nos 10.406, de 10 de janeiro de 2002 (Código Civil), 492, de 30 de agosto de 1937, e 2.666, de 6 de dezembro de 1955, bem como os preceitos legais vigentes relativos a penhor rural e mercantil que não colidirem com este Decreto-Lei.
 
 Seção III
 
@@ -246,9 +258,13 @@ Seção II
 
 Do Cancelamento da Inscrição da Cédula de Crédito Rural
 
+Art. 39\. (Revogado)
+
 Seção III
 
 Da Correição dos Livros de Inscrição da Cédula de Crédito Rural
+
+Art. 40. (Revogado)
 
 CAPÍTULO IV
 
@@ -336,7 +352,7 @@ Art. 49\. A perda ou extravio da duplicata rural obriga o vendedor a extrair nov
 
 Art. 50\. A remessa da duplicata rural poderá ser feita diretamente pelo vendedor ou por seus representantes, por intermédio de instituições financiadoras, procuradores ou correspondentes, que se incumbem de apresentá-la ao comprador na praça ou no lugar de seu domicílio, podendo os intermediários devolvê-la depois de assinada ou conserva-la em seu poder até o momento do resgate, segundo as instruções de quem lhe cometeu o encargo.
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51. Na hipótese de a duplicata rural não ser paga à vista, o comprador deverá devolvê-la ao apresentante, no prazo de 10 (dez) dias, contado da data de apresentação, devidamente assinada ou acompanhada de declaração, que conterá as razões da falta de aceite.
 
 Parágrafo único. Na hipótese de não devolução do título dentro do prazo a que se refere este artigo, assiste ao vendedor o direito de protestá-lo por falta de aceite.
 
@@ -420,7 +436,7 @@ Art. 69\. Os bens objeto de penhor ou de hipoteca constituídos pela cédula de 
 
 Art. 70\. O emitente da cédula de crédito rural, com ou sem garantia real, manterá em dia o pagamento dos tributos e encargos fiscais, previdenciários e trabalhistas de sua responsabilidade, inclusive a remuneração dos trabalhadores rurais, exibindo ao credor os respectivos comprovantes sempre que lhe forem exigidos.
 
-Art. 71 [redação anterior não preservada na fonte]
+Art. 71. Em caso de cobrança em processo contencioso ou não, judicial ou administrativo, o emitente da cédula de crédito rural ou da nota promissória rural ou o aceitante da duplicata rural responderá ainda pela multa de até 2% (dois por cento) sobre o principal e acessórios em débito, devida a partir do primeiro despacho da autoridade competente na petição de cobrança ou de habilitação de crédito.
 
 Art. 72\. As cédulas de crédito rural, a nota promissória rural e a duplicata rural poderão ser redescontadas no Banco Central da República do Brasil, nas condições estabelecidas pelo Conselho Monetário Nacional.
 
