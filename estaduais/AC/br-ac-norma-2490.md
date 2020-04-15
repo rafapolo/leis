@@ -16,13 +16,21 @@ Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econô
 
 **Art. 1º** Fica o Poder Executivo autorizado a contratar, com garantia da União, operação de crédito junto à Caixa Econômica Federal até o valor de R$ 560.897.407,71 (quinhentos e sessenta milhões, oitocentos e noventa e sete mil, quatrocentos e sete reais e setenta e um centavos), por meio da linha de crédito do Financiamento para Infraestrutura e Saneamento – FINISA, objetivando financiar programas de investimentos, com abrangência de:
 
+**Art. 1º** Fica o Poder Executivo autorizado a contratar, com garantia da União, operação de crédito junto à Caixa Econômica Federal até o valor de R$ 510.000.000,00 (quinhentos e dez milhões de reais), por meio da linha de crédito do Financiamento para Infraestrutura e Saneamento – FINISA, objetivando financiar programas de investimentos, com abrangência de:
+
 **I –** amortização e reestruturação da dívida; e
 
 **I –** amortização e reestruturação da dívida, até o valor de R$ 292.897.407,71 (duzentos e noventa e dois milhões, oitocentos e noventa e sete mil, quatrocentos e sete reais e setenta e um centavos); e
 
+**I -** amortização e reestruturação da dívida, até o valor de R$ 242.000.000,00 (duzentos e quarenta e dois milhões de reais);
+
 **II –** financiamento de investimentos estruturantes, inclusive seus projetos.
 
 **II –** financiamento de investimentos estruturantes e demais despesas de capital relacionadas a estes, até o valor de R$ 268.000.000,00 (duzentos e sessenta e oito milhões).
+
+**II -** financiamento de investimentos estruturantes e demais despesas de capital relacionadas a estes, até o valor de R$ 248.000.000,00 (duzentos e quarenta e oito milhões de reais); e
+
+**III -** pagamento de precatórios até o valor de R$ 20.000.000,00 (vinte milhões de reais).
 
 **Art. 2°** Fica o Poder Executivo autorizado a ceder ou vincular em garantia da operação de crédito de que trata esta lei, as cotas de repartição constitucional, do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS e/ou Fundo de Participação dos Estados – FPE, até o limite suficiente para o pagamento das prestações e demais encargos decorrentes desta lei ou autorizado a vincular, como contra garantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo “pro solvendo”, as receitas a que se referem os arts. 158 e 159, inciso I, alínea “b”, complementadas pelas receitas tributárias estabelecidas no art. 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 
