@@ -78,7 +78,7 @@ I - quando inativo;
 
 II - (REVOGADO)
 
-III - [redação anterior não preservada na fonte]
+III - nas licenças e afastamentos de qualquer natureza, exceto gozo de licença prêmio ou afastamento por suspeita ou diagnóstico da COVID-19;
 
 IV - cedido a outros órgãos que não prestem serviço no âmbito do SUS; e
 
