@@ -36,6 +36,8 @@ Art. 4º As contratações de que trata esta Lei Complementar serão precedidas 
 
 § 4º A O titular do órgão ou entidade contratante poderá contratar com propostas que ultrapassem o orçamento estimativo, desde que justificada nos autos a imprescindibilidade da medida, caso não compareçam interessados.
 
+§ 5º Excepcionalmente, mediante justificativa da autoridade competente, será dispensado o orçamento referencial estimativo de que tratam o _caput_ e os §§ 1º e 2º.”
+
 Art. 5º As contratações de que trata a presente Lei Complementar serão realizadas sem necessidade de processo de chamamento público.
 
 Art. 6º Os documentos de habilitação ficarão adstritos ao mínimo necessário a assegurar a existência jurídica e a qualificação técnica da contratada, quando for o caso.
