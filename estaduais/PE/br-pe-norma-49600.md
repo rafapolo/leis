@@ -80,7 +80,7 @@ Art. 16. Fica autorizada, a critério da Administração, a nomeação de candid
 
 § 4º Na hipótese de insuficiência de candidatos aprovados em concursos públicos vigentes para provimento de cargos de profissionais de saúde, fica autorizada a contratação por prazo determinado, para atendimento à necessidade temporária de excepcional interesse público decorrente do coronavírus, bem como novas convocações em seleções simplificadas vigentes e prorrogações de contratações temporárias atualmente em vigor, inclusive no âmbito do sistema prisional.
 
-Art. 17 [redação anterior não preservada na fonte]
+Art. 17. Ficam suspensos os prazos destinados à prática de atos relativos aos processos administrativos estaduais, como impugnações, defesas e recursos, bem como a contagem dos respectivos prazos prescricionais, da forma definida em Decreto.”
 
 (Regulamentado pelo [Decreto nº 48.866, de 27 de março de 2020](https://legis.alepe.pe.gov.br/?de488662020).)
 
