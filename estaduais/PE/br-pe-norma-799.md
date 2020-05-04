@@ -706,17 +706,19 @@ FRANCISCO TADEU BARBOSA DE ALENCAR
 
 \- executar as atividades de:
 
-a) [redação anterior não preservada na fonte]
+a) administração e gestão financeira dos recursos do Tesouro Estadual;
 
-b) [redação anterior não preservada na fonte]
+b) planejamento, elaboração e monitoramento da programação financeira dos recursos do Tesouro Estadual;
 
 c) controle contábil do Poder Executivo Estadual;
 
-d) [redação anterior não preservada na fonte]
+d) registro, análise, supervisão, acompanhamento e consolidação das gestões orçamentária, financeira e patrimonial dos Poderes de Estado, do Ministério Público, do Tribunal de Contas do Estado e demais órgãos autônomos;
 
-e) [redação anterior não preservada na fonte]
+e) gestão, registro e controle da dívida pública, de convênios, de acordos e de outros instrumentos que possam vir a criar obrigações financeiras para o Estado;
 
 f) elaboração do Balanço Geral do Estado, dos relatórios de gestão fiscal e demais demonstrativos exigidos pela legislação pertinente;
+
+g) supervisão e análise dos registros contábeis consolidados, executados no âmbito dos Poderes de Estado, do Ministério Público, do Tribunal de Contas do Estado e demais órgãos autônomos;
 
 \- orientar os órgãos e as entidades da Administração Pública Estadual quanto ao cumprimento da legislação financeira;
 
@@ -725,6 +727,8 @@ f) elaboração do Balanço Geral do Estado, dos relatórios de gestão fiscal e
 \- executar projetos visando ao aperfeiçoamento da Administração Tributária;
 
 \- executar outras atividades correlatas que forem determinadas pela autoridade fazendária competente, bem como atividades relacionadas à fiscalização de outros tributos que lhe sejam delegados pelo ente tributante.
+
+\- controlar, monitorar e avaliar o cumprimento das metas do programa de ajuste fiscal do Estado e elaborar proposta de ajustes.
 
 2\. AFTE II:
 
