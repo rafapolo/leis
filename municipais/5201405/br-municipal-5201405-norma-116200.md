@@ -12,19 +12,19 @@ Art. 1°. Fica instituído no Município de Aparecida de Goiânia os serviços d
 
 §1º. O serviço de Moto Táxi, é serviço público e consiste no transporte remunerado de passageiros, com o uso de motocicletas.
 
-§1º. O serviço de Moto Táxi consiste no transporte remunerado de passageiros, com o uso de motocicletas.
+.
 
 §2º. O serviço de Motoboy ou Motofrete, é serviço privado e consiste no transporte remunerado de mercadorias.
 
-§2º. O serviço de Motoboy consiste no transporte remunerado de mercadorias, com o uso de motocicletas.
+.
 
 Art. 2º O Serviço de Mototáxi, Motoboy ou motofrete será gerenciado pelo Órgão de Trânsito Municipal, concedidas por ato do Chefe do Poder Executivo, sendo individuais e intransferíveis, sempre em caráter precário, devendo ser exercido por pessoa física ou jurídica (Microempreendedor Individual – MEI), que satisfaça as exigências previstas na legislação em conformidade com os interesses da população, demonstre capacidade de exercê-lo e comprometa-se com a sua regularidade, continuidade, segurança, higiene, conforto e cortesia na sua prestação, correndo  por sua conta e risco dos mesmos toda e qualquer despesa delas decorrentes.
 
-Art. 2º. O Serviço de Motoboy e Moto Táxi será gerenciado pela SMTA para operação sob o regime de autorização, em caráter precário, devendo ser exercido por pessoa que demonstre capacidade de exercê-lo por sua conta e risco.
+.
 
 Parágrafo Único – O serviço de mototáxi, motoboy ou motofrete será concedido sob o regime de autorização e serão limitadas a uma unidade por pessoa, cujo prazo de duração será de 12 (doze) meses.
 
-Parágrafo Único – As autorizações serão limitadas a uma unidade por pessoa, cujo prazo de duração será de 12 (doze) meses.
+.
 
 DOS CONDUTORES
 
@@ -66,7 +66,7 @@ DOS VEÍCULOS
 
 Art. 6º Os autorizatários terão obrigatoriamente os seus veículos licenciados no município de Aparecida de Goiânia, como veículo da categoria de aluguel e deverão ter suas motocicletas, capacetes e coletes com a cor predominante laranja e em acordo com a Lei Federal nº 12.009 de 29 de julho de 2009 e Resolução nº 356, de 02 de agosto de 2010 - CONTRAN, e caracterizada conforme estabelecer o Órgão de Trânsito Municipal.
 
-Art. 6º. Os autorizatários terão obrigatoriamente os seus veículos licenciados no município de Aparecida de Goiânia, como veículo da categoria de aluguel.
+​​​​​​​.
 
 Art. 7º. Os veículos a serem utilizados nos serviços definidos nesta lei deverão ser previamente cadastrados na SMTA, encontrar-se em bom estado de conservação, funcionamento, segurança, higiene e:
 
@@ -84,7 +84,7 @@ VI - Ter cano de descarga revestido com material isolante em sua lateral para ev
 
 VII – Passar por vistoria semestral, inclusive selagem, no Órgão de Trânsito Municipal para verificação dos equipamentos obrigatórios de segurança e dos demais exigidos por essa lei e seus regulamentos;
 
-VII – Passar por vistoria trimestral, inclusive selagem, na SMTA ou outro órgão municipal para verificação dos equipamentos obrigatórios de segurança e dos demais exigidos por esta lei e seus regulamentos;
+.
 
 VIII – Estar devidamente caracterizada conforme dispuser regulamento próprio, expedido pela SMTA;
 
@@ -136,7 +136,7 @@ DOS MOTOTAXISTAS
 
 Art. 19 O quantitativo das autorizações para a prestação do serviço de Moto Táxi será na proporção de uma permissão para cada 1000 habitantes, a ser regulamentado por Decreto do Poder Executivo.
 
-Art. 19. O quantitativo de autorizações para a prestação do serviço de Moto Táxi será limitado a 500 (Quinhentas) autorizações.
+.
 
 § 1º As autorizações serão concedidas à pessoa física e cada um terá direito a somente uma autorização;
 
@@ -144,23 +144,25 @@ Art. 19. O quantitativo de autorizações para a prestação do serviço de Moto
 
 § 3º As autorizações serão renovadas anualmente, mediante vistoria conforme dispuser ato normativo do Órgão de Trânsito do Municipio.
 
-§ 3º As autorizações serão renovadas através de relicenciamento anual conforme dispuser o regulamento;
+.
 
 § 4º As autorizações que não forem renovadas no prazo estabelecido pelo § 3º, serão automaticamente canceladas.
 
+.
+
 Art. 20 Os autorizatários poderão organizar-se em local fixo ou ponto, em grupo ou separados, sendo estes locais aprovados ou designados pelo Órgão de Trânsito Municipal.
 
-Art. 20. Os autorizatários deverão organizar-se em centrais prestadoras de serviço.
+.
 
-§ 1º. As Centrais, especificadas no caput deste artigo, são espaços físicos devidamente estruturados para acomodação, centralização e organização dos moto taxistas.
+. (Revogado)
 
-§ 2º. As Centrais de serviços deverão ter alvará de licença e funcionamento expedido pela Prefeitura Municipal de Aparecida de Goiânia, além de cadastro na SMTA.
+. (Revogado)
 
-§ 3º. Fica a cargo da SMTA a liberação, regulamentação e fiscalização do funcionamento das centrais.
+. (Revogado)
 
 Art. 21 O condutor autorizatário deverá portar 02 (dois) capacetes com proteção facial para o passageiro bem como, poderá fazer uso de toucas descartáveis e cinto de apoio confeccionado com material resistente, sem prejuízo de outros equipamentos dispostos em ato normativo do Órgão de Trânsito Municipal.
 
-Art. 21. O condutor autorizatário deverá portar 02 (dois) capacetes com proteção facial para o passageiro, toucas descartáveis e cinto de apoio confeccionado com material resistente, sem prejuízo de outros equipamentos dispostos em regulamento.
+.
 
 Art. 22. O valor da tarifa a ser cobrada pelo serviço de que trata esta lei, será aferido por taxímetro, ou outro dispositivo aprovado pela SMTA, e estabelecido por ato do Chefe do Executivo Municipal, com base em planilha tarifária, observando-se o Regulamento.
 
@@ -206,7 +208,7 @@ CAPÍTULO IV
 
 DAS INFRAÇÕES, DAS PENALIDADES E MEDIDAS ADMINISTRATIVAS
 
-CAPÍTULO IV
+.
 
 DAS INFRAÇÕES
 
@@ -420,6 +422,8 @@ cadastrados junto ao Órgão de Trânsito para esse fim:
 
 \- Medida administrativa: apreensão da motocicleta.
 
+​​​​​​​.
+
 SEÇÃO II
 
 DAS PENALIDADES
@@ -435,6 +439,8 @@ III – cancelamento;
 §1º Aplicar-se-ão, cumulativamente, as penalidades previstas para cada infração, quando duas ou mais forem simultaneamente cometidas.
 
 §2º As penalidades constantes desta Lei não elidem os operadores/infratores da aplicação das penalidades previstas no CTB.
+
+.
 
 Art. 33-C. As penalidades serão aplicadas aos operadores nos seguintes casos:
 
@@ -452,9 +458,13 @@ b) tiver a CNH cassada por autoridade competente;
 
 c) reincidência na suspensão ou autorização;
 
+.
+
 Art. 33-D. Ficam os autorizatários responsáveis, perante a Justiça, por quaisquer acidentes que venham provocar danos pessoais e/ou materiais a terceiros.
 
 Parágrafo Único - Compete, exclusivamente, ao órgão gestor a aplicação das penalidades previstas nesta Lei.
+
+.
 
 SEÇÃO III
 
@@ -474,11 +484,15 @@ III – recolhimento do alvará de licença do autorizatario.
 
 §3º A adoção das medidas administrativas previstas neste artigo não elide a aplicação das penalidades impostas por infrações estabelecidas nesta Lei, possuindo caráter complementar a estas.
 
+.
+
 Art. 33-F. Os condutores sem permissão conduzindo motocicletas não cadastradas e flagrados na operação do serviço terão as motocicletas, mototaxis e motofretes apreendidas e encaminhadas ao depósito fixado pelo Órgão de Trânsito.
 
 §1º A restituição das motocicletas apreendidas nas condições descritas no caput só ocorrerá mediante o prévio pagamento da multa, se for o caso, e das despesas com remoção e estadia, além de outros encargos previstos em legislação pertinente.
 
 § 2º A interposição de recurso não elide o infrator do pagamento dos preços públicos correspondentes para a liberação da mesma.
+
+​​​​​​​​​​​​​​.
 
 CAPÍTULO V
 
