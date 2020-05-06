@@ -156,7 +156,7 @@ V - Publicará a relação de candidatos aprovados, obedecida a ordem de classif
 
 § 3º Os concursos para provimento de cargos que, pela especialidade de suas atribuições, sejam privativos de determinado órgão, serão realizados sob a supervisão de o respectivo titular, com a coordenação e homologação do Secretário de Administração e Finanças.
 
-Art. 7º. São requisitos para inscrição em concurso, além de outros que as especificações exigirem:
+Art. 7º. São requisitos para a posse em cargo público, além de outros que as especificações exigirem:
 
 I - ser brasileiro;
 
@@ -169,6 +169,34 @@ IV - ter nível de escolaridade ou habilitação legal para o exercício do carg
 V - estar em gozo dos direitos políticos;
 
 VI - possuir aptidão física e mental;
+
+VII - não ter nenhum impedimento previsto em lei;
+
+VIII - não ter sofrido pena de demissão no serviço público dentro dos últimos 05 (cinco) anos;
+
+IX - possuir idoneidade moral;
+
+X - apresentação de declaração dos bens e dos valores que constituam o seu patrimônio;
+
+XI - apresentação de declaração de não acumulação de cargos públicos.
+
+§ 1º Os meios de comprovação dos requisitos previstos no caput deste artigo serão previstos em regulamento ou no edital do concurso, observando-se, no mínimo, o seguinte para a comprovação da idoneidade moral:
+
+a) certidão negativa criminal das Justiças Federal, Estadual (inclusive Juizados Especiais Criminais) ou do Distrito Federal, Militar e Eleitoral dos lugares em que haja residido nos últimos 5 (cinco) anos;
+
+b) certidão de antecedentes criminais expedida pela Polícia Federal e pela Secretaria de Segurança Pública das unidades federativas onde haja residido nos últimos 5 (cinco) anos;
+
+c) declaração firmada pelo candidato, sob as penas da lei, da qual conste não haver inquérito policial em curso em seu desfavor;
+
+d) declaração firmada pelo candidato, sob as penas da lei, da qual conste não ter sofrido penalidade de demissão na Administração Pública federal, estadual ou municipal nos últimos 05 (cinco) anos anteriores à posse;
+
+§ 2º Como meio de aferição do requisito previsto no inciso IX do caput deste artigo, a Administração poderá realizar sindicância que consistirá na coleta de informações sobre a vida pregressa e atual do convocado, podendo o regulamento ou o edital do concurso esclarecer fatos e situações que possam caracterizar inidoneidade moral.
+
+§ 3º A posse do servidor será declarada nula se posteriormente ficar comprovada a falsidade de qualquer declaração ou certidão, sem prejuízo das sanções de outra natureza.
+
+§ 4º As atribuições do cargo podem justificar a exigência de outros requisitos estabelecidos em lei específica.
+
+§ 5º A emancipação civil supre a exigência da idade mínima prevista no inciso III do caput deste artigo.
 
 **CAPÍTULO II**
 
@@ -192,8 +220,6 @@ VII - regime de trabalho;
 
 VIII - regime de tempo integral;
 
-IX - recondução;
-
 X - promoção;
 
 XI - acesso;
@@ -201,8 +227,6 @@ XI - acesso;
 XII - aproveitamento;
 
 XIII - reintegração;
-
-XIV –recondução
 
 XV - reversão;
 
@@ -232,13 +256,33 @@ Parágrafo único. A convocação será feita por edital publicado regularmente.
 
 Art. 13. Posse é a aceitação formal das atribuições, deveres e responsabilidades inerentes ao cargo e será dada pela Secretaria de Administração e Finanças.
 
-Art. 14 - Além dos requisitos exigidos quando da inscrição ao concurso público, o nomeado deve apresentar declaração de bens e valores que constituem seu patrimônio e declaração de não acumulação de cargos públicos.
-
 Art. 15. Em caso de doença comprovada, a posse poderá ser dada por procuração.
 
-Art. 16 - A posse deverá ser tomada no prazo de 30 (trinta) dias, a contar da data de publicação, improrrogavelmente.
+Art. 16. A posse deverá ser tomada dentro do prazo de 30 (trinta) dias, a contar da data de publicação do decreto de nomeação.
+
+§ 1º Não tomando posse o servidor, no prazo fixado, o ato de nomeação será tornado sem efeito.
+
+§ 2º Mediante requerimento do servidor, o prazo previsto no caput deste artigo poderá ser prorrogado, se comprovado impedimento temporário, físico ou legal, que impeça a posse no prazo inicialmente fixado, limitada a prorrogação a 60 (sessenta) dias.
 
 § 3º Não haverá prorrogação do prazo para a posse, mesmo na hipótese prevista no § 2º, se houver imperiosa necessidade de exercício imediato para o atendimento de serviços públicos urgentes, observado, quanto à servidora grávida, o disposto no art. 16-C,
+
+parágrafo único, deste Estatuto.
+
+Art. 16-A. Não será considerado desistente o candidato que requerer, no prazo determinado para posse, o seu remanejamento:
+
+I - para o último lugar da lista dos classificados dentro do número de vagas abertas no edital, hipótese em que será tornada sem efeito a nomeação;
+
+II - para o último lugar da lista dos aprovados, logo após o último aprovado como excedente, se houver, hipótese em que será tornada sem efeito a nomeação.
+
+Parágrafo único. O benefício previsto no inciso II do caput deste artigo não gera direito à nomeação.
+
+Art. 16-B. A deficiência física do candidato não impedirá a posse, salvo se a deficiência inviabilizar o exercício do cargo.
+
+Art. 16-C. A gravidez da candidata não impede a posse e o exercício, salvo, neste último caso, se houver restrição médica.
+
+§ 1º Tomando posse a servidora grávida, e havendo restrição médica para o trabalho normal, o exercício ficará prorrogado até o final da restrição oriunda da gestação.
+
+§ 2º Enquanto não por possível à servidora entrar em exercício, não haverá pagamento da remuneração.
 
 **SEÇÃO IV**
 
@@ -306,7 +350,13 @@ XV - exercício de mandato eletivo;
 
 XVI - licença – paternidade / maternidade.
 
+XVII - doação voluntária de sangue, devidamente comprovada, até 1 (um) dia por semestre;
+
 XVIII - cessão, nos termos desse Estatuto; ([Inserido pela Lei complementar nº. 181, de 6 de maio de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114349/lei-complementar-181)
+
+XIX - outros casos previstos em lei;
+
+Parágrafo único. O início do prazo nos casos dos incisos II e III deste artigo será contado a partir da data do evento, inclusive.
 
 Art. 24. Preso preventivamente, pronunciado por crime comum ou condenado por crime inafiançável em processo no qual não haja pronúncia, o funcionário será afastado do exercício até decisão final passada em julgado.
 
@@ -314,7 +364,7 @@ Parágrafo único. No caso de condenação que não determine a demissão do fun
 
 Art. 25. Salvo os casos expressamente previstos neste estatuto, o funcionário que interromper o exercício por mais de 30 (trinta) dias consecutivos ou 45 (quarenta e cinco) dias intercalados, sem justa causa, dentro do período de 365 (trezentos e sessenta e cinco) dias, será demitido por abandono do cargo, depois de convocado por edital.
 
-Parágrafo único. Verificada a hipótese prevista neste artigo, incumbe ao superior imediato do faltoso, sob pena de responsabilidade civil e funcional, comunicar o fato a autoridade competente para a imposição da penalidade ali preconizada.
+Parágrafo único. Verificada a hipótese prevista neste artigo, incumbe ao Diretor de Recursos Humanos, sob pena de responsabilidade civil e funcional, comunicar o fato à autoridade competente para a imposição da penalidade ali preconizada.
 
 Art. 26. A autoridade que irregularmente der exercício a funcionário responderá civil e criminalmente pelo ato e ficará pessoalmente responsável por quaisquer pagamentos em decorrência dessa situação.
 
@@ -337,6 +387,10 @@ IV- produtividade;
 V - responsabilidade.
 
 § 2º A verificação dos requisitos mencionados neste artigo será efetuada pela Comissão Especial de Avaliação, que informará reservadamente ao Secretário de Administração e Finanças.
+
+Art. 27-A. O estágio probatório ficará suspenso durante as licenças e os afastamentos legais, bem como durante as faltas injustificadas e suspensões disciplinares.
+
+Art. 27-B. O servidor em estágio probatório poderá ser nomeado para cargo ou função em comissão, hipótese em que o estágio probatório ficará suspenso, salvo na hipótese da função de direção, chefia ou assessoramento ter correlação direta com a área de atuação do cargo efetivo.
 
 Art. 28. O não atendimento de quaisquer das condições estabelecidas para o estágio probatório, a Comissão Especial de Avaliação, através de relatório circunstanciado procederá à análise sobre os requisitos de acordo com o artigo anterior e parágrafo primeiro.
 
@@ -386,9 +440,31 @@ Art. 33. Sendo ambos os funcionários, a remoção de ofício de um dos cônjuge
 
 **DO REGIME DE TRABALHO**
 
-Art. 34. O período normal de trabalho do funcionário é de 8 (oito) horas diárias, ou 44 (quarenta e quatro) horas semanais.
+Art. 34. O período normal de trabalho do servidor público é de 8 (oito) horas diárias ou 40 (quarenta) horas semanais.
 
 Parágrafo único. Os chefes das repartições ou serviços, mediante aprovação do Secretário de Administração e Finanças, poderão alterar esse horário sempre que as necessidades do serviço assim o exigirem.
+
+Art. 34-A. Poderá ser adotada escala de trabalho em razão da natureza e necessidade do serviço, que poderá abranger dias de sábado, domingo ou feriado, em horários diurnos ou noturnos.
+
+§ 1º O regime de escala não poderá ultrapassar a jornada normal mensal do servidor e deverá ser justificada e previamente regulamentada por Decreto do Chefe do Poder Executivo ou por Portaria do Secretário da Pasta.
+
+§ 2º Não se considera extraordinário o trabalho realizado na forma prevista neste artigo, salvo se ultrapassar o número de horas da jornada mensal do servidor.
+
+§ 3º Se, por força da escala autorizada por este artigo, houver trabalho em horário considerado noturno (22:00h às 05:00h), será devido o adicional respectivo proporcional ao número de horas trabalhadas no horário especial, na forma prevista neste Estatuto.
+
+Art. 34-B. O servidor tem direito ao repouso semanal remunerado, preferencialmente aos domingos.
+
+§ 1º O repouso semanal remunerado não trabalhado já está embutido no vencimento mensal do servidor, nos termos do § 2º do art. 7º da Lei Federal nº. 605, de 5 de janeiro de 1949.
+
+§ 2º Quando houver trabalho nos dias destinados ao repouso semanal remunerado observar-se-á a regra do art. 152-A deste Estatuto.
+
+Art. 34-C. A Administração poderá regulamentar, por decreto, o banco de horas.
+
+§ 1º Só serão acumuláveis no banco de horas, as horas extras trabalhadas em quantidade equivalente a até 50% (cinquenta por cento) da carga horária mensal do servidor a cada semestre.
+
+§ 2º O quantitativo de horas de extras que superar o teto definido no parágrafo anterior deverá ser paga com acréscimo de 50% juntamente com a remuneração mensal do servidor.
+
+§ 3º As horas extras acumuladas e não compensadas deverão ser pagas ao servidor com acréscimo de 50% (cinquenta por cento) ao término de cada semestre.
 
 Art. 35. Os órgãos cujos serviços se fizerem necessários diuturnamente e / ou aos sábados, domingos e feriados civis ou religiosos, funcionarão nesses dias em regime de plantão fixado pelos respectivos dirigentes.
 
@@ -446,6 +522,14 @@ I - ser passado em papel com o timbre do estabelecimento.
 
 II - conter o nome e a filiação do funcionário, data e local em que nasceu curso e classe em que estiver matriculado, número da matrícula, horário completo de suas atividades escolares e declaração de frequência.
 
+§ 3º Deferido o horário especial de trabalho ao servidor estudante, e não sendo possível a compensação de horário nos termos do § 1º deste artigo, admitir-se-á, se não houver prejuízo para as atividades do órgão, e a requerimento do servidor e a juízo da Administração, a redução parcial da jornada de trabalho por tempo determinado com redução proporcional dos vencimentos.
+
+§ 4º Também será concedido horário especial, independentemente de compensação de horário e redução de vencimentos, ao servidor portador de deficiência quando comprovada a necessidade por junta médica oficial, perícia que, se temporária a incapacidade, deverá se repetir a cada 06 (seis) meses.
+
+§ 5º As disposições constantes do § 4o deste artigo são extensivas ao servidor quando indispensável o horário diferenciado para o servidor assistir cônjuge, filho ou dependente com deficiência comprovável por junta médica oficial.
+
+§ 6º Até que se realize a perícia médica oficial de que trata os §§ 4º e 5º deste artigo, a Administração poderá conceder a redução de jornada provisoriamente, desde que o requerimento esteja instruído com início de prova documental que demonstre a necessidade.
+
 Art. 43. Nos dias úteis, só por determinação contida em decreto poderão deixar de funcionar as repartições integrantes do Poder Executivo ou deixar suspensos seus trabalhos.
 
 **SEÇÃO IX**
@@ -473,8 +557,6 @@ Art. 47. O disposto nesta seção não se aplica aos titulares de cargos que, po
 **SEÇÃO X**
 
 **DA RECONDUÇÃO**
-
-Art. 48. Recondução é o retorno ao cargo anteriormente ocupado, a pedido, de funcionário estável inabilitado em estágio probatório relativo a outro cargo, dependendo sempre da existência de vaga, desde que não haja algum impedimento de ordem funcional.
 
 **SEÇÃO XI**
 
@@ -754,9 +836,25 @@ I - gozar de boa saúde física e mental, comprovada em inspeção por Junta Mé
 
 II - satisfazer as condições e os requisitos exigidos para o provimento do cargo.
 
+Art. 93-A. Poderá haver o aproveitamento do servidor estável em cargo de vencimento inferior ao do cargo extinto, desde que sejam observadas, cumulativamente, as seguintes condições:
+
+I - não seja possível o aproveitamento em cargo com atribuições compatíveis e vencimento equivalente ao anteriormente ocupado, nos termos do art. 93 desta Lei;
+
+II - o vencimento do cargo em que se der o aproveitamento deve ser maior que a remuneração da disponibilidade com proventos proporcionais;
+
+III - haja expressa opção do servidor pelo seu aproveitamento nas condições deste artigo, com preferência sobre a disponibilidade;
+
+IV - preenchidos os demais requisitos legais para o aproveitamento.
+
+Parágrafo único. O aproveitamento, no caso deste artigo, poderá ser revisto se posteriormente surgir a possibilidade do aproveitamento nos termos dos arts. 93 e 95 deste Estatuto.
+
 Art. 94. Não haverá aproveitamento em cargo para o qual haja candidato habilitado em concurso público ou em avaliação para promoção e acesso.
 
 Art. 95. O aproveitamento dependerá sempre da existência de vaga, excluída a destinada a promoção ou acesso, e se dará, de preferência, no cargo anteriormente ocupado ou em outro de atribuições análogas e de vencimentos equivalentes.
+
+Parágrafo único. Havendo mais de um concorrente para uma só vaga, terá preferência o de maior tempo de disponibilidade e, em caso de empate, o de maior tempo de serviço no Município.
+
+Art. 95-A. Será tornado sem efeito o aproveitamento se o servidor não entrar em exercício no prazo de até 15 (quinze) dias úteis contados de sua notificação pessoal, após a publicação do ato de aproveitamento.
 
 Art. 96. O tempo de serviço público será computado para os efeitos previstos nesta lei.
 
@@ -777,24 +875,6 @@ Parágrafo único. Se extinto ou transformado o cargo, dar-se-á o retorno no re
 **SEÇÃO XV
 
 DA RECONDUÇÃO**
-
-Art. 100. Recondução é o retorno do funcionário ao cargo anteriormente ocupado, inabilitado em estágio probatório relativo a outro cargo.
-
-Art. 101. Somente será reconduzido o funcionário estável, nos seguintes casos:
-
-I - Em cargo de atribuições e vencimentos ou remuneração compatíveis com o anteriormente ocupado, respeitada sempre a habilitação profissional.
-
-II - No cargo restabelecido, ainda que modificada a sua denominação, ressalvado o direito de opção por outro, desde que o aproveitamento já tenha ocorrido.
-
-Parágrafo único. O aproveitamento dependerá de prova de capacidade física e mental mediante inspeção por médico credenciado pela Prefeitura.
-
-Art. 102. Na ocorrência de vaga no quadro de pessoal, o aproveitamento terá preferência sobre as demais formas de provimento.
-
-§ 1º Havendo mais de um concorrente à mesma vaga, terá preferência o de maior tempo de disponibilidade e, em caso de empate, o de maior tempo de serviço na Prefeitura.
-
-§ 2º O aproveitamento far-se-á a pedido ou de ofício, no interesse da Administração.
-
-Art. 103 - Será tornado sem efeito o aproveitamento e cassada a disponibilidade se o funcionário não tomar posse no prazo legal, salvo por motivo de doença comprovada em inspeção médica por órgão oficial, ou de exercício de mandato eletivo, casos em que ficará adiada até 5 (cinco) dias úteis após a cassação do impedimento.
 
 **SEÇÃO XVI**
 
@@ -818,19 +898,17 @@ Art. 107. Será tornada sem efeito a reversão do funcionário que não tomar po
 
 **DA READAPTAÇÃO**
 
-Art. 108. Readaptação é a investidura do funcionário em outro cargo mais compatível com sua capacidade física ou mental ou quando comprovadamente revelar-se inapto para o exercício das atribuições, deveres e responsabilidades inerentes ao cargo que venha ocupando, sem causa que justifique a sua demissão, podendo efetivar-se de ofício ou a pedido.
+Art. 108. O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, e desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem, nos termos do §13 do art. 37 da Constituição Federal.
 
-Art. 109 - Verificar-se-á a readaptação:
+§ 1º A limitação da capacidade física ou mental do servidor será aferida por inspeção médica oficial e, quando não for possível definir que a limitação seja permanente, e nem seja caso de licença para tratamento de saúde, a readaptação poderá se dar de forma temporária no exercício das funções de outro cargo, observando-se os requisitos previstos no caput deste artigo.
 
-I - Quando ficar comprovada a modificação do estado físico das condições de saúde do funcionário, que lhe diminuam a eficiência para a função;
+§ 2º Não poderá haver readaptação em funções ou cargo cujo valor do vencimento seja superior ao do cargo de origem, salvo por opção expressa do servidor, que não fará jus ao recebimento da diferença.
 
-II - Quando se apurar que o funcionário não possui a habilitação profissional exigida em lei para o cargo que ocupa.
+§ 3º Se julgado incapaz para o serviço público, sendo insuscetível de readaptação, o servidor será aposentado nos termos da lei.
 
-III - Quando o nível de desenvolvimento mental do funcionário corresponder às exigências da função.
+§ 4º Se a limitação, permanente ou temporária, não impedir o exercício das atribuições essenciais do cargo, não haverá readaptação e o servidor continuará a exercer apenas as funções autorizadas pela perícia médica oficial, desde que possa ser exercido o núcleo essencial das atividades próprias do cargo.
 
-Art. 110. O processo de readaptação baseado nos incisos I e II do artigo anterior será iniciado mediante laudo firmado por Médico Oficial do IPARV e, nos demais casos, por proposta fundamentada da autoridade competente.
-
-Art. 111. A readaptação dependerá da existência de vaga e não acarretará redução ou aumento de vencimento, exceto no caso de expressa opção do interessado para cargo de vencimento inferior.
+Art. 110. Emitido o laudo pericial oficial, atestando a limitação sofrida pelo servidor em sua capacidade física ou mental, e não sendo caso de licença para tratamento de saúde, o processo de readaptação será instaurado pelo departamento de recursos humanos do órgão ou entidade à qual o servidor estiver vinculado.
 
 Art. 112. Não se fará readaptação em cargo para o qual haja candidato aprovado em concurso ou teste de avaliação e acesso.
 
@@ -903,6 +981,10 @@ Art. 113-F. O Município poderá ceder servidores a organizações sem fins lucr
 **SEÇÃO XIX**
 
 **DA SUBSTITUIÇÃO**
+
+Art. 113-G. O Prefeito, ou a autoridade máxima da pessoa jurídica interessada, poderá designar substituto interino aos servidores de cargos em comissão e funções de confiança durante seus afastamentos temporários.
+
+Parágrafo único. O substituto assumirá, se possível cumulativamente, o exercício interino das funções do substituído, e perceberá a remuneração do cargo ou da função do substituído, com direito a optar pela remuneração do seu cargo ou função.
 
 **CAPÍTULO III**
 
@@ -1040,8 +1122,6 @@ Art. 120. Remuneração é o vencimento acrescido das vantagens de caráter perm
 
 Art. 121. O servidor somente perceberá o vencimento ou a remuneração quando estiver em efetivo exercício do cargo ou nos casos de afastamento expressamente previsto nesta lei.
 
-Art.122. O servidor investido em mandato eletivo será afastado do exercício de seu cargo de acordo com as normas legais, a requerimento ou compulsoriamente, sem vencimentos.
-
 Art. 123. Ao servidor investido em cargo de provimento em comissão é dado optar pelo vencimento ou remuneração a que fizer jus em razão de seu cargo efetivo, sem prejuízo da gratificação de representação respectiva.
 
 Art. 124. O funcionário perderá:
@@ -1052,21 +1132,15 @@ II - 1/3 (um terço) do vencimento ou da remuneração:
 
 a) enquanto durar o afastamento por motivo de prisão preventiva, pronúncia por crime comum ou condenação por crime inafiançável em processo no qual não haja pronuncia, com direito a receber a diferença, se absolvido.
 
-III - 2/3 (dois terços) do vencimento ou da remuneração:
-
-a) durante o período de afastamento em virtude de condenação por sentença definitiva a pena que não determine a demissão.
-
 IV - O vencimento ou remuneração:
 
 a) do dia em que, não sendo feriado ou ponto facultativo, deixar de comparecer ao serviço, salvo motivo legal ou falta abonada, até três em cada mês.
 
-Art. 125. O vencimento e as vantagens pecuniárias percebidas pelo funcionário não sofrerão:
+Art. 125. Salvo por disposição legal ou judicial, nenhum desconto ou redução incidirá sobre a remuneração ou provento.
 
-I - Redução, salvo a disposta em lei, convenção ou acordo coletivo.
+§ 1º Mediante autorização do servidor, se não houver vedação legal, poderá haver consignação em folha de pagamento a favor de terceiros, a critério da Administração.
 
-II - Descontos além dos previstos em lei.
-
-Parágrafo único. Os benefícios de que trata este artigo não serão objeto de arresto, sequestro ou penhora, ressalvado o caso de prestação de alimentos resultante de sentença judicial.
+§ 2º O total de consignações facultativas de que trata o § 1º deste artigo não excederá a 30% (trinta por cento) da remuneração mensal do servidor, nos termos do regulamento, podendo este acrescentar outros limites de definição da margem consignável.
 
 Art. 126. A indenização ou restituição devida pelo funcionário à Fazenda Municipal será descontada em parcelas mensais não excedentes à décima parte do valor do vencimento ou remuneração.
 
@@ -1075,6 +1149,20 @@ Art. 126. A indenização ou restituição devida pelo funcionário à Fazenda M
 § 2º O saldo devedor do funcionário demitido, exonerado, ou que tiver cessada a sua disponibilidade, será resgatado de uma só vez no prazo de 60 (sessenta) dias, respondendo da mesma forma o espólio, em caso de morte.
 
 § 3º Após o prazo previsto no parágrafo anterior, o saldo remanescente será inscrito na Dívida Ativa e cobrado por ação executiva.
+
+§ 4º O desconto de que trata o caput deste artigo depende da anuência do servidor.
+
+§ 5º O número de parcelas não poderá ultrapassar a 36 (trinta e seis) mensais e consecutivas, observando-se o disposto no § 7º deste artigo.
+
+§ 6º Se não for possível observar o limite previsto no caput deste artigo dentro do número máximo de 36 (trinta e seis) parcelas, o valor mensal a ser descontado poderá ser maior, observando-se o mínimo existencial previsto no § 2º do art. 125 desta Lei.
+
+§ 7º Não sendo possível o atendimento do disposto no § 6º deste artigo, não haverá o parcelamento, salvo se a Administração entender ser inviável ou difícil o recebimento do débito judicialmente, caso em que o parcelamento poderá exceder o limite de 36 (trinta e seis) parcelas.
+
+§ 8º Apurado o valor a ser restituído à Fazenda Pública e firmado o parcelamento nos termos deste artigo, o saldo devedor deverá ser atualizado a cada 06 (seis) meses pelo INPC, ou índice o substituir, se extinto, com redefinição do valor das parcelas para a continuação dos descontos mensais.
+
+§ 9º Na hipótese de não parcelamento, o débito será inscrito em dívida ativa e executado judicialmente.
+
+§ 10. Quando o pagamento indevido houver ocorrido no mês anterior ao do processamento da folha, a reposição será feita imediatamente, em uma única parcela, independente da anuência de trata o § 4º deste artigo.
 
 **SEÇÃO III**
 
@@ -1248,17 +1336,33 @@ Art. 147. A gratificação prevista nesta subseção não é acumulável com ven
 
 **DA GRATIFICAÇÃO ESPECIAL DE LOCALIDADE E POR ATIVIDADES INSALUBRES OU PERICULOSAS**
 
-Art. 148. Pelo exercício em determinadas zonas ou locais e pela execução de atividades insalubres ou perigosas, o funcionário terá direito:
+Art. 148. Os servidores que trabalhem com habitualidade em atividades insalubres ou perigosas fazem jus a um adicional, conforme os valores abaixo:
 
-I - adicional de insalubridade de 20% (vinte por cento) do salário mínimo nacional;
+I - adicional de insalubridade de 20% (vinte por cento) sobre o menor padrão de vencimento previsto no Anexo IX (Nível I-A) da Lei nº 3.853/99.
 
 II - adicional de periculosidade de 30% (trinta por cento) do vencimento base.
 
-III - a concessão da gratificação que trata este artigo será mediante a apresentação de atestado médico emitido por profissional habilitado, autorizado pelo Município.
+§ 1º Para o direito ao adicional previsto neste artigo, a insalubridade e a periculosidade deverão ser atestadas por laudo pericial oficial, que deverá observar os limites de tolerância, as normas regulamentadoras e o quadro de atividades e operações insalubres e perigosas aprovado pelo Ministério do Trabalho.
+
+§ 2º Os adicionais de insalubridade e periculosidade não são cumulativos, devendo o servidor optar por um deles, caso exerça atividade aferida pelo laudo como perigosa e insalubre.
+
+§ 3º O direito ao adicional de insalubridade ou periculosidade cessa com a eliminação das condições ou dos riscos que deram causa a sua concessão.
+
+§ 4º Os benefícios previstos nos incisos I e II deste artigo não serão concedidos a ocupantes de cargos ou funções comissionadas.
+
+Art. 148-A. Ao servidor titular de cargo de fiscal será concedido um adicional de risco de 30% (trinta por cento) sobre seu vencimento base.
+
+§ 1º O adicional de risco é inacumulável com os adicionais de periculosidade e de insalubridade.
+
+§ 2º O adicional de risco segue, no que couber, o regime jurídico do adicional de periculosidade.
+
+§ 3º O benefício previsto no caput deste artigo também se aplica ao titular do cargo de Especialista em Regulação e Vigilância Sanitária e ao Analista de Fiscalização da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE, vedada a interpretação extensiva nos demais casos.
 
 **SUBSEÇÃO IV - A**
 
 **DO ADICIONAL NOTURNO**
+
+Art. 148-B. O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, terá o valor da hora normal de trabalho acrescida de 20% (vinte por cento), observado o § 4º do art. 118 deste Estatuto.
 
 **SUBSEÇÃO V**
 
@@ -1266,7 +1370,7 @@ III - a concessão da gratificação que trata este artigo será mediante a apre
 
 Art. 149. A remuneração pela prestação de serviço extraordinário se destina a remunerar os serviços prestados fora da jornada normal de trabalho a que estiver sujeito o funcionário no desempenho das atribuições do seu cargo.
 
-Parágrafo único. A remuneração pela prestação de serviço extraordinário será paga por hora de trabalho antecipado ou prorrogado, calculada na mesma base percebida pelo funcionário por hora de período normal de expediente, acrescida de 50% (cinquenta por cento).
+Parágrafo único. A remuneração pela prestação de serviço extraordinário não compensado será paga por hora de trabalho com acréscimo de 50% (cinquenta por cento) sobre a hora normal, observado o § 4º do art. 118 deste Estatuto.
 
 Art. 150. O serviço extraordinário somente será permitido para atender a situações excepcionais e temporárias, respeitado o limite máximo de duas horas por jornada.
 
@@ -1281,6 +1385,8 @@ Art. 152. O funcionário que exercer cargo em comissão ou encargo gratificado n
 **SUBSEÇÃO V - A**
 
 **DO TRABALHO EM DIA DE DESCANSO SEMANAL REMUNERADO**
+
+Art. 152-A. O trabalho realizado em dias de descanso semanal remunerado não compensado será pago com acréscimo de 50% (cinquenta por cento) sobre a hora normal de trabalho, calculada sobre o vencimento base.
 
 **SUBSEÇÃO VI**
 
@@ -1329,6 +1435,12 @@ Art. 160. Até o dia 20 de dezembro de cada ano será paga a gratificação nata
 § 3º As faltas legais e justificadas ao serviço não serão deduzidas para os fins previstos no parágrafo primeiro.
 
 § 4º Para efeito de cálculo da gratificação natalina, nos termos do § 1º deste artigo, considerar-se-á, além da remuneração (art. 120), os adicionais noturno, de insalubridade e de periculosidade, a gratificação de produtividade e a parcela correspondente à função comissionada.
+
+§ 5º Fica autorizado o pagamento da gratificação natalina em duas parcelas, a primeira, no percentual de 40% (quarenta por cento), no mês do aniversário do servidor e, a segunda, no prazo a que se refere o caput deste artigo.
+
+§ 6º A regra prevista no § 5º deste artigo aplica-se somente aos servidores com mais de um ano de tempo de efetivo exercício no cargo.
+
+§ 7º No caso de servidor recebido em cessão, a regra do § 5º aplica-se àquele que já tiver mais de um ano de cessão.
 
 Art. 161. A gratificação natalina é extensiva ao inativo e será paga até o dia 20 de dezembro de cada ano, tomando-se por base o valor do provento devido nesse mês.
 
@@ -1396,9 +1508,15 @@ II - se o servidor não estiver mais no cargo comissionado ou na função de con
 
 § 10. Independentemente de solicitação, será pago ao servidor, por ocasião de férias, um adicional correspondente a 1/3 (um terço) da remuneração do período das férias.
 
+§ 11. A pedido do servidor, as férias integrais poderão ser divididas em até três períodos não inferiores a 10 (dez) dias, se houver conveniência para o serviço e a juízo da Administração, observando-se, entre um período e outro, interregno mínimo de 30 (trinta) dias.
+
+§ 12. No caso do § 11 deste artigo, o adicional de férias também será fracionado proporcionalmente ao período de gozo.
+
+§ 13. A requerimento do servidor, um terço das férias poderá ser convertido em abono pecuniário a juízo da Administração e desde que demonstrada a necessidade, sob pena de responsabilidade da autoridade competente.
+
 Art. 164 – Não terá direito a férias o servidor que, no curso do período aquisitivo:
 
-I - Permanecer em gozo de licença por mais de 30 (trinta) dias consecutivos ou 60 (sessenta) intercalados, salvo nos casos de licença para aprimoramento profissional, licença para tratamento de saúde do próprio servidor ou de pessoa da família, licença prêmio e licença gestante;
+I - Permanecer em gozo de licença por mais de 30 (trinta) dias consecutivos ou 60 (sessenta) intercalados, salvo nos casos de licença para tratamento de saúde do próprio servidor ou de pessoa da família, licença prêmio e licença gestante;
 
 II - Permanecer em disponibilidade por mais de 90 (noventa) dias consecutivos ou 120 (cento e vinte) dias intercalados;
 
@@ -1406,7 +1524,7 @@ Parágrafo único. Nos casos de licença por mais de 30 (tinta) dias consecutivo
 
 Art. 165. Nos casos de aposentadoria, falecimento, demissão e exoneração de ofício ou a pedido, é devido o valor das férias vencidas.
 
-§ 1º As férias proporcionais são devidas nos casos de aposentadoria compulsória ou por invalidez, falecimento e exoneração de ofício. No caso de exoneração a pedido, o servidor só terá direito a férias proporcionais se já tiver completado 12 (doze) meses de exercício no serviço público.
+§ 1º Na extinção do vínculo estatutário será devido o pagamento da remuneração das férias proporcionais, ainda que incompleto o período aquisitivo de 12 (doze) meses, salvo no caso de pena de demissão.
 
 § 2º O valor das férias incompletas será calculado na proporção de 1/12 (um doze avos) por mês de serviço ou fração superior a quatorze dias.
 
@@ -1436,7 +1554,9 @@ IX - para frequência a curso de especialização, treinamento ou aperfeiçoamen
 
 X - licença paternidade/maternidade.
 
-Art. 167. Ao funcionário ocupante de cargo em comissão só poderão ser concedidas licenças para tratamento de saúde, licença a gestante e por motivo de doença em pessoa da família, no caso de esposa e / ou filhos.
+XI - para desempenho de mandato classista.
+
+Art. 167. Ao servidor ocupante de cargo em comissão só poderão ser concedidas licenças para tratamento de saúde, licença à gestante, licença paternidade e licença por motivo de doença em pessoa da família.
 
 Art. 168. O funcionário deverá aguardar em exercício a concessão da licença, salvo doença comprovada que o impeça de comparecer ao serviço, hipótese em que o prazo começará a correr a partir da data do impedimento.
 
@@ -1462,19 +1582,19 @@ Art. 174. O funcionário em gozo de licença comunicará ao seu chefe imediato o
 
 **DA LICENÇA PARA TRATAMENTO DE SAÚDE**
 
-Art. 175. A licença para tratar de saúde será concedida de ofício ou a pedido do funcionário, até 30 (trinta) dias.
+Art. 175. A licença para tratamento de saúde será concedida de ofício ou a pedido do servidor, pelo prazo indicado no laudo médico oficial, aplicando-se ao servidor ocupante de cargo comissionado os prazos e regras do regime geral de previdência social, inclusive quanto ao auxílio doença.
 
-§ 1º Em qualquer das hipóteses, será indispensável a inspeção por médico oficial do IPARV, que se poderá realizar, caso as circunstâncias o exigirem, no local onde se encontrar o funcionário.
-
-§ 2º A partir do 31º dia, os procedimentos serão considerados de acordo com os Arts. 36 ao 40 da Lei 3.844/99 a alterações posteriores, se houver.
+§ 1º Em qualquer das hipóteses, será indispensável a inspeção por médico oficial, que poderá se realizar, caso as circunstâncias o exigirem, no local onde se encontrar o servidor.
 
 § 3º No caso de não ser homologada a licença, o funcionário será obrigado a reassumir o cargo, sendo considerado como falta o período que exceder a 03 (três) dias em que deixou de comparecer ao serviço por haver alegado doença.
 
-§ 4º A licença para tratamento de saúde será remunerada pelo ente ao qual estiver subordinado o servidor, pelo prazo previsto no “caput” do art. 175 ou pelo prazo de até 15 (quinze) dias, em se tratando de servidor exclusivamente comissionado.
+§ 4º A licença para tratamento de saúde será paga pelo ente ao qual estiver subordinado o servidor, salvo em se tratando de servidor comissionado vinculado ao regime geral de previdência social, quando se observará as regras deste.
 
 § 5º Para efeito do § 4º deste artigo, considerar-se-á, além da remuneração (art. 120), a gratificação de produtividade, apurada esta pela média dos últimos 12 (doze) meses, os adicionais noturno, de insalubridade e de periculosidade, e a parcela correspondente à função comissionada, caso o servidor esteja percebendo os adicionais ou a parcela comissionada no momento da licença.
 
-§ 6º A partir do 31º dia, no caso de servidor de cargo efetivo, ou a partir do 16º dia, no caso de servidor de cargo exclusivamente comissionado, o licenciado ficará afastado e perceberá o auxílio-doença ou auxílio-acidente, a cargo do Instituto de Previdência correspondente, nos termos da legislação previdenciária própria.
+§ 7º Para efeito de licença para tratamento de saúde, poderá ser admitido atestado médico particular em substituição à perícia oficial, nos termos e prazos definidos em Decreto.
+
+§ 8º O atestado de que trata o § 7º deste artigo somente produzirá efeitos depois de recepcionado pela unidade de recursos humanos do órgão ou entidade a que se vincula o servidor.
 
 Art. 176. O funcionário acidentado no exercício de suas atribuições, ou acometido de doença profissional, terá direito a licença com vencimento e vantagens do cargo pelo prazo de até 30 (trinta) dias, podendo, porém, o Médico Oficial do IPARV concluir, desde logo, pela aposentadoria.
 
@@ -1492,7 +1612,7 @@ II - decorrente de agressão física sofrida no exercício do cargo, salvo se co
 
 § 5º O laudo e o atestado do médico oficial do Iparv não se refirirá ao nome ou natureza da doença, salvo quando se tratar de lesões produzidas por acidente em serviço ou doença profissional.
 
-Art. 177. O funcionário que apresentar indícios de lesões orgânicas ou funcionais, será submetido à inspeção médica.
+Art. 177. O servidor que apresentar indícios de lesões orgânicas ou funcionais ou, ainda, um número elevado de atestados médicos, assim considerado pela Administração, poderá ser submetido a inspeção médica.
 
 **SEÇÃO II**
 
@@ -1522,7 +1642,7 @@ d) sem vencimento ou remuneração, a partir do décimo terceiro mês.
 
 **DA LICENÇA À GESTANTE**
 
-Art. 179. À funcionária gestante, mediante inspeção de médico oficial do IPARV ou à adotante de criança de até 1 (um) ano de idade, mediante apresentação de documento oficial comprobatório será concedida licença por 120 (cento e vinte) dias, prorrogada automaticamente por mais 60 (sessenta) dias, com vencimento e vantagens do cargo.
+Art. 179. À servidora gestante, mediante inspeção de médico oficial, à adotante de criança ou a que obtiver a guarda judicial para esse fim, conforme documento oficial comprobatório, será concedida licença-maternidade por 120 (cento e vinte) dias, prorrogada automaticamente por mais 60 (sessenta) dias.
 
 § 1º O prazo de prorrogação iniciar-se-á imediatamente após a fruição da licença-maternidade ou da licença adotante.
 
@@ -1530,13 +1650,39 @@ Art. 179. À funcionária gestante, mediante inspeção de médico oficial do IP
 
 § 3º Em caso de falecimento da criança cessará o direito à prorrogação da licença-maternidade ou à adotante.
 
+§ 4º Em caso de natimorto, não haverá prorrogação da licença-maternidade.
+
+§ 5º Em caso de aborto não criminoso, comprovado mediante atestado médico, a servidora terá direito ao salário-maternidade de duas semanas.
+
+§ 6º Ocorrendo a devolução do menor sob guarda, a servidora deverá comunicar imediatamente o fato, cessando, então, a fruição da licença.
+
+§ 7º Incidirá contribuição previdenciária, para o regime de previdência social correspondente, sobre o valor pago à servidora durante a prorrogação da licença.
+
+§ 8º O direito à prorrogação da licença, nos casos em que ela é devida, estende-se às ocupantes de funções e cargos comissionados.
+
+§ 9º Durante a licença-maternidade, será preservado o valor da remuneração que a servidora grávida estiver percebendo, inclusive a relativa à parcela comissionada.
+
 Art. 179-A. É vedado o exercício de qualquer atividade remunerada durante a prorrogação da licença de que trata o art. 179 desta lei, bem como a criança não poderá ser mantida em creche ou organização similar, sob pena da interessada perder o direito à prorrogação, sem prejuízo da responsabilidade funcional.
 
 Art. 179-B. Durante o período de prorrogação de licença, a interessada terá direito à contagem de tempo de serviço.
 
+Art. 179-C. Aplica-se aos casais homoafetivos para a concessão da licença-maternidade e licença-paternidade tratamento jurídico idêntico ao dispensado aos casais heteroafetivos.
+
+§ 1º Quando se tratar de casal homoafetivo formado por duas servidoras, a licença-maternidade será deferida à mãe que gestou a criança, cabendo à mãe não parturiente a licença-paternidade, nos termos deste Estatuto.
+
+§ 2º Em caso de adoção de criança por casal homoafetivo formado por dois servidores, a licença-maternidade será deferida a um deles, cabendo ao outro a licença-paternidade, por opção dos servidores.
+
 Art. 180. A funcionária gestante, quando ocupante de cargo cujas atribuições exijam esforço físico considerável, será deslocada para função mais compatível com o seu estado, a partir do quinto mês de gestação.
 
+Parágrafo único. A alteração da função poderá ocorrer antes do prazo previsto no caput deste artigo, se houver recomendação médica neste sentido.
+
 Art. 182. Em qualquer dos casos previstos neste capítulo, após o término da licença, a funcionária disporá de 02 (duas) horas por dia, para amamentação do filho até os 6 (seis) meses de idade deste.
+
+Art. 182-A. A servidora gestante ocupante de cargo em comissão tem direito à estabilidade provisória desde o início da gravidez até 06 (seis) meses após o parto.
+
+§ 1º A servidora efetiva gestante ocupante de cargo em comissão ou função gratificada tem direito à estabilidade provisória desde o início da gravidez até 06 (seis) meses após o parto.
+
+§ 2º Em caso de exoneração da servidora do cargo em comissão ou da função gratificada no decorrer da estabilidade provisória será devido o pagamento de indenização correspondente ao período que remanescer.
 
 **SEÇÃO IV**
 
@@ -1572,6 +1718,20 @@ Art. 190. Ao funcionário poderá ser concedida licença com remuneração duran
 
 Parágrafo único. A partir do registro de candidatura até o 10º (décimo) dia seguinte ao da eleição, o funcionário terá à licença com remuneração.
 
+Art. 190-A. Ao servidor público da administração direta, autárquica e fundacional no exercício de mandato eletivo aplicam-se as seguintes disposições:
+
+I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função;
+
+II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
+
+III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
+
+IV - em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para progressão funcional;
+
+V - para efeito de benefício previdenciário, no caso de afastamento, os valores serão determinados como se no exercício estivesse.
+
+Parágrafo único. Para fins do inciso III deste artigo, a incompatibilidade de horário poderá ser demonstrada por declaração do servidor eleito que deverá expor as razões que justificam a incompatibilidade.
+
 **SEÇÃO VII**
 
 **DA LICENÇA PARA TRATAR INTERESSES PARTICULARES**
@@ -1594,41 +1754,61 @@ Parágrafo único. Na hipótese deste artigo, o funcionário deverá apresentar-
 
 **DA LICENÇA PRÊMIO**
 
-Art. 194. A cada quinquênio de exercício prestado na Administração direta ou indireta do Município de Rio Verde, o servidor no cargo efetivo terá direito de licença-prêmio de 3 (três) meses, a ser usufruída ininterruptamente, com todos os direitos e vantagens do cargo.
+Art. 194. A cada 05 (cinco) anos de efetivo exercício prestado na condição de titular de cargo de provimento efetivo, o funcionário terá direito a licença-prêmio de 90 (noventa) dias, a ser usufruída com todos os direitos e vantagens do cargo.
 
-§1º O servidor ao entrar em gozo de licença-prêmio, perceberá, além da remuneração (art. 120), a gratificação de produtividade, apurada esta pela média dos últimos 12 (doze) meses, e os adicionais noturno, de insalubridade e de periculosidade, caso o servidor esteja percebendo os adicionais no momento da licença.
+§1º O período da licença será considerado de efetivo exercício para todos os efeitos legais e não acarretará desconto algum no vencimento ou remuneração do servidor, exceção às verbas de natureza transitória ou decorrentes do exercício de cargo ou função comissionada, que serão pagas conforme a média dos últimos 12 (doze) meses anteriores ao período da concessão.
 
-§2º Não prejudica a contagem do quinquênio, de que trata o “caput” deste artigo, a condição do servidor titular de cargo efetivo estar em exercício em cargo ou função comissionada na Administração direta ou indireta do Município de Rio Verde – GO.
+§ 2º Não prejudica a contagem do prazo de 05 (cinco) anos de que trata o caput deste artigo, a condição do servidor titular de cargo efetivo estar em exercício de cargo ou função comissionada na Administração Direta ou Indireta do Município de Rio Verde - GO.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 3º Para cômputo do prazo de 05 (cinco) anos a que se refere o caput deste artigo não será considerado o tempo de serviço prestado em cargo comissionado, salvo na hipótese do § 2º deste artigo.
 
-§ 3º Não será computado o tempo de serviço prestado em cargo comissionado, salvo na hipótese do § 2º deste artigo.
+§ 4º A licença-prêmio será gozada pelo servidor dentro dos 5 (cinco) anos subsequentes ao período aquisitivo de que trata o caput deste artigo.
+
+§ 5º A pedido do servidor, a licença-prêmio poderá ser parcelada em períodos não inferiores a 15 (quinze) dias, se houver conveniência para o serviço e a juízo da Administração, observando se, entre um período e outro, interregno mínimo de 30 (trinta) dias.
+
+§ 6º A Administração não permitirá que a licença-prêmio seja acumulada por mais de um período.
+
+§ 7º Vencido o período concessivo, prescreverá em 90 (noventa) dias o prazo para o servidor requerer o gozo da licença-prêmio, sob pena de perda do direito.
+
+§ 8º Apresentado o requerimento a que se refere o § 7º, a Administração terá o prazo de 30 (trinta) dias para conceder o gozo da licença-prêmio ao servidor, sob pena de responsabilidade da autoridade competente.
+
+§9º O gozo da licença-prêmio poderá se dar de forma contínua ao das férias.
+
+§ 10. Se houver solução de continuidade entre o gozo das férias e da licença-prêmio deverá ser respeitado um intervalo mínimo de 30 (trinta) dias entre um e outro.
 
 Art. 195. Em caso de acumulação legal de cargos, a licença prêmio será concedida a um deles, por opção do funcionário.
 
-Art. 196 - Suspende a contagem do tempo de serviço para efeito de apuração do quinquênio:
+Art. 196. Suspende a contagem do tempo de serviço para efeito de apuração do prazo de 05 (cinco) anos de que trata o caput do art. 194:
 
-I - licença em razão de doença de pais, filhos, cônjuge ou companheiro do servidor até 30 (trinta) dias, consecutivos ou não;
-
-II - licença em razão de doença em pessoa em família do servidor por tempo superior a 30 dias;
+I - licença em razão de doença de pessoa da família do servidor, nos termos do art. 178 desta Lei, de até 30 (trinta) dias, consecutivos ou não;
 
 III - licença para tratamento de doença do próprio servidor.
 
+IV - faltas injustificadas por até 10 (dez) dias, consecutivos ou não, no período aquisitivo da licença-prêmio;
+
+V - afastamento por convocação para o serviço militar;
+
+VI - licença para frequência a curso de doutorado, mestrado, especialização, capacitação, treinamento ou aperfeiçoamento;
+
+VII - afastamento para exercício de mandato eletivo;
+
+VIII - licença para desempenho de mandato classista;
+
 Parágrafo único. Para os efeitos deste artigo, suspensão é a cessação temporária da computação do tempo, e reiniciando-se a sua contagem a partir do cumprimento do disposto nos itens acima.
 
-Art. 197. Interrompe a contagem do tempo de serviço para efeito de apuração de quinquênio:
+Art. 197. Interrompe a contagem do tempo de serviço para efeito de apuração do prazo de 05 (cinco) anos de que trata o caput do art. 194:
 
-I - licença em razão de doença de pais, filhos, cônjuge ou companheiro do servidor por tempo superior a 30 (trinta) dias, consecutivos ou não;
+I - licença em razão de doença de pessoa da família do servidor, nos termos do art. 178 desta Lei, por tempo superior a 30 (trinta) dias, consecutivos ou não;
 
 II - licença para tratar de interesse particular;
 
-III - falta injustificada superior a 30 (trinta) dias no período aquisitivo do quinquênio;
+III - faltas injustificadas superiores a 10 (dez) dias, consecutivos ou não, no período aquisitivo da licença-prêmio.
 
-IV - pena de suspensão aplicada ao servidor, por decisão irrecorrível;
+IV - sanção disciplinar aplicada ao servidor por decisão irrecorrível, seja ela de que natureza for, nos termos deste Estatuto.
 
 V - licença para atividade política.
 
-VI - pena de suspensão.
+VI - três ou mais avaliações de desempenho, consecutivas ou não, que resultem em pontuação inferior a 400 (quatrocentos) pontos dentro do período aquisitivo.
 
 Parágrafo único. Interrupção, para os efeitos deste artigo, é a parada na contagem do tempo, para dar início a nova contagem a partir da cessação do referido ato.
 
@@ -1646,13 +1826,17 @@ I - Para ter direito à licença prevista neste artigo, o funcionário não pode
 
 Art. 199. Ao pai, funcionário do município, não terá direito à licença paternidade, no caso de adoção, ou de filhos naturais.
 
-Art. 199 [redação anterior não preservada na fonte]
-
-I - A licença maternidade será concedida no caso de adoção, somente à mãe, funcionária do município, no caso de recém-nascido de até 1 (um) ano.
+Art. 199. O servidor, efetivo ou comissionado, tem direito à licença-paternidade de 8 (oito) dias corridos a contar da data de nascimento, da guarda judicial para adoção ou da adoção da criança, conforme certidão de nascimento, termo de guarda judicial ou termo de adoção.
 
 **SEÇÃO XI**
 
 **DA LICENÇA PARA DESEMPENHO DE MANDATO CLASSISTA**
+
+Art. 199-A. É assegurado ao servidor efetivo, eleito para cargo de direção ou representação em sindicato representativo da categoria, o direito a licença para o desempenho de mandato classista, sem prejuízo da remuneração (art. 120).
+
+§ 1º Fica assegurada a licença a, no máximo, 03 (três) servidores.
+
+§ 2º O servidor eleito nos termos previstos no caput deste artigo deverá requerer a licença e aguardar, em exercício, a resposta da Administração.
 
 **CAPÍTULO IV**
 
@@ -1661,8 +1845,6 @@ I - A licença maternidade será concedida no caso de adoção, somente à mãe,
 Art. 200. Para efetiva apuração do tempo de serviço:
 
 I - O número de dias será convertido em anos, considerado este como de 365 (trezentos e sessenta e cinco) dias.
-
-II - Feita a conversão, os dias restantes até 180 (cento e oitenta) não serão computados, arredondando-se para 01 (um) ano quando excederem a esse número, nos casos de cálculos de proventos de aposentadoria proporcional e disponibilidade.
 
 Art. 201. A apuração é a liquidação do tempo de serviço público a vista dos assentamentos do funcionário, arquivados no órgão de pessoal responsável pela guarda desses documentos.
 
@@ -1698,7 +1880,7 @@ Parágrafo único. A contagem de tempo de serviço público reger-se-á pela lei
 
 **DA DISPONIBILIDADE**
 
-Art. 205. Disponibilidade é o afastamento temporário do funcionário efetivo ou estável em virtude da extinção do cargo, da declaração de sua desnecessidade, e mediante concessão.
+Art. 205. Disponibilidade é o afastamento temporário do funcionário estável em virtude da extinção do cargo ou da declaração de sua desnecessidade.
 
 Art. 206. Extinto o cargo ou declarada a sua desnecessidade, o funcionário ficará em disponibilidade remunerada, com vencimentos proporcionais ao seu tempo de serviço.
 
@@ -1740,9 +1922,29 @@ III - A obtenção de certidões requeridas para defesa de seus direitos e escla
 
 **DA ACUMULAÇÃO**
 
-Art. 213. É vedada a acumulação remunerada de cargos, empregos e funções públicas, exceto nos casos previstos na Constituição Federal ou em lei complementar, obedecidos os critérios de compatibilidade de horários e correlação de matérias.
+Art. 213. É vedada a cumulação remunerada de cargos, empregos e funções públicas, exceto, havendo compatibilidade de horários, nos casos previstos na Constituição Federal.
 
 Parágrafo único. A proibição de acumular a que se refere este artigo estende-se a cargos, empregos e funções em autarquias, empresas públicas, sociedades de economia mista, fundações públicas e no município.
+
+Art. 213-A. Detectada, a qualquer tempo, a cumulação ilegal de cargos, empregos ou funções públicas, o servidor será notificado para apresentar opção por um dos cargos no prazo improrrogável de dez dias e, na hipótese de omissão, adotar-se-á processo sumário para a sua apuração e regularização imediata, que se desenvolverá nas seguintes fases:
+
+I - instauração, indiciação e citação.
+
+II - defesa em 07 (sete) dias;
+
+III - relatório conclusivo da comissão de processo disciplinar em 07 (sete) dias;
+
+IV - julgamento em 10 (dez) dias.
+
+§ 1º A indicação da autoria para fins do inciso I dar-se-á pelo nome e matrícula do servidor, e a materialidade pela caracterização dos cargos, empregos ou funções públicas em situação de acumulação ilegal e descrição dos órgãos ou entidades de vinculação, das datas de ingresso e, se for o caso, do horário de trabalho.
+
+§ 2º Apresentada a defesa, a comissão elaborará relatório conclusivo quanto à inocência ou responsabilidade do servidor, em que resumirá as peças principais dos autos, opinará sobre a licitude da acumulação em exame, indicará o respectivo dispositivo legal e remeterá o processo à autoridade competente para julgamento, na forma prevista neste Estatuto.
+
+§ 3º Até o último dia do prazo para a apresentação da defesa, a opção efetivada pelo servidor por um dos cargos, mediante apresentação do protocolo de exoneração do outro cargo, configurará sua boa-fé e afastará a pena
+
+§ 4º Caracterizada a acumulação ilegal e provada a má-fé, aplicar-se-á a pena devida nos termos da Constituição Federal, hipótese em que os órgãos ou entidades de vinculação serão comunicados.
+
+§ 5º O processo sumário de que trata o caput deste artigo observará subsidiariamente as disposições do procedimento comum.
 
 **CAPÍTULO VIII-A**
 
@@ -1788,8 +1990,6 @@ b) a expedição das certidões requeridas para a defesa de direitos e esclareci
 
 c) ao público em geral.
 
-XIII - Residir na localidade onde for lotado para exercer as atribuições inerentes ao seu cargo, ou em localidade vizinha, se disso não resultar inconveniência para o serviço público.
-
 XIV - Apresentar-se decentemente trajado ao serviço.
 
 XV - Trazer rigorosamente atualizados as leis, regulamentos, regimentos, instruções e ordens de serviço, pertinentes às suas atribuições.
@@ -1797,6 +1997,8 @@ XV - Trazer rigorosamente atualizados as leis, regulamentos, regimentos, instru�
 XVI - Manter espírito de solidariedade, cooperação e lealdade para com os colegas de serviço.
 
 XVII - Frequentar cursos de treinamento, aperfeiçoamento e especialização profissional legalmente instituído.
+
+XVIII - Manter a habilitação legal para o exercício do cargo.
 
 **CAPÍTULO II**
 
@@ -1852,9 +2054,9 @@ I - referir-se, de modo depreciativo ou desrespeitoso, em informação, requerim
 
 II - retirar sem prévia autorização de autoridade competente qualquer documento ou objeto da repartição.
 
-III - promover manifestação de apreço ou desapreço no recinto da repartição.
+III - promover manifestação de desapreço no recinto da repartição;
 
-IV - valer-se do cargo para lograr proveito pessoal ilícito.
+IV - valer-se do cargo para lograr proveito ilícito, pessoal ou de outrem;
 
 V - coagir ou aliciar subordinado com o objetivo de natureza político partidária.
 
@@ -1862,15 +2064,13 @@ VI - participar da gerência ou da administração de empresa industrial ou come
 
 VII - exercer comércio ou participar de sociedade comercial, exceto como acionista, cotista ou comandatário.
 
-VIII - praticar a usura em qualquer de suas formas.
+VIII - praticar a usura em qualquer de suas formas, na repartição;
 
 IX - pleitear como procurador ou intermediário junto às repartições públicas.
 
 X - receber propina, comissões, presentes ou vantagens de qualquer espécie.
 
 XI - cometer a pessoa estranha a repartição, fora dos casos previstos em lei, o desempenho de encargo que lhe competir ou a seus subordinados.
-
-XII - deixar de pagar, com regularidade, as pensões a que esteja obrigado em virtude de decisão judicial.
 
 XIII - faltar à verdade no exercício de suas funções, por malícia ou má fé.
 
@@ -1884,8 +2084,6 @@ XVII - apresentar maliciosamente queixa, denúncia ou representação.
 
 XVIII - lançar em livros oficiais de registro anotações, reclamações, reivindicações ou qualquer outra matéria estranha às suas finalidades.
 
-XIX - adquirir, para revenda de associação de classes ou entidades beneficentes em geral, gêneros ou quaisquer mercadorias.
-
 XX - entreter-se, durante as horas de trabalho em palestras ou outros afazeres estranhos ao serviço.
 
 XXI - deixar, quando comunicado em tempo hábil, de providenciar a inspeção médica do servidor seu subordinado que tenha faltado ao serviço por motivo de saúde.
@@ -1895,8 +2093,6 @@ XXII - deixar, quando sob sua responsabilidade, de prestar informações sobre f
 XXIII - esquivar-se de providenciar a respeito de ocorrência no âmbito de suas atribuições, salvo no caso de impedimento, o que comunicará em tempo hábil.
 
 XXIV - representar contra superior hierárquico sem observar as prescrições regulamentares.
-
-XXV - propor transações pecuniárias a superior ou a subordinado com o objetivo de auferir lucros.
 
 XXVI - utilizar-se do anonimato para qualquer fim.
 
@@ -1925,6 +2121,8 @@ XXXVII - negligenciar na guarda de objetos pertencentes a repartição e que, em
 XXXVIII - demonstrar parcialidade nas informações de sua responsabilidade para aferição do merecimento de funcionário.
 
 XXXIX - influir para que terceiro intervenha para a sua promoção ou impedir a sua remoção.
+
+XL- retardar o andamento de processo sumaríssimo para pagamento de auxílio-funeral. (Revogado)
 
 XLI - receber gratificação por serviço extraordinário que não tenha prestado efetivamente.
 
@@ -1968,7 +2166,15 @@ LX - exercer advocacia administrativa.
 
 LXI - ofender, provocar, desafiar ou tentar desacreditar qualquer colega ou autoridade superior, com palavras, gestos ou ação.
 
-LXII - dar-se ao vício de embriaguez pelo álcool ou por substância feitos análogos.
+LXIII - improbidade administrativa;
+
+LXIV - incontinência pública e conduta escandalosa, na repartição;
+
+LXV - recusar-se a realizar qualquer tarefa inerente a seu cargo, sem apresentar, por escrito, fundamento acolhido pelo superior hierárquico.
+
+§ 1º A transgressão disciplinar de que trata os incisos VI e VII deste artigo só se caracteriza se o exercício das atividades ali descritas implicar em prejuízo para o regular cumprimento da jornada de trabalho do servidor ou se incompatível com o exercício do cargo.
+
+§ 2º A incompatibilidade a que se refere o § 1º deste artigo aplica-se aos fiscais do Município, Guarda Civil Municipal e outras atividades previstas em decreto regulamentar.
 
 **CAPÍTULO V**
 
@@ -1998,19 +2204,27 @@ II - Suspensão.
 
 III - Multa.
 
-IV - Destituição de função por encargo de chefia.
-
 V - Demissão.
 
 VI - Cassação de aposentadoria ou disponibilidade.
 
-Art. 231. Para imposição de pena disciplinar no âmbito de suas respectivas são competentes:
+Parágrafo único. As penas previstas nos incisos I, II, III e V do caput deste artigo são aplicáveis ao servidor efetivo e comissionado.
+
+Art. 231. São competentes para imposição de pena disciplinar:
 
 I - o chefe do Poder Executivo, em quaisquer dos casos enumerados no artigo anterior.
 
-II - os secretários do Município, os dirigentes dos demais órgãos do município, as mesmas penas a que se refere o item anterior, exceto as de demissão, cassação de aposentadoria e disponibilidade, de exclusiva competência do Prefeito Municipal.
+II - no âmbito da Administração direta, o Secretário Municipal de Planejamento e Gestão, de forma centralizada, inclusive em relação aos servidores regidos por planos de cargos e vencimentos regulados por leis especiais, exceto em relação às penas de demissão, cassação de aposentadoria e disponibilidade, que são de exclusiva competência do Prefeito;
 
-§1º A autoridade que tiver ciência de falta praticada por funcionário sob sua subordinação, se punível ela independentemente de processo disciplinar, aplicará desde logo a pena que seja de sua alçada e, quanto a que escapar aos limites de sua atribuição, representará à autoridade competente.
+III - os Secretários Municipais, de forma residual, em relação aos servidores de suas respectivas pastas se, por qualquer motivo, o processo não for julgado pela autoridade indicada no inciso II deste artigo, exceto quanto à competência exclusiva do Prefeito;
+
+IV - no âmbito da Administração Indireta, os Presidentes das respectivas entidades, exceto em relação às penas de demissão, cassação de aposentadoria ou de disponibilidade, que são de exclusiva competência do Prefeito.
+
+V - o Presidente da Guarda Municipal, quando se tratar de fato relacionado aos membros da Guarda Civil Municipal, tendo o Secretário Municipal de Planejamento e Gestão competência subsidiária, ressalvada as hipóteses de competência do Prefeito.
+
+§1º A competência residual de que trata o inciso III deste artigo incidirá a partir de 30 (trinta) dias da omissão da autoridade competente para o julgamento ou a partir da dada em que ela se declarar impedida, suspeita ou apresentar qualquer outro motivo que a impeça de proferir julgamento imparcial.
+
+§2º O julgamento na hipótese prevista no inciso IV deste artigo poderá ser realizado pelo Secretário Municipal de Planejamento e Gestão em caso de solicitação justificada do Presidente da entidade ou nos casos de seu impedimento, suspeição ou afastamento.
 
 Art. 232. Na aplicação das penas disciplinares serão consideradas:
 
@@ -2026,33 +2240,41 @@ V - A reincidência.
 
 Parágrafo único. É circunstância agravante de falta disciplinar haver sido praticada com o concurso de dois ou mais servidores.
 
-Art. 233. A pena de repreensão, que será sempre aplicada por escrito e deverá constar do assentamento individual do servidor, destina-se à punição de faltas que, não sendo expressamente objeto de qualquer outra sanção, sejam a critérios da Administração, consideradas de natureza leve.
+Art. 233. A repreensão será aplicada, por escrito, nos casos previstos no art. 223, incisos III, VI, VII, XI, XV, XX, XXI, XXII, XXIII, XXIV, XXVI, XXX, XXXI, XXXIX, XLII, XLIV, e nos de inobservância de dever funcional previsto em lei, regulamento ou norma interna, que não justifique imposição de penalidade mais grave.
 
-§ 1º O funcionário suspenso perderá todas as vantagens e direitos decorrentes do exercício do cargo durante a suspensão.
+Art. 233-A. A suspensão será aplicada em caso de reincidência das faltas punidas com repreensão e no caso de transgressão disciplinar não prevista como hipótese de demissão, não podendo exceder de 90 (noventa) dias.
 
-§ 2º Havendo conveniência para o serviço, a pena de suspensão poderá ser convertida em multa na base de 50% (cinquenta por cento) por dia de vencimento ou remuneração, obrigando-se neste caso o funcionário a permanecer no serviço.
+§ 1º Para efeito do caput deste artigo, não se exige reincidência específica.
 
-§ 3º A imposição da pena será sempre precedida de sindicância realizada em 5 (cinco) dias, contados do conhecimento da infração.
+§ 2º Não se considera reincidente o servidor após o decurso do prazo de 05 (cinco) anos do cumprimento da pena.
 
-§ 4º A aplicação das penas de repreensão e suspensão até 30 (trinta) dias independem de processo administrativo.
+§ 3º Quando houver conveniência para o serviço, a penalidade de suspensão poderá ser convertida em multa, na base de 50% (cinquenta por cento) da remuneração, incluída nesta a parcela comissionada e outras de natureza transitória, ficando o servidor obrigado a permanecer em serviço.
 
-§ 5º A aplicação de pena de suspensão por mais de 30 (trinta) dias dependerá, em qualquer caso, de apuração da falta em processo disciplinar em que se assegure ao funcionário ampla defesa.
+§ 4º O funcionário suspenso perderá todas as vantagens e direitos decorrentes do exercício do cargo durante a suspensão.
 
 Art. 234. As penas de repreensão e as de suspensão serão canceladas após o decurso de 05 (cinco) e 10 (dez) anos de efetivo exercício respectivamente, se o funcionário não houver, neste período, praticado qualquer nova infração disciplinar.
 
 Parágrafo único. O cancelamento será efetivado pelo chefe do órgão encarregado do controle dos assentamentos do pessoal e não produzirá efeitos retroativos, ressalvada a contagem dos dias de suspensão aposentadoria e disponibilidade.
 
+Art. 234-A. A pena de demissão será aplicada no caso de cometimento de infração descrita no art. 223, incisos IV, X, XXXV, XLVIII, XLIX, L, LII, LIII, LIV, LV, LVI, LVII, LVIII, LIX, LX, LXIII e LXIV.
+
+§ 1º O servidor que tiver cometido, num período de 5 (cinco) anos, uma ou mais infrações classificadas como de suspensão que, somadas, superem o limite máximo da pena de suspensão, será punido com a pena de demissão, observando-se, quanto à reincidência específica, o disposto no §2º deste artigo.
+
+§ 2º Ocorrendo reincidência específica em infração tipificada como de suspensão disciplinar, o servidor será punido com a pena de demissão.
+
+Art. 234-B. Os fatores de gradação de pena, enumerados no art. 232 deste Estatuto, podem justificar punição mais grave para as condutas delituosas que, a princípio, incidiriam nas penas previstas nos arts. 233 e 233-A.
+
 Art. 235. Será cassada a disponibilidade ou aposentadoria se ficar provado, em processo administrativo, em que se tenha proporcionado defesa ao acusado, que aposentadoria foi concedida irregularmente, que o funcionário em disponibilidade ou aposentado, quando ainda na atividade, praticou ato que importasse em demissão a bem do serviço público.
 
 Parágrafo único. A disponibilidade também será cassada se o funcionário não assumir no prazo legal o exercício do cargo em que for aproveitado.
 
-Art. 236. As penas de demissão, cassação de aposentadoria ou disponibilidade e destituição de função serão aplicadas pelo chefe do Poder Executivo. Em cada caso, para nomear ou designar o funcionário, com exceção do último caso, acarretarão incompatibilidade com nova investidura em cargo público.
+Art. 236. A demissão e a cassação de aposentadoria ou disponibilidade incompatibiliza o servidor para nova investidura em cargo público municipal pelo prazo de 5 (cinco) anos.
 
-Parágrafo único. Os atos de demissão, de destituição de função ou de cassação de aposentadoria ou disponibilidade mencionarão sempre as causas e os fundamentos de direito em que se basearam.
+§ 1º Não poderá retornar ao serviço público municipal o servidor ao qual foi aplicada a penalidade máxima por pedofilia ou outro abuso sexual na repartição ou no exercício do cargo.
+
+§ 2º O efeito previsto neste artigo decorre automaticamente da penalidade.
 
 Art. 237. A aplicação de penalidades pelas transgressões disciplinares constantes deste Estatuto não exime o funcionário da obrigação de indenizar o Município pelos prejuízos causados.
-
-Art. 238. Cessará a incompatibilidade de que trata o art. 256 se for declarada a reabilitação do punido em revisão do processo disciplinar ou mediante sentença judicial.
 
 Art. 239. Prescreve ação disciplinar:
 
@@ -2070,31 +2292,25 @@ III - Em 120 (cento e vinte) dias, quanto às transgressões puníveis com a pen
 
 § 4º Interrompida a prescrição, todo prazo começa a correr novamente do dia da interrupção.
 
+§ 5º Durante o andamento da sindicância e do processo disciplinar não correrá prazo prescricional.
+
 **CAPÍTULO VII**
 
 **DA PRISÃO ADMINISTRATIVA**
-
-Art. 240. Cabe ao Chefe do Poder Executivo ordenar, fundamentalmente e por escrito, prisão administrativa de todo e qualquer responsável por dinheiro público a valores pertencentes à Fazenda Municipal ou que se acharem sob a guarda desta, nos casos de alcance ou omissão em efetuar as entradas nos devidos prazos.
-
-§ 1º A autoridade, ao ordenar a prisão administrativa, comunicará o fato, imediatamente, à autoridade judiciária competente e providenciará no sentido de ser realizado com urgência o processo de tomada de contas.
-
-§ 2º A prisão administrativa não excederá a 90 (noventa) dias e será revogada tão logo o acusado tenha ressarcido o dano ou oferecido garantia idônea.
-
-§ 3º Durante o período de afastamento por motivo de prisão administrativa, o funcionário perderá a metade do vencimento ou remuneração, com direito a receber a diferença e a contagem do tempo correspondente ao período de prisão administrativa, se reconhecida a sua inocência.
 
 **CAPÍTULO VIII**
 
 **DA SUSPENSÃO PREVENTIVA**
 
-Art. 241. Cabe a suspenção preventiva ao funcionário em qualquer fase de processo disciplinar a que esteja sujeito pelo prazo de 30 (trinta) dias a ser aplicada pela autoridade instauradora do processo, desde que sua permanência em exercício possa prejudicar a apuração dos fatos.
+Art. 241. Como medida cautelar e a fim de que o servidor não venha a influir na apuração da irregularidade, a autoridade instauradora da sindicância ou do processo disciplinar poderá determinar o seu afastamento do exercício do cargo pelo prazo de até 60 (sessenta) dias, sem prejuízo da remuneração.
 
-Art. 242. O funcionário terá direito:
+§ 1º O afastamento poderá ser prorrogado por igual prazo, findo o qual cessarão os seus efeitos, ainda que não concluído o processo.
 
-I - A contagem do tempo de serviço se não houver resultado pena disciplinar, ou se esta se limitar à representação.
+§ 2º A suspensão preventiva também será possível, até o término do processo:
 
-II - A contagem do tempo se serviço relativo ao período que exercer ao máximo legalmente previsto para a suspensão.
+I - para resguardar a integridade do servidor;
 
-III - A contagem do período de suspensão preventiva e ao pagamento de vencimento ou da remuneração e todas as vantagens do exercício, desde que reconhecida sua inocência.
+II - quando houver possibilidade de prejuízo à regularidade da atividade administrativa ou à ordem pública. (
 
 **TÍTULO V**
 
@@ -2106,8 +2322,6 @@ III - A contagem do período de suspensão preventiva e ao pagamento de vencimen
 
 Art. 243. A autoridade que tiver ciência de irregularidade no serviço público é obrigada a promover-lhe a imediata apuração em processo disciplinar, assegurando-se ao indiciado a ampla defesa.
 
-§ 1º O processo disciplinar precederá à aplicação das penas de suspensão por mais de 30 (trinta) dias, destituição de função, demissão, cassação de aposentadoria ou de disponibilidade, ressalvada a hipótese de penalidade decorrente de sentença judicial
-
 §2º Como medida preparatória, o funcionário público designado pela autoridade para apuração do fato e descoberta da autoria, procederá a uma sindicância preliminar, escrita ou não, propondo à comissão, se for o caso, ação administrativo-disciplinar, no prazo de 15 (quinze) dias, mediante a apresentação de denúncia que conterá:
 
 I - a exposição da infração administrativa, com todas as suas circunstâncias.
@@ -2118,7 +2332,17 @@ III - a classificação do ilícito disciplinar.
 
 IV - o rol de testemunhas e a indicação de outras provas, quando necessário.
 
-Art. 244. São competentes para determinar a abertura de processo disciplinar, no âmbito de suas respectivas atribuições, os secretários municipais e o Chefe do Poder Executivo.
+§ 3º A sindicância é peça informativa e poderá ser dispensada sempre que existir elementos suficientes para a instauração do processo administrativo, onde se garantirá o contraditório e a ampla defesa.
+
+§ 4º Nos casos em que já existam indícios claros da existência do fato e da autoria, a autoridade designará o sindicante que, se não julgar necessário a apuração de outros elementos de convicção, formulará de plano a denúncia que deverá preencher os requisitos indicados nos incisos I a IV do § 2º deste artigo.
+
+§ 5º No caso do § 3º deste artigo, a notícia da infração disciplinar ou a representação de terceiro poderá servir de denúncia se contiver ao menos os elementos indicados nos incisos I, II e IV do § 2º deste artigo.
+
+§ 6º Para dar cumprimento ao disposto no caput deste artigo, a autoridade que teve ciência da irregularidade prestará todas as informações pertinentes à autoridade competente para a instauração do processo administrativo (art. 244), que tomará imediatamente as providências legais.
+
+§ 7º Não sendo dispensada a sindicância, haverá apenas um servidor nomeado sindicante, salvo em casos excepcionais, plenamente justificados, e devidamente autorizados pelo Prefeito.
+
+Art. 244. São competentes para determinar a abertura de processo disciplinar as mesmas autoridades que detém competência para a aplicação de penalidade, nos termos e casos previstos no art. 231 deste Estatuto.
 
 Art. 245. O processo disciplinar será promovido por uma comissão composta de 3(três) funcionários, designada pela autoridade quando o houver determinado, que escolherá, dentre os membros, o respectivo presidente.
 
@@ -2126,7 +2350,13 @@ Art. 245. O processo disciplinar será promovido por uma comissão composta de 3
 
 § 2º Sem prejuízo do disposto neste artigo, os Secretários do Município, dirigentes das autarquias e autoridades equivalentes poderão instituir comissões permanentes de processo disciplinar junto aos órgãos específicos.
 
+§ 3º Na busca da verdade, a comissão de processo disciplinar terá amplos poderes investigatórios.
+
+§ 4º O processo disciplinar dirigido por comissão instituída na forma do § 2º deste artigo não modifica a competência para abertura e julgamento do feito, nos termos dos arts. 231 e 244 deste Estatuto.
+
 Art. 246. Sempre que necessário, a comissão dedicará todo o seu tempo de trabalho ao processo disciplinar, ficando os seus membros, em tal caso, dispensados do serviço normal de repartição durante os cursos das diligências e elaboração relatório.
+
+Art. 246-A. É facultado ao terceiro que noticiou a infração ou que apresentou a representação acompanhar o processo em todos os seus termos, podendo, inclusive, apresentar alegações finais, antes do relatório final da comissão de processo disciplinar.
 
 Art. 247. Recebida a denúncia, a comissão instaurará processo disciplinar dentro de 24 (vinte e quatro) horas, determinando a citação do acusado para interrogatório a ser realizado, no máximo até 5 (cinco) dias contados da citação.
 
@@ -2156,6 +2386,12 @@ Art. 247. Recebida a denúncia, a comissão instaurará processo disciplinar den
 
 § 13. Sempre, que, no curso do processo disciplinar, for constatada a participação de outros funcionários, será apurada a responsabilidade disciplinar destes, independentemente de nova intervenção da autoridade que o mandou instaurar.
 
+Art. 247-A. Não havendo necessidade de modificação da descrição do fato contido na denúncia, o erro na classificação da transgressão poderá ser corrigido de ofício pela Comissão Disciplinar ou pela autoridade julgadora, ainda que, em consequência, tenha de recomendar ou aplicar pena mais grave.
+
+Art. 247-B. Se da instrução probatória for verificada a necessidade de modificar a descrição do fato jurídico contido na denúncia por se verificar a existência de novos elementos ou circunstâncias da infração disciplinar dos quais o acusado não se defendeu, a comissão processante fará o aditamento ou determinará que o sindicante o faça, caso em que será reaberto o prazo para o acusado apresentar defesa.
+
+Parágrafo único. Verificada a necessidade de modificar a descrição do fato jurídico após o relatório da comissão, a autoridade julgadora determinará o aditamento na forma prevista no caput deste artigo.
+
 Art. 248. A comissão, quando não permanente, após elaborar seu relatório se dissolverá. Porém, seus membros prestarão a qualquer tempo a autoridade competente os esclarecimentos que lhes forem solicitados a respeito do processo.
 
 Art. 249. Recebido o processo, a autoridade que determinou sua instauração o julgará no prazo de 30 (trinta) dias, a contar de seu recebimento.
@@ -2170,11 +2406,25 @@ Parágrafo único. No caso deste artigo, o prazo para o julgamento final será a
 
 Art. 251. As decisões serão sempre publicadas em lugar próprio, dentro do prazo de 10(dez) dias.
 
-Art. 252. Quando a infração disciplinar constituir ilícito penal, a autoridade competente providenciará também a instauração do inquérito policial ou da ação penal, mediante queixa-crime, pela Procuradoria, como será nos casos logo no início considerados graves.
+Art. 251-A. Salvo disposição expressa em contrário, os prazos processuais serão contados apenas em dias úteis, excluído o dia do começo e incluído o dia do vencimento.
 
-Art. 253. No caso de abandono de cargo, a autoridade competente determinará ao órgão encarregado do controle de pessoal a instauração de processo sumaríssimo iniciado com a publicação no órgão oficial, por 03 (três) vezes do edital de chamamento, pelo prazo de 20 (vinte) dias, que será contado a partir da terceira publicação.
+§ 1º Os dias do começo e do vencimento do prazo serão prorrogados para o primeiro dia útil seguinte se coincidirem com dia em que o expediente do órgão público for encerrado antes ou iniciado depois da hora normal.
 
-§ 1º Findo este prazo e não comparecendo o acusado, ser-lhe-á nomeado defensor para, em 10 (dez) dias, a contar da ciência da nomeação, apresentar defesa.
+§ 2º A contagem do prazo terá início no primeiro dia útil que seguir ao da citação ou intimação.
+
+Art. 251-B. Nenhum ato processual será declarado nulo se da nulidade não resultar prejuízo para as partes.
+
+Art. 251-C. No caso de anulação do processo disciplinar por vício formal, a Administração reiniciará o processo, escoimado dos vícios que deram causa à anulação.
+
+Art. 252. Quando a infração disciplinar constituir ilícito penal, a autoridade competente encaminhará cópia dos autos ao Ministério Público ou ao Delegado de Polícia para as providências cabíveis.
+
+Art. 253. No caso de abandono de cargo, a autoridade competente determinará à comissão disciplinar a instauração de processo sumaríssimo iniciando-se:
+
+I - com a citação do acusado para apresentar defesa no prazo de 7 (sete) dias;
+
+II - no caso do acusado não ser encontrado por se achar em lugar incerto e não sabido, ou por se ocultar para não receber a citação, será publicado edital de citação com prazo de 15 (quinze) dias, por uma vez no Diário Oficial do Estado, no sítio eletrônico da Prefeitura de Rio Verde - GO e em jornal de grande circulação local, iniciando-se o prazo para defesa a partir do término do prazo da última publicação.
+
+§ 1º Findo os prazos previstos no inciso II deste artigo e não comparecendo o acusado, ser-lhe-á nomeado defensor para, em 7 (sete) dias a contar da ciência da nomeação, apresentar defesa.
 
 § 2º Apresentada a defesa e realizadas as diligências necessárias à colheita de provas, o processo será concluso ao Secretário ou autoridade equivalente para julgamento.
 
@@ -2182,17 +2432,37 @@ Art. 253. No caso de abandono de cargo, a autoridade competente determinará ao 
 
 **DO PROCESSO ADMINISTRATIVO NÃO DISCIPLINAR DE ATOS DE PESSOAL**
 
+Art. 253-A. O processo administrativo relativo a ato de pessoal que não envolva infração disciplinar obedecerá ao seguinte procedimento sumário:
+
+I - instauração mediante Portaria e citação, acompanhada de relatório especificando o caso;
+
+II - defesa escrita no prazo de 05 (cinco) dias;
+
+III - audiência, se houver necessidade de prova oral;
+
+IV - alegações finais no prazo de 05 (cinco) dias, quando tiver havido prova oral ou outro documento juntado após a defesa;
+
+V - relatório conclusivo da comissão processante em 10 (dez) dias;
+
+VI - julgamento pela autoridade competente em 10 (dez) dias.
+
+§ 1º As normas prescritas para o processo disciplinar servirão de fonte subsidiária para o processo de que trata este artigo.
+
+§ 2º A comissão processante será composta por 3 (três) membros, que poderão coincidir com os da comissão do processo disciplinar.
+
 **CAPÍTULO II**
 
 **DA REVISÃO**
 
-Art. 254. A qualquer tempo poderá ser requerida a revisão do processo disciplinar de que resultou aplicação de pena, desde que se aduzam fatos ou circunstâncias suscetíveis de justificar a inocência do requerente.
+Art. 254. O processo disciplinar poderá ser revisto, a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada.
 
 Parágrafo único. Tratando-se de funcionário falecido ou desaparecido, a revisão poderá ser requerida por qualquer dos seus sucessores ou das pessoas constantes do seu assentamento individual.
 
 Art. 255. Correrá a revisão em apenso ao processo originário.
 
 Parágrafo único. Não constitui fundamento para a revisão a simples alegação de injustiça da penalidade, ou a arguição de nulidade suscitada no curso de processo originário, bem como a que, se nele invocada, tenha sido considerada improcedente.
+
+Art. 255-A. No processo revisional, o ônus da prova cabe ao requerente.
 
 Art. 256. O requerimento será dirigido à mesma autoridade que houver imposto a pena disciplinar.
 
@@ -2216,7 +2486,11 @@ Art. 260. A decisão poderá simplesmente desclassificar a infração para aplic
 
 Art. 261. Julgada procedente a revisão do processo disciplinar, tornar-se-á sem efeito a penalidade imposta, restabelecendo-se todos os direitos por ela atingidos.
 
-Art. 261 [redação anterior não preservada na fonte]
+Art. 261. Julgada procedente a revisão do processo disciplinar, a penalidade imposta será tornada sem efeito ou readequada, conforme o caso.
+
+§ 1º A penalidade de demissão a servidor comissionado, na hipótese da revisão do processo disciplinar ser procedente, será convertida em exoneração.
+
+§ 2º Eventuais efeitos patrimoniais decorrentes da revisão do processo observarão o prazo prescricional de 05 (cinco) anos.
 
 **CAPÍTULO III**
 
@@ -2227,6 +2501,10 @@ Art. 261-A. O dia 28 outubro será consagrado ao Dia do Funcionário Público Mu
 Art. 261-B. Fica concedido ponto facultativo aos servidores efetivos e comissionados no dia de seu aniversário natalício.
 
 Parágrafo único. O servidor poderá optar por outra data para gozar o benefício, inclusive se o seu aniversário ocorrer em sábado, domingo ou feriado.
+
+Art. 261-C. A competência para conceder licenças e demais benefícios no âmbito da Administração direta é do Secretário Municipal de Planejamento e Gestão, inclusive em relação aos benefícios previstos no Estatuto de Magistério, no Plano de Cargos e Vencimentos da Saúde e demais leis especiais.
+
+Parágrafo único. No caso de férias, licença para interesse particular, licença-prêmio e demais benefícios que dependem de avaliação discricionária, deverá ser colhida previamente a anuência do Secretário da pasta em que o servidor estiver lotado.
 
 Art. 262. A decretação de luto oficial não determinará a paralização dos trabalhos das repartições públicas municipais.
 
