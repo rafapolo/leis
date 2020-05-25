@@ -255,7 +255,7 @@ I - lei de diretrizes orçamentárias (LDO); e
 II - lei orçamentária anual (LOA).
 §3º Serão considerados como recesso legislativo os períodos de:
 I - 6 a 31 de julho; e
-II - [redação anterior não preservada na fonte]
+II - 23 de dezembro a 31 de janeiro.
 Seção II
 Da Organização e do Funcionamento Da Câmara Municipal
 Art. 13 - Compõe a estrutura organizacional da Câmara Municipal:
@@ -328,6 +328,7 @@ as que se realizarem em desacordo com o estabelecido neste artigo.
 Parágrafo único. As reuniões ordinárias e extraordinárias poderão ocorrer
 de forma remota, com a utilização dos recursos tecnológicos de áudio e
 vídeo disponíveis, em situações tais como as elencadas no §3º do art. 18.
+
 Art. 20 - O Presidente da Câmara Municipal só terá voto nos casos de eleição da
 comissão executiva e de empate nas demais votações, ou quando a matéria
 exigir quorum especial.
@@ -3126,6 +3127,7 @@ Art. 14. A Câmara Municipal do Recife funcionará em regime extraordinário no
 período de 6 a 31 de julho de 2020.
 Parágrafo único. O funcionamento de que trata o caput implica cancelamento do
 recesso, em conformidade com os §§ 3º, 4º e 5º do art. 18 desta Lei Orgânica do
+Município do Recife.
 CÂMARA CONSTITUINTE MUNICIPAL DO RECIFE
 José Cavalcanti Neves Filho
 Presidente
