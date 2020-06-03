@@ -92,19 +92,13 @@ III - Para empreendimentos inativos, o Município notificará o donatário para,
 
 a) 90% (noventa por cento) de redução para pagamento à vista (parcela única) ou em até 12 (doze) parcelas mensais sem juros;
 
-a) 80% (oitenta por cento) de redução para pagamento em até 10 (dez) parcelas mensais fixas e consecutivas;
+a) 90% (noventa por cento) de redução para pagamento à vista (parcela única);
 
 b) 84% (oitenta e quatro por cento) de redução para pagamento do saldo em até 24 (vinte e quatro) parcelas mensais;
 
-b) 70% (setenta por cento) de redução mediante pagamento de 10% (dez por cento) do valor da outorga à vista e parcelamento do saldo em até 24 (vinte e quatro) parcelas mensais;
-
 c) 78% (setenta e oito por cento) de redução para pagamento do saldo em até 36 (trinta e seis) parcelas mensais;
 
-c) 60% (sessenta por cento) de redução mediante pagamento de 8% (oito por cento) do valor da outorga à vista e parcelamento do saldo em até 36 (trinta e seis) parcelas mensais;
-
 d) 72% (setenta e dois por cento) de redução para pagamento do saldo em até 48 (quarenta e oito) parcelas mensais;
-
-d) 50% (cinquenta por cento) de redução mediante pagamento de 7% (sete por cento) do valor da outorga à vista e parcelamento do saldo em até 48 (quarenta e oito) parcelas mensais;
 
 § 2º Para o parcelamento por prazo superior a 12 (doze) meses o valor da parcela será corrigido anualmente pelo INPC/IBGE.
 
@@ -122,19 +116,15 @@ a) caso não queira se manter no programa, levantar, às suas expensas, as benfe
 
 b) efetuar o pagamento da outorga com 50% (cinquenta por cento) de deságio, para receber a escritura de doação livre de ônus ou, caso já tenha sido lavrada a escritura, para obter o direito à baixa das cláusulas de inalienabilidade e reversibilidade;
 
-b) requerer o pagamento de 100% (cem por cento) do valor da outorga para receber a escritura de doação livre de ônus ou, caso já tenha sido lavrada a escritura, para obter o direito à baixa das cláusulas de inalienabilidade e reversibilidade;
+b) requerer pagamento de 50% (cinquenta por cento) do valor da outorga para receber a escritura de doação livre de ônus ou, caso já tenha sido lavrada a escritura, para obter o direito à baixa das cláusulas de inalienabilidade e reversibilidade;
 
 c) retomar a atividade, caso em que, passados 5 (cinco) anos de funcionamento regular, poderá optar pela desoneração das cláusulas de inalienabilidade e reversibilidade, nos termos do inciso I e § 1º deste artigo;
 
 d)     caso não tenha sido lavrada a escritura de doação, ceder a terceiro, com a anuência do Município, os direitos de que é titular na qualidade de donatário, desde que o terceiro preencha todos os requisitos necessários para ocupar um terreno no setor e a empresa donatária apresente as certidões negativas junto às Fazenda Públicas Federal, Estadual e Municipal, certidão negativa de ações cíveis e de débitos trabalhistas, e mediante pagamento da outorga do seguinte modo:
 
-d) caso não tenha sido lavrada a escritura de doação, ceder a terceiro, com a anuência do Município, os direitos de que é titular na qualidade de donatário, mediante o pagamento de 100% (cem por cento) do valor da outorga, desde que o terceiro preencha todos os requisitos necessários para ocupar um terreno no setor e a empresa donatária apresente as certidões negativas junto às Fazendas Públicas Federal, Estadual e Municipal, e, ainda, certidão negativa de ações cíveis e de débitos trabalhistas, para a lavratura da escritura de doação diretamente ao terceiro/cessionário livre das cláusulas de inalienabilidade e reversibilidade;
-
 1\. pagamento de 50% (cinquenta por cento) do valor da outorga à vista para a lavratura da escritura de doação diretamente ao terceiro, livre das cláusulas de inalienabilidade de reversibilidade;
 
 2\. pagamento de 60% (sessenta por cento) do valor da outorga em até 60 (sessenta) parcelas mensais consecutivas, reajustáveis na forma do § 2º deste artigo, aplicando-se ao parcelamento os demais regramentos previstos neste artigo.
-
-e) ainda na hipótese de não ter sido lavrada a escritura de doação, ceder a terceiro, com a anuência do Município, os direitos de que é titular na qualidade de donatário, desde que o terceiro preencha todos os requisitos necessários para ocupar um terreno no setor e a empresa donatária apresente as certidões negativas junto às Fazendas Públicas Federal, Estadual e Municipal, e, ainda, certidão negativa de ações cíveis e de débitos trabalhistas, para a lavratura da escritura de doação diretamente ao terceiro/cessionário com as cláusulas de inalienabilidade e reversibilidade.
 
 f) caso tenha sido lavrada a escritura de doação com as cláusulas de inalienabilidade e reversibilidade, alienar, com a anuência do Município, o imóvel do qual é donatária, desde que o terceiro preencha todos os requisitos necessários para ocupar um terreno no setor e a empresa donatária apresente as certidões negativas junto às Fazenda Públicas Federal, Estadual e Municipal, certidão negativa de ações cíveis e de débitos trabalhistas, e mediante pagamento da outorga do seguinte modo, alternativamente:
 
