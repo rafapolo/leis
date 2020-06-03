@@ -62,8 +62,6 @@ II - residência no Município de Rio Verde por, no mínimo, 06 (seis) meses;
 
 III - inscrição no Cadastro Único.
 
-Parágrafo único. Os benefícios eventuais serão concedidos mediante a emissão de parecer social favorável, elaborado por profissional de serviço social da assistência social e acompanhado de documentos comprobatórios dos requisitos estabelecidos neste artigo.
-
 § 1º Os benefícios eventuais serão concedidos mediante a emissão de parecer social favorável, elaborado por profissional de serviço social da assistência social e acompanhado de documentos comprobatórios dos requisitos estabelecidos neste artigo.
 
 § 2º Em situação de comprovada calamidade pública reconhecida pela Administração Municipal, a inscrição no Cadastro Único prevista no inciso III deste artigo poderá ser dispensada e o laudo assistencial de que trata o § 1º poderá ser substituído por declaração de hipossuficiência do beneficiário no sentido de que a sua renda per capita familiar é de até ½ (meio) salário- mínimo, que será tida como verdadeira sob as penas da lei.
