@@ -122,6 +122,8 @@ Art. 31 Perderá o mandato o Deputado Estadual: I - que infringir qualquer das p
 
 Art. 32 Não perderá o mandato o Deputado Estadual: I - investido no cargo de Ministro de Estado, Secretário de Estado e de Prefeitura da Capital; II - licenciado pela Assembleia Legislativa por motivo de doença ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse 180 (cento e oitenta) dias por Sessão Legislativa. § 1º O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo ou de licença superior a cento e vinte dias. § 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenchê-la se faltarem mais de quinze meses para o término do mandato. § 3º Na hipótese do inciso I, o Deputado Estadual poderá optar pela remuneração do mandato.
 
+Art. 32-A Será concedida licença-maternidade à deputada estadual, com duração de cento e oitenta dias consecutivos, e ao deputado estadual licença-paternidade, com duração de cinco dias consecutivos, sem perda do subsídio aos parlamentares.
+
 Art. 33 As contribuições devidas ao fundo de previdência parlamentar serão calculadas tomando-se por base a remuneração mensal, nos termos da lei.
 
 Seção IV Das Reuniões
