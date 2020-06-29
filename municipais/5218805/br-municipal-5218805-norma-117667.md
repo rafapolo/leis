@@ -4700,6 +4700,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 01.15 | Transferência de privilégio para exploração de veículo de aluguel, dependente de autorização. | 61,47 |
 | 01.16 | Relicenciamento de Veículos e de Equipamentos | 45,43 |
 | 01.17 | Substituição de Veículo de Aluguel – Táxi e Escolar | 30,69 | (Revogado)
+| **02.** | **QUANTO A VISTORIA DE VEÍCULO E REBOQUE** **QUANTO A VISTORIA DE VEÍCULO** |
 | 02.01 | Moto Táxi | 14,75 |
 | 02.02 | Táxi e similar | 30,69 |
 | 02.03 | Caminhonete e similar | 36,88 |
@@ -4736,6 +4737,8 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 03.11.02 | Moto Taxi, Motofrete e sidcar | 45,43 |
 | 03.12 | Vistorias de local para colocar Caçamba em via Pública/até 7 (sete) dias Vistorias para colocar Caçamba em via Pública (anual) | 6,00 8,00  |
 | 03.13 | Cadastro e Licenciamento por caçamba | 8,00 |
+| 03.14 | Cadastro e renovação de Permissionário de Moto táxi | 1.609,00 |
+| 03.15 | Transferência da Permissão de Moto Taxi | 965,40 |
 | **04.** | **QUANTO A PONTO DE ESTACIONAMENTO DE VEÍCULO DE ALUGUEL** |
 | 04.01 | Criação e Registro de ponto de estacionamento de veículo, em favor de empresa ou pessoa física, inclusive Táxi. | 122,94 | (Revogado)
 | 04.02 | Desmembramento de Ponto de Táxi e de outros veículos de aluguel | 122,94 | (Revogado)
@@ -4765,6 +4768,12 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 05.11.03 | Estadia Onibus, Micro Onibus e Camioneta | 48,00 |
 | 05.11.04 | Estadia Veiculo de Carga 4.500 kg | 55,00 |
 | 05.11.05 | Estadia Veiculo de Carga acima de 4.500 kg ou reboques | 72,00 |
+| 05.11.06 | Estadia de veículos cujo peso bruto total seja até 3.500 kg | 20,30 |
+| 05.11.07 | Estadia de veículo cujo peso bruto total seja superior a 3.500 kg | 50,77 |
+| 05.11.a | Recolhimento de Veículos |   |
+| 05.11.a.1 | Recolhimento de motocicletas, ciclomotores, motonetas, quadriciclo e similares | 57,63 |
+| 05.11.a.2 | Recolhimento de veículos cujo peso bruto total seja até 3.550 Kg | 128,31 |
+| 05.11.a.3 | Recolhimento de veículos cujo peso bruto total seja superior a 3.500 kg | 326,29 |
 | 05.12 | Análise de relatório de impacto de trânsito | 135,00 [(Redação dada Lei Complementar n.º 6.202, de 26 de novembro de 2012)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/118139/lei-complementar-6202) 80,00 |
 | 05.13 | Instrução de Trânsito por condutor | 40,00 |
 | 05.14 | Fornecimento de cópia de Relatório ou Boletim de Ocorrência de Acidente de Trânsito | 30,00 |
