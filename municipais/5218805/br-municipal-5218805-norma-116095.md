@@ -6643,6 +6643,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Médico(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 46 146 146 |
 | Médico Veterinário(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
+| Motorista de Veículos pesados [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 60 61 |
 | Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
 | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 13 17 |
@@ -7404,6 +7405,7 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | --- | --- |
 | Eletricista | 02 |
 | Guarda | 64 |
+| Motorista de veículos pesados | 46 47 |
 | Pedreiro | 03 |
 | Recuperador de pontes | 02 |
 | Soldador | 01 |
