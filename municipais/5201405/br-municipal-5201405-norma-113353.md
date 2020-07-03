@@ -898,7 +898,7 @@ Art. 71 - O uso dos uniformes estabelecidos nesta lei constituem prerrogativa ex
 
 Art 72- O Guarda Municipal que comparecer fardado as solenidades de atos sociais utilizarão, na ocasião o traje definido em ordem superior especifica.
 
-Art 73- Os uniformes previstos no Capitulo II deste título são de uso e posse exclusivo dos Guardas Municipais da ativa.
+. (Revogado)
 
 Art 74- Todos os uniformes insígnias e distintivos previstos neste título são fornecidos pela prefeitura Municipal de Aparecida de Goiânia.
 
@@ -1088,63 +1088,7 @@ II - Em substituição ás peças da alínea “c” e “e” do inciso I, pode
 
 I - Na hipótese da não fabricação dos tecidos utilizados para a confecção dos uniformes da Corporação, estes deverão ser substituídos por outros da mesma composição e cor, ou similar, garantidas as características originais, a qualidade e a durabilidade.
 
-A – 1º uniforme “A”
-
-–    quepe cor verde, com jugular amarelo;
-
-–    Tunica de tergal cor verde com platina do mesmo tecido;
-
-–    camisa cor verde claro de mangas cumpridas;
-
-–    gravata azul ou preta;
-
-–    calça com opiçaõ de saia-calça, para mulheres, de tergal cor verde;
-
-–    sapato preto social;
-
-–    meias pretas, quando a opção for calça;
-
-–    meia calça cor da pele ou bege quando a opção for saia-calça;
-
-–    botões dourados;
-
-B – 2º uniforme “B”
-
-–    Bone modelo beisebol, padronizado com o simbolo basico da guarda pintado ou bordado na parte frontal;
-
-–    Camisa de tergal cor verde claro, mangas curtas aberta com platina do mesmo tecido, uso por dentro da calça;
-
-–    cinto de lona preto com fivela de metal amarelo;
-
-–    cinto de guarnição completo;
-
-–    Calça com opção de saia-calça para mulheres, em tecido terbrim cor verde, modelo social com tampa no bolso traseiro;
-
-–    Borzeguim preto;
-
-–    meias pretas;
-
-–    cordão preto no apito, no braço esquerdo;
-
-–    botões pretos;
-
-–    cintos de guarnição preto;
-
-Para serviços operacionais evetualmente para desfiles e transito.
-
-C- 3º uniforme “C”
-
-–    Agasalho cor verde em malha ou naylon;
-
-–    calça cor verde em terbrim ou azul;
-
-–    camiseta branca com brazão da Guarda pintado na parte superior peito lado esquerdo;
-
-–    quepes preto de couro;
-
-–    meias brancas modelo soquete;
-
-Para educação fisica e apresentação esportiva.
+.
 
 Art. 77- O Coordenador da Guarda Municipal poderá baixar normas instituindo o uso de uniformes especiais para o pessoal de saúde e de outras atividade diferenciadas bem como o uso de simbolos ou medalhas de ordem de merecimento ou direito tecno profissional do servidor
 
