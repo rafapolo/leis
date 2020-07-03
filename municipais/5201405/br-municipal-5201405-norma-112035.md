@@ -14,9 +14,15 @@ Art. 2º Ficam criados os cargos em comissão de Presidente, Diretor Financeiro,
 
 I) Não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inciso I do caput do art. 1º da Lei Complementar nº 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar;
 
+.
+
 II) Possuir certificação e habilitação comprovadas, nos termos definidos em parâmetros gerais;
 
+.
+
 III) possuir comprovada experiência no exercício de atividade nas áreas financeiras, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria; Parágrafo único. Os requisitos a que se referem os incisos I e II do caput deste artigo aplicam-se aos membros dos conselhos deliberativos e fiscal e do comitê de investimentos da unidade gestora do regime próprio de previdência social.
+
+.
 
 IV – assinar, em conjunto com Diretor Financeiro, todas as movimentações bancárias e financeiras;
 
