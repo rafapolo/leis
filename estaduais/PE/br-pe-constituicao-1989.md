@@ -151,6 +151,7 @@ estabelecer e implantar política de educação para a segurança de trânsito.
 estabelecer e implantar política de educação para segurança de trânsito; e,
 
 XII -
+estabelecer e implantar política de educação para segurança de trânsito;
 
 combater todas as formas de violência contra a mulher e as causas de sua
 discriminação.
