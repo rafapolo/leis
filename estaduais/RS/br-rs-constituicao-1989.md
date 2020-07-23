@@ -381,6 +381,7 @@ indireta de qualquer dos Poderes do Estado e dos municípios, visando à promoç
 do bem público e à prestação de serviços à comunidade e aos indivíduos que a
 compõem, observará os princípios da legalidade, da moralidade, da
 impessoalidade, da publicidade, da legitimidade, da participação, da
+razoabilidade, da economicidade, da motivação, da transparência e o seguinte:
 
 I - os cargos e funções públicos, criados por lei em
 número e com atribuições e remuneração certos, são acessíveis a todos os
@@ -422,6 +423,7 @@ mecanismos estáveis, por Conselhos Populares, na forma da lei.
 § 3.º Cabe à administração pública, na forma da
 lei, gerenciar a documentação governamental, desenvolver plataformas digitais e
 adotar as providências para franquear sua consulta a quem dela necessite, bem
+como realizar os procedimentos administrativos com ampla transparência.
 
 Art. 20. A investidura
 em cargo ou emprego público assim como a admissão de empregados na
