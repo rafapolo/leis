@@ -990,9 +990,9 @@ IX  -  as  faixas  circundantes  aos  lagos,  lagoas  e  represas  art
 
 ****
 
-****
-
 Parágrafo Único. Nos locais de capitação de água para abastecimento da cidade, deverá ser precedidos de parecer do órgão municipal o qual definirá as diretrizes ambientais mitigadoras.
+
+****
 
 Art. 138 - Nas Áreas de Preservação Permanente - APPs fica proibida qualquer edificação, exceto àquelas que viabilizarem a urbanização da Zona Parque.
 
@@ -1128,11 +1128,15 @@ Art. 164 - A aprovação, implantação, reforma e alteração de uso dos estabe
 
 Art. 165 – Os critérios estabelecidos de uso e ocupação de solo são validos somente para imóveis que fazem frente para as vias classificadas como eixo de desenvolvimento econômico, garantida sua largura final.
 
-Art. 165 - Os critérios estabelecidos de uso e ocupação do solo são válidos somente para as quadras que fazem frente para as vias classificadas como Eixo de Desenvolvimento Econômico.
+****
 
 Art. 165 A – Os parâmetros do eixo de desenvolvimento econômico se estenderão ao longo da quadra lindeira a ele, limitada a extensão de 250m (duzentos e cinquenta metros), desde que este eixo já esteja com a largura final garantida e a via de acesso aos imóveis tenha largura mínima de 15 (quinze) metros.
 
+****
+
 Art. 165-B -  No trecho do anel Viário compreendido entre a Rodovia BR-153 e a Rodovia GO-040 somente serão classificados como Eixo de Desenvolvimento Econômico os imóveis que fazem frente para o Anel Viário. **
+
+**
 
 Art. 166 - Devem ser observadas e respeitadas as faixas de domínio exigidas por legislação específica quando a classificação dos Eixos recaírem sobre vias que comportam linhas de alta tensão, rodovias estaduais e federais.
 
@@ -1580,6 +1584,8 @@ e) dutos (adutoras, gasodutos, oleodutos): conforme determinação do órgão co
 
 f) linhas de transmissão de energia elétrica: conforme determinação do órgão competente.
 
+** (Revogado)
+
 § 2º - Vetado.
 
 § 3º - Vetado.
@@ -1593,6 +1599,8 @@ II - Vetado.
 ****
 
 Artigo 224 A - Os projetos de parcelamento de solo, nas modalidades de loteamento, loteamento de acesso restrito, PUE e remanejamento para fins de novo loteamento deverão reservar, no mínimo 15% (quinze por cento) da área urbanizável para áreas públicas municipais, sendo no mínimo 10% (dez por cento) de área institucional e 5% (cinco por cento) para áreas verdes.
+
+****
 
 Parágrafo único. Os parcelamento com área inferior a 48.400 m2 (quarenta e oito mil e quatrocentos metros quadrados) deverão reservar no mínimo 10% (dez por cento) da área urbanizável para as áreas institucionais e 5% (cinco por cento) para as áreas verdes.
 
@@ -1624,7 +1632,7 @@ Art. 228 - Os parcelamentos deverão obedecer as diretrizes viárias e a localiz
 
 Art. 229 - Vetado.
 
-****
+**.** (Revogado)
 
 Art. 229-B. O fracionamento ou a urbanização de glebas com área inferior a 20.000,00m² (vinte mil metros quadrados) obrigará a doação de áreas institucionais ao Município, respeitando no mínimo 10% (dez por cento) da área urbanizável.
 
@@ -1640,15 +1648,13 @@ Art. 230-A. Fica permitido o funcionamento e instalações de pessoas jurídicas
 
 § 2º. Os proprietários das glebas mencionadas no caput deste artigo que pretendam alterar a destinação do imóvel deverão atender aos requisitos de parcelamento constante desta lei, inclusive a transferência de áreas públicas.
 
-Art. 230 A – As pessoas jurídicas de direito privado que estejam em funcionamento até 14 de dezembro de 2016 em glebas poderão continuar funcionando e poderão realizar edificações com as devidas autorizações, sendo dispensável a obrigatoriedade de parcelamento.
-
-§ 1º As pessoas jurídicas de direito privado que estejam em funcionamento nas glebas mencionadas no caput deste artigo e que encerrarem ou modificarem suas atividades estarão sujeitas ao parcelamento obrigatório.
-
-§ 2º Os proprietários das glebas mencionadas no caput deste artigo que pretendem alterar a destinação do imóvel deverão atender aos requisitos de parcelamento constante desta lei, inclusive a transferência de áreas públicas.
-
-Art. 231 - As glebas com área de até 10.000 m2 (dez mil metros quadrados) estão isentas da obrigatoriedade do parcelamento prévio e as acima de 10.000 m2 (dez mil metros quadrados) até 20.000 m2 (vinte mil metros quadrados) também estão isentas da obrigatoriedade do parcelamento prévio, desde que garantida a destinação de, no mínimo, 15% (quinze por cento) da área urbanizável como área pública municipal.
+****
 
 ****
+
+****
+
+Art. 231 - As glebas com área de até 10.000 m2 (dez mil metros quadrados) estão isentas da obrigatoriedade do parcelamento prévio e as acima de 10.000 m2 (dez mil metros quadrados) até 20.000 m2 (vinte mil metros quadrados) também estão isentas da obrigatoriedade do parcelamento prévio, desde que garantida a destinação de, no mínimo, 15% (quinze por cento) da área urbanizável como área pública municipal.
 
 Art. 233 - Todas as glebas deverão obedecer as diretrizes viárias do Município, independentemente da doação de áreas institucionais.
 
@@ -1724,13 +1730,23 @@ III – Em todos os casos os terrenos deverão apresentar área final 10% (dez p
 
 Parágrafo Único. Excepcionalmente para loteamentos aprovados anteriormente a janeiro de 2002, fica permitido o desmembramento de lotes, localizados em zona de uso misto I, que apresentarem testada inferior a 12,00m, desde que os novos terrenos garantam, no mínimo:
 
+****
+
 I.    Frente de 5,00 metros;
+
+****
 
 II.    Profundidade de 20,00 metros;
 
+****
+
 III.    Área de 150,00m²;
 
+****
+
 IV.    Comprovação que o Lote resultante consegue atender os parâmetros urbanísticos do zoneamento em vigor.
+
+****
 
 Art. 249-B. Admitir-se-á desmembramento de terrenos em Eixo de Integração III, em loteamentos aprovados anteriormente à vigência da Lei Complementar nº 124, de14 de dezembro de 2016, desde que atendam no mínimo:
 
