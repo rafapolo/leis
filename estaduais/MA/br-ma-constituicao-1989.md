@@ -3222,6 +3222,8 @@ III -. (Revogado)
 
 Art. 275-A. Fica instituído, no âmbito do Poder Executi- vo Estadual, o Fundo Estadual da Pessoa com Deficiência, a ser regulamentado por Lei, com o objetivo de garantir e valorizar a pluralidade e a singularidade, assegurar direitos e criar oportu- nidades para o cidadão com deficiência.
 
+Art. 275-B. Fica instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual de Enfrentamento à Violência Contra a Mulher, a ser regulado por Lei, destinado a financiar as ações da Política Estadual de Enfrentamento à Violência contra as Mulheres com o objetivo de garantir e valorizar a pluralidade e a singulari- dade das pessoas, assegurar direitos e criar oportunidades para a mulher violentada.
+
 Art. 276. Esta Constituição e o Ato das Disposições Constitu- cionais Transitórias entrarão em vigor na data de sua publicação.
 
 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
@@ -3521,6 +3523,10 @@ III - [redação anterior não preservada na fonte]
 IV - [redação anterior não preservada na fonte]
 
 Art. 59 [redação anterior não preservada na fonte]
+
+Art. 60.. (Revogado)
+
+Parágrafo único.. (Revogado)
 
 Art. 61. Compõe o Fundo Estadual de Enfrentamento à Violência Contra a Mulher:
 
