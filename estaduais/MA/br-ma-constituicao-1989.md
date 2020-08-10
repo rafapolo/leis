@@ -3220,6 +3220,8 @@ II -; (Revogado)
 
 III -. (Revogado)
 
+Art. 275-A. Fica instituído, no âmbito do Poder Executi- vo Estadual, o Fundo Estadual da Pessoa com Deficiência, a ser regulamentado por Lei, com o objetivo de garantir e valorizar a pluralidade e a singularidade, assegurar direitos e criar oportu- nidades para o cidadão com deficiência.
+
 Art. 276. Esta Constituição e o Ato das Disposições Constitu- cionais Transitórias entrarão em vigor na data de sua publicação.
 
 ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
@@ -3503,6 +3505,10 @@ Parágrafo único [redação anterior não preservada na fonte]
 Art. 56 [redação anterior não preservada na fonte]
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 181
+
+Art. 57.. (Revogado)
+
+Parágrafo único.. (Revogado)
 
 Art. 58 [redação anterior não preservada na fonte]
 
