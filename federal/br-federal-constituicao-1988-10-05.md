@@ -3908,9 +3908,9 @@ IV - [redação anterior não preservada na fonte]
 
 § 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os seguintes critérios: _[(Parágrafo único transformado em § 1º e com nova redação dada pela Emenda Constitucional nº 132, de 2023)](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html) _
 
-I - [redação anterior não preservada na fonte]
+I - 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
-II - [redação anterior não preservada na fonte]
+II - até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 § 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios:
 
@@ -4021,6 +4021,8 @@ b) níveis de compatibilidade dos resultados fiscais com a trajetória da dívid
 c) trajetória de convergência do montante da dívida com os limites definidos em legislação;
 
 d) medidas de ajuste, suspensões e vedações;
+
+Art. 163-A. A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e dados contábeis, orçamentários e fiscais, conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, de forma a garantir a rastreabilidade, a comparabilidade e a publicidade dos dados coletados, os quais deverão ser divulgados em meio eletrônico de amplo acesso público. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 Art. 164. A competência da União para emitir moeda será exercida exclusivamente pelo banco central.
 
@@ -4612,6 +4614,8 @@ DISPOSIÇÃO GERAL
 
 Art. 193. A ordem social tem como base o primado do trabalho, e como objetivo o bem-estar e a justiça sociais.
 
+Parágrafo único. O Estado exercerá a função de planejamento das políticas sociais, assegurada, na forma da lei, a participação da sociedade nos processos de formulação, de monitoramento, de controle e de avaliação dessas políticas. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
 ##### CAPÍTULO II
 
 DA SEGURIDADE SOCIAL
@@ -4882,6 +4886,8 @@ VII - garantia de padrão de qualidade.
 
 VIII - piso salarial profissional nacional para os profissionais da educação escolar pública, nos termos de lei federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
+IX - garantia do direito à educação e à aprendizagem ao longo da vida. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
 Parágrafo único. A lei disporá sobre as categorias de trabalhadores considerados profissionais da educação básica e sobre a fixação de prazo para a elaboração ou adequação de seus planos de carreira, no âmbito da União, dos Estados, do Distrito Federal e dos Municípios. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
 Art. 207. As universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão.
@@ -4936,6 +4942,10 @@ Art. 211. A União, os Estados, o Distrito Federal e os Municípios organizarão
 
 § 5º A educação básica pública atenderá prioritariamente ao ensino regular. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
+§ 6º A União, os Estados, o Distrito Federal e os Municípios exercerão ação redistributiva em relação a suas escolas [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+§ 7º O padrão mínimo de qualidade de que trata o § 1º deste artigo considerará as condições adequadas de oferta e terá como referência o Custo Aluno Qualidade (CAQ), pactuados em regime de colaboração na forma disposta em lei complementar, conforme o parágrafo único do art. 23 desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
 Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, o Distrito Federal e os Municípios vinte e cinco por cento, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
 § 1º A parcela da arrecadação de impostos transferida pela União aos Estados, ao Distrito Federal e aos Municípios, ou pelos Estados aos respectivos Municípios, não é considerada, para efeito do cálculo previsto neste artigo, receita do governo que a transferir.
@@ -4950,13 +4960,37 @@ Art. 212. A União aplicará, anualmente, nunca menos de dezoito, e os Estados, 
 
 § 6º As cotas estaduais e municipais da arrecadação da contribuição social do salário-educação serão distribuídas proporcionalmente ao número de alunos matriculados na educação básica nas respectivas redes públicas de ensino. [__](https://www2.camara.leg.br/legin/fed/emecon/2006/emendaconstitucional-53-19-dezembro-2006-548446-publicacaooriginal-63582-pl.html)
 
+§ 7º É vedado o uso dos recursos referidos no _caput_ e nos §§ 5º e 6º deste artigo para pagamento de aposentadorias e de pensões. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+§ 8º Na hipótese de extinção ou de substituição de impostos, serão redefinidos os percentuais referidos no _caput_ deste artigo e no inciso II do _caput_ do art. 212-A, de modo que resultem recursos vinculados à manutenção e ao desenvolvimento do ensino, bem como os recursos subvinculados aos fundos de que trata o art. 212-A desta Constituição, em aplicações equivalentes às anteriormente praticadas. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+§ 9º A lei disporá sobre normas de fiscalização, de avaliação e de controle das despesas com educação nas esferas estadual, distrital e municipal. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
 Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte dos recursos a que se refere o _caput_ do art. 212 desta Constituição à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, respeitadas as seguintes disposições: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 108, de 2020,_ _com produção de efeitos financeiros a partir de 1º/1/2021)_](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza contábil; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+II - os fundos referidos no inciso I do _caput_ deste artigo serão constituídos por 20% (vinte por cento): __
+
+III - os recursos referidos no inciso II do _caput_ deste artigo serão distribuídos entre cada Estado e seus Municípios, proporcionalmente ao número de alunos das diversas etapas e modalidades da educação básica presencial matriculados nas respectivas redes, nos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do art. 211 desta Constituição, observadas as ponderações referidas na alínea "a" do inciso X do _caput_ e no § 2º deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+IV - a União complementará os recursos dos fundos a que se refere o inciso II do _caput_ deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 V - a complementação da União será equivalente a, no mínimo, 23% (vinte e três por cento) do total de recursos a que se refere o inciso II do _caput_ deste artigo, distribuída da seguinte forma:
 
 a) 10 (dez) pontos percentuais no âmbito de cada Estado e do Distrito Federal, sempre que o valor anual por aluno (VAAF), nos termos do inciso III do _caput_ deste artigo, não alcançar o mínimo definido nacionalmente;
 
 b) no mínimo, 10,5 (dez inteiros e cinco décimos) pontos percentuais em cada rede pública de ensino municipal, estadual ou distrital, sempre que o valor anual total por aluno (VAAT), referido no inciso VI do _caput_ deste artigo, não alcançar o mínimo definido nacionalmente;
+
+c) 2,5 (dois inteiros e cinco décimos) pontos percentuais nas redes públicas que, cumpridas condicionalidades de melhoria de gestão previstas em lei, alcançarem evolução de indicadores a serem definidos, de atendimento e melhoria da aprendizagem com redução das desigualdades, nos termos do sistema nacional de avaliação da educação básica; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+VI - o VAAT será calculado, na forma da lei de que trata o inciso X do _caput_ deste artigo, com base nos recursos a que se refere o inciso II do _caput_ deste artigo, acrescidos de outras receitas e de transferências vinculadas à educação, observado o disposto no § 1º e consideradas as matrículas nos termos do inciso III do _caput_ deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+VII - os recursos de que tratam os incisos II e IV do _caput_ deste artigo serão aplicados pelos Estados e pelos Municípios exclusivamente nos respectivos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do art. 211 desta Constituição; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+VIII - a vinculação de recursos à manutenção e ao desenvolvimento do ensino estabelecida no art. 212 desta Constituição suportará, no máximo, 30% (trinta por cento) da complementação da União, considerados para os fins deste inciso os valores previstos no inciso V do _caput_ deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+IX - o disposto no _caput_ do art. 160 desta Constituição aplica-se aos recursos referidos nos incisos II e IV do _caput_ deste artigo, e seu descumprimento pela autoridade competente importará em crime de responsabilidade; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 X - a lei disporá, observadas as garantias estabelecidas nos incisos I, II, III e IV do _caput_ e no § 1º do art. 208 e as metas pertinentes do plano nacional de educação, nos termos previstos no art. 214 desta Constituição, sobre:
 
@@ -4968,11 +5002,25 @@ c) a forma de cálculo para distribuição prevista na alínea "c" do inciso V d
 
 d) a transparência, o monitoramento, a fiscalização e o controle interno, externo e social dos fundos referidos no inciso I do _caput_ deste artigo, assegurada a criação, a autonomia, a manutenção e a consolidação de conselhos de acompanhamento e controle social, admitida sua integração aos conselhos de educação;
 
+e) o conteúdo e a periodicidade da avaliação, por parte do órgão responsável, dos efeitos redistributivos, da melhoria dos indicadores educacionais e da ampliação do atendimento; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+XI - proporção não inferior a 70% (setenta por cento) de cada fundo referido no inciso I do _caput_ deste artigo, excluídos os recursos de que trata a alínea "c" do inciso V do _caput_ deste artigo, será destinada ao pagamento dos profissionais da educação básica em efetivo exercício, observado, em relação aos recursos previstos na alínea "b" do inciso V do _caput_ deste artigo, o percentual mínimo de 15% (quinze por cento) para despesas de capital; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+XII - lei específica disporá sobre o piso salarial profissional nacional para os profissionais do magistério da educação básica pública; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+XIII - a utilização dos recursos a que se refere o § 5º do art. 212 desta Constituição para a complementação da União ao Fundeb, referida no inciso V do _caput_ deste artigo, é vedada. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
 § 1º O cálculo do VAAT, referido no inciso VI do _caput_ deste artigo, deverá considerar, além dos recursos previstos no inciso II do _caput_ deste artigo, pelo menos, as seguintes disponibilidades:
 
 I - receitas de Estados, do Distrito Federal e de Municípios vinculadas à manutenção e ao desenvolvimento do ensino não integrantes dos fundos referidos no inciso I do _caput_ deste artigo;
 
 II - cotas estaduais e municipais da arrecadação do salário-educação de que trata o § 6º do art. 212 desta Constituição;
+
+III - complementação da União transferida a Estados, ao Distrito Federal e a Municípios nos termos da alínea "a" do inciso V do _caput_ deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+§ 2º Além das ponderações previstas na alínea "a" do inciso X do _caput_ deste artigo, a lei definirá outras relativas ao nível socioeconômico dos educandos e aos indicadores de disponibilidade de recursos vinculados à educação e de potencial de arrecadação tributária de cada ente federado, bem como seus prazos de implementação. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
+
+§ 3º Será destinada à educação infantil a proporção de 50% (cinquenta por cento) dos recursos globais a que se refere a alínea "b" do inciso V do _caput_ deste artigo, nos termos da lei. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 Art. 213. Os recursos públicos serão destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei, que:
 
@@ -5954,7 +6002,9 @@ II - 1,5 (um inteiro e cinco décimos) ponto percentual, no quarto ano;
 
 III - 2 (dois) pontos percentuais, no quinto ano;
 
-IV - [redação anterior não preservada na fonte]
+IV - 2,5 (dois inteiros e cinco décimos) pontos percentuais, no sexto ano. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html) __
+
+Art. 60-A. Os critérios de distribuição da complementação da União e dos fundos a que se refere o inciso I do _caput_ do art. 212-A da Constituição Federal serão revistos em seu sexto ano de vigência e, a partir dessa primeira revisão, periodicamente, a cada 10 (dez) anos. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 Art. 61. As entidades educacionais a que se refere o art. 213, bem como as fundações de ensino e pesquisa cuja criação tenha sido autorizada por lei, que preencham os requisitos dos incisos I e II do referido artigo e que, nos últimos três anos, tenham recebido recursos públicos, poderão continuar a recebê-los, salvo disposição legal em contrário.
 
