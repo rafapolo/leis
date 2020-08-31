@@ -7409,3 +7409,7 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Pedreiro | 03 |
 | Recuperador de pontes | 02 |
 | Soldador | 01 |
+| Auxiliar de Serviços Gerais | 372 |
+| Marceneiro | 02 |
+| Operador de Máquinas Leves | 03 |
+| Operador de Máquinas Pesadas | 19 |
