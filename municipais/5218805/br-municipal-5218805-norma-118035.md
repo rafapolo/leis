@@ -10,8 +10,6 @@ Autoriza a concessão administrativa de bem público que menciona e dá outras p
 
 Art. 1º Esta Lei, com amparo no art. 105, §1º da Lei Orgânica Municipal, autoriza a concessão administrativa de uso de espaço no Aeroporto General Leite de Castro à empresa PASSAREDO LINHAS AÉREAS consistente em uma sala com área de 36 m2 (trinta e seis metros quadrados).
 
-Art. 1º Esta Lei, com amparo no art. 105, §1º da Lei Orgânica Municipal, autoriza a concessão administrativa de uso de espaço no Aeroporto General Leite de Castro à empresa PASSAREDO LINHAS AÉREAS consistente em uma sala medindo 6,00 m (seis metros) por 2,5 m (dois metros e cinquenta centímetros) e área de 35 m2 (trinta e cinco melros quadrados), sem edificação.
-
 §1º O preço a ser pago pela concessionária identificada no caput deste artigo será objeto de decreto do Poder Executivo, nos termos do art. 124 da Lei Orgânica Municipal e art. 132 da Lei Complementar nº. 5.727, de 11/12/2009, que aprova o Código Tributário Municipal.
 
 §2º A concessão autorizada pelo caput deste artigo vigerá por prazo indeterminado.
