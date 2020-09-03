@@ -4502,7 +4502,6 @@ Constitucional n˚ 15, de 26 de janeiro de 1999.)
 **DO SISTEMA DE
 SEGURANÇA PÚBLICA**
 
-Art. 101. A
 Segurança Pública, dever do Estado, direito e responsabilidade de todos, é
 exercida para preservação da ordem pública, da incolumidade das pessoas e do
 patrimônio e asseguramento da liberdade e das garantias individuais, através
@@ -4521,6 +4520,7 @@ II - Polícia Militar;
 III - Corpo de Bombeiros Militar.
 
 IV - Polícia
+Penal, vinculada ao órgão administrador do sistema penal.
 
 V - Guardas Municipais. (Acrescido
 pelo art. 1º da Emenda
@@ -4538,19 +4538,16 @@ sistema, na forma da lei.
 Conselho de Defesa Social, o estabelecimento da Política de defesa social e a
 coordenação das ações de Segurança Pública.
 
-Art. 102. A
 Polícia Civil e a Polícia Militar, diretamente subordinadas ao Governador do
 Estado, regular-se-ão por estatutos próprios que estabelecerão a organização,
 garantias direitos e deveres de seus integrantes, estruturando-as em carreira,
 tendo por princípio a hierarquia e a disciplina.
 
-Art. 102. A
 polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar, diretamente
 subordinados ao Governador do Estado, regular-se-ão por estatutos próprios que
 estabelecerão a organização, garantias, direitos e deveres de seus integrantes,
 estruturando-os em carreira, tendo por princípio a hierarquia e a disciplina.
 
-Art. 102.
 A Polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar, integrantes
 da Secretaria de Estado responsável pela defesa social, regular-se-ão por
 estatutos próprios que estabelecerão a organização, garantias, direitos e
@@ -4563,6 +4560,7 @@ Secretaria de Estado responsável pela defesa social, e a Polícia Penal,
 vinculada ao órgão administrador do sistema penal, regular-se-ão por estatutos próprios
 que estabelecerão a organização, garantias, direitos e deveres de seus
 integrantes, estruturando-os em carreira, tendo por princípio a hierarquia e a
+disciplina.
 
 Art. 103. À
 Polícia Civil, dirigida por Delegado de Polícia, ocupante do último nível da
@@ -4609,17 +4607,18 @@ disciplinadas no art. 135, ambos da Constituição da República.
 Delegado de Polícia Civil, privativo de bacharel em Direito, integra as
 carreiras jurídicas típicas de Estado.
 
-Art. 104. As
 atividades de manutenção da ordem e segurança interna dos estabelecimentos
 penais serão definidas em lei.
 
 Art. 104. À
 Polícia Penal, vinculada ao órgão administrador do sistema penal do Estado de
+Pernambuco, cabe a segurança dos estabelecimentos penais.
 
 § 1º O
 preenchimento do quadro de servidores das polícias penais será feito,
 exclusivamente, por meio de concurso público e por meio da transformação do
 cargo de Agente de Segurança Penitenciária, integrante do Grupo Ocupacional Segurança
+Penitenciária do Estado de Pernambuco.
 
 § 2º As
 atividades de manutenção da ordem, segurança interna, organização e
