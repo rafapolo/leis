@@ -4661,13 +4661,16 @@ preceitos da Lei Federal.
 
 Art. 105-B. A
 segurança viária, exercida para a preservação da ordem pública e da
+incolumidade das pessoas e do seu patrimônio nas vias públicas:
 
 I - compreende
 a educação, engenharia e fiscalização de trânsito, além de outras previstas em
+Lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e,
 
 II - compete,
 no âmbito do Estado e dos Municípios, aos respectivos órgãos ou entidades
 executivos e seus agentes de trânsito, estruturados em Carreira, na forma da
+Lei.
 
 **TÍTULO V**
 
