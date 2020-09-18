@@ -1022,13 +1022,7 @@ Art. 112  É assegurado ao servidor o direito a licença para o desempenho de m
 
 § 3° O servidor ocupante do cargo em comissão ou função de confiança para a obtenção da licença, deverá desincompatibilizar do cargo ou função.
 
-Art. 112 - É assegurado ao servidor o direito a licença para o desempenho de mandato em confederação, federação ou sindicato representativo da categoria, Associação de Funcionários dos Poderes Executivo ou Legislativo, ou entidade fiscalizadora da profissão, com a remuneração de seu cargo efetivo.
-
-§ 1° - Somente poderão ser licenciados servidores eleitos para os cargos de direção nas referidas entidades, até o máximo de dois, por entidade.
-
-§ 2º - A licença terá duração igual a do mandato, podendo ser prorrogada, no caso de reeleição e por uma única vez.
-
-§ 3° - O servidor ocupante de cargo em comissão ou função de confiança, para a obtenção da licença, deverá desincompatibilizar-se do cargo ou função.
+.
 
 Art. 112-A É assegurado ao servidor o direito a horário especial, com a diminuição de 02 (duas) horas diárias de serviço, para exercício de licença para de mandato de presidente em Associação de Funcionários dos Poderes Executivo ou Legislativo, ou entidade fiscalizadora da profissão, com a remuneração de seu cargo efetivo.
 
@@ -1037,6 +1031,8 @@ Art. 112-A É assegurado ao servidor o direito a horário especial, com a diminu
 § 2° O horário especial de que trata o caput será concedido por até 02 (dois) anos;
 
 § 3° o servidor ocupante de cargo em comissão ou função de confiança, para a obtenção do benefício de que trata o caput, deverá desincompatibilizar-se do cargo ou função.
+
+.
 
 SEÇÃO VIII
 
