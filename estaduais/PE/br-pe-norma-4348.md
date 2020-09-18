@@ -42,6 +42,8 @@ IX - Laboratório da Mulher Dra. Mercês Pontes Cunha; e
 
 X - Hemonúcleos, Hemocentros, Agências Transfusionais, Hospital e sede do HEMOPE.
 
+XI - Coordenação Estadual de Atenção à Saúde no Sistema Prisional, desde que lotados e em efetivo exercício em Unidade Prisional ou Cadeia Pública.
+
 § 2º No caso das Unidades de Saúde da rede pública estadual que estiverem sob gerenciamento das Organizações Sociais de Saúde - OSS, sem fins lucrativos, nos termos da [Lei nº 15.210, de 19 de dezembro de 2013](https://legis.alepe.pe.gov.br/?lo152102013), os valores referentes à Gratificação de Desempenho serão calculados exclusivamente com base na produção dos servidores públicos ativos lotados nestas Unidades, conforme art. 2º, de acordo com o respectivo Contrato de Gestão.
 
 § 3º O valor a ser repassado para o pagamento da gratificação de desempenho na Organização Social de Saúde - OSS será equivalente ao percentual de servidores públicos lotados na respectiva unidade.
@@ -53,6 +55,8 @@ X - Hemonúcleos, Hemocentros, Agências Transfusionais, Hospital e sede do HEMO
 § 6º O valor médio a ser calculado para cada grupo das unidades mencionadas no § 5º será multiplicado pela quantidade de servidores ativos, para o cálculo do valor do rateio da gratificação de desempenho.
 
 § 7º Para cumprimento do § 5º, após ser calculado o valor do rateio da gratificação de desempenho, aplicar-se-á mensalmente a pontuação obtida por cada profissional através das metas instituídas em cada serviço, respeitando-se os grupos de que trata o art. 4º desta Lei.
+
+§ 8º Excepcionalmente, durante a pandemia do novo coronavírus, o cálculo da gratificação de desempenho de que trata o _caput_ observará a média aritmética do valor mensal repassado às unidades prestadoras de serviço no período de janeiro a março de 2020.
 
 Art. 4º Para fins de percepção da Gratificação de Desempenho de que trata o art. 2º, os profissionais de saúde beneficiados ficam assim classificados:
 
