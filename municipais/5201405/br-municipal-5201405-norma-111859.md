@@ -1804,11 +1804,7 @@ Art. 213 - O servidor que adotar, ou obtiver guarda judicial de criança ou adol
 
 Parágrafo único - Para amamentar o filho, até a idade de seis meses, a servidora lactante terá direito, durante a jornada de trabalho, a uma hora de descanso, que poderá ser parcelada em dois períodos de meia hora.
 
-Art. 213 - À servidora que adotar, ou obtiver guarda judicial de criança de até um ano de idade, será concedida licença remunerada de noventa dias, para ajustamento do adotado ao novo lar.
-
-§ 1º - No caso de adoção ou guarda judicial de criança com mais de um ano de idade, o prazo de que trata este artigo será de trinta dias
-
-§ 2º - Para amamentar o filho, até a idade de seis meses, a servidora lactante terá direito, durante a jornada de trabalho, a uma hora de descanso, que poderá ser parcelada em dois períodos de meia hora.
+.
 
 SEÇÃO VI
 
