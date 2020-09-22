@@ -1,3 +1,5 @@
+Institui o Regime Próprio de Previdência e Assistência Social dos servidores públicos civis do Estado e dá outras providências.
+
 O Povo do Estado de Minas Gerais, por seus representantes, decretou e eu, em seu nome, sanciono a seguinte lei:
 
 CAPÍTULO I
@@ -242,6 +244,8 @@ III – por incapacidade permanente para o trabalho, no cargo em que estiver inv
 
 § 1º – É vedada qualquer forma de contagem de tempo de contribuição fictício.
 
+§ 2º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 2º – Para fins do disposto na alínea “a” do inciso III do caput, entende-se como:
@@ -253,6 +257,8 @@ II – moléstia profissional a enfermidade que decorrer das condições do serv
 III – doença grave, contagiosa ou incurável, com base em conclusão da medicina especializada, as seguintes enfermidades: tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira posterior ao ingresso no serviço público, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome da imunodeficiência adquirida, artrite reumatóide, fibrose cística (mucoviscidose), lúpus eritematoso disseminado (sistêmico), pênfigo foliáceo e outras que a lei indicar.”
 
 § 3º – (Vetado).
+
+§ 4º – (Revogado)
 
 Dispositivo revogado:
 
@@ -392,6 +398,8 @@ Art. 21 – Declarada judicialmente a morte presumida do segurado, será concedi
 
 § 3º – Verificado o reaparecimento do segurado, nos casos previstos nos parágrafos anteriores, o pagamento da pensão cessa imediatamente, ficando os dependentes desobrigados da reposição dos valores recebidos, salvo comprovada má-fé.
 
+Art. 22 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 22 – Por morte do segurado, adquirem direito à pensão, pela metade, o cônjuge ou o companheiro sobrevivente, e, pela outra metade, em partes iguais, os filhos.
@@ -404,9 +412,13 @@ Dispositivo revogado:
 
 § 4º – Reverterá em favor dos filhos o direito à pensão do cônjuge ou do companheiro que perder a condição de dependente, nos termos do art. 5º.”
 
+Art. 23 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 23 – Inexistindo, na data do óbito, da declaração judicial ou das ocorrências de que trata o art. 21, dependentes na classe a que se refere o inciso I do art. 4º, o benefício de pensão por morte será revertido, em partes iguais, para os dependentes da classe especificada no inciso II do art. 4º, adotando-se o mesmo critério para a classe seguinte.”
+
+Art. 24 – (Revogado)
 
 Dispositivo revogado:
 
@@ -642,9 +654,13 @@ Seção I
 
 Do Fundo Financeiro de Previdência – Funfip
 
+Art. 49 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 49 – Compete ao Funfip prover os recursos necessários para garantir o pagamento dos benefícios concedidos na forma do art. 38, observado o disposto nos arts. 39 e 50 desta Lei Complementar.”
+
+Art. 50 – (Revogado)
 
 Dispositivo revogado:
 
@@ -696,6 +712,8 @@ XII – contribuições patronais suplementares necessárias à cobertura de eve
 
 § 3º – As contribuições patronais devidas pelo Poder Executivo, bem como as dotações a que se refere o inciso VII, poderão ser originadas pela utilização dos direitos relacionados às receitas pertencentes ao Estado de Minas Gerais a que faz jus por força do disposto no § 1º do art. 20 da Constituição da República.”
 
+Art. 51 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 51 – Com vistas a garantir o custeio dos benefícios concedidos pelo Funfip, compete à Secretaria de Estado de Fazenda:
@@ -707,6 +725,8 @@ II – recolher para o Funfip as quantias referentes às respectivas contribuiç
 III – repassar aos Poderes do Estado, suas autarquias e fundações públicas, ao Ministério Público, à Defensoria Pública e ao Tribunal de Contas os recursos financeiros do Funfip, previstos nos incisos I, IV e VII a XI do art. 50, relativos aos valores necessários ao pagamento dos benefícios previdenciários líquidos dos respectivos membros e servidores;
 
 IV – repassar ao Ipsemg os recursos financeiros do Funfip relativos aos valores necessários ao pagamento dos benefícios previdenciários líquidos a que fizerem jus os dependentes dos servidores.”
+
+Art. 52 – (Revogado)
 
 Dispositivo revogado:
 
