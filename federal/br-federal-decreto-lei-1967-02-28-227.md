@@ -84,6 +84,8 @@ II - a preservação da saúde e da segurança dos trabalhadores;
 
 III - a prevenção de desastres ambientais, incluindo a elaboração e a implantação do plano de contingência ou de documento correlato; e
 
+IV - a recuperação ambiental das áreas impactadas.
+
 Art. 7º O aproveitamento das jazidas depende de alvará de autorização de pesquisa, do Diretor-Geral do DNPM, e de concessão de lavra, outorgada pelo Ministro de Estado de Minas e Energia.
 
 Parágrafo único. Independe de concessão do Governo Federal o aproveitamento de minas manifestadas e registradas, as quais, no entanto, são sujeitas às condições que este Código estabelece para a lavra, tributação e fiscalização das minas concedidas.
@@ -412,6 +414,10 @@ f) às moradias e suas condições de habitabilidade para todos os que residem n
 
 g) às instalações de captação e proteção das fontes, adução, distribuição e utilização da água, para as jazidas da Classe VIII.
 
+h) à construção de barragem de rejeitos, quando houver, ou de aumento na sua altura, vedada a utilização da técnica de alteamento a montante.
+
+Parágrafo único. Caso previstas a construção e a operação de barragens de rejeitos, o plano de aproveitamento econômico deverá incluir o Plano de Ação de Emergência, em caráter conceitual, elaborado pelo empreendedor.
+
 Art. 40. O dimensionamento das instalações e equipamentos previstos no plano de aproveitamento econômico da jazida, deverá ser condizente com a produção justificada no Memorial Explicativo, e apresentar previsão das ampliações futuras.
 
 Art. 41. O requerimento será numerado e registrado, cronologicamente, no D.N.P.M., por processo mecânico sendo juntado ao processo que autorizou a respectiva pesquisa.
@@ -426,7 +432,11 @@ Art. 41. O requerimento será numerado e registrado, cronologicamente, no D.N.P.
 
 Art. 42. A autorização será recusada, se a lavra for considerada prejudicial ao bem público ou comprometer interesses que superem a utilidade da explorarão industrial, a juízo do Governo. Neste último caso, o pesquisador terá direito de receber do Governo a indenização das despesas feitas com os trabalhos de pesquisa, uma vez que haja sido aprovado o relatório.
 
+Art. 43. (Revogado)
+
 Art. 43-A. O titular de concessão de lavra deverá cumprir as obrigações previstas neste Decreto-Lei e na legislação ambiental pertinente, incluídas a recuperação do ambiente degradado e a responsabilização civil, no caso de danos a terceiros decorrentes das atividades de mineração, sem prejuízo das sanções administrativas e penais.
+
+Parágrafo único. A recuperação do ambiente degradado prevista no caput deste artigo deverá abarcar, entre outros, o fechamento da mina e o descomissionamento de todas as instalações, incluídas barragens de rejeitos, de acordo com a legislação vigente.
 
 Art. 44. O titular da concessão de lavra requererá ao DNPM a Posse da Jazida, dentro de noventa dias a contar da data da publicação da respectiva portaria no Diário Oficial da União.
 
@@ -490,6 +500,8 @@ II - reparar ou indenizar os danos decorrentes de suas atividades; e
 
 III - praticar os atos de recuperação ambiental determinados pelos órgãos e entidades competentes.
 
+Parágrafo único. Para fins do efetivo cumprimento deste artigo, o concessionário deverá apresentar à entidade outorgante de direitos minerários o Plano de Fechamento de Mina e à autoridade licenciadora o Plano de Recuperação de Áreas Degradadas.
+
 Art. 48. Considera-se ambiciosa, a lavra conduzida sem observância do plano pré-estabelecido, ou efetuada de modo a impossibilitar o ulterior aproveitamento econômico da jazida.
 
 Art. 49. Os trabalhos de lavra, uma vez iniciados, não poderão ser interrompidos por mais de 6 (seis) meses consecutivos, salvo motivo comprovado de força maior.
@@ -512,6 +524,8 @@ Art. 51. Quando o melhor conhecimento da jazida obtido durante os trabalhos de l
 
 Art. 52. A lavra, praticada em desacordo com o plano aprovado pelo D.N.P.M., sujeita o concessionário a sanções que podem ir gradativamente da advertência à caducidade.
 
+Parágrafo único. Na hipótese de o concessionário praticar atividades de lavra, de beneficiamento ou de armazenamento de minérios, ou de disposição de estéreis ou de rejeitos em condições que resultem em graves danos à população ou ao meio ambiente, será instaurado processo administrativo de caducidade do título minerário, sem prejuízo do disposto no art. 65 e das demais sanções previstas neste Decreto-Lei.
+
 Art. 53. A critério do D.N.P.M., várias concessões de lavra de um mesmo titular e da mesma substância mineral, em área de um mesmo jazimento ou zona mineralizada, poderão ser reunidas em uma só unidade e mineração, sob a denominação de Grupamento Mineiro.
 
 Parágrafo único. O concessionário de um Grupamento Mineiro, a juízo do D.N.P.M. poderá concentrar as atividades da lavra em uma ou algumas das concessões agrupadas, contando que a intensidade da lavra seja compatível com a importância da reserva total das jazidas agrupadas.
@@ -533,6 +547,8 @@ Art. 55. Subsistirá a Concessão quanto aos direitos, obrigações, limitaçõe
 Art. 56. A concessão de lavra poderá ser desmembrada em duas ou mais concessões distintas, a juízo do Departamento Nacional da Produção Mineral - D.N.P.M., se o fracionamento não comprometer o racional aproveitamento da jazida e desde que evidenciadas a viabilidade técnica, a economicidade do aproveitamento autônomo das unidades mineiras resultantes e o incremento da produção da jazida.
 
 Parágrafo único. O desmembramento será pleiteado pelo concessionário, conjuntamente com os pretendentes às novas concessões, se for o caso, em requerimento dirigido ao Ministro das Minas e Energia, entregue mediante recibo no Protocolo do D.N.P.M., onde será mecanicamente numerado e registrado, devendo conter, além de memorial justificativo, os elementos de instrução referidos no art. 38 deste Código, relativamente a cada uma das concessões propostas.
+
+Art. 57. (Revogado)
 
 Art. 58. Poderá o titular da portaria de concessão de lavra, mediante requerimento justificado ao Ministro de Estado de Minas e Energia, obter a suspensão temporária da lavra, ou comunicar a renúncia ao seu título.
 
@@ -580,7 +596,7 @@ CAPÍTULO V
 
 DAS SANÇÕES E DAS NULIDADES
 
-Art. 63 [redação anterior não preservada na fonte]
+Art. 63. Sem prejuízo do disposto na Lei nº 9.605, de 12 de fevereiro de 1998, e na Lei nº 12.334, de 20 de setembro de 2010, o descumprimento das obrigações decorrentes das autorizações de pesquisa, das permissões de lavra garimpeira, das concessões de lavra e do licenciamento previsto nesta Lei implica, dependendo da infração:
 
 I - advertência;
 
@@ -588,9 +604,19 @@ II - multa; e
 
 III - caducidade do título.
 
-§ 1º [redação anterior não preservada na fonte]
+IV - multa diária;
 
-Art. 64 [redação anterior não preservada na fonte]
+V - apreensão de minérios, bens e equipamentos; ou
+
+VI - suspensão temporária, total ou parcial, das atividades de mineração.
+
+§ 1º A aplicação das penalidades de advertência, multa, multa diária, apreensão de minérios, bens e equipamentos e suspensão temporária das atividades de mineração compete à Agência Nacional de Mineração (ANM), e a aplicação de caducidade do título, ao Ministro de Estado de Minas e Energia.
+
+§ 2º (Revogado)
+
+§ 3º [(Primitivo art. 64 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html) (Revogado)
+
+Art. 64. A multa variará de R$ 2.000,00 (dois mil reais) a R$ 1.000.000.000,00 (um bilhão de reais), segundo a gravidade da infração.
 
 § 1º Em caso de reincidência, a multa será cobrada em dobro;
 
@@ -615,6 +641,8 @@ e) não atendimento de repetidas observações da fiscalização, caracterizado 
 § 2º O Edital estabelecerá os requisitos especiais a serem atendidos pelo requerente, consoante as peculariedades de cada caso.
 
 § 3º Para determinação da prioridade à outorga da autorização de pesquisa, ou da concessão de lavra, conforme o caso, serão, conjuntamente, apreciados os requerimentos protocolizados, dentro do prazo que for conveniente fixado no Edital, definindo-se, dentre estes, como prioritário, o pretendente que, a juízo do Departamento Nacional da Produção Mineral - D.N.P.M. - melhor atender aos interesses específicos do setor minerário.
+
+§ 4º Aplica-se a penalidade de caducidade da concessão quando ocorrer significativa degradação do meio ambiente ou dos recursos hídricos, bem como danos ao patrimônio de pessoas ou comunidades, em razão do vazamento ou rompimento de barragem de mineração, por culpa ou dolo do empreendedor, sem prejuízo à imposição de multas e à responsabilização civil e penal do concessionário. [(Primitivo art. 66 renumerado pelo Decreto-Lei nº 318, de 14/3/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html)
 
 Art. 66. São anuláveis os Alvarás de Pesquisa ou Decretos de Lavra quando outorgados com infringência de dispositivos deste Código.
 
