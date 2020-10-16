@@ -538,7 +538,11 @@ VI - 1 (um) Procurador Chefe representante das Procuradorias Regionais, designad
 
 VII - 9 (nove) Procuradores do Estado e dois suplentes, indicados diretamente pelos integrantes da carreira mediante escrutínio secreto.
 
-§ 2º [redação anterior não preservada na fonte]
+VIII - o Coordenador do Centro de Estudos Jurídicos; e
+
+IX - 1 (um) Procurador do Estado indicado pela entidade de classe que represente os Procuradores do Estado, a ser designada conforme estabelecido em resolução do Conselho Superior.
+
+§ 2º O mandato dos Procuradores do Estado, escolhidos pela carreira e pela entidade de classe, será de 2 (dois) anos, vedada a recondução imediata.
 
 § 3º Todos os membros do Conselho terão direito a voto, cabendo ainda ao Procurador Geral do Estado, quando for o caso, o voto de desempate.
 
