@@ -198,6 +198,8 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 § 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 184-1, julgada em 25/06/1993, publicada no DJ em 27/08/1993) § 3º § 4º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 98-5, julgada em 07/08/1997, publicada no DJ em 31/10/1997) (Revogado)
 
+Art. 51 [redação anterior não preservada na fonte]
+
 Art. 52 Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de: I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado; II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da Administração Estadual, bem como da aplicação de recursos públicos por entidades de direito privado; III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado; IV - apoiar o controle externo no exercício de sua missão institucional. § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dele darão ciência ao Tribunal de Contas, sob pena de responsabilidade solidária. § 2º A Controladoria Geral do Estado constitui-se em órgão superior de Controle Interno do Poder Executivo Estadual.
 
 Art. 53 O Tribunal de Contas prestará suas contas, anualmente, à Assembleia Legislativa, no prazo de sessenta dias da abertura da sessão legislativa.
@@ -466,9 +468,11 @@ V - a lei ordinária reservará um percentual não inferior a um por cento dos c
 
 Art. 130 As empresas concessionárias de serviços públicos sujeitam-se ao permanente controle e fiscalização do Poder Público e da coletividade, cumprindo-lhes manter adequada execução do serviço e a plena satisfação dos direitos dos usuários.
 
-Art. 131 [redação anterior não preservada na fonte]
+Art. 131 Compete ao Estado explorar diretamente ou mediante concessão, permissão ou autorização a prestação de serviços públicos. § 1º A permissão ou concessão para a prestação de serviços públicos, sempre mediante licitação, será regulada por lei, que disporá sobre: I - o regime das empresas concessionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação e as condições de caducidade, fiscalização, rescisão e reversão de concessão ou permissão; II - os direitos dos usuários;
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
+
+III - tarifas que permitam cobrir o custo, a depreciação dos equipamentos e os investimentos na melhoria e a expansão dos serviços; IV - a obrigatoriedade de manter o serviço adequado; V - a reversão dos bens vinculados ao serviço público objeto de concessão ou permissão. § 2º Os contratos de concessão e permissão de serviços públicos serão firmados por prazo determinado. § 3º A cassação de concessão e permissão de serviço público inabilitará, em qualquer hipótese, a participação do concessionário ou permissionário em nova concorrência pública para serviços da mesma natureza. § 4º A exploração dos serviços públicos mediante autorização deve observar os princípios da eficiência, segurança, atualidade, generalidade e cortesia na prestação, na forma da lei, precedida de procedimento que garanta publicidade, transparência e igualdade de acesso aos interessados.
 
 Art. 132 Ao servidor público em exercício de mandato eletivo aplicam-se as disposições do artigo 38 da Constituição Federal.
 
