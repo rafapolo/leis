@@ -34,15 +34,13 @@ Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotaç�
 
 Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.
 
-Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.
+. (Revogado)
 
-§1º Para a Efetivação da cessão ou vinculação em garantia dos recursos previstos no caput deste artigo, fica a Caixa Econômica Federal autorizada a transferir os recursos cedidos ou vinculados nos montantes necessários à amortização da dívida nos prazos contratualmente estipulados.
+. (Revogado)
 
-§2º Na hipótese de insuficiência dos recursos previstos no caput, fica o Poder Executivo Municipal autorizado a vincular, mediante previa aceitação da Caixa Econômica Federal, outros recursos para assegurar o pagamento das obrigações financeiras decorrentes do contrato celebrado.
+. (Revogado)
 
-§3º Fica o poder Executivo Municipal obrigado a promover o empenho e consignação das despesas nos montantes necessários à amortização da divida nos prazos contratualmente estipulados para cada um dos exercícios financeiros em que se efetuar as amortizações do principal, juros e encargos da divida, até o pagamento final.
-
-Parágrafo único. O procedimento autorizado no "caput" deste artigo somente poderá ser adotado na hipótese de inadimplemento, no vencimento das obrigações pactuadas pelo Poder Executivo, ficando a Caixa Econômica Federal autorizada a requerer a transferência dos referidos recursos para a quitação do débito.
+. (Revogado)
 
 Art. 6º Para o pagamento do principal, juros, tarifas bancarias e demais encargos financeiros e despesas da operação de credito, fica o Banco autorizado a debitar na conta corrente de titularidade do município, mantida em sua agência, a serem indicados no contrato, em que são efetuados os creditos dos recursos do Município, os montantes necessários às amortizações e pagamento final da divida, nos prazos contratualmente estipulado.
 
