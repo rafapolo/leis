@@ -690,6 +690,8 @@ FRANCISCO TADEU BARBOSA DE ALENCAR
 
 \- executar e lavrar os procedimentos necessários ao lançamento do crédito tributário, no âmbito da respectiva competência;
 
+\- executar as atividades de fiscalização de estabelecimentos enquadrados como microempresa e empresas de pequeno, médio e grande porte, nos termos da legislação pertinente, no último caso, apenas, sob supervisão de Auditor Fiscal do Tesouro Estadual Classe II - AFTE II;
+
 \- executar atividades de acompanhamento e de controle cadastral e demais obrigações tributárias dos contribuintes, independente do porte do estabelecimento;
 
 \- realizar levantamento de estoque de mercadorias e exame da documentação que as acoberte, inclusive apondo visto em talonários fiscais;
@@ -765,6 +767,8 @@ f) registro, análise e consolidação das gestões orçamentária, financeira e
 \- executar projetos visando ao aperfeiçoamento da Administração Tributária;
 
 \- executar outras atividades correlatas que forem determinadas pela autoridade fazendária competente, bem como atividades relacionadas à fiscalização de outros tributos que lhe sejam delegados pelo ente tributante.
+
+\- supervisionar o Auditor Fiscal do Tesouro Estadual Classe I - AFTE I quando da fiscalização de estabelecimentos enquadrados como grande porte.
 
 3\. JATTE:
 
