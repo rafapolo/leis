@@ -328,6 +328,14 @@ Art. 89 [redação anterior não preservada na fonte]
 
 Art. 90 O Estado será ressarcido pelo preso, na medida de suas possibilidades, das despesas decorrentes da execução da pena e da medida de segurança.
 
+Subseção VI Do Departamento Estadual de Trânsito - DETRAN/MT
+
+Art. 90-A O Departamento Estadual de Trânsito - DETRAN/MT, entidade executiva de trânsito estadual, é responsável pela segurança viária, exercida para preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas.
+
+Art. 90-B A segurança viária compreende a educação, a engenharia e a fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente.
+
+Art. 90-C O Departamento Estadual de Trânsito - DETRAN/MT realizará a segurança viária por meio de seus agentes, estruturados em carreira instituída por lei específica.
+
 CAPÍTULO IV DA ADMINISTRAÇÃO DA JUSTIÇA
 
 Seção I Do Poder Judiciário
