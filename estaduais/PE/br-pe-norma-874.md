@@ -10,7 +10,11 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º A partir de 1º de julho de 2004, fica isenta do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS a parcela da subvenção da tarifa de energia elétrica, estabelecida pela Lei Federal nº 10.604, de 17 de dezembro de 2002, no respectivo fornecimento a consumidores residenciais de baixa renda, de acordo com as condições estabelecidas por resolução da Agência Nacional de Energia Elétrica - ANEEL.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O benefício previsto no _caput_:
+
+I - fica limitado ao montante da subvenção relativo ao Estado de Pernambuco, apurado e divulgado mediante despacho da ANEEL, de 30 de junho de 2004; e
+
+II - somente pode ser utilizado até 31 de dezembro de 2032, conforme previsto no inciso I da cláusula décima do Convênio ICMS 190/2017.
 
 § 2° Fica exigido o pagamento do imposto correspondente à parcela de subvenção que exceder ao limite mencionado no § 1º.
 
