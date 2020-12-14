@@ -1688,9 +1688,13 @@ II - Polícia Civil;
 
 III - [redação anterior não preservada na fonte]
 
+IV - Polícia Penal.
+
 Parágrafo único. O sistema de segurança pública de que trata este artigo subordina-se ao Governador do Estado.
 
 Art. 113. Ao órgão central do Sistema de Segurança cabe a organização e coordenação da Polícia Civil, Polícia Militar, e Corpo de Bombeiros Militar, garantindo a eficiência destes. (Re- dação dada pela Emenda Constitucional n° 89, de 14 de dezembro de 2020)
+
+Art. 113-A. Ao órgão central da Administração Penitenciária do Estado do Maranhão cabe a organização e coordenação da Polícia Penal.
 
 Art. 114. A Polícia Militar, organizada com base na hierarquia e disciplina, força auxiliar e reserva do Exército, será regida por lei especial, competindo-lhe o policiamento ostensivo, a segurança do trânsito urbano e rodoviário, de florestas e mananciais e as
 
@@ -1725,6 +1729,8 @@ I - estabelecer e executar a política estadual de defesa civil,
 II - [redação anterior não preservada na fonte]
 
 Art. 116-A. À Polícia Penal, vinculada ao órgão gestor do sistema penitenciário estadual, incumbe a promoção da segurança dos estabelecimentos penais.
+
+Parágrafo único. Compete ao Poder Executivo a definição, em lei específica, das demais atribuições da Polícia Penal necessárias à garantia da eficiência no cumprimento de sua missão institucional.
 
 Art. 117. Os Municípios poderão instituir guardas munici- pais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei municipal, observadas as normas gerais estabelecidas nas legislações federal e estadual.
 
