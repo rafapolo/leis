@@ -376,7 +376,7 @@ III - [redação anterior não preservada na fonte]
 
 § 9º A tabela de contribuição dos beneficiários suplementares, prevista no Anexo III, deverá ser reajustada anualmente, no mês de janeiro, de acordo com o Índice Nacional de Preços ao Consumidor Amplo - IPCA/IBGE do período, ou outro que venha a substituí-lo oficialmente.
 
-§ 10 [redação anterior não preservada na fonte]
+§ 10. Excepcionalmente para o exercício de 2020, fica o Poder Executivo autorizado a contribuir com repasses extras, totalizando até R$ 23.000.000,00 (vinte e três milhões de reais), os quais deverão ser utilizados para custear despesas decorrentes das medidas de enfrentamento ao novo coronavírus, podendo o Poder Executivo utilizar para tais repasses, inclusive, os recursos previstos na [Lei nº 16.862, de 17 de abril de 2020](https://legis.alepe.pe.gov.br/?lo168622020).
 
 § 12 [redação anterior não preservada na fonte]
 
