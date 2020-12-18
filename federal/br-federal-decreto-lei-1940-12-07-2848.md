@@ -4096,7 +4096,7 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
 
 Denunciação caluniosa
 
-Art. 339 [redação anterior não preservada na fonte]
+Art. 339. Dar causa à instauração de inquérito policial, de procedimento investigatório criminal, de processo judicial, de processo administrativo disciplinar, de inquérito civil ou de ação de improbidade administrativa contra alguém, imputando-lhe crime, infração ético-disciplinar ou ato ímprobo de que o sabe inocente:
 
 Pena - reclusão, de dois a oito anos, e multa.
 
