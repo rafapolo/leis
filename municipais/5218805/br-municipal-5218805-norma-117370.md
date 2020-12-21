@@ -106,8 +106,6 @@ VIII - apresentar-se sempre asseado e uniformizado ao trabalho, zelando por sua 
 
 IX - participar de atividades de formação, capacitação, aperfeiçoamento ou especialização, sempre que for determinado, e repassar aos seus pares informações e conhecimentos técnicos proporcionados com recursos públicos;
 
-IX - cultuar o aprimoramento técnico profissional;
-
 X - respeitar a dignidade da pessoa humana;
 
 XI - obedecer às ordens superiores, exceto quando manifestamente ilegais;
@@ -148,8 +146,6 @@ II - promover manifestações de apreço ou desapreço e fazer circular ou subsc
 
 III - valer-se do cargo para lograr proveito pessoal ou de outrem;
 
-III - valer-se do cargo para lograr proveito pessoal;
-
 IV - coagir ou aliciar subordinados com objetivos de natureza político partidária;
 
 V - praticar atos de sabotagem contra o regime ou os serviços públicos;
@@ -176,8 +172,6 @@ XV - esquivar-se, na ausência de autoridade competente, de atender a ocorrênci
 
 XVI – violar às regras de ética profissional, de hierarquia e de disciplina previstos no regimento interno da guarda municipal, aprovado por decreto do Chefe do Poder Executivo.
 
-XVI - violar os preceitos éticos previstos no art. 20 desta Lei.
-
 Art. 11. Em caso de transgressão disciplinar, os servidores da Guarda Civil Municipal são passíveis de sofrer as seguintes sanções administrativas, após processo administrativo disciplinar que observará o direito ao contraditório e à ampla defesa:
 
 I - Advertência;
@@ -188,11 +182,7 @@ III - Multa;
 
 IV - Suspensão disciplinar;
 
-V - Destituição de cargo;
-
 VI – Demissão.
-
-Parágrafo único. Quando houver conveniência para o serviço, a pena de suspensão disciplinar poderá ser convertida em multa na base de 50% (cinquenta por cento) por dia de remuneração, ficando o servidor obrigado a permanecer em serviço.
 
 § 1º A advertência escrita consiste em uma admoestação ao infrator, avisando-o de que fez algo reprovável para que não cometa novamente o mesmo erro, sob pena de repreensão formal.
 
@@ -218,13 +208,7 @@ Art. 12. Os ocupantes do cargo de Guarda Civil Municipal poderão portar armas d
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
 
-**CAPÍTULO II**
-
-**DO PLANO DE CARREIRA E VENCIMENTOS**
-
 Art. 13. Fica instituído o Plano de Carreira e Vencimentos da Guarda Civil Municipal de Rio Verde- GCMRV, integrantes do Quadro de Servidores da Administração Pública Municipal, sob o regime jurídico estatutário, nos termos da Lei Complementar Municipal nº 3.853, de 22 de setembro de 1999.
-
-Art. 13. Fica instituído o Plano de Carreira e Vencimentos da Guarda Civil Municipal de Rio Verde - GCMRV, integrantes do Quadro de Servidores da Administração Pública Municipal, sob o regime jurídico estatutário, nos termos da Lei Complementar Municipal nº 3.953/1999.
 
 Art. 14. A Guarda Civil Municipal de Rio Verde fica estruturada em carreira única, nos termos desta Lei, passando a ser composta pelo cargo de provimento efetivo denominado Guarda Civil Municipal de Rio Verde - GO.
 
@@ -302,45 +286,11 @@ XVI - executar a fiscalização e a autuação de infrações de trânsito de qu
 
 XVII - fiscalizar e lavrar auto de infração em casos de perturbação de sossego, em atenção ao Código de Posturas Municipal, sem prejuízo das atribuições do Fiscal de Posturas;
 
-Art. 20. O GCMRV no cumprimento das atribuições do cargo ou função deve:
-
-I - tratar a todos com educação, urbanidade e cortesia, sem qualquer manifestação de preconceito, de raça, sexo, nacionalidade, cor, religião, posição política ou social;
-
-II - ter conduta profissional compatível com princípios éticos e morais da GCMRV, conduzindo-se exemplarmente tanto em serviço quanto em sua vida particular;
-
-III - ser assíduo e pontual ao serviço, comparecendo ao local de trabalho em que esteja escalado, sempre antes do horário estabelecido, e não ausentar-se dele, antes do término de seu turno e a chegada de seu substituto;
-
-IV - manter o uniforme limpo e bem cuidado, abotoado, calçados limpos e engraxados e a cobertura sempre na cabeça, de acordo com as normas previstas em Regulamento próprio;
-
-V - inteirar-se das peculiaridades do posto ou setor de serviço, visando ação eficiente, tanto no aspecto da segurança, quanto no de orientação e informação ao público;
-
-VI - abster-se de, quando em serviço, afastar-se de seu posto de trabalho desnecessariamente ou comportar-se de maneira inadequada;
-
-VII - obedecer às ordens emanadas de autoridade competente e manifestamente legal, preservando o grau de hierarquia e sigilo das informações da Corporação;
-
-VIII - exercer com zelo e dedicação as atribuições do cargo ou função, atendendo com presteza as ocorrências para as quais for solicitado e/ou defrontar-se;
-
-IX - zelar pela guarda, economia e conservação dos materiais e equipamentos de trabalho e do patrimônio público;
-
-X - cumprir as normas de saúde e segurança do trabalho e utilizar adequadamente equipamentos de proteção individual e coletivo;
-
-XI - participar de atividades de formação, capacitação, aperfeiçoamento ou especialização, sempre que for determinando, e repassar aos seus pares informações e conhecimento técnicos proporcionados com recursos públicos;
-
-XII - utilizar-se dos instrumentos de trabalho, conduzir veículos automotores, quando habilitado e autorizado, no estrito exercício das atribuições do cargo;
-
-XIII - comunicar a seus superiores hierárquicos todo fato contrário ao interesse público, irregularidades ou ilegalidades de que tiver conhecimento em razão do cargo, da função ou serviço.
-
-Parágrafo único. A inobservância dos deveres implica em sanções disciplinares, nos termos do Estatuto dos Servidores Públicos do Município de Rio Verde e demais disposições legais pertinentes e regulamentares.
-
 **CAPÍTULO VI**
 
 **DOS REQUISITOS PARA O INGRESSO NO CARGO**
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
-
-CAPÍTULO III
-
-DOS REQUISITOS PARA O INGRESSO NO CARGO
 
 Art. 21. O cargo de Guarda Civil Municipal de Rio Verde - GO - GCMRV será provido mediante concurso público de provas ou de provas e títulos, conforme disposições do Estatuto dos Servidores Públicos do Município de Rio Verde, composto de:
 
@@ -668,8 +618,6 @@ Art. 41. São atribuições do Presidente da GCMRV, também denominado President
 
 (Redação dada Lei Complementar nº 365, de 31 de outubro de 2024)
 
-Art. 41. São atribuições do Presidente da GCMRV:
-
 I - comandar as questões administrativas e operacionais pertinentes à Guarda Civil Municipal;
 
 II - manter a ordem e a disciplina, de acordo com a hierarquia da Instituição e em conformidade com a legislação em vigor;
@@ -790,15 +738,9 @@ VI - realizar seminários, pesquisas e cursos inerentes aos interesses da Guarda
 
 VII - elaborar e publicar, trimestralmente, relatório de suas atividades;
 
-VIII - propor ao Corregedor da Guarda Municipal a instauração de sindicâncias, inquéritos e outras medidas destinadas à apuração de responsabilidade nas esferas administrativa, civil e criminal;
-
-IX - requisitar diretamente e sem ônus a qualquer órgão municipal, informações, certidões, cópias de documentos ou volumes de autos relacionados a investigações em curso;
-
 X - recomendar a adoção de providências que entender pertinentes, necessários ao aperfeiçoamento dos serviços prestados à população pela Guarda Civil Municipal;
 
 XI - recomendar aos órgãos da Administração a adoção de mecanismos que dificultem e impeçam a violação do patrimônio público e outras irregularidades comprovadas praticadas por servidor público pertencente aos quadros da Guarda Civil Municipal, e,
-
-XII - celebrar termos de cooperação com entidades públicas ou privadas nacionais, estaduais e municipais, que exerçam atividades congêneres às da Ouvidoria;
 
 Parágrafo único. Para o desempenho de suas atribuições, é assegurado ao Ouvidor autonomia e independência nas suas ações, podendo tomar por termo depoimentos e acompanhar o desenvolvimento dos processos de apuração das denúncias por ele formuladas ou não, competindo a ele o cumprimento e a execução das funções e competências atribuídas nesta lei.
 
@@ -844,13 +786,9 @@ Art. 48-B. A sindicância e o processamento de infração disciplinar de Guarda 
 
 §2º Com ou sem sindicância prévia, havendo denúncia oferecida pelo Corregedor, o processo administrativo será conduzido pela Comissão Permanente de Processos Administrativos Disciplinares da Corregedoria da Guarda Civil.
 
-§2º Com ou sem sindicância prévia, havendo denúncia oferecida pelo Corregedor, o processo administrativo será conduzido pela Comissão Permanente de Processos Administrativos Disciplinares do Município.
-
 §3º A determinação de instauração e de arquivamento de sindicância, a decisão para o processamento da denúncia com a instauração do processo administrativo disciplinar e o julgamento final depois do relatório conclusivo da comissão disciplinar é de competência do Presidente da Guarda Civil Municipal, ressalvada a competência do Prefeito.
 
 §4º Exclusivamente no que se refere à instauração de sindicância, o Corregedor detém competência concorrente para instaurá-la de ofício, quando tomar conhecimento de irregularidades, independentemente de determinação ou autorização do Presidente da Guarda Civil Municipal.
-
-§4º Exclusivamente no que se refere à instauração de sindicância, o Corregedor detém competência concorrente para instaurá-la de ofício, quando tomar conhecimento de irregularidades.
 
 §5º O Secretário de Administração e Planejamento, de forma residual, é competente para a prática dos atos previstos no § 3º deste artigo, se por qualquer motivo, por impedimento, suspeição ou afastamento do Presidente da Guarda Civil Municipal, os atos não forem praticados, exceto quanto à competência exclusiva do Prefeito.
 
@@ -868,11 +806,15 @@ I - instauração mediante portaria e citação, acompanhada de relatório, que 
 
 II - defesa escrita, no prazo de 05 (cinco) dias;
 
+)
+
 III - audiência, se houver necessidade de produção de prova oral;
 
 IV - alegações finais, no prazo de 05 (cinco) dias, quando tiver havido prova oral ou outro documento juntado após a defesa;
 
 V - relatório conclusivo do Corregedor ou de comissão processante, em 10 (dez) dias;
+
+VI - julgamento pela autoridade competente, em 10 (dez) dias.
 
 Parágrafo único. As normas prescritas para o processo disciplinar servirão de fonte subsidiária do processo de que trata este artigo.
 
@@ -897,6 +839,8 @@ b) em estado de necessidade;
 c) em legítima defesa própria ou de outrem;
 
 d) em obediência à ordem superior manifestamente legal;
+
+(
 
 e) no estrito cumprimento do dever legal, ou,
 
@@ -1020,6 +964,8 @@ VI - deixar de comunicar aos seus superiores as infrações disciplinares ou cri
 
 VII - negar-se a receber uniformes e/ou objetos que lhe sejam destinados regularmente ou que devam ficar em seu poder;
 
+VIII - permutar serviço sem permissão;
+
 IX - provocar, tomar parte ou aceitar discussão acerca de política partidária ou religião em local público durante o serviço.
 
 X - exercer atividades incompatíveis com a função de guarda municipal;
@@ -1060,7 +1006,11 @@ VII - deixar de tomar providências para garantia da integridade física e moral
 
 VIII - concorrer para discórdia ou desavença entre os componentes da Guarda Municipal, demais órgãos municipais ou entre integrantes das forças públicas estaduais e federais, utilizando-se de qualquer meio, inclusive, por informação, comunicação, representação ou queixa destituídas de fundamentos;
 
+IX - usar armamento que não seja regulamentar;
+
 X - descumprir norma técnica de utilização e manuseio de armamento e munição;
+
+XI - deixar de encaminhar à autoridade competente qualquer material que seja apreendido ou lhe seja destinado em razão de suas funções;
 
 XII - faltar, injustificadamente, ao serviço;
 
