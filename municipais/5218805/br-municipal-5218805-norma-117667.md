@@ -1526,7 +1526,7 @@ XX - do porto, aeroporto, ferroporto, terminal rodoviário, ferroviário ou metr
 
 XXI - do domicílio do tomador do serviço do subitem 15.09;
 
-XXI - do domicílio do tomador dos serviços, dos subitens 10.04 e 15.09;
+XXI - do domicílio do tomador do serviço do subitem 15.09;
 
 XXII - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
 
@@ -1556,11 +1556,25 @@ II - conceder isenções, incentivos tributários ou financeiros, inclusive de r
 
 § 7º No caso dos serviços de planos de saúde ou de medicina e congêneres, referidos nos subitens 4.22 e 4.23 da lista de serviços do artigo 55 desta Lei Complementar, o tomador do serviço é a pessoa física beneficiária vinculada à operadora por meio de convênio ou contrato de plano de saúde individual, familiar, coletivo empresarial ou coletivo por adesão.
 
+§ 7º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 6º deste artigo.
+
 § 8º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 7º deste artigo.
+
+§ 8º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão.
 
 § 9º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão.
 
+§ 9º O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, relativos às transferências realizadas por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por:
+
+I - bandeiras;
+
+II - credenciadoras; ou
+
+III - emissoras de cartões de crédito e débito.
+
 § 10. O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, relativos às transferências realizadas por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por:
+
+§ 10. No caso dos serviços de administração de carteira de valores mobiliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem da lista de serviços do artigo 55 desta Lei Complementar, o tomador é o cotista.
 
 I - bandeiras;
 
@@ -1570,7 +1584,11 @@ III - emissoras de cartões de crédito e débito.
 
 § 11. No caso dos serviços de administração de carteira de valores mobiliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem da lista de serviços do artigo 55 desta Lei Complementar, o tomador é o cotista.
 
+§ 11. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado.
+
 § 12. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado.
+
+§ 12. No caso dos serviços de arrendamento mercantil, o tomador do serviço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País.
 
 § 13. No caso dos serviços de arrendamento mercantil, o tomador do serviço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País.
 
@@ -1770,7 +1788,7 @@ c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem
 
 d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (sete) - “10” (dez) - “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” - “13” (treze) - “15” (quinze) - “17.05, 17.08, 17.11, 17.22 e 17.23” - “18” (dezoito) - “19” (dezenove) - “21” (vinte e um) - “22” (vinte de dois) -“23” (vinte e três) - “25” (vinte e cinco) - “26” (vinte e seis) - “28” (vinte e oito) - “32” (trinta e dois) e “34” (trinta e quatro);
 
-d) 05% (cinco por cento): itens “02” (dois)—“03” (três)—“07” (sete), exceto os subitens “7.02 e 7.05” “10” (dez) “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” “13” (treze)—“15” (quinze)—“18” (dezoito)—“19” (dezenove)—“20” (vinte)—“21” (vinte e um)—“22” (vinte de dois) “23” (vinte e três)—“25” (vinte e cinco)—“26” (vinte e seis) “28” (vinte e oito)—“32” (trinta e dois) e “34” (trinta e quatro); subitens “17.08, 17.11, 17.22 e 1723”.
+d) 5% (cinco por cento): itens "02" (dois) - "03" (três) - "07" (sete) - "10" (dez) - "12" (doze), exceto os subitens "12.01, 12.02 e 12.08"-" 13" (treze) - "15" (quinze) - "17.05, 17.08, 17.11, 17.22 e 17.23" - "18" (dezoito) - "19" (dezenove) - "20" (vinte) - "21 " (vinte e um) - "22" (vinte de dois) -"23" (vinte e três) - "25" (vinte e cinco) - "26" (vinte e seis) - "28" (vinte e oito) - "32" (trinta e dois) e "34" (trinta e quatro);
 
 III - profissionais autônomos, como definidos no inciso II, do artigo 77:
 
@@ -1926,8 +1944,6 @@ V- as pessoas referidas nos incisos II ou III do § 9° do art. 58 desta Lei Com
 
 § 3º No caso do vendedor ou intermediário da venda de bens móveis para arrendamento mercantil e o intermediário do contrato para este fim estarem estabelecidos no Município de Rio Verde - GO, caberá ao vendedor ou intermediário da venda a responsabilidade pela retenção do imposto devido.
 
-§ 4º No caso dos serviços descritos nos subitens 10.04 e 15.09 do artigo 55, o valor do imposto é devido ao Município de Rio Verde - GO, quando este for declarado como domicílio tributário da pessoa jurídica ou física tomadora do serviço;
-
 § 5º No caso dos serviços prestados pelas administradoras de cartão de crédito e débito, descritos no subitem 15.01 do artigo 55, os terminais eletrônicos ou as máquinas de operações efetivadas deverão ser registradas no local do domicílio do tomador de serviço.
 
 Seção XIII
@@ -1945,8 +1961,6 @@ II - nas hipóteses de estimativa;
 III - nos procedimentos ficais quando for apurado crédito tributário.
 
 Art. 87. O imposto, exceto o previsto no artigo 89-A, será recolhido na forma, local e prazos estabelecidos no Calendário Fiscal a ser baixado anualmente, por ato do Secretário da Fazenda.
-
-Art. 87. O imposto será recolhido na forma, local e prazos estabelecidos no Calendário Fiscal a ser baixado anualmente, pelo Secretário da Fazenda.
 
 Parágrafo único. Os modelos das guias de recolhimento do imposto serão aprovados por regulamento.
 
@@ -2000,8 +2014,6 @@ Art. 90. A pessoa física ou jurídica cuja atividade esteja sujeita ao imposto,
 
 § 1º Com exceção do contribuinte estabelecido em outro município do ISSQN devido em razão dos serviços referidos nos subitens 4.22, 4.23, 5.09, 15.01 e 15.09 do artigo 55 desta Lei Complementar em relação aos tomadores aqui domiciliados, ficará também obrigado à inscrição de que trata este artigo àquele que, embora não estabelecido no Município, exerça no território deste, atividade sujeita ao imposto.
 
-§ 1º Ficará também obrigado à inscrição de que trata este artigo àquele que, embora não estabelecido no Município, exerça no território deste, atividade sujeita ao imposto.
-
 § 2º A inscrição far-se-á, para cada um dos estabelecimentos:
 
 I - através de requerimento do contribuinte, ou de seu representante legal, com preenchimento de formulário próprio e apresentação dos documentos exigidos;
@@ -2041,8 +2053,6 @@ Art. 92. O Secretário da Fazenda por ato próprio, definirá os modelos de livr
 § 3º Cada estabelecimento, matriz, filial, sucursal ou agência terá escrituração própria, vedada a centralização na matriz ou estabelecimento principal.
 
 Art. 93. Com exceção do contribuinte estabelecido em outro município do ISSQN devido em razão dos serviços referidos nos subitens 4.22, 4.23, 5.09, 15.01 e 15.09 do artigo 55 desta Lei Complementar em relação aos tomadores aqui domiciliados as pessoas jurídicas de direito privado e todos os órgãos da administração pública, direta e indireta, de qualquer dos Poderes da União, dos Estados, dos Municípios e do Distrito Federal, estabelecidos no Município de Rio Verde, ficam obrigadas a apresentar à Secretaria da Fazenda, através de declaração emitida por meio de processamento eletrônico de dados, informações fiscais sobre os serviços prestados e/ou tomados em que haja incidência do Imposto Sobre Serviços de Qualquer Natureza.
-
-Art. 93. As pessoas jurídicas de direito privado e todos os órgãos da administração pública, direta e indireta, de qualquer dos Poderes da União, dos Estados, dos Municípios e do Distrito Federal, estabelecidos no Município de Rio Verde, ficam obrigadas a apresentar à Secretaria da Fazenda, através de declaração emitida por meio de processamento eletrônico de dados, informações fiscais sobre os serviços prestados e/ou tomados em que haja incidência do Imposto Sobre Serviços de Qualquer Natureza.
 
 Art. 94. Quando da prestação do serviço é obrigatória a emissão da nota fiscal de serviço, devidamente regularizada, seja de operação tributada ou não.
 
@@ -2194,8 +2204,6 @@ IV - Preço público pela ocupação e uso de área em via e logradouro público
 
 V - preço público pela utilização de serviços e áreas do aeroporto municipal.
 
-V - preço público pela utilização de serviços e áreas do aeroporto municipal.
-
 § 2º As taxas classificam-se em:
 
 I - pelo exercício regular do poder de polícia;
@@ -2223,6 +2231,8 @@ h) taxa de vistoria e autorização para colocação de caçambas em vias e logr
 i) taxa de Vistoria de Imóvel objeto de Regularização Fundiária, cujo fato gerador é a vistoria do imóvel.
 
 j) taxa de serviços e vistorias da Agência Municipal de Trânsito.
+
+b) Taxa de Certidão e/ou Título de Regularização Fundiária — CRF: cujo fato gerador é a expedição do documento pelo Município ao final do procedimento da REURB.
 
 § 5º São preços públicos cobrados pela utilização de bens públicos:
 
@@ -3692,8 +3702,6 @@ Art. 237. Far-se-á a intimação:
 
 I - pessoal, pelo autor do procedimento ou por agente do órgão preparador, na repartição ou fora dela, provada com a assinatura do sujeito passivo, seu mandatário ou preposto, ou, no caso de recusa, com certificação de quem o intimar.
 
-I - pessoal, pelo autor do procedimento ou por agente do órgão preparador, na repartição ou fora dela, provada com a assinatura do contribuinte, seu mandatário ou preposto, sendo que, se houver recusa, o autor do procedimento cientificará por escrito tal fato, porem esta declaração não valerá como intimação.
-
 II - por via postal, telegráfica ou por qualquer outro meio ou via, com prova de recebimento no domicílio tributário do contribuinte.
 
 IV - por meio eletrônico, com prova de recebimento, mediante:
@@ -3733,8 +3741,6 @@ IV - 15 (quinze) dias após a publicação do edital, se este for o meio utiliza
 § 5º Para que se caracterize a intimação por edital, basta que se utilize um dos meios previstos nos incisos do §2º, não estando estes sujeitos à ordem de preferência.
 
 § 6º O endereço eletrônico será implementado com as informações apresentadas pelo contribuinte, seu mandatário ou preposto com poderes específicos, sendo as normas e condições de sua utilização e manutenção estabelecidas neste Código.
-
-§ 6º O endereço eletrônico será implementado com expresso consentimento do contribuinte, seu mandatário ou preposto com poderes específicos, e a administração tributária informar lhes á as normas e condições de sua utilização e manutenção.
 
 Seção III
 
@@ -4669,6 +4675,8 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 16 | Taxa de Negativação de Tributos | 6,15 |
 | **ITEMIII** | **ATOS DA SECRETARIA DE PLANEJAMENTO E ADMINISTRAÇÃO** | **P R E Ç O** |
 | 01. | Editais de licitações, por unidade | 76,11 |
+| 02. | Taxa de vistoria de imóvel objeto de regularização Fundiária, cujo fato gerador é a vistoria do imóvel | 196,85 |
+| 03. | Taxa de Certidão elou Título de Regularização Fundiária - CRF: cujo fato gerador é a expedição do documento pelo Município ao final do procedimento da REURB | 424,85 |
 | **ITEMIV** | **ATOS DA SECRETARIA DE AÇÃO URBANA** | **P R E Ç O** |
 | **01.** | **Numeração e emplacamento de mobiliário e equipamentos de comércio eventual ou ambulante:** |
 | 01.01 | Bancas de revistas e jornais. | 14,75 |
