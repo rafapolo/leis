@@ -740,7 +740,7 @@ Art. 54 – O disposto nos incisos III e IV do artigo anterior não se aplica qu
 
 § 5º Na hipótese do art. 53, III, tratando-se de incorporação de imóvel, será concedida a imunidade em relação ao valor correspondente ao capital subscrito, e lançada a diferença do imposto com base no valor de avaliação do imóvel, observadas as vedações dos §s 1º e 2º do art. 59 desta Lei.
 
-§ 5º. O disposto neste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.
+.
 
 Art. 55 – A Secretaria Municipal da Fazenda disciplinará os procedimentos necessários para a concessão de isenção e o reconhecimento da não incidência e da imunidade, relativamente ao Imposto.
 
@@ -2663,8 +2663,6 @@ III – 80,00 UVFAs para as unidades consumidoras industriais.
 § 3º Para os fins do disposto neste artigo, entende-se como consumo de energia elétrica o consumo ativo, o consumo reativo excedente, demanda ativa e demanda excedente.
 
 § 4º Nos casos de produção própria de energia ou fornecimento por pessoa diversa da concessionária, o município poderá arbitrar o consumo de energia elétrica para fins de lançamento e cobrança da COSIP.
-
-.
 
 .
 
