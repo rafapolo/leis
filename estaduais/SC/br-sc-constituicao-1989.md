@@ -552,36 +552,6 @@ III – mediante procedimento de avaliação periódica de desempenho, na forma 
 
 § 4º Como condição para a aquisição da estabilidade é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade. (NR).
 
-Art. 30. O servidor será aposentado:
-
-I – por invalidez permanente, sendo os proventos integrais quando decorrente de acidente em serviço, moléstia profissional ou doença grave, contagiosa ou incurável, especificadas em lei, e proporcionais nos demais casos;
-
-II – compulsoriamente, aos setenta anos de idade, com proventos proporcionais ao tempo de serviço;
-
-III – voluntariamente:
-
-a) aos trinta e cinco anos de serviço, se homem, e aos trinta, se mulher, com proventos integrais;
-
-b) aos trinta anos de efetivo exercício em funções de magistério, se professor, e vinte e cinco, se professora, com proventos integrais;
-
-c) aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionais ao tempo de serviço;
-
-d) aos sessenta e cinco anos de idade, se homem, e aos sessenta, se mulher, com proventos proporcionais ao tempo de serviço.
-
-§ 1º A lei disporá sobre a aposentadoria em cargos ou empregos temporários.
-
-§ 2º O tempo de serviço público federal, estadual ou municipal será computado integralmente para os efeitos de aposentadoria e de disponibilidade.
-
-§ 3º Os proventos da aposentadoria serão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
-
-§ 4º Para efeito do disposto no inciso III, alínea “b”, considera-se efetivo exercício em funções de magistério a atividade dos especialistas em assuntos educacionais.
-
-ADI STF 122, de 1989 (§4º, do art. 30). Decisão Final procedente. DJ. 12.6.1992).
-
-EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga o § 4º, do art. 30.
-
-§ 5º Lei Complementar poderá estabelecer exceção ao disposto no inciso III, "a" e "c", no caso de exercício de atividades consideradas penosas, insalubres ou perigosas. (Redação do § 5º, incluída pela EC/09, de 1994).
-
 Art. 30. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do Estado, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
 
 § 1º O servidor abrangido pelo regime próprio de previdência social será aposentado:
@@ -598,9 +568,7 @@ III – voluntariamente, aos 62 (sessenta e dois) anos de idade, se mulher, e ao
 
 § 4º Observados critérios a serem estabelecidos em lei, o servidor titular de cargo efetivo que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade poderá fazer jus a um abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, até completar a idade para aposentadoria compulsória.
 
-Seção III
-
-Dos Servidores Públicos Militares
+§ 5º As regras para cálculo de proventos de aposentadoria serão disciplinadas em lei complementar. (NR).
 
 Seção III
 
@@ -4311,16 +4279,15 @@ forma autárquica.
 programa específico da previdência social estadual, mediante
 contribuição.
 
-Art. 158 [redação anterior não preservada na fonte]
+Art. 158. O Estado, na forma definida em lei complementar, manterá Regime Próprio de Previdência Social para seus servidores, cujo órgão gestor será organizado sob forma de autarquia ou fundação pública com personalidade jurídica de direito público. (NR).
 
-Art.
 159. Aos dependentes de agentes públicos estaduais da administração
 direta, autárquica e fundacional e assegurada pensão por morte,
 atualizada na forma do art. 30, § 3º, que corresponderá à
 totalidade dos vencimentos ou proventos do agente falecido, até o
 limite estabelecido em lei.
 
-Art. 159 [redação anterior não preservada na fonte]
+Art. 159. Aos dependentes de servidores abrangidos pelo Regime Próprio de Previdência Social do Estado é assegurada pensão por morte, nos termos estabelecidos em lei complementar.” (NR).
 
 Art.
 160. A previdência social estadual manterá seguro coletivo, de caráter
@@ -5572,9 +5539,9 @@ considerado vencido em sua totalidade, podendo o Estado reter o
 montante correspondente quando do repasse de receitas tributárias que
 pertençam ao Município.
 
-Art. 28. O
 Instituto de Previdência do Estado de Santa Catarina – IPESC e o Fundo
 de Previdência Parlamentar da Assembleia Legislativa do Estado de Santa
+Catarina – FPP são autarquias reguladas por lei estadual.. (Revogado)
 
 Art.
 29. Os Deputados a Assembleia Legislativa em 05 de outubro de 1988,
@@ -5898,8 +5865,6 @@ pertinente ao pessoal da Polícia Civil, no que lhe for aplicável. (NR)..
 Art. 56 [redação anterior não preservada na fonte]
 
 Art. 56-A. Na legislação estadual em vigor, onde se lê “Instituto Geral de Perícia”, leia-se “Polícia Científica”, especialmente na Lei Complementar nº 374, de 30 de janeiro de 2007, na Lei Complementar nº 741, de 12 de junho de 2019, e na Lei nº 15.156, de 11 de maio de 2010. (NR) (Redação do Art. 56-A, acrescida pela EC/084, de 2021).
-
-Art. 57. Enquanto vigente o estado de calamidade pública declarado no âmbito do Estado de Santa Catarina, em razão da pandemia da COVID-19, será de até 72 (setenta e duas) horas o prazo para resposta a pedidos de informação, previstos no § 2º do art. 41 da Constituição Estadual, originários de Comissão Especial da Assembleia Legislativa, especificamente constituída para o acompanhamento da situação fiscal e da execução orçamentária e financeira de medidas relacionadas ao enfrentamento da emergência de saúde pública dela decorrente..
 
 ADI STF 6489/20 - O Tribunal, por unanimidade, converteu o exame da liminar em julgamento de mérito, conheceu da ação direta e, no mérito, julgou procedente o pedido, para declarar a inconstitucionalidade da EC 77/2020. 14/09/2022.
 
