@@ -1310,7 +1310,7 @@ VII - [redação anterior não preservada na fonte]
 
 VII - compelir ou aliciar outro servidor no sentido de filiação a associação profissional ou sindical, ou a partido político;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - manter sob sua chefia imediata, cônjuge, companheiro ou parente até o segundo grau civil, salvo se ambos servidores forem ocupantes de cargo de provimento efetivo; **__**
 
 **Redação original.**
 
