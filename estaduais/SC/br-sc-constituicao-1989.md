@@ -2991,6 +2991,8 @@ A abertura de crédito extraordinário somente será admitida para atender
 a despesas imprevisíveis e urgentes, como as decorrentes de guerra,
 comoção interna ou calamidade pública, observado o disposto no art. 51.
 
+§ 3º As transferências voluntárias aos Municípios serão consideradas transferências especiais, ficando dispensada a celebração de convênio ou de instrumento congênere, na forma da lei. (NR).
+
 ADI TJSC 5004760-58.2023.8.24.0000 - EC/81 (art. 1º) Recurso Extraordinário RE 1504153 Provido 13/09/2024. - Em sede de Agravo Regimental, a decisão foi parcialmente reconsiderada "para permitir a continuidade da execução das transferências especiais para realização de obras em andamento nos Municípios Catarinenses, com a estrita observância dos requisitos postos por este Supremo Tribunal na Ação Direta de Inconstitucionalidade n. 7695". 19/03/2025.
 
 dotações orçamentárias dos Poderes Legislativo e Judiciário, do
