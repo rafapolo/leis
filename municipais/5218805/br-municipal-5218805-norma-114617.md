@@ -150,8 +150,6 @@ V - em terrenos onde as condições geológicas não aconselham a edificação p
 
 VI - em terrenos situados em fundos de vale essenciais para o escoamento natural das águas;
 
-VI- em terrenos situados em fundos de vale essenciais para o escoamento natural das águas e abastecimento público, a critério do Órgão Estadual Competente e anuência da Prefeitura Municipal;
-
 VII - em terrenos onde exista degradação da qualidade ambiental até sua correção;
 
 VIII - em faixas de 15,00m (quinze metros) para cada lado das redes de alta tensão, salvo maiores exigências dos órgãos competentes;
@@ -159,8 +157,6 @@ VIII - em faixas de 15,00m (quinze metros) para cada lado das redes de alta tens
 IX - em terrenos onde for necessária a sua preservação para o sistema de controle da erosão urbana;
 
 X - em áreas consideradas prioritárias localizadas nas bacias hidrográficas que servem ao abastecimento público de água da sede do Município de Rio Verde-GO.
-
-X- a área correspondente à faixa não edificável de proteção deverá ser cedida a Prefeitura Municipal no ato da aprovação do loteamento, sem ônus para a Prefeitura.
 
 **CAPÍTULO IV**
 
