@@ -1858,17 +1858,23 @@ Art. 115 A verificação da utilização irregular de equipamentos, veículos, i
 
 Art. 116 A demolição será aplicada no caso de obras e construções executadas sem a devida licença do órgão ambiental ou em desacordo com a licença concedida.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O embargo restringe-se aos locais onde efetivamente caracterizou-se a infração ambiental, devendo o Termo de Embargo e Interdição delimitar, com exatidão, a área ou o local embargado e as obras ou atividades a serem paralisadas, constando as coordenadas geográficas do local, não alcançando as demais atividades realizadas em áreas não embargadas da propriedade ou posse ou não correlacionadas com a infração. **__**
 
 **Redação original** acrescentado pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 § 1º O embargo será aplicado sem prejuízo da multa sempre que a atividade estiver sendo executada sem licença ambiental ou em desacordo com as normas ambientais.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O embargo será aplicado sem prejuízo da multa sempre que a atividade estiver sendo executada em desacordo com as normas ambientais. **__**
 
 **Redação original** acrescentado pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 § 2º Independente da existência de infração, poderá ser determinada a redução ou paralisação temporária de qualquer atividade causadora de poluição, nos casos em que se caracterizar um episódio agudo de poluição ambiental que ponha em risco a saúde ou o bem-estar da população.
+
+§ 3º Independente da existência de infração, poderá ser determinada a redução ou paralisação temporária de qualquer atividade causadora de poluição, nos casos em que se caracterizar um episódio agudo de poluição ambiental que ponha em risco a saúde ou o bem-estar da população. **__**
+
+§ 4º O embargo será levantado fundamentadamente pela autoridade competente para julgar o auto de infração mediante a apresentação, por parte do interessado, de documentos que certifiquem a legalidade da atividade realizada na área embargada.**__**
+
+§ 5º O órgão ambiental deverá disponibilizar publicamente as informações sobre o imóvel embargado, inclusive por meio da rede mundial de computadores, resguardados os dados protegidos por legislação específica, caracterizando o exato local da área embargada e informando em que estágio se encontra o respectivo procedimento administrativo, o qual observará os princípios do contraditório e da ampla defesa. **__**
 
 **Art. 117** As sanções restritivas de direito são: **__**
 
