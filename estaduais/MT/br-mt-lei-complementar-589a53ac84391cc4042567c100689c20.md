@@ -1936,6 +1936,8 @@ IV – por edital, se estiver o infrator autuado em lugar incerto ou não sabido
 
 § 4º Decorrido o prazo sem apresentação de defesa, será o autuado considerado revel, caso em que os prazos, a partir daí, correrão independentemente de intimação, salvo se, posteriormente, habilitar-se regulamente no autos quando então será intimado dos atos verificados após essa habilitação.
 
+**Art. 121** A primeira via do Auto de Infração será entregue ao autuado, pessoa física ou jurídica, oportunidade em que será, também, cientificado do prazo de 20 (vinte) dias úteis para apresentação de defesa e procedimento para conciliação, na forma do regulamento. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 **Art. 121** A primeira via do Auto de Infração será entregue ao autuado, pessoa física ou jurídica, oportunidade em que será, também, cientificado de que terá o prazo de 20 (vinte) dias para apresentação de defesa ou impugnação perante o órgão ambiental.
@@ -1958,13 +1960,13 @@ IV - por edital, se estiver o infrator autuado em lugar incerto ou não sabido.
 
 § 3º O edital a que se refere o § 1º será publicado uma só vez, na imprensa oficial do Estado, considerando-se efetivada a intimação 5 (cinco) dias após a publicação. **__**
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Decorrido o prazo sem apresentação de defesa, será o autuado considerado revel, caso em que os prazos, a partir daí, correrão independentemente de intimação, salvo se, posteriormente, habilitar-se regularmente nos autos, quando então será intimado dos atos verificados após essa habilitação. **__**
 
 **Redação original** acrescentada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 § 4º Nos municípios do interior, o edital será publicado também em jornal de circulação local.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º As autuações cujo processo administrativo ainda esteja pendente de julgamento definitivo poderão requerer em até 30 (trinta) dias úteis o ingresso no procedimento de conciliação, na forma do regulamento. **__**
 
 **Redação original** acrescentada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -1976,6 +1978,8 @@ IV - por edital, se estiver o infrator autuado em lugar incerto ou não sabido.
 
 Art. 122 A defesa do autuado deverá, desde logo, indicar as provas que desejar produzir, devendo a autoridade administrativa, antes de proferir sua decisão, levar em consideração o pedido.
 
+**Art. 123** Constatada a revelia do infrator, ou após a apresentação de sua defesa, com ou sem manifestação de interesse na conciliação, os autos serão encaminhados para instrução processual, cabendo à autoridade julgadora formar sua convicção emitindo decisão motivada, no prazo de 30 (trinta) dias. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 **Art. 123** Constatada a revelia do infrator, ou após a apresentação de sua defesa, o processo será encaminhado à Superintendência de Assuntos Jurídicos da SEMA, cabendo à autoridade julgadora formar sua convicção mediante o exame das provas constantes dos autos proferindo, no prazo de 30 (trinta) dias, sua decisão.
@@ -1983,6 +1987,8 @@ Art. 122 A defesa do autuado deverá, desde logo, indicar as provas que desejar 
 **Redação original.**
 
 **Art. 123** Constatada a revelia do infrator, ou após a apresentação de sua defesa, a autoridade administrativa formará sua convicção mediante o exame das provas constantes dos autos e, quando julgar necessário, pela audiência de sua assessoria técnica e jurídica, bem como do agente subscritor do Auto, proferindo, no prazo de 30(trinta) dias, sua decisão.
+
+**Art. 124** As decisões proferidas no julgamento de autuações administrativas serão homologadas pelo Secretário (a) de Estado do Meio Ambiente. **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
@@ -2040,6 +2046,8 @@ Art. 126 Verificado o não recolhimento da multa, a autoridade administrativa pr
 
 § 2º Não será concedido o desconto de 30% (trinta por cento) para os pagamentos realizados por meio de parcelamento.
 
+**Art. 127** Fica instituído o Programa de Conversão de Multas Ambientais emitidas por órgãos e entidades do Estado integrantes do Sistema Nacional do Meio Ambiente - SISNAMA, nos termos do regulamento. **__**
+
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
 
 **Art. 127** As multas previstas nesta lei complementar podem ter a sua exigibilidade suspensa, quando o infrator, por Termo de Compromisso aprovado pela autoridade competente, obrigar-se à adoção de medidas específicas, para fazer cessar ou corrigir a degradação ambiental.
@@ -2077,6 +2085,8 @@ Art. 127 A autoridade administrativa velará para que nenhum procedimento admini
 **Redação original** acrescentada pela LC 232/05_._
 
 § 5º Os valores apurados nos §§ 3° e 4° serão recolhidos no prazo de 30 (trinta) dias do recebimento da notificação.
+
+Parágrafo único A multa simples pode ser convertida em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, com redução de até 90% (noventa por cento), na forma do regulamento, excetuadas àquelas decorrentes de infrações que resultem em morte humana. **__**
 
 I - para fins deste Programa de Regularização Ambiental, considera-se agricultor familiar aquele que explore imóvel rural de até quatro módulos fiscais, nos termos do art. 4º, inciso II, da Lei Federal nº 8.629, de 25 de fevereiro de 1993, combinado com art. 3º da Lei Federal nº 11.326, de 24 de julho de 2006;
 
