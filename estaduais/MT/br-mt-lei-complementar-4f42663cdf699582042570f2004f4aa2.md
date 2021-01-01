@@ -514,7 +514,7 @@ I - 10% (dez por cento) para as atividades administrativas do Fundo, bem como em
 
 I - 10% (dez por cento) para o desenvolvimento de pesquisa e desenvolvimento do setor florestal;
 
-II - [redação anterior não preservada na fonte]
+II - 90% (noventa por cento) para as atividades de florestamento, reflorestamento, aquisição de créditos de reposição florestal, desenvolvimento de pesquisa, investimento em desenvolvimento de pesquisa, investimento em linhas de crédito para o desenvolvimento do setor florestal, recuperação de áreas degradadas e matas ciliares, assistência técnica, extensão florestal, recuperação de áreas degradadas e das matas ciliares; **__**
 
 **Redação anterior** dada pela LC [_698/2021_](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/d52df8648ccf16c004258712006af1e0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20698%2C%20DE%2013%20DE)_._
 
@@ -552,6 +552,8 @@ Parágrafo único Os recursos da taxa de reposição florestal recolhidos ao DES
 
 § 1º Os percentuais disciplinados nos incisos deste artigo poderão ser alterados por recomendação do Conselho Gestor, conforme seu Regimento Interno, excetuando-se o percentual destinado ao FEMAM e assegurada a aplicação de no mínimo 50% dos recursos nos programas florestais, com finalidade econômica.
 
+§ 2º As operações decorrentes das linhas de créditos previstas no inciso II do _caput_ deste artigo deverão considerar os seguintes critérios básicos: **__**
+
 I - os financiamentos serão com ou sem capital de giro associado, quando a operação contiver o capital de giro associado, este se limitará a 25% (vinte e cinco por cento) do valor do financiamento;
 
 II - o prazo de carência poderá ser de até 12 (doze) anos, contados da data da liberação da última parcela do financiamento;
@@ -577,6 +579,8 @@ VI - a operacionalização das linhas de crédito, dos financiamentos e a modula
 **Seção III**
 
 **Do Conselho Gestor**
+
+**Art. 33** O Conselho Gestor será composto pelos representantes dos seguintes órgãos e entidades: **__**
 
 I - Casa Civil do Estado de Mato Grosso;
 
@@ -854,7 +858,7 @@ III - para outras áreas: 30 (trinta) m³ por hectare.
 
 **Art. 46-A** A reposição florestal deverá ser cumprida no prazo de vencimento da autorização ou em até 120 (cento e vinte) dias, a contar da notificação administrativa exigindo o pagamento decorrente de desmatamento ilegal, na forma do regulamento. **_(Acrescentado pela_** [**_LC 698/2021_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/d52df8648ccf16c004258712006af1e0?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20698%2C%20DE%2013%20DE)**_)_**
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Aqueles que atenderem o prazo de vencimento da autorização ou o prazo de 120 (cento e vinte) dias, para o cumprimento da reposição florestal decorrente de desmatamento ilegal, poderão realizar o parcelamento em até 02 (dois) anos, nos termos do regulamento. **__**
 
 **Redação original.**
 
@@ -1102,6 +1106,8 @@ Parágrafo único. Constatada a infração, mediante imagens digitais, e identif
 
 **DAS DISPOSIÇÕES TRANSITÓRIAS e FINAIS**
 
+**__**
+
 **Redação original.**
 
 **DAS DISPOSIÇÕES FINAIS**
@@ -1148,6 +1154,8 @@ Parágrafo único O disposto no _caput_ não se aplica à floresta plantada.
 
 **Art. 71** A SEMA e a SEDER deverão propor normas e mecanismos legais para a comercialização de créditos de fixação de carbono no Estado de Mato Grosso, derivados de florestas incentivadas por outra fonte de recursos que não o MT-FLORESTA.
 
+**Art.72** O Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - MT FLORESTA instituído originalmente na Lei Complementar nº 233, de 21 de dezembro de 2005, e subordinado à Secretaria de Estado de Desenvolvimento Rural - SEDER, fica extinto com efeitos retroativos à 13 de julho de 2021, e seu passivo de demandas e processos, seus ajustes, contratos, concessões, protocolos de intenções, resoluções, regulamentos gerais e específicos para procedimentos gerais e prestação de contas, atos, portarias, convênios e/ou outros instrumentos congêneres, criados para viabilizar e/ou apoiar as atividades de florestamento, reflorestamento, manejo florestal sustentável, pesquisa florestal, assistência técnica e extensão florestal, e amparados pela utilização e aplicação dos recursos do Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - MT FLORESTA, ficarão subordinados à Secretaria de Estado de Agricultura Familiar - SEAF, nas seguintes hipóteses não taxativas: **__**
+
 I - pelo período em que perdurar a sua solução ou seu termo;
 
 II - pelo período disposto na vigência dos instrumentos contratuais e/ou demais congêneres;
@@ -1178,9 +1186,15 @@ IV - análises das prestações de contas e aos acompanhamentos de convênios, a
 
 **Art. 72** Esta lei complementar entra em vigor na data de sua publicação.
 
+**Art.73** O Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - DESENVOLVE FLORESTA, criado pela Lei Complementar nº 698, de 13 de julho de 2021 e subordinado à Secretaria de Estado de Desenvolvimento Econômico - SEDEC, será subsidiada por unidade gestora própria vinculada à SEDEC e desvinculada das operações, processos, normativas administrativas, ajustes e demais instrumentos decorrentes das ações vinculadas ao Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - MT FLORESTA e que tenham sido realizadas, celebradas e/ou editadas em razão da gestão desenvolvida pela Secretaria de Estado de Desenvolvimento Rural - SEDER e/ou Secretaria de Estado de Agricultura Familiar - SEAF. **__**
+
 **Redação original.**
 
 **Art. 73** Revogam-se as disposições em contrário.
+
+**Art. 74** Esta Lei Complementar entra em vigor na data de sua publicação, exceto em relação ao caput do art. 72 que extingue o Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - MT FLORESTA subordinado à Secretaria de Estado de Desenvolvimento Rural - SEDER que retroagirá à data da entrada em vigor da Lei Complementar nº 698, de 13 de julho de 2021, ficando expressamente disposto que a gestão do passivo de demandas, soluções e conclusões dos processos permanecerá vinculada à Secretaria de Estado de Agricultura Familiar - SEAF e a gestão do Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - DESENVOLVE FLORESTA, criado pela Lei Complementar nº 698, de 13 de julho de 2021, ficará subordinado à Secretaria de Estado de Desenvolvimento Econômico - SEDEC cujos efeitos são retroativos a 13 de julho de 2021. **__**
+
+**Art.75** Revogam-se as disposições contrárias. **__**
 
 Palácio Paiaguás, em Cuiabá, 21 de dezembro de 2005, 184º da Independência e 117º da República.
 
