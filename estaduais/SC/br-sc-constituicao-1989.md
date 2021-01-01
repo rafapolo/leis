@@ -2108,10 +2108,6 @@ defesa civil, particularmente os corpos de bombeiros voluntários.
 ADI STF 4886, de 2012 (§ 2º do art. 109). Decisão Monocrática Final: por maioria e
 nos termos do voto do Relator, o Tribunal negou provimento. DJ. 15.6.2015.
 
-Capítulo IV-A
-
-Do Instituto Geral de Perícia
-
 CAPÍTULO IV-A
 
 DA POLÍCIA CIENTÍFICA
@@ -5862,7 +5858,7 @@ artigo, visando o seu aprimoramento e atualização..
 pessoal do Instituto Geral de Perícia, adotar-se-á a legislação
 pertinente ao pessoal da Polícia Civil, no que lhe for aplicável. (NR)..
 
-Art. 56 [redação anterior não preservada na fonte]
+Art. 56. Havendo lacunas na legislação específica da Polícia Científica, será aplicada a legislação pertinente à Polícia Civil. (NR).
 
 Art. 56-A. Na legislação estadual em vigor, onde se lê “Instituto Geral de Perícia”, leia-se “Polícia Científica”, especialmente na Lei Complementar nº 374, de 30 de janeiro de 2007, na Lei Complementar nº 741, de 12 de junho de 2019, e na Lei nº 15.156, de 11 de maio de 2010. (NR) (Redação do Art. 56-A, acrescida pela EC/084, de 2021).
 
