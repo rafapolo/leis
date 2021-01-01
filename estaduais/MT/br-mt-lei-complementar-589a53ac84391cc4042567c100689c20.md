@@ -540,6 +540,8 @@ Parágrafo único. Os pedidos de licenciamento serão objeto de publicação res
 
 Parágrafo único. Os pedidos de licenciamento serão objeto de publicação resumida no Diário Oficial do Estado e na imprensa local ou regional.
 
+§ 2º Não estarão submetidas ao licenciamento ambiental todas as atividades ou empreendimentos classificados como de baixo risco pela Declaração Estadual de Direito da Liberdade Econômica. **__**
+
 **Art. 19** _(revogado)_ **__**
 
 **Redação anterior** dada pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE).
