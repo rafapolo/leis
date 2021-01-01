@@ -50,6 +50,8 @@ IV - [redação anterior não preservada na fonte]
 
 IV - 11% (onze por cento) da parcela dos proventos de aposentadoria, reserva remunerada ou reforma e pensão que supere o dobro do limite máximo estabelecido para os benefícios previdenciários do regime geral de previdência social de que trata o Art.201, da Constituição Federal, quando o beneficiário for portador de doença incapacitante, nos termos desta lei.
 
+V - progressivo sobre a remuneração dos militares ativos ou dos proventos dos militares inativos, da reserva remunerada e de pensão por morte destinada a seus dependentes, conforme tabela abaixo: **__**
+
 **Base de Cálculo (R$)**
 
 **Alíquota (%)**
@@ -88,9 +90,13 @@ Acima de 9.000,00
 
 § 6º Ficam isentos da contribuição estabelecida pelo § 5º os segurados do Regime Próprio de Previdência Social do Estado de Mato Grosso cujos proventos, em sua totalidade, sejam inferiores a R$ 3.000,00 (três mil reais), reajustados anualmente de acordo com o Índice Nacional de Preços ao Consumidor Amplo - IPCA.
 
+§ 7º _(revogado)_ **__**
+
 **Redação original** acrescentado pela [654/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c6d07fab68ebadc0425851400511437?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20654%2C%20DE%2019)**_._**
 
 § 7º A contribuição dos militares ativos, inativos, da reserva remunerada e de seus pensionistas observará o disposto no art. 24-C do Decreto-Lei Federal nº 667, de 2 de julho de 1969, e do art. 24 da Lei Federal nº 13.954, de 16 de dezembro de 2019.
+
+§ 8**º** _(revogado)_ **__**
 
 **Redação original** acrescentado pela [654/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c6d07fab68ebadc0425851400511437?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20654%2C%20DE%2019)**_._**
 
