@@ -50,6 +50,8 @@ III - trabalhar para conservação da cobertura florestal em todos os biomas, pr
 
 IV - implementar, no território mato-grossense, as medidas definidas em acordos e convenções internacionais visando reduzir a emissão de gases do efeito estufa e as mudanças climáticas.
 
+**Art. 5º** Compete à Secretaria de Estado de Desenvolvimento Econômico - SEDEC: **__**
+
 **Redação original.**
 
 **Art. 5º** Compete à Secretaria de Estado de Desenvolvimento Rural:
@@ -356,6 +358,8 @@ XII.I - Mapas de Relevo
 
 XII.II - Mapas de Solo
 
+**Art. 22** A Autorização de Desmate, visando à conversão da floresta para uso alternativo do solo, somente será concedida após a aprovação do Plano de Exploração Florestal - PEF, comprovada mediante vistoria do órgão estadual do meio ambiente ou apresentação de laudo do técnico responsável pela elaboração e cumprimento da reposição florestal de acordo com termos e prazos das normas aplicáveis. **__**
+
 **Redação original.**
 
 **Art. 22** A Autorização de Desmate, visando a conversão da floresta para uso alternativo do solo, somente será concedida após a aprovação do Plano de Exploração Vegetal - PEF, comprovada mediante vistoria do órgão estadual do meio ambiente ou apresentação de laudo do técnico responsável pela elaboração e a comprovação do cumprimento da reposição florestal.
@@ -426,9 +430,13 @@ III - pessoas físicas ou jurídicas que plantem, produzam, beneficiam, produtos
 
 **Do Fundo**
 
+**Art. 28** Fica criado o Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - DESENVOLVE FLORESTA, subordinado à Secretaria de Estado de Desenvolvimento Econômico - SEDEC. **__**
+
 **Redação original.**
 
 **Art. 28** Fica instituído o Fundo de Desenvolvimento Florestal do Estado de Mato Grosso - MT-FLORESTA, subordinado à Secretaria de Estado de Desenvolvimento Rural - SEDER.
+
+Parágrafo único. _(revogado)_ **__**
 
 **Redação original.**
 
@@ -437,6 +445,8 @@ Parágrafo único. O MT-FLORESTA será gerido por um Conselho Gestor, apoiado po
 **Subseção I**
 
 **Das Finalidades do Fundo**
+
+**Art. 29** O DESENVOLVE FLORESTA tem como finalidade recepcionar os recursos da taxa de reposição florestal para apoiar as atividades de florestamento, reflorestamento, manejo florestal sustentável, pesquisa florestal, assistência técnica e extensão florestal. **__**
 
 **Redação original.**
 
@@ -472,11 +482,13 @@ IV - incentivar a certificação florestal para garantir a origem da matéria-pr
 
 **Das Receitas do MT-FLORESTA**
 
+**Art. 31** Constituem receitas do DESENVOLVE FLORESTA: **__**
+
 **Redação original.**
 
 **Art. 31** Constituem receitas do MT-FLORESTA:
 
-I - [redação anterior não preservada na fonte]
+I - receitas oriundas do recolhimento da taxa de reposição florestal; **__**
 
 **Redação original.**
 
@@ -490,11 +502,13 @@ IV - recursos destinados por instituições, nacionais e internacionais, e entid
 
 V - outros recursos que lhe vierem a ser destinado.
 
+**Art. 32** Os recursos do DESENVOLVE FLORESTA terão a seguinte destinação: **__**
+
 **Redação original.**
 
 **Art. 32** Os recursos do MT-FLORESTA terão a seguinte destinação:
 
-I - [redação anterior não preservada na fonte]
+I - 10% (dez por cento) para as atividades administrativas do Fundo, bem como em educação ambiental; **__**
 
 **Redação original.**
 
@@ -510,13 +524,19 @@ II - 90% (noventa por cento) para as atividades de florestamento, reflorestament
 
 II - 15% (quinze por cento) para a recuperação de áreas degradadas e das matas ciliares;
 
+III - _(revogado)_ **__**
+
 **Redação original.**
 
 III - 15% (quinze por cento) par apoiar o controle e fiscalização do setor no Estado, que serão depositados, mensalmente, no Fundo Estadual do Meio Ambiente - FEMAM;
 
+IV - _(revogado)_ **__**
+
 **Redação original.**
 
 IV - 50% (cinqüenta por cento) para as atividades de florestamento, reflorestamento e manejo florestal sustentável;
+
+V - _(revogado)_ **__**
 
 **Redação original.**
 
@@ -896,13 +916,15 @@ Parágrafo único. A isenção não desobriga o interessado da comprovação jun
 
 **Art. 51-A** Fica desobrigado de cumprir a reposição florestal o agricultor familiar e o empreendedor familiar rural, elencados no art. 3º da Lei Federal nº 11.326, de 24 de julho de 2006. **__**
 
+**Art. 52** Poderão ser utilizados para cumprimento de reposição florestal: **__**
+
 **Redação original.**
 
 **Art. 52** Poderão ser contabilizados como crédito de reposição florestal:
 
 I - os plantios de espécie de seringueira (_Hevea spp_), implantados com a finalidade exclusiva de exploração de látex;
 
-II - [redação anterior não preservada na fonte]
+II - o reflorestamento efetuado para efeito de recuperação de área de reserva legal e em áreas de preservação permanente, desde que o cumprimento da obrigação de reposição florestal considere a equivalência das áreas, na forma do regulamento; **__**
 
 **Redação anterior** dada pela LC [412/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/f4313bb8e89efc33842577f90040f773?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20412%2C%20DE%2013%20DE).
 
@@ -934,13 +956,13 @@ II - participação societária em projetos de reflorestamento implantados atrav
 
 III - aquisição de créditos de reposição florestal, garantidos por plantios florestais efetuados por empresas especializadas, com projetos de reflorestamento aprovado pela SEMA;
 
-IV - [redação anterior não preservada na fonte]
+IV - recolhimento da taxa de reposição florestal correspondente ao débito de reposição. **__**
 
 **Redação original.**
 
 IV - pagamento da taxa florestal referente ao consumo utilizado e/ou supressão realizada.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único A reposição florestal deverá ser efetuada com espécies adequadas e técnicas silviculturais que garantam o objetivo do empreendimento, cuja produção seja, no mínimo, equivalente a área suprimida ou volume consumido, por meio da execução do projeto técnico aprovado pela Secretaria de Estado de Meio Ambiente - SEMA. **__**
 
 **Redação original.**
 
@@ -978,21 +1000,31 @@ Parágrafo único A Taxa de Reposição Florestal é devida pelas pessoas físic
 
 § 1º A Taxa Florestal é devida pelas pessoas físicas ou jurídicas obrigadas a promoverem a reposição florestal, que optarem pela forma de cumprimento prevista no inciso IV do art. 53 desta lei complementar e será recolhida quando da emissão da correspondente Guia Florestal.
 
+§ 2º _(revogado)_ **__**
+
 **Redação original.**
 
 § 2º Para os efeitos desta lei o recolhimento da Taxa Florestal Estadual é considerada como reposição florestal indireta.
+
+§ 3º _(revogado)_ **__**
 
 **Redação original.**
 
 § 3º Constatado o desmatamento e o transporte do produto ou subproduto florestal sem o recolhimento da Taxa Florestal, esta será devida pelo proprietário da área, arrendatários, parceiros, posseiros, administradores ou promitentes compradores, e será cobrada acrescida de multa correspondente a 50% do valor apurado, tomando-se como referência a estimativa de volumetria para a região, prevista no regulamento.
 
+**Art. 55** A taxa de reposição florestal não será cobrada das pessoas físicas ou jurídicas isentas da reposição florestal ou que comprovem a existência de crédito no Registro de Reposição, decorrente de plantio com recursos próprios ou de direito sobre projeto de reflorestamento implantado. **__**
+
 **Redação original.**
 
 **Art. 55** A taxa florestal não será cobrada das pessoas físicas ou jurídicas isentas da reposição florestal, ou que comprovem a existência de crédito no Registro de Reposição, decorrente de plantio com recursos próprios, ou de direito sobre projeto de reflorestamento implantado.
 
+**Art. 56** A Secretaria de Estado de Desenvolvimento Econômico - SEDEC manterá controle específico dos recursos arrecadados com a taxa de reposição florestal, inclusive seus resultados com aplicações financeiras e outras, divulgando, trimestralmente, os valores arrecadados, seus resultados e a efetiva aplicação por programas e subprogramas. **__**
+
 **Redação original.**
 
 **Art. 56** A SEDER manterá controle específico dos recursos arrecadados com a taxa florestal, inclusive seus resultados com aplicações financeiras e outras, divulgando, trimestralmente, os valores arrecadados, seus resultados e a efetiva aplicação por programas e subprogramas.
+
+**Art. 57** O recolhimento da taxa de reposição florestal não exclui a exigência das taxas relativas ao licenciamento ambiental e respectivas vistorias. **__**
 
 **Redação original.**
 
