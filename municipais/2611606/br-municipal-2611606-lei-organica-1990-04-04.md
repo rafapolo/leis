@@ -1456,6 +1456,7 @@ deficiência para efeito do exercício do direito previsto no presente inciso.
 XVIII - revogado
 XIX - licença-prêmio de 03 (três) meses por qüinqüênio de serviço
 prestado ao Município, na forma da lei;
+XX- revogado
 XXI - revogado
 XXII - promoção por merecimento e antigüidade, alternadamente, nos
 cargos organizados em carreira;
@@ -1477,6 +1478,7 @@ de efetivo exercício das funções de magistério na educação infantil e no
 ensino fundamental e médio, inclusive para os ocupantes de função de
 coordenação, assessoramento pedagógico e direção em unidade escolar,
 observados o tempo de contribuição e os demais requisitos estabelecidos
+em lei complementar;
 XXIV - utilização, para fins de cálculo dos benefícios do Regime Próprio
 de Previdência Social, da média aritmética simples das maiores
 remunerações ou subsídios utilizados como base para as contribuições
@@ -1484,6 +1486,7 @@ do servidor ao regime de previdência a que esteve vinculado,
 correspondentes a 90% (noventa por cento) de todo o período contributivo
 desde a competência de julho de 1994 ou desde a do início da
 contribuição, se posterior àquela competência, na forma da Lei Municipal;
+
 XXV - os proventos de aposentadoria e as pensões, por ocasião de sua
 concessão, não poderão exceder à remuneração do respectivo servidor,
 no cargo efetivo em que se deu a aposentadoria ou que serviu de
@@ -1553,6 +1556,7 @@ respectivos dependentes, bem como o cálculo e o reajuste desses
 benefícios, serão assegurados, a qualquer tempo, observando-se os
 critérios da legislação vigente na data em que foram atendidos os
 requisitos para a concessão da aposentadoria ou da pensão por morte.
+
 Art. 79-A - O Município do Recife instituirá, na forma da lei, regime de previdência
 complementar, de caráter facultativo, para os servidores públicos municipais,
 observado o limite máximo dos benefícios do Regime Geral de Previdência Social
@@ -1565,6 +1569,7 @@ intermédio de entidade aberta ou fechada de previdência complementar.
 § 2º Somente mediante sua prévia e expressa opção, o disposto neste artigo
 poderá ser aplicado ao servidor público que tiver ingressado no serviço público
 municipal até a data da publicação do ato de instituição do regime de previdência
+complementar.
 Art. 80 - São estáveis após três anos de efetivo exercício os servidores
 nomeados para cargo de provimento efetivo em virtude de concurso público:
 
