@@ -310,7 +310,7 @@ Art. 7º [redação anterior não preservada na fonte]
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
-X - [redação anterior não preservada na fonte]
+X - criação, funcionamento e processo do juizado de pequenas causas; XI - procedimentos em matéria processual; XII - previdência social, proteção e defesa da saúde; XIII - assistência jurídica e defensoria pública; XIV - proteção e integração social das pessoas portadoras de deficiência; XV - proteção à infância, à juventude e à velhice; XVI - organização, garantias, direitos e deveres da Polícia Civil, Polícia Militar e Polícia Penal. § 3º Compete ao Estado, juntamente com a União e os Municípios: I - zelar pela guarda da Constituição Federal, desta Constituição, das leis e das instituições democráticas e conservar o patrimônio público; II - cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência; III - proteger os documentos, as obras e outros bens de valor histórico, artístico e cultural, os monumentos, as paisagens naturais notáveis e os sítios arqueológicos; IV - impedir a evasão, a destruição e a descaracterização de obras de arte e de outras de valor histórico, artístico ou cultural; V - proporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação; VI - proteger o meio ambiente e combater a poluição em qualquer de suas formas; VII - preservar a fauna e a flora; VIII - fomentar a produção agropecuária e organizar o abastecimento alimentar, proporcionando assistência técnica e extensão rural ao produtor; IX - promover programas de construção de moradias e a melhoria das condições habitacionais e de saneamento básico; X - combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos; XI - registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seu território; XII - estabelecer e implantar política de educação para a segurança do trânsito; XIII - instituir por lei oplano plurianual de Saneamento Básico, estabelecendo diretrizes e programas para as ações nesse campo, com dotações previstas no Plano Plurianual, no Orçamento Plurianual e nos Orçamentos Anuais do Estado; XIV - promover medidas de caráter preventivo sobre o fenômeno das secas, através de uma comissão permanente, composta de representantes dos setores competentes estaduais e regionais, devendo a comissão elaborar relatório anual, distribuindo-o com os Municípios para adoção das devidas providências. §4º No domínio da legislação concorrente, o Estado exercerá competência suplementar. §5º Inexistindo lei federal sobre normas gerais, o Estado exercerá a competência legislativa plena para atender as suas peculiaridades. §6º A superveniência da lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
 
 6
 
@@ -508,6 +508,8 @@ Art. 42. A segurança e a defesa social constituem dever do Estado, direito e re
 
 Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 
+VII - Polícia Penal, vinculada ao órgão administrador da administração penitenciária deste Estado. § 1º A legislação estadual disciplinará a organização e o funcionamento da Secretaria de Estado encarregada de exercer, em nome do Governador, o comando do sistema organizacional da segurança e da defesa social. § 2º A Polícia Civil, a Polícia Militar, o Corpo de Bombeiros Militar e a Policia Penal terão estatutos próprios e serão organizados pela legislação complementar, em carreiras regidas pelos princípios da hierarquia e da disciplina. §3º O Departamento Estadual de Trânsito será organizado por Lei como autarquia subordinada à Secretaria de Estado da Segurança e da Defesa Social. §4º As competências, o funcionamento e a composição do Conselho Estadual da Segurança e da Defesa Social e do Conselho Estadual de Trânsito serão definidos em lei.
+
 SEÇÃO II
 
 DA POLÍCIA CIVIL
@@ -537,6 +539,10 @@ Constituição do Estado da Paraíba – atualizada até a EC n° 053/2023
 julgamento previsto no parágrafo anterior. §9º A Lei estabelecerá as condições em que a praça perderá a graduação, observado o disposto no art. 115. §10. Os direitos, deveres, garantias e vantagens do servidor militar e as normas sobre admissão, promoção, estabilidade, limites de idade e condições de transferência para a inatividade serão estabelecidos no estatuto. §11. Aplica-se ao militar, o disposto nos arts. 34 e 36 desta Constituição e nos incisos VIII, XII, XVII, XVIII e XIX do art. 7° da Constituição Federal. §12. Os militares da mesma patente perceberão os mesmos vencimentos e vantagens, excetuadas as provenientes de curso ou tempo de serviço. §13. Aos pensionistas dos militares, aplica-se o que for fixado em lei complementar específica. §14. O servidor público militar estadual, que foi licenciado a pedido por ato administrativo sem atender às formalidades constitucionais em que pese também a publicação do ato em Diário Oficial, estabelecido no art. 37 da Constituição Federal, deve ser reintegrado à corporação com todos os direitos restabelecidos.
 
 SEÇÃO IV
+
+DA POLÍCIA PENAL *
+
+Art. 48-B. À Polícia Penal do Estado da Paraíba cabe a segurança dos estabelecimentos penais, além de outras atribuições definidas em lei específica de iniciativa do Poder Executivo. Art. 48-C. O preenchimento do quadro de servidores da Polícia Penal da Paraíba será feito, exclusivamente, por meio de concurso público e por meio da Transformação dos cargos referidos no art. 4º da Emenda Constitucional Federal n° 104, de 4 de dezembro de 2019.
 
 TÍTULO V
 
