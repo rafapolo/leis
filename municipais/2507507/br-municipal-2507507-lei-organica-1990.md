@@ -1590,6 +1590,7 @@ trata o § 4º deste artigo.
 § 6º Os recursos do regime próprio de previdência social poderão ser aplicados na concessão de
 empréstimos a seus segurados, na modalidade de consignados, observada regulamentação
 específica estabelecida pelo Conselho Monetário Nacional.
+
 Art. 80 São estáveis, após três anos de efetivo exercício, os servidores nomeados para cargo de
 provimento efetivo em virtude de concurso público.
 
