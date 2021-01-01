@@ -622,6 +622,10 @@ I - determinar o remanejamento de dotações em nível de função, subfunção,
 
 II - definir outras alterações e limites que contribuam para adequar a estrutura, a composição e a distribuição de recursos às necessidades da programação orçamentária;
 
+IV - autorizar o relator-geral a apresentar emendas que tenham por objetivo a inclusão de programação ou o acréscimo de valores em programações constantes do projeto, devendo nesse caso especificar seu limite financeiro total, assim como o rol de políticas públicas passível de ser objeto de emendas.
+
+Parágrafo único. O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os §§ 11 e 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144.
+
 § 1º O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os § 11 e § 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144. (Renumerado do parágrafo único pela Resolução nº 1, de 2022).
 
 Art. 54. O Relatório do Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária que analisar a consistência fiscal do projeto, nos termos do disposto no art. 22, II, será parte integrante do Parecer Preliminar.
@@ -703,6 +707,12 @@ b) do voto do Relator às emendas coletivas à despesa, por tipo de proposta de 
 c) das emendas com proposta de parecer pela inadmissibilidade;
 
 IV - anexar os espelhos das emendas de Relator, acompanhados dos respectivos fundamentos técnicos e legais e do demonstrativo dessas emendas por modalidade.
+
+Art. 69-A. O relator-geral poderá realizar indicações para execução das programações a que se refere o inciso IV do art. 53, oriundas de solicitações recebidas de parlamentares, de agentes públicos ou da sociedade civil.
+
+§ 1º As indicações e as solicitações que as fundamentaram, referidas no caput, serão publicadas individualmente e disponibilizadas em relatório em sítio eletrônico pela CMO e encaminhadas ao Poder Executivo.
+
+§ 2º As indicações somente poderão ser feitas quando compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias, e estiverem de acordo com a legislação aplicável à política pública a ser atendida.
 
 SUBSEÇÃO XI
 
