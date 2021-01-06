@@ -150,6 +150,8 @@ VI - Conselhos e Juízes de Direito do Juízo Militar;
 
 VII - Juizados Especiais.
 
+VIII - (Revogado)
+
 Dispositivo revogado:
 
 "VIII - Juízes de Direito Substitutos de Segundo Grau."
@@ -784,6 +786,8 @@ Art. 46-A - Nos casos de afastamento de Desembargador, a qualquer título, da su
 
 § 5º - Quando ocorrer o afastamento de que trata o caput, o Presidente do Tribunal submeterá ao órgão competente a indicação e a escolha do convocado na primeira sessão subsequente à publicação do ato.
 
+Art. 46-B - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 46-B - O Juiz de Direito Substituto de Segundo Grau, dentre outras funções específicas, atuará na substituição de Desembargador e no auxílio à Justiça Comum Estadual de Segundo Grau, nos termos de regulamento do órgão competente do Tribunal de Justiça do Estado de Minas Gerais - TJMG.
@@ -793,6 +797,8 @@ Dispositivo revogado:
 § 2º - No Tribunal Pleno e no Órgão Especial não haverá substituição de Desembargador por Juiz de Direito Substituto de Segundo Grau.
 
 § 3º - O Juiz de Direito Substituto de Segundo Grau, durante a substituição, terá a mesma competência atribuída ao substituído, exceto quanto a matéria administrativa."
+
+Art. 46-C - (Revogado)
 
 Dispositivo revogado:
 
@@ -1747,6 +1753,8 @@ III - gratificação por hora-aula no exercício da docência em escolas da magi
 IV - subsídio especial de Natal;
 
 V - pelo menos um terço da remuneração, em razão de férias, na forma de resolução do órgão competente do Tribunal de Justiça;
+
+VI - (Revogado)
 
 Dispositivo revogado:
 
