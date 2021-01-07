@@ -92,7 +92,7 @@ Art. 25 Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, 
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
-II - [redação anterior não preservada na fonte]
+II - plano plurianual, diretrizes orçamentárias, orçamento anual, operações de crédito, dívida pública; III - planos e programas estaduais, regionais e setoriais de desenvolvimento; IV - criação, incorporação, fusão, subdivisão ou desmembramento de Municípios, observado o disposto no art. 18, § 4º, da Constituição Federal; V - limites do território de cada unidade municipal e bens de domínio do Estado; VI - transferência temporária de sede do Governo Estadual; VII - organização administrativa e judiciária do Poder Judiciário, do Ministério Público, da Procuradoria Geral do Estado, da Defensoria Pública, do Tribunal de Contas, da Polícia Judiciária Civil, da Polícia Militar, do Corpo de Bombeiros Militar e da Polícia Penal; VIII - criação, transformação e extinção de cargos, empregos e funções públicas, na Administração Pública direta e indireta, bem como fixação dos respectivos vencimentos e remuneração, observados os critérios estabelecidos na Constituição Federal e nesta Constituição; IX - criação, estruturação e atribuições das Secretarias de Estado e órgãos da Administração Pública; X - matéria financeira, podendo: a) autorizar, previamente, o Governador a estabelecer concessão para exploração de serviço público, bem como fixação e reajuste de tarifas e preços respectivos; b) autorizar a alienação, cessão e arrendamento de bens imóveis do Estado e o recebimento de doações com encargos gravosos, inclusive a simples destinação específica do bem; c) autorizar a criação de fundos, autarquias, empresas públicas, sociedades de economia mista e fundações instituídas pelo Poder Público ou mantidas pelo Estado; XI - aprovar, previamente, mudanças na composição da remuneração dos servidores públicos, integrada de vencimento-base, representação e adicional por tempo de serviço.
 
 Art. 26 É da competência exclusiva da Assembleia Legislativa: I - eleger a Mesa Diretora e constituir suas Comissões; II - receber o compromisso e dar posse ao Governador e ao Vice-Governador do Estado, conhecer-lhes da renúncia e apreciar seus pedidos de licença; III - autorizar o Governador e ao Vice-Governador a se ausentarem do Estado, quando a ausência exceder a quinze dias, e do país por qualquer tempo; (Expressão “e do país por qualquer tempo” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) IV - estabelecer e mudar, temporariamente, sua sede, o local de suas reuniões, bem como da reunião de suas Comissões Permanentes; V - apreciar o decreto de intervenção em Municípios; VI - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites da delegação legislativa; VII - julgar, anualmente, as contas do Governador e apreciar os relatórios sobre a execução dos planos de governo, procedendo à tomada de contas, quando não apresentadas dentro de sessenta dias, contados da abertura da Sessão Legislativa; VIII - fiscalizar e controlar, diretamente, através de quaisquer de seus membros ou Comissões, os atos do Poder Executivo, incluídos os da Administração indireta; (Expressão “através de quaisquer de seus membros ou Comissões” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) IX - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes; X - fixar remuneração para os Deputados Estaduais, em cada legislatura, para a subsequente, observado o que dispõem os artigos 150, II, 153, III e 153, § 2º, I, da Constituição Federal; XI - autorizar, por dois terços de seus membros, a instauração de processo contra o Governador, o Vice-Governador e os Secretários de Estado; (Expressão “autorizar, por dois terços de seus membros, a instauração de processo contra Governador” declarada inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 4797, julgada em 04/05/2017, publicada no DJE em 15/08/2017) XII - autorizar referendo e convocar plebiscito;
 
@@ -158,6 +158,8 @@ Art. 39 A iniciativa das leis complementares e ordinárias cabe a qualquer membr
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
+c) organização do Ministério Público, da Procuradoria Geral do Estado e da Defensoria Pública, observado o disposto na Constituição Federal; d) criação, estruturação e atribuições das Secretarias de Estado e órgãos da Administração Pública. III - fixem ou modifiquem os efetivos da Polícia Penal.
+
 Art. 40 Não será admitido aumento de despesa prevista: I - nos projetos de iniciativa privativa do Governador, ressalvado o disposto no art. 164, desta Constituição; II - nos projetos sobre organização dos serviços administrativos da Assembleia Legislativa, dos Tribunais e do Ministério Público.
 
 Art. 41 O Governador do Estado poderá solicitar urgência para apreciação de projetos de sua iniciativa. § 1º Se a Assembleia Legislativa não se manifestar no prazo máximo de quarenta e cinco dias, esta deverá ser incluída na ordem do dia, sobrestando-se a deliberação quanto aos demais assuntos, para que se ultime a votação. § 2º O prazo de que trata o parágrafo anterior não corre no período de recesso da Assembleia Legislativa, nem se aplica aos projetos de lei complementar. § 3º A solicitação de urgência poderá ser feita mesmo depois da remessa do projeto de lei e em qualquer fase de sua tramitação, começando a fluir o prazo a partir da leitura no expediente.
@@ -171,6 +173,8 @@ Art. 44 As leis delegadas serão elaboradas pelo Governador do Estado, que dever
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
 § 1º Não serão objeto de delegação os atos competência exclusiva da Assembleia Legislativa, a matéria reservada à lei complementar, nem a legislação sobre: I - organização do Poder Judiciário e do Ministério Público, a carreira e a garantia de seus membros; II - planos plurianuais, diretrizes orçamentárias e orçamentos. § 2º A delegação ao Governador do Estado terá a forma de resolução da Assembleia Legislativa, que especificará seu conteúdo e os termos de seu exercício. § 3º Se a resolução determinar a apreciação do projeto pela Assembleia Legislativa, esta a fará em votação única, vedada qualquer emenda.
+
+Art. 45 As leis complementares serão aprovadas por maioria absoluta dos membros da Assembleia Legislativa e receberão numeração distinta das leis ordinárias. Parágrafo único Serão regulados por lei complementar, entre outros casos previstos nesta Constituição: I - Sistema Financeiro e Tributário do Estado; II - Organização Judiciária do Estado; III - Organização do Ministério Público do Estado; IV - Organização da Procuradoria Geral do Estado; V - Organização da Defensoria Pública do Estado; VI - Estatuto dos Servidores Públicos Civis do Estado; VII - Estatuto dos Servidores Públicos Militares do Estado; VIII - Organização dos Profissionais da Educação Básica. IX - Organização da Polícia Judiciária Civil do Estado; X - Organização do Grupo Tributação, Arrecadação e Fiscalização; XI - Organização do Tribunal de Contas do Estado; XII - Organização das entidades da Administração Pública Indireta; XIII - Lei de Diretrizes da Educação; XIV - Código da Saúde; XV - outras leis de caráter estrutural referidas nesta Constituição ou incluídas nesta categoria pelo voto prévio da maioria absoluta dos membros da Assembleia Legislativa. XVI - Regime Jurídico das Carreiras da Agência Estadual de Regulação dos Serviços Públicos Delegados - AGER/MT. XVII - Organização da Polícia Penal do Estado.
 
 Seção VI-A Da Procuradoria da Assembleia Legislativa
 
@@ -246,7 +250,7 @@ Art. 66 Compete privativamente ao Governador do Estado: I - nomear e exonerar os
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
-XI - [redação anterior não preservada na fonte]
+XI - prover os cargos públicos estaduais, na forma da lei; XII - exercer o comando supremo da Polícia Penal, da Polícia Militar e do Corpo de Bombeiros Militar do Estado e as demais atribuições previstas nesta Constituição; Parágrafo único O Governador poderá delegar as atribuições mencionadas nos incisos V e XI aos Secretários de Estado, ao Procurador-Geral de Justiça ou ao Procurador-Geral do Estado, que observarão os limites traçados nas respectivas delegações.
 
 Seção III De Responsabilidade do Governador do Estado
 
@@ -312,9 +316,9 @@ Art. 83 A Perícia Oficial e Identificação Técnica - POLITEC, na forma da lei
 
 Art. 84 A Perícia Oficial e Identificação Técnica - POLITEC será dirigida por Perito Oficial, servidor de carreira, de livre nomeação e exoneração pelo Governador do Estado.
 
-Subseção V [redação anterior não preservada na fonte]
+Subseção V Da Polícia Penal
 
-Art. 85 [redação anterior não preservada na fonte]
+Art. 85 A Polícia Penal vinculada ao órgão administrador do sistema penal do Estado é responsável pela segurança dos estabelecimentos penais. § 1º A Polícia Penal será dirigida por policial penal estável na carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado, ao qual se subordina. § 2º O preenchimento do quadro de servidores da Polícia Penal será feito, exclusivamente, por meio de concurso público e da transformação dos cargos isolados, dos cargos dos atuais agentes penitenciários e dos cargos públicos equivalentes.
 
 Art. 86 Nos estabelecimentos penitenciários do Estado será garantido ao preso acesso às informações prestadas pelos meios de comunicação social e a sua situação judiciária.
 
@@ -324,7 +328,7 @@ Art. 87 O estabelecimento prisional destinado a mulheres terá, como dependênci
 
 Art. 88 Todo preso, qualquer que seja sua condição, será submetido pelo órgão competente, semestralmente, a exame completo de saúde, adotando-se imediatamente as medidas necessárias.
 
-Art. 89 [redação anterior não preservada na fonte]
+Art. 89 Lei complementar disporá sobre a organização, estatuto, competência, atribuições, estrutura, investidura, direitos, deveres, prerrogativas e regime disciplinar da Polícia Penal, respeitadas as atribuições dos demais órgãos de segurança pública estaduais e federais.
 
 Art. 90 O Estado será ressarcido pelo preso, na medida de suas possibilidades, das despesas decorrentes da execução da pena e da medida de segurança.
 
