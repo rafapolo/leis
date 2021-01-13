@@ -160,6 +160,8 @@ V - [(VETADO na Lei nº 12.348, de 15/12/2010)](http://www2.camara.gov.br/legin/
 
 VI -
 
+VII - as operações de crédito dos Municípios com dívida consolidada inferior à receita corrente líquida, ambas apuradas pelo último relatório de gestão fiscal do exercício anterior.
+
 § 2º Os efeitos da exclusão a que se refere o inciso III do § 1º deste artigo retroagem a 29 de junho de 2000.
 
 Art. 9º O limite de comprometimento da RLR de que trata o inciso V do art. 2º será elevado em dois pontos percentuais para os Municípios que, a partir de 1º de janeiro de 2000:
