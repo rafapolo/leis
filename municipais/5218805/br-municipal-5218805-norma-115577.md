@@ -34,16 +34,6 @@ III – a adaptação de instalações residenciais de famílias que possuam em 
 
 IV – a doação de materiais básicos de construção para aqueles que, atendendo aos critérios desta Lei, disponham de mão-de-obra para a execução das obras necessárias à recuperação ou construção do imóvel;
 
-V – a locação de imóvel destinado à moradia de famílias beneficiárias do Programa “Lar Solidário” no período de execução das obras de reforma, adaptação ou construção da unidade residencial, se necessário.
-
-V - a locação de imóvel destinado à moradia de famílias beneficiárias do Programa “Lar Solidário” no período de execução das obras de reforma, adaptação ou construção de unidade residencial, bem como a famílias socialmente vulneráveis retiradas de áreas públicas, áreas de risco e áreas objeto de desapropriação invadidas e de propriedade ou posse litigiosa.
-
-V - a locação de imóvel destinado à moradia de famílias beneficiárias do Programa “Lar Solidário” no período de execução das obras de reforma, adaptação ou construção de unidade residencial;
-
-VI - a locação de imóvel destinado à moradia de famílias socialmente vulneráveis, retiradas de áreas públicas, áreas de risco e áreas objeto de desapropriação invadidas e de propriedade ou posse litigiosa, bem como aquelas com filhos que se encontram em situação de acolhimento institucional.
-
-Parágrafo Único. As despesas decorrentes da transferência de famílias beneficiadas para imóveis locados não serão suportadas pelo Programa “Lar Solidário”, cabendo às próprias famílias.
-
 Art. 3º O Programa “Lar Solidário” será executado mediante os seguintes regramentos, dentre outros referidos nesta Lei:
 
 I - o custo de reforma limita-se a R$ 3.500,00 (três mil e quinhentos reais) por unidade residencial;
@@ -85,8 +75,6 @@ II – estrutura;
 III – insalubridade; ​ ocorrência de eventos determinantes de desabamento, alagamento ou outros, advindos de casos fortuitos ou força maior, a serem devidamente analisados e considerados pela Superintendência Municipal de Habitação, além do laudo elaborado por assistente social.
 
 c) ocorrência de eventos determinantes de desabamento, alagamento ou outros, advindos de casos fortuitos ou força maior, a serem devidamente analisados e considerados pela Superintendência Municipal de Habitação, além do laudo elaborado por assistente social.
-
-c) ocorrência de eventos determinantes de desabamento, alagamento ou outros, advindos de casos fortuitos ou força maior, e, ainda, de retirada de áreas públicas, de risco e áreas objeto de desapropriação invadidas ou de propriedade ou posse controversa, mediante análise do órgão municipal executor da política habitacional e laudo firmado por assistente social.
 
 §1º A infraestrutura a que se refere a alínea “a”, inciso I deste artigo será avaliado por engenheiro civil, membro da equipe executora, que deverá emitir laudo técnico acerca da necessidade de demolição ou reforma do imóvel.
 
