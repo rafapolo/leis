@@ -230,17 +230,9 @@ I - Desenvolvimento Institucional – Órgãos e Entidades que atuam nas ativida
 
 II - Desenvolvimento Urbano - Órgãos e Entidades com funções de planejamento urbano e execução de políticas públicas de urbanização e de conservação da infraestrutura físico territorial que integra o saneamento básico com as demais políticas macro estruturantes, de manejo de resíduos e do uso e a ocupação sustentável do solo, bem requalificação da mobilidade urbana e serviços públicos;
 
-II - Desenvolvimento Urbano – Órgãos e Entidades com funções de planejamento urbano e execução de políticas públicas de urbanização e de conservação da infraestrutura físico territorial que integra o saneamento básico com as demais políticas macro estruturantes, de manejo de resíduos e do uso e a ocupação sustentável do solo, bem como o planejamento e execução de políticas de habitação, requalificação da mobilidade urbana e serviços públicos;
-
 III - Desenvolvimento Econômico Sustentável – Órgãos e Entidades encarregados de formular e executar as políticas de desenvolvimento econômico sustentáveis e de turismo, visando a geração de emprego e renda por meio de articulação das cadeias produtivas e arranjos produtivos, da formulação e execução de política de capacitação profissional, tendo como pressuposto a preservação dos recursos naturais, e o desenvolvimento do turismo no Município;
 
-III - Desenvolvimento Econômico Sustentável – Órgãos e Entidades encarregados de formular e executar as políticas de desenvolvimento econômico sustentáveis visando a geração de emprego e renda por meio de articulação das cadeias produtivas e arranjos produtivos, da formulação e execução de política de capacitação profissional, tendo como pressuposto a preservação dos recursos naturais, e,
-
 IV - Desenvolvimento Sociocultural - Órgãos e Entidades responsáveis pelas atividades de planejamento, organização e execução das ações que visem o resgate da cidadania, às famílias em vulnerabilidade social, a formulação e gestão das políticas culturais, observadas as diferenças individuais das pessoas e o caráter emancipatório das políticas públicas de assistência social, saúde, educação, habitação, regularização fundiária e o apoio e incentivo à cultura.
-
-IV - Desenvolvimento Sociocultural - Órgãos e Entidades responsáveis pelas atividades de planejamento, organização e execução das ações que visem o resgate da cidadania e às famílias em vulnerabilidade social, observadas as diferenças individuais das pessoas e o caráter emancipatório das políticas públicas de assistência social, saúde e educação.
-
-IV - Desenvolvimento Sociocultural - Órgãos e Entidades responsáveis pelas atividades de planejamento, organização e execução das ações que visem o resgate da cidadania e às famílias em vulnerabilidade social, observadas as diferenças individuais das pessoas e o caráter emancipatório das políticas públicas de assistência social, saúde, educação, habitação e regularização fundiária.
 
 Art. 15. O Poder Executivo é estruturado por dois conjuntos de Órgãos e Entidades permanentes, representados pela Administração Pública Direta e pela Administração Pública Indireta, ambos comprometidos com a unidade de ações do Governo, respeitadas suas especialidades individuais, os objetivos e as metas operacionais a serem alcançadas.
 
@@ -332,8 +324,6 @@ Art. 26. Fica extinta a Secretaria Municipal de Trabalho - SMT e suas competênc
 
 Art. 27. Fica extinta a Secretaria Municipal de Turismo – SMTUR e suas competências transferidas para a Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SMDEST.
 
-Art. 28. Fica extinta a Secretaria Municipal de Habitação e Regularização Fundiária - SMHRF e suas competências transferidas para a Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano - SMIDU.
-
 Art. 29. A Secretaria Municipal de Cultura e Esportes – SMCE passa a se denominar Secretaria Municipal de Esporte e Lazer – SMEL, e incorpora as competências da extinta Secretaria Municipal de Políticas Estratégicas – SMPE no que tange à política pública de juventude.
 
 Art. 30. Fica estabelecida a vinculação da Agência Municipal de Mobilidade e Trânsito – AMT ao Gabinete do Prefeito.
@@ -392,13 +382,9 @@ e) Procuradoria-Geral do Município – PGM;
 
 f) Secretaria Municipal de Governo – SMG;
 
-g) Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI.
-
 g) Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETIA.
 
 III - secretarias municipais voltadas para o desenvolvimento urbano e rural:
-
-a) Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano - SMIDU;
 
 a) Secretaria Municipal de Infraestrutura Urbana – SMIU;
 
@@ -409,8 +395,6 @@ c) Secretaria Municipal de Infraestrutura Rural – SMIR;
 d) Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU.
 
 IV - secretarias municipais voltadas para o desenvolvimento econômico sustentável:
-
-a) Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SMDEST;
 
 a) Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES;
 
@@ -990,8 +974,6 @@ Da Secretaria Municipal de Infraestrutura Urbana – SMIU
 
 Art. 59. A Secretaria Municipal de Infraestrutura Urbana - SMIU tem por finalidade planejar, organizar, dirigir, coordenar, executar, controlar e avaliar as ações a cargo do Município, relativas à política de infraestrutura urbana, competindo-lhe:
 
-Art. 59. A Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano - SMIDU tem por finalidade planejar, organizar, dirigir, coordenar, executar, controlar e avaliar as ações a cargo do Município, relativas à política de infraestrutura e desenvolvimento urbano, competindo-lhe:
-
 I - supervisionar a elaboração de projetos, pesquisas e estudos técnicos de arquitetura, engenharia, urbanismo, paisagismo, bem como, especificamente, de terminais rodoviários, no âmbito Municipal;
 
 II - propor a racionalização dos trabalhos técnicos de consultoria e de projetos a serem executados pela Secretaria;
@@ -1031,24 +1013,6 @@ XV - acompanhar o desenvolvimento dos projetos e serviços, de engenharia concer
 XVI - exercer atividade de acompanhamento e avaliação de programas e/ou projetos de desenvolvimento urbano;
 
 XVII - articular-se com a Secretaria Municipal de Esporte e Lazer, Secretaria Municipal de Educação e Secretaria Municipal de Saúde nos projetos e construção de praças, estádios, ginásios, unidades escolares e de saúde ou qualquer outro empreendimento;
-
-XVIII - promover o fomento e o estímulo à oferta de habitação voltada para a população de baixa renda;
-
-XIX - apoiar e dar assistência no planejamento, licenciamento e construção de habitação popular;
-
-XX - propiciar a execução de obras necessárias à promoção de melhorias habitacionais da população de baixa renda;
-
-XXI - promover ações visando a regularização fundiária dos imóveis em situação regular;
-
-XXII - promover estudos, programas e projetos de erradicação de condições sub-humanas de moradia;
-
-XXIII - formular os reassentamentos de moradores de áreas de risco e áreas impróprias para a moradia;
-
-XXIV - promover intercâmbios, convênios, parcerias e contratos com entidades federais, estaduais, municipais e da iniciativa privada, visando atingir os objetivos da política habitacional do Município;
-
-XXV - gestão para implantação de moradias populares e a implementação e execução da política habitacional do Município para atendimento à população de baixa renda, beneficiária da assistência social, e,
-
-XXVI - desempenhar outras atividades necessárias ou correlatas à eficiência de suas atribuições específicas.
 
 XXVII - realizar o licenciamento de todas as obras de construção, reforma, ampliação ou demolição no âmbito do Município;
 
@@ -1542,8 +1506,6 @@ XVIII - proporcionar ao menor carente a oportunidade de aquisição de conhecime
 
 XIX - promover o assentamento de populações carentes, em setores e loteamentos com infraestrutura urbana e equipamentos comunitários, a fim de combater a falta de moradias para as pessoas de baixa renda e/ou situadas nos bolsões de pobreza em conjunto com a Secretaria Municipal de Infraestrutura Urbana;
 
-XIX - promover o assentamento de populações carentes, em setores e loteamentos com infraestrutura urbana e equipamentos comunitários, a fim de combater a falta de moradias para as pessoas de baixa renda e/ou situadas nos bolsões de pobreza em conjunto com a Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano;
-
 XX - desenvolver programas de extensão tecnológica, articulando-se com a Secretaria de Desenvolvimento Econômico Sustentável e Turismo nos processos de implementação de polos industriais adequados à necessidade do mercado rio-verdense e todo Estado;
 
 XXI - articular-se com as Coordenadorias Estadual e Federal da Defesa Civil no que tange aos aspectos de treinamento e de fontes de recursos financeiros e materiais para, no momento propício, acionar os mecanismos de atendimento rápido de assistência social;
@@ -1607,6 +1569,8 @@ Seção V
 Art. 68-A. A Secretaria Municipal de Habitação e Regularização Fundiária tem por finalidade o planejamento, a execução, monitoramento e avaliação da política municipal de habitação e regularização fundiária, competindo-lhe:
 
 I - promover o fomento e o estímulo à oferta de habitação voltada à população de baixa renda;
+
+II - apoiar e dar assistência no planejamento, licenciamento e construção de habitação popular;
 
 III - propiciar a execução de obras necessárias à promoção de melhorias habitacionais da população de baixa renda;
 
