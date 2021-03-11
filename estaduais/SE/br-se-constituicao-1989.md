@@ -4093,6 +4093,7 @@ Estado.
 Art. 127-A
 À Polícia Penal, vinculada ao órgão administrador do sistema penal, cabe a
 segurança dos estabelecimentos penais, além de outras atribuições compatíveis
+previstas em lei.
 
 Municípios com população acima de duzentos mil habitantes poderão constituir
 guardas municipais destinadas à proteção de seus bens, serviços e instalações,
