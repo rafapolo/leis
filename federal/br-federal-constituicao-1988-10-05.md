@@ -1202,6 +1202,8 @@ III - a remuneração do pessoal. [__](https://www2.camara.leg.br/legin/fed/emec
 
 § 15. É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
+§ 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 § 17. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 18. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
@@ -1485,6 +1487,8 @@ XV - autorizar referendo e convocar plebiscito;
 XVI - autorizar, em terras indígenas, a exploração e o aproveitamento de recursos hídricos e a pesquisa e lavra de riquezas minerais;
 
 XVII - aprovar, previamente, a alienação ou concessão de terras públicas com área superior a dois mil e quinhentos hectares;
+
+XVIII - decretar o estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 50. A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, poderão convocar Ministro de Estado, quaisquer titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços para prestarem, pessoalmente, informações sobre assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
@@ -2061,6 +2065,8 @@ XXV - prover e extinguir os cargos públicos federais, na forma da lei;
 XXVI - editar medidas provisórias com força de lei, nos termos do art. 62;
 
 XXVII - exercer outras atribuições previstas nesta Constituição;
+
+XXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
@@ -4022,6 +4028,10 @@ c) trajetória de convergência do montante da dívida com os limites definidos 
 
 d) medidas de ajuste, suspensões e vedações;
 
+e) planejamento de alienação de ativos com vistas à redução do montante da dívida. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+Parágrafo único. A lei complementar de que trata o inciso VIII do _caput_ deste artigo pode autorizar a aplicação das vedações previstas no art. 167-A desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 Art. 163-A. A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e dados contábeis, orçamentários e fiscais, conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, de forma a garantir a rastreabilidade, a comparabilidade e a publicidade dos dados coletados, os quais deverão ser divulgados em meio eletrônico de amplo acesso público. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 Art. 164. A competência da União para emitir moeda será exercida exclusivamente pelo banco central.
@@ -4033,6 +4043,8 @@ Art. 164. A competência da União para emitir moeda será exercida exclusivamen
 § 3º As disponibilidades de caixa da União serão depositadas no banco central; as dos Estados, do Distrito Federal, dos Municípios e dos órgãos ou entidades do poder público e das empresas por ele controladas, em instituições financeiras oficiais, ressalvados os casos previstos em lei.
 
 Art. 164-A. A União, os Estados, o Distrito Federal e os Municípios devem conduzir suas políticas fiscais de forma a manter a dívida pública em níveis sustentáveis, na forma da lei complementar referida no inciso VIII do _caput_ do art. 163 desta Constituição.
+
+Parágrafo único. A elaboração e a execução de planos e orçamentos devem refletir a compatibilidade dos indicadores fiscais com a sustentabilidade da dívida. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 **Seção II**
 
@@ -4048,7 +4060,7 @@ III - os orçamentos anuais.
 
 § 1º A lei que instituir o plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 § 3º O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
 
@@ -4093,6 +4105,8 @@ III - aplica-se exclusivamente às despesas primárias discricionárias. [__](ht
 § 14. A lei orçamentária anual poderá conter previsões de despesas para exercícios seguintes, com a especificação dos investimentos plurianuais e daqueles em andamento. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-102-26-setembro-2019-789165-publicacaooriginal-159100-pl.html)
 
 § 15. A União organizará e manterá registro centralizado de projetos de investimento contendo, por Estado ou Distrito Federal, pelo menos, análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-102-26-setembro-2019-789165-publicacaooriginal-159100-pl.html)
+
+§ 16. As leis de que trata este artigo devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37 desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 
@@ -4222,6 +4236,8 @@ XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40,
 
 XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social; [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 § 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
 
 § 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
@@ -4231,6 +4247,8 @@ XIII - a transferência voluntária de recursos, a concessão de avais, as garan
 § 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do _caput_ do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. _
 
 § 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-85-26-fevereiro-2015-780176-republicacao-146214-pl.html)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do _caput_ deste artigo, as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 167-A. Apurado que, no período de 12 (doze) meses, a relação entre despesas correntes e receitas correntes supera 95% (noventa e cinco por cento), no âmbito dos Estados, do Distrito Federal e dos Municípios, é facultado aos Poderes Executivo, Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do ente, enquanto permanecer a situação, aplicar o mecanismo de ajuste fiscal de vedação da:
 
@@ -4286,7 +4304,17 @@ II - não revogam, dispensam ou suspendem o cumprimento de dispositivos constitu
 
 I - a concessão, por qualquer outro ente da Federação, de garantias ao ente envolvido;
 
+II - a tomada de operação de crédito por parte do ente envolvido com outro ente da Federação, diretamente ou por intermédio de seus fundos, autarquias, fundações ou empresas estatais dependentes, ainda que sob a forma de novação, refinanciamento ou postergação de dívida contraída anteriormente, ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+Art. 167-B. Durante a vigência de estado de calamidade pública de âmbito nacional, decretado pelo Congresso Nacional por iniciativa privativa do Presidente da República, a União deve adotar regime extraordinário fiscal, financeiro e de contratações para atender às necessidades dele decorrentes, somente naquilo em que a urgência for incompatível com o regime regular, nos termos definidos nos arts. 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+Art. 167-C. Com o propósito exclusivo de enfrentamento da calamidade pública e de seus efeitos sociais e econômicos, no seu período de duração, o Poder Executivo federal pode adotar processos simplificados de contratação de pessoal, em caráter temporário e emergencial, e de obras, serviços e compras que assegurem, quando possível, competição e igualdade de condições a todos os concorrentes, dispensada a observância do § 1º do art. 169 na contratação de que trata o inciso IX do _caput_ do art. 37 desta Constituição, limitada a dispensa às situações de que trata o referido inciso, sem prejuízo do controle dos órgãos competentes. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 Art. 167-D. As proposições legislativas e os atos do Poder Executivo com propósito exclusivo de enfrentar a calamidade e suas consequências sociais e econômicas, com vigência e efeitos restritos à sua duração, desde que não impliquem despesa obrigatória de caráter continuado, ficam dispensados da observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa e à concessão ou à ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita.
+
+Parágrafo único. Durante a vigência da calamidade pública de âmbito nacional de que trata o art. 167-B, não se aplica o disposto no § 3º do art. 195 desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+Art. 167-E. Fica dispensada, durante a integralidade do exercício financeiro em que vigore a calamidade pública de âmbito nacional, a observância do inciso III do _caput_ do art. 167 desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 167-F. Durante a vigência da calamidade pública de âmbito nacional de que trata o art. 167-B desta Constituição:
 
@@ -4302,13 +4330,21 @@ I - decorrentes de repartição de receitas a Estados, ao Distrito Federal e a M
 
 II - decorrentes das vinculações estabelecidas pelos arts. 195, 198, 201, 212, 212-A e 239 desta Constituição;
 
+III - destinadas ao registro de receitas oriundas da arrecadação de doações ou de empréstimos compulsórios, de transferências recebidas para o atendimento de finalidades determinadas ou das receitas de capital produto de operações de financiamento celebradas com finalidades contratualmente determinadas. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 Art. 167-G. Na hipótese de que trata o art. 167-B, aplicam-se à União, até o término da calamidade pública, as vedações previstas no art. 167-A desta Constituição.
 
 § 1º Na hipótese de medidas de combate à calamidade pública cuja vigência e efeitos não ultrapassem a sua duração, não se aplicam as vedações referidas nos incisos II, IV, VII, IX e X do _caput_ do art. 167-A desta Constituição.
 
 § 2º Na hipótese de que trata o art. 167- B, não se aplica a alínea “c” do inciso I do _caput_ do art. 159 desta Constituição, devendo a transferência a que se refere aquele dispositivo ser efetuada nos mesmos montantes transferidos no exercício anterior à decretação da calamidade.
 
+§ 3º É facultada aos Estados, ao Distrito Federal e aos Municípios a aplicação das vedações referidas no _caput_, nos termos deste artigo, e, até que as tenham adotado na integralidade, estarão submetidos às restrições do § 6º do art. 167-A desta Constituição, enquanto perdurarem seus efeitos para a União. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 Art. 168. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
+
+§ 1º É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+§ 2º O saldo financeiro decorrente dos recursos entregues na forma do _caput_ deste artigo deve ser restituído ao caixa único do Tesouro do ente federativo, ou terá seu valor deduzido das primeiras parcelas duodecimais do exercício seguinte. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 169. A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 109, de 2021)_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
@@ -6552,6 +6588,14 @@ III - alteração de estrutura de carreira que implique aumento de despesa; [__]
 
 IV - admissão ou contratação de pessoal, a qualquer título, ressalvadas: [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
+a) as reposições de cargos de chefia e de direção que não acarretem aumento de despesa; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+b) as reposições decorrentes de vacâncias de cargos efetivos ou vitalícios; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+c) as contratações temporárias de que trata o inciso IX do _caput_ do art. 37 da Constituição Federal; e [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+d) as reposições de temporários para prestação de serviço militar e de alunos de órgãos de formação de militares; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
 V - realização de concurso público, exceto para as reposições de vacâncias previstas no inciso IV; [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
 VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de representação ou benefícios de qualquer natureza, inclusive os de cunho indenizatório, em favor de membros de Poder, do Ministério Público ou da Defensoria Pública, de servidores e empregados públicos e de militares, ou ainda de seus dependentes, exceto quando derivados de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas de que trata este artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
@@ -6559,6 +6603,8 @@ VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de
 VII - criação de despesa obrigatória; e [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
 VIII - adoção de medida que implique reajuste de despesa obrigatória acima da variação da inflação, observada a preservação do poder aquisitivo referida no inciso IV do _caput_ do art. 7º da Constituição Federal; [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
+
+IX - aumento do valor de benefícios de cunho indenizatório destinados a qualquer membro de Poder, servidor ou empregado da administração pública e a seus dependentes, exceto quando derivado de sentença judicial transitada em julgado ou de determinação legal anterior ao início da aplicação das medidas de que trata este artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 § 1º As vedações previstas nos incisos I, III e VI do _caput_ deste artigo, quando acionadas as vedações para qualquer dos órgãos elencados nos incisos II, III e IV do _caput_ do art. 107 deste Ato das Disposições Constitucionais Transitórias, aplicam-se ao conjunto dos órgãos referidos em cada inciso. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
@@ -6571,6 +6617,14 @@ II - a concessão ou a ampliação de incentivo ou benefício de natureza tribut
 § 3º Caso as vedações de que trata o _caput_ deste artigo sejam acionadas, fica vedada a concessão da revisão geral prevista no inciso X do _caput_ do art. 37 da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 § 4º As disposições deste artigo: [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+I - não constituem obrigação de pagamento futuro pela União ou direitos de outrem sobre o erário; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+II - não revogam, dispensam ou suspendem o cumprimento de dispositivos constitucionais e legais que disponham sobre metas fiscais ou limites máximos de despesas; e [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+III - aplicam-se também a proposições legislativas. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+§ 5º O disposto nos incisos II, IV, VII e VIII do _caput_ e no § 2º deste artigo não se aplica a medidas de combate a calamidade pública nacional cuja vigência e efeitos não ultrapassem a sua duração. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 110. Na vigência do Novo Regime Fiscal, as aplicações mínimas em ações e serviços públicos de saúde e em manutenção e desenvolvimento do ensino equivalerão: [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
 
