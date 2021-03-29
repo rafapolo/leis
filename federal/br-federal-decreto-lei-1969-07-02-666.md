@@ -10,6 +10,8 @@ Art. 1º A Superintendência Nacional da Marinha Mercante - SUNAMAN, no exercíc
 
 Parágrafo único. Para os efeitos dêste artigo, deverão predominar, no tráfego entre o Brasil e os demais países, os armadores nacionais do país exportador e importador de mercadorias, até que seja obtida a igualdade de participação entre os mesmos armadores preconizada pela política brasileira de transporte marítimo internacional.. [(Parágrafo único retificado no DOU de 27/8/1969)](https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-666-2-julho-1969-374162-retificacao-29696-pe.html)
 
+Art. 2º (Revogado)
+
 Art. 3º As cargas de importação ou exportação, vinculadas obrigatòriamente ao transporte em navios de bandeira brasileira, poderão ser liberadas em favor da bandeira do país exportador ou importador, ponderadamente até 50% de seu total, desde que a legislação do país comprador ou vendedor conceda, pelo menos, igual tratamento em relação aos navios de bandeira brasileira.
 
 § 1º Em caso de absoluta falta de navios de bandeira brasileira próprios ou afretados, para o transporte do total ou de parte da percentagem que lhe couber, deverá a mesma ser liberada em favor de navio da bandeira do país exportador ou importador.

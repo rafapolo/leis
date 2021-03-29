@@ -70,6 +70,8 @@ Art. 13. (Revogado)
 
 Art. 14. Não estão compreendidas na revogação mencionada no artigo 18 do Decreto-lei nº 400-68 as importações e exportações beneficiadas por isenção ou redução na forma da legislação específica.
 
+Art. 15. (Revogado)
+
 Art. 16. É garantido o desembaraço aduaneiro, com os benefícios fiscais da Lei nº 4.613-65, observadas as exigências do Decreto nº 58.932-66 e o Decreto nº 63.066-68 dos veículos cuja importação foi licenciada pela CACEX na vigência dessa Lei, e com o prazo de validade ainda não expirado.
 
 Art. 17. É concedida isenção do impôsto de importação e do impôsto sôbre produtos industrializados, para os aparelhos especiais destinados à adaptação de veículos com a finalidade de permitir sua utilizarão por paraplégicos ou pessoas portadoras de defeitos físicos que as impossibilitem de utilizar veículos comuns.
