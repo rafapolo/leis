@@ -492,6 +492,8 @@ V – a filiação partidária; e § 2º O Governador e o Vice-Governador dever�
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 61
 
+XV – [redação anterior não preservada na fonte]
+
 34 Arguida a inconstitucionalidade na ADI nº 143-4 a qual foi julgada extinta pelo STF. Ver ADI n° 143-4, no Anexo II. 35 Arguida a inconstitucionalidade na ADI nº 143-4, a qual foi julgada extinta pelo STF. Ver ADI n° 143-4 no Anexo II. 36 Ver Emenda Constitucional nº 88, de 21 de dezembro de 2016 (Novo Regime Fiscal), no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 62 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
@@ -873,6 +875,8 @@ VII – os recursos que, em decorrência de veto, emenda ou rejeição IV – a 
 § 1º [redação anterior não preservada na fonte]
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 107
+
+Art. 210 [redação anterior não preservada na fonte]
 
 108 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
