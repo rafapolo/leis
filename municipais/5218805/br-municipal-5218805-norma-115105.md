@@ -92,8 +92,6 @@ III - Para empreendimentos inativos, o Município notificará o donatário para,
 
 a) 90% (noventa por cento) de redução para pagamento à vista (parcela única) ou em até 12 (doze) parcelas mensais sem juros;
 
-a) 90% (noventa por cento) de redução para pagamento à vista (parcela única);
-
 b) 84% (oitenta e quatro por cento) de redução para pagamento do saldo em até 24 (vinte e quatro) parcelas mensais;
 
 c) 78% (setenta e oito por cento) de redução para pagamento do saldo em até 36 (trinta e seis) parcelas mensais;
@@ -115,8 +113,6 @@ d) 72% (setenta e dois por cento) de redução para pagamento do saldo em até 4
 a) caso não queira se manter no programa, levantar, às suas expensas, as benfeitorias passíveis de serem retiradas, sem direito a qualquer indenização;
 
 b) efetuar o pagamento da outorga com 50% (cinquenta por cento) de deságio, para receber a escritura de doação livre de ônus ou, caso já tenha sido lavrada a escritura, para obter o direito à baixa das cláusulas de inalienabilidade e reversibilidade;
-
-b) requerer pagamento de 50% (cinquenta por cento) do valor da outorga para receber a escritura de doação livre de ônus ou, caso já tenha sido lavrada a escritura, para obter o direito à baixa das cláusulas de inalienabilidade e reversibilidade;
 
 c) retomar a atividade, caso em que, passados 5 (cinco) anos de funcionamento regular, poderá optar pela desoneração das cláusulas de inalienabilidade e reversibilidade, nos termos do inciso I e § 1º deste artigo;
 
