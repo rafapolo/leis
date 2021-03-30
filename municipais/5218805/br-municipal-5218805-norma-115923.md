@@ -34,8 +34,6 @@ Art. 2º Denomina-se loteamento fechado a divisão de gleba em lotes autônomos 
 
 Parágrafo único. Nos loteamentos referidos neste artigo admite-se o uso misto, sendo compatíveis os usos abaixo e incompatíveis os demais não mencionados:
 
-Parágrafo único. Nos loteamentos referidos neste artigo não poderá haver uso misto.
-
 I - usos residencial, comercial e prestação de serviço de pequeno porte e baixo impacto, na forma do art. 10, II, da Lei Complementar n. 5.318/2017, Plano Diretor de Rio Verde e Tabela de Uso, anexa à Lei Complementar n. 5.478/2008, que dispõe sobre o uso e ocupação do solo urbano – zoneamento do Município;
 
 II - usos industrial, comercial e prestação de serviços.
