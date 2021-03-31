@@ -1586,6 +1586,8 @@ III - mediante concurso de 2 (duas) ou mais pessoas ou com o emprego de arma.
 
 § 2º As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
 
+§ 3º Somente se procede mediante representação.
+
 Violência psicológica contra a mulher
 
 Art. 147-C. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:

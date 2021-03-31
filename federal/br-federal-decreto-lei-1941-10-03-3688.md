@@ -512,6 +512,8 @@ Pena - prisão simples, de dez dias a um mês, ou multa, de cem a quinhentos mil
 
 Perturbação da tranquilidade
 
+Art. 65. (Revogado)
+
 CAPÍTULO VIII
 
 DAS CONTRAVENÇÕES REFERENTES À ADMINISTRAÇÃO PÚBLICA
