@@ -26,8 +26,6 @@ Art. 1º Fica instituído o AUXÍLIO ALIMENTAÇÃO destinado aos servidores púb
 
 § 2º O Auxílio Alimentação de que trata este artigo será destinado aos servidores públicos efetivos e aos servidores temporários contratados por prazo determinado do Município de Rio Verde -GO.
 
-§ 2º O Auxílio Alimentação de que trata este artigo será destinado apenas aos servidores efetivos do município de Rio Verde.
-
 Art. 2º O recebimento do auxílio instituído por esta Lei não se cumula com outros de espécie semelhante que porventura existam, tais como auxílio cesta-básica ou demais formas de benefício assemelhado, ainda que a título de vantagem pessoal, exceto diárias.
 
 Art. 3º O auxílio instituído por esta Lei:
