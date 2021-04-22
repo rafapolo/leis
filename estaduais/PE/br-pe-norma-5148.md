@@ -30,11 +30,21 @@ VII - estimular a participação coletiva da comunidade escolar na elaboração 
 
 VIII - viabilizar parcerias com instituições de ensino e pesquisa, entidades públicas ou privadas que visem a colaborar com a expansão do Programa de Educação Integral no âmbito Estadual;
 
-IX - [redação anterior não preservada na fonte]
+IX - integrar o ensino médio à educação profissional de qualidade como direito a cidadania, componente essencial de trabalho digno e do desenvolvimento sustentável;
 
-X - [redação anterior não preservada na fonte]
+X - promover a educação integral que contemple o desenvolvimento cognitivo e socioemocional do estudante;
 
-XI - [redação anterior não preservada na fonte]
+XI - valorizar os professores e demais profissionais que executam o Programa de Educação Integral, ofertando cursos e programas de aperfeiçoamento e qualificação profissional;
+
+XII - assegurar um sistema educacional inclusivo para pessoas com deficiência, que promova o acesso à educação superior e à educação profissional e tecnológica em igualdade de oportunidades e condições com as demais pessoas, nos termos da Lei Federal n° 13.146, de 6 de julho de 2015;
+
+XIII - eliminar as causas das desigualdades entre homens e mulheres na Rede Pública de Educação do Estado de Pernambuco, empoderando e incentivando as mulheres a alcançarem a educação superior, profissional e tecnológica;
+
+XIV - garantir a prioridade de matrícula de mulheres em situação de violência doméstica e familiar, bem como seus (suas) filhos (as) e demais dependentes legais, observando o disposto na [Lei n° 15.897, de 27 de setembro de 2016](https://legis.alepe.pe.gov.br/?lo158972016);
+
+XV - adotar medidas de conscientização, prevenção, diagnose e combate ao _bullying_ escolar, observando o disposto na [Lei nº 13.995, de 22 de dezembro de 2009](https://legis.alepe.pe.gov.br/?lo139952009); e,
+
+XVI - promover a cultura da paz no ambiente escolar, combatendo todas as formas de discriminação e preconceito de raça, cor, etnia, sexo, idade e religião, de origem nacional ou regional, no âmbito da Rede Pública de Educação do Estado de Pernambuco.
 
 Art. 3º Compete à Secretaria de Educação do Estado, planejar e executar as ações do referido Programa de Educação Integral, em especial:
 
