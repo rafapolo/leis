@@ -1526,8 +1526,6 @@ XX - do porto, aeroporto, ferroporto, terminal rodoviário, ferroviário ou metr
 
 XXI - do domicílio do tomador do serviço do subitem 15.09;
 
-XXI - do domicílio do tomador do serviço do subitem 15.09;
-
 XXII - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09;
 
 XXIII - do domicílio do tomador do serviço no caso dos serviços prestados pelas administradoras de cartão de crédito ou débito e demais descritos no subitem 15.01.
@@ -1556,25 +1554,11 @@ II - conceder isenções, incentivos tributários ou financeiros, inclusive de r
 
 § 7º No caso dos serviços de planos de saúde ou de medicina e congêneres, referidos nos subitens 4.22 e 4.23 da lista de serviços do artigo 55 desta Lei Complementar, o tomador do serviço é a pessoa física beneficiária vinculada à operadora por meio de convênio ou contrato de plano de saúde individual, familiar, coletivo empresarial ou coletivo por adesão.
 
-§ 7º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 6º deste artigo.
-
 § 8º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 7º deste artigo.
-
-§ 8º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão.
 
 § 9º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão.
 
-§ 9º O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, relativos às transferências realizadas por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por:
-
-I - bandeiras;
-
-II - credenciadoras; ou
-
-III - emissoras de cartões de crédito e débito.
-
 § 10. O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de serviços do artigo 55 desta Lei Complementar, relativos às transferências realizadas por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por:
-
-§ 10. No caso dos serviços de administração de carteira de valores mobiliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem da lista de serviços do artigo 55 desta Lei Complementar, o tomador é o cotista.
 
 I - bandeiras;
 
@@ -1584,11 +1568,7 @@ III - emissoras de cartões de crédito e débito.
 
 § 11. No caso dos serviços de administração de carteira de valores mobiliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem da lista de serviços do artigo 55 desta Lei Complementar, o tomador é o cotista.
 
-§ 11. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado.
-
 § 12. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado.
-
-§ 12. No caso dos serviços de arrendamento mercantil, o tomador do serviço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País.
 
 § 13. No caso dos serviços de arrendamento mercantil, o tomador do serviço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País.
 
@@ -1788,8 +1768,6 @@ c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem
 
 d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (sete) - “10” (dez) - “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” - “13” (treze) - “15” (quinze) - “17.05, 17.08, 17.11, 17.22 e 17.23” - “18” (dezoito) - “19” (dezenove) - “21” (vinte e um) - “22” (vinte de dois) -“23” (vinte e três) - “25” (vinte e cinco) - “26” (vinte e seis) - “28” (vinte e oito) - “32” (trinta e dois) e “34” (trinta e quatro);
 
-d) 5% (cinco por cento): itens "02" (dois) - "03" (três) - "07" (sete) - "10" (dez) - "12" (doze), exceto os subitens "12.01, 12.02 e 12.08"-" 13" (treze) - "15" (quinze) - "17.05, 17.08, 17.11, 17.22 e 17.23" - "18" (dezoito) - "19" (dezenove) - "20" (vinte) - "21 " (vinte e um) - "22" (vinte de dois) -"23" (vinte e três) - "25" (vinte e cinco) - "26" (vinte e seis) - "28" (vinte e oito) - "32" (trinta e dois) e "34" (trinta e quatro);
-
 III - profissionais autônomos, como definidos no inciso II, do artigo 77:
 
 a) habilitados de nível superior;
@@ -1807,6 +1785,8 @@ a) Tecnoshow;
 b) Expo Rio Verde;
 
 c) Sudoexpo;
+
+Parágrafo único. Para os fins da alínea “d” do inciso II deste artigo, na hipótese de incidência do item "07" (sete) da lista de serviços do art. 55 desta Lei, aplicar-se-á alíquota de 2% (dois por cento) sobre os serviços executados na construção de empreendimentos vinculados a Programas Habitacionais em parceria com o Município, financiados por recursos decorrentes de programas federais.
 
 § 1º Para os fins da alínea “d” do inciso II deste artigo, na hipótese de incidência do item “07” (sete) da lista de serviços do art. 55 desta Lei, aplicar-se-á alíquota de 2% (dois por cento) sobre os serviços executados na construção de empreendimentos vinculados a Programas Habitacionais em parceria com o Município, financiados por recursos decorrentes de programas federais.
 
@@ -3639,8 +3619,6 @@ Art. 228. Quando pedida, a prova de quitação de tributos municipais será feit
 § 1º A certidão negativa será expedida nos termos em que tenha sido requerida e no prazo máximo de 05 (cinco) dias da entrada do requerimento na repartição.
 
 § 2º O débito que estiver com notificação a vencer, sub judice administrativo ou judicial não impede a expedição da certidão que deverá ser positiva, com efeito de negativa, nos termos do art. 206 do CTN e, no caso de execução fiscal, o juízo deverá estar garantido.
-
-§ 2º O débito que estiver sub judice administrativo ou judicial não impede a expedição da certidão que deverá ser positiva, com efeito, de negativa, nos termos do art. 206 do CTN e, no caso de execução fiscal o juízo deverá estar garantido.
 
 Art. 229. A certidão negativa e positiva com efeito de negativa, expedida com dolo, fraude ou erro contra a Fazenda Pública, responsabilizará pessoalmente o funcionário que a expedir pelo crédito tributário e juros de mora a ele acrescidos.
 
