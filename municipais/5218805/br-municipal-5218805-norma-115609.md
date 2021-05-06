@@ -204,6 +204,8 @@ XXIII - uma parte de terras, com área total de 2.566,38 metros quadrados, antig
 
 XXIV - uma parte de terras, com área total de 41.069,58 metros quadrados, antiga fazenda Lage, denominada Parte “D”, neste Município, inscrita no CRI local na matrícula nº. 82109;
 
+XXV - Imóvel situado na Rua Maceió, Chácara Perdizes, número 07, Distrito de Riverlândia, Município de Rio Verde, constituído de “Um terreno para construção, denominado chácara número 07, medindo 32,00 metros de frente por 34,00 metros de fundos, lateral direita 86.00 metros e lateral esquerda 99,00 metros, área total de 2.960,00 metros quadrados, confrontando pela frente com a Rua Maceió, lado direito com a chácara número 06, lado esquerdo com a chácara número 08, fundo com o Córrego das Perdizes, ou atuais confrontantes”, inscrito no CRI local sob nº. R05 na matrícula nº. 4.865;
+
 XXVI - Imóvel situado na Rua Maceió, Chácara das Perdizes, número 06, Distrito de Riverlândia, município de Rio Verde/GO, constituído de ‘Uma parte de terras. Chácara Perdizes nº. 06, com área total de 2.512.00 metros quadrados, sendo: 32,00 metros de frente e fundos, por 71.00 metros na lateral direita e 86.00 metros na lateral esquerda;
 
 XXVII – dividindo pela frente com a Rua Maceió, fundos com o Córrego das Perdizes, lateral direita com a Rua Cabeleira e lateral esquerda com a Chácara nº. 07, ou atuais confrontantes’, inscrito no CRI local sob o nº. R.05 na matrícula nº.4.864.
