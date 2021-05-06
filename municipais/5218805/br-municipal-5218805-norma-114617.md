@@ -205,8 +205,6 @@ b) vias coletoras I: são as primeiras vias paralelas a ambos os lados das vias 
 | --- | --- | --- | --- | --- |
 | Canteiro Central | 30,00 | 3,00 | 9,00 | 6,00 |
 
-VI - os projetos das vias de circulação de loteamentos deverão obedecer às dimensões totais mínimas nas alíneas abaixo, a fim de que se dê cumprimento às diretrizes traçadas pelo planejamento urbano, dentre as quais, articulação com outras vias e favorecimento da mobilidade urbana e serão classificadas como vias arteriais e demais, conforme disposições do art. 65 da Lei Complementar n.º 5.318, de 10 de novembro de 2007, que dispõe sobre o Plano Diretor e o processo de planejamento do Município e art. 60, I, da Lei n. º 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro:
-
 c) vias coletoras II: são as primeiras vias paralelas a ambos os lados das vias expressas, faixas de servidão de linhas de alta tensão e vias arteriais II.
 
 | Largura total (metros) | Calçada (metros) | Pista (metros) | Calçada (metros) |
@@ -249,11 +247,7 @@ VIII - a rampa máxima da pista de rolamento será 10% (dez porcento). A critér
 
 IX - todas as vias públicas constantes do loteamento deverão ser construídas pelo proprietário recebendo, no mínimo, rede de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, conforme diretrizes estabelecidas pela concessionária do serviço no Município ou quem venha lhe substituir, de coleta de esgotos com lançamento até a estação de tratamento (ETE) identificada através de laudo técnico, pavimentação asfáltica, meio-fio com sarjetas e demarcação das quadras e lotes com marcos de concreto, todos estes serviços especificados tecnicamente em regulamento, a ser aprovado através de decreto do Poder Executivo.
 
-IX – todas as vias públicas constantes do loteamento deverão ser construídas pelo proprietário recebendo, no mínimo, rede de distribuição de energia elétrica, meio-fio e a marcação das quadrados e lotes com marcos de concreto.
-
 X - os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 15,00m (quinze metros), conforme dimensões mínimas estabelecidas na tabela e no perfil de via abaixo:
-
-X - os parcelamentos situados ao longo das Rodovias Federais, Estaduais ou Municipais, deverão conter ruas marginais paralelas à faixa de domínio das referidas estradas com largura mínima de 17,50m (dezessete metros e cinquenta centímetros);
 
 | Largura total (metros) | Pista (metros) | Calçada (metros) |
 | --- | --- | --- |
