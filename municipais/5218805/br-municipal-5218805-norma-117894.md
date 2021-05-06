@@ -56,8 +56,6 @@ DA EXPANSÃO URBANA
 
 Art. 6º Não serão aprovados novos loteamentos para fins urbanos, ainda que na modalidade de condomínio de lotes, fora da Zona Urbana, exceto em Zona Urbana Específica criada por lei.
 
-Art. 6º Não serão aprovados novos loteamentos para fins urbanos fora da Zona Urbana.
-
 Art. 7º Os projetos de condomínios fechados, loteamentos fechados, conjuntos residenciais fechados e sítios de lazer obedecerão às exigências contidas em lei específica.
 
 Art. 8º Na Zona Urbana, na área delimitada como de expansão urbana, para que sejam aprovados novos loteamentos, deverão estar ocupados 60% (sessenta por cento) dos loteamentos vizinhos em consonância com o
