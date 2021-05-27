@@ -222,6 +222,8 @@
 
 **XII -** a lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração dos servidores públicos, observados, como limites máximos e no âmbito, dos respectivos Poderes, os valores percebidos como, remuneração, em espécie, a qualquer título, por membro da Assembleia Legislativa, Desembargadores, Secretários de Estado e, nos Municípios, os valores percebidos como remuneração pelo Prefeito;
 
+**XII -** para fins do disposto no § 12 do artigo 37 da Constituição Federal, fica fixado como limite único, no âmbito do Estado do Acre, o valor do subsídio mensal dos Desembargadores do Tribunal de Justiça deste Estado, não se aplicando o disposto neste inciso aos subsídios dos Deputado Estaduais, nos termos do art. 27, 2º, da Constituição Federal.
+
 **XIII -** os vencimentos dos cargos iguais ou assemelhados do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
 
 **XIV -** é vedada a vinculação de vencimentos ou vantagens de qualquer natureza para o efeito de remuneração de pessoal do Serviço Público, nos três Poderes, com os servidores da União ou outras unidades da Federação, ressalvado o disposto no inciso anterior;
