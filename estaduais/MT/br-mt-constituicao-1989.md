@@ -530,6 +530,8 @@ Art. 140-E Ao Regime Próprio de Previdência Social do Estado de Mato Grosso ap
 
 Art. 140-F Serão aplicadas, imediatamente, ao Regime Próprio de Previdência Social do Estado de Mato Grosso as normas de caráter geral e de aplicação obrigatória aos entes federados, constantes da Emenda Constitucional Federal nº 103, de 12 de novembro de 2019, ressalvados os casos em que se fizer necessária a adequação legislativa local ou federal.
 
+Art. 140-G Por motivo de segurança jurídica e de excepcional interesse financeiro e social, os servidores públicos da administração direta, ligados ao Poder Executivo, Legislativo ou Judiciário, e indireta, autárquica ou das fundações públicas, do Estado de Mato Grosso, salvo os exclusivamente comissionados, em exercício na data da promulgação desta Emenda à Constituição há pelo menos vinte anos continuados, ou vinte e cinco anos descontinuados, que recolheram contribuição previdenciária durante este período para o Regime Próprio de Previdência Social e que tenham sido admitidos sem concurso público de provas e títulos, bem como os que nas mesmas condições estiverem aposentados ou terem preenchidos os requisitos para obtenção da aposentadoria terão direito de se aposentar ou de se manter aposentados no Regime Próprio de Previdência Social Estadual, mantidos os respectivos deveres de contribuição. Parágrafo único As contribuições, os proventos de aposentadoria e as pensões serão atualizadas na forma da lei.
+
 Subseção III Dos Servidores Públicos Militares
 
 Art. 141 São servidores públicos militares os integrantes da Polícia Militar do Estado e do Corpo de Bombeiros Militar.
