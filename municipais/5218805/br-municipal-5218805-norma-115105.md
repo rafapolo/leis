@@ -130,7 +130,7 @@ f) caso tenha sido lavrada a escritura de doação com as cláusulas de inaliena
 
 § 8º Transcorrido o prazo previsto no inciso III deste artigo, sem que o donatário de empreendimento inativo faço uso de qualquer das opções das alíneas “a”, “b”, “c”, “d” e “f” do § 7º, o imóvel será revertido ao patrimônio público municipal.
 
-§ 8º Transcorrido o prazo previsto no inciso III deste artigo sem que o donatário faço uso de qualquer das opções estabelecidas nas alíneas “a”, “b” e “c” acima, o imóvel será revertido ao patrimônio público municipal.
+§ 8º Transcorrido o prazo previsto no inciso III deste artigo, sem que o donatário de empreendimento inativo faço uso de qualquer das opções das alíneas “a”, “b”, “c” e “d” do § 7º, o imóvel será revertido ao patrimônio público municipal.
 
 § 9º As benfeitorias dos empreendimentos, em caso de reversão, são incorporadas ao imóvel e revertidas ao patrimônio público sem qualquer indenização.
 
