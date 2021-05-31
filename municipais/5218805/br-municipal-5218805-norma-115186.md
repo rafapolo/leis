@@ -310,8 +310,6 @@ Art. 21. Fica extinta a Secretaria Municipal de Políticas Estratégicas - SMPE,
 
 Art. 22. Fica estabelecida a vinculação da Agenda Executiva ao Gabinete do Prefeito.
 
-Art. 22. Fica extinta a Agenda Executiva no âmbito do Gabinete do Prefeito e suas competências transferidas para a Procuradoria-Geral do Município.
-
 Art. 23. Fica extinta a Secretaria Municipal de Governo e Articulação Municipal – SMG e suas competências transferidas para o Gabinete do Prefeito.
 
 Art. 24. A Secretaria Municipal de Administração e Planejamento – SMAP passa a se denominar Secretaria Municipal de Planejamento e Gestão – SMPG.
@@ -858,6 +856,8 @@ Art. 57. A Procuradoria-Geral do Município - PGM, instituição permanente, ess
 
 §8º Insere-se no âmbito da competência da Procuradoria-Geral do Município as atribuições inerentes a assuntos legislativos das fases preliminar e complementar do processo legislativo, no âmbito do Poder Executivo, tais como:
 
+I - preparação de anteprojetos de leis de iniciativa do Chefe do Poder Executivo, incluindo as respectivas justificativas;
+
 II - elaboração de razões de veto aos autógrafos submetidos à sanção do Chefe do Poder Executivo;
 
 III - assessoramento jurídico aos órgãos municipais nas propostas de alteração ou criação de novas leis municipais;
@@ -869,8 +869,6 @@ V - consolidação das leis municipais;
 VI - outras atribuições previstas no regimento interno da Procuradoria Geral do Município nos termos dos arts. 43 e 99 destas Lei.
 
 Seção IV-A
-
-Seção VI
 
 **Da Secretaria Municipal de Governo**
 
@@ -2092,16 +2090,6 @@ Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exc
 
 Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exceção dos Anexos III, IV, V, VI, VII, VIII, IX e X, que passam a integrar esta Lei, e que se extinguirão na data de 31 de dezembro de 2024.
 
-Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exceção dos Anexos III, IV, V, VI, VIL VIII, IX e X, que passam a integrar esta Lei e que se extinguem na data de 30 de setembro de 2021.
-
-Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exceção dos Anexos III, IV, V, VI, VII, VIII, IX e X, que passam a integrar esta Lei, que se extinguirão na data de 31 de março de 2022.
-
-Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exceção dos Anexos III, IV, V, VI, VII, VIII, IX e X, que passam a integrar esta Lei, e se extinguirão na data de 31 de dezembro de 2022.
-
-Art. 103. Fica revogada a Lei Complementar 6.279, de 01 de julho de 2013, à exceção dos Anexos III, IV, V, VI, VII, VIII, IX e X, que passam a integrar esta Lei, e se extinguirão na data de 30 de junho de 2023.
-
-Parágrafo único. Os Anexos referidos no caput deste artigo estão dispostos nos Anexos XI, XII, XIII, XIV, XV e XVI, desta Lei.
-
 §1º Os Anexos referidos no caput deste artigo estão dispostos nos Anexos XI, XII, XIII, XIV, XV e XVI desta Lei.
 
 §2º Não haverá novas nomeações para os cargos e funções comissionadas previstos nos Anexos a que se refere este artigo, os quais serão extintos à medida em que vagarem, até o prazo previsto no caput deste artigo.
@@ -2154,6 +2142,7 @@ Procurador-Geral
 | DAS-1 | Superintendente | Exercer atividades de chefia e coordenação superior das unidades administrativas de maior complexidade e responsabilidade elevadas, integrando o planejamento estratégico ao executivo. Acompanhar a execução orçamentária referente atividades e programas sob sua responsabilidade e promover reuniões periódicas com as chefias de setores da Secretaria subordinados a sua supervisão. Exercer função aglutinadora de elevada especialização, com alto grau de complexidade. Atributos complementares que deverão ser especificados no Decreto de nomeação. |
 | DAS-2 | Assessor Especial – Nível 1 | Exercer atividades de assessoramento direto especializado de alta complexidade e de nível estratégico nas diversas Secretarias, órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, por meio de articulações políticas e estratégicas, bem como o auxílio na concepção e aprimoramento de políticas públicas complexas e executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação.
 
+Exercer atividades de assessoramento direto especializado de alta complexidade e de nível estratégico ao gabinete do Prefeito, à Secretaria Municipal da Fazenda, à Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo e Secretaria Municipal de Assistência Social, por meio de articulações políticas e estratégicas, bem como o auxílio na concepção e aprimoramento de políticas públicas complexas e executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-2 | Corregedor | Exercer a autoridade competente pela apuração da responsabilidade criminal responsabilidade administrativa e das infrações disciplinares atribuídas ao servidores integrantes do Quadro da Guarda Civil Municipal, previstas no Regime Jurídico e no Regulamento Disciplinar da Guarda Municipal, coordenando e executando todas as competências atribuídas ao órgão denominado Corregedoria da Guarda Civil Municipal. |
 | DAS-2A
 
@@ -2162,14 +2151,17 @@ Procurador-Geral
 | DAS-4 | Coordenador | Exercer a chefia e coordenação operacional das unidades de sua competência e de menor complexidade. Coordenar a elaboração e acompanhar a implantação de ações e projetos na esfera administrativa, primando pela modernização dos procedimentos. Assistir ao Diretor ou superior imediato nas suas atividades de organização do planejamento. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-4 | Assessor Especial - Nível 2 | Exercer atividades de assessoramento direto de média complexidade e de nível estratégico nas diversas Secretarias, Órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, por meio de articulações políticas e estratégicas, bem com o a execução de ações de acompanhamento, planejamento, otimização, proposição de soluções e resolução de questões de nível técnico, bem como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação.
 
+Exercer atividades de assessoramento direto de média complexidade e de nível estratégico ao Gabinete do Prefeito, à Secretaria Municipal de Planejamento e Gestão, Secretaria Municipal de Assistência Social e Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo por meio de articulações políticas e estratégicas, bem como a execução de ações de acompanhamento, planejamento, otimização, proposição de soluções e resolução de questões de nível técnico, bem como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-5 | Assessor Especial – Nível 3 | Exercer atividades de assessoramento direto de média complexidade e de nível tático nas diversas Secretarias e órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, por meio de articulações político administrativas com a população, Órgãos e Entidades da Administração Pública Municipal, bem como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação.
 
+Exercer atividades de assessoramento direto de média complexidade e de nível tático ao gabinete do Prefeito, à Secretaria Municipal de Saúde e à Secretaria Municipal de Planejamento e Gestão, por meio de articulações político administrativas com a população, Órgãos e Entidades da Administração Pública Municipal, bem como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-5 | Assessor Técnico | Exercer atividades de consultoria e assessoramento técnico de nível superior compreendendo elaboração de projeto, pareceres técnicos, estruturação de relatórios de inteligência no âmbito da sua área de atuação para subsidiar tomada de decisão superior, participação em comissões, pesquisa ativa de benchmarking em outros Municípios, Estados, União e outros Países para aprimoramento das políticas públicas do Município e aprimoramento dos serviços públicos prestados ao Cidadão, bem como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-5 | Chefe de Gabinete | Exercer as atividades de assessoramento direto ao Secretario ao qual está vinculado, competindo-lhe a promoção e articulação dos contatos administrativos, políticos e sociais. Coordenar a agenda de compromissos e atividades relativas às relações públicas do gabinete, promovendo a interlocução de reuniões convocadas pelo Secretário com seus servidores e controlar a tramitação de processos e documentos que tenham sido encaminhados ao Secretário. Executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-5 | Gestor
 
 | DAS-6 | Assessor Especial – Nível 4 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) | Exercer atividades de assessoramento direto de baixa complexidade nível administrativo e operacional ao gabinete do Prefeito e à Secretaria Municipal de Saúde, por meio de articulações políticas operacionais controle e assessoramento na tramitação de documentos, projetos, processos e demandas de interesse do Prefeito e do Secretário Municipal de Sa Seus atributos complementares deverão ser especificados no Decreto de nomeação. Exercer atividades de assessoramento direto de baixa complexidade e de nível administrativo e operacional nas diversas Secretarias, Órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, por meio de articulações políticas operacionais, controle e assessoramento na tramitação de documentos. Seus atributos complementares deverão ser especificados no Decreto de nomeação.
 
+(Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) |
 | DAS-6 | Assessor Técnico de Gabinete - Nível 1
 
 | DAS-6 | Assessor de Gabinete – Nível 1
@@ -2182,6 +2174,7 @@ Procurador-Geral
 | DAS-7 | Ouvidor | Receber dos cidadãos a comunicação de denúncias, irregularidades, críticas, sugestões, informações sobre atos dos agentes públicos ou sobre serviços por ele prestados, em caráter anônimo ou não, mediando e facilitando comunicação entre o cidadão e a Administração Pública, promovendo relação equilibrada e transparente e encaminhando as demandas par Órgãos ou Entidades responsáveis, com o fim de buscar a solução para que lhe foi apresentado. Monitorar as providências adotadas encaminhadas pelas Secretarias e Órgãos Municipais, a partir das dema encaminhadas pelos cidadãos, efetuando o registro e o controle dos resultados. |
 | DAS-8 | Assessor Especial – Nível 5 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) | Exercer atividades de assessoramento direto de baixa complexidade nível operacional ao gabinete do Prefeito, à Secretaria Municipal de S e à Secretaria Municipal de Planejamento e Gestão. Executar atividades operacionais técnico administrativas, bem como atribuições e atributos especificados no Decreto de nomeação. Exercer atividades de assessoramento direto de baixa complexidade e de nível operacional nas diversas Secretarias, Órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, Executar atividades operacionais técnico administrativas, bem como atribuições especificados no Decreto de nomeação.
 
+(Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) |
 | DAS-8 | Assessor Técnico de Gabinete - Nível 2
 
 | DAS-8 | Assessor de Comunicação
@@ -2208,8 +2201,6 @@ Procurador-Geral
 
 **QUADRO DE CLASSIFICAÇÃO, QUANTITATIVO E VALORES DAS FUNÇÕES GRATIFICADAS (FG)**
 
-1\. Tabela 1 - Consolidada
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-1 | 10 | 3.150,00 |
@@ -2220,8 +2211,6 @@ Procurador-Geral
 | FG-6 | 169 | 787,50 |
 | FG-7 | 135 | 525,00 |
 | Total: | 602 |   |
-
-1\. Tabela 1 - Consolidada
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2369,8 +2358,6 @@ Procurador-Geral
 
 929
 
-1\. Tabela 2 - Prefeitura Municipal de Rio Verde
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-1 | 7 | 3.150,00 |
@@ -2381,8 +2368,6 @@ Procurador-Geral
 | FG-6 | 49 | 787,50 |
 | FG-7 | 77 | 525,00 |
 | Total: | 313 |   |
-
-1\. Tabela 2 - Prefeitura Municipal de Rio Verde
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2459,8 +2444,6 @@ Procurador-Geral
 
 292
 
-2\. Tabela 3 - Secretaria Municipal de Educação - SME
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-2 | 1 | 2.625,00 |
@@ -2484,16 +2467,12 @@ Procurador-Geral
 | FG-7 | 50 | 525,00 |
 | Total: | 274 |   |
 
-3\. Tabela 4 - Secretaria Municipal de Saúde – SMS
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-2 | 1 | 2.625,00 |
 | FG-6 | 3 | 787,50 |
 | FG-7 | 13 | 525,00 |
 | Total: | 17 |   |
-
-3\. Tabela 4 - Secretaria Municipal de Saúde – SMS
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2527,8 +2506,6 @@ Procurador-Geral
 | FG-7 | 56
 
 | TOTAL | 268
-
-4\. Tabela 5 - Secretaria Municipal de Assistência Social – SMAS
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2567,14 +2544,10 @@ Procurador-Geral
 | FG-4 | 30 | 1.575,00 |
 | Total: | 34
 
-6\. Tabela 7 - Controladoria-Geral do Município – CGM
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-3 | 15 | 2.100,00 |
 | Total: | 15 |   |
-
-6\. Tabela 7 - Controladoria-Geral do Município – CGM
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2612,8 +2585,6 @@ Procurador-Geral
 
 | Total: | 3
 
-9\. Tabela 10 - Instituto de Previdência de Assistência dos Servidores Municipais de Rio Verde – IPARV
-
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-2 | 2 | 3.034,76 |
@@ -2630,8 +2601,6 @@ Procurador-Geral
 | FG-6 | 4 | 910,43 |
 | Total: | 11 |   |
 
-10\. Tabela 11 - Guarda Civil Municipal – GCM
-
 | ESPÉCIE/NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
 | FG-6 | 10 | 910,43 |
@@ -2644,8 +2613,6 @@ Procurador-Geral
 | FG-2 | 11
 
 | Total: | 11
-
-11\. Tabela 12 - Agência de Regulação dos Serviços Públicos de Saneamento Básico –AMAE
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2947,12 +2914,6 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 |   | Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI
 
 |   | Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU
-
-ANEXO VIII
-
-QUADRO DE CLASSIFICAÇÃO E VALORES DOS CARGOS DE CONFIANÇA (CC) E CARGOS DE PROVIMENTO EM COMISSÃO (DAS)
-
-AGÊNCIA MUNICIPAL DE REGULAÇÃO DOS SERVIÇOS DE ÁGUA E ESGOTO DE RIO VERDE – AMAE
 
 | CARGOS DE CONFIANÇA (CC) | ESPÉCIE/NÍVEL | CARGO DE REFERÊNCIA | QUANTITATIVO | VALOR |
 | --- | --- | --- | --- | --- |
