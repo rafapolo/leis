@@ -1814,27 +1814,35 @@ Art. 61-A. Para incentivar as atividades de inovação e os investimentos produt
 
 § 2º O aporte de capital poderá ser realizado por pessoa física ou por pessoa jurídica, denominadas investidor-anjo.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O aporte de capital poderá ser realizado por pessoa física, por pessoa jurídica ou por fundos de investimento, conforme regulamento da Comissão de Valores Mobiliários, que serão denominados investidores-anjos.
 
 § 3º A atividade constitutiva do objeto social é exercida unicamente por sócios regulares, em seu nome individual e sob sua exclusiva responsabilidade.
 
 § 4º O investidor-anjo:
 
-I - não será considerado sócio nem terá qualquer direito a gerência ou voto na administração da empresa;
+I - não será considerado sócio nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em caráter estritamente consultivo, conforme pactuação contratual;
 
 II - não responderá por qualquer dívida da empresa, inclusive em recuperação judicial, não se aplicando a ele o [art. 50 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil](https://www.planalto.gov.br/ccivil_03/leis/2002/L10406.htm#art50);
 
-III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de cinco anos.
+III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de 7 (sete) anos;
+
+IV - poderá exigir dos administradores as contas justificadas de sua administração e, anualmente, o inventário, o balanço patrimonial e o balanço de resultado econômico; e
+
+V - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, exceto se houver pactuação contratual que determine época própria para isso.
 
 § 5º Para fins de enquadramento da sociedade como microempresa ou empresa de pequeno porte, os valores de capital aportado não são considerados receitas da sociedade.
 
 § 6º Ao final de cada período, o investidor-anjo fará jus à remuneração correspondente aos resultados distribuídos, conforme contrato de participação, não superior a 50% (cinquenta por cento) dos lucros da sociedade enquadrada como microempresa ou empresa de pequeno porte.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º As partes contratantes poderão:
+
+I - estipular remuneração periódica, ao final de cada período, ao investidor-anjo, conforme contrato de participação; ou
+
+II - prever a possibilidade de conversão do aporte de capital em participação societária.
 
 § 7º O investidor-anjo somente poderá exercer o direito de resgate depois de decorridos, no mínimo, dois anos do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma do [art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil](https://www.planalto.gov.br/ccivil_03/leis/2002/L10406.htm#art1031), não podendo ultrapassar o valor investido devidamente corrigido.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º O investidor-anjo somente poderá exercer o direito de resgate depois de decorridos, no mínimo, 2 (dois) anos do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma prevista no [art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil)](https://www.planalto.gov.br/ccivil_03/leis/2002/L10406.htm#art1031), não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
 
 § 8º O disposto no § 7º deste artigo não impede a transferência da titularidade do aporte para terceiros.
 
@@ -1848,7 +1856,7 @@ Art. 61-C. Caso os sócios decidam pela venda da empresa, o investidor-anjo ter�
 
 Art. 61-D. Os fundos de investimento poderão aportar capital como investidores-anjos em microempresas e empresas de pequeno porte.
 
-Art. 61-D [redação anterior não preservada na fonte]
+Art. 61-D. Os fundos de investimento poderão aportar capital como investidores-anjos em microempresas e em empresas de pequeno porte, conforme regulamentação da Comissão de Valores Mobiliários.
 
 Seção I-A
 
@@ -1946,11 +1954,11 @@ II - os Estados e o Distrito Federal, em relação ao ICMS.
 
 § 6º Para efeito da execução do orçamento previsto neste artigo, os órgãos e instituições poderão alocar os recursos destinados à criação e ao custeio de ambientes de inovação, incluindo incubadoras, parques e centros vocacionais tecnológicos, laboratórios metrológicos, de ensaio, de pesquisa ou apoio ao treinamento, bem como custeio de bolsas de extensão e remuneração de professores, pesquisadores e agentes envolvidos nas atividades de apoio tecnológico complementar.
 
-Art. 65-A. É criado o Inova Simples, regime especial simplificado que concede às iniciativas empresariais de caráter incremental ou disruptivo que se autodeclarem como startups ou empresas de inovação tratamento diferenciado com vistas a estimular sua criação, formalização, desenvolvimento e consolidação como agentes indutores de avanços tecnológicos e da geração de emprego e renda.
+Art. 65-A. Fica criado o Inova Simples, regime especial simplificado que concede às iniciativas empresariais de caráter incremental ou disruptivo que se autodeclarem como empresas de inovação tratamento diferenciado com vistas a estimular sua criação, formalização, desenvolvimento e consolidação como agentes indutores de avanços tecnológicos e da geração de emprego e renda.
 
-§ 1º Para os fins desta Lei Complementar, considera-se startup a empresa de caráter inovador que visa a aperfeiçoar sistemas, métodos ou modelos de negócio, de produção, de serviços ou de produtos, os quais, quando já existentes, caracterizam startups de natureza incremental, ou, quando relacionados à criação de algo totalmente novo, caracterizam startups de natureza disruptiva.
+§ 1º [(Revogado).](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp182.htm#art18)
 
-§ 2º As startups caracterizam-se por desenvolver suas inovações em condições de incerteza que requerem experimentos e validações constantes, inclusive mediante comercialização experimental provisória, antes de procederem à comercialização plena e à obtenção de receita.
+§ 2º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp182.htm#art18).
 
 § 3º O tratamento diferenciado a que se refere o caput deste artigo consiste na fixação de rito sumário para abertura e fechamento de empresas sob o regime do Inova Simples, que se dará de forma simplificada e automática, no mesmo ambiente digital do portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios (Redesim), em sítio eletrônico oficial do governo federal, por meio da utilização de formulário digital próprio, disponível em janela ou ícone intitulado Inova Simples.
 
@@ -1958,7 +1966,7 @@ Art. 65-A. É criado o Inova Simples, regime especial simplificado que concede �
 
 I - qualificação civil, domicílio e CPF;
 
-II - descrição do escopo da intenção empresarial inovadora e definição da razão social, que deverá conter obrigatoriamente a expressão “Inova Simples (I.S.)”;
+II - descrição do escopo da intenção empresarial inovadora, que utilize modelos de negócios inovadores para a geração de produtos ou serviços, e definição do nome empresarial, que conterá a expressão ‘Inova Simples (I.S.)’;
 
 III - autodeclaração, sob as penas da lei, de que o funcionamento da empresa submetida ao regime do Inova Simples não produzirá poluição, barulho e aglomeração de tráfego de veículos, para fins de caracterizar baixo grau de risco, nos termos do § 4º do art. 6º desta Lei Complementar;
 
@@ -1970,11 +1978,11 @@ V - em caráter facultativo, a existência de apoio ou validação de instituto 
 
 § 6º A empresa submetida ao regime do Inova Simples constituída na forma deste artigo deverá abrir, imediatamente, conta bancária de pessoa jurídica, para fins de captação e integralização de capital, proveniente de aporte próprio de seus titulares ou de investidor domiciliado no exterior, de linha de crédito público ou privado e de outras fontes previstas em lei.
 
-§ 7º No portal da Redesim, no espaço destinado ao preenchimento de dados do Inova Simples, deverá ser criado campo ou ícone para comunicação automática ao Instituto Nacional da Propriedade Industrial (INPI) do conteúdo inventivo do escopo da inciativa empresarial, se houver, para fins de registro de marcas e patentes, sem prejuízo de o titular providenciar os registros de propriedade intelectual e industrial diretamente, de moto próprio, no INPI.
+§ 7º No portal da Redesim, no espaço destinado ao preenchimento de dados do Inova Simples, será disponibilizado ícone que direcionará a ambiente virtual do Instituto Nacional da Propriedade Industrial (INPI), do qual constarão orientações para o depósito de pedido de patente ou de registro de marca.
 
-§ 8º O INPI deverá criar mecanismo que concatene desde a recepção dos dados ao processamento sumário das solicitações de marcas e patentes de empresas Inova Simples.
+§ 8º O exame dos pedidos de patente ou de registro de marca, nos termos deste artigo, que tenham sido depositados por empresas participantes do Inova Simples será realizado em caráter prioritário.
 
-§ 9º Os recursos capitalizados não constituirão renda e destinar-se-ão exclusivamente ao custeio do desenvolvimento de projetos de startup de que trata o § 1º deste artigo.
+§ 9º [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp182.htm#art18).
 
 § 10. É permitida a comercialização experimental do serviço ou produto até o limite fixado para o MEI nesta Lei Complementar.
 
