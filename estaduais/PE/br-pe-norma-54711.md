@@ -32,6 +32,8 @@ a) crédito tributário:
 
 1\. garantido por depósito em dinheiro, bloqueio de valores, carta de fiança ou seguro garantia, que tenha sido objeto de decisão judicial transitada em julgado favorável à Fazenda Pública; e
 
+2\. objeto de ação penal em que tenha sido proferida decisão condenatória transitada em julgado; e
+
 b) contribuinte optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional, previsto na Lei Complementar Federal nº 123, de 14 de dezembro de 2006; e
 
 II - fica condicionado ao atendimento dos seguintes requisitos:
@@ -92,6 +94,8 @@ a) decorrente de operações ou prestações interestaduais que destinem mercado
 
 b) retido e não recolhido, na qualidade de contribuinte substituto pelas saídas;
 
+c) relativo ao crédito tributário objeto de denúncia oferecida pelo Ministério Público, desde que não haja decisão condenatória transitada em julgado;
+
 II - dispensa-se a exigência de garantias;
 
 III - não se aplica limite máximo de quantidade de:
@@ -121,6 +125,8 @@ Parágrafo único. A ILC deve ser destinada na forma estabelecida no art. 46 da 
 Art. 7º O descumprimento de quaisquer das condições estabelecidas nesta Lei Complementar implica revogação do benefício previsto no art. 2º, com recomposição dos valores dispensados e exigibilidade imediata do crédito tributário.
 
 Parágrafo único. Na hipótese de perda do parcelamento, a revogação de que trata o _caput_ é proporcional ao montante remanescente do crédito tributário não pago.
+
+Art. 7º-A. Não configura hipótese de impedimento, prevista no artigo 16 da [Lei nº 11.675, de 11 de outubro de 1999](https://legis.alepe.pe.gov.br/?lo116751999), que dispõe sobre o Programa de Desenvolvimento do Estado de Pernambuco - Prodepe, o pagamento espontâneo à vista ou a Regularização de Débito, formalizada nos termos desta Lei Complementar, por empresa beneficiária do Prodepe.
 
 Art. 8º A aplicação do disposto nesta Lei Complementar não confere direito à restituição ou à compensação de valores recolhidos até a data de sua publicação.
 
