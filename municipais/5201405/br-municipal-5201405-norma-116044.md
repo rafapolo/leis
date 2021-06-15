@@ -718,8 +718,6 @@ Parágrafo único. O Secretário da Fazenda não conhecerá de consulta que vers
 
 .
 
-.
-
 SEÇÃO III
 
 DA GARANTIA E EFEITOS DA CONSULTA
@@ -799,6 +797,8 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 § 2º Os Membros/Conselheiros serão nomeados pelo Prefeito Municipal, dentre brasileiros, com comprovada idoneidade moral e relativos conhecimentos tributários e fiscais.
 
 § 3º O Secretário da Fazenda indicará, em lista simples, os membros/conselheiros representantes da Fazenda Pública, sendo que, no mínimo, 80% (oitenta por cento) destes deverão ser Auditores Fiscais Tributários, Fiscais de Tributos e Auditores Fiscais, com, pelo menos, 3 (três) anos de exercício na função ou no cargo.
+
+.
 
 § 4º A renovação e/ou substituição dos membros/conselheiros do Colegiado de Recursos Tributários deverá ser feita gradualmente, atingindo, no máximo, 50% (cinquenta por cento) a cada vez, não se aplicando, nesta hipótese, a vedação do § 5º deste artigo.
 
