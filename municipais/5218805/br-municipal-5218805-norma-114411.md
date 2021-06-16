@@ -152,8 +152,6 @@ Parágrafo único. Para a caracterização da reincidência de que trata o caput
 
 Art. 7º Os proprietários de terrenos na zona urbana, são obrigados a conservá-los limpos.
 
-Parágrafo único. Nos terrenos referidos neste artigo não será permitido, fossa e poços abertos, assim como quaisquer buracos que possam oferecer perigo a integridade física das pessoas, conservar águas estagnadas e depositar animais mortos.
-
 § 1º Nos terrenos referidos neste artigo não serão permitidos fossa e poços abertos, assim como quaisquer buracos que possam oferecer perigo a integridade física das pessoas, conservar águas estagnadas e depositar animais mortos.
 
 § 2º Mantê-los limpos com capinagem mecânica, química ou manual, roçagem do mato manual e/ou mecânica, onde deverão possuir no máximo 70 cm (setenta centímetros) de altura, eventualmente crescido no terreno edificado ou não, localizados na zona urbana e de expansão urbana do Município, evitando que sejam utilizados como depósitos de resíduos de qualquer natureza, especialmente lixo doméstico e entulho ou qualquer material nocivo à vizinhança e a coletividade, sendo vedada a utilização de queima.
