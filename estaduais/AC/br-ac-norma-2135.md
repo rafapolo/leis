@@ -42,6 +42,8 @@ Dispõe sobre a remuneração dos cargos de provimento efetivo e em comissão da
 
 **§ 3º** O auxílio-saúde concedido aos servidores ativos, inativos e pensionistas da Assembleia Legislativa do Estado do Acre, nos termos em que preceitua a Resolução nº 126, de 29 de junho de 2008, convalidada pela Lei nº 3.335, de 13 de dezembro de 2017, passa a ser pago à título de Vantagem Pessoal.
 
+**§ 3º** Aos servidores ativos, inativos e aos pensionistas é devido auxílio saúde, no valor estabelecido no § 3º, da Lei nº 3.378, de 17 de abril de 2018, em sua redação original.
+
 **§ 4º** O auxílio bolsa de estudos, na forma de reembolso parcial, será concedido aos servidores efetivos, de acordo com as disposições constantes na Resolução Plenária específica e disponibilidade orçamentária e financeira da ALEAC.
 
 **§ 5º** A Gratificação de Produtividade concedida aos Consultores Legislativos, passa a ser denominada Gratificação de Assessoramento Jurídico Especializado – GRAJE, no percentual correspondente a cinco ponto zero vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Superior do Quadro de Pessoal da ALEAC.
@@ -105,14 +107,11 @@ Dispõe sobre a remuneração dos cargos de provimento efetivo e em comissão da
 Governador do Estado do Acre
 
 **ANEXO I**
-**TABELA DE VENCIMENTO**
 **QUADRO DE PROVIMENTO EFETIVO**
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="15"> <s>**TABELA DE CARREIRAS E VENCIMENTO**</s> </td><td><s> </s></td></tr><tr><td colspan="2" rowspan="2"> <s>**CARREIRAS**</s> </td><td colspan="3"> <s>**A**</s> </td><td colspan="3"> <s>**B**</s> </td><td colspan="3"> <s>**C**</s> </td><td colspan="4"> <s>**D**</s> </td><td><s> </s></td></tr><tr><td> <s>**1**</s> </td><td> <s>**2**</s> </td><td> <s>**3**</s> </td><td> <s>**4**</s> </td><td> <s>**5**</s> </td><td> <s>**6**</s> </td><td> <s>**7**</s> </td><td> <s>**8**</s> </td><td> <s>**9**</s> </td><td> <s>**10**</s> </td><td> <s>**11**</s> </td><td> <s>**12**</s> </td><td> <s>**13**</s> </td><td><s> </s></td></tr><tr><td colspan="2"> <s>Tempo de Serviço</s> </td><td rowspan="2"> <s>0 anos</s> </td><td rowspan="2"> <s>3 anos</s> </td><td rowspan="2"> <s>6 anos</s> </td><td rowspan="2"> <s>9 anos</s> </td><td rowspan="2"> <s>12 anos</s> </td><td rowspan="2"> <s>15 anos</s> </td><td rowspan="2"> <s>18 anos</s> </td><td rowspan="2"> <s>21anos</s> </td><td rowspan="2"> <s>24anos</s> </td><td rowspan="2"> <s>27 anos</s> </td><td rowspan="2"> <s>30 anos</s> </td><td rowspan="2"> <s>33 anos</s> </td><td rowspan="2"> <s>36 anos</s> </td><td><s> </s></td></tr><tr><td colspan="2"><s> </s></td><td><s> </s></td></tr><tr><td colspan="2" rowspan="3"> <s>**CONSULTOR LEGISLATIVO**</s> <s>**ANALISTA LEGISLATIVO**</s> <s>**MEDICO**</s> </td><td> <s>2.937,07</s> </td><td> <s>3.091,65</s> </td><td> <s>3.254,37</s> </td><td> <s>3.425,65</s> </td><td> <s>3.605,95</s> </td><td> <s>3.795,74</s> </td><td> <s>3.995,51</s> </td><td> <s>4.205,80</s> </td><td> <s>4.427,16</s> </td><td> <s>4.660,17</s> </td><td> <s>4.893,18</s> </td><td> <s>5.137,84</s> </td><td> <s>5.394,73</s> </td><td><s> </s></td></tr><tr><td> <s>2.937,07</s> </td><td> <s>3.091,65</s> </td><td> <s>3.254,37</s> </td><td> <s>3.425,65</s> </td><td> <s>3.605,95</s> </td><td> <s>3.795,74</s> </td><td> <s>3.995,51</s> </td><td> <s>4.205,80</s> </td><td> <s>4.427,16</s> </td><td> <s>4.660,17</s> </td><td> <s>4.893,18</s> </td><td> <s>5.137,84</s> </td><td> <s>5.394,73</s> </td><td><s> </s></td></tr><tr><td> <s>2.937,07</s> </td><td> <s>3.091,65</s> </td><td> <s>3.254,37</s> </td><td> <s>3.425,65</s> </td><td> <s>3.605,95</s> </td><td> <s>3.795,74</s> </td><td> <s>3.995,51</s> </td><td> <s>4.205,80</s> </td><td> <s>4.427,16</s> </td><td> <s>4.660,17</s> </td><td> <s>4.893,18</s> </td><td> <s>5.137,84</s> </td><td> <s>5.394,73</s> </td><td><s> </s></td></tr><tr><td rowspan="8"> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>TÉCNICO LEGISLATIVO</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> <s>&nbsp;</s> </td><td rowspan="2"> <s>I</s> </td><td rowspan="2"> <s>2.790,22</s> </td><td rowspan="2"> <s>2.937,07</s> </td><td rowspan="2"> <s>3.091,65</s> </td><td rowspan="2"> <s>3.254,37</s> </td><td rowspan="2"> <s>3.425,65</s> </td><td rowspan="2"> <s>3.605,95</s> </td><td rowspan="2"> <s>3.795,74</s> </td><td rowspan="2"> <s>3.995,51</s> </td><td rowspan="2"> <s>4.205,80</s> </td><td rowspan="2"> <s>4.427,16</s> </td><td rowspan="2"> <s>4.648,52</s> </td><td rowspan="2"> <s>4.880,95</s> </td><td rowspan="2"> <s>5.124,99</s> </td><td><s> </s></td></tr><tr><td><s> </s></td></tr><tr><td rowspan="2"> <s>II</s> </td><td rowspan="2"> <s>2.206,84</s> </td><td rowspan="2"> <s>2.322,99</s> </td><td rowspan="2"> <s>2.445,26</s> </td><td rowspan="2"> <s>2.573,95</s> </td><td rowspan="2"> <s>2.709,42</s> </td><td rowspan="2"> <s>2.852,03</s> </td><td rowspan="2"> <s>3.002,13</s> </td><td rowspan="2"> <s>3.160,14</s> </td><td rowspan="2"> <s>3.326,46</s> </td><td rowspan="2"> <s>3.501,54</s> </td><td rowspan="2"> <s>3.676,62</s> </td><td rowspan="2"> <s>3.860,45</s> </td><td rowspan="2"> <s>4.053,47</s> </td><td><s> </s></td></tr><tr><td><s> </s></td></tr><tr><td rowspan="2"> <s>III</s> </td><td rowspan="2"> <s>&nbsp;</s> <s>2.096,48</s> </td><td rowspan="2"> <s>2.206,82</s> </td><td rowspan="2"> <s>&nbsp;</s> <s>2.322,97</s> </td><td rowspan="2"> <s>2.445,23</s> </td><td rowspan="2"> <s>2.573,93</s> </td><td rowspan="2"> <s>2.709,40</s> </td><td rowspan="2"> <s>2.852,00</s> </td><td rowspan="2"> <s>3.002,10</s> </td><td rowspan="2"> <s>3.160,11</s> </td><td rowspan="2"> <s>3.326,43</s> </td><td rowspan="2"> <s>3.492,75</s> </td><td rowspan="2"> <s>3.667,39</s> </td><td rowspan="2"> <s>3.850,76</s> </td><td><s> </s></td></tr><tr><td><s> </s></td></tr><tr><td rowspan="2"> <s>IV</s> </td><td rowspan="2"> <s>1.191,95</s> </td><td rowspan="2"> <s>1.254,69</s> </td><td rowspan="2"> <s>1.320,72</s> </td><td rowspan="2"> <s>1.390,24</s> </td><td rowspan="2"> <s>1.463,41</s> </td><td rowspan="2"> <s>1.540,43</s> </td><td rowspan="2"> <s>1.621,50</s> </td><td rowspan="2"> <s>1.706,84</s> </td><td rowspan="2"> <s>1.796,68</s> </td><td rowspan="2"> <s>1.891,24</s> </td><td rowspan="2"> <s>1.985,80</s> </td><td rowspan="2"> <s>2.085,09</s> </td><td rowspan="2"> <s>2.189,35</s> </td><td><s> </s></td></tr><tr><td><s> </s></td></tr></tbody></table>
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="15"> <s>**ANEXO I**</s> </td></tr><tr><td colspan="15"> <s>**TABELA DE VENCIMENTO**</s> </td></tr><tr><td colspan="15"> <s>**QUADRO DE PROVIMENTO EFETIVO**</s> </td></tr><tr><td colspan="15"> <s>TABELA COM REPOSIÇÃO DE 10,06%</s> <s>APLICADA A PARTIR DE JANEIRO/22</s> </td></tr><tr><td colspan="15"> <s>**TABELA DE CARREIRAS E VENCIMENTO**</s> </td></tr><tr><td colspan="2" rowspan="2"> <s>**CARREIRAS**</s> </td><td colspan="3"> <s>A</s> </td><td colspan="3"> <s>B</s> </td><td colspan="3"> <s>C</s> </td><td colspan="4"> <s>D</s> </td></tr><tr><td> <s>1</s> </td><td> <s>2</s> </td><td> <s>3</s> </td><td> <s>4</s> </td><td> <s>5</s> </td><td> <s>6</s> </td><td> <s>7</s> </td><td> <s>8</s> </td><td> <s>9</s> </td><td> <s>10</s> </td><td> <s>11</s> </td><td> <s>12</s> </td><td> <s>13</s> </td></tr><tr><td colspan="2"> <s>**Tempo de Serviço**</s> </td><td> <s>0 anos</s> </td><td> <s>3 anos</s> </td><td> <s>6 anos</s> </td><td> <s>9 anos</s> </td><td> <s>12 anos</s> </td><td> <s>15 anos</s> </td><td> <s>18 anos</s> </td><td> <s>21 anos</s> </td><td> <s>24 anos</s> </td><td> <s>27 anos</s> </td><td> <s>30 anos</s> </td><td> <s>33 anos</s> </td><td> <s>36 anos</s> </td></tr><tr><td colspan="2"> <s>CONSULTOR LEGISLATIVO</s> </td><td rowspan="3"> <s>3.232,54</s> </td><td rowspan="3"> <s>3.402,67</s> </td><td rowspan="3"> <s>3.581,76</s> </td><td rowspan="3"> <s>3.770,27</s> </td><td rowspan="3"> <s>3.968,71</s> </td><td rowspan="3"> <s>4.177,59</s> </td><td rowspan="3"> <s>4.397,46</s> </td><td rowspan="3"> <s>4.628,90</s> </td><td rowspan="3"> <s>4.872,53</s> </td><td rowspan="3"> <s>5.128,98</s> </td><td rowspan="3"> <s>5.385,43</s> </td><td rowspan="3"> <s>5.654,71</s> </td><td rowspan="3"> <s>5.937,44</s> </td></tr><tr><td colspan="2"> <s>ANALISTA LEGISLATIVA&nbsp;</s> </td></tr><tr><td colspan="2"> <s>MÉDICO&nbsp;</s> </td></tr><tr><td rowspan="4"> <s>&nbsp;TÉCNICO LEGISLATIVO</s> </td><td> <s>I</s> </td><td> <s>3.070,92</s> </td><td> <s>3.232,54</s> </td><td> <s>3.402,67</s> </td><td> <s>3.581,76</s> </td><td> <s>3.770,27</s> </td><td> <s>3.968,71</s> </td><td> <s>4.177,59</s> </td><td> <s>4.397,46</s> </td><td> <s>4.628,90</s> </td><td> <s>4.872,53</s> </td><td> <s>5.116,16</s> </td><td> <s>5.371,97</s> </td><td> <s>5.640,56</s> </td></tr><tr><td> <s>II</s> </td><td> <s>2.428,85</s> </td><td> <s>2.556,68</s> </td><td> <s>2.691,25</s> </td><td> <s>2.832,89</s> </td><td> <s>2.981,99</s> </td><td> <s>3.138,94</s> </td><td> <s>3.304,14</s> </td><td> <s>3.478,05</s> </td><td> <s>3.661,10</s> </td><td> <s>3.853,79</s> </td><td> <s>4.046,49</s> </td><td> <s>4.248,81</s> </td><td> <s>4.461,25</s> </td></tr><tr><td> <s>III</s> </td><td> <s>2.307,39</s> </td><td> <s>2.428,83</s> </td><td> <s>2.556,66</s> </td><td> <s>2.691,22</s> </td><td> <s>2.832,87</s> </td><td> <s>2.981,97</s> </td><td> <s>3.138,91</s> </td><td> <s>3.304,11</s> </td><td> <s>3.478,02</s> </td><td> <s>3.661,07</s> </td><td> <s>3.844,12</s> </td><td> <s>4.036,33</s> </td><td> <s>4.238,15</s> </td></tr><tr><td> <s>IV</s> </td><td> <s>1.311,86</s> </td><td> <s>1.380,91</s> </td><td> <s>1.453,58</s> </td><td> <s>1.530,10</s> </td><td> <s>1.610,63</s> </td><td> <s>1.695,40</s> </td><td> <s>1.784,62</s> </td><td> <s>1.878,55</s> </td><td> <s>1.977,43</s> </td><td> <s>2.081,50</s> </td><td> <s>2.185,57</s> </td><td> <s>2.294,85</s> </td><td> <s>2.409,60</s> </td></tr></tbody></table>
-
-**ANEXO I**
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="15" valign="bottom"> <s>**TABELA COM REPOSIÇÃO DE 4,83% APLICADA A PARTIR DE 1º DE MAIO DE 2025**</s> </td></tr><tr><td colspan="15" valign="bottom"> <s>**TABELA DE CARREIRAS E VENCIMENTOS**</s> </td></tr><tr><td colspan="2" rowspan="2"> <s>**CARREIRAS**</s> </td><td colspan="3" valign="bottom"> <s>**A**</s> </td><td colspan="3" valign="bottom"> <s>**B**</s> </td><td colspan="3" valign="bottom"> <s>**C**</s> </td><td colspan="4" valign="bottom"> <s>**D**</s> </td></tr><tr><td valign="bottom"> <s>**1**</s> </td><td valign="bottom"> <s>**2**</s> </td><td valign="bottom"> <s>**3**</s> </td><td valign="bottom"> <s>**4**</s> </td><td valign="bottom"> <s>**5**</s> </td><td valign="bottom"> <s>**6**</s> </td><td valign="bottom"> <s>**7**</s> </td><td valign="bottom"> <s>**8**</s> </td><td valign="bottom"> <s>**9**</s> </td><td valign="bottom"> <s>**10**</s> </td><td valign="bottom"> <s>**11**</s> </td><td valign="bottom"> <s>**12**</s> </td><td valign="bottom"> <s>**13**</s> </td></tr><tr><td colspan="2" valign="bottom"> <s>**TEMPO DE SERVIÇO**</s> </td><td valign="bottom"> <s>**0 ANOS**</s> </td><td valign="bottom"> <s>**3 ANOS**</s> </td><td valign="bottom"> <s>**6 ANOS**</s> </td><td valign="bottom"> <s>**9 ANOS**</s> </td><td valign="bottom"> <s>**12 ANOS**</s> </td><td valign="bottom"> <s>**15 ANOS**</s> </td><td valign="bottom"> <s>**18 ANOS**</s> </td><td valign="bottom"> <s>**21 ANOS**</s> </td><td valign="bottom"> <s>**24 ANOS**</s> </td><td valign="bottom"> <s>**27 ANOS**</s> </td><td valign="bottom"> <s>**30 ANOS**</s> </td><td valign="bottom"> <s>**33 ANOS**</s> </td><td valign="bottom"> <s>**36 ANOS**</s> </td></tr><tr><td colspan="2" valign="bottom"> <s>**CONSULTOR LEGISLATIVO ANALISTA**</s> </td><td rowspan="2"> <s>&nbsp; &nbsp; 3.750,49&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 3.947,88&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 4.155,66&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 4.374,38&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 4.604,62&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 4.846,96&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 5.102,07&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 5.370,59&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 5.653,25&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 5.950,79&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 6.248,34&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 6.560,76&nbsp;</s> </td><td rowspan="2"> <s>&nbsp; 6.888,80&nbsp;</s> </td></tr><tr><td colspan="2"> <s>**LEGISLATIVA MÉDICA**</s> </td></tr><tr><td rowspan="4"> <s>**TÉCNICO LEGISLATIVO**</s> </td><td> <s>**I**</s> </td><td valign="bottom"> <s>&nbsp; &nbsp; 3.562,97&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.750,49&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.947,88&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.155,66&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.374,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.604,62&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.846,96&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 5.102,07&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 5.370,59&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 5.653,25&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 5.935,93&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 6.232,72&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 6.544,35&nbsp;</s> </td></tr><tr><td> <s>**II**</s> </td><td valign="bottom"> <s>&nbsp; &nbsp; 2.818,02&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.966,33&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.122,47&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.286,80&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.459,79&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.641,89&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.833,55&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.035,33&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.247,71&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.471,28&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.694,86&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.929,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 5.176,08&nbsp;</s> </td></tr><tr><td> <s>**III**</s> </td><td valign="bottom"> <s>&nbsp; &nbsp; 2.677,10&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.817,99&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.966,31&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.122,43&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.286,78&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.459,77&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.641,86&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 3.833,52&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.035,29&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.247,68&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.460,07&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.683,07&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 4.917,22&nbsp;</s> </td></tr><tr><td> <s>**IV**</s> </td><td valign="bottom"> <s>&nbsp; &nbsp; 1.522,05&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 1.602,17&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 1.686,48&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 1.775,26&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 1.868,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 1.967,05&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.070,56&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.179,54&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.294,27&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.415,01&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.535,75&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.662,56&nbsp;</s> </td><td valign="bottom"> <s>&nbsp; 2.795,68&nbsp;</s> </td></tr></tbody></table>
 
@@ -127,104 +126,7 @@ Governador do Estado do Acre
 
 **VALOR R$**
 
-Secretaria Executiva
-
-20.000,00
-
-Secretarias Adjuntas:
-
-1. Assuntos Operacionais
-
-2. Relações Institucionais
-
-Consultoria Geral da Mesa Diretora
-
-Consultoria Legislativa
-
-Subsecretaria de Atividades Legislativas
-
-Subsecretaria de Planejamento, Orçamento e Finanças
-
-18.000,00
-
-Subsecretarias
-
-Assessorias Especiais da Mesa Diretora
-
-Consultoria Jurídico- Administrativo
-
-Consultoria Técnica
-
-Comissão Permanente de Licitação
-
-Diretoria de Núcleo da TV e Rádio da ALEAC
-
-Diretoria da Escola do Legislativo
-
-15.000,00
-
 **ANEXO II**
-**REMUNERAÇÃO DOS CARGOS DE DIREÇÃO E ASSESSORAMENTO ESPECIAL**
-
-**DENOMINAÇÃO**
-
-**VALOR R$**
-
-Secretaria Executiva
-
-20.000,00
-
-Secretarias Adjuntas:
-
-1. Administrativo
-
-2. Relações Institucionais
-
-Consultoria Geral da Mesa Diretora
-
-Consultoria Legislativa
-
-Subsecretaria de Atividades Legislativas
-
-Subsecretaria de Planejamento, Orçamento e Finanças
-
-Subsecretaria de Recursos Humanos
-
-Controle Interno
-
-18.000,00
-
-Subsecretaria de Publicidade e Comunicação Social
-
-Subsecretaria de Patrimônio e Serviços
-
-Subsecretaria de Tecnologia da Informação
-
-Assessorias Especiais da Mesa Diretora
-
-Consultoria Jurídico-Administrativo
-
-Consultoria Técnica
-
-Comissão Permanente de Licitação
-
-Diretoria de Folha de Pagamento e Vantagens Funcionais
-
-Diretoria de Núcleo da TV e Rádio da Assembleia Legislativa
-
-Diretoria da Escola do Legislativo
-
-Contador
-
-15.000,00
-
-Coordenadoria Especial de Atos e Anais
-
-Coordenadoria Especial de Taquigrafia
-
-Coordenadoria de Patrimônio e Material
-
-10.000,00
 
 **ANEXO II**
 **REMUNERAÇÃO DOS CARGOS DE DIREÇÃO E ASSESSORAMENTO ESPECIAL**
@@ -256,26 +158,6 @@ Subsecretário de Recursos Humanos
 Controlador-Geral
 
 R$ 23.400,00
-
-Subsecretário de Publicidade e Comunicação Social
-
-Subsecretário de Patrimônio e Serviços
-
-Subsecretário de Tecnologia da Informação
-
-Consultor Jurídico-Administrativo Chefe
-
-Consultor Técnico-Chefe
-
-Presidente da Comissão Permanente de Contratação
-
-Diretor de Folha de Pagamento e Vantagens Funcionais
-
-Diretor de Núcleo da TV e Rádio da Assembleia Legislativa
-
-Diretor da Escola do Legislativo
-
-Diretor de Contabilidade
 
 Consultor Jurídico-Administrativo Chefe
 
