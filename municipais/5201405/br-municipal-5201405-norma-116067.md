@@ -412,6 +412,8 @@ II – 03 (três) membros do Poder Legislativo, indicados pelo Presidente da Câ
 
 § 2°. A Presidência do Comitê Gestor de Parceria Público-Privada do Município de Aparecida de Goiânia – CGPPP será de livre nomeação pelo Prefeito;
 
+.
+
 § 3º - Os membros titulares do CGPPP poderão ser substituídos, nas suas ausências ou impedimentos, a qualquer momento, sendo os substitutos dos 08 (oito) membros do Poder Executivo indicados e nomeados pelo Prefeito e dos 03 (três) Vereadores indicados pelo Presidente da Câmara Municipal, nos moldes dos incisos I e II do caput.
 
 .
