@@ -908,8 +908,6 @@ Art. 108. O servidor público titular de cargo efetivo poderá ser readaptado pa
 
 § 4º Se a limitação, permanente ou temporária, não impedir o exercício das atribuições essenciais do cargo, não haverá readaptação e o servidor continuará a exercer apenas as funções autorizadas pela perícia médica oficial, desde que possa ser exercido o núcleo essencial das atividades próprias do cargo.
 
-Art. 110. Emitido o laudo pericial oficial, atestando a limitação sofrida pelo servidor em sua capacidade física ou mental, e não sendo caso de licença para tratamento de saúde, o processo de readaptação será instaurado pelo departamento de recursos humanos do órgão ou entidade à qual o servidor estiver vinculado.
-
 Art. 112. Não se fará readaptação em cargo para o qual haja candidato aprovado em concurso ou teste de avaliação e acesso.
 
 Art. 113. O funcionário readaptado que não se ajustar às condições de trabalho e atribuições do novo cargo será submetido a nova avaliação por Médico Oficial do IPARV.
@@ -1492,7 +1490,7 @@ IV - 12 (doze) dias corridos, quando houver tido de 24 (vinte quatro) a 32 (trin
 
 § 4º De acordo com a necessidade do serviço, os órgãos da Prefeitura poderão estabelecer período de férias coletivas.
 
-§ 5º Na hipótese do Parágrafo anterior, caso o servidor não tenha completado um período aquisitivo, poderá ser incluído nas férias coletivas, mas perceberá o adicional de férias proporcionalmente, reiniciando novo período aquisitivo a partir do término das férias.
+§ 5º Na hipótese do parágrafo anterior, os servidores que não contarem com período aquisitivo, gozará das férias coletivas e perceberá o adicional de forma proporcional, reiniciando a contagem do período aquisitivo a partir da data de início de fruição das férias coletivas.
 
 § 6º Só se considera falta para efeitos dos incisos deste artigo, aquelas sem motivo justificado.
 
