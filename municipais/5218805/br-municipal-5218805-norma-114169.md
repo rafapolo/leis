@@ -46,9 +46,9 @@ Art. 4º O auxílio-alimentação será concedido no valor mensal de R$ 300,00 (
 
 Art. 4º O Auxílio Alimentação será concedido no valor mensal de R$ 100,00 (cem reais) ao servidor com remuneração no valor bruto de até R$ 1.300,00 (mil e trezentos reais).
 
-Parágrafo Único. Os valores previstos no caput deste artigo poderão ser reajustados anualmente, observado o regramento jurídico aplicável, à época, às relações econômico-financeiras do País, adotando-se o INPC para o reajuste a ser concedido.
-
 § 1º Os valores previstos no caput deste artigo poderão ser reajustados anualmente, adotando-se o IPCA como índice de correção monetária.
+
+§1º Os valores previstos no caput deste artigo poderão ser reajustados anualmente, adotando-se o INPC como índice de correção monetária.
 
 § 2º Para fins do caput deste artigo, o vencimento bruto do servidor para habilitá-lo à percepção do auxílio alimentação não considerará a remuneração decorrente do trabalho em jornada extraordinária.
 
