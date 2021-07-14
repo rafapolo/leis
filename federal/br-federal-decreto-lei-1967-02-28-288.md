@@ -26,7 +26,7 @@ Dos incentivos fiscais
 
 Art. 3º A entrada de mercadorias estrangeiras na Zona Franca, destinadas a seu consumo interno, industrialização em qualquer grau, inclusive beneficiamento, agropecuária, pesca, instalação e operação de indústrias e serviços de qualquer natureza e a estocagem para reexportação, será isenta dos impostos de importação e sôbre produtos industrializados.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Excetuam-se da isenção fiscal prevista no caput deste artigo armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros, petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo, e produtos de perfumaria ou de toucador, preparados e preparações cosméticas, salvo quanto a estes (posições 3303 a 3307 da Nomenclatura Comum do Mercosul), se destinados exclusivamente a consumo interno na Zona Franca de Manaus ou se produzidos com utilização de matérias-primas da fauna e da flora regionais, em conformidade com processo produtivo básico.
 
 § 2º Com o objetivo de coibir práticas ilegais, ou anti-econômicas, e por proposta justificada da Superintendência, aprovada pelos Ministérios do Interior, Fazenda e Planejamento, a lista de mercadorias constante do parágrafo 1º pode ser alterada por decreto.
 
@@ -34,7 +34,7 @@ Art. 3º A entrada de mercadorias estrangeiras na Zona Franca, destinadas a seu 
 
 § 4º O disposto no § 3º deste artigo aplica-se a procedimento idêntico que, eventualmente, tenha sido anteriormente adotado.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º A exportação de mercadorias de origem nacional para consumo ou industrialização na Zona Franca de Manaus, ou reexportação para o estrangeiro, será, para todos os efeitos fiscais constantes da legislação em vigor, equivalente a uma exportação brasileira para o estrangeiro, exceto a exportação ou reexportação de petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo para a Zona Franca de Manaus.
 
 Art. 5º A exportação de mercadorias da Zona Franca para o estrangeiro, qualquer que seja sua origem, está isenta do impôsto de exportação.
 
@@ -260,7 +260,7 @@ Das Disposições Gerais e Transitórias
 
 Art. 36. O Plano Diretor da Zona Franca e o orçamento-programa da SUFRAMA serão aprovados pelo Ministro do Interior e considerado aquele como empreendimento prioritário na elaboração e execução do Plano de Valorização Econômica da Amazônia.
 
-Art. 37 [redação anterior não preservada na fonte]
+Art. 37. As disposições deste Decreto-Lei não serão aplicadas às exportações ou reexportações, às importações e às operações realizadas dentro do território nacional, inclusive as ocorridas exclusivamente dentro da Zona Franca de Manaus, com petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo por empresa localizada na Zona Franca de Manaus.
 
 Art. 38. (Revogado)
 
