@@ -1336,6 +1336,8 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos
+
 CAPÍTULO III
 
 DA PERICLITAÇÃO DA VIDA E DA SAÚDE
@@ -1589,6 +1591,10 @@ III - mediante concurso de 2 (duas) ou mais pessoas ou com o emprego de arma.
 § 3º Somente se procede mediante representação.
 
 Violência psicológica contra a mulher
+
+Art. 147-B. Causar dano emocional à mulher que a prejudique e perturbe seu pleno desenvolvimento ou que vise a degradar ou a controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, chantagem, ridicularização, limitação do direito de ir e vir ou qualquer outro meio que cause prejuízo à sua saúde psicológica e autodeterminação:
+
+Pena - reclusão, de 6 (seis) meses a 2 (dois) anos, e multa, se a conduta não constitui crime mais grave.
 
 Art. 147-C. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
 
