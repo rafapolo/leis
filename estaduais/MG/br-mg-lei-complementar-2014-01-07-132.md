@@ -28,6 +28,8 @@ VII – os ocupantes exclusivamente de cargo em comissão declarado em lei de li
 
 § 3º – Os servidores públicos do Estado de Minas Gerais a que se refere este artigo que tenham ingressado no serviço público em data posterior à aprovação do respectivo regulamento do plano de previdência complementar pela Previc e que tenham remuneração inferior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social – RGPS – poderão aderir aos planos de benefícios administrados pela Prevcom-MG, sem contrapartida do patrocinador, e sua base de cálculo será definida no regulamento do plano de previdência complementar.
 
+Art. 1º-A – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º-A – O Regime de Previdência Complementar de que trata esta lei complementar poderá ser oferecido aos servidores efetivos da administração pública direta e indireta dos demais entes da Federação, mediante prévia autorização do Conselho Deliberativo da Fundação de Previdência Complementar do Estado de Minas Gerais – Prevcom-MG –, por maioria absoluta, desde que firmado convênio de adesão e que venham a aderir a plano de benefício previdenciário complementar administrado pela referida entidade.”
@@ -73,6 +75,8 @@ II – a partir da data de publicação, pelo órgão fiscalizador, da aprovaç�
 § 7º – A contribuição aportada pelo patrocinador será devolvida à respectiva fonte pagadora no mesmo prazo da devolução da contribuição aportada pelo participante, no caso de cancelamento da inscrição.
 
 § 8º – A inscrição automática prevista no § 3º limita-se aos benefícios previstos no regulamento do respectivo plano de previdência complementar.
+
+§ 9º – (Revogado)
 
 Dispositivo revogado:
 
@@ -291,6 +295,8 @@ II – terão custeio específico para sua cobertura.
 § 4º – A concessão dos benefícios de que trata o § 2º aos participantes ou assistidos pela entidade fechada de previdência complementar é condicionada à concessão do benefício pelo regime de previdência social, próprio ou geral, ao qual se vincule o participante.
 
 Art. 24 – Os requisitos para aquisição, manutenção e perda da qualidade de participante, assim como os requisitos de elegibilidade e a forma de concessão, cálculo e pagamento dos benefícios, deverão constar dos regulamentos dos planos de benefícios, observadas as disposições das Leis Complementares federais nºs 108 e 109, ambas de 2001, e a regulamentação do órgão regulador das entidades fechadas de previdência complementar.
+
+Parágrafo único – (Revogado)
 
 Dispositivo revogado:
 
