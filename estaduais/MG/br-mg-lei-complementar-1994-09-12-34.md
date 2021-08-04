@@ -286,6 +286,8 @@ g) por ato excepcional e fundamentado, exercer as funções processuais ou inves
 
 h) oficiar perante a Justiça Eleitoral de primeira instância ou junto ao Procurador Regional Eleitoral, quando por este solicitado;
 
+i) (Revogado)
+
 Dispositivo revogado:
 
 "i) propor ação de perfilhação compulsória;"
@@ -740,6 +742,8 @@ VII - fazer recomendações, nos limites de sua atribuição, sem caráter vincu
 
 VIII - instaurar, de ofício, por provocação do órgão da Administração Superior do Ministério Público ou do Procurador-Geral de Justiça, processo disciplinar administrativo contra membro ou servidor da instituição, podendo apresentar à Câmara de Procuradores de Justiça, no prazo de dez dias úteis, recurso contra a decisão proferida;
 
+IX - (Revogado)
+
 Dispositivo revogado:
 
 "IX - encaminhar ao Procurador-Geral de Justiça o processo disciplinar administrativo afeto à decisão deste;"
@@ -777,6 +781,8 @@ XXIV - rever e atualizar, anualmente, os atos e as recomendações expedidas pel
 XXV - propor ao Procurador-Geral de Justiça e à Câmara de Procuradores de Justiça a expedição de instruções e outras normas administrativas, sempre que necessário ou conveniente ao serviço;
 
 XXVI - convocar membro do Ministério Público para deliberação sobre matéria administrativa ou de interesse da instituição;
+
+XXVII - (Revogado)
 
 Dispositivo revogado:
 
@@ -894,6 +900,8 @@ Parágrafo único - O exercício das funções de Subcorregedor-Geral do Minist�
 
 Art. 43 - O Corregedor-Geral do Ministério Público será assessorado por Subcorregedores-Gerais e por até dez Promotores de Justiça com mais de dez anos de carreira, por ele indicados e designados pelo Procurador-Geral de Justiça.
 
+Parágrafo único - (Revogado)
+
 Dispositivo revogado:
 
 "Parágrafo único - Dentre os Subcorregedores-Gerais e assessores da Corregedoria-Geral, será designado um membro do Ministério Público, pelo Corregedor-Geral, para integrar a chefia de gabinete da Corregedoria-Geral, exercendo as atribuições que forem delegadas pelo regimento interno."
@@ -982,9 +990,13 @@ Art. 57 - As Promotorias de Justiça são órgãos da administração do Minist�
 
 § 3º - A exclusão, inclusão ou outra modificação nas atribuições das Promotorias de Justiça e dos cargos de Promotor de Justiça serão fixadas mediante proposta do Procurador-Geral de Justiça, aprovada pela Câmara de Procuradores de Justiça.
 
+Art. 58 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 58 - As Promotorias de Justiça são classificadas em cíveis, criminais e especializadas."
+
+Art. 59 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1006,6 +1018,8 @@ V - Promotoria de Justiça com atuação perante o Juízo de Registros Públicos
 
 Parágrafo único - As Promotorias de Justiça não incluídas no caput deste artigo exercerão as respectivas atribuições perante os juízos remanescentes."
 
+Art. 60 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 60 - As Promotorias de Justiça Criminais subdividem-se em:
@@ -1025,6 +1039,8 @@ VI - Promotoria de Justiça de Combate ao Crime Organizado.
 .
 
 Parágrafo único - As Promotorias de Justiça não incluídas no caput deste artigo exercerão as respectivas atribuições perante os juízos remanescentes."
+
+Art. 61 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1073,6 +1089,8 @@ XIII - Promotoria de Justiça de Combate à Violência Doméstica e Familiar con
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
 Art. 62 - Nas comarcas do interior do Estado com mais de 2 (duas) Promotorias de Justiça, estas serão compostas por, no mínimo, 1/3 (um terço) de Promotores de Justiça com atribuições na área criminal, na forma disposta no art. 18, XXXIII e XXXIV.
+
+Parágrafo único - (Revogado)
 
 Dispositivo revogado:
 
@@ -1394,6 +1412,8 @@ VIII - informar, mensalmente, ao Corregedor-Geral do Ministério Público, para 
 
 IX - integrar comissão de concurso de ingresso na carreira do Ministério Público;
 
+X - (Revogado)
+
 Dispositivo revogado:
 
 "X - integrar comissão de processo disciplinar administrativo instaurado contra membro do Ministério Público;"
@@ -1422,6 +1442,8 @@ XIV - exercer outras atribuições previstas em lei ou ato normativo, desde que 
 
 § 5º - Em caso de interposição simultânea do mesmo recurso, processar-se-á o interposto pelo Procurador-Geral de Justiça, reputando-se o outro prejudicado.
 
+Art. 73 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 73 - Os Procuradores de Justiça, nos autos em que oficiem, exercerão inspeção permanente nos serviços dos Promotores de Justiça, remetendo relatório à Corregedoria-Geral do Ministério Público, observado o disposto no art. 39, § 1º, II, e § 2º."
@@ -1440,6 +1462,8 @@ III - oficiar perante a Justiça Eleitoral de primeira instância, com as atribu
 
 IV - zelar pelo direito à filiação;
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 "V - oficiar nos juizados especiais de pequenas causas;"
@@ -1456,6 +1480,8 @@ IX - inspecionar e fiscalizar cadeias públicas, estabelecimentos prisionais e �
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+X - (Revogado)
+
 Dispositivo revogado:
 
 "X - proceder à justificação de tempo de serviço de trabalhador rural;"
@@ -1469,6 +1495,8 @@ XII - exercer, mediante designação do Procurador-Geral de Justiça, a Coordena
 XIII - integrar comissão de processo disciplinar administrativo instaurado contra membro ou servidor do Ministério Público;
 
 XIV - solicitar o auxílio de serviços médicos, educacionais e assistenciais públicos ou conveniados;
+
+XV - (Revogado)
 
 Dispositivo revogado:
 
@@ -1618,6 +1646,8 @@ VII - editar trabalhos jurídicos de membros do Ministério Público;
 
 VIII - firmar convênios com entidades de classe, de ensino jurídico ou área correlata, nacionais ou estrangeiras;
 
+IX - (Revogado)
+
 Dispositivo revogado:
 
 "IX - realizar o curso referido no art. 179;"
@@ -1754,9 +1784,13 @@ Art. 94 - Os estagiários ingressarão no programa de estágio do Ministério P�
 
 Art. 95 - Os requisitos para a investidura na função de estagiário do Ministério Público e respectivas funções serão regulamentados por ato do Procurador-Geral de Justiça.
 
+Art. 96 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 96 - Os estagiários do Ministério Público exercerão suas funções pelo período mínimo de 1 (um) ano, em expediente não inferior a 4 (quatro) horas diárias."
+
+Art. 97 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1800,9 +1834,13 @@ Subseção II
 
 Da Dispensa e do Certificado de Estágio
 
+Art. 100 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 100 - Os estagiários poderão ser dispensados por ato do Procurador-Geral de Justiça mediante representação motivada do Promotor de Justiça."
+
+Art. 101 - (Revogado)
 
 Dispositivo revogado:
 
@@ -2044,6 +2082,8 @@ XV - acatar, no plano administrativo, as decisões dos órgãos da administraç�
 
 XVI - guardar sigilo profissional;
 
+XVII - (Revogado)
+
 Dispositivo revogado:
 
 "XVII - apresentar, no início do gozo de férias individuais, declaração de regularidade de serviço e informação do local onde possa ser encontrado;"
@@ -2055,6 +2095,8 @@ XIX - fornecer, quando da entrada em exercício na Promotoria de Justiça, decla
 XX - apresentar, ao término do exercício na Promotoria de Justiça respectiva, declaração de regularidade de serviço;
 
 XXI - comparecer às reuniões dos órgãos colegiados da instituição aos quais pertencer, até como suplente, se convocado;
+
+XXII - (Revogado)
 
 Dispositivo revogado:
 
@@ -2072,11 +2114,15 @@ XXVII - fiscalizar estabelecimentos prisionais e os que abriguem idosos, crianç
 
 XXVIII - promover a defesa dos interesses e direitos difusos, coletivos, sociais e individuais de relevância social;
 
+XXIX - (Revogado)
+
 Dispositivo revogado:
 
 "XXIX - prestar as informações necessárias à elaboração do relatório das atividades da Procuradoria e da Promotoria de Justiça, na forma que dispuser o regulamento próprio;"
 
 XXX - manter atualizados os dados pessoais junto à administração do Ministério Público;
+
+XXXI - (Revogado)
 
 Dispositivo revogado:
 
@@ -2289,6 +2335,8 @@ V - disponibilidade remunerada, exceto para movimentação na carreira, em caso 
 VI - designação do Procurador-Geral de Justiça para:
 
 a) realização de atividade de relevância para a instituição;
+
+b) (Revogado)
 
 Dispositivo revogado:
 
@@ -2604,6 +2652,8 @@ VI - apresentar aptidão física e mental, atestada por médicos oficiais;
 
 VII - ter satisfeito os demais requisitos previstos no edital e no regulamento do concurso.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - O prazo previsto no inciso II não se aplica a funcionário público aprovado em concurso público de provas e títulos ou a este equiparado por força de lei."
@@ -2691,6 +2741,8 @@ XI - frequência a cursos de aperfeiçoamento realizados pelo Centro de Estudos 
 Subseção I
 
 Do Acompanhamento do Estágio Probatório
+
+Art. 170 - (Revogado)
 
 Dispositivo revogado:
 
@@ -2808,6 +2860,8 @@ VIII - atuação em Promotoria de Justiça que apresente dificuldade ao exercíc
 
 IX - contribuição à melhoria dos serviços da instituição e da Promotoria de Justiça;
 
+X - (Revogado)
+
 Dispositivo revogado:
 
 "X - número de vezes que tenha participado de listas de promoção."
@@ -2844,6 +2898,8 @@ IV - informação acerca da pretensão de utilização do período de trânsito.
 
 § 7º - Ao entrar em exercício na Promotoria ou na Procuradoria de Justiça para a qual foi promovido ou removido, o membro do Ministério Público deverá encaminhar à Corregedoria-Geral do Ministério Público declaração acerca da regularidade de serviço afeto ao cargo assumido.
 
+Art. 179 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 179 - Sem prejuízo do disposto nos artigos anteriores, somente poderão ser promovidos a Procurador de Justiça os membros do Ministério Público que, nos 2 (dois) anos anteriores à inscrição, tenham frequentado, com aproveitamento, curso de aprimoramento funcional para o exercício de atribuições na 2ª instância, realizado pelo Centro de Estudos e Aperfeiçoamento Funcional.
@@ -2865,6 +2921,8 @@ Art. 180 - O membro do Ministério Público promovido ou removido entrará em ex
 § 5º - O Promotor de Justiça promovido ou removido tomará posse na respectiva comarca, devendo lavrar o ato em livro próprio e remeter cópia, no mesmo dia da posse, para a Corregedoria-Geral do Ministério Público e para a Secretaria-Geral, ressalvada a hipótese de posse perante a Corregedoria-Geral prevista no inciso XXI do caput do art. 39.
 
 Art. 181 - A promoção por antiguidade ou merecimento pressupõe, além da observância dos critérios previstos no art. 177, o desempenho eficaz das funções previstas na Constituição Federal, na Constituição Estadual, nesta lei e em outras leis.
+
+Parágrafo único - (Revogado)
 
 Dispositivo revogado:
 
@@ -2964,6 +3022,8 @@ Art. 192 - A remoção voluntária, na mesma ou para outra comarca, por antiguid
 
 § 2º - A remoção voluntária na mesma comarca precede o provimento externo do cargo.
 
+§ 3º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 3º - Não se aplica o requisito temporal previsto no caput deste artigo à remoção voluntária ocorrida na mesma comarca."
@@ -2975,6 +3035,8 @@ Dispositivo revogado:
 § 6º - Para remoção voluntária, terá preferência o candidato que, além de preencher a exigência de um ano de exercício na Promotoria de Justiça, nos termos do caput, preencha os critérios previstos no art. 187 desta lei complementar, no que couber.
 
 Art. 193 - Aplica-se à remoção voluntária o disposto nas subseções II, III e IV desta seção.
+
+Art. 194 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3053,6 +3115,8 @@ II - correições ordinárias e extraordinárias;
 III - processo disciplinar administrativo.
 
 Parágrafo único - Qualquer interessado poderá reclamar junto aos órgãos da administração superior do Ministério Público contra abusos, erros ou omissões de membros da instituição, observado o disposto no art. 235, I e II.
+
+Art. 203 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3236,6 +3300,8 @@ III - recusa, por membro do Ministério Público, de atendimento ao Procurador-G
 
 IV - descumprimento do disposto no art. 111, III, V e VI.
 
+Art. 216 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 216 - Decretada a remoção compulsória, o membro do Ministério Público ficará em disponibilidade, com vedações, vencimentos e vantagens do cargo, até oportuna designação do Procurador-Geral de Justiça."
@@ -3258,9 +3324,13 @@ Da Disponibilidade Compulsória
 
 Art. 218 - A disponibilidade compulsória de membro do Ministério Público, que perceberá vencimentos e vantagens proporcionais ao tempo de serviço, será fundamentada em motivo de interesse público e determinada pelo Conselho Superior do Ministério Público, por maioria absoluta de seus integrantes, em sessão pública.
 
+§ 1º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 1º - Será observado o mínimo de 1/3 (um terço) dos vencimentos e das vantagens do cargo se o membro do Ministério Público, à data da determinação de disponibilidade compulsória, possuir dependentes inscritos na Procuradoria-Geral de Justiça."
+
+§ 2º - (Revogado)
 
 Dispositivo revogado:
 
@@ -3380,6 +3450,8 @@ Art. 229 - Será determinada a suspensão do feito se, no curso do processo disc
 
 Art. 230 - Caberá das decisões proferidas em processo disciplinar administrativo recurso à Câmara de Procuradores de Justiça no prazo de dez dias úteis contados da intimação pessoal do membro do Ministério Público, de seu defensor e do Corregedor-Geral.
 
+Art. 230-A - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 230-A - O Procurador-Geral de Justiça não votará no julgamento dos recursos apresentados contra decisão proferida em processo disciplinar administrativo."
@@ -3448,6 +3520,8 @@ Art. 241 - A comissão de instrução, após apresentada a defesa prévia pelo m
 
 Art. 242 - O Conselheiro Relator, a qualquer tempo e em exposição motivada, poderá representar ao Corregedor-Geral do Ministério Público pela conversão da sindicância em procedimento disciplinar administrativo, havendo indícios de infração mais grave.
 
+Art. 243 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 243 - A Corregedoria-Geral do Ministério Público somente fornecerá certidões relativas à sindicância ao membro do Ministério Público, ao seu defensor, ao Procurador-Geral de Justiça, aos órgãos da administração superior do Ministério Público ou, se for o caso, àquele que tenha representado sobre o fato."
@@ -3467,6 +3541,8 @@ Art. 246 - O membro do Ministério Público será notificado pessoalmente dos fa
 § 1º - Aplicam-se ao procedimento disciplinar administrativo, no que couber, o disposto nas Seções I e II deste capítulo.
 
 § 2º - O procedimento disciplinar administrativo será concluído no prazo máximo de cento e vinte dias, admitindo-se justificada prorrogação por igual período.
+
+Art. 247 - (Revogado)
 
 Dispositivo revogado:
 
@@ -3552,6 +3628,8 @@ Art. 267 - Salvo disposição em contrário, os prazos previstos nesta lei serã
 
 Parágrafo único - Considera-se prorrogado o prazo até o primeiro dia útil subsequente se o vencimento cair em sábado, domingo, feriado ou em dia em que não haja expediente na Procuradoria-Geral de Justiça.
 
+Art. 268 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 268 - Em todo o Estado, servirão duzentos e dez Promotores de Justiça Substitutos, com sede na Capital e lotados na Procuradoria-Geral de Justiça, os quais exercerão as suas funções em qualquer Promotoria de Justiça do Estado."
@@ -3561,6 +3639,8 @@ Art. 268-A - Ato do Procurador-Geral de Justiça disciplinará as medidas necess
 Art. 269 - O quadro da carreira do Ministério Público é integrado pelos cargos relacionados no Anexo I desta lei complementar.
 
 Parágrafo único - A instalação das Promotorias de Justiça nos Juizados Especiais e a alteração de atribuições das unidades serão determinadas pelo órgão competente do Ministério Público, por meio de resolução, de acordo com a necessidade e após a verificação, pelo Procurador-Geral de Justiça, das condições de funcionamento e da disponibilidade de recursos financeiros, observado o quantitativo de cargos de Promotor de Justiça previsto no quadro de reserva constante no item III do Anexo I desta lei complementar.
+
+Art. 270 - (Revogado)
 
 Dispositivo revogado:
 
