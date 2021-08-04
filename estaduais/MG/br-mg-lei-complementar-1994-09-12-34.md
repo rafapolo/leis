@@ -660,6 +660,8 @@ Dispositivo revogado:
 
 "§ 6º - Não será admitida a inscrição nas listas a que se refere o inciso I dos membros do Ministério Público que, nos 12 (doze) meses anteriores à data da elaboração, tenham exercido, ainda que transitoriamente, o cargo de Procurador-Geral de Justiça, Procurador-Geral de Justiça Adjunto ou Corregedor-Geral do Ministério Público."
 
+§ 7º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 7º - O convênio com os Poderes Executivo ou Legislativo do Estado ou de Município que envolva a cessão de bens ou de servidores desses poderes será firmado pelo Procurador-Geral de Justiça, mediante aprovação prévia do Conselho Superior do Ministério Público."
@@ -780,11 +782,15 @@ Dispositivo revogado:
 
 "XXVII - designar membro do Ministério Público para os fins previstos no art. 170;"
 
+XXVIII - (Revogado)
+
 Dispositivo revogado:
 
 "XXVIII - examinar em até noventa dias as informações e os relatórios encaminhados por Comissão da Assembleia Legislativa relativos a denúncia ou reclamação apresentada por qualquer pessoa sobre irregularidade ou abuso cometido por membro do Ministério Público, dando o encaminhamento que for de direito e instaurando, se for o caso, o devido processo disciplinar, cujo ato de abertura será publicado no órgão oficial do Estado;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+XXIX - (Revogado)
 
 Dispositivo revogado:
 
@@ -792,17 +798,23 @@ Dispositivo revogado:
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+XXX - (Revogado)
+
 Dispositivo revogado:
 
 "XXX - publicar no órgão oficial do Estado e manter disponível na internet, a partir do dia 15 de cada mês, a relação dos inquéritos civis e dos procedimentos investigatórios não concluídos no prazo de cento e vinte dias contados da data de sua instauração, com os respectivos número, data de abertura e nome do membro do Ministério Público responsável;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+XXXI - (Revogado)
+
 Dispositivo revogado:
 
 "XXXI - manter disponível na internet, a partir do dia 15 de março de cada ano, relatório contendo as ações ajuizadas por membro do Ministério Público no ano anterior e informações sobre sua tramitação processual, conforme o Anexo II desta lei, e o resumo do dispositivo das sentenças prolatadas no ano anterior relativas a ações propostas pelo Ministério Público em anos anteriores, na forma do Anexo III, bem como o percentual de ações impetradas por membros do Ministério Público julgadas procedentes e improcedentes, em cada Comarca;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+XXXII - (Revogado)
 
 Dispositivo revogado:
 
@@ -826,11 +838,15 @@ IV - as penalidades disciplinares eventualmente aplicadas.
 
 § 2º - As anotações que importem em demérito serão lançadas no assentamento funcional após prévia ciência do interessado, permitindo-se a retificação, na forma prevista no art. 105, §§ 2º e 3º.
 
+§ 3º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 3º - Decorrido o prazo de noventa dias previsto no inciso XXVIII do caput deste artigo sem decisão final do Corregedor-Geral, a denúncia e o respectivo processo disciplinar serão encaminhados, na situação em que se encontrarem, ao Conselho Nacional do Ministério Público."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+§ 4º - (Revogado)
 
 Dispositivo revogado:
 
@@ -1108,17 +1124,23 @@ XIV - (Vetado).
 
 § 1º - É vedado o exercício das funções do Ministério Público a pessoas a ele estranhas, sob pena de nulidade do ato praticado.
 
+§ 2º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 2º - Nas hipóteses do inciso VI do caput deste artigo, poderá o Ministério Público propor a celebração de Compromisso de Ajustamento de Conduta."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+§ 3º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 3º - O Compromisso de Ajustamento de Conduta firmado será publicado na íntegra no órgão oficial do Estado e produzirá efeitos após a sua publicação."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+§ 4º - (Revogado)
 
 Dispositivo revogado:
 
@@ -1208,11 +1230,15 @@ XV - fazer recomendações, visando à melhoria dos serviços públicos e dos se
 
 § 8º - Os procedimentos administrativos investigatórios, inclusive o inquérito civil, observarão, obrigatoriamente, os requisitos e prazos estabelecidos em ato do Procurador-Geral de Justiça, atendidas as normas pertinentes.
 
+§ 9º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 9º - Na hipótese do inciso XIV do caput deste artigo, as notificações e requisições, quando tiverem como destinatários exclusivos para a prática do ato o Governador do Estado, os membros do Poder Legislativo estadual, os Magistrados, o Vice-Governador do Estado, os Conselheiros do Tribunal de Contas, os Secretários de Estado, o Advogado-Geral do Estado ou o Defensor Público-Geral serão requeridas pelo Procurador-Geral de Justiça."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+§ 10 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1220,17 +1246,23 @@ Dispositivo revogado:
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+§ 11 - (Revogado)
+
 Dispositivo revogado:
 
 "§ 11 - Os inquéritos civis e os procedimentos investigatórios serão autuados e receberão numeração seqüencial."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+§ 12 - (Revogado)
+
 Dispositivo revogado:
 
 "§ 12 - Nos procedimentos previstos nas alíneas "a", "b" e "c" do inciso I do caput o membro do Ministério Público portará cópia da publicação, no órgão oficial do Estado, da portaria de abertura do respectivo inquérito civil ou procedimento investigatório."
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+§ 13 - (Revogado)
 
 Dispositivo revogado:
 
@@ -1257,6 +1289,8 @@ II - zelar pela celeridade e racionalização dos procedimentos administrativos;
 III - dar andamento, no prazo de trinta dias, prorrogável por até noventa dias, às notícias de irregularidades, petições ou reclamações a que se refere o inciso I deste parágrafo;
 
 IV - promover audiências públicas e emitir relatórios anuais ou especiais, dirigidos aos Poderes, aos órgãos ou às entidades mencionadas neste artigo, solicitando ao destinatário sua divulgação adequada e, quando for o caso, as providências cabíveis.
+
+Art. 68-A - (Revogado)
 
 Dispositivo revogado:
 
@@ -1298,17 +1332,23 @@ XI - exercer as atribuições previstas no art. 129, II e III, da Constituição
 
 XII - ajuizar mandado de injunção, quando a falta de norma regulamentadora inviabilizar o exercício de direitos difusos, coletivos ou individuais homogêneos e a iniciativa de sua elaboração for do Governador do Estado, de Secretário de Estado, da Assembleia Legislativa ou de Tribunal;
 
+XIII - (Revogado)
+
 Dispositivo revogado:
 
 "XIII - instaurar procedimentos investigatórios e promover o inquérito civil nas hipóteses previstas no art. 129, II, da Constituição Federal, e para a defesa do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos, quando a responsabilidade for decorrente de ato praticado pelo Vice-Governador do Estado, pelo Advogado-Geral do Estado, pelo Defensor Público-Geral ou por Secretário de Estado, membro da Assembleia Legislativa, Magistrado, membro do Ministério Público ou Conselheiro do Tribunal de Contas, em razão de suas funções;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+XIV - (Revogado)
+
 Dispositivo revogado:
 
 "XIV - informar ao Presidente da Assembleia Legislativa as providências adotadas, no prazo de cento e oitenta dias contados do recebimento de relatório final de comissão parlamentar de inquérito que indique a prática de atos de sua competência;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+XV - (Revogado)
 
 Dispositivo revogado:
 
@@ -1359,6 +1399,8 @@ Dispositivo revogado:
 "X - integrar comissão de processo disciplinar administrativo instaurado contra membro do Ministério Público;"
 
 XI - comparecer, quando necessário ou conveniente, aos gabinetes ou aos locais destinados às Procuradorias de Justiça;
+
+XII - (Revogado)
 
 Dispositivo revogado:
 
@@ -1463,6 +1505,8 @@ XXVIII - conservar em arquivo da Promotoria de Justiça cópias de manifestaçõ
 XXIX - defender, supletivamente, os direitos e os interesses das populações indígenas;
 
 XXX - zelar pela gratuidade do registro civil de nascimento e de óbito para os reconhecidamente pobres;
+
+XXXI - (Revogado)
 
 Dispositivo revogado:
 
@@ -1814,11 +1858,15 @@ II - exercício da advocacia, inclusive a representação judicial e a consultor
 
 III - abandono do cargo por prazo superior a 30 (trinta) dias consecutivos.
 
+IV - (Revogado)
+
 Dispositivo revogado:
 
 "IV - lesão aos cofres públicos, dilapidação do patrimônio nacional ou de bens confiados a sua guarda;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+V - (Revogado)
 
 Dispositivo revogado:
 
@@ -1826,11 +1874,15 @@ Dispositivo revogado:
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+VI - (Revogado)
+
 Dispositivo revogado:
 
 "VI - condenação por crime praticado com abuso de poder ou violação de dever para com a administração pública, quando a pena aplicada for superior a dois anos;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+VII - (Revogado)
 
 Dispositivo revogado:
 
@@ -1838,11 +1890,15 @@ Dispositivo revogado:
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+VIII - (Revogado)
+
 Dispositivo revogado:
 
 "VIII - revelação de assunto de caráter sigiloso, que conheça em razão do cargo ou da função, comprometendo a dignidade de suas funções ou da justiça;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+IX - (Revogado)
 
 Dispositivo revogado:
 
@@ -2060,6 +2116,8 @@ V - exercer atividade político-partidária, ressalvada a filiação e o afastam
 
 VI - participar de leilão ou praça judiciais, inclusive por interposta pessoa.
 
+VII - (Revogado)
+
 Dispositivo revogado:
 
 "VII - fiscalizar as finanças e a contabilidade de pessoa jurídica de direito privado que não receba recurso público, ressalvadas as fundações privadas, as entidades públicas constituídas na forma do direito privado e as prestadoras de serviço público."
@@ -2128,11 +2186,15 @@ XIII - gratificação natalina, correspondente a 1/12 (um doze avos) da remunera
 
 XIV - gratificação de férias não inferior a 1/3 (um terço) da remuneração, após um ano de exercício na carreira;
 
+XV - (Revogado)
+
 Dispositivo revogado:
 
 "XV - gratificação por cumulação de atribuições;"
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
+
+XVI - (Revogado)
 
 Dispositivo revogado:
 
@@ -2168,6 +2230,8 @@ XXIII - indenização por plantões exercidos em finais de semana, em feriados o
 
 § 4º - Equipara-se, para efeito de percepção do auxílio-funeral, o companheiro ao cônjuge.
 
+§ 5º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 5º - Resolução do Procurador-Geral de Justiça disciplinará o pagamento da gratificação por cumulação de atribuições, no valor de até 15% (quinze por cento) do valor do subsídio, ao membro do Ministério Público que for designado, nos termos do art. 200 desta lei, para atender, concomitantemente, em substituição, mais de uma Procuradoria de Justiça ou Promotoria de Justiça na mesma Comarca em que for titular."
@@ -2175,6 +2239,8 @@ Dispositivo revogado:
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
 § 6º - O membro do Ministério Público que permanecer de plantão, quando escalado nos fins de semana, feriados ou em qualquer outro dia ou horário em que não houver expediente forense, terá direito a compensação ou indenização, a ser paga no prazo de trinta dias após o requerimento de conversão.
+
+§ 7º - (Revogado)
 
 Dispositivo revogado:
 
