@@ -44,7 +44,7 @@ III - _(revogado)_ **_LC_** [**_479/12_**](https://app1.sefaz.mt.gov.br/sistema/
 
 III - 11% (onze por cento) da parcela dos proventos de aposentadoria, reserva remunerada ou reforma e pensão que supere o limite máximo estabelecido para os benefícios previdenciários do regime geral de previdência social de que trata o art. 201 da Constituição Federal, para aqueles que estiverem em gozo do benefício até 31 de dezembro de 2003, ou que tenham cumprido os requisitos para a sua obtenção, até a data da publicação da Emenda Constitucional nº 41/03.
 
-IV - [redação anterior não preservada na fonte]
+IV - 14% (quatorze por cento) da parcela dos proventos de aposentadoria, reserva remunerada ou reforma e pensão que supere o limite máximo estabelecido para os benefícios previdenciários do regime geral de previdência social de que trata o art. 201 da Constituição Federal, quando o beneficiário for portador de doença incapacitante, nos termos desta Lei Complementar. **_
 
 **Redação original** acrescentado pela LC [524/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/f1e233450282f61c84257c5f00716d7d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20524%2C%20DE%2002%20DE).
 
@@ -78,13 +78,15 @@ Acima de 9.000,00
 
 § 3º Para efeito de aferição das contribuições previdenciárias, não se incluem na base de cálculo prevista no inciso I, as verbas de caráter indenizatório.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Para efeito do disposto neste artigo, consideram-se doenças incapacitantes as constantes do art. 6º, inciso XIV, da Lei Federal nº 7.713, de 22 de dezembro de 1988, que impeçam totalmente o desempenho de qualquer atividade laborativa, devidamente reconhecidas pela Perícia Médica designada pela Unidade Gestora Única do RPPS do Estado de Mato Grosso. **_
 
 **Redação original** acrescentado pela LC [524/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/f1e233450282f61c84257c5f00716d7d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20524%2C%20DE%2002%20DE).
 
 § 4° Para efeito do disposto no § 21 do Art. 40 da Constituição Federal, e deste artigo, consideram-se doenças incapacitantes, além daquelas constantes do Art. 6º, inciso XIV da Lei Federal nº 7.713, de 22 de dezembro de 1988, as que impeçam totalmente o desempenho de qualquer atividade laborativa, devidamente reconhecidas pela Perícia Médica Oficial do Estado de Mato Grosso.
 
 § 5º Em razão do déficit atuarial do Regime Próprio de Previdência Social do Estado de Mato Grosso e enquanto esse persistir, a base de cálculo da contribuição prevista no inciso II do _caput_ deste artigo será a parcela dos proventos de aposentadoria, reserva remunerada ou reforma e pensão que supere 1 (um) salário mínimo. **__**
+
+§ 6º _(revogado)_ **__**
 
 **Redação original** acrescentado pela [654/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c6d07fab68ebadc0425851400511437?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20654%2C%20DE%2019)**_._**
 
@@ -101,6 +103,12 @@ Acima de 9.000,00
 **Redação original** acrescentado pela [654/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c6d07fab68ebadc0425851400511437?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20654%2C%20DE%2019)**_._**
 
 § 8**º** A perda da eficácia ou vigência dos dispositivos mencionados no § 7º ensejará a observância das regras contidas no § 5º e nos incisos I e II do _caput_ deste artigo aos seus militares ativos, reserva remunerada ou reforma e pensão.
+
+§ 9º O disposto no § 5º deste artigo não se aplica aos aposentados e pensionistas do Regime Próprio de Previdência Social do Estado de Mato Grosso portadores de doenças incapacitantes**_.___**
+
+§ 10 Para fins do disposto no § 5º deste artigo, a contribuição previdenciária dos aposentados e pensionistas incidirá sobre a parcela que supere R$ 3.300,00 (três mil e trezentos reais), quando o valor bruto dos proventos for até R$ 9.000,00 (nove mil reais). **__**
+
+§ 11 Os valores estabelecidos no § 10, serão atualizados anualmente, com base no índice de revisão geral anual concedido aos servidores do Poder Executivo. **__**
 
 § 12 Observada a base de cálculo prevista no inciso V, a alíquota de 14% (quatorze por cento), dos militares ativos ou dos proventos dos militares inativos, da reserva remunerada e de pensão por morte destinada a seus dependentes somente incidirá sobre a parcela da remuneração que supere R$ 9.000,00 (nove mil reais). **_Acrescentado pela LC_** [**_712/2021_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/01a6bb884061c5c1042587bf007839d1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20712%2C%20DE)**_)_**
 

@@ -42,9 +42,13 @@ c) licença ao servidor acidentado;
 
 d) licença à servidora gestante;
 
+e) (_revogado_) **__**
+
 **Redação original.**
 
 e) aposentadoria por invalidez;
+
+f) _(revogado_) **__**
 
 **Redação original.**
 
@@ -52,9 +56,13 @@ f) pensão decorrente de incapacidade;
 
 g) inclusão de dependentes;
 
+h) (_revogado_) **__**
+
 **Redação original.**
 
 h) isenção de imposto de renda;
+
+i) (_revogado_) **__**
 
 **Redação original.**
 
