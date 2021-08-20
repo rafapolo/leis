@@ -6433,12 +6433,10 @@ Parágrafo
 vestígios de sítios paleontológicos ou arqueológicos será preservada para fins
 específicos de estudo.
 
-Art. 259. As unidades estaduais públicas de conservação
 são consideradas patrimônio público inalienável, sendo proibida ainda sua
 concessão ou cedência, bem como qualquer atividade ou empreendimento público ou
 privado que danifique ou altere as características naturais.
 
-Parágrafo
 único. A lei criará incentivos especiais
 para a preservação das áreas de interesse ecológico em propriedades privadas.
 
@@ -6447,14 +6445,13 @@ Art.
 conservação são consideradas patrimônio público inalienável, permitidas
 concessões para iniciativa privada, atividades ou empreendimentos públicos ou
 privados, cuja gestão deverá observar o princípio da sustentabilidade e
+respeitar seus planos de manejo.
 
 CAPÍTULO
 V
 
-DA FAMÍLIA, DA CRIANÇA, DO
 ADOLESCENTE,
 
-DO IDOSO, DOS ÍNDIOS E DA DEFESA
 DO CONSUMIDOR
 
 DA FAMÍLIA, DA CRIANÇA, DO
@@ -6465,12 +6462,9 @@ DO CONSUMIDOR
 
 Seção I
 
-Da Família, da Criança, do Adolescente e do Idoso
-
 Da
 Família, da Criança, do Adolescente, da Juventude e do Idoso
 
-Art.
 260. O Estado desenvolverá política e programas de
 assistência social e proteção à criança, ao adolescente e ao idoso, portadores
 ou não de deficiência, com a participação de entidades civis, obedecendo aos
