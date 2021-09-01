@@ -318,8 +318,6 @@ V - possuir protetores metálicos afixados na parte lateral e posterior do veíc
 
 §2º A idade máxima do veículo permitida para cadastro no sistema é de até 07 (sete) anos de fabricação, vedada a substituição salvo se por outro de fabricação mais nova e em melhor estado de conservação e funcionamento.
 
-§2º A idade máxima do veículo permitida para cadastro no sistema é de até 05 (cinco) anos de fabricação.
-
 §3º Os veículos utilizados para o serviço de mototáxi manterão, permanentemente, além dos requisitos de segurança, todas as condições de higiene e conforto.
 
 §4º Vencido o prazo máximo permitido de idade de fabricação do veículo, o permissionário terá o prazo de 30 (trinta) dias para substituição do veículo, com a apresentação e cadastramento do novo;
