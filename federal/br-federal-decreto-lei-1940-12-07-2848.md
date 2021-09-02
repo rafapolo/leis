@@ -1498,7 +1498,7 @@ Art. 141. As penas cominadas neste capítulo aumentam-se de um terço, se qualqu
 
 I - contra o Presidente da República, ou contra chefe de governo estrangeiro;
 
-II - [redação anterior não preservada na fonte]
+II - contra funcionário público, em razão de suas funções, ou contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal;
 
 III - na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria;
 
@@ -3380,6 +3380,8 @@ Art. 286. Incitar, publicamente, a prática de crime:
 
 Pena - detenção, de três a seis meses, ou multa.
 
+Parágrafo único. Incorre na mesma pena quem incita, publicamente, animosidade entre as Forças Armadas, ou delas contra os poderes constitucionais, as instituições civis ou a sociedade.
+
 Apologia de crime ou criminoso
 
 Art. 287. Fazer, publicamente, apologia de fato criminoso ou de autor de crime:
@@ -4362,6 +4364,8 @@ CAPÍTULO I
 
 DOS CRIMES CONTRA A SOBERANIA NACIONAL
 
+Atentado à soberania
+
 Art. 359-I. Negociar com governo ou grupo estrangeiro, ou seus agentes, com o fim de provocar atos típicos de guerra contra o País ou invadi-lo:
 
 Pena - reclusão, de 3 (três) a 8 (oito) anos.
@@ -4370,7 +4374,15 @@ Pena - reclusão, de 3 (três) a 8 (oito) anos.
 
 § 2º Se o agente participa de operação bélica com o fim de submeter o território nacional, ou parte dele, ao domínio ou à soberania de outro país:
 
+Pena - reclusão, de 4 (quatro) a 12 (doze) anos.
+
+Atentado à integridade nacional
+
 Art. 359-J. Praticar violência ou grave ameaça com a finalidade de desmembrar parte do território nacional para constituir país independente:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos, além da pena correspondente à violência.
+
+Espionagem
 
 Art. 359-K. Entregar a governo estrangeiro, a seus agentes, ou a organização criminosa estrangeira, em desacordo com determinação legal ou regulamentar, documento ou informação classificados como secretos ou ultrassecretos nos termos da lei, cuja revelação possa colocar em perigo a preservação da ordem constitucional ou a soberania nacional:
 
@@ -4386,13 +4398,23 @@ Pena - reclusão, de 6 (seis) a 15 (quinze) anos.
 
 Pena - detenção, de 1 (um) a 4 (quatro) anos.
 
+§ 4º Não constitui crime a comunicação, a entrega ou a publicação de informações ou de documentos com o fim de expor a prática de crime ou a violação de direitos humanos.
+
 CAPÍTULO II
 
 DOS CRIMES CONTRA AS INSTITUIÇÕES DEMOCRÁTICAS
 
+Abolição violenta do Estado Democrático de Direito
+
 Art. 359-L. Tentar, com emprego de violência ou grave ameaça, abolir o Estado Democrático de Direito, impedindo ou restringindo o exercício dos poderes constitucionais:
 
+Pena - reclusão, de 4 (quatro) a 8 (oito) anos, além da pena correspondente à violência.
+
+Golpe de Estado
+
 Art. 359-M. Tentar depor, por meio de violência ou grave ameaça, o governo legitimamente constituído:
+
+Pena - reclusão, de 4 (quatro) a 12 (doze) anos, além da pena correspondente à violência.
 
 CAPÍTULO III
 
@@ -4400,13 +4422,21 @@ DOS CRIMES CONTRA O FUNCIONAMENTO DAS INSTITUIÇÕES
 
 DEMOCRÁTICAS NO PROCESSO ELEITORAL
 
+Interrupção do processo eleitoral
+
 Art. 359-N. Impedir ou perturbar a eleição ou a aferição de seu resultado, mediante violação indevida de mecanismos de segurança do sistema eletrônico de votação estabelecido pela Justiça Eleitoral:
+
+Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa.
 
 [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
 
 Art. 359-O. [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
 
+Violência política
+
 Art. 359-P. Restringir, impedir ou dificultar, com emprego de violência física, sexual ou psicológica, o exercício de direitos políticos a qualquer pessoa em razão de seu sexo, raça, cor, etnia, religião ou procedência nacional:
+
+Pena - reclusão, de 3 (três) a 6 (seis) anos, e multa, além da pena correspondente à violência.
 
 [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
 
@@ -4416,7 +4446,11 @@ CAPÍTULO IV
 
 DOS CRIMES CONTRA O FUNCIONAMENTO DOS SERVIÇOS ESSENCIAIS
 
+Sabotagem
+
 Art. 359-R. Destruir ou inutilizar meios de comunicação ao público, estabelecimentos, instalações ou serviços destinados à defesa nacional, com o fim de abolir o Estado Democrático de Direito:
+
+Pena - reclusão, de 2 (dois) a 8 (oito) anos.
 
 CAPÍTULO V
 
@@ -4425,6 +4459,8 @@ CAPÍTULO V
 CAPÍTULO VI
 
 DISPOSIÇÕES COMUNS
+
+Art. 359-T. Não constitui crime previsto neste Título a manifestação crítica aos poderes constitucionais nem a atividade jornalística ou a reivindicação de direitos e garantias constitucionais por meio de passeatas, de reuniões, de greves, de aglomerações ou de qualquer outra forma de manifestação política com propósitos sociais.
 
 [(VETADO na Lei nº 14.197, de 1º/9/2021)](https://www2.camara.leg.br/legin/fed/lei/2021/lei-14197-1-setembro-2021-791691-veto-163373-pl.html)
 

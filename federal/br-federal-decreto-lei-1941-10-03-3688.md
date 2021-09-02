@@ -292,6 +292,8 @@ DAS CONTRAVENÇÕES REFERENTES À PAZ PÚBLICA
 
 Associação secreta
 
+Art. 39. (Revogado)
+
 Provocação de tumulto. Conduta inconveniente
 
 Art. 40. Provocar tumulto ou portar-se de modo inconveniente ou desrespeitoso, em solenidade ou ato oficial, em assembléia ou espetáculo público, se o fato não constitue infração penal mais grave:
