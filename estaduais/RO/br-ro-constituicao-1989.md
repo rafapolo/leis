@@ -460,6 +460,10 @@ publicado no Do-e-ALE/RO nº 20, de 30/01/2025, Trânsito em Julgado em 10/10/20
 
 § 7º Ao saldo financeiro decorrente dos repasses duodecimais destinados aos órgãos dos Poderes Legislativo e Judiciário, Ministério Público, Tribunal de Contas e Defensoria Pública do Estado, aplica-se o previsto no caput e no § 4º deste artigo. (NR dada pela EC nº 176, de 12/09/2025 – Republicada por erro material no DO-e-ALE. nº 171, de 15/09/2025) Redação anterior: § 7º Ao saldo financeiro decorrente dos recursos correspondentes às dotações orçamentárias destinadas aos órgãos dos Poderes Legislativo e Judiciário, Ministério Público, Tribunal de Contas e Defensoria Pública do Estado, aplica-se o previsto no caput e no § 4º deste artigo. (NR dada pela EC nº 147, de 22/09/2021 – DO-e-ALE. nº 172, de 27/09/2021) § 7° A fiscalização do cumprimento das regras dispostas neste artigo ficará ao encargo do Tribunal de Contas do Estado.
 
+§ 8º Os repasses de que tratam este artigo deixarão de ser obrigatórios quando não for identificado déficit financeiro e atuarial no regime próprio de previdência social estadual.
+
+§ 9º A fiscalização do cumprimento das regras dispostas neste artigo será de responsabilidade do Tribunal de Contas do Estado, conforme regulamentação exarada pela Corte.
+
 Art. 138. A despesa com pessoal ativo e inativo do Estado e Município não poderá exceder os limites estabelecidos em lei complementar. Parágrafo único. A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos ou alteração de estrutura de carreiras, bem como a admissão de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder Público, só poderão ser feitos se houver prévia dotação orçamentária suficiente para atender aos acréscimos decorrentes de projeções de despesa de pessoal.
 
 TÍTULO V DOS DIREITOS INDIVIDUAIS E COLETIVOS CAPÍTULO I DA LIBERDADE DE CONSCIÊNCIA
