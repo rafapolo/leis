@@ -516,6 +516,10 @@ II - se contar mais de dez anos de serviço, será agregado pela autoridade supe
 
 § 11. A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
 
+§ 12. Serão realizadas concomitantemente às eleições municipais as consultas populares sobre questões locais aprovadas pelas Câmaras Municipais e encaminhadas à Justiça Eleitoral até 90 (noventa) dias antes da data das eleições, observados os limites operacionais relativos ao número de quesitos. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-111-28-setembro-2021-791789-publicacaooriginal-163502-pl.html)
+
+§ 13. As manifestações favoráveis e contrárias às questões submetidas às consultas populares nos termos do § 12 ocorrerão durante as campanhas eleitorais, sem a utilização de propaganda gratuita no rádio e na televisão. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-111-28-setembro-2021-791789-publicacaooriginal-163502-pl.html)
+
 Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de:
 
 I - cancelamento da naturalização por sentença transitada em julgado;
@@ -557,6 +561,8 @@ II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo 
 § 4º É vedada a utilização pelos partidos políticos de organização paramilitar.
 
 § 5º Ao eleito por partido que não preencher os requisitos previstos no § 3º deste artigo é assegurado o mandato e facultada a filiação, sem perda do mandato, a outro partido que os tenha atingido, não sendo essa filiação considerada para fins de distribuição dos recursos do fundo partidário e de acesso gratuito ao tempo de rádio e de televisão. [__](http://www2.camara.leg.br/legin/fed/emecon/2017/emendaconstitucional-97-4-outubro-2017-785543-publicacaooriginal-153897-pl.html)
+
+§ 6º Os Deputados Federais, os Deputados Estaduais, os Deputados Distritais e os Vereadores que se desligarem do partido pelo qual tenham sido eleitos perderão o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei, não computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-111-28-setembro-2021-791789-publicacaooriginal-163502-pl.html)
 
 TÍTULO III
 
@@ -1998,7 +2004,7 @@ Art. 81. Vagando os cargos de Presidente e Vice-Presidente da República, far-se
 
 § 2º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
 
-Art. 82 [redação anterior não preservada na fonte]
+Art. 82. O mandato do Presidente da República é de 4 (quatro) anos e terá início em 5 de janeiro do ano seguinte ao de sua eleição _ _
 
 Art. 83. O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
 
