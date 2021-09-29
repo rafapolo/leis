@@ -164,6 +164,8 @@ b) em cada Município, os inelegíveis para os cargos de Prefeito e Vice-Prefeit
 
 § 4º A inelegibilidade prevista na alínea e do inciso I deste artigo não se aplica aos crimes culposos e àqueles definidos em lei como de menor potencial ofensivo, nem aos crimes de ação penal privada.
 
+§ 4º-A. A inelegibilidade prevista na alínea "g" do inciso I do caput deste artigo não se aplica aos responsáveis que tenham tido suas contas julgadas irregulares sem imputação de débito e sancionados exclusivamente com o pagamento de multa.
+
 § 4º-F. [(VETADO na Lei Complementar nº 219, de 29/9/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html)
 
 § 5º A renúncia para atender à desincompatibilização com vistas a candidatura a cargo eletivo ou para assunção de mandato não gerará a inelegibilidade prevista na alínea k, a menos que a Justiça Eleitoral reconheça fraude ao disposto nesta Lei Complementar.
