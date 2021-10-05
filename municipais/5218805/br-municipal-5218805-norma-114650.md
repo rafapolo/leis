@@ -482,7 +482,7 @@ Parágrafo único. Para aplicação do que dispõe o caput deste artigo, o órg�
 
 Art. 43. No caso de procedimento de regularização de imóvel público situado em núcleo urbano formal, ocupados predominantemente por população de baixa renda ou em estado de vulnerabilidade social, cuja ocupação para fins de moradia tenha tido início em data anterior a 22.12.2016, poderá ser emitido a Certidão de Regularização Fundiária (CRF), dispensado o justo título, desde que não se trate de área de risco, reserva ambiental ou Área de Preservação Permanente - APP.
 
-Art. 43. As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias.
+Art. 43. No caso de procedimento de regularização de imóvel público situado em núcleo urbano formal de que trata o art. 42 desta Lei, ocupados predominantemente por população de baixa renda ou em estado de vulnerabilidade social, cuja ocupação para fins de moradia tenha tido início em data anterior a 01/09/2013, poderá ser outorgada escritura pública de doação, dispensado o justo título, desde que não se trate de área de risco, reserva ambiental ou Área de Preservação Permanente - APP.
 
 § 1º Para classificação da população de baixa renda ou em estado de vulnerabilidade social aplica-se o disposto no art. 6º, inciso I desta lei, o que deverá ser comprovado por laudo assistencial da Secretaria Municipal de Habitação ou da Secretaria Municipal de Assistência Social.
 
@@ -496,11 +496,7 @@ Art. 43. As despesas decorrentes da execução desta Lei correrão por conta das
 
 Art. 44. As despesas decorrentes da execução desta Lei correrão, por conta das dotações orçamentárias próprias.
 
-Art. 44. Na omissão desta Lei, aplicam-se as disposições da Lei Federal nº. 13.465/2017.
-
 Art. 45. Na omissão desta Lei, aplicam-se as disposições da Lei Federal nº. 13.465/2017.
-
-Art. 45. Esta Lei poderá ser regulamentada por ato do Chefe do Poder Executivo Municipal.
 
 Art. 46. Esta Lei entra em vigor na data de sua publicação.
 
