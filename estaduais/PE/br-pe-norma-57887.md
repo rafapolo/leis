@@ -20,7 +20,9 @@ b) taxa de licenciamento anual de veículos; e
 
 c) taxas de diária, de reboque, de vistoria e de liberação de veículos recolhidos em depósito.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O crédito tributário a que se refere o _caput_, compreende o valor do tributo, a multa e respectivos acréscimos legais.
+
+§ 2º Ficam anistiadas e remitidas as taxas referentes à alínea “c” do inciso II deste artigo, relativas a motocicletas, ciclomotores e motonetas nacionais, com até 162 (cento e sessenta e duas) cilindradas, de propriedade de pessoa física, apreendidas até 31 de dezembro de 2020, independentemente da data de vencimento do crédito tributário respectivo.
 
 Art. 2º O disposto nesta Lei Complementar aplica-se apenas ao sujeito passivo pessoa física e fi ca limitado a 1 (um) veículo por beneficiário, ainda que adquirido na modalidade de arrendamento mercantil “leasing”.
 
