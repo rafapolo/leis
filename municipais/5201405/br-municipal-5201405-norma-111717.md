@@ -1644,13 +1644,13 @@ Art. 230 - As glebas com área igual ou superior a 20.000m² (vinte mil metros q
 
 Art. 230-A. Fica permitido o funcionamento e instalações de pessoas jurídicas de direito privado em glebas ainda não parceladas, sem a necessidade de parcelamento prévio, desde no imóvel já exista pessoal jurídica em funcionamento em 14/12/2016.
 
+****
+
 § 1º. As novas construções e reformas serão permitidas nas glebas mencionadas no caput deste artigo desde que para atender a instalação e funcionamento de pessoas jurídicas.
 
+****
+
 § 2º. Os proprietários das glebas mencionadas no caput deste artigo que pretendam alterar a destinação do imóvel deverão atender aos requisitos de parcelamento constante desta lei, inclusive a transferência de áreas públicas.
-
-****
-
-****
 
 ****
 
