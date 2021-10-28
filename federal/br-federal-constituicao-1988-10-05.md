@@ -3946,6 +3946,8 @@ d) um por cento ao Fundo de Participação dos Municípios, que será entregue n
 
 e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho de cada ano; [__](http://www2.camara.leg.br/legin/fed/emecon/2014/emendaconstitucional-84-2-dezembro-2014-779653-publicacaooriginal-145516-pl.html)
 
+f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-112-27-outubro-2021-791912-publicacaooriginal-163704-pl.html)
+
 II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
