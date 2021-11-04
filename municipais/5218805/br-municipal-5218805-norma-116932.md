@@ -78,89 +78,39 @@ XXV - apoiar o Organismo Municipal de Defesa dos Direitos da Mulher na articula�
 
 Art. 4º O Conselho Municipal dos Direitos da Mulher - CMDM será composto por 12 (doze) membros titulares com igual número de suplentes.
 
-Art. 4º O Conselho Municipal dos Direitos da Mulher será composto por 17 (dezessete) membros titulares com igual número de suplentes.
-
 Art. 5º Comporão o CMDM, como representantes governamentais, 06 (seis) membros titulares e respectivas suplentes dos setores que desenvolvam ações ligadas às políticas sociais e econômicas:
-
-Art. 5º Comporão o CMDM como representantes governamentais, 07 (sete) membros titulares e respectivos suplentes dos setores que desenvolvam ações ligadas às políticas sociais e econômicas:
 
 I - uma representante da Secretaria Municipal de Assistência Social;
 
-I - Secretaria Municipal de Assistência Social;
-
 II - uma representante da Secretaria Municipal de Educação;
-
-II - Secretaria Municipal do Trabalho;
 
 III - uma representante da Secretaria Municipal de Planejamento e Gestão;
 
-III - Secretaria Municipal de Educação;
-
 IV - uma representante da Secretaria Municipal de Esporte e Lazer;
-
-IV - Secretaria Municipal de Planejamento, Controladoria e Projetos;
 
 V - uma representante da Secretaria Municipal de Saúde;
 
-V - Secretaria Municipal de Cultura e Esporte;
-
 VI - uma representante da Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo.
-
-VI - Secretaria Municipal de Saúde;
-
-VII - Secretaria Municipal de Desenvolvimento Econômico Sustentável.
-
-§1º Os representantes governamentais serão indicados pelo Chefe do Poder Executivo Municipal, dentre os que detenham efetivo poder de representação e decisão no âmbito da Administração Pública.
-
-§2º O presidente, vice-presidente e a secretária-geral do Conselho Municipal dos Direitos da Mulher - CMDM, serão escolhidos em votação por processo eletivo entre os membros.
 
 Parágrafo único. As representantes governamentais serão indicadas pelo chefe do Poder Executivo Municipal, dentre as que detenham efetivo poder de representação e decisão no âmbito da Administração Pública.
 
 Art. 6º Comporão o CMDM como representantes da Sociedade Civil organizada, 06 (seis) membros titulares e respectivas suplentes, eleitas em foro próprio, entre organizações representativas da Mulher:
 
-Art. 6º Comporão o CMDM como representantes da Sociedade Civil organizada, 10 (dez) membros titulares e respectivos suplentes, eleitos em foro próprio, entre organizações representativas da Mulher:
-
 I - uma representante da entidade da Ordem dos Advogados do Brasil Subseção Rio Verde/GO;
-
-I - uma representante da entidade da Ordem dos Advogados do Brasil (OAB-GO) membro da Comissão da Mulher Advogada - CMA-GO;
 
 II - uma representante das mulheres negras ou culturas tradicionais ou diversidade de orientação sexual;
 
-II - uma representante das entidades que realizam trabalho de pesquisa em gênero;
-
 III - uma representante das mulheres trabalhadoras da atividade de agricultura ou pecuária;
-
-III - uma representante das entidades que representam mulheres negras, de culturas tradicionais e/ou mulheres homossexuais e que trabalham com diversidade de orientação sexual e identidade de gênero;
 
 IV - uma representante da entidades relacionadas à indústria ou comércio
 
-IV - uma representante das entidades relacionadas a trabalhadoras da agricultura;
-
 V - uma representante das profissionais em Psicologia;
 
-V - uma representante da entidade relacionadas na indústria e ou comércio;
-
 VI - uma representante das mulheres relacionadas a cultura, educação ou pesquisa.
-
-VI - uma representante das entidades que representam deficientes físicos;
-
-VII - uma representante das entidades que congregam profissionais da saúde, educação, cultura, e ou comunicação.
-
-VIII - uma representante dos profissionais em Psicologia;
-
-IX - uma representante do Conselho de Desenvolvimento Comunitário - CONDEC;
-
-X - Uma Representante dos idosos.
-
-§1º Em caso de não preenchimento de vaga em uma das representações enumeradas no presente artigo, caberá à Assembleia Geral Eletiva, convocada para composição do Conselho, o remanejamento da vaga para outro dos seguimentos enumerados.
-
-§2º A eleição da sociedade civil ocorrerá em foro próprio, convocada com 60 (sessenta) dias antes do término do mandato em curso, coordenado por comissão Especial destinada a este fim, representada por membros do CMDM e sob supervisão do Ministério Público.
 
 §2° A eleição da sociedade civil ocorrerá em foro próprio, mediante edital, convocada com 60 (sessenta) dias antes do término do mandado em curso, coordenado por comissão Especial destinada a este fim, representada por membros do CMDM e sob supervisão do Ministério Público.
 
 Art. 7º As conselheiras serão nomeadas pelo Chefe do Poder Executivo Municipal, e empossadas pelo titular da pasta da política de Assistência Social em prazo adequado e suficiente para não existir descontinuidade em sua representação.
-
-Art. 7º As (os) conselheiras (os) serão nomeadas (os) pelo Chefe do Poder Executivo Municipal, e empossados pelo titular da pasta da política de Assistência Social em prazo adequado e suficiente para não existir descontinuidade em sua representação.
 
 Parágrafo único. A presidente, vice-presidente e a secretária-geral do Conselho Municipal dos Direitos da Mulher - CMDM, serão escolhidas em votação por processo eletivo entre os seus membros.
 
