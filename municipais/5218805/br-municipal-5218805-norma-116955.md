@@ -50,8 +50,6 @@ c) tiver idade mais elevada, de acordo com o art. 27 da Lei nº. 10.741/2003.
 
 Art.6º As atividades profissionais de prestação de serviços de mototáxi serão exercidas por pessoa física ou jurídica, submetendo-se, em todos os casos, a registro, aprovação e autorização de funcionamento junto à AMT, que exercerá o controle e regulação da atividade.
 
-Parágrafo único. Os mototaxistas poderão atuar livremente na busca de usuários para a prestação de serviço de mototáxi dentro do Município de Rio Verde - GO, obedecidas as normas de trânsito, demais leis vigentes sobre a prestação do serviço de mototáxi e a presente lei.
-
 §1º O permissionário que se cadastrar como pessoa física para prestação de serviços de mototaxistas, poderá posteriormente, se assim o interessar, e a juízo da AMT, mediante requerimento, cumpridos os requisitos do art. 21, inciso II, desta Lei, obter a alteração de pessoa física para pessoa jurídica na modalidade Microempresário Individual-MEI.
 
 §2º Os mototaxistas poderão atuar livremente na busca de usuários para a prestação de serviço de mototáxi dentro do Município de Rio Verde - GO, obedecidas as normas de trânsito, demais leis vigentes sobre a prestação do serviço de mototáxi e a presente lei.
