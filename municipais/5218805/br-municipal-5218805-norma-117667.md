@@ -168,11 +168,7 @@ a) não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, a q
 
 b) aplicarem, integralmente, no país, os seus recursos na manutenção dos seus objetivos institucionais;
 
-c) aplicarem, integralmente, no país, os seus recursos na manutenção dos seus objetivos institucionais;
-
 c) manterem escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurarem sua exatidão.
-
-d) manterem escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurarem sua exatidão.
 
 § 6º A imunidade prevista, neste artigo, no inciso VI, nas alíneas “a” e “b” e na “c”, nesta última apenas para os partidos políticos, é autoaplicável, as demais dependem de reconhecimento por parte da Secretaria da Fazenda do município.
 
@@ -200,8 +196,6 @@ Do Fato Gerador
 
 Art. 8º O Imposto Sobre a Propriedade Predial e Territorial Urbana tem como fato gerador a propriedade, o domínio útil ou a posse animus domini de bem imóvel, por natureza ou por acessão física como definida na Lei Civil, construído ou não, localizado na zona urbana do município.
 
-Art. 8º O Imposto Sobre a Propriedade Predial e Territorial Urbana tem como fato gerador à propriedade, o domínio útil ou a posse de bem imóvel, por natureza ou por acessão física como definida na Lei Civil, construído ou não, localizado na zona urbana do município.
-
 § 1º Para efeito deste imposto, entende-se como zona urbana a definida em Lei municipal, observado o requisito mínimo da existência de pelo menos dois dos seguintes melhoramentos, construídos ou mantidos pelo Poder Público.
 
 I - meio fio ou pavimentação, com canalização de águas pluviais;
@@ -216,7 +210,7 @@ V - escola primária ou posto de saúde, a uma distância máxima de 03 (três) 
 
 § 2º Considera-se também zona urbana as áreas urbanizáveis de Expansão Urbana, as Zonas Urbanas Específicas e as Zonas Industriais e de Serviços, assim definidas em Lei municipal, destinadas à habitação, às atividades econômicas, a sítios de recreio e congêneres, independentemente da existência dos melhoramentos elencados no § 1º deste artigo.
 
-§ 2º Considera se também zona urbana as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelo Município, destinados à habitação, ou atividades econômicas, inclusive glebas de terras com destinação rural ou não, sítios de recreio, desde que localizadas dentro das zonas urbanas ou de expansão urbana, assim definidas em Lei municipal, que atendam os requisitos contidos §1º deste artigo.
+§ 2º Considera-se também zona urbana as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelo Município, desde a expedição do decreto da aprovação do novo loteamento, destinados à habitação, ou atividades econômicas, inclusive glebas de terras com destinação rural ou não, sítios de recreio, desde que localizadas dentro das zonas urbanas ou de expansão urbana, assim definidas em Lei municipal, que atendam os requisitos contidos no §1º deste artigo.
 
 § 3º Na expedição de decreto de aprovação de novos loteamentos, o imposto será lançado na condição de gleba, até o cumprimento dos requisitos mínimos, previstos no art. 8°, §1º, dentro do perímetro do loteamento, ainda que parcial, quando ocorrerá o lançamento do imposto para cada unidade imobiliária beneficiada pelos citados equipamentos mínimos.
 
@@ -240,11 +234,7 @@ Da Base De Cálculo
 
 Art. 12. A base de cálculo do imposto é o valor venal do imóvel, apurado por meio da Planta de Valores Genéricos dos Terrenos e Tabela de Preços de Construções, que deverá ser revisada no prazo máximo de 04 (quatro) anos e aprovada pela Câmara Municipal até 15 (quinze) de dezembro do exercício que anteceder o lançamento.
 
-Art. 12. A base de cálculo do imposto é o valor venal do imóvel, apurado através da Planta de Valores Genéricos dos Terrenos e Tabela de Preços de Construções, aprovada anualmente pela Câmara Municipal até 15 (quinze) de dezembro do exercício que anteceder o lançamento.
-
 § 1º Nos exercícios em que a Planta de Valores não for revisada, a base de cálculo do IPTU será atualizada na forma prevista no art. 297 desta Lei Complementar.
-
-§ 1º Quando não for encaminhado para a Câmara projeto de Lei da Planta de Valores, ou se encaminhado não for aprovado, o Prefeito fará a atualização monetária da do exercício anterior, nos índices legalmente permitidos.
 
 § 2º Na determinação do valor venal serão tomados, em conjunto ou separadamente os seguintes elementos:
 
@@ -324,8 +314,6 @@ e) alíquota de 0,3500% para imóveis com valor venal acima de R$ 1.500.000,00.
 
 III - para imóveis de uso misto residencial e comercial, residencial e industrial ou residencial e prestacional:
 
-III - para imóveis não edificados, assim considerados os definidos no § 2° do artigo 21 deste código:
-
 a) alíquota de 0,1440% para imóveis com valor venal de até R$ 250.000,00;
 
 b) alíquota de 0,2400% para imóveis com valor venal de R$ 250.000,01 até R$ 500.000,00;
@@ -338,7 +326,7 @@ e) alíquota de 0,4200% para imóveis com valor venal acima de R$ 1.500.000,00.
 
 IV - para imóveis em fase de edificação com Alvará de Construção vigente:
 
-IV - para os imóveis edificados ou não, que não atendem às finalidades sociais da propriedade e não estão conforme as exigências deste código; da legislação de parcelamento do solo urbano e da legislação de posturas municipais, as alíquotas de cálculo do imposto serão progressivas no tempo.
+IV - para as glebas, em conformidade com o inciso III do art. 12, aplicar-se-á a alíquota de 2% (dois) por cento.
 
 a) alíquota de 0,1920% para imóveis com valor venal de até R$ 250.000,00;
 
@@ -355,6 +343,8 @@ f) alíquota de 0,7000% para imóveis com valor venal de R$ 2.000.000,01 até R$
 g) alíquota de 0,7280% para imóveis com valor venal acima de R$ 3.000.000,00.
 
 V - para imóveis não edificados, assim considerados os definidos no § 2º do art. 21 deste código:
+
+V - para os imóveis edificados ou não, que não atendem às finalidades sociais da propriedade e não estão conforme as exigências deste código; da legislação de parcelamento do solo urbano e da legislação de posturas municipais, as alíquotas de cálculo do imposto serão progressivas no tempo.
 
 a) alíquota de 0,2400% para imóveis com valor venal de até R$ 250.000,00;
 
@@ -2212,8 +2202,6 @@ i) taxa de Vistoria de Imóvel objeto de Regularização Fundiária, cujo fato g
 
 j) taxa de serviços e vistorias da Agência Municipal de Trânsito.
 
-b) Taxa de Certidão e/ou Título de Regularização Fundiária — CRF: cujo fato gerador é a expedição do documento pelo Município ao final do procedimento da REURB.
-
 § 5º São preços públicos cobrados pela utilização de bens públicos:
 
 a) preço público pela utilização de serviços e espaços do aeroporto municipal;
@@ -3942,7 +3930,7 @@ Art. 263. As inexatidões materiais devidas a lapso manifesto e os erros de escr
 
 Art. 264. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior ao fixado na Tabela XVII, que será corrigido anualmente através do índice oficial adotado pelo Município.
 
-Art. 264. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior ao fixado na Tabela XVII anexa, que será corrigido anualmente através do índice oficial adotado pelo Município.
+Art. 264. A autoridade julgadora de primeira instância recorrerá de oficio sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior a R$ 3.000,00 (três mil reais) que será corrigido anualmente através do índice oficial adotado pelo Município.
 
 § 1º O recurso será interposto mediante declaração na própria decisão, que deverá ser protocolizada perante o órgão de segunda instância no prazo de 15 (quinze) dias.
 
@@ -4287,27 +4275,49 @@ DA LEI N. 5.727/2009
 | 3.1.12 | Liberação de embargo ou interdição por motivo ambiental. |   |   | 5.0 | 7.5 | 10.0 | 76,11 |   |
 | 3.1.13 |
 
+Análise de Pesquisa mineral Análise de projeto de pesquisa mineral. |   |   | \--- | \--- | 10.0 |
+
 138,65
 
+76,11 |   |
 | 3.1.14 | Análise de projeto de lavra de jazida mineral |   |   | \--- | \--- | 30.0 |
 
 138,65
 
+76,11 |   |
 | 3.1.15 | Vistoria em garimpo |   |   | \--- | \--- | 30.0 |
 
+138,65   76,11 |   |
 | 3.1.16 |
+
+Análise de projeto em vistoria de extração de areia. Análise de projeto ou vistoria de extração vegetal, em floresta nativa. |   |   | \--- | \--- |
 
 30,0
 
+15,0 |
+
 138,65
 
+76,11 |   |
 | 3.1.16 | Análise de projeto ou vistoria de extração vegetal, em floresta plantada. |   |   | \--- | \--- | 7,5 | 76,11 |   |
 | 3.1.17 | Análise de projeto ou vistoria em área de extração de areia.
 
+|   |   | \--- | \--- | 30.0 | 138,65
+
+76,11 |   |
 | 3.1.18 | Análise de projeto de loteamento, sem prejuízo dos itens 3.1.01 a 3.1.12. |   |   | 30.0 | \--- | \--- |
 
+138,65 76,11 |   |
 | 3.1.19 | Análise de projetos e vistorias de outras atividades constantes da listagem de atividades causadoras e degradação ambiental,  sem prejuízo dos itens 3.1.01 a 3.1.12. |   |   | 2.0 | 4.0 | 6.0 |
 
+138,65 76,11 |   |
+| 3.2 | ATIVIDADE PARA CONVERSÃO DO USO DO SOLO |
+| 3.2.1 | Análise de projeto ou vistoria de extração vegetal, em floresta plantada |   | \--- | \--- | \--- | 7.5 | 138,65 |   |
+| 3.2.2 | Análise de projeto ou vistoria de extração vegetal, em floresta nativa < 2 ha |   | Micro |   |   |   | 500,00 |   |
+| 3.2.3 | Análise de projeto ou vistoria de extraçào vegetal, em floresta nativa > 2 ha < 5 ha |   | Pequeno |   |   |   | 1.000,00 |   |
+| 3.2.4 | Análise de projeto ou vistoria de extração vegetal, em floresta nativa 5 ha > 10 |   | Médio |   |   |   | 2.500,00 |   |
+| 3.2.5 | ≥10ha |   | Grande |   |   |   | 3.500,00 |   |
+| 3.2.6 | Arvores isoladas (valor por espécie extirpada) |   |   |   |   |   | 250,00 |   |
 | **NOTAS:** 1. Os ramos de atividades enquadrados com Potencial Poluidor/Degradante – Pequeno;  com Potencial Poluidor/Degradante  -  Médio e com  Potencial Poluidor/Degradante – Grande, estão discriminados em lista própria, anexa a esta Lei; 2. O peso a ser aplicado no cálculo é o que corresponder ao enquadramento do ramo de atividade na lista mencionada acima. |
 
 | **TAXAS DE VISTORIAS PARA RENOVAÇÃO DE ALVARÁ E FUNCIONAMENTO DE ATIVIDADES ECONÔMICAS E PROFISSIONAIS.TABELAS IV A VI** |
