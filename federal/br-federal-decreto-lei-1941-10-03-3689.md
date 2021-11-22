@@ -2498,6 +2498,8 @@ Art. 400-A. Na audiência de instrução e julgamento, e, em especial, nas que a
 
 I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos;
 
+II - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de testemunhas.
+
 Art. 401. Na instrução poderão ser inquiridas até 8 (oito) testemunhas arroladas pela acusação e 8 (oito) pela defesa.
 
 § 1º Nesse número não se compreendem as que não prestem compromisso e as referidas. [(Parágrafo único transformado em § 1º com nova redação dada pela Lei nº 11.719, de 20/6/2008, publicada no DOU de 23/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-norma-pl.html)
@@ -2919,6 +2921,8 @@ Art. 474. A seguir será o acusado interrogado, se estiver presente, na forma es
 Art. 474-A. Durante a instrução em plenário, todas as partes e demais sujeitos processuais presentes no ato deverão respeitar a dignidade da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo ao juiz presidente garantir o cumprimento do disposto neste artigo, vedadas:
 
 I - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos;
+
+II - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de testemunhas.
 
 Art. 475. O registro dos depoimentos e do interrogatório será feito pelos meios ou recursos de gravação magnética, eletrônica, estenotipia ou técnica similar, destinada a obter maior fidelidade e celeridade na colheita da prova.
 

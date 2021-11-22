@@ -4184,6 +4184,8 @@ Art. 344. Usar de violência ou grave ameaça, com o fim de favorecer interesse 
 
 Pena - reclusão, de um a quatro anos, e multa, além da pena correspondente à violência.
 
+Parágrafo único. A pena aumenta-se de 1/3 (um terço) até a metade se o processo envolver crime contra a dignidade sexual.
+
 Exercício arbitrário das próprias razões
 
 Art. 345. Fazer justiça pelas próprias mãos, para satisfazer pretensão, embora legítima, salvo quando a lei o permite:
