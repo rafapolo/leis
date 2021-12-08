@@ -2378,6 +2378,16 @@ Art. 100. Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Dis
 
 § 11. É facultada ao credor, conforme estabelecido em lei do ente federativo devedor, com autoaplicabilidade para a União, a oferta de créditos líquidos e certos que originalmente lhe são próprios ou adquiridos de terceiros reconhecidos pelo ente federativo ou por decisão judicial transitada em julgado para: __ __
 
+I - quitação de débitos parcelados ou débitos inscritos em dívida ativa do ente federativo devedor, inclusive em transação resolutiva de litígio, e, subsidiariamente, débitos com a administração autárquica e fundacional do mesmo ente; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+II - compra de imóveis públicos de propriedade do mesmo ente disponibilizados para venda; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+III - pagamento de outorga de delegações de serviços públicos e demais espécies de concessão negocial promovidas pelo mesmo ente; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+IV - aquisição, inclusive minoritária, de participação societária, disponibilizada para venda, do respectivo ente federativo; ou [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+V - compra de direitos, disponibilizados para cessão, do respectivo ente federativo, inclusive, no caso da União, da antecipação de valores a serem recebidos a título do excedente em óleo em contratos de partilha de petróleo. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
 § 12. A partir da promulgação desta Emenda Constitucional, a atualização de valores de requisitórios, após sua expedição, até o efetivo pagamento, independentemente de sua natureza, será feita pelo índice oficial de remuneração básica da caderneta de poupança, e, para fins de compensação da mora, incidirão juros simples no mesmo percentual de juros incidentes sobre a caderneta de poupança, ficando excluída a incidência de juros compensatórios. __ _(Expressões “índice oficial de remuneração básica da caderneta de poupança” e “independentemente de sua natureza” declaradas inconstitucionais, em controle concentrado, pelo Supremo Tribunal Federal, pela_ [_ADIN nº 4.357_](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADIN&s1=4357&processo=4357) _e_ [_ADIN nº 4.425_](http://www.stf.jus.br/portal/peticaoInicial/verPeticaoInicial.asp?base=ADIN&s1=4357&processo=4425)_, publicadas no DOU de 2/4/2013, p. 1) _
 
 § 13. O credor poderá ceder, total ou parcialmente, seus créditos em precatórios a terceiros, independentemente da concordância do devedor, não se aplicando ao cessionário o disposto nos §§ 2º e 3º. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=596950&seqTexto=120069&PalavrasDestaque=)
@@ -2410,9 +2420,13 @@ II - nos contratos em que houve prestação de garantia a outro ente federativo;
 
 III - nos parcelamentos de tributos ou de contribuições sociais; e
 
+IV - nas obrigações decorrentes do descumprimento de prestação de contas ou de desvio de recursos. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
 § 22. A amortização de que trata o § 21 deste artigo:
 
 I - nas obrigações vencidas, será imputada primeiramente às parcelas mais antigas;
+
+II - nas obrigações vincendas, reduzirá uniformemente o valor de cada parcela devida, mantida a duração original do respectivo contrato ou parcelamento. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
 § 23. Os pagamentos de precatórios pelos Estados, pelo Distrito Federal e pelos Municípios, relativos às suas administrações diretas e indiretas, estão limitados, observado o disposto nos §§ 24, 25, 26 e 28 deste artigo, a:
 
@@ -3987,6 +4001,8 @@ Art. 160. É vedada a retenção ou qualquer restrição à entrega e ao emprego
 I - ao pagamento de seus créditos, inclusive de suas autarquias; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
 II - ao cumprimento do disposto no art. 198, § 2º, incisos II e III. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+§ 2º Os contratos, os acordos, os ajustes, os convênios, os parcelamentos ou as renegociações de débitos de qualquer espécie, inclusive tributários, firmados pela União com os entes federativos conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
 Art. 161. Cabe à lei complementar:
 
@@ -6488,6 +6504,8 @@ IV - a totalidade dos depósitos em precatórios e requisições diretas de paga
 
 § 4º [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
+§ 5º Os empréstimos de que trata o inciso III do § 2º deste artigo poderão ser destinados, por meio de ato do Poder Executivo, exclusivamente ao pagamento de precatórios por acordo direto com os credores, na forma do disposto no inciso III do § 8º do art. 97 deste Ato das Disposições Constitucionais Transitórias. __ __
+
 Art. 102. Enquanto viger o regime especial previsto nesta Emenda Constitucional, pelo menos 50% (cinquenta por cento) dos recursos que, nos termos do art. 101 deste Ato das Disposições Constitucionais Transitórias, forem destinados ao pagamento dos precatórios em mora serão utilizados no pagamento segundo a ordem cronológica de apresentação, respeitadas as preferências dos créditos alimentares, e, nessas, as relativas à idade, ao estado de saúde e à deficiência, nos termos do § 2º do art. 100 da Constituição Federal, sobre todos os demais créditos de todos os anos. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 94, de 2016)_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-94-15-dezembro-2016-784026-publicacaooriginal-151554-pl.html)
 
 § 1º A aplicação dos recursos remanescentes, por opção a ser exercida por Estados, Distrito Federal e Municípios, por ato do respectivo Poder Executivo, observada a ordem de preferência dos credores, poderá ser destinada ao pagamento mediante acordos diretos, perante Juízos Auxiliares de Conciliação de Precatórios, com redução máxima de 40% (quarenta por cento) do valor do crédito atualizado, desde que em relação ao crédito não penda recurso ou defesa judicial e que sejam observados os requisitos definidos na regulamentação editada pelo ente federado. [__](http://www2.camara.leg.br/legin/fed/emecon/2017/emendaconstitucional-99-14-dezembro-2017-785932-publicacaooriginal-154499-pl.html)
@@ -6574,6 +6592,12 @@ II - despesas das instituições federais de ensino e das Instituições Cientí
 
 § 11. O pagamento de restos a pagar inscritos até 31 de dezembro de 2015 poderá ser excluído da verificação do cumprimento dos limites de que trata este artigo, até o excesso de resultado primário dos Orçamentos Fiscal e da Seguridade Social do exercício em relação à meta fixada na lei de diretrizes orçamentárias. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
+§ 12. Para fins da elaboração do projeto de lei orçamentária anual, o Poder Executivo considerará o valor realizado até junho do índice previsto no inciso II do § 1º deste artigo, relativo ao ano de encaminhamento do projeto, e o valor estimado até dezembro desse mesmo ano. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+§ 13. A estimativa do índice a que se refere o § 12 deste artigo, juntamente com os demais parâmetros macroeconômicos, serão elaborados mensalmente pelo Poder Executivo e enviados à comissão mista de que trata o § 1º do art. 166 da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+§ 14. O resultado da diferença aferida entre as projeções referidas nos §§ 12 e 13 deste artigo e a efetiva apuração do índice previsto no inciso II do § 1º deste artigo será calculado pelo Poder Executivo, para fins de definição da base de cálculo dos respectivos limites do exercício seguinte, a qual será comunicada aos demais Poderes por ocasião da elaboração do projeto de lei orçamentária. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
 Art. 107-A. Até o fim de 2026, fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal, equivalente ao valor da despesa paga no exercício de 2016, incluídos os restos a pagar pagos, corrigido, para o exercício de 2017, em 7,2% (sete inteiros e dois décimos por cento) e, para os exercícios posteriores, pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística, ou de outro índice que vier a substituí-lo, apurado no exercício anterior a que se refere a lei orçamentária, devendo o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o respectivo limite ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal, a ser calculado da seguinte forma: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 114, de 2021,_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 126, de 2022)_](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html) __
 
 § 8º Os pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal serão realizados na seguinte ordem:
@@ -6656,7 +6680,27 @@ Art. 114. A tramitação de proposição elencada no _caput_ do art. 59 da Const
 
 Art. 115. Fica excepcionalmente autorizado o parcelamento das contribuições previdenciárias e dos demais débitos dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações, com os respectivos regimes próprios de previdência social, com vencimento até 31 de agosto de 2025, inclusive os parcelados anteriormente, no prazo máximo de 300 (trezentas) prestações mensais, mediante autorização em lei específica do ente federativo, desde que comprovem, em até 15 (quinze) meses após a data da promulgação da alteração deste _caput_, ter aderido ao Programa de Regularidade Previdenciária junto ao Ministério da Previdência Social e alterado a respectiva legislação do regime próprio de previdência social para atendimento das seguintes condições, cumulativamente: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 113, de 2021,_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html) _e_ _[com nova redação dada pela Emenda Constitucional nº 136, de 2025)](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)_
 
+I - adoção de regras de elegibilidade, de cálculo e de reajustamento dos benefícios que contemplem, nos termos previstos nos incisos I e III do § 1º e nos §§ 3º a 5º, 7º e 8º do art. 40 da Constituição Federal, regras assemelhadas às aplicáveis aos servidores públicos do regime próprio de previdência social da União e que contribuam efetivamente para o atingimento e a manutenção do equilíbrio financeiro e atuarial; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+II - adequação do rol de benefícios ao disposto nos §§ 2º e 3º do art. 9º da Emenda Constitucional nº 103, de 12 de novembro de 2019; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+III - adequação da alíquota de contribuição devida pelos servidores, nos termos do § 4º do art. 9º da Emenda Constitucional nº 103, de 12 de novembro de 2019; e [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+IV - instituição do regime de previdência complementar e adequação do órgão ou entidade gestora do regime próprio de previdência social, nos termos do § 6º do art. 9º da Emenda Constitucional nº 103, de 12 de novembro de 2019. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+§ 1º Ato do Ministério da Previdência Social, no âmbito de suas competências, definirá os critérios para o parcelamento previsto neste artigo, inclusive quanto ao cumprimento do disposto nos incisos I, II, III e IV do _caput_ deste artigo e à adesão ao Programa de Regularidade Previdenciária, que contemplará prazos e condições diferenciados para o cumprimento das exigências do Certificado de Regularidade Previdenciária e para a busca do equilíbrio financeiro e atuarial dos regimes próprios, bem como disponibilizará as informações aos entes federativos subnacionais sobre o montante das dívidas, as formas de parcelamento, os juros e os encargos incidentes, de modo a possibilitar o acompanhamento da evolução desses débitos. __
+
 Art. 116. Fica excepcionalmente autorizado o parcelamento dos débitos decorrentes de contribuições previdenciárias dos Municípios, incluídas suas autarquias e fundações, com o Regime Geral de Previdência Social, com vencimento até 31 de agosto de 2025, ainda que em fase de execução fiscal ajuizada, inclusive os decorrentes do descumprimento de obrigações acessórias e os que tenham sido objeto de parcelamento anterior não integralmente quitado, no prazo máximo de 300 (trezentas) prestações mensais. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 113, de 2021,_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html) _e_ _[com nova redação dada pela Emenda Constitucional nº 136, de 2025)](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)_
+
+§ 1º Os Municípios que possuam regime próprio de previdência social deverão comprovar, para fins de continuidade do parcelamento com o Regime Geral de Previdência Social de que trata este artigo, ter atendido, até 1º de março de 2027, as condições estabelecidas nos incisos I, II, III e IV do _caput_ do art. 115 deste Ato das Disposições Constitucionais Transitórias, sob pena de suspensão do parcelamento e de proibição de renegociação de suas respectivas dívidas até ulterior cumprimento das condições. __
+
+§ 2º Os débitos parcelados terão redução de 40% (quarenta por cento) das multas de mora, de ofício e isoladas, de 80% (oitenta por cento) dos juros de mora, de 40% (quarenta por cento) dos encargos legais e de 25% (vinte e cinco por cento) dos honorários advocatícios. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+§ 3º O valor de cada parcela será acrescido de atualização monetária e juros acumulados mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, nos seguintes termos: __
+
+§ 4º Não constituem débitos dos Municípios aqueles considerados prescritos ou atingidos pela decadência. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+§ 5º A Secretaria Especial da Receita Federal do Brasil e a Procuradoria-Geral da Fazenda Nacional, no âmbito de suas competências, deverão fixar os critérios para o parcelamento previsto neste artigo, bem como disponibilizar as informações aos Municípios sobre o montante das dívidas, as formas de parcelamento, os juros e os encargos incidentes, de modo a possibilitar o acompanhamento da evolução desses débitos. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
 § 12. A quitação antecipada de parcela da dívida de que trata o § 3º deste artigo poderá ser realizada por meio dos seguintes instrumentos:
 
@@ -6691,6 +6735,12 @@ VII - cessão de outros ativos que, em comum acordo entre as partes, possam ser 
 Art. 116-A. Fica excepcionalmente autorizado o parcelamento dos débitos decorrentes de contribuições previdenciárias dos consórcios públicos intermunicipais com o Regime Geral de Previdência Social, até 31 de agosto de 2025, ainda que em fase de execução fiscal ajuizada, inclusive os decorrentes do descumprimento de obrigações acessórias e os que tenham sido objeto de parcelamento anterior não integralmente quitado, no prazo máximo de 300 (trezentas) prestações mensais.
 
 Art. 117. A formalização dos parcelamentos de que tratam os arts. 115, 116 e 116-A deste Ato das Disposições Constitucionais Transitórias deverá ocorrer até 31 de agosto de 2026 e ficará condicionada à autorização de vinculação do Fundo de Participação dos Municípios para fins de pagamento das prestações acordadas nos termos de parcelamento, observada a seguinte ordem de preferência: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 113, de 2021,_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html) _e_ _[com nova redação dada pela Emenda Constitucional nº 136, de 2025)](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-136-9-setembro-2025-797947-publicacaooriginal-176394-pl.html)_
+
+I - a prestação de garantia ou de contragarantia à União ou os pagamentos de débitos em favor da União, na forma do § 4º do art. 167 da Constituição Federal; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+II - as contribuições parceladas devidas ao Regime Geral de Previdência Social; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+III - as contribuições parceladas devidas ao respectivo regime próprio de previdência social. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
 Art. 119. Em decorrência do estado de calamidade pública provocado pela pandemia da Covid-19, os Estados, o Distrito Federal, os Municípios e os agentes públicos desses entes federados não poderão ser responsabilizados administrativa, civil ou criminalmente pelo descumprimento, exclusivamente nos exercícios financeiros de 2020 e 2021, do disposto no _caput_ do art. 212 da Constituição Federal.
 
