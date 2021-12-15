@@ -378,6 +378,8 @@ III - [redação anterior não preservada na fonte]
 
 § 10. Excepcionalmente para o exercício de 2020, fica o Poder Executivo autorizado a contribuir com repasses extras, totalizando até R$ 23.000.000,00 (vinte e três milhões de reais), os quais deverão ser utilizados para custear despesas decorrentes das medidas de enfrentamento ao novo coronavírus, podendo o Poder Executivo utilizar para tais repasses, inclusive, os recursos previstos na [Lei nº 16.862, de 17 de abril de 2020](https://legis.alepe.pe.gov.br/?lo168622020).
 
+§ 11. Excepcionalmente para o exercício de 2021, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 48.000.000,00 (quarenta e oito milhões de reais).
+
 § 12 [redação anterior não preservada na fonte]
 
 § 14. Excepcionalmente para o exercício de 2024, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 150.000.000,00 (cento e cinquenta milhões de reais). Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
