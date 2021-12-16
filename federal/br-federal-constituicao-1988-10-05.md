@@ -286,6 +286,8 @@ DOS DIREITOS SOCIAIS
 
 Art. 6º São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-90-15-setembro-2015-781520-publicacaooriginal-148098-pl.html)
 
+Parágrafo único. Todo brasileiro em situação de vulnerabilidade social terá direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
 Art. 7º São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social:
 
 I - relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos;
@@ -4904,6 +4906,8 @@ IV - a habilitação e reabilitação das pessoas portadoras de deficiência e a
 
 V - a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei;
 
+VI - a redução da vulnerabilidade socioeconômica de famílias em situação de pobreza ou de extrema pobreza. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
 Art. 204. As ações governamentais na área da assistência social serão realizadas com recursos do orçamento da seguridade social, previstos no art. 195, além de outras fontes, e organizadas com base nas seguintes diretrizes:
 
 I - descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera federal e a coordenação e a execução dos respectivos programas às esferas estadual e municipal, bem como a entidades beneficentes e de assistência social;
@@ -6600,6 +6604,26 @@ II - despesas das instituições federais de ensino e das Instituições Cientí
 
 Art. 107-A. Até o fim de 2026, fica estabelecido, para cada exercício financeiro, limite para alocação na proposta orçamentária das despesas com pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal, equivalente ao valor da despesa paga no exercício de 2016, incluídos os restos a pagar pagos, corrigido, para o exercício de 2017, em 7,2% (sete inteiros e dois décimos por cento) e, para os exercícios posteriores, pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística, ou de outro índice que vier a substituí-lo, apurado no exercício anterior a que se refere a lei orçamentária, devendo o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o respectivo limite ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal, a ser calculado da seguinte forma: [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 114, de 2021,_](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 126, de 2022)_](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html) __
 
+I - no exercício de 2022, o espaço fiscal decorrente da diferença entre o valor dos precatórios expedidos e o limite estabelecido no _caput_ deste artigo deverá ser destinado ao programa previsto no parágrafo único do art. 6º e à seguridade social, nos termos do art. 194, ambos da Constituição Federal; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
+II - no exercício de 2023, pela diferença entre o total de precatórios expedidos entre 2 de julho de 2021 e 2 de abril de 2022 e o limite de que trata o _caput_ deste artigo válido para o exercício de 2023; e [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) __
+
+III - nos exercícios de 2024 a 2026, pela diferença entre o total de precatórios expedidos entre 3 de abril de dois anos anteriores e 2 de abril do ano anterior ao exercício e o limite de que trata o _caput_ deste artigo válido para o mesmo exercício. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) __
+
+§ 1º O limite para o pagamento de precatórios corresponderá, em cada exercício, ao limite previsto no _caput_ deste artigo, reduzido da projeção para a despesa com o pagamento de requisições de pequeno valor para o mesmo exercício, que terão prioridade no pagamento. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
+§ 2º Os precatórios que não forem pagos em razão do previsto neste artigo terão prioridade para pagamento em exercícios seguintes, observada a ordem cronológica e o disposto no § 8º deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
+§ 3º É facultado ao credor de precatório que não tenha sido pago em razão do disposto neste artigo, além das hipóteses previstas no § 11 do art. 100 da Constituição Federal e sem prejuízo dos procedimentos previstos nos §§ 9º e 21 do referido artigo, optar pelo recebimento, mediante acordos diretos perante Juízos Auxiliares de Conciliação de Pagamento de Condenações Judiciais contra a Fazenda Pública Federal, em parcela única, até o final do exercício seguinte, com renúncia de 40% (quarenta por cento) do valor desse crédito. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) __
+
+§ 4º O Conselho Nacional de Justiça regulamentará a atuação dos Presidentes dos Tribunais competentes para o cumprimento deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
+§ 5º Não se incluem no limite estabelecido neste artigo as despesas para fins de cumprimento do disposto nos §§ 11, 20 e 21 do art. 100 da Constituição Federal e no § 3º deste artigo, bem como a atualização monetária dos precatórios inscritos no exercício. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) __
+
+§ 6º Não se incluem nos limites estabelecidos no art. 107 deste Ato das Disposições Constitucionais Transitórias o previsto nos §§ 11, 20 e 21 do art. 100 da Constituição Federal e no § 3º deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html) __
+
+§ 7º Na situação prevista no § 3º deste artigo, para os precatórios não incluídos na proposta orçamentária de 2022, os valores necessários à sua quitação serão providenciados pela abertura de créditos adicionais durante o exercício de 2022. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
+
 § 8º Os pagamentos em virtude de sentença judiciária de que trata o art. 100 da Constituição Federal serão realizados na seguinte ordem:
 
 I - obrigações definidas em lei como de pequeno valor, previstas no § 3º do art. 100 da Constituição Federal;
@@ -6609,6 +6633,8 @@ II - precatórios de natureza alimentícia cujos titulares, originários ou por 
 III - demais precatórios de natureza alimentícia até o valor equivalente ao triplo do montante fixado em lei como obrigação de pequeno valor;
 
 IV - demais precatórios de natureza alimentícia além do valor previsto no inciso III deste parágrafo;
+
+V - demais precatórios. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
 
 Art. 108. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
@@ -6741,6 +6767,8 @@ I - a prestação de garantia ou de contragarantia à União ou os pagamentos de
 II - as contribuições parceladas devidas ao Regime Geral de Previdência Social; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
 
 III - as contribuições parceladas devidas ao respectivo regime próprio de previdência social. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-113-8-dezembro-2021-792072-publicacaooriginal-164078-pl.html)
+
+Art. 118. Os limites, as condições, as normas de acesso e os demais requisitos para o atendimento do disposto no parágrafo único do art. 6º e no inciso VI do _caput_ do art. 203 da Constituição Federal serão determinados, na forma da lei e respectivo regulamento, até 31 de dezembro de 2022, dispensada, exclusivamente no exercício de 2022, a observância das limitações legais quanto à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa no referido exercício. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-114-16-dezembro-2021-792108-publicacaooriginal-164118-pl.html)
 
 Art. 119. Em decorrência do estado de calamidade pública provocado pela pandemia da Covid-19, os Estados, o Distrito Federal, os Municípios e os agentes públicos desses entes federados não poderão ser responsabilizados administrativa, civil ou criminalmente pelo descumprimento, exclusivamente nos exercícios financeiros de 2020 e 2021, do disposto no _caput_ do art. 212 da Constituição Federal.
 

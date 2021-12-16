@@ -128,6 +128,10 @@ Art. 4º Os limites resultantes da aplicação do disposto no [inciso II do § 1
 
 § 4º A abertura dos créditos extraordinários referidos no § 3º deste artigo dar-se-á independentemente da observância dos requisitos exigidos no [§ 3º do art. 167 da Constituição Federal.](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#art167§3)
 
+§ 5º O aumento do limite previsto no § 1º deste artigo será destinado, ainda, ao atendimento de despesas de programa de transferência de renda.
+
+§ 6º O aumento do limite decorrente da aplicação do disposto no [inciso II do § 1º do art. 107 do Ato das Disposições Constitucionais Transitórias](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#adctart107§1ii) deverá, no exercício de 2022, ser destinado somente ao atendimento das despesas de ampliação de programas sociais de combate à pobreza e à extrema pobreza, nos termos do [parágrafo único do art. 6º](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#art6p) e do [inciso VI do caput do art. 203 da Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#art203vi), à saúde, à previdência e à assistência social.
+
 Art. 5º As alterações relativas ao regime de pagamento dos precatórios aplicam-se a todos os requisitórios já expedidos, inclusive no orçamento fiscal e da seguridade social do exercício de 2022.
 
 Art. 6º Revoga-se o [art. 108 do Ato das Disposições Constitucionais Transitórias](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#adctart108).
