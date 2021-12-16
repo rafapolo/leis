@@ -4235,6 +4235,8 @@ II - receber, por parte do empregador, documentação eletrônica exigida no cur
 
 § 1º As comunicações eletrônicas realizadas pelo Domicílio Eletrônico Trabalhista dispensam a sua publicação no Diário Oficial da União e o envio por via postal e são consideradas pessoais para todos os efeitos legais.
 
+§ 2º A ciência por meio do sistema de comunicação eletrônica, com utilização de certificação digital ou de código de acesso, possuirá os requisitos de validade.
+
 Art. 629. O auto de infração será lavrado em duplicata, nos termos dos modelos e instruções expedidos, sendo uma via entregue ao infrator, contra recibo, ou ao mesmo enviada, dentro de 10 (dez) dias da lavratura, sob pena de responsabilidade, em registro postal, com franquia e recibo de volta.
 
 § 1º O auto não terá o seu valor probante condicionado à assinatura do infrator ou de testemunhas, e será lavrado no local da inspeção, salvo havendo motivo justificado que será declarado no próprio auto, quando então deverá ser lavrado no prazo de 24 (vinte e quatro) horas, sob pena de responsabilidade.
