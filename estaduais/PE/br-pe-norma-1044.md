@@ -1070,7 +1070,11 @@ Art. 53. A gratificação natalina será devida àquele que, durante o ano, tive
 
 **Disposições Gerais Sobre os Benefícios Previdenciários**
 
-Art. 54 [redação anterior não preservada na fonte]
+Art. 54. Os segurados aposentados por invalidez permanente bem como os pensionistas inválidos ou deficientes, sob pena de suspensão do benefício, deverão submeter-se em prazo nunca superior a 3 (três) anos a exame a cargo do órgão de que trata o § 1º do art. 34 desta Lei Complementar.
+
+§ 1º Fica dispensada a reavaliação dos segurados aposentados por invalidez permanente bem como dos pensionistas inválidos ou deficientes maiores de 60 (sessenta) anos, podendo, a qualquer tempo, ser convocados para exames médicos com a finalidade de comprovar-se a permanência da invalidez ou da deficiência.
+
+§ 2º O órgão de que trata o § 1º do art. 34 desta Lei Complementar poderá dispensar ou ampliar a periodicidade da perícia de que trata o _caput_ para parcela dos aposentados por invalidez e pensionistas inválidos ou deficientes, de acordo com a causa e gradação da incapacidade para o trabalho ou da deficiência.
 
 Art. 55. Sem prejuízo do direito ao benefício não haverá pagamento de atrasados, se este não for requerido no prazo de 05 (cinco) anos previsto no Decreto nº 20.910, de 06 de janeiro de 1932, alterado pelo Decreto-Lei nº 4.597, de 19 de agosto de 1942, contados da data em que deveria ter sido pago.
 
