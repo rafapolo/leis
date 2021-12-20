@@ -38,7 +38,9 @@ Parágrafo único. A autorização de que trata o _caput_ é condicionada à ine
 
 Art. 4º Na cobrança dos créditos tributários e não tributários, é facultada à Procuradoria Geral do Estado a adoção de meios extrajudiciais, inclusive o protesto dos títulos e a inscrição nos cadastros de inadimplência.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º A Procuradoria Geral do Estado fica autorizada a oficiar ao Departamento Estadual de Trânsito - DETRAN/PE, aos Oficiais de Registro de Imóveis do Estado e às demais entidades correlatas de outros entes da Federação, além de quaisquer órgãos ou entidades, públicos ou privados, responsáveis pelo registro de bens ou direitos, informando sobre o débito inscrito em dívida ativa, para fins de averbação informativa da respectiva Certidão de Dívida Ativa.
+
+§ 2º Parágrafo único. Sempre que os meios extrajudiciais de cobrança dos créditos se revelarem mais exitosos ou a execução se revelar infrutífera ou antieconômica, poderá a Procuradoria Geral do Estado desistir das execuções em curso, adotando-se o procedimento previsto no § 1º do art. 1º.
 
 **Seção II**
 
