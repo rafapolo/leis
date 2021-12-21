@@ -1700,6 +1700,8 @@
 
 **III -** Polícia Penal;
 
+**IV –** Agentes de Trânsito
+
 **V.** Instituto Socioeducativo do Acre (ISE).
 
 **Art. 132.** A Polícia Civil, Polícia Militar e o Corpo de Bombeiros Militar do Estado subordinam-se diretamente ao Governador do Estado.
@@ -1709,6 +1711,8 @@
 **Art. 132.** A Polícia Civil, a Polícia Penal, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao governador do Estado, sob orientação operacional da secretaria de Estado responsável pela segurança pública.
 
 **Art. 132 –** A Polícia Civil, a Polícia Militar, o Corpo de Bombeiros Militar do Estado, o Instituto Socioeducativo e os Agentes de Trânsito são órgãos executivos, de atuação integrada, subordinados ao governador do Estado, sob orientação operacional da Secretaria de Estado responsável pela Segurança Pública.
+
+**Art. 132.** A Polícia Civil, a Polícia Penal, os Agentes de Transito, a Policia Militar e o Corpo de Bombeiro Militar do Estado são órgãos executivos, de atuação Estado responsável pela segurança pública
 
 **Seção II**
 
@@ -1727,6 +1731,10 @@
 **IV -** licenciamento de porte de armas.
 
 **Art. 133-A.** À Polícia Penal, instituição permanente do poder público, dirigida por integrante da carreira de polícia penal, incumbe a segurança dos estabelecimentos penais do Estado.
+
+**Art. 133-B** Compete no âmbito do Estado do Acre e dos Municípios, aos respectivos órgãos ou entidades executivas e seus agentes de trânsito, estruturados em carreira, na forma da lei, a segurança viária, exercida para a preservação da ordem e da incolumidade das pessoas e do seu patrimônio nas vias públicas, e correspondentes e compreende:
+
+**I –** A educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito a mobilidade urbana eficiente.
 
 **Art. 134.** A Polícia Civil é estruturada em carreira, verificando-se as promoções pelo critério alternado de antiguidade e merecimento.
 
