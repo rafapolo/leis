@@ -2066,6 +2066,8 @@
 
 **§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante global de R$ 12.000.000,00 (doze milhões de reais) na previsão de recursos da receita tributária estimada no projeto de lei orçamentária anual encaminhado pelo Poder Executivo, sendo que cinquenta por cento, R$ 6.000.000,00 (seis milhões de reais), serão destinadas as ações e serviços públicos de educação, saúde e segurança pública e o restante destinados em quaisquer áreas.
 
+**§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante global de R$ 24.000.000,00 (vinte e quatro milhões de reais) da previsão de recursos da receita tributária estimada no projeto de lei orçamentária anual encaminhado pelo Poder Executivo, sendo que cinquenta por cento, R$ 12.000.000,00 (doze milhões de reais), serão destinadas às ações e serviços públicos de infraestrutura, educação, saúde e segurança pública e o restante destinados em quaisquer áreas.
+
 **§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
 
 **§ 5º** É obrigatória a execução, orçamentária e financeira das programações a que se refere o § 4º deste artigo.
@@ -2081,6 +2083,8 @@
 **§ 8º** Considera-se equitativa a execução das programações de caráter obrigatório que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
 **§ 9º** O valor global das emendas parlamentares será de R$ 12.000.000,00 (doze milhões de reais), cabendo a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre definir a quantidade e o valor das emendas individuais, bem como o limite para cada parlamentar.
+
+**§ 9º** O valor global das emendas parlamentares será de R$ 24.000.000,00 (vinte quatro milhões de reais), cabendo a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre definir a quantidade e o valor das emendas individuais, bem como, o limite para cada parlamentar.
 
 **Art. 161.** São vedados:
 
