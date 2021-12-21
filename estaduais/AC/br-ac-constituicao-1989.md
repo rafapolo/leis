@@ -1700,11 +1700,15 @@
 
 **III -** Polícia Penal;
 
+**V.** Instituto Socioeducativo do Acre (ISE).
+
 **Art. 132.** A Polícia Civil, Polícia Militar e o Corpo de Bombeiros Militar do Estado subordinam-se diretamente ao Governador do Estado.
 
 **Art. 132** A Polícia Civil, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao Governador do Estado, sob a orientação operacional da Secretaria de Estado responsável pela Segurança Pública.
 
 **Art. 132.** A Polícia Civil, a Polícia Penal, a Polícia Militar e o Corpo de Bombeiros Militar do Estado são órgãos executivos, de atuação integrada, subordinados ao governador do Estado, sob orientação operacional da secretaria de Estado responsável pela segurança pública.
+
+**Art. 132 –** A Polícia Civil, a Polícia Militar, o Corpo de Bombeiros Militar do Estado, o Instituto Socioeducativo e os Agentes de Trânsito são órgãos executivos, de atuação integrada, subordinados ao governador do Estado, sob orientação operacional da Secretaria de Estado responsável pela Segurança Pública.
 
 **Seção II**
 
