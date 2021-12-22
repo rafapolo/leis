@@ -34,6 +34,10 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Art. 6º** É obrigatória a exigência do disposto no § 4º do art. 31 da Lei Federal nº 8.666, de 1993, de modo a garantir a capacidade operativa das empresas participantes.
 
+**Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em licitações cuja soma de valores globais, em que esta tenha se sagrado vencedora, ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
+
+**Art. 6º-B** Será admitida mais de uma contratação de mesma microempresa ou empresa de pequeno porte no PEC/GER-AC, desde que a soma de valores de seus contratos, simultaneamente, em execução no âmbito do programa, não ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
+
 **Art. 7º** O PEC/GER-AC será coordenado por um comitê gestor, a que competirá, entre outras atribuições, o planejamento e o acompanhamento das ações realizadas no âmbito do PEC/GER-AC.
 
 **Art. 8º** O Poder executivo regulamentará:
@@ -50,25 +54,7 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Art. 10.** As despesas decorrentes do PEC/GER-AC, correrão por conta da seguinte dotação orçamentária, consignada no orçamento vigente, suplementada, se necessário, inclusive nos orçamentos futuros:
 
-714.000.00.000.0000.0000.0000 – SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO
-
-714.001.00.000.0000.0000.0000 – UNIDADE GESTORA
-
-714.001.04.000.0000.0000.0000 – ADMINISTRAÇÃO
-
-714.001.04.122.0000.0000.0000 – ADMINISTRAÇÃO GERAL
-
-714.001.04.122.1415.0000.0000 – GESTÃO MODERNA, EFICIENTE E TRANSPARENTE
-
-714.001.04.122.1415.3465.0000 – Plano de Estímulo à Construção Civil para Geração de Emprego e Renda PEC/GER-AC
-
-4.0.00.00.00.00 – DESPESAS DE CAPITAL
-
-4.4.00.00.00.00 – INVESTIMENTOS
-
-4.4.90.00.00.00 – APLICAÇÕES DIRETAS
-
-4.4.90.51.00.00 – OBRAS E INSTALAÇÕES – RECURSOS PRÓPRIOS (RP 100)..........................................................................................................20.000.000,00
+**Art. 10.** As despesas decorrentes do PEC/GER-AC, correrão por conta da seguinte dotação orçamentária, consignada no orçamento vigente, suplementada, se necessário, inclusive nos orçamentos futuros:
 
 714.000.00.000.0000.0000.0000 – SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO
 
