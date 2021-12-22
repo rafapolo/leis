@@ -36,7 +36,11 @@ III – adoção ou guarda judicial de criança a partir de 4 (quatro) até 8 (o
 
 § 2º A licença-maternidade concedida à servidora nos termos deste artigo possui a mesma natureza da licença concedida à gestante, produzindo os mesmos efeitos, inclusive sendo considerado de efetivo exercício o afastamento, para os fins de apuração do tempo de serviço."
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Pelo nascimento ou adoção de filhos, o servidor público da administração direta, autárquica e fundacional ocupante de cargo público, terá direito à licença-paternidade de 20 (vinte) dias consecutivos.
+
+§ 1º É assegurado ao servidor público da administração direta, autárquica e fundacional, ocupante de cargo público, a ampliação do gozo da licença-paternidade, pelo prazo de até 180 (cento e oitenta) dias consecutivos, na hipótese de falecimento da genitora, exceto no caso de falecimento do filho.
+
+§ 2º No caso disposto no § 1º, a licença-paternidade terá a duração faltante para o término do prazo da licença-maternidade da mãe, contados a partir do seu óbito.
 
 Art. 3º As licenças em curso quando da entrada em vigor desta Lei Complementar serão prorrogadas, devendo a servidora ou o servidor formular requerimento específico neste sentido.
 
