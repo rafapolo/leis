@@ -6582,6 +6582,12 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar Mecânico | 08 |
 | Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
+| Analista de Planejamento, Gestão e Controle | 10 |
+| Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
+| Arquivista | 02 |
+| Auxiliar de Limpeza Predial [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 251 |
+| Auxiliar de Serviços Públicos [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 40 |
+| Auxiliar de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Bibliotecário | 05 |
 | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020707 |
 | Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 051010 |
@@ -6650,6 +6656,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Operador de Computador [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 10 |
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
 | Operador de Máquinas Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 30 |
+| Orientador Esportivo | 20 40 |
 | Pedreiro [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 30 |
 | Pintor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Pintor de Veículos | 03 |
@@ -6673,6 +6680,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico em Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 205 255 255 |
 | Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Técnico em Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 30 30 |
+| Técnico de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 07 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 | Zootecnista | 03 08 |
@@ -7199,11 +7207,17 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VI - A | R$ 1.205,38 |
 | 2 | ALMOXARIFE | R$ 898,63 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | ANALISTA ADMINISTRATIVO | \- | sing. | IX-A | \- |
 | \- | ANALISTA AMBIENTAL [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | \- | I | XV | \- |
 | II | XVI-A |
 | III | XVII-A |
 | IV | XVIII-A |
 | V | XIX-A |
+| \- | ANALISTA DE PLANEJAMENTO, GESTÃO E CONTROLE | \- | sing. | XV-A | \- |
+| \- | ANALISTA DE PROJETOS DE CARTOGRAFIA | \- | sing. | XVII-A | \- |
+| \- | ANALISTA DE PROJETOS URBANÍSTICOS | \- | sing. | XVII-A | \- |
+| \- | ANALISTA DE TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | XV-A | \- |
+| \- | ANALISTA JURÍDICO | \- | sing. | XV-A | \- |
 | 3 | APONTADOR | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 4 | ARQUITETO [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
@@ -7211,6 +7225,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| \- | ARQUIVISTA | \- | sing. | IX-A | \- |
+| \- | ATENDENTE PLANTONISTA | \- | sing. | IV-A | \- |
 | 5 | AUDITOR | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
 | 7 | AUDITOR FISCAL AMBIENTAL | R$ 1.681,73 | sing. | X - A | R$ 1.780,90 |
@@ -7224,6 +7240,12 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 12 | AUXILIAR DE SERVIÇOS GERAIS [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | AUXILIAR DE LIMPEZA PREDIAL [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
+| \- | AUXILIAR DE COPA E COZINHA | \- | sing. | I-A | \- |
+| \- | AUXILIAR DE FISCALIZAÇÃO | \- | sing. | IV-A | \- |
+| \- | AUXILIAR DE PATRIMÔNIO E ALMOXARIFADO | \- | sing. | IV-A | \- |
+| \- | AUXILIAR DE SERVIÇOS PÚBLICOS [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
+| \- | AUXILIAR DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | IV-A | \- |
 | 13 | BIBLIOTECÁRIO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 14 | BORRACHEIRO [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7274,6 +7296,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
 | 35 | FISCAL DE TRIBUTOS [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | R$ 1.437,71 | I | IX - A | R$ 1.615,33 |
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
+| \- | FISCAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR | \- | sing. | VIII-A | \- |
 | 36 | FOTOGRAFO | R$ 697,88 | I | II - A | R$ 815,85 |
 | II | III - A | R$ 899,47 |
 | 37 | GARI | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7318,6 +7341,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| \- | OFICIAL DE DILIGÊNCIAS | \- | sing. | IX-A | \- |
 | II | V - A | \- |
 | 54 | OPERADOR DE COMPUTADOR [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | R$ 798,78 | I | III - A | R$ 899,47 |
 | II | V - A | R$ 1.093,32 |
@@ -7357,6 +7381,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VI - A | R$ 1.205,38 |
 | 72 | TÉCNICO EM EDIFICAÇÕES | R$ 893,38 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | TÉCNICO DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | VII-A | \- |
+| \- | TÉCNICO EM SEGURANÇA DO TRABALHO | \- | sing. | V-A | \- |
 | 73 | TELEFONISTA [(Em extinção pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | R$ 659,82 | I | II - A | R$ 815,85 |
 | II | III - A | R$ 899,47 |
 | 74 | TOPÓGRAFO [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 898,62 | I | V - A | R$ 1.093,32 |
