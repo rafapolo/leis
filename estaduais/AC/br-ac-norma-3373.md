@@ -360,6 +360,8 @@ II - diretamente à unidade orçamentária responsável pela execução da açã
 
 **Art. 45.** Fica autorizada a reprogramação e remanejamento dos programas, projetos e atividades entre órgãos do Poder Executivo, desde que não alterem o valor final do orçamento, os quais serão aprovados por ato do governador do Estado.
 
+**Parágrafo único**. O Poder Executivo assegurará, por meio do instrumento de que trata o caput, na hipótese de não haver fornecimento direto ou financiamento pela União, a aquisição de vacinas destinadas à imunização da população ao novo Corona vírus - Covid 19.
+
 **Art. 46.** As modalidades de aplicação e as fontes de recursos aprovadas na Lei Orçamentária Anual e em seus créditos adicionais constituem informações gerenciais, podendo ser modificadas, numa mesma ação, justificadamente, para atender às necessidades de execução, não se considerando essas modificações, quando isoladamente, créditos adicionais.
 
 **Parágrafo único.** As modificações de modalidades de aplicação e de fontes de recursos a que se refere o caput deste artigo devem ser autorizadas mediante portaria da Secretaria de Estado do Planejamento e Gestão - SEPLAG, ressalvados os casos de vinculação de fontes de recursos mediante lei.
