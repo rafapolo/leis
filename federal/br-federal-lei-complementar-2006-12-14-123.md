@@ -44,6 +44,8 @@ Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempres
 
 I - Comitê Gestor do Simples Nacional, vinculado ao Ministério da Fazenda, composto por 4 (quatro) representantes da Secretaria da Receita Federal do Brasil, como representantes da União, 2 (dois) dos Estados e do Distrito Federal e 2 (dois) dos Municípios, para tratar dos aspectos tributários; e
 
+I - Comitê Gestor do Simples Nacional, vinculado ao Ministério da Economia, composto de 4 (quatro) representantes da União, 2 (dois) dos Estados e do Distrito Federal, 2 (dois) dos Municípios, 1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e 1 (um) das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários;
+
 II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos demais aspectos, ressalvado o disposto no inciso III do caput deste artigo;
 
 III - Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios, vinculado ao Ministério do Desenvolvimento, Indústria e Comércio Exterior, composto por representantes da União, dos Estados e do Distrito Federal, dos Municípios e demais órgãos de apoio e de registro empresarial, na forma definida pelo Poder Executivo, para tratar do processo de registro e de legalização de empresários e de pessoas jurídicas.
@@ -56,7 +58,11 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 
 § 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos 1 (um) ano antes da publicação desta Lei Complementar.
 
-§ 4º Os Comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução.
+§ 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo.
+
+§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de 3/4 (três quartos) dos componentes, dos quais um deles será necessariamente o Presidente.
+
+§ 4º-B. As deliberações do CGSN serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a exclusão de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime.
 
 § 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República.
 
@@ -66,7 +72,11 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 
 § 8º Os membros dos Comitês de que tratam os incisos I e III do caput deste artigo serão designados, respectivamente, pelos Ministros de Estado da Fazenda e do Desenvolvimento, Indústria e Comércio Exterior, mediante indicação dos órgãos e entidades vinculados.
 
-§ 8º Os membros dos Comitês de que tratam os incisos I e III do caput deste artigo serão designados, respectivamente, pelos Ministros de Estado da Fazenda e da Secretaria da Micro e Pequena Empresa da Presidência da República, mediante indicação dos órgãos e entidades vinculados. [(Redação pela Lei Complementar nº 147, de 2014)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art1)
+§ 8º Os membros dos comitês de que tratam os incisos I e III do caput deste artigo serão designados pelo Ministro de Estado da Economia, mediante indicação dos órgãos e entidades vinculados.
+
+§ 8º-A. Dos membros da União que compõem o comitê de que trata o inciso I do caput deste artigo, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) da Subsecretaria de Desenvolvimento das Micro e Pequenas Empresas, Empreendedorismo e Artesanato da Secretaria Especial de Produtividade e Competitividade ou do órgão que vier a substituí-la.
+
+§ 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações.
 
 § 9º O CGSN poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo Simples Nacional, a forma, a periodicidade e o prazo:
 
@@ -860,7 +870,13 @@ III - promover eventos de orientação fiscal, contábil e tributária para as m
 
 Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês, na forma prevista neste artigo.
 
-§ 1º Para os efeitos desta Lei Complementar, considera-se MEI o empresário individual que se enquadre na definição do [art. 966 da Lei nº 10.406, de 10 de janeiro de 2002](https://www.planalto.gov.br/ccivil_03/leis/2002/L10406.htm#art966) - Código Civil, ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, que tenha auferido receita bruta, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo.
+§ 1º Para os efeitos desta Lei Complementar, considera-se MEI quem tenha auferido receita bruta, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo, e seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça:
+
+I - as atividades de que trata o § 4º-A deste artigo;
+
+II - as atividades de que trata o § 4º-B deste artigo estabelecidas pelo CGSN; e
+
+III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural.
 
 § 2º No caso de início de atividades, o limite de que trata o § 1º será de R$ 5.000,00 (cinco mil reais) multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro.
 
@@ -1041,6 +1057,14 @@ Art. 18-E. O instituto do MEI é uma política pública que tem por objetivo a f
 § 6º O disposto no § 5º e o licenciamento simplificado de atividades para o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural serão regulamentados pelo CGSIM em até cento e oitenta dias.
 
 § 7º O empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural manterá todas as suas obrigações relativas à condição de produtor rural ou de agricultor familiar.
+
+Art. 18-F. Para o transportador autônomo de cargas inscrito como MEI, nos termos do art. 18-A desta Lei Complementar:
+
+I - o limite da receita bruta de que trata o § 1º e o inciso V do § 3º do art. 18-A desta Lei Complementar será de R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais);
+
+II - o limite será de R$ 20.966,67 (vinte mil novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades de que trata o § 2º do art. 18-A desta Lei Complementar;
+
+III - o valor mensal da contribuição de que trata o inciso X do § 1º do art. 13 desta Lei Complementar corresponderá ao valor resultante da aplicação da alíquota de 12% (doze por cento) sobre o salário-mínimo mensal.
 
 Art. 19. Sem prejuízo da possibilidade de adoção de todas as faixas de receita previstas nos Anexos I a V desta Lei Complementar, os Estados cuja participação no Produto Interno Bruto brasileiro seja de até 1% (um por cento) poderão optar pela aplicação de sublimite para efeito de recolhimento do ICMS na forma do Simples Nacional nos respectivos territórios, para empresas com receita bruta anual de até R$ 1.800.000,00 (um milhão e oitocentos mil reais).
 
