@@ -26096,6 +26096,8 @@ LEIS
 
 38
 
+Grupo de Escoteiros Tapera dos Carijós
+
 18.425, de 2022
 
 39
