@@ -21048,6 +21048,8 @@ Grupo Escoteiro Sambaqui – 137/SC
 
 1194
 
+Associação Pais em Movimento – Em Prol da Pessoa com Síndrome de Down
+
 18.499, de 2022
 
 1195
