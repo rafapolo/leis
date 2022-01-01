@@ -27068,6 +27068,8 @@ Patronato Sagrado Coração de Jesus
 
 Corpo de Bombeiros Voluntários
 
+Associação de Serviços Sociais Voluntários de Jaraguá do Sul
+
 3.963, de 1967 e 18.394, de 2022
 
 13
