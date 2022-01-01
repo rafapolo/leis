@@ -44246,6 +44246,8 @@ Associação Sonho Meu — Casa de Passagem e Apoio Assistencial de Tubarão
 
 122
 
+Associação de Pais e Amigos dos Autistas de Tubarão e Região Sul (AMA-SUL)
+
 18.564, de 2022
 
 123
