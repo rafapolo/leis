@@ -866,13 +866,15 @@ Parágrafo único Concluído o serviço militar, o servidor terá 30 (trinta) di
 
 **Da Licença-Prêmio por Assiduidade**
 
+**Art. 109** Após cada quinquênio ininterrupto de efetivo exercício no serviço público estadual, o servidor fará jus a 90 (noventa) dias de licença, a título de prêmio por assiduidade, com o subsídio do cargo efetivo, acrescido do valor do cargo em comissão ou função de confiança, se for o caso. **__**
+
 **Redação original.**
 
 **Art. 109**. Após cada quinquênio ininterrupto de efetivo exercício no serviço público Estadual, o servidor fará jus a 03 (três) meses de licença, a título de prêmio por assiduidade, com a remuneração do cargo efetivo, sendo permitida sua conversão em espécie parcial ou total, por opção do servidor.
 
 § 1º Para fins da licença-prêmio de que trata este artigo, será considerado o tempo de serviço desde seu ingresso no serviço público estadual.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º É facultado ao servidor fracionar a licença de que trata este artigo, conforme disposto em regulamento. **__**
 
 **Redação original.**
 
