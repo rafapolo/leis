@@ -13016,6 +13016,8 @@ Associação dos Municípios da Região Carbonífera (AMREC)
 
 163
 
+Casa da Infância Associação Beneficente [
+
 18.492, de 2022
 
 164
