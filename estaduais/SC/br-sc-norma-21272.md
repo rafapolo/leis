@@ -39476,6 +39476,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 
 2
 
+Associação Cultural Alemã de São João do Oeste (ACASJO)
+
 18.379, de 2022
 
 **
