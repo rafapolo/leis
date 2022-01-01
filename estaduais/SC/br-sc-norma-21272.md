@@ -23186,6 +23186,8 @@ Associação Beneficente Amor e Ação
 
 35
 
+Centro de Tratamento de Adiquições (CTRAD) Centro de Tratamento de Adicções (CETRAD)
+
 16.512, de 2014 e 18.543, de 2022
 
 36
