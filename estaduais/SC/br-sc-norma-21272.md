@@ -7088,6 +7088,8 @@ Grupo Escoteiro Germânia — 111/SC
 
 351
 
+Associação Família Feliz
+
 18.373, de 2022
 
 352
