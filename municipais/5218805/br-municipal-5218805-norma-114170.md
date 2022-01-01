@@ -102,7 +102,7 @@ Art. 2º Funcionário do Município de Rio Verde é o servidor legalmente invest
 
 § 1º Os cargos de provimento efetivo serão agrupados em quadros e obedecerão aos Planos de Classificação estabelecidos de modo a assegurar a plena mobilidade e progressão funcionais.
 
-§ 2º Os cargos comissionados destinam-se apenas às atribuições de direção, chefia e assessoramento superior; são cargos de confiança do chefe do poder executivo e somente serão providos por este, sem quaisquer benefícios, direitos e vantagens, fazendo jus somente aos vencimentos mensais, férias e a gratificação natalina, de livre exoneração.
+§ 2º Os cargos comissionados destinam-se apenas às atribuições de direção, chefia e assessoramento superior, são cargos de confiança do chefe do poder executivo, somente serão providos por este por livre nomeação e exoneração, e não gozarão de quaisquer benefícios, direitos e vantagens, fazendo jus somente aos vencimentos mensais, férias, gratificação natalina e gratificação por atividade extra na forma da legislação de regência, quando o caso.
 
 § 3º A análise, definição e a descrição de cada cargo, são especificadas no Plano de Cargos e Vencimentos.
 
