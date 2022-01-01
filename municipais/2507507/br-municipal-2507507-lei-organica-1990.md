@@ -581,6 +581,7 @@ Câmara Municipal | Lei Orgânica do Município 22
 primeiro ano da legislatura, para posse dos seus membros, e eleição da Mesa Diretora, para
 mandato de 02 (dois) ano, permitida a recondução de qualquer dos membros da Mesa Diretora,
 para o mesmo cargo, na eleição imediatamente subsequente.
+
 § 5º A convocação da Câmara Municipal far-se-á:
 I - pelo Prefeito;
 II - pelo Presidente da Câmara para o compromisso e a posse do Prefeito e do Vice-prefeito;
