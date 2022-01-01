@@ -26590,6 +26590,8 @@ Clube de Mães Santa Rita
 
 5
 
+Rede Feminina de Combate ao Câncer de Jaborá (RFCC)
+
 18.473, de 2022
 
 **JACINTO MACHADO**
