@@ -39124,6 +39124,8 @@ Associação Comunitária Amigos – Bairro do Iperoba (ACABI)
 
 Associação Comunitária Cristã
 
+Associação Comunitária Cristã São Paulo Apóstolo Lar dos Idosos
+
 8.586, de 1992 e 18.474, de 2022
 
 22
