@@ -2414,6 +2414,8 @@ Art. 236. Pelo nascimento ou adoção de filho, o servidor terá direito licenç
 
 **Art. 237** Para amamentar o próprio filho, até a idade de 06 (seis) meses, a servidora lactante terá direito, durante a jornada de trabalho, a uma hora de descanso, que poderá ser parcelada em 02 (dois) períodos de 1/2 (meia) hora.
 
+**Art. 238** Será concedida licença à servidora que adotar ou obtiver guarda judicial para fins de adoção de criança pelo período de 180 (cento e oitenta) dias consecutivos, para ajustamento do adotado ao novo lar, mediante apresentação de documento oficial comprobatório da adoção ou guarda, expedido pela autoridade judiciária competente. **__**
+
 **Redação anterior** dada pela LC [426/11](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/c2cb89c1383f2848842578bd0047d5c1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20426%2C%20DE).
 
 **Art. 238** À servidora que adotar ou obtiver guarda judicial de criança de até 04 (quatro) anos de idade serão concedidos 90 (noventa) dias, de licença remunerada para ajustamento do adotado ao novo lar.
@@ -2438,19 +2440,25 @@ Art. 238. A servidora que adotar ou obtiver guarda judicial de criança de até 
 
 § 2º Decorrido o prazo da licença, a servidora deverá apresentar ao órgão competente certidão judicial, atestando a permanência da adoção ou da guarda no período correspondente sob pena de incorrer nas sanções previstas no artigo 154, Inciso I a III.
 
+§ 3º _(revogado)_ **__**
+
 **Redação original** acrescentado pela LC [426/11](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/c2cb89c1383f2848842578bd0047d5c1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20426%2C%20DE).
 
 § 3º No caso de adoção ou guarda judicial de recém nascido a licença será concedida até que a criança complete 06 (seis) meses de idade, mas nunca inferior ao prazo concedido pelo caput.
+
+§ 4º _(revogado)_ **__**
 
 **Redação original** acrescentado pela LC [426/11](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/c2cb89c1383f2848842578bd0047d5c1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20426%2C%20DE).
 
 § 4º No caso de adoção ou guarda judicial de criança com mais de 04 (quatro) anos de idade, o prazo de que trata este artigo será de 30 (trinta) dias.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Cessados os motivos da licença, a servidora deverá se apresentar no órgão de gestão de pessoas para revogação da concessão, sob pena de perda total da remuneração ou subsídio a partir da data da revogação da guarda judicial, sem prejuízo da aplicação das penalidades disciplinares cabíveis. **__**
 
 **Redação original** acrescentada dada pela LC [426/11](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/c2cb89c1383f2848842578bd0047d5c1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20426%2C%20DE).
 
 § 5º Decorrido o prazo da licença, a servidora deverá apresentar ao órgão competente certidão judicial, atestando a permanência da adoção ou da guarda no período correspondente, sob pena de incorrer nas sanções previstas no Art. 154, I e III.
+
+§ 6º No caso da adoção ou guarda judicial conjunta, caberá aos adotantes ou guardiães, em comum acordo, decidirem aquele que usufruirá da licença fixada no _caput_ deste artigo, por meio de declaração escrita a ser apresentada no seu respectivo órgão **__**
 
 **SEÇÃO VI**
 
