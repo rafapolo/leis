@@ -892,6 +892,8 @@ II – o Procurador Geral do Ministério Público junto ao Tribunal.
 
 **SEDE E COMPOSIÇÃO**
 
+**Art. 87** O Tribunal de Contas tem sede na Capital, jurisdição sobre o território do Estado de Mato Grosso e possui a seguinte estrutura organizacional: **__**
+
 I - Plenário;
 
 II - Presidência;
