@@ -27436,6 +27436,8 @@ Associação Projeto a Semente [(Redação incluída pala Lei 18.472, de 2022)](
 
 70
 
+Associação Desportiva XOXO 10
+
 18.493, de 2022
 
 71
