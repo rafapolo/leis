@@ -7442,6 +7442,8 @@ Associação das Senhoras de Rotarianos
 
 Associação Coral São José de Botuverá – Coral Giuseppe Verdi
 
+Associação Italiana Coral São José de Botuverá
+
 13.067, de 2004 e 18.477, de 2022
 
 5
