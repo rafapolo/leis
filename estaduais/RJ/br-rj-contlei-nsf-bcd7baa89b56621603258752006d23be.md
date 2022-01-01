@@ -8,7 +8,7 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 
 **Art. 1º** Ficam recriados, em quadro em extinção, por determinação do Supremo Tribunal Federal, os cargos constantes do Anexo I, e fica estabelecida a Tabela Remuneratória na forma do Anexo II.
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Ficam recriados, em quadro em extinção, por determinação do Supremo Tribunal Federal, os cargos constantes do Anexo I. ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y3MGUzYTNkNmZiZGJmZDkwMzI1ODg3MjAwNTVlNDQzP09wZW5Eb2N1bWVudA==)
 
 **§ 1º** O reenquadramento individual de cada servidor no respectivo cargo, classe e nível remuneratório observará correlação à classe e ao nível ocupado antes do reenquadramento.
 
@@ -16,13 +16,13 @@ Art. 1º [redação anterior não preservada na fonte]
 
 **§ 3º** Após a vacância, os cargos públicos previstos no Anexo I serão transformados em um dos cargos integrantes das carreiras previstas pela [Lei nº 4.620, de 11 de outubro de 2005](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2U2YjcxYzJmMTg4M2YzNTk4MzI1NzA5OTAwNmEzZDU0P09wZW5Eb2N1bWVudA==), conforme dispuser o Regulamento a que se refere este artigo.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Após a vacância, os cargos públicos previstos no Anexo I serão transformados em um dos cargos integrantes das carreiras do Quadro Único de Pessoal, conforme dispuser o regulamento a que se refere este artigo. ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y3MGUzYTNkNmZiZGJmZDkwMzI1ODg3MjAwNTVlNDQzP09wZW5Eb2N1bWVudA==)
 
 **§ 4º** A diferença entre a remuneração percebida pelo servidor e aquela correspondente ao nível remuneratório no qual for reenquadrado conforme o § 1º será paga a título de Parcela de Reenquadramento, de caráter remuneratório, integrando também os proventos de inatividade.
 
 **§ 5º** A Tabela Remuneratória estabelecida na forma do Anexo II é aplicável aos cargos de nível fundamental, aplicando-se aos cargos de nível médio os valores inerentes à carreira de Técnico de Atividade Judiciária regulada pela Lei nº 4.620, de 11 de outubro de 2005, observados os valores vigentes e praticados na data da publicação desta Lei, sem prejuízo da aplicação do § 4º.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Aplicam-se aos cargos de nível médio os valores inerentes à carreira de Técnico de Atividade Judiciária regulada nos termos da legislação estadual, observados os valores vigentes e praticados, sem prejuízo da aplicação do § 4º deste artigo. ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2Y3MGUzYTNkNmZiZGJmZDkwMzI1ODg3MjAwNTVlNDQzP09wZW5Eb2N1bWVudA==)
 
 \* § 6º Os cargos de nível fundamental e médio serão estruturados em 4 (quatro) classes e 16 (dezesseis) níveis remuneratórios divididos uniformemente entre as classes, sendo as classes designadas como A, S, C e D, divididas em padrões remuneratórios, sendo A a classe inicial e D a final, com o escalonamento remuneratório na seguinte proporção:
 
