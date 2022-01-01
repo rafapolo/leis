@@ -45374,6 +45374,8 @@ Associação Beneficente Maranata
 
 Rede Feminina Regional de Combate ao Câncer de Xanxerê
 
+Rede Feminina de Combate ao Câncer de Xanxerê
+
 14.065, de 2007 e 18.375, de 2022
 
 33
