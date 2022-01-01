@@ -35198,6 +35198,8 @@ Sociedade Esportiva e Recreativa Primavera
 
 1
 
+Associação Centro de Recuperação e Integração Social Desafio Jovem Monte Ararat
+
 18.580, de 2022
 
 **PETROLÂNDIA**
