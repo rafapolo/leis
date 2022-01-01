@@ -27388,6 +27388,8 @@ Associação Desportiva XOXO 10
 
 71
 
+Associação de Amparo ao Bebê Carente
+
 18.563, de 2022
 
 72
