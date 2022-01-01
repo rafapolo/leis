@@ -45560,8 +45560,6 @@ Sociedade Hospitalar Beneficente Frei Bruno
 
 18
 
-Organização AUM – Espaço Luz
-
 15.094, de 2010
 
 19
