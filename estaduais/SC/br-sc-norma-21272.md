@@ -25782,6 +25782,8 @@ Associação Atitude de Patinação Artística (AAPA)
 
 195
 
+Associação Gabriel Costa Coelho (AGCC)
+
 18.487, de 2022
 
 196
