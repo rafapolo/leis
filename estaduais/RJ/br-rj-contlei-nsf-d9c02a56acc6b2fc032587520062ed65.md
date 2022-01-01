@@ -16,6 +16,8 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 
+Art. 5º Esta Lei entra em vigor na data de sua publicação, produzindo efeitos até 31 de julho de 2023.
+
 Rio de Janeiro, 02 de setembro de 2021.
 
 **CLAUDIO CASTRO**
