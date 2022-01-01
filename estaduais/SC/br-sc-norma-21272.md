@@ -11086,6 +11086,8 @@ Associação Amigas do Peito de Cocal do Sul (AAPCS)
 
 15
 
+Grupo Escoteiro Cocal do Sul – 79/SC
+
 18.497, de 2022
 
 16
