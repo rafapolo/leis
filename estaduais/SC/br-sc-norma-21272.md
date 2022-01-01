@@ -7194,6 +7194,8 @@ Associação São Francisco de Assis
 
 6
 
+Associação de Desenvolvimento da Microbacia Rio Dois Irmãos - Grupo União do Vime
+
 18.541, de 2022
 
 **BOM JARDIM DA SERRA**
