@@ -260,6 +260,8 @@ Parágrafo único Realizada a doação ou a destinação dos bens de que tratam 
 
 **DA TAXA DE ADMINISTRAÇÃO**
 
+**Art. 17** A taxa de administração para cobertura de despesas da Unidade Gestora Única do Regime Próprio de Previdência Social do Estado de Mato Grosso, oriunda dos recursos previstos no art. 2º desta Lei Complementar, será fixada em Resolução, após deliberação do Conselho de Previdência, não podendo ser superior a 2% (dois por cento) do somatório da remuneração de contribuição de todos os servidores ativos vinculados ao Regime Previdenciário Estadual, apurado no exercício financeiro anterior, podendo ser constituída reserva anual. **__**
+
 **Redação anterior,** dada pela LC [560/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/aa654d1a6fe0e3fa84257dc400428b0b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20560%2C%20DE%2031)
 
 **Art. 17** A taxa de administração para cobertura de despesas do Regime Próprio de Previdência Social do Estado de Mato Grosso, oriunda dos recursos previstos no Art. 2º desta lei, será fixada em decreto, após deliberação do Conselho de Previdência, não podendo ser superior a 2% (dois por cento) do valor total das remunerações, proventos e pensões dos segurados vinculados ao Regime Previdenciário Estadual, relativo ao exercício financeiro anterior, podendo ser constituída reserva anual.
