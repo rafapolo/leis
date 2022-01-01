@@ -38942,6 +38942,8 @@ Associação Corpo de Bombeiros Comunitário de São Carlos e Águas de Chapecó
 
 26
 
+Rede Feminina de Combate ao Câncer de São Carlos
+
 18.527, de 2022
 
 27
