@@ -3464,6 +3464,8 @@ Associação de Serviços Sociais Voluntários de Ascurra, Apiúna e Rodeio
 
 Associação do Colégio São Paulo
 
+Colégio São Paulo
+
 14.769, de 2009 e 18.475, de 2022
 
 5
