@@ -34568,6 +34568,8 @@ Pelotão Cívico do 14ºBC — Viaturas Militares
 
 118
 
+ECOPET - Ecologia e Bem Estar Animal
+
 18.528, de 2022
 
 119
