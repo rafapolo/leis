@@ -40816,6 +40816,8 @@ Observatório Social de São José
 
 Associação de Assistência Social e Educacional Liberdade
 
+Instituto Beneficente de Habilitação, de Assistência Social, de Educação e Saúde (IBHASES)
+
 16.388, de 2014 e 18.426, de 2022
 
 191
