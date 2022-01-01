@@ -265,6 +265,7 @@ XLIII - realizar festas populares mantendo tradição e os costumes locais.
 Câmara Municipal | Lei Orgânica do Município 12
 XLIV – promover a inclusão digital, o direito de acesso à Internet, o exercício da cidadania em
 meios digitais e a prestação de serviços públicos por múltiplos canais de acesso.
+
 SEÇÃO II
 Da Competência Comum
 Art. 6º É da competência administrativa comum do Município, da União e do Estado, observada
