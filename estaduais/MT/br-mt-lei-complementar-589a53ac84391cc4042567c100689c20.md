@@ -1182,6 +1182,8 @@ II - serão aceitas como medidas compensatórias a realocação da reserva legal
 
 III - a compensação por reserva extrapropriedade das áreas superficiais ocupadas por atividades minerárias deverá ser prioritariamente implantada no Estado de Mato Grosso, incidindo 5% (cinco por cento) a mais da área equivalente à área minerada que será compensada.
 
+§ 13 Admite-se a exploração da reserva legal mediante o manejo sustentável, previamente aprovado pelo órgão competente, de acordo com as modalidades previstas nos arts. 21 e 22 da Lei Federal nº 12.651, de 25 de maio de 2012 **__**
+
 **Art. 62-A** O proprietário ou possuidor de imóvel rural com área de reserva legal cujo percentual seja inferior ao mínimo legal deve adotar as seguintes alternativas, isoladas ou conjuntamente: **__**
 
 I - recompor a reserva legal de sua propriedade mediante o plantio, ou conduzir a sua regeneração;
