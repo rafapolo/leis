@@ -1018,6 +1018,10 @@ Parágrafo único. Por decisão plenária, o Tribunal de Contas poderá transfor
 
 **MINISTÉRIO PÚBLICO JUNTO AO TRIBUNAL**
 
+**Art. 92** O Ministério Público de Contas, instituição permanente e essencial às funções de fiscalização e controle externo exercidas pelo Tribunal de Contas, é integrado por 3 (três) procuradores. **__**
+
+Parágrafo único Na hipótese de estar em exercício Procurador de Contas além do número fixado no _caput_, o mesmo será colocado em disponibilidade, com remuneração nos termos do art. 41, § 3º, da Constituição da República, ou poderá permanecer em exercício até que ocorra a vacância e consequente extinção do cargo excedente. **__**
+
 **Redação original.**
 
 **Art. 92** O Ministério Público junto ao Tribunal de Contas do Estado de Mato Grosso, instituição permanente e essencial às funções de fiscalização e controle externo, é integrado por quatro Procuradores.
@@ -1029,6 +1033,10 @@ Parágrafo único. A investidura na carreira de Procurador do Ministério Públi
 **SEÇÃO IV**
 
 **AUDITORES SUBSTITUTOS DE CONSELHEIRO**
+
+**Art. 94** Os Auditores Substitutos de Conselheiro, em número nunca superior a 3 (três), serão nomeados pelo Presidente do Tribunal de Contas, após aprovação em concurso público de provas e títulos, entre bacharéis em Direito, Administração, Economia ou Ciências Contábeis, que satisfaçam os requisitos exigidos pelo art. 73, § 1º, da Constituição da República. **__**
+
+Parágrafo único Na hipótese de estarem em exercício Auditores Substitutos de Conselheiros além do número fixado no caput, os mesmos deverão ser colocados em disponibilidade, com remuneração nos termos do art. 41, § 3º, da Constituição da República, ou poderão permanecer em exercício até que ocorra a vacância e consequente extinção dos cargos excedentes. **__**
 
 **Redação anterior** dada pela LC [439/11](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/cbd075f0fe56e52d8425792e00402bfe?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20439%2C%20DE).
 
