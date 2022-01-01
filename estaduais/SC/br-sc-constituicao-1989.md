@@ -680,7 +680,7 @@ XII – procedimentos em matéria processual;
 
 XIII – proteção, recuperação e incentivo a preservação do meio ambiente.
 
-XIV – fixar, por lei, o subsídio do Deputado em cada Legislatura, para a subseqüente, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para o Deputado Federal; e.
+XIV – fixar, por lei, o subsídio dos Deputados Estaduais, na razão de, no máximo, 75% (setenta e cinco por cento) daquele estabelecido, em espécie, para os Deputados Federais, observado o que dispõem os arts. 39, § 4°, 57, § 7°, 150, II, 153, III, e 153, § 2°, I, da Constituição Federal; e
 
 XV – fixar, por lei, os subsídios do Governador, do Vice-Governador e dos Secretários de Estado, observado o que dispõe o art. 28, § 2°, da Constituição Federal..
 
