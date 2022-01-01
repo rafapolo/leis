@@ -45424,6 +45424,8 @@ Associação Comunidade Terapêutica Nova Vida Xanxerê
 
 40
 
+APEX – Associação de Pais dos Escoteiros de Xanxerê
+
 18.387, de 2022
 
 41
