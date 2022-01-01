@@ -42350,6 +42350,8 @@ União Feminina de Assistência à Comunidade Sombriense (UFACS)
 
 Sociedade Beneficente São Francisco de Assis
 
+Associação Beneficente São Francisco de Assis
+
 7.299, de 1988 e 18.353, de 2022
 
 8
