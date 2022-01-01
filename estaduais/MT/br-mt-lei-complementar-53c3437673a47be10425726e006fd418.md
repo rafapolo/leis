@@ -64,7 +64,7 @@ XIX - celebrar Termos de Ajustamento de Gestão - TAG. **__**
 
 § 1º No julgamento de contas e na fiscalização que lhe compete, o Tribunal decidirá sobre a legalidade, a legitimidade, a eficiência e a economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções e a renúncia de receitas.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Tribunal de Contas do Estado de Mato Grosso poderá adotar as medidas provisórias de urgência nos termos da lei. **__**
 
 **Redação original.**
 
@@ -134,6 +134,8 @@ VIII – os representantes do Estado ou do Município na Assembléia Geral das e
 
 **Redação original.**
 
+**Art. 6º** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 6º** O Relator presidirá a instrução do processo, determinando mediante despacho singular, por sua ação própria e direta, ou por solicitação do Ministério Público junto ao Tribunal ou da unidade de instrução, o sobrestamento do julgamento, a citação ou a audiência dos responsáveis, ou outras providências consideradas necessárias ao saneamento dos autos, após o que submeterá o feito ao Tribunal Pleno, para decisão de mérito, ressalvados os casos que admitem julgamento singular.
@@ -172,9 +174,13 @@ Parágrafo único. Nas prestações ou tomadas de contas devem ser incluídos to
 
 § 2º Não atendido o disposto no _caput_ deste artigo, o Tribunal de Contas determinará a instauração da tomada de contas especial, fixando prazo para cumprimento dessa decisão.
 
+**Art. 14** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 14** Os documentos que deverão integrar a prestação ou tomada de contas, inclusive a tomada de contas especial, serão estabelecidos em provimento do Tribunal de Contas.
+
+**Art. 15** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -184,13 +190,19 @@ Parágrafo único. Nas prestações ou tomadas de contas devem ser incluídos to
 
 **DECISÕES EM PROCESSO DE PRESTAÇÃO OU TOMADA DE CONTAS**
 
+**Art. 16** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 16** Ao julgar as contas, o Tribunal decidirá se estas são regulares, regulares com recomendações e/ou com determinações legais, irregulares ou iliquidáveis, definindo conforme o caso, a responsabilidade dos gestores.
 
+**Art. 17** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 17** A deliberação em processo de tomada ou prestação de contas pode ser preliminar, definitiva ou terminativa, nos termos regimentais.
+
+**Art. 18** (_Revogado_) **__**
 
 **Redação anterior**, dada pela LC [475/12](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/9e4be1efa93e833884257a870061638d?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20475%2C%20DE%2027%20DE)
 
@@ -229,6 +241,8 @@ Art. 18 **As d**eliberações definitiva e terminativa serão formalizadas por a
 § 1º Havendo aplicação de multa ou glosa, a quitação ao responsável somente se dará depois de comprovado o seu recolhimento no prazo estabelecido.
 
 § 2º A título de racionalização administrativa e economia processual, e com o objetivo de evitar que o custo da cobrança seja superior ao valor do ressarcimento devido ou da multa aplicada, o Tribunal poderá determinar o arquivamento do processo, sem cancelamento do débito, ficando o nome do devedor inscrito no cadastro de inadimplentes do Tribunal de Contas até a quitação do referido débito.
+
+**Art. 22** Para efeitos desta Lei Complementar, consideram-se: **__**
 
 I - recomendações, as medidas sugeridas pelo Tribunal para o aperfeiçoamento das práticas administrativas relativas às contas públicas;
 
@@ -430,6 +444,8 @@ III – pelas equipes de inspeção ou de auditoria;
 
 IV – pelos titulares das unidades técnicas do Tribunal;
 
+**Art. 47** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 47** A fim de preservar direitos e garantias individuais, o Tribunal de Contas dará tratamento sigiloso às denúncias e representações, até decisão definitiva sobre a matéria.
@@ -440,11 +456,15 @@ IV – pelos titulares das unidades técnicas do Tribunal;
 
 **Redação original.**
 
+**Art. 48** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 48** A consulta deverá ser formulada em tese e por autoridade legítima e conter a apresentação objetiva dos quesitos, com indicação precisa da dúvida quanto à interpretação e aplicação de dispositivos legais e regulamentares concernentes à matéria de competência do Tribunal de Contas.
 
 Parágrafo único. O Tribunal poderá conhecer de consulta que verse sobre interpretação ou aplicação da legislação em caso concreto, quando constatar relevante interesse público, devidamente motivado, devendo sua resposta ser, sempre, em tese.
+
+**Art. 49** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -455,6 +475,8 @@ I – no âmbito estadual o Governador, o Presidente do Tribunal de Justiça, o 
 II – no âmbito municipal o Prefeito, o Presidente da Câmara Municipal e os dirigentes máximos de autarquias, empresas públicas, sociedades de economia mista, fundações instituídas e mantidas pelo Município, consórcios municipais e conselhos constitucionais e legais;
 
 III – Conselhos ou órgãos fiscalizadores de categorias profissionais, observada a pertinência temática e o âmbito de representação profissional.
+
+**Art. 50** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -478,11 +500,15 @@ Parágrafo único. A decisão contida no Acórdão que deliberar sobre o inciden
 
 **Redação original.**
 
+**Art. 52** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 52** Poderá o Tribunal Pleno pronunciar-se sobre a interpretação de qualquer norma jurídica ou procedimento da administração, reconhecendo a importância da matéria de direito e de sua aplicabilidade de forma geral e vinculante, até que o prejulgado venha a ser reformado.
 
 Parágrafo único. O prejulgado tem caráter normativo e será aplicado sempre que invocado no exame processual.
+
+**Art. 53** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -494,6 +520,8 @@ Parágrafo único. O prejulgado tem caráter normativo e será aplicado sempre q
 
 **Redação original.**
 
+**Art. 54** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 54** Poderá ser suscitado em sessão plenária o incidente de uniformização de jurisprudência acerca de interpretação de direito, quando verificada a existência de decisões divergentes do Tribunal ou quando nova interpretação seja dada à matéria já sumulada.
@@ -504,17 +532,23 @@ Parágrafo único. O prejulgado tem caráter normativo e será aplicado sempre q
 
 **Redação original.**
 
+**Art. 55** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 55** Possuem legitimidade para suscitar incidente processual, além dos Conselheiros e do Presidente do Tribunal, os Auditores substitutos de Conselheiros, quando em substituição, e o membro do Ministério Público junto ao Tribunal de Contas.
 
 Parágrafo único. Não poderá atuar como relator do incidente aquele que suscitar a matéria_._
 
+**Art. 56** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 56** Para a deliberação dos incidentes tratados neste Capítulo, será exigido _quorum_ qualificado.
 
 Parágrafo único. O _quorum_ qualificado necessita, para instalação da sessão, a presença de pelo menos 5 (cinco) Conselheiros, além do Presidente, e para aprovação da matéria, o voto favorável de pelo menos 4 (quatro) conselheiros.
+
+**Art. 57** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -525,6 +559,8 @@ Parágrafo único. O _quorum_ qualificado necessita, para instalação da sessã
 **DO PEDIDO DE RESCISÃO**
 
 **Redação original.**
+
+**Art. 58** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -547,6 +583,8 @@ Parágrafo único. O direito de propor a rescisão se extingue em 02 (dois) anos
 **COMUNICAÇÃO DOS ATOS**
 
 **Redação original.**
+
+**Art. 59** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -588,6 +626,8 @@ IV – por meio eletrônico que assegure a certeza da ciência do responsável o
 
 **Redação original.**
 
+**Art. 60** (_Revogado_) **__**
+
 **Redação anterio**r, dada ao art. 60 pela LC [653/2020](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/843d8b00bbeed142042584ff0064d2aa?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20653%2C%20DE%2029%20DE)
 
 **Art. 60** A contagem de prazo no Tribunal de Contas do Estado de Mato Grosso deverá computar apenas dias úteis.
@@ -605,6 +645,8 @@ IV – por meio eletrônico que assegure a certeza da ciência do responsável o
 **Art. 60** Salvo disposição em contrário, os prazos serão contínuos, não se interrompendo nos finais de semana e feriados, e serão computados excluindo o dia do início e incluindo o dia do vencimento.
 
 Parágrafo único. Considera-se prorrogado o prazo até o primeiro dia útil subseqüente, se o início ou término coincidir com final de semana, feriado ou dia em que o Tribunal de Contas esteja fechado ou que tenha encerrado o expediente antes da hora normal.
+
+**Art. 61** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -644,6 +686,8 @@ III – da certificação eletrônica.
 
 § 3º Salvo disposição expressa nesta lei, os prazos aplicáveis em todas as fases do processo serão disciplinados no regimento interno.
 
+**Art. 62** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 62** Aplica-se à comunicação dos atos processuais, subsidiariamente, as disposições do Código de Processo Civil.
@@ -654,9 +698,13 @@ III – da certificação eletrônica.
 
 **Redação original.**
 
+**Art. 63** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 63** Em todas as etapas do processo de julgamento de contas, fiscalização de atos e contratos e apreciação de atos sujeitos a registro, será assegurada a ampla defesa e o contraditório a todos os responsáveis e interessados.
+
+**Art. 64** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -686,9 +734,13 @@ III – Embargos de Declaração.
 
 § 5º Os recursos previstos neste artigo não se aplicam à prestação de contas anual em que o Tribunal emite parecer prévio.
 
+**Art. 65** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 65** Estão legitimados a interpor recurso quem é parte no processo principal e o Ministério Público junto ao Tribunal de Contas.
+
+**Art. 66** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -706,6 +758,8 @@ III – encontrar-se insuficientemente instruída ou manifestamente inepta.
 
 **Redação original.**
 
+**Art. 67** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 67** Cabe recurso ordinário para anulação, reforma parcial ou total das decisões proferidas pelo Tribunal Pleno no exercício de suas competências originárias.
@@ -719,6 +773,8 @@ Parágrafo único. O recurso ordinário será recebido em ambos os efeitos, salv
 **Redação original.**
 
 **Redação original.Redação original.**
+
+**Art. 68** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -734,6 +790,8 @@ Parágrafo único. O recurso ordinário será recebido em ambos os efeitos, salv
 
 **Redação original.**
 
+**Art. 69** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 69** Cabem Embargos de Declaração, quando a decisão impugnada contiver obscuridade ou contradição ou omitir ponto sobre o qual deveria ter se pronunciado.
@@ -745,6 +803,8 @@ Parágrafo único. O recurso ordinário será recebido em ambos os efeitos, salv
 **CAPÍTULO IX**
 
 **SANÇÕES E TUTELA PROVISÓRIA DE URGÊNCIA**
+
+**__**
 
 **Redação original.**
 
@@ -768,7 +828,7 @@ II – restituição de valores e impedimento para obtenção de certidão liber
 
 III – inabilitação para o exercício de cargo em comissão ou função de confiança, quando se configurar crime de improbidade administrativa;
 
-IV - [redação anterior não preservada na fonte]
+IV - outras medidas provisórias de urgência que sirvam para assegurar a proteção dos bens jurídicos tutelados pelo respectivo processo. **__**
 
 **Redação original.**
 
@@ -846,11 +906,15 @@ Parágrafo único. O parcelamento dos valores a serem restituídos ao erário so
 
 **MEDIDAS CAUTELARES**
 
+**Art. 82** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 82** No curso de qualquer apuração, o Tribunal de Contas determinará medidas cautelares sempre que existirem provas suficientes de que, prosseguindo no exercício de suas funções, o responsável possa retardar ou dificultar a realização de auditoria ou inspeção, causar danos ao erário ou agravar a lesão ou, ainda, inviabilizar ou tornar difícil ou impossível a sua reparação.
 
 Parágrafo único. As medidas cautelares quando adotadas pelo Relator deverão ser submetidas à homologação do Tribunal Pleno, sob pena de perder eficácia, nos termos regimentais.
+
+**Art. 83** (_Revogado_) **__**
 
 **Redação original.**
 
@@ -868,6 +932,8 @@ IV – outras medidas inominadas de caráter urgente.
 
 § 2º A determinação de medida cautelar adotada por quaisquer dos legitimados será apreciada independente de inclusão prévia em pauta de julgamento.
 
+**Art. 84** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 84** São legitimados para requerer medida cautelar:
@@ -876,9 +942,13 @@ I – o relator;
 
 II – o Procurador Geral do Ministério Público junto ao Tribunal.
 
+**Art. 85** (_Revogado_) **__**
+
 **Redação original.**
 
 **Art. 85** O Tribunal, visando a segurança do erário, poderá requisitar ao órgão competente, ou, conforme o caso, aos dirigentes das entidades que lhe sejam jurisdicionadas, as medidas necessárias ao arresto dos bens dos responsáveis julgados em débito, devendo ser ouvido quanto à liberação dos bens arrestados e sua respectiva restituição.
+
+**Art. 86** (_Revogado_) **__**
 
 **Redação original**
 
