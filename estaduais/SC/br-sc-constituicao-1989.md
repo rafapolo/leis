@@ -604,11 +604,13 @@ I – o ingresso, direitos, garantias, promoção, vantagens, obrigações e tem
 
 II – a estabilidade, os limites de idade e outras condições de transferência do servidor militar para a inatividade.
 
-II – [redação anterior não preservada na fonte]
+II – a estabilidade, os limites de idade e questões específicas de inatividades e pensões da Polícia Militar e do Corpo de Bombeiros Militar que não conflitem com as normas gerais estabelecidas pela União.
 
 § 12. O Estado prestará assistência jurídica integral e gratuita ao servidor militar indiciado ou processado em decorrência do serviço.
 
 § 13. Aplica-se aos militares estaduais o disposto no art. 27, IV, VII, VIII, IX, XI a XIV e XIX, no art. 30, § 3°, no art. 23, II, V, VI e VII, desta Constituição, e no art. 30, §§ 4°, 5° e 6°, da Constituição Federal..
+
+§ 14. Todos os militares estaduais ativos e inativos e os pensionistas militares são integrantes do Sistema de Proteção Social dos Militares Estaduais de Santa Catarina. (NR)
 
 TÍTULO IV
 
