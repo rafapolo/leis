@@ -624,9 +624,11 @@ II - definir outras alterações e limites que contribuam para adequar a estrutu
 
 IV - autorizar o relator-geral a apresentar emendas que tenham por objetivo a inclusão de programação ou o acréscimo de valores em programações constantes do projeto, devendo nesse caso especificar seu limite financeiro total, assim como o rol de políticas públicas passível de ser objeto de emendas.
 
-Parágrafo único. O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os §§ 11 e 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144.
-
 § 1º O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os § 11 e § 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144. (Renumerado do parágrafo único pela Resolução nº 1, de 2022).
+
+§ 2º Dos valores previstos no § 1º:.
+
+I - pelo menos 50% das indicações realizadas pelo Relator-Geral deverão ser executados em ações e serviços públicos de saúde, educação e de assistência social..
 
 Art. 54. O Relatório do Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária que analisar a consistência fiscal do projeto, nos termos do disposto no art. 22, II, será parte integrante do Parecer Preliminar.
 
@@ -708,11 +710,23 @@ c) das emendas com proposta de parecer pela inadmissibilidade;
 
 IV - anexar os espelhos das emendas de Relator, acompanhados dos respectivos fundamentos técnicos e legais e do demonstrativo dessas emendas por modalidade.
 
-Art. 69-A. O relator-geral poderá realizar indicações para execução das programações a que se refere o inciso IV do art. 53, oriundas de solicitações recebidas de parlamentares, de agentes públicos ou da sociedade civil.
+Art. 69-A. O Relator-Geral poderá realizar indicações para execução das programações a que se refere o inciso IV do art. 53, oriundas exclusivamente de indicações cadastradas por parlamentares, as quais podem ser fundamentadas em demandas apresentadas por agentes públicos ou por representantes da sociedade civil.
 
 § 1º As indicações e as solicitações que as fundamentaram, referidas no caput, serão publicadas individualmente e disponibilizadas em relatório em sítio eletrônico pela CMO e encaminhadas ao Poder Executivo.
 
 § 2º As indicações somente poderão ser feitas quando compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias, e estiverem de acordo com a legislação aplicável à política pública a ser atendida.
+
+§ 3º As indicações do Relator-Geral das programações referidas no caput, obedecerão, em relação ao valor previsto no § 1º, do art. 53, a seguinte proporção:.
+
+I - até 5% oriundas de indicações conjuntas do Relator-Geral e do Presidente da CMO;.
+
+II - até 7,5% oriundas de indicações da Comissão Diretora do Senado Federal, formalizadas pelo respectivo Presidente ao Relator-Geral;.
+
+III - até 7,5% oriundas de indicações da Comissão Diretora da Câmara dos Deputados, formalizadas pelo respectivo Presidente ao Relator-Geral;.
+
+IV - até 23,33% oriundas de indicações cadastradas pelos senadores, obedecendo a proporcionalidade partidária e cabendo ao líder do partido a formalização ao Relator-Geral; e.
+
+V - até 56,66% oriundas de indicações cadastradas pelos deputados, obedecendo a proporcionalidade partidária e cabendo ao líder do partido a formalização ao Relator-Geral..
 
 SUBSEÇÃO XI
 
