@@ -40912,6 +40912,8 @@ Instituição Estrela de Davi
 
 200
 
+Instituto Ressignificar Vidas
+
 18.529, de 2022
 
 201
