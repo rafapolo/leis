@@ -42032,6 +42032,8 @@ Associação São Francisco de Assis (ASFA)
 
 10
 
+Associação Centro de Estudos do Hospital Santa Teresa Frei Daniel Kromer (ACEHST)
+
 18.526, de 2022
 
 **
