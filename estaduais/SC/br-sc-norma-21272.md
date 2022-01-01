@@ -27394,6 +27394,8 @@ Associação de Amparo ao Bebê Carente
 
 72
 
+Associação do Hospital Jaraguá
+
 18.581, de 2022
 
 73
