@@ -29700,6 +29700,8 @@ Instituto de Saúde e Bem-Estar Social – ISBE
 
 308
 
+Associação Paradesportiva de Deficiência Intelectual de Joinville (APADI)
+
 18.495, de 2022
 
 309
