@@ -9954,6 +9954,8 @@ Associação de Proteção Animal e Ambiental de Capinzal e Ouro - Faunamiga
 
 22
 
+Associação dos Pais e Amigos dos Autistas de Capinzal (AMA)
+
 18.357, de 2022
 
 **CAPIVARI DE BAIXO**
