@@ -37022,6 +37022,8 @@ Centro Espírita Tupinambá
 
 Obra Kolping de Rio do Sul
 
+Obra Kolping Estadual de Santa Catarina (OKE/SC)
+
 5.628, de 1979 e 18.476, de 2022
 
 33
