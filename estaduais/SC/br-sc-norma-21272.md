@@ -37408,6 +37408,8 @@ União de Câmaras e Vereadores do Alto Vale do Itajaí (UCAVI)
 
 94
 
+Associação Desportiva e Cultural Inclusão Social (ADCIS)
+
 18.498, de 2022
 
 95
