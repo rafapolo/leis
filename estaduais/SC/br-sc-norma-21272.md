@@ -2680,10 +2680,6 @@ Clube de Mães da Escola Básica Professora Ivonete Ribeiro
 
 4
 
-Sociedade Corpo de Bombeiros Voluntários
-
-9.837, de 1995
-
 19.023, de 2024
 
 **ARAQUARI**
@@ -3142,8 +3138,6 @@ União das Associações de Moradores de Araranguá (UAMA)
 
 46
 
-Associação dos Deficientes Físicos de Araranguá (ADEAR)
-
 14.393, de 2008 e 19.222, de 2025
 
 47
@@ -3461,8 +3455,6 @@ Associação de Serviços Sociais Voluntários de Ascurra, Apiúna e Rodeio
 12.763, de 2003 e 17.784, de 2019
 
 4
-
-Associação do Colégio São Paulo
 
 Colégio São Paulo
 
@@ -5029,8 +5021,6 @@ Campanha de Solidariedade Humana
 658, de 1961
 
 9
-
-Sociedade Musical Carlos Gomes
 
 2.728, de 1961; 18.867, de 2024
 
@@ -6824,8 +6814,6 @@ Sociedade dos Escritores de Blumenau (SEB)
 
 308
 
-Instituto Sócio Ambiental Adelina Clara Hess de Souza
-
 15.406, de 2010 e 18.525, de 2022
 
 309
@@ -7440,8 +7428,6 @@ Associação das Senhoras de Rotarianos
 
 4
 
-Associação Coral São José de Botuverá – Coral Giuseppe Verdi
-
 Associação Italiana Coral São José de Botuverá
 
 13.067, de 2004 e 18.477, de 2022
@@ -7669,8 +7655,6 @@ Sociedade Civil União Estudantil Brusquense
 1.908, de 1958
 
 7
-
-Fundação Educacional Evangélica
 
 342, de 1958 e 14.629, de 2009 e 19.083, de 2024
 
@@ -8243,8 +8227,6 @@ Associação de Professores de Caçador (APROC)
 4.660, de 1971
 
 15
-
-Fundação Educacional do Alto Vale do Rio do Peixe (FEARPE)
 
 4.711, de 1972
 
@@ -10418,12 +10400,6 @@ União Municipal dos Estudantes Secundaristas
 
 6.669, de 1985
 
-34
-
-Associação dos Técnicos Agrícolas de Santa Catarina (ATASC) [(Trasferida para Florinópolis pela Lei 19.790, de 2026)](https://leis.alesc.sc.gov.br/ato-normativo/53985)
-
-6.685, de 1985
-
 35
 
 União Comunitária de Chapecó (UNICHAP)
@@ -10725,8 +10701,6 @@ Associação dos Engenheiros Agrônomos do oeste de Santa Catarina (AEGRO)
 12.366, de 2002
 
 85
-
-Fraternidade Cristã de Doentes e Deficientes de Chapecó (FCD)
 
 12.479, de 2002, 18.681, de 2023
 
@@ -11279,8 +11253,6 @@ Associação dos Professores de Concórdia (APRODIA)
 5.995, de 1981
 
 29
-
-Sociedade de Corpo de Bombeiros Voluntários de Concórdia
 
 6.271, de 1983;
 
@@ -14942,8 +14914,6 @@ Clube do Rádio Amador de Santa Catarina
 
 178
 
-Sociedade Beneficente dos Subtenentes e Sargentos da Polícia Militar do Estado de Santa Catarina
-
 4.453, de 1970 e 19.298, de 2025
 
 179
@@ -15133,10 +15103,6 @@ Sindicato dos Farmacêuticos do Estado de Santa Catarina
 4.962, de 1973
 
 210
-
-Caixa de Esmolas aos Indigentes de Florianópolis
-
-4.971, de 1973
 
 18.815, de 2023
 
@@ -17162,8 +17128,6 @@ Grêmio Recreativo Esportivo Franzoni
 
 548
 
-Grande Oriente do Estado de Santa Catarina (GOESC)
-
 7.711, de 1989 e 10.526, de 1997 e 19.098, de 2024
 
 549
@@ -17552,8 +17516,6 @@ Associação de Pais e Amigos dos Nadadores do Clube Doze de Agosto
 
 613
 
-Associação das Voluntárias de Saúde do Hospital Infantil Joana de Gusmão
-
 8.182, de 1990 e 19.356, de 2025
 
 614
@@ -17941,10 +17903,6 @@ Fundação da Arte Real
 8.819, de 1992
 
 678
-
-Centro Catarinense de TAEKWON-DO
-
-8.836, de 1992
 
 18.774, de 2023
 
@@ -19006,8 +18964,6 @@ Associação de Moradores da Freguesia de Canasvieiras (AMFREC)
 
 855
 
-Centro Cultural Escrava Anastácia da Capela Nossa Senhora do Mont Serrat
-
 11.163, de 1999; 19.266, de 2025
 
 856
@@ -19287,8 +19243,6 @@ Centro Espiritual da Estrela Guia (CEUGUIA)
 12.285, de 2002
 
 902
-
-Associação Cultural Nova Acrópole de Santa Catharina
 
 12.289, de 2002; 14.718, de 2009 e 19.219, de 2025
 
@@ -20152,10 +20106,6 @@ Associação dos Contadores de Histórias de Florianópolis (ACONTHIF)
 
 1046
 
-Associação de Apoio aos Portadores de Esclerose Múltipla da Grande Florianópolis
-
-14.563, de 2008
-
 18.780, de 2023
 
 1047
@@ -20592,8 +20542,6 @@ Instituto de Pós-Graduação e Atualização em Odontologia (IPENO)
 
 1119
 
-Centro de Educação e Evangelização Popular
-
 16.047, de 2013 e 19.221, de 2025
 
 1120
@@ -20997,8 +20945,6 @@ Instituto dos Advogados de Santa Catarina (IASC)
 026, de 2019
 
 1186
-
-Instituto Baía Sul de Ensino e Pesquisa Dr. Irineu May Brodbeck
 
 029, de 2019 e 19.490, de 2025
 
@@ -22506,8 +22452,6 @@ Associação Desportiva de Guaraciaba
 
 18
 
-Associação Intermunicipal de Bombeiro Comunitário de Guaraciaba e Barra Bonita
-
 Associação Bombeiro Comunitário de Guaraciaba
 
 14.085, de 2007 e 18.500, de 2022
@@ -22982,8 +22926,6 @@ Grupo Repartir
 
 20
 
-Associação das Voluntárias do Hospital Miguel Couto de Ibirama
-
 14.313, de 2008;
 
 19.876, de 2026
@@ -23151,8 +23093,6 @@ Centro de Recuperação Vida Jovem
 11.800, de 2001
 
 20
-
-Associação de Aposentados e Pensionistas de Içara
 
 Associação dos Aposentados, Pensionistas e Idosos do Município de Içara
 
@@ -27082,8 +27022,6 @@ Patronato Sagrado Coração de Jesus
 
 12
 
-Corpo de Bombeiros Voluntários
-
 Associação de Serviços Sociais Voluntários de Jaraguá do Sul
 
 3.963, de 1967 e 18.394, de 2022
@@ -27715,8 +27653,6 @@ Comitê Intermunicipal de Clubes 4S
 8.686, de 1992
 
 34
-
-Câmara Júnior de Joaçaba e Herval d'Oeste
 
 9.079, de 1993 e 19.297, de 2025
 
@@ -28692,10 +28628,6 @@ Conselho Comunitário do Itaum
 
 141
 
-Fundação de Amparo à Pesquisa em Enfermidades Renais e Metabólicas
-
-8.772, de 1992
-
 18.846, de 2024
 
 142
@@ -28861,8 +28793,6 @@ Fundação Padre Luiz Facchini Pró Solidariedade e Vida
 10.698, de 1998 e 16.356, de 2014
 
 169
-
-Instituto de Reabilitação do Potencial Humano, de Joinville
 
 Instituto Dona Anna de Reabilitação do Potencial Humano (IRPH)
 
@@ -30070,11 +30000,7 @@ Escola Profissional Feminina Júlia Ramos Furtado
 
 4.290, de 1969
 
-19
-
 Fundação Universidade do Planalto Catarinense (UNIPLAC)
-
-4.396, de 1969
 
 20
 
@@ -30528,8 +30454,6 @@ Associação Prol Restauração Catedral Diocesana (APRORESC)
 
 95
 
-Centro de Direitos Humanos e Cidadania da Região Serrana
-
 11.890, de 2001
 
 19.811, de 2026
@@ -30540,11 +30464,7 @@ Associação Amigos do Museu Malinverni Filho
 
 11.994, de 2001
 
-97
-
 Fundação das Escolas Unidas do Planalto Catarinense (Fundação UNIPLAC)
-
-12.028, de 2001
 
 98
 
@@ -30845,8 +30765,6 @@ LEIS
 19.131, de 2024
 
 145
-
-19.332, de 2025
 
 146
 
@@ -31774,11 +31692,7 @@ Associação Cultural Germânica Heinrich Hacker
 
 10.327, de 1996
 
-2
-
 Fundação Centro Tecnológico de Produção Industrial (CETEPI)
-
-11.550, de 2000
 
 3
 
@@ -33137,10 +33051,6 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 13.782, de 2006
 
 18
-
-Associação Navegantina de Artes Musicais
-
-14.124, de 2007
 
 18.938, de 2024
 
@@ -37036,8 +36946,6 @@ Centro Espírita Tupinambá
 
 32
 
-Obra Kolping de Rio do Sul
-
 Obra Kolping Estadual de Santa Catarina (OKE/SC)
 
 5.628, de 1979 e 18.476, de 2022
@@ -37187,10 +37095,6 @@ Associação de Caça, Pesca, Tiro e Conservação do Alto Vale do Itajaí
 8.280, de 1991
 
 57
-
-Casa da Amizade das Senhoras de Rotarianos
-
-Associação das Senhoras de Rotarianos de Rio do Sul - Casa da Amizade
 
 8.802, de 1992 e 18.488, de 2022 e 19.101, de 2024
 
@@ -39146,8 +39050,6 @@ Associação Comunitária Amigos – Bairro do Iperoba (ACABI)
 
 21
 
-Associação Comunitária Cristã
-
 Associação Comunitária Cristã São Paulo Apóstolo Lar dos Idosos
 
 8.586, de 1992 e 18.474, de 2022
@@ -39189,8 +39091,6 @@ Associação Amigos da Prainha
 11.784, de 2001
 
 28
-
-Associação de Moradores Três Corações
 
 12.191, de 2002; 19.267, de 2025
 
@@ -40842,8 +40742,6 @@ Observatório Social de São José
 
 190
 
-Associação de Assistência Social e Educacional Liberdade
-
 Instituto Beneficente de Habilitação, de Assistência Social, de Educação e Saúde (IBHASES)
 
 16.388, de 2014 e 18.426, de 2022
@@ -41217,8 +41115,6 @@ Esporte Clube União Beneficente
 5.649, de 1979
 
 4
-
-Fundação Médico Assistencial ao Trabalhador Rural de São Lourenço do Oeste
 
 6.075, de 1982
 
@@ -41946,8 +41842,6 @@ Associação Cidadã de Resgate e Efetivação dos Direitos Humanos (ACREDH)
 
 79
 
-Centro de Apoio à Pessoa Idosa (CEAPI SÃO MIGUEL)
-
 17.549, de 2018, 18.682, de 2023
 
 80
@@ -42392,8 +42286,6 @@ União Feminina de Assistência à Comunidade Sombriense (UFACS)
 
 7
 
-Sociedade Beneficente São Francisco de Assis
-
 Associação Beneficente São Francisco de Assis
 
 7.299, de 1988 e 18.353, de 2022
@@ -42609,8 +42501,6 @@ Obras Sociais da Paróquia Cristo Rei
 3.994, de 1967
 
 4
-
-Hospital e Maternidade Dona Lisette
 
 4.033, de 1967
 
@@ -44120,8 +44010,6 @@ Clube dos Corredores de Rua
 
 84
 
-Fundação Universidade do Sul de Santa Catarina (UNISUL)
-
 9.437, de 1994
 
 85
@@ -45364,8 +45252,6 @@ Escola de Esporte Kipios (Kyrios)
 
 24
 
-Fraternidade Cristã de Doentes e Deficientes
-
 10.830, de 1998
 
 25
@@ -45411,8 +45297,6 @@ Associação Beneficente Maranata
 13.393, de 2005
 
 32
-
-Rede Feminina Regional de Combate ao Câncer de Xanxerê
 
 Rede Feminina de Combate ao Câncer de Xanxerê
 
@@ -45728,50 +45612,18 @@ OUTROS ESTADOS
 
 **LEIS**
 
-1
-
 Centro Catarinense do Rio de Janeiro
-
-431, de 1950
-
-2
 
 Centro Catarinense no Paraná
 
-478, de 1951
-
-3
-
 Instituto Experimental do Carvão – Rio Grande do Sul
-
-1.102, de 1954
-
-4
 
 Instituto Popular de Assistência Social (IPAS) – Paraná
 
-2.839, de 1961
-
-5
-
 Congregação do Imaculado Coração de Maria – Rio Grande do Sul
-
-3.130, de 1962
-
-6
 
 Sociedade Literária Padre Antônio Vieira – Rio Grande do Sul
 
-3.296, de 1963
-
-7
-
 Associação dos Servidores Civis do Brasil – Distrito Federal
 
-4.616, de 1971
-
-8
-
 Fundação de Educação e Cultura Espírita Paraná - Santa Catarina (FECEPASC) – Paraná
-
-4.638, de 1971
