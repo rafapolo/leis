@@ -72,6 +72,8 @@ IV - adquira lubrificantes e combustíveis líquidos e gasosos derivados de petr
 
 I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto;
 
+II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
+
 Art. 5º Lei poderá atribuir a terceiros a responsabilidade pelo pagamento do imposto e acréscimos devidos pelo contribuinte ou responsável, quando os atos ou omissões daqueles concorrerem para o não recolhimento do tributo.
 
 Art. 6º Lei estadual poderá atribuir a contribuinte do imposto ou a depositário a qualquer título a responsabilidade pelo seu pagamento, hipótese em que assumirá a condição de substituto tributário.
@@ -156,6 +158,8 @@ a) onde tenha início a prestação;
 
 b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser a legislação tributária;
 
+c) (Revogado)
+
 III - tratando-se de prestação onerosa de serviço de comunicação:
 
 a) o da prestação do serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção;
@@ -188,15 +192,21 @@ V - tratando-se de operações ou prestações interestaduais destinadas a consu
 
 a) o do estabelecimento do destinatário, quando o destinatário ou o tomador for contribuinte do imposto;
 
+b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto.
+
 § 4º (VETADO)
 
 § 5º Quando a mercadoria for remetida para armazém geral ou para depósito fechado do próprio contribuinte, no mesmo Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.
 
 § 6º Na hipótese do inciso III do caput deste artigo, tratando-se de serviços não medidos, que envolvam localidades situadas em diferentes unidades da Federação e cujo preço seja cobrado por períodos definidos, o imposto devido será recolhido em partes iguais para as unidades da Federação onde estiverem localizados o prestador e o tomador.
 
+§ 7º Na hipótese da alínea "b" do inciso V do caput deste artigo, quando o destino final da mercadoria, bem ou serviço ocorrer em Estado diferente daquele em que estiver domiciliado ou estabelecido o adquirente ou o tomador, o imposto correspondente à diferença entre a alíquota interna e a interestadual será devido ao Estado no qual efetivamente ocorrer a entrada física da mercadoria ou bem ou o fim da prestação do serviço.
+
 § 8º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto:
 
 I - o passageiro será considerado o consumidor final do serviço, e o fato gerador considerar-se-á ocorrido no Estado referido nas alíneas "a" ou "b" do inciso II do caput deste artigo, conforme o caso, não se aplicando o disposto no inciso V do caput e no § 7º deste artigo; e
+
+II - o destinatário do serviço considerar-se-á localizado no Estado da ocorrência do fato gerador, e a prestação ficará sujeita à tributação pela sua alíquota interna.
 
 Art. 12. Considera-se ocorrido o fato gerador do imposto no momento:
 
@@ -229,6 +239,12 @@ XI - da aquisição em licitação pública de mercadorias ou bens importados do
 XII - da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização;
 
 XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subseqüente.
+
+XIV - do início da prestação de serviço de transporte interestadual, nas prestações não vinculadas a operação ou prestação subsequente, cujo tomador não seja contribuinte do imposto domiciliado ou estabelecido no Estado de destino;
+
+XV - da entrada no território do Estado de bem ou mercadoria oriundos de outro Estado adquiridos por contribuinte do imposto e destinados ao seu uso ou consumo ou à integração ao seu ativo imobilizado;
+
+XVI - da saída, de estabelecimento de contribuinte, de bem ou mercadoria destinados a consumidor final não contribuinte do imposto domiciliado ou estabelecido em outro Estado.
 
 § 1º Na hipótese do inciso VII, quando o serviço for prestado mediante pagamento em ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador do imposto quando do fornecimento desses instrumentos ao usuário.
 
@@ -278,9 +294,15 @@ VII - no caso do inciso XI do art. 12, o valor da operação acrescido do valor 
 
 VIII - na hipótese do inciso XII do art. 12, o valor da operação de que decorrer a entrada;
 
-IX - [redação anterior não preservada na fonte]
+IX - nas hipóteses dos incisos XIII e XV do caput do art. 12 desta Lei Complementar:
 
-§ 1º [redação anterior não preservada na fonte]
+a) o valor da operação ou prestação no Estado de origem, para o cálculo do imposto devido a esse Estado;
+
+b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado;
+
+X - nas hipóteses dos incisos XIV e XVI do caput do art. 12 desta Lei Complementar, o valor da operação ou o preço do serviço, para o cálculo do imposto devido ao Estado de origem e ao de destino.
+
+§ 1º Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e X do caput deste artigo:
 
 I - o montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle;
 
@@ -292,13 +314,17 @@ b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua con
 
 § 2º Não integra a base de cálculo do imposto o montante do Imposto sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configurar fato gerador de ambos os impostos.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
 
 § 5º Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador.
 
 § 6º Utilizar-se-á, para os efeitos do inciso IX do caput deste artigo:
 
 I - a alíquota prevista para a operação ou prestação interestadual, para estabelecer a base de cálculo da operação ou prestação no Estado de origem;
+
+II - a alíquota prevista para a operação ou prestação interna, para estabelecer a base de cálculo da operação ou prestação no Estado de destino.
+
+§ 7º Utilizar-se-á, para os efeitos do inciso X do caput deste artigo, a alíquota prevista para a operação ou prestação interna no Estado de destino para estabelecer a base de cálculo da operação ou prestação.
 
 Art. 14. O preço de importação expresso em moeda estrangeira será convertido em moeda nacional pela mesma taxa de câmbio utilizada no cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior se houver variação da taxa de câmbio até o pagamento efetivo do preço.
 
@@ -372,6 +398,8 @@ I - produtos agropecuários;
 
 II - quando autorizado em lei estadual, outras mercadorias.
 
+Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 desta Lei Complementar, o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem.
+
 Art. 21. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento:
 
 I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço;
@@ -429,6 +457,8 @@ IV - as obrigações acessórias a serem cumpridas em razão da operação ou pr
 § 3º Para o cumprimento da obrigação principal e da acessória disposta no § 2º deste artigo, os Estados e o Distrito Federal definirão em conjunto os critérios técnicos necessários para a integração e a unificação dos portais das respectivas secretarias de fazenda dos Estados e do Distrito Federal.
 
 § 4º Para a adaptação tecnológica do contribuinte, o inciso II do § 2º do art. 4º, a alínea "b" do inciso V do caput do art. 11 e o inciso XVI do caput do art. 12 desta Lei Complementar somente produzirão efeito no primeiro dia útil do terceiro mês subsequente ao da disponibilização do portal de que trata o caput deste artigo.
+
+§ 5º A apuração e o recolhimento do imposto devido nas operações e prestações interestaduais de que trata a alínea "b" do inciso V do caput do art. 11 desta Lei Complementar observarão o definido em convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, e, naquilo que não lhe for contrário, nas respectivas legislações tributárias estaduais.
 
 Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
 
