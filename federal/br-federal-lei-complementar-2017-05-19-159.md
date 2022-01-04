@@ -68,6 +68,8 @@ III -
 
 IV - as despesas em saúde e educação realizadas pelo ente em razão de eventual diferença positiva entre a variação anual das bases de cálculo das aplicações mínimas de que tratam o § 2º do art. 198 e o art. 212 da Constituição Federal e a variação do IPCA no mesmo período.
 
+V - as despesas custeadas com recursos de transferências da União com aplicações vinculadas, conforme definido pela Secretaria do Tesouro Nacional do Ministério da Economia.
+
 § 5º O conjunto de dívidas a ser submetido aos leilões de pagamento de que trata o inciso VI do § 1º e a frequência dos leilões serão definidos no Plano de Recuperação Fiscal.
 
 § 6º O prazo de vigência do Regime de Recuperação Fiscal será de até 9 (nove) exercícios financeiros, observadas as hipóteses de encerramento do art. 12 e de extinção do art. 13, ambos desta Lei.
@@ -77,6 +79,8 @@ IV - as despesas em saúde e educação realizadas pelo ente em razão de eventu
 § 8º Para fins de adesão ao Regime de Recuperação Fiscal, consideram-se implementadas as medidas referidas no § 1º caso o Estado demonstre, nos termos de regulamento, ser desnecessário editar legislação adicional para seu atendimento durante a vigência do Regime.
 
 § 9º Não se aplica o disposto no inciso VII aos fundos públicos previstos nas Constituições e Leis Orgânicas de cada ente federativo, inclusive no Ato das Disposições Constitucionais Transitórias, ou que tenham sido criados para operacionalizar vinculações de receitas estabelecidas nas Constituições e Leis Orgânicas de cada ente federativo.
+
+§ 10. As deduções previstas nos incisos II e V do § 4º deste artigo poderão ser realizadas de acordo com o valor transferido pela União a cada exercício.
 
 CAPÍTULO III
 
