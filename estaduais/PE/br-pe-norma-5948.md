@@ -54,15 +54,17 @@ Art. 5º As funções institucionais da Defensoria Pública poderão ser exercid
 
 Art. 6º Integram a Defensoria Pública Geral do Estado os seguintes órgãos:
 
-I - [redação anterior não preservada na fonte]
+I - órgãos de administração superior:
 
-a) [redação anterior não preservada na fonte]
+a) Defensoria Pública-Geral do Estado;
 
-b) [redação anterior não preservada na fonte]
+b) 1ª Subdefensoria Pública-Geral Institucional e Administrativa;
 
-c) [redação anterior não preservada na fonte]
+c) 2ª Subdefensoria Pública-Geral Jurídica;
 
-d) [redação anterior não preservada na fonte]
+d) Conselho Superior da Defensoria Pública;
+
+e) Corregedoria Geral da Defensoria Pública.
 
 II _\-_ órgãos executivos:
 
@@ -75,6 +77,12 @@ III _\-_ órgãos auxiliares:
 a) Diretoria Administrativa e Financeira;
 
 b) Diretoria de Planejamento e Apoio Técnico.
+
+c) Ouvidoria-Geral da Defensoria Pública de Pernambuco;
+
+d) Escola Superior da Defensoria Pública do Estado de Pernambuco;
+
+e) Controladoria-Geral da Defensoria Pública do Estado.
 
 **CAPÍTULO III**
 
@@ -123,6 +131,68 @@ XVI _\-_ requisitar de qualquer autoridade pública e de seus agentes, processos
 XVII _\-_ aplicar a pena de remoção compulsória, aprovada pelo voto de dois terços do Conselho Superior da Defensoria Pública do Estado, aos membros da Defensoria Pública, no caso de cometimento de falta disciplinar, assegurada ampla defesa;
 
 XVIII - delegar atribuições a autoridade que lhe seja subordinada, na forma da lei.
+
+Art. 9º (REVOGADO)
+
+I - (REVOGADO)
+
+II - (REVOGADO)
+
+III - (REVOGADO)
+
+IV - (REVOGADO)
+
+V - (REVOGADO)
+
+VI - (REVOGADO)
+
+VII - (REVOGADO)
+
+VIII - (REVOGADO)
+
+IX - (REVOGADO)
+
+X - (REVOGADO)
+
+XI - (REVOGADO)
+
+Art. 9°-A. Ao 1º Subdefensor Público-Geral Institucional e Administrativo da Defensoria Pública-Geral do Estado, além das atribuições previstas neste artigo e de outras especificadas, compete:
+
+I - auxiliar o Defensor Público-Geral do Estado da Defensoria Pública nos assuntos de interesse da administração do órgão;
+
+II - responder pelas funções inerentes à coordenação e organização das atividades afetas ao Gabinete do Defensor Público-Geral do Estado da Defensoria Pública;
+
+III - prestar apoio técnico-administrativo e de assessoramento direto ao Defensor Público-Geral do Estado;
+
+IV - propor ao Defensor Público-Geral da Defensoria Pública as medidas que entenda necessárias ao aperfeiçoamento, qualidade e eficiência dos serviços prestados pelo órgão;
+
+V - supervisionar, dirigir e controlar o desempenho e as atividades dos servidores lotados no Gabinete;
+
+VI - integrar, na qualidade de secretário executivo, o Conselho Superior da Defensoria Pública do Estado;
+
+VII - exercer outras tarefas compatíveis com a natureza das suas funções, definidas em regulamento ou atribuídas pelo Defensor Público-Geral da Defensoria Pública.
+
+VIII - coordenar o planejamento da Defensoria Pública-Geral do Estado, observando o cumprimento das normas técnicas de elaboração de plano, programas, projetos e orçamentos, promovendo o acompanhamento de sua execução em conjunto com o Coordenador de Planejamento e Gestão da Defensoria Pública de Pernambuco;
+
+IX - promover os atos e processos de coordenação, cooperação recíproca e articulação interna entre os diversos órgãos integrantes da Defensoria Pública, em cumprimento as normas e diretrizes estabelecidas;
+
+X - administrar, coordenar e orientar a atuação da Defensoria Pública-Geral do Estado; e,
+
+XI - exercer outras tarefas compatíveis com a natureza das suas funções, definidas em regulamento ou atribuídas pelo Defensor Público-Geral da Defensoria Pública.
+
+Art. 9°-B. Ao 2º Subdefensor Público-Geral Jurídico da Defensoria Pública-Geral do Estado, além das atribuições previstas neste artigo e de outras especificadas, compete:
+
+I - receber e distribuir, para os órgãos da Defensoria Pública, os processos, consultas e documentos dirigidos à Defensoria Pública-Geral ou ao Gabinete da Defensoria Pública-Geral, bem assim os expedientes e atos oficiais relacionados com ações judiciais ou com a defesa, em Juízo, dos interesses das partes assistidas;
+
+II - receber citações, notificações e intimações judiciais, procedendo ao devido encaminhamento técnico;
+
+III - ordenar, organizar, instruir e despachar os processos administrativos e judiciais que tramitem pelo Gabinete da Defensoria Pública-Geral da Defensoria Pública;
+
+IV - coordenar a gestão do Processo Judicial Eletrônico - PJE no âmbito da Defensoria Pública de Pernambuco; e,
+
+V - exercer outras tarefas compatíveis com a natureza das suas funções, definidas em regulamento ou atribuídas pela Defensoria Pública-Geral da Defensoria Pública.
+
+Art. 9º-C. Fica criado e incluído no Quadro da Defensoria Pública-Geral do Estado 1 (um) cargo de Subdefensor Público-Geral, de simbologia DAS-3.
 
 **Seção II**
 
@@ -282,9 +352,135 @@ Parágrafo único. A Diretoria de Planejamento e Apoio Técnico será dirigida p
 
 **Da Ouvidoria-Geral**
 
+Art. 21-A. A Ouvidoria-Geral é órgão auxiliar da Defensoria Pública do Estado, de promoção da qualidade dos serviços prestados pela instituição, contando com servidores da Defensoria Pública do Estado e com a estrutura definida pelo Conselho Superior após proposta do Ouvidor-Geral, competindo-lhe:
+
+I - receber e encaminhar ao Corregedor-Geral representação contra membros e servidores da Defensoria Pública do Estado, assegurada a defesa preliminar;
+
+II - propor aos órgãos de administração superior da Defensoria Pública do Estado medidas e ações que visem à consecução dos princípios institucionais e ao aperfeiçoamento dos serviços prestados;
+
+III - elaborar e divulgar relatório semestral de suas atividades, que conterá também as medidas propostas aos órgãos competentes e a descrição dos resultados obtidos;
+
+IV - participar, com direito a voz, do Conselho Superior da Defensoria Pública do Estado;
+
+V - promover atividades de intercâmbio com a sociedade civil e com as Ouvidorias Públicas da Defensoria Pública dos demais Estados, do Distrito Federal e da União;
+
+VI - estabelecer meios de comunicação direta entre a Defensoria Pública e a sociedade, para receber sugestões e reclamações, adotando as providências pertinentes e informando o resultado aos interessados;
+
+VII - contribuir para a disseminação das formas de participação popular no acompanhamento e na fiscalização da prestação dos serviços realizados pela Defensoria Pública;
+
+VIII - manter contato permanente com os vários órgãos da Defensoria Pública do Estado, estimulando-os a atuar em permanente sintonia com os direitos dos usuários; e
+
+IX - coordenar a realização de pesquisas periódicas e produzir estatísticas referentes ao índice de satisfação dos usuários, divulgando os resultados.
+
+Parágrafo único. As representações podem ser apresentadas por qualquer pessoa, inclusive pelos próprios membros e servidores da Defensoria Pública do Estado, entidade ou órgão público.
+
+Art. 21-B. O Ouvidor-Geral será escolhido pelo Conselho Superior, dentre cidadãos de reputação ilibada, não integrante da Carreira, indicados em lista tríplice formada pela sociedade civil, para mandato de 2 (dois) anos, permitida 1 (uma) recondução;
+
+§ 1° O Conselho Superior editará normas regulamentando a forma de elaboração da lista tríplice.
+
+§ 2° O Ouvidor-Geral será nomeado pelo Defensor Público-Geral do Estado.
+
+§ 3° O cargo de Ouvidor-Geral será exercido em regime de dedicação exclusiva, nas dependências da Defensoria Pública-Geral do Estado.
+
+§ 4° A proposta de regimento interno da Ouvidoria Geral será apresentada pelo Ouvidor-Geral para análise, discussão e votação do Conselho Superior.
+
+§ 5º O Ouvidor-Geral poderá ser destituído, antes do término do mandato, por proposta do Defensor Público-Geral, de membro do Conselho Superior ou de um terço dos membros da Defensoria Pública, em procedimento aprovado pelo voto de dois terços do Conselho Superior, assegurada a ampla defesa e o contraditório.
+
+Art. 21-C. Fica criado e incluído no Quadro da Defensoria Pública-Geral do Estado 1 (um) cargo de Ouvidor-Geral, de simbologia DAS-5.
+
+Art. 21-D. A Defensoria Pública-Geral do Estado disponibilizará servidores para o desempenho de funções de apoio à Ouvidoria Geral.
+
 **Da Escola Superior da Defensoria Pública-Geral do Estado**
 
+Art. 21-E. A Escola Superior é órgão auxiliar da Defensoria Pública-Geral do Estado, a qual compete:
+
+I - promover a atualização profissional e o aperfeiçoamento técnico dos membros, estagiários e servidores, realizando cursos, conferências, seminários e outras atividades científicas relativas às áreas de atuação e à missão institucional da Defensoria Pública-Geral do Estado;
+
+II - promover a capacitação funcional dos membros e servidores, necessária ao exercício de cargos de coordenação, principalmente para a incorporação de técnicas de gestão, administração, relacionamento interpessoal e liderança;
+
+III - editar revistas e boletins periódicos de conteúdo multidisciplinar visando a divulgação de estudos, artigos e pesquisas de interesse institucional;
+
+IV - manter intercâmbios e convênios com instituições de ensino, órgãos públicos e entidades cuja atuação guarde afinidade com as missões institucionais da Defensoria Pública-Geral do Estado, inclusive com órgãos de ensino e formação das demais carreiras jurídicas e policiais;
+
+V - manter biblioteca atualizada, efetuando o tombamento e classificação de livros, revistas, impressos, documentos, arquivos eletrônicos e eletromagnéticos que componham seu acervo;
+
+VI - disponibilizar aos membros, estagiários e servidores da Defensoria Pública-Geral do Estado por meio da Internet ou outro meio eletrônico, ferramentas de pesquisa e espaço para troca de informações;
+
+VII - promover a rápida e constante atualização dos membros da Defensoria Pública-Geral do Estado em matéria legislativa, doutrinária e jurisprudencial de interesse dos serviços;
+
+VIII - realizar pesquisas e estudos bibliográficos solicitados pelos órgãos de execução relacionados ao desempenho das atividades;
+
+IX - participar da organização do concurso de ingresso na carreira de Defensor Público;
+
+X - auxiliar na promoção do curso de preparação à carreira aos Defensores Públicos em estágio confirmatório;
+
+XI - incentivar a participação dos Defensores Públicos nos conselhos municipais, estaduais e comunitários.
+
+Art. 21-F. O Diretor da Escola Superior da Defensoria Pública do Estado será indicado pelo Defensor Público-Geral dentre os membros do quadro ativo da carreira, para um mandato de 2 (dois) anos, permitida uma recondução.
+
+Parágrafo único. São requisitos necessários para ocupar o cargo de Diretor da Escola, o efetivo exercício na carreira por mais de 5 (cinco) anos.
+
 **Da controladoria-Geral da Defensoria Pública**
+
+Art. 21-G. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da Defensoria Pública e do Estado, quanto à legalidade, legitimidade, economicidade, aplicação de dotações e recursos próprios e renúncia de receitas, será exercida internamente pela Controladoria-Geral da Defensoria Pública e, mediante controle externo, pelo Tribunal de Contas do Estado.
+
+§ 1º A Controladoria-Geral tem por objetivo assistir, direta e imediatamente, a Defensoria Pública-Geral no desempenho de suas atribuições quanto aos assuntos e providências atinentes à defesa do patrimônio da instituição, ao controle interno, à auditoria e à transparência na gestão pública, competindo-lhe:
+
+I - exercer a coordenação geral, a orientação normativa, a supervisão técnica e a realização de atividades inerentes ao controle interno;
+
+II - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos planos, programas e orçamento da Defensoria Pública-Geral do Estado de Pernambuco;
+
+III - realizar inspeções e auditorias de natureza contábil, orçamentária, financeira, patrimonial e operacional e de pessoal nas unidades administrativas;
+
+IV - fiscalizar a aplicação de quaisquer recursos repassados pela Defensoria Pública-Geral do Estado de Pernambuco, mediante convênios, ajustes, acordos ou outro instrumento congênere;
+
+V - emitir certificado de auditoria atestando a regularidade ou a irregularidade das prestações e tomadas de contas dos responsáveis pela guarda e aplicação de valores e bens públicos administrados pela Defensoria Pública-Geral do Estado de Pernambuco;
+
+VI - consolidar e analisar a Prestação de Contas Anual da Defensoria Pública-Geral e submetê-la ao Defensor Público-Geral antes de seu envio ao Tribunal de Contas do Estado;
+
+VII - submeter à aprovação do Defensor Público-Geral o plano anual de controle interno, que também preverá a verificação do cumprimento das metas previstas no orçamento participativo, para aprovação até o final do exercício vigente;
+
+VIII - submeter ao Defensor Público-Geral os resultados de auditorias e inspeções realizadas no âmbito das unidades administrativas da Defensoria Pública-Geral, inclusive para o fim disposto no inciso XV deste artigo;
+
+IX - avaliar normas e procedimentos administrativos, recomendando os pontos de controle necessários à segurança dos sistemas estabelecidos;
+
+X - avaliar o nível de execução de metas, o alcance de objetivos e a adequação das ações dos gestores diretamente responsáveis;
+
+XI - avaliar o cumprimento do orçamento participativo pelos gestores da Defensoria Pública;
+
+XII - auxiliar os gestores na gerência e nos resultados propostos, por meio de recomendações que visem a aprimorar procedimentos e controles;
+
+XIII - orientar as demais unidades na prática de atos administrativos, garantindo a conformidade com a legislação específica e normas correlatas;
+
+XIV - apoiar o controle externo do Estado e da União, zelando pelo saneamento dos processos que devam ser submetidos ao seu exame, acompanhando o cumprimento de suas determinações e recomendações;
+
+XV - dar ciência ao Tribunal de Contas do Estado de Pernambuco dos casos que configurem improbidade administrativa, praticados por responsáveis pela guarda e aplicação de recursos públicos administrados pela Defensoria Pública-Geral do Estado de Pernambuco, sob pena de responsabilidade solidária;
+
+XVI - verificar a conformidade da execução orçamentária com as regras estabelecidas na Lei Complementar nº. 101/2000 - Lei de Responsabilidade Fiscal e legislações afins;
+
+XVII - prestar assessoramento direto e imediato ao Defensor Público-Geral, nos assuntos relativos ao controle interno, especialmente no que diz respeito aos dispositivos da Lei de Responsabilidade Fiscal;
+
+XVIII - propor normas e procedimentos de auditoria e fiscalização da gestão da Defensoria Pública-Geral do Estado de Pernambuco;
+
+XIX - elaborar e encaminhar para a aprovação da Defensoria Pública-Geral Instruções Normativas referentes a sua área de atuação que serão publicadas na Imprensa Oficial;
+
+XX - organizar e manter atualizado o Manual de Normas e Procedimento de Controle Interno, em meio documental ou em base de dados;
+
+XXI - fiscalizar a correta observância da legislação vigente, das Resoluções do Conselho Superior, das Instruções Normativas e demais normas editadas pela Defensoria Pública;
+
+XXII - elaborar estudos e propostas de metodologia com o objetivo de avaliar e aperfeiçoar as atividades de controle interno da instituição;
+
+XXIII - efetuar análise e estudo dos casos propostos pelos órgãos de execução e unidades administrativas, visando à solução de problemas relacionados ao controle externo;
+
+XXIV - representar ao Defensor Público-Geral a ocorrência de fatos que contenham indícios de ilegalidade ou quaisquer irregularidades na gestão orçamentária, financeira, operacional ou patrimonial para adoção das providências cabíveis;
+
+XXV - fiscalizar a regularidade dos trabalhos da Comissão Permanente de Licitação;
+
+XXVI - formular, propor, sugerir, acompanhar, coordenar e implementar ações para o desenvolvimento do sistema de controle interno, bem como prevenir falhas e omissões na prestação dos serviços da Defensoria Pública;
+
+XXVII - executar outras atividades que lhe forem correlatas, ou conferidas legalmente, no âmbito de sua competência.
+
+§ 2º A Controladoria-Geral, no desempenho de suas funções, poderá solicitar às unidades componentes da estrutura administrativa da Defensoria Pública-Geral quaisquer documentos ou informações relativos aos serviços e atividades desempenhados, por meio do Defensor Público-Geral.
 
 **Da Assessoria de Segurança Institucional**
 
@@ -335,6 +531,10 @@ d) Defensor Público de Classe Especial.
 § 3º Os atuais cargos de Subprocuradores da Assistência Judiciária do Estado ficam transformados em Subdefensores da Defensoria Pública do Estado.
 
 § 4º Ficam criados na carreira de Defensor Público do Estado, além dos cargos decorrentes das transformações de que trata o art. 55 desta Lei, os cargos de provimento efetivo, com a nomenclatura e quantitativo constituídos por quatro classes, assim distribuídos: Defensor Público do Estado - DPE - I - 50 (cinqüenta), Defensor Público do Estado - DPE - II - 40 (quarenta), Defensor Público do Estado - DPE - III - 30 (trinta), e Defensor Público do Estado - DPE - IV - 20 (vinte).
+
+§ 5º Ficam criadas a Subdefensoria de Mediação e Conciliação e a Subdefensoria de Execução Penal, cujas atribuições serão regulamentadas por resolução do Conselho Superior da Defensoria Pública.
+
+§ 6º Fica criado e incluído no Quadro da Defensoria Pública-Geral do Estado 2 (dois) cargos de Subdefensor, de simbologia DAS-5.
 
 **Seção I**
 
@@ -490,6 +690,8 @@ Art. 41. Ficam criados na estrutura da Defensoria Pública do Estado os seguinte
 
 § 1º [redação anterior não preservada na fonte]
 
+§ 2º A partir de dezembro de 2022, o desenvolvimento na carreira de Defensor Público ocorrerá mediante promoção por antiguidade e merecimento, alternadamente, conforme regulamentação do Conselho Superior da Defensoria Pública.
+
 § 3º Os vencimentos dos cargos de provimento em comissão, referidos no _caput_ deste artigo, corresponderão a 20% (vinte por cento) sobre os vencimentos do cargo, de cargo Defensor Público do Estado - DPE IV, observadas as disposições do art. 135 da Constituição da República.
 
 § 4º É vedada a acumulação das parcelas remuneratórias disciplinadas neste artigo com as parcelas de vencimentos, gratificações e demais vantagens percebidas pelo Defensor Público do Estado no regime jurídico anterior a transformação de que trata o art. 55 desta Lei.
@@ -508,9 +710,13 @@ V - gratificação por acumulação; e,
 
 VI - auxílio alimentação.
 
+VII - auxílio-saúde.
+
 § 1º [redação anterior não preservada na fonte]
 
 § 2º O auxílio alimentação será regulamentado por Resolução do Conselho Superior da Defensoria Pública.
+
+§ 3º O auxílio-saúde será regulamentado por Resolução do Conselho Superior da Defensoria Pública, desde que haja dotação orçamentária.
 
 **Seção II**
 
