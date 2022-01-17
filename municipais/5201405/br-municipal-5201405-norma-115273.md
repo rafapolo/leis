@@ -8,11 +8,7 @@ Art. 1º Fica o Poder Executivo Municipal autorizado, nos termos desta Lei, a co
 
 Parágrafo Único - Os recursos resultantes do financiamento autorizado neste artigo serão obrigatoriamente aplicados na execução de projeto integrante do Programa de Financiamento à Infraestrutura e ao Saneamento – FINISA - para Despesa de Capital, vedada a aplicação de tais recursos em despesas correntes, em consonância com o § 1° do art. 35, da Lei Complementar nº 101, de 4 de maio de 2000.
 
-Art. 1° Fica o Poder Executivo autorizado a contratar operação de credito junto à Caixa Econômica Federal, até o valor de R$ 10.000.000,00 (dez milhões de reais), com a garantia da União, nos termos da Resolução CMN nº 4.589, de 29.06.2017, e suas alterações destinados a financiar a construção da sede do poder legislativo no município, observando a legislação vigente, em especial as disposições da Lei Complementar nº 101, de 04 de maio de 2000.
-
-§1º Os recursos resultantes da operação de crédito autorizada neste artigo serão obrigatoriamente aplicados na execução dos investimentos previstos no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes em consonância com o §1º do art. 35 da Lei Complementar Federal nº 101 de 04 de Maio de 2000.
-
-§2º Os recursos da operação de credito autorizada no caput terão a destinação estabelecida na Lei Orçamentária Anual, em conformidade com a legislação aplicável a espécie.
+.
 
 Art. 2º Fica o Poder Executivo autorizado a ceder ou vincular em garantia da operação de crédito de que trata esta lei:
 
@@ -22,17 +18,19 @@ I - Na hipótese de insuficiência dos recursos previstos no caput deste parágr
 
 §2º. Ou como contra garantia a garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo “pro solvendo”, as receitas a que se referem os artigos 158 e 159, inciso I, alíneas “b”, “d” e “e”, complementadas pelas receitas tributárias estabelecidas no artigo 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 
-Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo “pro solvendo”, as receitas a que se referem os artigos 158 e 159, inciso I, alínea “b”, complementadas pelas receitas tributárias estabelecidas no artigo 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
+.
 
 Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar 101/2000.
 
-Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar 101/2000.
+.
 
 Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.
 
-Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.
+.
 
 Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.
+
+.
 
 . (Revogado)
 
