@@ -272,6 +272,8 @@ LXXVII - são gratuitas as ações de _habeas corpus_ e _habeas data_, e, na for
 
 LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
+LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-115-10-fevereiro-2022-792285-publicacaooriginal-164624-pl.html)
+
 § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
 
 § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
@@ -696,6 +698,8 @@ XXIV - organizar, manter e executar a inspeção do trabalho;
 
 XXV - estabelecer as áreas e as condições para o exercício da atividade de garimpagem, em forma associativa.
 
+XXVI - organizar e fiscalizar a proteção e o tratamento de dados pessoais, nos termos da lei. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-115-10-fevereiro-2022-792285-publicacaooriginal-164624-pl.html)
+
 Art. 22. Compete privativamente à União legislar sobre:
 
 I - direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho;
@@ -755,6 +759,8 @@ XXVII - normas gerais de licitação e contratação, em todas as modalidades, p
 XXVIII - defesa territorial, defesa aeroespacial, defesa marítima, defesa civil e mobilização nacional;
 
 XXIX - propaganda comercial.
+
+XXX - proteção e tratamento de dados pessoais. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-115-10-fevereiro-2022-792285-publicacaooriginal-164624-pl.html)
 
 Parágrafo único_._ Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.
 
