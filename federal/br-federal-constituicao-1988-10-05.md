@@ -3722,6 +3722,8 @@ I - ser progressivo em razão do valor do imóvel; e [__](http://www2.camara.gov
 
 II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
+§ 1º-A O imposto previsto no inciso I do _caput_ deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do _caput_ do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-116-17-fevereiro-2022-792305-publicacaooriginal-164649-pl.html)
+
 § 2º O imposto previsto no inciso II:
 
 I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
