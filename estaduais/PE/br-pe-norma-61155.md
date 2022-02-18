@@ -104,7 +104,7 @@ Art. 5º O benefício de redução da alíquota de que trata o art. 4º fica con
 
 I - à solicitação do lançamento à Secretaria da Fazenda - SEFAZ nos prazos ali estabelecidos, independentemente do prazo regular de 60 (sessenta) dias previsto no § 3º do art. 9º da [Lei nº 13.974, de 2009](https://legis.alepe.pe.gov.br/?lo139742009), ficando vedado o direito ao pedido de revisão de reavaliação de bens, de que trata o art. 55 da [Lei nº 10.654, de 1991](https://legis.alepe.pe.gov.br/?lo106541991);
 
-II - [redação anterior não preservada na fonte]
+II - ao saneamento do respectivo processo administrativo de solicitação do lançamento de que trata o inciso I, nos termos da alínea “b” do inciso II do § 2º do art. 2º; e
 
 III - ao pagamento do imposto no prazo legal.
 
