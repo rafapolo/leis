@@ -114,11 +114,7 @@ Atribuições:
 
 II - **Analista de Benefícios Previdenciários**
 
-II - **Técnico em Benefício**
-
 Natureza: efetivo
-
-Vencimento: R$ 941,00
 
 Vencimento – Padrão originário (Anexo IX da [Lei Complementar nº 3.853](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/116095)/1999): XV
 
@@ -182,13 +178,7 @@ Natureza: Efetivo
 
 Vencimento inicial: Anexo II desta Lei.
 
-Vencimento: R$ 7.500,00
-
-Vencimento inicial: R$ 9.017,85
-
 Jornada de Trabalho: 200 (duzentas) horas mensais ou 150 (cento e cinquenta) horas mensais, conforme arts. 6º-B e seguintes desta Lei.
-
-Jornada de Trabalho: 200 horas semanais
 
 Requisitos:
 
