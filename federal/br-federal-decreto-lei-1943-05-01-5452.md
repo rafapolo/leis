@@ -240,6 +240,10 @@ Art. 29-A. O empregador que infringir o disposto no caput e no § 1º do art. 29
 
 § 1º No caso de microempresa ou de empresa de pequeno porte, o valor final da multa aplicada será de R$ 800,00 (oitocentos reais) por empregado prejudicado.
 
+§ 2º A infração de que trata o caput deste artigo constitui exceção ao critério da dupla visita.
+
+Art. 29-B. Na hipótese de não serem realizadas as anotações a que se refere o § 2º do art. 29 desta Consolidação, o empregador ficará sujeito a multa no valor de R$ 600,00 (seiscentos reais) por empregado prejudicado.
+
 Art. 30. (Revogado)
 
 Art. 31. (Revogado)
