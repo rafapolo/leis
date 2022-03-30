@@ -44,13 +44,17 @@ X - Hemonúcleos, Hemocentros, Agências Transfusionais, Hospital e sede do HEMO
 
 XI - Coordenação Estadual de Atenção à Saúde no Sistema Prisional, desde que lotados e em efetivo exercício em Unidade Prisional ou Cadeia Pública.
 
+XII - Sede da Secretaria Estadual de Saúde - SES; e
+
+XIII - Gerências Regionais de saúde.
+
 § 2º No caso das Unidades de Saúde da rede pública estadual que estiverem sob gerenciamento das Organizações Sociais de Saúde - OSS, sem fins lucrativos, nos termos da [Lei nº 15.210, de 19 de dezembro de 2013](https://legis.alepe.pe.gov.br/?lo152102013), os valores referentes à Gratificação de Desempenho serão calculados exclusivamente com base na produção dos servidores públicos ativos lotados nestas Unidades, conforme art. 2º, de acordo com o respectivo Contrato de Gestão.
 
 § 3º O valor a ser repassado para o pagamento da gratificação de desempenho na Organização Social de Saúde - OSS será equivalente ao percentual de servidores públicos lotados na respectiva unidade.
 
 § 4º Somente o servidor público lotado na Organização Social de Saúde - OSS perceberá a gratificação de desempenho, mediante o cumprimento de metas devidamente instituídas.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º O valor da Gratificação de Desempenho a ser pago aos servidores das Unidades listadas nos incisos I, II, III, IV, V, VI, XII e XIII do § 1º será calculado mensalmente, pelo valor médio pago aos profissionais dos grupos 1, 2, 3 e 4 dos Hospitais da Restauração Governador Paulo Guerra, Getúlio Vargas, Otávio de Freitas, Barão de Lucena, Agamenon Magalhães e Regional do Agreste.
 
 § 6º O valor médio a ser calculado para cada grupo das unidades mencionadas no § 5º será multiplicado pela quantidade de servidores ativos, para o cálculo do valor do rateio da gratificação de desempenho.
 
