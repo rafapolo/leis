@@ -16,7 +16,13 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei C
 
 Art. 1º Fica instituído para o Grupo Ocupacional Segurança Penitenciária do Estado de Pernambuco - GOSPEPE, vinculado à Secretaria de Desenvolvimento Social e Direitos Humanos, nos termos da presente Lei Complementar, o Plano de Cargos, Carreiras e Vencimentos - PCCV dos servidores públicos ocupantes do cargo de Agente de Segurança Penitenciária, observados os princípios e diretrizes gerais da administração pública, definidos nos arts. 37 a 41 da Constituição Federal e 97 a 99 da [Constituição Estadual](https://legis.alepe.pe.gov.br/?ce19891989), na [Lei nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/?lo61231968), e alterações, na legislação pertinente aplicável à espécie e nos princípios da hierarquia e da disciplina que lhes são peculiares.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º A carreira do Policial Penal é estruturada para prestação de serviços essenciais e constituída das atividades que objetivam a guarda, a vigilância e a custódia de presos.
+
+§ 1º A carreira de que trata o _caput_ é privativa e de dedicação exclusiva, sendo sua finalidade e característica técnico-especializada incompatíveis com o desempenho de qualquer outra atividade, pública ou privada.
+
+§ 2º Ressalva-se do disposto no § 1º as atividades de magistério e empregos privativos de profissionais da saúde, quando houver compatibilidade de horários.
+
+§ 3º O Policial Penal quando for efetivado na classe IV, símbolo de nível “PPE”, passará a denominar-se Inspetor Policial Penal Especial -Classe IV, cujas as sínteses de atribuições já estão definidas na [Lei Complementar nº 422, de 23 de dezembro de 2019](https://legis.alepe.pe.gov.br/?lc4222019), e previstas na [Lei Complementar nº 442, de 10 de dezembro de 2020](https://legis.alepe.pe.gov.br/?lc4422020).
 
 Art. 3º A presente Lei Complementar estrutura a carreira do cargo de Agente de Segurança Penitenciária, caracterizado por sua denominação, descrição sumária e detalhada de suas atribuições, requisitos para o ingresso, remuneração e desenvolvimento funcional.
 
