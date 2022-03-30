@@ -42,6 +42,8 @@ III - profissionais particulares contratados, na hipótese em que verificada a i
 
 § 2º A Câmara poderá solicitar auxílio técnico das coordenações e núcleos das Procuradorias integrantes da estrutura da Procuradoria-Geral do Estado para a melhor solução do conflito.
 
+§ 3º A Câmara de Negociação, Conciliação e Mediação da Administração Pública estadual será coordenada por um Procurador do Estado, ocupante do cargo, em comissão, de Coordenador, símbolo PE-I.
+
 Art. 6º Compete à Câmara de Negociação, Conciliação e Mediação da Administração Pública Estadual:
 
 I - atuar em conflitos que versem sobre direitos disponíveis e sobre direitos indisponíveis que admitam transação, haja ou não pretensão econômica, nos termos da legislação processual civil;

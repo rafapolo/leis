@@ -12,7 +12,7 @@ Art. 1º Fica criado, no âmbito da estrutura orgânica da Procuradoria Geral do
 
 (Regulamentado pelos [Decretos n° 30.365, de 17 de abril de 2007](https://legis.alepe.pe.gov.br/?de303652007) e n° [37.076, de 2 de setembro de 2011](https://legis.alepe.pe.gov.br/?de370762011).)
 
-§1º [redação anterior não preservada na fonte]
+§1º O cargo em comissão de Secretário Geral da PGE, de símbolo PE-IV, será provido privativamente por Procurador do Estado, mediante nomeação pelo Governador do Estado.
 
 § 2º Ao Secretário Geral da PGE são conferidas as mesmas prerrogativas de Secretário Executivo, sem prejuízo das inerentes ao cargo de Procurador do Estado.
 

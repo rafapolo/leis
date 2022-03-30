@@ -8,7 +8,13 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei C
 
 Art. 1º Fica fixado em R$ 6.334,98 (seis mil, trezentos e trinta e quatro reais e noventa e oito centavos) e em R$ 6.824,32 (seis mil, oitocentos e vinte e quatro reais e trinta e dois centavos), respectivamente, a partir de 1º de janeiro dos anos de 2017 e de 2018, o valor nominal de vencimento base inicial da carreira do cargo público de Procurador do Estado.
 
+Parágrafo único. (REVOGADO)
+
 Art. 2º O quadro de vagas do cargo público de Procurador do Estado passa a ter seus níveis fixados nos seguintes quantitativos:
+
+I – (REVOGADO)
+
+II - (REVOGADO)
 
 III - 70 (setenta) vagas no nível III, símbolo PE-III; e
 
