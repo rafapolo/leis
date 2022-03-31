@@ -16,6 +16,8 @@ Art. 1º Fica assegurado aos servidores ocupantes dos cargos públicos integrant
 
 Art. 2º [redação anterior não preservada na fonte]
 
+Parágrafo único. Os professores contratados temporariamente, na forma da [Lei nº 14.547, de 21 de dezembro de 2011](https://legis.alepe.pe.gov.br/?lo145472011), farão jus a gratificação estabelecida no _caput_, enquanto estiverem lotados e em efetivo exercício nos centros de ensino no âmbito do Sistema Prisional do Estado.
+
 Art. 3º O § 1º do art. 2º da [Lei Complementar nº 268, de 2014](https://legis.alepe.pe.gov.br/?lc2682014), passa a vigorar com a seguinte redação:
 
 “Art. 2º.............................................................................................................

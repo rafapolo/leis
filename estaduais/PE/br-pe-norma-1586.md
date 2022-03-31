@@ -26,6 +26,18 @@ Art. 6º Os atuais ocupantes do cargo de professor do Quadro de Pessoal Permanen
 
 ........................................................................................................................."
 
+Art. 2º (REVOGADO)
+
+I - (REVOGADO)
+
+a) (REVOGADA)
+
+a) (REVOGADA)
+
+§ 1º (REVOGADO)
+
+§ 2º (REVOGADO)
+
 Art. 4º Observado o disposto no § 2º do art. 9º da [Lei Complementar nº 115, de 13 de junho de 2008](https://legis.alepe.pe.gov.br/?lc1152008), os servidores detentores dos cargos referidos no _caput_ do referido artigo, passam a ocupar faixa salarial imediata, a partir da data ali referida, na mesma classe em que se encontre enquadrado atualmente.
 
 Art. 5º Ficam reajustados, a partir de 1º de agosto de 2008, com a aplicação do índice de 5% (cinco por cento), os valores nominais das Gratificações de Exercício de que trata o Anexo III da [Lei nº 12.524, de 30 de dezembro de 2003](https://legis.alepe.pe.gov.br/?lo125242003).

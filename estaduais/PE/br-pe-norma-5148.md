@@ -10,7 +10,7 @@ Faço saber que a Assembléia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º Fica criado, no âmbito do Poder Executivo, o Programa de Educação Integral, que tem por objetivo o desenvolvimento de políticas direcionadas à melhoria da qualidade do Ensino Fundamental e do Ensino Médio e à qualificação profissional dos estudantes da Rede Pública de Educação do Estado de Pernambuco.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Programa de Educação Integral será implantado e desenvolvido em regime integral, no formato de 45 horas-aula semanais, 35 horas-aula semanais, ou 35 horas-aula semanais de dupla jornada, nas Escolas de Referência em Ensino Fundamental, nas Escolas de Referência em Ensino Médio, nas Escolas de Referência em Ensino Fundamental e Médio, e nas Escolas Técnicas Estaduais, todas da Rede Pública Estadual de Ensino.
 
 Art. 2º São finalidades do Programa de Educação Integral:
 
@@ -80,11 +80,11 @@ Art. 5º O Programa de Educação Integral funcionará em jornada integral de no
 
 § 1º Os Diretores, Assistentes de Gestão, Secretários Escolares, Educadores de Apoio, Coordenadores Administrativos, Coordenadores de Biblioteca, Chefes de Núcleos de Laboratório e Coordenadores Socioeducacionais lotados e com exercício nas Escolas de Referência e Escolas Técnicas cumprirão jornada de trabalho em regime integral, com carga horária de 40 (quarenta) horas semanais, distribuídas em 5 (cinco) dias.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os professores lotados e com exercício nas Escolas de Referência e Escolas Técnicas cumprirão jornada de trabalho em regime integral no formato de 45 horas-aula semanais, com carga horária de 40 (quarenta) horas semanais, ou em regime integral no formato 35 horas-aula semanais, com carga horária de 33,33 (trinta e três inteiros e trinta e três centésimos) horas semanais, distribuídas em 5 (cinco) dias, de acordo com o funcionamento de cada escola.
 
 § 3º Os professores que exerçam as funções de Diretor, Assistente de Gestão e Secretário Escolar nas Escolas de Referência, cumprirão jornada de trabalho em regime integral, com dedicação exclusiva.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º (REVOGADO)
 
 § 5º A seleção para o cargo de Diretor das Escolas de Referência dar-se-á conforme disposto em Regulamento.
 
