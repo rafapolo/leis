@@ -2004,8 +2004,6 @@ d) em que o recomendar o interesse público.
 
 III - Por iniciativa do contratado, que deverá comunicar a sua decisão à Administração com antecedência mínima de 30 (trinta) dias, sob pena de desconto dos vencimentos correspondentes a este prazo.
 
-III - por iniciativa do contratado.
-
 **TÍTULO V**
 
 **DAS DISPOSIÇÕES FINAIS**
@@ -2171,10 +2169,12 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | DAS-7 | Assessor Institucional | Exercer funções de articulação e apoio institucional, abrangendo atividade de recepção, secretaria, encaminhamento das demandas do público interno e externo ao seu superior imediato, auxiliar no preparo e recebimento de correspondências internas e externas, auxiliar na execução de contatos Órgãos, Entidades e Autoridades, mantendo atualizada a agenda diária como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-7 | Chefe de Equipe ou Setor – Nível 1
 
+| Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua competência, de média complexidade, competindo-lhe supervisionar, orientar e acompanhar as atividades desenvolvidas pelos servidores em seu setor, bem como auxiliar a Coordenação e a Direção no cumprimento das suas atividades. Requisito: Ensino Fundamental completo.
+
+|
 | DAS-7 | Ouvidor | Receber dos cidadãos a comunicação de denúncias, irregularidades, críticas, sugestões, informações sobre atos dos agentes públicos ou sobre serviços por ele prestados, em caráter anônimo ou não, mediando e facilitando comunicação entre o cidadão e a Administração Pública, promovendo relação equilibrada e transparente e encaminhando as demandas par Órgãos ou Entidades responsáveis, com o fim de buscar a solução para que lhe foi apresentado. Monitorar as providências adotadas encaminhadas pelas Secretarias e Órgãos Municipais, a partir das dema encaminhadas pelos cidadãos, efetuando o registro e o controle dos resultados. |
 | DAS-8 | Assessor Especial – Nível 5 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) | Exercer atividades de assessoramento direto de baixa complexidade nível operacional ao gabinete do Prefeito, à Secretaria Municipal de S e à Secretaria Municipal de Planejamento e Gestão. Executar atividades operacionais técnico administrativas, bem como atribuições e atributos especificados no Decreto de nomeação. Exercer atividades de assessoramento direto de baixa complexidade e de nível operacional nas diversas Secretarias, Órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, Executar atividades operacionais técnico administrativas, bem como atribuições especificados no Decreto de nomeação.
 
-(Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) |
 | DAS-8 | Assessor Técnico de Gabinete - Nível 2
 
 | DAS-8 | Assessor de Comunicação
@@ -2637,12 +2637,23 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 | FG-2 | Gestor de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do departamento de pessoal. Tem a função de coordenar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 3 |
 | FG-2 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de alta complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+23
+
 | FG-2 | Gestor de Folha de Pagamento Gestor de Pessoas e Folha de Pagamento Nível I
+
+10
 
 | FG-2 | Gestor de Compras Governamentais | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do processo de compras governamentais. É responsável condução do processo de cotação e compras de produtos e serviços específicos, a nível central, bem como pela instrução e organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 38
 
 | FG-2
 
+| Gestor de Manutenção e Reparos Prediais
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão da parte de manutenção e reparos nos prédios públicos do Município. Tem a função de supervisionar a manutenção, reparos e reformas de instalações e equipamentos prediais, gerenciar pedidos de compras de materiais, controlar a estocagem e distribuição de materiais e delegar funções a equipe responsável. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-2
 
 | FG-2 | Pregoeiro | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a atividade de pregoeiro. Exerce as atividades de coordenação dos trabalhos da equipe de apoio e a condução do procedimento licitatório, o credenciamento dos interessados, o recebimento da declaração dos licitantes do pleno atendimento aos requisitos de habilitação, bem como dos envelopes contendo as propostas e os documentos de habilitação, a abertura dos envelopes-proposta, a análise e desclassificação das propostas que não atenderem às especificações do objeto ou as condições e prazos de execução ou fornecimento fixadas no edital, a ordenação das propostas não desclassificadas e a seleção dos licitantes que participarão da fase de lances, a classificação das ofertas, conjugadas as propostas e os lances, a negociação do preço, visando à sua redução, a verificação e a decisão motivada a respeito da aceitabilidade do menor preço, a análise dos documentos de habilitação do autor da oferta de melhor preço, a adjudicação do objeto ao licitante vencedor, se não tiver havido manifestação de recorrer por parte de algum licitante, a elaboração da ata da sessão pública, a análise dos recursos eventualmente apresentados, reconsiderando o ato impugnado ou promovendo o encaminhamento do processo instruído com a sua manifestação à decisão da autoridade competente e propor à autoridade competente a homologação, anulação ou revogação do procedimento licitatório. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
@@ -2652,13 +2663,29 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 | FG-3
 
+| Gestor de Almoxarifado e Patrimônio
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de Almoxarifado e Patrimônio. E responsável pela operação e gestão do processo de recebimento e estocagem de bens e materiais permanentes ou de consumo, e ainda pelo controle de dados, indicadores e elaboração de relatórios necessários para a gestão do setor. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-3
 
+| Gestor Administrativo e de Pessoal
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão administrativa e de pessoal. Tem a função de gerenciar, planejar e controlar as atividades e recursos da área administrativa, garantindo conformidade com as normas e leis. Atua ainda coordenando o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e presta auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 5
+
+|
 | FG-3 FG-2
 
 | FG-2
 
 | FG-3
+
+FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de alta complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 6
 
 | FG-3
 
@@ -2666,12 +2693,21 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 | FG-4 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação
 
+70
+
 | FG-4 | Agente de Compras Governamentais Agente de Compras Governamentais Nível I
 
 | FG-4
 
 | FG-4
 
+| Agente de Governança Eletrônica e Serviços
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de governança eletrônica e serviços. Tem a função de controlar e executar trabalhos relacionados à gestão de processos, recursos e governança de Tecnologia da Informação e Comunicação, atuando na supervisão das demandas técnicas de suporte, serviços de manutenção, levantamento de necessidade dos usuários sobre a utilização de equipamentos e programas computadorizados e coordenação das ações que visam a implantação de softwares e gerenciamento de projetos. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-4
 
 | FG-4
@@ -2683,11 +2719,22 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 18
 
+58
+
 | FG-5
 
+| Agente de Benefícios e Carreira
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal em Departamento Pessoal, que envolvem a gestão de benefícios estatutários, previdenciários e legais, bem como a gestão de carreiras de servidores, suas progressões, titulações, avanços, gratificações, adicionais, incentivos funcionais e financeiros. Tem como função trabalhar de forma organizada de modo a contribuir com o processo de admissão, demissão, aposentadoria, pagamento, rescisão e recursos. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 4
+
+|
 | FG-5
 
 | FG-4
+
+FG-5
 
 | FG-5
 
@@ -2695,13 +2742,28 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 20
 
+33
+
 | FG-6
 
+| FG-6 | Agente de Contabilidade e Orçamento | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão contábil. Tem a função de controlar e executar trabalhos relacionados à contabilidade pública, tais como classificação de despesas, análise e conciliação de contas, registro de documentos e escrituração fiscal. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 | (Revogado)
+| FG-7 | Agente de Almoxarifado e Patrimônio | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de Almoxarifado e Patrimônio. Tem a função de receber e estocar os bens e materiais permanentes e de consumo. Organiza a estocagem dos materiais, de forma a preservar sua integridade física e condições de uso e organização, controle de estoque, lançamento de notas fiscais e impostos. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 3 | (Revogado)
 | FG-7
 
+| Gestor de Contratos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de baixa complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 5
+
+|
 | FG-7 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal que envolvem a gestão dos processos administrativos de baixa complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria de Planejamento e gestão. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de baixa complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 38
 
+45
+
 | FG-7 | Agente de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de departamento de pessoal. Tem a função de realizar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+12 |
 
 Tabela 2 – Secretaria Municipal de Educação – SME
 
@@ -2709,6 +2771,13 @@ Tabela 2 – Secretaria Municipal de Educação – SME
 | --- | --- | --- | --- |
 | FG-1
 
+| Gestor Administrativo Operacional do Gabinete
+
+| Exercer as atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvam o assessoramento direto ao Secretário, competindo-lhe a promoção e articulação dos contatos administrativos, políticos, sociais e educacionais. Coordenar a agenda de compromissos e atividades relativas às relações públicas do gabinete do Chefe do Poder Executivo, representando-o quando designado e outras atividades correlatas a que lhe forem atribuídas. Planejar e participar de reuniões e formações pedagógicas. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-1
 
 | FG-2
@@ -2716,24 +2785,62 @@ Tabela 2 – Secretaria Municipal de Educação – SME
 | FG-3 | Agente de Compras Governamentais | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-4 | Secretário Escolar | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de EMEF, EMREF e EMEI, Porte nível “VII” e CME1 e EMEFTI, Porte nível “VI”, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível médio e/ou superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de Porte Escola 40%, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
+
+20 |
 | FG-4 | Gestor de Processos Estratégicos | Exercer atividades relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes básicas da Secretaria Municipal de Planejamento e Gestão. Seus atributos complementares deverão der especificados no Decreto de designação.
 
+| FG-5 | Agente de Apoio Pedagógico | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a articulação, formação e transformação por meio do aprendizado em sala de aula. Atua como mediador entre o currículo e os professores, bem como entre pais de alunos e corpo docente. Traduz os significados das propostas curriculares e promove a articulação junto aos professores. É atribuída a Servidores Públicos Municipais lotados em escolas de Porte Escola 40%. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 19 | (Revogado)
 | FG-5
 
+| Gestor de Educação Nutricional
+
+| Exercer as atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvam atividades de educação nutricional de acordo com o diagnóstico nutricional. Elaborar manuais de boas práticas e fichas técnicas de preparação da merenda escolar. Realizar visitas de inspeção nas Unidades Escolares e aos fornecedores. Realizar testes de aceitabilidade com os alunos nas Unidades Escolares. Realizar palestras voltadas aos alunos, pais e/ou responsáveis, merendeiras e professores das Unidades Escolares relacionadas a educação nutricional. Participar dos processos de licitações e chamadas públicas realizando o devido planejamento de quantidades de alimentos, analisando as fichas técnicas, amostras e descrições dos alimentos. Assumir as atividades de planejamento e avaliação de todas as ações de alimentação e nutrição no âmbito da alimentação escolar. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-5 | Secretário Escolar | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de EMEF, EMREF e EMEI, Portes níveis “V” e “VI” e CME1 e EMEFTI, Portes níveis “IV” e “V”, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. E atribuída a Servidores Públicos Municipais com nível médio e/ou superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de Porte Escola 30%, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 43
+
+16 |
 | FG-5
 
+| Agente de Assessoramento Administrativo
+
+| Exercer as atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvam planejamento, organização, controle e execução de atividades técnicas e especializadas, de nível superior, nas áreas Orçamentária, Econômica, Financeira, Gestão de Pessoas, Suprimentos, da Qualidade, de Controle Interno, Logística de Patrimônio e de Transportes, de Trâmite e Controle de Documentação, entre outras. Implementar programas e projetos, e participar do planejamento da organização e controle de fluxos de trabalhos, sendo objetivo em racionalizar e aperfeiçoar as atividades funcionais. Elaborar e monitorar consolidados de dados Pedagógicos. Organizar materiais didáticos e pedagógicos. Apoiar nas realizações de eventos - SME. Elaborar documentos dos Conselhos (Atas, Ofícios, entre outros). Agendar e organizar reuniões mensais ordinárias e/ou extraordinárias. Movimentações relacionadas a convênios e parcerias com OSC (Organizações da Sociedade Civil). Atender os pais e/ou responsáveis para atendimento de matrículas na rede pública municipal de ensino. Dar suporte municipal de gestão (CENTI) educacional. Gerenciar o Programa Bolsa Família. Fazer o estudo de demanda de vagas e déficit de vagas da rede pública municipal de ensino. E atribuída a Servidores Públicos Municipais com nível médio ou superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 15
+
+|
 | FG-6 | Agente de Ensino da Educação Infantil | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem o apoio e participação no planejamento, execução e avaliação das atividades sócio pedagógicas e contribuição para o oferecimento de espaço físico e de convivência adequados à segurança, ao desenvolvimento, ao bem-estar social, físico e emocional das crianças nas dependências das unidades de atendimento da Rede Municipal de Educação Infantil e/ou nas adjacências. E atribuída a Servidores Públicos Municipais com nível técnico em Magistério e/ou Normal Superior e/ou superior em pedagogia. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem o apoio e participação no planejamento, execução e avaliação das atividades sociopedagógicas e contribuição para o oferecimento de espaço físico e de convivência adequados à segurança, ao desenvolvimento, ao bem-estar social, físico e emocional das crianças nas dependências das unidades de atendimento da Rede Municipal de Educação Infantil e/ou nas adjacências. É atribuída a Servidores Públicos Municipais com pós-graduação em Magistério. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 70
+
+60 |
 | FG-6 | Agente de Apoio Pedagógico | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a articulação, formação e transformação por meio do aprendizado em sala de aula. Atua como mediador entre o currículo e os professores, bem como entre pais de alunos e corpo docente. Traduz os significados das propostas curriculares e promove a articulação junto aos professores. É atribuída a Servidores Públicos Municipais lotados em escolas de Porte Escola 30%. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 22 |
 | FG-6
 
+| Assistente de AEE (Atendimento Educacional Especializado)
+
+| Exercer as atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvam o atendimento aos alunos público alvo da Educação Especial, identificando e organizando recursos pedagógicos de acessibilidade e estratégias considerando as necessidades específicas de cada aluno. Elaborar e executar o plano de Atendimento Educacional Especializado, avaliando a funcionalidade e a aplicabilidade dos recursos pedagógicos e de acessibilidade. Organizar o tipo e o número de atendimentos aos alunos na sala de recursos multifuncionais. Acompanhar a funcionalidade e aplicabilidade dos recursos pedagógicos e de acessibilidade na sala de aula comum do ensino regular, bem como em outros ambientes da escola. Estabelecer parcerias com as áreas intersetoriais na elaboração de estratégias e na disponibilização de recursos de acessibilidade. Orientar professores e famílias sobre os recursos pedagógicos e de acessibilidade utilizados pelo aluno. Ensinar e usar a tecnologia assistiva de forma a ampliar habilidades funcionais do aluno, promovendo autonomia e participação. Estabelecer articulação com os professores da sala de aula comum visando a disponibilidade dos serviços, dos recursos pedagógicos e de acessibilidade. Realizar ações educativas: palestras, rodas de conversas e dinâmicas de acordo com a necessidade ou solicitação da Unidade Escolar. É atribuída a Servidores Públicos Municipais lotados em Unidades Escolares, com curso e/ ou especialização do AEE (Atendimento Educacional e com nível superior em Pedagogia. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 20
+
+|
 | FG-6 | Secretário Escolar | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de EMEF, EMREF e EMEI, Portes níveis “I” a “IV” e CMEI e EMEFTI, Portes níveis “I” a “III”, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível médio e/ou superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de Porte Escola 20%, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 44
+
+31 |
 | FG-6 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | FG-7 | Agente de Apoio Pedagógico | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a articulação, formação e transformação por meio do aprendizado em sala de aula. Atua como mediador entre o currículo e os professores, bem como entre pais de alunos e corpo docente. Traduz os significados das propostas curriculares e promove a articulação junto aos professores. E atribuída a Servidores Públicos Municipais lotados em Unidades Escolares, com nível médio, técnico profissionalizante ou superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a articulação, formação e transformação por meio do aprendizado em sala de aula. Atua como mediador entre o currículo e os professores, bem como entre pais de alunos e corpo docente. Traduz os significados das propostas curriculares e promove a articulação junto aos professores. É atribuída a Servidores Públicos Municipais lotados em escolas de Porte Escola 20%. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. |   50
+
+38 |
 
 Tabela 3 – Secretaria Municipal de Saúde – SMS
 
@@ -2741,8 +2848,23 @@ Tabela 3 – Secretaria Municipal de Saúde – SMS
 | --- | --- | --- | --- |
 | FG-1
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal na área da Saúde, que envolvem a gestão dos processos administrativos de alta complexidade da Secretaria Municipal de Saúde. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão e Secretaria Municipal de Saúde. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal na área da Saúde, que envolvem a gestão dos processos administrativos de alta complexidade da Secretaria Municipal de Saúde. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão e Secretaria Municipal de Saúde. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+12
+
 | FG-1
 
+| Gestor Administrativo de Saúde
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o serviço administrativo das unidades de saúde. E atribuída a Servidores Públicos Municipais com nível médio de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-2 | Gestor de Credenciamento de Médicos e Prestação de Serviços | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o planejamento das ações municipais de credenciamento de médicos e prestação de serviços de saúde. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-2
 
@@ -2760,9 +2882,33 @@ Tabela 3 – Secretaria Municipal de Saúde – SMS
 
 | FG-4
 
+| Agente de Compras Governamentais
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão de compras governamentais. E responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. E atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 15
+
+9
+
 | FG-4
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúde, que envolvem a gestão dos processos administrativos de média e baixa complexidade. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Secretaria Municipal da Saúde de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Saúde. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 84
+
+30
+
 | FG-5
+
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúde, que envolvem a gestão dos processos administrativos de baixa complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Secretaria Municipal da Saúde de Rio Verde que exercem atividades no processo.
+
+| 35
+
+20
 
 | FG-6 | Gestor Geral de Área de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o planejamento das ações municipais de vigilância epidemiológica e combate aos vetores e endemias, a programação das atividades dos agentes de combate às endemias, realização de avaliação permanente de resultados, planejamento de estratégias, programas e ações comunitárias, mobilizações e campanhas preventivas, em conformidade com as diretrizes do SUS. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 7
 
@@ -2770,7 +2916,17 @@ Tabela 3 – Secretaria Municipal de Saúde – SMS
 
 | FG-7
 
+| Agente de Serviços de Saúde
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo administrativo da Saúde. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Secretaria Municipal da Saúde que exercem atividades no processo. E responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. E atribuída a Servidores Públicos Municipais com nível médio de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 32
+
+31
+
 | FG-7 | Gestor de Equipe de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o acompanhamento do desenvolvimento das ações programadas, atuação direta com a equipe nas operações de remoção de criadouros, coletas de recipientes e eventos de mobilização social. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
+
+|
 
 Tabela 4 – Secretaria Municipal de Assistência Social – SMAS
 
@@ -2785,17 +2941,35 @@ Tabela 4 – Secretaria Municipal de Assistência Social – SMAS
 | FG-4 | Gestor do Centro de Referência Especializado de Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a articulação, acompanhamento e avaliação do processo de implantação do CREAS e seus serviços, quando for o caso, a coordenação das rotinas administrativas, dos processos de trabalho e dos recursos humanos da Unidade, o fornecimento de subsídios e participação na elaboração dos mapeamentos da área de vigilância socioassistencial da Secretaria e a coordenação da relação cotidiana entre CREAS e as unidades referenciadas ao CREAS no seu território de abrangência. É atribuída a Servidores Públicos Municipais com o nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-4
 
+| Gestor do Cadastro Único
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo do Cadastro Único de Assistência Social. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. E responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. E atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-4
 
 | FG-5
 
 | FG-6 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+| 17
+
 | FG-7 | Gestor de Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a realização de estudos e pesquisas para avaliar a realidade social, além de produzir parecer social e propor medidas e políticas sociais, o planejamento, a elaboração e execução de planos, programas e projetos sociais, orientação de indivíduos e grupos, auxiliando na identificação de recursos e proporcionando o acesso aos direitos sociais e realização de estudos socioeconômicos com indivíduos e grupos para fins de acesso a benefícios e serviços sociais. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-7 | Gestor do Centro de Referência da Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a articulação, acompanhamento e avaliação do processo de implantação do CRAS, a implementação dos programas, serviços, projetos de proteção social básica operacionalizadas na unidade, a coordenação, a execução e o monitoramento dos serviços, o registro de informações e a avaliação das ações, programas, projetos, serviços e benefícios, a participação na elaboração, acompanhamento e avaliação dos fluxos e procedimentos para garantir a efetivação da referência e contra referência, coordenação da execução das ações, de forma a manter o diálogo e garantir a participação dos profissionais, bem como das famílias inseridas nos serviços ofertados pelo CRAS e pela rede prestadora de serviços no Município de Rio Verde e a definição da participação da equipe de profissionais, os critérios de inclusão, acompanhamento e desligamento das famílias, dos serviços ofertados no CRAS. É atribuída a Servidores Públicos Municipais com o nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-7 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão dos processos administrativos de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+3 |
 | FG-7
+
+| Agente de Almoxarifado e Patrimônio
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão de Almoxarifado e Patrimônio. Tem a função de receber e estocar os bens e materiais permanentes e de consumo. Organiza a estocagem dos materiais, de forma a preservar sua integridade física e condições de uso e organização, controle de estoque, lançamento de notas fiscais e impostos. E atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de Designação.
+
+| 2
+
+|
 
 Tabela 5 – Procuradoria-Geral do Município – PGM
 
@@ -2812,12 +2986,40 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | --- | --- | --- | --- |
 | FG-1
 
+| Agente de Controle Interno Nível I
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a realização de atividades relacionadas ao controle interno nas análises de processos de média e alta complexidade e à auditoria interna. Essas funções estão relacionadas à promoção da ética, da transparência e da responsabilização na gestão pública, melhorando a prestação de contas à sociedade. Atuam, no combate à corrupção, às fraudes e ao desperdício na Administração Pública Municipal de Rio Verde. E atribuída a servidores públicos municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 8
+
+|
 | FG-2
 
+| Agente de Controle Interno Nível II
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a realização de atividades relacionadas ao controle interno nas análises de processos de média complexidade. Essas funções estão relacionadas à promoção da ética, da transparência e da responsabilização na gestão pública, melhorando a prestação de contas à sociedade. Atuam, no combate à corrupção, às fraudes e ao desperdício na Administração Pública Municipal de Rio Verde. E atribuída a servidores públicos municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 6
+
+|
 | FG-3
 
+| Agente de Controle Interno Nível III
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a realização de atividades relacionadas ao controle interno nas análises de processos de baixa complexidade. Essas funções estão relacionadas à promoção da ética, da transparência e da responsabilização na gestão pública, melhorando a prestação de contas à sociedade. Atuam, no combate à corrupção, às fraudes e ao desperdício na Administração Pública Municipal de Rio Verde. E atribuída a servidores públicos municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado, bem como conhecimento em informática. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 3
+
+|
 | FG-4
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 291, de 30 de março de 2023) | 1
+
+|
 | FG-4
 
 | FG-3 | Agente de Controle Interno | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a realização de atividades relacionadas ao controle interno e à auditoria interna. Essas funções estão relacionadas à promoção da ética, da transparência e da responsabilização na gestão pública, melhorando a prestação de contas à sociedade. Atuam, no combate à corrupção, às fraudes e ao desperdício na Administração Pública Municipal de Rio Verde. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 15 |
@@ -2828,7 +3030,22 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | --- | --- | --- | --- |
 | FG-4
 
+| Agente de Assessoramento em Processos de Defesa do Consumidor
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Agência Municipal de Defesa do Consumidor, que envolvem a gestão de processos de defesa do consumidor, realização de audiências de conciliação, cálculos solicitados pelos consumidores, registro e controle de reclamações, orientações, atendimento, controle de processos cartorários e demais atividades de confiança designadas pela autoridade do órgão. É atribuída a servidores públicos municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 3
+
+|
 | FG-4
+
+| Agente de Assessoramento Jurídico
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a realização de atividades relacionadas ao apoio no assessoramento jurídico no âmbito da Agência Municipal de Defesa do Consumidor. Além do elemento de confiança da autoridade que o designar para a função, compete acompanhar todos os processos administrativos que dependam de parecer jurídico, realizar decisões administrativas de processos a serem homologados pela autoridade, realizar contrarrazões de recursos de processos administrativos, realizar execuções de multas administrativas, e ainda, manifestar nos processos judiciais sob a supervisão da Procuradoria Setorial. Compete ainda auxiliar na elaboração de decretos e portarias e apoiar o Procurador-Geral do Município e aos demais Procuradores de forma geral. E atribuída a Servidores Públicos Municipais com nível superior de Escolaridade (Bacharel em Direito). Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 6
+
+|
 
 8\. Tabela 8 - Agência Municipal de Mobilidade e Trânsito – AMT
 
@@ -2838,6 +3055,13 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 
 | FG-5
 
+| Agente de Assessoramento Administrativo Financeiro
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão administrativa e financeira no âmbito do órgão municipal para qual lhe for confiado. E responsável pela execução de rotinas que envolvem o assessoramento de confiança direto ao Gestor, elaboração de relatórios gerenciais, contratos, emissão de notas, orientação e supervisão a outros profissionais em assuntos de área de atuação. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-6
 
 9\. Tabela 9 - Instituto de Previdência de Assistência dos Servidores Municipais de Rio Verde – IPARV
@@ -2846,11 +3070,40 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | --- | --- | --- | --- |
 | FG-2
 
+| Gestor de Compras Governamentais
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do processo de compras governamentais no âmbito do IPARV E responsável condução do processo de cotação e compras de produtos e serviços específicos, a nível central, bem como pela instrução e organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. E responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. E atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-2
 
+| Gestor de Projetos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito do IPARV, que envolvem a gestão de projetos únicos, de alta complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma e efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-4
 
+| Gestor de Projetos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 3
+
+|
 | FG-6
+
+| Gestor de Projetos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito do IPARV, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 4
+
+|
 
 10\. Tabela 10 - Guarda Civil Municipal - GCM
 
