@@ -1448,7 +1448,7 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 **DA GRATIFICAÇÃO POR ATIVIDADE EXTRA**
 
-Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal e da Comissão de Penalidades Administrativas da Central de Compras e Licitações farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 300,00 (trezentos reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
+Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal, da Comissão de Penalidades Administrativas da Central de Compras e Licitações, da Comissão Central de Avaliação de Desempenho Funcional e da Junta de Avaliação de Desempenho Funcional farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 300,00 (trezentos reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
 
 § 1º A gratificação prevista no caput deste artigo será devida também nos seguintes casos:
 
@@ -1463,6 +1463,16 @@ Art. 162-C. O valor previsto no caput do artigo anterior será reajustado na dat
 **SUBSEÇÃO X**
 
 **DA GRATIFICAÇÃO POR ATUAÇÃO EM COMISSÃO DE CONCURSO PÚBLICO OU PROCESSO SELETIVO**
+
+Art. 162-D. O servidor designado para compor as Comissões Especiais de Concurso Público ou Processo Seletivo fará jus a uma gratificação por atividade extra no valor de R$ 384,41 (trezentos e oitenta e quatro reais e quarenta e um centavos) mensais, enquanto perdurar esta situação, limitado a 6 (seis) meses.
+
+§ 1º A gratificação a que se refere o caput deste artigo não poderá ser cumulada com adicional de horas extras decorrentes do desempenho da mesma atividade.
+
+§ 2º O valor previsto no caput deste artigo será reajustado na data-base e pelo mesmo índice de reajuste dos servidores municipais.
+
+§ 3º As Comissões poderão ser compostas por, no mínimo, 03 (três) e, no máximo, 07 (sete) membros, a critério da Administração.
+
+Art. 162-E. As Comissões Especiais de Concurso Público ou Processo Seletivo terão por atribuições o acompanhamento da realização do certame, da elaboração dos editais, julgamento dos casos omissos ou duvidosos e coordenação das atividades necessárias ao bom andamento do concurso ou processo seletivo, dentre outras.
 
 **SUBSEÇÃO XI**
 
@@ -1768,11 +1778,13 @@ Art. 194. A cada 05 (cinco) anos de efetivo exercício prestado na condição de
 
 § 7º Vencido o período concessivo, prescreverá em 90 (noventa) dias o prazo para o servidor requerer o gozo da licença-prêmio, sob pena de perda do direito.
 
-§ 8º Apresentado o requerimento a que se refere o § 7º, a Administração terá o prazo de 30 (trinta) dias para conceder o gozo da licença-prêmio ao servidor, sob pena de responsabilidade da autoridade competente.
+§ 8º Apresentado o requerimento a que se refere o § 7o, a Administração terá o prazo de 30 (trinta) dias para conceder o gozo da licença-prêmio ao servidor ou propor a sua conversão em indenização pecuniária, quando o afastamento do servidor, justificadamente, puder causar prejuízo à Administração.
 
 §9º O gozo da licença-prêmio poderá se dar de forma contínua ao das férias.
 
 § 10. Se houver solução de continuidade entre o gozo das férias e da licença-prêmio deverá ser respeitado um intervalo mínimo de 30 (trinta) dias entre um e outro.
+
+§ 11. Sem prejuízo da necessidade de se observar a forma de cálculo estabelecida no § 1º deste artigo, o servidor em gozo de licença prêmio não será exonerado do cargo em comissão ou função gratificada que eventualmente exercer, salvo se por interesse da Administração.
 
 Art. 195. Em caso de acumulação legal de cargos, a licença prêmio será concedida a um deles, por opção do funcionário.
 
