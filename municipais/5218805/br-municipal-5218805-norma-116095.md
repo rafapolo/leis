@@ -6561,6 +6561,9 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Agente Comunitário | 90 |
 | Agente Comunitário de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
 | Agente de Combate às Endemias (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
+| Agente de Apoio da Educação Especial | 650 |
+| Agente de Suporte e Higienização | 135 |
+| Almoxarife | 0510 20 |
 | Analista Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 20 |
 | Analista de Projeto | 01 |
 | Apontador | 15 |
@@ -6582,6 +6585,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar Mecânico | 08 |
 | Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
+| Auxiliar de Educação Infantil | 660 |
 | Analista de Planejamento, Gestão e Controle | 10 |
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Arquivista | 02 |
@@ -6599,7 +6603,11 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Confeiteiro | 02 |
 | Contador | 02 |
 | Copeira | 06 |
+| Costureira (o) | 10 25 |
+| Coveiro [(Em extinção pela Lei Complementar nº 425, de 17 de novembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114120/lei-complementar-425) | 0507 30 |
+| Cozinheiro (a) | 30 40 |
 | Coordenador de Vigilância Sanitária | 1 |
+| Cuidador Social | 25 |
 | Desenhista | 10 |
 | Digitador | 10 |
 | Eletricista [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 20 |
@@ -6609,6 +6617,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Enfermeiro (a) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10305070 |
 | Engenheiro Agrônomo | 02 |
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
+| Especialista em Serviços Ambientais | 15 |
 | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020717 17 |
 | Fotógrafo | 02 |
 | Fiscal de Serviços | 30 | (Revogado)
@@ -6633,6 +6642,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Guarda [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 130 280 |
 | Impressor Gráfico | 01 |
 | Instrumentista | 50 |
+| Instrutor de Braille | 02 |
+| Intérprete de Libras | 30 |
 | Inspetor de Vigilância Sanitária [(Convertido em Fiscal de Vigilância Sanitária II pela Lei Complementar nº. 4.711, de 22 de outubro de 2003)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116309/lei-complementar-4711) | 15 |
 | Jornalista | 02 |
 | Laboratorista | 06 |
@@ -6655,8 +6666,10 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 13 17 |
 | Operador de Computador [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 10 |
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
+| Operador de Máquinas Leves Operador de Máquinas Leves II [(Nomenclatura alterada para Operador de Máquinas Leves II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 10 |
 | Operador de Máquinas Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 30 |
 | Orientador Esportivo | 20 40 |
+| Padeiro | 03 10 |
 | Pedreiro [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 30 |
 | Pintor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Pintor de Veículos | 03 |
@@ -6681,6 +6694,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Técnico em Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 30 30 |
 | Técnico de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 07 |
+| Telefonista [(Em extinção pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | 10 17 32 42 62 50 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 | Zootecnista | 03 08 |
@@ -7205,6 +7219,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | --- | --- | --- | --- | --- | --- |
 | 1 | AGRIMENSOR [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 867,31 | I | IV - A | R$ 991,67 |
 | II | VI - A | R$ 1.205,38 |
+| \- | AGENTE DE APOIO DA EDUCAÇÃO ESPECIAL | \- | sing. | V-A | \- |
+| \- | AGENTE DE SUPORTE E HIGIENIZAÇÃO | \- | sing. | I-A | \- |
 | 2 | ALMOXARIFE | R$ 898,63 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
 | \- | ANALISTA ADMINISTRATIVO | \- | sing. | IX-A | \- |
@@ -7246,6 +7262,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | AUXILIAR DE PATRIMÔNIO E ALMOXARIFADO | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE SERVIÇOS PÚBLICOS [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
 | \- | AUXILIAR DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | IV-A | \- |
+| \- | AUXILIAR DE EDUCAÇÃO INFANTIL | \- | sing. | V-A | \- |
 | 13 | BIBLIOTECÁRIO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 14 | BORRACHEIRO [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7270,6 +7287,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 22 | COZINHEIRO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | CUIDADOR SOCIAL | \- | sing. | IV-A | \- |
 | 23 | DESENHISTA | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 24 | DIGITADOR | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7291,6 +7309,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| \- | ESPECIALISTA EM SERVIÇOS AMBIENTAIS | \- | sing. | XI-A | \- |
+| \- | ESPECIALISTA EM SERVIÇOS DE INSPEÇÃO MUNICIPAL | \- | sing. | XI-A | \- |
 | II | VII | \- |
 | 32 | FISCAL DE EDIFICAÇÕES E LOTEAMENTO  | R$ 1.051,08 | I | VIII - A  | R$ 1.465,15  |
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
@@ -7307,6 +7327,8 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 40 | INSTRUMENTISTA | R$ 659,82 | I | III - A | R$ 899,47 |
 | II | IV - A | R$ 991,67 |
+| \- | INSTRUTOR DE BRAILLE | \- | sing. | V-A | \- |
+| \- | INTÉRPRETE DE LIBRAS | \- | sing. | V-A | \- |
 | 41 | JORNALISTA | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
 | III | XVII - A | R$ 3.526,06 |
@@ -7349,8 +7371,10 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | III - A | R$ 899,47 |
 | 56 | OPERADOR DE MÁQUINAS LEVES [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | R$ 798,77 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | OPERADOR DE MÁQUINAS LEVES OPERADOR DE MÁQUINAS LEVES II [(Nomenclatura alterada para Operador de Máquinas Leves II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | \- | sing. | V-A | \- |
 | 57 | OPERADOR DE MÁQUINAS PESADAS [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | R$ 898,62 | I | VII - A | R$ 1.328,93 |
 | II | VIII - A | R$ 1.465,15 |
+| \- | OPERADOR DE MÁQUINAS PESADAS OPERADOR DE MÁQUINAS PESADAS II [(Nomenclatura alterada para Operador de Máquinas Pesadas II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | \- | sing. | VIII-A | \- |
 | 58 | ORIENTADOR ESPORTIVO | R$ 659,82 | I | III - A | R$ 899,47 |
 | II | IV - A | R$ 991,67 |
 | 59 | PADEIRO | R$ 698,93 | I | II - A | R$ 815,85 |
@@ -7439,3 +7463,8 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Marceneiro | 02 |
 | Operador de Máquinas Leves | 03 |
 | Operador de Máquinas Pesadas | 19 |
+| Analista Ambiental | 05 |
+| Auditor Fiscal Agropecuário | 01 |
+| Fiscal Agropecuário | 01 |
+| Fiscal Ambiental | 09 |
+| Recreador | 294 |

@@ -1354,7 +1354,7 @@ Art. 148-A. Ao servidor titular de cargo de fiscal será concedido um adicional 
 
 § 2º O adicional de risco segue, no que couber, o regime jurídico do adicional de periculosidade.
 
-§ 3º O benefício previsto no caput deste artigo também se aplica ao titular do cargo de Especialista em Regulação e Vigilância Sanitária e ao Analista de Fiscalização da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE, vedada a interpretação extensiva nos demais casos.
+§ 3º O benefício previsto no caput deste artigo também se aplica ao titular do cargo de Especialista em Regulação e Vigilância Sanitária, ao Analista de Fiscalização da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde – AMAE, ao Auxiliar de Fiscalização, ao Especialista em Serviços Ambientais e ao Especialista em Serviços de Inspeção Municipal, vedada a interpretação extensiva nos demais casos.
 
 **SUBSEÇÃO IV - A**
 
