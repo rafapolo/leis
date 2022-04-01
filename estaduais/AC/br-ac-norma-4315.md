@@ -146,6 +146,8 @@ V- (VETADO).
 
 Da Jornada de Trabalho
 
+**Art. 7º** O regime de trabalho dos servidores auditores fiscais estaduais agropecuários do IDAF será de quarenta horas semanais, na forma definida nesta lei, com duração diária de 8 horas, com escala de trabalho fixadas de acordo com as peculiaridades dos cargos, atribuições e responsabilidades. (Revogado)
+
 **Art. 8º** O disposto nesta lei será aplicado único e exclusivamente aos auditores fiscais estaduais agropecuário, que passarão a exercer cargo de exclusividade no IDAF.
 
 **Art. 9º** A progressão e o regime remuneratório dos integrantes da Carreira de que trata esta lei, reger-se-á integralmente pelo disposto nas Leis nºs 2.021, de 25 de agosto de 2008 e 1.199, de 12 de julho de 1996.
