@@ -18,12 +18,6 @@ Lei nº 7286/2022...................................................... 30/08/20
 
 Art. 1º. Fica o Poder Executivo autorizado a instituir programa de aquisição e distribuição de bilhetes do transporte público coletivo, em atendimento ao art. 6º da Constituição Federal, para, de forma gratuita, beneficiar famílias em estado de vulnerabilidade social, portadores de necessidade especiais, servidores públicos municipais efetivos e temporários de baixa renda e, ainda, estagiários e o jovem trabalhador integrante de programas mantidos ou fomentados pelo Município de Rio Verde - GO e que atendam aos critérios e requisitos estabelecidos no Programa.
 
-Art. 1º. Fica o Poder Executivo autorizado a instituir programa de aquisição e distribuição de bilhetes do transporte público coletivo, em atendimento ao art. 6º da Constituição Federal, para, de forma gratuita, beneficiar famílias em estado de vulnerabilidade social e servidores públicos municipais efetivos de baixa renda que atendam aos critérios e requisitos estabelecidos no Programa.
-
-Art. 1º. Fica o Poder Executivo autorizado a instituir programa de aquisição e distribuição de bilhetes do transporte público coletivo, em atendimento ao art. 6º da Constituição Federal, para, de forma gratuita, beneficiar famílias em estado de vulnerabilidade social, servidores públicos municipais efetivos e temporários de baixa renda, e, ainda, o jovem trabalhador integrante de programas mantidos ou fomentados pelo Município de Rio Verde -GO e que atendam aos critérios e requisitos estabelecidos no Programa.
-
-Art. 1º. Fica o Poder Executivo autorizado a instituir programa de aquisição e distribuição de bilhetes do transporte público coletivo, em atendimento ao art. 6º da Constituição Federal, para, de forma gratuita, beneficiar famílias em estado de vulnerabilidade social, servidores públicos municipais efetivos e temporários de baixa renda e, ainda, estagiários e o jovem trabalhador integrante de programas mantidos ou fomentados pelo Município de Rio Verde - GO e que atendam aos critérios e requisitos estabelecidos no Programa.
-
 Art. 2º. Para atender ao programa instituído por esta lei, o Poder Executivo poderá adquirir até 124.450 (cento e vinte e quatro mil quatrocentos e cinquenta) bilhetes mensais.
 
 Art. 2º. Para atender ao programa instituído por esta lei o Poder Executivo poderá adquirir até 100.000 (cem mil) bilhetes mensais.
