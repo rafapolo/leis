@@ -4152,7 +4152,9 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Educador Físico atenção primária | 03 | 40 horas | R$ 2.835,00 |
 | Enfermeiro Plantonista | 15 30 | 44 horas | R$ 2.835,00 |
 | Enfermeiro Saúde da Família e Comunidade | 17 | 40 horas | R$ 2.835,00 |
+| Especialista em Assistência Social | 20 | 40 horas | R$ 2.651,24 |
 | Especialista em Medicina Veterinária [(](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243)[Inserido pela Lei Complementar nº 243, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243) | 04 | 40 horas | R$ 2.651,24 |
+| Maqueiro | 02 | 40 horas | R$ 1.794,45 |
 | Farmacêutico generalista | 04 | 40 horas | R$ 2.835,00 |
 | Fisioterapeuta Traumato-Ortopédica | 02 | 30 horas | R$ 2.126,25 |
 | Fonoaudiólogo Neurofuncional | 02 | 40 horas | R$ 2.835,00 |
@@ -4171,6 +4173,7 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Técnico em Análises Clínicas. | 06 | 40 horas | R$ 1.400,00 |
 | Técnico em Necropsia | 03 | 40 horas | R$ 1.400,00 |
 | Técnico em Prótese Dentária | 03 | 40 horas | R$ 1.400,00 |
+| Técnico em Radiologia | 10 40 | 24 horas | R$ 1.737,16 |
 | Terapeuta Ocupacional Saúde Mental | 02 | 30 horas | R$ 2.126,25 |
 
 **ANEXO VI**
@@ -4210,6 +4213,13 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Técnico em Necropsia | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
 | Técnico em Prótese Dentária | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
 | Terapeuta Ocupacional Saúde Mental | R$ 2.126,25 | R$ 2.232,56 | R$ 2.344,19 | R$ 2.461,40 | R$ 2.584,47 | R$ 2.713,69 | R$ 2.849,37 | R$ 2.991,84 |
+| Auxiliar de Farmácia II | R$ 1.794,45 | R$ 1.884,17 | R$ 1.978,38 | R$ 2.077,30 | R$ 2.181,16 | R$ 2.290,22 | R$ 2.404,73 | R$ 2.524,97 |
+| Especialista em Assistência Social | R$ 2.651,24 | R$ 2.783,80 | R$ 2.922,99 | R$ 3.069,14 | R$ 3.222,59 | R$ 3.383,72 | R$ 3.552,91 | R$ 3.730,56 |
+| Especialista em Fonoaudiologia | R$ 2.651,24 | R$ 2.783,80 | R$ 2.922,99 | R$ 3.069,14 | R$ 3.222.59 | R$ 3.383.72 | R$ 3.552,91 | R$ 3.730,56 |
+| Especialista em Medicina Veterinária | R$ 2.651,24 | R$ 2.783,80 | R$ 2.922,99 | R$ 3.069,14 | R$ 3.222,59 | R$ 3.383,72 | R$ 3.552,91 | R$ 3.730,56 |
+| Especialista em Nutrição | R$ 2.651,24 | R$ 2.783,80 | R$ 2.922,99 | R$ 3.069, 14 | R$ 3.222,59 | R$ 3.383,72 | R$ 3.552,91 | R$ 3.730,56 |
+| Especialista em Psicologia | R$ 2.651,24 | R$ 2.783,80 | R$ 2.922,99 | R$ 3.069,14 | R$ 3.222,59 | R$ 3.383,72 | R$ 3.552,91 | R$ 3.730.56 |
+| Maqueiro | R$ 1.794,45 | R$ 1.884,17 | R$ 1.978,38 | R$ 2.077,30 | R$ 2.181.16 | R$ 2.290,22 | R$ 2.404.73 | R$ 2.524,97 |
 
 | **CARGO** | **A** **(Estágio Probatório)** | **B** **(3 a 6 anos)** | **C** **(6 a 9 anos)** | **D** **(9 a 12)** | **E** **(12 a 15)** | **F** **(15 a 18)** | **G** **(18 a 21)** | **H** **(21 a 24)** | **I** **(24 a 27)** | **J** **(27 a 30)** | **K** **(30 a 33)** | **L** **(33 a 36)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
