@@ -568,6 +568,10 @@ II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo 
 
 § 6º Os Deputados Federais, os Deputados Estaduais, os Deputados Distritais e os Vereadores que se desligarem do partido pelo qual tenham sido eleitos perderão o mandato, salvo nos casos de anuência do partido ou de outras hipóteses de justa causa estabelecidas em lei, não computada, em qualquer caso, a migração de partido para fins de distribuição de recursos do fundo partidário ou de outros fundos públicos e de acesso gratuito ao rádio e à televisão. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-111-28-setembro-2021-791789-publicacaooriginal-163502-pl.html)
 
+§ 7º Os partidos políticos devem aplicar no mínimo 5% (cinco por cento) dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres, de acordo com os interesses intrapartidários. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-117-5-abril-2022-792479-publicacaooriginal-164910-pl.html)
+
+§ 8º O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão a ser distribuído pelos partidos às respectivas candidatas, deverão ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas, e a distribuição deverá ser realizada conforme critérios definidos pelos respectivos órgãos de direção e pelas normas estatutárias, considerados a autonomia e o interesse partidário. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-117-5-abril-2022-792479-publicacaooriginal-164910-pl.html)
+
 TÍTULO III
 
 ## DA ORGANIZAÇÃO DO ESTADO
