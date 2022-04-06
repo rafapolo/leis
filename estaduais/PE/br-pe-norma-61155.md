@@ -72,6 +72,14 @@ I - crédito tributário já constituído ou cuja solicitação do lançamento t
 
 a) pagamento integral à vista:
 
+1\. até 30 de junho de 2022, 100% (cem por cento) do valor da multa e dos juros; e
+
+2\. (REVOGADO)
+
+2.1. (REVOGADO)
+
+2.1. (REVOGADO)
+
 b) pagamento em até 36 (trinta e seis) parcelas, mensais e sucessivas, com o pagamento da inicial até 30 de junho de 2022:
 
 1\. 30% (trinta por cento) do valor da multa; e
