@@ -444,8 +444,6 @@ XVI - exercer outras atividades que lhe forem atribuídas pelo chefe imediato.
 
 DO ÓRGÃO DE ADMINISTRAÇÃO
 
-.
-
 CAPÍTULO I
 
 DA SECRETARIA GERAL
@@ -668,87 +666,31 @@ CAPÍTULO IX
 
 DA PROMOÇÃO
 
-.
+. (Revogado)
 
-Art 36. promoção dos integrantes da carreira de Procurador do Município far-se-á alternadamente por antiguidade e merecimento, com a observância, no caso de merecimento, de critérios objetivos de aferição, considerando-se, inclusive, a freqüência e o aproveitamento em cursos reconhecidos de aperfeiçoamento.
+. (Revogado)
 
-§ 1º. A promoção por antiguidade do cargo de Procurador do Município de nível III para o cargo de Procurador do Município de nível II deverá observar o interstício de 02 (dois) anos após o decurso do estágio probatório.
+. (Revogado)
 
-§ 2º. A promoção do cargo de Procurador do Município de nível II para o cargo de Procurador do Município de nível I deverá respeitar o interstício de no mínimo de 10 (dez) anos e haver o interessado concluído curso de treinamento presencial ou virtual com carga horária de no mínimo de 360 horas na área de atuação da Procuradoria.
+. (Revogado)
 
-§ 3º. A promoção do cargo de Procurador do Município de nível I para o cargo de Procurador do Município de nível Especial deverá respeitar o interstício de no mínimo de 05 (cinco) anos e comprovar, por meio de certidão, a efetiva atuação junto aos Tribunais Superiores de no mínimo de 02 (dois) anos.
+. (Revogado)
 
-§ 4º. A promoção de membro efetivo de Procurador do Município consiste em seu acesso à categoria imediatamente superior àquela em que se encontra.
+. (Revogado)
 
-§ 5º. A promoção de que trata o presente artigo observará a disponibilidade de recursos orçamentários e financeiros, bem assim os dispositivos legais e constitucionais em vigor.
+. (Revogado)
 
-§ 6º. Caberá ao Conselho de Procuradores regulamentar o processo de promoção dos Procuradores do Município que deverá disciplinar a valoração dos critérios, considerando:
+. (Revogado)
 
-I – o desempenho, produtividade e presteza e a segurança no desempenho da função;
+. (Revogado)
 
-II – a freqüência e o aproveitamento em cursos oficiais ou reconhecidos de aperfeiçoamento, atribuindo-se respectiva gradação, observados, para efeito de participação nesses cursos, critérios de isonomia e razoabilidade, respeitando sempre o interesse público.
+. (Revogado)
 
-.
+. (Revogado)
 
-Art. 38. A vacância do cargo a ser preenchido por promoção ocorrerá na data:
+. (Revogado)
 
-a)    do falecimento do integrante da carreira;
-
-b)    da publicação do ato que exonerar ou demitir o integrante da carreira;
-
-c)    do início da vigência do ato de promoção;
-
-d)    da publicação do ato de aposentadoria.
-
-Art. 39. Somente poderão integrar as listas de promoção, por antiguidade ou por merecimento, os membros da Procuradoria Geral do Município que tenham cumprido o estágio probatório.
-
-Art. 40. Para todos os efeitos, será considerado promovido o membro de carreira da Procuradoria Geral do Município que vier a falecer ou aposentar-se sem que tenha sido efetivada, no prazo legal, a promoção a que fizer jus por antiguidade ou merecimento.
-
-Art. 41. Os efeitos financeiros das promoções serão computados a partir do primeiro dia dos meses de fevereiro e agosto subseqüente ao mês que tenha sido processada as referidas promoções.
-
-Art. 42. Não poderá concorrer à promoção por merecimento e antiguidade quem tenha sofrido qualquer penalidade disciplinar, no período de um ano imediatamente anterior à ocorrência da vaga, em caso de advertência; ou de dois anos, em caso de suspensão.
-
-Art. 43. Será obrigatoriamente promovido quem houver figurado por três vezes consecutivas, ou cinco intercaladas, na lista elaborada pelo Conselho de Procuradores.
-
-Art. 44. Não poderá concorrer à promoção por merecimento, até um semestre após o regresso, o membro da Procuradoria Geral do Município afastado da carreira para:
-
-I – exercer cargo eletivo ou a ele concorrer;
-
-II – exercer outro cargo público permitido por lei.
-
-Art. 45. Nos casos de promoção por antiguidade, o prazo para reclamação contra a lista de antiguidade elaborada pelo Conselho de Procuradores, será de trinta dias, contados da publicação.
-
-§ 1º. No caso da decisão do Conselho de Procuradores da impugnação de lista ultrapasse a data para concessão da promoção, esta dar-se-á somente no semestre seguinte.
-
-§ 2º. Na indicação a promoção por antiguidade, o Conselho de Procuradores somente poderá recusar o mais antigo pelo voto de dois terços de seus integrantes, repetindo-se a votação até fixar-se a indicação.
-
-Art 46. promoção por antiguidade recairá no servidor que tiver maior tempo de efetivo exercício no nível, apurado no último dia do último mês de cada semestre.
-
-§ 1º. Quando ocorrer empate na classificação por antiguidade, terá preferência, sucessivamente, o servidor:
-
-I – de maior tempo no nível;
-
-II – de maior tempo na carreira;
-
-III – de maior tempo de serviço público municipal;
-
-IV – de maior tempo de serviço público;
-
-V – de mais idade.
-
-§ 2 º. Antes da aplicação do critério de desempate de que trata o inciso II do parágrafo anterior, considerar-se-á o posicionamento hierárquico do servidor, segundo o “nível” e a “referência” na antiga categoria funcional de Procurador do Município e o respectivo tempo.
-
-§ 3º. Na apuração dos critérios indicados no § 1º deste artigo, será considerado, exclusivamente, o tempo de efetivo exercício.
-
-Art. 47. É facultada a recusa de promoção, sem prejuízo do critério de preenchimento da vaga recusada.
-
-Art. 48. É facultada a renúncia à promoção, em qualquer tempo, desde que haja vaga na categoria imediatamente anterior.
-
-Art. 49. Entende-se por Progressão Horizontal a passagem do servidor de um padrão para outro superior dentro do nível que ocupe.
-
-Parágrafo único. A progressão horizontal de que trata este artigo é aplicável aos Procuradores do Município e os padrões são os constantes no Anexo II desta Lei.
-
-.
+. (Revogado)
 
 TÍTULO VII
 
@@ -761,8 +703,6 @@ Art. 52. Terão fé pública, para todos os efeitos legais, os exemplares decorr
 Art. 53. Poderão ser estendidos aos inativos, mediante opção expressa, os benefícios e vantagens decorrentes da transformação dos cargos previstos nesta Lei Complementar, nos termos da Constituição Federal.
 
 Parágrafo único. Entende-se por extensão dos benefícios e vantagens decorrentes desta lei, a conversão de todos os valores percebidos pelos inativos a título de remuneração fixada nos termos do art. 22, § 2º desta Lei.
-
-.
 
 Art. 55. Os Procuradores do quadro de carreira do Município, com mais de três anos de exercício no cargo, na data da publicação desta Lei Complementar, serão promovidos para o Nível II.
 
