@@ -692,7 +692,7 @@ XXIII - explorar os serviços e instalações nucleares de qualquer natureza e e
 
 a) toda atividade nuclear em território nacional somente será admitida para fins pacíficos e mediante aprovação do Congresso Nacional;
 
-b) [redação anterior não preservada na fonte]
+b) sob regime de permissão, são autorizadas a comercialização e a utilização de radioisótopos para pesquisa e uso agrícolas e industriais; [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-118-26-abril-2022-792556-publicacaooriginal-165092-pl.html)
 
 c) sob regime de permissão, são autorizadas a produção, a comercialização e a utilização de radioisótopos para pesquisa e uso médicos; [__](http://intranet2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=540999&PalavrasDestaque=)
 
