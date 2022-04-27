@@ -6784,6 +6784,8 @@ Art. 118. Os limites, as condições, as normas de acesso e os demais requisitos
 
 Art. 119. Em decorrência do estado de calamidade pública provocado pela pandemia da Covid-19, os Estados, o Distrito Federal, os Municípios e os agentes públicos desses entes federados não poderão ser responsabilizados administrativa, civil ou criminalmente pelo descumprimento, exclusivamente nos exercícios financeiros de 2020 e 2021, do disposto no _caput_ do art. 212 da Constituição Federal.
 
+Parágrafo único. Para efeitos do disposto no _caput_ deste artigo, o ente deverá complementar na aplicação da manutenção e desenvolvimento do ensino, até o exercício financeiro de 2023, a diferença a menor entre o valor aplicado, conforme informação registrada no sistema integrado de planejamento e orçamento, e o valor mínimo exigível constitucionalmente para os exercícios de 2020 e 2021. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-119-27-abril-2022-792565-publicacaooriginal-165130-pl.html)
+
 Art. 120. Fica reconhecido, no ano de 2022, o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes.
 
 Parágrafo único. Para enfretamento ou mitigação dos impactos decorrentes do estado de emergência reconhecido, as medidas implementadas, até os limites de despesas previstos em uma única e exclusiva norma constitucional observarão o seguinte:
