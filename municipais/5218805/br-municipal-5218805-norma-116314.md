@@ -20,10 +20,6 @@ Art. 1º. Fica o Poder Executivo autorizado a instituir programa de aquisição 
 
 Art. 2º. Para atender ao programa instituído por esta lei, o Poder Executivo poderá adquirir até 124.450 (cento e vinte e quatro mil quatrocentos e cinquenta) bilhetes mensais.
 
-Art. 2º. Para atender ao programa instituído por esta lei o Poder Executivo poderá adquirir até 100.000 (cem mil) bilhetes mensais.
-
-Art. 2º. Para atender ao programa instituído por esta lei o Poder Executivo poderá adquirir até 111.110 (cento onze mil e cento e dez) bilhetes mensais.
-
 Art. 3º. As regras e os critérios de concessão, renovação e extinção do benefício observarão o disposto em Decreto Regulamentar a ser editado pelo Poder Executivo.
 
 Art. 4º. Esta Lei entrará em vigor na data de sua publicação.
