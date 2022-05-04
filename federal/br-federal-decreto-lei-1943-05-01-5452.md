@@ -2732,6 +2732,8 @@ XI - por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consu
 
 XII - até 3 (três) dias, em cada 12 (doze) meses de trabalho, em caso de realização de exames preventivos de câncer devidamente comprovada.
 
+§ 1º O prazo a que se refere o inciso III do caput deste artigo será contado a partir da data de nascimento do filho.
+
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
 Art. 475. O empregado que for aposentado por invalidez terá suspenso o seu contrato de trabalho durante o prazo fixado pelas leis de previdência social para a efetivação do benefício.
