@@ -4802,6 +4802,16 @@ IV - __
 
 § 6º Além das hipóteses previstas no § 1º do art. 41 e no § 4º do art. 169 da Constituição Federal, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias poderá perder o cargo em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=541080&PalavrasDestaque=)
 
+§ 7º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias fica sob responsabilidade da União, e cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-120-5-maio-2022-792600-publicacaooriginal-165225-pl.html)
+
+§ 8º Os recursos destinados ao pagamento do vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias serão consignados no orçamento geral da União com dotação própria e exclusiva. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-120-5-maio-2022-792600-publicacaooriginal-165225-pl.html)
+
+§ 9º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a 2 (dois) salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-120-5-maio-2022-792600-publicacaooriginal-165225-pl.html)
+
+§ 10. Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
+
+§ 11. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-120-5-maio-2022-792600-publicacaooriginal-165225-pl.html)
+
 Art. 199. A assistência à saúde é livre à iniciativa privada.
 
 § 1º As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
