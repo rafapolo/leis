@@ -22,6 +22,12 @@ II - São inelegíveis os Promotores e Procuradores de Justiça que, afastados d
 
 § 11. Fica vedado o exercício do cargo de Subprocurador Geral em Assuntos Institucionais por membro que tenha exercido o cargo de Procurador Geral de Justiça, no mandato imediatamente anterior.” (AC)
 
+Art. 2º (REVOGADO)
+
+Art. 3º (REVOGADO)
+
+Art. 4º (REVOGADO)
+
 Art. 5º O art. 26-D da [Lei Complementar 12, de 27 de dezembro de 1994](https://legis.alepe.pe.gov.br/?lc121994), passará a ter a seguinte redação:
 
 “Art. 26-D. A função de Ouvidor do Ministério Público será exercida por membro, com mais de 35 anos de idade e dez anos de efetivo exercício, eleito, em votação nominal e secreta, pela maioria dos integrantes da carreira, e nomeado pelo Procurador-Geral de Justiça, para mandato de 02 (dois) anos, permitida uma recondução pelo mesmo processo. (NR)
@@ -37,6 +43,8 @@ II - O voto será obrigatório e secreto, em cédula em que conste, por ordem al
 § 3º O Ouvidor será dispensado das atribuições relativas ao seu cargo. (NR)
 
 ........................................................................................................................”.
+
+Art. 6º (REVOGADO)
 
 Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação
 
