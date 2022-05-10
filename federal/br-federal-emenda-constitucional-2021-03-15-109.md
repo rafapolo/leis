@@ -268,7 +268,7 @@ II - concedidos a entidades sem fins lucrativos com fundamento na [alínea "c" d
 
 III - concedidos aos programas de que trata a [alínea "c" do inciso I do caput do art. 159 da Constituição Federal;](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#art159ic)
 
-IV - relativos ao regime especial estabelecido nos termos do [art. 40 do Ato das Disposições Constitucionais Transitórias](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#adctart40) e às áreas de livre comércio e zonas francas estabelecidas na forma da lei;
+IV - relativos ao regime especial estabelecido nos termos do [art. 40 do Ato das Disposições Constitucionais Transitórias](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#adctart40), às áreas de livre comércio e zonas francas e à política industrial para o setor de tecnologias da informação e comunicação e para o setor de semicondutores, na forma da lei;
 
 V - relacionados aos produtos que compõem a cesta básica; e
 
