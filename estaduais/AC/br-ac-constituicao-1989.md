@@ -2260,6 +2260,14 @@
 
 **Art. 182.** O Estado contribuirá, através de órgão específico, com habitação para a população de baixa renda, compreendendo, além da moradia, adequada assistência sanitária, escolar e social.
 
+**Art. 182** O Estado contribuirá, através de órgão especifico, com a busca de condições mínimas para se atingir a dignidade da população de baixa renda, compreendendo a habitação, o vestuário, a higiene, o acesso ao transporte, à educação, à saúde, ao saneamento básico, ao lazer, à assistência social, ao trabalho, à previdência social e a uma adequada assistência financeira.
+
+**§ 1º** A assistência Financeira de que trata o **caput** será operacionalizada por intermédio de programa de transferência de renda, destinado, prioritariamente, aos desvalidos, hipossuficientes e excluídos do mercado de trabalho.
+
+**§ 2º** Para os fins de transferência de renda será considerada, além da condição dos beneficiários, a capacidade orçamentário-financeira do Estado que consignará, na Lei de Diretrizes Orçamentárias e na Lei Orçamentária Anual, as respectivas dotações para o mencionado programa.
+
+**§ 3º** Lei Complementar, de iniciativa exclusiva do Poder Executivo, disporá sobre os conceitos de renda mínima, bem como sobre a regulamentação e operacionalização do respectivo programa de transferência de renda.
+
 **Art. 183.** Ao Estado incumbe criar órgão e manter estabelecimentos especializados, com o objetivo de estudar os problemas relacionados com o menor abandonado, desvalido e carecedor de cuidados especiais, a fim de que lhe seja proporcionada a necessária proteção.
 
 **Art. 184.** O Estado criará programas de atendimento e recuperação do menor infrator, com sua integração ao convívio social, senão assegurada sua reabilitação por pessoa especializada e em locais adequados.
