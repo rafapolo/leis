@@ -300,6 +300,8 @@
 
 **§ 6º** É assegurado aos servidores da administração indireta do Estado o direito de participação nos órgãos colegiados, bem como na eleição destes.
 
+**Art. 31.** Aos bacharéis em direito que exerçam cargos de Assistentes ou Assessor Jurídico dos diversos órgãos públicos estaduais, admitidos através de concurso público, fica assegurada a mesma remuneração mensal atribuída aos Defensores Públicos do Estado, a cujos impedimentos ficam sujeitos. (Revogado)
+
 **Art. 32.** O servidor fará jus ao adicional por tempo de serviço, correspondente a cinco por cento do vencimento ou salário do respectivo emprego de cargo de carreira, até o máximo de trinta e cinco por cento, não cumulativamente.
 
 **Art. 32.** **\-** O servidor fará jus ao adicional por tempo de serviço, à razão de 1% (um por cento) por ano de serviço público efetivo, incidente sobre o vencimento, a partir do mês que completar o anuênio, até o máximo de trinta e cinco por cento, não cumulativo.
@@ -2755,6 +2757,10 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 **§ 2º** O parlamentar mais idoso dirigirá os trabalhos, afim de eleger o Presidente e Vice-Presidente da Comissão Especial.
 
 **§ 3º** A revisão constitucional, consubstanciada em apenas um ato, será promulgada após a aprovação de seu texto, conforme rito definido para as emendas constitucionais, nos termos do art. 53 desta Constituição Estadual.
+
+**Art. 39.** Fica assegurado aos servidores que ocupem o cargo efetivo de Assistente Jurídico de que trata a Lei nº 3.226, de 17 de março de 2017, admitidos através de concurso público e que estejam em efetivo exercício na data da promulgação da Emenda Constitucional que incluiu o presente artigo ao ADCT, a concessão de Vantagem Pessoal Nominalmente Identificada - VPNI referente à diferença entre a renumeração do cargo efetivo que exerce e aquela prevista no art. 31 da Constituição do Estado do Acre, ora revogado, observando-se a correspondência entre suas respectivas classes e níveis.
+
+**Parágrafo Único.** A VPNI de que trata o **caput** deste artigo não servirá de base de cálculo para nenhuma outra vantagem ou gratificação, não poderá ser paga cumulativamente com outra parcela de idêntica origem ou natureza decorrente de decisão judicial, e será gradativamente absorvida por ocasião do desenvolvimento no cargo por progressão ou promoção ordinária ou extraordinária, da reorganização ou da reestruturação dos cargos ou das remunerações previstas na Lei nº 3.226, de 17 de março de 2017, ressalvada a atualização decorrente de revisão geral da renumeração dos servidores públicos estaduais.
 
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
