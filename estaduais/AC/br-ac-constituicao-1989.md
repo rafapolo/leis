@@ -2762,6 +2762,12 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **Parágrafo Único.** A VPNI de que trata o **caput** deste artigo não servirá de base de cálculo para nenhuma outra vantagem ou gratificação, não poderá ser paga cumulativamente com outra parcela de idêntica origem ou natureza decorrente de decisão judicial, e será gradativamente absorvida por ocasião do desenvolvimento no cargo por progressão ou promoção ordinária ou extraordinária, da reorganização ou da reestruturação dos cargos ou das remunerações previstas na Lei nº 3.226, de 17 de março de 2017, ressalvada a atualização decorrente de revisão geral da renumeração dos servidores públicos estaduais.
 
+**Art. 40** Os servidores do Instituto de Administração Penitenciária - IAPEN e do Instituto Socioeducativo - ISE, contratados na forma do art. 27, inciso X, desta Constituição e de sua respectiva lei regulamentadora, em efetivo exercício na data da publicação desta Emenda Constitucional, farão jus a uma indenização extraordinária, correspondente a um salário mínimo, por cada ano de efetivo exercício, quando da rescisão dos respectivos contratos, desde que de forma involuntária e sem justa causa:
+
+**§ 1º** Para efeito de pagamento da indenização de que trata o **caput** do presente artigo serão contabilizados, como de efetivo exercício, todo o tempo de serviço prestado pelos agentes em seus respectivos cargos temporários, independentemente da quantidade de contratos provisórios celebrados entre estes e a administração pública.
+
+**§ 2º** Fica estabelecido o prazo máximo de sessenta dias para o pagamento da indenização extraordinária de que trata o **caput** deste artigo.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
