@@ -768,7 +768,7 @@ XIII – organização e divisão judiciárias;
 
 XIV – organização, atribuições e o estatuto do Ministério Público e da Defensoria Pública do Estado;
 
-XV – [redação anterior não preservada na fonte]
+XV – criação, estruturação e atribuições das Secretarias de Estado, Procuradorias Gerais, Defensoria Pública, Polícia Militar, Polícia Civil, Polícia Penal e Órgãos da Administração Pública;";
 
 XVI – matéria financeira e orçamentária;
 
@@ -962,7 +962,7 @@ b) servidores públicos do Estado, seu regime jurídico, provimento de cargos, e
 
 c) militares do Estado e respectivo regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e condições de transferência para a reserva;
 
-d) [redação anterior não preservada na fonte]
+d) ação, extinção, estruturação e atribuições de Órgãos e Entes da Administração Pública Estadual, notadamente de Secretarias de Estado, Polícia Militar, Polícia Civil, Polícia Penal e Corpo de Bombeiros Militar, observado o disposto no art. 64, VII, desta Constituição." (NR).
 
 § 2º A iniciativa popular pode ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito por, no mínimo, um por cento do eleitorado estadual, conforme dispuser a lei.
 
@@ -1700,6 +1700,8 @@ II – Polícia Militar;
 
 III – Corpo de Bombeiros Militar; e
 
+IV – Polícia Penal Estadual.
+
 § 1º À Polícia Civil, dirigida por Delegado de Polícia de carreira escolhido e nomeado pelo Governador do Estado, dentre os integrantes da última classe, incumbe, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
 
 § 2º A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 8º, do art. 28, desta Constituição.
@@ -1710,7 +1712,7 @@ III – Corpo de Bombeiros Militar; e
 
 § 5º À Polícia Militar cabe o policiamento ostensivo e a preservação da ordem pública. (Remunerado pela Emenda Constitucional nº 13, de 2014)
 
-§ 6° [redação anterior não preservada na fonte]
+§ 6° A Polícia Militar e o Corpo de Bombeiros Militar constituem forças auxiliares e reservas do Exército, ficando subordinadas, juntamente com a Polícia Civil e a Polícia Penal, ao Governador do Estado. (Remunerado pela Emenda Constitucional nº 13, de 2014)
 
 § 7º A lei disciplina a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. (Remunerado pela Emenda Constitucional nº 13, de 2014)
 
@@ -1727,6 +1729,12 @@ III – Corpo de Bombeiros Militar; e
 I – compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e
 
 II – compete, no âmbito do Estado e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei.
+
+§ 13. A Polícia Penal Estadual, vinculada a Secretaria de Administração Penitenciaria, órgão administrador do Sistema Penitenciário, cabe a segurança dos estabelecimentos penais.
+
+§ 14. O preenchimento do quadro dos servidores da Polícia Penal Estadual será feito, exclusivamente, por meio de concurso público e por meio da transformação dos cargos de carreira dos atuais agentes penitenciários.
+
+§ 15. Lei Complementar específica disciplinará a organização, o funcionamento, a estruturação da carreira, os direitos, os deveres e as prerrogativas da Polícia Penal Estadual.
 
 Art. 90-A. O Estado aplicará, anualmente, 9,5% (nove inteiros e cinco décimos por cento), no mínimo, da receita corrente orçamentária nos órgãos integrantes do Sistema de Segurança Pública do Estado, podendo estender estes recursos assegurados ao Fundo Penitenciário do Rio Grande do Norte.
 
