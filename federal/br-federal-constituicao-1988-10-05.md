@@ -1942,7 +1942,7 @@ Art. 73. O Tribunal de Contas da União, integrado por nove Ministros, tem sede 
 
 § 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
 
-I - [redação anterior não preservada na fonte]
+I - mais de trinta e cinco e menos de setenta anos de idade; [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-122-17-maio-2022-792638-publicacaooriginal-165273-pl.html)
 
 II - idoneidade moral e reputação ilibada;
 
@@ -2638,7 +2638,7 @@ III - requisitar e designar magistrados, delegando-lhes atribuições, e requisi
 
 Art. 104. O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único_._ Os Ministros do Superior Tribunal de Justiça serão nomeados pelo Presidente da República, dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, depois de aprovada a escolha pela maioria absoluta do Senado Federal, sendo: [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-122-17-maio-2022-792638-publicacaooriginal-165273-pl.html)
 
 I - um terço dentre juízes dos Tribunais Regionais Federais e um terço dentre desembargadores dos Tribunais de Justiça, indicados em lista tríplice elaborada pelo próprio Tribunal;
 
@@ -2934,7 +2934,7 @@ II - os Tribunais e juízes militares instituídos por lei.
 
 Art. 123. O Superior Tribunal Militar compor-se-á de quinze Ministros vitalícios, nomeados pelo Presidente da República, depois de aprovada a indicação pelo Senado Federal, sendo três dentre oficiais-generais da Marinha, quatro dentre oficiais-generais do Exército, três dentre oficiais-generais da Aeronáutica, todos da ativa e do posto mais elevado da carreira, e cinco dentre civis.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único_._ Os Ministros civis serão escolhidos pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, sendo: [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-122-17-maio-2022-792638-publicacaooriginal-165273-pl.html)
 
 I - três dentre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional;
 
