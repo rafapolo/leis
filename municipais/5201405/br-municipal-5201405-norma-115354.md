@@ -92,61 +92,7 @@ IV – projetos cujos empreendedores não possuam regularidade fiscal junto a Pr
 
 Art. 11 Fica vedada à concessão de qualquer incentivo fiscal a atividade cultural que não venham a cumprir o disposto nesta Lei.
 
-Art. 12 Fica criado o Fundo Municipal de Cultura – FMC, vinculado à Secretaria Municipal de Cultura, com a finalidade de incentivar a cultura no Município de Aparecida de Goiânia, tendo como gestor o Secretário Municipal de Cultura.
-
-Art. 13 Serão levados a crédito do FMC, os seguintes recursos:
-
-I - dotação orçamentária própria, representada, no mínimo, por um valor equivalente ao montante anualmente destinado ao incentivo de que trata esta Lei.
-
-II - valores relativos à cessão de direitos autorais e à venda de livros ou outras publicações e trabalhos gráficos patrocinados, editados ou co-editados pela Secretaria Municipal de Cultura;
-
-III - saldos finais das contas correntes e o resultado das aplicações das sanções de que trata, o artigo 9º, desta Lei;
-
-IV - contribuições, transferências, subvenções, auxílios ou doações dos setores públicos ou privados;
-
-V - resultado de convênios, contratos e acordos celebrados com instituições públicas ou privadas, nacionais ou estrangeiras, na área cultural;
-
-VI - outros recursos, créditos e rendas adicionais ou extraordinárias que, por sua natureza, lhe possam ser destinados.
-
-VII - valores recebidos a título de juros e demais operações financeiras, decorrentes de aplicações de recursos próprios;
-
-VIII – valores recebidos a titulo de locação das propriedades públicas municipais, quando destinadas a eventos culturais.
-
-IX - outras rendas eventuais.
-
-.
-
-Art. 14 As disponibilidades do FMC, serão aplicadas em projetos que visem a fomentar e estimular a produção artístico-cultural no Município, e deverão se enquadrar entre as seguintes áreas:
-
-I - produção e realização de projetos de música e dança;
-
-II - produção teatral e circense;
-
-III - produção e exposição de fotografia, cinema e vídeo;
-
-IV - criação literária e publicação de livros, revistas e catálogos de arte;
-
-V - produção e exposição de artes plásticas, artes gráficas e coleções;
-
-VI - produção e apresentação de espetáculos folclóricos e exposição de artesanato;
-
-VII - preservação do patrimônio histórico e cultural;
-
-VIII - levantamentos, estudos e pesquisa na área cultural e artística;
-
-IX - realização de cursos de caráter cultural ou artístico destinados à formação, especialização e aperfeiçoamento de pessoal na área de cultura em estabelecimentos de ensino sem fins lucrativos.
-
-Parágrafo único. É vedada a aplicação de recursos do FMC em projetos originários dos poderes públicos em nível municipal, estadual ou federal.
-
-.
-
-Art. 15 As despesas do fundo serão suportadas pelo orçamento da Secretaria Municipal de Cultura, até que sejam criados elementos de despesa para o fundo no orçamento municipal.
-
-.
-
-Art. 16 Os recursos do Fundo Municipal de Cultura serão obrigatoriamente movimentados em conta especifica a ser aberta pela Secretaria Municipal de Fazenda.
-
-.
+. (Revogado)
 
 Art. 17 Caberá ao Chefe do Executivo Municipal a regulamentação desta Lei.
 
