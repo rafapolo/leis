@@ -1136,9 +1136,19 @@ VII - contra:
 
 VIII - com emprego de arma de fogo de uso restrito ou proibido: [(Inciso vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
+Homicídio contra menor de 14 (quatorze) anos
+
+IX - contra menor de 14 (quatorze) anos:
+
 Pena - reclusão, de doze a trinta anos.
 
 § 2º\-A.
+
+§ 2º\-B. A pena do homicídio contra menor de 14 (quatorze) anos é aumentada de:
+
+I - 1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que implique o aumento de sua vulnerabilidade;
+
+II - 2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela.
 
 § 2º-C. A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de:
 
