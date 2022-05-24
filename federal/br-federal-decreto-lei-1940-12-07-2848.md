@@ -1502,6 +1502,8 @@ II - contra funcionário público, em razão de suas funções, ou contra os Pre
 
 III - na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria;
 
+IV - contra criança, adolescente, pessoa maior de 60 (sessenta) anos ou pessoa com deficiência, exceto na hipótese prevista no § 3º do art. 140 deste Código.
+
 § 1º Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. [(Parágrafo único transformado em § 1º pela Lei nº 13.964, de 24/12/2019)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-publicacaooriginal-159754-pl.html)
 
 § 2º Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
