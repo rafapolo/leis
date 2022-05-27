@@ -14,8 +14,6 @@ Parágrafo único. A área remanescente e resultante do desmembramento autorizad
 
 Art. 2º A doação de que trata o art. 1º desta lei será realizada em caráter definitivo e sem a incidência das cláusulas de inalienabilidade e de reversibilidade.
 
-Art. 2º A doação será gravada com as cláusulas de inalienabilidade e de reversibilidade ao patrimônio do Município se, a qualquer tempo, o Estado deixar de dar destinação ao imóvel doado e, em especial, se nele não edificar no prazo de até 02 (dois) anos contados da publicação desta lei.
-
 Art. 3º Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
 Gabinete do Prefeito de Rio Verde, aos 3 de julho de 2017.
