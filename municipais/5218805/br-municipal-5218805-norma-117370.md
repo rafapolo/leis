@@ -516,10 +516,6 @@ Art. 33. O serviço da Guarda Municipal será dividido em tantos grupamentos ou 
 
 Art. 34. Fica criada a função gratificada de Inspetor, correspondente ao Símbolo FG-2 (Executar atividades de ronda e supervisão nos postos de policiamento) do Quadro de Classificação, Quantitativo e valores das funções gratificadas (FG) do Município de Rio Verde, Anexo V, Tabela 8 - Guarda Civil Municipal - GCM, constante da [Lei Complementar nº 182](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/111774), de 06 de maio de 2020, com as seguintes observações:
 
-Art. 34. Fica criada a função gratificada de Inspetor, correspondente ao Símbolo FC-IV-A (Executar atividades de ronda e supervisão nos postos de policiamento) do Quadro de Funções Comissionadas do Município de Rio Verde, Anexo V, constante da Lei Complementar nº 6.279/2013, de 28 de junho de 2013, com as seguintes observações:
-
-Art. 34. Fica criada a função gratificada de Inspetor, correspondente ao Símbolo FG-6 (Executar atividades de ronda e supervisão nos postos de policiamento) do Quadro de Classificação, Quantitativo e valores das funções gratificadas (FG) do Município de Rio Verde, Anexo V, Tabela 8 - Guarda Civil Municipal - GCM, constante da [Lei Complementar nº 182](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/111774), de 06 de maio de 2020, com as seguintes observações:
-
 I - o provimento da função comissionada é privativo do servidor ocupante do cargo efetivo;
 
 II - a função comissionada será provida por Decreto do Prefeito Municipal;
@@ -575,8 +571,6 @@ XVIII - gerir e supervisionar ações de controle do trânsito municipal de pede
 XIX - coordenar a segurança de dignitários, quando necessário;
 
 Art. 36. A função gratificada de Inspetor terá o quantitativo de 10 (dez) unidades.
-
-Art. 36. A Função FC-IV-A, de que trata o art. 34, com quantitativo de 10 unidades, terá o mesmo valor atribuído à FC-IV.
 
 **TÍTULO II**
 

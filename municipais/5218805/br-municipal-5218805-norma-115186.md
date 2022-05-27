@@ -2250,6 +2250,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-6 | 163 | 787,50 |
 | FG-6
 
+| 173 | 787,50 |
 | FG-6
 
 | FG-6
@@ -2264,6 +2265,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | Total: | 614 |   |
 | Total:
 
+| 624 |   |
 | Total:
 
 | Total:
@@ -3110,6 +3112,14 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | ESPÉCIE/ NÍVEL | FUNÇÃO | DESCRIÇÃO | QUANTIDADE |
 | --- | --- | --- | --- |
 | FG-2
+
+| Inspetor da Guarda Civil Municipal
+
+| Executar policiamento ostensivo, preventivo, uniformizado e armado, na proteção à população, bens, serviços e instalações do Município; Desempenhar atividades de supervisão e ronda nos postos de policiamento da Guarda Municipal Civil de Rio Verde-GO; Desempenhar atividades de planejamento, gerenciamento e coordenação, das ações de Segurança Pública Municipal; Planejar e gerenciar o emprego do efetivo de sua responsabilidade para fazer frente às necessidades de segurança do Município; Atuar como consultor de Segurança Pública Municipal, propondo e desenvolvendo ações de corresponsabilidade entre os órgãos públicos, sociedade civil e comunidade em geral; Orientar diretamente os seus subordinados nas situações decorrentes de suas atividades; Planejar e coordenar os serviços e operações de sua área de jurisdição; supervisionar a elaboração das escalas de serviço; Estudar, propor e desenvolver medidas para o aperfeiçoamento de seus subordinados; Inspecionar o emprego de armamentos e equipamentos utilizados; Distribuir as tarefas aos seus subordinados e/ou transmitir as ordens e orientações de seus superiores hierárquicos; Orientar e fiscalizar a atuação dos seus subordinados, no trato com o público e nas situações decorrentes de suas atividades; Inspecionar a apresentação individual dos seus subordinados e tomar as providências necessárias; Zelar pela disciplina de seus subordinados; Planejar e coordenar ações educativas e preventivas de Segurança Pública Municipal junto à comunidade em geral; Apoiar e coordenar as ações de socorro e proteção às vítimas de calamidades públicas, participando das ações de defesa civil; Gerir e supervisionar ações de controle do trânsito municipal de pedestres e veículos na área de suas atribuições, quando necessário; Coordenar a segurança de dignitários, quando necessário; Outras funções que lhe forem atribuídas pelo Presidente da Guarda.
+
+| 11
+
+|
 
 **11\. Tabela 11 - Agência de Regulação dos Serviços Públicos de Saneamento Básico –AMAE**
 
