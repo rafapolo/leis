@@ -30,11 +30,7 @@ I - R$ 35.000,00 (trinta e cinco mil reais) por escola em parcela única;
 
 II - R$ 210,00 (duzentos e dez reais) por aluno, distribuído em até quatro parcelas iguais de R$ 52,50 (cinquenta e dois reais e cinquenta centavos).
 
-II - R$ 110,00 (cento e dez reais) por aluno, distribuído em quatro parcelas iguais de R$ 27,50 (vinte e sete reais e cinquenta centavos).
-
 Parágrafo único. Esses valores poderão sofrer alteração por meio de decreto do Chefe do Poder Executivo.
-
-Parágrafo único. Esses valores poderão sofrer reajuste anual, no mês de janeiro de cada ano, por meio de Decreto do Chefe do Poder Executivo.
 
 Art. 5º Somente serão autorizadas a execução das despesas necessárias à garantia do bom funcionamento das instituições educacionais.
 
