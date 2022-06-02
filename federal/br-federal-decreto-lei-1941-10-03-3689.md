@@ -4634,6 +4634,8 @@ II - nos procedimentos regidos pela Lei nº 11.340, de 7 de agosto de 2006 (Lei 
 
 III - nas medidas consideradas urgentes, mediante despacho fundamentado do juízo competente.
 
+Parágrafo único. Durante o período a que se refere o caput deste artigo, fica vedada a realização de audiências e de sessões de julgamento, salvo nas hipóteses dos incisos I, II e III do caput deste artigo.
+
 Art. 799. O escrivão, sob pena de multa de cinqüenta a quinhentos mil-réis e, na reincidência, suspensão até trinta dias, executará dentro do prazo de dois dias os atos determinados em lei ou ordenados pelo juiz.
 
 Art. 800. Os juízes singulares darão seus despachos e decisões dentro dos prazos seguintes, quando outros não estiverem estabelecidos:
