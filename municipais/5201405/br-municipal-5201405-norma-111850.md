@@ -12,9 +12,7 @@ Parágrafo único. Por efetivo cumprimento das atribuições, será admitido som
 
 Art. 2º. O (a) servidor (a) em REGIME ESPECIAL DE TRABALHO perceberá gratificação correspondente a 2/3 do valor previsto para o cargo de Agente Educativo, nível I, Referência A, Conforme a tabela de Vencimentos dos Trabalhadores Administrativos da Educação, Anexo II da Lei Complementar nº 95, de 17 de outubro de 2014, desde que sua jornada diária de trabalho seja acrescida de 4 (quatro) horas em relação à jornada diária normal prevista para o cargo.
 
-Art. 2º. O(a) servidor(a) em REGIME ESPECIAL DE TRABALHO perceberá gratificação correspondente ao valor de R$1.234,00, desde que sua jornada diária de trabalho seja acrescida de 4 (quatro) horas em relação à jornada diária normal prevista para o cargo.
-
-Art. 2º O (a) servidor(a) em REGIME ESPECIAL DE TRABALHO perceberá gratificação no valor de R$ 1.000,00 (um mil reais), desde que sua jornada diária de trabalho seja acrescida de 4 (quatro) horas em relação à jornada diária normal prevista para o cargo.
+.
 
 Parágrafo único. A gratificação de que trata o caput deste artigo não ser incorporará aos vencimentos para qualquer efeito legal, bem como não será considerada para cálculo de qualquer benefício, vantagem ou acréscimo legal, inclusive férias, 13º vencimento e licenças, sendo incompatível o seu recebimento cumulado com a gratificação por serviços extraordinários.
 
