@@ -1696,13 +1696,23 @@
 
 **Art. 131.** A Segurança Pública, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:
 
+**Art. 131.** A Segurança Pública, exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:
+
 **I -** Polícia Civil;
+
+**I –** Polícia Civil;
 
 **II -** Polícia Militar e Corpo de Bombeiros Militar do Estado;
 
+**II –** Polícia Militar e Corpo de Bombeiros Militar do Estado;
+
 **III -** Polícia Penal;
 
+**III –** Polícia Penal;
+
 **IV –** Agentes de Trânsito
+
+**IV –** Instituto Socieoducativo do Estado do Acre.
 
 **V.** Instituto Socioeducativo do Acre (ISE).
 
@@ -1747,6 +1757,10 @@
 **§ 3º** Os cargos da carreira de Delegado de Polícia serão providos por concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, seção do Acre, em todas as suas fases, dentre bacharéis em direito que possuam bons antecedentes e gozem de conceito social incontestável.
 
 **Art. 134-A.** A Polícia Penal é estruturada em carreira, cujo ingresso dar-se-á mediante aprovação em concurso público de provas e títulos.
+
+**Art. 134–A.** A Polícia Penal é estruturada em carreira, cujo o ingresso dar-se-á mediante aprovação em concurso público de provas e títulos, e por meio de transformação dos atuais agentes penitenciários, socioeducativo e dos cargos equivalentes
+
+**§ 1º** Nos Quadros da Polícia Penal serão aproveitados os Agentes penitenciários, socioeducativos e dos cargos públicos equivalentes contratados em caráter temporário com mais de 05 (cinco) anos de serviço contínuo e ininterrupto, através do benefício da estabilidade que durará até a aposentadoria destes.
 
 **Art. 135.** Os Municípios poderão constituir Guardas Municipais, destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei federal.
 
