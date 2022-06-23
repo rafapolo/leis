@@ -48,7 +48,9 @@ VII - operações decorrentes de alienação fiduciária em garantia, inclusive 
 
 VIII - operações de arrendamento mercantil, não compreendida a venda do bem arrendado ao arrendatário;
 
-IX - [redação anterior não preservada na fonte]
+IX - operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras; e
+
+X - serviços de transmissão e distribuição e encargos setoriais vinculados às operações com energia elétrica.
 
 Parágrafo único. Equipara-se às operações de que trata o inciso II a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a:
 
@@ -549,6 +551,18 @@ I - o imposto não incidirá sobre operações que destinem ao exterior mercador
 II - darão direito de crédito, que não será objeto de estorno, as mercadorias entradas no estabelecimento para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semi-elaboradas, destinadas ao exterior;
 
 III - entra em vigor o disposto no Anexo integrante desta Lei Complementar.
+
+Art. 32-A. As operações relativas aos combustíveis, ao gás natural, à energia elétrica, às comunicações e ao transporte coletivo, para fins de incidência de imposto de que trata esta Lei Complementar, são consideradas operações de bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
+
+§ 1º Para efeito do disposto neste artigo:
+
+I - é vedada a fixação de alíquotas sobre as operações referidas no caput deste artigo em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços;
+
+II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
+
+III -
+
+§ 2º No que se refere aos combustíveis, a alíquota definida conforme o disposto no § 1º deste artigo servirá como limite máximo para a definição das alíquotas específicas (ad rem) a que se refere a alínea b do inciso V do caput do art. 3º da Lei Complementar nº 192, de 11 de março de 2022.
 
 Art. 33. Na aplicação do art. 20 observar-se-á o seguinte:
 
