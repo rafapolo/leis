@@ -448,9 +448,7 @@ Art. 52. Cessão é o afastamento do servidor público, efetivo ou comissionado,
 
 § 1º - Durante o período de cessão, o ônus da remuneração será do órgão ou entidade cessionária, ressalvada as hipóteses de reconhecido interesse público do Município de Aparecida de Goiânia, na prestação do serviço por parte do servidor cedido, sendo que, nesta última hipótese, a cessão deverá ser por meio de convênio, acordo, ajuste ou congênere, conforme sua legislação.
 
-Art. 52 - Cessão é o afastamento do servidor público para ter exercício em outro órgão ou entidade da administração pública, exclusivamente para o exercício de cargo em comissão ou função de confiança.
-
-§ 1° - Durante o período de cessão o ônus da remuneração será do órgão ou entidade cessionária.
+.
 
 § 2° - Expirado o prazo de cessão, o servidor deverá se apresentar ao órgão ou entidade de origem no dia útil imediato, independentemente de qualquer outra formalidade.
 
