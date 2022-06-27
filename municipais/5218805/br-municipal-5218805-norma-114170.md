@@ -1786,6 +1786,8 @@ Art. 194. A cada 05 (cinco) anos de efetivo exercício prestado na condição de
 
 § 11. Sem prejuízo da necessidade de se observar a forma de cálculo estabelecida no § 1º deste artigo, o servidor em gozo de licença prêmio não será exonerado do cargo em comissão ou função gratificada que eventualmente exercer, salvo se por interesse da Administração.
 
+§ 12. A conversão da licença prêmio em indenização pecuniária poderá se dar a qualquer tempo, ainda que na vigência do período concessivo, quando o afastamento do servidor, justificadamente, puder causar prejuízo à Administração.
+
 Art. 195. Em caso de acumulação legal de cargos, a licença prêmio será concedida a um deles, por opção do funcionário.
 
 Art. 196. Suspende a contagem do tempo de serviço para efeito de apuração do prazo de 05 (cinco) anos de que trata o caput do art. 194:
