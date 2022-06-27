@@ -1,7 +1,5 @@
 LEI COMPLEMENTAR Nº. 130, DE 03 DE JULHO DE 2018.
 
-Cria a Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE e dá outras providências.
-
 Dispõe sobre a criação da Agência de Regulação dos Serviços Públicos de Saneamento Básico - AMAE, entidade autárquica municipal e dá outras providências
 
 **CONSOLIDADA COM AS LEIS:**
@@ -48,9 +46,11 @@ ANEXO VI - Quadro de Vencimentos do Cargo de Procurador Autárquico da AMAE
 
 Art. 1º Fica criada a AGÊNCIA DE REGULAÇÃO DOS SERVIÇOS PÚBLICOS DE SANEAMENTO BÁSICO – AMAE, entidade integrante da administração pública municipal indireta, submetida a regime autárquico especial, dotada de poder de polícia, autonomia técnica, administrativa e financeira, com a finalidade de dar cumprimento às políticas públicas e exercer as atividades de regulação, o controle e fiscalização dos serviços públicos de saneamento básico no Município de Rio Verde, visando a eficiência, continuidade, universalização da cobertura, equidade do acesso e a modicidade das tarifas desses serviços públicos, com vistas à elevação da qualidade de vida para a presente e futuras gerações.
 
-Art. 1º Fica criada a Agência Municipal de Regulação dos Serviços de Água e Esgotos de Rio Verde AMAE/RIO VERDE, entidade integrante da administração pública municipal indireta, submetida a regime autárquico especial, dotada de poder de polícia e de autonomia técnica, administrativa e financeira, com a finalidade de dar cumprimento às políticas públicas e desenvolver ações voltadas para a regulação, o controle e a fiscalização dos sistemas de abastecimento de água, esgotamento sanitário e gerenciamento de resíduos sólidos urbanos do Município de Rio Verde e municípios conveniados, concedidos, permitidos, autorizados ou contratados, mediante autorização legislativa específica, ou operados diretamente pelo Poder Público Municipal, visando a eficiência, continuidade, universalização da cobertura, equidade do acesso e a modicidade das tarifas desses serviços públicos, com vistas à elevação da qualidade de vida para a presente e futuras gerações.
+Art. 1º Fica criada a AGÊNCIA DE REGULAÇÃO DOS SERVIÇOS PÚBLICOS DE SANEAMENTO BÁSICO - AMAE, entidade integrante da administração pública municipal indireta, submetida a regime autárquico especial, dotada de poder de polícia e de autonomia técnica, administrativa e financeira, com a finalidade de dar cumprimento às políticas públicas e exercer as atividades de regulação, o controle e a fiscalização dos serviços públicos de abastecimento de água, esgotamento sanitário e gerenciamento de resíduos sólidos urbanos no Município de Rio Verde, visando a eficiência, continuidade, universalização da cobertura, equidade do acesso e a modicidade das tarifas desses serviços públicos, com vistas à elevação da qualidade de vida para a presente e futuras gerações.
 
 § 1º A AMAE poderá celebrar, diretamente com outros entes da federação, convênio ou contrato, podendo prorrogá-los, visando a assunção, isolada ou conjuntamente, das atividades de regulação e fiscalização da prestação de serviços públicos de saneamento básico indicados no caput deste artigo.
+
+§ 1º A AMAE poderá celebrar convênio ou contrato visando a assunção, isolada ou conjuntamente, das atividades de regulação e fiscalização da prestação de serviços públicos de saneamento básico, indicadas no caput deste artigo, de outros entes da federação.
 
 § 2º As atividades de regulação, fiscalização e controle dos serviços públicos de saneamento básico poderão ser realizadas pela AMAE independente da modalidade da prestação de tais serviços.
 
@@ -68,19 +68,11 @@ Art. 3º A extinção da Agência somente ocorrerá por meio de lei específica.
 
 Art. 4º Compete à AMAE adotar as medidas necessárias para o atendimento do interesse público e para o desenvolvimento da prestação dos serviços públicos de saneamento básico, atuando com independência decisória e imparcialidade, em observância aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, cabendo-lhe especialmente:
 
-Art. 4º Compete à AMAE/RIO VERDE adotar as medidas necessárias para o atendimento do interesse público e para o desenvolvimento da prestação dos serviços de abastecimento de água, coleta e tratamento de esgotos e gerenciamento de resíduos sólidos urbanos, atuando com independência e imparcialidade, em observância aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, cabendo lhe especialmente:
-
 I - promover a regulação, o controle e a fiscalização da prestação dos serviços públicos de saneamento básico, observando os dispositivos legais, contratuais e conveniais existentes, exercendo o correspondente poder de polícia em relação à prestação dos serviços regulados, impondo sanções e medidas corretivas, quando for o caso;
-
-I - promover a regulação, o controle e a fiscalização da prestação dos serviços de abastecimento de água, coleta e tratamento de esgotos e gerenciamento de resíduos sólidos urbanos, observando os dispositivos legais, contratuais e conveniais existentes, exercendo o correspondente poder de polícia em relação à prestação dos serviços regulados, impondo sanções e medidas corretivas, quando for o caso;
 
 II - planejar e implementar, em sua esfera de atuação, a política municipal de prestação de serviços públicos de saneamento básico;
 
-II - planejar e implementar, em sua esfera de atuação, a política municipal de prestação de serviços de abastecimento de água. coleta e tratamento de esgotos e gerenciamento de resíduos sólidos urbanos;
-
 III - representar os Municípios nos organismos nacionais e estaduais de planejamento, regulação, controle e fiscalização da prestação de serviços públicos de saneamento básico;
-
-III - representar os Municípios nos organismos nacionais e estaduais de planejamento, regulação, controle e fiscalização da prestação de serviços de abastecimento de água e esgotamento sanitário;
 
 IV - expedir atos administrativos, tais como, regulamentos, resoluções, portarias, instruções normativas, observados os limites estabelecidos na legislação, visando a melhoria da prestação dos serviços, redução dos custos, segurança das instalações, promoção da eficiência e atendimento aos usuários;
 
@@ -100,7 +92,7 @@ XI - publicar no sítio oficial da AMAE, regularmente, os relatórios das açõe
 
 XII - promover estudos técnicos relacionados aos serviços públicos de saneamento básico, a fim de amparar a definição de padrões mínimos de qualidade para a prestação dos referidos serviços públicos;
 
-XII - promover estudos técnicos relacionados aos serviços de abastecimento de água e coleta e tratamento de esgotos, a fim de amparar a definição de padrões mínimos de qualidade para a prestação dos referidos serviços públicos;
+XII - promover estudos técnicos relacionados aos serviços de abastecimento de água e coleta e tratamento de esgotos e gerenciamento de resíduos sólidos, a fim de amparar a definição de padrões mínimos de qualidade para a prestação dos referidos serviços públicos;
 
 XIII - acompanhar e auditar a manutenção das instalações e recursos operacionais dos sistemas de abastecimento de água, coleta e tratamento de esgotos e de gerenciamento de resíduos sólidos, assim como a incorporação de novos bens, para a garantia da reversão dos ativos do poder público, nos termos dos instrumentos de delegação;
 
@@ -110,7 +102,7 @@ XV - analisar e aprovar o manual de prestação dos serviços e o de atendimento
 
 XVI - fiscalizar e garantir o cumprimento dos contratos de concessão e de programa, dos planos municipais ou regionais de saneamento básico e dos planos de execução dos serviços elaborados pelos operadores, nos termos estabelecidos nos instrumentos de delegação e legislação aplicável;
 
-XVI - fiscalizar o cumprimento dos contratos de concessão e de programa, do plano municipal de água e esgotamento sanitário e dos planos de execução dos serviços elaborados pelos operadores, nos termos estabelecidos nos instrumentos de delegação;
+XVI - fiscalizar o cumprimento dos contratos de concessão e de programa, do plano municipal de água e esgotamento sanitário e dos planos de execução dos serviços elaborados pelos operadores, nos termos estabelecidos nos instrumentos de delegação e legislação aplicável;
 
 XVII - articular-se permanentemente com entidades públicas e privadas atuantes no setor de proteção ambiental para acompanhar o gerenciamento, a fiscalização e o controle dos recursos hídricos, da proteção ao meio ambiente e da potabilidade da água distribuída, quando relacionadas com a prestação dos serviços delegados;
 
@@ -118,11 +110,11 @@ XVIII - articular-se permanentemente com outros órgãos e entidades, dos vário
 
 XIX - decidir sobre pedidos de revisão, promover estudos e aprovar os reajustes tarifários, tendo como objetivos a modicidade das tarifas e a garantia do equilíbrio econômico-financeiro dos contratos;
 
-XIX - controlar, acompanhar e recomendar, ao Conselho Municipal de Saneamento Básico, a aprovação da estrutura tarifária e o reajuste das tarifas de água e coleta de esgotos, mediante planilha de custos;
+XIX - controlar, acompanhar, analisar e aprovar proposta de estrutura tarifária e o reajuste das tarifas dos serviços de abastecimento de água, de coleta e tratamento de esgotos e de gerenciamento de resíduos sólidos urbanos mediante análise de estudo fundamentado apresentado pelo prestador de serviços;
 
 XX - acompanhar o desempenho econômico-financeiro da execução dos serviços públicos de saneamento básico procedendo à análise e aprovando os pedidos de revisões e de reajustes, visando assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços;
 
-XX - acompanhar e auditar o desempenho econômico-financeiro da execução dos serviços de abastecimento de água e coleta e tratamento de esgotos, procedendo à análise e recomendando ao Conselho Municipal de Saneamento Básico a aprovação dos pedidos de revisões e de reajustes, visando assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços;
+XX - acompanhar e auditar o desempenho econômico-financeiro da execução dos serviços de abastecimento de água, coleta e tratamento de esgotos e gerenciamento de resíduos sólidos urbanos procedendo à análise e aprovando os pedidos de revisões e de reajustes, visando assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços;
 
 XXI - implantar, manter e operar sistemas de informação sobre os serviços públicos de saneamento básico, gerando e disponibilizando informações para subsidiar estudos e decisões acerca do setor e para apoiar atividades de planejamento do titular dos serviços, bem como as próprias funções de regulação, controle e fiscalização;
 
@@ -140,7 +132,7 @@ XXVIII - representar os Municípios na formação de consórcios regionais e out
 
 XXIX - desenvolver estudos e estabelecer as diretrizes dos arranjos institucionais voltados à obtenção de recursos financeiros nacionais ou internacionais para a execução das atividades a seu encargo;
 
-XXXI - analisar e aprovar as alternativas técnicas adotadas nos projetos propostos pelos operadores dos serviços para execução de obras de abastecimento de água e esgotamento sanitário no Município;
+XXXI - analisar e aprovar as alternativas técnicas adotadas nos projetos propostos pelos operadores dos serviços para execução de obras de abastecimento de água, esgotamento sanitário e gerenciamento de resíduos sólidos;
 
 XXXII - reprimir e punir as infrações cometidas pelos operadores dos serviços aos direitos dos usuários;
 
@@ -178,7 +170,7 @@ XLIV - exercer outras funções correlatas à sua finalidade básica a serem dis
 
 Art. 5º O exercício da atividade de planejamento dos serviços públicos de saneamento básico observará os dispositivos desta Lei, dos regulamentos, dos contratos de concessão e de programa e do Plano Municipal de Saneamento Básico, que poderá ser específico para cada serviço, o qual abrangerá:
 
-Art. 5º O exercício da atividade de planejamento dos serviços de abastecimento de água e coleta e tratamento de esgotos observará os dispositivos desta Lei, dos regulamentos, dos contratos de concessão e de programa e do Plano Municipal de Saneamento Básico, que poderá ser específico para cada serviço, o qual abrangerá:
+Art. 5º O exercício da atividade de planejamento dos serviços de abastecimento de água, coleta e tratamento de esgotos e gerenciamento de resíduos sólidos observará os dispositivos desta Lei, dos regulamentos, dos contratos de concessão e de programa e do Plano Municipal de Saneamento Básico, que poderá ser específico para cada serviço, o qual abrangerá:
 
 I - diagnóstico da situação e de seus impactos nas condições de vida, utilizando sistema de indicadores sanitários, epidemiológicos, ambientais e socioeconômicos e apontando as causas das deficiências detectadas;
 
@@ -211,8 +203,6 @@ III - prevenir e reprimir o abuso do poder econômico;
 IV - definir tarifas que assegurem tanto o equilíbrio econômico e financeiro dos contratos como a modicidade tarifária, mediante mecanismos que induzam a eficiência e a eficácia dos serviços permitindo a apropriação social dos ganhos de produtividade.
 
 Art. 9º A AMAE, observadas as diretrizes determinadas pela Agência Nacional de Águas e Saneamento Básico - ANA, editará normas relativas às dimensões técnica, econômica e social da prestação dos serviços, que abrangerão, ao menos, os seguintes aspectos:
-
-Art. 9º A AMAE/RIO VERDE editará normas relativas às dimensões técnica, econômica e social da prestação dos serviços, que abrangerão, ao menos, os seguintes aspectos:
 
 I - padrões e indicadores de qualidade da prestação dos serviços;
 
@@ -250,10 +240,6 @@ Art. 10. Os operadores dos serviços deverão fornecer à AMAE/RIO VERDE todos o
 
 Art. 11. A AMAE dará publicidade às resoluções e demais normas que editar, bem como aos relatórios, estudos, decisões e instrumentos equivalentes que se refiram à regulação ou à fiscalização dos serviços, aos direitos e deveres dos usuários e operadores, a eles podendo ter acesso qualquer do povo, independentemente da existência de interesse direto.
 
-Art. 11. Deverá ser assegurada publicidade aos relatórios, estudos, decisões e instrumentos equivalentes que se refiram à regulação ou à fiscalização dos serviços, bem como aos direitos e deveres dos usuários e operadores, a eles podendo ter acesso qualquer do povo, independentemente da existência de interesse direto.
-
-Parágrafo Único. Excluem-se do disposto no caput deste artigo os documentos considerados sigilosos em razão de interesse público relevante, mediante prévia e motivada decisão.
-
 § 1º Excluem-se do disposto no caput deste artigo os documentos considerados sigilosos em razão de interesse público relevante, mediante prévia e motivada decisão.
 
 § 2º A publicidade a que se refere o caput deste artigo pode se efetivar por meio de sítio mantido na rede mundial de computadores.
@@ -263,8 +249,6 @@ Art. 12. Os atos da AMAE deverão ser sempre acompanhados de exposição formal 
 Art. 12. Os atos da AMAE/RIO VERDE deverão ser sempre acompanhados de exposição formal dos motivos que os justifiquem.
 
 Art. 13. Os atos expedidos pelo Conselho Municipal de Saneamento Básico - CONSAB somente produzirão efeitos após publicação no sítio eletrônico da Agência e, aqueles de alcance particular expedidos pela AMAE, após a correspondente notificação.
-
-Art. 13. Os atos normativos expedidos pelo Conselho Municipal de Saneamento Básico somente produzirão efeito após publicação no órgão de imprensa oficial do Município e, aqueles de alcance particular expedidos pela AMAE/RIO VERDE, após a correspondente notificação.
 
 Art. 14. Qualquer usuário dos serviços terá o direito de peticionar ou de recorrer contra deliberação da AMAE no prazo máximo de 30 (trinta) dias após sua divulgação.
 
@@ -276,17 +260,23 @@ Art. 14. Qualquer usuário dos serviços terá o direito de peticionar ou de rec
 
 Art. 15. A AMAE conta com a seguinte estrutura organizacional básica:
 
-Art. 15. A AMAE/RIO VERDE contará com um Presidente.
-
 I - Presidência;
 
 II - Diretoria de Administração e Finanças;
+
+II - Diretoria de Planejamento, Gestão, Administração e Finanças;
 
 a) Coordenação de Assuntos Institucionais;
 
 III - Diretoria de Regulação;
 
+III - Diretoria de Normatização, Fiscalização e Controle;
+
+a) Coordenação de Fiscalização e Controle;
+
 b) Coordenação de Regulação;
+
+b) Coordenação de Normatização;
 
 IV - Ouvidoria;
 
@@ -299,8 +289,6 @@ VII - Diretoria Colegiada;
 VIII - Diretoria de Fiscalização;
 
 a) Coordenação de Fiscalização.
-
-Parágrafo Único. O provimento e a exoneração do cargo de Presidente da AMAE/RIO VERDE são de competência exclusiva do Chefe do Poder Executivo Municipal, observado o disposto nos artigos 17 ao 19 desta Lei.
 
 § 1º O provimento e a exoneração do cargo de Presidente da AMAE são de competência exclusiva do Chefe do Poder Executivo Municipal, observado o disposto nos artigos 17 ao 19 desta Lei.
 
@@ -354,47 +342,15 @@ II - a não utilização de informações privilegiadas obtidas devido ao exerc�
 
 Art. 19. As atribuições do Presidente da AMAE estão previstas no Anexo II desta Lei Complementar.
 
-Art. 19. Compete ao Presidente:
-
 I - dirigir as atividades da AMAE/RIO VERDE, praticando todos os atos de gestão necessários;
-
-II - nomear, em conjunto com o Prefeito Municipal, profissionais de notório conhecimento para o exercício dos cargos de direção, chefia e assessoramento superior integrantes da estrutura do órgão;
-
-III - encaminhar ao Conselho Municipal de Saneamento Básico todas as matérias cuja competência para análise e decisão sejam daquele Conselho e toda e qualquer matéria sobre a qual desejar o parecer daquele colegiado, em caráter consultivo;
-
-IV - representar o poder de regulação, planejamento, controle e fiscalização do Município perante os prestadores e usuários dos serviços, solicitando informações, determinando procedimentos, orientações e a aplicação de penalidades decorrentes da inobservância ou transgressão de qualquer dispositivo legal ou contratual;
-
-V - analisar e decidir sobre os conflitos de interesse e disputas entre o poder concedente e prestadores desses serviços;
-
-VI - cumprir e fazer cumprir as decisões do Conselho Municipal de Saneamento Básico;
-
-VII - representar a AMAE/RIO VERDE em todas as instâncias dos Poderes Executivo, Legislativo e Judiciário;
-
-VIII - submeter à apreciação do Conselho Municipal de Saneamento Básico as propostas de alteração ao regulamento da Agência;
-
-IX - sugerir ao Prefeito Municipal alterações às políticas de saneamento do Município;
-
-X - resolver sobre a aquisição e alienação de bens, bem como sobre os procedimentos licitatórios, observadas as exigências legais;
-
-XI - solicitar à Administração Pública Direta do Município, caso nec2020essário ao regular desempenho das atividades atribuídas à AMAE/RIO VERDE, a cessão de servidores para o desempenho de atividades técnicas ou administrativas na Agência, com ônus para esta ou para o órgão de origem;
-
-XII - autorizar a contratação de serviços de terceiros, na forma da legislação em vigor;
-
-XIII - submeter, anualmente, à Câmara Municipal e à coletividade, por meio de Audiência Pública, relatório sobre o desempenho da prestação dos serviços de abastecimento de água e esgotamento sanitário;
-
-XIV - aprovar o regimento interno.
 
 § 1º Os pedidos de informação e de esclarecimentos formulados pelo Presidente da AMAE deverão ser atendidos pelos responsáveis das empresas prestadoras dos serviços regulados no prazo máximo de 15 (quinze) dias, salvo quando a situação justificadamente requerer resposta em prazo inferior, sob pena de aplicação das sanções cabíveis, a serem definidas em regulamento.
 
-§ 1º Os pedidos de informação e de esclarecimentos formulados pelo Presidente da AMAE/RIO VERDE deverão ser atendidos pelos responsáveis pelas empresas prestadoras dos serviços de abastecimento de água e esgotamento sanitário no prazo máximo de 15 (quinze) dias, salvo quando a situação justificadamente requerer resposta em prazo inferior, sob pena de aplicação das sanções cabíveis, a serem definidas em regulamento.
-
 § 2º A Assessora Institucional, vinculada à Presidência da AMAE, tem por atribuição apoiar e assessorar as ações políticas e administrativas de competência do Presidente.
-
-§ 2º A Secretaria de Gabinete, vinculada à Presidência da AMAE/RIO VERDE, tem por atribuição apoiar e assessorar as ações políticas e administrativas de competência do Presidente.
 
 Art. 20. A Diretoria de Administração e Finanças é o órgão responsável pela execução das atividades administrativas, financeiras e orçamentárias da agência e pela avaliação e acompanhamento do seu desempenho econômico e financeiro.
 
-Art. 20. A Diretoria Administrativo-Financeira é o órgão responsável pela coordenação das atividades administrativas e financeiras da Agência e do desempenho econômico e financeiro das atividades reguladas.
+Art. 20. A Diretoria de Planejamento, Gestão, Administração e Finanças é o órgão responsável pela coordenação das atividades administrativas e financeiras da Agência e do desempenho econômico e financeiro das atividades reguladas.
 
 § 1º Ao Diretor de Administração e Finanças da AMAE compete exercer a chefia e coordenação superior das atividades da respectiva diretoria e atividades subordinadas.
 
@@ -640,21 +596,17 @@ I - participar na formulação e no acompanhamento da execução da Política Mu
 
 II - acompanhar e opinar sobre a elaboração e implementação do Plano de Saneamento Básico do Município de Rio Verde, bem como sobre as respectivas propostas de alteração e revisão ao referido plano;
 
-II - acompanhar e opinar sobre a elaboração e implementação do Plano de Saneamento Básico dos Municípios, bem como sobre as respectivas propostas de alteração e revisão ao referido plano;
-
 III - participar da promoção da universalização dos serviços de saneamento básico, assegurando a sua qualidade por meio do acompanhamento de seus indicadores e do cumprimento das metas fixadas no plano municipal;
 
 IV - promover, com apoio de órgãos e entidades especializadas, estudos sobre meio ambiente e saneamento, bem como estudos destinados a adequar as necessidades da população à política municipal de saneamento básico, de modo a dispor de subsídios técnicos e legais para implementação de suas ações;
 
 V - apresentar propostas de projetos de lei relacionadas à operação e prestação dos serviços públicos de saneamento básico ao Poder Executivo Municipal, sempre acompanhadas de exposição de motivos;
 
-V - apresentar propostas de projetos de lei relacionadas à operação e prestação dos serviços regulados ao Poder Executivo Municipal, sempre acompanhadas de exposição de motivos;
-
 VI - propor projetos para aplicação de eventual excesso de receita da AMAE/RIO VERDE ao final de cada exercício fiscal;
 
 VIII - emitir pareceres opinativos sobre os casos que lhe forem solicitados pelos órgãos da AMAE;
 
-VIII - apreciar e emitir pareceres sobre os casos que lhe forem submetidos pelos órgãos da AMAE/RIO VERDE;
+VIII - apreciar e emitir pareceres sobre os casos que lhe forem submetidos pelos órgãos da AMAE;
 
 IX - elaborar seu Regimento Interno;
 
@@ -662,13 +614,11 @@ X - apreciar e aprovar os relatórios econômicos e financeiros das atividades d
 
 XI - opinar quando solicitado, como órgão consultivo de controle social, sobre propostas de resoluções apresentadas pela AMAE, aplicáveis aos serviços públicos de saneamento básico de Rio Verde, inclusive sobre regulação tarifária.
 
+XI - julgar em última instância os recursos administrativos às decisões da AMAE em procedimentos administrativos relativos a autos de infração oriundos das atividades de fiscalização da AMAE.
+
 Art. 23. O Conselho Municipal de Saneamento Básico de Rio Verde será composto por representantes da sociedade civil e do Poder Público, nomeados por ato do Prefeito Municipal, conforme segue:
 
-Art. 23. O Conselho Municipal de Saneamento Básico será composto por representantes da sociedade civil e do Poder Público, nomeados por ato do Prefeito Municipal, conforme segue:
-
 I - o Presidente da AMAE;
-
-I - o Presidente da AMAE/RIO VERDE;
 
 II - 1 (um) representante da Secretaria Municipal de Meio Ambiente;
 
@@ -680,13 +630,9 @@ V - 1 (um) representante do PROCON Municipal;
 
 VI - 1 (um) representante do Poder Legislativo Municipal;
 
-VII - 1 (um) representante do CODERV;
-
 VIII - 1 (um) representante do Conselho da Comunidade;
 
 IX - 1 (um) representante dos prestadores dos serviços públicos de saneamento básico;
-
-IX - 1 (um) representante dos titulares dos serviços de abastecimento e saneamento básico;
 
 X - 1 (um) representante dos Comitês de Bacias Hidrográficas operantes no Município;
 
@@ -695,8 +641,6 @@ XI - 1 (um) representante da ACIRV - Associação Comercial, Industrial e Servi�
 XII - 1 (um) representante do CREA/GO – Conselho Regional de Engenharia e Agronomia do Estado de Goiás.
 
 § 1º O Presidente do Conselho será o Presidente da AMAE nomeado por ato do Chefe do Poder Executivo Municipal.
-
-§ 1º O Presidente do Conselho será o Presidente da AMAE/RIO VERDE nomeado por ato do Chefe do Poder Executivo Municipal.
 
 § 2º O mandato dos membros efetivos e respectivos suplentes terá duração de 04 (quatro) anos, admitida a recondução ao cargo, de maneira consecutiva, apenas uma vez.
 
@@ -708,33 +652,43 @@ XII - 1 (um) representante do CREA/GO – Conselho Regional de Engenharia e Agro
 
 § 6º O Conselho poderá, a seu critério, solicitar a participação em suas reuniões, na qualidade de convidado, de representantes dos operadores dos serviços públicos de saneamento básico e de organizações governamentais ou não-governamentais, para que possam contribuir nas discussões dos temas colocados em pauta.
 
-§ 6º O Conselho poderá, a seu critério, solicitar a participação, em suas reuniões, na qualidade de convidado, de representantes dos operadores dos serviços de abastecimento de água e esgotamento sanitário e de organizações governamentais ou não-governamentais, para que, sem direito a voto, possam contribuir nas discussões dos temas colocados em pauta.
-
 § 7º Nenhum dos conselheiros será remunerado, sendo sua participação considerada relevante serviço prestado ao Município.
-
-§ 8º Fica vedada a indicação do mesmo membro de entidade da sociedade civil, que participe de algum Conselho Municipal, para participar do Conselho Municipal de Saneamento Básico.
 
 § 9º O Conselho Municipal de Saneamento Básico reunir-se-á, ordinariamente, a cada 3 (três) meses, preferencialmente nos meses de março, junho, setembro e dezembro, com a presença de pelo menos metade de seus membros e, extraordinariamente, quando convocado por seu Presidente, ou por solicitação de, no mínimo, um terço de seus membros efetivos.
 
-§ 9º O Conselho Municipal de Saneamento Básico reunir-se-á, ordinariamente, a cada 2 (dois) meses, com a presença de pelo menos metade de seus membros e, extraordinariamente, quando convocado por seu Presidente, ou com solicitação de pelo menos um terço de seus membros efetivos.
-
 § 10. Será automaticamente excluído do Conselho Municipal de Saneamento Básico o representante da entidade que faltar seguidamente a 3 (três) reuniões, sem a devida justificativa, devendo ser substituído pelo respectivo suplente para completar o mandato, sob pena de exclusão da entidade.
 
-**Seção II**
+Art. 23-A. O Conselho dos Prefeitos é formado pelos Chefes do Poder Executivo dos municípios que firmarem convênio ou contrato com a AMAE para elegê-la sua agência reguladora e fiscalizadora, terá participação obrigatória do Presidente da Agência e é sua instância consultiva para assuntos inerentes a:
 
-**Conselho dos Prefeitos**
+I - agenda de trabalho a ser executada pela AMAE em cada município conveniado;
+
+II - questões importantes acerca da prestação e dos prestadores dos serviços regulados e/ou fiscalizados pela AMAE nos municípios conveniados;
+
+III - melhoria dos serviços prestados pela AMAE.
+
+§ 1º A Presidência do Conselho será exercida por um dos Prefeitos, eleito entre eles na primeira reunião anual para um mandato de um ano.
+
+§ 2º Os Vice-prefeitos substituirão os Prefeitos em suas ausências nas reuniões do Conselho dos Prefeitos, salvo se outra pessoa for designada.
+
+§ 3º É vedado que uma só pessoa represente dois ou mais Municípios em reuniões do Conselho.
+
+§ 4º Nenhum membro, servidor ou dirigente da AMAE poderá representar qualquer Município na reunião do Conselho.
+
+Art. 23-B. O Conselho dos Prefeitos reunir-se-á ordinariamente duas vezes por ano, nos períodos fixados em seu regimento e, extraordinariamente, por convocação fundamentada de qualquer de seus membros com apoio de mais da metade dos Conselheiros ou pelo Presidente do Conselho ou o da AMAE.
+
+Parágrafo único. A estrutura e a equipe necessárias à realização das reuniões do Conselho dos Prefeitos são de competência do Presidente do Conselho durante o período de seu mandato.
+
+Art. 23-C. A AMAE poderá munir o Conselho dos Prefeitos com informações a fim de subsidiar decisões dos titulares dos serviços de saneamento básico e gestão de resíduos sólidos para formulação da respectiva política pública.
+
+Art. 23-D. Ao Conselho dos Prefeitos caberá elaborar as suas normas de funcionamento por meio de regimento interno.
 
 **CAPÍTULO V**
 
 **DO FINANCIAMENTO E REGIME FINANCEIRO DA AMAE**
 
-**CAPÍTULO V**
-
-**DO FINANCIAMENTO E REGIME FINANCEIRO DA AMAE/RIO VERDE**
-
 Art. 24. Para fazer face às despesas de operação da Agência, todos os prestadores dos serviços públicos de saneamento básico por ela regulados e/ou fiscalizados farão o repasse mensal de taxa de regulação e fiscalização, que será definida em legislação específica, a título de remuneração pela atividade regulatória e fiscalizatória dos serviços.
 
-Art. 24. Para fazer frente às despesas de operação da Agência, fica definido que o(s) operador(es), contratado(s), concessionário(s) ou permissionário(s) dos serviços de abastecimento de água, coleta e tratamento de esgotos e gerenciamento de resíduos sólidos fará(ão) o repasse mensal de taxa de fiscalização que será definida em legislação específica, a título de remuneração pela atividade regulatória dos serviços.
+Parágrafo único. Fica delegada à AMAE a capacidade tributária ativa para promover o lançamento tributário, arrecadação, fiscalização e cobrança da taxa de regulação e fiscalização prevista nesta lei podendo, para tanto, executar leis, promover serviços, elaborar e fazer cumprir todos os atos normativos e regulamentares necessários.
 
 § 1º Fica delegada à AMAE a capacidade tributária ativa para promover o lançamento tributário, arrecadação, fiscalização e cobrança da taxa de regulação e fiscalização prevista nesta lei podendo, para tanto, executar leis, promover serviços, elaborar e fazer cumprir todos os atos normativos e regulamentares necessários.
 
@@ -762,7 +716,7 @@ IV - doações, legados, subvenções e contribuições de qualquer natureza rea
 
 V - o produto de emolumentos, taxas, preços e remunerações relativas ao exercício das funções de regulação e/ou fiscalização, bem como os acréscimos decorrentes da mora;
 
-V - o produto de emolumentos, taxas, preços, multas e indenizações relativas ao exercício das funções do poder regulatório;
+V - o produto de emolumentos, taxas, preços, multas e indenizações relativas ao exercício das funções do poder regulatório, bem como, seus acréscimos por atraso no recolhimento;
 
 VI - produto da venda de publicações, material técnico, dados e informações;
 
@@ -778,9 +732,13 @@ XI - o produto da alienação de bens incorporados ao seu patrimônio;
 
 XII - rendas eventuais.
 
+XIII - produto das multas por infrações aplicadas pela AMAE aos prestadores dos serviços públicos de saneamento básico que fiscalizar.
+
 Art. 25-A. Os créditos da AMAE decorrentes da cobrança da taxa de regulação e fiscalização prevista no inciso IX do art. 25, desta lei, e os créditos decorrentes de valores não tributários constituídos em seu favor, quando não pagos nos prazos fixados para o recolhimento, serão inscritos como dívida ativa tributária ou não tributária da Agência, conforme o caso, para efeito de cobrança judicial a ser promovida por sua assessoria jurídica, nos termos da Lei Federal nº 6.830, de 22 de setembro de 1980.
 
 Art. 25-B. Os créditos da AMAE, de natureza não tributária, não pagos nos prazos fixados pela legislação, em normas ou em atos expedidos pela Agência, além das penalidades capituladas para cada caso, estarão sujeitos a atualização monetária com base pelo INPC/IBGE (Índice Nacional de Preços ao Consumidor/ Instituto Brasileiro de Geografia e Estatística) ou outro que vier a o substituir, acrescidos de multa moratória de 0,33% (zero, trinta e três por cento) por dia limitada a 20% (vinte por cento) do valor total do débito e juros moratórios de 1% (um por cento) ao mês pro rata die.
+
+Parágrafo único. Sobre valores decorrentes de autuações por infrações não haverá incidência de multa moratória.
 
 § 1º Sobre valores decorrentes de autuações por infrações não haverá incidência de multa moratória.
 
@@ -801,6 +759,8 @@ Art. 25-C. Dos débitos vencidos e não pagos, poderá ser concedido parcelament
 § 6º A adesão ao parcelamento por parte do devedor implica, de forma irrevogável e irretratável, na confissão da dívida, bem como na renúncia ou desistência de quaisquer meios de defesa ou impugnações administrativas ou judiciais.
 
 § 7º O remanescente de crédito decorrente de parcelamento inadimplido e de parcelas consideradas antecipadamente vencidas, nos termos do §4º deste artigo, deverá ser encaminhado para inscrição em dívida ativa e cobrança judicial.
+
+§ 7º O remanescente de crédito decorrente de parcelamento inadimplido e de parcelas consideradas antecipadamente vencidas, nos termos do §3º, deste artigo deverá ser encaminhado para inscrição em dívida ativa e cobrança judicial.
 
 § 8º O parcelamento de parte não litigiosa do crédito será permitido desde que o sujeito passivo reconheça o que é incontroverso e comprove a existência de impugnação ou recurso da parte controversa mediante a exibição, no ato do pedido de parcelamento, da respectiva peça de impugnação ou recurso devidamente recepcionada pelo órgão competente especificando a parte do crédito tributário objeto da defesa.
 
@@ -840,8 +800,6 @@ Art. 32. Os recursos complementares destinados a cobrir a parcela do custo exclu
 
 **DAS TARIFAS**
 
-Art. 33. Compete à AMAE/RIO VERDE analisar, recomendar a aprovação e fiscalizar o estrito cumprimento da estrutura tarifária que será aprovada pelo Executivo Municipal, ouvido o Conselho Municipal de Saneamento Básico, bem como deliberar sobre os critérios para aplicação dos subsídios, sejam diretos ou indiretos, e estabelecer os procedimentos administrativos e critérios metodológicos específicos para sua aplicação.
-
 Art. 34. Os operadores dos serviços públicos de saneamento básico de Rio Verde poderão cobrar tarifa inferior, após autorização da AMAE, desde que a redução se baseie em critério objetivo e favoreça indistintamente todos os usuários, vedado o abuso do poder econômico.
 
 Art. 34. Os operadores dos serviços de abastecimento de água e esgotamento sanitário de Rio Verde poderão cobrar tarifa inferior, desde que a redução se baseie em critério objetivo e favoreça indistintamente todos os usuários, vedado o abuso do poder econômico.
@@ -856,7 +814,7 @@ Art. 36. A Agência estabelecerá os mecanismos para a revisão tarifária e o a
 
 Art. 37. As atividades relativas à prestação de serviços públicos de saneamento básico serão fiscalizadas pela AMAE, no exercício de seu poder de polícia.
 
-Art. 37. As atividades relativas à prestação de serviços de abastecimento de água, coleta e tratamento de esgoto e de gerenciamento de resíduos sólidos urbanos serão fiscalizadas pela AMAE/RIO VERDE, que exercerá seu poder de polícia, sempre que necessário.
+Art. 37. As atividades relativas à prestação de serviços de abastecimento de água, coleta e tratamento de esgoto e de gerenciamento de resíduos sólidos urbanos serão fiscalizadas pela AMAE, que exercerá seu poder de polícia, sempre que necessário.
 
 Parágrafo Único. A responsabilidade da pessoa jurídica prestadora dos serviços regulados não exclui a das pessoas físicas, autoras, coautoras ou partícipes do mesmo fato.
 
@@ -872,37 +830,37 @@ Art. 39. Sempre que, para efetivar a fiscalização, for necessário o emprego d
 
 Art. 40. Os prestadores de serviços regulados pela AMAE que venham a incorrer em alguma infração à lei, regulamentos, contratos e outras normas pertinentes, ou, ainda, que não cumpram adequadamente as ordens, instruções e resoluções da Agência, serão objeto das sanções cabíveis previstas nesta lei, nas normas do titular dos serviços de saneamento básico, e/ou nos instrumentos de delegação e outorga dos serviços regulados, sem prejuízo da aplicação de sanções previstas na legislação federal e estadual atinentes à matéria.
 
-Art. 40. Os prestadores de serviços regulados pela AMAE/RIO VERDE que venham a incorrer em alguma infração às leis, regulamentos, contratos e outras normas pertinentes, ou, ainda, que não cumpram adequadamente as ordens, instruções e resoluções da Agência, serão objeto das sanções cabíveis previstas nesta Lei e nos instrumentos de delegação e outorga dos serviços regulados, sem prejuízo da aplicação de sanções previstas na legislação federal e estadual atinentes à matéria.
-
 Art. 41. A inobservância desta Lei ou das demais normas aplicáveis, bem como dos deveres decorrentes dos instrumentos de outorga dos serviços, sujeitará os infratores às seguintes sanções, aplicáveis pela Agência, sem prejuízo das de natureza civil e penal:
 
 I - advertência;
 
-I - multa;
-
 II - multa;
-
-II - caducidade;
 
 III - caducidade;
 
-III - declaração de inidoneidade.
-
 IV - declaração de inidoneidade.
-
-Parágrafo Único. As sanções previstas nesta Lei poderão ser aplicadas cumulativamente.
 
 § 1º As sanções previstas nesta Lei poderão ser aplicadas cumulativamente.
 
 § 2º No exercício dos procedimentos fiscalizatórios pela entidade reguladora, se detectada ocorrência de infração que possa dar ensejo a aplicação de sanções, a AMAE notificará o infrator para, no prazo indicado na notificação, regularizar a situação verificada, apresentar informações e, caso queira, em 15 (quinze) dias, apresentar defesa prévia à Diretoria de Fiscalização, acompanhada de documentos comprobatórios.
 
+§ 2º No exercício dos procedimentos fiscalizatórios pela entidade reguladora, se detectada ocorrência de infração que possa dar ensejo a aplicação de sanções, a AMAE notificará o infrator para, no prazo indicado na notificação, regularizar a situação verificada, apresentar informações e, caso queira, em 15 (quinze) dias, apresentar defesa prévia à Coordenação de Fiscalização e Controle acompanhada de documentos comprobatórios.
+
 § 3º A não regularização da situação configuradora de infração, ou a ausência de defesa prévia pelo infrator ou, ainda, se a defesa não for acatada, implicará a aplicação da penalidade correspondente, sempre por decisão fundamentada emitida pelo responsável pela fiscalização, e a consequente lavratura do auto de infração.
+
+§ 3º A não regularização da situação configuradora de infração, ou a ausência de defesa prévia pelo infrator ou, ainda, se a defesa não for acatada, implicará a aplicação da penalidade correspondente sempre por decisão fundamentada emitida pela Coordenação de Fiscalização e Controle e a consequente a lavratura do auto de infração.
 
 § 4º No caso do § 3º deste artigo, o infrator será intimado da decisão do procedimento de fiscalização e do Auto de Infração lavrado, podendo cumprir a decisão, inclusive pagando a multa, se for o caso, ou, apresentar impugnação em 15 (quinze) dias dirigida ao Coordenador de Regulação, devendo arguir todas as questões de fato e de direito que entender aplicáveis e produzir provas que, após este prazo, estarão preclusas, salvo se advierem de fatos novos, com as limitações indicadas no parágrafo seguinte.
 
+§ 4º No caso do § 3º deste artigo, o infrator será intimado da decisão do procedimento de fiscalização e do auto de infração lavrado, podendo cumprir a decisão, inclusive pagando a multa, se for o caso, ou, apresentar impugnação em 15 (quinze) dias dirigida ao Diretor de Normatização, Fiscalização e Controle, devendo arguir todas as questões fáticas e de Direito que entender aplicáveis e produzir provas, que após este prazo estarão preclusas, salvo se advierem de fatos novos, com as limitações indicadas no parágrafo seguinte.
+
 § 5º Da decisão do Coordenador de Regulação cabe recurso em 15 (quinze) dias à Diretoria Colegiada, sendo admitidas novas provas tão somente de fatos ocorridos entre a data da impugnação ao Auto de Infração e a data do protocolo do recurso aqui mencionado.
 
+§ 5º Da decisão do Diretor de Normatização, Fiscalização e Controle, em procedimentos administrativos sancionatórios, cabe recurso em 15 (quinze) dias ao Conselho Municipal de Saneamento Básico, sendo admitidas novas provas tão somente de fatos ocorridos entre a data da impugnação ao Auto de Infração e a data do protocolo recurso aqui mencionado.
+
 § 6º A Diretoria Colegiada, no julgamento do recurso interposto, proferirá decisão em última instância.
+
+§ 6º O Conselho Municipal de Saneamento Básico, no julgamento do recurso interposto, proferirá decisão em última instância.
 
 § 7º Se subsistente o Auto de Infração, a Autuada terá prazo de 15 (quinze) dias para recolhimento da multa a contar da data de sua notificação.
 
@@ -934,7 +892,11 @@ Art. 41-C. Serão concedidas reduções nos valores de multa por infração desd
 
 I - se recolhidas dentro do prazo previsto para apresentação de impugnação ao Auto de Infração, haverá redução de 30% (trinta por cento) para pagamento integral da multa;
 
+I - se recolhidas dentro do prazo previsto para apresentação de impugnação ao Auto de Infração, haverá redução de 50% (cinquenta por cento) para pagamento integral da multa;
+
 II - se recolhida dentro do prazo previsto para apresentação de recurso à Diretoria Colegiada, haverá redução de 15% (quinze por cento), para pagamento integral da multa.
+
+II - se recolhida dentro do prazo previsto para apresentação de recurso ao CONSAB, haverá redução de 30% (trinta por cento), para pagamento integral da multa.
 
 Parágrafo único. Não haverá redução de valor da multa fora dos períodos e condições previstos neste artigo.
 
@@ -952,8 +914,6 @@ Parágrafo Único. Apenas medidas cautelares urgentes poderão ser tomadas antes
 
 Art. 46. Na aplicação de sanções serão considerados a natureza e a gravidade da infração, os danos dela resultantes para o serviço, para os usuários, para o meio ambiente, a vantagem auferida pelo infrator, as circunstâncias agravantes, os antecedentes do infrator e a reincidência específica.
 
-Art. 46. Na aplicação de sanções serão considerados a natureza e a gravidade da infração, os danos dela resultantes para o serviço e para os usuários, a vantagem auferida pelo infrator, as circunstâncias agravantes, os antecedentes do infrator e a reincidência específica.
-
 § 1º À AMAE cabe estabelecer por meio de Resolução a metodologia ou fórmula de cálculo do valor das multas que aplicar em caso de ocorrência de infração, devendo estabelecer o peso de cada item descrito no disposto no caput deste artigo e o percentual aplicável para aumento ou diminuição para o valor final da multa.
 
 § 2º Considera-se reincidência específica a repetição de falta de igual natureza, tipificada em mesmo dispositivo legal, contratual ou norma do ente regulador, cujo infrator já tenha sido notificado anteriormente, independente de aplicação de penalidade anterior.
@@ -968,11 +928,9 @@ Art. 49. A multa poderá ser imposta isoladamente ou em conjunto com outra sanç
 
 Parágrafo único. O pagamento de multa não exime o infrator da obrigação de reparar os danos resultantes da infração, caso existam.
 
-Parágrafo Único. Na aplicação da multa serão consideradas a condição econômica do infrator e o princípio da proporcionalidade entre a gravidade e a intensidade da sanção.
-
 Art. 50-A. No caso de não atingimento das metas de universalização e não intermitência do abastecimento, de redução de perdas e de melhoria dos processos de tratamento, conforme definido no art. 11-B da Lei Federal nº 11.445/2007, deverá ser iniciado processo administrativo pela AMAE com o objetivo de avaliar as ações a serem adotadas, incluídas as medidas sancionatórias, com eventual declaração de caducidade da concessão, assegurado o direito à ampla defesa.
 
-Art. 50. A pena de caducidade implicará a extinção da outorga e será aplicada conforme previsto em lei e nos instrumentos específicos de delegação.
+Art. 50. A pena de caducidade implicará a extinção da outorga e será aplicada conforme os termos da lei, em normas de referência da ANA e/ou nos instrumentos específicos de delegação.
 
 Art. 51. A declaração de inidoneidade será aplicada a quem tenha praticado atos ilícitos, visando frustrar os objetivos e metas de concessão, contrato, permissão ou autorização.
 
@@ -984,17 +942,15 @@ Parágrafo Único. O prazo de vigência da declaração de inidoneidade não ser
 
 Art. 51-A. O quadro de cargos de provimento em comissão, o quadro de cargos de provimento efetivo da Agência de Regulação dos Serviços Públicos de Saneamento Básico – AMAE e a sua remuneração estão previstos nos Anexos I a VII desta Lei Complementar.
 
-Art. 51-A. O quadro de cargos de provimento em comissão e o quadro de cargos de provimento efetivo da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE estão previstos nos Anexos I, II, III, IV e V, desta Lei Complementar.
+Art. 51-A. O quadro de cargos de provimento em comissão e o quadro de cargos de provimento efetivo da Agência de Regulação dos Serviços Públicos de Saneamento Básico AMAE estão previstos nos Anexos I, II, III, IV, V e VI, desta Lei Complementar.
 
 Parágrafo Único. A carga horária para os cargos comissionados criados por esta Lei Complementar é a prevista para cargos desta natureza no Estatuto dos Servidores do Município de Rio Verde - GO.
 
 )
 
-Art. 51-B. Os cargos do quadro de provimento efetivo da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE são cargos singulares.
-
 Art. 51-C. Os Servidores Públicos da AMAE são, em regra geral, regidos pelo Estatuto dos Servidores Públicos do Município de Rio Verde, pelo Plano de Cargos e Vencimentos dos Funcionários do Município, por esta lei, e, no que couber, pela Lei Complementar nº 182, de 06 de maio de 2020.
 
-Art. 51-C. O regime jurídico dos servidores da Agência Municipal de Regulação dos Serviços de Água e Esgoto de Rio Verde - AMAE/RIO VERDE é o estatutário, com observância, no que couber, do Plano de Cargos e Vencimentos dos Servidores em geral.
+Art. 51-C. O regime jurídico dos servidores da Agência de Regulação dos Serviços Públicos de Saneamento Básico AMAE é o estatutário, com observância, no que couber, do Plano de Cargos e Vencimentos dos Servidores em geral.
 
 **CAPÍTULO IX-B DAS NORMAS PROCEDIMENTAIS**
 
@@ -1004,7 +960,11 @@ Art. 51-C. O regime jurídico dos servidores da Agência Municipal de Regulaçã
 
 Art. 51-D. A comunicação entre a AMAE, os titulares e os prestadores de serviços de saneamento básico por ela regulados e/ou fiscalizados ocorrerá preferencialmente por meio eletrônico e destina-se a:
 
+Art. 51-D. A comunicação entre a AMAE e os prestadores de serviços de saneamento básico por ela regulados e/ou fiscalizados ocorrerá preferencialmente por meio eletrônico e destina-se a:
+
 I - cientificar os destinatários das comunicações acerca de decisões, recomendações, atos de natureza fiscal, intimações, notificações, entrega de guias e outros atos ou documentos inerentes aos serviços da AMAE;
+
+I - cientificar o prestador de serviços públicos de saneamento básico sobre quaisquer atos administrativos, ações fiscais, intimações, notificações, entrega de guias e avisos em geral;
 
 II - receber do prestador de serviços públicos de saneamento básico documentação eletrônica exigida no curso dos procedimentos fiscais ou apresentação de defesa e recurso no âmbito de processos administrativos.
 
