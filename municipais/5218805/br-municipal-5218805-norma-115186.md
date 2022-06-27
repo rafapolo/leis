@@ -2222,6 +2222,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-2 | 46 | 2.625,00 |
 | FG-2
 
+| 49 | 2.625,00 |
 | FG-2
 
 | FG-2
@@ -2236,6 +2237,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-4 | 137 | 1.575,00 |
 | FG-4
 
+| 140 | 1.575,00 |
 | FG-4
 
 | FG-4
@@ -2268,6 +2270,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 624 |   |
 | Total:
 
+| 630 |   |
 | Total:
 
 | Total:
@@ -2378,10 +2381,12 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 38
 
+| 2.625,00 |
 | FG-3 | 21
 
 19
 
+| 2.100,00 |
 | FG-4 | 42 | 1.575,00 |
 | FG-5 | 35 | 1.050,00 |
 | FG-6 | 20 | 787,50 |
@@ -2389,6 +2394,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | Total: | 189
 
 190
+
+|   |
 
 1\. Tabela 2 - Prefeitura Municipal de Rio Verde
 
@@ -2482,12 +2489,16 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-2 | 2 | 2.625,00 |
 | FG-3
 
+| 2 | 2.427,81 |
 | FG-4 | 2730
 
+| 1.820,86 |
 | FG-5 | 13 | 1.213,91 |
 | FG-6 | 3 | 787,50 |
 | FG-7 | 17 | 525,00 |
 | Total: | 7277
+
+|   |
 
 3\. Tabela 4 – Secretaria Municipal de Saúde – SMS
 
@@ -2683,7 +2694,14 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 |
 | FG-3 FG-2
 
+| Presidente da Comissão Especial de Licitação | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Planejamento e Gestão, que envolvem a presidência da Comissão na promoção das medidas necessárias ao processamento e julgamento das licitações, zelando pela observância dos princípios constitucionais atinentes à Administração Pública, das normas gerais da legislação federal específica, da ordem dos trabalhos e daqueles que forem estipulados no ato convocatório, convocação das reuniões da comissão, com antecedência mínima de 24 (vinte e quatro) horas, indicando a matéria a ser apreciada, presidência das reuniões da comissão, com direito ao voto de qualidade, proposição da comissão a padronização de atos convocatórios, atas, termos e declarações concernentes ao procedimento licitatório, encaminhamento do resultado final do julgamento para homologação e/ou adjudicação pela autoridade competente, após o decurso de todos os prazos recursais, assinatura dos editais de Concorrência, Tomada de Preços, Pregão, Convite, Concurso e Leilão, bem como os Pareceres relativos às Dispensas e Inexigibilidades de Licitação, e ainda os avisos a serem publicados e assinatura das atas referentes aos trabalhos da comissão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 12
+
+|
 | FG-2
+
+FG-3 | Presidente da Comissão Disciplinar e Atos de Pessoal
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Planejamento e Gestão, que envolvem a presidência da Comissão na condução de processos disciplinares e de atos que pessoal que envolvem os Servidores Públicos Municipais. É atribuída a Servidores Públicos Municipais com título de Bacharel em Direito. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de Designação.
 
 | FG-3
 
@@ -2878,6 +2896,14 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | FG-3
 
+| Gestor Administrativo e de Pessoal
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão administrativa e de pessoal. Tem a função de gerenciar, planejar e controlar as atividades e recursos da área administrativa, garantindo conformidade com as normas e leis. Atua ainda coordenando o processo de admissão, demissão e aposentadoria de servidores públicos municipais e presta auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a servidores públicos municipais com, no mínimo, nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação, se necessário.
+
+| 9
+
+6
+
 | FG-3
 
 | FG-3
@@ -2901,6 +2927,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 | 84
 
 30
+
+64
 
 | FG-5
 
