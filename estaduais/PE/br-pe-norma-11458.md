@@ -14,7 +14,7 @@ Art. 1º Fica assegurado aos servidores ocupantes dos cargos públicos integrant
 
 § 2º O disposto no _caput_ é extensivo, no que couber, ao previsto no art. 5º da [Lei Complementar nº 268, de 3 de abril 2014](https://legis.alepe.pe.gov.br/?lc2682014).
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º A partir do mês de outubro de 2015, o servidor da Rede Estadual de Ensino, lotado e em efetivo exercício nos espaços escolares que ofertam a educação básica no âmbito do Sistema Prisional do Estado, fará jus a gratificação instituída pela [Lei nº 14.874, de 11 de dezembro de 2012](https://legis.alepe.pe.gov.br/?lo148742012), nos valores, termos e condições ali definidos, cujo quantitativo será definido por meio de decreto.
 
 Parágrafo único. Os professores contratados temporariamente, na forma da [Lei nº 14.547, de 21 de dezembro de 2011](https://legis.alepe.pe.gov.br/?lo145472011), farão jus a gratificação estabelecida no _caput_, enquanto estiverem lotados e em efetivo exercício nos centros de ensino no âmbito do Sistema Prisional do Estado.
 

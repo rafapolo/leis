@@ -8,11 +8,19 @@ O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei Complementar:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Os professores participantes do Programa de Educação Integral, instituído pela [Lei Complementar nº 125, de 10 julho de 2008](https://legis.alepe.pe.gov.br/?lc1252008), lotados exclusivamente nas suas unidades escolares, farão jus à Gratificação de Localização Especial:
 
-I - [redação anterior não preservada na fonte]
+I - no valor nominal de R$ 2.357,00 (dois mil trezentos e cinquenta e sete reais) para as seguintes funções:
 
-II - [redação anterior não preservada na fonte]
+a) Diretores, Assistentes de Gestão, Secretários Escolares, Educadores de Apoio e Coordenadores de Biblioteca lotados e com exercício nas Escolas de Referência e Escolas Técnicas em regime integral, no formato de 45 (quarenta e cinco) horas-aula semanais ou 35 (trinta e cinco) horas-aula semanais de dupla jornada; e
+
+b) Professores, lotados e com exercício nas Escolas de Referência e Escolas Técnicas, em regime integral, no formato de 45 (quarenta e cinco) horas-aula semanais.
+
+II - no valor nominal de R$ 1.882,00 (um mil oitocentos e oitenta e dois reais) para as seguintes funções:
+
+a) Diretores, Assistentes de Gestão, Secretários Escolares, Educadores de Apoio, Coordenadores de Biblioteca e Professores lotados e com exercício nas Escolas de Referência em regime integral, no formato de 35 (trinta e cinco) horas-aula semanais; e
+
+b) Professores lotados e com exercício nas Escolas de Referência em regime integral, no formato de 35 (trinta e cinco) horas-aula semanais, de dupla jornada.
 
 Parágrafo único [redação anterior não preservada na fonte]
 
@@ -43,6 +51,10 @@ Art. 5º........................................................................
 § 2º Os professores lotados e com exercício nas Escolas de Referência e Escolas Técnicas cumprirão jornada de trabalho em regime integral no formato de 45 horas-aula semanais, com carga horária de 40 (quarenta) horas semanais, ou em regime integral no formato 35 horas-aula semanais, com carga horária de 33,33 (trinta e três inteiros e trinta e três centésimos) horas semanais, distribuídas em 5 (cinco) dias, de acordo com o funcionamento de cada escola. (NR)
 
 .........................................................................................................................”
+
+Art. 4º (REVOGADO)
+
+Art. 5º (REVOGADO)
 
 Art. 6º Os arts. 1º e 8º da [Lei nº 15.973, de 23 de dezembro de 2016](https://legis.alepe.pe.gov.br/?lo159732016), passam a vigorar com as seguintes alterações:
 
