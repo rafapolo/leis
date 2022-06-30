@@ -176,61 +176,91 @@ III - de primeira entrância, Juiz de Direito em unidade judiciária, de acordo 
 
 IV - de primeira entrância, a partir de sua instalação, Juiz de Direito em unidade judiciária, de acordo com a relação contida no item I.2.III - Primeira entrância - Segunda parte - do Anexo I desta lei complementar.
 
+V - (Revogado)
+
 Dispositivo revogado:
 
 "V - em Juiz de Fora, vinte e sete Juízes de Direito, sendo quatro do Juizado Especial;"
+
+VI - (Revogado)
 
 Dispositivo revogado:
 
 "VI - em Uberaba, vinte Juízes de Direito, sendo seis do Juizado Especial;"
 
+VII - (Revogado)
+
 Dispositivo revogado:
 
 "VII - em Montes Claros, dezoito Juízes de Direito, sendo dois do Juizado Especial;"
+
+VIII - (Revogado)
 
 Dispositivo revogado:
 
 "VIII - em Divinópolis e Governador Valadares, dezesseis Juízes de Direito, sendo três do Juizado Especial;"
 
+IX - (Revogado)
+
 Dispositivo revogado:
 
 "IX - em Araguari, onze Juízes de Direito, sendo três do Juizado Especial;"
+
+X - (Revogado)
 
 Dispositivo revogado:
 
 "X - em Pouso Alegre e Sete Lagoas, dez Juízes de Direito, sendo três do Juizado Especial;"
 
+XI - (Revogado)
+
 Dispositivo revogado:
 
 "XI - em Ipatinga, dez Juízes de Direito, sendo dois do Juizado Especial;"
+
+XII - (Revogado)
 
 Dispositivo revogado:
 
 "XII - em Conselheiro Lafaiete, Teófilo Otôni e Ribeirão das Neves, nove Juízes de Direito, sendo dois do Juizado Especial;"
 
+XIII - (Revogado)
+
 Dispositivo revogado:
 
 "XIII - em Barbacena, Passos, Poços de Caldas e Varginha, oito Juízes de Direito, sendo dois do Juizado Especial;"
+
+XIV - (Revogado)
 
 Dispositivo revogado:
 
 "XIV - em Cataguases, Ituiutaba, Muriaé, Patos de Minas e São João del-Rei, seis Juízes de Direito, sendo um do Juizado Especial;"
 
+XV - (Revogado)
+
 Dispositivo revogado:
 
 "XV - em Alfenas, Araxá, Coronel Fabriciano, Formiga, Itajubá, Itaúna, Pará de Minas, Patrocínio, Pedro Leopoldo, Santa Luzia, São Sebastião do Paraíso e Três Corações, cinco Juízes de Direito, sendo um do Juizado Especial;"
+
+XVI - (Revogado)
 
 Dispositivo revogado:
 
 "XVI - em Campo Belo, Caratinga, Curvelo, Itabira, Lavras, Leopoldina, Manhuaçu, Nanuque, Nova Lima, Ouro Preto, Paracatu, Pirapora, Ponte Nova, São Lourenço, Timóteo, Ubá, Unaí, Vespasiano e Viçosa, quatro Juízes de Direito, sendo um do Juizado Especial;"
 
+XVII - (Revogado)
+
 Dispositivo revogado:
 
 "XVII - em Além Paraíba, Almenara, Bocaiúva, Carangola, Diamantina, Frutal, Guaxupé, Ibirité, Janaúba, Januária, João Monlevade, Mantena, Oliveira, Santa Rita do Sapucaí, Santos Dumont e Visconde do Rio Branco, três Juízes de Direito, sendo um do Juizado Especial;"
 
+XVIII - (Revogado)
+
 Dispositivo revogado:
 
 "XVIII - em Andradas, Araçuaí, Arcos, Baependi, Boa Esperança, Bom Despacho, Brasília de Minas, Brumadinho, Caeté, Cambuí, Cássia, Caxambu, Congonhas, Conselheiro Pena, Esmeraldas, Guanhães, Inhapim, Itabirito, Itambacuri, Itapecerica, Iturama, João Pinheiro, Lagoa da Prata, Lagoa Santa, Machado, Manga, Manhumirim, Mariana, Matozinhos, Monte Carmelo, Muzambinho, Ouro Branco, Ouro Fino, Paraisópolis, Pedra Azul, Pitangui, Piumhi, Porteirinha, Sabará, Sacramento, Salinas, Santa Bárbara, São Francisco, São Gonçalo do Sapucaí, São João da Ponte, São João Nepomuceno, Três Pontas e Várzea da Palma, dois Juízes de Direito;"
+
+XIX - (Revogado)
 
 Dispositivo revogado:
 
@@ -4087,6 +4117,8 @@ Artigo acrescentado pelo art. 96 da Lei Complementar nº 135, de 27/6/2014.)
 Art. 300-H - Os serviços notariais e de registro vagos poderão ser anexados ou desanexados provisoriamente, pelo prazo máximo de seis meses, mediante portaria do Diretor do Foro da comarca, expedida em virtude de decisão fundamentada.
 
 Parágrafo único - O Diretor do Foro poderá sugerir ao Corregedor-Geral de Justiça a extinção de serviço notarial ou de registro vago para, ser for o caso, o órgão competente do Tribunal de Justiça apresentar proposição de lei com esse objetivo.
+
+300-I - (Revogado)
 
 Dispositivo revogado:
 
