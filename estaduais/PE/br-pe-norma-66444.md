@@ -2,19 +2,33 @@
 
 (Regulamentada pelo [Decreto n° 53.018, de 17 de junho de 2022](https://legis.alepe.pe.gov.br/?de530182022).)
 
+Institui benefício continuado para familiares dos falecidos, vítimas das chuvas ocorridas em 2022, nos municípios pernambucanos abrangidos pela Situação de Emergência decretada pelo Chefe do Poder Executivo Estadual ou Municipal, em decorrência do fenômeno meteorológico denominado Distúrbios Ondulatórios de Leste (DOL) ou Ondas de Leste (OL).
+
 O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituído benefício continuado mediante concessão de auxílio financeiro mensal a ser destinado aos familiares das vítimas falecidas em razão das chuvas ocorridas em 2022, nos municípios pernambucanos abrangidos pela Situação de Emergência decretada pelo Chefe do Poder Executivo Estadual ou Municipal, ante o fenômeno meteorológico denominado Distúrbios Ondulatórios de Leste (DOL) ou Ondas de Leste (OL).
 
 Parágrafo único. Para fins de aplicação desta Lei, a Situação de Emergência DECRETADA deverá estar registrada no Sistema Integrado de Informações sobre Desastres (S2ID), com reconhecimento de sua conformidade no disposto na Lei Federal nº 12.608, de 10 de abril de 2012, que Institui a Política Nacional de Proteção e Defesa Civil - PNPDEC e dispõe sobre o Sistema Nacional de Proteção e Defesa Civil - SINPDEC.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Para os fins desta Lei, consideram-se beneficiários o(a) cônjuge ou companheiro(a) sobrevivente e:
 
-I - [redação anterior não preservada na fonte]
+I - os descendentes das vítimas falecidas; ou
 
-II - [redação anterior não preservada na fonte]
+II - os ascendentes das vítimas falecidas; ou
+
+III - os irmãos menores das vítimas falecidas.
+
+§ 1º Em relação aos beneficiários descendentes e irmãos, farão jus ao benefício até completarem 21 (vinte e um) anos, observado o seguinte:
+
+I - os beneficiários que comprovem estar matriculados em instituição de ensino superior continuam a fazer jus ao benefício até completarem 24 (vinte e quatro) anos; e
+
+II - os beneficiários em situação de invalidez, ou que, nos termos da Lei Federal nº 13.146, de 6 de julho de 2015, sejam pessoas com deficiência, fazem jus ao benefício independentemente de idade.
+
+§ 2º Os ascendentes apenas farão jus ao benefício caso não haja cônjuge ou companheiro (a), nem descendentes beneficiários.
+
+§ 3º Os irmãos apenas farão jus ao benefício caso não haja cônjuge ou companheiro (a), nem descendentes ou ascendentes beneficiários.
 
 Art. 3º O benefício continuado de que trata o art.1º corresponderá ao valor mensal de 1 (um) salário mínimo por família, devendo ser proporcionalmente rateado entre os beneficiários previstos no art. 2º.
 
@@ -24,7 +38,7 @@ I - se comprovado o cometimento de fraude para fins de percepção do benefício
 
 II - com a morte do último beneficiário do mesmo grupo familiar; ou
 
-III - [redação anterior não preservada na fonte]
+III - quando os descendentes e irmãos beneficiários completarem 21 (vinte e um) anos, observado o disposto nos incisos I e II do § 1º do art. 2º.
 
 § 1º O cometimento de fraude para fins de qualificação como beneficiário ensejerá a suspensão do pagamento do benefício, bem como a adoção das medidas legais para o ressarcimento ao Erário e a apuração de responsabilidade penal do infrator, quando cabível.
 
