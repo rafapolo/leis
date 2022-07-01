@@ -176,7 +176,7 @@ III - ser habilitado para a condução de veículos automotores, no mínimo na C
 
 IV - possuir altura mínima de 1,65 m para homens e 1,60 m para mulheres.
 
-V - [redação anterior não preservada na fonte]
+V - ter, no máximo, 30 (trinta) anos de idade completos na data de inscrição no concurso público para ingresso na carreira de Militar do Estado.
 
 Art. 22. Depois de concluído com aproveitamento o Curso de Formação de Oficiais, será o Aluno-Oficial nomeado Aspirante-a-Oficial e, nessa condição, realizará estágio probatório na forma prevista no Estatuto dos Policiais Militares do Estado de Pernambuco, sendo promovido a Segundo-Tenente e incluído como Oficial de Carreira do Quadro de Oficiais Policiais Militares (QOPM) ou do Quadro de Oficiais Combatente (QOC), desde que venha a ser declarado apto no referido estágio, mediante julgamento da Comissão de Promoção de Oficiais.
 
@@ -186,9 +186,9 @@ Art. 23. A ordem hierárquica de colocação dos Oficiais resultará da classifi
 
 **Do Quadro de Oficiais de Saúde (QOS)**
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. É requisito particular para o ingresso no QOS ter, no máximo, 30 (trinta) anos de idade completos na data de inscrição no concurso público para ingresso na carreira de Militar do Estado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Quanto ao requisito particular previsto no _caput_, para o ingresso no QOS, exclusivamente para o Quadro de Oficiais Médicos (QOM), é necessário ter, no máximo, 35 (trinta e cinco) anos de idade completos na data de inscrição no concurso público para ingresso na carreira de Militar do Estado.
 
 Art. 25. O aluno que concluir o Curso de Formação de Oficiais de Saúde (CFOS), com aproveitamento, satisfeitos os demais requisitos previstos nesta Lei Complementar, realizará um estágio probatório como Aspirante-a-Oficial, conforme previsto no Estatuto dos Policiais Militares do Estado de Pernambuco, sendo promovido a Segundo-Tenente e incluído como Oficial de Carreira no Quadro de Oficiais de Saúde (QOS) para o qual concorreu, desde que seja declarado apto no referido estágio, mediante julgamento da Comissão de Promoção de Oficiais.
 
@@ -228,7 +228,7 @@ V - possuir altura mínima de 1,65 m para homens e 1,60 m para mulheres;
 
 VI - ter concluído o ensino médio ou correspondente, em instituição de ensino reconhecida nos moldes da legislação federal, no ato da matrícula no respectivo Curso de Formação;
 
-VII - [redação anterior não preservada na fonte]
+VII - ter, no máximo, 30 (trinta) anos de idade completos na data de inscrição no concurso público para ingresso na carreira de Militar do Estado e, no mínimo, 18 (dezoito) anos completos, na data de ingresso na carreira de Militar do Estado.
 
 VIII - ser habilitado para a condução de veículos automotores, no mínimo na Categoria B.
 

@@ -106,9 +106,9 @@ IV - Agente de Polícia, símbolo de nível "QPC"; (Denominação da penúltima 
 
 V - Escrivão de Polícia, símbolo de nível "QPC";
 
-VI - [redação anterior não preservada na fonte]
+VI - Agente de Perícia Criminal, símbolo de nível “QPC”;
 
-VII - [redação anterior não preservada na fonte]
+VII - Agente de Medicina Legal, símbolo de nível “QPC”;
 
 VIII - Dactiloscopista Policial, símbolo de nível "QPC";
 
