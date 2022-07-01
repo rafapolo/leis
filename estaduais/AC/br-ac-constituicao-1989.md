@@ -2782,6 +2782,12 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **§ 2º** Fica estabelecido o prazo máximo de sessenta dias para o pagamento da indenização extraordinária de que trata o **caput** deste artigo.
 
+**Art. 41.** Os ex servidores do Departamento Estadual de Trânsito - DETRAN/AC e do Departamento Estadual de Água e Saneamento - DEPASA, atual Serviço de Água e Esgoto do Estado do Acre - SANEACRE, contratados na forma do art. 27, inciso X, desta Constituição e de sua respectiva lei regulamentadora, farão jus a uma indenização extraordinária, correspondente a um salário mínimo, por cada ano de efetivo exercício, desde que a rescisão tenha ocorrido de forma involuntária e sem justa causa, e, que não tenham recebido indenização ordinária.
+
+**§ 1º** Para efeito do pagamento da indenização de que trata o **caput** do presente artigo serão contabilizados, como de efetivo exercício, todo o tempo de serviço prestado pelos servidores em seus respectivos cargos temporários, independentemente da quantidade de contratos provisórios celebrados entre estes e a administração pública.
+
+**§ 2º** Fica estabelecido o prazo máximo de sessenta dias para o pagamento da indenização extraordinária de que trata o **caput** deste artigo.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
