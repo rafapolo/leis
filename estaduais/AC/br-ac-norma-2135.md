@@ -56,6 +56,8 @@ Dispõe sobre a remuneração dos cargos de provimento efetivo e em comissão da
 
 **§ 9º** Aos servidores pertencentes às categorias funcionais Analista Legislativo e Técnico Legislativo - especialidade Taquígrafo é devida Gratificação de Atividade Taquigráfica, correspondente a um ponto zero vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Superior ou percentual equivalente na tabela de vencimento do Grupo Ocupacional de Nível Médio.
 
+**§ 10.** Aos servidores que desempenhem suas atribuições na Polícia Legislativa é devida Gratificação de Risco de Vida - GRV, correspondente a um ponto dez vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Médio da ALEAC ou Superior, para os que ingressarem no Quadro de Pessoal após a edição desta lei. (A Lei nº 3.955, de 01/07/2022, institui Vantagem Pessoal Nominalmente Identificada – VPNI a servidores que estejam percebendo a vantagem prevista neste dispositivo há cinco anos consecutivos) (Revogado)
+
 **§ 11.** Aos servidores pertencentes às categorias funcionais Analista Legislativo e Técnico Legislativo, níveis médio, básico e elementar, no número máximo de vinte e três, é devida Gratificação de Apoio Administrativo - GAA, de acordo com os seguintes níveis:
 
 **I –** Nível I, correspondente a um ponto trinta e cinco vezes o valor da referência inicial da Tabela de Vencimento do Grupo Ocupacional de nível superior ou percentual equivalente na Tabela de Vencimento do Grupo Ocupacional a que pertença o servidor, será concedida a um servidor lotado na Consultoria Legislativa;
