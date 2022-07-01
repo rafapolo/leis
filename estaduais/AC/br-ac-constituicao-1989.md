@@ -2788,6 +2788,26 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 
 **§ 2º** Fica estabelecido o prazo máximo de sessenta dias para o pagamento da indenização extraordinária de que trata o **caput** deste artigo.
 
+**Art. 42.** Fica instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual da Juventude, a ser regulado por Lei Complementar, destinado a financiar as ações destinadas à Juventude, cujo objetivo deve ser a construção e implementação de um Piano Estadual da Juventude.
+
+**Parágrafo único.** O Fundo deve atender, na forma de seu regulamento, aos objetivos traçados pela Política Estadual da Juventude, em consonância com o disposto no Estatuto da Juventude, Lei n. 12.852/2013.
+
+**Art. 43.** Compõe o Fundo Estadual de Juventude:
+
+**I -** dotações orçamentárias próprias do Estado;
+
+**Il -** doações, repasses, subvenções, contribuições ou quaisquer outras transferências de Pessoas Físicas ou Jurídicas de Direito Público ou Privado do país ou exterior;
+
+**III -** verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais federais e estrangeiras;
+
+**IV -** recursos oriundos de repasse de 0,09% (nove décimos por cento) do ICMS de bebidas alcoólicas e do fumo, como política compensatória para a juventude;
+
+**V -** recursos provenientes de multas de trânsito de competência estadual;
+
+**VI -** outras receitas a serem definidas na regulamentação do referido Fundo;
+
+**Art. 68.** os recursos do Fundo são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
+
 **ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE**, com função Constituinte, na cidade de Rio Branco, em 03 de outubro de 1989; 167º ano da Independência, 100º da República, 86º do Tratado de Petrópolis e 27º do Estado do Acre.
 
 Félix Pereira PMDB Presidente
