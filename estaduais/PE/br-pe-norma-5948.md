@@ -482,6 +482,18 @@ XXVII - executar outras atividades que lhe forem correlatas, ou conferidas legal
 
 § 2º A Controladoria-Geral, no desempenho de suas funções, poderá solicitar às unidades componentes da estrutura administrativa da Defensoria Pública-Geral quaisquer documentos ou informações relativos aos serviços e atividades desempenhados, por meio do Defensor Público-Geral.
 
+Art. 21-H. Fica instituído o Diário Eletrônico da Defensoria Pública - DEDPE -, meio oficial de comunicação, publicidade e divulgação dos atos administrativos da Defensoria Pública do Estado de Pernambuco.
+
+§ 1° O Diário Eletrônico da Defensoria Pública será publicado na rede mundial de computadores, no sítio da Defensoria Pública do Estado de Pernambuco, endereço eletrônico www.defensoria.pe.def.br e poderá ser consultado por qualquer interessado em qualquer lugar e equipamento que tenha acesso à internet, independentemente de qualquer tipo de cadastramento.
+
+§ 2º Os sistemas a serem desenvolvidos pelos órgãos da Defensoria Pública para os fins da presente Lei Complementar, deverão usar, preferencialmente, programas com código aberto, acessíveis ininterruptamente por meio da rede mundial de computadores, priorizando-se a sua padronização.
+
+§ 3º A criação do Diário Eletrônico da Defensoria Pública deverá ser acompanhada de ampla divulgação, e o ato administrativo correspondente será publicado durante 30 (trinta) dias no Diário Oficial do Estado.
+
+§ 4° As edições do Diário Eletrônico da Defensoria Pública atenderão aos requisitos de autenticidade, integridade, validade jurídica e interoperabilidade.
+
+§ 5° O Defensor Público-Geral do Estado, por meio de ato normativo, regulamentará a presente Lei Complementar no âmbito da Defensoria Pública do Estado de Pernambuco.
+
 **Da Assessoria de Segurança Institucional**
 
 § 4° [redação anterior não preservada na fonte]
