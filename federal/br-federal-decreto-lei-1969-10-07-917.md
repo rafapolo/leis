@@ -30,11 +30,13 @@ c) semeadura;
 
 d) povoamento de água;
 
-e) [redação anterior não preservada na fonte]
+e) combate a incêndios em todos os tipos de vegetação;
 
 f) outros empregos que vierem a ser aconselhados.
 
 § 3º Enquanto a iniciativa privada não estiver em condições de desenvolver as atividades de pesquisa e treinamento de pessoal, em relação à Aviação Agrícola, o Ministério da Agricultura delas se incumbirá.
+
+§ 4º As atividades referidas na alínea e do § 2º deste artigo poderão ser incentivadas pelo poder público e constarão das políticas, programas e planos governamentais de prevenção e combate aos incêndios florestais, inclusive por meio da formação e treinamento de pilotos.
 
 Art. 3º Ao Ministério da Agricultura, ouvidos, quando fôr o caso, os demais Ministérios interessados, incumbe:
 
