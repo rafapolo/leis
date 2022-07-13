@@ -28,6 +28,32 @@ VII - desenvolver princípios de resiliência, de paz, de não violência e de s
 
 VIII - promover o resgate da cidadania e o respeito aos direitos humanos.
 
+Art. 3º-A. Os estabelecimentos de ensino do Estado de Pernambuco, sempre que identificarem casos suspeitos de distúrbios comportamentais entre alunos, comunicarão, sob sigilo, aos familiares ou responsáveis.
+
+§ 1º Não cabe aos estabelecimentos de ensino a realização de diagnósticos sobre a efetiva existência dos distúrbios comportamentais de que trata esta Lei, mas unicamente, quando tal for possível, a comunicação da constatação de que o aluno apresenta indícios das referidas enfermidades.
+
+§ 2º Para os fins do _caput_, consideram-se, dentre outros, distúrbios comportamentais:
+
+I - ansiedade;
+
+II - Transtorno Obsessivo-Compulsivo - TOC;
+
+III - depressão;
+
+IV - mania;
+
+V - fobia;
+
+VI - Transtorno do Déficit de Atenção com Hiperatividade - TDAH;
+
+VII - Transtorno do Espectro Autista - TEA;
+
+VIII - psicose;
+
+IX - uso e dependência de substâncias psicoativas; e,
+
+X - comportamentos antissociais.
+
 Art. 4º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 Art. 5º Esta Lei entra em vigor na data de sua publicação.
