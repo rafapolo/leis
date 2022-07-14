@@ -2688,6 +2688,8 @@ I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-l
 
 II - o Conselho da Justiça Federal, cabendo-lhe exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante. [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
+§ 2º No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-125-14-julho-2022-792987-publicacaooriginal-165736-pl.html)
+
 § 3º Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos:
 
 I - ações penais;
@@ -2699,6 +2701,8 @@ III - ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos
 IV - ações que possam gerar inelegibilidade;
 
 V - hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do Superior Tribunal de Justiça;
+
+VI - outras hipóteses previstas em lei. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-125-14-julho-2022-792987-publicacaooriginal-165736-pl.html)
 
 **Seção IV**
 
