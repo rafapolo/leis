@@ -4812,6 +4812,10 @@ IV - __
 
 § 11. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-120-5-maio-2022-792600-publicacaooriginal-165225-pl.html)
 
+§ 12. Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-124-14-julho-2022-792986-publicacaooriginal-165735-pl.html)
+
+§ 13. A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-124-14-julho-2022-792986-publicacaooriginal-165735-pl.html)
+
 Art. 199. A assistência à saúde é livre à iniciativa privada.
 
 § 1º As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
