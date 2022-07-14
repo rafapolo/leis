@@ -5370,6 +5370,8 @@ VI - promover a educação ambiental em todos os níveis de ensino e a conscient
 
 VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade;
 
+VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A. _ _
+
 § 2º Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.
 
 § 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
@@ -6813,6 +6815,8 @@ II - a abertura do crédito extraordinário para seu atendimento dar-se-á indep
 III - a dispensa das limitações legais, inclusive quanto à necessidade de compensação:
 
 a) à criação, à expansão ou ao aperfeiçoamento de ação governamental que acarrete aumento de despesa; e
+
+b) à renúncia de receita que possa ocorrer. __ [_(Artigo 3º da Emenda Constitucional nº 123, de 2022, que acresceu o art. 120 ao Ato das Disposições Constitucionais Transitórias, declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 7.212, publicada no DOU de 13/8/2024)_](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6446436)
 
 Art. 121. As contas referentes aos patrimônios acumulados de que trata o § 2º do art. 239 da Constituição Federal cujos recursos não tenham sido reclamados por prazo superior a 20 (vinte) anos serão encerradas após o prazo de 60 (sessenta) dias da publicação de aviso no Diário Oficial da União, ressalvada reivindicação por eventual interessado legítimo dentro do referido prazo.
 
