@@ -2,11 +2,13 @@
 
 (Regulamentada pelo [Decreto nº 53.017, de 17 de junho de 2022](https://legis.alepe.pe.gov.br/?de530172022).)
 
+Autoriza a realização da transferência de recursos financeiros da ordem de R$ 150.733.279,56 (cento e cinquenta milhões, setecentos e trinta e três mil, duzentos e setenta e nove reais e cinquenta e seis centavos), pelo Estado de Pernambuco, aos municípios abrangidos pela Situação de Emergência declarada pelo Chefe do Poder Executivo Estadual ou Municipal, na forma que indica, para aplicação pelos Poderes Executivos locais na concessão do auxílio financeiro emergencial - Auxílio Pernambuco.
+
 O GOVERNADOR DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica autorizada a transferência de recursos financeiros da ordem R$ 150.733.279,56 (cento e cinquenta milhões, setecentos e trinta e três mil, duzentos e setenta e nove reais e cinquenta e seis centavos), pelo Estado de Pernambuco, a serem distribuídos entre os municípios pernambucanos abrangidos pela Situação de Emergência declarada pelo Chefe do Poder Executivo Estadual ou Municipal, para concessão de auxílio financeiro emergencial, denominado Auxílio-Pernambuco, de caráter provisório, com a finalidade de mitigação de danos materiais sofridos pelas famílias de baixa renda, comprovadamente atingidas pelas fortes chuvas que justificaram a declaração de situação anormal e que preencham os requisitos previstos nesta Lei.
 
 § 1º Para fins de aplicação desta Lei, a Situação de Emergência DECRETADA deverá estar registrada no Sistema Integrado de Informações sobre Desastres (S2ID), com reconhecimento de sua conformidade com o disposto na Lei Federal nº 12.608, de 10 de abril de 2012, que institui a Política Nacional de Proteção e Defesa Civil - PNPDEC e dispõe sobre o Sistema Nacional de Proteção e Defesa Civil - SINPDEC.
 
@@ -40,6 +42,12 @@ civil, penal e administrativamente.
 
 § 2º Ao servidor público que concorra para a conduta ilícita prevista no _caput_ será aplicada, nas condições a serem estabelecidas em regulamento e sem prejuízo das sanções penais e administrativas cabíveis, multa nunca inferior ao dobro do valor pago indevidamente, atualizado, anualmente, até seu pagamento, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo - IPCA, divulgado pelo Instituto Brasileiro de Geografia e Estatística - IBGE.
 
+Art. 6º-A Será de acesso público, garantido por meio de disponibilização de dados a ser efetuada pelos respectivos Municípios, a relação dos beneficiários e dos respectivos benefícios do Programa Auxílio Pernambuco, de que trata esta Lei.
+
+§ 1º As informações de que trata o _caput_ deverão ser inseridas em área específica do portal da transparência de cada Município responsável pelo repasse do Auxílio.
+
+§ 2º A coleta, armazenamento, análise, compartilhamento, exclusão e demais manipulações de dados pessoais efetuadas para cumprimento desta Lei deverão atender aos preceitos da Lei Geral de Proteção de Dados - LGPD, Lei nº 13.709, de 14 de agosto de 2018, e às orientações do guia orientativo “Tratamento de dados pessoais pelo Poder Público”, publicado pela Autoridade Nacional de Proteção de Dados - ANPD, ou outro que vier a substitui-lo.
+
 Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.
 
 § 1º Fica o Poder Executivo autorizado a compatibilizar, no que couber, as alterações que se fizerem necessárias no [Plano Plurianual - PPA (quadriênio 2020-2023)](https://legis.alepe.pe.gov.br/?lo175492021) e as dotações orçamentárias aprovadas na [Lei Orçamentária Anual](https://legis.alepe.pe.gov.br/?lo175502021) ao disposto nesta Lei.
@@ -67,6 +75,8 @@ ERNANI VARJAL MEDICIS PINTO
 **ANEXO ÚNICO**
 
 **AUXÍLIO PERNAMBUCO**
+
+.
 
 MUNICÍPIO
 
