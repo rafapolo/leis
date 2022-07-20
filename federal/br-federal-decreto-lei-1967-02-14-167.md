@@ -386,11 +386,13 @@ V - incubadoras, chocadeiras, criadeiras, pinteiros e galinheiros desmontáveis 
 
 Parágrafo único. O penhor será anotado nos assentamentos próprios da repartição competente para expedição de licença dos veículos, quando fôr o caso.
 
-Art. 57 [redação anterior não preservada na fonte]
+Art. 57\. Os bens apenhados poderão ser objeto de novo penhor cedular em grau subsequente ao penhor originalmente constituído.
 
 Art. 58\. Em caso de mais de um financiamento, sendo os mesmos o emitente da cédula, o credor e os bens apenhados, poderá estender-se aos financiamentos subseqüentes o penhor originariamente constituído, mediante menção da extensão nas cédulas posteriores, reputando-se um só penhor com cédulas rurais distintas.
 
 § 1º A extensão será apenas averbada à margem da inscrição anterior e não impede que sejam vinculados outros bens à garantia.
+
+§ 2º (Revogado)
 
 § 3º Não será possível a extensão da garantia se tiver havido endôsso ou se os bens vinculados já houverem sido objeto de nova gravação para com terceiros.
 
@@ -410,9 +412,13 @@ Seção II
 
 Dos Prazos e Prorrogações da Cédula de Crédito Rural
 
-Art. 61 [redação anterior não preservada na fonte]
+Art. 61. O prazo do penhor rural, agrícola ou pecuário, não excederá o da obrigação garantida e, embora vencido, permanecerá a garantia enquanto subsistirem os bens que a constituem ou a obrigação garantida.
 
-Art. 62 [redação anterior não preservada na fonte]
+Parágrafo único. (Revogado)
+
+Art. 62\. Nas prorrogações de que trata o art. 13 deste Decreto-Lei, ainda que efetuadas após o vencimento original da operação, ficam dispensadas a lavratura de termo aditivo e a assinatura do emitente, bastando, para todos os efeitos, a anotação pelo credor no instrumento de crédito, salvo nas hipóteses estabelecidas pelo poder público.
+
+Parágrafo único. (Revogado)
 
 CAPÍTULO VIII
 
@@ -447,6 +453,8 @@ Art. 74\. Dentro do prazo da nota promissória rural e da duplicata rural, poder
 Parágrafo único. Ocorrida a hipótese, o credor declarará, no verso do título, sobre sua assinatura, a importância recebida e a data do recebimento, tornando-se exigível apenas, o saldo.
 
 Art. 75\. Na hipótese de nomeação, por qualquer circunstância, de depositário para os bens apenhados, instituído judicial ou convencionalmente, entrará ele também na posse imediata das máquinas e de todas as instalações e pertences acaso necessários à transformação dos referidos bens nos produtos a que se tiver obrigado o emitente na respectiva cédula.
+
+Art. 76\. (Revogado)
 
 Art. 77\. As cédulas de crédito rural, a nota promissória rural e a duplicata rural obedecerão aos modelos anexos de números 1 a 6.
 
