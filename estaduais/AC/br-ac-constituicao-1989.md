@@ -2110,6 +2110,8 @@
 
 **§ 9º** O valor global das emendas parlamentares será de R$ 24.000.000,00 (vinte quatro milhões de reais), cabendo a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre definir a quantidade e o valor das emendas individuais, bem como, o limite para cada parlamentar.
 
+**§ 10** As emendas individuais poderão ser alteradas em sua destinação e/ou aplicação, obedecendo ao disposto no § 4º, até o final do primeiro semestre do exercício financeiro vigente.
+
 **Art. 161.** São vedados:
 
 **I -** o início de programas ou projetos não incluídos na Lei Orçamentária anual;
