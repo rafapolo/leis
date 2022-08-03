@@ -956,9 +956,15 @@ DOS CORRETORES DE SEGUROS
 
 Art. 122 [redação anterior não preservada na fonte]
 
-Art. 123 [redação anterior não preservada na fonte]
+Art. 123. O exercício da profissão de corretor de seguros depende de prévia habilitação e registro pelas entidades autorreguladoras de corretagem de seguros ou pela Susep, na forma definida pelo CNSP.
 
-Art. 124 [redação anterior não preservada na fonte]
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+Art. 124. As comissões de corretagem somente poderão ser pagas a corretor de seguros devidamente habilitado e deverão ser informadas aos segurados quando solicitadas.
 
 Art. 125 [redação anterior não preservada na fonte]
 
@@ -966,15 +972,29 @@ Parágrafo único [redação anterior não preservada na fonte]
 
 Art. 126. O corretor de seguros responderá civilmente perante os segurados e as Sociedades Seguradoras pelos prejuízos que causar, por omissão, imperícia ou negligência no exercício da profissão.
 
-Art. 127 [redação anterior não preservada na fonte]
+Art. 127. Caberá responsabilidade profissional perante a Susep ou perante as entidades autorreguladoras do mercado de corretagem, na forma definida pelo CNSP, ao corretor que deixar de cumprir as leis, os regulamentos e as resoluções em vigor, ou que der causa dolosa ou culposa a prejuízos às sociedades seguradoras ou aos segurados.
 
 Art. 127-A. As entidades autorreguladoras do mercado de corretagem terão autonomia administrativa, financeira e patrimonial, operando sob a supervisão da Superintendência de Seguros Privados (Susep), aplicando-se a elas, inclusive, o disposto no art. 108 deste Decreto-Lei.
 
 Parágrafo único. Incumbe às entidades autorreguladoras do mercado de corretagem, na condição de órgãos auxiliares da Susep, fiscalizar os respectivos membros e as operações de corretagem que estes realizarem.
 
-Art. 128 [redação anterior não preservada na fonte]
+Art. 128. O corretor de seguros estará sujeito às seguintes penalidades:
 
-Parágrafo único [redação anterior não preservada na fonte]
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
+I - advertência;
+
+II - multa prevista no inciso IV do caput do art. 108 desta Lei;
+
+III - suspensão temporária do exercício da profissão;
+
+IV - cancelamento do registro.
+
+Parágrafo único. As penalidades serão aplicadas pela Susep ou pelas entidades autorreguladoras do mercado de corretagem, em processo regular, na forma definida pelo CNSP.
 
 Art. 128-A. Os corretores de seguros que não se associarem ou se filiarem a uma entidade autorreguladora do mercado de corretagem de forma facultativa deverão ser supervisionados pela Susep. [(Artigo vetado na Lei nº 14.430, de 3/8/2022, mantido pelo Congresso Nacional e publicado no DOU de 22/12/2022)](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14430-3-agosto-2022-793067-promulgacaodevetos-166576-pl.html)
 
