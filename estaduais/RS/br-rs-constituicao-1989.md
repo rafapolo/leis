@@ -3288,6 +3288,7 @@ Art. 127. O policial civil e militar, o bombeiro
 militar e os servidores dos quadros do Instituto-Geral de Perícias e da Polícia
 Penal, quando feridos em serviço, terão direito ao custeio integral, pelo
 Estado, das despesas médicas, hospitalares e de reabilitação para o exercício
+de atividades que lhes garantam a subsistência.
 
 Parágrafo único. Lei disporá sobre a promoção extraordinária
 do servidor integrante dos quadros da Polícia Civil, do Instituto-Geral de
@@ -3478,6 +3479,7 @@ pela Emenda Constitucional n.º 82, de 10/08/22 )
 Art. 136-A. À Polícia Penal, vinculada ao órgão
 administrador do sistema penal do Estado, essencial à segurança pública e à
 execução penal, compete a segurança e a administração dos estabelecimentos
+penais, na forma da lei.
 
 § 1.º O quadro
 de servidores da Polícia Penal contará com categorias funcionais com
@@ -3490,41 +3492,39 @@ pela Emenda Constitucional n.º 82, de 10/08/22 )
 
 § 2.º Poderão ser objeto de execução indireta as
 atividades materiais acessórias, instrumentais ou complementares desenvolvidas
+em estabelecimentos penais.
 
 CAPÍTULO II
 
 DA POLÍTICA PENITENCIÁRIA
 
-Art. 137. A política penitenciária do Estado, cujo objetivo é a
 reeducação, a reintegração social e a ressocialização dos presos, terá como
 prioridades:
 
-I - a
 regionalização e a municipalização dos estabelecimentos penitenciários;
 
-II -
 a manutenção de colônias penais agrícolas e industriais;
 
-III -
 a escolarização e profissionalização dos presos.
 
-§ 1.º Para
 implementação do previsto no inciso III, poderão ser estabelecidos programas
 alternativos de educação e trabalho remunerado em atividade industrial,
 agrícola e artesanal, através de convênios com entidades públicas ou privadas.
 
-§ 2.º Na medida
 de suas possibilidades, o preso ressarcirá ao Estado as despesas decorrentes da
 execução da pena e da medida de segurança.
 
 Art. 137. A
 política penitenciária do Estado, cujo objetivo é a reintegração social das
+pessoas presas, terá como prioridades:
 
 I - a regionalização dos
+estabelecimentos penais;
 
 II - a execução de
 políticas públicas voltadas à qualificação da custódia e aos mecanismos de
 classificação das pessoas presas, com vistas à individualização da execução da
+pena;
 
 III - a expansão da
 assistência jurídica, social, religiosa, material, à saúde e à educação; (Redação
@@ -3532,6 +3532,7 @@ dada pela Emenda Constitucional n.º 82, de 10/08/22 )
 
 IV - a elevação dos
 níveis de escolaridade, educação profissional e empregabilidade da população
+prisional;
 
 V - a geração de
 oportunidades de trabalho prisional, especialmente o remunerado. (Redação
