@@ -196,6 +196,8 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 Art. 48 A Assembleia Legislativa ou sua Comissão competente, ante indício de despesas não autorizadas, ainda que sob forma de investimentos não programados ou de subsídios não aprovados, poderá solicitar à autoridade governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários. § 1º Não prestados os esclarecimentos, ou considerados insuficientes, a Assembleia Legislativa ou a Comissão referida no “caput” deste artigo solicitará ao Tribunal pronunciamento conclusivo sobre a matéria, no prazo de trinta dias. § 2º Entendendo o Tribunal irregular a despesa, a Assembleia Legislativa, se julgar que o gasto possa causar dano irreparável ou grave lesão à economia pública, determinará sua sustação.
 
+Art. 49 [redação anterior não preservada na fonte]
+
 Art. 50 Os Conselheiros do Tribunal de Contas terão as mesmas garantias, prerrogativas, vedações, impedimentos, remuneração e vantagens dos Desembargadores, sendo sua aposentadoria e a pensão de seus dependentes regulada na forma prevista nos arts. 140-A, 140-B, 140-C, 140-D, 140-E e 140-F desta Constituição. § 1º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 184-1, julgada em 25/06/1993, publicada no DJ em 27/08/1993)
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
