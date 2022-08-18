@@ -36,9 +36,11 @@ II - o contribuinte deverá apresentar à SEFAZ, a cada período de 6 (seis) mes
 
 I - 31 de dezembro de 2032, produtor ou industrial;
 
-II - [redação anterior não preservada na fonte]
+II - 31 de dezembro de 2032, comercial; ou
 
 III - 31 de dezembro de 2018, demais estabelecimentos.
+
+§ 3º A partir de 1º de janeiro de 2029, o benefício previsto no inciso II do § 2º deve observar o disposto no § 5º da cláusula décima do Convênio ICMS 190/2017.
 
 Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.
 
