@@ -380,7 +380,7 @@ III - [redação anterior não preservada na fonte]
 
 § 11. Excepcionalmente para o exercício de 2021, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 48.000.000,00 (quarenta e oito milhões de reais).
 
-§ 12 [redação anterior não preservada na fonte]
+§ 12. Excepcionalmente para o exercício de 2022, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 168.000.000,00 (cento e sessenta e oito milhões de reais).
 
 § 14. Excepcionalmente para o exercício de 2024, fica o Poder Executivo Estadual autorizado a contribuir com repasses extras que totalizem até R$ 150.000.000,00 (cento e cinquenta milhões de reais). Acrescido pelo art. 2° da [Lei Complementar n° 525, de 22 de dezembro de 2023](https://legis.alepe.pe.gov.br/?lc5252023).)
 
