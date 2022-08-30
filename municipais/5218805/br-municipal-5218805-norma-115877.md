@@ -4189,7 +4189,9 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Cirurgião Dentista para pacientes com necessidades especiais | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | Educador Físico atenção primária | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | Enfermeiro Plantonista | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
+| Enfermeiro Plantonista | R$ 4.750,00 | R$ 4.987,50 | R$ 5.236,88 | R$ 5.498,72 | R$ 5.773,65 | R$ 6.062,34 | R$ 6.365,45 | R$ 6.683,73 |
 | Enfermeiro Saúde da Família e Comunidade | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
+| Enfermeiro Saúde da Família e Comunidade | R$ 4.750,00 | R$ 4.987,50 | R$ 5.236,88 | R$ 5.498,72 | R$ 5.773,65 | R$ 6.062,34 | R$ 6.365,45 | R$ 6.683,73 |
 | Especialista em regulação e vigilância sanitária | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | Farmacêutico generalista | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | **CARGO** | **A** **(Estágio Probatório)** | **B** **(3 a 8 anos)** | **C** **(8 a 13 anos)** | **D** **(13 a 18)** | **E** **(18 a 23)** | **F** **(23 a 28)** | **G** **(28 a 33)** | **H** **(33 a 38)** |
@@ -4207,7 +4209,9 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Nutricionista em Atenção Primária | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | Psicólogo em Saúde Mental | R$ 2.835,00 | R$ 2.976,75 | R$ 3.125,58 | R$ 3.281,86 | R$ 3.445,96 | R$ 3.618,25 | R$ 3.799,17 | R$ 3.989,12 |
 | Técnico em Enfermagem da família e comunidade | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
+| Técnico em Enfermagem da Família e Comunidade | R$ 3.325,00 | R$ 3.491,25 | R$ 3.665,81 | R$ 3.849,10 | R$ 4.041,56 | R$ 4.243,64 | R$ 4.455,82 | R$ 4.678,61 |
 | Técnico em Enfermagem Plantonista. | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
+| Técnico em Enfermagem Plantonista | R$ 3.325,00 | R$ 3.491,25 | R$ 3.665,81 | R$ 3.849,10 | R$ 4.041,56 | R$ 4.243,64 | R$ 4.455,82 | R$ 4.678,61 |
 | **CARGO** | **A** **(Estágio Probatório)** | **B** **(3 a 8 anos)** | **C** **(8 a 13 anos)** | **D** **(13 a 18)** | **E** **(18 a 23)** | **F** **(23 a 28)** | **G** **(28 a 33)** | **H** **(33 a 38)** |
 | Técnico em Análises Clínicas. | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
 | Técnico em Necropsia | R$ 1.400,00 | R$ 1.470,00 | R$ 1.543,50 | R$ 1.620,67 | R$ 1.701,70 | R$ 1.786,79 | R$ 1.876,13 | R$ 1.969,94 |
