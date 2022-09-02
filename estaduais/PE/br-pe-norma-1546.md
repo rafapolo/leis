@@ -12,13 +12,15 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei C
 
 **DISPOSIÇÕES PRELIMINARES**
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica criado, no Quadro Próprio de Pessoal Permanente da Fundação de Atendimento Socioeducativo - FUNASE, o cargo público de Analista em Gestão Socioeducativa - AGSE, de provimento efetivo, de nível superior, estruturado na forma disposta na presente Lei Complementar, com o quantitativo total de 163 (cento e sessenta e três) vagas distribuídas de acordo com a necessidade da FUNASE, para as especialidades indicadas:
 
-I - [redação anterior não preservada na fonte]
+I - Pedagogo - vagas: 33;
 
-II - [redação anterior não preservada na fonte]
+II - Psicólogo - vagas: 61;
 
-III - [redação anterior não preservada na fonte]
+III - Assistente Social - vagas: 63; e
+
+IV - Nutricionista - vagas: 06.
 
 Art. 2º Fica aprovado o Plano de Cargos e Carreiras dos servidores ocupantes do cargo de Analista em Gestão Socioeducativa – AGSE, obedecidas as disposições contidas nesta Lei Complementar.
 
@@ -38,7 +40,7 @@ II - Servidor Público: pessoa legalmente investida em cargo público de naturez
 
 III - Cargo: conjunto de atribuições instituídas e disciplinadas por lei, concernentes aos deveres e direitos dos servidores;
 
-IV - [redação anterior não preservada na fonte]
+IV - Especialidade: desdobramento de atividades, diante da necessidade de formação especializada, por exigência legal ou habilidades específicas, a critério da administração, para o exercício das atribuições do cargo;
 
 V - Carreira: organização de cargos de natureza estatutária, estruturados em um Quadro Permanente de Pessoal, hierarquicamente, em faixas e classes de retribuição remuneratória correspondentes, cuja progressão funcional obedece a regras específicas;
 
@@ -94,6 +96,8 @@ e) viabilização do regresso, inserção e permanência dos adolescentes/jovens
 
 f) participação nos processos de integração interdisciplinar na elaboração, acompanhamento e avaliação dos planos de ação e atividades da Unidade.
 
+Parágrafo único. O Poder Executivo, mediante decreto, disporá sobre as atribuições e requisitos de ingresso das especialidades indicadas nos incisos I a IV do art. 1º.
+
 Art. 7º É vedada a cessão de servidores ocupantes do cargo de Analista em Gestão Socioeducativa – AGSE, salvo para o exercício de cargo em comissão no nível de Direção e Assessoramento Superior – de simbologia DAS.
 
 **Seção III**
@@ -120,7 +124,7 @@ Art. 12. As grades de vencimento-base atribuídas ao cargo de Analista em Gestã
 
 Art. 13. O ingresso no cargo de Analista em Gestão Socioeducativa – AGSE dar-se-á através da nomeação, após aprovação no respectivo concurso público de provas ou de provas e títulos, nos termos da legislação pertinente.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As provas do concurso serão prestadas na forma do respectivo Edital, do qual constarão os programas das disciplinas, bem como outras disposições pertinentes à organização e realização do concurso.
 
 § 2º O ingresso de que trata o _caput s_erá, invariavelmente, na faixa de vencimento-base correspondente ao nível inicial da carreira, na classe I, da primeira matriz.
 
@@ -148,7 +152,7 @@ VI - eficiência; e
 
 VII - dedicação ao serviço público.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Deve ser exonerado do cargo de Analista em Gestão Socioeducativa - AGSE o ocupante que, durante o estágio probatório, for considerado inapto, nos termos do Decreto específico de estágio probatório.
 
 § 3º A apuração quanto ao não atendimento, se for o caso, da exigência ou requisito a que se referem os incisos do § 1º deve ser realizada em tempo hábil, de modo que a exoneração do servidor seja feita antes de findo o período do estágio probatório.
 
@@ -218,11 +222,11 @@ Parágrafo único. Para efeito do disposto no _caput_, desempenho é a demonstra
 
 **DA COMISSÃO DE ENQUADRAMENTO E ACOMPANHAMENTO DO PLANO DE CARGOS, CARREIRAS E VENCIMENTOS - PCCV**
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. Fica instituída, no âmbito da Fundação de Atendimento Socioeducativo - FUNASE, vinculada à Secretaria de Desenvolvimento Social, Criança e Juventude, Comissão Administrativa Permanente, composta por servidores do quadro de pessoal efetivo da entidade e da administração da entidade.
 
 § 1º A Comissão de que trata o _caput_ terá caráter permanente, e seus membros serão indicados por Portaria do Diretor Presidente da FUNASE, para mandato de 2 (dois) anos, podendo ser reconduzidos, uma única vez, por igual período.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para composição da Comissão serão designados, preferencialmente, representantes das áreas jurídicas e de recursos humanos do órgão, sendo 2 (dois) membros titulares e 2 (dois) suplentes, bem como 2 (dois) membros titulares e 2 (dois) suplentes representantes dos servidores indicados pela entidade de classe a que pertençam.
 
 § 3º Em decorrência da participação na Comissão, a qual será computada como de efetivo exercício, os seus membros, titulares ou suplentes, não farão jus à remuneração adicional, a qualquer título.
 
@@ -248,7 +252,7 @@ Art. 30. As disposições da presente Lei Complementar são extensivas, no que c
 
 Art. 31. Lei especial cuidará da reestruturação da remuneração, carreiras e cargos integrantes do Grupo Ocupacional Gestão Autárquica ou Fundacional - GOAF, de que trata a [Lei Complementar nº 136, de 31 de dezembro de 2008](https://legis.alepe.pe.gov.br/?lc1362008), exclusivamente vinculados à Fundação de Atendimento Socioeducativo – FUNASE.
 
-Art. 32 [redação anterior não preservada na fonte]
+Art. 32. Os Secretários de Administração e de Desenvolvimento Social, Criança e Juventude poderão editar Portaria Conjunta disciplinando normas complementares ao cumprimento desta Lei Complementar.
 
 Art. 33. As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias próprias.
 
