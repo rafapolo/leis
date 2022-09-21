@@ -930,7 +930,7 @@ c) a qualificação exigida para os profissionais em questão e o seu regime de 
 
 d) as demais características e atribuições dos serviços especializados em segurança e em medicina do trabalho, nas empresas.
 
-Art. 163 [redação anterior não preservada na fonte]
+Art. 163. Será obrigatória a constituição de Comissão Interna de Prevenção de Acidentes e de Assédio (Cipa), em conformidade com instruções expedidas pelo Ministério do Trabalho e Previdência, nos estabelecimentos ou nos locais de obra nelas especificadas.
 
 Parágrafo único. O Ministério do Trabalho regulamentará as atribuições, a composição e o funcionamento das CIPAs.
 
