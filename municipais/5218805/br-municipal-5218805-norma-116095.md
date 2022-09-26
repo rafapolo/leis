@@ -7468,3 +7468,4 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Fiscal Agropecuário | 01 |
 | Fiscal Ambiental | 09 |
 | Recreador | 294 |
+| Agente de Proteção da Aviação Civil – APAC | 01 |
