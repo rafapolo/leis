@@ -842,6 +842,10 @@ Art. 80. Os quadros de interstícios constantes nos Anexos V e VI desta Lei Comp
 
 Parágrafo único. Não se aplica o disposto no caput aos postos de Capitão e 2º Tenente, ambos do Quadro de Oficiais da Administração (QOA), cujos interstícios constantes do Anexo VI desta Lei Complementar, referentes exclusivamente a estes dois postos, serão utilizados para regular os processos de promoção a partir de 2022.
 
+Art. 80-A. Os candidatos inscritos nos concursos públicos para o preenchimento de vagas no cargo de Oficial da Polícia Militar de Pernambuco (PMPE) e de Oficial do Corpo de Bombeiros Militar de Pernambuco (CBMPE), de que tratam a Portaria Conjunta SAD/SDS nº 084, de 07 de junho de 2018, desde que com as respectivas redações corrigidas, poderão ser convocados para a realização dos exames médicos e demais fases do certame.
+
+Parágrafo único. Os candidatos referidos no _caput_ que tenham sido considerados aptos em todas as suas fases e que cumpram todas as demais exigências contidas no respetivo Edital, serão convocados para a 2ª Etapa - Curso de Formação de Oficiais PM e Curso de Formação de Oficias BM, observada a ordem de classificação e o número de vagas existentes, conforme critérios de conveniência e oportunidade da Administração Pública e disponibilidade orçamentária e financeira.
+
 Art. 81. Esta Lei Complementar entra em vigor na data de sua publicação.
 
 Art. 82. Revogam-se a [Lei nº 6.784, de 16 de outubro de 1974](https://legis.alepe.pe.gov.br/?lo67841974), e suas alterações, a [Lei Complementar nº 123, de 1º de julho de 2008](https://legis.alepe.pe.gov.br/?lc1232008), a [Lei Complementar n° 134, de 23 de dezembro de 2008](https://legis.alepe.pe.gov.br/?lc1342008), a [Lei Complementar n° 320, de 23 de dezembro de 2015](https://legis.alepe.pe.gov.br/?lc3202015).
