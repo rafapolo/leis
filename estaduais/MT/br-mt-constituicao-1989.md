@@ -204,7 +204,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 § 2º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 184-1, julgada em 25/06/1993, publicada no DJ em 27/08/1993) § 3º § 4º (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 98-5, julgada em 07/08/1997, publicada no DJ em 31/10/1997) (Revogado)
 
-Art. 51 [redação anterior não preservada na fonte]
+Art. 51 Fica criado o Ministério Público de Contas do Estado de Mato Grosso, instituição permanente, essencial às funções de fiscalização e controle externo contábil, financeiro, orçamentário, operacional e patrimonial do Estado de Mato Grosso. § 1º São princípios institucionais do Ministério Público de Contas a unidade, a indivisibilidade e a independência funcional. § 2º O Ministério Público de que trata o caput deste artigo será integrado por 03 (três) Procuradores de Contas, de carreira própria, dirigido pelo Procurador-Geral de Contas, que será escolhido pelo Tribunal Pleno, após submissão de lista tríplice enviada pelo Presidente do Tribunal, para mandato de dois anos, permitida a recondução. § 3º Lei Complementar, de iniciativa do Tribunal de Contas, estabelecerá a organização da carreira e as atribuições dos Procuradores de Contas. § 4º Aos Procuradores do Ministério Público de Contas são assegurados os direitos, garantias, prerrogativas e vedações dos membros do Ministério Público Estadual, inclusive de natureza remuneratória. § 5º A investidura dos Procuradores de Contas pressupõe ingresso na carreira através de concurso público de provas e títulos, obedecendo-se, nas nomeações, a ordem de classificação, sem prejuízo das disposições constitucionais alusivas aos membros do Ministério Público Estadual.
 
 Art. 52 Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de: I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado; II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da Administração Estadual, bem como da aplicação de recursos públicos por entidades de direito privado; III - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado; IV - apoiar o controle externo no exercício de sua missão institucional. § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dele darão ciência ao Tribunal de Contas, sob pena de responsabilidade solidária. § 2º A Controladoria Geral do Estado constitui-se em órgão superior de Controle Interno do Poder Executivo Estadual.
 
@@ -1289,6 +1289,8 @@ Art. 45 Parágrafo único (Revogado)
 Art. 46 Os cargos de Auditor e de Membros do Ministério Público junto ao Tribunal de Contas constantes do Art. 49, I, estão sujeitos ao cumprimento dos requisitos estabelecidos nos Arts. 95 e 128 da Constituição Federal. § 1º I - II - III - IV - § 2º Os membros do Ministério Público junto ao Tribunal de Contas, bem como o seu Procurador-Chefe, serão nomeados pelo Presidente do Tribunal de Contas.
 
 Art. 46-A Parágrafo único (Revogado)
+
+Art. 47 (Revogado)
 
 Art. 48 Anualmente, a Defensoria Pública deverá encaminhar a sua proposta orçamentária ao Poder Executivo Estadual que deverá guardar estrita conformidade com a política econômico-financeira do Governo.
 
