@@ -24,15 +24,7 @@ Parágrafo único. O PPA 2022/2025 reflete as políticas públicas e organiza a 
 
 Art. 4º - Integram esta Lei os seguintes anexos:
 
-I - Anexo
-
-I – Diagnóstico Socioeconômico;
-
-.
-
-II- Anexo
-
-.
+. (Revogado)
 
 II – Planejamento Estratégico (Síntese do Plano Plurianual 2022/2025);
 
@@ -92,7 +84,7 @@ Art. 13 - A programação constante desta Lei será financiada pelos recursos do
 
 Art.14 - Esta lei entrará em vigor a partir da data de sua publicação retroagindo seus efeitos a 01 de janeiro de 2022
 
-Art. 14 - Esta Lei entrará em vigor na data de sua aprovação.
+.
 
 Gabinete do Prefeito Municipal de Aparecida de Goiânia, 02 de março de 2022.
 
