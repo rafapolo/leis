@@ -7463,6 +7463,7 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Marceneiro | 02 |
 | Operador de Máquinas Leves | 03 |
 | Operador de Máquinas Pesadas | 19 |
+| Programador | 01 |
 | Analista Ambiental | 05 |
 | Auditor Fiscal Agropecuário | 01 |
 | Fiscal Agropecuário | 01 |
