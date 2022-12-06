@@ -496,7 +496,7 @@ IV - os resultados institucionais deverão ser estabelecidos de forma a garantir
 
 V - a obtenção dos resultados será apurada em cada bimestre, de forma cumulativa nos meses integrantes do referido bimestre;
 
-VI - [redação anterior não preservada na fonte]
+VI - os objetivos governamentais e gerenciais, bem como a definição das unidades administrativas, serão estabelecidos por meio de portaria do Secretário da Fazenda.
 
 § 2º Os valores a serem percebidos a título de GRG, no Nível Institucional e no Nível Gerencial, serão calculados em função da média ponderada dos percentuais de obtenção do resultado em cada indicador de desempenho, observando-se o seguinte:
 
