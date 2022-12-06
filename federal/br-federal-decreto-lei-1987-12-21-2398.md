@@ -46,7 +46,7 @@ II - sem a observância das normas estabelecidas em regulamento.
 
 § 3º A SPU procederá ao cálculo do valor do laudêmio, mediante solicitação do interessado.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Concluída a transmissão, onerosa ou não, o adquirente deverá requerer ao órgão local da Secretaria de Coordenação e Governança do Patrimônio da União, no prazo máximo de 60 (sessenta) dias, que providencie a transferência dos registros cadastrais para o seu nome, observado, no caso de imóvel aforado, o disposto no art. 116 do Decreto-Lei nº 9.760, de 5 de setembro de 1946.
 
 § 5º A não observância do prazo estipulado no § 4º deste artigo sujeitará o adquirente à multa de 0,50% (cinquenta centésimos por cento), por mês ou fração, sobre o valor do terreno, excluídas as benfeitorias.
 

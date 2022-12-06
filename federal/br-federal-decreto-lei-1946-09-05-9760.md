@@ -94,9 +94,11 @@ Seção II
 
 Art. 9º. É da competência do Serviço do Patrimônio da União (S.P.U.) a determinação da posição das linhas do preamar médio do ano de 1831 e da média das enchentes ordinárias.
 
+Parágrafo único. A partir da linha demarcatória posicionada na forma do caput deste artigo, o procedimento de demarcação física de limites entre os terrenos de domínio da União e os imóveis de terceiros poderá ser realizado pela União, por outros entes públicos ou por particulares, nos termos definidos em ato do Secretário de Coordenação e Governança do Patrimônio da União, observados os procedimentos licitatórios quando for o caso.
+
 Art. 10. A determinação será feita à vista de documentos e plantas de autenticidade irrecusável, relativos àquele ano, ou, quando não obtidos, a época que do mesmo se aproxime.
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. A Secretaria de Coordenação e Governança do Patrimônio da União realizará, no âmbito do processo demarcatório, audiência pública de demarcação das áreas da União, presencial ou eletrônica, nos Municípios abrangidos pelo trecho a ser demarcado.
 
 § 1º A Secretaria de Coordenação e Governança do Patrimônio da União notificará o Município sobre a abertura do processo demarcatório e a apresentação de documentos históricos, cartográficos e institucionais, informando a respeito da realização da audiência e da cooperação na execução de procedimentos técnicos, inclusive quanto à publicidade perante a população local.
 
@@ -105,6 +107,8 @@ Art. 11 [redação anterior não preservada na fonte]
 § 3º Na audiência pública, além de colher documentos históricos, cartográficos e institucionais relativos ao trecho a ser demarcado, a Secretaria de Coordenação e Governança do Patrimônio da União apresentará à população interessada informações e esclarecimentos sobre o processo demarcatório, recebendo os referidos documentos em até 30 (trinta) dias após a sua realização.
 
 § 4º
+
+§ 5º As audiências públicas a serem realizadas nos Municípios abrangidos pelo mesmo trecho a ser demarcado poderão ser simultâneas ou agrupadas.
 
 Art. 12. Após a realização dos trabalhos técnicos que se fizerem necessários, o Superintendente do Patrimônio da União no Estado determinará a posição da linha demarcatória por despacho.
 
