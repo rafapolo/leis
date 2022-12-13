@@ -122,7 +122,9 @@ XIII - Teoria do Risco Coletivo: a técnica estatística que estuda as distribui
 
 XIV - Nota Técnica: documento contendo a avaliação atuarial com a indicação dos regimes financeiros adotados, bem como o parecer conclusivo do atuário responsável; e
 
-XV - [redação anterior não preservada na fonte]
+XV - Cobertura de Insuficiências Financeiras: quantias oriundas de repasses financeiros para a complementação das receitas próprias dos Fundos Previdenciários, necessárias ao pagamento dos benefícios de inativos e de pensionistas, a serem repassadas àqueles Fundos pelos poderes e órgãos autônomos do Estado, autarquias e fundações públicas estaduais, relativamente aos beneficiários deles originários, e
+
+XVI - Contribuições Suplementares: quantias oriundas de recursos orçamentários para a complementação das receitas do FUNAPREV, necessárias à cobertura do déficit atuarial desse Fundo, bem como os encargos resultantes do pagamento com atraso dessas mesmas contribuições.
 
 **CAPÍTULO II**
 
@@ -320,7 +322,7 @@ n) o modelo de avaliação dos gestores financeiros de que trata a alínea anter
 
 II - decidir, em reunião ordinária e por maioria simples, presente a maioria absoluta de seus membros, recursos interpostos de despachos proferidos pelas diretorias;
 
-III - [redação anterior não preservada na fonte]
+III - autorizar, por maioria qualificada de 2/3 de seus membros, a aceitação de bens oferecidos pelo Estado, a título de dotação patrimonial, nos termos dos arts. 60, 61 e 62 e seus parágrafos, desta Lei Complementar;
 
 IV - autorizar, por maioria qualificada de 2/3 (dois terços) de seus membros, a aquisição, alienação ou oneração de bens imóveis, bem como a aceitação de doações com ou sem encargo;
 
@@ -1222,6 +1224,8 @@ VII - as verbas oriundas da compensação financeira entre o Regime Geral de Pre
 
 VIII - demais dotações orçamentárias ou doações que receber.
 
+Parágrafo único. O Estado, na forma do regulamento, efetuará a cobertura de eventuais insuficiências financeiras do FUNAPREV.
+
 Art. 62. Constituirão receita ou patrimônio do FUNAFIN:
 
 I - as contribuições sociais do Estado, bem como das autarquias e fundações públicas estaduais, na forma desta Lei Complementar;
@@ -1236,9 +1240,17 @@ V - outros bens não financeiros cuja propriedade lhe for transferida pelo Estad
 
 VI - as verbas oriundas da compensação financeira entre o Regime Geral de Previdência Social e o regime próprio dos servidores estaduais na forma prevista em lei federal;
 
+VII - (REVOGADO)
+
 VIII - o produto das aplicações financeiras e demais investimentos realizados com as receitas previstas neste artigo; e
 
 IX - demais dotações orçamentárias ou doações que receber.
+
+Parágrafo único. O Estado, na forma do regulamento, efetuará a cobertura de eventuais insuficiências financeiras do FUNAFIN.
+
+Art. 63. (REVOGADO)
+
+Parágrafo único. (REVOGADO)
 
 Art. 64. Atuando como representante legal do FUNAPREV em nome e por conta deste, a FUNAPE, por intermédio dos seus órgãos competentes, respondendo exclusivamente o FUNAPREV por todas as obrigações e por todas despesas decorrentes, praticará os seguintes atos:
 
@@ -1308,7 +1320,7 @@ XV - efetuar a prestação de contas anual do FUNAFIN, encaminhando-a aos órgã
 
 XVI - todos os demais atos de representação legal, direção, administração ou gestão do FUNAFIN, diretamente ou por delegação.
 
-Art. 66 [redação anterior não preservada na fonte]
+Art. 66. Cada um dos Poderes do Estado, bem como os órgãos autônomos, as autarquias e fundações públicas estaduais ficam diretamente responsáveis pelo cumprimento das obrigações atribuídas, nos arts. 61 e 62, desta Lei Complementar, ao Estado, referentes aos beneficiários do Sistema de Previdência Social dos Servidores do Estado, deles originários, sem prejuízo das obrigações acessórias.
 
 **CAPÍTULO II**
 
@@ -1538,7 +1550,7 @@ III - pelo recolhimento tempestivo, em espécie, na forma prevista no § 1º do 
 
 § 3º As contribuições antecipadas de que trata o parágrafo anterior serão calculadas atuarialmente, efetuando-se, quando da efetiva ocorrência do seu fato gerador presumido e do acertamento da sua efetiva base de cálculo, os necessários ajustes, eventualmente complementando o Estado o pagamento devido das contribuições ou se lhe restituindo o que por ele tiver sido indevidamente pago, no todo ou em parte, conforme for o caso.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Com relação à gratificação natalina, o prazo para recolhimento das contribuições de que trata este artigo, preservada a liquidez dos fundos de trata esta Lei Complementar, será acrescido de 30 (trinta) dias.
 
 Art. 80. Ficam, também, diretamente responsáveis pelo cumprimento das obrigações acessórias, na forma prevista em lei, cada um dos Poderes do Estado, os órgãos autônomos, as autarquias e fundações públicas estaduais, bem como, nos termos dos §§ 3º e 4º do art. 1º desta Lei Complementar, os órgãos e entidades cessionários, relativamente a seus segurados e pensionistas:
 
@@ -1616,6 +1628,8 @@ Art. 82. (REVOGADO)
 
 Art. 83. As penalidades previstas neste capítulo serão devidas aos Fundos criados por esta Lei Complementar credores das obrigações principais ou acessórias inadimplidas, cabendo à FUNAPE, em nome e por conta dos Fundos credores, tomar as providências necessárias, inclusive se for o caso na esfera judicial, para sua exigência.
 
+Parágrafo único. (REVOGADO)
+
 **CAPÍTULO VI**
 
 **DAS DOAÇÕES E DOTAÇÕES ORÇAMENTÁRIAS**
@@ -1626,11 +1640,15 @@ I - a inclusão nos projetos da lei do plano plurianual do Estado, da lei de dir
 
 a) da dotação orçamentária necessária ao pagamento das contribuições do Estado, bem como das suas autarquias e fundações públicas, previstas nos art. 61, inciso I, e art. 62, inciso I, todos dispositivos desta Lei Complementar;
 
+b) (REVOGADA)
+
 c) das dotações orçamentárias próprias da FUNAPE e dos Fundos criados por esta Lei Complementar; e,
 
 d) das demais dotações orçamentárias do Estado, da FUNAPE e dos Fundos criados por esta Lei Complementar necessárias ao cumprimento das obrigações nela prevista ou dela decorrentes.
 
-III - [redação anterior não preservada na fonte]
+II - (REVOGADO)
+
+III - a doação, a cessão não onerosa ou a mera transferência de bens e direitos, de qualquer natureza, aos Fundos criados por esta Lei Complementar; e
 
 IV - a cobertura, em espécie, dos custos e das despesas decorrentes de qualquer ato dos Poderes, órgãos autônomos, autarquias ou fundações públicas estaduais que venha a repercutir negativamente na situação financeira ou atuarial da FUNAPE, do FUNAPREV ou do FUNAFIN.
 
@@ -1662,7 +1680,7 @@ IX - aceita a doação, o Estado terá o prazo de 120 (cento e vinte) dias, cont
 
 § 1º Os avaliadores responderão pelos danos que causarem, por culpa ou dolo, na avaliação dos bens, sem prejuízo da responsabilidade penal em que tenham incorrido.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O valor das doações feitas pelo Estado e incorporadas ao patrimônio da FUNAPE ou de qualquer dos Fundos criados por esta Lei Complementar, será atuarialmente considerado em cada reavaliação das contribuições dos segurados, dos pensionistas e do Estado, bem como das suas autarquias e fundações públicas, previstas nesta Lei Complementar e sem prejuízo do limite mínimo, também atuarialmente fixado, dos repasses de recursos dos Poderes.
 
 **TÍTULO V**
 
