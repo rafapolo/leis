@@ -4860,6 +4860,7 @@ destinados a emendas individuais de caráter impositivo, referidos no § 7º des
 artigo, pelo menos metade deve ser destinado a ações e serviços públicos de
 saúde, e a sua execução, inclusive referente a custeio, deve ser computada para
 fins do cumprimento do inciso II do § 2º do art. 198 da Constituição Federal,
+vedada a destinação para pagamento de pessoal ou de encargos sociais.
 
 § 11 Quando a transferência obrigatória do
 Estado para a execução orçamentária e financeira da programação prevista no §8º
