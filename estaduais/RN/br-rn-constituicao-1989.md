@@ -864,7 +864,7 @@ II – receber o compromisso do Governador e do Vice-Governador;
 
 III – conhecer de veto e sobre ele deliberar.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A Assembleia Legislativa se reúne em sessão preparatória, a partir de 1º de fevereiro, no primeiro ano da legislatura, para dar posse a seus membros e eleger a Mesa, para mandato de dois (2) anos, permitida uma reeleição de igual período para o mesmo cargo, independentemente da legislatura..
 
 § 5º Por motivo de conveniência pública e mediante deliberação da maioria absoluta dos seus membros, pode a Assembleia Legislativa reunir-se, temporariamente, em qualquer cidade do Estado.
 
