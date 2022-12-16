@@ -184,8 +184,6 @@ Parágrafo único. Nos casos de transferência de domínio ou de posse de imóve
 
 **TRIBUTOS, PREÇOS PÚBLICOS OU RENDAS**
 
-**TRIBUTOS**
-
 **CAPÍTULO I**
 
 **DO IMPOSTO SOBRE A PROPRIEDADE PREDIAL E TERRITORIAL URBANA**
@@ -467,6 +465,8 @@ III - os imóveis pertencentes ao patrimônio de governos estrangeiros, utilizad
 IV - os imóveis localizados nas sedes dos distritos de Lagoa do Bauzinho, Ouroana e Riverlândia.
 
 V - o único imóvel residencial pertencente ao aposentado, pensionista ou titular do Benefício de Prestação Continuada – BPC/LOAS, que perceba até 02 (dois) salários mínimos mensais, e que tenha nele sua moradia.
+
+.
 
 Seção IX
 
@@ -1776,8 +1776,6 @@ b) Expo Rio Verde;
 
 c) Sudoexpo;
 
-Parágrafo único. Para os fins da alínea “d” do inciso II deste artigo, na hipótese de incidência do item "07" (sete) da lista de serviços do art. 55 desta Lei, aplicar-se-á alíquota de 2% (dois por cento) sobre os serviços executados na construção de empreendimentos vinculados a Programas Habitacionais em parceria com o Município, financiados por recursos decorrentes de programas federais.
-
 § 1º Para os fins da alínea “d” do inciso II deste artigo, na hipótese de incidência do item “07” (sete) da lista de serviços do art. 55 desta Lei, aplicar-se-á alíquota de 2% (dois por cento) sobre os serviços executados na construção de empreendimentos vinculados a Programas Habitacionais em parceria com o Município, financiados por recursos decorrentes de programas federais.
 
 § 2º O imposto devido pelos profissionais autônomos mencionados no inciso III deste artigo corresponderá aos seguintes percentuais da Tabela XVI anexa a esta Lei, em relação ao ano civil da habilitação no respectivo conselho ou de efetivo início de atividade profissional ou, na ausência de definição, da data de sua inscrição no Cadastro Mobiliário:
@@ -1787,6 +1785,8 @@ I - 50% (cinquenta por cento) no 1º (primeiro) e no 2º (segundo) ano;
 II - 75% (setenta e cinco por cento) no 3º (terceiro) ano;
 
 III - 100% (cem por cento) no 4º (quarto) ano e seguintes.
+
+.
 
 Seção VIII
 
@@ -2173,6 +2173,8 @@ III - preço público pela prestação de serviços de coleta e remoção de lix
 IV - Preço público pela ocupação e uso de área em via e logradouro público espaço aéreo e solo subterrâneo de domínio municipal.
 
 V - preço público pela utilização de serviços e áreas do aeroporto municipal.
+
+.
 
 § 2º As taxas classificam-se em:
 
@@ -3929,8 +3931,6 @@ Parágrafo único. O órgão encarregado pelo preparo do processo, dentro de 05 
 Art. 263. As inexatidões materiais devidas a lapso manifesto e os erros de escrita ou de cálculo existentes na decisão poderão ser corrigidos de ofício ou a requerimento do contribuinte, pela própria autoridade julgadora, ou por quem a substituir, não prevalecendo para este efeito o disposto no artigo 265.
 
 Art. 264. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior ao fixado na Tabela XVII, que será corrigido anualmente através do índice oficial adotado pelo Município.
-
-Art. 264. A autoridade julgadora de primeira instância recorrerá de oficio sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior a R$ 3.000,00 (três mil reais) que será corrigido anualmente através do índice oficial adotado pelo Município.
 
 § 1º O recurso será interposto mediante declaração na própria decisão, que deverá ser protocolizada perante o órgão de segunda instância no prazo de 15 (quinze) dias.
 
