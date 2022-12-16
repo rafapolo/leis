@@ -6670,6 +6670,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Operador de Máquinas Leves Operador de Máquinas Leves II [(Nomenclatura alterada para Operador de Máquinas Leves II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 10 |
 | Operador de Máquinas Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 30 |
 | Orientador Esportivo | 20 40 |
+| Orientador Social | 21 |
 | Padeiro | 03 10 |
 | Pedreiro [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 30 |
 | Pintor [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
@@ -7339,6 +7340,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | III - A | R$ 899,47 |
 | 43 | LAVADOR | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | LAVADEIRA (O) / PASSADEIRA (O) | \- | I | I - A | \- |
 | II | II - A | \- |
 | 44 | LOCUTOR | R$ 798,78 | I | III - A | R$ 899,47 |
 | II | IV - A | R$ 991,67 |
@@ -7354,6 +7356,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VII - A | R$ 1.328,93 |
 | 50 | MERENDEIRA [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | MONITOR DE TRANSPORTE ESCOLAR | \- | I | I - A | \- |
 | II | II - A | \- |
 | 51 | MOTORISTA DE VEÍCULOS LEVES | R$ 659,82 | I | IV - A | R$ 991,67 |
 | II | V - A | R$ 1.093,32 |
@@ -7365,6 +7368,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
 | \- | OFICIAL DE DILIGÊNCIAS | \- | sing. | IX-A | \- |
+| \- | ORIENTADOR SOCIAL | \- | I | IV - A | \- |
 | II | V - A | \- |
 | 54 | OPERADOR DE COMPUTADOR [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | R$ 798,78 | I | III - A | R$ 899,47 |
 | II | V - A | R$ 1.093,32 |
