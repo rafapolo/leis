@@ -2217,6 +2217,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-1 | 30 | 3.150,00 |
 | FG-1
 
+| 32 | 3.150,00 |
 | FG-1
 
 | FG-2 | 46 | 2.625,00 |
@@ -2228,11 +2229,13 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 51 | 2.625,00 |
 | FG-2
 
+| 65 | 2.625,00 |
 | FG-2
 
 | FG-3 | 26 | 2.100,00 |
 | FG-3
 
+| 30 | 2.100,00 |
 | FG-3
 
 | FG-4 | 137 | 1.575,00 |
@@ -2243,11 +2246,13 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | FG-4
 
+| 159 | 1.575,00 |
 | FG-4
 
 | FG-5 | 109 | 1.050,00 |
 | FG-5
 
+| 123 | 1.050,00 |
 | FG-5
 
 | FG-6 | 163 | 787,50 |
@@ -2258,11 +2263,13 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | FG-6
 
+| 175 | 787,50 |
 | FG-6
 
 | FG-7 | 103 | 525,00 |
 | FG-7
 
+| 103 | 525,00 |
 | FG-7
 
 | Total: | 614 |   |
@@ -2276,6 +2283,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | Total:
 
+| 687 |   |
 | Total:
 
 1\. Tabela 1 - Consolidada
@@ -2594,10 +2602,15 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | --- | --- | --- |
 | FG-3
 
+| 1 | 2.100,00
+
+|
 | FG-5 | 1 | 1.213,91 |
 | FG-6
 
 | Total: | 3
+
+|   |
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2653,12 +2666,19 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 23
 
+52
+
 | FG-2 | Gestor de Folha de Pagamento Gestor de Pessoas e Folha de Pagamento Nível I
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão da folha de pagamento de pessoal. Tem a função de administrar diariamente a folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. Exercer atividades estratégicas relevantes para a Administração Pública Municipal junto à Diretoria de Gestão de Pessoas, que envolvem a gestão de pessoas e de folha de pagamento de pessoal. Tem a função de administrar diariamente as atividades relativas a gestão de pessoas, folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos na função para a qual será designado. Necessária experiência mínima de 01 (um) ano na área de Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 58
 
 10
 
 | FG-2 | Gestor de Compras Governamentais | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do processo de compras governamentais. É responsável condução do processo de cotação e compras de produtos e serviços específicos, a nível central, bem como pela instrução e organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 38
 
+|
 | FG-2
 
 | Gestor de Manutenção e Reparos Prediais
@@ -2718,7 +2738,18 @@ FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a 
 
 | FG-4 | Agente de Compras Governamentais Agente de Compras Governamentais Nível I
 
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos, para a qual será designado. Necessária experiência mínima de 06 (seis) meses. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 14 |
 | FG-4
+
+| Gestor de Pessoas e Folha de Pagamento Nível II
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal junto à Diretoria de Gestão de Pessoas, que envolvem a gestão de pessoas e de folha de pagamento de pessoal. Tem a função de administrar diariamente as atividades relativas a gestão de pessoas, folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade, no mínimo. Desejáveis conhecimentos técnicos na função para a qual será designado. Necessária a comprovação de experiência mínima de 06 (seis) meses na área de Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 8
+
+18
 
 | FG-4
 
@@ -2736,6 +2767,13 @@ FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a 
 | FG-5 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de média complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 13 |
 | FG-5
 
+| Agente de Compras Governamentais Nível II
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível médio de escolaridade ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 12
+
+|
 | FG-5 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal que envolvem a gestão dos processos administrativos de média complexidades. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de média complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 35
 
 18
@@ -2757,6 +2795,9 @@ FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a 
 
 FG-5
 
+| Gestor de Parcerias e Convênios | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de termos de parcerias e convênios, de baixa complexidade. Tem a função de administrar todo o termo de parceria e/ou convênio, desde a sua assinatura até o encerramento com entrega do bem ou serviço público, o devido pagamento e prestação de contas. É atribuída a Servidores Públicos Municipais com nível médio e técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 6
+
+4 |
 | FG-5
 
 | FG-6 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
@@ -2783,6 +2824,8 @@ FG-5
 45
 
 | FG-7 | Agente de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de departamento de pessoal. Tem a função de realizar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de departamento de pessoal. Tem a função de realizar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2
 
 12 |
 
@@ -3136,6 +3179,13 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | --- | --- | --- | --- |
 | FG-3
 
+| Gestor de Contratos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de alta complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. E atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-5
 
 | Agente de Assessoramento Administrativo Financeiro
