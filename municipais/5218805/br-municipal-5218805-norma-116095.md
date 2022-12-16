@@ -7319,8 +7319,12 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | ESPECIALISTA EM SERVIÇOS AMBIENTAIS | \- | sing. | XI-A | \- |
 | \- | ESPECIALISTA EM SERVIÇOS DE INSPEÇÃO MUNICIPAL | \- | sing. | XI-A | \- |
 | II | VII | \- |
+| 31 | FISCAL AGROPECUÁRIO [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | R$ 1.681,73 | sing. | X – A XVII-A | R$ 1.780,90 |
 | 32 | FISCAL DE EDIFICAÇÕES E LOTEAMENTO  | R$ 1.051,08 | I | VIII - A  | R$ 1.465,15  |
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
+| 33 | FISCAL DE EDIFICAÇÕES E LOTEAMENTOS | R$ 1.051,08 | I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | XV - A | R$ 1.465,15 |
+| 34 | FISCAL DE POSTURAS | R$ 1.051,08 | I | VIII - A XV - A | R$ 1.465,15 |
+| R$ 1.681,73 | II | X – A XVII - A | R$ 1.780,90 |
 | 35 | FISCAL DE TRIBUTOS [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | R$ 1.437,71 | I | IX - A | R$ 1.615,33 |
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
 | \- | FISCAL DE PROTEÇÃO E DEFESA DO CONSUMIDOR | \- | sing. | VIII-A | \- |
