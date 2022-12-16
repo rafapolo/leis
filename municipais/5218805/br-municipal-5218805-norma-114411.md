@@ -545,11 +545,7 @@ Art. 66. Não será permitido o transporte de explosivos ou inflamáveis sem as 
 
 Art. 67. É expressamente proibido, em todo o território do município de Rio Verde-GO:
 
-Art. 67. É expressamente proibido:
-
 I - queimar bombas, fogos de artifícios com estampido, artefatos pirotécnicos, busca-pés, rojões e outros fogos perigosos que causem poluição sonora, seja em ambientes abertos ou fechados, públicos ou privados;
-
-I - queimar fogos de artifício, bombas, busca-pés, morteiros e outros fogos perigosos, nos logradouros públicos.
 
 II - soltar balões em toda a extensão do município;
 
@@ -569,11 +565,7 @@ IX - os demais fogos de artifícios que contenham até 25 (vinte e cinco) centig
 
 § 1º As proibições de que tratam o item I, VI, VII, VIII e IX, não poderão ser suspensas mediante licença da prefeitura, independentemente da festividade, exceto em casos de uso de fogos com efeitos visuais, sem qualquer ruído ou efeito sonoro.
 
-§ 1º A proibição de que tratam os itens I e III, poderá ser suspensa mediante licença da Prefeitura, em dias de regozijo público ou festividades religiosas de caráter tradicional.
-
 § 2º Não se incluem nas proibições estabelecidas nesta Lei:
-
-§ 2º Os casos previstos no parágrafo primeiro serão regulamentados pela Prefeitura, que poderá inclusive estabelecer, para cada caso as exigências que julgar necessárias ao interesse da segurança pública.
 
 I - fogos de vista contendo luzes, cores e faíscas, sem estampido;
 
