@@ -7232,6 +7232,11 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | IV | XVIII-A |
 | V | XIX-A |
 | \- | ANALISTA DE PLANEJAMENTO, GESTÃO E CONTROLE | \- | sing. | XV-A | \- |
+| \- | ANALISTA DE PROJETOS | \- | I | XV - A XVII - A | \- |
+| II | XVI - A XVIII - A | \- |
+| III | XVII - A XIX - A | \- |
+| IV | XVIII - A XX - A | \- |
+| V | XIX - A XXI - A | \- |
 | \- | ANALISTA DE PROJETOS DE CARTOGRAFIA | \- | sing. | XVII-A | \- |
 | \- | ANALISTA DE PROJETOS URBANÍSTICOS | \- | sing. | XVII-A | \- |
 | \- | ANALISTA DE TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | XV-A | \- |
@@ -7362,6 +7367,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | V - A | R$ 1.093,32 |
 | 52 | MOTORISTA DE VEÍCULOS PESADOS [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 798,77 | I | VI - A | R$ 1.205,38 |
 | II | VII - A | R$ 1.328,93 |
+| \- | MOTORISTA DE VEÍCULOS PESADOS MOTORISTA DE VEÍCULOS PESADOS II [(Nomenclatura alterada para Motorista de Veículos Pesados II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | \- | sing. | VII – A VI - A | \- |
 | 53 | MUSEÓLOGO | R$ 2.139,24 | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
 | III | XVII - A | R$ 3.526,06 |
