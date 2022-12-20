@@ -46,6 +46,12 @@ VII - [redação anterior não preservada na fonte]
 
 Art. 3º-A [redação anterior não preservada na fonte]
 
+§ 1º Toda mulher deverá ser monitorada pela equipe médica responsável quanto à presença de sintomas depressivos durante o pré-natal, pós-parto e puerpério, e os dados armazenados pela respectiva unidade de saúde deverão ser repassados à Secretaria de Saúde do Estado de Pernambuco, quando solicitado, para auxiliar na construção de políticas públicas de prevenção à Depressão Pós-Parto (DPP) e outros transtornos mentais correlatos.
+
+§ 2º Às gestantes, parturientes ou puérperas identificadas com sintomas depressivos, deverá ser aconselhado pela equipe médica responsável o acompanhamento psicoterápico e/ou psiquiátrico, ficando a elas assegurado o direito ao encaminhamento imediato e prioritário para avaliação por profissionais destas áreas.
+
+§ 3º O direito assegurado pelo § 2º também se estende à gestante em cujo nascituro se tenha identificado anomalia, deficiência, doença rara ou crônica e/ou qualquer outra condição que a ele represente risco de vida.
+
 Art. 3º-B [redação anterior não preservada na fonte]
 
 Art. 4º A Secretaria de Estado da Saúde - SES poderá publicar, periodicamente, protocolos descrevendo as rotinas e procedimentos de assistência à gestante, descritos de modo conciso, claro e objetivo, bem como dados estatísticos atualizados sobre as modalidades de parto e os procedimentos adotados por opção da gestante.
