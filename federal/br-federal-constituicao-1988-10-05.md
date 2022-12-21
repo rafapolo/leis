@@ -3610,6 +3610,8 @@ b) se o _de cujus_ possuía bens, era residente ou domiciliado ou teve o seu inv
 
 IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
+V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino; [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
 § 2º O imposto previsto no inciso II, atenderá ao seguinte: [_(“__Caput__” do parágrafo com redação dada pela Emenda Constitucional nº 3, de 1993)_ __](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354966&PalavrasDestaque=)
 
 I - será não cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
@@ -4189,6 +4191,8 @@ b) com os dispositivos do texto do projeto de lei.
 § 8º Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
 § 9º As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 9º-A Do limite a que se refere o § 9º deste artigo, 1,55% (um inteiro e cinquenta e cinco centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por cento) às de Senadores. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
 
 § 10. A execução do montante destinado a ações e serviços públicos de saúde previsto no § 9º, inclusive custeio, será computada para fins do cumprimento do inciso I do § 2º do art. 198, vedada a destinação para pagamento de pessoal ou encargos sociais. [__](http://www2.camara.leg.br/legin/fed/emecon/2015/emendaconstitucional-86-17-marco-2015-780276-publicacaooriginal-146355-pl.html)
 
@@ -6618,6 +6622,12 @@ I - despesas com projetos socioambientais ou relativos às mudanças climáticas
 
 II - despesas das instituições federais de ensino e das Instituições Científicas, Tecnológicas e de Inovação (ICTs) custeadas com receitas próprias, de doações ou de convênios, contratos ou outras fontes, celebrados com os demais entes da Federação ou entidades privadas;
 
+III - despesas custeadas com recursos oriundos de transferências dos demais entes da Federação para a União destinados à execução direta de obras e serviços de engenharia. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 6º-B Não se incluem no limite estabelecido no inciso I do _caput_ deste artigo as despesas com investimentos em montante que corresponda ao excesso de arrecadação de receitas correntes do exercício anterior ao que se refere a lei orçamentária, limitadas a 6,5% (seis inteiros e cinco décimos por cento) do excesso de arrecadação de receitas correntes do exercício de 2021. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+§ 6º-C As despesas previstas no § 6º-B deste artigo não serão consideradas para fins de verificação do cumprimento da meta de resultado primário estabelecida no _caput_ do art. 2º da Lei nº 14.436, de 9 de agosto de 2022. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
 § 7º Nos três primeiros exercícios financeiros da vigência do Novo Regime Fiscal, o Poder Executivo poderá compensar com redução equivalente na sua despesa primária, consoante os valores estabelecidos no projeto de lei orçamentária encaminhado pelo Poder Executivo no respectivo exercício, o excesso de despesas primárias em relação aos limites de que tratam os incisos II a V do _caput_ deste artigo. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
 § 8º A compensação de que trata o § 7º deste artigo não excederá a 0,25% (vinte e cinco centésimos por cento) do limite do Poder Executivo. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
@@ -6726,6 +6736,8 @@ II - nos exercícios posteriores, aos valores calculados para as aplicações m�
 
 Art. 111. A partir do exercício financeiro de 2018, até o exercício financeiro de 2022, a aprovação e a execução previstas nos §§ 9º e 11 do art. 166 da Constituição Federal corresponderão ao montante de execução obrigatória para o exercício de 2017, corrigido na forma estabelecida no inciso II do § 1º do art. 107 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html) [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
 
+Art. 111-A. A partir do exercício financeiro de 2024, até o último exercício de vigência do Novo Regime Fiscal, a aprovação e a execução previstas nos §§ 9º e 11 do art. 166 da Constituição Federal corresponderão ao montante de execução obrigatória para o exercício de 2023, corrigido na forma estabelecida no inciso II do § 1º do art. 107 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html) [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
 Art. 112. As disposições introduzidas pelo Novo Regime Fiscal: [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
 
 I - não constituirão obrigação de pagamento futuro pela União ou direitos de outrem sobre o erário; e
@@ -6827,6 +6839,10 @@ a) à criação, à expansão ou ao aperfeiçoamento de ação governamental que
 b) à renúncia de receita que possa ocorrer. __ [_(Artigo 3º da Emenda Constitucional nº 123, de 2022, que acresceu o art. 120 ao Ato das Disposições Constitucionais Transitórias, declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 7.212, publicada no DOU de 13/8/2024)_](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6446436)
 
 Art. 121. As contas referentes aos patrimônios acumulados de que trata o § 2º do art. 239 da Constituição Federal cujos recursos não tenham sido reclamados por prazo superior a 20 (vinte) anos serão encerradas após o prazo de 60 (sessenta) dias da publicação de aviso no Diário Oficial da União, ressalvada reivindicação por eventual interessado legítimo dentro do referido prazo.
+
+Parágrafo único. Os valores referidos no _caput_ deste artigo serão tidos por abandonados, nos termos do inciso III do _caput_ do art. 1.275 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e serão apropriados pelo Tesouro Nacional como receita primária para realização de despesas de investimento de que trata o § 6º-B do art. 107, que não serão computadas nos limites previstos no art. 107, ambos deste Ato das Disposições Constitucionais Transitórias, podendo o interessado reclamar ressarcimento à União no prazo de até 5 (cinco) anos do encerramento das contas. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+Art. 122. As transferências financeiras realizadas pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social diretamente aos fundos de saúde e assistência social estaduais, municipais e distritais, para enfrentamento da pandemia da Covid-19, poderão ser executadas pelos entes federativos até 31 de dezembro de 2023. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
 
 Art. 124. A transição para os tributos previstos no art. 156-A e no art. 195, V, todos da Constituição Federal, atenderá aos critérios estabelecidos nos arts. 125 a 133 deste Ato das Disposições Constitucionais Transitórias.
 
