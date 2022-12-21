@@ -118,6 +118,8 @@ IV - férias remuneradas, com o adicional de 1/3 da retribuição financeira; e
 
 V - 13º salário da retribuição financeira;
 
+VI - licença médica remunerada para tratamento de saúde.
+
 § 1º A retribuição financeira, pelo efetivo exercício, será consignada juntamente com os pagamentos mensais, sob a forma de adicional de designação, nos valores e quantitativos definidos no Anexo Único, isento de descontos previdenciários, sujeitos aos impostos gerais, na forma da legislação tributária em vigor, e não servindo de base de cálculos ulteriores para os respectivos proventos de aposentadoria, ficando expressamente vedada a sua vinculação a quaisquer vantagens remuneratórias, parcelas adicionais ou acréscimos pecuniários.
 
 § 2º As diárias e os auxílios de que tratam o inciso III serão proporcionados nas condições e nos valores estabelecidos na legislação de remuneração para a situação alcançada em atividade.

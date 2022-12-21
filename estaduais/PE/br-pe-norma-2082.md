@@ -18,6 +18,8 @@ Art. 1º Fica instituído, no âmbito da Polícia Militar do Estado de Pernambuc
 
 § 2º Integra, ainda, o Grupo Ocupacional referido no _caput_ deste artigo, o cargo efetivo de médico, símbolo de nível _SM._
 
+§ 3º Ao cargo efetivo de Professor, do Quadro de Ensino da PMPE / SDS, símbolo de nível MgDS, aplicam-se os programas, projetos, reajustes, benefícios e demais vantagens a serem concedidas aos professores integrantes do Quadro de Pessoal do Magistério Público de que trata a [Lei nº 11.329, de 16 de janeiro de 1996](https://legis.alepe.pe.gov.br/?lo113291996).
+
 Art. 2º Esta Lei Complementar estrutura as carreiras e seus respectivos cargos de provimento efetivo, caracterizados por sua denominação, síntese de suas atribuições, requisitos para o ingresso, remuneração e desenvolvimento funcional.
 
 Art. 3º As funções relacionadas aos cargos de que trata o art. 1º desta Lei Complementar, os seus quantitativos, as suas respectivas correlações com os cargos atualmente existentes, e suas sínteses de atribuições e prerrogativas, serão definidos em decreto, no prazo de 180 (cento e oitenta) dias, contado da sua publicação, observados os parâmetros legalmente definidos.

@@ -44,7 +44,7 @@ a) tiver sentença penal condenatória transitada em julgado;
 
 b) for acusado de cometer infração penal ou civil e recolhido a estabelecimento prisional, por determinação judicial, por período superior a 90 (noventa) dias;
 
-c) [redação anterior não preservada na fonte]
+c) atingir a idade limite de 70 (setenta) anos;
 
 d) [redação anterior não preservada na fonte]
 
@@ -59,6 +59,8 @@ II - alimentação;
 III - diárias e outros auxílios previstos em lei; e
 
 IV - férias remuneradas com o adicional de 1/3 da retribuição financeira e abono natalino.
+
+V - licença médica remunerada para tratamento de saúde.
 
 § 1º A retribuição financeira, pelo efetivo exercício, será consignada juntamente com os pagamentos mensais, sob a forma de adicional de designação, nos valores e quantitativos definidos no Anexo Único, isento de descontos previdenciários, sujeitos aos impostos gerais, na forma da legislação tributária em vigor, e não servindo de base de cálculos ulteriores para os respectivos proventos de aposentadoria, ficando expressamente vedada a sua vinculação a quaisquer vantagens remuneratórias, parcelas adicionais ou acréscimos pecuniários.
 
