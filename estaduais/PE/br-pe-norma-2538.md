@@ -28,11 +28,15 @@ V - os servidores titulares de cargos efetivos e os membros de órgãos autônom
 
 § 3º As condições para a adesão de que trata o § 2º devem ser estabelecidas em regulamento.
 
+Art. 1º-A. Os servidores e membros de Poder do Estado, definidos no § 1º do art. 1º, que tenham ingressado no serviço público até a data anterior ao início da autorização de funcionamento do regime de previdência complementar poderão, mediante prévia e expressa opção, aderir a esse regime, na forma a ser regulada por lei específica.
+
+Parágrafo único. O exercício da opção de que trata o _caput_ é irrevogável e irretratável.
+
 Art. 2º Para os efeitos desta Lei Complementar, entende-se por:
 
-I - [redação anterior não preservada na fonte]
+I - patrocinador: o Estado de Pernambuco, por meio dos Poderes Executivo, Legislativo e Judiciário e dos órgãos autônomos do Estado, cuja representação será exercida pelo Governador do Estado, que poderá delegar esta competência;
 
-II - [redação anterior não preservada na fonte]
+II - participantes: os servidores de cargos efetivos e os membros de Poder do Estado, elencados no § 1º do art. 1º e no art. 1º-A, que aderirem aos planos de benefícios previdenciários;
 
 III - assistidos: os participantes ou os seus beneﬁciários em gozo de benefício de prestação continuada;
 
@@ -43,6 +47,8 @@ V - plano de benefícios previdenciários complementares: o conjunto de obrigaç
 VI - regulamento: o conjunto de normas disciplinadoras dos planos de benefícios previdenciários complementares; e
 
 VII - saldo de conta: o valor acumulado em nome do participante, com o resultado das contribuições vertidas pelo participante e pelo patrocinador, acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma ﬁxada pelo regulamento do plano de benefícios previdenciários complementares e demais despesas previstas no plano de custeio.
+
+Parágrafo único. A representação de que trata o inciso I compreende poderes para a celebração de convênio de adesão e suas alterações, retirada de patrocínio, transferência de gerenciamento e para manifestação acerca da aprovação ou da alteração do plano de benefícios de que trata esta Lei e demais atos correlatos.
 
 Art. 3º Aplica-se o limite máximo estabelecido para os benefícios do regime geral de previdência social de que trata o art. 201 da Constituição Federal às aposentadorias e pensões a serem concedidas pelo regime próprio de previdência social de que trata o art. 40 da Constituição Federal aos servidores e membros de Poder elencados no § 1º do art. 1º, independentemente de sua adesão ao regime de previdência complementar instituído.
 
@@ -78,13 +84,29 @@ Art. 4º Os planos de benefícios do regime de previdência complementar de que 
 
 § 4º A concessão dos benefícios do regime de previdência complementar é condicionada à concessão do benefício pelo regime próprio de previdência social.
 
+§ 5º Os planos de benefícios poderão prever a contratação de cobertura de sobrevivência do assistido, desde que contratada junto à sociedade seguradora.
+
 Art. 5º Os requisitos para aquisição, manutenção e perda da qualidade de participante, assim como os requisitos de elegibilidade, forma de concessão, cálculo e pagamento dos benefícios devem constar do regulamento dos planos de benefícios, observadas as disposições das Leis Complementares Federais nºs 108 e 109, ambas de 2001, e a regulamentação do órgão regulador das entidades fechadas de previdência complementar.
+
+Parágrafo único. Deverão estar previstas, expressamente, nos instrumentos jurídicos cabíveis aos planos de benefícios, cláusulas que estabeleçam, no mínimo:
+
+I - a não existência de solidariedade do ente federativo, enquanto patrocinador, em relação a outros patrocinadores; instituidores; averbadores; planos de benefícios e entidades de previdência complementar;
+
+II - os prazos de cumprimento das obrigações pelo patrocinador e das sanções previstas para os casos de atraso no envio de informações cadastrais de participantes e assistidos, de pagamento ou do repasse de contribuições;
+
+III - a previsão de que o valor correspondente à atualização monetária e aos juros suportados pelo patrocinador por atraso de pagamento ou de repasse de contribuições será revertido à conta individual do participante a que se referir a contribuição em atraso;
+
+IV - eventual valor de aporte financeiro, a título de adiantamento de contribuições, a ser realizado pelo ente federativo;
+
+V - as diretrizes com relação às condições de retirada de patrocínio ou rescisão contratual e transferência de gerenciamento da administração dos planos de benefícios previdenciários; e
+
+VI - o compromisso da entidade de previdência complementar de informar a todos os patrocinadores vinculados ao plano de benefícios sobre o inadimplemento de patrocinador por prazo superior a noventa dias no pagamento ou repasse de contribuições ou quaisquer obrigações, sem prejuízo das demais providências cabíveis.
 
 Art. 6º Poderá aderir aos planos de benefícios de previdência complementar de que trata esta Lei Complementar, sem contrapartida do patrocinador, cuja base de cálculo deverá ser definida no regulamento:
 
 I - o servidor elencado no § 1º do art. 1º cuja remuneração seja inferior ao limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social;
 
-II - [redação anterior não preservada na fonte]
+II - o servidor que tenha ingressado no serviço público em data anterior à do início de funcionamento do regime de previdência complementar, independentemente do valor de sua remuneração, desde que não tenha feito a opção prevista no art. 1-A; e
 
 III - o ocupante de cargo de livre nomeação e exoneração, o contratado por tempo determinado e o empregado público da administração direta e indireta do patrocinador.
 
@@ -100,7 +122,7 @@ III - que optar pelo benefício proporcional diferido ou autopatrocínio, na for
 
 § 2º A contribuição deve ser arcada pelo patrocinador apenas na hipótese em que o participante tiver sido cedido, afastado ou licenciado do cargo efetivo com o ônus para o Estado, suas autarquias ou fundações.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Havendo cessão com ônus para o cessionário, subsiste a responsabilidade do patrocinador em recolher junto ao cessionário e repassar a contribuição ao plano de benefícios, nos mesmos níveis e condições que seriam devidos pelo patrocinador, na forma definida no regulamento do plano.
 
 Art. 8º Os planos de benefícios não poderão receber aportes patronais a título de serviço passado.
 
@@ -140,9 +162,41 @@ Art. 11. O plano de custeio previsto no art. 18 da Lei Complementar Federal nº 
 
 Art. 12. Os recursos previdenciários oriundos da compensação ﬁnanceira de que trata a Lei Federal nº 9.796, de 5 de maio de 1999, devem pertencer exclusivamente ao Regime Próprio de Previdência Social.
 
+Art. 13. (REVOGADO)
+
 Parágrafo único. (REVOGADO)
 
 Art. 14. Cabe à Secretaria de Administração do Estado – SAD e à Fundação de Aposentadorias e Pensões dos Servidores do Estado de Pernambuco – FUNAPE prover os meios necessários para articular as gestões e providências pertinentes à implementação e ao funcionamento do regime de previdência complementar de que trata esta Lei Complementar.
+
+Parágrafo único. A escolha da entidade de previdência responsável pela administração do plano de benefícios será precedida de processo seletivo específico, conduzido com impessoalidade, publicidade e transparência, que contemple requisitos de qualificação técnica e economicidade indispensáveis à garantia da boa gestão dos planos de benefícios.
+
+Art. 14-A. Para fins de acompanhamento do regime de previdência complementar dos servidores do Estado, o Poder Executivo instituirá comitê de assessoramento, na forma regulamentada em decreto, ao qual competirá:
+
+I - acompanhar a gestão dos recursos dos planos de benefícios;
+
+II - manifestar-se sobre alterações no regulamento do plano;
+
+III - verificar se as condições previstas no convênio de adesão estão sendo cumpridas e propor, caso necessário, alterações de seus termos;
+
+IV - providenciar estudos de migração de regimes previdenciários e sua implementação, evidenciada sua viabilidade técnica com demonstrativo de impacto financeiro e atuarial;
+
+V - propor a retirada de patrocínio do plano ou a rescisão do convênio de adesão na hipótese de descumprimento das cláusulas do convênio ou nas demais situações em que se demonstre ser a solução mais vantajosa para o regime de previdência complementar; e
+
+VI - desempenhar outras atribuições e responsabilidades definidas em regulamento, nos termos do _caput_.
+
+§ 1º Para o desempenho das atividades do comitê de que trata o _caput_, são exigidos os seguintes requisitos mínimos dos participantes, além de outros requisitos e condições previstos em regulamento:
+
+I - reputação ilibada;
+
+II - formação superior completa;
+
+III - experiência comprovada de, no mínimo, dois anos no exercício de atividades nas áreas financeira, administrativa, contábil, jurídica, de fiscalização, de atuária, de previdência ou de auditoria; e
+
+IV - qualificação técnica comprovada por certificação para profissionais de investimentos.
+
+§ 2º Para fins de comprovação da qualificação técnica de que trata o inciso IV do § 1º, será concedido o prazo de seis meses, a contar da data de início das atividades, para obtenção da certificação.
+
+§ 3º A participação no Comitê de que trata o _caput_ não ensejará remuneração e será considerada serviço público relevante.
 
 Art. 15. O regime de previdência complementar instituído por esta Lei Complementar não se aplica ao Fundo de Previdência Complementar da Assembleia Legislativa do Estado de Pernambuco – ALEPEPREV, criado pela [Lei nº 13.391, de 27 de dezembro de 2007](https://legis.alepe.pe.gov.br/?lo133912007).
 
