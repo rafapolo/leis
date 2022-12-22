@@ -4824,6 +4824,10 @@ IV - __
 
 § 13. A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-124-14-julho-2022-792986-publicacaooriginal-165735-pl.html)
 
+§ 14. Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-127-22-dezembro-2022-793538-publicacaooriginal-166617-pl.html)
+
+§ 15. Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com dotação própria e exclusiva. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-127-22-dezembro-2022-793538-publicacaooriginal-166617-pl.html)
+
 Art. 199. A assistência à saúde é livre à iniciativa privada.
 
 § 1º As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
@@ -5910,6 +5914,8 @@ I - até o fim do exercício financeiro subsequente ao da publicação deste dis
 
 II - no segundo exercício financeiro subsequente ao da publicação deste dispositivo, serão deduzidas em 90% (noventa por cento) do seu valor;
 
+III - entre o terceiro e o décimo segundo exercício financeiro subsequente ao da publicação deste dispositivo, a dedução de que trata o inciso II deste parágrafo será reduzida anualmente na proporção de 10% (dez por cento) de seu valor. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-127-22-dezembro-2022-793538-publicacaooriginal-166617-pl.html)
+
 Art. 39. Para efeito do cumprimento das disposições constitucionais que impliquem variações de despesas e receitas da União, após a promulgação da Constituição, o Poder Executivo deverá elaborar e o Poder Legislativo apreciar projeto de revisão da lei orçamentária referente ao exercício financeiro de 1989.
 
 Parágrafo único_._ O Congresso Nacional deverá votar no prazo de doze meses a lei complementar prevista no art. 161, II.
@@ -6615,6 +6621,8 @@ III - despesas não recorrentes da Justiça Eleitoral com a realização de elei
 IV - despesas com aumento de capital de empresas estatais não dependentes. [__](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-95-15-dezembro-2016-784029-publicacaooriginal-151558-pl.html)
 
 V - transferências a Estados, Distrito Federal e Municípios de parte dos valores arrecadados com os leilões dos volumes excedentes ao limite a que se refere o § 2º do art. 1º da Lei nº 12.276, de 30 de junho de 2010, e a despesa decorrente da revisão do contrato de cessão onerosa de que trata a mesma Lei; [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-102-26-setembro-2019-789165-publicacaooriginal-159100-pl.html)
+
+VI - despesas correntes ou transferências aos fundos de saúde dos Estados, do Distrito Federal e dos Municípios, destinadas ao pagamento de despesas com pessoal para cumprimento dos pisos nacionais salariais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, de acordo com os §§ 12, 13, 14 e 15 do art. 198 da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-127-22-dezembro-2022-793538-publicacaooriginal-166617-pl.html)
 
 § 6º-A Não se incluem no limite estabelecido no inciso I do _caput_ deste artigo, a partir do exercício financeiro de 2023:
 

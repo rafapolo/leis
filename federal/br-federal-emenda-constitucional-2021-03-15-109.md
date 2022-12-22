@@ -284,9 +284,13 @@ II - regras para a avaliação periódica obrigatória dos impactos econômicoso
 
 III - redução gradual de incentivos fiscais federais de natureza tributária, sem prejuízo do plano emergencial de que trata o caput deste artigo.
 
-Art. 5º Até o final do segundo exercício financeiro subsequente à data da promulgação desta Emenda Constitucional, o superávit financeiro das fontes de recursos dos fundos públicos do Poder Executivo, apurados ao final de cada exercício, poderá ser destinado à amortização da dívida pública do respectivo ente.
+Art. 5º O superávit financeiro das fontes de recursos dos fundos públicos do Poder Executivo, exceto os saldos decorrentes do esforço de arrecadação dos servidores civis e militares da União, apurado ao final de cada exercício, poderá ser destinado:
 
-§ 1º Se o ente não tiver dívida pública a amortizar, o superávit financeiro das fontes de recursos dos fundos públicos do Poder Executivo será de livre aplicação.
+I - à amortização da dívida pública do respectivo ente, nos exercícios de 2021 e de 2022; e
+
+II - ao pagamento de que trata o § 12 do art. 198 da Constituição Federal, nos exercícios de 2023 a 2027.
+
+§ 1º No período de que trata o inciso I do caput deste artigo, se o ente não tiver dívida pública a amortizar, o superávit financeiro das fontes de recursos dos fundos públicos do Poder Executivo será de livre aplicação.
 
 § 2º Não se aplica o disposto no caput deste artigo:
 
