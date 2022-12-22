@@ -84,6 +84,8 @@ d) Escola Superior da Defensoria Pública do Estado de Pernambuco;
 
 e) Controladoria-Geral da Defensoria Pública do Estado.
 
+f) Assessoria de Segurança Institucional.
+
 **CAPÍTULO III**
 
 **DOS ÓRGÃOS DE ADMINISTRAÇÃO SUPERIOR**
@@ -496,7 +498,51 @@ Art. 21-H. Fica instituído o Diário Eletrônico da Defensoria Pública - DEDPE
 
 **Da Assessoria de Segurança Institucional**
 
+Art. 21-I. A Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco passa a dispor da seguinte estrutura e fixado conforme abaixo, desde que exista disponibilidade do órgão cedente:
+
+I - Policial Militar;
+
+II - Policial Civil;
+
+III - Bombeiros Militar; e,
+
+IV - Policial Penal.
+
+§ 1° O efetivo da Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco será estruturado e fixado conforme quantitativo estabelecido em Decreto do Chefe do Poder Executivo.
+
+§ 2° Compete à Assessoria de Segurança Institucional:
+
+I - elaborar planejamento operacional para segurança aproximada de Membros;
+
+II - instituir o plantão de segurança institucional;
+
+III - planejar e executar, quando for o caso, a segurança aproximada de Membros;
+
+IV - subsidiar o Comitê Gestor de Segurança Institucional de relatórios técnicos, nos casos de segurança aproximada em situações especiais;
+
+V - participar de reunião de cooperação com a autoridade policial;
+
+VI - formalizar os procedimentos administrativos de pedido de segurança aproximada em situação especial;
+
+VII - Coordenar as atividades de segurança policial e prevenção junto à Defensoria Pública do Estado de Pernambuco;
+
+VIII - Desenvolver outras atividades determinadas pelo Defensor Público-Geral, inerentes à área de segurança e prevenção;
+
+IX - Coordenar questões de segurança e prevenção relativas aos núcleos da Defensoria Pública em todo o Estado;
+
+X - Propor plano de segurança para as edificações da Defensoria Pública do Estado de Pernambuco;
+
+XI - Organizar e participar de ações integradas do núcleo de cidadania e execução penal nas unidades prisionais do Estado de Pernambuco; e,
+
+XII - Zelar pelo cumprimento dos regulamentos de disciplina no tocante ao efetivo policial da Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco.
+
+§ 3° Aos componentes da Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco mencionados nos incisos I a IV fica assegurada a representação de Simbologia DAS-2.
+
 § 4° [redação anterior não preservada na fonte]
+
+§ 5° As vantagens de que trata esta Lei são asseguradas aos policiais que desempenham suas funções em regime de dedicação efetiva e integral de natureza policial, da segurança das autoridades e das instalações físicas da Defensoria Pública do Estado de Pernambuco.
+
+§ 6° Exclui-se da aplicabilidade desta Lei, os policiais que, ainda que estejam à disposição da Defensoria Pública, desempenhem funções fora do âmbito das atribuições da Assessoria de Segurança Institucional.
 
 **Seção IV**
 
