@@ -38,6 +38,8 @@ Dispõe sobre a criação do Programa Institucional de Bolsas para a Educação 
 
 **I –** estudantes do 9º ano do ensino fundamental, do ensino médio, da educação de jovens e adultos e dos programas de aceleração de aprendizagem para correção da distorção idade-série/defasagem idade-ano das unidades escolares das redes públicas estaduais de educação básica e de educação profissional;
 
+**I -** estudantes do 9º ano do ensino fundamental, do ensino médio, da educação de jovens e adultos e dos programas de aceleração de aprendizagem para correção da distorção idade série/defasagern idade ano das unidades escolares das redes públicas estaduais de educação básica e de educação profissional, bem como os alunos do sistema socioeducativo, que estejam devidamente matriculados no ensino regular, ou em curso profissionalizante com frequência devidamente comprovada;
+
 **II –** servidores públicos estaduais, do grupo magistério, responsáveis pela supervisão de alunos bolsistas ou enquadráveis nas demais hipóteses de concessão de bolsas a profissionais docentes;
 
 **III –** profissionais e alfabetizadores leigos selecionados a atuar nos programas e campanhas de alfabetização e elevação da escolaridade de jovens e adultos da SEE;
@@ -125,6 +127,14 @@ Dispõe sobre a criação do Programa Institucional de Bolsas para a Educação 
 **II –** apresentar frequência de mais de mais de oitenta por cento nas atividades escolares; e
 
 **III –** apresentar desempenho nas avaliações externas em larga escala enquadrável no espectro do nível de proficiência considerado “adequado” ou “avançado”, para o ano/série que estiver cursando, vedada a percepção de bolsa para alunos cujo desempenho esteja enquadrado nos níveis “abaixo do básico” ou “básico”.
+
+**§ 1º** Sendo aluno do instituto socioeducativo, o candidato a bolsista deverá cumprir com os seguintes requisitos adicionais:
+
+**I -** apresentar bom rendimento no curso que aderiu;
+
+**II -** apresentar frequência regular em curso profissionalizante.
+
+**§ 2º** O descumprimento do disposto no § 1º, incisos I e II deste artigo implicará no cancelamento da bolsa e não ensejará dever de indenização por parte da administração pública.
 
 **Art. 6º** Para se tornar bolsista do Programa Institucional de Bolsas para Educação Básica e Educação Profissional, o professor do sistema estadual de educação deverá atender aos seguintes requisitos cumulativos: (Revogado)
 
