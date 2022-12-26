@@ -14,7 +14,25 @@ Art. 1º Fica proibida a utilização e armazenamento da cama de aviário como a
 
 § 3º A proibição da utilização da cama de aviário como adubo orgânico poderá ser estendida a outros meses do ano por meio de ato próprio do órgão competente do Poder Executivo, quando necessário para a proteção da agricultura, da pecuária, da fauna, da flora ou dos ecossistemas.
 
+§ 4º Nos exercícios de 2023 o órgão competente do Poder Executivo poderá estabelecer cadastro de estabelecimentos aptos a utilizar a cama de aviário, não se aplicando a proibição de que trata o _caput_, desde que os estabelecimentos em questão se comprometam expressamente a realizar a completa e imediata cobertura da cama de aviário com uma camada de solo não inferior a 20 cm (vinte centímetros) quando da utilização como adubo orgânico, além da observância de outras condições previstas na legislação vigente.
+
+§ 5º Os estabelecimentos que descumprirem o disposto no § 4º deverão ser retirados do cadastro e estarão sujeitos às penalidades de que trata o art. 2º, sem prejuízo de outras previstas na legislação vigente.
+
 § 6º [redação anterior não preservada na fonte]
+
+I - assinatura de termo expresso comprometendo-se a realizar a completa e imediata cobertura da cama de aviário com uma camada de solo não inferior a 20 cm (vinte centímetros) quando da utilização como adubo orgânico, além da observância de outras condições previstas na legislação vigente;
+
+II - apresentação da documentação sanitária pertinente; e,
+
+III - outras exigências previstas em regulamento.
+
+§ 7º A autorização de que trata o § 6º deverá ser imediatamente cassada caso se verifique o descumprimento de quaisquer das condições estabelecidas, ficando o estabelecimento infrator impossibilitado de receber nova autorização nos dois exercícios seguintes, sem prejuízo da aplicação das penalidades de que trata o art. 2º, bem como de outras previstas na legislação vigente.
+
+Art. 1º-A. Fica permitido o transporte da cama de aviário, desde que, cumulativamente:
+
+I - esteja acompanhado da documentação sanitária pertinente; e,
+
+II - seja transportado em sacos cobertos de lona plástica, de forma a garantir que não haja perda de carga durante o transporte e até sua efetiva utilização.
 
 Art. 2º O descumprimento ao disposto nesta Lei sujeitará o infrator às seguintes penalidades, sem prejuízo de outras previstas na legislação vigente:
 
