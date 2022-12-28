@@ -18,7 +18,7 @@ II - primeira infância: pessoa na faixa etária 0 (zero) a 6 (seis) anos comple
 
 III - doenças verticalmente transmissíveis: doenças ou infecções que são transmitidas a partir da mãe para o seu feto no útero ou recém-nascido durante o parto.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º São princípios das políticas públicas voltadas à Primeira Infância:
 
 I - o direito à vida e à saúde;
 
@@ -40,19 +40,81 @@ IX - a inclusão, o atendimento com qualidade e o acompanhamento individualizado
 
 X - a redução das desigualdades no acesso aos bens e serviços que atendam aos direitos da criança na primeira infância, priorizando o investimento público na promoção da justiça social, da equidade e da inclusão sem discriminação da criança, garantindo a ela igualdade de oportunidades no acesso aos bens e serviços públicos de qualidade;
 
-XI - [redação anterior não preservada na fonte]
+XI - a formação inicial e continuada dos profissionais das diferentes áreas de atenção à criança;
 
-XII - [redação anterior não preservada na fonte]
+XII - a formação e desenvolvimento da cultura de proteção integral aos direitos da criança;
+
+XIII - atenção ao interesse superior da criança;
+
+XIV - busca pela abordagem multidisciplinar e intersetorial das políticas públicas em todos os níveis, com foco nas necessidades de desenvolvimento da criança, priorizando a atuação dos serviços de atendimento nos territórios de domicílio da criança;
+
+XV - fortalecimento do vínculo e do pertencimento familiar e comunitário;
+
+XVI - participação, sempre que possível, da criança na definição das ações que lhe dizem respeito, de acordo com o estágio de desenvolvimento e formas de expressão próprias de sua idade;
+
+XVII - respeito à individualidade e ao ritmo próprio de cada criança;
 
 XVIII - [redação anterior não preservada na fonte]
 
 XIX - [redação anterior não preservada na fonte]
 
+Art. 3º-A. São diretrizes para a formulação, elaboração, implementação e avaliação da política pública instituída por esta Lei:
+
+I - fortalecimento dos vínculos familiares no exercício da função de cuidado e de educação dos filhos na primeira infância;
+
+II - participação solidária das famílias e da comunidade, por meio de organizações representativas na proteção e promoção da criança na primeira infância e controle social em todos os níveis;
+
+III - envolvimento do pai ou companheiro em todo o processo de planejamento reprodutivo, gestação, parto, puerpério e cuidado parental;
+
+IV - apoio às mulheres responsáveis unilateralmente pelos filhos;
+
+V - consideração do conhecimento científico, da ética e da experiência profissional nos diversos campos da atenção à criança e sua família;
+
+VI - monitoramento permanente, avaliação periódica e ampla publicidade das ações, dos resultados, do orçamento e dos recursos investidos; e,
+
+VII - respeito à formação cultural da criança relativamente à identidade cultural e regional e à condição socioeconômica, étnico-racial, linguística e religiosa.
+
+Art. 3º-B. Constituem áreas prioritárias para a política, sem prejuízo de outras que porventura venham a ser identificadas em consonância com os princípios desta política:
+
+I - saúde materno-infantil;
+
+II - segurança e vigilância alimentar e nutricional;
+
+III - educação infantil;
+
+IV - erradicação da pobreza;
+
+V - convivência familiar e comunitária;
+
+VI - assistência social à família e à criança;
+
+VII - cultura da infância;
+
+VIII - o brincar e o lazer;
+
+IX - interação social no espaço público;
+
+X - ocupação e uso do espaço urbano e rural e incentivo à convivência em áreas verdes e participação no planejamento e na gestão urbana, em consonância com os municípios;
+
+XI - direito ao meio ambiente sustentável;
+
+XII - garantia dos direitos humanos fundamentais;
+
+XIII - difusão da cultura de paz;
+
+XIV - educação sem uso de castigos físicos e proteção contra toda forma de violência;
+
+XV - prevenção de acidentes;
+
+XVI - promoção de estratégias de comunicação que visem à formação da cidadania das crianças; e,
+
+XVII - proteção contra a exposição precoce aos meios digitais e a toda forma de pressão consumista.
+
 Art. 4º As políticas, planos, programas e serviços para a primeira infância, nos termos do art. 3º e 8º da Lei nº 13.257, de 8 de março de 2016, serão articulados entre poder público e sociedade civil, objetivando o atendimento integrado da criança.
 
 Parágrafo único. Para fins de execução das Políticas Públicas e Planos pela Primeira Infância, cada órgão estatal responsável pelo atendimento da criança durante a primeira infância, no âmbito de sua competência, elaborará proposta orçamentária para o financiamento das ações previstas.
 
-Art. 5º [redação anterior não preservada na fonte]
+Art. 5º As políticas públicas e planos voltadas à primeira infância elaborados pelo Estado e pelos Municípios pernambucanos deverão garantir a ampla participação da sociedade, em consonância com o Plano Nacional pela Primeira Infância, com abordagem e coordenação intersetorial que articulem as diversas políticas setoriais, seus planos, programas, projetos, serviços e benefícios a partir de uma visão abrangente para o atendimento de todos os direitos da criança na primeira infância, devendo conter, dentre outras ações:
 
 I - Nos aspectos gerais:
 
@@ -64,9 +126,9 @@ II - No aspecto específico da educação:
 
 a) a universalização do acesso à educação infantil, tendo como prioridade as crianças em situação de vulnerabilidade social e de risco em seu desenvolvimento;
 
-b) [redação anterior não preservada na fonte]
+b) a ampliação da participação da família no processo educacional escolar;
 
-c) [redação anterior não preservada na fonte]
+c) o cumprimento dos padrões de qualidade na alimentação escolar recomendados pelos órgãos competentes durante toda a primeira infância, de forma a satisfazer as necessidades das crianças em cada fase da vida;
 
 d) [redação anterior não preservada na fonte]
 
@@ -94,9 +156,15 @@ j) o fomento da atenção e internação domiciliar;
 
 k) o incentivo ao aleitamento materno e à alimentação complementar saudável;
 
-l) [redação anterior não preservada na fonte]
+l) o fomento e a ampliação dos programas públicos voltados à disponibilização do leite materno;
 
-m) [redação anterior não preservada na fonte]
+m) o auxílio à implementação e execução das ações relativas à Estratégia Nacional para Promoção do Aleitamento Materno e Alimentação Complementar Saudável no SUS - Estratégia Amamenta e Alimenta Brasil (EAAB);
+
+n) desenvolvimento de ações voltadas à prevenção da gravidez na adolescência e das doenças sexualmente transmissíveis, para a proteção do nascituro, com atenção para as estudantes grávidas e mães de bebês, priorizando-se a alfabetização e o processo de escolarização continuada;
+
+o) garantia de vacinas para toda população infantil, conforme as recomendações do Programa Nacional de Imunização; e,
+
+p) o desenvolvimento de ações que garantam o direito à amamentação nos locais de trabalho, bem como em locais públicos ou privados, além do aconselhamento qualificado para a amamentação nas instalações de saúde.
 
 IV - No aspecto específico da assistência social:
 
@@ -122,21 +190,31 @@ a) a articulação e intensificação de ações para inclusão de crianças com
 
 b) o apoio à implementação do protocolo nacional para a proteção integral de crianças e adolescentes em situação de risco e desastres;
 
-c) [redação anterior não preservada na fonte]
+c) o apoio à implementação das diretrizes para atenção integral à saúde de crianças e adolescentes em situação de trabalho infantil;
 
-d) [redação anterior não preservada na fonte]
+d) a atenção integral às crianças nascidas com Microcefalia, de forma a oferecer o apoio necessário ao desenvolvimento da criança nos primeiros anos de vida;
+
+e) atendimento integral e integrado nas unidades prisionais ou socioeducativas às crianças de zero a nove meses filhas de mulheres em privação de liberdade; e,
+
+f) assistência às mulheres sujeitas a medidas de restrição de liberdade com crianças na primeira infância, bem como aos seus filhos.
 
 VII - No aspecto específico da formação social, cultural e socioambiental da criança:
 
 a) a promoção de ações de conscientização a pais e mães sobre a importância da preservação e do respeito ao tempo de as crianças brincarem;
 
-b) [redação anterior não preservada na fonte]
+b) o fomento à ampliação e/ou à criação de áreas específicas nas bibliotecas públicas locais voltadas à utilização da criança durante o período da primeira infância;
 
-c) [redação anterior não preservada na fonte]
+c) a realização de ações voltadas à conscientização socioambiental das crianças já no período da primeira infância;
+
+d) promoção de meios e oportunidades para as crianças na primeira infância participarem de manifestações artísticas e culturais, como consumidoras e produtoras de cultura, nas suas diferentes expressões e valorização da diversidade regional;
+
+e) criação de espaços lúdicos que propiciem o bem-estar, o brincar e o exercício da criatividade em locais públicos e privados onde haja circulação de crianças, bem como a fruição de ambientes livres e seguros em suas comunidades; e,
 
 f) [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Plano Estadual pela Primeira Infância deverá conter a definição da assistência técnica e financeira aos municípios para que elaborem seus respectivos Planos Municipais pela Primeira Infância e os ponham em prática.
+
+§ 2º O Plano Estadual pela Primeira Infância deverá ser reavaliado com periodicidade mínima anual.
 
 Art. 6º Os Planos pela Primeira Infância, além das metas estabelecidas no artigo anterior, terão como finalidade a prevenção e o combate:
 
@@ -149,6 +227,38 @@ III - à desnutrição infantil;
 IV - à mortalidade infantil; e,
 
 V - ao desenvolvimento incompleto da capacidade cerebral, falta de coordenação motora, instabilidade emocional e nas relações sociais e aos transtornos psicológicos ligados à interação social.
+
+Art. 6º-A. As famílias com criança na fase da primeira infância terão, sempre que possível, prioridade na política, nas situações de:
+
+I - isolamento;
+
+II - trabalho infantil;
+
+III - violência;
+
+IV - abandono ou omissão que prive as crianças dos estímulos essenciais ao desenvolvimento motor, socioafetivo, cognitivo e da linguagem;
+
+V - privação do direito à educação;
+
+VI - acolhimento institucional ou familiar;
+
+VII - abuso ou exploração sexual;
+
+VIII - desemprego dos ascendentes diretos;
+
+IX - situação de rua;
+
+X - deficiência ou risco ao desenvolvimento psíquico saudável;
+
+XI - desnutrição ou obesidade infantil;
+
+XII - medida de privação de liberdade da mãe ou do pai;
+
+XIII - emergência ou calamidade pública;
+
+XIV - privação ao direito à moradia em função de determinação administrativa ou judiciária; e,
+
+XV - aplicação de outras medidas de proteção previstas na legislação aplicável.
 
 Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
