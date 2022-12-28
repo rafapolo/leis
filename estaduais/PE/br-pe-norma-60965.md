@@ -6,7 +6,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decretae eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º As pessoas físicas ou jurídicas que praticarem, no âmbito do Estado de Pernambuco, atos de racismo, LGBTQI+fobia ou atos discriminatórios ou ofensivos contra mulher, cometem infração administrativa e se sujeitam às penalidades previstas nesta Lei.
 
 § 1º Para os fins desta Lei, considera-se ato de racismo qualquer tipo de manifestação ou ação ofensiva, violenta, constrangedora, intimidatória ou vexatória, de ordem moral, ética, filosófica ou psicológica, resultante de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional, ainda que não seja dirigida a pessoa ou grupo determinado.
 
@@ -26,13 +26,17 @@ I - [redação anterior não preservada na fonte]
 
 II - [redação anterior não preservada na fonte]
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As pessoas jurídicas somente serão responsabilizadas pelas infrações cometidas por seus funcionários e colaboradores no âmbito do estabelecimento se deixarem de comunicar às autoridades competentes a ocorrência de infração prevista nesta Lei em prazo determinado em regulamento.
 
 § 2º [redação anterior não preservada na fonte]
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º A multa será graduada de acordo com a capacidade econômica da pessoa ou do estabelecimento, a gravidade do ato e as circunstâncias da infração.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Em caso de reincidência, o valor da penalidade de multa será aplicado em dobro.
+
+§ 5º Os valores limites de fixação da penalidade de multa prevista neste artigo serão atualizados, anualmente, de acordo com o Índice de Preços ao Consumidor Amplo - IPCA, ou índice previsto em legislação federal que venha a substituí-lo.
+
+§ 6º A prática dos atos previstos nesta Lei pelas instituições públicas ensejará a responsabilização administrativa dos seus dirigentes na conformidade da legislação aplicável.
 
 Art. 3º O Poder Público, no âmbito do Estado de Pernambuco, deve guiar-se pelas seguintes diretrizes quanto ao combate ao assédio e à violência sexual nos estádios, ginásios e demais locais onde são realizados eventos esportivos:
 
