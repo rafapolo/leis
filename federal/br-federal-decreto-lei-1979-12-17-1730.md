@@ -98,6 +98,8 @@ Art. 5º O contribuinte poderá deduzir, como custo ou despesa operacional, a pr
 
 Parágrafo único. A dedução é condicionada a que as gratificações provisionadas sejam pagas até a data prevista para entrega da declaração de rendimentos que tiver por base o balanço em que a provisão foi formada.
 
+Art. 6º (Revogado)
+
 Art. 7º Nos casos de cisão parcial ou total, o lucro líquido apurado no período ou períodos-base da sociedade cindida, cujo imposto, na data da cisão, ainda não tiver sido pago, será tributado na pessoa jurídica que absorver seu patrimônio, proporcionalmente a essa absorção, no exercício financeiro correspondente ao período-base da sociedade cindida.
 
 Parágrafo único. O Secretário da Receita Federal poderá baixar atos necessários à aplicação do disposto neste artigo.
