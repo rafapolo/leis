@@ -58,6 +58,10 @@ Art. 4º (Revogado)
 
 Art. 5º (Revogado)
 
+Art. 6º (Revogado)
+
+Art. 7º (Revogado)
+
 Art. 8º A responsabilidade técnica dos estabelecimentos a que se refere este Decreto-Lei, caberá obrigatoriamente a veterinário, farmacêutico ou químico, conforme a natureza do produto, a critério do órgão incumbido de sua execução.
 
 Art. 9º É vedado a todo servidor em exercício no órgão fiscalizador e ao seu consorte, empregarem sua atividade em estabelecimentos particulares que produzam, fracionem, comerciem ou armazenem produtos de uso veterinário, ou manterem com os mesmos qualquer relação comercial, ainda que como acionistas, cotistas ou comanditários.

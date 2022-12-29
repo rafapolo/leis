@@ -52,6 +52,8 @@ e) participar das decisões sôbre concessão de incentivos fiscais e favores cr
 
 f) fiscalizar as atividades da Aviação Agrícola no concernente a observância das normas de proteção à vida e à saúde, do ponto-de-vista operacional e das populações interessadas, bem como das de proteção à fauna e à flora, articulando-se com os órgãos ou autoridades competentes para aplicação de sanções, quando fôr o caso;
 
+g) (Revogado)
+
 Art. 4º A Administração Federal, através do Ministério da Agricultura, assegurará à Aviação Agrícola:
 
 a) assistência creditícia através dos órgãos oficiais do Sistema Bancário Nacional;
