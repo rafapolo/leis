@@ -186,6 +186,10 @@ CAPÍTULO VI
 
 Do Fundo Nacional de Mineração
 
+Art. 18. (Revogado)
+
+Art. 19. (Revogado)
+
 CAPÍTULO VII
 
 Do Regime Especial de Comercialização

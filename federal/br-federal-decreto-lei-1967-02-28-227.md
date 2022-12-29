@@ -234,11 +234,13 @@ Art. 21. (Revogado)
 
 Art. 22. A autorização de pesquisa será conferida nas seguintes condições, além das demais constantes deste Código:
 
-I - [redação anterior não preservada na fonte]
+I - o título poderá ser objeto de cessão ou transferência, desde que o cessionário satisfaça os requisitos legais exigidos;
 
-II - [redação anterior não preservada na fonte]
+I-A - os atos de cessão e transferência somente terão validade depois de devidamente averbados na Agência Nacional de Mineração (ANM);
 
-III - [redação anterior não preservada na fonte]
+II - a renúncia total ou parcial à autorização é admitida, sem prejuízo do cumprimento, pelo titular, das obrigações decorrentes deste Código, observado o disposto na parte final do inciso V deste caput, tornando-se operante o efeito da extinção do título autorizativo na data da protocolização do instrumento de renúncia, com a desoneração da área, na forma do art. 26 deste Código;
+
+III - o prazo de validade da autorização será de até 4 (quatro) anos, conforme solicitação do interessado, consideradas as características especiais da situação da área e da pesquisa mineral objetivada, conforme estabelecido em resolução pela ANM, observado que:
 
 a) o prazo de validade da autorização será prorrogável, por igual período, admitida mais de uma prorrogação exclusivamente nas hipóteses previstas em regulamento;
 
@@ -248,11 +250,13 @@ c) a prorrogação independe da expedição de novo alvará, contando-se o respe
 
 IV - o titular da autorização responde, com exclusividade, pelos danos causados a terceiros, direta ou indiretamente decorrentes dos trabalhos de pesquisa;
 
-V - [redação anterior não preservada na fonte]
+V - o titular da autorização fica obrigado a realizar os respectivos trabalhos de pesquisa e deverá submeter à ANM, dentro do prazo de vigência do alvará ou de sua renovação, relatório circunstanciado dos trabalhos que contenha os estudos geológicos e tecnológicos quantificativos da jazida e demonstrativos da exequibilidade técnico-econômica da lavra, elaborado sob a responsabilidade técnica de profissional legalmente habilitado.
 
 § 1º A não apresentação do relatório referido no inciso V deste artigo sujeita o titular à sanção de multa, calculada à razão de uma UFIR por hectare da área outorgada para pesquisa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º É admitida, em caráter excepcional, a extração de substâncias minerais em área titulada, antes da outorga da concessão de lavra, mediante prévia autorização da ANM, observada a legislação ambiental pertinente.
+
+§ 3º Na hipótese de renúncia à autorização de que trata o inciso II do caput deste artigo, excepcionalmente poderá ser dispensada a apresentação do relatório de que trata o inciso V do caput deste artigo, conforme critérios fixados pela ANM.
 
 Art. 23. Os estudos referidos no inciso V do art. 22 concluirão pela:
 
@@ -390,7 +394,7 @@ V - servidões de que deverá gozar a mina;
 
 VI - plano de aproveitamento econômico da jazida, com descrição das instalações de beneficiamento;
 
-VII - [redação anterior não preservada na fonte]
+VII - declaração de disponibilidade de recursos ou compromisso de buscar os financiamentos necessários para execução do plano de aproveitamento econômico e operação da mina, conforme dispuser resolução da ANM.
 
 Parágrafo único. Quando tiver por objeto área situada na faixa de fronteira, a concessão de lavra fica ainda sujeita aos critérios e condições estabelecidas em lei.
 
@@ -811,6 +815,8 @@ Art. 91. A Empresa de Mineração que, comprovadamente, dispuzer do recurso dos 
 Art. 92. O DNPM manterá registros próprios dos títulos minerários. [(Primitivo  art. 93 renumerado pelo Decreto-Lei nº 318, de 14/3/1967](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-318-14-marco-1967-376157-norma-pe.html) e [com redação dada pela Lei nº 9.314, de 14/11/1996, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9314-14-novembro-1996-349073-norma-pl.html)
 
 Art. 92-A. Os títulos e direitos minerários, inclusive o alvará de autorização de pesquisa, a concessão de lavra, o licenciamento, a permissão de lavra garimpeira, bem como o direito persistente após a vigência da autorização de pesquisa e antes da outorga da concessão de lavra, reconhecido com base neste Código, podem ser onerados e oferecidos em garantia.
+
+Parágrafo único. O órgão regulador da atividade minerária, em consonância com o disposto no inciso XXXI do caput do art. 2º da Lei nº 13.575, de 26 de dezembro de 2017, efetuará as averbações decorrentes do uso previsto no caput deste artigo.
 
 Art. 93. Serão publicados no Diário Oficial da União os alvarás de pesquisa, as portarias de lavra e os demais atos administrativos deles decorrentes. [(Primitivo  art. 94 renumerado pelo Decreto-Lei nº 318, de 14/3/1967](http://www2.camara.gov.br/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=376157&seqTexto=1&PalavrasDestaque=) e [com redação dada pela Lei nº 9.314, de 14/11/1996, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9314-14-novembro-1996-349073-norma-pl.html)
 
