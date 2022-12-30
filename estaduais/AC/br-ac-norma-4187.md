@@ -16,6 +16,8 @@ Dispõe sobre o parcelamento incentivado de débitos ficais relacionados ao Impo
 
 **Art. 1º** Fica o Poder Executivo autorizado a instituir o Programa de Recuperação Fiscal 2021 - REFIS 2021, visando à quitação de débitos fiscais relacionados ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, constituídos ou não, inscritos ou não em dívida ativa, inclusive ajuizados, com fatos geradores vencidos até 31 de dezembro de 2020, observadas as condições e limites estabelecidos no Convênio ICMS nº 139/18, de 28 de novembro de 2018, e suas alterações.
 
+**Art. 1º** Fica o Poder Executivo autorizado a instituir o Programa de Recuperação Fiscal 2021 - REFIS 2021, visando à quitação de débitos fiscais relacionados ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, constituídos ou não, inscritos ou não em dívida ativa, inclusive ajuizados, observadas as condições e limites estabelecidos no Convênio ICMS nº 139, de 28 de novembro de 2018, e suas alterações.
+
 **Art. 2º** Os créditos tributários referentes ao ICMS consolidados poderão ser pagos:
 
 **I -** para os contribuintes enquadrados no regime normal de tributação:
