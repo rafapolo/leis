@@ -180,9 +180,11 @@ a) o fomento à organização e qualificação dos serviços especializados para
 
 b) o apoio à implementação da “Linha de Cuidado para a Atenção Integral à Saúde de Crianças, Adolescentes e suas Famílias em Situação de Violência”;
 
-c) [redação anterior não preservada na fonte]
+c) a articulação de ações intrassetoriais e intersetoriais de prevenção de acidentes, violências e promoção da cultura de paz;
 
-d) [redação anterior não preservada na fonte]
+d) o apoio à implementação de protocolos, planos e outros compromissos sobre o enfrentamento às violações de direitos da criança pactuados com instituições governamentais e não governamentais, que compõem o Sistema de Garantia de Direitos; e,
+
+e) a ampla divulgação de canais de denúncia especializados no combate à violência contra crianças.
 
 VI - No aspecto específico da atenção à saúde de crianças com deficiência ou em situações específicas e de vulnerabilidade:
 
