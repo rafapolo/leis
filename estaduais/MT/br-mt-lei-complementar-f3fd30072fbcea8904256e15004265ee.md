@@ -2050,6 +2050,10 @@ Parágrafo único. Se o Defensor Público falecer no desempenho de suas funçõe
 
 **Art. 87-B** O Defensor Público que cumular, com o exercício pleno de suas funções, outro órgão de atuação da carreira da Defensoria Pública do Estado, perceberá a gratificação de acumulação. **__**
 
+§ 1º A gratificação referida nesta seção terá natureza indenizatória, não se incorporando à remuneração para nenhuma finalidade. **__**
+
+§ 2º Consideram-se órgãos de atuação, para efeitos do disposto no _caput_, os órgãos administrativos e finalísticos estabelecidos em lei, conforme regulamento baixado pelo Defensor Público-Geral. **__**
+
 **Art. 87-C** A gratificação pelo exercício cumulativo de funções será devida aos membros da Defensoria Pública do Estado que forem designados em substituição, observado o disposto nos arts. 68 e 68-A desta Lei Complementar, desde que importe acumulação de funções em órgãos de atuação diversos. **__**
 
 § 1º O valor da gratificação de que trata este artigo corresponderá a um terço do subsídio do membro designado em substituição para cada trinta dias de exercício cumulativo de funções e será pago proporcionalmente à duração do acúmulo_._
