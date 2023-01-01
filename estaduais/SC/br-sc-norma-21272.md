@@ -4140,6 +4140,8 @@ Grupo Escoteiro Suçuarana
 
 76
 
+Associação dos Esportes de Praia do Litoral Norte Catarinense (ASSESP)
+
 18.789, de 2023
 
 77
