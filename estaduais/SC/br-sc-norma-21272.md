@@ -23220,6 +23220,8 @@ Associação da Comunidade Terapêutica Novo Amanhecer
 
 39
 
+Associação Beneficente Happy Face
+
 18.593, de 2023
 
 40
