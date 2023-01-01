@@ -35400,6 +35400,8 @@ Associação de Moradores do Bairro São José
 
 5
 
+Associação Beneficente Esportiva e Cultural Vinhedo
+
 18.606, de 2023
 
 **PIRATUBA**
