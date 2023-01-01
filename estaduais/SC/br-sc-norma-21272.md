@@ -9212,6 +9212,8 @@ Clube de Vôo-Livre da Galera
 
 10
 
+Rede Feminina de Combate ao Câncer de Canelinha
+
 18.659, de 2023
 
 11
