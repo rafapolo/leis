@@ -4543,6 +4543,8 @@ relativos à assistência financeira não serão inferiores a cinco por
 cento do mínimo constitucional que o Estado tem o dever de aplicar na
 manutenção e no desenvolvimento do ensino..
 
+§ 2º Os recursos que excederem o limite de 5% (cinco por cento) de que trata o § 1º não serão considerados para fins de cumprimento do mínimo constitucional de aplicação na manutenção e no desenvolvimento do ensino.
+
 Art.
 171. A lei disciplinará as formas de apoio a manutenção e ao
 desenvolvimento do ensino superior que as empresas privadas deverão
