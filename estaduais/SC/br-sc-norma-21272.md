@@ -11094,6 +11094,8 @@ Associação Esportiva Giants Cocal do Sul
 
 17
 
+Associação Atlética Cocal do Sul
+
 18.710, de 2023
 
 18
