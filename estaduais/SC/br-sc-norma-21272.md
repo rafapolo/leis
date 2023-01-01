@@ -11632,6 +11632,8 @@ Associação Natureza Sempre Viva
 
 89
 
+Associação de Pessoas com Deﬁciência Física, Águias de Concórdia
+
 18.678, de 2023
 
 90
