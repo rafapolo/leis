@@ -8444,8 +8444,6 @@ Associação Maria da Rosa (AMAR)
 
 49
 
-Associação Casa de Reabilitação Nova Vida em Cristo
-
 14.779, de 2009
 
 50
