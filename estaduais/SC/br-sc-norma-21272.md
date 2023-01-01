@@ -29662,6 +29662,8 @@ Associação Paradesportiva de Deficiência Intelectual de Joinville (APADI)
 
 309
 
+Instituto Miguel Abuhab
+
 18.602, de 2023
 
 310
