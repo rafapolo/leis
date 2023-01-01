@@ -13038,6 +13038,8 @@ Casa da Infância Associação Beneficente [
 
 164
 
+Comunidade Assistencial Sindical de Criciúma (CASCRI)
+
 18.734, de 2023
 
 165
