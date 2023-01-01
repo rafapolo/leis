@@ -15170,6 +15170,8 @@ Sindicato dos Farmacêuticos do Estado de Santa Catarina
 
 210
 
+Irmandade Beneficente Manoel Galdino Vieira [
+
 18.815, de 2023
 
 211
