@@ -13022,6 +13022,8 @@ ATOS DA MESA
 
 161
 
+Centro Terapêutico de Projetos Sócio-Educativos Arca Sagrada Instituição de Acolhimento Provisório para População em Situação de Rua e Projetos Sócio-Educativos Arca Sagrada
+
 022, de 2019; 18.743, de 2023
 
 162
