@@ -37828,6 +37828,8 @@ Associação de Moradores do Bairro Glória
 
 15
 
+Associação Cultural e Educacional - Centro de Eventos Rodeio 12
+
 18.809, de 2023
 
 **ROMELÂNDIA**
