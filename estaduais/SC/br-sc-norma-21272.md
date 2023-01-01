@@ -4146,6 +4146,8 @@ Associação dos Esportes de Praia do Litoral Norte Catarinense (ASSESP)
 
 77
 
+Instituto Verde e Amarelo (INVA)
+
 18.811, de 2023
 
 78
