@@ -35056,6 +35056,8 @@ Ação Social e Cultural de Paulo Lopes
 
 11
 
+Associação Clube de Trilheiros Macucos na Trilha
+
 18.598, de 2023
 
 **PEDRAS GRANDES**
