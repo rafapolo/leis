@@ -36648,6 +36648,8 @@ Rede Feminina de Combate ao Câncer de Quilombo/SC
 
 27
 
+Associação 20 Falar de Jesus
+
 18.767, de 2023
 
 28
