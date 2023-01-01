@@ -40976,6 +40976,8 @@ Associação Lana Proteção Animal (A.L.P.A.)
 
 202
 
+Instituto Peniel de Habitação, Educação, Assistência Social e Saúde (IPHEAS)
+
 18.814, de 2023
 
 203
