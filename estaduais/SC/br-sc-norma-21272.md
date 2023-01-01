@@ -21754,6 +21754,8 @@ Associação Na Garopaba Mundo Melhor
 
 25
 
+Grupo de Escoteiro Ilha Terceira
+
 18.729, de 2023
 
 26
