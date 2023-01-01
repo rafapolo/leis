@@ -7100,6 +7100,8 @@ Associação Família Feliz
 
 352
 
+Associação das Escolinhas de Futebol Alumetal (AEFA)
+
 18.712, de 2023
 
 353
