@@ -4114,6 +4114,8 @@ Associação de Serviços Sociais Voluntários de BaIneário Camboriú
 
 73
 
+Associação Catarinense de Autismo (ASCA) Federação das Amas de Santa Catarina (FEAMAS), de Balneário Camboriú
+
 035, de 2021, 18.662, de 2023
 
 74
