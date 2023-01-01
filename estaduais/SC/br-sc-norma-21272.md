@@ -11962,6 +11962,8 @@ LEIS
 
 24
 
+Associação de Proteção Animal Focinhos Mágicos
+
 18.813, de 2023
 
 25
