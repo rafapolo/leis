@@ -11114,6 +11114,8 @@ Associação Atlética Cocal do Sul
 
 18
 
+Associação de Aposentados e Pensionistas de Cocal do Sul
+
 18.735, de 2023
 
 19
