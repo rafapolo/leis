@@ -2173,6 +2173,7 @@ Mesa Diretora da Câmara Municipal de João Pessoa em harmonia com o planejament
 diretrizes da Secretaria de Gestão Governamental-SEGGOV, que relocará recursos à reserva de
 Câmara Municipal | Lei Orgânica do Município 68
 contingência para emendas parlamentares impositivas.
+
 § 2º Metade do percentual indicado no parágrafo anterior será destinado a ações e serviços
 públicos de saúde.
 § 3º Cada parlamentar poderá apresentar, anualmente, até 20 (vinte) emendas individuais de
