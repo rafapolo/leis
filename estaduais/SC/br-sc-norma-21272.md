@@ -21040,6 +21040,8 @@ Associação Cultural Alquimídia
 
 1196
 
+Instituto Gerações da Chico (IGC)
+
 18.727, de 2023
 
 1197
