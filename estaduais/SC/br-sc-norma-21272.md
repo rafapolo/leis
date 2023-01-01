@@ -4312,6 +4312,8 @@ ADVENTUS - Associação Especializada no Tratamento de Dependência Química
 
 16
 
+Associação de Defesa do Meio Ambiente Selvage Mata Atlântica
+
 18.596, de 2023
 
 17
