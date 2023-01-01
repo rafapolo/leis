@@ -13196,6 +13196,8 @@ LEIS
 
 16
 
+Grupo Escoteiro Lírios do Campo (GELC) [
+
 18.770, de 2023
 
 **CUNHATAÍ**
