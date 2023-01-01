@@ -41908,6 +41908,8 @@ Associação Cidadã de Resgate e Efetivação dos Direitos Humanos (ACREDH)
 
 79
 
+Centro de Apoio à Pessoa Idosa de São Miguel do Oeste (CEAPI São Miguel)
+
 17.549, de 2018, 18.682, de 2023
 
 80
