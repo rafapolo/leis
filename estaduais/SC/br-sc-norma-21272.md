@@ -35736,6 +35736,8 @@ Associação de Bombeiros Comunitários de Ponte Serrada
 
 6
 
+Rede Feminina de Combate ao Câncer de Ponte Serrada
+
 18.785, de 2023
 
 **
