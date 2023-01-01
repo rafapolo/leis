@@ -26,7 +26,7 @@ Art. 1º Ficam recriados, em quadro em extinção, por determinação do Supremo
 
 \* § 6º Os cargos de nível fundamental e médio serão estruturados em 4 (quatro) classes e 16 (dezesseis) níveis remuneratórios divididos uniformemente entre as classes, sendo as classes designadas como A, S, C e D, divididas em padrões remuneratórios, sendo A a classe inicial e D a final, com o escalonamento remuneratório na seguinte proporção:
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º Os cargos de nível fundamental e médio serão estruturados em 4 (quatro) classes e 16 (dezesseis) níveis remuneratórios divididos uniformemente entre as classes, sendo as classes designadas como A, B, C e D, divididas em padrões remuneratórios, sendo A a classe inicial e D a final, com o escalonamento remuneratório na seguinte proporção:
 
 I – 4% (quatro por cento) sobre o nível anterior, para os níveis remuneratórios que integram as Classes A, B e C;
 
