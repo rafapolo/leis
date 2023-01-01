@@ -98,6 +98,8 @@ Art. 37 A escolha dos Conselheiros e Suplentes que integrarão cada uma das Câm
 
 §2º As entidades consultadas, no âmbito de atuação das respectivas Câmaras, elaborarão a lista tríplice a ser encaminhada ao Conselho Estadual de Educação, juntamente com curriculum vitae dos indicados.
 
+§3º (_Revogado_) **__**
+
 **Redação original.**
 
 §3º As indicações deverão incidir sobre brasileiros natos ou naturalizados, podendo recair em nomes que não sejam de associados ou de titulares das entidades consultadas.
@@ -105,6 +107,8 @@ Art. 37 A escolha dos Conselheiros e Suplentes que integrarão cada uma das Câm
 Art. 38 O Conselho Estadual de Educação organizará lista única para cada uma das Câmaras, contendo a totalidade dos nomes indicados na forma do artigo anterior.
 
 §1º as listas de que trata o _caput_ deste artigo serão apresentadas às entidades previamente consultadas, no âmbito das respectivas Câmaras, que votarão em apenas um nome de cada segmentos da Câmara.
+
+§2º (_Revogado_) **__**
 
 **Redação original.**
 
@@ -115,6 +119,8 @@ Art. 39 O Conselho Estadual de Educação cosolidará o resultado do processo de
 Parágrafo único. Os Conselheiros terão mandato de quatro anos, permitida uma recondução imediata.
 
 Art. 40 Nos termos desta lei complementar, na composição do Colegiado, em 2005, terão mandato como titulares, nas respectivas Câmaras, os representantes dos seguintes segmentos:
+
+I – (_Revogado_) **__**
 
 **Redação original.**
 
@@ -127,6 +133,8 @@ b) um (01) representante de Entidades de Alunos da Educação Básica;
 c) um (01) representante das Centrais Sindicais dos Trabalhadores;
 
 d) um (01) representante da Secretaria de Estado de Educação.
+
+II – (_Revogado_) **__**
 
 **Redação original.**
 
@@ -146,6 +154,8 @@ f) um (01) representante da Educação Especial;
 
 g) um (01) representante da Secretaria de Estado de Educação.
 
+III – (_Revogado_) **__**
+
 **Redação original.**
 
 III – Na Câmara de Educação Profissional e de Educação Superior, com mandato de 04 (quatro) anos:
@@ -161,6 +171,8 @@ d) um (01) representante dos Conselhos de Classe;
 e) um (01) representante do Conselho Estadual do Trabalho;
 
 f) um (01) representante da Secretaria de Estado de Ciência e Tecnologia;
+
+IV – (_Revogado_) **__**
 
 I**Redação original.**
 
@@ -180,13 +192,19 @@ e) um (01) representante da Secretaria de Estado de Ciência e Tecnologia.
 
 §2º Os atuais representantes suplentes dos segmentos relacionados no inciso I, alíneas “b”, “c”, “d”, e “e”, no inciso II, alíneas “f” e “g”, bem como no inciso III, alíneas “b” e “c”, no inciso IV, alínea “c”, exercerão os respectivos mandatos como suplentes, respeitado o prazo vincendo em 2007, conforme Decreto Governamental de nomeação.
 
+§3º (_Revogado_) **__**
+
 **Redação original.**
 
 §3º Consideram-se mandatos em extinção, os mandatos dos representantes titulares e ou suplentes dos segmentos: Universidades Públicas, Universidades Instituições Públicas Isoladas de Ensino, Instituições Superiores Privadas de Ensino, entidades da Comunidade Cientifica e Cultural e da Secretaria de Estado de Educação, todos da então Câmara de Ensino Superior, conforme a Lei Complementar nº 49/98, permanecendo vigentes até expirar o prazo previsto nos respectivos atos de nomeação e ou posse.
 
+§4º (_Revogado_) **__**
+
 **Redação original.**
 
 §4º Exercerão mandato, a partir de 2005, como suplentes de conselheiro, por 04 (quatro) anos, os representantes relacionados no inciso I, alínea “a”, no inciso II, alínea “a”, “b”, “c”, “d” e “e”, bem como no inciso III, alíneas “a”, “d”, “e” e “f”.
+
+§5º (_Revogado_) **__**
 
 **Redação original.**
 
@@ -194,9 +212,13 @@ e) um (01) representante da Secretaria de Estado de Ciência e Tecnologia.
 
 Art. 41 Os membros do Conselho Estadual de Educação perderão seus mandados:
 
+I - (_Revogado_) **__**
+
 **Redação original.**
 
 I - por renúncia; e
+
+II - (_Revogado_) **__**
 
 **Redação original.**
 
@@ -212,25 +234,37 @@ Art. 42 As Câmaras emitirão pareceres e decidirão sobre assuntos a ela pertin
 
 Art. 43 São atribuições da Câmara de Educação Básica, dentre outras:
 
+I - (_Revogado_) **__**
+
 **Redação original.**
 
 I - analisar e propor medida para as questões de Educação Básica;
+
+II - (_Revogado_) **__**
 
 **Redação original.**
 
 II - analisar e emitir parecer sobre os resultados da Política de Educação Básica no Estado, em todos as etapas e modalidades de ensino;
 
+III - (_Revogado_) **__**
+
 **Redação original.**
 
 III - fixar normas para credenciamento de estabelecimento de ensino das redes públicas e privadas, bem como para autorização e reconhecimento de cursos;
+
+IV - (_Revogado_) **__**
 
 **Redação original.**
 
 IV - fixar critérios para aprovação dos regimentos escolares e suas respectivas alterações;
 
+V - (_Revogado_) **__**
+
 **Redação original.**
 
 V - regulamentar normas para a oferta da Educação Infantil, Ensino Fundamental, Ensino Médio, Normal de Nível Médio, Educação Escolar Indígena, Educação de Jovens e Adultos, Educação a Distância, Educação Especial, Educação do Campo e outras;
+
+VI - (_Revogado_) **__**
 
 **Redação original.**
 
@@ -244,21 +278,31 @@ II - credenciar universidades públicas estaduais e/ou municipais e reconhecer s
 
 III - credenciar Instituições de Ensino Superior Públicas Estaduais e Municipais, bem como autorizar e reconhecer seus cursos;
 
+IV - (_Revogado_) **__**
+
 **Redação original.**
 
 IV - credenciar Estabelecimentos de Ensino de Educação Profissional e Tecnológica, por área profissional, e autorizar seus cursos;
+
+V - (_Revogado_) **__**
 
 **Redação original.**
 
 V - deliberar sobre estatutos e regimentos gerais das Instituições de Ensino Superior, universitárias ou não, mantidas pelo Poder Público Municipal ou Estadual, na forma da lei;
 
+VI - (_Revogado_) **__**
+
 **Redação original.**
 
 VI - analisar e emitir parecer sobre os processos de avaliação da legislação referente à Educação Profissional e Tecnológica e de Educação Superior;
 
+VII - (_Revogado_) **__**
+
 **Redação original.**
 
 VII - pronunciar-se sobre questões relativas à aplicação da legislação referente à Educação Profissional e Tecnológica e de Educação Superior;
+
+VIII - (_Revogado_) **__**
 
 **Redação original.**
 

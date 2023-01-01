@@ -414,6 +414,8 @@ Parágrafo único. No exercício das atribuições do Poder Público Estadual, c
 
 **Do Conselho Estadual de Educação**
 
+**Art. 32** O Conselho Estadual de Educação de Mato Grosso - CEE/MT é órgão colegiado normativo, consultivo, deliberativo, de fiscalização de políticas públicas educacionais, com autonomia administrativa, pedagógica e orçamentária, de assessoramento superior do Sistema Estadual de Ensino, com representação do Governo do Estado e de instituições e entidades da sociedade civil organizada. **__**
+
 Parágrafo único O Conselho Estadual de Educação é um órgão de Estado integrante do Sistema Estadual de Ensino, vinculado à Secretaria de Estado de Educação - SEDUC e à Secretaria de Estado de Ciência, Tecnologia e Inovação - SECITECI.
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
@@ -427,6 +429,8 @@ Art. 32 O Conselho Estadual de Educação é órgão colegiado de caráter norma
 **Redação original:**
 
 Art. 32 O Conselho Estadual de Educação é órgão colegiado de caráter normativo, consultivo, deliberativo. fiscalizador, de assessoramento superior de Secretaria de Estado de Educação, com representação paritária entra o Governo do Estado e entidades da sociedade civil organizada.
+
+**Art. 33** Compete ao Conselho Estadual de Educação: **__**
 
 I - propor e participar da elaboração de políticas públicas nos níveis de educação básica e ensino superior, conjuntamente com órgãos públicos e privados que atuam nas etapas e/ou modalidades de ensino ou os que possuam ações específicas na educação infantil, ensino fundamental, ensino médio, educação indígena, educação especial, educação de jovens e adultos, educação profissional técnica, tecnológica, educação do campo e educação à distância;
 
@@ -445,6 +449,8 @@ VII - participar da elaboração, monitorar e avaliar a execução do Plano Esta
 VIII - exercer as demais atribuições que a legislação federal e o Conselho Nacional de Educação lhe conferirem;
 
 IX - elaborar e alterar o seu Regimento a ser aprovado em plenária convocada especificamente para este fim, por no mínimo 2/3 (dois terços) dos seus membros;
+
+X - definir os critérios para credenciamento das instituições habilitadas, públicas ou privadas, a conceder certificados de competência e de qualificação profissional. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -514,6 +520,8 @@ IX - exercer as demais atribuições que a Legislação Federal confere aos Cons
 
 X - elaborar e alterar o seu Regimento a ser aprovado pelo Governador do Estado.
 
+**Art. 34** O Conselho Estadual de Educação será composto por 18 (dezoito) Conselheiros e seus respectivos suplentes, indicados por entidades públicas e privadas, nomeados pelo Governador do Estado. **__**
+
 **Redação anterior,** dada pela LC 323/08
 
 **Art. 34** O Conselho Estadual será composto por 24 (vinte e quatro) Conselheiros e seus respectivos suplentes, indicados por entidades públicas e privadas e nomeados pelo Governador do Estado**.**
@@ -526,11 +534,13 @@ Art. 34 O Conselho Estadual será composto por 22 (vinte e dois) Conselhos e seu
 
 Art. 34 O Conselho Estadual será composta por 22 (vinte e dois) Conselheiros e seus respectivos suplentes, indicados pelo Governador do Estado e por entidades públicas e privadas.
 
+**Art. 35** A Câmara de Educação Básica será constituída por 10 (dez) Conselheiros e os respectivos suplentes, e a Câmara de Educação Profissional e de Educação Superior será constituída por 08 (oito) Conselheiros e os respectivos suplentes, e serão presididas por um de seus pares, eleito para mandato de 02 (dois) anos, permitida uma recondução imediata. **__**
+
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 **Art. 35** O Conselho Estadual de Educação será constituído por Plenário, pela Câmara de Educação Básica – CEB e pela Câmara de Educação Profissional e de Educação Superior – CEPS, e ainda por comissões específicas a serem definidos em seu regimento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A Câmara de Educação Básica será composta por: **__**
 
 I - 01 (um) representante da Educação Básica indicada pelo Sindicato dos Trabalhadores no Ensino Público do Estado de Mato Grosso - SINTEP-MT;
 
@@ -556,7 +566,7 @@ X - 01 (um) representante da Educação Especial.
 
 § 1º O Conselho Estadual de Educação e suas Câmaras reunir-se-ão em sessão ordinária, quinzenalmente e, extraordinariamente, sempre que convocado pelo seu Presidente.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A Câmara de Educação Profissional e de Educação Superior será composta por: **__**
 
 I - 01 (um) representante da Universidade do Estado de Mato Grosso - UNEMAT;
 
@@ -580,7 +590,7 @@ VIII - 01 (um) representante do Sindicato dos Servidores Públicos da Educação
 
 § 2º O Conselho Estadual de Educação será presidido por um dos seus membros, eleito por seus pares, para mandato de 2 (dois) anos, permitida uma recondução imediata.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º As representações mencionadas nos §§ 1º e 2º deste artigo, iniciarão seus mandatos a partir da próxima recomposição deste Conselho. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -598,11 +608,15 @@ Art. 35 O Conselho Estadual será constituído pela Câmara de Educação Básic
 
 § 4º Os Conselheiros exercem função de interesse público relevante, com procedência sobra quaisquer ou cargos públicos de que sejam titulares e, quando convocados. farão jus a _jetton_ de presença, bem como a transporte e diárias aos não residentes na Capital. fixados em lei.
 
+§ 4º Consideram-se mandatos em extinção os mandatos dos representantes titulares e/ou suplentes dos segmentos: **__**
+
 I - do Conselho Estadual de Defesa dos Direitos da Criança e do Adolescente;
 
 II - da Entidade de Pais e Alunos da Educação Básica;
 
 III - das Centrais Sindicais dos Trabalhadores.
+
+§ 5º Consideram-se mandatos em extinção os mandatos dos representantes titulares e ou suplentes dos segmentos: **__**
 
 I - da Instituição do Ensino Público de Educação Profissional;
 
@@ -611,6 +625,8 @@ II - das Federações Empresariais;
 III - dos Conselhos de Classe;
 
 IV - do Conselho Estadual do Trabalho, todos da então Câmara de Educação Profissional e de Educação Superior, conforme a Lei Complementar nº 209, de 12 de janeiro de 2005, e a Lei Complementar nº 346, de 17 de março de 2009, permanecendo vigentes até expirar o prazo previsto nos respectivos atos de nomeação e/ou posse.
+
+**Art. 36** A escolha dos Conselheiros Titulares e Suplentes que integrarão cada uma das Câmaras será coordenada pelo Conselho Estadual de Educação. **__**
 
 **Redação anterior,** dada pela LC 323/08
 
@@ -624,7 +640,7 @@ Art. 36 A Câmara de Educação Básica e a Câmara de Educação Profissional e
 
 Art. 36 A Câmara de Educação Básica e a Câmara de Educação Superior serão constituídas, cada uma, por 11 (onze) Conselheiros e respectivos suplentes, presididas por um de seus pares, eleito para mandato de 2 (dois) anos, permitida a sua recondução imediata.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Conselho Estadual de Educação publicará edital de credenciamento para entidades e instituições interessadas em participar do processo de escolha dos conselheiros, mediante critérios estabelecidos no referido edital. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -710,7 +726,7 @@ j) 1 (um) representante da Educação Especial;
 
 l) 1 (um) representante da Secretaria Estadual de Educação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Conselho Estadual de Educação divulgará a relação das instituições ou entidades habilitadas para cada uma das Câmaras no processo de escolha. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -802,6 +818,12 @@ j) 1 (um) representante dos Conselhos de Classe;
 
 I) 1 (um) representante da Secretaria Estadual de Educação.
 
+§ 3º As entidades habilitadas no âmbito de atuação das respectivas Câmaras elaborarão a lista com os nomes dos conselheiros titular e suplentes a ser encaminhada ao Conselho Estadual de Educação, juntamente com curriculum vitae ou lattes dos indicados. **__**
+
+§ 4º As indicações deverão incidir sobre brasileiros natos ou naturalizados, podendo recair em nomes que não sejam de associados ou de titulares das entidades consultadas. **__**
+
+**Art. 37** Somente poderão ser escolhidos como conselheiros titulares e suplentes aqueles que possuem capacidade técnica devidamente atestada pela apresentação ao Conselho Estadual de Educação de certificado expedido por autoridade competente, excetuando-se da exigência de conclusão de curso superior em relação aos indicados pelas Entidades representativas dos Estudantes do Ensino Estadual. **__**
+
 § 1º A certificação mencionada no caput deste artigo deverá corresponder à respectiva área que se pretende representar.
 
 § 2º Além da apresentação de documento que ateste a capacidade técnica do conselheiro, este, quando da sua nomeação, deverá apresentar:
@@ -842,15 +864,21 @@ Art. 37 A escolha dos Conselhos e Suplentes que integrarão cada uma das Câmara
 
 § 3º As indicações deverão incidir sobre brasileiros natos ou naturalizados, podendo recair em nomes que não sejam de associados ou de titulares das entidades consultadas.
 
+§ 3º (_Revogado_) **__**
+
+**Art. 38** O Conselho Estadual de Educação consolidará o resultado do processo de escolha obedecendo a sequência da lista tríplice encaminhada pela entidade consultada, e encaminhará a relação dos Conselheiros Titulares e 02 (dois) Suplentes de cada uma das Câmaras ao Governador do Estado, que os nomeará. **__**
+
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 **Art. 38** O Conselho Estadual de Educação organizará lista única para cada uma das Câmaras, contendo a totalidade dos nomes indicados na forma do artigo anterior
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Conselheiros terão mandato de 04 (quatro) anos, sendo permitida uma recondução. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §1º as listas de que trata o caput deste artigo serão apresentadas às entidades previamente consultadas, no âmbito das respectivas Câmaras, que votarão em apenas um nome de cada segmentos da Câmara.
+
+§2º (_Revogado_) **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -863,6 +891,8 @@ Art. 38 A Secretaria de Estado de Educação organizará lista única para cada 
 § 1º As listas de que trata o Caput deste Artigo serão apresentadas às entidades previamente consultadas, no âmbito das respectivas Câmaras, que votarão em apenas um nome de cada segmento da Câmara.
 
 § 2º Serão nomeados pelo Governador os representantes dos segmentos que obtiverem o maior número de indicações pelas entidades consultadas, até o limite das vagas.
+
+**Art. 39** É obrigatória a convocação para participação nas reuniões de representantes do Conselho Estadual da Defesa dos Direitos da Criança e do Adolescente, da Educação Escolar Indígena, do Conselho Estadual de Promoção da Igualdade Racial do Estado de Mato Grosso, como convidados, quando os assuntos a serem deliberados possuírem correlação com seus respectivos objetos institucionais. **__**
 
 Parágrafo único O CEE/MT poderá convidar, quando julgar necessário, representantes de outros órgãos e entidades, públicas e privadas, sociedades civis organizadas, além de pesquisadores e especialistas, para o efetivo cumprimento de sua finalidade.
 
@@ -885,6 +915,8 @@ Art. 39 A Secretaria de Estado de Educação consolidará o resultado de process
 § 4º Na primeira composição, o Conselho será integrado pelas membros referidas no Artigo 35, bem como por aqueles que se encontram na situação prevista no Artigo 47, ambos desta Lei Complementar.
 
 § 5º Cumpridos os mandatos dos Conselheiros, na situação prevista pelo Artigo 47, serão extintos as suas respectivas vagas.
+
+**Art. 40** O Conselho Estadual de Educação será constituído pelo Plenário, pela Câmara de Educação Básica - CEB, pela Câmara de Educação Profissional e de Educação Superior - CEPS e, ainda, por comissões específicas a serem definidas em seu regimento. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -942,13 +974,13 @@ d) um (01) representante de Instituições de Ensino Público de Educação Prof
 
 e) um (01) representante da Secretaria de Estado de Ciência e Tecnologia.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O Conselho Estadual de Educação e suas Câmaras reunir-se-ão em sessões ordinárias, a serem realizadas quinzenalmente, e extraordinariamente, sempre que convocado pelos respectivos Presidentes. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §1º Os atuais representantes titulares, dos segmentos relacionados no inciso II, alínea “a”, “b”, “c”, “d”, “e” “f” e “g”, bem como no inciso IV, alínea “c”, exercerão os respectivos mandatos, respeitando o prazo vincendo em 2007, conforme Decreto Governamental de nomeação.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Conselho Estadual de Educação será presidido por uma diretoria eleita por seus pares para mandato de 2 (dois) anos, permitida uma recondução imediata, com a seguinte composição: **__**
 
 I - Presidente;
 
@@ -960,13 +992,19 @@ III - Presidentes de Câmaras.
 
 §2º Os atuais representantes suplentes dos segmentos relacionados no inciso I, alíneas “b”, “c”, “d”, e “e”, no inciso II, alíneas “f” e “g”, bem como no inciso III, alíneas “b” e “c”, no inciso IV, alínea “c”, exercerão os respectivos mandatos como suplentes, respeitado o prazo vincendo em 2007, conforme Decreto Governamental de nomeação.
 
+§3º (_Revogado_) **__**
+
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §3º Consideram-se mandatos em extinção, os mandatos dos representantes titulares e ou suplentes dos segmentos: Universidades Públicas, Universidades Instituições Públicas Isoladas de Ensino, Instituições Superiores Privadas de Ensino, entidades da Comunidade Cientifica e Cultural e da Secretaria de Estado de Educação, todos da então Câmara de Ensino Superior, conforme a Lei Complementar nº 49/98, permanecendo vigentes até expirar o prazo previsto nos respectivos atos de nomeação e ou posse.
 
+§4º (_Revogado_) **__**
+
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §4º Exercerão mandato, a partir de 2005, como suplentes de conselheiro, por 04 (quatro) anos, os representantes relacionados no inciso I, alínea “a”, no inciso II, alínea “a”, “b”, “c”, “d” e “e”, bem como no inciso III, alíneas “a”, “d”, “e” e “f”.
+
+§5º (_Revogado_) **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -984,6 +1022,8 @@ II - em caso de ausência injustificada a mais de 03 (três) reuniões ordinári
 
 § 2º Em caso de vacância, assume o respectivo Suplente.
 
+**Art. 41** Os conselheiros exercem função de interesse público relevante, com precedência sobre quaisquer outros cargos públicos e privados de que sejam titulares, e farão jus ao jeton de 50% (cinquenta por cento) do nível DGA-2 da tabela de cargo em comissão do Poder Executivo Estadual, a serem pagos mensalmente. **__**
+
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 **Art. 41** Os membros do Conselho Estadual de Educação perderão seus mandados:
@@ -996,23 +1036,27 @@ II - em caso de ausência injustificada a mais de 03 (três) reuniões ordinári
 
 Art. 41 As Câmaras emitirão pareceres e decidirão sobre assuntos a ela pertinentes, submetendo-os à decisão do Plenário quando for o caso.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Além do recebimento da verba prevista no caput deste artigo, os conselheiros não residentes na Capital farão jus também ao recebimento de valores correspondentes a transporte e diárias, conforme fixados em lei. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 § 1º A destituição de membro do Colegiado obedecerá às normas regimentais.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O Conselheiro que compareça em pelo menos 02 (duas) sessões plenárias, 02 (duas) sessões de câmara e 03 (três) reuniões de comissão temática terá direito ao recebimento do jeton em valor integral, sendo admitida a falta justificada em até 02 (duas) sessões. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §2º Em caso de vacância, assume como titular o respectivo suplente, e na substituição deste, será indicado, para nomeação, como suplente, o terceiro nome constante da lista tríplice do processo de escolha.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O Conselheiro que comparecer somente em 05 (cinco) sessões fará jus ao jeton no valor de 5% (cinco por cento) do DGA-2 por sessão. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
 §3º As substituição de titulares e suplentes dar-se-ão exclusivamente para complementação de mandato.
+
+§ 4º Os Conselheiros farão jus a transporte e diárias sempre que necessário para o deslocamento a serviço do Conselho, observando, como referência para o pagamento das diárias, o DGA-2. **__**
+
+**Art. 42** O Presidente do Conselho Estadual de Educação, no uso de suas atribuições, terá _status_ equivalente ao do cargo de Secretário de Estado. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -1051,6 +1095,8 @@ IV - fixar critérios para aprovação dos regimentos escolares e suas respectiv
 V - fixar normas para autorização e reconhecimento das modalidades de educação indígena, supletiva, à distância, especial, de formação profissional e tecnológica, nos estabelecimentos de ensino público e privado;
 
 VI - fixar normas para fiscalização dos estabelecimentos de ensino público e privado, dispondo, inclusive,- sobre casos de cassação de autorização ou reconhecimento.
+
+**Art. 43** Ao Presidente, será atribuída uma gratificação mensal a título de representação correspondente a 60% (sessenta por cento) do nível DGA-1 da tabela de cargo em comissão do Poder Executivo Estadual. **__**
 
 **Redação anterior,** dada pela LC [209/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/1380d030b49e1aec04256f8c006d9eaf?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20209%2C%20DE%2012%20DE)
 
@@ -1094,6 +1140,12 @@ III - deliberar sobre estatutos e regimentos gerais das Instituições de Ensino
 
 IV - analisar questões relativas à aplicação de legislação referente à Educação Superior.
 
+§ 1º O Vice-Presidente, quando no exercício da Presidência, por período igual ou superior a 30 (trinta) dias, fará jus, além do jeton de presença, à gratificação de representação igual à percebida pelo Presidente. **__**
+
+§ 2º Ao Presidente de Câmara será atribuída uma gratificação mensal a título de representação correspondente a 40% (quarenta por cento) do nível DGA-2 da tabela de cargo em comissão do Poder Executivo Estadual. **__**
+
+**Art. 44** Os membros do Conselho Estadual de Educação perderão seus mandados: **__**
+
 I - por renúncia;
 
 II - por ausência injustificada a mais de 03 (três) reuniões ordinárias consecutivas; e
@@ -1124,6 +1176,14 @@ VIII - regulamentar normas para certificação de competências e de qualificaç
 
 Art. 44 Os atos emanados do Conselho Estadual de Educação adquirem eficácia após a atua homologação pelo Secretário de Estado de Educação.
 
+§ 1º A destituição de membro do Colegiado obedecerá às normas regimentais do Conselho. **__**
+
+§ 2º Em caso de vacância, assume como titular o primeiro suplente e, na substituição deste, assume o segundo suplente. **__**
+
+§ 3º As substituições de titulares e suplentes far-se-ão exclusivamente para complementação de mandato. **__**
+
+**Art. 45** São atribuições do Conselho Pleno: **__**
+
 I - fixar normas complementares para o Sistema Estadual de Educação visando o desenvolvimento das atividades da educação básica e da educação superior no âmbito de sua competência;
 
 II - propor, acompanhar e avaliar políticas públicas no âmbito do Sistema Estadual de Educação conforme diretrizes nacionais e estaduais educacionais;
@@ -1149,6 +1209,8 @@ IX- deliberar acerca de processos pedagógicos em todos os níveis, etapas e mod
 **Redação original:**
 
 Art. 45 O Conselho Estadual de Educação terá dotação orçamentária própria, consignada no orçamento da Secretaria de Estado de Educação.
+
+**Art. 46** São atribuições da Câmara de Educação Básica, dentre outras: **__**
 
 I - fixar normas para o credenciamento, autorização de funcionamento e de fiscalização dos estabelecimentos de ensino das redes pública e privada, dispondo, inclusive, sobre casos de suspensão e cassação de autorização;
 
@@ -1180,6 +1242,8 @@ Art. 46 Ficam revogadas as atribuições e competências do Conselho Estadual de
 
 Art. 47 Consideram-se cumpridos, na data de promulgação desta Lei Complementar, os atuais mandatos que nesta data tenham tido duração igual ou superior à fixada no § 1º, do Artigo 39 desta Lei.
 
+**Art. 47-A** São atribuições da Câmara de Educação Profissional e Superior, dentre outras: **__**
+
 I - regulamentar o credenciamento de Instituições de Educação Profissional Públicas e Privadas no nível de Educação Básica, de Educação Tecnológica e de Instituições de Ensino Superior Públicas, bem como para autorização e reconhecimento de cursos afetos à área de competência;
 
 II - regulamentar a certificação de competências e de qualificação profissional, bem como definir critérios para o credenciamento de instituições;
@@ -1194,7 +1258,19 @@ VI - analisar e emitir parecer sobre questões relativas à aplicação da legis
 
 Parágrafo único As decisões emitidas pela Câmara de Educação Profissional e Superior tem caráter terminativo.
 
+**Art. 47-B** O Conselho Estadual de Educação emitirá pareceres, resoluções, deliberações, portarias, moções, instruções normativas, notas técnicas e outros atos necessários ao regular desenvolvimento de suas atribuições. **__**
+
+**Art. 47-C** Para o processamento das matérias de competência do Conselho serão observados os respectivos procedimentos, conforme as peculiaridades, compreendidos em normativos, autorizativos ou apuratórios, previstos em seu Regimento Interno. **__**
+
 Parágrafo único O Processo administrativo apuratório observará a ampla defesa e contraditório, sendo, ao final, deliberadas as penalidades previstas aos responsáveis e à instituição, conforme previsão em resolução própria.
+
+**Art. 47-D** Caberá ao Conselho a análise e deliberação dos fatos registrados no relatório de fiscalização elaborado pela Secretaria de Estado de Educação e pela Secretaria de Estado de Ciência, Tecnologia e Inovação e de outros órgãos de controle social do Estado de Mato Grosso. **__**
+
+**Art. 47-E** As Câmaras emitirão pareceres e decidirão sobre assuntos a ela pertinentes em caráter terminativo, ressalvados os casos em que devem ser submetidos à decisão do Plenário. **__**
+
+**Art. 47-F** Os atos normativos emanados do Conselho Estadual de Educação adquirem eficácia após aprovação em sessão plenária do Conselho, com sua devida publicação no Diário Oficial do Estado. **__**
+
+**Art. 47-G** Os atos de credenciamento, recredenciamento, reconhecimento, autorização ou renovação da autorização serão suspensos, negados ou cassados pelo Conselho Estadual de Educação, após devido processo legal, sempre que: **__**
 
 I - o estabelecimento não houver atendido aos mínimos legais estatuídos;
 
@@ -1202,9 +1278,17 @@ II - faltar idoneidade à entidade mantenedora ou aos gestores.
 
 Parágrafo único Da decisão que negar, suspender ou cassar atos de credenciamento, recredenciamento, reconhecimento, autorização ou renovação da autorização, caberá recurso ao Pleno do Conselho Estadual de Educação.
 
+**Art. 47-H** O Conselho Estadual de Educação terá dotação orçamentária própria, consignada nos orçamentos da SEDUC e da SECITECI, e elaborará seu plano de trabalho para desenvolvimento de suas ações finalísticas, que deverá ser cumprido e executado conforme anuência do Presidente do Conselho. **__**
+
 § 1º As despesas correntes de manutenção do Conselho Estadual de Educação, como aluguel, impostos, taxas, telefone, água, luz, remuneração e encargos de pessoal, entre outros, não farão parte da dotação prevista no caput deste artigo, ficando às expensas das respectivas Secretarias.
 
 § 2º O Plano de Trabalho Anual do Conselho Estadual de Educação deverá ser elaborado pela equipe técnica, ouvidas as Câmaras, aprovado pelo Conselho Pleno e encaminhado aos Secretários mencionados no caput do artigo, que definirão anualmente a importância a lhe ser consignada, sendo superior ou equivalente ao orçamento das Secretarias.
+
+**Art. 47-I** Compete à SEDUC e à SECITECI a disponibilidade de assistência técnica para elaboração, acompanhamento e controle do orçamento previsto para o Conselho Estadual de Educação. **__**
+
+**Art. 47-J** As funções e atividades desenvolvidas pelos professores da Educação Básica do Estado no Conselho Estadual de Educação serão consideradas de magistério, nos termos do § 3º do art. 71 da Lei Complementar nº 50, de 1º de outubro de 1998. **__**
+
+**Art. 47-K** O Conselho Estadual de Educação de Mato Grosso - CEE/MT é órgão colegiado normativo, consultivo, deliberativo, de fiscalização das políticas públicas, com autonomia administrativa, pedagógica e orçamentária, e de assessoramento superior do Sistema Estadual de Ensino, com representação do Governo do Estado e instituições/entidades da sociedade civil organizada. **__**
 
 § 1º O Conselho Estadual de Educação é um órgão de Estado integrante do Sistema Estadual de Ensino, vinculado à Secretaria de Estado de Educação e Secretaria de Estado de Ciência, Tecnologia e Inovação.
 
