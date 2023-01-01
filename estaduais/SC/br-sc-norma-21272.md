@@ -35554,6 +35554,8 @@ Associação Socorrendo Cristãos Perseguidos
 
 17
 
+Rede Feminina de Combate ao Câncer de Pomerode
+
 18.597, de 2023
 
 18
