@@ -37352,6 +37352,8 @@ Associação Desportiva e Cultural Inclusão Social (ADCIS)
 
 95
 
+Associação de Escritores do Alto Vale do Itajaí
+
 18.603, de 2023
 
 96
