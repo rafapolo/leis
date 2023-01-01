@@ -40866,6 +40866,8 @@ Instituto Ressignificar Vidas
 
 201
 
+Associação Lana Proteção Animal (A.L.P.A.)
+
 18.654, de 2023
 
 202
