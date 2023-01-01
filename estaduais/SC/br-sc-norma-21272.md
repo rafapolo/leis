@@ -4526,6 +4526,8 @@ Associação Lar de Idosos Grande Família
 
 22
 
+Associação de Pais e Amigos do Autista, de Barra Velha
+
 18.609, de 2023
 
 23
