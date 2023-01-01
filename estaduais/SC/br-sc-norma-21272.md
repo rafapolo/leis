@@ -37450,6 +37450,8 @@ Associação Centro Cultural Lilly Bremer (CCLB)
 
 97
 
+Associação de Famílias e Apoiadores de Equoterapia do Alto Vale do Itajaí (EQUOVALI).
+
 18.775, de 2023
 
 98
