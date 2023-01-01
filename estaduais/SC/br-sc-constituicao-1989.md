@@ -832,9 +832,9 @@ I – investido no cargo de Ministro de Estado, Governador de Território, Secre
 
 II – licenciado pela Assembleia Legislativa por motivo de doença, ou para tratar, sem remuneração, de interesse particular, desde que, neste caso, o afastamento não ultrapasse a cento e vinte dias por sessão legislativa.
 
-§ 1º O suplente será convocado nos casos de vaga, de investidura nas funções previstas no inciso I, ou de licença igual ou superior a sessenta dias..
-
 (**VER** ADI STF 7257, de 2022 – O Tribunal, por unanimidade, conheceu da ação direta e, no mérito, julgou procedente o pedido para declarar a inconstitucionalidade da expressão “*ou de licença igual ou superior a sessenta dias*”, contida no art. 45, § 1º, da Constituição do Estado de Santa Catarina - 07/04/2025)
+
+§ 1° O suplente será convocado nos casos de vaga, de investidura nas funções previstas no inciso I, ou de licença igual ou superior a 30 (trinta) dias..
 
 § 2º Ocorrendo vaga e não havendo suplente, far-se-á eleição para preenche-la se faltarem mais de quinze meses para o término do mandato.
 
