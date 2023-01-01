@@ -4322,6 +4322,8 @@ Associação de Defesa do Meio Ambiente Selvage Mata Atlântica
 
 17
 
+Associação Nascendo Chegue e Abrace
+
 18.699, de 2023
 
 18
