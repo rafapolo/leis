@@ -10720,6 +10720,8 @@ Associação dos Engenheiros Agrônomos do oeste de Santa Catarina (AEGRO)
 
 85
 
+Fraternidade Cristã de Pessoa com Deficiência de Chapecó/SC
+
 12.479, de 2002, 18.681, de 2023
 
 86
