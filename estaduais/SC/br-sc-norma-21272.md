@@ -35796,6 +35796,8 @@ Associação Educacional do Bem Estar Animal de Porto Belo – Anjos de Patas
 
 21
 
+Associação Esportiva Riograndense
+
 18.608, de 2023
 
 22
