@@ -9818,6 +9818,8 @@ Associação Pleroma
 
 98
 
+Associação de Proteção Animal de Canoinhas (Grupo Resgates)
+
 18.728, de 2023
 
 99
