@@ -62,6 +62,8 @@ XVIII – aplicar as sanções previstas nesta lei;
 
 XIX - celebrar Termos de Ajustamento de Gestão - TAG. **__**
 
+XX - fiscalizar, nos termos de resolução específica expedida para os fins deste inciso, as verbas definidas pelos titulares de Poderes e Órgãos constitucionais do Estado de Mato Grosso para o custeio das despesas decorrentes das atividades institucionais dos respectivos gabinetes, inclusive aquelas inerentes ao exercício dos respectivos cargos e mandatos. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/761dbe23c10e48d904258a91005acba1?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20780%2C%20DE)
+
 § 1º No julgamento de contas e na fiscalização que lhe compete, o Tribunal decidirá sobre a legalidade, a legitimidade, a eficiência e a economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções e a renúncia de receitas.
 
 § 2º O Tribunal de Contas do Estado de Mato Grosso poderá adotar as medidas provisórias de urgência nos termos da lei. **__**
@@ -228,11 +230,15 @@ Art. 18 **As d**eliberações definitiva e terminativa serão formalizadas por a
 
 **CONTAS REGULARES COM RESSALVA**
 
+**__**
+
 **Redação Original**
 
 **SUBSEÇÃO II**
 
 **CONTAS REGULARES COM RECOMENDAÇÕES E/OU DETERMINAÇÕES LEGAIS**
+
+**Art. 21** Quando as contas forem julgadas regulares com ressalva, sem aplicação de multa, o Tribunal de Contas dará quitação ao responsável, com as recomendações e/ou determinações que entender necessárias. **__**
 
 **Redação Original**
 
@@ -374,7 +380,7 @@ I - o Presidente do Tribunal de Contas;
 
 II - os Conselheiros;
 
-III - [redação anterior não preservada na fonte]
+III - os Auditores Substitutos de Conselheiros; **__**
 
 **Redação Original**
 
@@ -1118,11 +1124,13 @@ Parágrafo único Na hipótese de estarem em exercício Auditores Substitutos de
 
 **Art. 94** Os Auditores Substitutos de Conselheiros, em número de três, serão nomeados pelo Presidente do Tribunal, dentre cidadãos portadores de diploma de curso superior de Direito, Administração, Economia ou Ciências Contábeis e que satisfaçam os requisitos exigidos para o cargo de Conselheiro, mediante concurso público de provas e títulos.
 
+**Art. 94-A** Os titulares do cargo de Auditor de que trata o § 4º do art. 73 da Constituição Federal, e o § 3º do art. 49 da Constituição Estadual, também denominado de Auditor Substituto de Conselheiro, substituem Conselheiros e exercem as demais atribuições da judicatura com as garantias e prerrogativas inerentes à função. **__**
+
 **Redação Original** acrescentado pela LC [526/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b02b806f4408a5e584257c620040b4e8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20526%2C%20DE%2015%20DE)
 
 **Art. 94-A** Os titulares do cargo de Auditor de que trata o § 4º do Art. 73 da Constituição Federal, e o § 3º do Art. 49 da Constituição Estadual, também, denominado de Auditor Substituto de Conselheiro e de Conselheiro Substituto, substituem Conselheiros e exercem as demais atribuições da judicatura com as garantias e prerrogativas inerentes à função.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único Os Auditores Substitutos de Conselheiros contarão com unidades de apoio e de pessoal para assessoramento técnico e administrativo necessário ao exercício de suas atribuições **__**
 
 **Redação Original** acrescentado pela LC [526/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/b02b806f4408a5e584257c620040b4e8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20526%2C%20DE%2015%20DE)
 
