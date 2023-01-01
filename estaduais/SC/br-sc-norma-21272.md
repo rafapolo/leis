@@ -4134,6 +4134,8 @@ Instituto Rogério Rosa (IRR)
 
 75
 
+Grupo Escoteiro Suçuarana
+
 18.779, de 2023
 
 76
