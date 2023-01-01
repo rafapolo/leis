@@ -21020,6 +21020,8 @@ Associação Pais em Movimento – Em Prol da Pessoa com Síndrome de Down
 
 1195
 
+Associação Cultural Alquimídia
+
 18.679, de 2023
 
 1196
