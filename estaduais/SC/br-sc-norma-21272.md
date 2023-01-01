@@ -29752,6 +29752,8 @@ Instituto Desportivo Fernandinho 6 (IDF6)
 
 312
 
+Instituto YOU.UP
+
 18.786, de 2023
 
 313
