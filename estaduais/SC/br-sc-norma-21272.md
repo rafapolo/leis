@@ -42570,6 +42570,8 @@ Associação Amor e Graça
 
 33
 
+Associação Cultural e Esportiva Seis Caneco - 6 Caneco
+
 18.771, de 2023
 
 34
