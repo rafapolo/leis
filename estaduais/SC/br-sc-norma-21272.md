@@ -37374,6 +37374,8 @@ Associação de Escritores do Alto Vale do Itajaí
 
 96
 
+Associação Centro Cultural Lilly Bremer (CCLB)
+
 18.660. de 2023
 
 97
