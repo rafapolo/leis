@@ -4340,6 +4340,8 @@ Associação Nascendo Chegue e Abrace
 
 18
 
+Projeto Nova Esperança de Balneário Piçarras
+
 18.793, de 2023
 
 19
