@@ -11076,6 +11076,8 @@ Grupo Escoteiro Cocal do Sul – 79/SC
 
 16
 
+Associação Esportiva Giants Cocal do Sul
+
 18.607, de 2023
 
 17
