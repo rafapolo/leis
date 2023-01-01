@@ -21058,6 +21058,8 @@ Instituto Gerações da Chico (IGC)
 
 1197
 
+Associação Fundo Patrimonial Catarina
+
 18.736, de 2023
 
 1198
