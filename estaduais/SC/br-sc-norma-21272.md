@@ -27460,6 +27460,8 @@ Associação do Hospital Jaraguá
 
 73
 
+Grupo Mãos Solidárias
+
 18.741, de 2023
 
 74
