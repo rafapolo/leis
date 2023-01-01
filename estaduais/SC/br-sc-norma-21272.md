@@ -20168,6 +20168,8 @@ Associação dos Contadores de Histórias de Florianópolis (ACONTHIF)
 
 1046
 
+Associação Florianópolis e Região de Esclerose Múltipla (AFLOREM/SC).
+
 18.780, de 2023
 
 1047
