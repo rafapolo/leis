@@ -4124,6 +4124,8 @@ Associação Catarinense de Autismo (ASCA) Federação das Amas de Santa Catarin
 
 74
 
+Instituto Rogério Rosa (IRR)
+
 18.713, de 2023
 
 75
