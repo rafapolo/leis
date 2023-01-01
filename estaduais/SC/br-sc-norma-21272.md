@@ -4520,6 +4520,8 @@ Associação dos Moradores do Bairro Quinta dos Açorianos
 
 21
 
+Associação Lar de Idosos Grande Família
+
 18.600, de 2023
 
 22
