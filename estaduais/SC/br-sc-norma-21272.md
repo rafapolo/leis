@@ -45428,6 +45428,8 @@ APEX – Associação de Pais dos Escoteiros de Xanxerê
 
 41
 
+Associação Missão Vida Nova
+
 18.708, de 2023
 
 42
