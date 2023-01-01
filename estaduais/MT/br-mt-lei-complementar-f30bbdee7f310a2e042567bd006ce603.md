@@ -504,6 +504,8 @@ Parágrafo único Excluem-se do teto de remuneração, o adicional por tempo de 
 
 **Art. 63** A relação entre a menor e a maior remuneração atribuída aos cargos de carreira não poderá ser superior a 08 (oito) vezes.
 
+**Art. 64** No caso de ausência injustificada ao serviço ou não cumprimento da jornada de trabalho diária, será descontada: **__**
+
 I - a remuneração do dia em que não comparecer ao serviço sem motivo legal;
 
 II - a parcela de remuneração diária, proporcional, em horas ou minutos, à jornada de trabalho não cumprida por motivo de atrasos, saídas antecipadas e demais ausências ao serviço sem motivo legal.
