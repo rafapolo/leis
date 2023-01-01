@@ -3654,6 +3654,8 @@ Centro Terapêutico Cantinho do Céu
 
 12
 
+Atlântico Futebol Clube (AFC)
+
 18.680, de 2023
 
 13
