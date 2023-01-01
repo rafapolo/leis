@@ -2290,6 +2290,8 @@ Sindicato dos Trabalhadores no Serviço Público Municipal de Água Doce (SINSEA
 
 8
 
+Associação Aguadocense de Judô (AAJU)
+
 18.592, de 2023
 
 **ÁGUAS DE CHAPECÓ**
@@ -23185,8 +23187,6 @@ Associação Beneficente Amor e Ação
 16.029, de 2013
 
 35
-
-Centro de Tratamento de Adiquições (CTRAD) Centro de Tratamento de Adicções (CETRAD)
 
 16.512, de 2014 e 18.543, de 2022
 
