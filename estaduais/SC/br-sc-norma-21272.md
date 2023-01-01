@@ -34382,6 +34382,8 @@ Associação Palhocense de Beneficência Social e Caridade (APADESC)
 
 97
 
+Associação Pró Brejaru Associação Laura dos Santos
+
 14.185, de 2007, 18.661, de 2023
 
 98
