@@ -1883,6 +1883,8 @@ militares;
 
 II – a polícia técnico-científica; (Redação do inciso II, revogada pelo art. 5º da EC/39,de 2005).
 
+trânsito; (Revogado)
+
 IV – a supervisão dos serviços de segurança privada;
 
 V – o controle da propriedade e uso de armas,
