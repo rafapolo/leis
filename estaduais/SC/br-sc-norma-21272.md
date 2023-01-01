@@ -30076,8 +30076,6 @@ Escola Profissional Feminina Júlia Ramos Furtado
 
 4.290, de 1969
 
-Fundação Universidade do Planalto Catarinense (UNIPLAC)
-
 20
 
 Ação Social Beneficente da Diocese de Lages
@@ -30539,8 +30537,6 @@ Associação Prol Restauração Catedral Diocesana (APRORESC)
 Associação Amigos do Museu Malinverni Filho
 
 11.994, de 2001
-
-Fundação das Escolas Unidas do Planalto Catarinense (Fundação UNIPLAC)
 
 98
 
