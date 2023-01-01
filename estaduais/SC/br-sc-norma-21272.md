@@ -16210,6 +16210,8 @@ Centro de Comércio Exterior de Santa Catarina (CECESC)
 
 387
 
+Sociedade Vida e Movimento Associação Vida e Movimento
+
 6.583, de 1985; 6.656, de 1985; 18.742, de 2023
 
 388
