@@ -34556,6 +34556,8 @@ ECOPET - Ecologia e Bem Estar Animal
 
 119
 
+Associação Desportiva Walthic
+
 18.732, de 2023
 
 120
