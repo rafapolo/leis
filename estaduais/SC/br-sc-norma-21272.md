@@ -35866,6 +35866,8 @@ Associação Esportiva Riograndense
 
 22
 
+Grupo Escoteiro Pegasus
+
 18.769, de 2023
 
 23
