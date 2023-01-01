@@ -22720,6 +22720,8 @@ LEI
 
 30
 
+Seleto Esporte Clube
+
 Lei 18.778, de 2023
 
 31
