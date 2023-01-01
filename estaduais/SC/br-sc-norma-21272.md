@@ -29742,6 +29742,8 @@ Instituto Desportivo Fernandinho 6 (IDF6)
 
 313
 
+Associação de Pesquisa e Extensão em Educação de Joinville (APEEJ)
+
 18.768, de 2023
 
 314
