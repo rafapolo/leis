@@ -36902,6 +36902,8 @@ Associação Beneficente Evangélica São Paulo
 
 14
 
+Associação dos Municípios da Região do Alto Vale do Itajaí Associação dos Municípios do Alto Vale do Itajaí (AMAVI)
+
 4.382, de 1969 e 18.707, de 2023
 
 15
