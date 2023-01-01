@@ -21082,6 +21082,8 @@ Associação Fundo Patrimonial Catarina
 
 1198
 
+Instituto Junguiano de Santa Catarina (IJUSC)
+
 18.788, de 2023
 
 1199
