@@ -38680,6 +38680,8 @@ LEI
 
 1
 
+Associação de Pais e Amigos dos Excepcionais de São Bernardino/SC
+
 18.604, de 2023
 
 **
