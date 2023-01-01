@@ -13048,6 +13048,8 @@ Comunidade Assistencial Sindical de Criciúma (CASCRI)
 
 165
 
+Associação Mente Livre - Prevenção e Proteção à Saúde Mental
+
 18.762, de 2023
 
 166
