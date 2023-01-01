@@ -21706,6 +21706,8 @@ Associação Assistencial e Educacional “Samaritano” (SAESAMAR)
 
 23
 
+Associação Desportiva Ajax Futebol Clube
+
 18.594, de 2023
 
 24
