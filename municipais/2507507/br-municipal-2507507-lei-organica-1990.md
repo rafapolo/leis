@@ -1456,6 +1456,7 @@ decorrência de suas funções laborativas, no efetivo exercício de suas funç�
 causa atestada da morte tenha sido relação com o trabalho, o valor da pensão por morte será
 equivalente a 100% (cem por cento) da remuneração recebida pelo servidor ou daquela a que
 teria direito se fosse aposentado por incapacidade permanente na data do óbito.
+
 § 8º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o
 valor real, conforme critérios estabelecidos em lei de iniciativa do chefe do Poder Executivo
 Municipal.
