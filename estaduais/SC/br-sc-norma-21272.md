@@ -4652,6 +4652,8 @@ Associação Comunitária de Bombeiros de Benedito Novo e Doutor Pedrinho
 
 5
 
+Associação Protetora de Animais de Benedito Novo/SC (APABEN)
+
 18.730, de 2023
 
 **BIGUAÇU**
