@@ -2500,6 +2500,8 @@ Conselho Comunitário de Angelina
 
 8
 
+Associação de Pais e Professores do Núcleo Escolar José João Heck
+
 18.776, de 2023
 
 9
