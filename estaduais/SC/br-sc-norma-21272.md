@@ -36236,6 +36236,8 @@ Associação Semeando Vidas (ASSEVI)
 
 14
 
+Associação Tênis de Mesa Pouso Redondo (ATEMEPRE)
+
 18.773, de 2023
 
 **PRAIA GRANDE**
