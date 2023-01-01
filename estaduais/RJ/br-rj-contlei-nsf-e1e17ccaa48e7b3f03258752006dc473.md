@@ -25,6 +25,8 @@ Art. 4º [redação anterior não preservada na fonte]
 
 **VIII –** o estímulo à pesquisa científica, com prioridade para estudos epidemiológicos tendentes a dimensionar a magnitude e as características do problema relativo ao transtorno do espectro autista no Estado;
 
+X – estimular na área de saúde a criação de parcerias público-privadas para formação de equipes multidisciplinares composta por médico, fonoaudiólogo, fisioterapeuta, terapeuta ocupacional, psicólogo, psicomotricista, psicopedagogo, musicoterapeuta, nutricionista e outros profissionais necessários, com vistas à oferta de tratamento mais completo.
+
 **Art. 5º** São direitos dos Autistas aqueles assegurados pela Constituição Federal, o previsto no Art. 3º, da Lei Federal nº 12.764, de 27 de dezembro de 2012, e as demais que tratam da pessoa com deficiência.
 
 \\* Art. 5º-A. Fica criado o Formulário on-line para o Mapeamento da Pessoa com Transtorno do Espectro Autista no estado do Rio de Janeiro.
@@ -35,7 +37,16 @@ Art. 4º [redação anterior não preservada na fonte]
 
 § 3º Se a pessoa com TEA possuir a carteira de identidade diferenciada, emitida pelo DETRAN-RJ, deverá ser anexada ao formulário.
 
+\\*
+
+Art. 5º-B. V E T A D O.
+
+\\* Art. 5º-B. O link para o preenchimento voluntário deverá ficar disponível no sítio eletrônico do órgão responsável pela política pública relacionada à pessoa com transtorno do espectro autista.
 \\* Veto rejeitado pela ALERJ. DO II de 12/12/2023.
+
+Art. 5º-C. Fica autorizada a criação de aplicativo para o Mapeamento da Pessoa com Transtorno do Espectro Autista no estado do Rio de Janeiro.
+
+Art. 5º-D. O Censo Quadrienal, previsto na Lei nº 7.674, de 28 de agosto de 2017, poderá aproveitar os dados do mapeamento previsto nesta Lei.
 
 Parágrafo único. A utilização do Cordão de quebra-cabeça fica restrita às pessoas comprovadamente diagnosticadas com TEA, sendo vedada sua utilização por pessoas não autistas.
 
@@ -45,7 +56,11 @@ Parágrafo único. A utilização do Cordão de quebra-cabeça fica restrita às
 
 **Art. 8º** Ficam as empresas beneficiadas por incentivo ou isenção fiscal, nos termos da [Lei nº 6.192/12, de 03 de abril de 2012,](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzk3MGMwNWNhMThjZTFhMmI4MzI1NzlkZTAwNWMxODMyP09wZW5Eb2N1bWVudA==) obrigadas a destinar 2% (dois por cento) de suas vagas de trabalho ao primeiro emprego de pessoas com deficiência, inclusive autistas, desde que habilitados.
 
+Art. 8º-A. Os supermercados, hipermercados, os atacados e congêneres poderão disponibilizar, no mínimo, 5% (cinco) por cento dos carrinhos de compra para o uso e o transporte adaptado para a pessoa com transtorno do espectro autista, em conformidade com as normas técnicas em vigor.
+
 **Art. 9º** Na hipótese de não preenchimento da quota prevista no artigo 8º, as vagas remanescentes serão revertidas para os demais trabalhadores do primeiro emprego.
+
+Art. 9º-A. O Poder Executivo do estado do Rio de Janeiro poderá reservar um percentual de vagas de cargos comissionados e as destinará às pessoas com transtorno do espectro autista e as pessoas com deficiência.
 
 **Art. 10.** O autista não será submetido a tratamento desumano ou degradante, não será privado de sua liberdade ou do convívio familiar e nem sofrerá discriminação por motivo da deficiência.
 
@@ -57,15 +72,29 @@ b) utensílios e objetos de uso pessoal.
 
 \\* § 2º A violação do disposto neste artigo será punível de acordo com a Lei Estadual nº 9.600, de 17 de março de 2022.
 
+Art. 10-A. A mãe, quando tiver dedicação integral ao cuidado da pessoa com transtorno do espectro autista, poderá ter assegurada a prioridade no atendimento psicossocial no Sistema de Saúde do estado e no Sistema Único de Saúde.
+
 \\* Art. 10-B. O ingresso e permanência em qualquer local público ou privado portando utensílios de uso pessoal e alimentos para consumo próprio, ficará condicionado à apresentação de laudo médico, e/ou carteira de identificação que ateste a condição de pessoa com autismo, conforme preceitua a lei Romeu Mion, de nº 13.977 de 08 de janeiro de 2020. (NR)
 
 Parágrafo único. Poderá, ainda, apresentar o cordão girassol, acompanhado do documento que comprove a condição, caso seja solicitado.
 
 **Art. 11.** Serão concedidos benefícios fiscais na aquisição de veículos a toda pessoa com transtorno do espectro autista, sob a forma de isenção do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação (ICMS), conforme Convênio ICMS 38/2012, de 30 de março de 2012, celebrado pelo Conselho Nacional de Política Fazendária (CONFAZ), e isenção do Imposto sobre Produtos Industrializados (IPI), nos termos da Lei nº 8.989/1995, de 24 de fevereiro de 1995.
 
+Art. 11-A. Fica garantido a pessoa com transtorno do espectro autista os mesmos direitos no recebimento do vale social que as pessoas com deficiência.
+
 **Art. 12.** Os hospitais e clínicas da rede pública de saúde deverão priorizar o atendimento ambulatorial e necessários as pessoas com TEA.
 
+Art. 12-A. V E T A D O.
+
+\\* Art. 12-A. Os hospitais e maternidades da rede pública estadual de saúde poderão utilizar o método ABA (Análise Aplicada do Comportamento) no tratamento de pessoas com transtorno do espectro autista, como modalidade de tratamento, desde que prescrita por médico.
+
 \\* Veto rejeitado pela ALERJ. DO II de 12/12/2023.
+
+Art. 12-B. O órgão responsável pelas políticas públicas de educação do Estado poderá proporcionar capacitação aos profissionais da educação no atendimento à pessoa com transtorno do espectro autista.
+
+Art. 12-C. O órgão responsável pelas políticas públicas de saúde do Estado poderá proporcionar capacitação aos profissionais da saúde, pais, responsáveis e acompanhantes sobre os cuidados com a pessoa com transtorno do espectro autista, de acordo com os protocolos clínicos existentes.
+
+Art. 12-D. O laudo médico terá validade indeterminada, no estado do Rio de Janeiro, quando diagnosticar em definitivo o Transtorno do Espectro Autista, nos termos da Lei Estadual nº. 9.425, de 29 de setembro de 2021.
 
 **Art. 13.** A mediação escolar prevista no parágrafo único do Art. 3º da Lei 12.764, de 27 de dezembro de 2012, deverá ser realizado por profissional habilitado de nível superior a ser definido pelo poder público.
 
@@ -89,6 +118,9 @@ VI – as deficiências intelectuais ou as altas habilidades nas áreas específ
 
 VII – a seletividade alimentar.
 
+\\*
+
+Art. 15-B. Os estabelecimentos da rede estadual de ensino infantil ao ensino universitário, que recusarem ou de alguma forma criarem restrições ao acesso educacional da pessoa com transtorno do espectro autista, estarão sujeitos à multa de 1.000 mil UFIRs a 10.000 mil UFIRs, em caso de reincidência, sem prejuízo das demais sanções cabíveis.
 **Art. 16.** O Poder Executivo regulamentará a presente Lei.
 
 **Art. 17.** Esta Lei entra em vigor na data de sua publicação.
