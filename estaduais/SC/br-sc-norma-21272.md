@@ -8136,6 +8136,8 @@ LEIS
 
 81
 
+Associação Clube de Xadrez, de Brusque
+
 18.765, de 2023
 
 82
