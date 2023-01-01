@@ -29556,6 +29556,8 @@ Associação Joinvilense de Aquicultores (AJAQ)
 
 294
 
+Associação dos Bandonionistas de Joinville (ABANJO)
+
 18.595, de 2023
 
 **
