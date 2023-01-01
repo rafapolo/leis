@@ -17960,6 +17960,8 @@ Fundação da Arte Real
 
 678
 
+All International Taekwon-Do Federation - Brasil
+
 18.774, de 2023
 
 679
