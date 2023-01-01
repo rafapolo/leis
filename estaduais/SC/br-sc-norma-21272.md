@@ -35648,6 +35648,8 @@ Rede Feminina de Combate ao Câncer de Pomerode
 
 18
 
+Grupo Escoteiro Pomerano
+
 18.777, de 2023
 
 19
