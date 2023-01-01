@@ -26960,6 +26960,8 @@ Federação Catarinense de Jiu-Jitsu
 
 13
 
+Instituto de Desenvolvimento, Ensino e Assistência à Saúde (IDEAS) [
+
 18.610, de 2023
 
 14
