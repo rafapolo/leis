@@ -7394,6 +7394,8 @@ Associação dos Maricultores de Bombinhas (AMAB)
 
 14
 
+Associação de Pais e Amigos do Autista - AMA Bombinhas SC
+
 18.599, de 2023
 
 15
