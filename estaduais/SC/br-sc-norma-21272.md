@@ -21794,6 +21794,8 @@ Grupo de Escoteiro Ilha Terceira
 
 26
 
+Associação de Dança de Garopaba (ADAG)
+
 18.791, de 2023
 
 27
