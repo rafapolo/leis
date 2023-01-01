@@ -8654,6 +8654,8 @@ Sociedade Amigos da Praia de Camboriú
 
 2
 
+Ação Social Paroquial de Camboriú Associação Social e Cultural Cristo Rei
+
 6.244, de 1983 e 18.657, de 2023
 
 3
