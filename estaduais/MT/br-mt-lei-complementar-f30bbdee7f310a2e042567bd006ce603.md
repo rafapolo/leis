@@ -644,6 +644,8 @@ VII - _Vetado_;
 
 VIII - _Vetado_.
 
+IX - gratificação por eficiência e resultado. **__**
+
 **SUBSEÇÃO V**
 
 **Da Gratificação Natalina**
@@ -783,6 +785,8 @@ Parágrafo único. No caso de férias proporcionais, o servidor perceberá uma r
 **SUBSEÇÃO XI**
 
 **Da gratificação por eficiência e resultado**
+
+**__**
 
 § 1º A gratificação de que trata este artigo não se incorpora à remuneração, ao subsídio ou a qualquer outra vantagem, para quaisquer efeitos legais ou previdenciários.
 
