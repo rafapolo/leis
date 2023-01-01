@@ -8566,6 +8566,8 @@ Rede Feminina de Combate ao Câncer de Caçador
 
 66
 
+Lions Clube Caçador Universidade
+
 18.731, de 2023
 
 67
