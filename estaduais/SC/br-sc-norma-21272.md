@@ -27476,6 +27476,8 @@ Grupo Mãos Solidárias
 
 74
 
+Sociedade Esportiva e Recreativa Guarany
+
 18.772, de 2023
 
 75
