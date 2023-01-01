@@ -560,7 +560,7 @@ II - o prazo de carência poderá ser de até 12 (doze) anos, contados da data d
 
 III - o prazo de amortização poderá ser de até 20 (vinte) anos, excluído o período de carência;
 
-IV - [redação anterior não preservada na fonte]
+IV - a periodicidade das parcelas será fixada de acordo com as características da atividade financiada, permitindo-se, inclusive, pagamento em parcela única; **__**
 
 **Redação original**
 
