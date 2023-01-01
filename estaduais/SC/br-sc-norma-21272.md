@@ -31908,8 +31908,6 @@ Associação dos Moradores e Amigos do Bairro do Passo (AMPASSO)
 
 28
 
-Associação de Bombeiros Comunitários de Mafra
-
 12.798, de 2003
 
 29
