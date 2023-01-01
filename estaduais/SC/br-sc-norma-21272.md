@@ -3284,6 +3284,8 @@ Associação de Pais dos Autistas do Extremo Sul - Catarinense (AMA. ESC)
 
 69
 
+Associação Mesquita de Esportes e Cultura (AMEC)
+
 18.711, de 2023
 
 70
