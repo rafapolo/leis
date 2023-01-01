@@ -33194,6 +33194,8 @@ Associação de Pais e Amigos dos Autistas (AMA Navegantes)
 
 28
 
+Associação Filantrópica Amigos do 25º Batalhão
+
 18.766, de 2023
 
 29
