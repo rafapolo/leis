@@ -336,6 +336,7 @@ inelegibilidade os mandatos anteriores, em obediência ao princípio da anuidade
 prevista no art. 16 da Constituição Federal.
 Art. 11 A Câmara Municipal é composta de vinte e nove Vereadores eleitos pelo sistema
 proporcional, como representantes do povo, com mandato de quatro anos.
+
 §1º São condições da elegibilidade para o mandato de Vereador, na forma da lei federal:
 I - a nacionalidade brasileira;
 II - o pleno exercício dos direitos políticos;
@@ -349,6 +350,7 @@ VII - ser alfabetizado.
 anterior, amparada por informações técnicas, elevar o número de vagas até o limite estabelecido
 pelo art. 29, inciso IV da CF/88, a partir de 2025, obedecendo ao princípio da anterioridade
 legal.
+
 I - o número de habitantes a ser utilizado com base de cálculo do número de Vereadores será
 aquele fornecido, mediante certidão, pela Fundação Instituto Brasileiro de Geografia e
 Estatística - IBGE, no ano anterior ao da eleição;
