@@ -31492,6 +31492,8 @@ Rede Feminina de Combate ao Câncer de Lauro Müller
 
 15
 
+Associação de Pais e Amigos de Autistas do Município de Lauro Müller (AMA-LM/SC)
+
 18.651, de 2023
 
 16
