@@ -540,13 +540,16 @@ a prestação de informações falsas importam em crime de responsabilidade.
 
 Art. 13-A. À
 Procuradoria-Geral da Assembleia Legislativa do Estado de Pernambuco,
+instituição permanente, instituída e regulamentada em Lei, compete exercer:
 
 I - a
 representação judicial da Assembleia Legislativa na defesa de suas
+prerrogativas institucionais;
 
 II - o
+assessoramento no exercício da função de controle externo;
 
-III - a
+consultoria e o assessoramento técnico-jurídico do Poder Legislativo.
 
 III - a
 
@@ -558,6 +561,7 @@ passivo em razão do exercício do mandato ou do cargo, nos termos disciplinados
 
 Parágrafo
 único. Aplica-se o disposto no § 1º do art. 72 quanto à investidura nos cargos
+de Procurador-Geral e Procurador-Geral Adjunto da Assembleia Legislativa.
 
 Art. 13-B. À
 Consultoria-Geral da Assembleia Legislativa do Estado de Pernambuco,
