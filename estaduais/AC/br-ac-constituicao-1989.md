@@ -888,6 +888,8 @@
 
 **Parágrafo único.** Consideram-se Leis Complementares:
 
+**I -** a Lei de Estrutura Básica da Administração do Poder Executivo; (Revogado)
+
 **II -** a Lei de Organização Judiciária;
 
 **III -** a Lei Orgânica do Ministério Público;
@@ -2695,6 +2697,16 @@ Nos termos do Tratado de Petrópolis de 1903, Tratado do Rio de Janeiro de 1909 
 **Art. 10.** Os membros de quaisquer Conselhos Estaduais e Municipais exercerão seus mandatos em caráter honorífico.
 
 **Art. 10.** Os membros de quaisquer Conselhos Estaduais e Municipais exercerão seus mandatos em caráter honorífico, exceto o Conselho Estadual de Educação.
+
+**Art. 10-A.** Lei específica regulamentará o pagamento de jetons em razão da efetiva participação em reuniões dos Conselhos Estaduais e Municipais, desde que instituídos por lei em sentido formal ou previstos na Constituição Estadual, observadas as normas pertinentes na Lei Complementar Federal nº 101, de 4 de maio de 2000.
+
+**Parágrafo único.** Na lei que trata o **caput**, serão observados os seguintes parâmetros mínimos:
+
+**I –** a previsão quanto ao pagamento de jetons explicitará a sua natureza não remuneratória, constituindo-se verba destinada à indenização do membro em razão das despesas extras relacionadas ao múnus de caráter não ordinário despendido junto ao órgão colegiado em que exerce seu mandato;
+
+**II –** não haverá distinção de valores dos jetons em razão de cargo ou função exercida pelos membros, devendo o valor ser uniformizado no âmbito dos órgãos colegiados do mesmo entre federativo, independentemente da fonte de recursos, salvo na hipótese de pagamento a integrante meramente auxiliar do conselho, cujo valor poderá ser reduzido, desde que esteja prevista essa função na lei que o institua, hipótese em que o pagamento apenas será permitido caso a referida atribuição não seja inerente ao cargo ou função exercida pelo auxiliar;
+
+**III –** o pagamento de jetons dar-se-á, exclusivamente, em razão da efetiva participação em reuniões de caráter deliberativo, sendo vedado o pagamento prévio ou ainda pendente de comprovação de participação do membro em reunião, conforme procedimento a ser estabelecido na lei ou no ato que vier a regulamentá-la
 
 **Art. 11.** O Conselho do Estado a que se refere o art. 89 deverá ser organizado, implantado e regulamentado no prazo de cento e vinte dias, contados da data de promulgação desta Constituição.
 
