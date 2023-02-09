@@ -68,23 +68,19 @@ Art. 156 (...)
 
 §9º. Verificada pela sindicância materialidade passível de responsabilização, sendo inerte o titular da Pasta que a apurou em instaura o processo administrativo disciplinar, compete a Procuradoria Geral do Município sua instauração.”
 
-Art. 89-B. A condição de penosidade deverá ser comprovada e reavaliada periodicamente, conforme dispuser regulamento. (...)
+. (Revogado)
 
 SUBSEÇÃO XI
 
 DO BÔNUS POR METAS ALCANÇADAS
 
-Art. 98-A. O bônus por metas alcançadas poderá ser concedido aos servidores, efetivos ou comissionados, de forma coletiva ou individual, conforme dispuser regulamento próprio, desde que observados os limites de valores previstos em lei.
-
-§1º. O bônus individual poderá ser concedido mensalmente aos servidores que atinjam as metas estabelecidas em regulamento próprio e aferidas por autoridade hierárquica.
-
-§2º. O bônus coletivo poderá ser concedido aos servidores que integrem equipe ou unidade administrativa e, nessa condição, atinjam os objetivos institucionais.
-
-§3º. As metas a serem alcançadas terão seus resultados aferidos periodicamente, sendo devido o bônus proporcionalmente em função do desempenho.
+. (Revogado)
 
 SUBSEÇÃO XII
 
 DA GRATIFICAÇÃO POR FATOR DIFERENCIADOR DAS ATIVIDADES PRESTADAS
+
+. (Revogado)
 
 Art. 4º As gratificações previstas nos incisos II, XII e XIII do art. 73 da Lei Complementar nº 003/2001 respeitarão o limite de R$ 2.000,00 (dois mil reais).
 
