@@ -1792,8 +1792,6 @@ I - Cargos de Confiança (CC): são aqueles de livre escolha, nomeação e exone
 
 II - Cargos de Provimento em Comissão (DAS): São aqueles de livre escolha, nomeação e exoneração, de caráter provisório, destinando-se às atribuições de Direção, Chefia e Assessoramento, tais como, Superintendente, Diretor, Coordenador, Subprefeito, Assessores Especiais, Técnicos e Institucionais, Chefes de Gabinete, Corregedores, Ouvidores, Gestores, Supervisores e Chefes de Equipe ou Setor, podendo recair ou não em servidor público efetivo do Município.
 
-II - Cargos de Provimento em Comissão (DAS): São aqueles de livre escolha, nomeação e exoneração, de caráter provisório, destinando-se às atribuições de Direção, Chefia e Assessoramento, tais como, Superintendente, Diretor, Coordenador, Subprefeito, Assessores Especiais, Técnicos e Institucionais, Chefes de Gabinete, Corregedores e Ouvidores, podendo recair ou não em servidor público efetivo do Município.
-
 Art. 78. Os Cargos de Confiança (CC) são graduados em 3 (três) níveis, conforme Anexo I desta Lei, que contém o Quadro de Classificação, Quantitativo e valores dos Cargos de Confiança (CC).
 
 §1º A descrição dos Cargos mencionados no caput deste artigo está no Anexo III desta Lei.
@@ -2157,6 +2155,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | DAS-5 | Chefe de Gabinete | Exercer as atividades de assessoramento direto ao Secretario ao qual está vinculado, competindo-lhe a promoção e articulação dos contatos administrativos, políticos e sociais. Coordenar a agenda de compromissos e atividades relativas às relações públicas do gabinete, promovendo a interlocução de reuniões convocadas pelo Secretário com seus servidores e controlar a tramitação de processos e documentos que tenham sido encaminhados ao Secretário. Executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-5 | Gestor
 
+| Exercer a gestão administrativa e operacional das unidades de sua competência. Gerir a elaboração e implantação de ações e projetos na esfera administrativa, primando pela modernização dos procedimentos, bem como chefiar, orientar e acompanhar as atividades desenvolvidas pelos servidores em seu setor. Auxiliar os superiores no cumprimento das suas atividades.
+
+|
 | DAS-6 | Assessor Especial – Nível 4 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) | Exercer atividades de assessoramento direto de baixa complexidade nível administrativo e operacional ao gabinete do Prefeito e à Secretaria Municipal de Saúde, por meio de articulações políticas operacionais controle e assessoramento na tramitação de documentos, projetos, processos e demandas de interesse do Prefeito e do Secretário Municipal de Sa Seus atributos complementares deverão ser especificados no Decreto de nomeação. Exercer atividades de assessoramento direto de baixa complexidade e de nível administrativo e operacional nas diversas Secretarias, Órgãos e Entidades da Administração Municipal, além daquelas constantes em lei, por meio de articulações políticas operacionais, controle e assessoramento na tramitação de documentos. Seus atributos complementares deverão ser especificados no Decreto de nomeação.
 
 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) |
@@ -2166,6 +2167,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | DAS-6 | Supervisor
 
+| Exercer a supervisão operacional das unidades de sua competência, competindo-lhe supervisionar, orientar e acompanhar as atividades, ações e projetos desenvolvidos pelos servidores em seu setor, bem como auxiliar os superiores no cumprimento das suas atividades.
+
+|
 | DAS-7 | Assessor Institucional | Exercer funções de articulação e apoio institucional, abrangendo atividade de recepção, secretaria, encaminhamento das demandas do público interno e externo ao seu superior imediato, auxiliar no preparo e recebimento de correspondências internas e externas, auxiliar na execução de contatos Órgãos, Entidades e Autoridades, mantendo atualizada a agenda diária como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-7 | Chefe de Equipe ou Setor – Nível 1
 
