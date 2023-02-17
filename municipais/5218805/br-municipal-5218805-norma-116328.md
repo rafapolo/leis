@@ -34,15 +34,7 @@ Art. 5° A admissão far-se-á por concurso público, atendido os pré-requisito
 
 DO VENCIMENTO E DA REMUNERAÇÃO**
 
-Art. 6º Sem prejuízo das vantagens pessoais, o servidor fiscal e auditor fiscal de que trata esta lei, pelo efetivo exercício de suas funções perceberá o vencimento de seu cargo combinado com a classe de vencimento, conforme consta do Anexo III, da Lei 3.853 de 22 de setembro de 1999 e do Anexo I desta Lei.
-
-§ 1º O valor atribuído a cada classe de vencimento será devido em razão da carga horária mensal prevista para o cargo, conforme Anexos I e IV, respectivamente.
-
 § 2º O servidor fiscal e auditor fiscal mencionado nesta Lei terá direito à gratificação de produção prevista na Lei 4.183 de 22-09-01, nos termos de seu artigo 6º, e parágrafos.
-
-Art. 7º O fiscal ou auditor fiscal que estiver prestando serviço interno no âmbito da Secretaria a que estiver vinculado, inclusive em plantão fiscal, se a produção destes serviços for inferior à média dos que estiverem em serviço externo, perceberá a título de gratificação de produção o valor da referida média.
-
-Art. 8º Os Gestores de Programas e de Projetos que têm função de fiscalização prevista nesta Lei, terão direito de perceber à média da gratificação de produção dos fiscais ou auditores fiscais de sua área de trabalho.
 
 Art. 9º A carga horária do fiscal e do auditor fiscal será de 160 (cento e sessenta) horas mensais de trabalho, podendo a escala de serviço abranger dias de sábado, domingo ou feriado em horários diurnos ou noturnos, conforme necessidade da administração.
 

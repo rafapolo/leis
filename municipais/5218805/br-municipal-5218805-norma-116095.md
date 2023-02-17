@@ -7252,6 +7252,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | ATENDENTE PLANTONISTA | \- | sing. | IV-A | \- |
 | 5 | AUDITOR | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
+| 6 | AUDITOR FISCAL AGROPECUÁRIO [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | R$ 1.681,73 | sing. | X – A XVII-A | R$ 1.780,90 |
 | 7 | AUDITOR FISCAL AMBIENTAL | R$ 1.681,73 | sing. | X - A | R$ 1.780,90 |
 | 8 | AUXILIAR ADMINISTRATIVO | R$ 840,83 | I | IV - A | R$ 991,67 |
 |   | II | VI - A | R$ 1.205,38 |
