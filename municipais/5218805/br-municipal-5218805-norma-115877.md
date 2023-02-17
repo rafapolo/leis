@@ -4152,7 +4152,9 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Educador Físico atenção primária | 03 | 40 horas | R$ 2.835,00 |
 | Enfermeiro Plantonista | 15 30 | 44 horas | R$ 2.835,00 |
 | Enfermeiro Saúde da Família e Comunidade | 17 | 40 horas | R$ 2.835,00 |
+| Especialista em regulação e vigilância sanitária | 08 10 15 | 40 horas | R$ 2.835,00 |
 | Especialista em Assistência Social | 20 | 40 horas | R$ 2.651,24 |
+| Especialista em Fonoaudiologia | 02 05 | 40 horas | R$ 2.651,24 |
 | Especialista em Medicina Veterinária [(](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243)[Inserido pela Lei Complementar nº 243, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243) | 04 | 40 horas | R$ 2.651,24 |
 | Maqueiro | 02 | 40 horas | R$ 1.794,45 |
 | Farmacêutico generalista | 04 | 40 horas | R$ 2.835,00 |
