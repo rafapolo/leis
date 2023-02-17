@@ -6700,6 +6700,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 | Zootecnista | 03 08 |
+| Equitador de animais | 01 |
+| Condutor e Tratador de Animais | 10 |
 
 **ANEXO V**
 
@@ -7277,6 +7279,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 15 | CABO DE FOGO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | CONDUTOR (A) E TRATADOR (A) DE ANIMAIS | \- | I | IV | \- |
 | II | V | \- |
 | 16 | CONFEITEIRO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
@@ -7319,6 +7322,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | V | XIX - A | R$ 4.285,94 |
 | \- | ESPECIALISTA EM SERVIÇOS AMBIENTAIS | \- | sing. | XI-A | \- |
 | \- | ESPECIALISTA EM SERVIÇOS DE INSPEÇÃO MUNICIPAL | \- | sing. | XI-A | \- |
+| \- | EQUITADOR (A) DE ANIMAIS | \- | I | VI | \- |
 | II | VII | \- |
 | 31 | FISCAL AGROPECUÁRIO [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | R$ 1.681,73 | sing. | X – A XVII-A | R$ 1.780,90 |
 | 32 | FISCAL DE EDIFICAÇÕES E LOTEAMENTO  | R$ 1.051,08 | I | VIII - A  | R$ 1.465,15  |
