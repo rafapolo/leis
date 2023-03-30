@@ -2224,6 +2224,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 32 | 3.150,00 |
 | FG-1
 
+| 34 | 3.150,00 |
 | FG-2 | 46 | 2.625,00 |
 | FG-2
 
@@ -2236,12 +2237,14 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 65 | 2.625,00 |
 | FG-2
 
+| 69 | 2.625,00 |
 | FG-3 | 26 | 2.100,00 |
 | FG-3
 
 | 30 | 2.100,00 |
 | FG-3
 
+| 30 | 2.100,00 |
 | FG-4 | 137 | 1.575,00 |
 | FG-4
 
@@ -2253,12 +2256,14 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 159 | 1.575,00 |
 | FG-4
 
+| 186 | 1.575,00 |
 | FG-5 | 109 | 1.050,00 |
 | FG-5
 
 | 123 | 1.050,00 |
 | FG-5
 
+| 116 | 1.050,00 |
 | FG-6 | 163 | 787,50 |
 | FG-6
 
@@ -2270,12 +2275,14 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | 175 | 787,50 |
 | FG-6
 
+| 166 | 787,50 |
 | FG-7 | 103 | 525,00 |
 | FG-7
 
 | 103 | 525,00 |
 | FG-7
 
+| 117 | 525,00 |
 | Total: | 614 |   |
 | Total:
 
@@ -2289,6 +2296,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | 687 |   |
 | Total:
+
+| 718 |   |
 
 1\. Tabela 1 - Consolidada
 
@@ -3140,6 +3149,8 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 
 | 3
 
+2
+
 |
 | FG-4
 
@@ -3152,6 +3163,13 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 |
 | FG-4
 
+| Gestor de Dados e Informações
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Controladoria-Geral do Município. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 03
+
+|
 | FG-3 | Agente de Controle Interno | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Controladoria-Geral do Município, que envolvem a realização de atividades relacionadas ao controle interno e à auditoria interna. Essas funções estão relacionadas à promoção da ética, da transparência e da responsabilização na gestão pública, melhorando a prestação de contas à sociedade. Atuam, no combate à corrupção, às fraudes e ao desperdício na Administração Pública Municipal de Rio Verde. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 15 |
 
 7\. Tabela 7 - Agência Municipal de Defesa do Consumidor – PROCON
@@ -3255,6 +3273,8 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 | ESPÉCIE/ NÍVEL | FUNÇÃO | DESCRIÇÃO | QUANTIDADE |
 | --- | --- | --- | --- |
 | FG-2
+
+FG-6
 
 | Inspetor da Guarda Civil Municipal
 
