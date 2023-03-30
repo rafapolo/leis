@@ -4147,6 +4147,7 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Acupunturista | 02 | 30 horas | R$ 2.835,00 |
 | Assistente Social Hospitalar | 05 | 30 horas | R$ 2.126,25 |
 | Auxiliar de Saúde Bucal em família e Comunidade | 10 | 40 horas | R$ 1.350,00 |
+| Auxiliar de Farmácia II | 30 40 | 40 horas | R$ 1.794,45 |
 | Cirurgião Dentista da família e Comunidade | 04 | 40 horas | R$ 4.856,99 |
 | Cirurgião Dentista para pacientes com necessidades especiais | 02 | 20 horas | R$ 2.835,00 |
 | Educador Físico atenção primária | 03 | 40 horas | R$ 2.835,00 |
