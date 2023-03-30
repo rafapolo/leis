@@ -134,8 +134,6 @@ Art. 12. Sem prejuízo de outros, são instrumentos de constituição de direito
 
 Art. 13. Na REURB-E, promovida sobre bem público, e na forma do art. 7º desta Lei, havendo solução consensual, a aquisição de direitos reais pelo particular que não dispuser de justo título ficará condicionada ao pagamento da Taxa de Regularização Fundiária e do justo valor da unidade imobiliária regularizada, a ser apurado na forma estabelecida em ato do Poder Executivo, sem considerar o valor das acessões e benfeitorias do ocupante e a valorização decorrente da implantação dessas acessões e benfeitorias.
 
-Art. 13. Na REURB-E, promovida sobre bem público, e na forma do art. 8º desta Lei, havendo solução consensual, a aquisição de direitos reais pelo particular que não dispuser de justo título ficará condicionada ao pagamento da Taxa de Regularização Fundiária e do justo valor da unidade imobiliária regularizada, a ser apurado na forma estabelecida em ato do Poder Executivo, sem considerar o valor das acessões e benfeitorias do ocupante e a valorização decorrente da implantação dessas acessões e benfeitorias.
-
 § 1º A venda direta de que trata este artigo somente poderá ser concedida para, no máximo, dois imóveis, um residencial e um não residencial, regularmente cadastrados em nome do beneficiário junto à Secretaria Municipal de Habitação.
 
 § 2º Para ocupantes com renda familiar situada entre cinco e dez salários mínimos, a aquisição poderá ser realizada à vista ou em até duzentas e quarenta parcelas mensais e consecutivas, mediante sinal de, no mínimo, 5% (cinco por cento) do valor da avaliação, e o valor da parcela mensal não poderá ser inferior ao que for estabelecido em norma regulamentar.
@@ -147,6 +145,8 @@ Art. 13. Na REURB-E, promovida sobre bem público, e na forma do art. 8º desta 
 § 4º Atendidas as disposições dos §§2º e 3º deste artigo a compra por pagamento à vista ou parcelado terão descontos progressivos na forma seguinte:
 
 I - 40% (quarenta por cento) sobre o valor da avaliação para ocupantes com renda familiar:
+
+I - 40% (quarenta por cento) sobre o valor da avaliação para ocupantes com renda familiar superior a 5 (cinco) e inferior a 7 (sete) salários-mínimos;
 
 a) de até 5 (cinco) salários mínimos que possuam mais de um imóvel urbano;
 
@@ -481,8 +481,6 @@ Art. 42. Aplica-se esta Lei, no que couber, ao procedimento de regularização d
 Parágrafo único. Para aplicação do que dispõe o caput deste artigo, o órgão competente do Município deverá certificar o tempo de posse do beneficiário, exigir documentação que faça prova do justo título, descrever o uso e as características do imóvel, e demais requisitos que enquadrem o beneficiário nos demais requisitos exigidos neste artigo.
 
 Art. 43. No caso de procedimento de regularização de imóvel público situado em núcleo urbano formal, ocupados predominantemente por população de baixa renda ou em estado de vulnerabilidade social, cuja ocupação para fins de moradia tenha tido início em data anterior a 22.12.2016, poderá ser emitido a Certidão de Regularização Fundiária (CRF), dispensado o justo título, desde que não se trate de área de risco, reserva ambiental ou Área de Preservação Permanente - APP.
-
-Art. 43. No caso de procedimento de regularização de imóvel público situado em núcleo urbano formal de que trata o art. 42 desta Lei, ocupados predominantemente por população de baixa renda ou em estado de vulnerabilidade social, cuja ocupação para fins de moradia tenha tido início em data anterior a 01/09/2013, poderá ser outorgada escritura pública de doação, dispensado o justo título, desde que não se trate de área de risco, reserva ambiental ou Área de Preservação Permanente - APP.
 
 § 1º Para classificação da população de baixa renda ou em estado de vulnerabilidade social aplica-se o disposto no art. 6º, inciso I desta lei, o que deverá ser comprovado por laudo assistencial da Secretaria Municipal de Habitação ou da Secretaria Municipal de Assistência Social.
 
