@@ -6590,6 +6590,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Analista de Projetos de Cartografia | 01 02 |
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Arquivista | 02 |
+| Auxiliar de Copa e Cozinha | 50 100 |
+| Auxiliar de Fiscalização | 10 15 |
 | Auxiliar de Limpeza Predial [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 251 |
 | Auxiliar de Serviços Públicos [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 40 |
 | Auxiliar de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
@@ -6652,6 +6654,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Lanterneiro | 03 |
 | Laçador (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Lavador | 02 |
+| Lavadeira (o) / Passadeira (o) | 14 30 |
 | Locutor | 02 |
 | Marceneiro [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 06 |
 | Marteleiro | 04 |
@@ -6661,6 +6664,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Médico(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 46 146 146 |
 | Médico Veterinário(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
+| Monitor de Transporte Escolar | 7 20 |
 | Motorista de Veículos pesados [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 60 61 |
 | Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
@@ -7273,6 +7277,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | AUXILIAR DE SERVIÇOS PÚBLICOS [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
 | \- | AUXILIAR DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE EDUCAÇÃO INFANTIL | \- | sing. | V-A | \- |
+| \- | AUXILIAR DE MANUTENÇÃO E SERVIÇOS PESADOS | \- | Sing. | I-A | \- |
 | 13 | BIBLIOTECÁRIO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 14 | BORRACHEIRO [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7490,3 +7495,5 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Fiscal Ambiental | 09 |
 | Recreador | 294 |
 | Agente de Proteção da Aviação Civil – APAC | 01 |
+| Auxiliar de Limpeza Predial | 48 |
+| Auxiliar de Serviços Públicos | 05 |
