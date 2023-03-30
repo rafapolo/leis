@@ -392,6 +392,10 @@ Art. 27-A. O estágio probatório ficará suspenso durante as licenças e os afa
 
 Art. 27-B. O servidor em estágio probatório poderá ser nomeado para cargo ou função em comissão, hipótese em que o estágio probatório ficará suspenso, salvo na hipótese da função de direção, chefia ou assessoramento ter correlação direta com a área de atuação do cargo efetivo.
 
+Art. 27-C. Ao servidor em estágio probatório poderá ser concedida licença não remunerada, por uma única vez, pelo prazo improrrogável de 180 (cento e oitenta) dias, para participar de curso de formação decorrente de aprovação em concurso para outro cargo na Administração Pública.
+
+Parágrafo único. O estágio probatório ficará suspenso durante a licença concedida na hipótese de participação em curso de formação, conforme o caput deste artigo.
+
 Art. 28. O não atendimento de quaisquer das condições estabelecidas para o estágio probatório, a Comissão Especial de Avaliação, através de relatório circunstanciado procederá à análise sobre os requisitos de acordo com o artigo anterior e parágrafo primeiro.
 
 § 1º A apuração dos requisitos de que trata o artigo deverá processar-se de modo que a exoneração do funcionário possa ser feita até 30 dias findo o período do estágio probatório, sob pena de responsabilidade do Departamento de Recursos Humanos.
