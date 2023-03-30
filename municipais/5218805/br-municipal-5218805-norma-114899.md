@@ -60,8 +60,6 @@ Art. 7º O condomínio de lotes a que se refere esta Lei deverá atender pelos m
 
 I - os projetos das vias de circulação do condomínio de lotes deverão obedecer às dimensões mínimas estabelecidas abaixo:
 
-I - os projetos das vias de circulação do condomínio de lotes deverão obedecer às dimensões mínimas estabelecidas abaixo:
-
 1\. Ruas
 
 **Largura total (metros)**
@@ -72,6 +70,14 @@ I - os projetos das vias de circulação do condomínio de lotes deverão obedec
 
 **Passeio dir. (metros)**
 
+**16,00** **20,00**
+
+**3,00** **4,50**
+
+**10,00** **11,00**
+
+**3,00** **4,50**
+
 2\. Alamedas
 
 **Largura total (metros)**
@@ -81,6 +87,14 @@ I - os projetos das vias de circulação do condomínio de lotes deverão obedec
 **Pistas (metros)**
 
 **Passeio dir. (metros)**
+
+**17,50** **17,50**
+
+**6,00** **6,00**
+
+**8,50** **8,50**
+
+**3,00** **3,00**
 
 3\. Avenidas
 
@@ -100,43 +114,11 @@ Canteiro central (metros)
 
 **2,00**
 
-Largura total (metros)
-
-Passeio esq. (metros)
-
-Pistas (metros)
-
-Canteiro central (metros)
-
-Pistas (metros)
-
-Passeio dir. (metros)
-
-**30,00**
-
-**4,50**
-
-**8,50**
-
-**4,00**
-
-**8,50**
-
-**4,50**
-
 II - o proprietário cederá ao Município, sem ônus para este, percentual da área onde se implantará o empreendimento de no mínimo, 15% (quinze por cento), destinados à implantação de equipamentos urbanos e comunitários e áreas verdes, cujas localizações serão aprovadas pelo setor competente do Município, e, ainda, a área da via de acesso ao empreendimento, que será também implantada por ele e se integrará ao sistema viário público, sendo:
-
-II - o proprietário cederá ao Município, sem ônus para este, percentual da área onde se implantará o empreendimento de, no mínimo, 17% (dezessete por cento), destinados à implantação de equipamentos urbanos e comunitários e áreas verdes, cujas localizações serão aprovadas pelo setor competente do Município, e, ainda, a área da via de acesso ao empreendimento, que será também implantada por ele e se integrará ao sistema viário público, sendo:
-
-a) 7% (sete por cento), no mínimo, destinados à implantação de equipamentos urbanos e comunitários;
 
 a) 7% (sete por cento), no mínimo, destinados à implantação de equipamentos urbanos e comunitários;
 
 b) 8%, no mínimo, destinados à área verde;
-
-b) 10% (dez por cento), no mínimo, destinados à área verde;
-
-c) Área de implantação de via que servirá à circulação entre os condomínios, se necessário.
 
 III - as Áreas de Preservação Permanente às margens de qualquer curso d’água natural perene e intermitente terão, desde a borda da calha do leito regular, largura mínima de 150 m (cento e cinquenta metros), e deverão ser conservadas e, se o caso, recompostas, mediante Plano de Recuperação de Áreas Degradadas – PRAD, independentemente de serem consolidadas e, ainda, cercadas e separadas por arruamento;
 
@@ -147,8 +129,6 @@ V - o empreendedor implantará rede de distribuição de água, captação e tra
 VI - o empreendedor implantará rede de distribuição de energia elétrica de baixa tensão e iluminação pública, conforme as normas e padrões da concessionária local (nas avenidas principais do condomínio e na avenida principal de acesso que for localizada fora do perímetro do condomínio, mas de execução de responsabilidade do empreendedor, a rede de distribuição de energia elétricas e demais serviços deverá ser subterrânea);
 
 VII - onde não houver sistema público de esgotamento sanitário, e uma vez constatada a inviabilidade técnica de ligação do esgoto à rede da concessionária dos serviços públicos, caberá ao responsável pelo empreendimento prover toda a infraestrutura necessária, podendo ser utilizado sistema de tratamento individual, coletivo ou misto, observados as normas técnicas e legislação vigente, com análise e aprovação pelo órgão ambiental municipal;
-
-VII - a disposição final dos esgotos sanitários em fossas sépticas e poços sumidouros individuais não será permitido, sendo necessária sua interligação à estação de tratamento (ETE) do próprio empreendimento, que deverá proceder aos tratamentos primário, secundário e terciário;
 
 VIII - o empreendedor deverá promover a revegetação/arborização do empreendimento com plantio de gramas nos passeios, devendo ser implantado o plantio de árvores de conformidade com o projeto de paisagismo elaborado por ele próprio e aprovado pelo órgão ambiental, sendo vedada a extirpação de espécies arbóreas, salvo autorização do mesmo órgão, mediante compensação na própria bacia;
 
