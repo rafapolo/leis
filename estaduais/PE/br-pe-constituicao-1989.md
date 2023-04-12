@@ -5244,6 +5244,7 @@ Orçamentária Anual, resultantes de emendas parlamentares, financiadas
 exclusivamente com recursos consignados na reserva parlamentar, no montante de
 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida
 realizada no exercício anterior ao do encaminhamento do Projeto de Lei
+Orçamentária Anual.
 
 Art. 123-A. É obrigatória a
 execução, de forma equitativa, atendidos os critérios de transparência e
@@ -5275,6 +5276,7 @@ da receita corrente líquida para fins de aplicação dos limites de despesa de 
 emenda parlamentar for destinada a Município, a transferência independerá da
 adimplência do ente federativo destinatário e não integrará sua receita para fins
 de repartição e para o cálculo dos limites de despesa com pessoal ativo e inativo,
+bem como de seu endividamento.
 
 § 3º As
 programações orçamentárias previstas neste artigo não serão de execução
@@ -5314,36 +5316,46 @@ condições para indicação e saneamento dos impedimentos de que trata o § 3º
 § 8º Ao menos
 50% (cinquenta por cento) dos créditos decorrentes das emendas parlamentares de
 que trata o *caput* serão destinados a ações e serviços públicos
+de saúde.
 
 § 9º As emendas parlamentares de que trata o *caput *poderão
 alocar recursos aos Municípios por meio de: (Acrescido
 pelo art. 1º da Emenda Constitucional nº 58, de 12
 de abril de 2023.)
 
+I - transferência especial; ou
+
 II - transferência com finalidade definida. (Acrescido
 pelo art. 1º da Emenda Constitucional nº 58, de 12
 de abril de 2023.)
 
 § 10. É vedada, em qualquer caso, a aplicação dos recursos a que se refere
+o § 9º no pagamento de:
 
 I - despesas com pessoal e encargos sociais relativas a ativos e inativos
+e com pensionistas; e
 
 II - encargos referentes ao serviço da dívida. (Acrescido
 pelo art. 1º da Emenda Constitucional nº 58, de 12
 de abril de 2023.)
 
 § 11. Na transferência especial a que se refere o inciso I do § 9º, os
+recursos:
 
 I - serão repassados diretamente ao Município beneficiado,
+independentemente de celebração de convênio ou de instrumento congênere;
 
 II - pertencerão ao Município no ato da efetiva transferência
+financeira; e
 
 III - serão aplicados em programações finalísticas das áreas de
 competência do Poder Executivo do Município beneficiado, observado o disposto
+no § 14.
 
 § 12. O Município beneficiado pela transferência especial a que se
 refere o inciso I do § 9º poderá firmar contratos de cooperação técnica para
 fins de subsidiar o acompanhamento da execução orçamentária na aplicação dos
+recursos.
 
 § 13. Na transferência com finalidade definida a que se refere o inciso
 II do § 9º, os recursos serão vinculados à programação estabelecida na emenda parlamentar.
@@ -5355,6 +5367,7 @@ pelo art. 1º da Emenda Constitucional nº 58, de 12
 de abril de 2023.)
 
 § 15. O percentual mínimo previsto no § 14 deverá ser observado por
+autor da emenda.
 
 Art. 123-B. O Estado disponibilizará suas informações e dados contábeis,
 orçamentários e fiscais, conforme periodicidade, formato e sistema
@@ -9310,6 +9323,7 @@ exercício financeiro de 2019;
 
 I - 0,7% (sete
 décimos por cento), para o projeto de lei orçamentária apresentado no exercício
+financeiro de 2023;
 
 (quarenta e três centésimos por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2020; (Acrescido
@@ -9318,6 +9332,7 @@ de novembro de 2019.)
 
 II - 0,8% (oito
 décimos por cento), para o projeto de lei orçamentária apresentado no exercício
+financeiro de 2024;
 
 (cinco décimos por cento), para o projeto de lei orçamentária apresentado no
 exercício financeiro de 2021 e nos seguintes. (Acrescido
@@ -9326,9 +9341,11 @@ de novembro de 2019.)
 
 III - 0,9 %
 (nove décimos por cento), para o projeto de lei orçamentária apresentado no
+exercício financeiro de 2025;
 
 IV - 1,0 % (um
 por cento), para o projeto de lei orçamentária apresentado no exercício
+financeiro de 2026.
 
 (um inteiro e um décimo por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2027. (Acrescido
