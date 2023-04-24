@@ -2248,6 +2248,8 @@ Dispositivo revogado:
 
 (A Lei Complementar nº 99, de 14/8/2007, teve a eficácia suspensa pela ADI 3946, do STF, até julgamento do mérito. Acórdão publicado no Diário da Justiça em 19/12/2007.)
 
+XVII - (Revogado)
+
 Dispositivo revogado:
 
 "XVII - auxílio ao aperfeiçoamento profissional, mediante reembolso, para aquisição de livros jurídicos e material de informática, no valor anual de até a metade do subsídio mensal, conforme critérios estabelecidos em resolução do Procurador-Geral de Justiça;"
