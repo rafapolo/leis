@@ -320,7 +320,7 @@ vigência das seguintes situações:
 I - Estado de Defesa;
 II - Estado de Sítio;
 III - Calamidade Pública; e
-IV - [redação anterior não preservada na fonte]
+IV - Intervenção.
 Art.19 - Não poderá ser realizada mais de uma reunião ordinária ou mais de uma
 extraordinária por dia e, salvo motivo de força maior, devidamente caracterizado,
 todas deverão realizar-se no recinto destinado a seu funcionamento, sendo nulas
