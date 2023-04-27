@@ -150,6 +150,8 @@ Da Jornada de Trabalho
 
 **Art. 8º** O disposto nesta lei será aplicado único e exclusivamente aos auditores fiscais estaduais agropecuário, que passarão a exercer cargo de exclusividade no IDAF.
 
+**Art. 8º** Os auditores fiscais agropecuários poderão exercer atribuições correlatas às suas especialidades no âmbito de outros órgãos e entidades do Poder Executivo, conforme regulamento.
+
 **Art. 9º** A progressão e o regime remuneratório dos integrantes da Carreira de que trata esta lei, reger-se-á integralmente pelo disposto nas Leis nºs 2.021, de 25 de agosto de 2008 e 1.199, de 12 de julho de 1996.
 
 **Art. 10.** Esta Lei entra em vigor na data de sua publicação.
