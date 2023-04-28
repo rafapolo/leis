@@ -2937,6 +2937,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 14
 
+15
+
 | FG-1
 
 FG-2
@@ -2996,6 +2998,7 @@ FG-2
 
 6
 
+|
 | FG-3
 
 | Gestor de Almoxarifado e Patrimônio
@@ -3027,6 +3030,7 @@ FG-2
 
 10
 
+|
 | FG-4
 
 | Gestor de Processos Estratégicos
@@ -3039,6 +3043,8 @@ FG-2
 
 64
 
+74
+
 | FG-5
 
 | Gestor de Processos Estratégicos
@@ -3049,8 +3055,11 @@ FG-2
 
 20
 
+30
+
 | FG-6 | Gestor Geral de Área de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o planejamento das ações municipais de vigilância epidemiológica e combate aos vetores e endemias, a programação das atividades dos agentes de combate às endemias, realização de avaliação permanente de resultados, planejamento de estratégias, programas e ações comunitárias, mobilizações e campanhas preventivas, em conformidade com as diretrizes do SUS. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 7
 
+|
 | FG-6 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | FG-7
@@ -3063,6 +3072,7 @@ FG-2
 
 31
 
+|
 | FG-7 | Gestor de Equipe de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o acompanhamento do desenvolvimento das ações programadas, atuação direta com a equipe nas operações de remoção de criadouros, coletas de recipientes e eventos de mobilização social. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
 
 |
