@@ -88,15 +88,9 @@ d) o desenvolvimento de projetos de educação e de conscientização ambiental;
 
 e) o desenvolvimento e aperfeiçoamento de instrumentos de gestão, planejamento, administração e controle das ações constantes na Política Municipal do Meio Ambiente;
 
-f) outras atividades relacionadas à preservação e conservação ambiental, previstas em resolução do Conselho Municipal do Meio Ambiente.
-
 IV - criação, manutenção e gerenciamentos de praças, unidades de conservação e demais áreas verdes ou de proteção ambiental;
 
-IV - custear os serviços públicos de limpeza urbana no que tange à coleta, transbordo, manejo, transporte, destinação e tratamento de resíduos sólidos;
-
 V - uso de tecnologia, aplicativos e sistemas para desenvolvimento, aperfeiçoamento de instrumentos de gestão, planejamento, controle e fiscalização ambiental;
-
-V - promover, custear e proteger a qualidade do solo contra alterações nocivas por contaminação, identificação, cadastramento e remediação de áreas contaminadas de forma a tornar seguros seus usos atual e futuro.
 
 VI - pesquisas e desenvolvimento científico e tecnológico;
 
