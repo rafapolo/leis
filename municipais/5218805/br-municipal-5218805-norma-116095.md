@@ -6700,6 +6700,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Técnico em Higiene Dental de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
 | Técnico em Raio-X (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 30 30 |
 | Técnico de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 07 |
+| Técnico em Segurança do Trabalho | 01 02 |
 | Telefonista [(Em extinção pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | 10 17 32 42 62 50 |
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
