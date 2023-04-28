@@ -1064,6 +1064,8 @@ Espécie/nível Quantitativo de Cargos GTED-1 15 GTED-2 3
 
 "
 
+ANEXO IV-A (Revogado)
+
 Dispositivo revogado:
 
 "ANEXO IV-A

@@ -146,6 +146,8 @@ IX – exercer o registro de controle policial, especialmente no que tange a est
 
 X – desenvolver atividades de ensino, extensão e pesquisa, em caráter permanente, objetivando o aprimoramento de suas competências institucionais;
 
+XI – (Revogado)
+
 Dispositivo revogado:
 
 "XI – organizar e executar as atividades de registro, controle e licenciamento de veículos automotores, a formação e habilitação de condutores, o serviço de estatística, a educação de trânsito e o julgamento de recursos administrativos;”
@@ -192,6 +194,8 @@ a) Gabinete da Chefia da PCMG;
 
 b) Academia de Polícia Civil;
 
+c) (Revogado)
+
 Dispositivo revogado:
 
 "c) Departamento de Trânsito de Minas Gerais;”
@@ -211,6 +215,8 @@ I – Instituto de Criminologia;
 II – Departamentos de Polícia Civil:
 
 a) Delegacias Regionais de Polícia Civil:
+
+a.1) (Revogado)
 
 Dispositivo revogado:
 
@@ -277,6 +283,8 @@ I – Corregedor-Geral de Polícia Civil;
 II – Superintendente de Investigação e Polícia Judiciária;
 
 III – Chefe de Gabinete da PCMG;
+
+IV – (Revogado)
 
 Dispositivo revogado:
 
@@ -361,6 +369,8 @@ III – o Corregedor-Geral de Polícia Civil;
 IV – o Superintendente de Investigação e Polícia Judiciária;
 
 V – o Chefe de Gabinete da PCMG;
+
+VI – (Revogado)
 
 Dispositivo revogado:
 
@@ -559,6 +569,8 @@ XV – planejar, estabelecer e priorizar as necessidades logísticas e de pessoa
 Seção III
 
 Do Departamento de Trânsito de Minas Gerais
+
+Art. 37 – (Revogado)
 
 Dispositivo revogado:
 
