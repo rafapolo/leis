@@ -218,6 +218,8 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLAT
 
 Art. 56 As contas relativas a subvenções, financiamentos, empréstimos, auxílios, convênios e outros instrumentos congêneres, recebidos do Estado ou por seu intermédio, serão prestadas em separado, ao Tribunal de Contas do Estado, na forma e prazos estabelecidos. Parágrafo único As contas relativas a convênios de transferência voluntária de recursos do Estado, serão prestadas, pela convenente, ao órgão ou entidade concedente, no prazo máximo de 30 dias, devendo este encaminhá-las ao Tribunal de Contas do Estado no prazo de 60 dias, contados do término das respectivas vigências.
 
+Art. 56-A As atividades de contabilidade são essenciais à gestão orçamentária, financeira e patrimonial da Administração Pública do Estado do Mato Grosso, e centralizará o registro contábil dos atos e fatos que afetem ou possam afetar o patrimônio da entidade, sem prejuízo do disposto na legislação aplicável visando à consolidação das contas públicas, relativas à contabilidade aplicada ao setor público e à elaboração dos relatórios e demonstrativos fiscais, de transparência, acompanhamento, gestão fiscal e prestação das contas públicas e serão desempenhadas pelo Órgão Central de Contabilidade do Ente Governo do Estado de Mato Grosso, pertencente à estrutura da Administração Pública do Estado de Mato Grosso, exercidas e executadas por servidores contadores e contadoras organizados em carreiras específicas e legalmente habilitados.
+
 CAPÍTULO III DO PODER EXECUTIVO ESTADUAL
 
 Seção I Do Governador e do Vice-Governador do Estado
@@ -767,6 +769,8 @@ Seção VI Do Orçamento e da Fiscalização
 ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO SECRETARIA DE SERVIÇOS LEGISLATIVOS ____________________________________________________________________________________________________________________________________________________________________________________________
 
 Art. 206 A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da Prefeitura, da Mesa da Câmara Municipal e das suas entidades de Administração Pública indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncias da receita será exercida pelo Poder Legislativo Municipal, mediante controle externo e pelo sistema de controle interno do Poder Executivo Municipal, na forma estabelecida nesta Constituição e na Lei Orgânica do Município. Parágrafo único O controle externo, a cargo da Câmara Municipal, será exercido com o auxílio do Tribunal de Contas do Estado.
+
+Art. 206-A As atividades de contabilidade são essenciais à gestão orçamentária, financeira e patrimonial da Administração dos Municípios do Estado de Mato Grosso, e centralizará o registro contábil dos atos e fatos que afetem ou possam afetar o patrimônio da entidade, sem prejuízo do disposto na legislação aplicável visando à consolidação das contas públicas, relativas à contabilidade aplicada ao setor público e à elaboração dos relatórios e demonstrativos fiscais, de transparência, acompanhamento, gestão fiscal e prestação das contas públicas e serão desempenhadas pelo Órgão Central de Contabilidade dos Municípios do Estado de Mato Grosso, pertencente à estrutura da Administração Pública dos Municípios do Estado de Mato Grosso, exercidas e executadas por servidores contadores e contadoras organizados em carreiras específicas e legalmente habilitados.
 
 Subseção I Do Sistema de Controle Externo
 
