@@ -506,9 +506,11 @@ Art. 58 - Salvo por imposição legal ou mandado judicial, nenhum desconto incid
 
 § 2º A soma das consignações facultativas não poderá exceder a 40% (quarenta por cento) do vencimento ou provento do servidor.
 
-§ 2° - A soma das consignações facultativas não poderá exceder a trinta por cento do vencimento ou provento do servidor.
+.
 
 §3º 5% (cinco por cento) do percentual estabelecido no parágrafo anterior serão reservados exclusivamente para amortização de despesas contraídas por meio de cartão de crédito ou para a utilização com a finalidade de saque por meio de cartão de crédito.
+
+.
 
 Art. 59 - As reposições e indenizações ao Erário Municipal, serão descontadas em parcelas mensais não excedentes à décima parte da remuneração ou provento.
 
