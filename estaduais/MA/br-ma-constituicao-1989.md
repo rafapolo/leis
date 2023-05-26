@@ -2120,17 +2120,37 @@ Art. 137-A [redação anterior não preservada na fonte]
 
 I - Transferência especial;
 
+II - Transferência com finalidade definida.
+
 § 1° Os recursos transferidos na forma do caput não integra- rão a receita dos municípios para fins de repartição e para o cálculo dos limites da despesa com pessoal ativo e inativo, nos termos do art. 140, e do endividamento do ente federado beneficiado, vedada, em qualquer caso, a aplicação dos recursos a que se refere o caput no pagamento de:
 
 I - Despesas com pessoal e encargos sociais relativas a ativos e inativos e com pensionistas;
+
+II - Encargos referentes ao serviço da dívida.
+
+§ 2° Na transferência especial a que se refere o inciso I do caput, os recursos:
+
+I - Serão repassados diretamente ao município beneficiado independentemente de celebração de convênio ou de instrumen- to congênere e independerá da adimplência do ente federativo destinatário.
 
 II - Passarão a pertencer ao município beneficiado no ato da efetiva transferência financeira;
 
 III - Serão aplicados em programações finalísticas das áreas de competência do Poder Executivo do município beneficiado. (In- cluído pela Emenda Constitucional n° 93, de 26 de maio de 2023)
 
+§ 3° O município beneficiado pela transferência especial a que se refere o inciso I do caput poderá firmar contratos de coope- ração técnica a fim de subsidiar o acompanhamento da execução orçamentária na aplicação dos recursos.
+
+§ 4° Na transferência com finalidade definida a que se refe- re o inciso II do caput, os recursos serão:
+
 I - Vinculados às programações estabelecidas nas emendas
 
 114 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+parlamentares;
+
+II - Serão aplicados nas áreas de competência constitucional do Município.
+
+§ 5° Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso I do caput deverão ser aplicadas em despesas de capital, observada a vedação a que se refere o § 1°, inciso II, do artigo 137-A.
+
+§ 6° Por discricionariedade do Poder Executivo, a regra prevista neste artigo poderá ser aplicada para indicações de par- lamentares que não tenham aprovado emendas parlamentares na Lei Orçamentária Anual, até o valor limite previsto para as emendas parlamentares.
 
 Art. 138. São vedados:
 
