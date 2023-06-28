@@ -6593,6 +6593,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar de Copa e Cozinha | 50 100 |
 | Auxiliar de Fiscalização | 10 15 |
 | Auxiliar de Limpeza Predial [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 251 |
+| Auxiliar de Patrimônio e Almoxarifado | 12 19 |
 | Auxiliar de Serviços Públicos [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 40 |
 | Auxiliar de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Bibliotecário | 05 |
