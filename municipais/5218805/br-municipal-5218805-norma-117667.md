@@ -666,17 +666,9 @@ Seção VI
 
 Da Base de Cálculo, da Apuração, do Lançamento e da Revisão
 
-Seção VI
-
-Da Base De Cálculo
-
 Subseção I
 
 Da Base de Cálculo
-
-Subseção I
-
-Disposições Gerais
 
 Art. 30. A base de cálculo do imposto é o valor venal do bem ou direito transmitido ou cedido assim entendido como o valor pelo qual seria ele negociado em condições normais de mercado.
 
