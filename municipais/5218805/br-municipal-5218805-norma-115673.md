@@ -250,10 +250,6 @@ Art. 22. O condomínio será o responsável por todas as obrigações legais e c
 
 Art. 23. Todos os parcelamentos de solo para fins de constituição de sítios e chácaras de recreio realizados de forma irregular e sem a prévia e necessária aprovação do Poder Público poderão apresentar proposta de adequação aos termos do art. 24 desta Lei.
 
-Art. 23. Todos os parcelamentos do solo para fins de constituição de sítios e chácaras de recreio preexistentes a 31 de dezembro de 2020 terão o prazo de 24 (vinte e quatro) meses para apresentar proposta de adequação aos termos do art. 24 desta Lei.
-
-§ 1º. A ausência de provocação daquele que se encontra em situação irregular no prazo estabelecido no caput deste artigo sujeitará o infrator às sanções legais.
-
 § 2º. Para toda área que demandar regularização na forma deste artigo será criada, por lei, uma Zona Urbana Específica que conterá o regramento a ser observado.
 
 § 3º A regularização de chácaras e sítios de recreio ficará condicionada à apresentação de licenciamento ambiental corretivo expedido pelo órgão competente.
