@@ -682,6 +682,8 @@
 
 **XII -** planos e programas estaduais, regionais e setoriais de desenvolvimento;
 
+**XII -** planos e programas estaduais, regionais e setoriais de desenvolvimento, incluindo planejamento estratégico de desenvolvimento de longo prazo;
+
 **XIII -** transferência temporária da sede do Governo;
 
 **XIV -** bens do domínio do Estado;
@@ -1034,6 +1036,8 @@
 
 **I -** avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;
 
+**I -** avaliar o cumprimento das metas previstas no planejamento estratégico de desenvolvimento de longo prazo, no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;
+
 **II -** comprovar a legalidade e avaliar os resultados, quanto à eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;
 
 **III -** exercer o controle das operações de crédito, das garantias, dos direitos e obrigações do Estado;
@@ -1157,6 +1161,8 @@
 **XV -** Prestar informações solicitadas pelos Poderes Legislativo e Judiciário, no prazo de vinte dias; (Redação dada Emenda Constitucional nº 50, de 21/05/2019)
 
 **XVI -** enviar à Assembleia Legislativa o Plano Plurianual de Investimentos, o Projeto de Lei de Diretrizes Orçamentárias e a Proposta de Orçamento, previstos nesta Constituição;
+
+**XVI -** enviar à Assembleia Legislativa o projeto de lei do planejamento estratégico de desenvolvimento de longo prazo, o plano plurianual de investimentos, o projeto de lei de diretrizes orçamentárias e a proposta de orçamento previstos nesta Constituição;
 
 **XVII -** prestar à Assembleia Legislativa, dentro de sessenta dias após a abertura da Sessão Legislativa, as contas relativas ao exercício anterior;
 
@@ -2010,9 +2016,19 @@
 
 **I -** o plano plurianual;
 
+**I -** o planejamento estratégico de desenvolvimento de longo prazo;
+
 **II -** as diretrizes orçamentárias;
 
+**II -** o plano plurianual;
+
 **III -** os orçamentos anuais.
+
+**III -** as diretrizes orçamentárias; e
+
+**IV -** os orçamentos anuais.
+
+**Art. 150-A.** O planejamento estratégico de desenvolvimento de longo prazo estabelecerá as diretrizes, os objetivos, indicadores e metas para um período não inferior a dez (anos), alinhado aos princípios democráticos, participação cidadã e gestão para resultados.
 
 **Art. 151.** A lei que trata do plano plurianual definirá as diretrizes, objetivos e metas da administração pública estadual, levando em consideração a região em que forem feitas as despesas de capital e outras despesas delas decorrentes e as relativas aos programas de duração continuada.
 
