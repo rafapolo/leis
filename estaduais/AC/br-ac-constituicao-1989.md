@@ -2116,6 +2116,36 @@
 
 **§ 10** As emendas individuais poderão ser alteradas em sua destinação e/ou aplicação, obedecendo ao disposto no § 4º, até o final do primeiro semestre do exercício financeiro vigente.
 
+**Art. 160-A.** As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos aos Municípios por meio de:
+
+**I -** transferência especial; ou
+
+**II -** transferência com finalidade definida.
+
+**§ 1º** Os recursos transferidos na forma do **caput** não integrarão a receita do Município para fins de repartição e para o cálculo dos limites da despesa com pessoal ativo e inativo, bem como de seu endividamento, vedada, em qualquer caso, a aplicação dos referidos recursos no pagamento de:
+
+**I -** despesas com pessoal e encargos sociais relativas a ativos e inativos, e com pensionistas; e
+
+**II -** encargos referentes ao serviço da dívida.
+
+**§ 2°** Na transferência especial a que se refere o inciso I do **caput**, os recursos:
+
+**I -** serão repassados diretamente ao Município beneficiado, independentemente de celebração de convênio ou de instrumento congênere;
+
+**Il -** pertencerão ao Município no ato da efetiva transferência financeira; e
+
+**III -** serão aplicados em programações finalísticas das áreas de competência do Poder Executivo do Município beneficiado, observado a disposto no § 5º deste artigo.
+
+**§ 3º** O Município beneficiado pela transferência especial a que se refere o inciso I do **caput** poderá firmar contratos de cooperação técnica para fins de subsidiar o acompanhamento da execução orçamentária na aplicação dos recursos.
+
+**§ 4º** Na transferência com finalidade definida a que se refere o inciso II do **caput**, os recursos serão:
+
+**I -** vinculados à programação estabelecida na emenda parlamentar;
+
+**II -** aplicados nas áreas da competência constitucional dos Estados.
+
+**§ 5º** Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1º deste artigo.
+
 **Art. 161.** São vedados:
 
 **I -** o início de programas ou projetos não incluídos na Lei Orçamentária anual;
