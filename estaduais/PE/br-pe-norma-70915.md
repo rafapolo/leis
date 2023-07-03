@@ -26,7 +26,7 @@ Art. 4º [redação anterior não preservada na fonte]
 
 I - abrangência e integralidade, devendo comportar avaliação e atenção de todas as necessidades da vítima decorrentes da ofensa sofrida;
 
-II - [redação anterior não preservada na fonte]
+II - capacitação interdisciplinar continuada, preferencialmente conjunta, dos profissionais, para o desenvolvimento das competências necessárias à identificação de evidências, prevenção, diagnóstico e enfrentamento de todas as formas de violência contra a criança e o adolescente, nos termos da Lei Federal n° 8.069, de 13 de julho de 1990 (Estatuto da Criança e Adolescente);
 
 III - estabelecimento de mecanismos de informação, referência, contrarreferência e monitoramento;
 
@@ -34,9 +34,9 @@ IV - planejamento coordenado do atendimento e do acompanhamento, respeitadas as 
 
 V - celeridade do atendimento, que deve ser realizado imediatamente - ou tão logo quanto possível - após a revelação da violência;
 
-VI - [redação anterior não preservada na fonte]
+VI - priorização do atendimento em razão deficiência, condição socioeconômica, idade ou de eventual prejuízo ao desenvolvimento psicossocial, garantida a intervenção preventiva;
 
-VII - [redação anterior não preservada na fonte]
+VII - monitoramento e avaliação periódica das políticas de atendimento;
 
 VIII - [redação anterior não preservada na fonte]
 
