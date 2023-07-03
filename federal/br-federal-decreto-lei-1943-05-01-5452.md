@@ -2632,6 +2632,8 @@ Art. 461. Sendo idêntica a função, a todo trabalho de igual valor, prestado a
 
 § 6º Na hipótese de discriminação por motivo de sexo, raça, etnia, origem ou idade, o pagamento das diferenças salariais devidas ao empregado discriminado não afasta seu direito de ação de indenização por danos morais, consideradas as especificidades do caso concreto.
 
+§ 7º Sem prejuízo do disposto no § 6º, no caso de infração ao previsto neste artigo, a multa de que trata o art. 510 desta Consolidação corresponderá a 10 (dez) vezes o valor do novo salário devido pelo empregador ao empregado discriminado, elevada ao dobro, no caso de reincidência, sem prejuízo das demais cominações legais.
+
 Art. 462. Ao empregador é vedado efetuar qualquer desconto nos salários do empregado, salvo quando este resultar de adiantamentos, de dispositivos de lei ou de contrato coletivo.
 
 § 1º Em caso de dano causado pelo empregado, o desconto será lícito, desde que esta possibilidade tenha sido acordada ou na ocorrência de dolo do empregado. [(Parágrafo único transformado em § 1º pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
