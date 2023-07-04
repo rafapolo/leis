@@ -28,6 +28,14 @@ VIII - a educação e a informação das gestantes quanto aos seus direitos e de
 
 IX - [redação anterior não preservada na fonte]
 
+Parágrafo único. Incluem-se entre as gestantes em situação de vulnerabilidade social, referidas no inciso VII deste artigo, aquelas em situação de rua e dependentes químicas, considerando-se atenção especial a previsão de ações voltadas para:
+
+I - a orientação quanto aos métodos contraceptivos;
+
+II - o atendimento psicológico grupal e individual e a orientação psíquico-social; e
+
+III - o encaminhamento aos serviços de saúde para acompanhamento pré-natal.
+
 Art. 3º São direitos básicos das gestantes e dever do Estado:
 
 I - a proteção da saúde, entendida como o desfrute do mais alto nível de bem-estar físico, psíquico e social;
