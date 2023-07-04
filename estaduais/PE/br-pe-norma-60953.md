@@ -14,9 +14,9 @@ Art. 1º Fica assegurado o atendimento especializado, pelos órgãos permanentes
 
 Art. 2º O atendimento especializado a que se refere o _caput_ do art. 1º deverá ser realizado através de tratamento digno, humanizado, prioritário e célere, livre de constrangimentos e situações que possam induzir à culpabilização da vítima, tanto no interior dos órgãos permanentes quanto em suas ações externas, especialmente no momento de socorro e resgate às vítimas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Na realização de perícias e exames de corpo de delito, assegurar-se-á o cumprimento do parágrafo único, do art. 158, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 - Código de Processo Penal.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Relativamente à inquirição de mulher em situação de violência doméstica e familiar, ainda deverão ser observadas as disposições da Lei Federal nº 13.505 de 8 de novembro de 2017, especialmente quanto ao atendimento policial e pericial especializado, ininterrupto e prestado por servidores preferencialmente do sexo feminino, previamente capacitados.
 
 Art. 3º O Poder Público poderá promover programas, projetos e ações, no âmbito dos órgãos permanentes que integram o Sistema de Segurança Pública do Estado de Pernambuco, para consecução dos objetivos desta Lei.
 
