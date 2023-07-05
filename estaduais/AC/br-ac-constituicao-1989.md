@@ -2112,6 +2112,8 @@
 
 **§ 4º** As emendas individuais ao projeto de lei orçamentária serão aprovadas no montante global de R$ 48.000.000,00 (quarenta e oito milhões de reais) da previsão de recursos da receita tributária estimada no projeto de lei orçamentária de 2023, sendo que cinquenta por cento, R$ 24.000.000,00 (vinte e quatro milhões de reais), serão destinadas às ações de serviços públicos de educação, saúde, infraestrutura e segurança pública e o restante dos recursos em quaisquer áreas.
 
+**§ 4°** As emendas individuais ao projeto de lei orçamentária serão aprovadas no percentual de 3,5% (três inteiros e cinco décimos por cento), relativo ao somatório da receita tributária, efetivamente realizada no exercício anterior, ao do encaminhamento do projeto de lei orçamentária, observado que cinquenta por cento serão destinados às ações de serviços públicos de educação, saúde, infraestrutura e segurança pública e o restante dos recursos serão alocados em quaisquer funções orçamentária.
+
 **§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
 
 **§ 5º** É obrigatória a execução, orçamentária e financeira das programações a que se refere o § 4º deste artigo.
