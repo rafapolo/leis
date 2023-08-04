@@ -2456,6 +2456,10 @@ Art. 442. Contrato individual de trabalho é o acordo tácito ou expresso, corre
 
 § 1º Qualquer que seja o ramo de atividade da sociedade cooperativa, não existe vínculo empregatício entre ela e seus associados, nem entre estes e os tomadores de serviços daquela.
 
+§ 2º Não existe vínculo empregatício entre entidades religiosas de qualquer denominação ou natureza ou instituições de ensino vocacional e ministros de confissão religiosa, membros de instituto de vida consagrada, de congregação ou de ordem religiosa, ou quaisquer outros que a eles se equiparem, ainda que se dediquem parcial ou integralmente a atividades ligadas à administração da entidade ou instituição a que estejam vinculados ou estejam em formação ou treinamento.
+
+§ 3º O disposto no § 2º não se aplica em caso de desvirtuamento da finalidade religiosa e voluntária.
+
 Art. 442-A. Para fins de contratação, o empregador não exigirá do candidato a emprego comprovação de experiência prévia por tempo superior a 6 (seis) meses no mesmo tipo de atividade.
 
 Art. 442-B. A contratação do autônomo, cumpridas por este todas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado prevista no art. 3º desta Consolidação.
