@@ -818,11 +818,7 @@ III – nas demais transmissões compreendidas no Sistema Financeiro da Habitaç
 
 IV - nas demais transmissões: 2,5% (dois inteiros e cinco décimos por cento).
 
-I – nas transmissões compreendidas no Sistema Financeiro de Habitação, em relação à parcela financiada, 0,5% (cinco décimos por cento);
-
-II – nas transmissões do Sistema de Financiamento Imobiliário, prevista na Lei Federal n.º 9.514 de 24 de novembro de 1997, 0,5% (cinco décimos por cento), aplicável somente sobre a parte efetivamente financiada;
-
-III – nas demais transmissões: 2,5% (dois inteiros e cinco décimos por cento).
+.
 
 SEÇÃO VI
 
@@ -3832,11 +3828,15 @@ Art. 366 Compete à Secretaria da Fazenda a inscrição, a cobrança amigável, 
 
 § 1º. A cobrança amigável poderá ocorrer mediante inscrição do débito em sistemas de proteção ao crédito, e cadastro de inadimplentes, e ainda, com o protesto da certidão de dívida ativa, cujo valor mínimo e regras de procedimento serão definidos por ato normativo do Secretário da Fazenda.
 
+.
+
 § 2º Compete à Procuradoria Geral do Município, através da Subprocuradoria da Fazenda Municipal, a coordenação geral da cobrança executiva, como legítima representante da Fazenda Municipal.”
 
 .
 
 § 3º. A cobrança judicial da Dívida Ativa Municipal deverá respeitar o valor mínimo de alçada de 1000 (um mil) UVFAs por ação de execução fiscal.
+
+.
 
 § 4º O valor mínimo de alçada fixado no § 3º não impede a cobrança da dívida ativa por outros meios porventura existentes, notadamente, protesto ou meios judiciais e extrajudiciais de solução de conflitos.
 
@@ -3892,7 +3892,7 @@ Parágrafo único. Os prazos só se iniciam ou vencem em dia de expediente norma
 
 Art. 380 Os valores fixados em reais estabelecidos no Código Tributário Municipal, serão atualizados mensalmente, por ato do Secretário da Fazenda, com base em coeficiente monetário que atualiza a UVFA – Unidade de Valor Fiscal de Aparecida de Goiânia.
 
-Art. 380 – Os valores fixados em reais estabelecidos no Código Tributário Municipal, serão atualizados anualmente, por ato do Secretário da Fazenda, com base em coeficiente monetário que atualiza a UVFA – Unidade de Valor Fiscal de Aparecida de Goiânia.
+.
 
 § 1º. A atualização de que trata este artigo, será feita automaticamente, independente de ato;
 
