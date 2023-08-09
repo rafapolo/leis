@@ -408,7 +408,7 @@ IV - Outros que venham a ser criados.
 
 Do Fundo Municipal de Cultura
 
-Art. 48. Fica criado o Fundo Municipal de Cultura, vinculado à Secretaria Municipal de Cultura, como fundo de natureza contábil e financeira, com prazo indeterminado de duração, de acordo com as regras definidas nesta Lei.
+. (Revogado)
 
 Art. 49. O Fundo Municipal de Cultura se constitui no principal mecanismo de financiamento das políticas públicas de cultura no município, com recursos destinados a programas, projetos e ações culturais implementados de forma descentralizada, em regime de colaboração e cofinanciamento com a União e com o Governo do Estado de Goiás.
 
@@ -443,22 +443,6 @@ XII - devolução de recursos determinados pelo não cumprimento ou desaprovaç�
 XIII - saldos de exercícios anteriores; e
 
 XIV - outras receitas legalmente incorporáveis que lhe vierem a ser destinadas.
-
-Art. 51. O Fundo Municipal de Cultura será administrado pela Secretaria Municipal de Cultura na forma estabelecida no regulamento, e apoiará projetos culturais por meio das seguintes modalidades:
-
-I - não-reembolsáveis, na forma do regulamento, para apoio a projetos culturais apresentados por pessoas jurídicas de direitos público e de direito privado, com ou sem fins lucrativos, preponderantemente por meio de editais de seleção pública; e
-
-II - reembolsáveis, destinados ao estímulo da atividade produtiva das empresas de natureza cultural e pessoas físicas, mediante a concessão de empréstimos.
-
-§ 1°. Nos casos previstos no inciso II do caput, à Secretaria Municipal de Cultura definirá com os agentes financeiros credenciados a taxa de administração, os de carência, os juros limites as garantias exigidas e as formas de pagamento.
-
-§ 2°. Os riscos das operações previstas no parágrafo anterior serão assumidos solidariamente pelo Fundo Municipal de Cultura e pelos agentes financeiros credenciados, na forma que dispuser o regulamento.
-
-§ 3°. A taxa de administração a que se refere o § 1° não poderá ser superior a três por cento dos recursos disponibilizados para o financiamento.
-
-§ 4°. Para o financiamento de que trata o inciso II serão fixadas taxas de remuneração que, no mínimo, preservem o valor originalmente concedido.
-
-.
 
 Art. 52. Os custos referentes a gestão do Fundo Municipal de Cultura com planejamento, estudos, acompanhamento, avaliação e divulgação de resultados, incluídas aquisição ou a locação de equipamentos e bens necessários ao cumprimento de seus objetivos, não poderão ultrapassar cinco por cento de suas receitas, observados o limite fixado anualmente por ato do Conselho Municipal de políticas Culturais.
 
