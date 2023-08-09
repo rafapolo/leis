@@ -54,7 +54,11 @@ Dispõe sobre a remuneração dos cargos de provimento efetivo e em comissão da
 
 **§ 8º** Aos servidores pertencentes à categoria funcional Médico é devido Gratificação de Incentivo à Atividade Médico-Ambulatorial – GIAMA, no percentual de um ponto trinta e cinco vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Superior ALEAC.
 
+**§ 8°** Aos servidores pertencentes à categoria funcional médico é devida Gratificação de Incentivo à Atividade Médico-Ambulatorial – GIAMA, no percentual de dois ponto zero vezes o valor de referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Superior da ALEAC.
+
 **§ 9º** Aos servidores pertencentes às categorias funcionais Analista Legislativo e Técnico Legislativo - especialidade Taquígrafo é devida Gratificação de Atividade Taquigráfica, correspondente a um ponto zero vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Superior ou percentual equivalente na tabela de vencimento do Grupo Ocupacional de Nível Médio.
+
+**§ 9°** Aos servidores pertencentes às categorias funcionais Analista Legislativo e Técnico Legislativo – especialidade Taquígrafo é devida Gratificação de Atividade Taquigráfica, no percentual de um ponto oitenta e nove vezes o valor da referência inicial da tabela de vencimento do Grupo Operacional de Nível Superior da ALEAC
 
 **§ 10.** Aos servidores que desempenhem suas atribuições na Polícia Legislativa é devida Gratificação de Risco de Vida - GRV, correspondente a um ponto dez vezes o valor da referência inicial da tabela de vencimento do Grupo Ocupacional de Nível Médio da ALEAC ou Superior, para os que ingressarem no Quadro de Pessoal após a edição desta lei. (A Lei nº 3.955, de 01/07/2022, institui Vantagem Pessoal Nominalmente Identificada – VPNI a servidores que estejam percebendo a vantagem prevista neste dispositivo há cinco anos consecutivos) (Revogado)
 
