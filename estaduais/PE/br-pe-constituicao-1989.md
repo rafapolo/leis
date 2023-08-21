@@ -7129,12 +7129,14 @@ sensoriais.
 V - executar,
 com a participação de entidades representativas da sociedade, ações de
 prevenção, tratamento e reabilitação de deficiências físicas, mentais e
+sensoriais;
 
 promover políticas públicas de garantia da dignidade e cidadania da população
 em situação de rua, observada sua multiplicidade de contextos e realidades.
 
 VI - promover
 políticas públicas de garantia da dignidade e cidadania da população em
+situação de rua, observada sua multiplicidade de contextos e realidades; e
 
 VII - amparo à
 mulher vítima de quaisquer formas de violência. (Acrescido
