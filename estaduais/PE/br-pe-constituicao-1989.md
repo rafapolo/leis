@@ -5875,6 +5875,7 @@ agosto de 2023.)
 § 1º A Lei
 Orçamentária Anual conterá quadro específico denominado “Orçamento Criança”,
 discriminando os valores destinados ao desenvolvimento de ações e programas de
+atenção à primeira infância.
 
 § 2º O
 relatório de que trata o art. 123, § 3º, desta Constituição, conterá quadro
