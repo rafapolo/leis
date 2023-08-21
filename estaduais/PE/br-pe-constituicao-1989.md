@@ -400,7 +400,6 @@ dos casos definidos no Regimento Interno, considerar-se-á incompatível com o
 decoro parlamentar o abuso das prerrogativas asseguradas ao Deputado ou a
 percepção de vantagens indevidas.
 
-§ 2º Nos casos dos incisos I, II e VI deste
 artigo, a perda do mandato será decidida e declarada, por voto secreto e
 maioria absoluta, mediante provocação da Mesa Diretora ou de partido político
 representado na Assembléia Legislativa.
@@ -412,10 +411,11 @@ político representado na Assembleia Legislativa. (Redação
 alterada pelo art. 1º da Emenda Constitucional nº 62, de
 21 de agosto de 2023.)
 
-§ 3º
 Nos casos estabelecidos nos incisos III a V, a perda do mandato será declarada
 pela Mesa Diretora da Assembléia Legislativa, de ofício ou mediante provocação
 de qualquer de seus membros, ou de partido político nela representado.
+
+§ 3º (REVOGADO)
 
 § 4º Em todos os
 casos será assegurado o direito de plena defesa.
@@ -753,6 +753,7 @@ XXIX - receber renúncia de Deputado;
 voto da maioria absoluta de seus membros;
 
 XXX - declarar
+a perda de mandato de Deputado por voto de dois terços de seus membros;
 
 XXXI - ordenar a sustação de contrato impugnado pelo Tribunal
 de Contas;
@@ -8503,7 +8504,6 @@ Art. 9º
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 10. Serão
 estatizadas as serventias do foro judicial, assim definidas em lei, respeitados
 os direitos dos atuais titulares.
 
