@@ -2240,7 +2240,6 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 (Vide Decreto
 Legislativo nº 3, de 17 de março de 1992.)
 
-Art. 59. Um
 quinto dos lugares do Tribunal de Justiça e, se houver, de outros Tribunais,
 será integrado, alternadamente, por membros do Ministério Público e por
 advogados de notório saber jurídico e reputação ilibada, com mais de dez anos
@@ -2256,6 +2255,7 @@ advogados de notório saber jurídico e reputação ilibada, com mais de dez ano
 de carreira ou de efetiva atividade profissional e que tenham menos de setenta
 anos, indicados em lista sêxtupla, sendo os originários do Ministério Público
 designados pelo órgão indicado em lei complementar, e os originários da classe
+dos Advogados, pelo Conselho Seccional da Ordem dos Advogados do Brasil.
 
 § 1º Quando for ímpar o número de vagas destinadas ao quinto
 constitucional, uma delas será, alternada e sucessivamente, preenchida por
@@ -9259,7 +9259,6 @@ adequado funcionamento na cidade de Garanhuns.
 Parágrafo
 único. (REVOGADO)
 
-Art. 59. No
 prazo de cento e vinte dias, contados da promulgação da Constituição, o Governo
 do Estado, ouvidos os órgãos técnicos e as entidades civis interessadas no
 assunto, proporá um programa de reativação da Ilha Energética de Gravatá, só
