@@ -2426,11 +2426,13 @@ II, à exceção das alíneas “a” e “d”, são da competência do Pleno, 
 Seção Cível o conhecimento das demais referidas no inciso I, enquanto que as
 mencionadas no inciso II, a e d, serão julgadas pelas Câmaras Cíveis e
 Criminais, de acordo com a natureza da matéria e em face do que dispuser a Lei
+da Organização Judiciária.
 
 § 2º Nas
 infrações penais comuns, a competência do Tribunal de Justiça, prevista nas
 alíneas “a” e “b” do inciso I, alcança a fase de investigação, cuja instauração
 dependerá, obrigatoriamente, de decisão fundamentada proferida pelo
+Desembargador relator.
 
 Art. 62.
 Somente pelo voto da maioria absoluta dos seus membros poderá o Tribunal
