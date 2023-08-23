@@ -5863,6 +5863,10 @@ Art. 815. À hora marcada, o juiz ou presidente declarará aberta a audiência, 
 
 § 1º Se, até 15 (quinze) minutos após a hora marcada, o juiz ou presidente não houver comparecido, os presentes poderão retirar-se, devendo o ocorrido constar do livro de registro das audiências. [(Parágrafo único transformado em § 1º pela Lei nº 14.657, de 23/8/2023)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14657-23-agosto-2023-794582-publicacaooriginal-168934-pl.html)
 
+§ 2º Se, até 30 (trinta) minutos após a hora marcada, a audiência, injustificadamente, não houver sido iniciada, as partes e os advogados poderão retirar-se, consignando seus nomes, devendo o ocorrido constar do livro de registro das audiências.
+
+§ 3º Na hipótese do § 2º deste artigo, a audiência deverá ser remarcada pelo juiz ou presidente para a data mais próxima possível, vedada a aplicação de qualquer penalidade às partes.
+
 Art. 816. O juiz ou presidente manterá a ordem nas audiências, podendo mandar retirar do recinto os assistentes que a perturbarem.
 
 Art. 817. O registro das audiências será feito em livro próprio, constando de cada registro os processos apreciados e a respectiva solução, bem como as ocorrências eventuais.
