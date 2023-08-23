@@ -816,6 +816,8 @@ c) mediante laudo expedido por entidade ou técnico especializado.
 
 Parágrafo único. Aplica-se a multa administrativa de cem por cento sobre a diferença entre o preço declarado e o preço efetivamente praticado na importação ou entre o preço declarado e o preço arbitrado, sem prejuízo da exigência dos impostos, da multa de ofício prevista no art. 44 da Lei nº 9.430, de 1996, e dos acréscimos legais cabíveis.
 
+Art. 89. (Revogado)
+
 Art. 90. Serão objeto de lançamento de ofício as diferenças apuradas, em declaração prestada pelo sujeito passivo, decorrentes de pagamento, parcelamento, compensação ou suspensão de exigibilidade, indevidos ou não comprovados, relativamente aos tributos e às contribuições administrados pela Secretaria da Receita Federal.
 
 Art. 91. Ficam convalidados os atos praticados com base na Medida Provisória nº 2.158-34, de 27 de julho de 2001.

@@ -172,7 +172,15 @@ Art. 26. As mercadorias de importação proibida na forma da legislação espec�
 
 Parágrafo único. Independentemente do curso de processo criminal, as mercadorias a que se refere este artigo poderão ser alienadas ou destinadas na forma deste Decreto-Lei.
 
-Art. 27 [redação anterior não preservada na fonte]
+Art. 27. As penalidades decorrentes das infrações de que tratam os arts. 23, 24 e 26 deste Decreto-Lei serão aplicadas por Auditor-Fiscal da Receita Federal do Brasil e formalizadas por meio de auto de infração acompanhado de termo de apreensão e, se for o caso, de termo de guarda, o qual deverá estar instruído com os termos, os depoimentos, os laudos e os demais elementos de prova indispensáveis à comprovação do ilícito.
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
 
 § 5º As infrações mencionadas nos incisos II e III do art. 23 deste Decreto-Lei, quando referentes a mercadorias de valor inferior a US$ 500.00 (quinhentos dólares dos Estados Unidos da América), e no inciso IX do art. 105 do Decreto-Lei nº 37, de 18 de novembro de 1966, serão apuradas em procedimento simplificado, no qual:
 
@@ -210,6 +218,8 @@ IV - edital.
 
 I - domicílio tributário do autuado: o endereço postal por ele eleito para fins cadastrais; e
 
+II - endereço eletrônico: a caixa postal eletrônica atribuída ao autuado pela administração tributária, com a sua concordância, ou de forma obrigatória, conforme estabelecido pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda.
+
 Art. 27-B. Considera-se efetuada a intimação, de acordo com as seguintes modalidades:
 
 I - pessoal: na data da ciência do intimado ou na data da emissão da declaração de recusa, lavrada pelo servidor responsável pela intimação;
@@ -224,15 +234,25 @@ b) na data em que o intimado efetuar consulta no endereço eletrônico a ele atr
 
 c) na data registrada em meio magnético, ou equivalente, utilizado pelo intimado; ou
 
+IV - edital: no prazo de 15 (quinze) dias, contado da data de sua publicação.
+
 Art. 27-C. Apresentada a impugnação na forma prevista no art. 27-A deste Decreto-Lei, o processo será encaminhado para julgamento em primeira instância.
 
 § 1º Se o autuado não apresentar impugnação no prazo previsto no art. 27-A deste Decreto-Lei, será considerado revel.
+
+§ 2º A destinação da mercadoria ou do veículo de que trata o art. 28 deste Decreto-Lei poderá ser autorizada após a declaração de revelia ou após a decisão administrativa de primeira instância desfavorável ao autuado, exceto nas hipóteses previstas no inciso II do § 1º do art. 29 deste Decreto-Lei.
 
 Art. 27-D. Na hipótese de decisão de primeira instância desfavorável ao autuado, caberá interposição de recurso à segunda instância no prazo de 20 (vinte) dias, contado da data da ciência do autuado, sem prejuízo da destinação de mercadoria ou veículo de que trata o art. 28 deste Decreto-Lei.
 
 Parágrafo único. São definitivas as decisões:
 
 I - de primeira instância, quando decorrido o prazo previsto no caput sem que haja interposição de recurso; e
+
+II - de segunda instância.
+
+Art. 27-E. O Ministro de Estado da Fazenda regulamentará o rito administrativo de aplicação e as competências de julgamento da pena de perdimento de mercadoria, de veículo e de moeda.
+
+Art. 27-F. O disposto nos arts. 27-A a 27-E deste Decreto-Lei aplica-se também à pena de perdimento de moeda a que se refere o § 3º do art. 14 da Lei nº 14.286, de 29 de dezembro de 2021.
 
 Art. 28. Compete ao Ministro de Estado da Fazenda autorizar a destinação de mercadorias abandonadas, entregues à Fazenda Nacional ou objeto de pena de perdimento.
 
@@ -259,6 +279,8 @@ II - após a apreensão, quando se tratar de:
 a) semoventes, perecíveis, inflamáveis, explosivos ou outras mercadorias que exijam condições especiais de armazenamento;
 
 b) mercadorias deterioradas, danificadas, estragadas, com data de validade vencida, que não atendam exigências sanitárias ou agropecuárias ou que estejam em desacordo com regulamentos ou normas técnicas e que devam ser destruídas; ou
+
+c) cigarros e outros derivados do tabaco.
 
 § 1º-A [(VETADO na Lei nº 12.715, de 17/9/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12715-17-setembro-2012-774180-publicacaooriginal-137602-pl.html)
 
