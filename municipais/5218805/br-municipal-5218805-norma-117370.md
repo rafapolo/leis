@@ -298,13 +298,9 @@ I - 1ª Etapa: prova objetiva e/ou discursiva de conhecimentos gerais e específ
 
 II - 2ª Etapa: avaliação médica, psicológica, odontológica e exames complementares, de caráter eliminatório;
 
-II - 2ª Etapa: Avaliação médica, psicológica e exames complementares, de caráter eliminatório;
-
 III - 3ª Etapa: Testes de aptidão física, de caráter eliminatório;
 
 IV – 4ª Etapa: aprovação em avaliação de vida pregressa e investigação social, de caráter eliminatório;
-
-IV - 4ª Etapa: Aprovação em curso em formação de Guarda Civil Municipal, de caráter eliminatório.
 
 V – 5ª Etapa: aprovação em curso em formação de Guarda Civil Municipal, de caráter eliminatório.
 
@@ -398,19 +394,11 @@ DA JORNADA DE TRABALHO
 
 Art. 24. Os cargos que compõem a Guarda Civil Municipal possuem carga horária de 40 (quarenta) horas semanais ou 180 (cento e oitenta) horas mensais..
 
-Art. 24. Os cargos que compõem a Guarda Civil Municipal possuem carga horária de 40 (quarenta) horas semanais.
-
 §1º Poderá, a critério da Administração, ser adotada jornadas de trabalho de 12 (doze) horas trabalhadas por 36 (trinta e seis) horas de descanso (12x36) e, bem como, jornada de trabalho de 24 (vinte e quatro) horas trabalhadas por 72 (setenta e duas) horas de descanso (24x72), bem como outras escalas de revezamento.
-
-§1º Poderá, a critério da Administração, ser adotada jornada de trabalho de 12 (doze) horas trabalhadas por 36 (trinta e seis) horas de descanso (12x36) e, bem como, escalas de revezamento.
 
 §2º Ao servidor que integre escala previamente estabelecida de 12x36 horas trabalhadas, fica garantida uma hora para refeição, intrajornada, sem prejuízo remuneratório, observado pelo menos um domingo no mês para descanso, e ao servidor que trabalhe escala previamente estabelecida de 24hx72h trabalhadas, fica garantida uma hora para almoço e uma hora para refeição no jantar, intrajornada, sem prejuízo remuneratório.
 
-§2º Ao servidor que integre escala previamente estabelecida de 12x36, fica garantida uma hora para refeição, intrajornada, sem prejuízo remuneratório, observado pelo menos um domingo no mês para descanso.
-
 §3º Não se considera extraordinário o trabalho na forma do § 1º deste artigo, salvo naquilo que ultrapassar a jornada ordinária de 180h (cento e oitenta horas) mensais.
-
-§3º Não se considera extraordinário o trabalho na forma do §1º deste artigo.
 
 **CAPÍTULO IX**
 
@@ -485,30 +473,6 @@ SEÇÃO III
 DA PROGRESSÃO VERTICAL
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
-
-Art. 30. A progressão vertical na carreira ocorrerá de um nível para outro subsequente ao que se encontra posicionado, mediante requerimento do servidor em atividade, em razão do tempo efetivo no cargo, aperfeiçoamento técnico profissional, avaliação de desempenho positiva no período e aprovação em processo seletivo interno e nas seguintes condições:
-
-I – o servidor deverá ter cumprido o estágio probatório;
-
-(Redação dada Lei Complementar nº 308, de 28 de agosto de 2023)
-
-I - o servidor que obtiver aperfeiçoamento técnico profissional na área de segurança pública, ao completar 03 (três) anos de efetivo exercício, poderá pleitear a progressão vertical do Nível I para o Nível II;
-
-II - somente serão considerados para efeito de progressão vertical os cursos de aperfeiçoamento técnico profissional na área de segurança pública, realizados após a data da posse, com duração mínima de 160 (cento e sessenta) horas, devidamente comprovado mediante certificados de conclusão;
-
-III - aprovação em processo seletivo interno para progressão para a graduação GCMRV II.
-
-§1º Além do aperfeiçoamento técnico-profissional e merecimento por desempenho, a progressão GCMRV I para GCMRV II deverá ser precedida de processo seletivo interno, estabelecido na forma do Regulamento, e percentual de vagas limitado ao máximo de 30% (trinta por cento) da GMCRV em atividade.
-
-§2º O processo seletivo para promoção vertical da graduação GCMRV II a que se refere o parágrafo anterior deste artigo, será realizado mediante autorização expressa do Chefe do Poder Executivo e coordenado pela Secretaria Municipal de Administração.
-
-§3º Não poderá participar de processo seletivo e de cursos promovidos pela Guarda, o GCMRV que não estiver no efetivo exercício do cargo, nos termos da lei.
-
-§5º Após a progressão a que se refere o § 2º, os cargos e funções de comando da área operacional da Guarda deverão ser preferencialmente ocupados por servidores do Nível II da carreira, prevista nesta Lei.
-
-§ 6º Os critérios de aceitabilidade dos cursos de aperfeiçoamento, para efeito da progressão vertical, serão definidos no regulamento do processo seletivo interno de que trata o § 1º deste artigo, o qual poderá limitar ou estabelecer condições para a admissão de cursos à distância.
-
-Art. 31. O tempo em que o servidor se encontrar afastado do exercício do cargo não se computará para o período de que trata o inciso do artigo 30 desta Lei.
 
 Art. 32. Para efeito de progressão horizontal na carreira aplicam-se os dispositivos da Lei Complementar Municipal nº 3.853/1999.
 
