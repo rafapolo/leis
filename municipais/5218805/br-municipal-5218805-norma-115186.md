@@ -332,8 +332,6 @@ Art. 32. Fica estabelecida a vinculação do Instituto de Previdência e Assist�
 
 Art. 33. Fica estabelecida a vinculação da Fundação Municipal de Cultura à Secretaria Municipal de Cultura.
 
-Art. 33. Fica estabelecida a vinculação da Fundação Municipal de Cultura - FMC ao Gabinete do Prefeito.
-
 Art. 34. Fica estabelecida a vinculação da Fundação de Assistência Social Altair Coelho Lima FMACL à Secretaria Municipal de Assistência Social - SMAS.
 
 Art. 35. Fica estabelecida a vinculação da Agência Municipal de Regulação dos Serviços Públicos de Água e Esgoto de Rio Verde - AMAE ao Gabinete do Prefeito.
@@ -571,8 +569,6 @@ Art. 49. Integram a área de competência do Gabinete do Prefeito:
 I - por vinculação:
 
 a) Agência Municipal de Mobilidade e Trânsito – AMT;
-
-b) Fundação Municipal de Cultura – FMC, e,
 
 c) FESURV – Universidade de Rio Verde.
 
@@ -1032,19 +1028,13 @@ Art. 60. A Secretaria Municipal de Ação Urbana e Serviços Públicos - SMAUSP 
 
 I - a coordenação e a execução, direta e/ou indireta, dos serviços de manutenção da iluminação e limpeza pública, coleta de resíduos sólidos, capina, varrição e limpeza das vias e logradouros públicos, mercados e feiras livres;
 
-I - a coordenação e a execução, direta e indireta, dos serviços de iluminação e limpeza pública, coleta e destinação final do lixo, de capina, varrição e limpeza das vias e logradouros públicos, mercados e feiras livres;
-
 II - administrar e executar a limpeza e a manutenção de cemitérios e capelas mortuárias públicas do Município e, ainda, fiscalizar a execução dos serviços funerários;
 
 III - o planejamento, a elaboração e a execução de projetos de administração, manutenção e obras de conservação e preservação dos espaços públicos, como praças, jardins, parques, áreas verdes, cemitérios, calçadas e outros bens pertencentes ao Município no âmbito de sua atuação;
 
 IV - a coordenação das atividades externas e internas nos Terminais Rodoviários;
 
-V - garantir, por meio de fiscalização efetiva, o cumprimento do Código de Posturas do Município que institui as normas disciplinadoras da higiene e do bem-estar público, da localização e funcionamento de estabelecimentos comerciais, industriais e prestadores de serviços, bem como as correspondentes relações jurídicas entre a Administração Pública Municipal e os Munícipes, e,
-
 VI - o planejamento e a execução do plano de paisagismo e arborização dos logradouros públicos municipais, em atuação conjunta com a Secretaria Municipal de Infraestrutura Urbana – SMIU.
-
-VI - o planejamento e a execução do plano de paisagismo e arborização dos logradouros públicos municipais, em atuação conjunta com a Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano – SMIDU.
 
 VII - garantir, por meio de fiscalização efetiva, o cumprimento do Código de Posturas do Município que institui as normas disciplinadoras da higiene e do bem-estar público, da localização e funcionamento de estabelecimentos comerciais, industriais e prestadores de serviços, bem como as correspondentes relações jurídicas entre a Administração Pública Municipal e os Munícipes.
 
@@ -2026,11 +2016,7 @@ g) Secretário Municipal de Assistência Social;
 
 h) Secretário Municipal de Desenvolvimento Econômico Sustentável;
 
-h) Secretário Municipal de Desenvolvimento Econômico Sustentável e Turismo;
-
 i) Secretário Municipal de Infraestrutura Urbana;
-
-i) Secretário Municipal de Infraestrutura e Desenvolvimento Urbano;
 
 j) Secretário Municipal de Ação Urbana e Serviços Públicos;
 
@@ -2049,10 +2035,6 @@ p) Secretário Municipal de Turismo;
 q) Secretário Municipal de Governo;
 
 r) Secretário Municipal de Tecnologia, Inovação e Inteligência Artificial;
-
-r) Secretário Municipal de Ciência, Tecnologia e Inovação;
-
-s) Secretário Municipal de Desenvolvimento e Mobilidade Urbana.
 
 Art. 95. São cargos com status de Secretário do Município e Ordenador de Despesas:
 
@@ -2867,8 +2849,18 @@ Tabela 2 – Secretaria Municipal de Educação – SME
 |
 | FG-1
 
+FG-2 | Gestor de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do departamento de pessoal. Tem a função de coordenar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do departamento de pessoal. Tem a função de coordenar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-2
 
+| Gestor de Pessoas e Folha de Pagamento Nível I
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão da folha de pagamento de pessoal. Tem a função de administrar diariamente a folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 | FG-3 | Agente de Compras Governamentais | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-4 | Secretário Escolar | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Educação, que envolvem a coordenação e execução da Secretaria Escolar de EMEF, EMREF e EMEI, Porte nível “VII” e CME1 e EMEFTI, Porte nível “VI”, por meio das tarefas decorrentes dos encargos da Secretaria, organização e manutenção do protocolo e do arquivo escolar, organização e manutenção da coletânea de leis, regulamentos, diretrizes, portarias, circulares, resoluções e demais documento, redação de correspondência, lavratura de atas e termos, nos livros próprios, revisão de todo o expediente a ser submetido ao despacho do Diretor da Escola, coordenação e supervisão das atividades referentes à matrícula, transferência, adaptação e conclusão de curso. Zelar pelo uso adequado e conservação dos bens materiais distribuídos à Secretaria, manutenção do sigilo sobre assuntos pertinentes ao serviço e responder ao Censo Escolar Anual, seja de forma tradicional, digitalizada ou geração de arquivo digital em sistema de gestão escolar e envio para o Censo Escolar. É atribuída a Servidores Públicos Municipais com nível médio e/ou superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
@@ -3329,6 +3321,8 @@ FG-6
 
 | 11
 
+10
+
 |
 
 **11\. Tabela 11 - Agência de Regulação dos Serviços Públicos de Saneamento Básico –AMAE**
@@ -3378,8 +3372,10 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 | FESURV – Universidade de Rio Verde | FESURV – Universidade de Rio Verde |
 |   | Secretaria Municipal de Habitação e Regularização Fundiária - SMHRF
 
+|
 |   | Secretaria Municipal de Cultura - FMC
 
+|
 |   | Secretaria Municipal de Turismo – SMTUR
 
 |   | Secretaria Municipal de Governo – SMG
