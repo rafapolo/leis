@@ -698,6 +698,8 @@ IV - lucro na venda de ações em tesouraria.
 
 § 1º O prejuízo na venda de ações em tesouraria não será dedutível na determinação do lucro real.
 
+§ 2º (Revogado)
+
 Despesa com Emissão de Ações
 
 Art. 38-A. Os custos associados às transações destinadas à obtenção de recursos próprios, mediante a distribuição primária de ações ou bônus de subscrição contabilizados no patrimônio líquido, poderão ser excluídos, na determinação do lucro real, quando incorridos.
