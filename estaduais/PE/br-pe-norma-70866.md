@@ -16,6 +16,10 @@ II - mensagem educativa no seguinte teor:
 
 “VIOLÊNCIA CONTRA MULHER, CRIANÇA, ADOLESCENTE, PESSOA IDOSA, PESSOA COM DEFICIÊNCIA, PESSOA EM SITUAÇÃO DE RUA, PESSOA LGBTQIA+, NEGROS E ÍNDIOS É CRIME. DENUNCIE!”
 
+Art. 1º-A. Os sítios eletrônicos e aplicativos para dispositivos móveis de que trata do art. 1º deverão conter, também, ícone ou imagem com link específico de acesso aos canais oficiais do Governo do Estado para denúncias pela internet de crimes cibernéticos de pedofilia.
+
+Parágrafo único. O ícone, a imagem ou a página para a qual direcionar o link de acesso deverá conter, sempre que possível, telefones, endereços e links de acesso aos sítios eletrônicos oficiais das autoridades competentes para receber a denúncia.
+
 Art. 2º O descumprimento do disposto nesta Lei pelos agentes ou estabelecimentos públicos ensejará a sua responsabilização administrativa ou de seus dirigentes, em conformidade com a legislação aplicável.
 
 Art. 3º Esta Lei entra em vigor na data de sua publicação.
