@@ -20,7 +20,7 @@ Art. 1º Não há crime sem lei anterior que o defina, nem pena sem prévia comi
 
 ### Lei supressiva de incriminação
 
-Art. 2 [redação anterior não preservada na fonte]
+Art. 2 Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
 
 ### Retroatividade de lei mais benigna
 
@@ -74,15 +74,15 @@ I - os crimes de que trata este Código, quando definidos de modo diverso na lei
 
 II - os crimes previstos neste Código e os previstos na legislação penal, quando praticados:
 
-a) [redação anterior não preservada na fonte]
+a) por militar da ativa contra militar na mesma situação;
 
-b) [redação anterior não preservada na fonte]
+b) por militar da ativa, em lugar sujeito à administração militar, contra militar da reserva ou reformado ou contra civil;
 
 c) por militar em serviço ou atuando em razão da função, em comissão de natureza militar, ou em formatura, ainda que fora do lugar sujeito à administração militar contra militar da reserva, ou reformado, ou civil;
 
-d) [redação anterior não preservada na fonte]
+d) por militar, durante o período de manobras ou exercício, contra militar da reserva ou reformado ou contra civil;
 
-e) [redação anterior não preservada na fonte]
+e) por militar da ativa contra o patrimônio sob a administração militar ou contra a ordem administrativa militar;
 
 f) [(Revogada na Lei nº 9.299, de 8/8/1996)](http://www2.camara.leg.br/legin/fed/lei/1996/lei-9299-7-agosto-1996-349052-norma-pl.html)
 
@@ -90,7 +90,7 @@ III - os crimes praticados por militar da reserva, ou reformado, ou por civil, c
 
 a) contra o patrimônio sob a administração militar, ou contra a ordem administrativa militar;
 
-b) [redação anterior não preservada na fonte]
+b) em lugar sujeito à administração militar, contra militar da ativa ou contra servidor público das instituições militares ou da Justiça Militar, no exercício de função inerente ao seu cargo;
 
 c) contra militar em formatura, ou durante o período de prontidão, vigilância, observação, exploração, exercício, acampamento, acantonamento ou manobras;
 
@@ -98,7 +98,7 @@ d) ainda que fora do lugar sujeito à administração militar, contra militar em
 
 § 1º Os crimes de que trata este artigo, quando dolosos contra a vida e cometidos por militares contra civil, serão da competência do Tribunal do Júri.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os crimes militares de que trata este artigo, incluídos os previstos na legislação penal, nos termos do inciso II do caput deste artigo, quando dolosos contra a vida e cometidos por militares das Forças Armadas contra civil, serão da competência da Justiça Militar da União, se praticados no contexto:
 
 I - do cumprimento de atribuições que lhes forem estabelecidas pelo Presidente da República ou pelo Ministro de Estado da Defesa;
 
@@ -134,17 +134,19 @@ IV - os crimes definidos na lei penal comum ou especial, embora não previstos n
 
 ### Militares estrangeiros
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Os militares estrangeiros, quando em comissão ou em estágio em instituições militares, ficam sujeitos à lei penal militar brasileira, ressalvado o disposto em tratados ou em convenções internacionais.
 
 ### Equiparação a militar da ativa
 
-Art. 12 [redação anterior não preservada na fonte]
+Art. 12. O militar da reserva ou reformado, quando empregado na administração militar, equipara-se ao militar da ativa, para o efeito da aplicação da lei penal militar.
 
 ### Militar da reserva ou reformado
 
 Art. 13. O militar da reserva, ou reformado, conserva as responsabilidades e prerrogativas do posto ou graduação, para o efeito da aplicação da lei penal militar, quando pratica ou contra ele é praticado crime militar.
 
-Art. 14 [redação anterior não preservada na fonte]
+### Defeito de incorporação ou de matrícula
+
+Art. 14. O defeito do ato de incorporação ou de matrícula não exclui a aplicação da lei penal militar, salvo se alegado ou conhecido antes da prática do crime.
 
 ### Tempo de guerra
 
@@ -176,9 +178,11 @@ Art. 20. Aos crimes praticados em tempo de guerra, salvo disposição especial, 
 
 ### Assemelhado
 
+Art. 21. (Revogado)
+
 ### Pessoa considerada militar
 
-Art. 22 [redação anterior não preservada na fonte]
+Art. 22. É militar, para o efeito da aplicação deste Código, qualquer pessoa que, em tempo de paz ou de guerra, seja incorporada a instituições militares ou nelas matriculada, para servir em posto ou em graduação ou em regime de sujeição à disciplina militar.
 
 ### Equiparação a comandante
 
@@ -186,7 +190,13 @@ Art. 23. Equipara-se ao comandante, para o efeito da aplicação da lei penal mi
 
 ### Conceito de superior
 
-Art. 24 [redação anterior não preservada na fonte]
+Art. 24. Considera-se superior para fins de aplicação da lei penal militar:
+
+I - o militar que ocupa nível hierárquico, posto ou graduação superiores, conforme a antiguidade, nos termos da Lei nº 6.880, de 9 de dezembro de 1980 (Estatuto dos Militares), e de leis das unidades da Federação que regulam o regime jurídico de seus militares;
+
+II - o militar que, em virtude da função, exerce autoridade sobre outro de igual posto ou graduação.
+
+Parágrafo único. O militar sobre o qual se exerce autoridade nas condições descritas nos incisos I e II do caput deste artigo é considerado inferior hierárquico para fins de aplicação da lei penal militar.
 
 ### Crime praticado em presença do inimigo
 
@@ -200,7 +210,9 @@ Art. 26. Quando a lei penal militar se refere a "brasileiro" ou "nacional", comp
 
 Parágrafo único. Para os efeitos da lei penal militar, são considerados estrangeiros os apátridas e os brasileiros que perderam a nacionalidade.
 
-Art. 27 [redação anterior não preservada na fonte]
+### Servidores da Justiça Militar
+
+Art. 27. Para o efeito da aplicação deste Código, consideram-se servidores da Justiça Militar os juízes, os servidores públicos e os auxiliares da Justiça Militar.
 
 ### Casos de prevalência do Código Penal Militar
 
@@ -300,7 +312,7 @@ b) em estrita obediência a ordem direta de superior hierárquico, em matéria d
 
 § 1º Responde pelo crime o autor da coação ou da ordem.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se a ordem do superior tem por objeto a prática de ato manifestamente criminoso, ou há excesso nos atos ou na forma da execução, é punível também o inferior hierárquico.
 
 ### Estado de necessidade, com excludente de culpabilidade
 
@@ -352,9 +364,9 @@ Art. 46. O juiz pode atenuar a pena ainda quando punível o fato por excesso dol
 
 Art. 47. Deixam de ser elementos constitutivos do crime:
 
-I - [redação anterior não preservada na fonte]
+I - a qualidade de superior ou a de inferior hierárquico, quando não conhecida do agente;
 
-II - [redação anterior não preservada na fonte]
+II - a qualidade de superior ou a de inferior hierárquico, a de oficial de dia, de serviço ou de quarto, ou a de sentinela, vigia ou plantão, quando a ação é praticada em repulsa a agressão.
 
 TÍTULO III
 
@@ -364,7 +376,9 @@ DA IMPUTABILIDADE PENAL
 
 Art. 48. Não é imputável quem, no momento da ação ou da omissão, não possui a capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento, em virtude de doença mental, de desenvolvimento mental incompleto ou retardado.
 
-Parágrafo único [redação anterior não preservada na fonte]
+### Redução Facultativa da Pena
+
+Parágrafo único. Se a doença ou a deficiência mental não suprime, mas diminui consideravelmente a capacidade de entendimento da ilicitude do fato ou a de autodeterminação, não fica excluída a imputabilidade, mas a pena pode ser reduzida de 1/3 (um terço) a 2/3 (dois terços), sem prejuízo do disposto no art. 113 deste Código.
 
 ### Embriaguez
 
@@ -374,13 +388,19 @@ Parágrafo único. A pena pode ser reduzida de um a dois terços, se o agente po
 
 ### Menores
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. O menor de 18 (dezoito) anos é penalmente inimputável, ficando sujeito às normas estabelecidas na legislação especial.
 
 ### Equiparação a maiores
+
+Art. 51. (Revogado)
+
+Art. 52. (Revogado)
 
 TÍTULO IV
 
 DO CONCURSO DE AGENTES
+
+### Coautoria
 
 Art. 53. Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas.
 
@@ -408,7 +428,7 @@ IV - executa o crime, ou nele participa, mediante paga ou promessa de recompensa
 
 § 4º Na prática de crime de autoria coletiva necessária, reputam-se cabeças os que dirigem, provocam, instigam ou excitam a  ação.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Quando o crime é cometido por inferiores hierárquicos e um ou mais oficiais, são estes considerados cabeças, assim como os inferiores hierárquicos que exercem função de oficial.
 
 ### Casos de impunibilidade
 
@@ -435,6 +455,10 @@ c) detenção;
 d) prisão;
 
 e) impedimento;
+
+f) (Revogado)
+
+g) (Revogado)
 
 ### Pena de morte
 
@@ -464,6 +488,8 @@ Parágrafo único. Para efeito de separação, no cumprimento da pena de prisão
 
 ### Pena do assemelhado
 
+Art. 60. (Revogado)
+
 ### Pena superior a dois anos, imposta a militar
 
 Art. 61. A pena privativa da liberdade por mais de 2 (dois) anos, aplicada a militar, é cumprida em penitenciária militar e, na falta dessa, em estabelecimento prisional civil, ficando o recluso ou detento sujeito ao regime conforme a legislação penal comum, de cujos benefícios e concessões, também, poderá gozar.
@@ -482,7 +508,11 @@ Art. 63. A pena de impedimento sujeita o condenado a permanecer no recinto da un
 
 ### Pena de suspensão do exercício do posto, graduação, cargo ou função
 
+Art. 64. (Revogado)
+
 ### Pena de reforma
+
+Art. 65. (Revogado)
 
 ### Superveniência de doença mental
 
@@ -534,7 +564,7 @@ f) contra ascendente, descendente, irmão ou cônjuge;
 
 g) com abuso de poder ou violação de dever inerente a cargo, ofício, ministério ou profissão;
 
-h) [redação anterior não preservada na fonte]
+h) contra criança, pessoa maior de 60 (sessenta) anos, pessoa enferma, mulher grávida ou pessoa com deficiência;
 
 i) quando o ofendido estava sob a imediata proteção da autoridade;
 
@@ -602,21 +632,35 @@ Art. 76. Quando a lei prevê causas especiais de aumento ou diminuição da pena
 
 Parágrafo único. No concurso dessas causas especiais, pode o juiz limitar-se a um só aumento ou a uma só diminuição, prevalecendo, todavia, a causa que mais aumente ou diminua.
 
-Art. 77 [redação anterior não preservada na fonte]
+### Cálculo da pena
+
+Art. 77. A pena-base será fixada de acordo com o critério definido no art. 69 deste Código e, em seguida, serão consideradas as circunstâncias atenuantes e agravantes e, por último, as causas de diminuição e de aumento de pena.
+
+Parágrafo único. Salvo na aplicação das causas de diminuição e de aumento, a pena não poderá ser fixada aquém do mínimo nem acima do máximo previsto em abstrato para o crime.
 
 ### Criminoso habitual ou por tendência
 
-Art. 79 [redação anterior não preservada na fonte]
+Art. 78. (Revogado)
+
+### Concurso material
+
+Art. 79. Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se-lhe cumulativamente as penas privativas de liberdade em que haja incorrido.
+
+Parágrafo único. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
+
+Concurso formal
 
 Art. 79-A. Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de 1/6 (um sexto) até metade.
 
 § 1º As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no art. 79 deste Código.
 
+§ 2º Não poderá a pena exceder a que seria cabível pela regra do art. 79 deste Código.
+
 ### Crime continuado
 
-Art. 80 [redação anterior não preservada na fonte]
+Art. 80. Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subsequentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de 1/6 (um sexto) a 2/3 (dois terços).
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Nos crimes dolosos contra vítimas diferentes cometidos com violência ou grave ameaça à pessoa, poderá o juízo, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo, observadas as regras dos §§ 1º e 2º do art. 79-A e do art. 81 deste Código.
 
 ### Limite da pena unificada
 
@@ -636,6 +680,8 @@ Art. 81. A pena unificada não pode ultrapassar de trinta anos, se é de reclus�
 
 ### Ressalva do art. 78, § 2º, letra b
 
+Art. 82. (Revogado)
+
 ### Penas não privativas de liberdade
 
 Art. 83. As penas não privativas de liberdade são aplicadas distinta e integralmente, ainda que previstas para um só dos crimes concorrentes.
@@ -646,15 +692,17 @@ DA SUSPENSÃO CONDICIONAL DA PENA
 
 ### Pressupostos da suspensão
 
-Art. 84 [redação anterior não preservada na fonte]
+Art. 84. A execução da pena privativa de liberdade não superior a 2 (dois) anos pode ser suspensa por 3 (três) a 5 (cinco) anos, no caso de pena de reclusão, e por 2 (dois) a 4 (quatro) anos, no caso de pena de detenção, desde que:
 
 I - o sentenciado não haja sofrido no País ou no estrangeiro, condenação irrecorrível por outro crime a pena privativa da liberdade, salvo o disposto no 1º do art. 71;
 
-II - [redação anterior não preservada na fonte]
+II - a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias do crime, autorizem a concessão do benefício.
 
 ### Restrições
 
 § 1º A suspensão não se estende à pena acessória nem exclui a aplicação de medida de segurança não detentiva. [(Parágrafo único transformado em § 1º, com redação dada pela Lei nº 14.688, de 20/9/2023, publicada no DOU de 21/9/2023, em vigor 60 dias após a publicação)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14688-20-setembro-2023-794728-publicacaooriginal-169356-pl.html)
+
+§ 2º A execução da pena privativa de liberdade não superior a 4 (quatro) anos poderá ser suspensa por 4 (quatro) a 6 (seis) anos, desde que o condenado seja maior de 70 (setenta) anos de idade ou existam razões de saúde que justifiquem a suspensão.
 
 ### Condições
 
@@ -664,13 +712,15 @@ Revogação obrigatória da suspensão
 
 Art. 86. A suspensão é revogada se, no curso do prazo, o beneficiário:
 
-I - [redação anterior não preservada na fonte]
+I - é condenado por crime doloso, na Justiça Militar ou na Justiça Comum, por sentença irrecorrível;
 
 II - não efetua, sem motivo justificado, a reparação do dano;
 
+III - (Revogado)
+
 ### Revogação facultativa
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A suspensão também pode ser revogada se o condenado deixar de cumprir qualquer das obrigações constantes da sentença ou, se militar, for punido por infração disciplinar considerada grave.
 
 ### Prorrogação de prazo
 
@@ -770,6 +820,8 @@ CAPÍTULO V
 
 DAS PENAS ACESSÓRIAS
 
+### Penas acessórias
+
 Art. 98. São penas acessórias:
 
 I - a perda de posto e patente;
@@ -784,7 +836,7 @@ V - a perda da função pública, ainda que eletiva;
 
 VI - a inabilitação para o exercício de função pública;
 
-VII - [redação anterior não preservada na fonte]
+VII - a incapacidade para o exercício do poder familiar, da tutela ou da curatela, quando tal medida for determinante para salvaguardar os interesses do filho, do tutelado ou do curatelado;
 
 VIII - a suspensão dos direitos políticos.
 
@@ -794,7 +846,7 @@ Parágrafo único. Equipara-se à função pública a que é exercida em empresa
 
 ### Perda de posto e patente
 
-Art. 99 [redação anterior não preservada na fonte]
+Art. 99. A perda de posto e patente resulta da condenação a pena privativa de liberdade por tempo superior a 2 (dois) anos, por crimes comuns e militares, e importa a perda das condecorações, desde que submetido o oficial ao julgamento previsto no inciso VI do § 3º do art. 142 da Constituição Federal.
 
 ### Indignidade para o oficialato
 
@@ -810,7 +862,7 @@ Art. 102. A condenação da praça a pena privativa de liberdade, por tempo supe
 
 ### Perda da função pública
 
-Art. 103 [redação anterior não preservada na fonte]
+Art. 103. Incorre na perda da função pública o civil:
 
 I - condenado a pena privativa de liberdade por crime cometido com abuso de poder ou violação de dever inerente à função  pública;
 
@@ -826,9 +878,13 @@ Art. 104. Incorre na inabilitação para o exercício de função pública, pelo
 
 Parágrafo único. O prazo da inabilitação para o exercício de função pública começa ao termo da execução da pena privativa de liberdade ou da medida de segurança imposta em substituição, ou da data em que se extingue a referida pena.
 
-Art. 105 [redação anterior não preservada na fonte]
+### Incapacidade para o exercício do poder familiar, da tutela ou da curatela
 
-Parágrafo único [redação anterior não preservada na fonte]
+Art. 105. O condenado por cometimento de crime doloso sujeito a pena de reclusão praticado contra outrem igualmente titular do mesmo poder familiar ou contra filho, tutelado ou curatelado poderá, justificadamente e em atendimento ao melhor interesse do menor ou do curatelado, ter decretada a incapacidade para o exercício do poder familiar, da tutela ou da curatela, enquanto durar a execução da pena ou da medida de segurança imposta em substituição nos termos do art. 113 deste Código.
+
+### Incapacidade provisória
+
+Parágrafo único. Durante o processo para apuração dos crimes descritos no caput deste artigo, poderá o juízo, justificadamente e em atendimento ao melhor interesse do menor ou do curatelado, decretar a incapacidade provisória para o exercício do poder familiar, da tutela ou da curatela.
 
 ### Suspensão dos direitos políticos
 
@@ -852,7 +908,9 @@ Art. 109. São efeitos da condenação:
 
 I - tornar certa a obrigação de reparar o dano resultante do crime;
 
-II - [redação anterior não preservada na fonte]
+Perda em favor da Fazenda Pública
+
+II - a perda em favor da Fazenda Pública, ressalvado o direito do lesado ou de terceiro de boa-fé:
 
 a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito;
 
@@ -864,11 +922,15 @@ DAS MEDIDAS DE SEGURANÇA
 
 ### Espécies de medidas de segurança
 
-Art. 110 [redação anterior não preservada na fonte]
+Art. 110. As medidas de segurança são pessoais ou patrimoniais.
 
 § 1º As medidas de segurança pessoais subdividem-se em:
 
 I - detentivas: compreendem a internação em estabelecimento de custódia e tratamento ou em seção especial de estabelecimento penal;
+
+II - não detentivas: compreendem o tratamento ambulatorial, a interdição de licença para direção de veículos motorizados, o exílio local e a proibição de frequentar determinados lugares.
+
+§ 2º As medidas de segurança patrimoniais compreendem a interdição de estabelecimento ou sede de sociedade ou associação e o confisco.
 
 ### Pessoas sujeitas às medidas de segurança
 
@@ -876,29 +938,35 @@ Art. 111. As medidas de segurança somente podem ser impostas:
 
 I - aos civis;
 
-II - [redação anterior não preservada na fonte]
+II - aos militares condenados a pena privativa de liberdade por tempo superior a 2 (dois) anos, aos que de outro modo hajam perdido função, posto ou patente ou aos que tenham sido excluídos das Forças Armadas;
 
-III - [redação anterior não preservada na fonte]
+III - aos militares, no caso do art. 48 deste Código;
 
-IV - [redação anterior não preservada na fonte]
+IV - aos militares, no caso do art. 115 deste Código, com aplicação dos seus §§ 1º, 2º e 3º.
 
-Art. 112 [redação anterior não preservada na fonte]
+### Estabelecimento de custódia e tratamento
+
+Art. 112. Quando o agente é inimputável, nos termos do art. 48 deste Código, o juiz poderá determinar sua internação em estabelecimento de custódia e tratamento.
 
 ### Prazo de internação
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A internação ou o tratamento ambulatorial será por tempo indeterminado, perdurando enquanto não for averiguada, mediante perícia médica, a cessação da periculosidade, observado que o prazo mínimo deverá ser de 1 (um) a 3 (três) anos.
 
 ### Perícia médica
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A perícia médica realizar-se-á ao término do prazo mínimo fixado e deverá ser repetida de ano em ano, ou a qualquer tempo, se o determinar o juiz da execução.
 
-§ 3º [redação anterior não preservada na fonte]
+### Desinternação ou liberação condicional
 
-§ 4º [redação anterior não preservada na fonte]
+§ 3º A desinternação ou a liberação será sempre condicional, devendo ser restabelecida a situação anterior se o agente, antes do decurso de 1 (um) ano, praticar fato indicativo de persistência de sua periculosidade.
+
+§ 4º Durante o período previsto no § 3º deste artigo, aplicar-se-á o disposto no art. 92 deste Código.
+
+§ 5º Em qualquer fase do tratamento ambulatorial, poderá o juiz determinar a internação do agente, se essa providência for necessária para fins curativos.
 
 ### Substituição da pena por internação
 
-Art. 113 [redação anterior não preservada na fonte]
+Art. 113. Na hipótese do parágrafo único do art. 48 deste Código, e se o condenado necessitar de especial tratamento curativo destinado aos inimputáveis, a pena privativa de liberdade poderá ser substituída por internação ou por tratamento ambulatorial, pelo prazo mínimo de 1 (um) a 3 (três) anos, nos termos do art. 112 deste Código.
 
 ### Superveniência de cura
 
@@ -970,11 +1038,13 @@ DA AÇÃO PENAL
 
 ### Propositura da ação penal
 
-Art. 121 [redação anterior não preservada na fonte]
+Art. 121. A ação penal é promovida pelo Ministério Público, na forma da lei.
+
+Parágrafo único. Será admitida ação privada, se a ação pública não for intentada no prazo legal.
 
 ### Dependência de requisição
 
-Art. 122 [redação anterior não preservada na fonte]
+Art. 122. Nos crimes previstos nos arts. 136 a 141 deste Código, a ação penal, quando o agente for militar, depende da requisição do Comando da Força a que aquele estiver subordinado, observado que, no caso do art. 141, quando o agente for civil e não houver coautor militar, a requisição será do Ministério da Justiça.
 
 TÍTULO VIII
 
@@ -986,13 +1056,17 @@ Art. 123. Extingue-se a punibilidade:
 
 I - pela morte do agente;
 
-II - [redação anterior não preservada na fonte]
+II - pela anistia, graça ou indulto;
 
 III - pela retroatividade de lei que não mais considera o fato como criminoso;
 
 IV - pela prescrição;
 
+V - (Revogado)
+
 VI - pelo ressarcimento do dano, no peculato culposo (art. 303, § 4º);
+
+VII - pelo perdão judicial, nos casos previstos em lei.
 
 Parágrafo único. A extinção da punibilidade de crime, que é pressuposto, elemento constitutivo ou circunstância agravante de outro, não se estende a este. Nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão.
 
@@ -1046,13 +1120,19 @@ I - enquanto não resolvida, em outro processo, questão de que dependa o reconh
 
 II - enquanto o agente cumpre pena no estrangeiro;
 
+III - enquanto pendentes embargos de declaração ou recursos ao Supremo Tribunal Federal, se estes forem considerados inadmissíveis.
+
 ### Interrupção da prescrição
 
 § 5º O curso da prescrição da ação penal interrompe-se:
 
 I - pela instauração do processo;
 
-II - [redação anterior não preservada na fonte]
+II - pela sentença condenatória ou acórdão condenatório recorríveis;
+
+III - pelo início ou continuação da execução provisória ou definitiva da pena; e
+
+IV - pela reincidência.
 
 § 6º A interrupção da prescrição produz efeito relativamente a todos os autores do crime; e nos crimes conexos, que sejam objeto do mesmo processo, a interrupção relativa a qualquer dêles estende-se aos demais.
 
@@ -1071,6 +1151,8 @@ b) do dia em que se interrompe a execução, salvo quando o tempo da interrupç�
 § 3º O curso da prescrição da execução da pena suspende-se enquanto o condenado está preso por outro motivo, e interrompe-se pelo início ou continuação do cumprimento da pena, ou pela reincidência.
 
 ### Prescrição no caso de reforma ou suspensão de exercício
+
+Art. 127. (Revogado)
 
 ### Disposições comuns a ambas as espécies de prescrição
 
@@ -1310,7 +1392,7 @@ DO MOTIM E DA REVOLTA
 
 ### Motim
 
-Art. 149 [redação anterior não preservada na fonte]
+Art. 149. Reunirem-se militares:
 
 I - agindo contra a ordem recebida de superior, ou negando-se a cumpri-la;
 
@@ -1330,19 +1412,19 @@ Pena - reclusão, de oito a vinte anos, com aumento de um terço para os cabeça
 
 ### Organização de grupo para a prática de violência
 
-Art. 150 [redação anterior não preservada na fonte]
+Art. 150. Reunirem-se dois ou mais militares, com armamento ou material bélico de propriedade militar, praticando violência à pessoa ou à coisa pública ou particular em lugar sujeito ou não à administração militar:
 
 Pena - reclusão, de quatro a oito anos.
 
 ### Omissão de lealdade militar
 
-Art. 151 [redação anterior não preservada na fonte]
+Art. 151. Deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia ou, se presenciar o ato criminoso, não usar de todos os meios ao seu alcance para impedi-lo:
 
 Pena - reclusão, de três a cinco anos.
 
 ### Conspiração
 
-Art. 152 [redação anterior não preservada na fonte]
+Art. 152. Concertarem-se militares para a prática do crime previsto no art. 149 deste Código:
 
 Pena - reclusão, de três a cinco anos.
 
@@ -1360,7 +1442,7 @@ DA ALICIAÇÃO E DO INCITAMENTO
 
 ### Aliciação para motim ou revolta
 
-Art. 154 [redação anterior não preservada na fonte]
+Art. 154. Aliciar militar para a prática de qualquer dos crimes previstos no Capítulo I deste Título:
 
 Pena - reclusão, de dois a quatro anos.
 
@@ -1370,7 +1452,7 @@ Art. 155. Incitar à desobediência, à indisciplina ou à prática de crime mil
 
 Pena - reclusão, de dois a quatro anos.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na mesma pena incorre quem introduz, afixa ou distribui, em lugar sujeito à administração militar, material impresso, manuscrito ou produzido por meio eletrônico, fotocopiado ou gravado que contenha incitamento à prática dos atos previstos no caput deste artigo.
 
 ### Apologia de fato criminoso ou do seu autor
 
@@ -1518,9 +1600,11 @@ Pena - reclusão, de quatro a oito anos, se o fato não constitui crime mais gra
 
 Art. 170. Ordenar, arbitrariamente, o comandante de força, navio, aeronave ou engenho de guerra motomecanizado a entrada de comandados seus em águas ou território estrangeiro, ou sobrevoá-los:
 
+Pena - detenção, de 1 (um) a 2 (dois) anos.
+
 ### Uso indevido por militar de uniforme, distintivo ou insígnia
 
-Art. 171 [redação anterior não preservada na fonte]
+Art. 171. Usar o militar, indevidamente, uniforme, distintivo ou insígnia de posto ou de graduação superior:
 
 Pena - detenção, de seis meses a um ano, se o fato não constitui crime mais grave.
 
@@ -1540,13 +1624,23 @@ Pena - detenção, de um a dois anos.
 
 Art. 174. Exceder a faculdade de punir o subordinado, fazendo-o com rigor não permitido, ou ofendendo-o por palavra, ato ou escrito:
 
+Pena - detenção, de 1 (um) a 2 (dois) anos, se o fato não constitui crime mais grave.
+
+### Violência contra inferior hierárquico
+
 Art. 175. Praticar violência contra inferior hierárquico:
+
+Pena - detenção, de 3 (três) meses a 2 (dois) anos.
 
 ### Resultado mais grave
 
 Parágrafo único. Se da violência resulta lesão corporal ou morte é também aplicada a pena do crime contra a pessoa, atendendo-se, quando for o caso, ao disposto no art. 159.
 
-Art. 176 [redação anterior não preservada na fonte]
+### Ofensa aviltante a inferior hierárquico
+
+Art. 176. Ofender inferior hierárquico, mediante ato de violência que, por natureza ou pelo meio empregado, seja considerado aviltante:
+
+Pena - detenção, de 1 (um) a 2 (dois) anos.
 
 Parágrafo único. Aplica-se o disposto no parágrafo único do artigo anterior.
 
@@ -1566,9 +1660,13 @@ Pena - detenção, de seis meses a dois anos.
 
 Pena - reclusão de dois a quatro anos.
 
+§ 1º-A. Se da resistência resulta morte:
+
+Pena - reclusão, de 6 (seis) a 20 (vinte) anos.
+
 ### Cumulação de penas
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As penas previstas no caput e no § 1º deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
 
 CAPÍTULO VIII
 
@@ -1804,6 +1902,8 @@ Pena - detenção, de três meses a um ano.
 
 Art. 197. Deixar o oficial de restituir, por ocasião da passagem de função, ou quando lhe é exigido, objeto, plano, carta, cifra, código ou documento que lhe haja sido confiado:
 
+Pena - detenção, até 6 (seis) meses, se o fato não constitui crime mais grave.
+
 Parágrafo único. Se o objeto, plano, carta, cifra, código, ou documento envolve ou constitui segredo relativo à segurança nacional:
 
 Pena - detenção, de três meses a um ano, se o fato não constitui crime mais grave.
@@ -1811,6 +1911,8 @@ Pena - detenção, de três meses a um ano, se o fato não constitui crime mais 
 ### Omissão de eficiência da força
 
 Art. 198. Deixar o comandante de manter a força sob seu comando em estado de eficiência:
+
+Pena - detenção, de 3 (três) meses a 1 (um) ano.
 
 ### Omissão de providências para evitar danos
 
@@ -1840,6 +1942,8 @@ Pena - detenção, de seis meses a dois anos.
 
 Art. 201. Deixar o comandante de socorrer, sem justa causa, navio de guerra ou mercante, nacional ou estrangeiro, ou aeronave, em perigo, ou náufragos que hajam pedido socorro:
 
+Pena - detenção, de 1 (um) a 2 (dois) anos.
+
 ### Embriaguez em serviço
 
 Art. 202. Embriagar-se o militar, quando em serviço, ou apresentar-se embriagado para prestá-lo:
@@ -1859,6 +1963,8 @@ DO EXERCÍCIO DE COMÉRCIO
 ### Exercício de comércio por oficial
 
 Art. 204. Comerciar o oficial da ativa, ou tomar parte na administração ou gerência de sociedade comercial, ou dela ser sócio ou participar, exceto como acionista ou cotista em sociedade anônima, ou por cotas de responsabilidade limitada:
+
+Pena - detenção, de 1 (um) a 2 (dois) anos.
 
 #### TÍTULO IV
 
@@ -1894,6 +2000,8 @@ V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outr
 
 VI - prevalecendo-se o agente da situação de serviço:
 
+VII - contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição:
+
 Pena - reclusão, de doze a trinta anos.
 
 ### Homicídio culposo
@@ -1902,11 +2010,19 @@ Art. 206. Se o homicídio é culposo:
 
 Pena - detenção, de um a quatro anos.
 
-§ 1º [redação anterior não preservada na fonte]
+Aumento de pena
+
+§ 1º A pena é aumentada de 1/3 (um terço):
+
+I - se o crime resulta da inobservância de regra técnica de profissão, arte ou ofício;
+
+II - se o agente deixa de prestar imediato socorro à vítima, não procura diminuir as consequências do seu ato ou foge para evitar prisão em flagrante.
 
 ### Multiplicidade de vítimas
 
 § 2º Se, em conseqüência de uma só ação ou omissão culposa, ocorre morte de mais de uma pessoa ou também lesões corporais em outras pessoas, a pena é aumentada de um sexto até metade.
+
+§ 3º O juízo poderá deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
 
 ### Provocação direta ou auxílio a suicídio
 
@@ -1914,11 +2030,15 @@ Art. 207. Instigar ou induzir alguém a suicidar-se, ou prestar-lhe auxílio par
 
 Pena - reclusão, de dois a seis anos.
 
-§ 1º [redação anterior não preservada na fonte]
+### Aumento de pena
+
+§ 1º Se o crime é praticado por motivo egoístico, ou a vítima é menor ou tem diminuída, por qualquer motivo, a resistência moral, a pena é duplicada.
 
 ### Provocação indireta ao suicídio
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Infligir, desumana e reiteradamente, maus-tratos a alguém, sob sua autoridade ou dependência, levando-o, em razão disso, à prática de suicídio:
+
+Pena - detenção, de 1 (um) a 4 (quatro) anos.
 
 ### Redução de pena
 
@@ -1960,15 +2080,23 @@ Pena - detenção, de três meses a um ano.
 
 ### Lesão grave
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Se se produz, dolosamente, aceleração de parto, perigo de vida, debilidade permanente de membro, sentido ou função, ou incapacidade para as ocupações habituais, por mais de 30 (trinta) dias:
 
 Pena - reclusão, até cinco anos.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Se se produz, dolosamente, enfermidade incurável, perda ou inutilização de membro, sentido ou função, incapacidade permanente para o trabalho, deformidade duradoura ou aborto:
 
 Pena - reclusão, de dois a oito anos.
 
-§ 3º [redação anterior não preservada na fonte]
+### Lesão qualificada pelo resultado
+
+§ 3º Se os resultados previstos nos §§ 1º e 2º deste artigo forem causados culposamente:
+
+Pena - detenção, de 1 (um) a 4 (quatro) anos.
+
+§ 3º-A. Se da lesão resultar morte e as circunstâncias evidenciarem que o agente não quis o resultado nem assumiu o risco de produzi-lo:
+
+Pena - reclusão, de 4 (quatro) a 12 (doze) anos.
 
 ### Minoração facultativa da pena
 
@@ -1988,9 +2116,11 @@ Pena - detenção, de dois meses a um ano.
 
 Aumento de pena [(Nome jurídico reposicionado pela Lei nº 14.688, de 20/9/2023, publicada no DOU de 21/9/2023, em vigor 60 dias após a publicação)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14688-20-setembro-2023-794728-publicacaooriginal-169356-pl.html)
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A pena é aumentada de 1/3 (um terço) se o crime resulta da inobservância de regra técnica de profissão, arte ou ofício, ou se o agente deixa de prestar imediato socorro à vítima, não procura diminuir as consequências do seu ato ou foge para evitar prisão em flagrante.
 
 § 2º Se, em conseqüência de uma só ação ou omissão culposa, ocorrem lesões em várias pessoas, a pena é aumentada de um sexto até metade.
+
+§ 3º O juiz poderá deixar de aplicar a pena se as consequências da infração atingirem o próprio agente de forma tão grave que a sanção penal se torne desnecessária.
 
 ### Participação em rixa
 
@@ -2020,11 +2150,15 @@ Pena - reclusão, até cinco anos.
 
 Pena - reclusão, de quatro a doze anos.
 
+Aumento de pena
+
 § 3º As penas cominadas neste artigo são aumentadas de 1/3 (um terço):
 
 I - se o abandono ocorre em lugar ermo;
 
 II - se o agente é ascendente ou descendente, cônjuge, irmão, tutor ou curador da vítima;
+
+III - se a vítima é maior de 60 (sessenta) anos, menor de 14 (quatorze) anos ou pessoa com deficiência.
 
 ### Maus tratos
 
@@ -2041,6 +2175,8 @@ Pena - reclusão, até quatro anos.
 § 2º Se resulta morte:
 
 Pena - reclusão, de dois a dez anos.
+
+§ 3º A pena é aumentada de 1/3 (um terço) se o crime é praticado contra pessoa menor de 14 (quatorze) anos, maior de 60 (sessenta) anos ou com deficiência.
 
 CAPÍTULO V
 
@@ -2082,7 +2218,13 @@ Pena - detenção, até seis meses.
 
 I - quando o ofendido, de forma reprovável, provocou diretamente a injúria;
 
+II - no caso de retorsão imediata, que consista em outra injúria.
+
+Injúria qualificada
+
 § 2º Se a injúria consiste na utilização de elementos referentes a raça, a cor, a etnia, a religião, a origem, a orientação sexual ou a condição de pessoa idosa ou com deficiência:
+
+Pena - reclusão, de 1 (um) a 3 (três) anos.
 
 ### Injúria real
 
@@ -2098,9 +2240,9 @@ I - contra o Presidente da República ou chefe de governo estrangeiro;
 
 II - contra superior;
 
-III - [redação anterior não preservada na fonte]
+III - contra militar ou servidor público, em razão das suas funções;
 
-IV - [redação anterior não preservada na fonte]
+IV - na presença de 2 (duas) ou mais pessoas ou de inferior hierárquico do ofendido, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria.
 
 Parágrafo único. Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro, se o fato não constitui crime mais grave.
 
@@ -2142,6 +2284,8 @@ Dos crimes contra a liberdade Individual
 
 Art. 222. Constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite, ou a fazer ou a tolerar que se faça, o que ela não manda:
 
+Pena - detenção, de 3 (três) meses a 1 (um) ano.
+
 ### Aumento de pena
 
 § 1º A pena aplica-se em dobro, quando, para a execução do crime, se reúnem mais de três pessoas, ou há emprego de arma, ou quando o constrangimento é exercido com abuso de autoridade, para obter de alguém confissão de autoria de crime ou declaração como testemunha.
@@ -2170,19 +2314,23 @@ Art. 224. Desafiar outro militar para duelo ou aceitar-lhe o desafio, embora o d
 
 Pena - detenção, até três meses, se o fato não constitui crime mais grave.
 
+### Sequestro ou cárcere privado
+
 Art. 225. Privar alguém de sua liberdade, mediante seqüestro ou cárcere privado:
 
 Pena - reclusão, até três anos.
 
 ### Aumento de pena
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A pena é de reclusão, de 2 (dois) a 5 (cinco) anos:
 
-I - [redação anterior não preservada na fonte]
+I - se a vítima é ascendente, descendente, cônjuge, companheira do agente, maior de 60 (sessenta) anos, menor de 18 (dezoito) anos ou pessoa com deficiência;
 
 II - se o crime é praticado mediante internação da vítima em casa de saúde ou hospital;
 
 III - se a privação de liberdade dura mais de quinze dias;
+
+IV - se o crime é praticado com fins libidinosos.
 
 ### Formas qualificadas pelo resultado
 
@@ -2210,7 +2358,9 @@ Pena - detenção, até três meses.
 
 Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.
 
-§ 2º [redação anterior não preservada na fonte]
+### Aumento de pena
+
+§ 2º A pena é aumentada de 1/3 (um terço) se o fato é cometido por militar em serviço ou por servidor público, fora dos casos legais, ou com inobservância das formalidades prescritas em lei ou com abuso de poder.
 
 ### Exclusão de crime
 
@@ -2284,6 +2434,8 @@ Pena - detenção, até um ano.
 
 § 1º Na mesma pena incorre quem divulga os fatos captados. [(Parágrafo único transformado em § 1º pela Lei nº 14.688, de 20/9/2023, publicada no DOU de 21/9/2023, em vigor 60 dias após a publicação)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14688-20-setembro-2023-794728-publicacaooriginal-169356-pl.html)
 
+§ 2º Considera-se processo técnico, para os fins deste artigo, qualquer meio que registre informações, dados, imagens ou outros similares, não consentidos pela vítima.
+
 ### Violação de segredo profissional
 
 Art. 230. Revelar, sem justa causa, segredo de que tem ciência, em razão de função ou profissão, exercida em local sob administração militar, desde que da revelação possa resultar dano a outrem:
@@ -2300,21 +2452,35 @@ DOS CRIMES SEXUAIS
 
 ### Estupro
 
-Art. 232 [redação anterior não preservada na fonte]
+Art. 232. Constranger alguém, mediante violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso:
+
+Pena - reclusão, de 6 (seis) a 10 (dez) anos.
 
 § 1º Se da conduta resulta lesão de natureza grave, ou se a vítima é menor de 18 (dezoito) e maior de 14 (quatorze) anos:
 
+Pena - reclusão, de 8 (oito) a 12 (doze) anos.
+
 § 2º Se da conduta resulta morte:
+
+Pena - reclusão, de 12 (doze) a 30 (trinta) anos.
 
 § 3º Se a vítima é menor de 14 (quatorze) anos ou, por enfermidade ou deficiência mental, não tem o necessário discernimento para a prática do ato ou, por qualquer outra causa, não pode oferecer resistência:
 
+Pena - reclusão, de 8 (oito) a 15 (quinze) anos.
+
 ### Atentado violento ao pudor
+
+Art. 233. (Revogado)
 
 ### Corrupção de menores
 
 Art. 234. Induzir alguém menor de 14 (quatorze) anos a satisfazer a lascívia de outrem:
 
-Art. 235 [redação anterior não preservada na fonte]
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
+
+### Ato de libidinagem
+
+Art. 235. Praticar, ou permitir o militar que com ele se pratique, ato libidinoso em lugar sujeito à administração militar ou no exercício de função militar:
 
 Pena - detenção, de seis meses a um ano.
 
@@ -2386,7 +2552,7 @@ Pena - reclusão, até seis anos.
 
 Pena reclusão, de dois a oito anos.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Se a coisa furtada pertence à Fazenda Pública:
 
 Pena - reclusão, de dois a seis anos.
 
@@ -2402,7 +2568,9 @@ IV - mediante concurso de duas ou mais pessoas:
 
 Pena - reclusão, de três a dez anos.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 6º-A. Na mesma pena do § 6º deste artigo incorre quem subtrai arma, munição, explosivo ou outro material de uso restrito militar ou que contenha sinal indicativo de pertencer a instituição militar.
+
+§ 7º Aos casos previstos nos §§ 4º e 5º são aplicáveis as atenuações a que se referem os §§ 1º e 2º, e aos casos previstos nos §§ 6º e 6º-A é aplicável a atenuação referida no § 2º deste artigo.
 
 ### Furto de uso
 
@@ -2410,7 +2578,9 @@ Art. 241. Se a coisa é subtraída para o fim de uso momentâneo e, a seguir, ve
 
 Pena - detenção, até seis meses.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Aumento de pena
+
+Parágrafo único. A pena é aumentada de metade se a coisa usada é veículo motorizado, embarcação, aeronave ou arma, e de 1/3 (um terço) se é animal de sela ou de tiro.
 
 CAPÍTULO II
 
@@ -2440,6 +2610,12 @@ V - se é dolosamente causada lesão grave;
 
 VI - se resulta morte e as circunstâncias evidenciam que o agente não quis esse resultado, nem assumiu o risco de produzi-lo;
 
+VII - se a subtração é de veículo automotor que venha a ser transportado para outra unidade da Federação ou para o exterior;
+
+VIII - se o agente mantém a vítima em seu poder, restringindo sua liberdade;
+
+IX - se a coisa subtraída é arma, munição, explosivo ou outro material de uso restrito militar ou que contenha sinal indicativo de pertencer a instituição militar.
+
 ### Latrocínio
 
 § 3º Se, para praticar o roubo, ou assegurar a impunidade do crime, ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena será de reclusão, de quinze a trinta anos, sendo irrelevante se a lesão patrimonial deixa de consumar-se. Se há mais de uma vítima dessa violência à pessoa, aplica-se o disposto no art. 79.
@@ -2460,6 +2636,8 @@ Pena - reclusão, de quatro a quinze anos.
 
 § 2º Aplica-se à extorsão, praticada mediante violência, o disposto no § 3º do art. 242.
 
+### Extorsão mediante sequestro
+
 Art. 244. Extorquir ou tentar extorquir para si ou para outrem, mediante seqüestro de pessoa, indevida vantagem econômica:
 
 Pena - reclusão, de seis a quinze anos.
@@ -2471,6 +2649,8 @@ Pena - reclusão, de seis a quinze anos.
 § 2º Se à pessoa seqüestrada, em razão de maus tratos ou da natureza do seqüestro, resulta grave sofrimento físico ou moral, a pena de reclusão é aumentada de um terço.
 
 § 3º Se o agente vem a empregar violência contra a pessoa seqüestrada, aplicam-se, correspondentemente, as disposições do art. 242, § 2º, ns. V e VI,e § 3º.
+
+§ 4º Se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do sequestrado, terá sua pena reduzida de 1/3 (um terço) a 2/3 (dois terços).
 
 ### Chantagem
 
@@ -2578,7 +2758,11 @@ Pena - reclusão, até cinco anos.
 
 § 1º São aplicáveis os §§ 1º e 2º do art. 240. [(Parágrafo único transformado em § 1º pela Lei nº 14.688, de 20/9/2023, publicada no DOU de 21/9/2023, em vigor 60 dias após a publicação)](https://www2.camara.leg.br/legin/fed/lei/2023/lei-14688-20-setembro-2023-794728-publicacaooriginal-169356-pl.html)
 
+Receptação qualificada
+
 § 2º Se a coisa é arma, munição, explosivo ou outro material militar de uso restrito ou que contenha sinal indicativo de pertencer a instituição militar:
+
+Pena - reclusão de 3 (três) a 10 (dez) anos.
 
 ### Receptação culposa
 
@@ -2684,13 +2868,13 @@ Parágrafo único. Aplica-se o disposto nos parágrafos do artigo anterior.
 
 ### Desaparecimento, consunção ou extravio
 
-Art. 265 [redação anterior não preservada na fonte]
+Art. 265. Fazer desaparecer, consumir ou extraviar combustível, armamento, munição ou peças de equipamento de navio, de aeronave ou de outros equipamentos militares:
 
 Pena - reclusão, até três anos, se o fato não constitui crime mais grave.
 
 ### Modalidades culposas
 
-Art. 266 [redação anterior não preservada na fonte]
+Art. 266. Se o crime dos arts. 262, 263, 264 e 265 deste Código é culposo, a pena é de detenção de 6 (seis) meses a 2 (dois) anos e, se dele resulta lesão corporal ou morte, aplica-se também a pena cominada ao crime culposo contra a pessoa.
 
 CAPÍTULO VIII
 
@@ -2706,7 +2890,9 @@ Pena - detenção, de seis meses a dois anos.
 
 § 1º Na mesma pena incorre quem, em repartição ou local sob administração militar, recebe vencimento ou provento de outrem, ou permite que estes sejam recebidos, auferindo ou permitindo que outrem aufira proveito cujo valor excede a taxa de três por cento
 
-§ 2º [redação anterior não preservada na fonte]
+### Aumento de pena
+
+§ 2º A pena é aumentada de 1/3 (um terço) se o crime é cometido por superior, por militar ou por servidor público, em razão da função.
 
 TÍTULO VI
 
@@ -3016,9 +3202,15 @@ III - quem fornece, ministra ou entrega, de qualquer forma, substância entorpec
 
 Pena - reclusão, de dois a oito anos.
 
+§ 3º Na mesma pena incorre o militar que se apresentar para o serviço sob o efeito de substância entorpecente.
+
+§ 4º A pena é aumentada de metade se as condutas descritas no caput deste artigo são cometidas por militar em serviço.
+
+§ 5º Tratando-se de tráfico de drogas, a pena será de reclusão de 5 (cinco) a 15 (quinze) anos.
+
 ### Receita ilegal
 
-Art. 291 [redação anterior não preservada na fonte]
+Art. 291. Prescrever o médico ou dentista, ou aviar o farmacêutico receita, ou fornecer substância entorpecente ou que determine dependência física ou psíquica fora dos casos indicados pela terapêutica, ou em dose evidentemente maior que a necessária, ou com infração de preceito legal ou regulamentar, para uso de militar ou para entrega a este, ou para qualquer fim, a qualquer pessoa, em consultório, gabinete, farmácia, laboratório ou lugar sujeitos à administração militar:
 
 Pena - detenção, de seis meses a dois anos.
 
@@ -3026,7 +3218,7 @@ Pena - detenção, de seis meses a dois anos.
 
 Parágrafo único. Na mesma pena incorre:
 
-I - [redação anterior não preservada na fonte]
+I - o militar ou o servidor público que, tendo sob sua guarda ou cuidado substância entorpecente ou que determine dependência física ou psíquica, em farmácia, em laboratório, em consultório, em gabinete ou em depósito militar, dela lança mão para uso próprio ou de outrem, ou para destino que não seja lícito ou regular;
 
 II - quem subtrai substância entorpecente ou que determine dependência física ou psíquica, ou dela se apropria, em lugar sujeito à administração militar, sem prejuízo da pena decorrente da subtração ou apropriação indébita;
 
@@ -3134,7 +3326,9 @@ Art. 299. Desacatar militar no exercício de função de natureza militar ou em 
 
 Pena - detenção, de seis meses a dois anos, se o fato não constitui outro crime.
 
-Art. 300 [redação anterior não preservada na fonte]
+### Desacato a servidor público
+
+Art. 300. Desacatar servidor público no exercício de função ou em razão dela, em lugar sujeito à administração militar:
 
 Pena - detenção, de seis meses a dois anos, se o fato não constitui outro crime.
 
@@ -3164,11 +3358,11 @@ Pena - reclusão, de três a quinze anos.
 
 ### Peculato-furto
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Aplica-se a mesma pena a quem, embora não tendo a posse ou detenção do dinheiro, valor ou bem, o subtrai, ou contribui para que seja subtraído, em proveito próprio ou alheio, valendo-se da facilidade que lhe proporciona a qualidade de militar ou de servidor público.
 
 ### Peculato culposo
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Se o servidor público ou o militar contribui culposamente para que outrem subtraia ou desvie o dinheiro, valor ou bem, ou dele se aproprie:
 
 Pena - detenção, de três meses a um ano.
 
@@ -3210,7 +3404,9 @@ DA CORRUPÇÃO
 
 ### Corrupção passiva
 
-Art. 308 [redação anterior não preservada na fonte]
+Art. 308. Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
+
+Pena - reclusão, de 2 (dois) a 12 (doze) anos.
 
 ### Aumento de pena
 
@@ -3350,13 +3546,15 @@ Pena - detenção, até seis meses.
 
 Art. 324. Deixar, no exercício de função, de observar lei, regulamento ou instrução, dando causa direta à prática de ato prejudicial à administração militar:
 
+Pena - se o fato foi praticado por tolerância, detenção de 1 (um) a 3 (três) anos, e, se por negligência, detenção de 1 (um) a 2 (dois) anos.
+
 ### Violação ou divulgação indevida de correspondência ou comunicação
 
 Art. 325. Devassar indevidamente o conteúdo de correspondência dirigida à administração militar, ou por esta expedida:
 
 Pena - detenção, de dois a seis meses, se o fato não constitui crime mais grave.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Na mesma pena incorre quem, ainda que não seja servidor público, mas desde que o fato atente contra a administração militar:
 
 I - indevidamente se se apossa de correspondência, embora não fechada, e no todo ou em parte a sonega ou destrói;
 
@@ -3373,6 +3571,12 @@ Pena - detenção, de seis meses a dois anos, se o fato não constitui crime mai
 § 1º Nas mesmas penas incorre quem:
 
 I - permite ou facilita, mediante atribuição, fornecimento ou empréstimo de senha, ou de qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da administração militar;
+
+II - se utiliza indevidamente do acesso restrito.
+
+§ 2º Se da ação ou omissão resulta dano à administração militar ou a outrem:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos.
 
 ### Violação de sigilo de proposta de concorrência
 
@@ -3416,7 +3620,7 @@ Pena - detenção, até seis meses.
 
 ### Abuso de confiança ou boa-fé
 
-Art. 332 [redação anterior não preservada na fonte]
+Art. 332. Abusar da confiança ou da boa-fé de militar ou de servidor público, em serviço ou em razão deste, apresentando-lhe ou remetendo-lhe, para aprovação, recebimento, anuência ou aposição de visto, relação, nota, empenho de despesa, ordem ou folha de pagamento, comunicação, ofício ou qualquer outro documento que sabe, ou deve saber, serem inexatos ou irregulares, desde que o fato atente contra a administração ou o serviço militar:
 
 Pena - detenção, de seis meses a dois anos, se o fato não constitui crime mais grave.
 
@@ -3438,7 +3642,7 @@ Pena - detenção, de seis meses a dois anos, além da correspondente à violên
 
 ### Patrocínio indébito
 
-Art. 334 [redação anterior não preservada na fonte]
+Art. 334. Patrocinar, direta ou indiretamente, interesse privado perante a administração militar, valendo-se da qualidade de servidor público ou de militar:
 
 Pena - detenção, até três meses.
 
@@ -3460,13 +3664,19 @@ Art. 335. Usurpar o exercício de função em repartição ou estabelecimento mi
 
 Pena - detenção, de três meses a dois anos.
 
+Parágrafo único. Se do fato o agente aufere vantagem:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
+
 ### Tráfico de influência
 
-Art. 336 [redação anterior não preservada na fonte]
+Art. 336. Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por militar ou por servidor público de local sujeito à administração militar no exercício da função:
+
+Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 
 ### Aumento de pena
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A pena é aumentada de metade se o agente alega ou insinua que a vantagem é também destinada ao militar ou ao servidor público.
 
 ### Subtração ou inutilização de livro, processo ou documento
 
@@ -3500,7 +3710,9 @@ MILITAR
 
 ### Recusa de função na Justiça Militar
 
-Art. 340 [redação anterior não preservada na fonte]
+Art. 340. Recusar-se o militar a exercer, sem motivo legal, função que lhe seja atribuída na administração da Justiça Militar:
+
+Pena - detenção, de 1 (um) a 2 (dois) anos.
 
 ### Desacato
 
@@ -3580,7 +3792,7 @@ Pena - detenção, até seis meses.
 
 ### Diminuição de pena
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Se ao crime é cominada pena de detenção ou de impedimento:
 
 Pena - detenção, até três meses.
 
