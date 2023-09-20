@@ -1110,6 +1110,8 @@ I - inflamáveis, explosivos ou energia elétrica;
 
 II - roubos ou outras espécies de violência física nas atividades profissionais de segurança pessoal ou patrimonial;
 
+III - colisões, atropelamentos ou outras espécies de acidentes ou violências nas atividades profissionais dos agentes das autoridades de trânsito.
+
 § 1º O trabalho em condições de periculosidade assegura ao empregado um adicional de 30% (trinta por cento) sobre o salário sem os acréscimos resultantes de gratificações, prêmios ou participações nos lucros da empresa.
 
 § 2º O empregado poderá optar pelo adicional de insalubridade que porventura lhe seja devido.
