@@ -118,6 +118,8 @@ III - os irmãos não emancipados, menores de 18 (dezoito) anos ou inválidos.
 
 §3º - O cônjuge concorrerá em igualdade com os demais beneficiários habilitados sobre os proventos da pensão por morte, salvo disposições em contrário na norma previdenciária.
 
+.
+
 . (Revogado)
 
 § 4º - Os filhos inválidos somente farão jus ao benefício após completarem a idade limite, se forem solteiros e não possuírem outra fonte de renda, desde que a invalidez seja anterior ao fato gerador do benefício e seja confirmada anualmente pela Perícia Médica Oficial do RPPS.
@@ -133,8 +135,6 @@ III - os irmãos não emancipados, menores de 18 (dezoito) anos ou inválidos.
 § 9º - A dependência econômica das pessoas indicadas no inciso I, deste artigo é presumida e a das demais deve ser comprovada.
 
 § 10 - São consideradas dependentes econômicas, para os fins desta lei, aquelas cujos rendimentos brutos mensais comprovados sejam inferiores ao salário mínimo vigente.
-
-.
 
 Seção III
 
@@ -172,27 +172,7 @@ II - quanto ao dependente:
 
 a)    pensão por morte;
 
-Art. 13 - As prestações do Regime Próprio de Previdência Social de Aparecida de Goiânia consistem nos seguintes benefícios:
-
-I - quanto ao segurado:
-
-a) aposentadoria por invalidez;
-
-b) aposentadoria compulsória;
-
-c) aposentadoria voluntária;
-
-d) auxílio-doença;
-
-e) salário-maternidade; e
-
-f) salário-família;
-
-II - quanto ao dependente:
-
-a) pensão por morte; e
-
-b) auxílio-reclusão.
+.
 
 CAPÍTULO I
 
@@ -220,21 +200,11 @@ CAPÍTULO II
 
 Da Aposentadoria por Invalidez
 
-.
-
 CAPÍTULO III
 
 Da Aposentadoria Compulsória
 
-Art. 16 - O Segurado Ativo será automaticamente aposentado ao completar setenta anos de idade, com proventos proporcionais ao tempo de contribuição calculados segundo o disposto no art. 25 desta Lei.
-
-§ 1° - A aposentadoria será declarada por ato do Prefeito Municipal, com vigência a partir do dia imediato àquele em que o servidor atingir a idade limite de permanência no serviço.
-
-§ 2º - A aposentadoria compulsória independe de requerimento, devendo ser declarada ex-ofício pelo Prefeito Municipal.
-
-§ 3º - A contagem do tempo de contribuição do servidor para cálculo dos proventos somente se dará até a data em que completar 70 (setenta) anos de idade.
-
-§ 4º - As vantagens pecuniárias somente serão computadas para efeito de cálculo dos proventos se adquiridas antes da data em que completar 70 (setenta) anos de idade.
+. (Revogado)
 
 Art. 17 - Aos servidores que, após o implemento da idade limite para permanência no serviço público, tenham sido mantidos em exercício de cargo de provimento efetivo, deverá ser concedida a aposentadoria imediatamente.
 
@@ -281,6 +251,8 @@ Art. 23 - O servidor de que trata o artigo anterior, que opte por permanecer em 
 CAPÍTULO VI
 
 Das Disposições Gerais Da Aposentadoria
+
+. (Revogado)
 
 § 1° - As remunerações consideradas no cálculo do valor inicial dos proventos terão os seus valores atualizados, mês a mês, de acordo com os fatores de atualização determinados pelo Ministério da Previdência Social.
 
@@ -426,8 +398,6 @@ CAPÍTULO X
 
 Da Pensão por Morte
 
-.
-
 Art. 49 - A pensão por morte será devida aos dependentes a contar:
 
 I - do dia do óbito;
@@ -438,8 +408,6 @@ III - da data da ocorrência do desaparecimento do segurado por motivo de aciden
 
 IV - da data do requerimento de dependente devidamente inscrito, no caso deste ser protocolado com precedência de mais de 30 (trinta) dias.
 
-.
-
 Art. 51 - A pensão será rateada entre todos os dependentes em partes iguais e não será protelada pela falta de habilitação de outro possível dependente.
 
 § 1º - O cônjuge ausente não exclui do direito à pensão por morte o companheiro ou a companheira.
@@ -449,8 +417,6 @@ Art. 51 - A pensão será rateada entre todos os dependentes em partes iguais e 
 § 3º - Serão revertidos em favor dos dependentes e rateados entre eles a parte do benefício daqueles cujo direito à pensão se extinguir.
 
 § 4º - O pensionista de que trata o §1º do art. 48 deverá anualmente declarar que o segurado permanece desaparecido, ficando obrigado a comunicar imediatamente ao órgão gestor do Regime Próprio de Previdência Social de Aparecida de Goiânia o reaparecimento deste, sob pena de ser responsabilizado civil e penalmente pelo ilícito.
-
-.
 
 Art. 53 - A pensão poderá ser requerida a qualquer tempo, observado o artigo 58.
 
@@ -520,23 +486,21 @@ IV - contribuição de inativos e pensionistas previstas nesta lei.
 
 Art. 62 - Os valores do benefício do salário-maternidade, serão calculados pela totalidade da última remuneração de contribuição do cargo efetivo em que se der a concessão do benefício, sendo esse valor fixado preservado do início ao término do direito, ser pago pelo órgão de origem do segurado.
 
+.
+
 Art. 63 - Salvo em caso de divisão do provento entre dependentes e na hipótese de salário-família, nenhum benefício previsto nesta Lei terá valor inferior a um salário-mínimo vigente em âmbito nacional.
 
 Art. 64 - Os proventos de pensões serão revistos na mesma proporção e na mesma data, sempre que se modificarem os proventos das aposentadorias.
 
 Art. 65 - Na hipótese do inciso II do art. 5º, o servidor mantém a qualidade de segurado até doze meses após a cessação das contribuições.
 
-§ 1º - O prazo a que se refere o caput será prorrogado por mais doze meses, caso o servidor tenha quantidade igual ou superior a 120 (cento e vinte) contribuições.
+. (Revogado)
 
 § 2º - O período de afastamento sem contribuição não será computado para contagem do tempo de contribuição daquele que mantém a qualidade de segurado, não lhe sendo devido benefícios previdenciários as expensas do APRECIDAPREV, com exceção da pensão por morte.
 
 § 3º - O servidor que perder a qualidade de segurado não fará jus a qualquer dos benefícios previstos na presente Lei, até que readquira esta qualidade após 6 (seis) contribuições.
 
 § 4º - É permitido ao segurado afastado efetuar o recolhimento das contribuições previdenciárias devidas por ele e a respectiva parte patronal, sendo que neste caso permanecerá na condição de segurado até a cessação das contribuições quando iniciará a contagem do prazo estabelecido no caput.
-
-§ 5º - O segurado afastado que continuar a contribuir nos termos previstos no parágrafo anterior, não poderá ser beneficiado, durante o período de afastamento, por auxílio-doença, salário-maternidade e salário-família.
-
-.
 
 Art. 65-A Mantém a qualidade de segurado, independentemente de contribuições:
 
@@ -560,6 +524,8 @@ VI - até 6 (seis) meses após a cessação das contribuições, o segurado facu
 
 § 4º. Fica vedado o pagamento retroativo sobre períodos de licença sem remuneração, quando o servidor não exerceu a faculdade de contribuir enquanto esteve fora de suas atividades.
 
+.
+
 Art. 65-B. A concessão das prestações pecuniárias depende dos seguintes períodos de carência:
 
 I - auxílio-doença e aposentadoria por invalidez: 12 (doze) contribuições mensais;
@@ -571,6 +537,8 @@ III - salário-maternidade para as seguradas, conforme previsto nessa lei: 10 (d
 IV - auxílio-reclusão: 24 (vinte e quatro) contribuições mensais.
 
 Parágrafo único. Em caso de parto antecipado, o período de carência a que se refere o inciso III será reduzido em número de contribuições equivalente ao número de meses em que o parto foi antecipado.
+
+.
 
 Art. 66 Concedida à aposentadoria ou pensão, através de portaria do Presidente do APARECIDAPREV, será o ato publicado no Diário Oficial Eletrônico do Município e encaminhado à apreciação do Tribunal de Contas dos Municípios do Estado de Goiás - TCM/GO.
 
@@ -594,20 +562,12 @@ CAPÍTULO I
 
 Da Entidade Gestora
 
-.
-
-.
-
-.
-
 | CARGO | VAGAS | PROVIMENTO | LOTAÇÃO | VENCIMENTO |
 | --- | --- | --- | --- | --- |
 | PRESIDENTE | 01 | COMISSÃO | APARECIDAPREV | SECRETÁRIO MUNICIPAL |
 | DIRETOR FINANCEIRO | 01 | COMISSÃO | APARECIDAPREV | 40% DO SECRETÁRIO MUNICIPAL |
 | DIRETOR DE BENEFÍCIOS | 01 | COMISSÃO | APARECIDAPREV | 40% DO SECRETÁRIO MUNICIPAL |
 | PROCURADOR PREVIDENCIÁRIO | 01 | COMISSÃO | APARECIDAPREV | 40% DO SECRETÁRIO MUNICIPAL |
-
-.
 
 Art. 73 -    Compete ao APARECIDAPREV:
 
@@ -632,12 +592,6 @@ IX -    prestar contas perante os órgãos competentes e seus segurados.
 § 1º -    A gestão dos recursos inclui aplicações financeiras desde que observadas as normas da Comissão Monetária Nacional (CMN) e segundo as decisões do Comitê de Investimentos.
 
 § 2º -    O APARECIDAPREV deverá receber o relatório completo da folha de pagamento dos segurados ativos dos órgãos de lotação, em até 5 (cinco) dias após o seu pagamento, devendo ser o responsável pelo órgão de lotação ser punido de acordo com o Estatuto dos Servidores Municipais no caso de descumprimento do aqui estabelecido.
-
-.
-
-.
-
-.
 
 Seção I
 
@@ -903,7 +857,7 @@ I -    5 (cinco) conselheiros representantes do Poder Executivo e seus respec
 
 II - 1 (um) representante do Poder Legislativo e seu respectivo suplente, indicado pelos vereadores escolhidos dentre os servidores efetivos da Câmara Municipal;
 
-II -    1 (um) representante do Poder Legislativo e seu respectivo suplente, indicado pelos Vereadores;
+.
 
 III -    3 (três) conselheiros representantes dos segurados ativos e seus respectivos suplentes, eleitos em assembléia dos seus pares; e
 
@@ -911,11 +865,9 @@ IV -    2 (dois) conselheiros representantes dos inativos e pensionistas e se
 
 § 1º Caberá ao Prefeito Municipal a nomeação dos membros do CMP, para um mandato de 04 (quatro) anos, admitida uma única recondução.
 
-§ 1º -    Caberá ao Prefeito Municipal a nomeação dos membros do CMP, para um mandato de 2 (dois) anos, admitida uma recondução.
-
 §2º - Os membros dos Conselhos vinculados ao APARECIDAPREV e Comitê de Investimento não serão remunerados, porém, cada um deles fará jus a jetons, em caráter indenizatório, nos valores e limites constantes no art. 79, da Lei 1.353/94.
 
-§ 2º -    O cargo de conselheiro não será remunerado, sendo o seu serviço considerado de alta relevância para o Município de Aparecida de Goiânia.
+.
 
 § 3º -    Dentre os membros do CMP será escolhido um Presidente, que exercerá esta função pelo período de 2 (dois) anos, podendo ser reconduzido ao cargo uma vez por igual período.
 
@@ -937,7 +889,7 @@ a) Não ter sofrido condenação criminal ou incidido em alguma das demais situa
 
 b) Possuir certificação e habilitação comprovadas, nos termos definidos em parâmetros gerais;
 
-VI -    executar outras atividades que sejam de interesse do CMP.
+.
 
 § 5º -    O CMP reunir-se-á, ordinariamente, na primeira quarta-feira de cada mês ou no primeiro dia útil subseqüente, não podendo ser adiada a reunião por mais de quinze dias, se houver requerimento nesse sentido do Presidente ou da maioria dos conselheiros.
 
@@ -945,15 +897,15 @@ VI -    executar outras atividades que sejam de interesse do CMP.
 
 § 7º -    Os membros do CMP não serão destituíveis ad nutum, somente podendo ser afastados de suas funções depois de julgados, em processo administrativo, culpados por falta grave ou infração punível com demissão ou em caso de vacância, assim entendida a ausência não justificada em três reuniões consecutivas ou em quatro intercaladas no mesmo ano.
 
-§ 8º -    Para exercer a função de conselheiro do CMP o candidato deve contar no mínimo com formação em nível médio completa e, ainda, contar no mínimo com 30 h (trinta horas) de capacitação em Regimes Próprios de Previdência, ministrada por instituição idônea com capacidade técnica comprovada ou pelo próprio APARECIDAPREV.
+. (Revogado)
 
 Art. 84 – Os membros do Conselho Municipal de Previdência (CMP), serão escolhidos em assembleia geral realizada pelo APARECIDAPREV, dentre os servidores efetivos, inativos e pensionista vinculados ao APARECIDAPREV.
 
-Art. 84 -    Os representantes dos segurados ativos e dos inativos, deverão ser escolhidos em assembléia dos seus pares, convocada para tal fim pelos sindicatos, devendo contar no mínimo com 50% (cinqüenta por cento) do total de segurados ativos e inativos respectivamente, em primeira convocação, caso não seja atingido o quorum mínimo será escolhido em segunda convocação com qualquer quorum.
+.
 
 § 1º - os segurados interessados na candidatura ao cargo de membro do Conselho Municipal de Previdência (CMP), deverão preencher os requisitos legais previstos para o exercício de suas atribuições.
 
-§ 1º -    Os segurados interessados na candidatura ao cargo de membro do CMP, deverão possuir os requisitos previstos no parágrafo 8°, do artigo anterior e se apresentar com antecedência ao respectivo sindicato para inscrição da sua chapa que contará com um candidato a suplente.
+.
 
 § 2º -    Serão eleitos os segurados ativos e inativos que obtiverem maior número de votos válidos.
 
@@ -962,6 +914,8 @@ Art. 84 -    Os representantes dos segurados ativos e dos inativos, deverão 
 § 4º -    O candidato a conselheiro ou a suplente, que no ato da inscrição não cumprir os requisitos aqui elencados não poderá participar do processo eleitoral.
 
 § 5º - todas e quaisquer divergências quanto às eleições dos membros dos conselhos deverão ser resolvidos pela mesa escolhida para assembleia eleitoral constituída.
+
+.
 
 Art. 85 -    As decisões proferidas pelo CMP deverão ser publicadas no placar do Município de Aparecida de Goiânia ou no Diário Oficial do Município.
 
@@ -981,7 +935,7 @@ V -    deliberar sobre a alienação ou gravame de bens integrantes do patrim
 
 VI – definir e regulamentar a atuação do Comitê de Investimento, por meio de decreto municipal, bem como, observada a legislação competente, com base nas diretrizes e regramentos relativos à aplicação dos recursos econômicos financeiros e adequação entre os planos de custeio e de benefícios vigentes.
 
-VI -     definir e regulamentar a atuação do Comitê de Investimento, bem como, observando a legislação de regência, definir as diretrizes e regras relativas à aplicação dos recursos econômico-financeiros do APARECIDAPREV, à política de benefícios e à adequação entre os planos de custeio e de benefícios;
+.
 
 VII -    apreciar e aprovar, anualmente, os planos e programas de benefícios e custeio do regime de previdência;
 
@@ -1007,25 +961,13 @@ Do Conselho Fiscal do APARECIDAPREV
 
 Art. 88 – O APRECIDAPREV, terá como órgão responsável para examinar suas contas um Conselho Fiscal, composto por 03 (três) membros, que serão nomeados por meio de decreto, e seus suplentes, escolhidos dentre os servidores efetivos e segurados, para mandato de 04 anos, permitida a recondução por até 3 (três) vezes.
 
-Art. 88 -    O APARECIDAPREV terá como órgão responsável para examinar suas contas um Conselho Fiscal composto por três membros, segurados, sendo dois indicados, com os respectivos suplentes, em processo eleitoral específico, realizado entre os segurados ativos e os segurados inativos e pensionistas na forma estabelecida nos artigos 83 e 84 da presente Lei, para o exercício de mandato de dois anos, e o outro, com o respectivo suplente, pelo Prefeito Municipal, vedada a recondução em ambos casos.
-
-§ 1º -    Compete ao Conselho Fiscal:
-
-I -    reunir-se, ordinariamente, uma vez em cada quadrimestre civil, ou extraordinariamente, quando convocado por seu Presidente ou pelo CMP;
-
-II -    examinar e emitir parecer sobre o balanço anual e as contas apuradas nos balancetes;
-
-III -    examinar, a qualquer tempo, livros e documentos do APARECIDAPREV;
-
-IV -    lavrar, em livro de atas e pareceres, os resultados dos exames procedidos;
-
-V -    relatar, ao CMP, as irregularidades eventualmente apuradas, sugerindo as medidas que julgar necessárias.
-
-§ 2º -    Os membros do Conselho Fiscal não são destituíveis "ad nutum", somente podendo ser afastados em conformidade com o que dispõe o § 7º do art. 83 desta lei.
+.
 
 Art. 88-A – Para o cumprimento do Programa de Certificação Institucional e Modernização da Gestão do Regime Próprio de Previdência Social do Município de Aparecida de Goiânia, instituído pela Portaria SPREV nº. 03 de 31 de janeiro de 2018 e suas alterações, serão regulamentadas por meio de portaria do Presidente do APARECIDAPREV, para cumprimento e adequações necessárias previstas nas diretrizes vigentes.
 
 Parágrafo único - O Programa de Certificação Institucional e Modernização da Gestão, visa o reconhecimento da excelência de boas práticas de gestão destinado a atestar a qualidade e a funcionalidade de produtos e serviços, processos produtivos de gestão ambiental, para fins de credenciamento do sistema de gestão com base nas diretrizes estabelecidas pela Portaria SPREV nº. 03 de 31 de janeiro de 2018.
+
+.
 
 TÍTULO IV
 

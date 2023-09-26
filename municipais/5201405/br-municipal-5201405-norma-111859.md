@@ -1718,15 +1718,7 @@ SEÇÃO I
 
 DA APOSENTADORIA
 
-.
-
-.
-
-Art. 198 - Os proventos da aposentadoria serão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, inclusive quando decorrente da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria.
-
-§ 1º - É assegurado ao servidor aposentado ou que venha a se aposentar e que perceba até dois salários mínimos, o direito de ter incorporado a seus proventos um adicional de vinte por cento sobre os mesmos, desde que conte pelo menos vinte anos de efetivo serviço prestado à Prefeitura Municipal de Aparecida de Goiânia.
-
-§ 2º - O servidor aposentado por invalidez permanente decorrente de acidente em serviço, que não esteja exercendo cargo comissionado ou função de confiança, terá direito à percepção de um adicional de 25% (vinte e cinco por cento) sobre o seu salário base, a título de auxílio-acidente.
+. (Revogado)
 
 Art. 199 - Quando a aposentadoria for proporcional ao tempo de serviço, o provento não poderá ser inferior ao salário mínimo vigente no país.
 
@@ -1832,35 +1824,9 @@ SEÇÃO VII
 
 DA PENSÃO
 
-.
+. (Revogado)
 
-Art. 218 - As pensões distinguem-se, quanto à natureza, em vitalícias e temporárias.
-
-§ 1° A pensão vitalícia é composta de cota ou cotas permanentes, que somente se extinguem ou revertem com a morte de seus beneficiários.
-
-§ 2° A pensão temporária é composta de cota ou cotas que podem se extinguir ou reverter por motivo de morte, cessação de invalidez ou maioridade do beneficiário.
-
-.
-
-.
-
-.
-
-.
-
-.
-
-.
-
-Art. 225 - Por morte ou perda da qualidade de beneficiário, a respectiva cota reverterá:
-
-I - da pensão vitalícia para os remanescentes desta pensão ou para os titulares da pensão temporária, se não houver pensionista remanescente da pensão vitalícia;
-
-II - da pensão temporária para os co-beneficiários ou, na falta destes, para o beneficiário da pensão vitalícia.
-
-.
-
-.
+. (Revogado)
 
 SEÇÃO VIII
 
