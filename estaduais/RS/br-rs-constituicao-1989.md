@@ -87,11 +87,13 @@ O dia 20 de setembro é a data magna, sendo considerado feriado no
 Estado.
 
 § 1.º O dia 20 de setembro é a data magna, sendo
+considerado feriado no Estado.
 
 § 2.º Os símbolos do Estado de que trata o “caput”
 deste artigo são protegidos por esta Constituição e sua alteração somente se
 dará mediante os critérios estabelecidos em lei que disponha sobre a forma e a
 apresentação dos símbolos do Estado, aprovada por maioria absoluta dos membros
+da Assembleia Legislativa.
 
 Art. 7.º São
 bens do Estado:
