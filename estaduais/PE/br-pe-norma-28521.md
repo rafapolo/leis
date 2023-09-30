@@ -84,6 +84,10 @@ Art. 7º Relativamente à empresa beneficiária dos incentivos previstos na [Lei
 
 Art. 8º O disposto nesta Lei Complementar não implica restituição ou compensação de valores já recolhidos.
 
+Art. 9º (REVOGADO)
+
+Parágrafo único. (REVOGADO)
+
 Art. 10. A [Lei Complementar nº 107, de 14 de abril de 2008](https://legis.alepe.pe.gov.br/?lc1072008), passa a vigorar com as seguintes modificações:
 
 “Art. 44...........................................................................................................
