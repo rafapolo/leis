@@ -16,8 +16,6 @@ ECONÔMICO SUSTENTÁVEL – FMDES
 
 Art. 1º. Fica instituído o Fundo Municipal de Desenvolvimento Econômico Sustentável – FMDES, vinculado à Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo, destinado ao financiamento e fomento de ações voltadas ao desenvolvimento do setor de serviços, industrial, tecnológico, de inovação e de empresas da cadeia de produção do Município, ao fomento de ações e de apoio, inclusive financeiro, na forma de crédito subsidiado, a microempreendedores e pequenos produtores rurais, e, ainda, na edificação, conservação e/ou manutenção de prédios e obras de infraestrutura necessários ao desenvolvimento econômico do Município de Rio Verde/GO, em conformidade com a respectiva política municipal.
 
-Art. 1º. Fica instituído o Fundo Municipal de Desenvolvimento Econômico Sustentável - FMDES, vinculado à Secretaria Municipal de Desenvolvimento Econômico Sustentável, destinado ao financiamento e fomento de ações voltadas ao desenvolvimento do setor de serviços, industrial, tecnológico, de inovação e de empresas da cadeia de produção do Município, e, ainda na edificação, conservação e/ou manutenção de prédios e obras de infraestrutura necessários ao desenvolvimento econômico do Município de Rio Verde-GO, em conformidade com a respectiva política municipal.
-
 Parágrafo único. A forma do apoio financeiro por meio de concessão de crédito subsidiado a microempreendedores e pequenos produtores rurais de que trata o caput deste artigo será tratada por lei específica.
 
 Art. 2º. Constituem recursos do FMDES:
