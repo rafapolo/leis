@@ -2813,6 +2813,13 @@ FG-5
 
 | FG-6
 
+| Monitor de vigilância Patrimonial
+
+| Monitorar/acompanhar os serviços prestados pelos vigias, visando aumento da eficiência da prestação do serviço público; garantir o cumprimento da escala de trabalho da equipe de segurança; realizar relatórios operacionais sobre as atividades sob sua responsabilidade; monitorar, inspecionar e orientar “in loco” a execução das atividades da Segurança Patrimonial; visitar periodicamente os postos de vigilância e constatar o cumprimento da escala de trabalho e solucionar os problemas operacionais dos postos de serviço, tomando as providências necessárias repassadas por seus superiores.
+
+| 4
+
+|
 | FG-6 | Agente de Contabilidade e Orçamento | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão contábil. Tem a função de controlar e executar trabalhos relacionados à contabilidade pública, tais como classificação de despesas, análise e conciliação de contas, registro de documentos e escrituração fiscal. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 | (Revogado)
 | FG-7 | Agente de Almoxarifado e Patrimônio | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de Almoxarifado e Patrimônio. Tem a função de receber e estocar os bens e materiais permanentes e de consumo. Organiza a estocagem dos materiais, de forma a preservar sua integridade física e condições de uso e organização, controle de estoque, lançamento de notas fiscais e impostos. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 3 | (Revogado)
 | FG-7
