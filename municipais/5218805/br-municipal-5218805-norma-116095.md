@@ -6670,6 +6670,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
 | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 13 17 |
+| Oficial de Diligências | 05 07 |
 | Operador de Computador [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 10 |
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
 | Operador de Máquinas Leves Operador de Máquinas Leves II [(Nomenclatura alterada para Operador de Máquinas Leves II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 10 |
