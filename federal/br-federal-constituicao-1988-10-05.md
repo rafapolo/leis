@@ -2272,6 +2272,8 @@ VIII - o ato de remoção ou de disponibilidade do magistrado, por interesse pú
 
 VIII-A - a remoção a pedido de magistrados de comarca de igual entrância atenderá, no que couber, ao disposto nas alíneas "a", "b", "c" e "e" do inciso II do _caput_ deste artigo e no art. 94 desta Constituição; [_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-130-3-outubro-2023-794770-publicacaooriginal-169562-pl.html)_
 
+VIII-B - a permuta de magistrados de comarca de igual entrância, quando for o caso, e dentro do mesmo segmento de justiça, inclusive entre os juízes de segundo grau, vinculados a diferentes tribunais, na esfera da justiça estadual, federal ou do trabalho, atenderá, no que couber, ao disposto nas alíneas "a", "b", "c" e "e" do inciso II do _caput_ deste artigo e no art. 94 desta Constituição; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-130-3-outubro-2023-794770-publicacaooriginal-169562-pl.html)
+
 IX - todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade, podendo a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, em casos nos quais a preservação do direito à intimidade do interessado no sigilo não prejudique o interesse público à informação; [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
 X - as decisões administrativas dos tribunais serão motivadas e em sessão pública, sendo as disciplinares tomadas pelo voto da maioria absoluta de seus membros; [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
