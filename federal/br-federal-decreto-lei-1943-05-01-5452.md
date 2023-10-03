@@ -1962,6 +1962,8 @@ Art. 362. As repartições às quais competir a fiscalização do disposto no pr
 
 § 3º A segunda via da relação será remetida pela repartição competente ao Serviço de Estatística da Previdência e Trabalho e a terceira via devolvida à empresa, devidamente autenticada. [(Primitivo § 2º renumerado e com redação dada pelo Decreto-Lei nº 229, de 28/2/1967)](http://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-229-28-fevereiro-1967-351770-publicacaooriginal-1-pe.html)
 
+# § 4º O disposto no § 1º deste artigo não se aplica às contratações de operações de crédito realizadas com instituições financeiras criadas por lei própria ou autorizadas a funcionar pelo Banco Central do Brasil.
+
 # Seção III
 
 # Das Penalidades
