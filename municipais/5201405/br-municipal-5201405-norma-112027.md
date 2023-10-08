@@ -741,6 +741,8 @@ Art. 80 - A alíquota de contribuição previdenciária total deverá ser de 22,
 
 § 2º. A contribuição previdenciária será de 19,24% (alíquota normal) incidente sobre a totalidade da remuneração de contribuição, incluída nesse percentual a fonte de financiamento para as despesas administrativas definida na avaliação atuarial.
 
+.
+
 I – o produto da arrecadação referente às contribuições de caráter compulsório, dos servidores ativos de qualquer dos Poderes do Município, suas autarquias e fundações na razão de 14% (quatorze por cento) sobre a remuneração de contribuição;
 
 .
@@ -753,11 +755,13 @@ III. A contribuição previdenciária de responsabilidade do Município, incluid
 
 a)    No custo normal previsto no inciso III, já está incluído o percentual de 2,00% (dois por cento) para as despesas administrativas necessárias à organização e funcionamento da unidade gestora, calculada sobre a totalidade da remuneração de contribuição dos servidores ativos efetivos e das folhas de benefícios dos aposentados e pensionistas, conforme definida na reavaliação atuarial de 2024.
 
-.
-
 IV – A contribuição previdenciária para o APARECIDAPREV será de 11% (onze por cento) do que ultrapassar o teto estabelecido pelo regime geral de previdência, como remuneração de contribuição mensal, para o servidores segurados inativos e os pensionistas, e serão exigidas a partir do primeiro dia do mês seguinte ao da publicação desta lei.
 
+.
+
 V - As alíquotas totais de contribuição previdenciária de 22,00%, incluído o custeio suplementar e a taxa de administração, sendo 11,00% a parte total do Ente e 11,00% a parte total do servidor serão revistas de acordo com as reavaliações atuariais anuais e havendo manutenção ou aumento da alíquota do Ente, a alteração poderá ser efetuada por  Autorização Legislativa.
+
+.
 
 § 3º -    Entende-se como remuneração de contribuição o valor constituído pelo vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei, incorporadas, percebidas pelo segurado, exceto:
 
