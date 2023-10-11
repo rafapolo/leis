@@ -58,6 +58,8 @@ II - no divisor, a soma dos valores de matérias-primas, produtos intermediário
 
 § 6º O Poder Executivo fixará os processos produtivos básicos, com base em proposta conjunta dos órgãos competentes do Ministério do Desenvolvimento, Indústria, Comércio e Serviços, do Ministério da Ciência, Tecnologia e Inovação e da Superintendência da Zona Franca de Manaus (Suframa), no prazo máximo de 120 (cento e vinte) dias, contado da data de protocolização junto ao Grupo Técnico Interministerial de Análise de Processos Produtivos Básicos (GT-PPB).
 
+§ 6º-A. Esgotado o prazo previsto no § 6º deste artigo, a empresa titular do projeto de fabricação poderá requerer à Suframa a definição de processo produtivo básico, que será fixado em até 60 (sessenta) dias pelo Conselho de Administração da Suframa.
+
 § 7º A redução do Imposto sobre Importação, de que trata este artigo, somente será deferida a produtos industrializados previstos em projeto aprovado pelo Conselho de Administração da Suframa que:
 
 I - se atenha aos limites anuais de importação de matérias-primas, produtos intermediários, materiais secundários e de embalagem, constantes da respectiva resolução aprobatória do projeto e suas alterações;
