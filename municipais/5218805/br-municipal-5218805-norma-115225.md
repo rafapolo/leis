@@ -16,8 +16,6 @@ Art. 3º – A Creche Municipal “Celina Lopes Goulart”, assim denominada pel
 
 Art. 4º – A Creche Municipal “Jardim Helena”, assim denominada pela Lei n. 6713, de 20 de junho de 2017, localizada na Rua JH 09, quadra 26 – Jardim Helena, passa a se denominar Centro Municipal de Educação Infantil “Professora Terezinha Vieira de Oliveira”.
 
-Art. 4º – A Creche Municipal “Jardim Helena”, assim denominada pela Lei n. 6713, de 20 de junho de 2017, localizada na Rua JH 09, quadra 26 – Jardim Helena, passa a se denominar Centro Municipal de Educação Infantil “Jardim Helena”.
-
 Art. 5º – A Creche Municipal “Terêncio Pereira Filho”, assim denominada pela Lei n. 6.934, de 29 de março de 2019, em construção na Rua Valeriano Leão, qd K, s/n, Bairro Eldorado, passa a se denominar Centro Municipal de Educação Infantil “Terêncio Pereira Filho”.
 
 Art. 6º – Esta Lei entrará em vigor na data de sua publicação.
