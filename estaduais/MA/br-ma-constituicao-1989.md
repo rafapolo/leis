@@ -876,6 +876,8 @@ IV - servidores públicos do Estado, seu regime jurídico, pro- vimento de cargo
 
 V - criação, estruturação e atribuições das Secretarias de Estado ou órgãos equivalentes e outros órgãos da administração pública estadual.
 
+Parágrafo único. (Revogado)
+
 Art. 44. É garantida a participação popular nos atos decisó- rios dos Poderes Executivo e Legislativo, dentre outras formas me- diante plebiscito, referendo ou iniciativa popular.
 
 52 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
@@ -936,7 +938,13 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 55
 
 o Presidente da Assembleia Legislativa a promulgará e, se este não o fizer, fá-lo-á, em igual prazo, o Vice-Presidente.
 
+Art. 47-A. Quando do envio à sanção governamental de projeto de lei aprovado pela Assembleia Legislativa, de que trata o art. 47, deverão ser encaminhadas também informações acerca da autoria do número do projeto e de todas as emendas aprova- das durante a tramitação do mesmo, bem como as justificativas do projeto originário e das emendas aprovadas, para ciência pelo Governador do Estado quando do exame da matéria para sanção e/ou veto.
+
 § 1° Na publicação de lei em razão de sanção governamental ou de promulgação pelo Poder Legislativo deverá constar logo abaixo do texto sancionado ou promulgado o número e a autoria do projeto de lei que a originou.
+
+§ 2° A regra estabelecida no parágrafo anterior também se aplica aos casos de sanção ou de promulgação de projetos de lei de conversão que alterem o texto original de medidas provisó- rias, de que trata o §12 do art. 42 desta Constituição, devendo ser informado logo abaixo o número da medida provisória e os números e os autores das emendas que tenham alterado o texto originário.
+
+§ 3° Em caso de veto governamental, total ou parcial, de- verá constar da exposição de motivos do veto a transcrição na íntegra da justificativa do autor do projeto originário, de forma a garantir a devida publicidade e maior transparência ao processo legislativo.
 
 Art. 48. A matéria constante de projeto de lei rejeitado so- mente poderá constituir objeto de nova proposição, na mesma sessão legislativa, mediante proposta da maioria absoluta dos
 
