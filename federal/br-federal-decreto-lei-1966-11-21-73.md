@@ -244,6 +244,8 @@ IV - Superintendente da Superintendência de Seguros Privados -SUSEP;
 
 V - representante do Banco Central do Brasil;
 
+VI - (Revogado)
+
 § 1º O CNSP será presidido pelo Ministro de Estado da Fazenda e, na sua ausência, pelo Superintendente da SUSEP.
 
 § 2º O CNSP terá seu funcionamento regulado em regimento interno.

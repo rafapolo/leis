@@ -192,6 +192,32 @@ II - a correção monetária dessas operações, em todos os casos.
 
 CAPÍTULO III
 
+Art. 29. (Revogado)
+
+Art. 30. (Revogado)
+
+Art. 31. (Revogado)
+
+Art. 32. (Revogado)
+
+Art. 33. (Revogado)
+
+Art. 34. (Revogado)
+
+Art. 35. (Revogado)
+
+Art. 36. (Revogado)
+
+Art. 37. (Revogado)
+
+Art. 38. (Revogado)
+
+Art. 39. (Revogado)
+
+Art. 40. (Revogado)
+
+Art. 41. (Revogado)
+
 CAPÍTULO IV
 
 Das Disposições Finais
