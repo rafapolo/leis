@@ -52,7 +52,13 @@
 
 **§ 1º** Os bens móveis e imóveis pertencentes ao Estado não poderão ser doados, permutados, cedidos, aforados ou alienados, senão em virtude de lei específica.
 
+**§ 1°** A alienação gratuita ou onerosa de bens imóveis do Estado depende de autorização legal específica, exceto quando forem adquiridos em processos judiciais ou por dação em pagamento, ou quando forem legalmente destinados à regularização fundiária.
+
 **§ 2º** Dependerá também de lei especial a aquisição de bens imóveis, salvo as doações não onerosas e a dação em pagamento.
+
+**§ 2°** A aquisição onerosa de bens imóveis pelo Estado depende de autorização legal específica, exceto quando decorrente de desapropriação, usucapião, dação em pagamento, adjudicação e acordos em processos judiciais.
+
+**§ 3°** A outorga de uso gratuito ou onerosa de bens móveis e imóveis do Estado, por prazo determinado ou indeterminado, será disciplinada por lei.
 
 **CAPÍTULO II**
 
@@ -635,6 +641,8 @@
 **XXVI -** aprovar, previamente, por voto nominal, após arguição em sessão pública, a escolha de dois membros, que comporão o Conselho do Tribunal de Contas do Estado, indicados pelo Governador; (Redação dada Emenda Constitucional nº 10, de 20/04/1995)
 
 **XXVII -** autorizar, previamente, a alienação ou cessão de uso de bens móveis e imóveis do Estado;
+
+**XXVII –** autorizar a alienação, aquisição ou cessão de uso de bens móveis e imóveis do Estado, nos termos desta Constituição;
 
 **XXVIII -** aprovar, previamente, por voto secreto, a indicação de candidatos, nos casos previstos nesta Constituição.
 
