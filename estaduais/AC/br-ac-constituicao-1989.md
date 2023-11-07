@@ -2122,6 +2122,8 @@
 
 **§ 4°** As emendas individuais ao projeto de lei orçamentária serão aprovadas no percentual de 3,5% (três inteiros e cinco décimos por cento), relativo ao somatório da receita tributária, efetivamente realizada no exercício anterior, ao do encaminhamento do projeto de lei orçamentária, observado que cinquenta por cento serão destinados às ações de serviços públicos de educação, saúde, infraestrutura e segurança pública e o restante dos recursos serão alocados em quaisquer funções orçamentária.
 
+**§ 4º** As emendas individuais ao projeto de lei orçamentária, de execução obrigatória, serão aprovadas no percentual de 6,80% (seis inteiros e oitenta pontos percentuais) da Receita Tributária, deduzidas as obrigações constitucionais de transferência para os municípios, educação e saúde, efetivamente realizada no exercício anterior, ao do encaminhamento do projeto de lei orçamentária, observado que cinquenta por cento serão destinados às ações de serviços públicos, de educação, saúde, infraestrutura e segurança pública e o restante dos recursos serão alocados em quaisquer funções orçamentárias.
+
 **§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
 
 **§ 5º** É obrigatória a execução, orçamentária e financeira das programações a que se refere o § 4º deste artigo.
@@ -2140,7 +2142,11 @@
 
 **§ 9º** O valor global das emendas parlamentares será de R$ 24.000.000,00 (vinte quatro milhões de reais), cabendo a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre definir a quantidade e o valor das emendas individuais, bem como, o limite para cada parlamentar.
 
+**§ 9°** Cabe a Comissão de Orçamento e Finanças da Assembleia Legislativa do Estado do Acre, conforme prevê o § 4º deste artigo, definir a quantidade e o valor das emendas individuais.
+
 **§ 10** As emendas individuais poderão ser alteradas em sua destinação e/ou aplicação, obedecendo ao disposto no § 4º, até o final do primeiro semestre do exercício financeiro vigente.
+
+**§ 10.** As emendas não executadas por impossibilidade técnica, devidamente fundamentada, poderão ser remanejadas, pelo autor, até 15 de dezembro do exercício financeiro vigente.
 
 **Art. 160-A.** As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos aos Municípios por meio de:
 
