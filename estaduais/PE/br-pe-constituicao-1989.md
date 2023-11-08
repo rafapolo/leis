@@ -208,6 +208,7 @@ dezembro do último ano de mandato e 1º de fevereiro do ano subseqüente.
 § 2º No
 primeiro ano de Legislatura, a Assembleia Legislativa reunir-se-á em sessão
 preparatória, a partir de 1º de fevereiro para a posse dos Deputados e eleição
+da Mesa.
 
 extraordinária da Assembléia Legislativa far-se-á:
 
