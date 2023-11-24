@@ -1130,6 +1130,12 @@ Art. 63. Aplicam-se ao Governador e ao Vice-Governador, no que couber, as proibi
 
 Parágrafo único. Perderá o mandato o Governador que assu- mir cargo ou funções na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público, observado o disposto no art. 20, I, IV e V desta Constituição.
 
+Art. 63-A. Findo o mandato do Governador do Estado, quem o houver exercido, em caráter permanente, terá direito a utilizar os serviços de 5 (cinco) servidores para atividades de apoio pessoal, bem como um veículo oficial.
+
+§ 1° A equipe de servidores a que se refere este artigo será de livre escolha do ex-Governador ao qual irão servir e será composta de três cargos em comissão de Símbolo Isolado, um de Símbolo DGA e um motorista pertencente ao quadro da Polícia Militar ou do Corpo de Bombeiros Militar.
+
+§ 2° Os servidores mencionados no § 1º gozarão de todas as prerrogativas e perceberão as mesmas vantagens dos que servem ao Governador em exercício, garantido, no que couber, o recebi- mento cumulativo da representação atribuída aos cargos Isolados de provimento em comissão.
+
 Seção II Das atribuições do Governador do Estado
 
 Art. 64. Compete, privativamente, ao Governador do Estado:
