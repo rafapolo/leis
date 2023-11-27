@@ -7378,6 +7378,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VII - A | R$ 1.328,93 |
 | 50 | MERENDEIRA [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | MONITOR DE TRANSPORTE COLETIVO URBANO | \- | sing. | IV-A | \- |
 | \- | MONITOR DE TRANSPORTE ESCOLAR | \- | I | I - A | \- |
 | II | II - A | \- |
 | 51 | MOTORISTA DE VEÍCULOS LEVES | R$ 659,82 | I | IV - A | R$ 991,67 |
