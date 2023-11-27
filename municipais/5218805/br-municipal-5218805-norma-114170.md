@@ -1806,9 +1806,9 @@ V - afastamento por convocação para o serviço militar;
 
 VI - licença para frequência a curso de doutorado, mestrado, especialização, capacitação, treinamento ou aperfeiçoamento;
 
-VII - afastamento para exercício de mandato eletivo;
-
 VIII - licença para desempenho de mandato classista;
+
+IX - licença para atividade política
 
 Parágrafo único. Para os efeitos deste artigo, suspensão é a cessação temporária da computação do tempo, e reiniciando-se a sua contagem a partir do cumprimento do disposto nos itens acima.
 
@@ -1822,9 +1822,9 @@ III - faltas injustificadas superiores a 10 (dez) dias, consecutivos ou não, no
 
 IV - sanção disciplinar aplicada ao servidor por decisão irrecorrível, seja ela de que natureza for, nos termos deste Estatuto.
 
-V - licença para atividade política.
-
 VI - três ou mais avaliações de desempenho, consecutivas ou não, que resultem em pontuação inferior a 400 (quatrocentos) pontos dentro do período aquisitivo.
+
+VII - afastamento para exercício de mandato eletivo.
 
 Parágrafo único. Interrupção, para os efeitos deste artigo, é a parada na contagem do tempo, para dar início a nova contagem a partir da cessação do referido ato.
 
