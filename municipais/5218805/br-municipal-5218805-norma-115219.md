@@ -10,11 +10,7 @@ Cria o Conselho Municipal de Agricultura, Pecuária e Abastecimento e dá outras
 
 Art. 1º Em cumprimento às disposições do art. 219 e seguintes da Lei Orgânica Municipal fica criado o CONSELHO MUNICIPAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO - COMAPA, órgão de participação direta da comunidade na Administração Pública Municipal, que tem por objetivo:
 
-Art. 1º Em cumprimento às disposições do art. 219 e seguintes da Lei Orgânica Municipal, fica criado o CONSELHO MUNICIPAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO – CMPA, órgão de participação direta da comunidade na Administração Pública Municipal, que tem por objetivo:
-
 I - formular, propor, avaliar e fiscalizar ações e políticas públicas que visem o desenvolvimento sustentável da produção agrícola e do abastecimento de produtos de origem agropecuária, a partir de iniciativas governamentais ou em parceria com agentes privados, sempre preservando o interesse público;
-
-I - formular, propor, avaliar e fiscalizar ações e políticas públicas que visem o desenvolvimento da produção agrícola e do abastecimento de produtos de origem agropecuária, a partir de iniciativas governamentais ou em parceria com agentes privados, sempre preservando o interesse público;
 
 II - promover a geração, difusão e democratização do conhecimento e novas técnicas, e incentivar a introdução e adaptação à realidade local de técnicas já existentes;
 
@@ -24,49 +20,31 @@ IV - promover e incentivar estudos, eventos e pesquisas nas áreas relacionadas 
 
 V - contribuir na política de produção agrícola e de abastecimento a ser implantado pelo Poder Público Municipal, visando o desenvolvimento sustentável da agricultura e pecuária no Município;
 
-V - contribuir na política de produção agrícola e de abastecimento a ser implantada pelo Poder Público Municipal, visando o desenvolvimento sustentado da agricultura no Município.
-
 VI - assessorar a Secretaria Municipal de Agricultura, Pecuária e Abastecimento na definição das diretrizes e prioridades das ações políticas a serem implementadas, com vistas ao desenvolvimento dos setores agropecuário e de abastecimento alimentar;
+
+VII - avaliar o desempenho dos setores Agropecuário e de Abastecimento alimentar do Município, recomendando medidas necessárias ao seu bom desempenho;
 
 VIII - aprovar e alterar o respectivo regulamento.
 
 Art. 2º O COMAPA será constituído por 09 (nove) membros, titulares e respectivos suplentes, com a seguinte composição:
 
-Art. 2º O CMPA será constituído por 17 (dezessete) membros, titulares e respectivos suplentes, com mandatos renováveis a cada 2 (dois) anos, com a seguinte composição:
-
 I - 01 (um) representante do Sindicato dos Trabalhadores Rurais de Rio Verde;
-
-I - 4 (quatro) representantes do Poder Executivo Municipal, indicados pelo Senhor Prefeito e escolhidos entre os órgãos do Município com ação no meio rural local;
 
 II - 01 (um) representante do Sindicato Rural de Rio Verde;
 
-II - 3 (três) representantes do escritório local da Secretaria Estadual de Agricultura, Pecuária e Abastecimento;
-
 III - 01 (um) representante da Associação dos Agricultores Tradicionais;
-
-III - 3 (três) representantes das instituições de ensino superior e médio tecnológico, relacionados às ciências agrárias;
 
 IV - 01 (um) representante da Associação dos Agricultores da Reforma Agrária;
 
-IV - 1 (um) representante de sindicato patronal, indicado pelo Presidente;
-
 V - 01 (um) representante de Instituições de Ensino Superior relacionado as Ciências Agrárias;
-
-V - 1 (um) representante de sindicato representativo dos trabalhadores rurais, indicado pelo Presidente;
 
 VI - 01 (um) representante da Secretaria Municipal de Infraestrutura Rural;
 
-VI - 4 (quatro) representantes dos agricultores familiares, sendo 2 (dois) de origem dos assentamentos feitos pelo INCRA e 2 (dois) de origem de agricultores familiar tradicionais, indicados pela Conferência Municipal sobre Agricultura, Pecuária e Abastecimento, realizada pela Secretária Municipal de Agricultura, Pecuária e Abastecimento;
-
 VII - 01 (um) representante da Secretaria Municipal de Meio Ambiente;
-
-VII - 1 (um) representante do Poder Legislativo Municipal.
 
 VIII - 01 (um) representante da Agência Goiana de Assistência Técnica, Extensão Rural e Pesquisa Agropecuária – EMATER;
 
 IX - 01 (um) representante da Secretaria Municipal de Agricultura, Pecuária e Abastecimento, da figura de seu Secretário Municipal.
-
-Parágrafo Único – O CMPA será presidido pelo Secretário Municipal de Agricultura, Pecuária e Abastecimento.
 
 § 1º Excetuando-se o Secretário Municipal de Agricultura, Pecuária e Abastecimento, que é membro nato do Conselho, os demais representantes terão mandato de 02 (dois) anos, permitida a recondução.
 
@@ -82,33 +60,19 @@ Art. 2º-A Todos os Conselheiros Titulares e Suplentes devem ser indicados forma
 
 Art. 3º Fica instituída a Conferência Municipal sobre Agricultura, Pecuária e Abastecimento, evento anual destinado a avaliar, debater, propor e elaborar políticas e ações na área de agricultura e abastecimento de produtos agropecuários, no que concerne as diferentes ações públicas, e traçar as respectivas diretrizes políticas de interesse do  Município, voltadas à esfera pública municipal e em cooperação com outras esferas  públicas e setores privados.
 
-Parágrafo Único – Cabe ao Poder Executivo Municipal a convocação da 1a Conferência, sendo as demais convocadas e organizadas pelo CMPA.
-
 § 1º Cabe ao Poder Executivo Municipal a convocação da 1ª Conferência, sendo as demais convocadas e organizadas pelo COMAPA.
-
-Parágrafo Segundo – A Conferência proporá as prioridades para os investimentos no Município e tratará sobre mecanismos de captação de recursos.
 
 § 2º A Conferência proporá as prioridades para os investimentos no Município e tratará sobre mecanismos de captação de recursos.
 
-Parágrafo Terceiro – Em seu encerramento, a Conferência elegerá os representantes do CMPA relacionados no art. 20, inciso VI, cabendo ao Poder Executivo a primeira escolha.
-
 Art. 4º Compete ao COMAPA:
-
-Art. 4º Compete ao CMPA:
 
 I - elaborar o seu Regimento Interno, que será homologado pelo Poder Executivo;
 
 II - reunir-se ordinariamente a cada 02 (dois) meses;
 
-II - reunir-se ordinariamente uma vez por mês;
-
 III - promover com a participação de entidades civis organizadas, encontros, palestras, debates e seminários sobre temas ligados à agricultura, pecuária e abastecimento;
 
-III - promover, com a participação de entidades civis organizadas, encontros, palestras, debates e seminários sobre temas ligados à agricultura e abastecimento;
-
 IV - colaborar na articulação das ações entre os vários organismos públicos e privados envolvidos na formulação da política de produção agrícola e abastecimento de produtos agropecuários com outras cidades, Estados, União e parcerias internacionais, em especial com a região de Rio Verde;
-
-IV - colaborar na articulação das ações entre os vários organismos públicos e privados envolvidos na formulação da política de produção agrícola e abastecimento de produtos agropecuários com outras cidades, Estados, União e, em especial, com a região de Rio Verde;
 
 V - assessorar o Poder Executivo Municipal no que concerne ao aperfeiçoamento profissional e à introdução de métodos de trabalho e técnicas operacionais, visando a qualificação da esfera pública municipal na prestação de serviços públicos;
 
@@ -126,13 +90,9 @@ XI - incentivar e apoiar as iniciativas e políticas públicas destinadas a impl
 
 Art. 5° O COMAPA contará com Diretoria Executiva vinculada ao Gabinete do Secretário Municipal da Agricultura, Pecuária e Abastecimento.
 
-Art. 5º O CMPA contará com Diretoria Executiva vinculada ao Gabinete do Secretário Municipal da Agricultura, Pecuária e Abastecimento.
-
 Art. 6º Compete à Diretoria Executiva:
 
 I - executar e operacionalizar as deliberações do COMAPA;
-
-I - executar e operacionalizar as deliberações do CMPA;
 
 II - organizar as reuniões e dar suporte às atividades cotidianas do Conselho;
 
