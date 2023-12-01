@@ -374,6 +374,8 @@ VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linh
 
 Art. 20-A. A Diretoria de Regulação é o órgão da AMAE responsável pela execução das atividades relacionadas à regulação dos serviços públicos de saneamento básico.
 
+Art. 20-A. Aplica-se ao cargo de Procurador Autárquico da AMAE, no que se refere aos critérios para progressão vertical e horizontal na carreira, as mesmas regras previstas para o cargo de Procurador do Município, especialmente aquelas dispostas no art. 1º, § 3º, da Lei Complementar n° 3.853/1999 e artigos 44 e 47 da Lei Complementar n° 5.564/2009.
+
 § 1º Ao Diretor de Regulação da AMAE compete exercer a chefia e coordenação superior das atividades da respectiva diretoria e atividades subordinadas.
 
 § 2º O Diretor de Regulação da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
@@ -929,8 +931,6 @@ Art. 49. A multa poderá ser imposta isoladamente ou em conjunto com outra sanç
 Parágrafo único. O pagamento de multa não exime o infrator da obrigação de reparar os danos resultantes da infração, caso existam.
 
 Art. 50-A. No caso de não atingimento das metas de universalização e não intermitência do abastecimento, de redução de perdas e de melhoria dos processos de tratamento, conforme definido no art. 11-B da Lei Federal nº 11.445/2007, deverá ser iniciado processo administrativo pela AMAE com o objetivo de avaliar as ações a serem adotadas, incluídas as medidas sancionatórias, com eventual declaração de caducidade da concessão, assegurado o direito à ampla defesa.
-
-Art. 50. A pena de caducidade implicará a extinção da outorga e será aplicada conforme os termos da lei, em normas de referência da ANA e/ou nos instrumentos específicos de delegação.
 
 Art. 51. A declaração de inidoneidade será aplicada a quem tenha praticado atos ilícitos, visando frustrar os objetivos e metas de concessão, contrato, permissão ou autorização.
 
