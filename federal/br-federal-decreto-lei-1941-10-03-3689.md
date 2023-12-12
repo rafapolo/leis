@@ -1552,11 +1552,13 @@ Parágrafo único. O acusado, que não for pobre, será obrigado a pagar os hono
 
 Art. 264. Salvo motivo relevante, os advogados e solicitadores serão obrigados, sob pena de multa de cem a quinhentos mil-réis, a prestar seu patrocínio aos acusados, quando nomeados pelo juiz.
 
-Art. 265 [redação anterior não preservada na fonte]
+Art. 265. O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, sob pena de responder por infração disciplinar perante o órgão correicional competente.
 
 § 1º A audiência poderá ser adiada se, por motivo justificado, o defensor não puder comparecer. [(Parágrafo único transformado em § 1º e com nova redação dada pela Lei nº 11.719, de 20/6/2008, publicada no DOU de 23/6/2008, em vigor 60 dias após a publicação)](http://www2.camara.leg.br/legin/fed/lei/2008/lei-11719-20-junho-2008-576878-norma-pl.html)
 
 § 2º Incumbe ao defensor provar o impedimento até a abertura da audiência. Não o fazendo, o juiz não determinará o adiamento de ato algum do processo, devendo nomear defensor substituto, ainda que provisoriamente ou só para o efeito do ato.
+
+§ 3º Em caso de abandono do processo pelo defensor, o acusado será intimado para constituir novo defensor, se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado dativo para a sua defesa.
 
 Art. 266. A constituição de defensor independerá de instrumento de mandato, se o acusado o indicar por ocasião do interrogatório.
 

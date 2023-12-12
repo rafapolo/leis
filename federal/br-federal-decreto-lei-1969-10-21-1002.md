@@ -764,11 +764,17 @@ Nomeação preferente de advogado
 
 Defesa de praças
 
+§ 5º (Revogado)
+
 Abandono do processo
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º O defensor não poderá abandonar o processo sem justo motivo, previamente comunicado ao juiz, sob pena de responder por infração disciplinar perante o órgão correicional competente.
 
 Sanções no caso de abandono do processo
+
+§ 7º (Revogado)
+
+§ 8º Em caso de abandono do processo pelo defensor, o acusado será intimado para constituir novo defensor, se assim o quiser, e, na hipótese de não ser localizado, deverá ser nomeado defensor público ou advogado dativo para a sua defesa.
 
 Nomeação de curador
 
