@@ -254,6 +254,8 @@ I - COFINS que houver sido compensada, nos termos do art. 8º da Lei nº 9.718, 
 
 II - CSLL devida, após a compensação de que trata o inciso I.
 
+Art. 24. (Revogado)
+
 Art. 25. O valor recebido de pessoa jurídica de direito público a título de auxílio-moradia, não integrante da remuneração do beneficiário, em substituição ao direito de uso de imóvel funcional, considera-se como da mesma natureza deste direito, não se sujeitando à incidência do imposto de renda, na fonte ou na declaração de ajuste.
 
 Art. 26. A base de cálculo do imposto de renda incidente na fonte sobre prêmios de resseguro cedidos ao exterior é de oito por cento do valor pago, creditado, entregue, empregado ou remetido.
@@ -263,6 +265,8 @@ Art. 27. As missões diplomáticas e repartições consulares de caráter perman
 § 1º No caso de missão diplomática e repartição consular, o disposto neste artigo aplicar-se-á, apenas, na hipótese em que a legislação de seu país dispense, em relação aos impostos incidentes sobre o valor agregado ou sobre a venda a varejo, conforme o caso, tratamento recíproco para as missões ou repartições brasileiras localizadas, em caráter permanente, em seu território.
 
 § 2º O ressarcimento a que se refere este artigo será efetuado segundo normas estabelecidas pela Secretaria da Receita Federal.
+
+Art. 28. (Revogado)
 
 Art. 29. Aplica-se o regime tributário de que trata o art. 81 da Lei nº 8.981, de 20 de janeiro de 1995, aos investidores estrangeiros, pessoas físicas ou jurídicas, residentes ou domiciliados no exterior, que realizam operações em mercados de liquidação futura referenciados em produtos agropecuários, nas bolsas de futuros e de mercadorias.
 
