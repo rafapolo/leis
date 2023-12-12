@@ -6,6 +6,10 @@ O PRESIDENTE DA REPÚBLICA, usando das atribuições que lhe confere o § 1º do
 
 DECRETA:
 
+Art. 1º (Revogado)
+
+Art. 2º (Revogado)
+
 CAPÍTULO I
 
 DEFINIÇÃO E COMPETÊNCIA
@@ -17,6 +21,18 @@ a) executar com exclusividade, ressalvas as missões peculiares das Forças Arma
 b) atuar de maneira preventiva, como força de dissuasão, em locais ou áreas específicas, onde se presuma ser possível a perturbação da ordem;
 
 c) atuar de maneira repressiva, em caso de perturbação da ordem, precedendo o eventual emprego das Forças Armadas;
+
+d) (Revogado)
+
+e) (Revogado)
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+Art. 4º (Revogado)
 
 CAPÍTULO II
 
@@ -66,9 +82,15 @@ CAPÍTULO VI
 
 DA COMPETÊNCIA DO ESTADO-MAIOR DO EXÉRCITO, ATRAVÉS DA INSPETORIA-GERAL DAS POLÍCIAS MILITARES
 
+Art. 21. (Revogado)
+
 CAPÍTULO VII
 
 DAS VEDAÇÕES, DOS DIREITOS, DOS DEVERES, DA REMUNERAÇÃO, DAS PRERROGATIVAS, DA INATIVIDADE E DA PENSÃO
+
+Art. 22. (Revogado)
+
+Art. 23. (Revogado)
 
 Art. 24. Os direitos, os deveres, a remuneração, as prerrogativas e outras situações especiais dos militares dos Estados, do Distrito Federal e dos Territórios são estabelecidos em leis específicas dos entes federativos, nos termos do § 1º do art. 42, combinado com o inciso X do § 3º do art. 142 da Constituição Federal.
 
@@ -133,6 +155,8 @@ II - requisitos para o ingresso de militares temporários, mediante processo sel
 § 2º Cessada a vinculação do militar temporário à respectiva corporação, o tempo de serviço militar será objeto de contagem recíproca para fins de aposentadoria no Regime Geral de Previdência Social ou em regime próprio de previdência social, sendo devida a compensação financeira entre os regimes.
 
 Art. 24-J. O tempo de serviço militar e o tempo de contribuição ao Regime Geral de Previdência Social ou a regime próprio de previdência social terão contagem recíproca para fins de inativação militar ou aposentadoria, e a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição referentes aos demais regimes.
+
+Art. 25. (Revogado)
 
 CAPÍTULO VIII
 
