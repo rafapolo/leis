@@ -2124,9 +2124,13 @@
 
 **§ 4º** As emendas individuais ao projeto de lei orçamentária, de execução obrigatória, serão aprovadas no percentual de 6,80% (seis inteiros e oitenta pontos percentuais) da Receita Tributária, deduzidas as obrigações constitucionais de transferência para os municípios, educação e saúde, efetivamente realizada no exercício anterior, ao do encaminhamento do projeto de lei orçamentária, observado que cinquenta por cento serão destinados às ações de serviços públicos, de educação, saúde, infraestrutura e segurança pública e o restante dos recursos serão alocados em quaisquer funções orçamentárias.
 
+**§ 4°** As emendas individuais ao projeto de lei orçamentária, de execução obrigatória, serão aprovadas no percentual de 6,80% (seis inteiros e oitenta centésimos por cento) da Receita Tributária, deduzidas as obrigações constitucionais de transferência para os municípios, educação e saúde, efetivamente realizada no exercício anterior, ao do encaminhamento do projeto de lei orçamentária, observado que, no mínimo, cinquenta por cento serão destinados às ações de serviços públicos, de educação, esporte, cultura, assistência social, saúde, infraestrutura e segurança pública e o restante dos recursos será alocado em quaisquer funções orçamentárias.
+
 **§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
 
 **§ 5º** É obrigatória a execução, orçamentária e financeira das programações a que se refere o § 4º deste artigo.
+
+**§ 5º** Pelo menos 50% (cinquenta por cento) das transferências especiais de que trata o inciso do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1° deste artigo
 
 **§ 6º** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo, até o limite de dez por cento da reserva de contingência realizada no exercício anterior.
 
@@ -2151,6 +2155,8 @@
 **Art. 160-A.** As emendas individuais impositivas apresentadas ao projeto de lei orçamentária anual poderão alocar recursos aos Municípios por meio de:
 
 **I -** transferência especial; ou
+
+**I –** transferência especial, com ou sem finalidade definida.
 
 **II -** transferência com finalidade definida.
 
