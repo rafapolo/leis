@@ -4,7 +4,7 @@ Altera a legislação do imposto sobre a renda no que se refere aos incentivos f
 
 O PRESIDENTE DA REPÚBLICA, no uso do da atribuição que lhe confere o art. 62 da Constituição, adota a seguinte Medida Provisória, com força de lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Sem prejuízo das demais normas em vigor aplicáveis à matéria, a partir do ano-calendário de 2000, as pessoas jurídicas que tenham projeto protocolizado e aprovado até 31 de dezembro de 2028 para instalação, ampliação, modernização ou diversificação, enquadrado em setores da economia considerados, em ato do Poder Executivo, prioritários para o desenvolvimento regional, nas áreas de atuação da Superintendência do Desenvolvimento do Nordeste (Sudene) e da Superintendência do Desenvolvimento da Amazônia (Sudam), terão direito à redução de 75% (setenta e cinco por cento) do imposto sobre a renda e adicionais calculados com base no lucro da exploração.
 
 § 1º A fruição do benefício fiscal referido no caput deste artigo dar-se-á a partir do ano-calendário subseqüente àquele em que o projeto de instalação, ampliação, modernização ou diversificação entrar em operação, segundo laudo expedido pelo Ministério da Integração Nacional até o último dia útil do mês de março do ano-calendário subsequente ao do início da operação.
 
@@ -38,7 +38,7 @@ Art. 1º-A [(VETADO na Lei nº 14.227, de 20/10/2021)](https://www2.camara.leg.b
 
 Art. 2º Fica extinto, relativamente ao período de apuração iniciado a partir de 1º de janeiro de 2001, o benefício fiscal de redução do imposto sobre a renda e adicionais não restituíveis, de que trata o art. 14 da Lei nº 4.239, de 27 de junho de 1963, e o art. 22 do Decreto-Lei nº 756, de 11 de agosto de 1969, exceto para aqueles empreendimentos dos setores da economia que venham a ser considerados, pelo Poder Executivo, prioritários para o desenvolvimento regional, e para os que têm sede na área de jurisdição da Zona Franca de Manaus.
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º Sem prejuízo das demais normas em vigor sobre a matéria, fica mantido, até 31 de dezembro de 2028, o percentual de 30% (trinta por cento) previsto no inciso I do caput do art. 2º da Lei nº 9.532, de 10 de dezembro de 1997, para empreendimentos dos setores da economia que venham a ser considerados, em ato do Poder Executivo, prioritários para o desenvolvimento regional.
 
 Art. 4º Os arts. 5º, 9º e 21 da Lei nº 8.167, de 16 de janeiro de 1991, passam a vigorar com as seguintes alterações:
 
