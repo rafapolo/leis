@@ -998,6 +998,8 @@ Art. 138 - Nas Áreas de Preservação Permanente - APPs fica proibida qualquer 
 
 Parágrafo único: considera-se para efeitos do caput deste artigo, estruturas que viabilizem parque urbano tais como: pista de caminhada, academia aberta, pavimentação com piso drenante, pergolado, desde que descoberto, sede de policiamento municipal.
 
+.
+
 Art. 139 - A comprovação da existência ou não de nascentes, olhos d’água e/ou outros elementos geradores de APP’s será feita via cadastro oficial do Município e/ou apresentação de levantamento georreferenciado validado pela Secretaria de Meio Ambiente.
 
 Art. 140 – Vetado.
@@ -1105,6 +1107,8 @@ Art. 157-A Excepcionalmente os parâmetros de Eixo de Integração III podem se 
 Parágrafo único. As glebas de uma mesma matrícula no Registro Imobiliário, que contiverem área de mais de 50% (cinquenta por cento) dentro do Perímetro Urbano de extensão do Eixo de Integração deverão ser consideradas como se estivessem integralmente dentro dele para todos os fins previstos em lei.
 
 Art. 157 A - Excepcionalmente os parâmetros de Eixo de Integração III deverão se estender ao longo da quadra lindeira à ele, limitada a extensão de 250m (duzentos e cinquenta metros). A aprovação de empreendimentos nas ruas que possuam zoneamento de Eixo de Integração III, mas com largura inferior a 15,00m (quinze metros), não enquadrados em residencial unifamiliar ou com graus de incomodidade III e IV, ficam condicionados a um Parecer específico para aprovação da atividade considerando a largura da via emitido pela secretaria responsável pela mobilidade e trânsito.
+
+.
 
 Art. 158 - Nem todas as vias arteriais ou coletoras são classificadas como eixos de integração.
 
@@ -1307,6 +1311,8 @@ VI - galpões e usinas de reciclagem;
 VII - terminais de transporte;
 
 VIII- transportadoras, garagens de veículos de transporte de passageiros, concessionárias com área superior a 360,00m² (trezendo e sessenta metros quadrados);
+
+.
 
 IX - estabelecimento de saúde com área igual ou superior a 500m² (quinhentos metros quadrados);
 
@@ -1512,6 +1518,8 @@ Art. 219 - É facultado, mediante aprovação prévia do Município, a edificaç
 
 Parágrafo único: Admite-se, conforme legislação específica, a contratação de parcerias junto ao setor público e privado para exploração comercial de Áreas Verdes em loteamentos existentes ou a serem aprovados conforme regulamento a ser estabelecido pelo Poder Executivo.
 
+.
+
 Art. 220 - Mesmo em área urbana, não será permitido o parcelamento do solo:
 
 I - em terrenos alagadiços e sujeitos a inundações;
@@ -1596,9 +1604,9 @@ I - Vetado;
 
 II - Vetado.
 
-****
-
 Artigo 224 A - Os projetos de parcelamento de solo, nas modalidades de loteamento, loteamento de acesso restrito, PUE e remanejamento para fins de novo loteamento deverão reservar, no mínimo 15% (quinze por cento) da área urbanizável para áreas públicas municipais, sendo no mínimo 10% (dez por cento) de área institucional e 5% (cinco por cento) para áreas verdes.
+
+.
 
 ****
 
@@ -1622,7 +1630,7 @@ Art. 224-C. A reserva da área urbanizável destinada para área institucional p
 
 Art. 225 - As áreas classificadas pelo Zoneamento, Uso e Ocupação do Solo como Zona Parque, além do limite da APP, poderão ser parte das áreas institucionais e áreas verdes doadas ao Município na ocasião do parcelamento do solo, desde que limitada a 3% (três por cento) da área urbanizada total da gleba, mediante análise de conveniência e interesse público com parecer do Comitê Técnico de Análise de Uso e Ocupação do Solo e Diretrizes Viárias.
 
-Art. 225 - As áreas classificadas pelo Zoneamento, Uso e Ocupação do Solo como Zona Parque poderão ser parte das áreas institucionais e áreas verdes doadas ao Município na ocasião do parcelamento do solo.
+.
 
 Art. 226 - Vetado.
 
@@ -1638,7 +1646,11 @@ Art. 229-B. O fracionamento ou a urbanização de glebas com área inferior a 20
 
 Art. 230-B. A aprovação e funcionamento de empresas destinadas a produção, geração e distribuição de energia renovável, poderá ocorer em glebas não parceladas, desde que respeitadas as Diretrizes de Ocupação e apresentado Estudo de Impacto de Vizinhança, conforme previso nesta lei.
 
+.
+
 Art. 229-C. Glebas com área urbanizável inferior a 5.000,00m² (cinco mil metros quadrados) ficam isentas de doação de áreas públicas, desde que respeitem as Diretrizes de Parcelamento emitidas pela secretaria responsável.
+
+.
 
 Art. 230 - As glebas com área igual ou superior a 20.000m² (vinte mil metros quadrados) e face superior a 200m (duzentos metros) estão sujeitas à obrigatoriedade do parcelamento prévio, nos termos estabelecidos por esta Lei.
 
@@ -1756,6 +1768,8 @@ Art. 249-B. Admitir-se-á desmembramento de terrenos em Eixo de Integração III
 
 •    Profundidade mínima de 20,00m (vinte metros).
 
+.
+
 Art. 250 - Os lotes de esquina deverão apresentar largura/profundidade mínima de 13m (treze metros) e a aresta em chanfro ou arco.
 
 Art. 251 - Os lotes de esquina deverão ter área mínima ao menos 10% (dez por cento) maior do que aquela estabelecida para a zona ou eixo de integração.
@@ -1784,13 +1798,19 @@ Art. 256 - Nos Eixos de Integração I, II,e III os loteamentos de acesso restri
 
 Parágrafo único: É facultado ao empreendedor a substituição de até 50% (cinquenta por cento) da extensão de que trata o caput deste artigo por área intra-muro, desde que garanta permeabilidade visual.
 
+.
+
 Art. 257. É facultada a execução de portaria de acesso ao parcelamento de acesso     restrito, junto aos eixos e vias arteriais, desde que apresente faixa de desaceleração     e extensão máxima de 100m (cem metros).
 
 **.**
 
 § 1º. Admitir-se-á construção de guarita de segurança sobre ilha de no máximo 10,00m² (dez metros quadrados), associada ou não à cobertura de proteção sobre via pública de até 400,00m² (quatrocentros metros quadrados).
 
+.
+
 § 2º. Os lotes destinados/ocupados exclusivamente por complexo de portaria e administração terão parâmetros urbanísticos flexibilizados exceto quanto à atividade, índice de ocupação, coeficiente de aproveitamento, permeabilidade e, desde que a estrutura seja executada integralmente dentro dos limites dos lotes.
+
+.
 
 Art. 258 - Todos os loteamentos de acesso restrito deverão satisfazer as seguintes exigências:
 
@@ -1864,7 +1884,7 @@ Do Condomínio Edilício
 
 Art. 271 - Os condomínios edilícios horizontais, em loteamento aprovados anteriormente à vigência da Lei Complementar nº 124, de14 de dezembro de 2016, estão adstritos à construção de habitação seriada e não ultrapassarão o tamanho de 40.000m² (quarenta mil metros quadrados) de área urbanizável.
 
-Art. 271 - Os condomínios edilícios horizontais estão adstritos à construção de habitação seriada e não ultrapassarão o tamanho de 20.000m² (vinte mil metros quadrados) de área urbanizável.
+.
 
 Art. 272 - Vetado.
 
@@ -1962,7 +1982,7 @@ d) quando for o caso, demonstração do impacto no sistema de coleta e destinaç
 
 II - laudo de viabilidade técnica de implantação de rede de distribuição de energia elétrica e comunicações.
 
-Art. 285 - Fica vedado o loteamento de parte de uma gleba sem antes proceder ao desmembramento da parte que será parcelada.
+. (Revogado)
 
 Art. 286 - O poder público pode solicitar complementação de informações e/ou pareceres de outros órgãos de acordo com a localização e características do loteamento proposto.
 
@@ -2099,6 +2119,8 @@ Art. 299 A. Fica permitido o descaucionamento parcial de lotes para sua comercia
 § 2º. Após compatibilização das informações, será emitido Decreto com o descaucionamento dos referidos lotes.
 
 § 3º.  O descaucionamento parcial será previsto para os casos de garantia de imóvel por escritura pública, carta fiança, seguro garantia ou qualquer outro meio permitido por Lei.
+
+.
 
 Art. 300 - Tendo sido cumpridas todas as exigências, o Poder Executivo expedirá Decreto de Criação do Loteamento, o qual deverá conter:
 

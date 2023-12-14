@@ -308,127 +308,7 @@ CAPÍTULO V
 
 DAS ESTAÇÕES RÁDIO BASE
 
-Art. 46 - Ficam estabelecidas as normas para a instalação de fontes não ionizantes nos termos da presente Lei.
-
-§1º. São fontes não ionizantes as Estações Rádio Base (ERB) de telefonia móvel e fixa, as antenas de recepção e emissões de sinais de TV, as de rádio FM e AM, radiocomunicação e similares
-
-§2º. São consideradas torres as estruturas de característica vertical com altura superior a 15 metros, contados a partir da base de sustentação do solo.
-
-§3º. Todas as fontes não ionizantes, com estrutura em torre, necessitam de licenciamento ambiental, licença prévia e de instalação, por caracterizarem atividades potencialmente poluidoras.
-
-§4º. Todas as antenas necessitam de licença pra funcionamento.
-
-.
-
-Art. 47 É vedada a instalação de Estações Rádio Base (ERB), microcélulas de telefonia celular e equipamentos afins sem o devido alvará de licença, aprovado pelas secretarias responsáveis pelo licenciamento ambiental e licenciamento de obras.
-
-.
-
-Art. 48 É vedada a instalação de Estações Rádio Base (ERB), microcélulas de telefonia celular e equipamentos afins nas seguintes situações:
-
-I - quando o ponto de emissão de radiação da antena transmissora estiver a uma distância inferior a 50 m (cinqüenta metros) de estabelecimentos de ensino de qualquer natureza, centros comunitários e centros culturais;
-
-II- quando o ponto de emissão de radiação da antena transmissora estiver a uma distância inferior a 50 m (cinqüenta metros) de equipamentos de interesse sócio-cultural, ambiental e paisagístico;
-
-III - quando o ponto de emissão de radiação da antena transmissora estiver a uma distância inferior a 50 m (cinqüenta metros) da edificação e das áreas de acesso e circulação onde estiverem instaladas clínicas, centros de saúde e hospitais e presídios.
-
-Parágrafo único. A instalação de ERB’s deverá respeitar uma distância mínima, entre elas, de 500 (quinhentos) metros em linha reta e deverão atender à obrigatoriedade de compartilhamento de torre pelas prestadoras de serviço de telecomunicações que utilizam estações transmissoras de radiocomunicação, nas situações em que o afastamento entre elas for menor do que 500 (quinhentos) metros, exceto quando houver motivo justificado.
-
-.
-
-Art. 49 O Pedido de Licenciamento para construção/instalação de Estação Rádio Base (ERB) de Telefonia Celular, Micro Células para Reprodução de Sinais e equipamentos afins deve ser protocolado junto ao setor competente na Prefeitura Municipal, instruído com os seguintes documentos:
-
-I - comprovante de propriedade e/ou locação do terreno ou espaço destinado à instalação/construção da Estação Rádio Base de Telefonia Celular ou microcélulas para reprodução de sinais ou equipamentos afins;
-
-II - autorização do proprietário ou detentor do imóvel para instalação/construção da Estação Rádio Base de Telefonia Celular ou microcélulas para reprodução de sinais ou equipamentos afins, ou comprovação expressa da anuência do Condomínio, por meio de Ata da Assembléia Geral, quandro se tratar de Edificações multifamiliares;
-
-III - certidão negativa de débitos municipais do requerente e do proprietário do imóvel;
-
-IV – Uso do Solo atualizado e específico; V - planta de situação/localização do terreno, em relação ao quarteirão e ao entorno, de acordo com a Legislação Municipal pertinente; VI - Laudo Técnico discriminatório, com as devidas anotações de responsabilidade técnica, contendo todas as características das instalações, relativas ao equipamento e obra civil, tais como:
-
-a) faixa de freqüência de transmissão;
-
-b) número máximo de canais e potência máxima irradiada das antenas quando o número máximo de canais estiverem em operação;
-
-c) a altura a inclinação em relação a vertical, o ganho de irradiação das antenas, a largura e a distância dos prédios do entorno quando houverem;
-
-d) a estimativa de densidade máxima de potência irradiada, quando o número máximo de canais estiverem em operação, bem como, os diagramas vertical e horizontal de irradiação da antena, graficados em plantas, contendo indicação de distâncias e respectivas densidades de potência;
-
-e) indicação de medidas de segurança a serem adotadas de forma a evitar o acesso do público em zonas que excedam o limite estabelecido nos parágrafos 1º e 2º do Artigo 65 desta Lei. VII - Projeto Arquitetônico e Memorial Descritivo da Obra de Construção Civil, com a devida anotação de responsabilidade técnica, de acordo com a Legislação Municipal pertinente contendo:
-
-a) Planta de situação com a identificação do imóvel onde será(ão) instalado(s) os equipamento(s);
-
-b) Planta de Locação com a indicação do(s) equipamento(s) a ser(em) instalado(s), a projeção das edificações existentes e os afastamentos para as divisas;
-
-c) Planta Baixa contendo os elementos construtivos tais como: muro, container, antena, base para gerador, entre outros;
-
-d) Cortes e Fachadas com especificações técnicas. VIII - compromisso expresso de contratação de seguro contra danos que possam ser causados à pessoas e/ou ao meio ambiente; IX - estudo ambiental ou de impacto;
-
-X- autorização do Comando Aéreo Regional (COMAR), se estiver dentro da área do cone aéreo;
-
-XI- mapa georeferenciado da localização das torres, com a posição das antenas.
-
-XII – Relatório de Conformidade, conforme normas da ANATEL com ART/RRT;
-
-XIII- Cartilhas informativas para distribuição na comunidade vizinha à torre;
-
-XIV - Termo de Compartilhamento (caso necessário);
-
-XV- Licença da Anatel;
-
-§1º. Entende-se por estudos ambientais todos e quaisquer estudos relativos aos aspectos ambientais e sanitários relacionados à localização, instalação, operação e ampliação de uma atividade ou empreendimento, apresentado como subsídio para a análise da licença requerida, tais como relatório ambiental, plano e projeto de controle ambiental, relatório ambiental preliminar, diagnóstico ambiental, plano de manejo, plano de recuperação de área degradada e análise preliminar de risco.
-
-§2º. Poderão ser solicitados novos estudos ou documentos específicos quando o órgão competente considerar necessário.
-
-.
-
-Art. 50 O Estudo de Impacto será examinado pelo comitê técnico de análise de uso e ocupação do solo e diretrizes viárias, devendo o requerente apresentar relatório técnico teórico contendo:
-
-XVI – I - características das instalações;
-
-XVII – II - diagramas vertical e horizontal de irradiação das antenas;
-
-XVIII – III - estimativa de densidades máximas de potência irradiada (quando se tem o número máximo de canais em operação) referentes às áreas do entorno;
-
-IV - indicação das distâncias de segurança para o atendimento dos limites expressos no art. 2º, inciso I e II, respectivamente.
-
-.
-
-Art. 51 Após obtenção do alvará de funcionamento o empreendedor deverá apresentar o contrato de seguro de dano patrimonial e físico.
-
-.
-
-Art. 52 A fiscalização e o controle das radiações eletromagnéticas, bem como da emissão das licenças ambientais, serão de responsabilidade da secretaria responsável pelo licenciamento ambiental, podendo esta exigir laudos periódicos emitidos por profissionais habilitados a expensas do empreendedor.
-
-.
-
-Art. 53 As ERB’s instaladas anteriormente à publicação da presente Lei deverão ser objeto de análise de impacto ambiental e de vizinhança, bem como adequações propostas por esta Lei, para a renovação do alvará de funcionamento ou depois de vencido o licenciamento ambiental.
-
-§1º. As desconformidades em relação ao estabelecido nesta Lei deverão ser adequadas pelo interessado imediatamente, quando se referir aos níveis de densidade de potência definidos nesta Lei, e no prazo de 12 (doze) meses, quanto aos demais critérios.
-
-§2º. Os estudos necessários ao processo de licenciamento deverão ser realizados, as expensas do empreendedor, por profissionais legalmente habilitados, serão responsáveis pelas informações apresentadas, sujeitando-se às sanções administrativas, civis e penais.
-
-.
-
-Art. 54 Para o licenciamento ambiental de ERB deverão ser observadas as seguintes disposições:
-
-I – o limite de emissão eletromagnética da instalação de cada ERB não poderá ultrapassar o valor de 0,01 W/m2 (um centésimos de watt por metro quadrado) de densidade de potência em imóveis habitacionais, de hospitais, instituições de ensino, creches, clínicas cirúrgicas e geriátricas, centros de saúde, escritórios e outros locais de trabalho em geral;
-
-II – o limite máximo de emissão eletromagnética será de 0,21 W/m2 (vinte e um décimos de watt por metro quadrado) de densidade de potência, considerada a soma das emissões da totalidade de ERBs em funcionamento em qualquer localidade do Município;
-
-III - deverá ser observada a distância mínima de 10 m (dez metros), medidos na base de seu eixo até as divisas do imóvel onde se pretende instalar a antena;
-
-IV - o eixo da torre ou o suporte das antenas de transmissão e recepção, e incluídas nestas as mini ERB’s e microcélulas, deverão obedecer a distância horizontal mínima de 50 m (cinqüenta metros) da divisa de imóveis onde se situem hospitais, instituições de ensino, creches, clínicas cirúrgicas e geriátricas e centros de saúde, comprovados mediante declaração do Responsável Técnico;
-
-V - as antenas transmissoras e receptoras das ERB’s, mini ERB’s e microcélulas deverão observar as distâncias mínimas de segurança, que serão determinadas caso a caso com a finalidade de assegurar limites de densidade de potência estabelecidos nos incisos I e II;
-
-VI - a implantação deverá atender também os gabaritos e disposições estabelecidos pelos planos de proteção de aeródromos definidos pela União, os dispositivos legais de proteção ao patrimônio ambiental e de descargas atmosféricas segundo as normas da Associação Brasileira de Normas Técnicas (ABNT).
-
-Parágrafo único. Os casos omissos serão analisados pelos órgãos municipais competentes.
-
-.
-
-Art. 55 Fica instituída uma comissão de natureza consultiva, que contará com a participação de representantes da sociedade civil e de prestadores de serviço de telecomunicações, cuja finalidade é contribuir para a implementação do disposto nesta lei.
+. (Revogado)
 
 CAPÍTULO VI
 
@@ -441,8 +321,6 @@ Art. 58 Fica vedada a instalação de postos para abastecimentos, troca de óleo
 Art. 59 Os terrenos em que serão edificados postos de abastecimento, serviços e combustíveis não poderão ser inferiores a 1.200,00m² (Hum mil e duzentos metros quadrados) com testada mínima de 30,00m (trinta metros).
 
 .
-
-Art. 59 Os terrenos em que serão edificados postos de abastecimento, serviços e combustíveis não poderão ser inferiores a 720,00m² (setecentos e vinte metros quadrados) com testada mínima de 30,00m (trinta metros).
 
 Art. 60 As bombas distribuidoras de combustíveis e depósito de inflamáveis, bem como a distância mínima entre bombas de combustível e vias públicas, edificação dentro e fora do imóvel e locais de reunião/aglomeração de público, deverão obedecer as normas técnicas do Corpo de Bombeiros Militar do Estado de Goiás.
 
