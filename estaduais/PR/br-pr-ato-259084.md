@@ -499,6 +499,10 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **§ 1º** A autorização para a abertura do processo licitatório é o último ato anterior à publicação do edital;
 
+**§ 2º** As atribuições previstas neste artigo são delegáveis à autoridade responsável pelo nível de gerência do órgão ou entidade, salvo as constantes dos incisos VI, VII e IX, observado o disposto na Lei nº 21.352 de 1º de janeiro de 2023, e na Lei nº 20.656 de 3 de agosto de 2021.
+
+**§ 3º** A delegação da competência do inciso X do presente artigo não alcança a aplicação da sanção de inidoneidade, competência exclusiva do titular da pasta, nos moldes do inciso I do § 6º do art. 156 da Lei Federal nº 14.133, de 2021.
+
 **Capítulo IV**<br>
 
 **DO PLANEJAMENTO DA LICITAÇÃO E DA CONTRATAÇÃO**
@@ -523,11 +527,7 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **I -**
 
-é facultada nas hipóteses dos incisos I, II, VII e VIII do art. 75 e do § 7º do art. 90 da Lei nº 14.133, de 2021; e
-
 **II -**
-
-dispensada na hipótese do inciso III do art. 75 da Lei nº 14.133, de 2021, e nos casos de prorrogações dos contratos de serviços e fornecimentos contínuos.
 
 **Art. 17.** O Sistema ETP digital constitui a ferramenta informatizada, disponibilizada pela Secretaria responsável pela operacionalização do Portal de Compras do Governo Estadual, para elaboração dos ETP.
 
@@ -3206,11 +3206,7 @@ CAPÍTULO XI<br>
 
 **a)**
 
-aquisição de insumos destinados à merenda escolar;
-
 **b)**
-
-contratação de obras e serviços de engenharia e arquitetura para a Rede Estadual de Ensino, vedada a participação de outros órgãos ou entidades ou adesão à respectiva ata.
 
 **Art. 292.** Compete ao órgão ou entidade gerenciadora a prática de todos os atos de controle e administração do Sistema de Registro de Preços, e ainda o seguinte:
 
