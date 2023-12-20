@@ -5774,7 +5774,6 @@ Art.
 será definida por órgão específico, criado por lei, com representação dos
 segmentos da comunidade científica e da sociedade rio-grandense.
 
-Parágrafo único. A política e a pesquisa científica e
 tecnológica basear-se-ão no respeito à vida, à saúde, à dignidade humana e aos
 valores culturais do povo, na proteção, controle e recuperação do meio
 ambiente, e no aproveitamento dos recursos naturais.
@@ -5783,6 +5782,7 @@ Parágrafo único. A política e a pesquisa científica e
 tecnológica basear-se-ão no respeito à vida, à saúde, à dignidade humana, à
 integridade mental do ser humano e aos valores culturais do povo, na proteção,
 controle e recuperação do meio ambiente, e no aproveitamento dos recursos
+naturais.
 
 Art. 236.
 O Estado cobrirá as despesas de investimentos e custeio de seus órgãos
