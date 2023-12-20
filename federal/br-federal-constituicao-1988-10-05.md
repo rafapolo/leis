@@ -1404,6 +1404,8 @@ IV - prioridade para o aproveitamento econômico e social dos rios e das massas 
 
 § 3º Nas áreas a que se refere o § 2º, IV, a União incentivará a recuperação de terras áridas e cooperará com os pequenos e médios proprietários rurais para o estabelecimento, em suas glebas, de fontes de água e de pequena irrigação.
 
+§ 4º Sempre que possível, a concessão dos incentivos regionais a que se refere o § 2º, III, considerará critérios de sustentabilidade ambiental e redução das emissões de carbono. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 TÍTULO IV
 
 DA ORGANIZAÇÃO DOS PODERES
@@ -2670,6 +2672,8 @@ h) o mandado de injunção, quando a elaboração da norma regulamentadora for a
 
 i) a homologação de sentenças estrangeiras e a concessão de _exequatur_ às cartas rogatórias; [__](https://www2.camara.leg.br/legin/fed/emecon/2004/emendaconstitucional-45-8-dezembro-2004-535274-publicacaooriginal-22987-pl.html)
 
+j) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 II - julgar, em recurso ordinário:
 
 a) os _habeas corpus_ decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória;
@@ -3370,6 +3374,10 @@ III - contribuição de melhoria, decorrente de obras públicas.
 
 § 2º As taxas não poderão ter base de cálculo própria de impostos.
 
+§ 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 146. Cabe à lei complementar:
 
 I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
@@ -3382,7 +3390,7 @@ a) definição de tributos e de suas espécies, bem como, em relação aos impos
 
 b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
-c) [redação anterior não preservada na fonte]
+c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. [_ _](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
@@ -3396,9 +3404,13 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 
 IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
+§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 § 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção:
 
 I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e
+
+II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
@@ -3452,11 +3464,15 @@ III - regimes específicos, diferenciados ou favorecidos de tributação;
 
 IV - regras de não cumulatividade e de creditamento.
 
+Parágrafo único. Os tributos de que trata o _caput_ observarão as imunidades previstas no art. 150, VI, não se aplicando a ambos os tributos o disposto no art. 195, § 7º. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 149-C. O produto da arrecadação do imposto previsto no art. 156-A e da contribuição prevista no art. 195, V, incidentes sobre operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, será integralmente destinado ao ente federativo contratante, mediante redução a zero das alíquotas do imposto e da contribuição devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante.
 
 § 1º As operações de que trata o _caput_ poderão ter alíquotas reduzidas de modo uniforme, nos termos de lei complementar.
 
 § 2º Lei complementar poderá prever hipóteses em que não se aplicará o disposto no _caput_ e no § 1º.
+
+§ 3º Nas importações efetuadas pela administração pública direta, por autarquias e por fundações públicas, o disposto no art. 150, VI, "a", será implementado na forma do disposto no _caput_ e no § 1º, assegurada a igualdade de tratamento em relação às aquisições internas. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 **Seção II**
 
@@ -3484,7 +3500,7 @@ VI - instituir impostos sobre:
 
 a) patrimônio, renda ou serviços, uns dos outros;
 
-b) [redação anterior não preservada na fonte]
+b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
 
@@ -3494,7 +3510,7 @@ e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras mu
 
 § 1º A vedação do inciso III, _b,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, _c,_ não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 3º As vedações do inciso VI, _a_, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exoneram o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
 
@@ -3535,6 +3551,8 @@ V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valore
 VI - propriedade territorial rural;
 
 VII - grandes fortunas, nos termos de lei complementar;
+
+VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
 
@@ -3582,6 +3600,8 @@ V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos;
 
 VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou _ad valorem_;
 
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 154. A União poderá instituir:
 
 I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;
@@ -3604,7 +3624,7 @@ III - propriedade de veículos automotores. [__](http://www2.camara.gov.br/legis
 
 I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem, ou ao Distrito Federal;
 
-II - [redação anterior não preservada na fonte]
+II - relativamente a bens móveis, títulos e créditos, compete ao Estado onde era domiciliado o _de cujus_, ou tiver domicílio o doador, ou ao Distrito Federal; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 III - terá a competência para sua instituição regulada por lei complementar:
 
@@ -3615,6 +3635,10 @@ b) se o _de cujus_ possuía bens, era residente ou domiciliado ou teve o seu inv
 IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
 V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino; [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-126-21-dezembro-2022-793528-publicacaooriginal-166603-pl.html)
+
+VI - será progressivo em razão do valor do quinhão, do legado ou da doação; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 2º O imposto previsto no inciso II, atenderá ao seguinte: [_(“__Caput__” do parágrafo com redação dada pela Emenda Constitucional nº 3, de 1993)_ __](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=354966&PalavrasDestaque=)
 
@@ -3688,7 +3712,7 @@ h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá u
 
 i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=426596&PalavrasDestaque=)
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º À exceção dos impostos de que tratam o inciso II do _caput_ deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. _ _
 
 § 4º Na hipótese do inciso XII, _h_, observar-se-á o seguinte: [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
@@ -3714,6 +3738,16 @@ I - terá alíquotas mínimas fixadas pelo Senado Federal; [__](https://www2.cam
 
 II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental; _
 
+III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados: [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+d) tratores e máquinas agrícolas. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 ####
 
 #### Seção V
@@ -3735,6 +3769,8 @@ IV **-** [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.ht
 I - ser progressivo em razão do valor do imóvel; e [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
 
 II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
+
+III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 1º-A O imposto previsto no inciso I do _caput_ deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do _caput_ do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-116-17-fevereiro-2022-792305-publicacaooriginal-164649-pl.html)
 
@@ -3759,6 +3795,8 @@ III - regular a forma e as condições como isenções, incentivos e benefícios
 **Do Imposto de Competência Compartilhada entre Estados,**
 
 **Distrito Federal e Municípios**
+
+[__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 156-A. Lei complementar instituirá imposto sobre bens e serviços de competência compartilhada entre Estados, Distrito Federal e Municípios.
 
@@ -3884,6 +3922,8 @@ II - somente entrará em vigor com o início da produção de efeitos do ajuste 
 
 § 12. A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212- A, II, e 216, § 6º, não se aplicando a ela, ainda, o disposto no art. 158, IV, "b".
 
+§ 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 156-B. Os Estados, o Distrito Federal e os Municípios exercerão de forma integrada, exclusivamente por meio do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos e limites estabelecidos nesta Constituição e em lei complementar, as seguintes competências administrativas relativas ao imposto de que trata o art. 156-A:
 
 I - editar regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;
@@ -3936,6 +3976,8 @@ II - em relação ao conjunto dos Municípios e do Distrito Federal, da maioria 
 
 § 7º O Comitê Gestor do Imposto sobre Bens e Serviços e a administração tributária da União poderão implementar soluções integradas para a administração e cobrança dos tributos previstos nos arts. 156-A e 195, V.
 
+§ 8º Lei complementar poderá prever a integração do contencioso administrativo relativo aos tributos previstos nos arts. 156-A e 195, V. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 ##### Seção VI
 
 **Da Repartição das Receitas Tributárias**
@@ -3952,9 +3994,13 @@ I - o produto da arrecadação do imposto da União sobre renda e proventos de q
 
 II - cinqüenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
-III - [redação anterior não preservada na fonte]
+III - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
-IV - [redação anterior não preservada na fonte]
+IV - 25% (vinte e cinco por cento): [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação; _ _
+
+b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os seguintes critérios: _[(Parágrafo único transformado em § 1º e com nova redação dada pela Emenda Constitucional nº 132, de 2023)](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html) _
 
@@ -3970,9 +4016,11 @@ II - 10% (dez por cento) com base em indicadores de melhoria nos resultados de a
 
 III - 5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual;
 
+IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estado. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 159. A União entregará:
 
-I - [redação anterior não preservada na fonte]
+I - do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza e sobre produtos industrializados e do imposto previsto no art. 153, VIII, 50% (cinquenta por cento), da seguinte forma: [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 a) vinte e um inteiros e cinco décimos por cento ao Fundo de Participação dos Estados e do Distrito Federal;
 
@@ -3986,15 +4034,15 @@ e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entre
 
 f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano; [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-112-27-outubro-2021-791912-publicacaooriginal-163704-pl.html)
 
-II - [redação anterior não preservada na fonte]
+II - do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, 10% (dez por cento) aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
-III - [redação anterior não preservada na fonte]
+III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observadas as destinações a que se referem as alíneas "c" e "d" do inciso II do referido parágrafo. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 § 1º Para efeito de cálculo da entrega a ser efetuada de acordo com o previsto no inciso I, excluir-se-á a parcela da arrecadação do imposto de renda e proventos de qualquer natureza pertencente aos Estados, ao Distrito Federal e aos Municípios, nos termos do disposto nos arts. 157, I, e 158, I.
 
 § 2º A nenhuma unidade federada poderá ser destinada parcela superior a vinte por cento do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Os Estados entregarão aos respectivos Municípios 25% (vinte e cinco por cento) dos recursos que receberem nos termos do inciso II do _caput_ deste artigo, observados os critérios estabelecidos no art. 158, § 1º, para a parcela relativa ao imposto sobre produtos industrializados, e no art. 158, § 2º, para a parcela relativa ao imposto previsto no art. 153, VIII. _ _
 
 § 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, vinte e cinco por cento serão destinados aos seus Municípios, na forma da lei a que se refere o mencionado inciso. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/textos/visualizarTexto.html?ideNorma=497205&seqTexto=1&PalavrasDestaque=)
 
@@ -4018,6 +4066,8 @@ I - população do Estado ou do Distrito Federal, com peso de 30% (trinta por ce
 
 II - coeficiente individual de participação do Estado ou do Distrito Federal nos recursos de que trata o art. 159, I, "a", da Constituição Federal, com peso de 70% (setenta por cento).
 
+§ 5º O Tribunal de Contas da União será o órgão responsável por regulamentar e calcular os coeficientes individuais de participação de que trata o § 4º. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 160. É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta Seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos.
 
 § 1º A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos: [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=354961&PalavrasDestaque=)
@@ -4030,7 +4080,7 @@ II - ao cumprimento do disposto no art. 198, § 2º, incisos II e III. [__](http
 
 Art. 161. Cabe à lei complementar:
 
-I - [redação anterior não preservada na fonte]
+I - definir valor adicionado para fins do disposto no art. 158, § 1º, I; _ _
 
 II - estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os critérios de rateio dos fundos previstos em seu inciso I, objetivando promover o equilíbrio sócio-econômico entre Estados e entre Municípios;
 
@@ -4550,6 +4600,8 @@ b) ao financiamento de projetos ambientais relacionados com a indústria do petr
 
 c) ao financiamento de programas de infra-estrutura de transportes. [__](https://www2.camara.leg.br/legin/fed/emecon/2001/emendaconstitucional-33-11-dezembro-2001-426596-publicacaooriginal-1-pl.html)
 
+d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 178. A lei disporá sobre a ordenação dos transportes aéreo, aquático e terrestre, devendo, quanto à ordenação do transporte internacional, observar os acordos firmados pela União, atendido o princípio da reciprocidade. [_(“__Caput__” do artigo com redação dada pela Emenda Constitucional nº 7, de 1995)_](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=358348&PalavrasDestaque=)
 
 Parágrafo único_._ Na ordenação do transporte aquático, a lei estabelecerá as condições em que o transporte de mercadorias na cabotagem e a navegação interior poderão ser feitos por embarcações estrangeiras. [__](http://www2.camara.gov.br/legislacao/legin.html/visualizarNorma.html?ideNorma=358348&PalavrasDestaque=)
@@ -4746,6 +4798,8 @@ III - sobre a receita de concursos de prognósticos;
 
 IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar; __ [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
+V - sobre bens e serviços, nos termos de lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 § 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
 
 § 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
@@ -4773,6 +4827,16 @@ IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equi
 § 13. __
 
 § 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
+
+§ 15. A contribuição prevista no inciso V do _caput_ poderá ter sua alíquota fixada em lei ordinária. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 16. Aplica-se à contribuição prevista no inciso V do _caput_ o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 17. A contribuição prevista no inciso V do _caput_ não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. _ _
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do _caput_ a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. _ _
 
 **Seção II**
 
@@ -5079,6 +5143,12 @@ Art. 212-A. Os Estados, o Distrito Federal e os Municípios destinarão parte do
 I - a distribuição dos recursos e de responsabilidades entre o Distrito Federal, os Estados e seus Municípios é assegurada mediante a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza contábil; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
 II - os fundos referidos no inciso I do _caput_ deste artigo serão constituídos por 20% (vinte por cento): __
+
+a) das parcelas dos Estados no imposto de que trata o art. 156-A; [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência estadual, nos termos do art. 156-A, § 2º; e [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+c) dos recursos a que se referem os incisos I, II e III do _caput_ do art. 155, o inciso II do _caput_ do art. 157, os incisos II, III e IV do _caput_ do art. 158 e as alíneas "a" e "b" do inciso I e o inciso II do _caput_ do art. 159 desta Constituição; _ _
 
 III - os recursos referidos no inciso II do _caput_ deste artigo serão distribuídos entre cada Estado e seus Municípios, proporcionalmente ao número de alunos das diversas etapas e modalidades da educação básica presencial matriculados nas respectivas redes, nos âmbitos de atuação prioritária, conforme estabelecido nos §§ 2º e 3º do art. 211 desta Constituição, observadas as ponderações referidas na alínea "a" do inciso X do _caput_ e no § 2º deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
@@ -6402,6 +6472,8 @@ II - preverá a possibilidade de utilização dos recursos do Fundo para compens
 
 § 6º Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.
 
+§ 7º O Fundo de que trata o § 6º será integrado pelos Estados onde estão localizadas as áreas de livre comércio de que trata o _caput_ e observará, no que couber, o disposto no § 3º, I e II, sendo, quanto a este inciso, considerados os respectivos Estados, e no § 4º. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 93. A vigência do disposto no art. 159, III, e § 4º, iniciará somente após a edição da lei de que trata o referido inciso III. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
 
 Art. 94. Os regimes especiais de tributação para microempresas e empresas de pequeno porte próprios da União, dos Estados, do Distrito Federal e dos Municípios cessarão a partir da entrada em vigor do regime previsto no art. 146, III, d, da Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2003/emendaconstitucional-42-19-dezembro-2003-497205-publicacaooriginal-1-pl.html)
@@ -6862,6 +6934,8 @@ Art. 123. Todos os termos de credenciamentos, contratos, aditivos e outras forma
 
 Art. 124. A transição para os tributos previstos no art. 156-A e no art. 195, V, todos da Constituição Federal, atenderá aos critérios estabelecidos nos arts. 125 a 133 deste Ato das Disposições Constitucionais Transitórias.
 
+Parágrafo único. A contribuição prevista no art. 195, V, será instituída pela mesma lei complementar de que trata o art. 156-A, ambos da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 125. Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota estadual de 0,1% (um décimo por cento), e a contribuição prevista no art. 195, V, ambos da Constituição Federal, será cobrada à alíquota de 0,9% (nove décimos por cento).
 
 § 1º O montante recolhido na forma do _caput_ será compensado com o valor devido das contribuições previstas no art. 195, I, "b", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, ambos da Constituição Federal.
@@ -6873,6 +6947,8 @@ Art. 125. Em 2026, o imposto previsto no art. 156-A será cobrado à alíquota e
 I - o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;
 
 II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.
+
+§ 4º Durante o período de que trata o _caput_, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no _caput_ poderão ser dispensados do seu recolhimento, nos termos de lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 126. A partir de 2027:
 
@@ -6888,7 +6964,11 @@ III - o imposto previsto no art. 153, IV, da Constituição Federal:
 
 a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e
 
+b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 127. Em 2027 e 2028, o imposto previsto no art. 156-A da Constituição Federal será cobrado à alíquota estadual de 0,05% (cinco centésimos por cento) e à alíquota municipal de 0,05% (cinco centésimos por cento).
+
+Parágrafo único. No período referido no _caput_, a alíquota da contribuição prevista no art. 195, V, da Constituição Federal, será reduzida em 0,1 (um décimo) ponto percentual. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 128. De 2029 a 2032, as alíquotas dos impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações:
 
@@ -6903,6 +6983,10 @@ IV - 6/10 (seis décimos), em 2032.
 § 1º Os benefícios ou os incentivos fiscais ou financeiros relativos aos impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal não alcançados pelo disposto no _caput_ deste artigo serão reduzidos na mesma proporção.
 
 § 2º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+
+§ 3º Ficam mantidos em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios ou incentivos fiscais ou financeiros já reduzidos por força da redução das alíquotas, em decorrência do disposto no _caput_. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+Art. 129. Ficam extintos, a partir de 2033, os impostos previstos nos arts. 155, II, e 156, III, da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 130. Resolução do Senado Federal fixará, para todas as esferas federativas, as alíquotas de referência dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, observados a forma de cálculo e os limites previstos em lei complementar, de forma a assegurar:
 
@@ -6964,6 +7048,8 @@ II - no caso do § 5º, proporcionais para as alíquotas de referência federal,
 
 § 9º Nos cálculos das alíquotas de que trata o _caput_, deverá ser considerada a arrecadação dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal, cuja cobrança tenha sido iniciada antes dos períodos de que tratam os incisos I, II e III do _caput_.
 
+§ 10. O cálculo das alíquotas a que se refere este artigo será realizado com base em propostas encaminhadas pelo Poder Executivo da União e pelo Comitê Gestor do Imposto sobre Bens e Serviços, que deverão fornecer ao Tribunal de Contas da União todos os subsídios necessários, mediante o compartilhamento de dados e informações, nos termos de lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 131. De 2029 a 2077, o produto da arrecadação dos Estados, do Distrito Federal e dos Municípios com o imposto de que trata o art. 156-A da Constituição Federal será distribuído a esses entes federativos conforme o disposto neste artigo.
 
 § 1º Serão retidos do produto da arrecadação do imposto de cada Estado, do Distrito Federal e de cada Município apurada com base nas alíquotas de referência de que trata o art. 130 deste Ato das Disposições Constitucionais Transitórias, nos termos dos arts. 149-C e 156-A, § 4º, II, e § 5º, I e IV, antes da aplicação do disposto no art. 158, IV, "b", todos da Constituição Federal:
@@ -7012,6 +7098,8 @@ II - constituirão as bases de cálculo de que tratam os arts. 29-A, 198, § 2º
 
 III - poderão ser vinculados para prestação de garantias às operações de crédito por antecipação de receita previstas no art. 165, § 8º, para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia, nos termos do art. 167, § 4º, todos da Constituição Federal.
 
+§ 6º Durante o período de que trata o _caput_ deste artigo, é vedado aos Estados, ao Distrito Federal e aos Municípios fixar alíquotas próprias do imposto de que trata o art. 156-A da Constituição Federal inferiores às necessárias para garantir as retenções de que tratam o § 1º deste artigo e o art. 132 deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 132. Do imposto dos Estados, do Distrito Federal e dos Municípios apurado com base nas alíquotas de referência de que trata o art. 130 deste Ato das Disposições Constitucionais Transitórias, deduzida a retenção de que trata o art. 131, § 1º, será retido montante correspondente a 5% (cinco por cento) para distribuição aos entes com as menores razões entre:
 
 I - o valor apurado nos termos dos arts. 149-C e 156-A, § 4º, II, e § 5º, I e IV, com base nas alíquotas de referência, após a aplicação do disposto no art. 158, IV, "b", todos da Constituição Federal; e
@@ -7025,6 +7113,10 @@ I - a soma do valor apurado nos termos do inciso I do _caput_ com o valor recebi
 II - a receita média apurada na forma do inciso II do _caput_.
 
 § 2º Aplica-se aos recursos distribuídos na forma deste artigo o disposto no art. 131, § 5º deste Ato das Disposições Constitucionais Transitórias.
+
+§ 3º Lei complementar estabelecerá os critérios para a redução gradativa, entre 2078 e 2097, do percentual de que trata o _caput_, até a sua extinção. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+Art. 133. Os tributos de que tratam os arts. 153, IV, 155, II, 156, III, e 195, I, "b", e IV, e a contribuição para o Programa de Integração Social a que se refere o art. 239 não integrarão a base de cálculo do imposto de que trata o art. 156-A e da contribuição de que trata o art. 195, V, todos da Constituição Federal. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 134. Os saldos credores relativos ao imposto previsto no art. 155, II, da Constituição Federal, existentes ao final de 2032 serão aproveitados pelos contribuintes na forma deste artigo e nos termos de lei complementar.
 
@@ -7052,6 +7144,10 @@ I - as regras gerais de implementação do parcelamento previsto no § 3º;
 
 II - a forma pela qual os titulares dos créditos de que trata este artigo poderão transferi-los a terceiros;
 
+III - a forma pela qual o crédito de que trata este artigo poderá ser ressarcido ao contribuinte pelo Comitê Gestor do Imposto sobre Bens e Serviços, caso não seja possível compensar o valor da parcela nos termos do § 3º. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+Art. 135. Lei complementar disciplinará a forma de utilização dos créditos, inclusive presumidos, do imposto de que trata o art. 153, IV, e das contribuições de que tratam o art. 195, I, "b", e IV, e da contribuição para o Programa de Integração Social a que se refere o art. 239, todos da Constituição Federal, não apropriados ou não utilizados até a extinção, mantendo-se, apenas para os créditos que cumpram os requisitos estabelecidos na legislação vigente na data da extinção de tais tributos, a permissão para compensação com outros tributos federais, inclusive com a contribuição prevista no inciso V do _caput_ do art. 195 da Constituição Federal, ou ressarcimento em dinheiro. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
 Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o art. 155, II, da Constituição Federal, poderão instituir contribuições semelhantes, não vinculadas ao referido imposto, observado que:
 
 I - a alíquota ou o percentual de contribuição não poderão ser superiores e a base de incidência não poderá ser mais ampla que os das respectivas contribuições vigentes em 30 de abril de 2023;
@@ -7061,6 +7157,10 @@ II - a instituição de contribuição nos termos deste artigo implicará a exti
 III - a destinação de sua receita deverá ser a mesma das contribuições vigentes em 30 de abril de 2023;
 
 IV - a contribuição instituída nos termos do _caput_ será extinta em 31 de dezembro de 2043.
+
+Parágrafo único. As receitas das contribuições mantidas nos termos deste artigo não serão consideradas como receita do respectivo Estado para fins do disposto nos arts. 130, II, "b", e 131, § 2º, I, "b", deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+Art. 137. Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Brasília, 5 de outubro de 1988.
 
