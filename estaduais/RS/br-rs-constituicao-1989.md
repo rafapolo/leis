@@ -4437,6 +4437,7 @@ Art.
 163-A. Compete ao Estado explorar, na
 forma da lei, diretamente ou mediante concessão, permissão ou autorização, a
 infraestrutura e os serviços de transporte ferroviário que não transponham os
+limites de seu território, nem interliguem diretamente portos brasileiros.
 
 Art. 164.
 O Estado manterá programas de prevenção
