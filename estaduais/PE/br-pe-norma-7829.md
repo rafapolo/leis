@@ -824,6 +824,12 @@ Art. 74. Em caso de impedimento ou afastamento do titular de cargo em comissão,
 
 Parágrafo único. Aplica-se o disposto no _caput_ deste artigo às hipóteses de designação de servidor para responder, interinamente, pelas atribuições do cargo vinculado ao órgão ou entidade do Poder Executivo Estadual, por prazo superior a trinta dias.
 
+Art. 74-A. Em caso de substituição do Presidente, dos membros e do Secretário das Comissão Permanente de Apuração e Aplicação de Penalidades - CPAAP, da Comissão Permanente de Processo Administrativo Disciplinar - CPAD e da Comissão de Acumulação de Cargos, Empregos e Funções - CACEF, somente terão direito à percepção da gratificação, quando substituírem os titulares, em seus impedimentos legais, por período superior a 30 (trinta) dias e na proporção de sua efetiva participação.
+
+Parágrafo único. Não haverá prejuízo à gratificação do substituído nos casos de férias, luto, casamento, licença maternidade, licença paternidade e licença para tratamento de saúde.
+
+Art. 74-B. As gratificações modais serão mantidas em caso de licença para tratamento de saúde, até o limite de 120 (cento e vinte) dias.
+
 Art. 75. (REVOGADO)
 
 Art. 76. (VETADO)
