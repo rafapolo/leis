@@ -30,7 +30,7 @@ Art. 4º Nos municípios do “Grupo B” haverá uma serventia de tabelionato, 
 
 § 3º Nos Municípios de Barreiros, Goiana e Ouricuri, a serventia mais antiga daquelas que acumulam todas as especialidades, à exceção do serviço do registro civil das pessoas naturais, ao vagar, perderá os serviços do tabelionato, enquanto que a mais moderna, ao vagar, perderá os serviços registrais.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Nos Municípios de Camaragibe e Limoeiro, a partir de configurada a vacância, a atual serventia exclusivamente de notas será extinta. (
 
 Art. 5º Na Capital ficam criadas duas serventias de tabelionato de protesto.
 
