@@ -112,8 +112,6 @@ Parágrafo único. Até 50% (cinquenta por cento) dos lotes da gleba a ser parce
 
 Art. 7º Os lotes de áreas parceláveis destinados a sítios e chácaras de recreio localizados em área de abrangência de bacias hidrográficas de abastecimento público de água do município de Rio Verde, deverão ter área mínima de 600 m2 (seiscentos metros quadrados), testada mínima de 15m (quinze metros), observados os seguintes requisitos mínimos:
 
-Art.  7º  Os  lotes  de  áreas  parceláveis  destinados  a  sítios  e  chácaras  de  recreio localizados em área de abrangência de bacias hidrográficas de abastecimento público de água do município de Rio Verde, deverão ter área mínima de 2000m² (dois mil metros quadrados), com testada mínima de 30m (trinta metros), observados os seguintes requisitos mínimos:
-
 I- manutenção de área de Reserva Ambiental florestada no percentual de 20%, que deverá ser recomposta, caso não atinja este percentual, mediante Plano de Recuperação de Áreas Degradadas – PRAD, independentemente de serem consolidadas, preferencialmente anexo à área de preservação permanente, se houver, e, ainda, cercadas e separadas por barreira física;
 
 II- as Áreas de Preservação Permanente às margens de qualquer curso d’água natural, perene ou intermitente desde a borda da calha do leito regular, terão largura mínima de 150m (cento e cinquenta metros), serão conservadas e recompostas, caso não atinjam esta metragem, independentemente de serem consolidadas, mediante Plano de Recuperação de Áreas Degradadas – PRAD, e, ainda, cercadas e separadas por barreira física;
@@ -146,8 +144,6 @@ VI- as vias de circulação quando destinadas exclusivamente a pedestres deverã
 
 VII - todas as vias do condomínio fechado deverão ser construídas pelo proprietário recebendo,  no  mínimo,  redes  de  distribuição  de  energia  elétrica  e  iluminação  pública;  de drenagem  de  águas  pluviais  (captação  e  lançamento);  de  água  tratada;  rede  de  coleta  e  de tratamento de esgotos gerados pelas unidades do condomínio, observadas as regras pertinentes, identificadas através de laudo técnico; pavimentação asfáltica; meio fio com sarjetas e demarcação das quadras e lotes com marcos de concreto;
 
-VII- todas as vias do condomínio fechado deverão ser construídas pelo proprietário recebendo, no mínimo, redes de distribuição de energia elétrica e iluminação pública, de drenagem de águas pluviais (captação e lançamento), de água tratada, de coleta e tratamento de esgotos gerados pelas unidades do condomínio, observadas as regras pertinentes, identificadas através de laudo técnico; pavimentação permeável; meio fio com sarjetas e demarcação das quadras e lotes com marcos de concreto;
-
 VIII- a sinalização de trânsito será executada às expensas dos respectivos empreendedores do parcelamento do solo, a partir de projeto previamente aprovado pela Agência Municipal de Trânsito;
 
 IX- demarcação dos logradouros e chácaras com marcos de concreto;
@@ -164,10 +160,6 @@ XIV- implantação de obras sistemas de escoamento de águas pluviais compreende
 
 XV - o sistema viário do empreendimento contará com:
 
-a) construção de valas de infiltração, que deverão ser dimensionadas com apresentação da eficiência através de memorial de cálculo e teste de infiltração;
-
-b) construção de canteiros e rotatórias de infiltração com mecanismos drenantes ao centro e permeáveis em toda sua área, incluindo plantio de vegetação adequada para evitar acúmulo de água em outros locais, bem como implantação de dispositivos de suporte para o bom funcionamento do sistema, como adequação da inclinação de vias, métodos de mitigação de erosão, manutenção regular do sistema, etc.
-
 XVI- o empreendedor apresentará estudo de impacto de fauna, que será submetido à apreciação do órgão ambiental para a proposta de mitigação dos impactos causados pelo uso e ocupação do solo;
 
 XVII- o empreendedor apresentará plano de prevenção e combate a incêndios florestal;
@@ -176,19 +168,11 @@ XVIII- destinação dos resíduos domésticos produzidos, sendo que os resíduos
 
 XIX - taxa de ocupação máxima de 50% (cinquenta por cento) e caixa de recarga;
 
-XIX- taxa de ocupação máxima de 35% (trinta e cinco por cento);
-
 XX - permeabilidade do solo de 40% (quarenta por cento);
-
-XX - permeabilidade do solo de 60% (sessenta por cento);
 
 XXI - afastamentos mínimos laterais de 1,5m (um vírgula cinco metros);
 
-XXI - afastamentos mínimos laterais de 5m (cinco metros);
-
 XXII – recuo frontal de 3m (três metros), medidos a partir da margem do arruamento.
-
-XXII - recuo frontal de 10m (dez metros), medidos a partir da margem do arruamento.
 
 § 1º As áreas de alta prioridade de conservação ambiental identificadas na Lei Complementar nº. 194, de 21 de dezembro de 2020, da propriedade objeto de parcelamento, e as Áreas de Preservação Permanente – APP excedentes a 50m (cinquenta metros) de margem de curso de d’água e 100m (cem metros) metros de nascentes poderão ser computadas como áreas de Reserva Ambiental.
 
