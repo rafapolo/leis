@@ -18,7 +18,7 @@ Art. 1º Fica proibida a utilização e armazenamento da cama de aviário como a
 
 § 5º Os estabelecimentos que descumprirem o disposto no § 4º deverão ser retirados do cadastro e estarão sujeitos às penalidades de que trata o art. 2º, sem prejuízo de outras previstas na legislação vigente.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º A partir do exercício de 2025, o órgão competente do Poder Executivo poderá autorizar a utilização da cama de aviário em estabelecimentos específicos, não se aplicando a proibição de que trata o _caput_, exigindo-se para tal o cumprimento dos seguintes requisitos por parte do estabelecimento:
 
 I - assinatura de termo expresso comprometendo-se a realizar a completa e imediata cobertura da cama de aviário com uma camada de solo não inferior a 20 cm (vinte centímetros) quando da utilização como adubo orgânico, além da observância de outras condições previstas na legislação vigente;
 
@@ -27,6 +27,12 @@ II - apresentação da documentação sanitária pertinente; e,
 III - outras exigências previstas em regulamento.
 
 § 7º A autorização de que trata o § 6º deverá ser imediatamente cassada caso se verifique o descumprimento de quaisquer das condições estabelecidas, ficando o estabelecimento infrator impossibilitado de receber nova autorização nos dois exercícios seguintes, sem prejuízo da aplicação das penalidades de que trata o art. 2º, bem como de outras previstas na legislação vigente.
+
+§ 8º Fica proibida, no exercício de 2024, a utilização e armazenamento da cama de aviário como adubo orgânico na atividade agrícola nos municípios de Amaraji, Barra de Guabiraba, Bonito, Camocim de São Félix, Chã Grande, Cortês, Gravatá e Sairé, durante os meses de junho, julho, agosto, setembro, outubro e novembro.
+
+§ 9º Poderá o órgão competente do Poder Executivo realizar a mensuração dos impactos e consequências da proibição contida no § 8º deste artigo para a mitigação da proliferação da mosca-dos-estábulos na referida região.
+
+§ 10. O arrendante de imóvel é solidariamente responsável com o arrendatário, pela utilização ou armazenamento da cama de aviário como adubo orgânico em desconformidade com o que preceitua esta Lei, incorrendo nas mesmas infrações e estando sujeito às mesmas penalidades
 
 Art. 1º-A. Fica permitido o transporte da cama de aviário, desde que, cumulativamente:
 
