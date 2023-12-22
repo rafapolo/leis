@@ -1120,6 +1120,8 @@ III - colisões, atropelamentos ou outras espécies de acidentes ou violências 
 
 § 4º São também consideradas perigosas as atividades de trabalhador em motocicleta.
 
+§ 5º O disposto no inciso I do caput deste artigo não se aplica às quantidades de inflamáveis contidas nos tanques de combustíveis originais de fábrica e suplementares, para consumo próprio de veículos de carga e de transporte coletivo de passageiros, de máquinas e de equipamentos, certificados pelo órgão competente, e nos equipamentos de refrigeração de carga.
+
 Art. 194. O direito do empregado ao adicional de insalubridade ou de periculosidade cessará com a eliminação do risco à sua saúde ou integridade física, nos termos desta Seção e das normas expedidas pelo Ministério do Trabalho.
 
 Art. 195. A caracterização e a classificação da insalubridade e da periculosidade, segundo as normas do Ministério do Trabalho, far-se-ão através de perícia a cargo de Médico do Trabalho ou Engenheiro do Trabalho, registrados no Ministério do Trabalho.
