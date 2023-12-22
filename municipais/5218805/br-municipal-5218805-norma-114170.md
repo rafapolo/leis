@@ -2614,11 +2614,11 @@ Secretário de Administração e Finanças
 
 Art. 2º O servidor que já dispuser do direito adquirido de gozar de uma ou mais licenças prêmio e com período concessivo vencido quando da entrada em vigor desta lei deverá gozá-las nos seguintes prazos:
 
-a) para uma licença-prêmio adquirida e ainda não usufruída o servidor deverá gozá-la no prazo máximo de 04 (quatro) anos contados da entrada em vigor desta lei;
+a) para uma licença-prêmio adquirida e ainda não usufruída o servidor deverá gozá-la no prazo máximo de 05 (cinco) anos contados da entrada em vigor desta lei;
 
-b) para duas licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 07 (sete) anos contados da entrada em vigor desta lei e,
+b) para duas licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 08 (oito) anos contados da entrada em vigor desta lei e,
 
-c) para três licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 10 (dez) anos contados da entrada em vigor desta lei.
+c) para três licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 11 (onze) anos contados da entrada em vigor desta lei.
 
 §1º As licenças-prêmio adquiridas e não usufruídas que superar a três quando da entrada em vigor desta lei serão indenizadas ao servidor, sempre que possível, em seu mês de aniversário, de conformidade com cronograma a ser definido pela Administração.
 
