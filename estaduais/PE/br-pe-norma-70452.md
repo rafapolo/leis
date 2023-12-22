@@ -24,15 +24,45 @@ VI - proporcionar a sinergia entre as fontes de geração de energias renovávei
 
 VII - estimular o desenvolvimento tecnológico voltado à produção e aplicação de hidrogênio verde, orientado para o uso racional e a proteção dos recursos naturais;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - atrair investimentos em infraestrutura para a produção, distribuição e comercialização do hidrogênio verde;
 
-IX - [redação anterior não preservada na fonte]
+IX - estimular o desenvolvimento e a capacitação de setores produtivos, comerciais e de serviços relativos a sistemas de energia a base de hidrogênio;
+
+X - fomentar a produção de estudos e pesquisas tecnológicas e científicas sobre o Hidrogênio Verde no Estado;
+
+XI - estabelecer regras, instrumentos administrativos e incentivos que auxiliem o desenvolvimento da cadeia produtiva do Hidrogênio Verde;
+
+XII - reduzir as desigualdades sociais e regionais de Pernambuco, promover a inclusão social e produtiva de comunidades vulneráveis, e promover a cidadania e a qualidade de vida no meio rural, por meio da valorização de soluções regionais e inserção dos arranjos produtivos locais; e
+
+XIII - incentivar e promover a descarbonização energética por meio da utilização de fontes de energia limpa e renovável para a geração de energia elétrica para o Estado de Pernambuco.
 
 Parágrafo único. Para os efeitos desta lei, entende-se por:
 
-I - [redação anterior não preservada na fonte]
+I - hidrogênio verde: o hidrogênio obtido a partir de fontes renováveis, em um processo no qual não haja a emissão de carbono;
 
-II - [redação anterior não preservada na fonte]
+II - cadeia produtiva do hidrogênio verde: empreendimentos e arranjos produtivos ligados entre si e que façam parte de setores da economia que prestam serviços e utilizam, produzem, geram, industrializam, distribuem, transportam ou comercializam hidrogênio verde e produtos derivados do seu uso; e
+
+III - fontes de energia limpas e renováveis: fontes provenientes de recursos naturais e continuamente renovados que podem ser aproveitados para geração de energia, tais como solar, eólica, hídrica, oceânica, geotérmica e biomassa.
+
+Art. 2º-A. São fundamentos da exploração e desenvolvimento da produção, do transporte e da armazenagem do Hidrogênio Verde:
+
+I - o interesse estadual e nacional;
+
+II - a utilidade pública;
+
+III - a transição energética justa, inclusiva e sustentável;
+
+IV - a garantia a todos, da presente e das futuras gerações, do direito ao meio ambiente ecologicamente equilibrado e da sadia qualidade de vida, visando assegurar condições ao desenvolvimento sustentável, com justiça social e climática, proteção da dignidade da vida humana e geração de emprego e renda;
+
+V - a conservação do meio ambiente;
+
+VI - a responsabilidade quanto aos impactos e às externalidades;
+
+VII - a promoção de uma neoindustrialização verde, mediante o desenvolvimento de uma economia de baixo carbono e de base sustentável;
+
+VIII - a economicidade do uso dos recursos naturais; e
+
+IX - a segurança jurídica.
 
 Art. 3° Os participantes da cadeia produtiva de hidrogênio verde e de cadeias produtivas a ela integradas terão responsabilidade compartilhada pela gestão ambiental.
 
@@ -42,7 +72,29 @@ Art. 5° As operações de produção, processamento, armazenamento e transporte
 
 Art. 6° Os empreendimentos e arranjos produtivos que se enquadrarem na política estabelecida por esta lei, inclusive das modalidades de consórcio, condomínio, cooperativa e parceria público-privada poderão ser, na forma do regulamento, considerados Empresa de Base Tecnológica - EBT.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º Para alcance dos objetivos desta Lei, o Estado de Pernambuco irá elaborar um Plano Estadual para a Economia do Hidrogênio Verde, que consolidará as ações e metas necessárias para implementar a Política Estadual de Hidrogênio Verde.
+
+Parágrafo único. Será constituída uma Comissão Especial Intersetorial para a elaboração do Plano.
+
+Art. 8° O Plano poderá promover as seguintes iniciativas, sem prejuízo de outras, desde que alinhadas aos objetivos da Política Estadual de Hidrogênio Verde:
+
+I - realização de estudos e o estabelecimento de metas, normas, programa, planos e procedimentos que visem ao aumento da participação da produção e uso de energia de hidrogênio no território;
+
+II - adoção de instrumentos fiscais e creditícios que possibilitem a produção e a aquisição de equipamentos e materiais empregados em sistemas de produção, aplicação, armazenamento, transporte de hidrogênio;
+
+III - incentivo ao uso de Hidrogênio Verde e seus derivados nos diversos segmentos produtivos;
+
+IV - destinação de recursos financeiros ao custeio de atividades, programas e projetos estratégicos no âmbito da cadeia produtiva do Hidrogênio Verde;
+
+V - estmulo à celebração de convênios com instituições públicas e privadas, bem como o financiamento de pesquisas e projetos que visem:
+
+a) o desenvolvimento tecnológico e a redução de custos de sistemas de energia à base de Hidrogênio Verde; e
+
+b) a qualificação profissional e empreendedora para a elaboração, instalação e manutenção de projetos e empreendimentos relacionados ao Hidrogênio Verde, como estratégia de mitigação da vulnerabilidade social no Estado;
+
+Art. 9° O Poder Executivo Estadual regulamentará a presente Lei, mediante decreto.
+
+Art. 10. Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Joaquim Nabuco, Recife, 12 de dezembro do ano de 2022, 206º da Revolução Republicana Constitucionalista e 201º da Independência do Brasil.
 
