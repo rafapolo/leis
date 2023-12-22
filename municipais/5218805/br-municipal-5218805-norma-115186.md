@@ -130,10 +130,6 @@ Art. 4º O Prefeito Municipal e os Secretários Municipais exercem as suas atrib
 
 § 1º Os cargos de Chefe de Gabinete do Prefeito, Procurador-Geral do Município, Controlador Geral do Município, Presidente da Agência Municipal de Regulação dos Serviços de Água e Esgoto - AMAE, Presidente do Instituto de Previdência e Assistência dos Servidores de Rio Verde - IPARV, Presidente da Agência Municipal de Mobilidade e Trânsito - AMT e Secretários Municipais possuem o mesmo nível hierárquico e funcional, isonomia no vencimento e iguais direitos, deveres e responsabilidades administrativas, respeitadas as atribuições inerentes às competências legais de cada Órgão e Entidade.
 
-§1º Os cargos de Chefe de Gabinete do Prefeito, Procurador-Geral do Município, Controlador Geral do Município, Presidente da Agência Municipal de Regulação dos Serviços de Água e Esgoto AMAE e Secretários Municipais possuem o mesmo nível hierárquico e funcional, isonomia no vencimento e iguais direitos, deveres e responsabilidades administrativas, respeitadas as atribuições inerentes às competências legais de cada Órgão e Entidade.
-
-§1º Os cargos de Chefe de Gabinete do Prefeito, Procurador-Geral do Município, Controlador Geral do Município, Presidente da Agência Municipal de Regulação dos Serviços de Água e Esgoto - AMAE, Presidente do Instituto de Previdência e Assistência dos Servidores de Rio Verde - IPARV e Secretários Municipais possuem o mesmo nível hierárquico e funcional, isonomia no vencimento e iguais direitos, deveres e responsabilidades administrativas, respeitadas as atribuições inerentes às competências legais de cada Órgão e Entidade.
-
 §2º Os Presidentes de Autarquias e Fundações de Direito Público terão suas remunerações definidas nesta Lei.
 
 §3º Os titulares dos Órgãos e Entidades da Administração Pública Municipal são responsáveis, perante o Prefeito do Município, pelo adequado funcionamento, bem como pela eficácia e eficiência das estruturas sob sua direção e compreendidas em sua área de competência.
@@ -2349,6 +2345,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | FG-7 | 131135
 
+131
+
 | TOTAL | 998
 
 773
@@ -3338,7 +3336,22 @@ FG-6
 | --- | --- | --- | --- |
 | FG-7
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da AMAE, que envolvem o assessoramento nas áreas de regulação econômica, contratual ou normativa, dentro da estrutura da Diretoria de Regulação e Fiscalização. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-7
+
+| Agente de Assessoramento Administrativo
+
+| Exercer atividades estratégicas para a Administração Pública Municipal, no âmbito da AMAE, que envolvem o assessoramento, condução de projetos, gestão de contratos e ou instrução de processos financeiros com recursos expressivos, dentro da estrutura da Diretoria de Administração e Finanças ou da Diretoria Colegiada. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 
 ANEXO VII
 
