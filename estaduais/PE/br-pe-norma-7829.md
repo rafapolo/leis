@@ -600,15 +600,23 @@ Art. 45. Para possibilitar uma maior integração dos órgãos componentes do si
 
 Art. 46. Para os fins de que trata o artigo anterior, ficam:
 
-I - [redação anterior não preservada na fonte]
+I - criada a Academia Integrada de Defesa Social do Estado - ACIDES - PE, com o objetivo de coordenar e supervisionar as atividades de ensino, pesquisa e extensão voltadas à formação e ao desenvolvimento profissional dos integrantes dos órgãos operativos da Secretaria de Defesa Social;
 
 II - desativadas as Academia de Polícia Civil e Academia de Polícia Militar, Centros de Instrução, Formação e Aperfeiçoamento de Praças e Oficiais da Policia Militar e Centro de Ensino e Instrução do Corpo de Bombeiros Militar, alocados seus acervos, atribuições, recursos orçamentários, materiais e humanos, direitos e obrigações na Academia de Polícia do Estado;
 
 III - fixada, além da jornada normal de trabalho, a jornada especial, em regime de plantão, para os integrantes dos órgãos componentes do sistema de segurança pública, gerido pela Secretaria de Defesa Social, civis ou militares, em doze horas de atividade por trinta e seis de repouso, respeitadas as situações especiais definidas em regulamento;
 
-§ 1º [redação anterior não preservada na fonte]
+IV - criados 4 (quatro) Campi de Ensino, responsáveis pela execução das atividades de ensino, pesquisa e extensão, e subordinados aos seus respectivos órgãos operativos, denominados de Academia de Polícia Civil - ACADEPOL; Centro de Formação e Aperfeiçoamento de Praças da PMPE - CFAP; Academia de Polícia Militar do Paudalho - APMP, e Academia de Bombeiros Militar dos Guararapes - ABMG; e
 
-§ 2º [redação anterior não preservada na fonte]
+V - criado o Campus de Ensino responsável pela execução das atividades de ensino na área do Sistema Estadual de Inteligência de Segurança Pública de Pernambuco - SEINSP, denominado Escola de Inteligência de Pernambuco - ESINT-PE.
+
+§ 1º A estrutura e o funcionamento da ACIDES-PE serão definidos em regimento interno.
+
+§ 2º Os Campi de Ensino, a que se refere o inciso IV, vinculam-se hierarquicamente às áreas de gestão de ensino ou ao dirigente máximo dos respectivos órgãos operativos e, tecnicamente, às diretrizes da ACIDES-PE, observadas as políticas nacional e estadual para educação corporativa.
+
+§ 3º O Campus de Ensino, a que se refere o inciso V, vincula-se hierarquicamente ao Centro Integrado de Inteligência de Defesa Social - GGIIDS e, tecnicamente, às diretrizes da ACIDES-PE, observadas as políticas nacional e estadual para educação corporativa.
+
+§ 4º O Poder Executivo, no prazo de 120 (cento e vinte) dias, regulamentará o funcionamento da ACIDES-PE e de cada um dos Campi de Ensino dos órgãos operativos.”
 
 Art. 47. (REVOGADO)
 
