@@ -1118,7 +1118,11 @@ Art. 322 O transporte coletivo de passageiros é um serviço público essencial,
 
 Seção II Da Política Agrícola, Fundiária e da Reforma Agrária
 
+Art. 323 Compete ao Estado promover a discriminação ou arrecadação de terras devolutas, através do órgão específico. § 1º As terras públicas e as devolutas discriminadas e arrecadadas serão destinadas preferencialmente a famílias de trabalhadores rurais que comprovarem não possuir outro imóvel rural, ressalvando os minifundiários, e que nelas pretendam fixar moradia e explorá-las individual ou coletivamente. § 2º A destinação das terras mencionadas no parágrafo anterior dependerá de autorização da Assembleia Legislativa, mediante a aprovação de projeto específico de colonização, assentamento ou regularização fundiária, a ser elaborado pelo órgão específico, em que esteja garantida a permanência de posseiros que se encontrem produzindo. § 3º (Revogado)
+
 Art. 324 Ao Estado, mediante prévia aprovação da Assembleia Legislativa, é facultado instalar e organizar unidades de assentamento ou colonização condominiais e/ou de exploração coletiva, granjas comunitárias e fazendas experimentais orientadas e administradas pelo Poder Público, garantida, sempre, a participação dos beneficiários por suas organizações de natureza associativa, na direção dos estabelecimentos.
+
+Art. 325 (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal, pela ADI nº 282-1, julgada em 05/11/2019, publicada no DJE em 28/11/2019) (Revogado)
 
 Art. 326 O Plano de Política Agrícola e Fundiária tem caráter imperativo para o setor público do Estado e é obrigatório, por força de contratos-programas, para outras atividades privadas de interesse público. Parágrafo único O Estado fará estoque de segurança que garanta os alimentos da cesta básica.
 
@@ -1139,6 +1143,10 @@ Art. 332 (Declarado inconstitucional, em controle concentrado, pelo Supremo Trib
 Art. 333 É dever do Estado intervir, diretamente, nos limites de sua competência, no regime de utilização da terra, seja para estabelecer a racionalização econômica da malha fundiária, prevenir ou corrigir o uso anti- social da propriedade, ou para realizar maior justiça social na distribuição da propriedade rural de seu território, respeitados os princípios da Constituição Federal.
 
 Art. 334 Se houver interesse social, o Estado poderá, mediante prévia indenização em dinheiro, promover desapropriações para o fim de fomentar a produção agropecuária, de organizar o abastecimento alimentar ou para assegurar a justa partilha social da propriedade pelo acesso à terra e aos meios de produção ao maior número de famílias rurais.
+
+Art. 335 Nos limites de sua competência, o Estado colaborará na execução do Plano Nacional de Reforma Agrária com os meios, instrumentos e recursos ao seu alcance, inclusive planos, projetos, pesquisas e assistência técnica, nos quais se reflitam as características regionais do problema agrário. Parágrafo único Os beneficiários da distribuição de imóveis rurais pela reforma agrária receberão títulos de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos, que serão conferidos preferencialmente à mulher, independentemente do estado civil, nos termos e condições previstos em lei.
+
+Art. 336 § 1º I - II - III - IV - § 2º § 3º (Revogado)
 
 Art. 337 Para a extinção de conflitos sociais pela posse e uso da terra, em que estejam envolvidos trabalhadores rurais sem terra, o Estado poderá, na forma que a lei estabelecer, promover a permuta de terras públicas ociosas pelas litigiosas.
 
