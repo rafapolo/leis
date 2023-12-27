@@ -26,7 +26,13 @@ VII - a atenção especial às gestantes em situação de vulnerabilidade social
 
 VIII - a educação e a informação das gestantes quanto aos seus direitos e deveres, com vistas à melhoria da assistência obstétrica; e,
 
-IX - [redação anterior não preservada na fonte]
+IX - a coibição e a repressão, eficientes, à todas as formas de arbitrariedade que venham a ser perpetradas contra as gestantes;
+
+X - o respeito a diversidade cultural, étnica e racial;
+
+XI - a proteção e a concretização dos direitos humanos; e
+
+XII - a organização da Rede de Atenção à Saúde Materna e Infantil para que, por meio de uma abordagem integrada e coordenada, se garanta assistência mais eficiente e abrangente às mães e bebês.
 
 Parágrafo único. Incluem-se entre as gestantes em situação de vulnerabilidade social, referidas no inciso VII deste artigo, aquelas em situação de rua e dependentes químicas, considerando-se atenção especial a previsão de ações voltadas para:
 
