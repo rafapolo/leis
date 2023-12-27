@@ -712,6 +712,8 @@ Atribuições: Auxiliar o Assessor Especial de Membro da Mesa Diretora nas ativi
 
 Vencimento: R$ 2.500,00” (AC)
 
+Art. 5º (REVOGADO)
+
 Art. 6º A [Lei nº 15.160, de 27 de novembro de 2013](https://legis.alepe.pe.gov.br/?lo151602013), passa a vigorar com as seguintes alterações:
 
 “Art. 3º A Carreira do Quadro de Pessoal da Assembleia Legislativa do Estado de Pernambuco se organiza em 5 (cinco) classes, com cargos únicos e distintos entre si pelas respectivas especialidades.” (NR)
@@ -791,6 +793,10 @@ Art. 7º Os servidores remanescentes dos cargos extintos pelo art. 30 da [Lei n�
 .................................................................................................................
 
 Art. 10. O cargo de Técnico Legislativo II seguirá a tabela remuneratória do cargo de Policial Legislativo.” (NR)
+
+Art. 7º (REVOGADO)
+
+Art. 8º (REVOGADO)
 
 Art. 9º Ficam acrescidas ao Grupo Temporário de Trabalho de que trata o art. 3º da [Lei nº 13.299, de 21 de setembro de 2007](https://legis.alepe.pe.gov.br/?lo132992007), 3 (três) funções de Coordenador Técnico, gratificação PL-CD, e 2 (duas) funções de Apoio Contábil, gratificação PL-AP-2.
 
