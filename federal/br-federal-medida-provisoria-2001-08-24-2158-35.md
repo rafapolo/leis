@@ -468,9 +468,15 @@ Art. 48. O art. 14 da Lei nº 9.311, de 1996, passa a vigorar com a seguinte red
 
 Art. 49. A Secretaria da Receita Federal baixará as normas complementares necessárias ao cumprimento do disposto nos arts. 44 a 48, podendo, inclusive, alterar os prazos previstos no art. 45.
 
-Art. 50 [redação anterior não preservada na fonte]
+Art. 50. Fica instituída a Taxa de Autorização referente à autorização das atividades de que trata a Lei nº 5.768, de 20 de dezembro de 1971, que incidirá sobre o valor do plano de operação, na forma e nas condições estabelecidas em ato do Ministro de Estado da Fazenda.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A Taxa de Autorização de que trata o caput deste artigo será cobrada na forma do Anexo I desta Lei.
+
+§ 2º (Revogado)
+
+§ 3º (Revogado)
+
+§ 4º (Revogado)
 
 Art. 51. Os arts. 2º e 10 do Decreto-Lei nº 1.578, de 11 de outubro de 1977, passam a vigorar com a seguinte redação:
 

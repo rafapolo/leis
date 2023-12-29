@@ -18,6 +18,8 @@ CONSIDERANDO, enfim, a competência, da União para legislar sobre o assunto,
 
 DECRETA:
 
+Art. 1º (Revogado)
+
 Art. 2º A Loteria Federal, de circulação, em todo o território nacional, constitui um serviço da União, executado pelo Conselho Superior das Caixas Econômicas Federais, através da Administração do Serviço de Loteria Federal, com a colaboração das Caixas Econômicas Federais.
 
 Parágrafo único. As Caixas Econômicas Federais, na execução dos serviços relacionados com a Loteria Federal, obedecerão às normas e às determinações emanadas daquela Administração.
@@ -177,6 +179,8 @@ Art. 31. É vedado o uso das expressões "Loteria Federal", "Loteria Federal do 
 § 1º O emprego da expressão "Loteria Federal" pelas organizações autorizadas a distribuir prêmios de mercadorias, por sorteio, só será permitida no anúncio do sorteio ou na divulgação do resultado das extrações.
 
 § 2º Na divulgação dos resultados da "Loteria Federal", as organizações a que se refere o parágrafo anterior deverão proceder de modo a não induzir a equívoco, publicando na íntegra os números correspondentes aos prêmios maiores da Loteria Federal, sob pena de cancelamento da autorização mediante representação do Diretor-Executivo da Administração do Serviço de Loteria Federal ao Departamento de Rendas Internas.
+
+Art. 32. (Revogado)
 
 Art. 33. No que não colidir com os termos do presente Decreto-lei, as loterias estaduais continuarão regidas pelo Decreto-lei nº 6.259, de 10 de fevereiro de 1944.
 
