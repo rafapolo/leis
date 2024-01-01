@@ -924,6 +924,7 @@ Art. 54. Em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância do 
 a administração municipal, o Presidente da Câmara.
 Parágrafo único. No caso de impedimento do Presidente da Câmara Municipal, assumirá o
 Presidente do Tribunal de Contas do Estado da Paraíba.
+
 Art. 55 Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-Prefeito, observar-se-á
 o seguinte:
 I - ocorrendo a vacância nos dois primeiros anos de mandato, dar-se-á eleição noventa (90) dias
