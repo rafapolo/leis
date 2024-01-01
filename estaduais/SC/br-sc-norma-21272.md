@@ -42112,6 +42112,8 @@ Centro de Apoio à Pessoa Idosa de São Miguel do Oeste (CEAPI São Miguel)
 
 80
 
+Associação Afro Descendentes de São Miguel do Oeste SC (AFRODESMO)
+
 18.984, de 2024
 
 81
