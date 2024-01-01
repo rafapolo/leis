@@ -37488,6 +37488,8 @@ Associação de Famílias e Apoiadores de Equoterapia do Alto Vale do Itajaí (E
 
 98
 
+AMA Rio do Sul - AFADI - Associação de Familiares e Amigos de Pessoas com Autismo e Deficiência Múltipla.
+
 18.838, de 2024
 
 99
