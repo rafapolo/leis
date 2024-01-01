@@ -29802,6 +29802,8 @@ Associação Terapêutica Outra Chance
 
 315
 
+Associação ABCD do Esporte (ABCDE) [
+
 18.875, de 2024
 
 316
