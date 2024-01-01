@@ -33314,6 +33314,8 @@ Associação Filantrópica Amigos do 25º Batalhão
 
 29
 
+Associação Esportiva Sócio Cultural Navegantes que Ginga pela Vida
+
 18.969, de 2024
 
 30
