@@ -11744,6 +11744,8 @@ Associação Concordiense de Futsal
 
 92
 
+Grupo de Operações Resgate e Salvamento com Cães (GORSC)
+
 19.153, de 2024
 
 93
