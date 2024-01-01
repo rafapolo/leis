@@ -21108,6 +21108,8 @@ Associação Cultural, Recreativa, Esportiva e Social Chico Science
 
 1200
 
+ONG Autonomia
+
 18.845, de 2024; 19.756, de 2026
 
 1201
