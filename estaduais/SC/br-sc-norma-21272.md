@@ -44542,6 +44542,8 @@ Instituto Genésio Antônio Mendes [(Redação inclída pela Lei 18.989, de 2024
 
 124
 
+Associação de Voleibol Tubaronense (AVT)
+
 19.001, de 2024
 
 125
