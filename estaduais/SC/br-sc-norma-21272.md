@@ -29798,6 +29798,8 @@ Associação de Pesquisa e Extensão em Educação de Joinville (APEEJ)
 
 314
 
+Associação Terapêutica Outra Chance
+
 18.871, de 2024
 
 315
