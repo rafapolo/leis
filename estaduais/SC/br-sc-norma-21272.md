@@ -21136,6 +21136,8 @@ ONG Inspiring Girls Brasil (IGB)
 
 1202
 
+Instituto Levi Social
+
 18.933, de 2024
 
 1203
