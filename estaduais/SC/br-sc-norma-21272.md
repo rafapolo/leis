@@ -13630,6 +13630,8 @@ Associação de Pais e Amigos do Autista de Curitibanos/SC e Região (AMA)
 
 57
 
+AEDA - Aliança Educacional Humanitária pelo Bem-Estar e Direitos dos Animais
+
 19.135, de 2024
 
 58
