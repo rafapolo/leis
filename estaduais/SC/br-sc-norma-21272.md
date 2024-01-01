@@ -27098,6 +27098,8 @@ Instituto de Desenvolvimento, Ensino e Assistência à Saúde (IDEAS) [
 
 14
 
+Associação de Tow-In de Jaguaruna (ATOW-INJ)
+
 18.997, de 2024
 
 15
