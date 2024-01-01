@@ -41036,6 +41036,8 @@ Instituto Peniel de Habitação, Educação, Assistência Social e Saúde (IPHEA
 
 203
 
+Associação Especial de TerapiasEducacionais (SETE)
+
 18.931, de 2024
 
 204
