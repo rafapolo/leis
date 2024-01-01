@@ -822,6 +822,7 @@ prazo de que trata o Artigo 21 desta Lei Orgânica.
 constantes do Artigo 41 desta Lei Orgânica.
 § 6º - Na hipótese de substituição prevista no § 2º, havendo ausência ou
 impedimento do Presidente da Câmara, assumirá o Presidente do
+Tribunal de Justiça de Pernambuco.
 Art. 52 - O Prefeito, o Vice-Prefeito e Vereadores, não poderão ausentarem-se do
 Município, por mais de 15 (quinze) dias consecutivos ou do País, por mais de
 8(oito) dias consecutivos, sem licença da Câmara Municipal.
