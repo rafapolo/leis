@@ -23834,6 +23834,8 @@ Associação Casa Açoriana Freguesia Sant'Anna de Villa Nova
 
 49
 
+Associação Alternativa de Apoio à Cannabis Medicinal (AAACMB)
+
 19.004, de 2024
 
 50
