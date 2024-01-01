@@ -21218,6 +21218,8 @@ Instituto Baby Basquetebol Cidadania (IBBC)
 
 1210
 
+Grupo Escoteiro Barriga Verde
+
 19.105, de 2024
 
 1211
