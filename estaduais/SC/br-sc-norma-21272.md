@@ -7136,6 +7136,8 @@ Associação das Escolinhas de Futebol Alumetal (AEFA)
 
 353
 
+Associação ONG Casa de Jairo (ASSCAJA).
+
 18.912, de 2024
 
 354
