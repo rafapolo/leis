@@ -36972,6 +36972,8 @@ Clube de Mães de Rio do Campo
 
 7
 
+Rotary Club Rio do Campo - Nascer do Vale
+
 19.058, de 2024
 
 **RIO DO OESTE**
