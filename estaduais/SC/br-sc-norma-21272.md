@@ -41092,6 +41092,8 @@ Associação Especial de TerapiasEducacionais (SETE)
 
 204
 
+Instituto Assistencial por Amor (IAPA)
+
 18.986, de 2024
 
 205
