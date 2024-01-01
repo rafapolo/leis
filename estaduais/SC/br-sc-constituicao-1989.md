@@ -384,31 +384,11 @@ Art. 22. Todo agente público, qualquer que seja sua categoria ou a natureza do 
 
 Parágrafo único. É obrigatória a publicação no órgão oficial do Estado, da declaração de bens dos ocupantes de cargos em comissão, funções de confiança e cargos eletivos por ocasião da posse, exoneração, aposentadoria ou término de mandato. (Redação do Parágrafo único, incluída pela EC/07, de 1993).
 
-Art. 23. A remuneração dos servidores da administração pública de qualquer dos Poderes atenderá ao seguinte:
-
-I – a revisão geral da remuneração, sem distinção de índices entre servidores civis e militares, far-se-á sempre na mesma data;
-
-II – a lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração, observados, como limites máximos e no âmbito dos respectivos Poderes, os valores percebidos como remuneração, em espécie, a qualquer título, por Deputado Estadual, Secretário de Estado e Desembargador;
-
-III – para a efetividade do disposto no inciso II, é assegurada isonomia entre o subsídio de Deputado Estadual e o vencimento Desembargador e Secretário de Estado, na forma da lei;
-
-III – para efetividade do disposto no inciso II, somente a Lei determinará no âmbito de cada Poder, os seus valores e as suas alterações posteriores; (Redação do inciso III, dada pela EC/05, de 1993).
-
-IV – os vencimentos dos cargos e as gratificações pelo exercício de função de confiança do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
-
-V – é vedada a vinculação ou equiparação de vencimentos, salários e gratificações para o efeito de remuneração de pessoal do serviço público, ressalvado o disposto no inciso IV e no art. 26, § 1°;
-
-VI – os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento;
-
-VII – os vencimentos e os salários dos servidores públicos, civis e militares, são irredutíveis.
-
 Art. 23. A remuneração e o subsídio dos servidores da administração pública de qualquer dos Poderes, atenderão ao seguinte:
 
 I – a revisão geral anual sempre na mesma data e sem distinção de índices;
 
 II – os Poderes publicarão anualmente os valores dos subsídios e da remuneração dos cargos e empregos públicos;
-
-III – a remuneração e o subsídio dos ocupantes de cargos, funções e empregos da administração direta, autárquica e fundacional, dos membros de quaisquer dos Poderes, dos detentores de mandatos eletivos e dos demais agentes políticos, e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, observarão o limite máximo estabelecido no art. 37, XI, da Constituição Federal;
 
 III – a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros dos Poderes do Estado, do Ministério Público e do Tribunal de Contas do Estado e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal dos Desembargadores do Tribunal de Justiça do Estado, limitado a 90,25% (noventa inteiros e vinte e cinco centésimos por cento) do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste inciso aos subsídios dos Deputados Estaduais; (Redação do inciso III, dada pela EC/68, de 2013).
 
@@ -422,13 +402,13 @@ VII - os acréscimos pecuniários percebidos por servidor público não serão c
 
 VIII – o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos III e VII, deste artigo, nos arts. 23-A e 128, II, desta Constituição e no art. 153, III e § 2°, I, da Constituição Federal.
 
-Parágrafo único. A remuneração dos servidores públicos organizados em carreiras poderá ser fixada nos termos do art. 23-A. (NR). (Redação do art. 23, alterada pela EC/38, de 2004).
-
 § 1º A remuneração dos servidores públicos organizados em carreiras poderá ser fixada nos termos do art. 23-A.
 
 § 2º Para a carreira exclusiva de Estado de Auditor Fiscal da Receita Estadual, aplica-se como limite remuneratório, observada a hierarquia salarial, o definido no § 12 do art. 37 da Constituição Federal, implementando-se 50% (cinqüenta por cento) do seu valor em janeiro de 2007, ficando a concessão do remanescente condicionada à edição de lei complementar. (NR). (Redação dos §§ 1º e 2º, dada pela EC/47, de 2008, que transforma o parágrafo único em § 1º e acrescenta o § 2º). (Redação do § 2º, revogada pela EC/68, de 2013).
 
 ADI STF 4202, de 2009 (§ 2º art. 23, com alteração dada pela EC 47, de 2008) Decisão Final: negado seguimento, em 3.6.2014.
+
+§ 3° Para os fins do disposto no inciso III do caput deste artigo, os servidores de carreira das administrações tributárias do Estado e dos Municípios sujeitam-se ao limite aplicável aos servidores da União. (**Entra em vigor a contar de 1° de janeiro de 2027**)
 
 Art. 23-A. O membro de Poder, o detentor de mandato eletivo e os Secretários Estaduais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 23, I, II e III. (NR) (Redação do art. 23-A, incluída pela EC/38, de 2004).
 
@@ -527,6 +507,8 @@ XX – a livre associação sindical;
 XXI – a greve, nos termos e limites definidos em lei específica federal; e (NR).
 
 XXII – participação nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de decisão e deliberação.
+
+Parágrafo único. As carreiras de que trata o § 6° do art. 125 desta Constituição observarão as normas gerais, os deveres, os direitos e as garantias estabelecidos na lei complementar federal de que trata o § 17 do art. 37 da Constituição da República. (**Entra em vigor a contar de 1° de janeiro de 2027**)
 
 Art. 28. São direitos específicos dos membros do magistério público:
 
@@ -2949,18 +2931,18 @@ capital, ressalvadas as autorizadas mediante créditos suplementares ou
 especiais com finalidade precisa, aprovados pelo Poder Legislativo por
 maioria absoluta;
 
-V – vincular receitas
 de impostos a órgão, fundo ou despesa, ressalvadas as parcelas
 pertencentes aos Municípios, a destinação de recursos para a manutenção
 e o desenvolvimento do ensino e a prestação de garantias as operações
 de crédito por antecipação de receita;
 
-V – vincular receitas de impostos a órgão, fundo ou despesa, ressalvadas
 as parcelas pertencentes aos Municípios, a destinação de recursos para
 as ações e serviços públicos de saúde e para manutenção e o
 desenvolvimento do ensino como determinado pelos arts. 155, §2º, e 167,
 e a prestação de garantias as operações de credito por antecipação de
 receita..
+
+V – vincular receitas de impostos a órgão, fundo ou despesa, ressalvadas as parcelas pertencentes aos Municípios, a destinação de recursos para as ações e os serviços públicos de saúde, para a manutenção e o desenvolvimento do ensino e para a realização de atividades da administração tributária, como determinado, respectivamente, pelo § 2° do art. 155, pelo art. 167 e pelo § 6° do art. 125 desta Constituição, e a prestação de garantias às operações de crédito por antecipação de receita;
 
 VI – abrir crédito suplementar ou especial sem
 prévia autorização legislativa e sem indicação dos recursos
@@ -2996,8 +2978,6 @@ do exercício financeiro subseqüente.
 A abertura de crédito extraordinário somente será admitida para atender
 a despesas imprevisíveis e urgentes, como as decorrentes de guerra,
 comoção interna ou calamidade pública, observado o disposto no art. 51.
-
-§ 3º As transferências voluntárias aos Municípios serão consideradas transferências especiais, ficando dispensada a celebração de convênio ou de instrumento congênere, na forma da lei. (NR).
 
 ADI TJSC 5004760-58.2023.8.24.0000 - EC/81 (art. 1º) Recurso Extraordinário RE 1504153 Provido 13/09/2024. - Em sede de Agravo Regimental, a decisão foi parcialmente reconsiderada "para permitir a continuidade da execução das transferências especiais para realização de obras em andamento nos Municípios Catarinenses, com a estrita observância dos requisitos postos por este Supremo Tribunal na Ação Direta de Inconstitucionalidade n. 7695". 19/03/2025.
 
@@ -3055,10 +3035,18 @@ impostos instituídos pela mesma pessoa ou por outra de direito público.
 monetária dos tributos, desde a data da ocorrência do fato gerador até
 a do pagamento.
 
+§ 6° A administração tributária, atividade essencial ao funcionamento do Estado e exercida por servidores de carreiras específicas, terá recursos prioritários para a realização de suas atividades.
+
+§ 7° O sistema tributário deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.
+
+§ 8° As alterações na legislação tributária buscarão atenuar efeitos regressivos.
+
 Art. 126. O Estado e os
 Municípios poderão instituir contribuição, cobrada de seus servidores,
 para o custeio, em benefício destes, de sistemas de previdência e
 assistência social.
+
+Art. 126-A. Os Municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 128 desta Constituição.
 
 Art. 127. A legislação tributária observará o disposto em
 lei complementar federal no tocante a:
@@ -3176,12 +3164,13 @@ a) transmissão “causa mortis” e doação de quaisquer bens ou direitos;
 b)
 operações relativas à circulação de mercadorias e prestações de
 serviços de transporte interestadual e intermunicipal e de comunicação,
+ainda que as operações e as prestações se iniciem no exterior; (**Entra em vigor a contar de 1° de janeiro de 2033**) (Revogado)
 
 c) propriedade de veículos automotores;
 
-II – adicional de até cinco por cento do que for pago à União por pessoas
 físicas ou jurídicas domiciliadas em seu território, a título de
 imposto sobre a renda e proventos de qualquer natureza incidente sobre
+lucros, ganhos e rendimentos de capital. (Revogado)
 
 Art. 130. O imposto sobre a transmissão “causa
 mortis” e doação:
@@ -3191,9 +3180,10 @@ I – incidirá sobre:
 a) os bens imóveis situados no Estado e respectivos
 direitos;
 
-b) os bens móveis, títulos e créditos quando o
 inventário ou o arrolamento se processar ou o doador tiver domicílio no
 Estado;
+
+b) os bens móveis, títulos e créditos quando o de cujus fosse domiciliado neste Estado ou o doador tiver domicílio neste Estado;
 
 II – terá sua incidência regulada de acordo com o
 disposto em lei complementar federal quando:
@@ -3214,6 +3204,12 @@ considerados irrelevantes em razão de sua reduzida expressão monetária;
 
 b) o adquirente for deficiente físico ou mental
 incapaz de prover a própria subsistência.
+
+V – não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino;
+
+VI – será progressivo em razão do valor do quinhão, do legado ou da doação; e
+
+VII – não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar federal.
 
 Art. 131. O imposto sobre operações relativas à circulação de mercadorias e
 prestações de serviços de transporte interestadual e intermunicipal e
@@ -3248,19 +3244,25 @@ operações e prestações interestaduais, salvo deliberação em contrário
 dos Estados e do Distrito Federal, tomada nos termos do disposto no
 inciso XIII, “g”;
 
-VII – em relação as
 operações e prestações que destinem bens e serviços a consumidor final
 localizado em outro Estado, aplicar-se-á:
 
-a) a alíquota interestadual, quando o destinatário
+for contribuinte do imposto; (Revogado)
 
-b) a alíquota interna, quando o destinatário não
+for contribuinte do imposto; (Revogado)
 
-VIII – caberá ao Estado o imposto correspondente a diferença entre a
+VII – nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual;
+
 alíquota interna e a interestadual, em relação as operações e
 prestações promovidas por contribuintes de outras unidades da
 Federação, que destinem bens e serviços a consumidor final,
 contribuinte do imposto, nele localizados;
+
+VIII – a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII do caput deste artigo será atribuída:
+
+a) ao destinatário, quando este for contribuinte do imposto; e
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto;
 
 IX – incidirá também:
 
@@ -3300,6 +3302,8 @@ final: procedente. DJ. 20.09.2002.
 
 EC/38, de 2004. Ante julgamentos de mérito, do STF, o art. 4º da EC/38, revoga a alínea "d", do inciso X, do art. 131.
 
+e) nas prestações de serviço de comunicação, nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;
+
 XI
 – não compreenderá, em sua base de cálculo, o montante do imposto sobre
 produtos industrializados quando a operação, realizada entre
@@ -3334,12 +3338,15 @@ g) regular a forma como, mediante
 deliberação dos Estados e do Distrito Federal, serão concedidas ou
 revogadas isenções, incentivos e benefícios fiscais.
 
-Parágrafo
+h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá 1 (uma) única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto na alínea ‘b’ do inciso X do caput deste artigo; e
+
+i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.
+
 único. As deliberações tomadas nos termos do inciso XIII, “g”, somente
 produzirão efeitos, no Estado, após sua homologação pela Assembleia
 Legislativa.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° As deliberações tomadas nos termos da alínea ‘g’ do inciso XIII do caput deste artigo somente produzirão efeitos, no Estado, após sua homologação pela Assembleia Legislativa.
 
 § 2° Na hipótese da alínea ‘h’ do inciso XIII do caput deste artigo, observar-se-á o seguinte:
 
@@ -3356,6 +3363,8 @@ a) serão uniformes em todo o território nacional, podendo ser diferenciadas po
 b) poderão ser específicas, por unidade de medida adotada, ou ad valorem, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência; e
 
 c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto na alínea ‘b’ do inciso III do caput do art. 128 desta Constituição. (Redação do § 2º incisos I, II, III, IV e as alineas a, b e c, incluída pela EC/97, de 2024)
+
+§ 3° As regras necessárias à aplicação do disposto no § 2° deste artigo, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 1° deste artigo.
 
 Art. 131-A. O imposto sobre propriedade de veículos automotores:
 
@@ -3390,8 +3399,8 @@ III – venda a varejo de combustíveis líquidos e
 gasosos, exceto óleo diesel; (Redação do Inciso III, revogada pela EC/38, de 2004).
 
 IV – serviços de qualquer natureza definidos em lei complementar, exceto
+os de transporte interestadual e intermunicipal e de comunicação. (**Entra em vigor a contar de 1° de janeiro de 2033**) (Revogado)
 
-§
 1° A lei municipal poderá estabelecer a progressividade do imposto
 mencionado no inciso I, com vistas a garantir a função social da
 propriedade.
@@ -3406,6 +3415,8 @@ e
 II – ter alíquotas diferentes, de acordo com a
 localização e o uso do imóvel. (NR) (Redação do § 1º, dada pela EC/38, de 2004).
 
+III – ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+
 § 1°-A. O imposto previsto no inciso I do *caput* deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade tributária de que trata a alínea “b” do inciso VI do *caput* do art. 128 desta Constituição sejam apenas locatárias do bem imóvel. (Redação do §1-A, incluída pela EC/87, de 2022)
 
 § 2° O imposto referido no inciso II:
@@ -3419,8 +3430,8 @@ ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade
 preponderante do adquirente for a compra e venda desses bens ou
 direitos, a locação de bens imóveis ou arrendamento mercantil.
 
-§ 3° O imposto referido no inciso III não exclui a
 incidência do imposto previsto no art. 129, I, “b”, sobre a mesma
+operação. (Revogado)
 
 § 4° Cabe à lei complementar federal: (Redação do §4º revogada pela EC/97, de 2024)(**Entra em vigor a contar de 1° de janeiro de 2033**)
 
@@ -3429,6 +3440,10 @@ referidos nos incisos III e IV;
 
 II – excluir da incidência do imposto referido no
 inciso IV exportações de serviços para o exterior.
+
+Seção III-A
+
+Do Imposto de Competência Compartilhada entre o Estado e os Municípios
 
 Art. 132-A. Compete ao Estado e aos Municípios, de forma compartilhada, o imposto sobre bens e serviços, instituído por lei complementar federal.
 
@@ -3576,19 +3591,25 @@ Da Repartição Das Receitas Tributárias
 
 Art. 133. Pertencem aos Municípios:
 
-I – cinqüenta por cento do produto da arrecadação do imposto sobre a
 propriedade de veículos automotores licenciados em seus territórios;
+
+I – 50% (cinquenta por cento) do produto da arrecadação do imposto sobre a propriedade de veículos automotores licenciados em seus territórios e em relação a veículos aquáticos e aéreos cujos proprietários sejam domiciliados em seus territórios;
 
 II – vinte e cinco por cento:
 
 a)
 do produto da arrecadação do imposto sobre operações relativas a
 circulação de mercadorias e sobre prestações de serviços de transporte
+interestadual e intermunicipal e de comunicação; (**Entra em vigor a contar de 1° de janeiro de 2033**) (Revogado)
 
-b) dos recursos que, nos termos do disposto no art.
 159, inciso II, da Constituição Federal, o Estado receber da União.
 
-§ 1° É vedada a retenção ou qualquer restrição a
+b) dos recursos relativos ao imposto sobre produtos industrializados que, nos termos do disposto no inciso II do caput do art. 159 da Constituição da República, o Estado receber da União;
+
+c) do produto da arrecadação do imposto sobre bens e serviços distribuída ao Estado;
+
+d) dos recursos relativos ao imposto de que trata o inciso VIII do caput do art. 153 da Constituição da República que, nos termos do disposto no inciso II do caput do art. 159 da Constituição da República, o Estado receber da União.
+
 entrega e ao emprego dos recursos atribuídos aos Municípios.
 
 §
@@ -3601,15 +3622,14 @@ cumprimento do disposto no art. 155, § 2º, incisos I e II. (Redação do § 1�
 valores do principal e dos acessórios que a ele acrescerem, inclusive
 penalidades pecuniárias.
 
-§ 3º As parcelas
 de receitas pertencentes aos Municípios mencionados no inciso II serão
 creditadas conforme os seguintes critérios:
 
-I – três quartos, no mínimo, na proporção do valor adicionado nas
+§ 3° As parcelas de receita pertencentes aos Municípios de que tratam as alíneas ‘a’ e ‘b’ do inciso II do caput deste artigo serão creditadas conforme os seguintes critérios: (**Entra em vigor a contar de 1° de janeiro de 2033**)
+
 operações relativas à circulação de mercadorias e nas prestações de
 serviços realizadas em seus territórios;
 
-II- até um quarto de acordo com o que dispuser a lei
 estadual.
 
 I – 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços realizadas em seus territórios; e
@@ -3631,9 +3651,11 @@ numérica dos critérios de rateio.
 § 6º Os dados divulgados serão discriminados por
 Município, no que couber.
 
+§ 7º A lei poderá estabelecer outros indicadores para fins de distribuição das parcelas de que trata o inciso II do § 3º deste artigo. (Redação incluida pela EC/86, de 2022) (**Entra em vigor a contar de 1° de janeiro de 2033**) (Revogado)
+
 § 8° As parcelas de receita pertencentes aos Municípios de que tratam as alíneas ‘c’ e ‘d’ do inciso II do caput deste artigo serão creditadas nos termos de lei complementar federal, conforme os seguintes critérios:
 
-§ 8° [redação anterior não preservada na fonte]
+§ 8° As parcelas de receita pertencentes aos Municípios de que trata o inciso II do caput deste artigo serão creditadas nos termos de lei complementar federal, conforme os seguintes critérios: (**Entra em vigor a contar de 1° de janeiro de 2033**)
 
 I – 80% (oitenta por cento) na proporção da população;
 
@@ -4793,6 +4815,8 @@ IX – proteger os
 animais domésticos, relacionados historicamente com o homem, que sofram
 as conseqüências do urbanismo e da modernidade.
 
+X – manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar federal, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes.
+
 §
 1º A participação voluntária em programas e projetos de fiscalização
 ambiental será considerada como relevante serviço prestado ao Estado.
@@ -4800,7 +4824,6 @@ ambiental será considerada como relevante serviço prestado ao Estado.
 § 2º O Estado instituirá, na Policia Militar, órgão
 especial de polícia florestal.
 
-§
 3º O disposto no inciso V não se aplica as áreas florestadas ou objeto
 de reflorestamento para fins empresariais, devendo ser inseridas normas
 disciplinando sua exploração, no plano de manejo sustentado, visando a
@@ -5879,6 +5902,10 @@ Art. 58. Em decorrência do disposto no art. 212 da Constituição da República
 I – a base de cálculo da remuneração do integrante da carreira do magistério público estadual, para fins de verificação do alcance da remuneração mínima garantida, engloba o somatório das espécies remuneratórias percebidas pelo servidor, conforme discriminado em lei específica; e
 
 II – será devida parcela de complemento remuneratório ao integrante da carreira do magistério público estadual cuja base de cálculo de que trata o inciso I do caput deste artigo não alcance o valor da remuneração mínima garantida, observada a jornada de trabalho de 40 (quarenta) horas semanais. (NR) (Redação, Art. 58, incluída pela EC/083, de 2021).
+
+Art. 59. A transição para o imposto de que trata o art. 132-A da Constituição do Estado observará o disposto nos arts. 125, 126, 127, 128, 129, 130, 131, 132 e 133 do Ato das Disposições Constitucionais Transitórias da Constituição da República e em lei complementar federal.
+
+Art. 60. O aproveitamento dos saldos credores existentes ao final de 2032 relativos ao imposto de que trata o art. 131 da Constituição do Estado observará o disposto nos arts. 134 e 135 do Ato das Disposições Constitucionais Transitórias da Constituição da República e em lei complementar federal.
 
 Florianópolis, em 05 de outubro de 1989
 
