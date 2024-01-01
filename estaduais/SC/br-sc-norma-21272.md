@@ -11970,6 +11970,8 @@ Associação de Proteção Animal Focinhos Mágicos
 
 25
 
+Grupo Escoteiro Molina
+
 18.840, de 2024
 
 26
