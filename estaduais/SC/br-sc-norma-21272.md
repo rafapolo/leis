@@ -45652,6 +45652,8 @@ Escola de Esporte Kipios (Kyrios)
 
 24
 
+Fraternidade Cristã de Pessoas com Deficiência de Xanxerê
+
 10.830, de 1998
 
 25
