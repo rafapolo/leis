@@ -39358,6 +39358,8 @@ Comunidade Terapêutica Kairós
 
 43
 
+Associação Martin Mundt de Equoterapia (AMME)
+
 18.870, de 2024
 
 44
