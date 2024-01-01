@@ -30992,6 +30992,8 @@ Filial da Casa de Apoio a Pessoas com Câncer Maria Tereza
 
 143
 
+Associação Lageana de Natação
+
 19.120, de 2024
 
 144
