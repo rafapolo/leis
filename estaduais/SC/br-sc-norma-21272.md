@@ -22174,6 +22174,8 @@ Novo Rumo Casa de Recuperação
 
 38
 
+Associação de Pais e Amigos do Autista de Gaspar (AMA)
+
 18.844, de 2024
 
 39
