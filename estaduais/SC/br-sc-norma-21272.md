@@ -21170,6 +21170,8 @@ Instituto Cidades Invisíveis
 
 1204
 
+Instituto Otovida - Clínica de Audição, Voz, Fala e Linguagem
+
 19.026, de 2024
 
 1205
