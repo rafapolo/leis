@@ -23374,6 +23374,8 @@ Associação Mesotenista de Içara
 
 41
 
+Associação Beneficente de Apoio ao Autista (ABAA)
+
 19.005, de 2024
 
 42
