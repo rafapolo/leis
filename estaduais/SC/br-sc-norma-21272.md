@@ -13100,6 +13100,8 @@ Associação Beneficente Esperança de Criciúma (ABECRI)
 
 167
 
+Sociedade Esportiva e Recreativa Sul do Estado
+
 18.992, de 2024
 
 168
