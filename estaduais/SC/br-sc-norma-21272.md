@@ -2506,6 +2506,8 @@ Associação de Pais e Professores do Núcleo Escolar José João Heck
 
 9
 
+Associação dos Amigos de Angelina (ANGELMIGOS)
+
 18.873, de 2023
 
 **ANITA GARIBALDI**
@@ -4121,8 +4123,6 @@ Associação de Serviços Sociais Voluntários de BaIneário Camboriú
 **LEIS**
 
 73
-
-Associação Catarinense de Autismo (ASCA) Federação das Amas de Santa Catarina (FEAMAS), de Balneário Camboriú
 
 035, de 2021, 18.662, de 2023
 
@@ -8692,8 +8692,6 @@ Sociedade Amigos da Praia de Camboriú
 
 2
 
-Ação Social Paroquial de Camboriú Associação Social e Cultural Cristo Rei
-
 6.244, de 1983 e 18.657, de 2023
 
 3
@@ -13046,8 +13044,6 @@ ATOS DA MESA
 
 161
 
-Centro Terapêutico de Projetos Sócio-Educativos Arca Sagrada Instituição de Acolhimento Provisório para População em Situação de Rua e Projetos Sócio-Educativos Arca Sagrada
-
 022, de 2019; 18.743, de 2023
 
 162
@@ -16241,8 +16237,6 @@ Centro de Comércio Exterior de Santa Catarina (CECESC)
 6.582, de 1985
 
 387
-
-Sociedade Vida e Movimento Associação Vida e Movimento
 
 6.583, de 1985; 6.656, de 1985; 18.742, de 2023
 
@@ -34490,8 +34484,6 @@ Associação Palhocense de Beneficência Social e Caridade (APADESC)
 
 97
 
-Associação Pró Brejaru Associação Laura dos Santos
-
 14.185, de 2007, 18.661, de 2023
 
 98
@@ -37007,8 +36999,6 @@ Associação Beneficente Evangélica São Paulo
 4.311, de 1969
 
 14
-
-Associação dos Municípios da Região do Alto Vale do Itajaí Associação dos Municípios do Alto Vale do Itajaí (AMAVI)
 
 4.382, de 1969 e 18.707, de 2023
 
