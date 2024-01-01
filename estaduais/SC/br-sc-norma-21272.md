@@ -38870,6 +38870,8 @@ Associação Pumas de Futsal (ASPUMAS)
 
 63
 
+Associação Missão Social Águias
+
 18.960, de 2024
 
 64
