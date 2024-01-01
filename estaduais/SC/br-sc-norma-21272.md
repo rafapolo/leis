@@ -25924,6 +25924,8 @@ Associação Assistencial Beneficente de Apoio Psicopedagógico Lumiar
 
 200
 
+Associação de Amigos do Museu Histórico e Arquivo Público de Itajaí
+
 19.072, de 2024
 
 201
