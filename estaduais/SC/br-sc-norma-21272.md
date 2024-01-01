@@ -41132,6 +41132,8 @@ Instituto Assistencial por Amor (IAPA)
 
 205
 
+Associação das Casas de Shows, Músicos, Artistas e Eventos do Estado de Santa Catarina e Similares (ACCASMUSC)
+
 19.027, de 2024
 
 206
