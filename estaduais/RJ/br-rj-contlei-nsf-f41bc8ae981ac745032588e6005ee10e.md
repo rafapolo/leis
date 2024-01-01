@@ -48,6 +48,8 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 
 **VII –** produzidos a partir de matérias primas que foram cultivadas sem a ação de agrotóxicos e respeitando o meio ambiente.
 
+Parágrafo único. As saboarias que atenderem aos incisos anteriores deverão ser consideradas como artesanais, no âmbito do Estado do Rio de Janeiro, aplicando-se, a esses empreendimentos, todos os direitos e garantias ressalvados aos artesãos.
+
 **Art. 4º** Esta lei atenderá às seguintes categorias de produção artesanal:
 
 **I –** artes e ofícios para o trabalho com têxteis, cerâmica, elementos vegetais, peles e couros, madeira e cortiça, metal, pedra, papel e gráfica ou material reciclado;
