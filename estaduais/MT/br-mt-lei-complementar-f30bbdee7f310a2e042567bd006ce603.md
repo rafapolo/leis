@@ -2810,6 +2810,8 @@ I - prêmios pela apresentação de idéias, inventos ou trabalhos que favorecem
 
 II - concessão de medalhas, diploma de honra ao mérito, condecorações e elogio.
 
+Parágrafo único Os prêmios a serem concedidos em pecúnia possuem natureza indenizatória, não se incorporam ao subsídio mensal, nem são auferidos para fins de aposentadoria. **__**
+
 **Art. 269**. Os prazos previstos nesta lei serão contados em dias corridos excluindo-se o dia do começo e incluindo-se o do vencimento, ficando prorrogado, para o primeiro dia útil seguinte, o prazo vencido em dia em que não haja expediente.
 
 **Art. 270**. Por motivo de crença religiosa ou de convicção filosófica ou política, nenhum servidor poderá ser privado de quaisquer de seus direitos, sofrer discriminação em sua vida funcional, nem eximir-se do cumprimento de seus deveres.
