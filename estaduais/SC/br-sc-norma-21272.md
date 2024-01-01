@@ -10140,6 +10140,8 @@ Associação Esportiva Três de Maio de Capivari de Baixo
 
 16
 
+Associação de Radiodifusão Comunitária de Capivari de Baixo
+
 18.996, de 2024
 
 17
