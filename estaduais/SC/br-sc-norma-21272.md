@@ -3300,6 +3300,8 @@ Associação AMAI-VOS UNS AOS OUTROS.
 
 71
 
+Associação de Mulheres de Araranguá (AMAR)
+
 18.882, de 2024
 
 72
