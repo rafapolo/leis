@@ -39422,6 +39422,8 @@ Associação de Moradores e Amigos do Sandra Regina (AMASANDRAREGINA) [
 
 46
 
+Associação de Pais e Amigos do Autista de São Francisco do Sul (AMA SÃO CHICO)
+
 18.951, de 2024
 
 47
