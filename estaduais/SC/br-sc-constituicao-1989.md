@@ -3086,9 +3086,10 @@ início da vigência da lei que os houver instituído ou aumentado;
 b) no mesmo exercício financeiro em que haja sido
 publicada a lei que os instituiu ou aumentou:
 
+c) antes de decorridos 90 (noventa) dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea ‘b’ deste inciso;
+
 IV – utilizar tributo com efeito de confisco;
 
-V – estabelecer limitações ao tráfego de pessoas ou de bens por meio de
 tributos interestaduais ou intermunicipais, excluída a cobrança de
 preço pela utilização de vias conservadas pelo Estado;
 
@@ -3099,7 +3100,7 @@ VI – instituir impostos sobre:
 a) patrimônio, renda ou serviços uns dos outros e da
 União;
 
-b) templos de qualquer culto religioso;
+b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;
 
 c)
 patrimônio, renda ou serviços de partidos políticos, inclusive suas
@@ -3110,16 +3111,17 @@ sem fins lucrativos;
 d) livros, jornais, periódicos e o papel destinado
 a sua impressão;
 
+e) fonogramas e videofonogramas musicais produzidos no Brasil, contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros, bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser; e
+
 VII – estabelecer diferença tributária entre bens e
 serviços de qualquer natureza, em razão de sua procedência ou destino.
 
-§
 1º A vedação do inciso VI, “a”, é extensiva as autarquias e as
 fundações instituídas e mantidas pelo Poder Público, no que se refere
 ao patrimônio, a renda e aos serviços vinculados a suas finalidades
 essenciais ou delas decorrentes.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° A vedação de que trata a alínea ‘a’ do inciso VI do caput deste artigo é extensiva às autarquias e às fundações instituídas e mantidas pelo Poder Público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
 
 § 2º As
 vedações do inciso VI, “a”, e do parágrafo anterior não se aplicam ao
