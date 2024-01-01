@@ -7180,6 +7180,8 @@ Grupo Escoteiro do Mar Ricardo Schmidt
 
 357
 
+Instituto Metropolitano para o Desenvolvimento Desportivo e Social
+
 19.124, de 2024
 
 358
