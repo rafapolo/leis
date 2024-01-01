@@ -23332,6 +23332,8 @@ Associação Beneficente Happy Face
 
 40
 
+Associação Mesotenista de Içara
+
 18.906, de 2024
 
 41
