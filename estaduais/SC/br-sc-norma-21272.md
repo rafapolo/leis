@@ -33644,6 +33644,8 @@ LEIS
 
 11
 
+Comitato das Associações Venetas de Santa Catarina (COMVESC)
+
 19.006, de 2024
 
 12
