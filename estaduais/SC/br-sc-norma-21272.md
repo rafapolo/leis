@@ -17250,6 +17250,8 @@ Grêmio Recreativo Esportivo Franzoni
 
 548
 
+Grande Oriente do Brasil - Santa Catarina (GOB-SC)
+
 7.711, de 1989 e 10.526, de 1997 e 19.098, de 2024
 
 549
