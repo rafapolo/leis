@@ -31488,6 +31488,8 @@ LEIS
 
 81
 
+Associação de Surf e Tow-in do Farol de Santa Marta (ASTFSM)
+
 18.993, de 2024
 
 82
