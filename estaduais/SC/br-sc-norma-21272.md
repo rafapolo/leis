@@ -2686,6 +2686,8 @@ Clube de Mães da Escola Básica Professora Ivonete Ribeiro
 
 4
 
+Associação de Serviços Sociais Voluntários de Arabutã
+
 19.023, de 2024
 
 **ARAQUARI**
