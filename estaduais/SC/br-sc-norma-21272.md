@@ -4152,6 +4152,8 @@ Instituto Verde e Amarelo (INVA)
 
 78
 
+Associação Vale do Itajaí de Esclerose Múltipla (AVIEM)
+
 18.869, de 2024
 
 79
