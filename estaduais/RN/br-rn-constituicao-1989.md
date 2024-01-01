@@ -900,11 +900,11 @@ VI – apreciar programas de obras, planos estaduais, regionais e setoriais de d
 
 Seção VI Da Procuradoria-Geral da Assembleia Legislativa
 
-Art. 43-A [redação anterior não preservada na fonte]
+Art. 43-A. A Procuradoria-Geral da Assembleia Legislativa, instituição permanente, vinculada à Mesa, é o órgão superior de assessoramento e consultoria jurídica do Poder Legislativo, incumbindo-lhe ainda as atividades de representação judicial, assessoramento no exercício da função de controle externo, a consultoria e o assessoramento técnico-legislativo à Mesa, às Comissões, às Diretorias e aos Deputados
 
 § 1º A representação judicial, extrajudicial e a consultoria jurídica do Poder Legislativo, na defesa de sua independência, bem como a supervisão dos serviços de assessoramento jurídico serão exercidas pela Procuradoria-Geral da Assembleia Legislativa, sem prejuízo das atribuições da Procuradoria-Geral do Estado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A Procuradoria-Geral da Assembleia Legislativa oficiará nos procedimentos administrativos no que diz respeito ao controle interno dos atos emanados pelo Poder Legislativo e promoverá a defesa de seus interesses, incluídos os de natureza financeiro-orçamentária, bem como exercerá as funções de assessoramento no controle externo e outras que lhe sejam conferidas por resolução de iniciativa da Mesa da Assembleia Legislativa.
 
 § 3º Resolução de iniciativa da Mesa da Assembleia Legislativa disporá sobre a organização e o funcionamento da Procuradoria-Geral, estendendo-se aos seus integrantes os direitos, os deveres e as vedações atinentes aos Procuradores do Estado.
 
@@ -1104,6 +1104,34 @@ IV – apoiar o controle externo, no exercício de sua missão institucional.
 
 § 3º Qualquer cidadão, partido político, associação ou sindicato, é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado.
 
+Art. 55-A. Os Poderes Executivo, Legislativo e Judiciário manterão, de forma integrada, sistema permanente de monitoramento e avaliação de políticas públicas, com o objetivo de promover o aperfeiçoamento da gestão pública, na forma da lei, os quais competem:
+
+I – avaliar a economicidade, a efetividade, a eficácia e a eficiência das políticas públicas de responsabilidade estadual;
+
+II – fornecer subsídios técnicos para o monitoramento de políticas públicas vigentes e para a formulação e implementação de novas políticas públicas;
+
+III – observar o princípio da periodicidade;
+
+IV – disponibilizar informações, relatórios, dados e estudos relativos às políticas públicas para livre acesso de qualquer cidadão;
+
+V – ampliar a sistemática articulação entre os órgãos dos Poderes que desempenhem as atividades de monitoramento e avaliação de políticas públicas no âmbito do Estado do Rio Grande do Norte;
+
+VI – firmar parcerias com universidades, fundações, associações sem fins lucrativos, organizações não governamentais e outras instituições, visando:
+
+a) conceder maior transparência aos dados de responsabilidade governamental;
+
+b) dotar de maior qualidade as análises dos dados;
+
+c) agilizar e facilitar os trabalhos de monitoramento e de avaliação;
+
+VII – fomentar, acompanhar e auxiliar a formulação e execução de políticas públicas de forma conjunta ou individual visando o incremento de educação, saúde, trabalho, lazer, turismo, assistência social, meio ambiente, cultura, moradia e transporte no âmbito do Estado do Rio Grande do Norte;
+
+VIII – promover a integração entre as políticas públicas estaduais com as municipais e federais; e
+
+IX – apoiar iniciativas da sociedade civil organizada, visando a promoção das políticas públicas nas áreas dispostas no inciso VII, possibilitando o acesso da população ao conjunto de bens socialmente prioritários, dando tratamento especial ao setor energético, comercial, turístico, agropecuário e de serviços..
+
+Parágrafo único. O órgão central do sistema permanente de monitoramento e avaliação de políticas públicas é a Assembleia Legislativa, que contará com o auxílio do Tribunal de Contas do Estado do Rio Grande do Norte, dos órgãos integrantes do sistema de controle interno de cada Poder, e outros órgãos que possuam missões similares..
+
 CAPÍTULO IV DO TRIBUNAL DE CONTAS
 
 Art. 56. O Tribunal de Contas do Estado tem sede na Capital, quadro próprio de pessoal e jurisdição em todo o território estadual exercendo as seguintes atribuições administrativas, além de outras conferidas em lei:
@@ -1120,7 +1148,7 @@ IV – conceder licença, férias e outros afastamentos a seus membros e servido
 
 V – prover, por concurso público de provas, ou de provas e títulos, obedecido o disposto nos arts. 26, § 6º, e 110, os cargos, empregos e funções necessários à sua administração, dispensando o concurso para provimento dos cargos de confiança, assim definidos em lei.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os Conselheiros do Tribunal de Contas, em número de sete (7), são escolhidos dentre brasileiros com mais de trinta e cinco (35) e menos de setenta (70) anos de idade, de idoneidade moral, reputação ilibada e notórios conhecimentos jurídicos, contábeis, econômicos, financeiros ou de administração pública, com mais de dez (10) anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados.”.
 
 § 2º Os Conselheiros do Tribunal de Contas são escolhidos:
 
