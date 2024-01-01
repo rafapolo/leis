@@ -33220,6 +33220,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 
 18
 
+Associação Sonhos de Maria
+
 18.938, de 2024
 
 19
