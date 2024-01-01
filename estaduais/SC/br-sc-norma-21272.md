@@ -29844,6 +29844,8 @@ Associação Comunidade de Inclusão SocialEis-me Aqui
 
 317
 
+Observatório Social do Brasil - Joinville
+
 18.941, de 2024
 
 318
