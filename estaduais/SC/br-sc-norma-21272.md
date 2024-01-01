@@ -27558,6 +27558,8 @@ Associação Amigos da Segurança Pública de Jaraguá do Sul e Região
 
 77
 
+Instituto Emílio Carlos Jordan (INECAJO)
+
 18.943, de 2024
 
 78
