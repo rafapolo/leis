@@ -41490,6 +41490,8 @@ Esporte Clube União Beneficente
 
 4
 
+Fundação Hospitalar São Lourenço
+
 6.075, de 1982
 
 5
