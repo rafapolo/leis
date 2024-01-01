@@ -39934,6 +39934,8 @@ Associação Catarinense de Proteção aos Animais (ACAPRA)
 
 24
 
+Associação de Produtores de Maçã e Pera de Santa Catarina
+
 19.133, de 2024
 
 25
