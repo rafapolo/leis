@@ -29950,6 +29950,8 @@ Associação do Grupo Escoteiro Manchester
 
 325
 
+Associação Esportiva Guerreiros dos Gramados
+
 19.084, de 2024
 
 326
