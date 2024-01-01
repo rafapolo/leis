@@ -21212,6 +21212,8 @@ ONG Juntos Somos Mais Fortes
 
 1209
 
+Instituto Baby Basquetebol Cidadania (IBBC)
+
 19.103, de 2024
 
 1210
