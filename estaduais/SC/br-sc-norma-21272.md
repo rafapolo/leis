@@ -4374,6 +4374,8 @@ Associação Parafolclórica Angelina Blahobrazoff (APAB)
 
 22
 
+Associação de Apoio aos Autistas de Balneário Piçarras (AMA Balneário Piçarras)
+
 18.958, de 2024
 
 23
