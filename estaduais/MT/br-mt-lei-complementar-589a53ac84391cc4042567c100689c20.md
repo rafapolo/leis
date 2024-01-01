@@ -1108,7 +1108,7 @@ Da áreas de Reserva Legal
 
 **Art. 62** Considerando-se reservas legais as florestas ou demais formas de vegetação nativa que representem um mínimo percentual da área da propriedade rural, visando a manutenção da sua cobertura vegetal e de todas as formas de vida existentes.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A classificação da fitofisionomia vegetal para fins de definição de reserva legal em imóveis rurais será feita pelo órgão ambiental considerando o mapa de vegetação do Zoneamento Socioeconômico e Ecológico, que incumbe ao Estado e aos municípios, apreciado e aprovado pelo Poder Legislativo respectivo ou, enquanto este não estiver concluído e aprovado, deverá ser considerado o projeto RADAMBRASIL e de acordo com as definições do art. 62-B. **__**
 
 **Redação anterior** dada pela LC [382/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/20aa7c64d75eed9b842576aa00431b4e?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20382%2C%20DE%2012).
 
