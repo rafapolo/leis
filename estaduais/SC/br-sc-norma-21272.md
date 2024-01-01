@@ -32166,6 +32166,8 @@ Fundação Educandário Eurípedes Barsanulfo
 
 48
 
+Associação Riomafrense do Amor Exigente (AMAE)
+
 18.944, de 2024
 
 49
