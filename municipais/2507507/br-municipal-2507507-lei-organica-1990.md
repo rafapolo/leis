@@ -330,10 +330,12 @@ Art. 10 O Poder legislativo do município é exercido pela Câmara Municipal.
 legislativa.
 §2º A Câmara Municipal será dirigida por uma Mesa Diretora, eleita para um mandato de 02
 (dois) anos, podendo ser reeleita num todo ou em parte.
+
 §3º Aplica-se o disposto no §2º do art. 10 da Lei Orgânica do Município de João Pessoa, as
 eleições da Mesa Diretora realizadas a partir da 19ª legislatura, sem considerar para fins de
 inelegibilidade os mandatos anteriores, em obediência ao princípio da anuidade eleitoral
 prevista no art. 16 da Constituição Federal.
+
 Art. 11 A Câmara Municipal é composta de vinte e nove Vereadores eleitos pelo sistema
 proporcional, como representantes do povo, com mandato de quatro anos.
 
