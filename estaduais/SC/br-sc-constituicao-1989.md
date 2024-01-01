@@ -2758,6 +2758,8 @@ Orçamentária Anual (LOA) serão aprovadas no limite de 1% (um inteiro
 por cento) da receita corrente líquida prevista no projeto de lei
 encaminhado pelo Poder Executivo.
 
+§ 9° As emendas individuais de parlamentares ao projeto de Lei Orçamentária Anual (LOA) serão aprovadas no limite de 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente líquida prevista no projeto de lei encaminhado pelo Poder Executivo.
+
 § 10. É
 obrigatória a execução orçamentária e financeira das programações a que
 se refere o § 9º deste artigo, nos termos da Lei Complementar.
