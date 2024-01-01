@@ -29838,6 +29838,8 @@ Associação ABCD do Esporte (ABCDE) [
 
 316
 
+Associação Comunidade de Inclusão SocialEis-me Aqui
+
 18.939, de 2024
 
 317
