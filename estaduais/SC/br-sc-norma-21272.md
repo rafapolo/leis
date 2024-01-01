@@ -3584,6 +3584,8 @@ Associação de Moradores e Veranistas da Praia dos Golfinhos (AMOVER)
 
 7
 
+Federação de Jiu-Jitsu Olímpico do Estado de Santa Catarina (FJJO-SC)
+
 18.998, de 2024
 
 8
