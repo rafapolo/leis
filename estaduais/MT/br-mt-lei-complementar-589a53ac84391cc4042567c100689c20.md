@@ -1460,6 +1460,8 @@ Parágrafo único. A aplicação da penalidade referida no caput não isentará 
 
 **Art. 94** O órgão ambiental exigirá o monitoramento das atividades de extração de recursos minerais, sob a responsabilidade dos interessados, nos termos da programação aprovada, sobre o qual exercerá auditoria periódica.
 
+**Art. 94-A** A SEMA poderá autorizar a realocação da reserva legal dentro do imóvel rural para extração de substâncias minerais quando inexistir alternativa locacional para a atividade minerária. **__**
+
 § 1º Caso não exista dentro do imóvel rural vegetação nativa ou regenerada, a realocação poderá ser autorizada pela SEMA em outro local, dentro do mesmo bioma, mediante:
 
 I - implantação de Reserva Particular do Patrimônio Natural - RPPN em área privada que seria passível de supressão de vegetação nativa;
