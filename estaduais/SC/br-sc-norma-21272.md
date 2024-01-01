@@ -42746,6 +42746,8 @@ Associação Cultural e Esportiva Seis Caneco - 6 Caneco
 
 34
 
+Grupo Açor Sul Catarinense
+
 19.003, de 2024
 
 35
