@@ -21224,6 +21224,8 @@ Grupo Escoteiro Barriga Verde
 
 1211
 
+Instituto Comunitário Grande Florianópolis (ICOM)
+
 19.123, de 2024
 
 1212
