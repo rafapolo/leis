@@ -11032,6 +11032,8 @@ Associazione Internazionale Trevisani Nel Mondo – Sezionedi Chapecó/SC
 
 122
 
+Associação de Artes Marciais Matsu Dojo [
+
 19.151, de 2024
 
 123
