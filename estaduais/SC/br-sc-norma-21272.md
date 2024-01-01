@@ -31494,6 +31494,8 @@ Associação de Surf e Tow-in do Farol de Santa Marta (ASTFSM)
 
 82
 
+Associação de Surf de Laguna (ASL)
+
 18.994, de 2024
 
 83
