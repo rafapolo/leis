@@ -7430,6 +7430,8 @@ Associação de Pais e Amigos do Autista - AMA Bombinhas SC
 
 15
 
+Associação Flor de Lis
+
 18.837, de 2024
 
 16
