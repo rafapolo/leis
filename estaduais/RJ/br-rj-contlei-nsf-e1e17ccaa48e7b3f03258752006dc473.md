@@ -39,8 +39,6 @@ X – estimular na área de saúde a criação de parcerias público-privadas pa
 
 \\*
 
-Art. 5º-B. V E T A D O.
-
 \\* Art. 5º-B. O link para o preenchimento voluntário deverá ficar disponível no sítio eletrônico do órgão responsável pela política pública relacionada à pessoa com transtorno do espectro autista.
 \\* Veto rejeitado pela ALERJ. DO II de 12/12/2023.
 
@@ -70,21 +68,24 @@ a) alimentos para consumo próprio, em qualquer local público e privado, ainda 
 
 b) utensílios e objetos de uso pessoal.
 
+\\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM2ZmRiOWQ0NzIyNTNiZDYwMzI1OGIzOTAwNzgwNWQ2P09wZW5Eb2N1bWVudA==)
+
 \\* § 2º A violação do disposto neste artigo será punível de acordo com a Lei Estadual nº 9.600, de 17 de março de 2022.
+
+\\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM2ZmRiOWQ0NzIyNTNiZDYwMzI1OGIzOTAwNzgwNWQ2P09wZW5Eb2N1bWVudA==)
 
 Art. 10-A. A mãe, quando tiver dedicação integral ao cuidado da pessoa com transtorno do espectro autista, poderá ter assegurada a prioridade no atendimento psicossocial no Sistema de Saúde do estado e no Sistema Único de Saúde.
 
 \\* Art. 10-B. O ingresso e permanência em qualquer local público ou privado portando utensílios de uso pessoal e alimentos para consumo próprio, ficará condicionado à apresentação de laudo médico, e/ou carteira de identificação que ateste a condição de pessoa com autismo, conforme preceitua a lei Romeu Mion, de nº 13.977 de 08 de janeiro de 2020. (NR)
 
 Parágrafo único. Poderá, ainda, apresentar o cordão girassol, acompanhado do documento que comprove a condição, caso seja solicitado.
+\\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM2ZmRiOWQ0NzIyNTNiZDYwMzI1OGIzOTAwNzgwNWQ2P09wZW5Eb2N1bWVudA==)
 
 **Art. 11.** Serão concedidos benefícios fiscais na aquisição de veículos a toda pessoa com transtorno do espectro autista, sob a forma de isenção do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação (ICMS), conforme Convênio ICMS 38/2012, de 30 de março de 2012, celebrado pelo Conselho Nacional de Política Fazendária (CONFAZ), e isenção do Imposto sobre Produtos Industrializados (IPI), nos termos da Lei nº 8.989/1995, de 24 de fevereiro de 1995.
 
 Art. 11-A. Fica garantido a pessoa com transtorno do espectro autista os mesmos direitos no recebimento do vale social que as pessoas com deficiência.
 
 **Art. 12.** Os hospitais e clínicas da rede pública de saúde deverão priorizar o atendimento ambulatorial e necessários as pessoas com TEA.
-
-Art. 12-A. V E T A D O.
 
 \\* Art. 12-A. Os hospitais e maternidades da rede pública estadual de saúde poderão utilizar o método ABA (Análise Aplicada do Comportamento) no tratamento de pessoas com transtorno do espectro autista, como modalidade de tratamento, desde que prescrita por médico.
 
