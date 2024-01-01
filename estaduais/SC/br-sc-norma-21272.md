@@ -37392,6 +37392,8 @@ Associação de Caça, Pesca, Tiro e Conservação do Alto Vale do Itajaí
 
 57
 
+Associação Casa da Amizade de Rio do Sul (ACA)
+
 8.802, de 1992 e 18.488, de 2022 e 19.101, de 2024
 
 58
