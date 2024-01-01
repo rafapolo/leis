@@ -29868,6 +29868,8 @@ Instituto JEC
 
 320
 
+Novo Xadrez Joinville (NXJ)
+
 18.954, de 2024
 
 321
