@@ -35326,6 +35326,8 @@ Associação Pró Judô
 
 14
 
+Associação Beneficente Cultural e Assistencial dos Pescadores do Gravatá
+
 18.950, de 2024
 
 15
