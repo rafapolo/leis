@@ -43296,6 +43296,8 @@ Associação Casa Irmã Dulce
 
 31
 
+Associação de Pais e Amigos do Autista de Tijucas/SC (AMA)
+
 19.049, de 2024
 
 32
