@@ -21102,6 +21102,8 @@ Instituto Junguiano de Santa Catarina (IJUSC)
 
 1199
 
+Associação Cultural, Recreativa, Esportiva e Social Chico Science
+
 18.843, de 2024
 
 1200
