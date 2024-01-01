@@ -4368,6 +4368,8 @@ Associação Cultural, Desportiva e Assistencial Santo Antônio (ACDA Santo Ant�
 
 21
 
+Associação Parafolclórica Angelina Blahobrazoff (APAB)
+
 18.949, de 2024
 
 22
