@@ -39412,6 +39412,8 @@ Capítulo São Francisco do Sul nº 768
 
 45
 
+Associação de Moradores e Amigos do Sandra Regina (AMASANDRAREGINA) [
+
 18.946, de 2024
 
 46
