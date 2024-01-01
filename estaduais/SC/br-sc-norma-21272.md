@@ -11024,6 +11024,8 @@ Instituto Histórico e Geográfico Oeste Catarinense (IHGO)
 
 121
 
+Associazione Internazionale Trevisani Nel Mondo – Sezionedi Chapecó/SC
+
 19.148, de 2024
 
 122
