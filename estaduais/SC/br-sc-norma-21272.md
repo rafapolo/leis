@@ -13076,6 +13076,8 @@ Associação Mente Livre - Prevenção e Proteção à Saúde Mental
 
 166
 
+Associação Beneficente Esperança de Criciúma (ABECRI)
+
 18.881, de 2024
 
 167
