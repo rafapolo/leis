@@ -21464,6 +21464,8 @@ LEIS
 
 15
 
+Associação Beneficente O Bom Samaritano
+
 18.995, de 2024
 
 16
