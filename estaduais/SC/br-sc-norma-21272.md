@@ -11712,6 +11712,8 @@ Associação de Pessoas com Deﬁciência Física, Águias de Concórdia
 
 90
 
+Associação de Fibromiálgicos de Concórdia e Região do Alto Uruguai Catarinense (AFICOR)
+
 19.025, de 2024
 
 91
