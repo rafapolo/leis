@@ -22182,6 +22182,8 @@ Associação de Pais e Amigos do Autista de Gaspar (AMA)
 
 39
 
+Associação Esportiva Recreativa Moleques da Bola
+
 18.874, de 2024
 
 40
