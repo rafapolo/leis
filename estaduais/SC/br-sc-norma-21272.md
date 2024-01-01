@@ -4976,6 +4976,8 @@ Grêmio Recreativo dos Policiais Militares
 
 51
 
+Associação dos Policiais Penais e Agentes de Segurança Socioeducativos do Estado de Santa Catarina (APPS/SC)
+
 18.872, de 2024
 
 52
