@@ -7738,6 +7738,8 @@ Sociedade Civil União Estudantil Brusquense
 
 7
 
+Fundação Educacional Luterana [
+
 342, de 1958 e 14.629, de 2009 e 19.083, de 2024
 
 8
