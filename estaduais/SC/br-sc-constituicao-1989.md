@@ -120,7 +120,7 @@ VI – explorar, diretamente ou mediante concessão, os serviços de gás canali
 
 VII – explorar, em articulação com a União e com a colaboração do setor privado, mediante autorização, concessão ou permissão, serviços e instalações de energia elétrica e aproveitamento energético de cursos d’água, bem como o carvão mineral;
 
-VIII – explorar diretamente ou mediante delegação os recursos hídricos de seu domínio, os serviços de transporte rodoviário intermunicipal de passageiros e outros de sua competência conforme art. 137; (NR)..
+VIII – explorar, diretamente ou mediante delegação, os recursos hídricos de seu domínio, os serviços de transporte rodoviário e aquaviário intermunicipal de passageiros e outros de sua competência, conforme art. 137;
 
 IX – celebrar e firmar contratos, convênios, acordos e ajustes; (NR)..
 
@@ -3729,10 +3729,8 @@ IV – manutenção ou aumento do nível de faturamento ou de recolhimento de im
 
 V – transferências de recursos, que serão considerados receita não tributária, para fundos, programas, projetos, entidades ou destinações não enquadrados no inciso I deste parágrafo. (NR) (Redação do inciso VII e parágrafo único, dada pela EC/81, de 2021).
 
-Art. 137. Ao Estado incumbe a prestação dos
 serviços públicos de sua competência.
 
-§ 1° A execução poderia ser delegada, precedida
 de licitação, nos regimes de concessão ou permissão.
 
 Art. 137. Ao Estado incumbe a prestação dos serviços
@@ -3741,12 +3739,11 @@ públicos de sua competência, diretamente ou mediante delegação. (NR)
 § 1º A delegação, se for o caso e nos termos da legislação
 vigente, será precedida de licitação; (NR) (Redação do caput e § 1º, dada pela EC/46, de 2007).
 
-§
 2° A delegação assegurará ao concessionário ou permissionário as
 condições de prorrogação, caducidade, fiscalização e rescisão do
 contrato, garantidas:
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A delegação assegurará ao concessionário, ao permissionário ou ao autorizatário as condições de prorrogação, caducidade, fiscalização e rescisão do contrato, garantidas:
 
 I – a qualidade do serviço prestado aos usuários;
 
@@ -3755,11 +3752,12 @@ direito de igualdade, o melhoramento e expansão dos serviços, a justa
 remuneração do capital empregado e o equilíbrio econômico-financeiro do
 contrato.
 
-§ 3° O Estado e os seus Municípios
 disciplinarão por meio de lei os consórcios públicos e os convênios de
 cooperação, autorizando a gestão associada de serviços públicos, bem
 como a transferência total ou parcial de encargos, serviços, pessoal e
 bens essenciais à continuidade dos serviços transferidos. (NR) (Redação do § 3º, incluída pela EC/38, de 2004).
+
+§ 3º O Estado e os seus Municípios disciplinarão, por meio de lei, os consórcios públicos e os convênios de cooperação e, por meio de decreto, os convênios de delegação, autorizando a gestão associada de serviços públicos e a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos às concessionárias, às permissionárias e às autorizatárias.
 
 CAPÍTULO II
 
