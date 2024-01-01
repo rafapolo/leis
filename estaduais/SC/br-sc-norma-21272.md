@@ -8842,6 +8842,8 @@ Associação Catarinense de Esportes de Força
 
 22
 
+Associação Casa de Música (ASCAM)
+
 19.079, de 2024
 
 23
