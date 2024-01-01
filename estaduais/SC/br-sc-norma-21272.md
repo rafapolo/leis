@@ -10120,6 +10120,8 @@ Associação Esportiva Três de Maio de Capivari de Baixo
 
 17
 
+Instituto de Estudos, Pesquisas e Projetos (Instituto FUCAP)
+
 18.999, de 2024
 
 18
