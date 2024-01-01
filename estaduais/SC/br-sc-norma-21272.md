@@ -21178,6 +21178,8 @@ Instituto Otovida - Clínica de Audição, Voz, Fala e Linguagem
 
 1205
 
+Associação de Garantia ao Atleta Profissional do Estado de Santa Catarina (AGAP/SC)
+
 19.073, de 2024
 
 1206
