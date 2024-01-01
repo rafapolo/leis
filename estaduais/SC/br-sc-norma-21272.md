@@ -11738,6 +11738,8 @@ Associação de Fibromiálgicos de Concórdia e Região do Alto Uruguai Catarine
 
 91
 
+Associação Concordiense de Futsal
+
 19.152, de 2024
 
 92
