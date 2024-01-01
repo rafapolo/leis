@@ -25884,6 +25884,8 @@ Associação Brasil Sul de Narcóticos Anônimos (ABSNA)
 
 199
 
+Associação Assistencial Beneficente de Apoio Psicopedagógico Lumiar
+
 18.953, de 2024
 
 200
