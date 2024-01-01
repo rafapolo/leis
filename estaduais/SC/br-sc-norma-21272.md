@@ -5054,6 +5054,8 @@ Campanha de Solidariedade Humana
 
 9
 
+Associação Dramático Musical Carlos Gomes
+
 2.728, de 1961; 18.867, de 2024
 
 10
