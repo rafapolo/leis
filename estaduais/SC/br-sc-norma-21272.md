@@ -27536,6 +27536,8 @@ Clube SoroptimistaInternacional de Jaraguá do Sul
 
 76
 
+Associação Amigos da Segurança Pública de Jaraguá do Sul e Região
+
 18.896, de 2024
 
 77
