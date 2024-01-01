@@ -2181,6 +2181,7 @@ contingência para emendas parlamentares impositivas.
 públicos de saúde.
 § 3º Cada parlamentar poderá apresentar, anualmente, até 20 (vinte) emendas individuais de
 execução orçamentária e financeira obrigatória.
+
 § 4º As programações orçamentárias previstas no caput deste artigo não serão de execução
 obrigatória nos casos dos impedimentos estritamente de ordem técnica, caso em que serão
 adotadas as seguintes medidas:
