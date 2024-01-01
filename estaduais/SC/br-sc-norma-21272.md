@@ -45779,19 +45779,3 @@ OUTROS ESTADOS
 **
 
 **LEIS**
-
-Centro Catarinense do Rio de Janeiro
-
-Centro Catarinense no Paraná
-
-Instituto Experimental do Carvão – Rio Grande do Sul
-
-Instituto Popular de Assistência Social (IPAS) – Paraná
-
-Congregação do Imaculado Coração de Maria – Rio Grande do Sul
-
-Sociedade Literária Padre Antônio Vieira – Rio Grande do Sul
-
-Associação dos Servidores Civis do Brasil – Distrito Federal
-
-Fundação de Educação e Cultura Espírita Paraná - Santa Catarina (FECEPASC) – Paraná
