@@ -44808,6 +44808,8 @@ LEIS
 
 14
 
+Rede Feminina de Combate ao Câncer de Urubici (RFCC)
+
 19.117, de 2024
 
 15
