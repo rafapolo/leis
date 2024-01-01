@@ -4396,6 +4396,8 @@ Rede Feminina de Combate ao Câncer
 
 2
 
+Comunidade Terapêutica Casa de Restauração (CTCR)
+
 19.000, de 2024
 
 3
