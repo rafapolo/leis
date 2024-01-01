@@ -23790,6 +23790,8 @@ Associação do Grupo de Mães “Uma Outra Estação” (GRUMUOES)
 
 48
 
+Associação Casa Açoriana Freguesia Sant'Anna de Villa Nova
+
 18.886, de 2024
 
 49
