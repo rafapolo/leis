@@ -21204,6 +21204,8 @@ Associação Recreativa e Cultural Buxa Futebol Sete
 
 1208
 
+ONG Juntos Somos Mais Fortes
+
 19.096, de 2024
 
 1209
