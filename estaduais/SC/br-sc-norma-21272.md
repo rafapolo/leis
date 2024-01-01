@@ -32574,6 +32574,8 @@ Associação de Desenvolvimento da Microbacia do Ribeirão Santa Luzia
 
 15
 
+Associação Empresarial de Massaranduba (ACIAM)
+
 18.910, de 2024
 
 **MATOS COSTA**
