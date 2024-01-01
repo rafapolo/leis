@@ -33982,6 +33982,8 @@ Associação Cultural dos Pescadores de Otacílio Costa (ASPOC)
 
 18
 
+Associação Comunitária de Comunicação e Cultural de Otacílio Costa
+
 19.132, de 2024
 
 19
