@@ -4162,6 +4162,8 @@ Associação Vale do Itajaí de Esclerose Múltipla (AVIEM)
 
 79
 
+Instituto Atletismo de Balneário Camboriú (IABC)
+
 18.913, de 2024
 
 80
