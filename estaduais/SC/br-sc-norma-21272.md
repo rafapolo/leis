@@ -25844,6 +25844,8 @@ Associação Amarcura
 
 198
 
+Associação Brasil Sul de Narcóticos Anônimos (ABSNA)
+
 18.842, de 2024
 
 199
