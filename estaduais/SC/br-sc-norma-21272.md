@@ -29956,6 +29956,8 @@ Associação Esportiva Guerreiros dos Gramados
 
 326
 
+GERAR - Geração de Emprego, Renda e Apoio ao Desenvolvimento Regional
+
 19.085, de 2024
 
 327
