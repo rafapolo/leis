@@ -41456,6 +41456,8 @@ Rede Feminina de Combate ao Câncer de São Lourenço do Oeste
 
 25
 
+149º Grupo de Escoteiros Bracatinga
+
 18.934, de 2024
 
 26
