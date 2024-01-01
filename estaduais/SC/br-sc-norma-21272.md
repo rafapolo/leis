@@ -29882,6 +29882,8 @@ Musicarium Academia Filarmônica Brasileira
 
 322
 
+Associação de Rádio Operadores de Joinville (AROJ)
+
 18.957, de 2024
 
 323
