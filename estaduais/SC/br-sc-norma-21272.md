@@ -21190,6 +21190,8 @@ Associação Cultural Cinemateca Catarinense ([Redação incluída pela Lei 19.0
 
 1207
 
+Associação Recreativa e Cultural Buxa Futebol Sete
+
 19.076, de 2024
 
 1208
