@@ -27894,6 +27894,8 @@ Jeep Club Vale do Rio do Peixe
 
 54
 
+Fundação Centro Tecnológico de Produção Industrial e Inovação (CETEPI)
+
 18.879, de 2024
 
 55
@@ -31831,8 +31833,6 @@ LEIS
 Associação Cultural Germânica Heinrich Hacker
 
 10.327, de 1996
-
-Fundação Centro Tecnológico de Produção Industrial (CETEPI)
 
 3
 
