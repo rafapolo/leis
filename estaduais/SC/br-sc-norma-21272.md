@@ -39558,6 +39558,8 @@ Associação Casa de Acolhimento Restauração e Evangelização - CARE
 
 19
 
+Associação Beneficente Bem Viver
+
 18.915, de 2024
 
 20
