@@ -4388,6 +4388,8 @@ Associação de Apoio aos Autistas de Balneário Piçarras (AMA Balneário Piça
 
 23
 
+Grupo Escoteiro Baden Powell
+
 19.080, de 2024
 
 **BALNEÁRIO RINCÃO**
