@@ -27528,6 +27528,8 @@ Sociedade Esportiva e Recreativa Guarany
 
 75
 
+Clube SoroptimistaInternacional de Jaraguá do Sul
+
 18.885, de 2024
 
 76
