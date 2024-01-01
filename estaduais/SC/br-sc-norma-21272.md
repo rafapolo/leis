@@ -29852,6 +29852,8 @@ Observatório Social do Brasil - Joinville
 
 318
 
+Associação de Voluntários - Grupo de Resgate em Montanha (GRM)
+
 18.945, de 2024
 
 319
