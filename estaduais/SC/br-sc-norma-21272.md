@@ -7154,6 +7154,8 @@ Associação Viva Parkinson
 
 355
 
+Associação Catarinense de Defesa dos Direitos Constitucionais
+
 18.985, de 2024
 
 356
