@@ -41152,6 +41152,8 @@ Associação das Casas de Shows, Músicos, Artistas e Eventos do Estado de Santa
 
 206
 
+Grêmio Recreativo e Cultural Escola de Samba Jardim das Palmeiras
+
 19.077, de 2024
 
 207
