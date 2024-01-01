@@ -38838,6 +38838,8 @@ São Bento Associação de Tênis de Mesa (SBATM)
 
 62
 
+Associação Pumas de Futsal (ASPUMAS)
+
 18.942, de 2024
 
 63
