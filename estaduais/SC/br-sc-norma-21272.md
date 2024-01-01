@@ -30998,6 +30998,8 @@ Associação Lageana de Natação
 
 144
 
+Associação Doce Vida
+
 19.121, de 2024
 
 **
