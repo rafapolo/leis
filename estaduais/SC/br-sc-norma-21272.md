@@ -3306,6 +3306,8 @@ Associação de Mulheres de Araranguá (AMAR)
 
 72
 
+Casa do Oleiro
+
 19.002, de 2024
 
 73
