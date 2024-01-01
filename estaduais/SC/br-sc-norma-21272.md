@@ -33448,6 +33448,8 @@ Grupo Escoteiro Lobos da Montanha —156/SC
 
 21
 
+Associação de Pais e Amigos do Esporte Neotrentino
+
 18.841, de 2024
 
 22
