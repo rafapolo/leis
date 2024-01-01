@@ -4174,6 +4174,8 @@ Instituto Atletismo de Balneário Camboriú (IABC)
 
 80
 
+Associação dos Padelistas Brasileiros
+
 19.066, de 2024
 
 81
