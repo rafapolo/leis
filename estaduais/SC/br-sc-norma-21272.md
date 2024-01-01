@@ -22778,6 +22778,8 @@ Lei 18.778, de 2023
 
 31
 
+Associação Cultural, Social Desportiva e Eventos DojoShotokan de Karatê-DO
+
 Lei 18.956, de 2024
 
 32
