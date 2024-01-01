@@ -7166,6 +7166,8 @@ Associação Catarinense de Defesa dos Direitos Constitucionais
 
 356
 
+Grupo Escoteiro do Mar Ricardo Schmidt
+
 19.022, de 2024
 
 357
