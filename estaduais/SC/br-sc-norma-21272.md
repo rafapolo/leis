@@ -8634,6 +8634,8 @@ Lions Clube Caçador Universidade
 
 67
 
+Sindicato dos Produtores Rurais de Caçador
+
 19.129, de 2024
 
 68
