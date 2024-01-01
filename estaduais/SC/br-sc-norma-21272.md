@@ -4356,6 +4356,8 @@ Associação Um Novo Reino [(Redação icluída pela Lei 18.839, de 2024)](http:
 
 20
 
+Associação Cultural, Desportiva e Assistencial Santo Antônio (ACDA Santo Antônio)
+
 18.880, de 2024
 
 21
