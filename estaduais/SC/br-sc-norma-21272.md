@@ -44622,6 +44622,8 @@ Associação Comunitária Irmã Úrsula Heidemann de Turvo
 
 7
 
+Liga Atlética dos Municípios do Extremo Sul Catarinense (LAMESC)
+
 18.991, de 2024
 
 **
