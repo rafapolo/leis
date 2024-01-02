@@ -746,7 +746,7 @@ Art. 40. Quando por permuta, a remoção será concedida mediante requerimento d
 
 Art. 41. Ficam criados na estrutura da Defensoria Pública do Estado os seguintes cargos comissionados: (01) de Subdefensor Público Geral do Estado da Defensoria Pública do Estado, (01) Corregedor Geral da Defensoria Pública do Estado e (05) Subdefensores da Defensoria Pública do Estado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O cargo de Defensor Público será remunerado na forma da tabela do Anexo II desta Lei Complementar, com valores vigentes a partir das datas nele estabelecidas.
 
 § 2º A partir de dezembro de 2022, o desenvolvimento na carreira de Defensor Público ocorrerá mediante promoção por antiguidade e merecimento, alternadamente, conforme regulamentação do Conselho Superior da Defensoria Pública.
 
@@ -1159,6 +1159,8 @@ R$ 5.000,00
 **VENCIMENTOS E QUANTIDADE DE CARGO PÚBLICO DE DEFENSOR PÚBLICO DO ESTADO**
 
 **ANEXO II**
+
+****
 
 **Categoria**
 
