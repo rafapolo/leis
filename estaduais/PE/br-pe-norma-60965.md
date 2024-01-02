@@ -46,6 +46,36 @@ II - apoio à realização de campanhas educativas e não discriminatórias de e
 
 III - fomento e divulgação das políticas públicas voltadas para o atendimento às vítimas de assédio e a violência sexual nos estádios, ginásios e demais locais onde são realizados eventos esportivos.
 
+Art. 3º-A. Torna-se obrigatório no âmbito das atividades esportivas realizadas em estádios e arenas do Estado de Pernambuco:
+
+I - a divulgação e a realização de campanhas educativas de combate ao racismo, LGBTQI+fobia, bem como de atos discriminatórios ou ofensivos contra mulher, nos períodos de intervalo ou que antecedem os eventos esportivos ou culturais, preferencialmente veiculadas por meios de grande alcance, tais como telões, alto falantes, murais, telas, panfletos, outdoors e etc;
+
+II - a divulgação das políticas públicas voltadas para o atendimento às vítimas das condutas combatidas por esta Lei;
+
+III - a interrupção da partida em andamento em caso de denúncia ou reconhecida manifestação de conduta racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher por qualquer pessoa presente, sem prejuízo das sanções cíveis, penais e previstas no regulamento da competição, da legislação desportiva e desta Lei;
+
+IV - a instrução dos funcionários e prestadores de serviços sobre as condutas combatidas por esta Lei;
+
+V - a criação e ampla divulgação de medidas de acolhimento e auxílio disponibilizados ao denunciante vítima da conduta combatida por esta Lei;
+
+VI - o encerramento total da partida em andamento em caso de conduta racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher praticada conjuntamente por grupo de pessoas ou em caso de reincidência de reconhecida manifestação de conduta racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher, sem prejuízo das sanções previstas no regulamento da competição, da legislação desportiva e desta Lei.
+
+Art. 3º-B. Fica criado o "Protocolo de Combate às Opressões", a ser realizado nos estádios e arenas esportivas que seguirá o seguinte rito:
+
+I - qualquer cidadão poderá informar a qualquer autoridade presente no estádio acerca da conduta racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher, que tomar conhecimento;
+
+II - ao tomar conhecimento a autoridade obrigatoriamente informará imediatamente ao plantão do juizado do torcedor presente no estádio, ao organizador do evento esportivo e ao delegado da partida quando houver, e logo que for possível ao Ministério Público, à Defensoria Pública, Comissão de Direitos Humanos da ALEPE, a Polícia Civil e a Secretaria de Justiça e Direitos Humanos, sob pena das sanções previstas nesta Lei;
+
+III - o organizador do evento ou o delegado da partida solicitará ao árbitro ou ao mediador da partida a interrupção obrigatória de que trata a alínea c do inciso I do art. 3º-A desta Lei;
+
+IV - a interrupção se dará pelo tempo que o organizador do evento ou o delegado da partida entender necessário e enquanto não cessarem as atitudes reconhecidamente racistas, LGBTQI+fóbicos, bem como de atos discriminatórios ou ofensivos contra mulher;
+
+V - após a interrupção e em caso da conduta racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher praticada conjuntamente por torcedores ou de reincidência de conduta reconhecidamente racista, LGBTQI+fóbica, bem como de atos discriminatórios ou ofensivos contra mulher, o organizador do evento esportivo ou o delegado da partida poderá informar ao árbitro ou mediador da partida quanto a decisão de exercer a faculdade de encerrar a partida nos moldes da alínea c do inciso II do art. 3º desta Lei; e
+
+VI - em todos os casos o árbitro fica obrigado a registrar as ofensas na súmula de ocorrências na partida.
+
+Parágrafo único. São consideradas autoridades os policiais militares, bombeiros, guardas ou qualquer funcionário da segurança do estádio.
+
 Art. 4º A fiscalização do disposto nesta Lei será realizada pelos órgãos públicos nos respectivos âmbitos de atribuições, os quais serão responsáveis pela aplicação das sanções decorrentes de infrações às normas nela contidas, mediante procedimento administrativo, assegurada a ampla defesa.
 
 Art. 5º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
