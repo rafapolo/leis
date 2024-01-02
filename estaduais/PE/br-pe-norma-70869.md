@@ -18,9 +18,23 @@ II - a mulher, chefe de estabelecimento rural, terá prioridade no acesso a recu
 
 III - proporcionar o desenvolvimento econômico e social sustentável dos estabelecimentos rurais chefiados por mulheres, com a melhoria da qualidade de vida das famílias e a redução das desigualdades;
 
-IV - [redação anterior não preservada na fonte]
+IV - fomentar ações preventivas e de combate à violência doméstica, violência de gênero e a violência patrimonial no campo;
 
-V - [redação anterior não preservada na fonte]
+V - garantir às mulheres assistência psicossocial, assegurando-lhes plenitude emocional em seu trabalho, em sua capacidade produtiva, aos seus sentimentos, às suas potencialidades mentais e físicas, e ao seu ofício profissional e familiar como produtora rural;
+
+VI - promover a igualdade de gênero, raça, etnia e geração;
+
+VII - fortalecer a economia feminista e solidária;
+
+VIII - promover a agroecologia, a soberania e a segurança alimentar e nutricional;
+
+IX - prestar serviços de assistência técnica e extensão rural às mulheres rurais e a suas organizações econômicas;
+
+X - promover o acesso das mulheres rurais aos programas de apoio à infraestrutura hídrica e ao beneficiamento e à industrialização de alimentos;
+
+XI - capacitar as mulheres sobre cooperativismo, gestão de empreendimentos e atuação em rede;
+
+XII - apoiar o acesso das mulheres aos programas de compras públicas da agricultura familiar e aos mercados locais, nacional e internacional;
 
 XIII - [redação anterior não preservada na fonte]
 
