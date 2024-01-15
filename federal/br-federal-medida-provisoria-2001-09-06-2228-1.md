@@ -722,7 +722,7 @@ Art. 55-B. Obras cinematográficas brasileiras de longa-metragem premiadas em fe
 
 Art. 56. Até 31 de dezembro de 2043, as empresas de distribuição de vídeo doméstico deverão ter um percentual anual, fixado em regulamento, de obras brasileiras cinematográficas e videofonográficas entre seus títulos, ficando obrigadas a lançá-las comercialmente.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Para elaborar o regulamento referido no caput deste artigo, o Poder Executivo deverá ouvir as entidades de caráter nacional representativas das atividades de produção, distribuição e comercialização de obras cinematográficas e videofonográficas.
 
 Art. 57. Poderá ser estabelecido, por lei, a obrigatoriedade de veiculação de obras cinematográficas e videofonográficas brasileiras de produção independente em outros segmentos de mercado além daqueles indicados nos arts. 55 e 56.
 
