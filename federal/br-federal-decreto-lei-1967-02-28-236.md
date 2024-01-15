@@ -196,7 +196,7 @@ c) as Universidades Brasileiras;
 
 d) as Fundações constituídas no Brasil, cujos estatutos não contrariem o Código Brasileiro de Telecomunicações;
 
-e) [redação anterior não preservada na fonte]
+e) as sociedades nacionais de qualquer natureza jurídica, incluída a unipessoal, devendo a subscrição das cotas ou ações, quando aplicada, obedecer ao disposto no § 1º do art. 222 da Constituição Federal.
 
 Parágrafo único. Nem pessoas jurídicas, excetuados os partidos políticos nacionais, nem estrangeiros poderão ser sócios ou participar de sociedade que executem serviço de radiodifusão, nem exercer sobre ela qualquer tipo de controle direto ou indireto.
 
@@ -228,9 +228,23 @@ Art. 11. O CONTEL baixará normas sobre a obrigatoriedade da transmissão de pro
 
 Art. 12. Cada entidade só poderá ter concessão ou permissão para executar serviço de radiodifusão, em todo o país, dentro dos seguintes limites:
 
-I - [redação anterior não preservada na fonte]
+I - 20 (vinte) outorgas de serviço de radiodifusão sonora, que pode ser operada por meio de:
 
-II - [redação anterior não preservada na fonte]
+a) (Revogado)
+
+b) (Revogado)
+
+c) (Revogado)
+
+d) frequência modulada;
+
+e) ondas médias;
+
+f) ondas tropicais;
+
+g) ondas curtas;
+
+II - 20 (vinte) outorgas de serviço de radiodifusão de sons e imagens.
 
 § 1º Cada estação de ondas curtas poderá, fora das limitações estabelecidas no artigo, utilizar uma ou várias frequências, que lhe tenham sido consignadas em leque.
 
