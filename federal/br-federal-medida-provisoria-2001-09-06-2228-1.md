@@ -700,11 +700,25 @@ g) preservação do patrimônio cultural material e imaterial." (NR)
 
 Art. 54. Fica instituído o Prêmio Adicional de Renda, calculado sobre as rendas de bilheterias auferidas pela obra cinematográfica de longa metragem brasileira de produção independente, que será concedido a produtores, distribuidores e exibidores, na forma que dispuser o regulamento.
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. Até 31 de dezembro de 2033, as empresas proprietárias, locatárias ou arrendatárias de salas, de espaços, de locais ou de complexos de exibição pública comercial ficam obrigadas a exibir obras cinematográficas brasileiras de longametragem no âmbito de sua programação, observados o número mínimo de sessões e a diversidade dos títulos, fixados nos termos do regulamento, com periodicidade anual, por meio de decreto do Poder Executivo, ouvidas a Ancine e as entidades representativas dos produtores, dos distribuidores e dos exibidores.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A exibição de obras cinematográficas brasileiras de que trata o caput deste artigo far-se-á proporcionalmente durante o ano, nos termos do regulamento, atribuída à Ancine a responsabilidade de aferir o cumprimento do disposto neste artigo.
+
+§ 2º (Revogado)
 
 § 3º As obras cinematográficas e os telefilmes que forem exibidos em meios eletrônicos antes da exibição comercial em salas não serão computados para fins do cumprimento do disposto no caput.
+
+§ 4º A obrigatoriedade de que trata o caput deste artigo abrange salas, geminadas ou não, administradas pela mesma empresa exibidora e que integrem espaços ou locais de exibição pública comercial, localizadas em um mesmo complexo, nos termos do regulamento.
+
+§ 5º Para efeito do disposto neste artigo, o regulamento disporá sobre medidas que garantam a variedade, a diversidade, a competição equilibrada e a permanência efetiva em exibição de obras cinematográficas brasileiras de longa-metragem em sessões de maior procura, com a finalidade de promover a autossustentabilidade da indústria cinematográfica nacional e do parque exibidor, a liberdade de programação, a valorização da cultura nacional, a universalização do acesso às obras cinematográficas brasileiras e a participação delas no segmento de salas de exibição.
+
+§ 6º As análises de impacto regulatório e os demais instrumentos de avaliação regulatória serão realizados anualmente e publicados no sítio institucional da Ancine.
+
+§ 7º Caso o regulamento não seja publicado com a regularidade estabelecida no caput deste artigo, os quantitativos das obrigações referidos no último regulamento continuarão em vigor.
+
+Art. 55-A. Os requisitos e as condições de validade para o cumprimento da obrigatoriedade de que trata esta Medida Provisória e a sua forma de comprovação e aferição serão disciplinados no regulamento.
+
+Art. 55-B. Obras cinematográficas brasileiras de longa-metragem premiadas em festivais de reconhecida relevância, nacionais ou internacionais, ou em certames congêneres terão seu tratamento disciplinado no regulamento.
 
 Art. 56. Até 31 de dezembro de 2043, as empresas de distribuição de vídeo doméstico deverão ter um percentual anual, fixado em regulamento, de obras brasileiras cinematográficas e videofonográficas entre seus títulos, ficando obrigadas a lançá-las comercialmente.
 
@@ -724,13 +738,19 @@ I - imposição de obstáculos ao livre acesso dos agentes da Ancine às entidad
 
 II - o não atendimento da requisição de arquivos ou documentos comprobatórios do cumprimento das cotas legais de exibição e das obrigações tributárias relativas ao recolhimento da Condecine.
 
-Art. 59 [redação anterior não preservada na fonte]
+Art. 59. O descumprimento da obrigatoriedade de que trata o art. 55 desta Medida Provisória sujeitará o infrator a:
+
+I - advertência, em caso de descumprimento pontual considerado erro técnico escusável em decisão pública e fundamentada da Ancine;
+
+II - multa correspondente a 5% (cinco por cento) da receita bruta média diária do complexo cinematográfico em que se tenha verificado o descumprimento, multiplicada pelo número de sessões de descumprimento, na forma do regulamento.
 
 § 1º Se a receita bruta de bilheteria do complexo não puder ser apurada, será aplicado multa no valor de R$ 100,00 (cem reais) por dia de descumprimento multiplicado pelo número de salas do complexo. [(Parágrafo único transformado em § 1º com redação dada pela Lei nº 12.599, de 23/3/2012)](http://www2.camara.gov.br/legin/fed/lei/2012/lei-12599-23-marco-2012-612594-publicacaooriginal-135574-pl.html)
 
 § 2º A multa prevista neste artigo deverá respeitar o limite máximo estabelecido no caput do art. 60.
 
-Art. 60 [redação anterior não preservada na fonte]
+§ 3º A multa prevista no inciso II do caput deste artigo poderá ter atenuantes e agravantes e ser substituída em Termo de Ajustamento de Conduta (TAC), nos termos do regulamento.
+
+Art. 60. O não cumprimento do disposto nos arts. 17 a 19, 21, 24 a 26, 28, 29, 55 e 56 desta Medida Provisória sujeita os infratores a multas de até R$ 2.000.000,00 (dois milhões de reais), na forma do regulamento.
 
 § 1º (Revogado)
 
