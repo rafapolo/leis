@@ -3398,6 +3398,7 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 |
 |   | Secretaria Municipal de Turismo – SMTUR
 
+|
 |   | Secretaria Municipal de Governo – SMG
 
 |   | Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI
