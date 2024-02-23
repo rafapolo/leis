@@ -267,6 +267,10 @@ DECRETA:<br>
 
 Os agentes públicos encarregados das funções essenciais à execução da Lei nº 14.133 de 2021 serão designados pela autoridade competente dentre os titulares de cargos de provimento efetivo ou emprego público do quadro permanente da Administração.
 
+**§ 1º** Somente poderá atuar como membro de comissão de contratação, agente de contratação, inclusive pregoeiro, o servidor que tenha realizado capacitação específica atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público para exercer tal atribuição. (Revogado)
+
+**§ 2º** Os agentes públicos para o exercício de funções essenciais deverão ser designados pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação. (Revogado)
+
 **Subseção I**<br>
 
 **Do Agente de Contratação e do Pregoeiro**
@@ -319,9 +323,23 @@ Os agentes públicos encarregados das funções essenciais à execução da Lei 
 
 **Da Equipe de Apoio**
 
+**Art. 5º** Caberá à equipe de apoio auxiliar o agente de contratação nas etapas do processo licitatório. (Revogado)
+
+**Parágrafo único.** A equipe de apoio deverá ser integrada por agentes públicos do órgão ou entidade licitante. (Revogado)
+
 **Subseção III**<br>
 
 **Da Comissão de Contratação**
+
+**Art. 6º** A comissão de contratação permanente ou especial deverá ser formada por, no mínimo, 3 (três) membros, devendo a maioria dos integrantes ser servidores efetivos ou empregados públicos pertencentes ao quadro permanente de órgão ou entidade da Administração Pública estadual. (Revogado)
+
+**§ 1º** Caso a licitação seja realizada na modalidade diálogo competitivo, a comissão de contratação deverá ser composta de pelo menos 3 (três) servidores efetivos ou empregados públicos pertencentes aos quadros permanentes de órgão ou entidade da Administração Pública estadual, admitida a contratação de profissionais para assessoramento técnico da comissão. (Revogado)
+
+**§ 2º** Os membros da comissão de contratação responderão solidariamente por todos os atos praticados pela comissão, ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata lavrada na reunião em que houver sido tomada a decisão. (Revogado)
+
+**§ 3º** A comissão de contratação poderá solicitar manifestação técnica da assessoria jurídica ou de outros setores do órgão ou da entidade, a fim de subsidiar sua decisão. (Revogado)
+
+**§ 4º** A comissão de contratação será presidida por um servidor efetivo ou empregado público dos quadros permanentes de órgão ou entidade da Administração Pública estadual, o qual terá, no que couber, as atribuições do agente de contratação, conforme estabelece o art. 4º deste Regulamento. (Revogado)
 
 **Art. 7º** São competentes para designar as comissões de licitação, homologar o julgamento e adjudicar o objeto ao licitante vencedor, as autoridades máximas dos órgãos e entidades a que se refere o art. 1º deste Regulamento.
 
@@ -413,6 +431,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **XVII -** outras atividades compatíveis com a função.
 
+**§ 1º** A fiscalização não exclui nem reduz a responsabilidade da contratada, inclusive perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios, e, na ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e prepostos, de conformidade com o art. 119 e 120 da Lei Federal n.º 14.133, de 2021. (Revogado)
+
 **§ 2º** O representante da Administração anotará em registro próprio todas as ocorrências relacionadas com a execução do contrato, indicando dia, mês e ano, bem como o nome dos funcionários eventualmente envolvidos, determinando o que for necessário à regularização das falhas ou defeitos observados e encaminhando os apontamentos à autoridade competente para as providências cabíveis.
 
 **§ 3º** A execução dos contratos deverá ser acompanhada e fiscalizada por meio de instrumentos de controle, que compreendam a mensuração dos seguintes aspectos, no que couber:
@@ -432,6 +452,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 **§ 4º** O fiscal do contrato deverá verificar se houve subdimensionamento da produtividade pactuada, sem perda da qualidade na execução do serviço e, em caso positivo, deverá comunicar à autoridade responsável para que esta promova a adequação contratual à produtividade efetivamente realizada, respeitando-se os limites de alteração dos valores contratuais previstos no Capítulo VII da Lei Federal n.º 14.133, de 2021.
 
 **§ 5º** A conformidade do material a ser utilizado na execução dos serviços deverá ser verificada com o documento da contratada que contenha a relação detalhada deles, de acordo com o estabelecido no contrato, informando as respectivas quantidades e especificações técnicas, tais como: marca, qualidade e forma de uso.
+
+**§ 6º** O descumprimento total ou parcial das responsabilidades assumidas pela contratada, sobretudo quanto às obrigações e encargos sociais e trabalhistas, ensejará a aplicação de sanções administrativas, previstas no instrumento convocatório e na legislação vigente, podendo culminar em extinção do contrato, conforme disposto no Capítulo VIII do Título III e Capítulo I do Título IV, ambos da Lei Federal n.º 14.133, de 2021. (Revogado)
 
 **§ 7º** Na fiscalização do cumprimento das obrigações trabalhistas e sociais nas contratações continuadas com dedicação exclusiva dos trabalhadores da contratada, exigir-se-á, dentre outras, as seguintes comprovações:
 
@@ -3203,6 +3225,8 @@ CAPÍTULO XI<br>
 **Subseção I**<br>
 
 **Das Atribuições do Órgão Gerenciador**
+
+**III -** a Secretaria de Estado das Cidades - SECID, para contratação de obras e serviços de engenharia e arquitetura;e
 
 **a)**
 
@@ -7207,6 +7231,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **IX -** para a execução de atividades cujo objeto esteja relacionado ao pagamento de custeio continuado do proponente.
 
 **Parágrafo único.** Os convenentes que recebam as transferências financeiras do Estado deverão incluí-las em seus orçamentos.
+
+**Art. 671.** É defeso aos órgãos e entidades de que trata o caput do art. 1.º deste Regulamento firmar convênio com entidades, ainda que públicas, com o escopo de transferir ao conveniado a obrigação de realizar obras ou serviços de engenharia e/ou arquitetura em que a atividade é de competência do Estado. (Revogado)
 
 **Capítulo III**<br>
 
