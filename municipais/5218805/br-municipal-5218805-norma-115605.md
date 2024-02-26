@@ -1069,8 +1069,6 @@ XII - autorizar a contratação de serviços de terceiros, na forma da legislaç
 
 XIII - enviar à Câmara Municipal, anualmente, o relatório do desempenho da prestação dos serviços de saneamento básico;
 
-XIII - submeter, anualmente, à Câmara Municipal e à coletividade, por meio de Audiência Pública, relatório sobre o desempenho da prestação dos serviços de saneamento básico;
-
 XIV - propor ao Poder Executivo o regimento interno da agência;
 
 XV - outras atribuições de direção inerentes ao cargo e as previstas em Regimento Interno;
@@ -1084,8 +1082,6 @@ XVI - exercer a gestão do Fundo Municipal de Saneamento Básico do Município.
 I - orientação e/ou execução de ações para compor e controlar o planejamento estratégico da AMAE;
 
 II - planejar, organizar, coordenar e orientar as atividades de execução de atos concernentes à administração orçamentária e financeira, bem como efetuar pagamentos em geral, autorizados pelo ordenador de despesas da AMAE;
-
-II - planejar, organizar, coordenar e orientar as atividades de execução de atos concernentes à administração orçamentária e financeira, bem como efetuar pagamentos em geral, autorizados pelo ordenador de despesas da AMAE e efetuar lançamentos tributários;
 
 III - coordenar a elaboração de validação do planejamento e orçamento da AMAE/RV, anualmente, para o período, de acordo com os objetivos fixados pelas Diretorias, Presidência e Conselho;
 
@@ -1213,11 +1209,7 @@ Diploma devidamente registrado de conclusão do Ensino Médio, fornecido por ins
 
 I - assessorar e colaborar com a Diretoria de Fiscalização na coordenação das ações relativas à fiscalização e controle das atividades da AMAE e exercer as competências que lhe forem delegadas;
 
-I - assessorar e colaborar com a Diretoria de Regulação e Fiscalização na coordenação das ações relativas à fiscalização e controle das atividades da AMAE e exercer as competências que lhe forem delegadas;
-
 II - coordenar a fiscalização e orientar a prestação dos serviços públicos de saneamento básico quanto aos aspectos técnicos e operacionais, competindo-lhe elaborar e submeter à aprovação da Diretoria de Fiscalização, normas, regulamentos e demais instruções técnicas necessárias à definição de padrões para a prestação dos serviços públicos de saneamento básico e para a segurança das instalações, bem como lavrar autos de infração e aplicar penalidades;
-
-II - coordenar a fiscalização e orientar a prestação dos serviços públicos de saneamento básico quanto aos aspectos técnicos e operacionais, competindo-lhe elaborar e submeter à aprovação da Diretoria de Fiscalização e Controle, normas, regulamentos e demais instruções técnicas necessárias à definição de padrões para a prestação dos serviços públicos de saneamento básico e para a segurança das instalações, bem como lavrar autos de infração e aplicar penalidades;
 
 III - desenvolver as atividades de preparo, acompanhamento e coordenação de fiscalização de projetos e obras;
 
@@ -1246,8 +1238,6 @@ XII - outras atribuições de coordenação inerentes ao cargo e as previstas em
 **SÍNTESE DAS ATRIBUIÇÕES:**
 
 I - assessorar e colaborar com a Diretoria de Regulação, fornecendo-lhe informações e documentos necessários para o exercício da sua atividade e exercendo as competências que lhe forem delegadas;
-
-I - assessorar e colaborar com o Diretor de Regulação e Fiscalização, fornecendo-lhe informações e documentos necessários para o exercício da sua atividade e exercendo as competências que lhe forem delegadas;
 
 II - coordenar a regulação dos serviços de saneamento básico no âmbito dos Municípios regulados e fiscalizados;
 
@@ -1278,8 +1268,6 @@ I - assessorar o Presidente e Diretoria na solução de reclamações de usuári
 II - atuar junto aos usuários e prestadores do serviço público com o propósito de dirimir dúvidas e intermediar soluções nas divergências entre estes;
 
 III - receber as reclamações, críticas ou sugestões dos usuários dos serviços públicos de saneamento básico, em caráter anônimo ou não, dando-lhes adequado encaminhamento;
-
-III - receber as reclamações, críticas ou sugestões dos usuários do serviço público de saneamento básico, dando-lhes adequado encaminhamento;
 
 IV - orientar e zelar pela solução das reclamações dos usuários, consumidores e administrados, no que se refere aos serviços públicos e demais assuntos decorrentes das competências da AMAE/RV;
 
