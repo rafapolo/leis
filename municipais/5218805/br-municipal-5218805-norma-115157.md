@@ -18,8 +18,6 @@ Art. 2º O auxílio alimentação destina-se a todos os servidores em exercício
 
 Art. 3º O valor unitário do auxílio-alimentação é fixado em R$ 550,00 (quinhentos e cinquenta reais).
 
-Art. 3º O valor unitário do auxílio-alimentação é fixado em R$ 500,00 (quinhentos reais).
-
 § 1º O valor do auxílio-alimentação concedido ao servidor com jornada de trabalho inferior a 30 (trinta) horas semanais corresponderá a 50% (cinquenta por cento) do valor mensal fixado no caput deste artigo.
 
 § 2º Na hipótese de acumulação de cargos na forma da Constituição, cuja soma de cargos seja superior a 30 (trinta) horas semanais, o servidor perceberá 1 (um) único auxílio-alimentação em seu valor integral.
