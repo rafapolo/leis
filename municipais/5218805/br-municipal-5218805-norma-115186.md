@@ -310,13 +310,7 @@ Art. 23. Fica extinta a Secretaria Municipal de Governo e Articulação Municipa
 
 Art. 24. A Secretaria Municipal de Administração e Planejamento – SMAP passa a se denominar Secretaria Municipal de Planejamento e Gestão – SMPG.
 
-Art. 25. A Secretaria Municipal de Desenvolvimento Econômico Sustentável – SMDES passa a se denominar Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SMDEST.
-
 Art. 26. Fica extinta a Secretaria Municipal de Trabalho - SMT e suas competências transferidas para a Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES.
-
-Art. 26. Fica extinta a Secretaria Municipal de Trabalho - SMT e suas competências transferidas para a Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SMDEST.
-
-Art. 27. Fica extinta a Secretaria Municipal de Turismo – SMTUR e suas competências transferidas para a Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo - SMDEST.
 
 Art. 29. A Secretaria Municipal de Cultura e Esportes – SMCE passa a se denominar Secretaria Municipal de Esporte e Lazer – SMEL, e incorpora as competências da extinta Secretaria Municipal de Políticas Estratégicas – SMPE no que tange à política pública de juventude.
 
@@ -768,8 +762,6 @@ III - a organização e a manutenção do cadastro econômico do Município, a o
 
 IV - a promoção de estudos e fixação de critérios para a concessão de incentivos fiscais e financeiros, tendo em vista o desenvolvimento econômico e social do Município, em articulação com a Secretaria Municipal de Desenvolvimento Econômico Sustentável;
 
-IV - a promoção de estudos e fixação de critérios para a concessão de incentivos fiscais e financeiros, tendo em vista o desenvolvimento econômico e social do Município, em articulação com a Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo;
-
 V - a promoção da educação fiscal da população como estratégia integradora de todas as ações da administração tributária, visando à realização da receita necessária aos objetivos do Município;
 
 VI - o assessoramento aos Órgãos e Entidades do Município em assuntos de finanças;
@@ -1052,72 +1044,6 @@ Seção IV
 
 **Da Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU**
 
-I - planejar e supervisionar a execução dos serviços de mobilidade urbana no Município, propondo melhorias e ações que garantam eficiência e qualidade;
-
-II - gerir e fiscalizar contratos relacionados à prestação de serviços de transporte público e projetos de mobilidade urbana, em articulação com órgãos municipais e demais parceiros;
-
-III - coordenar o planejamento e a implementação de políticas públicas relacionadas à mobilidade e ao transporte público no âmbito do Município;
-
-IV - monitorar e regulamentar a política de gestão tarifária do transporte público, garantindo a acessibilidade econômica e a sustentabilidade dos serviços;
-
-V - propor e elaborar normas, regulamentos e estudos técnicos que promovam a otimização da infraestrutura viária e a melhoria dos serviços de transporte público;
-
-VI - implementar iniciativas que integrem os diversos modos de transporte, promovendo soluções para a mobilidade urbana sustentável;
-
-VII - elaborar e implementar projetos geométricos viários e de infraestruturas urbanas, tendo por propósito, notadamente, a melhoria da mobilidade;
-
-VIII - realizar estudos de circulação viária para identificar e propor soluções que aprimorem a mobilidade urbana do Município;
-
-IX - desenvolver e ajustar planos semafóricos com base em análises volumétricas e estudos de demanda viária;
-
-X - avaliar novos empreendimentos que possam atrair um aumento de tráfego, identificando e mitigando potenciais impactos no sistema viário;
-
-XI - propor e implementar medidas mitigadoras e compensatórias relacionadas à implantação de empreendimentos com impacto viário;
-
-XII - coordenar a equipe responsável pela sinalização viária e semafórica, garantindo a correta implementação e manutenção dos sistemas;
-
-XIII - gerenciar a equipe técnica de engenharia de trânsito, composta por engenheiros, arquitetos e profissionais da área, visando a realização de estudos e projetos urbanos;
-
-XIV - administrar contratos e convênios relacionados à melhoria e à otimização da mobilidade urbana no Município;
-
-XV - avaliar a compatibilidade entre projetos urbanísticos e viários, assegurando sua integração e adequação às necessidades de mobilidade;
-
-XVI - realizar estudos detalhados sobre os diversos modos de transporte no Município, com foco na integração e na melhoria dos serviços;
-
-XVII - desenvolver simulações de tráfego para cenários atuais e futuros, a fim de orientar as decisões de planejamento viário e mobilidade urbana;
-
-XVIII - prestar apoio técnico na análise de viabilidade de soluções viárias urbanas que favoreçam a mobilidade eficiente e sustentável no Município;
-
-XIX - auxiliar tecnicamente na elaboração de estudos sobre o transporte público, propondo melhorias e inovações;
-
-XX - contribuir com apoio técnico em audiências públicas e eventos relacionados à mobilidade urbana, garantindo a inclusão da comunidade no processo de planejamento;
-
-XXI - participar ativamente de discussões sobre mobilidade urbana em congressos, seminários e em reuniões com órgãos públicos e privados especializados;
-
-XXII - apoiar tecnicamente a fiscalização e o ordenamento do trânsito, além de promover ações educativas voltadas à conscientização no trânsito;
-
-XXIII - implementar e manter as sinalizações vertical, horizontal e semafórica, conforme as normas vigentes, garantindo a segurança viária;
-
-XXIV - formular e executar políticas de mobilidade urbana e acessibilidade, promovendo a articulação com diferentes esferas de governo, a iniciativa privada e organizações não governamentais, visando a implementação de projetos de urbanização e desenvolvimento local;
-
-XXV - monitorar e analisar os indicadores de mobilidade e acessibilidade urbana, observando as normas e diretrizes estabelecidas;
-
-XXVI - estabelecer parcerias com institutos de pesquisa, universidades, empresas do setor da construção civil, instituições de ensino superior e organizações sociais, com o objetivo de promover estudos e soluções inovadoras para a mobilidade e acessibilidade urbana;
-
-XXVII - realizar o licenciamento de todas as obras de construção, reforma, ampliação ou demolição no âmbito do Município;
-
-XXVIII - processar e aprovar os licenciamentos relacionados aos parcelamentos do solo dentro do perímetro urbano de Rio Verde, em conformidade com as normas municipais, estaduais e federais aplicáveis;
-
-XIX - prestar orientações e supervisionar o crescimento urbano do Município, além de propor ajustes na legislação urbanística, sempre que necessário;
-
-XXX - supervisionar e coordenar a atualização e revisão do Plano Diretor Municipal;
-
-XXXI - emitir parecer técnico e realizar a análise detalhada dos processos de regularização fundiária;
-
-XXXII - monitorar e fiscalizar as obras de construção, reforma, ampliação ou demolição, bem como os processos de parcelamento do solo no Município, garantindo a conformidade com as leis e regulamentos vigentes;
-
-XXXIII - realizar outras atividades correlatas.
-
 **CAPÍTULO IV**
 
 **DAS SECRETARIAS MUNICIPAIS DE DESENVOLVIMENTO ECONÔMICO SUSTENTÁVEL E SUAS COMPETÊNCIAS**
@@ -1130,8 +1056,6 @@ Da Secretaria de Desenvolvimento Econômico Sustentável – SMDES**
 
 Art. 62. A Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES tem por finalidade a formulação e execução da política municipal de desenvolvimento econômico e trabalho, com ênfase na inclusão econômica do cidadão, competindo-lhe:
 
-Art. 62. A Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDEST tem por finalidade a formulação e execução da política municipal de desenvolvimento econômico, trabalho e turismo, com ênfase na inclusão econômica do cidadão, competindo-lhe:
-
 I - fortalecer a ampliar o setor industrial, comercial e de serviços da economia, mediante a concessão de facilidades de incentivos econômicos às iniciativas locais e externas;
 
 II - criar oportunidades amplas e diversificadas visando a formação gerencial, desenvolvimento e aprimoramento de talentos empresariais para a economia do Município de Rio Verde;
@@ -1142,8 +1066,6 @@ IV - estimular a pesquisa capaz de gerar novos conhecimentos e novos meios de at
 
 V - orientar o empresariado através de materiais técnicos e de informações gerais sobre a instalação no Município de equipamentos industriais, comerciais de serviços;
 
-VI - desenvolver o turismo no Município de Rio Verde, aproveitando os recursos naturais, bem como as atividades comerciais, industriais, desportivas, culturais, educacionais, artística, lazer e entretenimento;
-
 VII - formulação e a execução da política municipal de trabalho, de geração de emprego e renda e de capacitação de mão de obra, bem como o incentivo à instituição de organismos para integração e apoio à criação de ocupações profissionais;
 
 VIII - incentivo e a execução das ações de qualificação e requalificação profissional e de colocação de mão de obra habilitada às demandas resultantes do desenvolvimento e expansão da atividade econômica do Município;
@@ -1151,20 +1073,6 @@ VIII - incentivo e a execução das ações de qualificação e requalificação
 IX - facilitar o acesso e reintegração do trabalhador ao mercado de trabalho por meio de políticas e parcerias com empresas que necessitam de serviços de pré-seleção e encaminhamento de candidatos para contratação;
 
 X - proposição e a implementação, em articulação com a Secretaria Municipal de Assistência Social, das políticas de qualificação e requalificação profissional e colocação de mão-de-obra habilitada às demandas apresentadas na atividade econômica no Município;
-
-XI - propor estratégias para a implantação e a manutenção de sistema de divulgação turística do Município;
-
-XII - formular, promover e desenvolver políticas públicas para o turismo e a identificação, captação, seleção e divulgação de oportunidades de investimentos turísticos;
-
-XIII - estabelecer estratégias de comunicação e a promoção e execução de eventos, projetos e demais atividades empresariais, ligadas ao turismo;
-
-XIV - organizar calendários de eventos de interesse turístico e cultural a serem realizados no Município e a elaboração de material informativo turístico e a manutenção de contato com o público em geral, empresas e entidades para prestação ou troca de informações turísticas;
-
-XV - elaborar e executar medidas que visem a elevação dos padrões de eficiência no setor de turismo;
-
-XVI - disciplinar e normatizar o setor turístico;
-
-XVII - executar medidas que visem o incentivo à qualificação da prestação de serviços turísticos;
 
 XVIII - a formulação e execução da política de desenvolvimento científico e tecnológico e inovação do Município;
 
@@ -1293,6 +1201,8 @@ Da Secretaria Municipal de Turismo – SMTUR
 Art. 64-A. A Secretaria Municipal de Turismo – SMTUR tem por finalidade a formulação e execução da política municipal de turismo, competindo-lhe:
 
 I - desenvolver o turismo no Município de Rio Verde, aproveitando os recursos naturais, bem como as atividades comerciais, industriais, desportivas, culturais, educacionais, artística, lazer e entretenimento;
+
+II - propor estratégias para a implantação e a manutenção de sistema de divulgação turística do Município;
 
 III - formular, promover e desenvolver políticas públicas para o turismo e a identificação, captação, seleção e divulgação de oportunidades de investimentos turísticos;
 
@@ -2107,6 +2017,8 @@ Procurador-Geral
 | CC-2 | Presidente de Autarquias e Fundações – Nível 1 | Gerir órgãos da Administração Pública Indireta de alta complexidade e que possuem desdobramento na Administração Pública Direta, garantindo sua gestão e operacionalização administrativa, financeira, técnica e outras atividades correlatas a que lhe forem atribuídas. |
 | CC-3 | Presidente de Autarquias e Fundações – Nível 2 | Gerir órgãos da Administração Pública Indireta de média complexidade e que possuem desdobramento na Administração Pública Direta, garantindo sua gestão e operacionalização administrativa, financeira, técnica e outras atividades correlatas a que lhe forem atribuídas.
 
+Gerir órgãos da Administração Pública Indireta de baixa complexidade e que possuem desdobramento na Administração Pública Direta, garantindo sua gestão e operacionalização administrativa, financeira, técnica e outras atividades correlatas a que lhe forem atribuídas. |
+
 **ANEXO IV**
 
 **DESCRIÇÃO DOS CARGOS DE PROVIMENTO EM COMISSÃO (DAS)**
@@ -2141,6 +2053,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 (Extinto pela Lei Complementar nº 336, de 26 de fevereiro de 2024) |
 | DAS-6 | Assessor Técnico de Gabinete - Nível 1
 
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento direto e de aconselhamento ao Prefeito, Vice-Prefeito ou Secretários Municipais, bem como às Superintendências, Diretorias ou Coordenações, no âmbito da respectiva unidade ou fora dela, planejando, coordenando, controlando e executando trabalhos em matéria de sua competência, que demandem conhecimentos especializados ou específicos.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-6 | Assessor de Gabinete – Nível 1
 
 | DAS-6 | Supervisor
@@ -2159,21 +2074,48 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | DAS-8 | Assessor Técnico de Gabinete - Nível 2
 
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento direto e de aconselhamento ao Prefeito, Vice-Prefeito ou Secretários Municipais, bem como às Superintendências, Diretorias ou Coordenações, no âmbito da respectiva unidade ou fora dela, planejando, coordenando, controlando e executando trabalhos em matéria de sua competência e na formulação das diretrizes institucionais a nível estratégico e operacional.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-8 | Assessor de Comunicação
 
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento e apoio em assuntos decorrentes da política de comunicação institucional do Município, bem como, planejar, organizar e coordenar as ações de comunicação do Município e de suas ações, atividades, projetos, fazendo a interface entre esse e o público externo e interno.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-8 | Assessor de Gabinete – Nível 2
 
 | DAS-9
 
+| Assessor de Eventos
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento e apoio em eventos institucionais do Município, atuando no planejamento e organização de solenidades, reuniões, recepção de autoridades entre outros eventos. Preparar cerimoniais, convites, atuar na propagação e divulgação de ações e atividades de comunicação do Município.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-9
 
+| Encarregado de Equipe ou Setor
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de gerência de equipes ou em unidades de sua competência, competindo-lhe supervisionar, orientar e acompanhar as rotinas técnicas, administrativas e operacional, bem como auxiliar a chefia imediata no cumprimento das suas atividades.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-9
 
-| DAS-10
+| Chefe de Equipe ou Setor – Nível 2
 
 | DAS-10
 
+| Assessor Técnico de Gabinete - Nível 3
+
+(Extinto pela Lei Complementar nº. 367, de 2 de dezembro de 2024) | Exercer atividades de assessoramento, assistência e auxílio à respectiva autoridade ou Chefe, em atividades de apoio administrativo e operacional; atender e recepcionar pessoas no âmbito da respectiva unidade ou fora dela, confeccionar correspondências sobre assuntos de rotina e prestar serviços gerais que subsidiem os trabalhos de seus superiores.
+
+(Extinto pela Lei Complementar nº. 367, de 2 de dezembro de 2024) |
 | DAS-10
+
+| Assessor de Gabinete - Nível 1
+
+| DAS-10
+
+| Assessor de Gabinete – Nível 3
 
 | DAS-11
 
@@ -2508,9 +2450,15 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | --- | --- | --- |
 | FG-1 | 23
 
+16
+
 | FG-2 | 19
 
+12
+
 | FG-3 | 20
+
+12
 
 | FG-4 | 99
 
@@ -2518,9 +2466,15 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | FG-6 | 16
 
+08
+
 | FG-7 | 56
 
+46
+
 | TOTAL | 268
+
+182
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2632,6 +2586,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | --- | --- | --- |
 | FG-2 | 11
 
+910,43 |
 | Total: | 11
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
@@ -2654,6 +2609,13 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | FG-1
 
+| Gestor de Pessoas, Pagamento e Carreiras
+
+| Planejar, coordenar e executar atividades relacionadas à gestão de pessoas, pagamento e carreiras no órgão de pessoal centralizado, buscando alinhar as competências individuais dos servidores com as estratégias organizacionais do município. Administrar os processos de remuneração, benefícios, folha de pagamento, encargos sociais, legislação trabalhista, prestação de contas e outros. Definir e implementar políticas e programas de gestão de carreiras, progressão, reconhecimento e descoberta de talentos. Liderar e orientar as equipes de trabalho, acompanhando e analisando os indicadores de desempenho, clima organizacional, turnover, absenteísmo e outros, contribuindo para a construção e manutenção de cultura organizacional positiva, ética e voltada para os bom funcionamento dos serviços públicos. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis experiência na área, conhecimentos em informática e legislação estatutária local, e habilidades de liderança, comunicação, negociação e resolução de problemas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+(Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 3
+
+|
 | FG-1
 
 | FG-2 | Gestor de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do departamento de pessoal. Tem a função de coordenar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 3 |
@@ -2673,6 +2635,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 10
 
+|
 | FG-2 | Gestor de Compras Governamentais | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do processo de compras governamentais. É responsável condução do processo de cotação e compras de produtos e serviços específicos, a nível central, bem como pela instrução e organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 439, de 15 de dezembro de 2025) | 38
 
 |
@@ -2687,6 +2650,13 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 |
 | FG-2
 
+| Gestor de Prestação de Contas, Parcerias e Convênios
+
+| Exercer atividades estratégicas para a administração Pública Municipal, que envolvem a gestão de termos de parcerias e convênios de média/alta complexidade. Tem a função de ser responsável pelos processos administrativos colaborando ativamente com a Superintendência de Planejamento e Gestão Integrada, Diretoria de Parcerias e Convênios e as demais Secretarias para instruir, otimizar e fortalecer os procedimentos de parcerias e convênios municipais. Gerenciar e supervisionar as atividades sob as diretrizes da Diretora de Parcerias e Convênios, agindo como ponte entre a Direção e os funcionários. Acompanhar e controlar os processos de prestação de contas, supervisionando a elaboração de acordos e convênios, enquanto assegura o apoio e o cumprimento de prazos. Monitorar atentamente as publicações no Portal da Transparência e no site oficial do Município. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado e resolução de problemas. Seus atributos complementares deverão ser especificados.
+
+| 1
+
+|
 | FG-2 | Pregoeiro | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a atividade de pregoeiro. Exerce as atividades de coordenação dos trabalhos da equipe de apoio e a condução do procedimento licitatório, o credenciamento dos interessados, o recebimento da declaração dos licitantes do pleno atendimento aos requisitos de habilitação, bem como dos envelopes contendo as propostas e os documentos de habilitação, a abertura dos envelopes-proposta, a análise e desclassificação das propostas que não atenderem às especificações do objeto ou as condições e prazos de execução ou fornecimento fixadas no edital, a ordenação das propostas não desclassificadas e a seleção dos licitantes que participarão da fase de lances, a classificação das ofertas, conjugadas as propostas e os lances, a negociação do preço, visando à sua redução, a verificação e a decisão motivada a respeito da aceitabilidade do menor preço, a análise dos documentos de habilitação do autor da oferta de melhor preço, a adjudicação do objeto ao licitante vencedor, se não tiver havido manifestação de recorrer por parte de algum licitante, a elaboração da ata da sessão pública, a análise dos recursos eventualmente apresentados, reconsiderando o ato impugnado ou promovendo o encaminhamento do processo instruído com a sua manifestação à decisão da autoridade competente e propor à autoridade competente a homologação, anulação ou revogação do procedimento licitatório. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-2
 
@@ -2754,6 +2724,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 18
 
+|
 | FG-4
 
 | Agente de Governança Eletrônica e Serviços
@@ -2794,7 +2765,16 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 |
 | FG-5
 
+| Agente de Transparência, Registro e Publicação
+
+| Exercer atividades que garantam a transparência, o registro, a publicação e a conformidade dos atos públicos municipais. Garantir que as informações sejam publicadas de acordo com as diretrizes regulatórias e organizacionais. Gerenciar a documentação publicada, mantendo registros precisos e atualizados. Prezar pela promoção da integridade dos documentos, organizando sua guarda, e facilitando o acesso à informação à população em geral. Fortalecer a confiança do público na organização. Garantir que as políticas de transparência sejam seguidas. Profissional também pode atuar como um ponto de contato para questões externas relacionadas à transparência e ao acesso à informação.
+
+| 4
+
+|
 | FG-4
+
+FG-5FG-4
 
 FG-5
 
@@ -3376,6 +3356,7 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 | Secretaria Municipal de Infraestrutura Rural – SMIR | Secretaria Municipal de Infraestrutura Rural – SMIR |
 | Desenvolvimento Econômico Sustentável – SMDES Secretaria Municipal de Trabalho – SMT Secretaria Municipal de Turismo – SMTUR Secretaria Municipal de Políticas Estratégicas – SMPE | Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo – SMDEST Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES
 
+|
 | Secretaria Municipal de Agricultura, Pecuária e Abastecimento – SMAPA | Secretaria Municipal de Agricultura, Pecuária e Abastecimento – SMAPA |
 | Secretaria Municipal de Meio Ambiente – SMMA | Secretaria Municipal de Meio Ambiente – SMMA |
 | Secretaria Municipal de Educação – SME | Secretaria Municipal de Educação – SME |
