@@ -4157,6 +4157,8 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Especialista em Assistência Social | 20 | 40 horas | R$ 2.651,24 |
 | Especialista em Fonoaudiologia | 02 05 | 40 horas | R$ 2.651,24 |
 | Especialista em Medicina Veterinária [(](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243)[Inserido pela Lei Complementar nº 243, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116064/lei-complementar-243) | 04 | 40 horas | R$ 2.651,24 |
+| Especialista em Nutrição | 02 10 35 | 40 horas | R$ 2.651,24 |
+| Especialista em Psicologia | 15 20 35 | 40 horas | R$ 2.651,24 |
 | Maqueiro | 02 | 40 horas | R$ 1.794,45 |
 | Farmacêutico generalista | 04 | 40 horas | R$ 2.835,00 |
 | Fisioterapeuta Traumato-Ortopédica | 02 | 30 horas | R$ 2.126,25 |
