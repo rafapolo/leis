@@ -1502,7 +1502,7 @@ Art. 162. A gratificação natalina não será considerada no cálculo de qualqu
 
 **DA GRATIFICAÇÃO POR ATIVIDADE EXTRA**
 
-Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal, da Comissão de Penalidades Administrativas da Central de Compras e Licitações, da Comissão Central de Avaliação de Desempenho Funcional e da Junta de Avaliação de Desempenho Funcional farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 300,00 (trezentos reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
+Art. 162-B. Os membros da Comissão de Processo Disciplinar, da Comissão de Processo Administrativo Relativos a Atos de Pessoal, da Comissão de Penalidades Administrativas da Central de Compras e Licitações, da Comissão Central de Avaliação de Desempenho Funcional, da Comissão de Tomadas de Contas Especial e da Junta de Avaliação de Desempenho Funcional farão jus a gratificação, entendidos seus trabalhos como atividades extras, no valor de R$ 450,00 (quatrocentos e cinquenta reais) por processo concluído, limitada a gratificação, no mês, ao triplo desse valor, vedada a transposição para o mês seguinte.
 
 § 1º A gratificação prevista no caput deste artigo será devida também nos seguintes casos:
 
