@@ -2132,6 +2132,8 @@
 
 **§ 5º** Pelo menos 50% (cinquenta por cento) das transferências especiais de que trata o inciso do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1° deste artigo
 
+**§ 5º** É obrigatória a execução orçamentária e financeira das programações a que se refere o § 4º deste artigo.
+
 **§ 6º** Os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo, até o limite de dez por cento da reserva de contingência realizada no exercício anterior.
 
 **§ 6º** os restos a pagar poderão ser considerados para fins de cumprimento da execução financeira prevista no § 5º deste artigo
@@ -2158,6 +2160,8 @@
 
 **I –** transferência especial, com ou sem finalidade definida.
 
+**I –** transferência especial;
+
 **II -** transferência com finalidade definida.
 
 **§ 1º** Os recursos transferidos na forma do **caput** não integrarão a receita do Município para fins de repartição e para o cálculo dos limites da despesa com pessoal ativo e inativo, bem como de seu endividamento, vedada, em qualquer caso, a aplicação dos referidos recursos no pagamento de:
@@ -2183,6 +2187,10 @@
 **II -** aplicados nas áreas da competência constitucional dos Estados.
 
 **§ 5º** Pelo menos 70% (setenta por cento) das transferências especiais de que trata o inciso do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1º deste artigo.
+
+**§ 5º** Pelo menos 50% (cinquenta por cento) das transferências especiais a que se refere o inciso I do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1º deste artigo”.
+
+**§ 6º** Fica facultada aos parlamentares a vinculação das transferências especiais a que se refere o inciso I do **caput**, às áreas prioritárias a que se refere o § 4º do artigo 160”.
 
 **Art. 161.** São vedados:
 
