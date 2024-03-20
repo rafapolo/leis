@@ -5031,13 +5031,17 @@ Parágrafo único. O Presidente terá um Secretário, por ele designado dentre o
 
 # Das Atribuições do Vice-Presidente
 
-Art. 708 [redação anterior não preservada na fonte]
+Art. 708. Compete ao Vice-Presidente do Tribunal substituir o Presidente em suas faltas e impedimentos.
+
+a) (Revogado)
 
 b) (Revogado)
 
 Parágrafo único. Na ausência do Presidente e do Vice-Presidente, será o Tribunal presidido pelo juiz togado mais antigo, ou pelo mais idoso quando igual a antigüidade.
 
 # Seção VIII
+
+Art. 709. (Revogado)
 
 # CAPÍTULO VI
 
