@@ -7174,9 +7174,23 @@ DOS BENS IMÓVEIS<br>
 
 **§ 1º** O objeto do convênio deve contemplar o empreendimento como um todo, de forma a garantir o alcance de sua funcionalidade e o atendimento ao interesse público.
 
+**Art. 665.** O convênio que acarrete acessão ou benfeitoria não removível, adquirida com recursos provenientes de sua celebração, deverá conter cláusula de reversão patrimonial válida até a depreciação integral do bem ou a amortização do investimento nas hipóteses de ocorrer desvio de finalidade na aplicação dos recursos ou extinção ou cessação de atividades. (Revogado)
+
+**Parágrafo único.** Havendo bens móveis ou bens removíveis, o convênio deverá conter cláusula adicional que os grave de inalienabilidade. (Revogado)
+
 **Art. 666.** No caso de convênio ser firmado com entidade privada é imprescindível a realização prévia de chamamento público, ressalvados os casos previstos neste Regulamento.
 
 **Art. 667.** É vedada a celebração de convênio com entidades com fins lucrativos, salvo se o ajuste, direta ou indiretamente resultar benefícios sociais, for consentâneo a programa governamental estabelecido na área de atuação e as atribuições da entidade privada estiverem alinhadas com as suas finalidades institucionais.
+
+**Art. 668.** A Administração Pública estadual deverá apresentar os critérios e objetivos que orientam a seleção dos convenentes. (Revogado)
+
+**§ 1º** O atendimento dos critérios de seleção não caracteriza direito adquirido à celebração do convênio. (Revogado)
+
+**§ 2º** O convênio deve ser dirigido à concretização de programa governamental e disponibilizado em sítio eletrônico oficial do órgão ou da entidade pública celebrante. (Revogado)
+
+**§ 3º** As finalidades institucionais do convenente devem ser compatíveis com o programa ou ação governamentais de relevante interesse público. (Revogado)
+
+**§ 4º** A celebração de convênio sem amparo em programa governamental é possível quando determinante para concretizar ação governamental de relevante interesse público devidamente justificado. (Revogado)
 
 **Art. 669.** Os convênios e termos de cooperação firmados pela Administração Púbica Estadual deverão ser motivados, elencando-se os esforços de cada partícipe e os resultados pretendidos.
 
@@ -7603,6 +7617,16 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **Art. 697.** O gestor de convênio ou termo de cooperação é o gerente funcional e tem a missão de administrar o convênio ou termo de colaboração, desde sua formalização até o termo de cumprimento dos objetivos.
 
+**Art. 698.** A execução do convênio deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º da Lei Federal n.º 14.133, de 2021. (Revogado)
+
+**Art. 699.** O gestor e o fiscal do convênio ou termo de cooperação serão nomeados por ato interno, providenciada a respectiva publicidade do ato. (Revogado)
+
+**§ 1º** A função de fiscal de convênio ou de termo de cooperação deve ser atribuída a servidor detentor de qualificação técnica compatível com o objeto do ajuste, devendo constar dos termos ou certificados por ele emitidos o seu nome, assinatura, matrícula funcional e número do ato da autoridade que o designou para a fiscalização e acompanhamento da aplicação dos recursos, com a respectiva data de emissão. (Revogado)
+
+**§ 2º** A substituição do agente público responsável pela gestão e/ou fiscalização deverá ocorrer na forma disposta no caput deste artigo. (Revogado)
+
+**§ 3º** O termo de cooperação poderá ser acompanhado por um único agente público que desempenhará as funções de gestor e fiscal. (Revogado)
+
 **Art. 700.** São atribuições do gestor de convênio e termo de cooperação:
 
 **I -** zelar para que a documentação do ajuste esteja em conformidade com a legislação aplicada desde a sua proposta até a aprovação da prestação de contas;
@@ -7646,6 +7670,20 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **I -** a empresa ou o profissional contratado assumirá responsabilidade civil objetiva pela veracidade e precisão das informações prestadas, firmará termo de compromisso de confidencialidade e não poderá exercer atribuição própria e exclusiva de fiscal de convênio;
 
 **II -** a contratação de terceiros não eximirá de responsabilidade o fiscal do convênio, nos limites das informações prestadas pelo contratado.
+
+**Art. 703.** A autoridade máxima do órgão ou entidade convenente designará servidor efetivo ou empregado público dos quadros permanentes da Administração Pública para a emissão dos seguintes documentos destinados a atestar a adequada utilização dos recursos: (Revogado)
+
+**I -** termo de acompanhamento e fiscalização é o documento emitido sempre que houver verificação ou intervenção do fiscal responsável, no qual deverá descrever a ação desenvolvida, a situação na qual se encontra a execução do objeto, as divergências constatadas ao pactuado, os ajustes para saneamento e as eventuais omissões ou inobservâncias pelo convenente do acordado; (Revogado)
+
+**II -** termo de constatação de situação da obra e serviço de engenharia e/ou arquitetura é o documento circunstanciado referente acompanhamento da aplicação dos recursos destinados à execução de obras por intermédio do qual se certifica a adequação do objeto aos termos do convênio, que não se confunde com as atividades do fiscal da obra e do gestor do contrato, podendo ser parcial, em relação a uma ou mais parcelas da obra ou serviços de engenharia e/ou arquitetura, emitido antes da medição final; e total, quando realizado após a realização da medição final; (Revogado)
+
+**III -** termo de instalação e de funcionamento de equipamentos é o documento por intermédio do qual se certifica que os equipamentos foram adquiridos conforme previsto pelo termo de convênio; estão adequadamente instalados; em pleno funcionamento nas dependências do convenente ou em outro local designado pelo convênio; e em uso na atividade proposta; (Revogado)
+
+**IV -** termo de compatibilidade físico-financeira é o documento emitido nos casos em que o objeto ainda não tenha sido concluído, e a proporção já executada possibilite a colocação do objeto em uso, o qual deverá certificar se o percentual físico executado é compatível ou não com o percentual dos recursos até então repassados; (Revogado)
+
+**V -** termo de cumprimento dos objetivos é o documento que certifica o cumprimento integral do objeto do termo de convênio. (Revogado)
+
+**Parágrafo único.** No caso de o convênio atribuir a fiscalização do objeto a um órgão que detenha qualificação técnica institucional para realização deste trabalho, serão emitidos os documentos descritos neste artigo, assinados por profissional técnico habilitado, lotado no órgão fiscalizador, devendo ser claramente impresso o nome e o cargo do emitente, bem como o ato de nomeação que delegou competência para o serviço de acompanhamento e fiscalização. (Revogado)
 
 **Art. 704.** A fiscalização e a gestão do convênio ou termo cooperação não se confunde com a atividade de fiscalização e gestão do contrato firmado pelo partícipe para execução do objeto do convênio ou do termo de cooperação.
 
