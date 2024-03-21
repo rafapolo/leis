@@ -2190,6 +2190,8 @@
 
 **§ 5º** Pelo menos 50% (cinquenta por cento) das transferências especiais a que se refere o inciso I do **caput** deverão ser aplicadas em despesas de capital, observada a restrição a que se refere o § 1º deste artigo”.
 
+**§ 5º** Pelo menos 50% (cinquenta por cento) das transferências especiais a que se refere o inciso I do **caput** deverão ser aplicadas em despesas de capital, ressalvadas as excepcionalidades estabelecidas em ato do Poder Executivo, e observando-se a restrição a que se refere o § 1º deste artigo.
+
 **§ 6º** Fica facultada aos parlamentares a vinculação das transferências especiais a que se refere o inciso I do **caput**, às áreas prioritárias a que se refere o § 4º do artigo 160”.
 
 **Art. 161.** São vedados:
