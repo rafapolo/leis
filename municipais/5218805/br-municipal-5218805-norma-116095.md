@@ -7440,6 +7440,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | III - A | R$ 899,47 |
 | 74 | TOPÓGRAFO [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 898,62 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | VIGIA GUARDA PATRIMONIAL MUNICIPAL | \- | sing. | I-A | \- |
 | 75 | ZELADOR | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 76 | ZOOTECNISTA | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
