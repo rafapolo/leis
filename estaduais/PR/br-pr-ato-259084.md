@@ -6387,7 +6387,133 @@ DOS BENS IMÓVEIS<br>
 
 **Permuta de Imóveis**
 
+**Art. 564.** O procedimento de permuta poderá ser utilizado para instalação de equipamentos públicos, para fins de assentamentos de caráter social e regularização fundiária e ativos de infraestrutura, considerados investimentos.
+
+**Art. 565.** O procedimento de permuta será precedido de consulta formulada pelo órgão ou entidade pública estadual à Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná.
+
+**§ 1º** A solicitação de que trata o caput deste artigo deverá ser instruída com os elementos técnicos instrutores, contendo, detalhadamente, os motivos que justificam a necessidade instalação, bem com a indicação das características do imóvel, tais como localização, dimensão, tipologia da edificação e destinação, entre outros elementos físicos necessários para sua melhor caracterização. (Revogado)
+
+**§ 2º** Não sendo encontrado, pela unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, imóvel de titularidade do Estado do Paraná com as caraterísticas detalhadas nos elementos técnicos instrutores ou outro que possa suprir a necessidade de instalação apresentada, caberá ao órgão ou entidade pública estadual interessado realizar buscas por imóveis disponíveis no acervo patrimonial da União ou do Município onde pretende se instalar, que possam ser cedidos ou doados para esse fim, informando no protocolo o resultado da pesquisa. (Revogado)
+
+**§ 3º** Encontrado imóvel disponível para formalização de cessão de uso ou doação no acervo patrimonial da União ou do Município onde pretende se instalar, caberá ao órgão ou entidade pública estadual fornecer os dados necessários para possibilitar que a unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná dê continuidade ao processamento da formalização do instrumento respectivo. (Revogado)
+
+**§ 4º** Se o imóvel disponível no acervo patrimonial da União ou do Município for apenas para fins de permuta, caberá ao órgão ou entidade pública estadual informar à unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná: (Revogado)
+
+**I -** os dados necessários para identificação e confirmação da disponibilidade do (s) imóvel (is) disponível (is) no acervo patrimonial da União ou do Município; (Revogado)
+
+**II -** a disponibilidade de imóvel (is) vinculado (s) ao requerente passível (is) de permuta, indicando, também, as informações necessárias para identificação no acervo estadual; (Revogado)
+
+**III -** a indisponibilidade de imóvel (is) vinculado (s) passível (is) de permuta, caso em que competirá à unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná indicar a existência ou não de bem no acervo estadual; e (Revogado)
+
+**IV -** documentação referente às condições de alienabilidade e disponibilidade do bem. (Revogado)
+
+**§ 5º** Esgotados os procedimentos previstos nos §§1º ao 4º deste artigo, caberá à unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná informar ao órgão ou entidade pública estadual da necessidade de instauração do procedimento de permuta com bens de terceiros. (Revogado)
+
+**§ 6º** As avaliações dos imóveis envolvidos nas operações de permuta que tratam este Regulamento terão validade de 6 (seis) meses e serão realizadas pela Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, por empresa especializada por ela contratada, ou por órgãos ou entidades públicas estaduais com habilitação para tanto e observarão parâmetros técnicos da Norma Brasileira de Regulamentação - NBR 14.653, ou norma que vier substituí-la. (Revogado)
+
+**§ 7º** O prazo de validade da avaliação de que trata o §6º deste artigo poderá ser prorrogado por até 6 (seis) meses, caso inexistam alterações nas condições de mercado que implique aumento ou diminuição do valor do bem avaliado, a partir de laudo de técnico a ser firmado por profissional devidamente habilitado. (Revogado)
+
+**Art. 565A.** A permuta de imóvel pertencente à Administração Estadual por obra a ser construída será precedida de licitação, na modalidade leilão.
+
+**§ 1º** No processo licitatório para a permuta de imóvel por obra a ser construída, serão observadas, no que couber, as regras deste Decreto acerca da contratação de obras, especialmente em relação ao seu planejamento, admitindo-se apenas os regimes de execução em que a contratação seja feita por preço global.
+
+**§ 2º** O critério de julgamento do leilão observará, conjunta ou isoladamente:
+
+**I -** o valor da torna a ser paga pela ou para a Administração Pública; e
+
+**II -** acréscimos construtivos ao projeto mínimo licitado.
+
+**§ 3º** Concluída a licitação, será celebrado contrato de promessa de permuta, aperfeiçoando-se a permuta, mediante escritura pública, somente após a conclusão, recebimento e averbação da obra na matrícula do imóvel.
+
+**Art. 566.** O procedimento de instauração de permuta será realizado por meio de ofício da autoridade competente do órgão ou entidade pública estadual interessada em promover a permuta direcionado ao Secretário de Estado responsável pela gestão do patrimônio do Estado do Paraná, no qual serão informadas as características do imóvel para atender às necessidades do requerente, a informação sobre a disponibilidade de imóvel vinculado ao órgão ou ente estadual interessado passível de permuta e juntados os documentos que instruíram a consulta realizada na forma do art. 565 deste Regulamento. (Revogado)
+
+**Art. 567.** Após processada a solicitação, e havendo imóveis do Estado do Paraná passíveis de permuta, caberá à unidade da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná realizar chamamento público, visando a manifestação de terceiros que tenham interesse em permutar imóveis de sua propriedade, que sejam compatíveis com as necessidades e características de instalação informadas pela Administração estadual. (Revogado)
+
+**§ 1º** A relação de bens imóveis passíveis de permuta deverá ser previamente publicada no Diário Oficial do Estado do Paraná, por meio de Resolução do Titular da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, devendo, também, ser disponibilizada por meio eletrônico. (Revogado)
+
+**§ 2º** Para realização do chamamento público, a relação de bens imóveis deverá ter sido atualizada há, no máximo, 3 (três) meses da data de sua abertura. (Revogado)
+
+**§ 3º** Para constar na relação de que trata o §1º deste artigo, a alienação dos imóveis deverá estar autorizada na forma do parágrafo único do art. 10 da Constituição Estadual. (Revogado)
+
+**§ 4º** O aviso do edital de chamamento público deverá ser publicado no Diário Oficial do Estado do Paraná, em jornal de grande circulação na região ou localidade onde o Estado do Paraná tenha interesse em receber propostas de imóveis para permuta e no sítio oficial do Estado, com prazo mínimo de 15 (quinze) dias corridos para apresentação de propostas. (Revogado)
+
+**§ 5º** O edital poderá adotar modelo padronizado, nos termos do Decreto n.º 3.203, de 2015, ou norma que vier substituí-lo, e conterá, entre outros elementos: (Revogado)
+
+**I -** a relação de imóveis do patrimônio estadual aptos a serem permutados, avaliados nos termos da legislação vigente; e (Revogado)
+
+**II -** as necessidades de instalações físicas e a localização do imóvel pretendido informada pelos órgãos e entidades públicas estaduais, com base nos dados extraídos dos elementos técnicos instrutores apresentados a unidade administrativa da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná. (Revogado)
+
+**Art. 568.** Realizado o chamamento público, o Estado do Paraná poderá: (Revogado)
+
+**I -** realizar o procedimento licitatório, nos termos deste Regulamento e da Lei Federal n.º 14.133, de 2021, a fim de julgar a proposta mais vantajosa à Administração; (Revogado)
+
+**II -** realizar contratação direta, por inexigibilidade de licitação, em caso de inviabilidade de competição, com fundamento no art. 74, caput, da Lei Federal n.º 14.133, de 2021; ou (Revogado)
+
+**III -** realizar contratação direta, caso venha a ser apresentada mais de uma proposta válida e seja demonstrada a existência de proposta, justificadamente, mais vantajosa aos interesses do Estado do Paraná, certificando-se do atendimento aos requisitos previstos na alínea c do inciso I do art. 76 da Lei Federal n.º 14.133, de 2021. (Revogado)
+
+**§ 1º** Considera-se proposta válida aquela que atenda aos requisitos estabelecidos no edital de chamamento público, incluindo todas as especificações e características informadas para o imóvel objeto de interesse da Administração estadual. (Revogado)
+
+**§ 2º** Considera-se proposta mais vantajosa à Administração estadual aquela que atenda aos requisitos solicitados nos elementos técnicos instrutores dos órgãos e entidades públicas estaduais, sopesados os aspectos de economicidade, localização, metragens, entre outros julgados de maior relevância, além das melhores condições de interesse da Administração estadual. (Revogado)
+
+**§ 3º** Para certificação de que os preços atinentes aos imóveis ofertados estejam compatíveis com os de mercado, será elaborado laudo de avaliação, conforme disposto no art. 572 deste Regulamento. (Revogado)
+
+**§ 4º** Para fins de aplicação dos incisos II ou III do caput deste artigo, o órgão ou entidade estadual que pretenda utilizar o imóvel será convocada para, no prazo de 30 (trinta) dias, prorrogável por igual período, analisar as propostas apresentadas, encaminhando à Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná a justificativa de interesse, comprovado o preenchimento do devido enquadramento legal. (Revogado)
+
+**§ 5º** O não cumprimento do prazo indicado no §4º deste artigo implicará desistência tácita do prosseguimento da permuta do imóvel apresentado em chamamento público, independentemente da prática de qualquer ato. (Revogado)
+
+**§ 6º** Na elaboração da justificativa, nos casos de dispensa ou de inexigibilidade de licitação, o órgão ou entidade pública estadual interessada na permuta deverá considerar, entre outros requisitos, fatores econômicos como o custo para manutenção do bem a ser permutado com o imóvel ofertado, o custo de eventual desmobilização de prédio atualmente ocupado, bem como as despesas que deixarão de ser pagas com a realização da permuta. (Revogado)
+
+**§ 7º** De posse da justificativa mencionada no §4º deste artigo, caberá ao Secretário de Estado responsável pela gestão do patrimônio do Estado do Paraná editar o ato de dispensa ou de inexigibilidade de licitação. (Revogado)
+
+**§ 8º** O ato de dispensa ou de inexigibilidade de licitação terá como motivo vinculante a justificativa apresentada pelo órgão ou entidade pública estadual interessada. (Revogado)
+
+**§ 9º** A apresentação de propostas válidas não implica a obrigatoriedade de a Administração realizar a permuta. (Revogado)
+
+**Art. 569.** Sem prejuízo de outros documentos, no processo administrativo de permuta baseado nas situações previstas nos incisos II ou III do art. 568 deste Regulamento, observadas as respectivas modalidades, deverá constar: (Revogado)
+
+**I -** declaração de indisponibilidade de imóvel estadual apto a atender às necessidades de instalação apresentadas pelo órgão ou entidade pública estadual; (Revogado)
+
+**II -** requerimento para a realização de permuta, formulado pelo órgão ou entidade pública estadual, acompanhado dos elementos técnicos instrutores; (Revogado)
+
+**III -** autorização do Titular da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná para a abertura do processo de chamamento público; (Revogado)
+
+**IV -** relação de imóveis estaduais passíveis de permuta, com o valor da avaliação e alienação autorizada pela Assembleia Legislativa do Paraná, que serão oferecidos em chamamento público; (Revogado)
+
+**V -** manifestação do órgão de consultoria jurídica, aprovando a minuta do edital de chamamento público; (Revogado)
+
+**VI -** edital de chamamento público e o aviso de publicação; (Revogado)
+
+**VII -** propostas apresentadas por terceiros com a respectiva documentação; (Revogado)
+
+**VIII -** manifestação elaborada pelo órgão ou entidade pública estadual que será contemplada com a permuta, trazendo, justificadamente, as razões de escolha do imóvel; (Revogado)
+
+**IX -** minuta de ato de dispensa ou de inexigibilidade de licitação, a ser assinado pelo Titular da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, com estrita vinculação à justificativa apresentada na manifestação do órgão ou entidade pública estadual; (Revogado)
+
+**X -** manifestação do órgão de consultoria jurídica, para fins de exercício prévio do controle da legalidade administrativa relacionado ao ato de dispensa ou de inexigibilidade de licitação, assim como para exame e aprovação da minuta do contrato de permuta; (Revogado)
+
+**XI -** ato declaratório de dispensa ou de inexigibilidade de licitação, devidamente assinado pelo Titular da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, cujo extrato deverá ser publicado; e (Revogado)
+
+**XII -** contrato de permuta celebrado pela Administração estadual e a publicação do respectivo extrato. (Revogado)
+
+**Art. 570.** Constituem condições para que os imóveis que integram o patrimônio do Estado do Paraná sejam ofertados à permuta não haver interesse público, econômico ou social em manter o imóvel sob seu domínio, nem inconveniência quanto à preservação ambiental e à segurança pública que possa decorrer da extinção da propriedade. (Revogado)
+
+**Parágrafo único.** As condições previstas no caput deverão ser demonstradas previamente à publicação do edital de chamamento público, mediante Parecer Técnico da Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná. (Revogado)
+
 **Art. 571.** Os imóveis de terceiros ofertados para permuta deverão estar regularmente transcritos ou matriculados no respectivo Cartório de Registro de Imóveis em nome do particular que tenha se apresentado ao chamamento público, além de estarem completamente livres e desembaraçados de quaisquer dívidas, impostos, taxas e ônus reais, inclusive quanto a ações reais e pessoais reipersecutórias.
+
+**Art. 572.** A avaliação dos imóveis que serão objeto de permuta deverá observar critérios técnicos e legais pertinentes ao tema e, no que couber, a Norma Brasileira de Regulamentação - NBR 14.653, ou norma que vier substituí-la. (Revogado)
+
+**§ 1º** As avaliações dos imóveis envolvidos nas operações de permuta que tratam este Regulamento serão realizadas pela Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, ou empresa especializada por ela contratada, ou por órgãos ou entidades públicas estaduais com habilitação para tanto. (Revogado)
+
+**§ 2º** O preço mínimo para as alienações será fixado com base no valor de avaliação do imóvel, estabelecido em laudo, cujo prazo de validade será de, no máximo, 6 (seis) meses. (Revogado)
+
+**§ 3º** o prazo de validade da avaliação de que trata o §2º do caput deste artigo poderá ser prorrogado por até 6 (seis) meses, caso inexistam alterações nas condições de mercado que implique aumento ou diminuição do valor do bem avaliado, a partir de laudo de técnico a ser firmado por profissional devidamente habilitado, inscrito no CREA ou no CAU, ou conselho que venha a abrigar profissionais aptos a avaliação monetária de imóveis. (Revogado)
+
+**Art. 573.** Os valores dos imóveis a permutar deverão guardar proximidade, sendo que, na hipótese de o imóvel de interesse do Estado do Paraná ser mais valioso que o seu disponibilizado à permuta, a contratação fica condicionada a que o interessado abra mão de qualquer complementação financeira. (Revogado)
+
+**Parágrafo único.** Não será devido ao particular quaisquer indenizações ou ressarcimentos, devendo o proprietário do imóvel objeto da permuta abdicar em caráter irrevogável e irretratável de quaisquer valores que porventura possa julgar-lhe como devidos. (Revogado)
+
+**Art. 574.** Havendo diferença de valores entre imóveis a permutar, deverá ocorrer complementação da diferença, mediante torna de valores, desde que a diferença apurada não ultrapasse a 50% (cinquenta por cento) do valor do imóvel que será ofertado pela Administração Estadual, previamente à assinatura do Contrato de Permuta.
 
 **Parágrafo único.** Nos termos dispostos no art. 44 da Lei Complementar nº 101, de 4 de maio de 2000, é vedada a aplicação da diferença pecuniária descrita no caput deste artigo para o financiamento de despesa corrente, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos.
 
@@ -6400,6 +6526,38 @@ DOS BENS IMÓVEIS<br>
 **Art. 576.** Aplicam-se às entidades autárquicas e fundacionais públicas estaduais todos os procedimentos previstos neste Regulamento.
 
 **Art. 577.** Aplicam-se subsidiariamente à permuta de imóveis de que trata este Regulamento as disposições sobre compra e venda previstas na legislação civil, bem como o de Manual Gestão de Bens Imóveis, aprovado pelo Decreto n.º 4.120, de 2016, ou outro que vier substituí-lo.
+
+**Art. 578.** A permuta de imóveis terá preferência à locação, devendo o órgão ou entidade pública estadual proceder, na ordem a seguir, o atendimento de sua necessidade de ocupação de imóvel mediante: (Revogado)
+
+**I -** utilização de imóvel não utilizado ou subutilizado constante no acervo patrimonial da Administração Pública Estadual; (Revogado)
+
+**II -** utilização de imóvel não utilizado ou subutilizado constante no acervo patrimonial da Administração Pública Municipal; (Revogado)
+
+**III -** utilização de imóvel não utilizado ou subutilizado constante no acervo patrimonial da Administração Pública Federal; (Revogado)
+
+**IV -** permuta com imóvel de terceiros; (Revogado)
+
+**V -** locação, compra ou outro meio idôneo. (Revogado)
+
+**Art. 579.** Poderá ser excepcionado, pela autoridade competente do órgão ou entidade pública estadual interessada na locação, o cumprimento do inciso IV do art. 578 deste Regulamento quando se tratar de: (Revogado)
+
+**I -** locação de imóveis para atender a programas ou ações de caráter temporário, que exijam a ocupação de imóveis por prazo igual ou inferior a 4 (quatro) anos; (Revogado)
+
+**a)** Em caso de necessidade de renovação de locação para atender a execução de programa ou ações com prazo determinado, deverá ser reanalisada a exceção de que trata o caput deste artigo considerando-se apenas o prazo da renovação. (Revogado)
+
+**II -** programas para fins de assentamentos de caráter social; (Revogado)
+
+**III -** programas que exijam ocupação em datas previamente delimitadas por lei específica, havendo comprovação da inviabilidade temporal da integração no procedimento de permuta; (Revogado)
+
+**IV -** programas e ações para atender situações de emergência ou calamidade pública; (Revogado)
+
+**V -** situação decorrente de adaptação, manutenção ou fato imprevisto no imóvel ocupado que impeça temporariamente sua utilização; (Revogado)
+
+**VI -** no caso de serviços excepcionais de relevante interesse público, justificado pelo titular da pasta. (Revogado)
+
+**Parágrafo único.** Poderá ser excepcionado, pelo Titular da Pasta responsável pela gestão do patrimônio do Estado do Paraná, o cumprimento do inciso IV do art. 578 em situações não previstas nos incisos I a VI do art. 579, mediante apresentação de justificativa devidamente fundamentada e ratificada pela autoridade competente do órgão ou entidade pública estadual interessada na locação. (Revogado)
+
+**Art. 580.** Os contratos de locação de imóveis utilizados para execução de serviços públicos de caráter continuado, poderão ser prorrogados/renovados, desde que seja comprovado o início do processo de permuta, ficando eventual prorrogação/renovação subsequente condicionada ao seu encerramento. (Revogado)
 
 **Art. 581.** O Titular da Pasta responsável pela gestão do patrimônio do Estado do Paraná poderá editar normas regulamentares, com vistas a melhor execução deste Regulamento.
 
