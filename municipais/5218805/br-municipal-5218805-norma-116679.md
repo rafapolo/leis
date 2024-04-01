@@ -200,10 +200,6 @@ Art. 14. Fica criada a gratificação por direção especial no valor de 30% (tr
 
 § 1º A gratificação criada por este artigo será devida ao motorista que estiver exercendo suas funções como motorista de ambulância, incluídos os Motoristas da Saúde previstos na Lei Complementar n° 6.111, de 19 de março de 2012.
 
-§ 1º A gratificação criada por este artigo será devida ao motorista que estiver exercendo suas funções como motorista de ambulância.
-
-§ 2º A gratificação criada por este artigo é provisória e será devida somente até que os cargos de motorista de ambulância, criados no Plano de Cargos da Secretaria Municipal de Saúde, sejam providos por concurso público.
-
 Art. 15. Fica o Senhor Prefeito Municipal autorizado a abrir no orçamento vigente, crédito suplementar para cobrir as despesas necessárias para a execução desta Lei Complementar.
 
 Parágrafo único. Na execução desta Lei Complementar observar-se-á o limite legal de despesa com pessoal.
