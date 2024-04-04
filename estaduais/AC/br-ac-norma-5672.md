@@ -1208,6 +1208,8 @@ médica oficial.
 
 **Art. 160.** Os cargos CC-MP-01 e CC-MP-02 do Anexo I da Lei nº 2.993, de 28 de outubro de 2015, serão extintos com a vacância até 31 de março de 2024
 
+**Art. 160.** Os cargos CC-MP-01 e CC-MP-02 do Anexo I da Lei nº 2.993, de 28 de outubro de 2015, serão extintos com a vacância até 31 de maio de 2024
+
 **Art. 161.** Os atos que regulamentam a avaliação do estágio probatório, a avaliação periódica de desempenho e a gratificação de desempenho deverão ser expedidos até 31 de dezembro de 2023.
 
 **Art. 162.** O pagamento da gratificação de desempenho a que se refere o art. 29 desta lei, somente se dará sessenta dias após a publicação do primeiro resultado da avaliação periódica de desempenho, conforme critérios, periodicidade e fórmula de cálculo definidos em ato do Procurador-Geral de Justiça.
@@ -1236,44 +1238,6 @@ Governador do Estado do Acre
 
 **ANEXO II**
 
-**CARGO**
-
-**ATRIBUIÇÕES GERAIS**
-
-ANALISTA MINISTERIAL
-
-Atividades de natureza continuada, de planejamento, implementação, supervisão, assessoramento, monitoramento e execução de ações, projetos, programas, processos e procedimentos judiciais, de políticas públicas, de gestão e governança, de controle interno e suporte conforme área de habilitação, nas mais diversas unidades das áreas meio e finalísticas do MPAC. Exercer outras atividades de mesma natureza e grau de complexidade, que lhe sejam atribuídas pela autoridade superior conforme área de habilitação.
-
-TÉCNICO MINISTERIAL
-
-Executar serviços e atividades correspondentes à sua habilitação profissional de nível médio ou médio técnico, de caráter administrativo, técnico e operacional, prestando suporte nas mais diversas áreas finalísticas e da gestão necessárias ao desempenho das atividades inerentes ao funcionamento do MPAC. Desempenhar outras atribuições correlatas compatíveis com a escolaridade e habilitação profissional.
-
-AUXILIAR MINISTERIAL
-
-Executar serviços e atividades compatíveis com seu nível de escolaridade, de caráter administrativo, técnico e operacional, prestando suporte nas mais diversas áreas finalísticas e da gestão necessárias ao desempenho das atividades inerentes ao funcionamento do MPAC. Desempenhar outras atribuições correlatas compatíveis com a escolaridade e habilitação profissional.
-
-**FUNÇÕES DE CONFIANÇA**
-
-**NÍVEL**
-
-**ATRIBUIÇÕES GERAIS**
-
-FMP-4
-
-Gestão de Projetos e Programas Estratégicos Previstos no PGA
-
-FMP-3
-
-Gestão de Equipes de Trabalho ou Gestão da Unidade Ministerial
-
-FMP-2
-
-Assessoramento Técnico ou Jurídico na Instrução de Processos e Procedimentos
-
-FMP-1
-
-Participação em comitês e grupos de trabalho instituídos pela administração, incumbências e responsabilidades adicionais referentes a unidade de trabalho
-
 **ANEXO II**
 
 **CARGO**
@@ -1293,88 +1257,6 @@ AUXILIAR MINISTERIAL
 Executar serviços e atividades compatíveis com seu nível de escolaridade, de caráter administrativo, técnico e operacional, prestando suporte nas mais diversas áreas finalísticas e da gestão necessárias ao desempenho das atividades inerentes ao funcionamento do MPAC. Desempenhar outras atribuições correlatas compatíveis com a escolaridade e habilitação profissional.
 
 **ANEXO III**
-
-**FUNÇÃO**
-
-**QUANTIDADE**
-
-**SÍMBOLO**
-
-Diretoria
-
-7
-
-CMP-8
-
-Superintendência
-
-5
-
-CMP-8
-
-Assessoria – I
-
-6
-
-CMP-7
-
-Chefia – I
-
-23
-
-CMP-7
-
-Assessoria - II
-
-31
-
-CMP-6
-
-Assessoria - III
-
-25
-
-CMP-5
-
-Coordenadoria - I
-
-19
-
-CMP-5
-
-Assessoria - IV
-
-56
-
-CMP-4
-
-Chefia - II
-
-29
-
-CMP-4
-
-Assessoria - V
-
-115
-
-CMP-3
-
-Assessoria - VI
-
-230
-
-CMP-2
-
-Assessoria - VII
-
-64
-
-CMP-1
-
-**TOTAL**
-
-**610**
 
 **CMP**
 
@@ -1492,15 +1374,11 @@ CC-MP-9
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td> <s>**AUXILIAR MINISTERIAL**</s> </td><td valign="top"> <s>**&nbsp;**</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td><s> </s></td><td valign="top"> <s>&nbsp;</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td colspan="2"> <s>**CLASSE**</s> </td><td> <s>**1**</s> </td><td> <s>**2**</s> </td><td> <s>**3**</s> </td><td> <s>**4**</s> </td><td> <s>**5**</s> </td><td> <s>**6**</s> </td><td> <s>**7**</s> </td><td> <s>**8**</s> </td><td> <s>**9**</s> </td><td> <s>**10**</s> </td><td> <s>**11**</s> </td><td> <s>**12**</s> </td><td> <s>**13**</s> </td><td> <s>**14**</s> </td><td> <s>**15**</s> </td><td> <s>**16**</s> </td><td> <s>**17**</s> </td><td> <s>**18**</s> </td></tr><tr><td> <s>**FUNDAMENTAL**</s> </td><td> <s>**A**</s> </td><td> <s>3.222,58</s> </td><td> <s>3.383,71</s> </td><td> <s>3.552,89</s> </td><td> <s>3.730,54</s> </td><td> <s>3.917,07</s> </td><td> <s>4.112,92</s> </td><td> <s>4.318,57</s> </td><td> <s>4.534,49</s> </td><td> <s>4.761,22</s> </td><td> <s>4.999,28</s> </td><td> <s>5.249,24</s> </td><td> <s>5.511,71</s> </td><td> <s>5.787,29</s> </td><td> <s>6.076,66</s> </td><td> <s>6.380,49</s> </td><td> <s>6.699,51</s> </td><td> <s>7.034,49</s> </td><td> <s>7.386,21</s> </td></tr><tr><td> <s>**MÉDIO&nbsp;**</s> </td><td> <s>**B**</s> </td><td> <s>3.544,84</s> </td><td> <s>3.722,08</s> </td><td> <s>3.908,18</s> </td><td> <s>4.103,59</s> </td><td> <s>4.308,77</s> </td><td> <s>4.524,21</s> </td><td> <s>4.750,42</s> </td><td> <s>4.987,94</s> </td><td> <s>5.237,34</s> </td><td> <s>5.499,21</s> </td><td> <s>5.774,17</s> </td><td> <s>6.062,88</s> </td><td> <s>6.366,02</s> </td><td> <s>6.684,32</s> </td><td> <s>7.018,54</s> </td><td> <s>7.369,46</s> </td><td> <s>7.737,94</s> </td><td> <s>8.124,83</s> </td></tr><tr><td> <s>**SUPERIOR/PÓS-GRADUAÇÃO *LATO SENSU***</s> </td><td> <s>**C**</s> </td><td> <s>3.705,97</s> </td><td> <s>3.891,27</s> </td><td> <s>4.085,83</s> </td><td> <s>4.290,12</s> </td><td> <s>4.504,63</s> </td><td> <s>4.729,86</s> </td><td> <s>4.966,35</s> </td><td> <s>5.214,67</s> </td><td> <s>5.475,40</s> </td><td> <s>5.749,17</s> </td><td> <s>6.036,63</s> </td><td> <s>6.338,46</s> </td><td> <s>6.655,38</s> </td><td> <s>6.988,15</s> </td><td> <s>7.337,56</s> </td><td> <s>7.704,44</s> </td><td> <s>8.089,66</s> </td><td> <s>8.494,14</s> </td></tr><tr><td> <s>**MESTRADO OU DOUTORADO**</s> </td><td> <s>**D**</s> </td><td> <s>3.867,10</s> </td><td> <s>4.060,45</s> </td><td> <s>4.263,47</s> </td><td> <s>4.476,65</s> </td><td> <s>4.700,48</s> </td><td> <s>4.935,50</s> </td><td> <s>5.182,28</s> </td><td> <s>5.441,39</s> </td><td> <s>5.713,46</s> </td><td> <s>5.999,14</s> </td><td> <s>6.299,09</s> </td><td> <s>6.614,05</s> </td><td> <s>6.944,75</s> </td><td> <s>7.291,99</s> </td><td> <s>7.656,59</s> </td><td> <s>8.039,41</s> </td><td> <s>8.441,39</s> </td><td> <s>8.863,45</s> </td></tr><tr><td><s> </s></td><td> <s>&nbsp;</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td> <s>**TÉCNICO MINISTERIAL**</s> </td><td> <s>**&nbsp;**</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td><s> </s></td><td> <s>&nbsp;</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td colspan="2"> <s>**CLASSE**</s> </td><td> <s>**1**</s> </td><td> <s>**2**</s> </td><td> <s>**3**</s> </td><td> <s>**4**</s> </td><td> <s>**5**</s> </td><td> <s>**6**</s> </td><td> <s>**7**</s> </td><td> <s>**8**</s> </td><td> <s>**9**</s> </td><td> <s>**10**</s> </td><td> <s>**11**</s> </td><td> <s>**12**</s> </td><td> <s>**13**</s> </td><td> <s>**14**</s> </td><td> <s>**15**</s> </td><td> <s>**16**</s> </td><td> <s>**17**</s> </td><td> <s>**18**</s> </td></tr><tr><td> <s>**MÉDIO&nbsp;**</s> </td><td> <s>**A**</s> </td><td> <s>4.640,53</s> </td><td> <s>4.872,56</s> </td><td> <s>5.116,18</s> </td><td> <s>5.371,99</s> </td><td> <s>5.640,59</s> </td><td> <s>5.922,62</s> </td><td> <s>6.218,75</s> </td><td> <s>6.529,69</s> </td><td> <s>6.856,18</s> </td><td> <s>7.198,99</s> </td><td> <s>7.558,93</s> </td><td> <s>7.936,88</s> </td><td> <s>8.333,73</s> </td><td> <s>8.750,41</s> </td><td> <s>9.187,93</s> </td><td> <s>9.647,33</s> </td><td> <s>10.129,70</s> </td><td> <s>10.636,18</s> </td></tr><tr><td> <s>**SUPERIOR&nbsp;**</s> </td><td> <s>**B**</s> </td><td> <s>5.336,61</s> </td><td> <s>5.603,44</s> </td><td> <s>5.883,61</s> </td><td> <s>6.177,79</s> </td><td> <s>6.486,68</s> </td><td> <s>6.811,02</s> </td><td> <s>7.151,57</s> </td><td> <s>7.509,15</s> </td><td> <s>7.884,60</s> </td><td> <s>8.278,83</s> </td><td> <s>8.692,77</s> </td><td> <s>9.127,41</s> </td><td> <s>9.583,78</s> </td><td> <s>10.062,97</s> </td><td> <s>10.566,12</s> </td><td> <s>11.094,43</s> </td><td> <s>11.649,15</s> </td><td> <s>12.231,61</s> </td></tr><tr><td> <s>**PÓS-GRADUAÇÃO *LATO SENSU***</s> </td><td> <s>**C**</s> </td><td> <s>5.568,64</s> </td><td> <s>5.847,07</s> </td><td> <s>6.139,42</s> </td><td> <s>6.446,39</s> </td><td> <s>6.768,71</s> </td><td> <s>7.107,15</s> </td><td> <s>7.462,50</s> </td><td> <s>7.835,63</s> </td><td> <s>8.227,41</s> </td><td> <s>8.638,78</s> </td><td> <s>9.070,72</s> </td><td> <s>9.524,26</s> </td><td> <s>10.000,47</s> </td><td> <s>10.500,49</s> </td><td> <s>11.025,52</s> </td><td> <s>11.576,79</s> </td><td> <s>12.155,63</s> </td><td> <s>12.763,42</s> </td></tr><tr><td> <s>**MESTRADO OU DOUTORADO**</s> </td><td> <s>**D**</s> </td><td> <s>5.800,66</s> </td><td> <s>6.090,70</s> </td><td> <s>6.395,23</s> </td><td> <s>6.714,99</s> </td><td> <s>7.050,74</s> </td><td> <s>7.403,28</s> </td><td> <s>7.773,44</s> </td><td> <s>8.162,11</s> </td><td> <s>8.570,22</s> </td><td> <s>8.998,73</s> </td><td> <s>9.448,67</s> </td><td> <s>9.921,10</s> </td><td> <s>10.417,16</s> </td><td> <s>10.938,01</s> </td><td> <s>11.484,91</s> </td><td> <s>12.059,16</s> </td><td> <s>12.662,12</s> </td><td> <s>13.295,22</s> </td></tr><tr><td><s> </s></td><td> <s>&nbsp;</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td> <s>**ANALISTA MINISTERIAL&nbsp;**</s> </td><td> <s>**&nbsp;**</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td><s> </s></td><td> <s>&nbsp;</s> </td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td><td><s> </s></td></tr><tr><td colspan="2"> <s>**CLASSE**</s> </td><td> <s>**1**</s> </td><td> <s>**2**</s> </td><td> <s>**3**</s> </td><td> <s>**4**</s> </td><td> <s>**5**</s> </td><td> <s>**6**</s> </td><td> <s>**7**</s> </td><td> <s>**8**</s> </td><td> <s>**9**</s> </td><td> <s>**10**</s> </td><td> <s>**11**</s> </td><td> <s>**12**</s> </td><td> <s>**13**</s> </td><td> <s>**14**</s> </td><td> <s>**15**</s> </td><td> <s>**16**</s> </td><td> <s>**17**</s> </td><td> <s>**18**</s> </td></tr><tr><td> <s>**SUPERIOR&nbsp;**</s> </td><td> <s>**A**</s> </td><td> <s>6.058,46</s> </td><td> <s>6.361,38</s> </td><td> <s>6.679,45</s> </td><td> <s>7.013,42</s> </td><td> <s>7.364,10</s> </td><td> <s>7.732,30</s> </td><td> <s>8.118,92</s> </td><td> <s>8.524,86</s> </td><td> <s>8.951,10</s> </td><td> <s>9.398,66</s> </td><td> <s>9.868,59</s> </td><td> <s>10.362,02</s> </td><td> <s>10.880,12</s> </td><td> <s>11.424,13</s> </td><td> <s>11.995,34</s> </td><td> <s>12.595,10</s> </td><td> <s>13.224,86</s> </td><td> <s>13.886,10</s> </td></tr><tr><td> <s>**PÓS-GRADUAÇÃO *LATO SENSU***</s> </td><td> <s>**B**</s> </td><td> <s>7.270,15</s> </td><td> <s>7.633,66</s> </td><td> <s>8.015,34</s> </td><td> <s>8.416,11</s> </td><td> <s>8.836,92</s> </td><td> <s>9.278,76</s> </td><td> <s>9.742,70</s> </td><td> <s>10.229,83</s> </td><td> <s>10.741,33</s> </td><td> <s>11.278,39</s> </td><td> <s>11.842,31</s> </td><td> <s>12.434,43</s> </td><td> <s>13.056,15</s> </td><td> <s>13.708,96</s> </td><td> <s>14.394,40</s> </td><td> <s>15.114,12</s> </td><td> <s>15.869,83</s> </td><td> <s>16.663,32</s> </td></tr><tr><td> <s>**MESTRADO**</s> </td><td> <s>**C**</s> </td><td> <s>7.573,08</s> </td><td> <s>7.951,73</s> </td><td> <s>8.349,32</s> </td><td> <s>8.766,78</s> </td><td> <s>9.205,12</s> </td><td> <s>9.665,38</s> </td><td> <s>10.148,64</s> </td><td> <s>10.656,08</s> </td><td> <s>11.188,88</s> </td><td> <s>11.748,32</s> </td><td> <s>12.335,74</s> </td><td> <s>12.952,53</s> </td><td> <s>13.600,15</s> </td><td> <s>14.280,16</s> </td><td> <s>14.994,17</s> </td><td> <s>15.743,88</s> </td><td> <s>16.531,07</s> </td><td> <s>17.357,63</s> </td></tr><tr><td> <s>**DOUTORADO**</s> </td><td> <s>**D**</s> </td><td> <s>7.876,00</s> </td><td> <s>8.269,80</s> </td><td> <s>8.683,29</s> </td><td> <s>9.117,45</s> </td><td> <s>9.</s><s>573,32</s> </td><td> <s>10.051,99</s> </td><td> <s>10.554,59</s> </td><td> <s>11.082,32</s> </td><td> <s>11.636,44</s> </td><td> <s>12.218,26</s> </td><td> <s>12.829,17</s> </td><td> <s>13.470,63</s> </td><td> <s>14.144,16</s> </td><td> <s>14.851,37</s> </td><td> <s>15.593,94</s> </td><td> <s>16.373,63</s> </td><td> <s>17.192,32</s> </td><td> <s>18.051,93</s> </td></tr></tbody></table>
 
-**ANEXO IV**
-
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="5" valign="top"> <s>**AUXILIAR MINISTERIAL**</s> </td></tr><tr><td rowspan="2" valign="top"> <s>**&nbsp;**</s> <s>**CLASSE**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**FUNDAMENTAL**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**MÉDIO**</s> </td><td valign="top"> <s>**SUPERIOR/PÓS-GRADUAÇÃO LATO SENSU**</s> </td><td valign="top"> <s>**MESTRADO OU DOUTORADO**</s> </td></tr><tr><td valign="top"> <s>**A**</s> </td><td valign="top"> <s>**B**</s> </td><td valign="top"> <s>**C**</s> </td><td valign="top"> <s>**D**</s> </td></tr><tr><td valign="top"> <s>**1**</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.367,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.704,36&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;3.872,74&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.041,12&nbsp;</s> </td></tr><tr><td valign="top"> <s>**2**</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.535,98&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.889,57&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.066,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.243,17&nbsp;</s> </td></tr><tr><td valign="top"> <s>**3**</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.712,78&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.084,05&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.269,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.455,33&nbsp;</s> </td></tr><tr><td valign="top"> <s>**4**</s> </td><td valign="bottom"> <s>&nbsp;R$ 3.898,41&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.288,25&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.483,18&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.678,10&nbsp;</s> </td></tr><tr><td valign="top"> <s>**5**</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.093,34&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.502,66&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.707,34&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.912,00&nbsp;</s> </td></tr><tr><td valign="top"> <s>**6**</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.298,00&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.727,80&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.942,70&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.157,60&nbsp;</s> </td></tr><tr><td valign="top"> <s>**7**</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.512,91&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;4.964,19&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.189,84&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.415,48&nbsp;</s> </td></tr><tr><td valign="top"> <s>**8**</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.738,55&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.212,40&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.449,33&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.686,25&nbsp;</s> </td></tr><tr><td valign="top"> <s>**9**</s> </td><td valign="bottom"> <s>&nbsp;R$ 4.975,47&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.473,02&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.721,79&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.970,57&nbsp;</s> </td></tr><tr><td valign="top"> <s>**10**</s> </td><td valign="bottom"> <s>&nbsp;R$ 5.224,25&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;5.746,67&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.007,88&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.269,10&nbsp;</s> </td></tr><tr><td valign="top"> <s>**11**</s> </td><td valign="bottom"> <s>&nbsp;R$ 5.485,47&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.034,01&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.308,28&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.582,55&nbsp;</s> </td></tr><tr><td valign="top"> <s>**12**</s> </td><td valign="bottom"> <s>&nbsp;R$ 5.759,74&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.335,71&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.623,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.911,68&nbsp;</s> </td></tr><tr><td valign="top"> <s>**13**</s> </td><td valign="bottom"> <s>&nbsp;R$ 6.047,72&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.652,49&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.954,87&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.257,26&nbsp;</s> </td></tr><tr><td valign="top"> <s>**14**</s> </td><td valign="bottom"> <s>&nbsp;R$ 6.350,11&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;6.985,11&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.302,62&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.620,13&nbsp;</s> </td></tr><tr><td valign="top"> <s>**15**</s> </td><td valign="bottom"> <s>&nbsp;R$ 6.667,61&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.334,37&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.667,75&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.001,14&nbsp;</s> </td></tr><tr><td valign="top"> <s>**16**</s> </td><td valign="bottom"> <s>&nbsp;R$ 7.001,00&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.701,09&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.051,14&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.401,18&nbsp;</s> </td></tr><tr><td valign="top"> <s>**17**</s> </td><td valign="bottom"> <s>&nbsp;R$ 7.351,04&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.086,15&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.453,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.821,25&nbsp;</s> </td></tr><tr><td valign="top"> <s>**18**</s> </td><td valign="bottom"> <s>&nbsp;R$ 7.718,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.490,45&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.876,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;9.262,31&nbsp;</s> </td></tr></tbody></table>
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="5" valign="top"> <s>**TÉCNICO MINISTERIAL**</s> </td></tr><tr><td rowspan="2" valign="top"> <s>**CLASSE**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**MÉDIO**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**SUPERIOR**</s> </td><td valign="top"> <s>**PÓS-GRADUAÇÃO LATO SENSU**</s> </td><td valign="top"> <s>**MESTRADO OU DOUTORADO**</s> </td></tr><tr><td valign="top"> <s>**A**</s> </td><td valign="top"> <s>**B**</s> </td><td valign="top"> <s>**C**</s> </td><td valign="top"> <s>**D**</s> </td></tr><tr><td valign="top"> <s>**1**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 4.849,35&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.576,76</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.819,23&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.061,69&nbsp;</s> </td></tr><tr><td valign="top"> <s>**2**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.091,81&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.855,59&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.110,19&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.364,78&nbsp;</s> </td></tr><tr><td valign="top"> <s>**3**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.346,41&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.148,37&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.415,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.683,02&nbsp;</s> </td></tr><tr><td valign="top"> <s>**4**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.613,73&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.455,79&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.736,48&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.017,16&nbsp;</s> </td></tr><tr><td valign="top"> <s>**5**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 5.894,42&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.778,58&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.073,30&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.368,02&nbsp;</s> </td></tr><tr><td valign="top"> <s>**6**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.189,14&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.117,52&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.426,97&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.736,43&nbsp;</s> </td></tr><tr><td valign="top"> <s>**7**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.498,59&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.473,39&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.798,31&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.123,24&nbsp;</s> </td></tr><tr><td valign="top"> <s>**8**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.823,53&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.847,06&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.177,78&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.574,40&nbsp;</s> </td></tr><tr><td valign="top"> <s>**9**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.164,70&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.239,41&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.597,64&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.955,88&nbsp;</s> </td></tr><tr><td valign="top"> <s>**10**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.522,93&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.651,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.027,53&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.403,67&nbsp;</s> </td></tr><tr><td valign="top"> <s>**11**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.899,08&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.083,94&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.478,90&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.873,86&nbsp;</s> </td></tr><tr><td valign="top"> <s>**12**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.294,03&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.538,14&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.952,85&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.367,55&nbsp;</s> </td></tr><tr><td valign="top"> <s>**13**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.708,74&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.015,05&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.450,49&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.885,93&nbsp;</s> </td></tr><tr><td valign="top"> <s>**14**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.144,17&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.515,80&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.973,01&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.430,22&nbsp;</s> </td></tr><tr><td valign="top"> <s>**15**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.601,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.041,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.521,67&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.001,73&nbsp;</s> </td></tr><tr><td valign="top"> <s>**16**</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.081,45&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.593,68&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.097,75&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.601,82&nbsp;</s> </td></tr><tr><td valign="top"> <s>**17**</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.585,53&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.173,36&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.702,63&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.231,92&nbsp;</s> </td></tr><tr><td valign="top"> <s>**18**</s> </td><td valign="bottom"> <s>R$ 11.114,80</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.782,03&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.337,77&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.893,50&nbsp;</s> </td></tr></tbody></table>
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="5" valign="top"> <s>**ANALISTA MINISTERIAL**</s> </td></tr><tr><td rowspan="2" valign="top"> <s>**&nbsp;**</s> <s>**CLASSE**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**SUPERIOR**</s> </td><td valign="top"> <s>**PÓS-GRADUAÇÃO LATO SENSU**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**MESTRADO**</s> </td><td valign="top"> <s>**&nbsp;**</s> <s>**DOUTORADO**</s> </td></tr><tr><td valign="top"> <s>**A**</s> </td><td valign="top"> <s>**B**</s> </td><td valign="top"> <s>**C**</s> </td><td valign="top"> <s>**D**</s> </td></tr><tr><td valign="top"> <s>**1**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.331,09&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.597,31&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;7.913,87&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.230,42&nbsp;</s> </td></tr><tr><td valign="top"> <s>**2**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.647,64&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.977,17&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.309,56&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.641,94&nbsp;</s> </td></tr><tr><td valign="top"> <s>**3**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 6.980,03&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.376,03&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;8.725,04&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.074,04&nbsp;</s> </td></tr><tr><td valign="top"> <s>**4**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.329,02&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.794,83&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;9.161,29&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.527,74&nbsp;</s> </td></tr><tr><td valign="top"> <s>**5**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 7.695,47&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.234,58&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp;9.619,35&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.004,12&nbsp;</s> </td></tr><tr><td valign="top"> <s>**6**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.080,25&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.696,30&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.100,32&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.504,33&nbsp;</s> </td></tr><tr><td valign="top"> <s>**7**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.484,26&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.181,12&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.605,33&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.029,55&nbsp;</s> </td></tr><tr><td valign="top"> <s>**8**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 8.908,48&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.690,28&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.135,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.581,02&nbsp;</s> </td></tr><tr><td valign="top"> <s>**9**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.353,90&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.224,69&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.692,38&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.160,08&nbsp;</s> </td></tr><tr><td valign="top"> <s>**10**</s> </td><td valign="bottom"> <s>&nbsp;R$ &nbsp; 9.821,60&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.785,92&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.276,99&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.768,08&nbsp;</s> </td></tr><tr><td valign="top"> <s>**11**</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.312,68&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.375,21&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.890,85&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.406,48&nbsp;</s> </td></tr><tr><td valign="top"> <s>**12**</s> </td><td valign="bottom"> <s>&nbsp;R$ 10.828,31&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.993,98&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.535,39&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 14.076,81&nbsp;</s> </td></tr><tr><td valign="top"> <s>**13**</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.369,73&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.643,68&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 14.212,16&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 14.780,65&nbsp;</s> </td></tr><tr><td valign="top"> <s>**14**</s> </td><td valign="bottom"> <s>&nbsp;R$ 11.938,22&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 14.325,86&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 14.922,77&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 15.519,68&nbsp;</s> </td></tr><tr><td valign="top"> <s>**15**</s> </td><td valign="bottom"> <s>&nbsp;R$ 12.535,12&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 15.042,15&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 15.668,91&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 16.295,67&nbsp;</s> </td></tr><tr><td valign="top"> <s>**16**</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.161,88&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 15.794,26&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 16.452,35&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 17.110,44&nbsp;</s> </td></tr><tr><td valign="top"> <s>**17**</s> </td><td valign="bottom"> <s>&nbsp;R$ 13.819,98&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 16.583,97&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 17.274,97&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 17.965,97&nbsp;</s> </td></tr><tr><td valign="top"> <s>**18**</s> </td><td valign="bottom"> <s>R$ 14.510,97&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 17.413,17&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 18.138,72&nbsp;</s> </td><td valign="bottom"> <s>&nbsp;R$ 18.864,27&nbsp;</s> </td></tr></tbody></table>
-
-**ANEXO IV**
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="5"> <s>**AUXILIAR MINISTERIAL**</s> </td></tr><tr><td rowspan="3"> <s>**NÍVEL**</s> </td><td colspan="4"> <s>**CLASSE**</s> </td></tr><tr><td> <s>**FUNDAMENTAL**</s> </td><td> <s>**MÉDIO**</s> </td><td> <s>**SUPERIOR/PÓS-GRADUAÇÃO LATO SENSU**</s> </td><td> <s>**MESTRADO OU DOUTORADO**</s> </td></tr><tr><td> <s>**A**</s> </td><td> <s>**B**</s> </td><td> <s>**C**</s> </td><td> <s>**D**</s> </td></tr><tr><td> <s>**1**</s> </td><td> <s>3.535,98</s> </td><td> <s>3.889,58</s> </td><td> <s>4.066,38</s> </td><td> <s>4.243,18</s> </td></tr><tr><td> <s>**2**</s> </td><td> <s>3.712,78</s> </td><td> <s>4.084,06</s> </td><td> <s>4.269,70</s> </td><td> <s>4.455,33</s> </td></tr><tr><td> <s>**3**</s> </td><td> <s>3.898,42</s> </td><td> <s>4.288,26</s> </td><td> <s>4.483,18</s> </td><td> <s>4.678,10</s> </td></tr><tr><td> <s>**4**</s> </td><td> <s>4.093,34</s> </td><td> <s>4.502,67</s> </td><td> <s>4.707,34</s> </td><td> <s>4.912,01</s> </td></tr><tr><td> <s>**5**</s> </td><td> <s>4.298,01</s> </td><td> <s>4.727,81</s> </td><td> <s>4.942,71</s> </td><td> <s>5.157,61</s> </td></tr><tr><td> <s>**6**</s> </td><td> <s>4.512,91</s> </td><td> <s>4.964,20</s> </td><td> <s>5.189,84</s> </td><td> <s>5.415,49</s> </td></tr><tr><td> <s>**7**</s> </td><td> <s>4.738,55</s> </td><td> <s>5.212,41</s> </td><td> <s>5.449,33</s> </td><td> <s>5.686,26</s> </td></tr><tr><td> <s>**8**</s> </td><td> <s>4.975,48</s> </td><td> <s>5.473,03</s> </td><td> <s>5.721,80</s> </td><td> <s>5.970,57</s> </td></tr><tr><td> <s>**9**</s> </td><td> <s>5.224,25</s> </td><td> <s>5.746,68</s> </td><td> <s>6.007,89</s> </td><td> <s>6.269,10</s> </td></tr><tr><td> <s>**10**</s> </td><td> <s>5.485,47</s> </td><td> <s>6.034,01</s> </td><td> <s>6.308,29</s> </td><td> <s>6.582,56</s> </td></tr><tr><td> <s>**11**</s> </td><td> <s>5.759,74</s> </td><td> <s>6.335,71</s> </td><td> <s>6.623,70</s> </td><td> <s>6.911,69</s> </td></tr><tr><td> <s>**12**</s> </td><td> <s>6.047,73</s> </td><td> <s>6.652,50</s> </td><td> <s>6.954,88</s> </td><td> <s>7.257,27</s> </td></tr><tr><td> <s>**13**</s> </td><td> <s>6.350,11</s> </td><td> <s>6.985,12</s> </td><td> <s>7.302,63</s> </td><td> <s>7.620,13</s> </td></tr><tr><td> <s>**14**</s> </td><td> <s>6.667,62</s> </td><td> <s>7.334,38</s> </td><td> <s>7.667,76</s> </td><td> <s>8.001,14</s> </td></tr><tr><td> <s>**15**</s> </td><td> <s>7.001,00</s> </td><td> <s>7.701,10</s> </td><td> <s>8.051,15</s> </td><td> <s>8.401,20</s> </td></tr><tr><td> <s>**16**</s> </td><td> <s>7.351,05</s> </td><td> <s>8.086,15</s> </td><td> <s>8.453,71</s> </td><td> <s>8.821,26</s> </td></tr><tr><td> <s>**17**</s> </td><td> <s>7.718,60</s> </td><td> <s>8.490,46</s> </td><td> <s>8.876,39</s> </td><td> <s>9.262,32</s> </td></tr><tr><td> <s>**18**</s> </td><td> <s>8.104,53</s> </td><td> <s>8.914,98</s> </td><td> <s>9.320,21</s> </td><td> <s>9.725,44</s> </td></tr></tbody></table>
 
@@ -1524,77 +1402,11 @@ CC-MP-9
 
 **ANEXO V**
 
-**ANEXO V**
-
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="2"> <s>**Funções de Confiança**</s> </td></tr><tr><td> <s>**Nível**</s> </td><td> <s>**Remuneração**</s> </td></tr><tr><td> <s>**FMP-4**</s> </td><td> <s>4.600,00</s> </td></tr><tr><td> <s>**FMP-3**</s> </td><td> <s>2.600,00</s> </td></tr><tr><td> <s>**FMP-2**</s> </td><td> <s>1.600,00</s> </td></tr><tr><td> <s>**FMP-1**</s> </td><td> <s>1.100,00</s> </td></tr></tbody></table>
 
 <table cellpadding="0" cellspacing="0"><tbody><tr><td colspan="2"> <s>**Cargos em Comissão**</s> </td></tr><tr><td> <s>**Nível**</s> </td><td> <s>**Remuneração**</s> </td></tr><tr><td> <s>**CMP-8**</s> </td><td valign="bottom"> <s>21.466,78</s> </td></tr><tr><td> <s>**CMP-7**</s> </td><td valign="bottom"> <s>14.758,41</s> </td></tr><tr><td> <s>**CMP-6**</s> </td><td valign="bottom"> <s>12.075,06</s> </td></tr><tr><td> <s>**CMP-5**</s> </td><td valign="bottom"> <s>10.062,55</s> </td></tr><tr><td> <s>**CMP-4**</s> </td><td valign="bottom"> <s>9.391,71</s> </td></tr><tr><td> <s>**CMP-3**</s> </td><td valign="bottom"> <s>6.305,86</s> </td></tr><tr><td> <s>**CMP-2**</s> </td><td valign="bottom"> <s>5.769,19</s> </td></tr><tr><td> <s>**CMP-1**</s> </td><td valign="bottom"> <s>2.951,68”</s> </td></tr></tbody></table>
 
 **ANEXO V**
-
-**Nível**
-
-**Remuneração**
-
-**CC-MP-1**
-
-3.101,63
-
-**CC-MP-2**
-
-6.062,26
-
-**CC-MP-3**
-
-6.626,20
-
-**CC-MP-4**
-
-9.868,81
-
-**CC-MP-5**
-
-10.573,73
-
-**CC-MP-6**
-
-12.688,47
-
-**CC-MP-7**
-
-15.508,14
-
-**CC-MP-8**
-
-22.557,29
-
-**CC-MP-9**
-
-23.545,34
-
-**Nível**
-
-**Remuneração**
-
-**FC-MP-1**
-
-1.155,88
-
-**FC-MP-2**
-
-1.681,28
-
-**FC-MP-3**
-
-2.732,08
-
-**FC-MP-4**
-
-3.782,88
-
-**FC-MP-5**
-
-4.833,68
 
 **ANEXO V**
 
