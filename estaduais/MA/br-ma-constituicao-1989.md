@@ -638,7 +638,7 @@ XI - julgar, anualmente, as contas do Governador do Estado e do Tribunal de Cont
 
 XII - escolher quatro membros do Tribunal de Contas do Estado.
 
-XIII - [redação anterior não preservada na fonte]
+XIII - aprovar previamente, por voto secreto, após arguição pública, a escolha dos membros do Tribunal de Contas do Estado;
 
 XIV - destituir do cargo de Procurador Geral de Justiça, por maioria absoluta e votação nominal, antes do término do mandato e em forma da Lei Complementar.
 
@@ -1006,7 +1006,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 59
 
 serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
 
-I - [redação anterior não preservada na fonte]
+I - mais de trinta e cinco e menos de setenta anos de idade;
 
 II - idoneidade moral e reputação ilibada;
 
