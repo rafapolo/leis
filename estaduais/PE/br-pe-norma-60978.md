@@ -12,9 +12,19 @@ Art. 2° A Política Estadual de Qualidade de Vida da Mulher em Climatério obse
 
 I - orientação sobre a dieta alimentar e a prática de exercícios físicos regulares adequados;
 
-II - [redação anterior não preservada na fonte]
+II - orientação individualizada adequada para hormonioterapia ou outros tratamentos adequados;
 
-III - [redação anterior não preservada na fonte]
+III - difusão de informações, inclusive mediante campanhas institucionais, seminários, palestras e cursos;
+
+IV - estímulo à pesquisa e à coleta de dados relacionados ao climatério para melhorar a compreensão dos problemas e necessidades das mulheres durante essa fase;
+
+V - acesso facilitado a informações sobre tratamentos médicos, terapias alternativas e apoio psicológico para mulheres que estão passando pelo climatério;
+
+VI - incentivo à formação de grupos de apoio para mulheres em climatério, onde elas possam compartilhar experiências e obter apoio mútuo;
+
+VII - desenvolvimento de programas de capacitação para profissionais de saúde, a fim de melhorar o atendimento e a compreensão das necessidades das mulheres em climatério; e
+
+VIII - promoção de ambientes de trabalho que sejam sensíveis às necessidades das mulheres em climatério, incluindo a consideração de adaptações razoáveis quando necessário.
 
 Art. 3º Para o cumprimento dos objetivos da Política Estadual de Qualidade de Vida da Mulher em Climatério, poderão ser firmadas parcerias com a União, municípios, organizações e entidades privadas com atuação na área de saúde.
 
