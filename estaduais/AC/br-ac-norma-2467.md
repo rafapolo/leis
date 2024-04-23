@@ -28,8 +28,6 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 
 **Art. 3º** A parcela do ICMS devida aos municípios será distribuída de acordo com o Índice de Participação do Município - IPM/ICMS - fixado anualmente com observância dos seguintes critérios:
 
-**I -** 75% (setenta e cinco por cento) proporcional ao Índice de Valor Adicionado, apurado em conformidade com o disposto no art. 3º, da Lei Complementar nº 63, de 11 de janeiro de 1990;
-
 **I -** setenta por cento proporcional ao Índice de Valor Adicionado, apurado em conformidade com o disposto no art. 3°, da Lei Complementar n° 63, de 11 de janeiro de 1990;
 
 **II -** 2,5% (dois inteiros e cinco décimos por cento) proporcional ao Índice de Preservação Ambiental, denominado ICMS Ecológico, calculado com os seguintes critérios:
@@ -39,8 +37,6 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 **b)** 50% (cinquenta por cento) proporcional à avaliação obtida no Índice de Efetividade da Gestão Municipal - IEGM por cada município, nos quesitos relativos ao meio ambiente;
 
 **III -** 8,5% (oito inteiros e cinco décimos por cento) inversamente proporcional ao valor adicionado _per capita_ de cada município, obtido pela relação entre o valor adicionado de cada município e a respectiva população;
-
-**IV -** 14% (quatorze por cento) proporcional ao Índice de Qualidade da Educação Municipal, apurado com base nas notas obtidas pelos municípios no Índice de Desenvolvimento da Educação Básica – IDEB, em indicadores oficiais de acesso, permanência, desempenho e rendimento dos alunos das redes municipais de educação básica a serem regulamentados por decreto.
 
 **IV -** dezenove por cento proporcional ao Índice de Qualidade da Educação Municipal, que será apurado anualmente com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerando o nível socioeconômico dos educandos da rede municipal.
 
@@ -90,8 +86,6 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 
 **CAPÍTULO IV**
 
-**Do Conselho Deliberativo do Índice de Participação dos Municípios no ICMS - CODIP/ICMS**
-
 **CAPÍTULO IV**
 
 **Do Conselho Deliberativo do Índice de Participação dos Municípios no ICMS e no IBS - CODIP/ICMS/IBS**
@@ -121,6 +115,24 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 **§ 3º** O CODIP/ICMS terá uma secretaria executiva, integrante da estrutura organizacional da SEFAZ, sendo o seu titular um servidor designado pelo Secretário de Estado da Fazenda e sua estruturação, atuação e competências definidas em regimento interno do CODIP/ICMS.
 
 **§ 4º** O CODIP/ICMS será presidido por um representante da SEFAZ.
+
+**Art. 8º-A** Os membros do CODIP/ICMS perceberão, por reunião de caráter deliberativo a que efetivamente comparecerem, indenização correspondente a cinquenta Unidades Padrão Fiscal - UPF do Estado do Acre, ou da unidade de referência que vier a substituí-la, paga sob a forma de jetons.
+
+**§ 1º** Os jetons serão pagos por até oito reuniões anuais, considerando-se não remuneradas eventuais reuniões excedentes no mesmo exercício.
+
+**§ 2º** O repasse dos jetons será processado considerando as atas das reuniões realizadas pelo CODIP/ICMS.
+
+**§ 3º** Será vedado o pagamento prévio ou ainda pendente de comprovação de participação em reunião.
+
+**§ 4º** Aos membros que deixarem de comparecer a reunião, não serão pagos os jetons correspondentes.
+
+**§ 5º** Aplica-se o disposto neste artigo:
+
+**I -** ao titular da Secretaria Executiva do CODIP/ICMS;
+
+**II -** ao membro que presidir as reuniões do CODIP/ICMS;
+
+**III -** aos membros suplentes quando comparecerem a reuniões em substituição aos titulares.
 
 **CAPÍTULO V**
 
@@ -174,8 +186,6 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 
 **II –** no período de 2021 a 2029:
 
-**a)** o critério de transição estabelecido no inciso I, com redução progressiva do percentual estabelecido naquele inciso em 2,5% (dois e meio por cento) cada ano, equivalendo a:
-
 **a)** pelo critério de transição estabelecido no inciso I, com redução progressiva do percentual estabelecido naquele inciso, conforme discriminado na tabela constante do Anexo único;
 
 **1.** 22,5% (vinte e dois e meio por cento) em 2021; (Revogado)
@@ -195,8 +205,6 @@ Dispõe sobre os critérios de distribuição do Imposto sobre Operações Relat
 **8.** 5% (cinco por cento) em 2028; e (Revogado)
 
 **9.** 2,5 % (dois e meio por cento) em 2029. (Revogado)
-
-**b)** os critérios dos incisos II a IV do art. 3º desta Lei, ajustados aqueles percentuais de forma proporcional para que totalizem:
 
 **b)** pelos critérios dos incisos II a IV do art. 3°, com aumento progressivo do peso de cada índice, até atingir os percentuais estabelecidos naqueles incisos, conforme discriminado na tabela constante do Anexo único.
 
