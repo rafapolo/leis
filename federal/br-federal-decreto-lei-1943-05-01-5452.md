@@ -1172,6 +1172,8 @@ VII - higiene nos locais de trabalho, com discriminação das exigências, insta
 
 VIII - emprego das cores nos locais de trabalho, inclusive nas sinalizações de perigo;
 
+IX - trabalho realizado em arquivos, em bibliotecas, em museus e em centros de documentação e memória, exposto a agentes patogênicos.
+
 Parágrafo único. Tratando-se de radiações ionizantes e explosivos, as normas a que se refere este artigo serão expedidas de acordo com as resoluções a respeito adotadas pelo órgão técnico.
 
 # Seção XVI
