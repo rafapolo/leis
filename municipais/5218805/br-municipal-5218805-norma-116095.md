@@ -7502,3 +7502,6 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Agente de Proteção da Aviação Civil – APAC | 01 |
 | Auxiliar de Limpeza Predial | 48 |
 | Auxiliar de Serviços Públicos | 05 |
+| Mecânico I | 01 |
+| Mecânico II | 03 |
+| Borracheiro | 01 |
