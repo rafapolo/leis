@@ -6576,6 +6576,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
 | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 02 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
+| Auxiliar de Apoio da Educação Especial | 100 |
 | Auxiliar de Contabilidade | 10 |
 | Auxiliar de Dentista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05457575 |
 | Auxiliar de Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 100 |
@@ -7281,6 +7282,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | AUXILIAR DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE EDUCAÇÃO INFANTIL | \- | sing. | V-A | \- |
 | \- | AUXILIAR DE MANUTENÇÃO E SERVIÇOS PESADOS | \- | Sing. | I-A | \- |
+| \- | AUXILIAR DE APOIO DA EDUCAÇÃO ESPECIAL | \- | Sing. | III-A | \- |
 | 13 | BIBLIOTECÁRIO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
 | 14 | BORRACHEIRO [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | R$ 659,82 | I | I - A | R$ 740,00 |
