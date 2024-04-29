@@ -12,9 +12,9 @@ Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei 
 
 Art. 1º Os policiais civis aposentados que integram os cargos públicos relacionados nos incisos IV e V do art. 7º da [Lei Complementar nº 137, de 31 de dezembro de 2008](https://legis.alepe.pe.gov.br/?lc1372008), poderão ser designados para a realização de atribuições específicas, nos termos da presente Lei Complementar.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º A designação para a realização de atribuições específicas tem por objetivo proporcionar o aproveitamento do potencial dos Agentes de Polícia Civil e dos Escrivães de Polícia Civil aposentados veteranos, com a economia de meios decorrentes, bem como permitir o atendimento de necessidades administrativas, no âmbito do Poder Executivo, e será efetuada por portaria do Secretário de Defesa Social.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A designação poderá ser efetuada, exclusivamente, para o exercício de atividades administrativas, o atendimento ao público, a guarda e segurança orgânica das unidades da Polícia Civil, o registro de boletins de ocorrências, a condução de veículos policiais automotores em atividades de cunho administrativo e o uso de equipamentos computacionais.
 
 § 2º O policial civil aposentado de que trata esta Lei Complementar será lotado na Polícia Civil de Pernambuco.
 
@@ -22,11 +22,17 @@ Art. 2º [redação anterior não preservada na fonte]
 
 Art. 3º A designação tratada na presente Lei Complementar somente poderá ser efetuada mediante aceitação voluntária do policial civil aposentado, após concluído o devido processo seletivo.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º A designação para a realização de tarefas por prazo certo será feita a interesse da Administração Pública.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 1º (REVOGADO)
 
-§ 4° [redação anterior não preservada na fonte]
+§ 1º-A (REVOGADO)
+
+§ 2º Para que seja mantida a designação poderá a Administração estabelecer critério de merecimento, aferido mediante avaliação do desempenho funcional do policial designado, a ser disciplinada em decreto.
+
+§ 3º (REVOGADO)
+
+§ 4° A dispensa da designação poderá ocorrer nas seguintes hipóteses:
 
 I - a pedido;
 
@@ -46,7 +52,7 @@ b) for acusado de cometer infração penal ou civil e recolhido a estabeleciment
 
 c) atingir a idade limite de 70 (setenta) anos;
 
-d) [redação anterior não preservada na fonte]
+d) ter sido julgado incapaz para o desempenho da designação, em inspeção a ser realizada pelo Serviço de Perícias Médicas do Estado, a qualquer tempo; ou
 
 e) por cometimento de infração funcional, após processo administrativo em que seja assegurado o contraditório e a ampla defesa.
 
@@ -65,6 +71,8 @@ V - licença médica remunerada para tratamento de saúde.
 § 1º A retribuição financeira, pelo efetivo exercício, será consignada juntamente com os pagamentos mensais, sob a forma de adicional de designação, nos valores e quantitativos definidos no Anexo Único, isento de descontos previdenciários, sujeitos aos impostos gerais, na forma da legislação tributária em vigor, e não servindo de base de cálculos ulteriores para os respectivos proventos de aposentadoria, ficando expressamente vedada a sua vinculação a quaisquer vantagens remuneratórias, parcelas adicionais ou acréscimos pecuniários.
 
 § 2º As diárias e os auxílios de que tratam o inciso III serão proporcionados nas condições e nos valores estabelecidos na legislação de remuneração para a situação alcançada em atividade.
+
+§ 3º A licença médica prevista no inciso V poderá ser de até 30 (trinta) dias, podendo ser renovável pelo mesmo prazo, desde que não acarrete um afastamento superior a 90 (noventa) dias ao ano.
 
 Art. 6º Os policiais civis designados nos termos da presente Lei Complementar ficam sujeitos:
 
