@@ -38,13 +38,19 @@ k) Assessor Técnico-Administrativo, atribuição que será exercida por oficial
 
 II - Praças: para os serviços de segurança patrimonial, prisional, assim como para as atividades técnico-administrativas no âmbito interno das Corporações Militares, e ainda em órgãos ou entidades do poder público, podendo ser designados como:
 
-a) [redação anterior não preservada na fonte]
+a) Guarda Patrimonial, atribuição que será exercida por praça da inatividade, integrante das Corporações Militares Estaduais, a quem caberá a responsabilidade por zelar e guardar o patrimônio existente nas instalações públicas estaduais, atuar como guarda ou permanência na sede da GMPE e Corpo de Bombeiros Militar de Pernambuco - CBMPE, conduzir viaturas e veículos oficiais, exclusivamente em atividades administrativas na sede da Secretaria de Defesa Social, na GMPE, no âmbito interno das Corporações Militares e órgãos ou entidades do poder público estadual;
 
 b) Guarda de Estabelecimento Prisional, atribuição que será exercida por praça da inatividade, integrante das Corporações Militares Estaduais, a quem caberá a atividade de guarda dos muros e guaritas dos presídios e cadeias públicas, no âmbito do Estado;
 
 c) Segurança de Autoridade, atribuição indicada pelo Chefe da Casa Militar, que será exercida por praça da inatividade, integrante das Corporações Militares Estaduais e, excepcionalmente por oficial de posto não superior ao de 2º Tenente, a quem caberá a atividade de apoio, segurança e proteção de pessoas que ocupam cargo de destaque no âmbito da administração pública.
 
+d) Auxiliar Administrativo, atribuição que será exercida por praça da inatividade, a quem caberá conduzir viaturas e veículos oficiais, exclusivamente em atividades administrativas, execução de atividades técnicas e/ou administrativas no âmbito interno das Corporações Militares da Polícia Militar de Pernambuco - PMPE; e
+
+e) Guarda de OME-PMPE (Organização Militar Estadual da PMPE), atribuição que será exercida por praça da inatividade, a quem caberá a execução de atividades de segurança física de instalações militares da PMPE.
+
 § 2º O militar estadual inativo designado poderá integrar a segurança patrimonial e/ou policiamento interno, no âmbito da administração pública direta e, mediante convênio de ressarcimento de despesas, em qualquer entidade pública ou Poder do Estado.
+
+§ 2º-A. A realização de atribuições específicas de militares inativos do Estado de que trata o caput poderá excepcionalmente ser designada, mediante convênio específico, para pessoas jurídicas de direito privado, sem fins econômicos, que exerçam comprovadamente atividades de interesse público e tenham seu patrimônio composto por bens de relevante valor histórico e cultural, constituinte de acervo museológico.
 
 § 3º As atribuições específicas previstas neste artigo e a designação funcional serão definidas em decreto, em conformidade com o Anexo Único.
 
