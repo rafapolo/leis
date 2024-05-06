@@ -1,10 +1,12 @@
 **LEI Nº 18.107, DE 28 DE DEZEMBRO DE 2022.**
 
+Institui a Política de Prevenção e Enfrentamento à Violência Contra a Criança e o Adolescente no âmbito do Estado de Pernambuco.
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituída a Política de Prevenção e Enfrentamento à Violência Contra a Criança e o Adolescente no âmbito do Estado de Pernambuco, nos termos do § 8º do art. 226 e do § 4º do art. 227, da Constituição da República Federativa do Brasil de 1988; das Leis Federais nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 13.431, de 4 de abril de 2017 e 14.344, de 24 de maio de 2022; e das disposições específicas previstas em tratados, convenções ou acordos internacionais de que o Brasil seja parte.
 
 Art. 2º A criança e o adolescente gozam dos direitos fundamentais inerentes à pessoa humana, sendo-lhes asseguradas a proteção integral e as oportunidades e facilidades para viver sem violência e preservar sua saúde física e mental e seu desenvolvimento moral, intelectual e social, e gozam de direitos específicos à sua condição de vítima ou testemunha.
 
@@ -22,7 +24,7 @@ II - no âmbito da família, compreendida como a comunidade formada por indivíd
 
 III - em qualquer relação doméstica e familiar na qual o agressor conviva ou tenha convivido com a vítima, independentemente de coabitação.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º São diretrizes da Política de Prevenção e Enfrentamento à Violência Contra a Criança e o Adolescente no âmbito do Estado de Pernambuco:
 
 I - abrangência e integralidade, devendo comportar avaliação e atenção de todas as necessidades da vítima decorrentes da ofensa sofrida;
 
@@ -38,9 +40,11 @@ VI - priorização do atendimento em razão deficiência, condição socioeconô
 
 VII - monitoramento e avaliação periódica das políticas de atendimento;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - promoção e a realização de campanhas educativas direcionadas ao público escolar e à sociedade em geral, e a difusão desta Lei e dos instrumentos de proteção aos direitos humanos das crianças e dos adolescentes, incluídos os canais de denúncia existentes;
 
-IX - [redação anterior não preservada na fonte]
+IX - celebração de convênios, protocolos, ajustes, termos, e de outros instrumentos de promoção de parceria entre órgãos governamentais, ou entre estes e entidades não governamentais, com o objetivo de implementar programas de erradicação da violência, de tratamento cruel ou degradante; e
+
+X - oferta de serviços especiais de prevenção e atendimento médico e psicossocial às vítimas de negligência, maus-tratos, exploração, abuso, crueldade e opressão, e às crianças e aos adolescentes que tiverem qualquer dos pais ou responsáveis legais presos em regime fechado.
 
 Art. 5º As estatísticas sobre a violência doméstica e familiar contra a criança e o adolescente serão incluídas nas bases de dados dos órgãos oficiais do Estado de Pernambuco que atuam na defesa de seus direitos, de forma integrada, a fim de subsidiar o sistema estadual e nacional de dados e informações relativo às crianças e aos adolescentes.
 
