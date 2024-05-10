@@ -82,6 +82,12 @@ Art. 11. O § 4º do art. 4º da [Lei Complementar nº 196, de 14 de dezembro de
 
 Art. 12. No Município de Serra Talhada, integrante do grupo B do Anexo Único desta Lei, a Serventia de Registro Civil das Pessoas Naturais do Distrito de Vila do Pajeú (Cartório de Registro Civil do 5º Distrito), atualmente inativa, fica anexada à Serventia do Registro Civil das Pessoas Naturais da Sede.
 
+Art. 12-A. Na sede do município de Garanhuns serão preservadas as 2 (duas) serventias de Registro Civil das Pessoas Naturais atualmente ativas, sendo elas a da 1ª Zona Judiciária (CNS nº 07.432-8) e a da 2ª Zona Judiciária (CNS nº 07.579-6), mantidas as atuais competências territoriais.
+
+Art. 12-B. Na sede do município de Salgueiro será preservada a serventia de Registro Civil das Pessoas Naturais do Distrito de Vasques (CNS nº 07.460-9), atualmente ativa, mantida a atual competência territorial.
+
+Art. 12-C. O município de Gameleira passa a integrar o Grupo Especial, ficando excluído do Grupo A do Anexo Único desta Lei.
+
 Art. 13. O art. 5º da [Lei nº 14.642, de 26 de abril de 2012](https://legis.alepe.pe.gov.br/?lo146422012), passa a vigorar com as seguintes alterações:
 
 “Art. 5º O repasse mensal pelo FUNDO ESPECIAL DO REGISTRO CIVIL - FERC, previsto no art. 28 da [Lei nº 11.404, de 19 de dezembro de 1996](https://legis.alepe.pe.gov.br/?lo114041996), necessário para garantir as necessidades básicas das serventias de Registro Civil de Pessoas Naturais dos distritos municipais deste Estado, cujo valor apurado de emolumentos, auferido pelo Sistema de Controle de Arrecadação do Serviço Extrajudicial - SICASE, no último dia do mês do ano imediatamente anterior, seja inferior a 40 (quarenta) salários mínimos, será fixado através de Resolução do Tribunal de Justiça de Pernambuco. (NR)
