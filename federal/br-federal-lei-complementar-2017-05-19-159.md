@@ -70,6 +70,10 @@ IV - as despesas em saúde e educação realizadas pelo ente em razão de eventu
 
 V - as despesas custeadas com recursos de transferências da União com aplicações vinculadas, conforme definido pela Secretaria do Tesouro Nacional do Ministério da Economia.
 
+VI - as despesas decorrentes da aplicação de valores equivalentes aos montantes postergados, com base em lei complementar, dos pagamentos devidos, incluídos o principal e o serviço da dívida, das parcelas vincendas com a União dos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal, em ações de enfrentamento e mitigação dos danos decorrentes da calamidade pública e de suas consequências sociais e econômicas;
+
+VII - as despesas com recursos de operações de crédito autorizadas nos termos do inciso VIII do caput do art. 11 desta Lei Complementar.
+
 § 5º O conjunto de dívidas a ser submetido aos leilões de pagamento de que trata o inciso VI do § 1º e a frequência dos leilões serão definidos no Plano de Recuperação Fiscal.
 
 § 6º O prazo de vigência do Regime de Recuperação Fiscal será de até 9 (nove) exercícios financeiros, observadas as hipóteses de encerramento do art. 12 e de extinção do art. 13, ambos desta Lei.
@@ -384,6 +388,8 @@ II - adotadas no mesmo Poder ou no Tribunal de Contas, no Ministério Público e
 
 § 7º Ato do Ministro de Estado da Economia disciplinará a aplicação do disposto nos §§ 2º e 3º.
 
+§ 8º Ressalvam-se do disposto neste artigo e não serão computadas nas metas e nos compromissos fiscais estipulados no Plano em vigor as despesas decorrentes da aplicação de valores equivalentes aos montantes postergados, com base em lei complementar, dos pagamentos devidos, incluídos o principal e o serviço da dívida, das parcelas vincendas com a União dos entes federativos afetados por calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal, em ações de enfrentamento e mitigação dos danos decorrentes da calamidade pública e de suas consequências sociais e econômicas.
+
 CAPÍTULO VI
 
 DAS PRERROGATIVAS DO ESTADO
@@ -477,6 +483,8 @@ V - modernização da administração fazendária e, no âmbito de programa prop
 VI - antecipação de receita da alienação total da participação societária em empresas públicas ou sociedades de economia mista de que trata o inciso I do § 1º do art. 2º.
 
 VII - (Revogado)
+
+VIII - financiamento de ações de enfrentamento e mitigação dos danos decorrentes de calamidade pública reconhecida pelo Congresso Nacional, mediante proposta do Poder Executivo federal, em parte ou na integralidade do território nacional, e de suas consequências sociais e econômicas, enquanto perdurar a calamidade pública.
 
 § 1º A contratação das operações de crédito de que tratam os incisos I a VII do caput deste artigo contará com a garantia da União, devendo o Estado vincular em contragarantia as receitas de que trata o art. 155 e os recursos de que tratam o art. 157 e a alínea "a" do inciso I e o inciso II do caput do art. 159 da Constituição Federal.
 
