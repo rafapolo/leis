@@ -56,10 +56,6 @@ DAS OPERADORAS
 
 Art. 4º A exploração do serviço de intermediação do transporte remunerado privado individual de passageiros independerá de alvará de licença, permissão ou autorização.
 
-Art. 4º A exploração do serviço de intermediação do transporte remunerado privado individual de passageiros independerá de alvará de licença, permissão ou autorização, devendo as operadoras realizar comunicação de atividade perante o Município de Rio Verde e cumprir o disposto nesta lei.
-
-Parágrafo único. A comunicação de atividade dar-se-á na forma do regulamento.
-
 Art. 5º Para prestar a intermediação do serviço de transporte de passageiros de que trata esta Lei, caberá às operadoras:
 
 I - organizar a atividade e o serviço prestado pelos condutores dos veículos cadastrados;
@@ -124,8 +120,6 @@ IX - no caso de motocicletas, atender ao disposto nos incisos II e III do art. 1
 
 X - pagar os tributos inerentes à atividade.
 
-Parágrafo único. Sem prejuízo da fiscalização que compete ao Município, caberá às operadoras verificar o atendimento, pelos condutores, dos requisitos mínimos para exercício da atividade, conforme disposto nesta Lei e no Código de Trânsito Brasileiro, sob pena das sanções cabíveis.
-
 § 1º O condutor não é obrigado a utilizar veículo de sua propriedade, desde que o veículo esteja devidamente cadastrado e atenda aos requisitos de segurança, conforto e higiene estabelecidos pela legislação vigente e pelas regulamentações específicas do serviço de transporte remunerado privado.
 
 § 2º O veículo utilizado na exploração do serviço, previamente informado no cadastro, deverá exibir adesivo com número de identificação, conforme padrão aprovado pela AMT em norma regulamentadora, essa identificação não poderá vincular e nem ter característica do moto táxi.
@@ -156,14 +150,6 @@ parágrafo único do art. 11-B da Lei Federal nº 12.587, de 2012, sujeitando os
 
 § 2º O procedimento de fiscalização de que trata o caput deste artigo será regulamentado por ato próprio da Agência Municipal de Mobilidade e Trânsito – AMT.
 
-Art. 10. As operadoras deverão compartilhar com o Município, através da Agência Municipal de Mobilidade e Trânsito - AMT, se possível em tempo real, os seguintes dados:
-
-I – CPF dos condutores;0
-
-II – nome completo dos condutores;
-
-III – veículos utilizados pelos condutores,
-
 Parágrafo único. Caberá à Agência Municipal de Mobilidade e Trânsito - AMT dispor de canal digital próprio para recepcionar as informações das operadoras sobre os condutores parceiros cadastrados, garantida a estrita observância da Lei Federal nº 13.709/2018 - Lei Geral de Proteção de Dados em seu tratamento.
 
 CAPÍTULO V
@@ -190,8 +176,6 @@ Art. 12. O Poder Executivo editará ato normativo com detalhamento das infraçõ
 
 § 4º O valor da multa será atualizado anualmente pela variação do índice de Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, ou por outro índice que venha a substituí-lo, sendo o valor mínimo de R$ 150,00 (cento e cinquenta reais) e o máximo de R$ 100.000,00 (cem mil reais).
 
-§ 4º O valor da multa será atualizado anualmente pela variação do Índice de Preços ao Consumidor Amplo – IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística – IBGE, ou por outro índice que venha a substituí-lo, sendo o valor mínimo de R$ 500,00 (quinhentos reais) e o máximo de R$ 100.000,00 (cem mil reais).
-
 § 5º O valor da multa diária não será inferior a 1/5 (um quinto) do valor mínimo estabelecido no § 4º deste artigo.
 
 § 6º O cometimento de nova infração pelo mesmo infrator, no período de um ano, implica:
@@ -203,8 +187,6 @@ II - aplicação da multa em dobro, no caso de cometimento de infração distint
 III – suspensão da atividade e apreensão do veículo, nos termos do regulamento.
 
 Art. 13. Importa em infração punível com a apreensão do veículo e multa a prestação do serviço de que trata a presente Lei, na circunscrição do Município de Rio Verde, de condutores que não realizaram a comunicação de atividade perante o Município de Rio Verde, na forma do art. 6º-A desta Lei.
-
-Art. 13. É vedada a prestação do serviço de que trata a presente Lei, na circunscrição do Município de Rio Verde, de condutores que não constam na lista compartilhada pelas operadoras em atuação na cidade.
 
 Parágrafo único. O descumprimento das obrigações previstas nesta lei caracterizará transporte ilegal de passageiros, nos termos do parágrafo único do art. 11-B da Lei nº 12.587/2012, sujeitando os responsáveis às penalidades cabíveis.
 
