@@ -2,6 +2,8 @@
 
 (Regulamentada pelo [Decreto º 53.551 de 8 de setembro de 2022](https://legis.alepe.pe.gov.br/?de535512022).)
 
+Dispõe sobre as penalidades administrativas aplicáveis em razão de atos de racismo e LGBTQI+fobia, bem como de atos discriminatórios ou ofensivos contra a mulher, praticados no âmbito do Estado de Pernambuco, e institui diretrizes para o Poder Público no combate ao assédio sexual nos locais que indica e dá outras providências.
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decretae eu promulgo a seguinte Lei:
@@ -20,15 +22,17 @@ III - incitar ou praticar qualquer forma de assédio contra as mulheres.
 
 § 3º Para os fins desta Lei, consideram-se atos de LGBTQI+fobia qualquer tipo de manifestação ou ação ofensiva, violenta, constrangedora, intimidatória ou vexatória, de ordem moral, ética, filosófica ou psicológica, resultante de discriminação ou preconceito em virtude de orientação sexual ou de identidade de gênero, ainda que não seja dirigida a pessoa ou grupo determinado.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Sem prejuízo das sanções civis e penais definidas em legislação específica, a prática de quaisquer dos atos citados no art. 1º, excetuado quando realizados em estádios de futebol, ginásios esportivos e assemelhados, sujeitará o infrator, pessoa física ou jurídica de direito privado, às seguintes penalidades, adequadas à sua natureza:
 
-I - [redação anterior não preservada na fonte]
+I - advertência;
 
-II - [redação anterior não preservada na fonte]
+II - multa no valor de R$ 500,00 (quinhentos reais) a R$ 1.000,00 (mil reais), se o infrator for pessoa física; e,
+
+III - multa no valor de R$ 5.000,00 (cinco mil reais) a R$ 20.000,00 (vinte mil reais), se o infrator for pessoa jurídica ou seus administradores.
 
 § 1º As pessoas jurídicas somente serão responsabilizadas pelas infrações cometidas por seus funcionários e colaboradores no âmbito do estabelecimento se deixarem de comunicar às autoridades competentes a ocorrência de infração prevista nesta Lei em prazo determinado em regulamento.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os responsáveis pela promoção de quaisquer eventos em que haja a presença de público somente serão responsabilizados pelas infrações cometidas por seus espectadores se deixarem de comunicar às autoridades competentes a ocorrência de infração prevista nesta Lei em prazo determinado em regulamento.
 
 § 3º A multa será graduada de acordo com a capacidade econômica da pessoa ou do estabelecimento, a gravidade do ato e as circunstâncias da infração.
 
@@ -37,6 +41,18 @@ II - [redação anterior não preservada na fonte]
 § 5º Os valores limites de fixação da penalidade de multa prevista neste artigo serão atualizados, anualmente, de acordo com o Índice de Preços ao Consumidor Amplo - IPCA, ou índice previsto em legislação federal que venha a substituí-lo.
 
 § 6º A prática dos atos previstos nesta Lei pelas instituições públicas ensejará a responsabilização administrativa dos seus dirigentes na conformidade da legislação aplicável.
+
+Art. 2º-A. Sem prejuízo das sanções civis e penais definidas em legislação específica, a prática de quaisquer dos atos citados no art. 1º, quando realizados em estádios de futebol, ginásios esportivos e assemelhados, sujeitará o infrator, pessoa física ou jurídica de direito privado, às seguintes penalidades, adequadas à sua natureza:
+
+I - advertência;
+
+II - multa, no valor de R$ 1.000,00 (mil reais) a R$ 20.000,00 (vinte mil reais), se o infrator for pessoa física, e no valor de R$ 10.000,00 (dez mil reais) a R$ 200.000,00 (duzentos mil reais), dobrada a cada reincidência, até o limite de R$ 500.000,00 (quinhentos mil reais), se o infrator for pessoa jurídica ou seus administradores; e
+
+III - proibição, no caso de pessoa física, de frequentar estádios de futebol, ginásios esportivos e assemelhados pelo período de até 30 (trinta) anos.
+
+§ 1º Os clubes ou agremiações esportivas e os administradores dos estádios de futebol, ginásios esportivos e assemelhados somente serão responsabilizados pelas infrações cometidas por seus torcedores ou espectadores se deixarem de comunicar às autoridades competentes a ocorrência de infração prevista nesta Lei em prazo determinado em regulamento.
+
+§ 2º As demais disposições contidas nos §§ 1º a 6º do art. 2º desta Lei aplicam-se, no que couber, ao art. 2º-A.
 
 Art. 3º O Poder Público, no âmbito do Estado de Pernambuco, deve guiar-se pelas seguintes diretrizes quanto ao combate ao assédio e à violência sexual nos estádios, ginásios e demais locais onde são realizados eventos esportivos:
 
