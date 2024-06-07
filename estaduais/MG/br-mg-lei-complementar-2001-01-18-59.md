@@ -1160,6 +1160,8 @@ Art. 62-C - Compete a Juiz da Vara do Idoso exercer as atribuições de fiscaliz
 
 Parágrafo único - Nas comarcas em que não houver vara com a competência específica a que se refere o caput, cabe ao Corregedor-Geral de Justiça designar, bienalmente, o Juiz de Direito competente para tais atribuições, permitida a recondução e sua substituição, quando convier.
 
+Art. 63 - (Revogado)
+
 Dispositivo revogado:
 
 "Art. 63 - Compete a Juiz de Direito Auxiliar substituir ou cooperar com os titulares da Comarca de Belo Horizonte.
@@ -1721,6 +1723,8 @@ Da Incompatibilidade
 Art. 107 - Se, por força de promoção ou nomeação, dois ou mais integrantes do Tribunal forem cônjuges, companheiros ou parentes, consangüíneos ou afins, em linha reta ou colateral, até o terceiro grau, inclusive, o primeiro que conhecer da causa ou votar em qualquer deliberação impedirá que o outro participe do julgamento ou da votação.
 
 Parágrafo único - Aquele que tiver, em órgão fracionário do Tribunal de Justiça, cônjuge ou parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau inclusive, dele não poderá participar, de modo efetivo ou por substituição.
+
+Art. 108 - (Revogado)
 
 Dispositivo revogado:
 
@@ -2638,6 +2642,8 @@ IV - aquela em que o Juiz, promovido ou removido, deixar o cargo, com a lavratur
 
 § 5º - A remoção precederá à promoção por merecimento.
 
+§ 6º - (Revogado)
+
 Dispositivo revogado:
 
 "§ 6º - A vaga decorrente de remoção de uma para outra comarca poderá ser provida por remoção desde que não esteja concorrendo a ela candidato a promoção que, na data do surgimento da vaga, conte com mais de cinco anos de exercício na entrância imediatamente inferior àquela da comarca pretendida, devendo esse exercício ser considerado tanto na condição de Juiz de Direito Substituto quanto na de Juiz de Direito Titular, ou o somatório das duas condições, na mesma entrância."
@@ -2739,6 +2745,8 @@ a) de uma vara para outra;
 b) de uma vara para cargo de Juiz de Direito do Sistema dos Juizados Especiais;
 
 c) de cargo de Juiz de Direito do Sistema dos Juizados Especiais para uma vara;
+
+d) (Revogado)
 
 Dispositivo revogado:
 
@@ -4281,6 +4289,8 @@ e) um Ofício de Registro Civil das Pessoas Naturais e de Interdições e Tutela
 § 9º - As serventias extrajudiciais em distritos e municípios que não sejam sede de comarca, mesmo quando providas por interinos, funcionarão obrigatoriamente nos próprios distritos e municípios, sendo vedada a transferência do atendimento ao público para local diverso.
 
 § 10 - Nos distritos com mais de cento e trinta mil habitantes haverá um Ofício de Registro Civil das Pessoas Naturais, Interdições e Tutelas acumulado com um Tabelionato de
+
+Notas.
 
 Livro VI
 

@@ -960,9 +960,13 @@ Art. 15 – No quadro referente à Segunda Instância do Anexo I da Lei Compleme
 
 Art. 16 – Fica criado o Centro de Segurança Institucional – Cesi –, vinculado à Presidência do Tribunal de Justiça, sob a supervisão de Desembargador, para a implementação de ações estratégicas de segurança dos magistrados e dos servidores do Poder Judiciário.
 
+Parágrafo único – (Revogado)
+
 Dispositivo revogado:
 
 “Parágrafo único – Os cargos necessários à implantação do Cesi, inclusive os de natureza policial, civil e militar, serão objeto de lei de iniciativa do Tribunal de Justiça, e a estrutura do órgão, de resolução da Corte Superior, a ser apresentada no prazo de cento e oitenta dias contados da publicação da referida lei.”
+
+Art. 17 – (Revogado)
 
 Dispositivo revogado:
 
