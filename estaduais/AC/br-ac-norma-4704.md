@@ -22,6 +22,8 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Art. 3º** Os processos licitatórios destinados à contratação de obras e serviços de engenharia de até R$ 400.000,00 (quatrocentos mil reais) poderão ser disputados exclusivamente entre microempresas e empresas de pequeno porte.
 
+**Art. 3º** Os processos licitatórios destinados à contratação de obras e serviços de engenharia de até R$ 500.000,00 (quinhentos mil reais) poderão ser disputados exclusivamente entre microempresas e empresas de pequeno porte.
+
 **Art. 4º** Nas licitações realizadas de acordo com o PEC/GER-AC será assegurada, como critério de desempate, preferência de contratação para microempresas e empresas de pequeno porte cuja sede esteja localizada no município da futura obra.
 
 **§ 1º** Entende-se por empate, situações em que as propostas apresentadas por microempresas e empresas de pequeno porte, sejam iguais ou até dez por cento superiores à proposta mais bem classificada.
@@ -36,7 +38,11 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em licitações cuja soma de valores globais, em que esta tenha se sagrado vencedora, ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
 
+**Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em licitações cuja soma de valores globais, em que esta tenha se sagrado vencedora, ultrapasse o teto de R$ 500.000,00 (quinhentos mil reais).
+
 **Art. 6º-B** Será admitida mais de uma contratação de mesma microempresa ou empresa de pequeno porte no PEC/GER-AC, desde que a soma de valores de seus contratos, simultaneamente, em execução no âmbito do programa, não ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
+
+**Art. 6º-B** Será admitida mais de uma contratação de mesma microempresa ou empresa de pequeno porte no PEC/GER-AC, desde que a soma de valores de seus contratos, simultaneamente, em execução no âmbito do programa, não ultrapasse o teto de R$ 500.000,00 (quinhentos mil reais).
 
 **Art. 7º** O PEC/GER-AC será coordenado por um comitê gestor, a que competirá, entre outras atribuições, o planejamento e o acompanhamento das ações realizadas no âmbito do PEC/GER-AC.
 
