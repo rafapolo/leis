@@ -28,6 +28,8 @@ I - permanência no exercício e cumprimento integral das funções inerentes ao
 
 II - irreversibilidade da aposentadoria concedida nos termos desta Lei;
 
+III- (REVOGADO)
+
 Art. 5° É de responsabilidade do servidor ou servidora a averbação de eventual tempo de contribuição de períodos anteriores à investidura em cargo efetivo no PJPE.
 
 Parágrafo único. A averbação a que se refere o _caput_ deste artigo somente poderá ser feita antes do pedido de adesão ao PAI.
