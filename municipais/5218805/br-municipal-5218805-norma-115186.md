@@ -2289,6 +2289,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 131
 
+148
+
 | TOTAL | 998
 
 773
