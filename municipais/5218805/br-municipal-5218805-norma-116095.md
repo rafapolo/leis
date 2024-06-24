@@ -6562,6 +6562,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Agente Comunitário de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
 | Agente de Combate às Endemias (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 150 |
 | Agente de Apoio da Educação Especial | 650 |
+| Agente de Operações de Pátio | 03 |
 | Agente de Suporte e Higienização | 135 |
 | Almoxarife | 0510 20 |
 | Analista Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 20 |
@@ -6590,6 +6591,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Analista de Planejamento, Gestão e Controle | 10 |
 | Analista de Projetos de Cartografia | 01 02 |
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
+| Analista Jurídico | 151920 21 |
 | Arquivista | 02 |
 | Auxiliar de Copa e Cozinha | 50 100 |
 | Auxiliar de Fiscalização | 10 15 |
@@ -7233,6 +7235,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | VI - A | R$ 1.205,38 |
 | \- | AGENTE DE APOIO DA EDUCAÇÃO ESPECIAL | \- | sing. | V-A | \- |
 | \- | AGENTE DE SUPORTE E HIGIENIZAÇÃO | \- | sing. | I-A | \- |
+| \- | AGENTE DE OPERAÇÕES DE PÁTIO | \- | Sing. | VI - A | \- |
 | 2 | ALMOXARIFE | R$ 898,63 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
 | \- | ANALISTA ADMINISTRATIVO | \- | sing. | IX-A | \- |
