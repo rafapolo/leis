@@ -244,10 +244,6 @@ a) Coordenação de Assuntos Institucionais;
 
 III - Diretoria de Regulação;
 
-III – Diretoria de Regulação e Fiscalização;
-
-a) Coordenação de Fiscalização;
-
 b) Coordenação de Regulação;
 
 IV - Ouvidoria;
@@ -270,8 +266,6 @@ Art. 16. O Presidente constitui, em caráter individual, a autoridade pública r
 
 Art. 17. O Presidente da AMAE será nomeado pelo Chefe do Poder Executivo Municipal para o exercício de um mandato fixo de 05 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
 
-Art. 17. O Presidente da AMAE será nomeado pelo Chefe do Poder Executivo Municipal para o exercício de um mandato de 04 (quatro) anos, permitida uma única recondução, devendo satisfazer, simultaneamente, as seguintes condições:
-
 I - ser brasileiro;
 
 II - possuir reputação ilibada;
@@ -286,10 +280,6 @@ VI - ter experiência profissional de, no mínimo, 3 (três) anos, em atividades
 
 § 1º As hipóteses de perda do mandato do Presidente da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
 
-§ 1º As hipóteses de perda do mandato do Presidente da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar ou a prevista no §1º do art. 18 desta lei.
-
-§ 2º O mandato do Presidente da AMAE se inicia em 1º de janeiro do penúltimo ano de mandato do Chefe do Poder Executivo.
-
 § 3º É vedada a plena coincidência dos mandatos do Presidente e dos Diretores da AMAE.
 
 § 4º O Prefeito poderá delegar, por decreto, ao Presidente da AMAE as funções administrativas previstas nos incisos IX, XV e XXIV do art. 65 da Lei Orgânica do Município, inclusive a nomeação dos Diretores e do Ouvidor da AMAE.
@@ -297,8 +287,6 @@ VI - ter experiência profissional de, no mínimo, 3 (três) anos, em atividades
 Art. 18. É vedado ao Presidente e aos demais ocupantes de cargos comissionados, exercer, cumulativamente, qualquer cargo, emprego ou função, na Administração Pública e nas empresas reguladas pela agência, ou ainda, prestar serviços às mesmas, direta ou indiretamente.
 
 § 1º A infringência ao disposto no caput implicará em perda do mandato ou exoneração do cargo, sem prejuízo de outras sanções cíveis, administrativas ou criminais cabíveis.
-
-§ 2º A posse dos ocupantes dos cargos de direção da AMAE implica em prévia assinatura de termo de compromisso, cujo conteúdo mínimo expresse:
 
 § 3º É vedado aos servidores ocupantes de cargos de provimento efetivo da AMAE, exercer, cumulativamente, qualquer cargo, emprego ou função, nas empresas reguladas pela agência, ou ainda, prestar serviços às mesmas, direta ou indiretamente.
 
@@ -316,8 +304,6 @@ Art. 20. A Diretoria de Administração e Finanças é o órgão responsável pe
 
 § 2º O Diretor de Administração e Finanças da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
 
-§ 2º O Diretor de Administração e Finanças da AMAE deve satisfazer, simultaneamente, as seguintes condições:
-
 I - ser brasileiro;
 
 II - possuir reputação ilibada;
@@ -332,21 +318,15 @@ VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linh
 
 § 3º As atribuições do cargo de Diretor de Administração e Finanças da AMAE estão previstas no Anexo II desta Lei Complementar.
 
-§ 4º O Chefe do Poder Executivo poderá delegar o ato de nomeação do cargo de Diretor de Administração e Finanças da AMAE, previsto no § 1º deste artigo, para o Presidente da AMAE, nos termos do art. 65, inciso IX, art. 66 e art. 72, da Lei Orgânica Municipal de Rio Verde, e art. 95 da Lei Complementar nº 182/2020.
-
 § 5º As hipóteses de perda do mandato do Diretor de Administração e Finanças da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
 
 Art. 20-A. A Diretoria de Regulação é o órgão da AMAE responsável pela execução das atividades relacionadas à regulação dos serviços públicos de saneamento básico.
 
-Art. 20-A. A Diretoria de Regulação e Fiscalização é o órgão da AMAE responsável pela execução das atividades relacionadas à regulação, fiscalização e controle dos serviços públicos de saneamento básico.
-
 § 1º Ao Diretor de Regulação da AMAE compete exercer a chefia e coordenação superior das atividades da respectiva diretoria e atividades subordinadas.
-
-§ 1º Ao Diretor de Regulação e Fiscalização da AMAE compete exercer a chefia e coordenação superior das atividades da respectiva diretoria e atividades subordinadas.
 
 § 2º O Diretor de Regulação da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
 
-§ 2º O Diretor de Regulação e Fiscalização da AMAE devendo satisfazer, simultaneamente, as seguintes condições:
+§ 2º O Diretor de Regulação e Fiscalização da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
 
 I - ser brasileiro;
 
@@ -364,13 +344,11 @@ VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linh
 
 § 3º As atribuições do cargo de Diretor de Regulação da AMAE estão previstas no Anexo II desta Lei Complementar.
 
-§ 4º O Chefe do Poder Executivo poderá delegar o ato de nomeação do cargo de Diretor de Regulação e Fiscalização da AMAE, previsto no § 1º deste artigo, para o Presidente da AMAE, nos termos do art. 65, inciso IX, art. 66 e art. 72, da Lei Orgânica Municipal de Rio Verde, e art. 95 da Lei Complementar nº 182/2020.
-
 § 5º As hipóteses de perda do mandato do Diretor de Regulação da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
 
-Art. 20-B. A Diretoria Colegiada é composta por, no mínimo, 3 (três) membros, sempre em número ímpar, e deliberará por maioria absoluta dos votos de seus membros, cabendo ao dirigente máximo da AMAE o voto de qualidade.
+§ 5º As hipóteses de perda do mandato do Diretor de Regulação e Fiscalização da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
 
-Art. 20-B. A Diretoria Colegiada da AMAE é composta por seu Presidente, pelo Diretor de Administração e Finanças e pelo Diretor de Regulação e Fiscalização e tem por atribuições as previstas neste artigo e no Regimento Interno da agência.
+Art. 20-B. A Diretoria Colegiada é composta por, no mínimo, 3 (três) membros, sempre em número ímpar, e deliberará por maioria absoluta dos votos de seus membros, cabendo ao dirigente máximo da AMAE o voto de qualidade.
 
 § 1º Compete à Diretoria Colegiada da AMAE:
 
@@ -378,15 +356,11 @@ I - deliberar e aprovar todas as resoluções da agência que estabeleçam norma
 
 II - julgar, em última instância administrativa, os recursos interpostos contra as decisões de primeira instância em processos de impugnação ao lançamento tributário promovido pela AMAE e de impugnação a autos de infração aplicados pela fiscalização da AMAE;
 
-II - exercer, em última instância administrativa, o julgamento de recursos administrativos em geral, sobre penalidades aplicadas pela fiscalização nos Municípios regulados e fiscalizados e, também, deliberar sobre os recursos que tratem sobre matérias de natureza interna.
-
 III - julgar recursos interpostos em face de decisões singulares do Presidente ou Diretores da agência, quando não existir recurso específico;
 
 IV - julgar recursos administrativos em geral, inclusive aqueles de natureza interna.
 
 § 2º Os membros da Diretoria Colegiada da AMAE são os ocupantes dos cargos de Presidente e Diretores da AMAE.
-
-§ 2º A Diretoria Colegiada da agência reguladora deliberará por maioria simples dos votos de seus membros, conforme definido no regimento interno.
 
 § 3º É facultado à agência reguladora adotar processo de delegação interna de decisão, sendo assegurado à Diretoria Colegiada o direito de reexame das decisões delegadas.
 
@@ -470,11 +444,9 @@ VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linh
 
 Art. 20-D. A Coordenação de Regulação, vinculada à Diretoria de Regulação, é o setor responsável pela execução das atividades relativas à regulação normativa, contratual e econômica dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
 
-Art. 20-D. A Coordenação de Regulação, vinculada à Diretoria de Regulação e Fiscalização, é o setor responsável pela execução é o setor responsável pela execução das atividades relativas à regulação normativa, contratual e econômica dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
+Art. 20-D. A Coordenação de Regulação, vinculada à Diretoria de Regulação e Fiscalização, é o setor responsável pela execução das atividades relativas à regulação normativa, contratual e econômica dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
 
 I - assessorar o Diretor de Regulação no cumprimento de suas atribuições e competências;
-
-I - assessorar o Diretor de Regulação e Fiscalização no cumprimento de suas atribuições e competências;
 
 II - efetivar todos os atos administrativos necessários à execução da regulação de competência da AMAE;
 
@@ -489,8 +461,6 @@ VI - auxiliar na fiscalização e monitoramento realizado pela Coordenação de 
 VII - monitorar e avaliar a utilização e aplicação das normas expedidas pela agência e outras entidades competentes, pelos prestadores de serviços regulados e/ou fiscalizados pela AMAE;
 
 VIII - propor à Diretoria de Regulação a elaboração de normas para execução das atividades reguladas e/ou fiscalizadas pela AMAE;
-
-VIII - propor à Diretoria de Regulação e Fiscalização a elaboração de normas para execução das atividades reguladas e/ou fiscalizadas pela AMAE;
 
 IX - desempenhar outras atribuições constantes nesta lei e no regimento interno.
 
@@ -640,37 +610,11 @@ XII - 1 (um) representante do CREA/GO – Conselho Regional de Engenharia e Agro
 
 § 10. Será automaticamente excluído do Conselho Municipal de Saneamento Básico o representante da entidade que faltar seguidamente a 3 (três) reuniões, sem a devida justificativa, devendo ser substituído pelo respectivo suplente para completar o mandato, sob pena de exclusão da entidade.
 
-Art. 23-A. O Conselho dos Prefeitos é formado pelos Chefes do Poder Executivo dos municípios que firmarem convênio ou contrato com a AMAE para elegê-la sua agência reguladora e fiscalizadora, terá participação obrigatória do Presidente da Agência e é sua instância consultiva para assuntos inerentes a:
-
-I - agenda de trabalho a ser executada pela AMAE em cada município conveniado;
-
-II - questões importantes acerca da prestação e dos prestadores dos serviços regulados e/ou fiscalizados pela AMAE nos municípios conveniados;
-
-III - melhoria dos serviços prestados pela AMAE.
-
-§ 1º A Presidência do Conselho será exercida por um dos Prefeitos, eleito entre eles na primeira reunião anual para um mandato de um ano.
-
-§ 2º Os Vice-prefeitos substituirão os Prefeitos em suas ausências nas reuniões do Conselho dos Prefeitos, salvo se outra pessoa for designada.
-
-§ 3º É vedado que uma só pessoa represente dois ou mais Municípios em reuniões do Conselho.
-
-§ 4º Nenhum membro, servidor ou dirigente da AMAE poderá representar qualquer Município na reunião do Conselho.
-
-Art. 23-B. O Conselho dos Prefeitos reunir-se-á ordinariamente duas vezes por ano, nos períodos fixados em seu regimento e, extraordinariamente, por convocação fundamentada de qualquer de seus membros com apoio de mais da metade dos Conselheiros ou pelo Presidente do Conselho ou o da AMAE.
-
-Parágrafo único. A estrutura e a equipe necessárias à realização das reuniões do Conselho dos Prefeitos são de competência do Presidente do Conselho durante o período de seu mandato.
-
-Art. 23-C. A AMAE poderá munir o Conselho dos Prefeitos com informações a fim de subsidiar decisões dos titulares dos serviços de saneamento básico e gestão de resíduos sólidos para formulação da respectiva política pública.
-
-Art. 23-D. Ao Conselho dos Prefeitos caberá elaborar as suas normas de funcionamento por meio de regimento interno.
-
 **CAPÍTULO V**
 
 **DO FINANCIAMENTO E REGIME FINANCEIRO DA AMAE**
 
 Art. 24. Para fazer face às despesas de operação da Agência, todos os prestadores dos serviços públicos de saneamento básico por ela regulados e/ou fiscalizados farão o repasse mensal de taxa de regulação e fiscalização, que será definida em legislação específica, a título de remuneração pela atividade regulatória e fiscalizatória dos serviços.
-
-Parágrafo único. Fica delegada à AMAE a capacidade tributária ativa para promover o lançamento tributário, arrecadação, fiscalização e cobrança da taxa de regulação e fiscalização prevista nesta lei podendo, para tanto, executar leis, promover serviços, elaborar e fazer cumprir todos os atos normativos e regulamentares necessários.
 
 § 1º Fica delegada à AMAE a capacidade tributária ativa para promover o lançamento tributário, arrecadação, fiscalização e cobrança da taxa de regulação e fiscalização prevista nesta lei podendo, para tanto, executar leis, promover serviços, elaborar e fazer cumprir todos os atos normativos e regulamentares necessários.
 
@@ -810,11 +754,7 @@ IV - declaração de inidoneidade.
 
 § 4º No caso do § 3º deste artigo, o infrator será intimado da decisão do procedimento de fiscalização e do Auto de Infração lavrado, podendo cumprir a decisão, inclusive pagando a multa, se for o caso, ou, apresentar impugnação em 15 (quinze) dias dirigida ao Coordenador de Regulação, devendo arguir todas as questões de fato e de direito que entender aplicáveis e produzir provas que, após este prazo, estarão preclusas, salvo se advierem de fatos novos, com as limitações indicadas no parágrafo seguinte.
 
-§ 4º No caso do §3º deste artigo, o infrator será intimado da decisão do procedimento de fiscalização e do auto de infração lavrado, podendo cumprir a decisão, inclusive pagando a multa, se for o caso, ou, apresentar impugnação em 15 (quinze) dias dirigida ao Diretor de Regulação e Fiscalização, devendo arguir todas as questões fáticas e de Direito que entender aplicáveis e produzir provas, que após este prazo estarão preclusas, salvo se advierem de fatos novos, com as limitações indicadas no parágrafo seguinte.
-
 § 5º Da decisão do Coordenador de Regulação cabe recurso em 15 (quinze) dias à Diretoria Colegiada, sendo admitidas novas provas tão somente de fatos ocorridos entre a data da impugnação ao Auto de Infração e a data do protocolo do recurso aqui mencionado.
-
-§ 5º Da decisão do Diretor de Regulação e Fiscalização, em procedimentos administrativos sancionatórios, cabe recurso em 15 (quinze) dias à Diretoria Colegiada, sendo admitidas novas provas tão somente de fatos ocorridos entre a data da impugnação ao Auto de Infração e a data do protocolo do recurso aqui mencionado.
 
 § 6º A Diretoria Colegiada, no julgamento do recurso interposto, proferirá decisão em última instância.
 
@@ -890,15 +830,11 @@ Parágrafo Único. O prazo de vigência da declaração de inidoneidade não ser
 
 Art. 51-A. O quadro de cargos de provimento em comissão, o quadro de cargos de provimento efetivo da Agência de Regulação dos Serviços Públicos de Saneamento Básico – AMAE e a sua remuneração estão previstos nos Anexos I a VII desta Lei Complementar.
 
-Art. 51-A. O quadro de cargos de provimento em comissão e o quadro de cargos de provimento efetivo da Agência de Regulação dos Serviços Públicos de Saneamento Básico AMAE estão previstos nos Anexos I, II, III, IV, V e VI, desta Lei Complementar.
-
 Parágrafo Único. A carga horária para os cargos comissionados criados por esta Lei Complementar é a prevista para cargos desta natureza no Estatuto dos Servidores do Município de Rio Verde - GO.
 
 )
 
 Art. 51-C. Os Servidores Públicos da AMAE são, em regra geral, regidos pelo Estatuto dos Servidores Públicos do Município de Rio Verde, pelo Plano de Cargos e Vencimentos dos Funcionários do Município, por esta lei, e, no que couber, pela Lei Complementar nº 182, de 06 de maio de 2020.
-
-Art. 51-C. O regime jurídico dos servidores da Agência de Regulação dos Serviços Públicos de Saneamento Básico AMAE é o estatutário, com observância, no que couber, do Plano de Cargos e Vencimentos dos Servidores em geral.
 
 **CAPÍTULO IX-B DAS NORMAS PROCEDIMENTAIS**
 
@@ -1303,6 +1239,8 @@ IV - supervisionar a implementação e a execução de políticas, planos, inici
 
 V - elaborar, com o apoio das áreas finalísticas, diagnósticos, apresentações, compilação e análise de dados sobre o desempenho das atividades desenvolvidas pela AMAE, para fornecer os insumos e os subsídios à elaboração de planos e programas setoriais;
 
+V - elaborar com o apoio das áreas finalísticas, diagnósticos, relatórios, apresentações, compilação e análise de dados sobre o desempenho das atividades desenvolvidas pela AMAE, para fornecer os insumos e os subsídios à elaboração de planos e programas setoriais;
+
 VI - assessorar a definição de diretrizes, metas e prioridades organizacionais;
 
 VII - gerir a demanda de estagiários por área de atuação e os processos de concessão de estágio na AMAE;
@@ -1318,6 +1256,8 @@ XI - fazer cumprir as normas de saúde e de segurança previstas nos laudos téc
 XII - coordenar, acompanhar e supervisionar as atividades relacionadas à comunicação institucional da AMAE;
 
 XIII - auxiliar nas atividades inerentes ao Fundo Municipal de Saneamento Básico do Município;
+
+XIII - exercer a gestão do Fundo Municipal de Saneamento Básico do Município;
 
 XIV - gerir a concessão de bolsas de pesquisa de âmbito da AMAE;
 
