@@ -1012,7 +1012,7 @@ Art. 244. O Estado e os Municípios promoverão, em ação conjunta com a famíl
 
 dependentes carentes de pessoas vitimadas por crime doloso, sem prejuízo da responsabilidade civil do autor do ilícito.
 
-Art. 245 [redação anterior não preservada na fonte]
+Art. 245. Ao Estado e aos Municípios compete: I – criar centros de atendimentos para assistência, apoio e orientação jurídica à mulher, à criança, ao adolescente, ao idoso e ao deficiente no que tange às suas questões específicas; II – criação e manutenção de albergues para a mulher, a criança, o adolescente, o idoso e portadores de distorções de comportamento ou personalidade, vítimas da violência; III – progressiva instalação de delegacias de crimes contra a mulher em todos os Municípios do Estado; IV – a prevenção e o combate ao tráfico de crianças e adolescentes, com medidas de prevenção, proteção e assistência às vítimas, bem como punição rigorosa aos responsáveis por esse crime nos moldes da legislação vigente; V – a prevenção e o combate à exploração sexual de crianças e adolescentes, através de medidas de prevenção, proteção às vítimas e responsabilização dos agressores nos moldes da legislação vigente.
 
 Art. 246. A família, a sociedade e o Poder Público têm o dever de amparar as pessoas idosas, assegurando-lhes participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida. § 1º A assistência ao idoso deverá ser feita pela própria família, executada preferencialmente em seus lares e, somente na sua falta absoluta, pelos abrigos públicos ou subvencionados. § 2º Ao idoso maior de sessenta e cinco anos é garantida a gratuidade de utilização nos transportes coletivos urbanos e fluviais.
 
