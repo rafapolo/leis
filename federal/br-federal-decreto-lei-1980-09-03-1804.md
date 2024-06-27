@@ -12,6 +12,8 @@ Art. 1º Fica instituído o regime de tributação simplificada para a cobrança
 
 § 2º [redação anterior não preservada na fonte]
 
+§ 2º-A O imposto de importação do regime de tributação simplificada de que dispõe o art. 1º deste Decreto-Lei será calculado conforme as alíquotas e a parcela a deduzir da seguinte tabela progressiva:
+
 De (US$)
 
 Até (US$)
@@ -81,6 +83,8 @@ Art. 1º-B. O regime de tributação simplificada das remessas postais internaci
 Art. 2º O Ministério da Fazenda, relativamente ao regime de que trata o art. 1º deste Decreto-Lei, estabelecerá a classificação genérica e fixará as alíquotas especiais a que se refere o § 2º do artigo 1º, bem como poderá:
 
 I - dispor sobre normas, métodos e padrões específicos de valoração aduaneira dos bens contidos em remessas postais internacionais;
+
+II - (Revogado)
 
 Parágrafo Único. O Ministério da Fazenda poderá, também, estender a aplicação do regime às encomendas aéreas internacionais transportadas com a emissão de conhecimento aéreo.
 
