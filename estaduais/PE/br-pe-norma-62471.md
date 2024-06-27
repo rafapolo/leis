@@ -22,7 +22,7 @@ a) Diretores, Assistentes de Gestão, Secretários Escolares, Educadores de Apoi
 
 b) Professores lotados e com exercício nas Escolas de Referência em regime integral, no formato de 35 (trinta e cinco) horas-aula semanais, de dupla jornada.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Fica assegurado o pagamento da gratificação de que trata o _caput_, quando o afastamento do professor decorrer de licenças para tratamento de saúde, por motivo de gestação, ou em razão de afastamento para realização de estudo, nos termos previstos nos incisos II e IV do art. 109 e no art. 178, todos da [Lei nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/?lo61231968), bem como para gozo de licença prêmio, nesta última hipótese, nos termos e condições definidos em Portaria da Secretaria de Educação e Esportes.
 
 Art. 2º Os arts. 1º e 2º da [Lei nº 12.242, de 28 de junho de 2002](https://legis.alepe.pe.gov.br/?lo122422002), passam a vigorar com as seguintes alterações:
 
