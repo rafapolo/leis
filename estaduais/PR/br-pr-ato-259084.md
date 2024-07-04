@@ -2066,6 +2066,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **II -** o somatório da despesa realizada com objetos de mesma natureza, entendidos como tais aqueles relativos a contratações no mesmo ramo de atividade.
 
+**§ 2º** Considera-se ramo de atividade a classe vinculada a bens e serviços registrada pelo fornecedor durante seu cadastramento no Cadastro Unificado de Fornecedores do Estado do Paraná - CAUFPR, vinculada ao Sistema de Catálogo Eletrônico de Materiais e Serviços do Estado do Paraná - e-CAT.
+
 **§ 3º** Não se aplica o disposto no §1º do artigo 75 da Lei Federal n.º 14.133, de 2021, às contratações de até R$ 8.000,00 (oito mil reais) de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças, salvo quando houver contrato ou ata de registro de preços vigentes.
 
 **§ 4º** As contratações de que trata o §3º deste artigo estão sujeitas ao regime de adiantamento, nos termos do disposto na Lei n.º 16.949, de 22 de junho de 2011.
