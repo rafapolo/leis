@@ -36,7 +36,7 @@ XI - capacitar as mulheres sobre cooperativismo, gestão de empreendimentos e at
 
 XII - apoiar o acesso das mulheres aos programas de compras públicas da agricultura familiar e aos mercados locais, nacional e internacional;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - apoiar o desenvolvimento e a divulgação de tecnologias sociais e sustentáveis de uso do solo, da água e da biodiversidade conduzidas por mulheres rurais;
 
 XIV - [redação anterior não preservada na fonte]
 
