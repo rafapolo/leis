@@ -1,18 +1,48 @@
 **LEI Nº 18.174, DE 12 DE JUNHO DE 2023.**
 
+Institui a Política Estadual de Prevenção e Atuação Frente à Violência nas Instituições de Ensino do Estado de Pernambuco, e dá outras providências.
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituída a Política Estadual de Prevenção e Atuação Frente à Violência nas Instituições de Ensino do Estado de Pernambuco.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Para os efeitos desta Lei, considera-se violência:
 
-I - [redação anterior não preservada na fonte]
+I - contra a criança e o adolescente:
+
+a) a prática de intimidação sistemática, prevista na Lei Federal nº 13.185, de 6 de novembro de 2015;
+
+b) a violência física, psicológica, sexual, institucional e patrimonial, nos termos da Lei Federal nº 13.431, de 4 de abril de 2017; e
+
+c) a violência doméstica e familiar, consistente em qualquer ação ou omissão que lhe cause morte, lesão, sofrimento físico, sexual, psicológico ou dano patrimonial, nos termos da Lei Federal nº 14.344, de 24 de maio de 2022;
 
 II - assédio moral: toda e qualquer conduta reiterada praticada por alguém de nível hierárquico superior que atinja a moral, a honra ou a dignidade de alguém em nível hierárquico inferior, causando-lhe indevido constrangimento psicológico, tanto no âmbito das relações de trabalho, quanto das relações de ensino; e (Redação pelo art. 2° da [Lei n° 18.636, de 4 de julho de 2024](https://legis.alepe.pe.gov.br/?lo186362024).)
 
+III - assédio sexual: aquele tipificado no art. 216-A do Decreto-Lei Federal nº 2.848, de 7 de dezembro de 1940 (Código Penal), tanto no âmbito das relações de trabalho, quanto das relações de ensino.
+
 § 2º A Política instituída por esta Lei será executada segundo o princípio da prioridade absoluta da criança e do adolescente e de forma articulada com a [Lei nº 13.995, de 22 de dezembro de 2009](https://legis.alepe.pe.gov.br/?lo139952009).
+
+Art. 1º-A. O Poder Público poderá desenvolver, em conjunto com os órgãos de segurança pública e de saúde, e com a participação da comunidade escolar, protocolos para estabelecer medidas de proteção contra qualquer forma de violência no âmbito escolar, com ações específicas para cada uma delas.
+
+Parágrafo único. Os protocolos de medidas de proteção à violência contra a criança e o adolescente nos estabelecimentos educacionais ou similares, públicos ou privados, deverão prever a capacitação continuada do corpo docente, integrada à informação da comunidade escolar e da vizinhança em torno do estabelecimento escolar.
+
+Art. 1º-B. A Política Estadual de Prevenção e Atuação Frente à Violência nas Instituições de Ensino do Estado de Pernambuco observará os seguintes objetivos:
+
+I - aprimorar a gestão das ações de prevenção e de combate à violência nas instituições de ensino;
+
+II - contribuir para fortalecer as redes de proteção e de apoio às vítimas;
+
+III - promover a produção de conhecimento, a pesquisa e a avaliação dos resultados das políticas em vigor;
+
+IV - garantir o atendimento especializado, e em rede, das vítimas em situação de exploração sexual, bem como de suas famílias;
+
+V - estabelecer espaços democráticos para participação e controle social, priorizando os conselhos de direitos.
+
+§ 1º As políticas públicas de prevenção e de combate às formas de violência previstas nesta Lei não se restringem às vítimas e devem considerar o contexto social amplo das famílias e das comunidades.
+
+§ 2º A Política Estadual de Prevenção e Atuação Frente à Violência nas Instituições de Ensino do Estado de Pernambuco, considerada a sua transversalidade, deverá prever capacitação continuada de todos os agentes públicos que atuam com crianças e adolescentes em situação de violência sexual.
 
 Art. 2º De acordo com a Política instituída por esta Lei, poderão ser efetuadas ações com a comunidade escolar, sobre o tema envolvendo assédio moral e sexual, especialmente fomentando iniciativas que contemplem:
 
