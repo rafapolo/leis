@@ -54,9 +54,11 @@ IV - [redação anterior não preservada na fonte]
 
 V - a presença de um acompanhante, em todos os procedimentos médicos e laboratoriais, relacionados à gestação e ao parto;
 
-VI - [redação anterior não preservada na fonte]
+VI - a elaboração de plano individual de parto;
 
-VII - [redação anterior não preservada na fonte]
+VII - o fornecimento de informações à gestante, assim como ao pai e demais familiares, sempre que possível, dos métodos e procedimentos mais adequados; e
+
+VIII - o atendimento preferencial, nos termos da Lei Federal nº 10.048, de 8 de novembro de 2000.
 
 Art. 3º-A [redação anterior não preservada na fonte]
 
