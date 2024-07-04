@@ -22,9 +22,15 @@ III - a autonomia técnica das equipes multidisciplinares em relação à escolh
 
 IV - avaliação e monitoramento permanentes dos serviços prestados;
 
-V - [redação anterior não preservada na fonte]
+V - a formação continuada das equipes multidisciplinares envolvidas no acompanhamento dos grupos;
 
-VI - [redação anterior não preservada na fonte]
+VI - a utilização preferencial da estrutura e dos servidores da rede pública de saúde;
+
+VII - a promoção e o fortalecimento da cidadania;
+
+VIII - o respeito aos direitos e deveres individuais e coletivos; e
+
+IX - a observância e garantia dos direitos humanos, em especial dos previstos nos documentos legais internacionais e nacionais referentes à prevenção e erradicação da violência contra a mulher.
 
 Art. 3º Entre as ações compreendidas pela Política Estadual de Reeducação Reflexiva dos Autores de Violência Doméstica e Familiar se incluem:
 
