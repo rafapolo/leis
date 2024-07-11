@@ -16,15 +16,23 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Art. 2º** O PEC/GER-AC atuará por meio do favorecimento da participação de microempresas e empresas de pequeno porte nas licitações públicas realizadas para obras de construção civil do Estado.
 
+**Art. 2º** O PEC/GER-AC atuará por meio do favorecimento da participação de microempresas e empresas de pequeno porte nas licitações públicas e contratações diretas realizadas para obras e serviços de engenharia.
+
 **Parágrafo único.** No âmbito do PEC/GER-AC serão adotadas as providências tratadas nesta lei, em caráter suplementar ao que dispõem os arts. 42 a 49 da Lei Complementar Federal nº 123, de 14 de abril de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte.
 
 **§ 1º** No âmbito do PEC/GER-AC serão adotadas as providências tratadas nesta lei, em caráter suplementar ao que dispõem os arts. 42 a 49 da Lei Complementar Federal nº 123, de 14 de abril de 2006, que institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte. (Transformado pela Lei nº 4.372, de 11/07/2024)
+
+**§ 2º** É permitida a utilização do credenciamento como procedimento auxiliar de contratação.
 
 **Art. 3º** Os processos licitatórios destinados à contratação de obras e serviços de engenharia de até R$ 400.000,00 (quatrocentos mil reais) poderão ser disputados exclusivamente entre microempresas e empresas de pequeno porte.
 
 **Art. 3º** Os processos licitatórios destinados à contratação de obras e serviços de engenharia de até R$ 500.000,00 (quinhentos mil reais) poderão ser disputados exclusivamente entre microempresas e empresas de pequeno porte.
 
+**Art. 3º** Os processos administrativos destinados à contratação de obras e serviços comuns de engenharia de até R$ 500.000,00 (quinhentos mil reais) poderão ser disputados exclusivamente entre microempresas e empresas de pequeno porte.
+
 **Art. 4º** Nas licitações realizadas de acordo com o PEC/GER-AC será assegurada, como critério de desempate, preferência de contratação para microempresas e empresas de pequeno porte cuja sede esteja localizada no município da futura obra.
+
+**Art. 4º** Nos procedimentos realizados no âmbito do PEC/GER-AC será assegurada, como critério de desempate, preferência de contratação para microempresas e empresas de pequeno porte cuja sede esteja localizada no município da futura obra.
 
 **§ 1º** Entende-se por empate, situações em que as propostas apresentadas por microempresas e empresas de pequeno porte, sejam iguais ou até dez por cento superiores à proposta mais bem classificada.
 
@@ -34,11 +42,17 @@ Institui o Programa de Estímulo à Construção Civil para Geração de Emprego
 
 **Parágrafo** **único.** O descumprimento da contratada ao disposto no **caput** implicará resolução automática do contrato, sem prejuízo das sanções previstas no art. 81 da Lei nº 8.666, de 21 de junho de 1993, sendo facultado à administração convocar os licitantes remanescentes, na ordem de classificação, ou revogar a licitação.
 
+**Parágrafo único.** O descumprimento ao disposto no **caput** pela contratada implicará resolução automática do contrato, sem prejuízo das sanções de que trata o art. 90 da Lei Federal nº 14.133, de 1º de abril de 2021, facultando-se à Administração convocar os licitantes remanescentes, na ordem de classificação, ou revogar o procedimento.
+
 **Art. 6º** É obrigatória a exigência do disposto no § 4º do art. 31 da Lei Federal nº 8.666, de 1993, de modo a garantir a capacidade operativa das empresas participantes.
+
+**Art. 6º** É obrigatória a exigência da documentação de que trata o art. 69 da Lei Federal nº 14.133, de 2021, para a garantia a capacidade operativa das empresas participantes.
 
 **Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em licitações cuja soma de valores globais, em que esta tenha se sagrado vencedora, ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
 
 **Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em licitações cuja soma de valores globais, em que esta tenha se sagrado vencedora, ultrapasse o teto de R$ 500.000,00 (quinhentos mil reais).
+
+**Art. 6º-A** Não se admitirá a participação simultânea de mesma microempresa ou empresa de pequeno porte em procedimentos cuja soma de valores globais em que esta tenha se sagrado vencedora ultrapassa o teto de R$ 500.000,00 (quinhentos mil reais).
 
 **Art. 6º-B** Será admitida mais de uma contratação de mesma microempresa ou empresa de pequeno porte no PEC/GER-AC, desde que a soma de valores de seus contratos, simultaneamente, em execução no âmbito do programa, não ultrapasse o teto de R$ 400.000,00 (quatrocentos mil reais).
 
