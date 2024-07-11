@@ -48,6 +48,8 @@ Institui o Regime de Previdência Complementar do Estado para os servidores titu
 
 **§ 1º** O prazo para a opção de que trata o inciso II do **caput** deste artigo será de vinte e quatro meses, contados a partir do início da vigência do regime de previdência complementar, instituído no **caput** do art. 1º desta lei.
 
+**§ 1º** A opção de que trata o inciso II do **caput** deve ser exercida até 30 de junho de 2026.
+
 **§ 2º** O exercício da opção a que se refere o inciso II do **caput** é irrevogável e irretratável, não sendo devida pelo Estado e suas autarquias e fundações públicas qualquer contrapartida referente ao valor dos descontos já efetuados sobre a base de contribuição acima do limite previsto no **caput** deste artigo.
 
 **CAPÍTULO II**
