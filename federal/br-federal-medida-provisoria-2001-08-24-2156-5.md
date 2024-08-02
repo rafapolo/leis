@@ -98,6 +98,8 @@ Art. 7º-A Os riscos resultantes das operações realizadas com recursos do FDNE
 
 Art. 7º-B Os agentes operadores de que trata o art. 6º desta Medida Provisória estão autorizados, nos termos do regulamento do Fundo, a renegociar os termos, os prazos e as demais condições financeiras das operações de crédito cujos riscos são suportados, parcial ou integralmente, pela União, podendo inclusive realizar novos desembolsos.
 
+Parágrafo único. A situação prevista no caput deste artigo não poderá resultar em aumento de risco para o agente operador além daquele já existente em decorrência de operação de crédito contratada até 3 de abril de 2012.
+
 Seção III
 
 Do Conselho Deliberativo para o Desenvolvimento do Nordeste
