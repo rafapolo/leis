@@ -116,11 +116,7 @@ Das Contribuições
 
 Art. 14 As contribuições do patrocinador e do participante incidirão sobre a base de cálculo das contribuições ao RPPS estabelecidas na Lei Complementar Municipal nº 010 de 20 de junho de 2005 que exceder o limite máximo dos benefícios pagos pelo Regime Geral de Previdência Social, observado o disposto no inciso XI do art. 37 da Constituição Federal.
 
-§ 1º A alíquota da contribuição do participante será por ele definida, observado o disposto no regulamento do plano de benefícios.
-
-§ 2º Os participantes poderão realizar contribuições facultativas ou adicionais, de caráter voluntário, sem contrapartida do Patrocinador, na forma do regulamento do plano de benefícios
-
-.
+. (Revogado)
 
 Art. 15. O patrocinador somente se responsabilizará por realizar contribuições em contrapartida às contribuições normais dos participantes que atendam, concomitantemente, às seguintes condições:
 
@@ -134,7 +130,7 @@ parágrafo único do art. 1º desta Lei.
 
 § 2° A contribuição do patrocinador será paritária à do participante, observadas as condições do § 1° deste artigo e no disposto no regulamento do plano de benefícios ou no contrato, ao percentual de 8,5% (oito inteiros e cinco décimos por cento), sobre a parcela que exceder o limite máximo a que se refere o parágrafo único do art. 1° desta Lei.
 
-§ 2º Observadas as condições previstas no § 1º deste artigo e no disposto no regulamento do plano de benefícios, a contribuição do de caráter obrigatório e mensal, correspondente a 100% (cem) por cento das respectivas contribuições básicas, no limite da alíquota definida no artigo 80, § 2°, I, da Lei Complementar n° 010, de 20 de junho de 2005, com alterações posteriores.
+.
 
 § 3º Os participantes que não se enquadrem nas condições previstas nos incisos I e II do caput deste artigo não terão direito à contrapartida do Patrocinador.
 

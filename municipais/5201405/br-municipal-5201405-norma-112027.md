@@ -180,6 +180,8 @@ Das Regras para Aposentadoria
 
 Art. 14 As contribuições do patrocinador e do participante incidirão sobre a base de cálculo das contribuições ao RPPS estabelecidas na Lei Municipal que exceder o limite máximo dos benefícios pagos pelo Regime Geral de Previdência Social, observando o disposto no inciso XI do art. 37 da Constituição Federal.
 
+.
+
 I - a geral ou permanente será concedida ao servidor efetivo, com ingresso regular no serviço público a qualquer tempo, que implementar todos os requisitos pessoais, temporais e funcionais aqui previstos;
 
 II - a de transição se divide em dois tipos:
