@@ -574,6 +574,8 @@ II - tiverem elegido pelo menos quinze Deputados Federais distribuídos em pelo 
 
 § 8º O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão a ser distribuído pelos partidos às respectivas candidatas, deverão ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas, e a distribuição deverá ser realizada conforme critérios definidos pelos respectivos órgãos de direção e pelas normas estatutárias, considerados a autonomia e o interesse partidário. [__](https://www2.camara.leg.br/legin/fed/emecon/2022/emendaconstitucional-117-5-abril-2022-792479-publicacaooriginal-164910-pl.html)
 
+§ 9º Dos recursos oriundos do Fundo Especial de Financiamento de Campanha e do fundo partidário destinados às campanhas eleitorais, os partidos políticos devem, obrigatoriamente, aplicar 30% (trinta por cento) em candidaturas de pessoas pretas e pardas, nas circunscrições que melhor atendam aos interesses e às estratégias partidárias. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-133-22-agosto-2024-796112-publicacaooriginal-172800-pl.html)
+
 TÍTULO III
 
 ## DA ORGANIZAÇÃO DO ESTADO
