@@ -108,9 +108,13 @@ VII - Secretaria de Ciência e Tecnologia - SECTI. (NR)
 
 .........................................................................................................................”
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Fica criado o Adicional de Tecnologia da Informação e Governo Digital - ATIGD para empregados públicos e servidores do quadro da Agência Estadual de Tecnologia da Informação - ATI, com atuação na sede, órgãos e entidades do Poder Executivo Estadual, e considerados aptos em cada ano na avaliação de desempenho funcional da carreira, observados os percentuais fixados nos incisos I a III do § 2º do art. 16 desta Lei Complementar.
 
-Parágrafo único [redação anterior não preservada na fonte]
+I - REVOGADO
+
+II - REVOGADO
+
+Parágrafo único. O critério de aptidão em avaliação de desempenho não será aplicado exclusivamente no período compreendido entre junho de 2022 e a conclusão do ciclo avaliativo subsequente à percepção, assim como para os servidores em estágio probatório ou para os servidores que retornarem de cessão externa.
 
 Art. 3º A partir da sua implementação, em junho de 2022, a ATIGD passa a integrar a base de cálculo para:
 
