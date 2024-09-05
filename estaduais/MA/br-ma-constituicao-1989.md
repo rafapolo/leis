@@ -594,7 +594,7 @@ Estado, dispor sobre todas as matérias da competência do Estado e, em especial
 
 I - tributação, arrecadação e aplicação dos recursos do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Plano estratégico de longo prazo, Plano Plurianual, di- retrizes orçamentárias, orçamento anual, operações de crédito e dívida pública;
 
 III - fixação e modificação do efetivo da Polícia Militar e do Corpo de Bombeiros Militares;
 
@@ -1042,7 +1042,7 @@ Art. 53. Os Poderes Legislativo, Executivo e Judiciário man- terão, de forma i
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 61
 
-I - [redação anterior não preservada na fonte]
+I - avaliar a efetivação da estratégia definida no plano es- tratégico de longo prazo, o cumprimento das metas previstas no Plano Prurianual e a execução dos programas de governo e dos orçamentos do Estado;
 
 II - comprovar a legalidade e avaliar os resultados quanto à eficácia e eficiência da gestão orçamentária, financeira e patrimo- nial, nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;
 
@@ -2036,7 +2036,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 107
 
 § 3° O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º O plano plurianual e os planos e programas estaduais, regionais e setoriais, previstos nesta Constituição, serão elabo- rados em consonância com o Plano Estratégico de Longo Prazo e apreciados pela Assembleia Legislativa.
 
 § 5° A lei orçamentária anual compreenderá:
 
@@ -2067,6 +2067,8 @@ III - [redação anterior não preservada na fonte]
 § 11. A lei do plano estratégico de longo prazo estabelecerá as diretrizes, os objetivos, o ciclo de monitoramento e avaliação, bem como os mecanismos de participação, transparência e go- vernança, visando a melhoria das condições estruturantes para
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 109
+
+um ciclo prolongado de desenvolvimento sustentável, capaz de promover o crescimento econômico, a redução das desigualdades sociais e regionais, além do fortalecimento institucional e ambien- tal do estado.
 
 § 12. O plano estratégico de longo prazo terá duração míni- ma de 20 (vinte) anos, equivalente ao período de 05 (cinco) Planos Plurianuais, alinhado aos princípios da Gestão Democrática Com- partilhada para Resultados e da Participação Cidadã, e elaborado sob a égide do órgão responsável pela gestão do sistema estadual dos instrumentos de planejamento.
 
@@ -2104,7 +2106,7 @@ II - examinar e emitir parecer sobre os planos e programas estaduais, regionais 
 
 § 2° As emendas ao projeto de lei do orçamento anual, ou aos projetos que o modifiquem, somente poderão ser apro- vadas caso:
 
-I - [redação anterior não preservada na fonte]
+I - sejam compatíveis com o Plano Plurianual, com a Lei de Diretrizes Orçamentárias e com o Plano Estratégico de Longo Prazo;
 
 II - indiquem os recursos necessários, admitidos ape- nas os provenientes de anulação de despesa, excluídas as que incidam sobre:
 
@@ -2123,6 +2125,8 @@ b) com os dispositivos do texto do projeto de lei.
 § 3º As emendas ao Projeto de Lei de Diretrizes Orçamentárias
 
 112 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
+
+não poderão ser aprovadas quando incompatíveis com o Plano Plurianual e com o Plano Estratégico de Longo Prazo.
 
 § 4° O Governador do Estado poderá enviar mensagem à Assembleia Legislativa propondo modificação nos projetos a que se refere o artigo anterior, enquanto não iniciada a votação, na Comissão Permanente, da parte objeto da alteração.
 
