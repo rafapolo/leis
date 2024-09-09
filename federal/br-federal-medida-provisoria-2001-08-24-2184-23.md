@@ -92,6 +92,8 @@ II - a Gratificação de Atividade Militar, nas condições estabelecidas na Lei
 
 III - a Pensão Militar, nas condições estabelecidas na Lei nº 3.765, de 4 de maio de 1960, vigente em 28 de dezembro de 2000.
 
+Art. 14. (Revogado)
+
 Art. 15. Os arts. 7º e 13 do Decreto-Lei nº 2.320, de 26 de janeiro de 1987, passam a vigorar com a seguinte redação:
 
 "Art. 7º.....................................................................................
