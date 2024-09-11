@@ -96,6 +96,8 @@ b) processo produtivo básico é o conjunto mínimo de operações, no estabelec
 
 § 14. [(VETADO na Lei nº 13.755, de 10/12/2018)](http://www2.camara.leg.br/legin/fed/lei/2018/lei-13755-10-dezembro-2018-787430-veto-156921-pl.html)
 
+§ 15. Para os produtos de tecnologia da informação e comunicação com reconhecimento de tecnologia desenvolvida no País constantes de projetos que venham a ser aprovados no prazo fixado pelo § 2º do art. 77 da Lei nº 9.532, de 10 de dezembro de 1997, a redução de que trata o caput deste artigo será acrescida de 10 (dez) pontos percentuais.
+
 Art. 8º As mercadorias de origem nacional destinadas à Zona Franca com a finalidade de serem reexportadas para outros pontos do território nacional serão estocadas em armazéns, ou embarcações, sob controle da Superintendência e pagarão todos os impostos em vigor para a produção e circulação de mercadorias no país.
 
 Art. 9º Estão isentas do Imposto sobre Produtos Industrializados (IPI) todas as mercadorias produzidas na Zona Franca de Manaus, quer se destinem ao seu consumo interno, quer à comercialização em qualquer ponto do Território Nacional.
