@@ -26,6 +26,8 @@ Art. 2º O artigo 11 do Decreto-lei nº 352, de 17 de junho de 1968, com suas mo
 
 Art. 3º No caso de parcelamento concedido antes da vigência deste decreto-lei, o saldo devedor será expresso em número de OTN, mediante sua divisão pelo valor desta no dia 1º de março de 1987, dividindo-se essa quantidade pelo número de parcelas vincendas.
 
+Art. 4º (Revogado)
+
 Art. 5º A partir de 1º de março de 1987, as penalidades previstas na legislação tributária, expressas em cruzados, serão convertidas para número de OTN, tomando-se como base de conversão o valor de CZ$ 106,40 (cento e seis cruzados e quarenta centavos).
 
 Art. 6º A base de cálculo do imposto de renda das pessoas jurídicas será convertida em número de OTN, mediante a divisão do valor em cruzados do lucro real, presumido ou arbitrado, pelo valor de uma OTN no mês de encerramento do período-base de sua apuração.
