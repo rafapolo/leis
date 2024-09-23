@@ -21,6 +21,8 @@ DECRETA:<br>
 
 **Art. 1º** Este Decreto regulamenta, no âmbito da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná, a Lei Federal nº 14.133, de 2021 que estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, a aquisição e incorporação de bens ao patrimônio público estadual, os procedimentos para intervenção estatal na propriedade privada e dá outras providências.
 
+**Parágrafo único.** Os órgãos dos Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público e a Defensoria Pública poderão aderir total ou parcialmente à regulamentação de que trata este Decreto.
+
 **Capítulo II**<br>
 
 **DAS DEFINIÇÕES**
@@ -105,13 +107,19 @@ DECRETA:<br>
 
 **XXXIX -** Estrutura de organização da informação - consiste na codificação dos componentes/elementos do modelo, de forma a facilitar o processo de gestão da informação durante todo o ciclo de vida do empreendimento;
 
+**XL -** Etapa - divisão cronológica mais ampla e com objetivos definidos, composta por fases específicas e interdependentes de processos que visam a aquisição de bens, a prestação de serviços em geral ou de engenharia ou arquitetura, a construção de obras ou a execução de convênios;
+
 **XLI -** Evento: ocorrência ou mudança em um conjunto específico de circunstâncias;
+
+**XLII -** Fase - cada subdivisão sequencial de uma etapa, com características próprias, com vista a um resultado específico e parcial nos processos de aquisição de bens, prestação de serviços em geral ou de engenharia ou arquitetura, obras ou de execução de convênios;
 
 **XLIII -** Folha de fechamento - folha de capa do orçamento estimativo na qual, no cabeçalho, deverão estar descritos o nome da obra ou serviço de engenharia e/ou arquitetura a ser executado; sua localização, incluindo coordenadas geográficas; o órgão ou entidade usuária; a data de elaboração do orçamento estimativo e/ou folha de rosto; o número do protocolo integrado; o número do levantamento caso houver e o responsável pelo levantamento com respectivo número de registro no Conselho de Classe;
 
 **XLIV -** Folha resumo - folha que resume os totais parciais de cada etapa dos projetos;
 
 **XLV -** Formato neutro – expressão máxima do conceito Open BIM, formato de arquivo aberto e neutro que visa facilitar a interoperabilidade entre os diferentes profissionais e softwares envolvidos que permite o intercâmbio entre projetos elaborados em diferentes softwares sem perda ou distorção de informação, sendo;
+
+**XLVI -** GMS - Sistema de Gestão de Materiais e Serviços – sistema eletrônico de informações do setor responsável pelo cadastramento e habilitação de pessoas físicas ou jurídicas que desejarem se tornar fornecedores, contratados, credenciados dos órgãos da Administração Direta, autárquica e fundacional da Administração Indireta do Estado do Paraná, bem como para registro dos itens a serem licitados e o gerenciamento da ata de registro de preços e sanções administrativas;
 
 **XLVII -** Gerenciamento de riscos: processo para identificar, analisar, avaliar, tratar, registrar, monitorar e comunicar potenciais eventos ou situações, que visa dar razoável certeza quanto ao alcance dos objetivos da instituição e é composto pelas seguintes etapas:
 
@@ -241,6 +249,8 @@ DECRETA:<br>
 
 **CII -** Termo aditivo - instrumento que tenha por objetivo a modificação do contrato, convênio ou termo de cooperação já celebrado, formalizado durante sua vigência, vedada a alteração do objeto aprovado;
 
+**CIII -** Tomada de contas especial - processo administrativo para apuração dos fatos, identificação dos responsáveis e quantificação do dano, quando constatada omissão do dever de prestar contas ou não comprovação da aplicação dos recursos.
+
 **CIV -** Transferência de recurso - repasses financeiros, transmissão de bens, execução de serviços e toda atividade que possa ser mensurada monetariamente;
 
 **CV -** Unidade descentralizada – unidade recebedora da descentralização do crédito orçamentário;
@@ -291,6 +301,8 @@ Os agentes públicos encarregados das funções essenciais à execução da Lei 
 
 **VII -** verificar a conformidade da proposta em relação aos requisitos estabelecidos no edital;
 
+**VIII-** coordenar a sessão pública e o envio de lances e propostas;
+
 **IX -** verificar e julgar as condições de habilitação;
 
 **X -** conduzir a etapa competitiva dos lances e propostas;
@@ -311,9 +323,13 @@ Os agentes públicos encarregados das funções essenciais à execução da Lei 
 
 **XVIII -** elaborar, em parceria com a equipe de apoio, a ata da sessão da licitação;
 
+**XIX -** instruir e conduzir os procedimentos auxiliares;
+
 **XX -** encaminhar o processo licitatório, devidamente instruído, após a sua conclusão, às autoridades competentes para a homologação e contratação;
 
 **XXI -** propor à autoridade competente a revogação ou a anulação da licitação;
+
+**XXII -** propor à autoridade competente a abertura de procedimento administrativo para apuração de responsabilidade;
 
 **XXIII -** inserir os dados referentes ao procedimento licitatório e/ou à contratação direta no Portal Nacional de Contratações Públicas (PNCP), no sítio oficial da Administração Pública na internet, e providenciar as publicações previstas em lei, quando não houver setor responsável por estas atribuições.
 
@@ -368,6 +384,8 @@ Os agentes públicos encarregados das funções essenciais à execução da Lei 
 **VI -** decidir provisoriamente a suspensão da entrega de bens ou a realização de serviços;
 
 **VII -** efetuar a digitalização e armazenamento dos documentos fiscais e trabalhistas da contratada no sistema GMS, quando couber, bem como no Portal Nacional de Contratações Públicas (PNCP);
+
+**VIII -** preencher o termo de avaliação de contratos administrativos disponibilizado pelo setor responsável pelo sistema de gestão de materiais e serviços;
 
 **IX -** inserir os dados referentes aos contratos administrativos no Portal Nacional de Contratações Públicas (PNCP);
 
@@ -507,6 +525,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **Art. 13.** Caberá à autoridade máxima do órgão ou entidade responsável pela licitação ou contratação, ou a quem delegar, a que se refere este Regulamento, de acordo com as atribuições previstas em Lei, Regulamento e no Regimento Interno do órgão ou da entidade promotora da licitação:
 
+**I -** examinar e decidir as impugnações e os pedidos de esclarecimentos ao edital e aos anexos, quando encaminhados pelo agente de contratação, pregoeiro, ou presidente de Comissão de Contratação; (Revogado)
+
 **II -** promover gestão por competências para o desempenho das funções essenciais à execução da Lei Federal n.º 14.133, de 2021 e deste Regulamento;
 
 **III -** designar o agente de contratação, membros de comissão de contratação e os membros da equipe de apoio;
@@ -517,7 +537,11 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **VI -** decidir os recursos contra os atos do agente de contratação, do pregoeiro ou da comissão de contratação, quando este mantiver sua decisão;
 
+**VII -** adjudicar o objeto da licitação;
+
 **VIII -** homologar o resultado da licitação;
+
+**XI -** aprovar, por meio de despacho motivado, o estudo técnico preliminar e o termo de referência nas contratações para aquisição de bens, prestação de serviços e de obras, a serem realizadas ou não via processo licitatório.
 
 **§ 1º** A autorização para a abertura do processo licitatório é o último ato anterior à publicação do edital;
 
@@ -546,6 +570,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 **Seção I**<br>
 
 **Do Estudo Técnico Preliminar**
+
+**§ 4º** Desde que, conforme demonstrado em estudo técnico preliminar, não sejam causados prejuízos à competitividade do processo licitatório e à eficiência do respectivo contrato, o edital poderá prever a utilização de mão de obra, materiais, tecnologias e matérias-primas existentes no local da execução, conservação e operação do bem, serviço ou obra. (Revogado)
 
 **I -**
 
@@ -579,7 +605,31 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **Art. 19.** O Termo de Referência é o documento elaborado a partir de estudos técnicos preliminares e deve conter o conjunto de elementos necessários e suficientes, com nível de precisão adequado, para caracterizar os serviços a serem contratados ou os bens a serem fornecidos, capazes de permitir à Administração a adequada avaliação dos custos com a contratação e orientar a correta execução, gestão e fiscalização do contrato.
 
+**I -** definição do objeto, incluídos sua natureza, os quantitativos, o prazo do contrato e, se for o caso, a possibilidade de sua prorrogação; (Revogado)
+
+**II -** fundamentação da contratação, que consiste na referência aos estudos técnicos preliminares correspondentes ou, quando não for possível divulgar esses estudos, no extrato das partes que não contiverem informações sigilosas; (Revogado)
+
+**III -** descrição da solução como um todo, considerado todo o ciclo de vida do objeto; (Revogado)
+
+**IV -** requisitos da contratação; (Revogado)
+
+**V -** modelo de execução do objeto, que consiste na definição de como o contrato deverá produzir os resultados pretendidos desde o seu início até o seu encerramento; (Revogado)
+
+**VI -** modelo de gestão do contrato, que descreve como a execução do objeto será acompanhada e fiscalizada pelo órgão ou entidade; (Revogado)
+
+**VII -** critérios de medição e de pagamento; (Revogado)
+
+**VIII -** forma e critérios de seleção do fornecedor; (Revogado)
+
+**IX -** estimativas do valor da contratação, acompanhadas, quando couber, dos preços unitários referenciais, das memórias de cálculo e dos documentos que lhe dão suporte, com os parâmetros utilizados para a obtenção dos preços e para os respectivos cálculos, que devem constar de documento separado e classificado; (Revogado)
+
 **X -** a adequação orçamentária e compatibilidade com a lei de diretrizes orçamentárias e com o plano plurianual;
+
+**XI -** especificação do produto, preferencialmente conforme catálogo eletrônico de padronização, observados os requisitos de qualidade, rendimento, compatibilidade, durabilidade e segurança; (Revogado)
+
+**XII -** indicação dos locais de entrega dos produtos e das regras para recebimentos provisório e definitivo, quando for o caso; (Revogado)
+
+**XIII -** especificação da garantia exigida e das condições de manutenção e assistência técnica, quando for o caso; (Revogado)
 
 **XIV -** avaliação da necessidade de inserir como obrigação do contratado a execução de logística reversa;
 
@@ -814,6 +864,12 @@ Disposições Gerais
 
 **Da Remuneração Variável**
 
+**Art. 44.** Na contratação de obras, fornecimentos e serviços, inclusive de engenharia, poderá ser estabelecida remuneração variável vinculada ao desempenho do contratado, com base em metas, padrões de qualidade, critérios de sustentabilidade ambiental e prazos de entrega definidos no edital de licitação e no contrato. (Revogado)
+
+**§ 1º** O pagamento poderá ser ajustado em base percentual sobre o valor economizado em determinada despesa, quando o objeto do contrato visar à implantação de processo de racionalização, hipótese em que as despesas correrão à conta dos mesmos créditos orçamentários, na forma de regulamentação específica. (Revogado)
+
+**§ 2º** A utilização de remuneração variável será motivada e respeitará o limite orçamentário fixado pela Administração para a contratação. (Revogado)
+
 **Subseção VII**<br>
 
 **Da Antecipação de Pagamento**
@@ -918,6 +974,28 @@ Disposições Gerais
 
 **Das Vedações**
 
+**Art. 53.** As vedações para a disputa de licitação ou participação na execução de contrato deverão observar o art. 14 da Lei Federal nº 14.133, de 2021.
+
+**I -** autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando estes forem os elementos técnicos fundamentais de licitação que versar sobre obra, serviços ou fornecimento de bens a ele relacionados; (Revogado)
+
+**II -** empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários; (Revogado)
+
+**III -** pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta; (Revogado)
+
+**IV -** aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação; (Revogado)
+
+**V -** empresas controladoras, controladas ou coligadas, nos termos da Lei Federal nº 6.404, de 15 de dezembro de 1976, concorrendo entre si; (Revogado)
+
+**VI -** pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista. (Revogado)
+
+**§ 1º** O impedimento de que trata o inciso III do caput deste artigo será também aplicado ao licitante que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante. (Revogado)
+
+**§ 2º** A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a empresa a que se referem os incisos I e II do caput deste artigo poderão participar no apoio das atividades de planejamento da contratação, de execução da licitação ou de gestão do contrato, desde que sob supervisão exclusiva de agentes públicos do órgão ou entidade. (Revogado)
+
+**§ 3º** Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico. (Revogado)
+
+**§ 4º** O disposto neste artigo não impede a licitação ou a contratação de obra ou serviço que inclua como encargo do contratado a elaboração do projeto básico e do projeto executivo, nas contratações integradas, e do projeto executivo, nos demais regimes de execução. (Revogado)
+
 **§ 5º** No regime de aquisição e prestação de serviços associados não há impedimento que a licitação inclua como encargo do contratado a elaboração do anteprojeto ou do projeto básico, a depender do elemento instrutor técnico, além do executivo;
 
 **§ 6º** Para fins do disposto neste artigo, considera-se participação indireta a existência de qualquer vínculo de natureza técnica, comercial, econômica, financeira ou trabalhista entre o autor do projeto, pessoa física ou jurídica, e o licitante ou responsável pelos serviços, fornecimentos e obras, incluindo-se o fornecimento de bens e serviços a estes necessários.
@@ -931,6 +1009,8 @@ Disposições Gerais
 **Subseção I**<br>
 
 **Da Condução do Processo**
+
+**Art. 54.** A licitação, na forma eletrônica ou presencial, será conduzida pelo órgão ou pela entidade promotora da licitação, por intermédio do agente de contratação, do pregoeiro, ou de comissão de contratação. (Revogado)
 
 **Subseção II**<br>
 
@@ -1122,6 +1202,8 @@ Disposições Gerais
 **Art. 61.** A publicidade do instrumento convocatório, sem prejuízo da faculdade de divulgação direta aos fornecedores, cadastrados ou não, será realizada mediante:
 
 **I -** divulgação e manutenção do inteiro teor do ato convocatório e de seus anexos no Portal Nacional de Contratações Públicas (PNCP), nos termos do artigo 54 da Lei Federal n.º 14.133, de 2021;
+
+**II -** publicação de extrato do edital no Diário Oficial do Estado, ou, no caso de consórcio público, do ente de maior nível entre eles, bem como em jornal diário de grande circulação, preferencialmente eletrônico, nos termos do § 1º art. 54 da Lei Federal nº 14.133, de 2021;
 
 **III -** divulgação do instrumento convocatório no sítio eletrônico oficial do órgão ou entidade licitante.
 
@@ -1395,6 +1477,20 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **§ 4º** Para efeito de julgamento da proposta, o retorno econômico é o resultado da economia que se estima gerar com a execução da proposta de trabalho, deduzida a proposta de preço.
 
+**Art. 89.** Nas licitações que adotem o critério de julgamento pelo maior retorrno econômico, deve-se observar ainda o disposto no art. 39 da Lei Federal nº 14.133, de 2021.
+
+**I -** proposta de trabalho, que deverá contemplar: (Revogado)
+
+**a)** as obras, serviços ou bens, com respectivos prazos de realização ou fornecimento; e (Revogado)
+
+**b)** a economia que se estima gerar, expressa em unidade de medida associada à obra, bem ou serviço e expressa em unidade monetária; e (Revogado)
+
+**II -** proposta de preço, que corresponderá a um percentual sobre a economia que se estima gerar durante determinado período, expressa em unidade monetária. (Revogado)
+
+**§ 1º** O edital de licitação deverá prever parâmetros objetivos de mensuração da economia gerada com a execução do contrato, que servirá de base de cálculo para a remuneração devida ao contratado. (Revogado)
+
+**§ 2º** Para efeito de julgamento da proposta, o retorno econômico será o resultado da economia que se estima gerar com a execução da proposta de trabalho, deduzida a proposta de preço. (Revogado)
+
 **§ 3º** Nos casos em que não for gerada a economia prevista no contrato de eficiência:
 
 **I -** A diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
@@ -1412,6 +1508,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 **§ 1º** Mantido o empate, serão utilizados os seguintes critérios de desempate, nesta ordem:
 
 **I -** avaliação do desempenho contratual prévio dos licitantes, para a qual preferencialmente deverão ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos na Lei Federal nº 14.133, de 2021, desde que haja sistema de avaliação instituído;
+
+**II -** desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme art. 331 deste Regulamento;
 
 **III -** desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
 
@@ -1452,6 +1550,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **II -** destinado à atualização de documentos vencidos após a data de recebimento das propostas.
 
+**§ 3º** Quando todos os licitantes forem inabilitados ou todas as propostas forem desclassificadas, a administração poderá fixar aos licitantes o prazo de oito dias úteis para a apresentação de nova documentação ou proposta.
+
 **Art. 93.** Após o encerramento da fase de apresentação de propostas, o agente de contratação, o pregoeiro, ou a comissão de licitação, classificará as propostas por ordem decrescente de vantajosidade.
 
 **§ 1º** Quando a proposta do primeiro classificado estiver acima do orçamento estimado, a comissão de licitação poderá negociar com o licitante condições mais vantajosas à Administração Pública.
@@ -1477,6 +1577,12 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 **III -** à regularidade fiscal, social e trabalhista;
 
 **IV -** à qualificação econômico-financeira.
+
+**Parágrafo único.** As exigências previstas nos incisos I e II do caput do art. 67 da Lei Federal n.º 14.133, de 2021, a critério da Administração, poderão ser substituídas por outra prova de que o profissional ou a empresa possui conhecimento técnico e experiência prática na execução de serviço de características semelhantes, hipótese em que as provas alternativas aceitáveis deverão ser previstas no edital, a critério da Administração, salvo na contratação de obras e serviços de engenharia. (Revogado)
+
+**§ 1º** As exigências previstas nos incisos I e II do caput do art. 67 da Lei Federal nº 14.133, de 2021, a critério da Administração, poderão ser substituídas por outra prova de que o profissional ou a empresa possui conhecimento técnico e experiência prática na execução de serviço de características semelhantes, hipótese em que as provas alternativas aceitáveis deverão ser previstas no edital, a critério da Administração, salvo na contratação de obras e serviços de engenharia.
+
+**§ 2º** Os indicadores previstos no edital serão calculados por exercício, de forma a apresentar dois conjuntos de indicadores relativos a cada período a que se referem as demonstrações contábeis.
 
 **Art. 97.** Será exigida a apresentação dos documentos de habilitação apenas pelo licitante classificado em primeiro lugar.
 
@@ -1554,6 +1660,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **Art. 105.** As impugnações, os pedidos de esclarecimento e os recursos se darão na forma dos artigos 164 ao 168 da Lei Federal n.º 14.133, de 2021, aplicando-se subsidiariamente a Lei nº 20. 656, de 3 de agosto de 2021.
 
+**Parágrafo único.** No caso da inversão de fases prevista no §1º do art. 17 da Lei Federal n. º 14.133, de 2021, os licitantes poderão apresentar recursos após a fase de habilitação e após a fase de julgamento das propostas.
+
 **Seção IX**<br>
 
 **Do Encerramento**
@@ -1619,6 +1727,7 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 **Art. 110.** É facultado à Administração Pública, quando o convocado não assinar o termo de contrato, ou não aceitar ou retirar o instrumento equivalente, no prazo e condições estabelecidos:
 
 **I -** revogar a licitação, sem prejuízo da aplicação das cominações previstas na Lei Federal nº 14.133, de 2021, e neste Regulamento; ou[<br>
+](http://www.planalto.gov.br/ccivil_03/LEIS/L8666cons.htm)
 
 **II -** convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições ofertadas pelo licitante vencedor.
 
@@ -1692,6 +1801,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 **§ 5º** Após o encerramento dos lances, o beneficiário do tratamento diferenciado e favorecido melhor classificado será convocado para apresentar nova proposta de preço no prazo máximo de 5 (cinco) minutos por item em situação de empate, sob pena de preclusão.
 
 **§ 6º** Nas licitações do tipo técnica e preço o direito de preferência será exercido pela forma prevista no instrumento convocatório.
+
+**§ 7º** Caso ocorra a inabilitação ou a desclassificação da empresa considerada vencedora do certame, será realizada uma nova ordem de classificação entre os licitantes remanescentes, e se adotarão novamente os procedimentos previstos nos §§4º e 5º deste artigo, se a situação de empate ocorrer em relação à proposta da nova empresa melhor classificada.
 
 **Seção I**<br>
 
@@ -1895,6 +2006,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 **III -** elaboração do edital de abertura da licitação contendo informações sobre a descrição dos bens, seus valores mínimos, local e prazo para visitação, forma e prazo para pagamento dos bens arrematados, condições para participação e, no que couber, o disposto no art. 58 deste Regulamento;
 
 **IV -** realização da sessão pública em que serão recebidos os lances e, ao final, declarados os vencedores dos lotes licitados.
+
+**§ 1º** O edital poderá estabelecer condições de participação quando houver previsão normativa restringindo a comercialização dos bens leiloados.
 
 **§ 2º** A sessão pública deverá ser realizada preferencialmente de forma eletrônica, por meio de plataforma que assegure a integridade dos dados e informações e a confiabilidade dos atos nela praticados.
 
@@ -2143,6 +2256,8 @@ CAPÍTULO XI<br>
 
 **VII -** as sanções, glosas e extinção do contrato.
 
+**I -** cronograma de execução física com os principais serviços ou bens que a compõem e a previsão estimada do desembolso financeiro para cada etapa ou fase que detalha a solução a ser contratada;
+
 **Art. 166.** O pagamento a ser dispendido pelo contratante deverá ser, preferencialmente, por resultados.
 
 **§ 2º** Excepcionalmente, será admitido o pagamento por hora trabalhada ou por posto de serviço, quando as características do objeto não o permitirem ou as condições forem mais vantajosas para a Administração, hipótese em que deve estar prévia e adequadamente justificada nos respectivos processos.
@@ -2337,13 +2452,105 @@ CAPÍTULO XI<br>
 
 **Da Extinção dos Contratos**
 
+**Art.180.** A extinção dos contratos deve observar o disposto no art. 137 da Lei Federal nº 14.133, de 2021.
+
+**I -** não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos; (Revogado)
+
+**II -** desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior; (Revogado)
+
+**III -** alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato; (Revogado)
+
+**IV -** decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado; (Revogado)
+
+**V -** caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato; (Revogado)
+
+**VI -** atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto; (Revogado)
+
+**VII -** atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas; (Revogado)
+
+**VIII -** razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante; (Revogado)
+
+**IX -** não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz. (Revogado)
+
+**Art. 181.** O contratado terá direito à extinção do contrato nas seguintes hipóteses: (Revogado)
+
+**I -** supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato além do limite permitido no artigo 125 da Lei Federal n.º 14.133, de 2021; (Revogado)
+
+**II -** suspensão da execução do contrato, por ordem escrita da Administração, por prazo superior a 3 (três) meses; (Revogado)
+
+**III -** repetidas suspensões que totalizem 90 (noventa) dias úteis, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas; (Revogado)
+
+**IV -** atraso superior a 2 (dois) meses, contado da emissão da nota fiscal, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos; (Revogado)
+
+**V -** não liberação pela Administração, nos prazos contratuais, de área, local ou objeto, para execução de obra, serviço ou fornecimento, e de fontes de materiais naturais especificadas no projeto, inclusive devido a atraso ou descumprimento das obrigações atribuídas pelo contrato à Administrações relacionadas a desapropriação, a desocupação de áreas públicas ou a licenciamento ambiental. (Revogado)
+
+**§ 1º** As hipóteses de extinção a que se referem os incisos II, III e IV do caput deste artigo observarão as seguintes disposições: (Revogado)
+
+**I -** não serão admitidas em caso de calamidade pública, de grave perturbação da ordem interna ou de guerra, bem como quando decorrerem de ato ou fato que o contratado tenha praticado, do qual tenha participado ou para o qual tenha contribuído; (Revogado)
+
+**II -** assegurarão ao contratado o direito de optar pela suspensão do cumprimento das obrigações assumidas até a normalização da situação, admitido o restabelecimento do equilíbrio econômico-financeiro do contrato. (Revogado)
+
+**§ 2º** Os emitentes das garantias previstas no artigo 96 da Lei Federal n.º 14.133, de 2021, deverão ser notificados pelo contratante quanto ao início de processo administrativo para apuração de descumprimento de cláusulas contratuais. (Revogado)
+
+**Art. 182.** A extinção do contrato poderá ser: (Revogado)
+
+**I -** determinada por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria conduta; (Revogado)
+
+**II -** consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração; (Revogado)
+
+**III -** determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial. (Revogado)
+
+**§ 1º** A extinção determinada por ato unilateral da Administração e a extinção consensual deverão ser precedidas de autorização escrita e fundamentada da autoridade competente e reduzidas a termo no respectivo processo. (Revogado)
+
+**§ 2º** O disposto nos incisos II e na primeira parte do inciso III do caput deste artigo deverão observar as disposições referentes aos Mecanismos Alternativos de Solução de Controvérsias, dispostas no Título VIII deste Regulamento. (Revogado)
+
+**§ 3º** Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos regularmente comprovados que houver sofrido e terá direito a: (Revogado)
+
+**I -** devolução da garantia; (Revogado)
+
+**II -** pagamentos devidos pela execução do contrato até a data de extinção; (Revogado)
+
+**III -** pagamento do custo da desmobilização. (Revogado)
+
+**Art. 183.** A retenção de créditos de que trata o inciso IV do caput do art. 139 da Lei Federal nº 14.133, de 2021, poderá ser estendida a outros contratos celebrados entre a Administração e o contratante, quando os valores retidos no contrato cuja apuração estiver sendo efetuada não forem suficientes para cobrir a estimativa dos prejuízos causados à Administração Pública Estadual e das multas aplicadas, até esse limite.
+
+**I -** assunção imediata do objeto do contrato, no estado e local em que se encontrar, por ato próprio da Administração; (Revogado)
+
+**II -** ocupação e utilização do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução do contrato e necessários à sua continuidade; (Revogado)
+
+**III -** execução da garantia contratual para: (Revogado)
+
+**a)** ressarcimento da Administração Pública por prejuízos decorrentes da não execução; (Revogado)
+
+**b)** pagamento de verbas trabalhistas, fundiárias e previdenciárias, quando cabível; (Revogado)
+
+**c)** pagamento das multas devidas à Administração Pública; (Revogado)
+
+**d)** exigência da assunção da execução e da conclusão do objeto do contrato pela seguradora, quando cabível; (Revogado)
+
+**IV -** retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública Estadual e das multas aplicadas. (Revogado)
+
+**§ 1º** A aplicação das medidas previstas nos incisos I e II do caput deste artigo ficará a critério da Administração, que poderá dar continuidade à obra ou ao serviço por execução direta ou indireta. (Revogado)
+
+**§ 2º** Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa da autoridade máxima competente, conforme o caso. (Revogado)
+
+**§ 3º** A retenção de créditos de que trata o inc. IV do caput deste artigo poderá ser estendida a outros contratos celebrados entre a Administração e o contratante, quando os valores retidos no contrato cuja apuração estiver sendo efetuada não forem suficientes para cobrir a estimativa dos prejuízos causados à Administração Pública Estadual e das multas aplicadas, até esse limite. (Revogado)
+
 **Seção VI**<br>
 
 **Da Publicação do Contrato**
 
+**Art. 184.** Os contratos e seus aditamentos serão divulgados no Portal Nacional de Contratações Públicas e no sítio eletrônico oficial do Estado do Paraná e do órgão ou entidade licitante, nos prazos previstos pela Lei Federal nº 14.133, de 2021.
+
+**I -** 20 (vinte) dias úteis, no caso de licitação; (Revogado)
+
+**II -** 10 (dez) dias úteis, no caso de contratação direta. (Revogado)
+
 **Capítulo XIV**<br>
 
 **DAS PRÁTICAS CONTÍNUAS E PERMANENTES DE CONTROLE PREVENTIVO**
+
+**Parágrafo único.** O descumprimento das obrigações previstas nos incisos I a IV do caput deste artigo poderá culminar na aplicação das sanções aos agentes públicos responsáveis pela gestão de riscos, assegurado o devido processo legal, sem prejuízo da responsabilização penal, civil e por improbidade administrativa.
 
 **Art. 188.** As contratações públicas sujeitam-se às seguintes linhas de defesa:
 
@@ -2501,6 +2708,8 @@ CAPÍTULO XI<br>
 
 **§ 1º** A notificação conterá, no mínimo, a descrição dos fatos imputados, o dispositivo pertinente à infração, a identificação do licitante ou contratado ou os elementos pelos quais se possa identificá-los.
 
+**§ 2º** A apuração dos fatos e apreciação da defesa será feita preferencialmente por servidor estável ou empregado público designado ou comissão composta por esses agentes públicos, a quem caberá a elaboração de Relatório Final conclusivo quanto à existência de responsabilidade do licitante ou contratado, em que resumirá as peças principais dos autos, opinará sobre a licitude da conduta, indicará os dispositivos legais violados e remeterá o processo à autoridade instauradora, para julgamento.
+
 **§ 3º** No processo administrativo simplificado de que trata esse artigo, é dispensada manifestação jurídica da Procuradoria-Geral do Estado.
 
 **§ 4º** O licitante poderá apresentar, junto à defesa, eventuais provas que pretenda produzir.
@@ -2520,6 +2729,10 @@ CAPÍTULO XI<br>
 **§ 2º** A infração poderá ser imputada, solidariamente, aos administradores e sócios que possuam poderes de administração, se houver indícios de envolvimento no ilícito, como também à pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, seguindo o disposto para a desconsideração direita da personalidade jurídica.
 
 **§ 3º** O processo poderá ser instaurado exclusivamente contra administradores e sócios que possuem poderes de administração, das pessoas jurídicas licitantes ou contratadas, se identificada prática de subterfúgios, visando burlar os objetivos legais da própria sanção administrativa.
+
+**Art. 202.** A Comissão Processante será composta por dois ou mais servidores estáveis dos quadros da Administração Pública estadual, com atribuição de conduzir o processo e praticar todos os atos necessários para elucidação dos fatos, inclusive com poderes decisórios sobre os atos de caráter instrutório.
+
+**§ 1º** Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estáveis, a comissão a que se refere o caput deste artigo será composta de dois ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, três anos de tempo de serviço no órgão ou entidade.
 
 **§ 2º** A Comissão Processante, diante de elementos que possam revelar prudente a responsabilização de terceiros não previstos no §2º do art. 201 deste Regulamento, deve solicitar a abertura de outro processo contra elas ou o aditamento do ato de autorização do processo em curso, remetendo-se os autos à autoridade competente para apreciação e, sendo o caso, instauração do processo em face de outros sujeitos.
 
@@ -2825,6 +3038,10 @@ CAPÍTULO XI<br>
 **§ 3º** Os credenciados convocados para apresentar a documentação referida no caput deste artigo participarão normalmente, quando for o caso, dos sorteios de demandas ou das convocações feitas pelo órgão ou entidade contratante.
 
 **§ 4º** O resultado da análise prevista no caput deste artigo será publicado na forma do §1º do art. 236 deste Regulamento.
+
+**Art. 238.** A cada 12 doze meses ou prazo inferior, o órgão ou entidade contratante poderá realizar chamamento público para novos interessados, republicando o edital.
+
+**Parágrafo único.** Se houver necessidade de alterações nas regras, condições ou minutas, deverá ser providenciado novo credenciamento de todos os interessados.
 
 **Da Manutenção do Credenciamento**
 
@@ -3266,6 +3483,8 @@ CAPÍTULO XI<br>
 
 **Art. 293.** O órgão ou entidade interessado poderá solicitar ao órgão gerenciador a realização de registro de preços específicos ou solicitar a inclusão de novos itens, encaminhando-lhe, observadas as normas expedidas pelos órgãos gerenciadores, conforme o caso:
 
+**§ 2º** A pesquisa de mercado e cotações de preços, formando o preço máximo do bem ou serviço deverá ser realizada pelo órgão demandante na forma estabelecida neste Regulamento, quando o procedimento for por ele iniciado, devendo o órgão gerenciador ratificar os valores cotados.
+
 **§ 3º** Havendo alteração no quantitativo após a realização de procedimento público de intenção de registro de preços, o órgão gerenciador deverá analisar e revisar as cotações encaminhadas pelo órgão participante, levando em consideração a economia de escala.
 
 **Art. 294.** Compete ao órgão ou entidade participante:
@@ -3297,6 +3516,8 @@ CAPÍTULO XI<br>
 **§ 6º** Na licitação para registro de preços não é necessária a indicação de dotação orçamentária, que somente será exigida para a efetivação da contratação.
 
 **§ 7º** A licitação para o registro de preços para obras poderá prever que no mesmo contrato sejam adotados, simultaneamente e em serviços diversos, dois regimes de empreitada previstos em lei, conforme o § 2.º do art. 491 deste Regulamento.
+
+**§ 10.** O servidor responsável pela realização da pesquisa de preços deverá ser identificado nos autos do processo e assinar o mapa de formação de preços, responsabilizando-se pela pesquisa de preços realizada e pelo preço estabelecido no instrumento convocatório ou no instrumento oriundo de contratação direta.
 
 **Art. 297.** Além das exigências previstas no caput do art. 82, da Lei Federal n.º 14.133, de 2021, o edital de licitação para Registro de Preços contemplará, no mínimo, o seguinte:
 
@@ -3339,7 +3560,35 @@ CAPÍTULO XI<br>
 
 **Art. 298.** Homologada a licitação, o licitante melhor classificado será convocado para assinar a ata de registro de preços, no prazo e nas condições estabelecidas no edital da licitação, podendo este prazo ser prorrogado uma vez, por igual período, desde que ocorra motivo justificado aceito pela Administração.
 
+**§ 1º** O prazo de vigência da ata de registro de preços, contado a partir da publicação do extrato da ata no Portal Nacional de Contratações Públicas e Diário Oficial do Estado, será de 1 (um) ano, e poderá ser prorrogado, por igual período, desde que comprovado que as condições e o preço permanecem vantajosos. (Revogado)
+
 **§ 2º** A convocação para assinar a ata de registro de preços obedecerá a ordem de classificação na licitação correspondente.
+
+**Art. 299.** A ata de registro de preços terá vigência de um ano, passível de prorrogação por igual período.
+
+**§ 1º** O prazo de vigência inicial conta-se a partir da publicação do extrato da ata no Portal Nacional de Contratações Públicas.
+
+**§ 2º** Na prorrogação da vigência inicial da ata de registro de preços pode haver a renovação dos quantitativos registrados em relação a cada item, até o limite do quantitativo original.
+
+**§ 3º** A prorrogação independe da existência de saldo em relação aos itens que a compõem.
+
+**§ 4º** O prazo de prorrogação é uno, observado o seguinte:
+
+**I -** admite-se a prorrogação antecipada da ata quando houver o esgotamento de, ao menos, um de seus itens;
+
+**II -** a prorrogação de um item implica prorrogação dos demais, na mesma data;
+
+**III -** a prorrogação da ata em relação a item cujo saldo tenha esgotado implica na prorrogação da ata em relação aos demais, na mesma data;
+
+**IV -** havendo prorrogação antecipada, o prazo de um ano conta-se a partir daquela data, aplicando-se para todos os itens.
+
+**§ 5º** O ato de prorrogação do prazo de vigência da ata de registro de preços depende do preenchimento dos seguintes requisitos:
+
+**I -** comprovação que as condições previstas e os preços registrados permanecem vantajosos;
+
+**II -** indicação expressa do termo inicial e final do prazo de prorrogação e do quantitativo renovado em relação a cada item, que poderá ser parcial ou total.
+
+**Parágrafo único.** O ato de prorrogação da vigência da ata deverá indicar expressamente o prazo de prorrogação e o quantitativo renovado. (Revogado)
 
 **Art. 300.** A existência de preços registrados não obriga a Administração a firmar as contratações que deles possam advir, facultada a realização de licitação específica para a aquisição pretendida, sendo assegurado ao beneficiário do registro preferência de fornecimento ou contratação em igualdade de condições.
 
@@ -3525,6 +3774,8 @@ CAPÍTULO XI<br>
 
 **Das Disposições Gerais**
 
+**Art. 325.** Caberá aos órgãos de consultoria jurídica e de controle interno, no âmbito de suas respectivas atuações, o apoio no desempenho das funções essenciais à execução do disposto na Lei Federal nº 14.133, de 2021, com enfoque na atuação preventiva e resolutiva das questões controversas surgidas durante os procedimentos licitatórios e de celebração de convênios ou termos de cooperação.
+
 **§ 1º** Para a realização de suas atividades, os órgãos a que se refere o caput deste artigo deverão ter acesso irrestrito aos documentos e às informações necessárias à realização dos trabalhos, inclusive aos documentos classificados pelo órgão ou entidade nos termos da Lei Federal nº 12.527, de 18 de novembro de 2011, e do Decreto nº 10.285, de 25 de fevereiro de 2014.[<br>
 ](http://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12527.htm)
 
@@ -3539,6 +3790,8 @@ CAPÍTULO XI<br>
 **Art. 327.** Quando constatadas irregularidades no metaprocesso da contratação, os órgãos de consultoria jurídica e de controle interno indicarão, de forma expressa, os vícios encontrados, com a devida motivação.
 
 **§ 1º** Se a irregularidade apontada tiver natureza meramente formal, serão adotadas medidas para o seu saneamento.
+
+**§ 2º** Caso constatada irregularidade que configure dano à Administração, serão adotadas as providências necessárias para a apuração das infrações administrativas, cabendo ainda ao controle interno a devida comunicação à Controladoria-Geral do Estado, Ministério Público, e ao respectivo Tribunal de Contas competente, bem como envio das cópias dos documentos cabíveis para a apuração de ilícitos de sua competência.
 
 **§ 3º** Faculta-se aos órgãos a que se refere o caput deste artigo a sugestão de medidas de aperfeiçoamento dos controles preventivos e de capacitação dos agentes públicos responsáveis por licitações em cada um dos órgãos da Administração Direta e Indireta.
 
@@ -4172,6 +4425,8 @@ CAPÍTULO XI<br>
 
 **§ 4º** Nos autos do processo da contratação correspondente, deverá haver o registro da relação de fornecedores que foram consultados e não enviaram propostas como resposta à solicitação de que trata o caput deste artigo.
 
+**§ 5º** Excepcionalmente, desde que devidamente justificado, será admitida pesquisa de preço com prazo de resposta inferior a cinco dias.
+
 **Art. 370.** Não serão admitidas estimativas de preços obtidas em sítios de leilão ou de intermediação de vendas.
 
 **Art. 371.** Desde que justificado, o orçamento estimado da contratação poderá ter caráter sigiloso, sem prejuízo da divulgação do detalhamento dos quantitativos e das demais informações necessárias para a elaboração das propostas, salvo na hipótese de licitação cujo critério de julgamento for por maior desconto.
@@ -4197,6 +4452,8 @@ CAPÍTULO XI<br>
 **c)** do cumprimento das obrigações trabalhistas, correspondentes à última nota fiscal ou fatura que tenha sido paga pela Administração, inclusive dos documentos elencados no art. 357 deste Regulamento, e conforme estabelecido no instrumento contratual.
 
 **II -** em todos os casos:
+
+**a)** da regularidade fiscal, constatada através de consulta on-line ao Sistema de Gestão de Materiais e Serviços - GMS, através do módulo Cadastro Unificado de Fornecedores do Estado do Paraná, nominalmente Certificado de Regularidade de Situação Fiscal - CRF, ou na impossibilidade de acesso ao referido Sistema, mediante consulta aos sites eletrônicos oficiais.
 
 **§ 2º** O descumprimento das obrigações trabalhistas, previdenciárias e as relativas ao FGTS ensejará a retenção do pagamento dos valores em débito, sem prejuízo das sanções cabíveis, ou da eventual execução de garantia prestada, nos termos legais.
 
@@ -4833,6 +5090,8 @@ CAPÍTULO XI<br>
 
 **Art. 423.** Não será admitida a contratação de cooperativas ou instituições sem fins lucrativos cujo estatuto e objetivos sociais não prevejam ou não estejam de acordo com o objeto contratado.
 
+**Parágrafo único.** Quando da contratação de cooperativas ou instituições sem fins lucrativos, a subcontratação do objeto é admitida apenas parcialmente, desde que motivada sob a ótica do interesse público e com os seus limites devidamente fixados pelo contratante, não podendo a atuação do contratado transformar-se em mera intermediação ou administração de contrato.
+
 **Seção VIII**<br>
 
 **Da Contratação de Serviços Continuados**
@@ -4962,6 +5221,8 @@ CAPÍTULO XI<br>
 
 **X -** a possibilidade de utilização de materiais recicláveis na execução da obra.
 
+**Parágrafo único.** Quando couber, deverá ser obtido perante o órgão ambiental competente a licença prévia ambiental como condição para a elaboração do projeto básico.
+
 **Art. 435.** As contratações de obras e serviços de engenharia e/ou arquitetura devem respeitar, ainda, questões, legislação, procedimentos e normas relativas à:
 
 **I -** disposição final ambientalmente adequada dos resíduos da construção civil gerados pelas obras e serviços de engenharia e/ou arquiteturas contratados;
@@ -5074,7 +5335,11 @@ CAPÍTULO XI<br>
 
 **Art. 444.** O estudo técnico preliminar deverá ser realizado por profissional. ou por equipe ou comissão de profissionais com prerrogativa legal na área de engenharia ou arquitetura, de acordo com regulamentação federal das referidas profissões, ou por equipe técnica coordenada por profissional com essas características, e observar os critérios estabelecidos no §1º do art. 441 deste Regulamento, para fins de recomendação de aprovação.
 
+**Art. 445.** Após realizado o estudo preliminar, o responsável pela sua elaboração ou o coordenador da equipe responsável o submeterá à análise e deliberação da autoridade competente do órgão ou entidade interessada pelo empreendimento, para aprovação.
+
 **Parágrafo único.** Concluído o estudo técnico preliminar e selecionada a alternativa e soluções técnicas mais adequadas, será elaborado relatório circunstanciado, contendo a descrição e avaliação da opção selecionada e os elementos descritos no art. 446 deste Regulamento.
+
+**Art. 446.** A equipe técnica do órgão ou entidade responsável pela elaboração do estudo técnico preliminar, deverá realizar vistoria, in loco, da área onde se pretende executar a obra de engenharia e/ou arquitetura, para que obtenha todas as informações necessárias e suficientes para orientar o planejamento, podendo contar com auxílio do órgão ou entidade da Administração Pública com capacidade técnica relativa ao objeto que se pretende contratar, devendo conter, no mínimo, os seguintes elementos:
 
 **I -** o órgão ou entidade interessada no empreendimento público;
 
@@ -5405,6 +5670,8 @@ CAPÍTULO XI<br>
 **II -** composição dos custos unitários quando diferirem daqueles constantes dos sistemas de referências adotados nas licitações; e
 
 **III -** detalhamento das Bonificações e Despesas Indiretas - BDI e dos Encargos Sociais - ES.
+
+**§ 1º** No caso da contratação integrada prevista no inciso V do art. 46 da Lei Federal nº 14.133, de 2021, o licitante que ofertou a melhor proposta deverá apresentar o valor do lance vencedor distribuído pelas etapas do cronograma físico, definido no ato de convocação e compatível com o critério de aceitabilidade por etapas previsto no §5º do art. 475 deste Regulamento.
 
 **§ 2º** Salvo quando aprovado relatório técnico conforme previsto no §5º do art. 56 da Lei Federal n. º 14.133, de 2021, o licitante da melhor proposta deverá adequar os custos unitários ou das etapas propostos aos limites previstos nos §2º, §4º ou §5º do art. 475 deste Regulamento sem alteração do valor global da proposta, sob pena de aplicação do art. 193 deste Regulamento.
 
@@ -6247,6 +6514,8 @@ DOS BENS IMÓVEIS<br>
 
 **Art. 543.** São requisitos para a aquisição imobiliária por compra, pela Administração Pública Estadual, no mínimo:
 
+**I -** prévia autorização legislativa, conforme dispõe o art. 53, inciso XIV, da Constituição Estadual, mediante interesse público justificado; (Revogado)
+
 **II -** prévia consulta do órgão ou entidade pública estadual interessado junto à Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, a fim de que seja informado sobre a disponibilidade de imóvel do Estado do Paraná para atender suas necessidades de instalação.
 
 **III -** solicitação da autoridade máxima do órgão ou entidade envolvido, com a devida justificativa do interesse público para a escolha do imóvel;
@@ -6611,9 +6880,13 @@ DOS BENS IMÓVEIS<br>
 
 **§ 2º** A unidade competente deverá elaborar o seu respectivo dirigente ou titular deverá aprovar o cálculo do reajuste, bem como autorizar o pagamento do aluguel atualizado e de seus consectários.
 
+**§ 3º** O demonstrativo dos cálculos será publicado na Imprensa Oficial do Estado, no prazo de até 20 (vinte) dias de sua aprovação. (Revogado)
+
 **Seção II**<br>
 
 **Procedimentos**
+
+**Art. 587.** O processo de locação será iniciado por meio de requerimento à Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná, conforme modelo aprovado pela unidade administrativa da secretaria responsável pela gestão do patrimônio imobiliário do Estado do Paraná, contendo:
 
 **I -** justificativa para a locação do imóvel;
 
@@ -6682,6 +6955,12 @@ DOS BENS IMÓVEIS<br>
 **XIII -** minuta do contrato de locação, conforme modelo aprovado pela unidade administrativa da secretaria responsável pela gestão do patrimônio imobiliário do Estado do Paraná;
 
 **XIV -** manifestação jurídica sobre a adequação jurídica da minuta do contrato, do edital de licitação ou de sua dispensa ou inexigibilidade.
+
+**Art. 590.** Recebido o requerimento de que trata o artigo anterior, a Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná verificará a existência de imóvel ocioso que atenda as necessidades apresentadas, que será imediatamente informada ao interessado caso localizada. (Revogado)
+
+**§ 1º** Aceito o imóvel, a Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná providenciará a transferência da carga patrimonial do imóvel para o interessado. (Revogado)
+
+**§ 2º** Confirmada a inexistência de imóvel disponível ou se, justificadamente, o localizado pela Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná for recusado pelo interessado, será processada a solicitação de locação do imóvel e encaminhada para deliberação do Titular do órgão ou entidade solicitante, com vistas a autorizar a locação. (Revogado)
 
 **Art. 591.** Autorizada a locação, competirá ao interessado providenciar:
 
@@ -6781,6 +7060,8 @@ DOS BENS IMÓVEIS<br>
 
 **Parágrafo único.** As minutas de contrato e de termos aditivos para serem instituídas pela Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná deverão observar as normas do Decreto n.º 3.203, de 25 de dezembro de 2015, ou as que o substituir.
 
+**Art. 607.** Enquanto não aprovados os novos modelos de formulários e termos aditivos, a Secretaria de Estado responsável pela gestão do patrimônio do Estado do Paraná poderá editar ato permitindo a utilização daqueles constantes no Manual de Procedimentos para Locações de Imóveis, aprovado pelo Decreto nº 3.540 de 29 de novembro de 2019, no que não for contrário às normas do presente Regulamento.
+
 **Capítulo III**<br>
 
 **LOCAÇÃO SOB DEMANDA**
@@ -6813,6 +7094,8 @@ DOS BENS IMÓVEIS<br>
 
 **V -** prova de que a junção do serviço de locação com o de execução indireta do projeto e ou obra enseja economia de escala e que a locação sob encomenda não ofende o princípio do parcelamento do objeto, conforme inciso VIII do art. 18 da Lei Federal n.º 14.133, de 2021;
 
+**VI -** demonstração da compatibilidade do preço exigido com aqueles praticados no mercado, à época da efetiva locação do imóvel, com base em parecer técnico elaborado por Engenheiro ou Arquiteto integrante do quadro de servidores do órgão ou entidade interessada, preferencialmente, ou da Secretaria de Estado das Cidades – SECID, quando o órgão ou entidade não dispuser desses profissionais em seu quadro funcional.
+
 **VII -** estabelecimento antecipado dos valores máximo e mínimo admitidos, em razão da necessária previsão de dotação orçamentária;
 
 **VIII -** demonstração de que as necessidades de instalação e localização condicionam a escolha de determinado imóvel, nos casos que a licitação for inexigível, em respeito ao inciso IV, do art. 67, da Lei nº 20.656, de 2021.
@@ -6820,6 +7103,8 @@ DOS BENS IMÓVEIS<br>
 **Capítulo IV**<br>
 
 **ALIENAÇÃO E CONCESSÃO DE DIREITO REAL DE USO**
+
+**Art. 610.** A alienação de bens da Administração Pública do Estado do Paraná, subordinada à existência de interesse público devidamente justificado, será precedida de avaliação, segundo normas técnicas aplicáveis, e obedecerá às seguintes normas:
 
 **I -** tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, exigirá autorização legislativa e dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
 
@@ -6836,6 +7121,8 @@ DOS BENS IMÓVEIS<br>
 **f)** alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis residenciais construídos, destinados ou efetivamente usados em programas de habitação ou de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
 
 **g)** alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis comerciais de âmbito local, com área de até 250 m² (duzentos e cinquenta metros quadrados) e destinados a programas de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
+
+**II -** tratando-se de bens móveis, dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
 
 **a)** doação, permitida exclusivamente para fins e uso de interesse social, após avaliação de oportunidade e conveniência socioeconômica em relação à escolha de outra forma de alienação, ou ainda em caso de inservibilidade ou desnecessidade;
 
@@ -7002,6 +7289,8 @@ DOS BENS IMÓVEIS<br>
 **Do Uso Privativo**
 
 **Art. 624.** O usuário do bem público é obrigado a conservá-lo como se seu próprio fora, não podendo usá-lo senão de acordo com o disposto no termo ou contrato pertinente, sob pena de responder por perdas e danos.
+
+**Parágrafo único.**  O usuário não poderá cobrar do proprietário as despesas feitas com o uso e gozo do bem.
 
 **Art. 625.** Se duas ou mais pessoas forem simultaneamente usuárias de um bem público, ficarão solidariamente responsáveis para com o proprietário do bem.
 
@@ -7334,6 +7623,8 @@ DOS BENS IMÓVEIS<br>
 
 **§ 1º** O objeto do convênio deve contemplar o empreendimento como um todo, de forma a garantir o alcance de sua funcionalidade e o atendimento ao interesse público.
 
+**§ 2º** Na aquisição de equipamento ou execução de obras públicas em apoio à prestação de serviço público ou atividade administrativa, o plano de trabalho aprovado conterá parâmetros objetivos para caracterizar o cumprimento do objeto.
+
 **Art. 665.** O convênio que acarrete acessão ou benfeitoria não removível, adquirida com recursos provenientes de sua celebração, deverá conter cláusula de reversão patrimonial válida até a depreciação integral do bem ou a amortização do investimento nas hipóteses de ocorrer desvio de finalidade na aplicação dos recursos ou extinção ou cessação de atividades. (Revogado)
 
 **Parágrafo único.** Havendo bens móveis ou bens removíveis, o convênio deverá conter cláusula adicional que os grave de inalienabilidade. (Revogado)
@@ -7450,6 +7741,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **Art. 675.** O edital do chamamento público especificará, no mínimo:
 
+**I -** a programação orçamentária que autoriza e viabiliza a celebração do convênio;
+
 **II -**  objeto do convênio;
 
 **III -** as datas, os prazos, as condições, o local e a forma de apresentação das propostas;
@@ -7463,6 +7756,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **VII -** a minuta do instrumento por meio do qual será celebrado o convênio;
 
 **VIII -** prazo para impugnação do edital.
+
+**Parágrafo único.** São vedadas, nos atos de convocação, cláusulas ou condições que comprometam, restrinjam ou frustrem o seu caráter competitivo em decorrência de qualquer circunstância impertinente ou irrelevante para o específico objeto do convênio.
 
 **Art. 676.** O edital deverá ser amplamente divulgado em página do sítio eletrônico oficial da Administração Pública, com antecedência mínima de 30 (trinta) dias.
 
@@ -7600,6 +7895,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **§ 1º** A transferência de recursos financeiros destinados ao cumprimento do objeto do convênio obedecerá ao plano de trabalho previamente aprovado, tendo por base o cronograma de desembolso, cuja elaboração terá como parâmetro para a definição das parcelas, o detalhamento da execução física do objeto e a programação financeira estadual.
 
+**§ 3º** Quando o objeto não puder ser definido por metas quantitativas e/ou qualitativas, conforme descrito no inciso III deste artigo, a autoridade competente do Órgão ou Entidade poderá, mediante justificativa, estabelecer parâmetros alternativos para avaliar o desempenho do acordo de acordo com a natureza específica do objeto em questão.
+
 **Art. 682.** Quando o objeto do convênio envolver a aquisição de bens ou a prestação de serviços em geral, deverá ser apresentado orçamento preliminar que demonstre a compatibilidade com os valores praticados no mercado.
 
 **Art. 683.** Em caso de obra e serviço de engenharia e arquitetura, o plano de trabalho deverá conter:
@@ -7702,6 +7999,10 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **XII -** transferência de recursos às entidades privadas sem fins lucrativos que tenham como dirigentes ou controladores:
 
+**a)** membros do Poder Executivo do concedente dos recursos ou do Legislativo Municipal ou Estadual, conforme o caso, bem como seus respectivos cônjuges, companheiros e parentes em linha reta, colateral ou por afinidade até o 3º grau;
+
+**b)** servidor público vinculado ao Poder Executivo do concedente dos recursos ou do Legislativo Municipal ou Estadual, conforme o caso, bem como seus respectivos cônjuges, companheiros e parentes em linha reta, colateral ou por afinidade até o 3º grau, salvo se comprovada a inexistência de conflito com o interesse público.
+
 **Capítulo VII**<br>
 
 **DA PUBLICIDADE**
@@ -7742,6 +8043,10 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **Art. 690.** A contrapartida, quando houver, deverá ser depositada, no mínimo, proporcionalmente, na mesma data da liberação da primeira ou da única parcela da transferência ou conforme estabelecido no termo de convênio ou no cronograma de desembolso.
 
 **§ 1º** O valor da contrapartida do convenente, quando prevista em bens ou serviços, deverá ser expresso em moeda corrente nacional.
+
+**Art. 691.** O saldo final da conta específica deverá ser recolhido pelo convenente à conta do concedente ou de acordo com o estipulado pelo termo de convênio, observada a legislação aplicável. (Revogado)
+
+**Parágrafo único.** Para determinação do saldo a ser restituído, a comprovação das despesas ocorrerá, primeiramente, sobre o montante da contrapartida financeira. (Revogado)
 
 **Capítulo IX**<br>
 
@@ -7948,6 +8253,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **II -** regulares com ressalvas, quando evidenciada impropriedade ou outra falta de natureza formal de que não resulte dano ao erário;
 
 **III -** irregulares com a determinação da imediata instauração de Tomada de Contas Especial.
+
+**Art. 715.** Constatada irregularidade ou inadimplência na apresentação da prestação de contas e na comprovação de resultados, a administração pública estadual adotará as providências administrativas preliminares previstas no art. 194 da Lei nº 20.656, de 3 de agosto de 2021.
 
 **TÍTULO VIII**<br>
 
