@@ -2346,6 +2346,8 @@ d) a alteração da organização e da divisão judiciárias;
 
 III - aos Tribunais de Justiça julgar os juízes estaduais e do Distrito Federal e Territórios, bem como os membros do Ministério Público, nos crimes comuns e de responsabilidade, ressalvada a competência da Justiça Eleitoral.
 
+Parágrafo único. Nos Tribunais de Justiça compostos de mais de 170 (cento e setenta) desembargadores em efetivo exercício, a eleição para os cargos diretivos, de que trata a alínea "a" do inciso I do _caput_ deste artigo, será realizada entre os membros do tribunal pleno, por maioria absoluta e por voto direto e secreto, para um mandato de 2 (dois) anos, vedada mais de 1 (uma) recondução sucessiva. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-134-24-setembro-2024-796285-publicacaooriginal-173094-pl.html)
+
 Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do poder público.
 
 Art. 98. A União, no Distrito Federal e nos Territórios, e os Estados criarão:
