@@ -795,3 +795,9 @@ FGS-1
 TOTAL
 
 184
+
+I - 1 (um) o quantitativo máximo de que trata o art. 3º da Lei Complementar nº 293, de 2014, relativamente às atividades de Direção Geral, privativas do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE, previstas no inciso II do art. 50-A da [Lei Complementar nº 107, de 2008](https://legis.alepe.pe.gov.br/?lc1072008); e
+
+II - 1 (um) o quantitativo máximo de que trata o art. 3º da Lei Complementar nº 293, de 2014, relativamente às atividades de Assessoria e Gerência, privativas do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE, previstas no inciso IV do art. 50-A da [Lei Complementar nº 107, de 2008](https://legis.alepe.pe.gov.br/?lc1072008).
+
+Parágrafo único. O disposto neste artigo será regulamentado por meio de decreto do Poder Executivo.

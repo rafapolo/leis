@@ -72,13 +72,97 @@ II - prioridade da apuração e do lançamento dos créditos tributários, bem c
 
 III - recebimento de informações de interesse fiscal oriundas de órgãos e entidades da Administração Pública, dos contribuintes e das instituições financeiras.
 
+Art. 7º-A. O Fundo de Aperfeiçoamento das Atividades Fazendárias - FAAF, criado pelo art. 12 da [Lei nº 11.333, de 3 de abril de 1996](https://legis.alepe.pe.gov.br/?lo113331996), fica disciplinado na forma desta Lei Complementar.
+
+Art. 7º-B. O FAAF, de natureza financeira, tem por finalidade o aparelhamento, a modernização, o incentivo e o gerenciamento das atividades de fiscalização, lançamento e cobrança administrativa, execução da política financeira do Estado, desenvolvimento funcional dos servidores das carreiras integrantes do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE e atender aos encargos inerentes ao desenvolvimento e aperfeiçoamento das atividades de que trata esta Lei Complementar.
+
+Art. 7º-C. O FAAF visa promover as seguintes ações:
+
+I - qualificação dos servidores do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE;
+
+II - aperfeiçoamento dos processos de trabalho e da gestão dos recursos humanos e materiais, e
+
+III - realização de outras atividades relacionadas à finalidade do Fundo.
+
+Art. 7º-D. Constituem recursos do FAAF:
+
+I - 5% (cinco por cento) do ingresso de recursos não recolhidos na forma e nos prazos estabelecidos em lei e de regularização de débitos, não inscritos em dívida ativa, decorrentes do exercício das atividades previstas nesta Lei Complementar;
+
+II - outros recursos resultantes de dotações específicas consignadas na lei orçamentária anual ou em créditos adicionais;
+
+III - transferências de outros Fundos;
+
+IV - receitas decorrentes de aplicações financeiras de seus recursos;
+
+V - recursos resultantes da celebração de contratos, convênios, consórcios ou outros ajustes;
+
+VI - contribuições, subvenções e outros valores destinados a propiciar o aperfeiçoamento da administração tributária, e
+
+VII - saldo de exercícios anteriores.
+
+§ 1º Para efeito do disposto no inciso I do _caput_ deste artigo, será considerado o valor apurado no último balancete da receita fechado ou outro documento que cumpra a finalidade.
+
+§ 2º O valor correspondente a 25% (vinte e cinco por cento) das despesas anuais do FAAF será transferido para utilização no exercício seguinte e destinado à estabilização financeira do Fundo e a outras despesas dentro de sua finalidade, conforme Resolução do Conselho de que trata o art. 7º-E.
+
+§ 3º Ao final de cada exercício financeiro, o saldo que exceda ao valor referido no § 2º será revertido ao Tesouro Estadual.
+
+§ 4º O Conselho de que trata o art. 7º-E poderá realizar a reversão do saldo a que se refere o § 3º no decorrer do exercício financeiro respeitado, no mínimo, o percentual estabelecido no § 2º como saldo do Fundo.
+
+§ 5º O prazo máximo para o encaminhamento dos créditos tributários, devidamente constituídos do Imposto sobre Circulação de Mercadorias e Prestação de Serviço - ICMS, para inscrição em dívida ativa será de 90 (noventa) dias. Ato do Poder Executivo disciplinará os prazos relativamente aos demais impostos, a ser expedido no prazo de 60 (sessenta) dias contados a partir da publicação desta Lei Complementar.
+
+Art. 7º-E. Fica criado o Conselho de Administração Fazendária - CONSAF, no âmbito da Secretaria da Fazenda do Estado de Pernambuco.
+
+§ 1º Compete ao CONSAF:
+
+I - gerir os recursos do FAAF e sua destinação;
+
+II - elaborar e definir as normas operacionais do FAAF;
+
+III - fiscalizar e acompanhar a execução das despesas do FAAF, e
+
+IV - editar demais atos necessários ao cumprimento das finalidades do FAAF.
+
+§ 2º Integram o CONSAF:
+
+I - o Secretário da Fazenda, que o presidirá;
+
+II - o Coordenador do Controle do Tesouro Estadual, na qualidade de Vice-Presidente;
+
+III - o Coordenador da Administração Tributária Estadual;
+
+IV - o Presidente do Tribunal Administrativo-Tributário do Estado;
+
+V - o Superintendente Jurídico da Fazenda;
+
+VI - o Diretor Geral de Administração Financeira do Estado;
+
+VII - 1 (um) representante do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE, indicado pelo Sindicato que o represente, e
+
+VIII - 1 (um) representante do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE, indicado pelo Secretário da Fazenda.
+
+§ 3º Os membros do CONSAF, exceto aquele indicado na forma do inciso VIII do § 2º, terão direito a voto, na forma estabelecida no seu regimento interno.
+
+§ 4º A Secretaria de Fazenda adotará todas as providências necessárias para a instituição do CONSAF.
+
+§ 5º Cabe ao CONSAF elaborar o seu Regimento Interno em até 90 (noventa) dias contados a partir de sua instituição.
+
+§ 6º As resoluções do colegiado referido no _caput_, que ensejem elevação dos gastos com pessoal ou despesas com a concessão ou ampliação de benefícios, a qualquer título, observados os normativos de regência, serão submetidas, indispensavelmente, à análise e deliberação da Câmara de Política de Pessoal - CPP, de que trata o art. 18 da [Lei Complementar nº 141, de 3 de setembro de 2009](https://legis.alepe.pe.gov.br/?lc1412009), sob pena de constituírem ato administrativo nulo de pleno direito.
+
+Art. 7º-F. Os recursos do FAAF, nos termos de resolução do CONSAF, podem ser destinados ao custeio de verbas de caráter indenizatório aos servidores ativos, aposentados e pensionistas das carreiras integrantes do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE.
+
+§ 1º Os valores das verbas com fundamento no _caput_ serão discriminados e fixados por resolução do CONSAF.
+
+§ 2º O valor total das verbas fundamentadas no _caput_ fica limitado a 10,82% (dez vírgula oitenta e dois por cento), a partir de junho de 2024; a 11,28% (onze vírgula vinte e oito por cento), a partir de junho de 2025 e a 15,45% (quinze vírgula quarenta e cinco por cento), a partir de junho de 2026, da remuneração bruta do AFTE, Classe II – Referência 16, do Quadro do Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE.
+
+§ 3º Para efeito de cálculo da remuneração bruta referida no § 2º, será considerado o percentual máximo da Gratificação por Resultados do GOATE - GRG, conforme art. 44, § 2º, inciso III, “e”, o percentual da Gratificação de Risco de Vida, conforme art. 47, inciso I, e o percentual estabelecido para a Gratificação de Operações Fiscais, nos termos do art. 47, inciso II, “a”.
+
 **CAPÍTULO III**
 
 **CARREIRAS DO GOATE - ESTRUTURA, INGRESSO E MOVIMENTAÇÃO**
 
 Art. 8º O Grupo Ocupacional Administração Tributária do Estado de Pernambuco - GOATE é composto de:
 
-I - [redação anterior não preservada na fonte]
+I - 1.050 (um mil e cinquenta) vagas do cargo público de Auditor Fiscal do Tesouro Estadual - AFTE;
 
 II - 23 (vinte e três) cargos de Julgador Administrativo-Tributário do Tesouro Estadual - JATTE.
 
@@ -88,9 +172,9 @@ II - 23 (vinte e três) cargos de Julgador Administrativo-Tributário do Tesouro
 
 Art. 9º Os cargos de AFTE são estruturados em série de classes, compreendendo as seguintes classes e quantitativos, observado o disposto no art. 61:
 
-I - [redação anterior não preservada na fonte]
+I - Auditor Fiscal do Tesouro Estadual - AFTE I, 300 (trezentas) vagas; e
 
-II - [redação anterior não preservada na fonte]
+II - Auditor Fiscal do Tesouro Estadual - AFTE II, 750 (setecentos e cinquenta) vagas.
 
 Parágrafo único. A classe de AFTE I é composta das referências 1 a 8 e a de AFTE II, das referências 9 a 16.
 
@@ -216,9 +300,11 @@ I - licença para desempenho de mandato classista, com direito à percepção in
 
 a) 05 (cinco) servidores para sindicato;
 
-b) [redação anterior não preservada na fonte]
+b) 1 (um) servidor para associações;
 
 c) 01 (um) servidor para a federação nacional;
+
+d) 1 (um) servidor para central sindical de servidores públicos;
 
 II - licença para tratamento de saúde, licença por motivo de doença em pessoa da família e licença para adoção, concedidas nos termos e condições previstos no Estatuto dos Funcionários Públicos Civis do Estado de Pernambuco - [Lei nº 6.123, de 20 de julho de 1968](https://legis.alepe.pe.gov.br/?lo61231968), e alterações, com direito à contagem do tempo de afastamento para todos os efeitos legais;
 
@@ -227,6 +313,8 @@ III - licença para atividade política, concedida nos termos da legislação el
 § 1º Para fins do disposto no inciso II do caput, o afastamento decorrente de licença por motivo de doença em pessoa da família somente será considerado de efetivo exercício nas hipóteses em que for remunerado com a totalidade dos vencimentos previstos no art. 41.
 
 § 2º O servidor licenciado nos termos do inciso III do caput deverá apresentar à Secretaria da Fazenda o registro de sua candidatura, no prazo de 05 (cinco) dias úteis do respectivo recebimento, sob pena de devolução dos valores percebidos a título de remuneração, sem prejuízo de outras sanções administrativas cabíveis.
+
+§ 3º Para fins do disposto no inciso I do _caput_, enquanto não for indicado o representante previsto na alínea “d”, fica a referida vaga em disponibilidade da entidade prevista na alínea “b”.
 
 Art. 19. Aos titulares dos cargos do GOATE também é assegurado, quando aposentados, o direito de portarem documento de identificação específico expedido pela Secretaria da Fazenda, em modelo próprio, definido em portaria.
 
@@ -350,6 +438,8 @@ Art. 28. A progressão funcional consiste na mudança do servidor da referência
 
 Art. 29. As progressões serão realizadas anualmente, em data definida em portaria do Secretário da Fazenda.
 
+§ 1° (REVOGADO)
+
 § 2º Serão habilitados à progressão os servidores que cumprirem o interstício mínimo de 12 (doze) meses na referência e que obtiverem resultado satisfatório na avaliação de desempenho.
 
 § 3º A pontuação final do servidor será obtida pela nota da avaliação de desempenho.
@@ -431,6 +521,8 @@ Art. 41. Compõem os vencimentos dos titulares dos cargos do GOATE as seguintes 
 I - vencimento-base, cujos valores são os constantes do Anexo II, aos quais se incorporará o valor da parcela mencionada no art. 7º, inciso I, da [Lei nº 11.333, de 3 de abril de 1996](https://legis.alepe.pe.gov.br/?lo113331996), e alterações;
 
 II - Gratificação por Resultados do GOATE - GRG;
+
+III (REVOGADO)
 
 § 1º O vencimento-base constitui a parte fixa da estrutura remuneratória dos cargos do GOATE.
 
@@ -522,11 +614,23 @@ IV - do valor devido nos termos do inciso III, 50% (cinqüenta por cento) serão
 
 § 4º A partir de 1º de julho de 2012, fica incorporado ao vencimento-base dos cargos previstos no Anexo II o valor equivalente à diferença, mensal, entre os percentuais de GRG estabelecidos nas alíneas “a” e “b” do inciso III do § 2º.
 
+§ 5º As metas de que trata este artigo serão estipuladas tendo como base o valor da receita decorrente de impostos estaduais prevista na lei orçamentária anual, conforme disciplinado em portaria do Secretário da Fazenda.
+
 Art. 45. O disposto nesta Subseção é extensivo aos aposentados e pensionistas dos cargos do GOATE.
 
 **Subseção II**
 
 **Participação no ingresso de receita proveniente de multas**
+
+Art. 46 (Revogado)
+
+§ 1° (Revogado)
+
+I (Revogado)
+
+II (Revogado)
+
+§ 2° (Revogado)
 
 **Seção II**
 
@@ -611,6 +715,22 @@ IV - 15% (quinze por cento) para Assessoria e Gerência; e
 V - 6,5% (seis e meio por cento) para Chefia.
 
 Parágrafo único. A verba de que trata o caput não será computada para efeito da aposentadoria do servidor.
+
+Art. 50-B (Revogado)
+
+I\-(Revogado)
+
+a) (Revogado)
+
+b) (Revogado)
+
+II- (Revogado)
+
+III- (Revogado)
+
+IV- (Revogado)
+
+Parágrafo único. (Revogado)
 
 **CAPÍTULO VI**
 
