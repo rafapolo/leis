@@ -262,6 +262,10 @@ Art. 23. O desenvolvimento funcional do servidor dar-se-á por progressão, nos 
 
 § 2º A progressão dar-se-á pelo critério de merecimento, aferido mediante avaliação do desempenho funcional do servidor, a ser disciplinada em decreto, e ao atendimento dos requisitos dos arts. 24 e 25.
 
+§ 3° (REVOGADO)
+
+§ 4° (REVOGADO)
+
 Art. 24. O desenvolvimento funcional fica condicionado ao atendimento cumulativo dos seguintes requisitos por parte do servidor:
 
 I - estar em efetivo exercício funcional das atribuições do cargo, ou cedido nos termos do art. 9º;
@@ -270,7 +274,7 @@ II - não estar em disponibilidade ou no exercício de mandato eletivo, ressalva
 
 III - não ter estado, nos últimos 12 (doze) meses, em licença para tratar de interesse particular;
 
-IV - [redação anterior não preservada na fonte]
+IV - não ter sofrido suspensão disciplinar nos últimos 12 (doze) meses;
 
 V - não ter faltado injustificadamente ao serviço, nos últimos 12 (doze) meses.
 

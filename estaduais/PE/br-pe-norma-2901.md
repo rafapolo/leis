@@ -246,7 +246,7 @@ II - não estar em disponibilidade ou no exercício de mandato eletivo, ressalva
 
 III - não ter estado, nos últimos 12 (doze) meses, em licença para tratar de interesse particular;
 
-IV - [redação anterior não preservada na fonte]
+IV - não ter sofrido suspensão disciplinar nos últimos 12 (doze) meses;
 
 V - não ter faltado injustificadamente ao serviço, nos últimos 12 (doze) meses.
 
