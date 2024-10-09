@@ -832,7 +832,7 @@ a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um 
 
 b) quando for aplicada pena privativa de liberdade por tempo superior a quatro anos nos demais casos.
 
-II - [redação anterior não preservada na fonte]
+II - a incapacidade para o exercício do poder familiar, da tutela ou da curatela nos crimes dolosos sujeitos à pena de reclusão cometidos contra outrem igualmente titular do mesmo poder familiar, contra filho, filha ou outro descendente, tutelado ou curatelado, bem como nos crimes cometidos contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código;
 
 III - a inabilitação para dirigir veículo, quando utilizado como meio para a prática de crime doloso.
 
@@ -843,6 +843,8 @@ III - a inabilitação para dirigir veículo, quando utilizado como meio para a 
 I - aplicados os efeitos previstos nos incisos I e II do caput deste artigo;
 
 II - vedadas a sua nomeação, designação ou diplomação em qualquer cargo, função pública ou mandato eletivo entre o trânsito em julgado da condenação até o efetivo cumprimento da pena;
+
+III - automáticos os efeitos dos incisos I e II do caput e do inciso II do § 2º deste artigo.
 
 CAPÍTULO VII
 
@@ -1174,9 +1176,17 @@ Aumento de pena
 
 § 7º
 
+Feminicídio
+
+Art. 121-A. Matar mulher por razões da condição do sexo feminino:
+
+Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos.
+
 § 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve:
 
 I - violência doméstica e familiar;
+
+II - menosprezo ou discriminação à condição de mulher.
 
 § 2º A pena do feminicídio é aumentada de 1/3 (um terço) até a metade se o crime é praticado:
 
@@ -1187,6 +1197,12 @@ II - contra pessoa menor de 14 (catorze) anos, maior de 60 (sessenta) anos, com 
 III - na presença física ou virtual de descendente ou de ascendente da vítima;
 
 IV - em descumprimento das medidas protetivas de urgência previstas nos incisos I, II e III do caput do art. 22 da Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha);
+
+V - nas circunstâncias previstas nos incisos III, IV e VIII do § 2º do art. 121 deste Código.
+
+Coautoria
+
+§ 3º Comunicam-se ao coautor ou partícipe as circunstâncias pessoais elementares do crime previstas no § 1º deste artigo.
 
 Art. 121-B. Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar.
 
@@ -1520,6 +1536,8 @@ IV - contra criança, adolescente, pessoa maior de 60 (sessenta) anos ou pessoa 
 
 § 2º Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena. [(Parágrafo vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
+§ 3º Se o crime é cometido contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código, aplica-se a pena em dobro.
+
 Exclusão do crime
 
 Art. 142. Não constituem injúria ou difamação punível:
@@ -1589,6 +1607,8 @@ Art. 147. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro mei
 Pena - detenção, de um a seis meses, ou multa.
 
 § 1º Se o crime é cometido contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código, aplica-se a pena em dobro.  [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
+
+§ 2º Somente se procede mediante representação, exceto na hipótese prevista no § 1º deste artigo.
 
 Perseguição
 
