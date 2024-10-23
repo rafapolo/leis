@@ -594,6 +594,12 @@ médica oficial.
 
 **§ 3º** Os períodos de licença-prêmio já adquiridos e não gozados pelo servidor que for aposentado serão objeto de indenização por parte do Ministério Público.
 
+**§ 4º** A licença-prêmio poderá ser indenizada se, por necessidade de serviço, houver indeferimento do seu gozo, observada a disponibilidade orçamentária e financeira.
+
+**§ 5º** Para fins de indenização dos §§ 3º e 4º deste artigo, somente poderão ser computados os períodos de tempo de efetivo exercício dentro do MPAC.
+
+**§ 6º** A procuradoria-geral de Justiça poderá editar ato normativo disciplinando a gestão da licença-prêmio, inclusive para evitar o acúmulo excessivo de períodos.
+
 **Art. 72.** O servidor efetivo, que ocupar cargo em comissão, função de direção ou chefia, ficará afastado durante o gozo da licença-prêmio, com todos os direitos e vantagens inerentes ao cargo.
 
 **Art. 73.** Não se concederá licença-prêmio ao servidor que durante período aquisitivo:
@@ -613,6 +619,12 @@ médica oficial.
 **Parágrafo único.** As faltas injustificadas retardarão a concessão da licença prevista neste artigo, na proporção de um mês para cada falta.
 
 **Art. 74.** O direito de requerer licença-prêmio não prescreve, nem está sujeito a caducidade, operando-se a regra quinquenal somente nos casos de aposentação ou falecimento em serviço, havendo saldo não usufruído, hipóteses nas quais o servidor, ou seus sucessores, devem requerer administrativamente a indenização.
+
+**Art. 74.** O direito de requerer licença-prêmio não prescreve, nem está sujeito a caducidade.
+
+**§ 1º** Dos períodos de licença-prêmio já adquiridos e não gozados pelo servidor que vier a falecer, apenas um período será convertido em pecúnia, em favor dos seus beneficiários da pensão, observado o prazo de cinco anos para o requerimento administrativo.
+
+**§ 2º** Nos casos de aposentação, havendo saldo não usufruído, apenas um período será convertido em pecúnia, observado o prazo de cinco anos para o requerimento administrativo.
 
 **Seção X**
 
