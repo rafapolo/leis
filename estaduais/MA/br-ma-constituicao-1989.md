@@ -554,7 +554,7 @@ Art. 28. Ao Poder Legislativo fica assegurada autonomia funcional, administrativ
 
 Art. 28-A. A consultoria jurídica e a representação judicial, no que couber, do Poder Legislativo, bem como a supervisão dos seus serviços de assessoramento jurídico são exercidas pelos procuradores que integram a Procuradoria Geral da Assembleia Legislativa, vinculada à Mesa Diretora.
 
-Art. 28-B [redação anterior não preservada na fonte]
+Art. 28-B. Os deputados que forem demandados judicial- mente podem requerer à Mesa Diretora que a consultoria jurídica e a representação judicial sejam feitas pela Procuradoria Geral da Assembleia, caso a ação judicial se refira exclusivamente ao exercício da atividade parlamentar.
 
 Art. 28-C. A Direção Superior da Assembleia Legislativa
 
@@ -1306,7 +1306,7 @@ XII - o Juiz de Direito residirá na sede da comarca de que seja titular, salvo 
 
 XIII - a criação e a classificação de comarcas obedecerão a critérios estabelecidos na lei, tendo por base a população, o movi- mento forense, a receita tributária e as condições locais de acesso;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - nenhuma comarca terá mais de cinco termos judiciários, inclusive o da sede;
 
 XV - o número de cartórios extrajudiciais será fixado em lei complementar, respeitados os seguintes critérios:
 
@@ -1700,7 +1700,7 @@ I - Polícia Militar;
 
 II - Polícia Civil;
 
-III - [redação anterior não preservada na fonte]
+III - Corpo de Bombeiros Militar;
 
 IV - Polícia Penal.
 
@@ -1734,13 +1734,15 @@ I -; (Revogado)
 
 II -. (Revogado)
 
-Art. 116 [redação anterior não preservada na fonte]
+Art. 116. O Corpo de Bombeiros Militar, órgão central do sistema de defesa civil do Estado será estruturado por lei espe- cial e tem as seguintes atribuições:
 
 I - estabelecer e executar a política estadual de defesa civil,
 
 94 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-II - [redação anterior não preservada na fonte]
+articulada com o sistema nacional de defesa civil;
+
+II - estabelecer e executar as medidas de prevenção e com- bate a incêndio.
 
 Art. 116-A. À Polícia Penal, vinculada ao órgão gestor do sistema penitenciário estadual, incumbe a promoção da segurança dos estabelecimentos penais.
 
@@ -2050,6 +2052,8 @@ III - o orçamento da seguridade social, abrangendo todas as entidades e órgão
 
 108 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+remissões, subsídios e benefícios de natureza financeira, tributária e creditícia;
+
 § 7° Os orçamentos previstos no § 5°, I e II, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter-regionais, segundo critério populacional.
 
 § 8° A lei orçamentária anual não conterá dispositivo estra- nho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para a abertura de créditos suple- mentares e contratações de operações de crédito, ainda que por antecipação da receita nos termos da lei.
@@ -2060,7 +2064,7 @@ I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração
 
 II - estabelecer normas de gestão financeira e patrimonial da administração direta e indireta, bem como condições para a instituição e funcionamento de fundos.
 
-III - [redação anterior não preservada na fonte]
+III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados, quando houver impedi- mentos legais e técnicos para a realização do disposto no § 1° do art. 136-B.
 
 § 10. O projeto de lei orçamentária de iniciativa do Poder Executivo resultará das propostas parciais de cada Poder, bem como do Ministério Público e Tribunal de Contas do Estado.
 
@@ -2080,17 +2084,17 @@ Art. 136-A. (Declarado inconstitucional, em controle con- centrado, pelo Tribuna
 
 § 3° (Declarado inconstitucional, em controle concentra- do, pelo Tribunal de Justiça do Maranhão na Ação Direta de Inconstitucionalidade n° 0011182009, DJe de 16 de novembro de 2009).
 
-Art. 136-B [redação anterior não preservada na fonte]
+Art. 136-B. As emendas parlamentares individuais ao Projeto de Lei Orçamentária serão aprovadas até o limite de 0,86% (zero vírgula oitenta e seis por cento) da Receita Corrente Líquida rea- lizada no exercício anterior, deduzidas as receitas extraordinárias decorrentes de circunstâncias excepcionais.
 
 110 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° É obrigatória a execução orçamentária e financeira míni- ma da metade dos créditos constantes da Lei Orçamentária Anual destinados às emendas parlamentares individuais, ressalvados os casos de impedimentos de ordem técnica, legal ou derivado de situações de calamidade pública.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° O projeto de lei orçamentária encaminhado pelo Poder Executivo conterá uma reserva específica para atendimento de programações decorrentes de emendas individuais, observando as limitações dispostas na Lei de Responsabilidade Fiscal e na Constituição Federal.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° A não utilização dos créditos orçamentários previstos no §1° deste artigo, bem como os empenhos cancelados em aten- dimento ao princípio da anualidade, nos termos da Lei Federal n°4.320/64, não implicará em reposição dos referidos créditos nos anos subsequentes.
 
-§ 4° [redação anterior não preservada na fonte]
+§ 4° Se for verificado que a reestimativa da receita e da des- pesa poderá resultar no não cumprimento da meta de resultado fiscal estabelecida na Lei de Diretrizes Orçamentárias, o montante previsto no § 1° deste artigo poderá ser reduzido em até a mesma proporção da limitação incidente sobre o conjunto das despesas discricionárias.
 
 § 5° Considera-se equitativa a execução das programações de caráter obrigatório que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria. (Re- dação dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)
 
@@ -2134,7 +2138,7 @@ não poderão ser aprovadas quando incompatíveis com o Plano Plurianual e com o
 
 § 6° Os recursos que, em decorrência de veto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes, poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica autorização legislativa.
 
-Art. 137-A [redação anterior não preservada na fonte]
+Art. 137-A. A transferência a municípios, de recursos esta- duais decorrentes de programações incluídas na Lei Orçamen- tária Anual por emenda parlamentar, nos termos do art. 136-B, poderá ser feita por meio de uma das seguintes modalidades:
 
 I - Transferência especial;
 
@@ -3166,7 +3170,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 161
 
 violência, crueldade e opressão.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º É vedado o contingenciamento das dotações orçamen- tárias especificamente consignadas para a educação, a saúde e a assistência social de crianças e adolescentes, bem assim de manutenção dos Conselhos de Direitos da Criança e do Adoles- cente e da Assistência Social, como também dos Fundos a eles vinculados.
 
 § 2° Para assegurar a equidade de acesso, caberá aos Mu- nicípios criar e manter uma estrutura que ofereça condições suficientes para o funcionamento regular dos Conselhos Tutela- res, observada, preferencialmente, a proporção mínima de um Conselho para cada cem mil habitantes.
 
@@ -3464,13 +3468,13 @@ Art. 49.. (Revogado)
 
 Parágrafo único.. (Revogado)
 
-Art. 49-A [redação anterior não preservada na fonte]
+Art. 49-A. Fica instituído o Fundo para Conservação e Recu- peração do Acervo Arquitetônico do Centro Histórico de São Luís do Maranhão, com o objetivo de custear programas e projetos governamentais de recuperação e conservação dos prédios do centro histórico de São Luís do Maranhão inscritos no Patrimônio Mundial e tombados pelo Governo Federal.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° O Fundo será constituído por até 0,2% (dois décimos por cento) da parcela pertencente ao Estado do Imposto sobre operações relativas à circulação de mercadorias e sobre pres- tações de serviços de Transporte Interestadual, Intermunicipal e de Comunicação - ICMS, arrecadado, bem como por recursos financeiros decorrentes de doações, legados, convênio e transfe- rências.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° O Fundo a que se refere o caput desse artigo será administrado por um comitê gestor que terá sua composição e atribuições regulamentadas em lei complementar.
 
-§ 3° [redação anterior não preservada na fonte]
+§ 3° O Poder Executivo publicará demonstrativo bimestral da execução orçamentária, discriminando as fontes e a aplicação dos recursos do Fundo.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 177
 
@@ -3520,13 +3524,13 @@ Art. 53. Os recursos do Fundo são rotativos, não se rever- tendo os saldos do 
 
 Art. 54. Fica instituído, para vigorar até o ano de 2025, no âmbito do Poder Executivo Estadual, o Fundo Estadual de Desen- volvimento da Agricultura Familiar, a ser regulamentado por meio de lei complementar, com o objetivo de proporcionar recursos financeiros para o apoio às atividades de agricultura familiar no território maranhense, na forma de investimentos diretos nas comunidades rurais e de financiamentos aos produtores rurais enquadrados nessa categoria.
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° O Fundo previsto neste artigo terá Conselho Consul- tivo e de acompanhamento que contará com a participação de representantes da sociedade civil, nos termos da lei complemen- tar.
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° O Poder Executivo publicará demonstrativo bimestral da execução orçamentária, discriminando as fontes e aplicações dos recursos do Fundo.
 
-Art. 55 [redação anterior não preservada na fonte]
+Art. 55. Compõem o Fundo Estadual de Desenvolvimento da Agricultura Familiar:
 
-I - [redação anterior não preservada na fonte]
+I - 0,10% (dez décimos por cento) da receita corrente líqui- da realizada no exercício anterior;
 
 II - dotações orçamentárias próprias do Estado; (Redação
 
@@ -3534,21 +3538,21 @@ II - dotações orçamentárias próprias do Estado; (Redação
 
 dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)
 
-III - [redação anterior não preservada na fonte]
+III - dotações, repasses, subvenções, doações, contribuições ou quaisquer outras transferências de pessoas físicas ou jurídicas de direito público ou privado do País ou do Exterior;
 
 IV - verbas resultantes de convênios e acordos com entida- des públicas municipais, estaduais, federais e estrangeiras; (Re- dação dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)
 
-V - [redação anterior não preservada na fonte]
+V - outras receitas, a serem definidas na regulamentação por lei complementar;
 
-VI - [redação anterior não preservada na fonte]
+VI - os retornos e resultados de suas aplicações;
 
-VII - [redação anterior não preservada na fonte]
+VII - o resultado da remuneração dos recursos momenta- neamente não aplicados, calculado com base em indexador ofi- cial;
 
 VIII - outros recursos que lhe venham ser atribuídos; (Re- dação dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. Aos recursos integrantes do Fundo de que trata este artigo não se aplicam o disposto no art. 138, inciso IV, da Constituição do Estado do Maranhão, assim como qualquer desvinculação de recursos orçamentários.
 
-Art. 56 [redação anterior não preservada na fonte]
+Art. 56. Os recursos do Fundo Estadual de Desenvolvimento da Agricultura Familiar são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da fazenda estadual.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 181
 
@@ -3556,17 +3560,17 @@ Art. 57.. (Revogado)
 
 Parágrafo único.. (Revogado)
 
-Art. 58 [redação anterior não preservada na fonte]
+Art. 58. Compõe o Fundo Estadual da Pessoa com Deficiên- cia:
 
-I - [redação anterior não preservada na fonte]
+I - Dotações orçamentarias próprias do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Doações, repasses, subvenções, contribuições ou quais- quer outras transferências de Pessoas Físicas ou Jurídicas de Di- reito Público ou Privado do país ou exterior;
 
-III - [redação anterior não preservada na fonte]
+III - verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais, federais e estrangeiras;
 
-IV - [redação anterior não preservada na fonte]
+IV - outras receitas, a serem definidas na regulamentação do referido fundo.
 
-Art. 59 [redação anterior não preservada na fonte]
+Art. 59. Os recursos do Fundo Estadual da Pessoa com De- ficiência são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
 Art. 60.. (Revogado)
 
@@ -3574,53 +3578,55 @@ Parágrafo único.. (Revogado)
 
 Art. 61. Compõe o Fundo Estadual de Enfrentamento à Violência Contra a Mulher:
 
-I - [redação anterior não preservada na fonte]
+I - Dotações orçamentarias próprias do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Doações, repasses, subvenções, contribuições ou quais- quer outras transferências de Pessoas Físicas ou Jurídicas de Di- reito Público ou Privado do país ou exterior;
 
-III - [redação anterior não preservada na fonte]
+III - verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais, federais e estrangeiras;
 
-IV - [redação anterior não preservada na fonte]
+IV - outras receitas, a serem definidas na regulamentação do referido fundo.
 
 Art. 62. Os recursos do Fundo Estadual de Enfrentamento à Violência Contra a Mulher são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual. (Re- dação dada pela Emenda Constitucional n° 99, de 29 de outubro de 2024)
 
-Art. 63 [redação anterior não preservada na fonte]
+Art. 63. É instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual para Transplantes de Tecidos, Órgãos e Partes do Corpo Humano a ser regulado por lei complementar, com o objetivo de garantir e valorizar a pluralidade e a singularidade das pessoas, assegurar direitos e criar oportunidades para o cidadão que tenha a necessidade de realizar um transplante de tecido, órgão ou parte do corpo humano.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Fundo previsto neste artigo será admi- nistrado por um Conselho Consultivo e de acompanhamento que contará com a participação de representantes da sociedade civil, nos termos da Lei.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 183
 
-Art. 64 [redação anterior não preservada na fonte]
+Art. 64. Compõe o Fundo Estadual para Transplantes Tecidos, Órgãos e Partes do Corpo Humano:
 
-I - [redação anterior não preservada na fonte]
+I - Dotações orçamentárias próprias do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Doações, repasses, subvenções, contribuições ou quais- quer outras transferências de Pessoas Físicas ou Jurídicas de Di- reito Público ou Privado do país ou exterior;
 
-III - [redação anterior não preservada na fonte]
+III - verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais, federais e estrangeiras;
 
-IV - [redação anterior não preservada na fonte]
+IV - outras receitas, a serem definidas na regulamentação do referido fundo.
 
-Art. 65 [redação anterior não preservada na fonte]
+Art. 65. Os recursos do Fundo Estadual para Transplantes Tecidos, Órgãos e Partes do Corpo Humano são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
-Art. 66 [redação anterior não preservada na fonte]
+Art. 66. É instituído, no âmbito do Poder Executivo Estadual, o Fundo Estadual de Proteção aos Animais, a ser regulado por Lei Complementar, com objetivo de garantir maior eficácia às políticas públicas de proteção aos animais, cujos recursos serão exclusivamente aplicados em ações destinadas à assistência e fomento as políticas públicas de proteção dos animais no Estado do Maranhão.
 
 Parágrafo único. O Fundo previsto no presente artigo terá Conselho Consultivo e de acompanhamento que contará com a participação de representantes da sociedade civil, nos termos da
 
 184 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-Art. 67 [redação anterior não preservada na fonte]
+lei.
 
-I - [redação anterior não preservada na fonte]
+Art. 67. Compõem o Fundo Estadual de Proteção aos Ani- mais:
 
-II - [redação anterior não preservada na fonte]
+I - recursos provenientes de sanções pecuniárias resultan- tes das condenações, multas ou indenizações, determinadas ou aplicadas em razão de quaisquer ações judiciais, que impliquem a obrigação de ressarcir danos aos direitos dos animais;
 
-III - [redação anterior não preservada na fonte]
+II - multas aplicadas pela autoridade administrativa, tendo em vista o cometimento de infrações aos direitos dos animais;
 
-IV - [redação anterior não preservada na fonte]
+III - rendimentos auferidos da aplicação dos recursos do Fundo;
 
-V - [redação anterior não preservada na fonte]
+IV - dotações orçamentárias próprias do Estado que sejam a ele destinado;
 
-VI - [redação anterior não preservada na fonte]
+V - receitas de convênios, consórcios, contratos ou outros ajustes celebrados com órgãos ou entidades de direito público ou privado, nacionais ou estrangeiras;
+
+VI - contribuições, doações, legados ou outros atos de pes- soas físicas ou jurídicas de direito público ou privado, nacionais ou estrangeiras;
 
 VII - transferências do Fundo de Defesa dos Direitos Difusos, nos termos da Lei Federal n° 7.347, de 24 de julho de 1985, e de
 
@@ -3628,25 +3634,25 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 185
 
 outros Fundos correlatos;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - outros recursos que lhe forem destinados.
 
-Art. 68 [redação anterior não preservada na fonte]
+Art. 68. Os recursos do Fundo Estadual de Proteção aos Animais são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
-Art. 69 [redação anterior não preservada na fonte]
+Art. 69. É instituído, para vigorar até o ano de 2030, no âmbi- to do Poder Executivo Estadual, o Fundo Estadual da Juventude, a ser regulado por Lei Complementar, destinado a financiar as ações da Política Estadual da Juventude com o objetivo de garantir e va- lorizar o cumprimento do Plano Estadual da Juventude.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. O Fundo deve atender, na forma de seu re- gulamento, aos objetivos traçados pela Política Estadual da Juven- tude, em consonância com o disposto no Estatuto da Juventude, Lei nº 12.852/2013.
 
-Art. 70 [redação anterior não preservada na fonte]
+Art. 70. Compõe o Fundo Estadual da Juventude:
 
-I - [redação anterior não preservada na fonte]
+I - Dotações orçamentarias próprias do Estado;
 
-II - [redação anterior não preservada na fonte]
+II - Doações, repasses, subvenções, contribuições ou quais- quer outras transferências de Pessoas Físicas ou Jurídicas de Di- reito Público ou Privado do país ou exterior;
 
-III - [redação anterior não preservada na fonte]
+III - verbas resultantes de convênios e acordos com entidades públicas municipais, estaduais, federais e estrangeiras;
 
 186 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-IV - [redação anterior não preservada na fonte]
+IV - outras receitas a serem definidas na regulamentação do referido fundo.
 
 Art. 71. Os recursos do Fundo Estadual da Juventude são rotativos, não se revertendo os saldos do exercício financeiro aos cofres da Fazenda Estadual.
 
