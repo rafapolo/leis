@@ -20,8 +20,6 @@ Lei nº 7.558/2024...................................... (31/10/2024)
 
 Art. 1º Cria o PROGRAMA BOLSA UNIVERSITÁRIA COMPLEMENTAR, no âmbito do Município de Rio Verde, gerido pela Secretaria Municipal de Assistência Social, para atender estudantes em situação de vulnerabilidade social, domiciliados no Município de Rio Verde, regularmente matriculados em cursos de graduação.
 
-Art. 1º Cria o PROGRAMA BOLSA UNIVERSITÁRIA COMPLEMENTAR, nas modalidades bolsa de estudo interna e bolsa de estudo externa, no âmbito do município de Rio Verde, gerido pela Secretaria Municipal de Promoção Social, para atender estudantes carentes de cursos de graduação, domiciliados no município de Rio Verde.
-
 Art. 2º Para o cumprimento das disposições do artigo anterior, fica o Poder Executivo autorizado a conceder bolsas de estudo complementares de graduação, a título de auxílio financeiro para estudantes em situação de vulnerabilidade social que estejam regularmente matriculados em instituições de ensino superior localizadas no Município de Rio Verde.
 
 § 2º O repasse das bolsas de estudo será efetuado diretamente à instituição de ensino superior.
@@ -29,8 +27,6 @@ Art. 2º Para o cumprimento das disposições do artigo anterior, fica o Poder E
 § 3º As bolsas serão concedidas em valores variáveis, fixados em regulamento, limitados ao máximo de R$ 1.500,00 (hum mil e quinhentos reais).
 
 Art. 3º Fica criada a Comissão de Controle e Avaliação, a ser nomeada pela Secretaria Municipal de Assistência Social, para o cadastramento, avaliação e seleção dos alunos requerentes do benefício de que trata esta Lei.
-
-Art. 3º Fica criada a Comissão de Controle e Avaliação, a ser nomeada pela Secretaria Municipal de Promoção Social, para o cadastramento, avaliação e seleção dos alunos requerentes do benefício de que trata esta Lei.
 
 Art. 4º Para a obtenção da bolsa de estudo, o interessado deverá comprovar as seguintes situações:
 
@@ -51,8 +47,6 @@ Art. 5º A seleção dos bolsistas compreenderá três etapas distintas, a saber
 I. cadastro de caráter unicamente classificatório, que será feito em local determinado pela Comissão de Controle e Avaliação ou, se esta assim definir, via web, no Sistema de Cadastro do Programa Bolsa Universitária Complementar, publicado no site oficial do Município;
 
 II - análise de cadastro e situação socioeconômica do grupo familiar, através da atribuição de pontuação;
-
-II. análise de cadastro e situação socioeconômica, através da atribuição de pontuação;
 
 III. visita domiciliar.
 
@@ -92,11 +86,7 @@ Parágrafo único. A doação de sangue disposta no inciso II desde artigo abran
 
 Art. 8º-A A bolsa universitária prevista por esta lei é concedida a estudantes que assumam o compromisso de auxiliar o Município ou entidade que este indicar, devolvendo ao setor social o valor investido pelo Poder Público na sua formação, ou a estudantes que assumam o compromisso de doar sangue ao órgão público responsável pela coleta em Rio Verde, devolvendo à comunidade, em forma de colaboração ao setor de saúde, o valor investido pelo Poder Público em sua formação.
 
-Art. 9º O beneficiário da bolsa externa deverá também assumir o compromisso de prestar os mesmos serviços a que se refere o artigo anterior, porém, nos períodos de férias do ano letivo.
-
 Art. 10 - Poderão ser contemplados pelo Programa criado por esta Lei alunos regularmente matriculados em cursos de graduação presencial, semipresencial ou à distância (EADs) oferecidos por instituições de ensino superior sediadas no Município e que possuam convênio ou credenciamento com o Município de Rio Verde – GO.
-
-Art. 10. Poderão ser contemplados pelo criado por esta Lei alunos de cursos de graduação à distância (EADs), oferecidos por instituições sediadas forma do município de Rio Verde, desde que atendam aos requisitos estabelecidos nos artigos 4º, 6º e 7º.
 
 Art. 11.O benefício de que trata esta Lei em nenhuma hipótese poderá ser transferido.
 
@@ -104,11 +94,7 @@ Art. 12. O processo de cadastramento e recadastramento dos candidatos ao benefí
 
 Art. 13. Fica o Poder Executivo autorizado a realizar convênios e credenciamentos com instituições de ensino superior que ministram cursos de graduação, tendo por objeto o cumprimento desta Lei.
 
-Art. 13. Fica o Poder Executivo autorizado a, em nome do Município, firmar convênio com instituições de ensino superior que ministram cursos de graduação, tendo por objeto o cumprimento desta Lei.
-
 § 1º As instituições de ensino superior deverão apresentar certidões de autorização e/ou reconhecimento de seus cursos de graduação, cursados pelos alunos bolsistas, para realizar convênio ou credenciar-se com o Município, tendo por objeto o Programa Bolsa Universitária Complementar.
-
-§ 1º Para realizar convênio com o Município tendo por objeto o Programa Bolsa Universitária Complementar, as instituições de ensino superior deverão apresentar certidões de autorização e/ou reconhecimento de seus cursos de graduação, cursados pelos alunos bolsistas.
 
 § 2º A instituição de ensino superior deverá fornecer relatório mensal, da situação curricular do beneficiado com a bolsa complementar, à Comissão de Avaliação.
 
