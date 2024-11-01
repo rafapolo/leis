@@ -158,7 +158,7 @@ c) guardar e proteger os documentos, as obras e outros bens de valor histórico,
 
 d) impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico e cultural;
 
-e) [redação anterior não preservada na fonte]
+e) proporcionar os meios de acesso à cultura, à educação, à ciência, à tecnologia, à pesquisa e à inovação;
 
 f) proteger o meio ambiente e combater a poluição em qualquer de suas formas;
 
@@ -306,11 +306,11 @@ III - o prazo de validade do concurso público será de até dois anos, prorrog�
 
 IV - durante o prazo improrrogável previsto no edital de convocação, aquele que for aprovado em concurso público de provas e de provas e títulos será convocado com prioridade sobre novos concursados para assumir cargo ou emprego, na carreira;
 
-V - [redação anterior não preservada na fonte]
+V - as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento;
 
 VI - é garantido ao servidor público civil o direito à livre associação sindical;
 
-VII - [redação anterior não preservada na fonte]
+VII - o direito de greve será exercido nos termos e nos limites definidos em lei específica federal;
 
 VIII - a lei reservará percentual dos cargos e empregos pú- blicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;
 
@@ -320,15 +320,17 @@ X - a remuneração dos servidores públicos e o subsídio dos servidores públi
 
 24 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+terados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices;
+
 XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárqui- ca e fundacional, dos Poderes do Estado, do Ministério Público, do Tribunal de Contas, da Procuradoria-Geral do Estado e da Defensoria Pública e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Desembargadores do Tribunal de Justiça, nos termos do § 12 do art. 37 da Constituição da República.
 
 XII - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
 
-XIII - [redação anterior não preservada na fonte]
+XIII - é vedada a vinculação ou equiparação de quaisquer es- pécies remuneratórias para o efeito de remuneração de pessoal do serviço público, ressalvados o disposto no inciso anterior e os casos de isonomia constitucionalmente assegurada;
 
 XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores, sob o mesmo título ou fundamento;
 
-XV - [redação anterior não preservada na fonte]
+XV - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XI e XII deste artigo e nos arts. 39, § 4º, 150, II, 153, III, e 153, § 2º, I, da Constituição Federal;
 
 XVI - é vedada a acumulação remunerada de cargos públicos,
 
@@ -346,7 +348,7 @@ d) um cargo de militar com um de professor ou outro cargo ou emprego privativos 
 
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público; (Reda- ção dada pela Emenda Constitucional n° 100, de 1° de novembro de 2024)
 
-XVIII - [redação anterior não preservada na fonte]
+XVIII - somente por lei específica poderá ser criada autar- quia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;
 
 XIX - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em em- presa privada;
 
@@ -380,6 +382,10 @@ seus interesses profissionais ou previdenciários sejam objeto de discussão e d
 
 § 9° É proibida a denominação de obras e logradouros pú- blicos com nome de pessoas vivas.
 
+§ 10. O membro de Poder, o detentor de mandato eletivo, os Secretários de Estado e os Secretários Municipais serão remu- nerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto nos incisos X e XI deste artigo.
+
+§ 11. A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do § 10 deste artigo.
+
 Art. 20. Ao servidor público em exercício de mandato eletivo aplicam-se as seguintes disposições:
 
 I - tratando-se de mandato eletivo federal, estadual ou dis- trital, ficará afastado do cargo, emprego ou função;
@@ -392,7 +398,7 @@ III - investido no mandato de Vereador, havendo compatibi- lidade de horários, 
 
 IV - em qualquer caso que exija o afastamento para o exer- cício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento;
 
-V - [redação anterior não preservada na fonte]
+V - na hipótese de ser segurado de regime próprio de pre- vidência social, permanecerá filiado a esse regime, no ente fede- rativo de origem.
 
 Seção II Dos Servidores Públicos Civis
 
@@ -474,7 +480,7 @@ rentes de transformação ou reclassificação do cargo ou função em que se de
 
 § 6° O servidor, após sessenta dias decorridos da apresentação do pedido de aposentadoria voluntária, instruído com prova de ter completado o tempo de serviço necessário à obtenção do direito, poderá cessar o exercício da função pública, independente de qual- quer formalidade e sem prejuízo de sua remuneração.
 
-Art. 23 [redação anterior não preservada na fonte]
+Art. 23. São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
 § 1° O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo em que lhe seja assegurada ampla defesa.
 
@@ -482,7 +488,11 @@ Art. 23 [redação anterior não preservada na fonte]
 
 32 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+remuneração proporcional ao tempo de serviço.
+
 § 3° Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade remunerada, até seu adequado aproveitamento em outro cargo.
+
+§ 4° Como condição para a aquisição da estabilidade, é obri- gatória a avaliação especial de desempenho por comissão instituída para essa finalidade..
 
 Seção III Dos Servidores Públicos Militares
 
@@ -630,6 +640,8 @@ VI - dar posse ao Governador e ao Vice-Governador do Es- tado e conhecer de suas
 
 VII - conceder licença ao Governador para interromper o exercício de suas funções, bem como autorizar o Governador e o Vice-Governador a se ausentarem do Estado e do País, quando a ausência exceder de quinze dias;
 
+VIII - (Revogado)
+
 IX - destituir do cargo o Governador e o Vice-Governador do Estado, após condenação por crime comum ou de responsabilidade;
 
 X - proceder à tomada de contas do Governador do Estado, quando não apresentadas dentro de sessenta dias após a abertura da sessão legislativa;
@@ -692,13 +704,15 @@ V - apreciar planos de desenvolvimento e programas de obras do Estado, regionais
 
 § 3° As Comissões Parlamentares de Inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno, serão criadas mediante requerimento de um terço dos membros da Assembleia Legislativa, para apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
-Art. 33 [redação anterior não preservada na fonte]
+Art. 33. A Assembleia Legislativa, ou qualquer de suas Comis- sões, poderá convocar Secretário de Estado ou ocupante de cargo equivalente, o Presidente do Tribunal de Contas do Estado, o Pro- curador-Geral de Justiça, o Procurador-Geral do Estado, o Defensor Público-Geral do Estado, membros do Tribunal de Justiça, bem como dirigente de entidade da administração indireta para prestar, pesso- almente, informações sobre o assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada. (Declarado parcialmente inconstitucional e conferida interpretação conforme à Constituição, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade n° 6.638, DJe de 17 de dezembro de 2024)
 
 § 1° Os Secretários de Estado e os ocupantes de cargos que lhes forem equivalentes poderão comparecer à Assembleia Legisla- tiva ou a qualquer de suas Comissões, por sua iniciativa e mediante entendimento com a Mesa Diretora, para expor assuntos de rele- vância de sua competência.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 43
 
 § 2° A Mesa Diretora poderá encaminhar pedidos escritos de informação aos Secretários de Estado ou ocupante de cargo equiva- lente, importando crime de responsabilidade a recusa ou o não-a- tendimento no prazo de 30 (trinta) dias, bem como a prestação de informações falsas. (Conferida interpretação conforme à Constituição, em controle concentrado, pelo Supremo Tribunal Federal na Ação Direta de Inconstitucionalidade n° 6.638, DJe de 17 de dezembro de 2024)
+
+§ 3° A convocação a que se refere o caput não se estende ao dever de prestar informações relativas às atividades jurisdicionais dos membros do Tribunal de Justiça.
 
 Art. 34. Salvo disposição constitucional em contrário, as delibe- rações da Assembleia serão tomadas por maioria simples, presente a maioria absoluta de seus membros.
 
@@ -741,6 +755,8 @@ a) ser proprietário, controlar ou dirigir empresa que goze de favor decorrente 
 b) patrocinar causa em que seja interessada qualquer das entidades a que se refere o inciso I, a;
 
 c) ser titular de mais de um cargo ou mandato público eletivo.
+
+d) ocupar cargo ou função de que sejam demissíveis “ad nu- tum”, nas entidades referidas no inciso I, a;
 
 Art. 38. Perderá o mandato o Deputado:
 
@@ -823,6 +839,8 @@ Art. 42. A iniciativa das leis complementares e ordinárias cabe a qualquer memb
 § 1° - Em caso de relevância e urgência o Governador do Es- tado poderá adotar medidas provisórias, com força de lei, devendo
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 49
+
+submetê-las de imediato à Assembleia Legislativa.
 
 § 2° É vedada a edição de medidas provisórias sobre maté- ria:
 
@@ -918,7 +936,9 @@ Art. 46. O Governador do Estado poderá solicitar urgência para apreciação de
 
 54 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
-§ 2º [redação anterior não preservada na fonte]
+as demais deliberações legislativas, com exceção das que tenham prazo constitucional determinado, até que se ultime a votação.
+
+§ 2º O prazo do parágrafo anterior não corre nos períodos de recesso da Assembleia Legislativa, nem se aplica aos projetos de código.
 
 Art. 47. O projeto de lei aprovado pela Assembleia Legislativa será enviado à sanção governamental. Se o Governador do Estado considerar a proposição, no todo ou em parte inconstitucional ou contrária ao interesse público, vetá-la-á, total ou parcialmente, no prazo de quinze dias úteis, contado da data do recebimento, e comunicará, dentro de quarenta e oito horas, ao Presidente da Assembleia Legislativa os motivos do veto.
 
@@ -1072,7 +1092,7 @@ Art. 55. A eleição do Governador e do Vice-Governador será feita simultaneame
 
 § 1° A eleição do Governador do Estado importará a do Vice-Governador com ele registrado.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º O mandato do Governador do Estado é de quatro anos e terá início em 6 de janeiro do ano seguinte ao da sua eleição.
 
 Art. 56. São condições de elegibilidade do Governador e do Vice-Governador do Estado:
 
@@ -1085,6 +1105,8 @@ III - o domicílio eleitoral na circunscrição do Estado pelo prazo estabelecid
 IV - a filiação partidária;
 
 V - a idade mínima de trinta anos.
+
+VI - o alistamento eleitoral;
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 63
 
@@ -1458,7 +1480,7 @@ II -. (Revogado)
 
 Seção IV Da Justiça Militar
 
-Art. 85 [redação anterior não preservada na fonte]
+Art. 85. A Justiça Militar é constituída, em primeiro grau, pe- los Juízes de Direito e pelo Conselho de Justiça e, em segundo, pelo Tribunal de Justiça.
 
 Parágrafo único. O Juiz Auditor goza de direitos, vantagens e vencimentos, com as mesmas vedações, dos Juízes de Direito.
 
@@ -1814,11 +1836,13 @@ VI - instituir impostos sobre:
 
 a) patrimônio, renda ou serviços uns dos outros;
 
-b) [redação anterior não preservada na fonte]
+b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;
 
 c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhado- res, das instituições de educação e de assistência social sem fins lucrativos, observados os requisitos da lei;
 
 d) livros, jornais, periódicos e o papel destinado à sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores bra- sileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os con- tenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
 
 § 1° A vedação expressa no inciso VI, a, é extensiva às au- tarquias e às fundações instituídas e mantidas pelo Poder Público no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
 
@@ -1832,7 +1856,7 @@ prestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o prom
 
 § 4° A lei determinará medidas que esclareçam os consumidores acerca dos impostos que incidam sobre mercadorias e serviços.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Qualquer subsídio ou isenção, redução de base de cál- culo, concessão de crédito presumido, anistia ou remissão, rela- tivos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição.
 
 Art. 125. É vedado ao Estado e aos Municípios estabelecer diferenças tributárias entre bens e serviços de qualquer natureza, em razão de sua procedência ou destino.
 
@@ -2014,7 +2038,7 @@ Seção I Normas Gerais
 
 Art. 133. Lei complementar disporá sobre finanças públicas, observados os princípios estabelecidos na Constituição Federal e em lei complementar federal.
 
-Art. 134 [redação anterior não preservada na fonte]
+Art. 134. As disponibilidades de caixa do Estado, dos Muni- cípios e dos órgãos ou entidades do Poder Público e das empresas por ele controladas serão depositadas nas instituições financeiras oficiais, ressalvados os casos previstos em lei.
 
 Art. 135. (Declarado inconstitucional, em controle concen- trado, pelo Supremo Tribunal Federal na Ação Direta de Inconsti- tucionalidade n° 1046, DJe de 11 de fevereiro de 2016).
 
@@ -2034,7 +2058,7 @@ IV - o Plano Estratégico de Longo Prazo.
 
 CONSTITUIÇÃO DO ESTADO DO MARANHÃO 107
 
-§ 2° [redação anterior não preservada na fonte]
+§ 2° A lei de diretrizes orçamentárias compreenderá as metas e prioridades da administração pública estadual, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, orientará a elabo- ração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento.
 
 § 3° O Poder Executivo publicará, até trinta dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
 
@@ -2212,7 +2236,7 @@ I, a e b, e II, da Constituição Federal, para a prestação de garan- tia ou c
 
 Art. 139. Os recursos correspondentes às dotações orça- mentárias, compreendidos os créditos suplementares e especiais destinados aos órgãos dos Poderes Legislativo e Judiciário e do Ministério Público, ser-lhes-ão entregues até o dia 20 de cada mês, na forma da lei complementar a que se refere o art. 136, § 9°.
 
-Art. 140 [redação anterior não preservada na fonte]
+Art. 140. A despesa com pessoal ativo, inativo e pensionis- tas do Estado não pode exceder os limites estabelecidos em lei complementar federal.
 
 TÍTULO VII DA ORGANIZAÇÃO MUNICIPAL
 
@@ -2244,7 +2268,7 @@ VI - iniciativa popular no processo legislativo municipal, atra- vés da manifes
 
 VII - aplicação aos Vereadores, no que couber, das imu- nidades conferidas aos Deputados Estaduais no art. 36 desta Constituição.
 
-Art. 144 [redação anterior não preservada na fonte]
+Art. 144. A instalação de novos Municípios será processada na forma dos preceitos respectivos da Lei Estadual, observado o disposto no art. 18, § 4°, da Constituição Federal.
 
 Art. 144-A. A denominação do Município poderá ser alterada
 
@@ -2280,7 +2304,7 @@ IV - criar, organizar e extinguir distritos, observado o que a lei estadual disp
 
 V - organizar e prestar, diretamente ou sob regime de con- cessão ou permissão, os serviços públicos de interesse local, in- cluindo-se nestes o transporte coletivo, que tem caráter essencial;
 
-VI - [redação anterior não preservada na fonte]
+VI - manter os serviços obrigatórios de atendimento à cul- tura, à educação infantil e de ensino fundamental, à saúde e à habitação, com a cooperação técnica e financeira da União e do Estado.
 
 VII - promover, no que couber, o adequado ordenamento territorial, mediante planejamento e controle de uso, parcelamen- to e ocupação do solo urbano;
 
@@ -2296,6 +2320,8 @@ XII - exercer outras atribuições previstas em lei.
 
 120 CONSTITUIÇÃO DO ESTADO DO MARANHÃO
 
+XIII - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;
+
 Parágrafo único. Aplica-se ao Município o exercício da com- petência comum com o Estado e a União prevista no art. 12, I, desta Constituição.
 
 Seção III Do Poder Legislativo Municipal
@@ -2307,6 +2333,8 @@ Art. 149. Além das hipóteses previstas no art. 143, inciso III desta Constitui
 § 1° Não perderá o mandato o Vereador investido no cargo de Secretário Municipal ou licenciado nas hipóteses do disposto no art. 39, inciso II.
 
 § 2° A convocação do suplente somente se dará nos casos de vaga, de investidura nas funções estabelecidas no parágrafo anterior ou de licença superior a cento e vinte dias.
+
+Art. 150. (Revogado)
 
 Parágrafo único. (Revogado)
 
@@ -2321,6 +2349,12 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 121
 § 3° Prestará contas qualquer pessoa física, jurídica ou enti- dade pública que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Município responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
 Art. 152. O número de Vereadores será proporcional à po- pulação do Município, observados os limites dispostos no art. 29, IV, da Constituição Federal.
+
+I - (Revogado)
+
+II - (Revogado)
+
+III - (Revogado)
 
 Art. 153. A remuneração do Prefeito, do Vice-Prefeito e dos Vereadores será fixada em cada legislatura para a subsequente, na forma da Constituição Federal.
 
@@ -2942,7 +2976,7 @@ Parágrafo único. O plano de educação disporá sobre os currículos mínimos 
 
 Art. 222. O Estado dará apoio financeiro às atividades univer- sitárias de ensino, pesquisa e extensão, mediante a formação de recursos humanos, concessão de meios e condições especiais de trabalho, visando à solução de problemas regionais.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Serão reservados, na forma da lei, 50% das vagas dos cursos de graduação oferecidos pelas instituições públicas estadu- ais de educação superior do Estado do Maranhão aos alunos que tenham cursado todas as séries na rede pública de ensino médio, a serem preenchidas mediante exame vestibular.
 
 § 2° No caso do não preenchimento das vagas oferecidas segundo os critérios previstos no parágrafo anterior, as mesmas
 
@@ -3210,7 +3244,7 @@ CONSTITUIÇÃO DO ESTADO DO MARANHÃO 163
 
 nistério Público, a aferição do merecimento, pelos critérios de presteza e segurança no exercício da jurisdição, observará os atos de abuso de poder e de procrastinação processual.
 
-Art. 258 [redação anterior não preservada na fonte]
+Art. 258. Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.
 
 § 1° A lei regulará as atividades, disciplinará a responsabili- dade civil dos notários, dos oficiais de registro e de seus prepostos, e definirá a fiscalização de seus atos pelo Poder Judiciário.
 
