@@ -3447,9 +3447,17 @@ CAPÍTULO XI<br>
 
 **III -** a Secretaria de Estado das Cidades - SECID, para contratação de obras e serviços de engenharia e arquitetura;e
 
+**IV -** O Instituto Paranaense de Desenvolvimento Educacional - FUNDEPAR, exclusivamente para a aquisição de bens e serviços para a Rede Pública Estadual de Ensino, não abrangidos pela competência da Secretaria de Estado da Educação - SEED, incluindo gêneros alimentícios, equipamentos e mobiliário, contratação de serviços, contratação de obras e serviços de engenharia e arquitetura, veículos de transporte escolar, bens e equipamentos para laboratório, bens e serviços para a educação profissional.
+
 **a)**
 
 **b)**
+
+**V -** a SEED, exclusivamente para a aquisição e contratação de serviços educacionais especializados, livros, sistemas e materiais didáticos e pedagógicos, serviços gráficos, plataformas educacionais, bens e soluções de tecnologia, serviços continuados com dedicação de mão de obra exclusiva, e serviços e equipamentos para realização de eventos para a Rede Pública Estadual de Ensino.
+
+**I -** serão exercidas sem prejuízo da possibilidade de adesão às atas de registro de preços gerenciadas pelos demais órgãos gerenciadores;
+
+**II -** os processos de contratação de serviços contínuos com dedicação exclusiva de mão de obra e de aquisição de veículos serão instruídos com a manifestação da SEAP e atenderão as regras por ela estabelecidas;
 
 **Art. 292.** Compete ao órgão ou entidade gerenciadora a prática de todos os atos de controle e administração do Sistema de Registro de Preços, e ainda o seguinte:
 
@@ -3477,11 +3485,51 @@ CAPÍTULO XI<br>
 
 **XII -** aplicar, garantidas a ampla defesa e o contraditório, as penalidades decorrentes do descumprimento do pactuado na ata de registro de preços ou do descumprimento das obrigações contratuais, em relação às suas próprias contratações, bem como registrar as ocorrências no Cadastro Unificado de Fornecedores e no Portal Nacional de Contratações Públicas (PNCP).
 
+**§ 1º** A publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser dispensada pelo órgão gerenciador, mediante justificativa, quando o objeto for de interesse restrito a órgãos ou entidades específicas da Administração Pública Estadual.
+
+**§ 2º** A manifestação de interesse em participar do registro de preços, de que trata o inciso I do caput deste artigo, independe da elaboração de Estudo Técnica Preliminar - ETP, cabendo ao órgão gerenciador definir as informações que deverão ser fornecidas pelo órgão participante, ou, ainda a simples declaração de adesão integral ao ETP que instrui o processo de registro de preços.
+
+**§ 3º** O prazo de publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser reduzido para prazo não inferior a dois dias úteis quando houver solicitação de urgência pelo órgão demandante.
+
+**§ 3º** O prazo de publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser reduzido para prazo não inferior a dois dias úteis quando houver solicitação de urgência pelo órgão demandante.
+
+**§ 1º** Os órgãos gerenciadores, juntamente com a Casa Civil, definirão os objetos considerados estruturais.
+
+**§ 2º** Os órgãos e entidades participantes e os quantitativos para o registro de preços poderão ser definidos pelo órgão gerenciador com base no Plano de Contratações Anual, dispensando o procedimento de intenção de registro de preços, sendo responsabilidade de cada órgão ou entidade da Administração Pública Estadual mantê-lo atualizado.
+
+**§ 3º** Resolução conjunta da SEAP e da Secretaria de Estado do Planejamento - SEPL estabelecerá regras complementares sobre a utilização do Plano de Contratações Anual para definição dos órgãos e entidades participantes e os quantitativos para o registro de preços.
+
+**§ 4º** Aos quantitativos extraídos do Plano de Contratações Anual, o órgão gerenciador poderá acrescer margem de segurança de até 20% (vinte por cento).
+
+**§ 5º** O processo licitatório ou de contratação direta para o registro de preços para objetos estruturais será iniciado sempre que atingida a data limite ou o saldo mínimo estabelecido pelo órgão gerenciador.
+
+**§ 6º** Os órgãos gerenciadores divulgarão no seu sítio oficial na internet a relação dos objetos estruturais, contendo, no mínimo, para cada objeto, as seguintes informações:
+
+**I -** identificação do objeto;
+
+**II -** a identificação da ata vigente, o saldo restante e o prazo final de vigência da ata.
+
+**III -** a data limite e o saldo mínimo para início do processo licitatório.
+
+**IV -** a fase do processo licitatório ou de contratação direta em andamento e a data provável da sua conclusão.
+
 **Subseção II**<br>
 
 **Dos Órgãos, Entidades Participantes**
 
 **Art. 293.** O órgão ou entidade interessado poderá solicitar ao órgão gerenciador a realização de registro de preços específicos ou solicitar a inclusão de novos itens, encaminhando-lhe, observadas as normas expedidas pelos órgãos gerenciadores, conforme o caso:
+
+**I -** estudo técnico preliminar;
+
+**II -** especificação do objeto;
+
+**III -** projeto, nos termos do inciso LXXXVIII do art. 2º deste Regulamento;
+
+**IV -** estimativa de consumo;
+
+**V -** local de entrega;
+
+**VI -** cronograma de contratação.
 
 **§ 2º** A pesquisa de mercado e cotações de preços, formando o preço máximo do bem ou serviço deverá ser realizada pelo órgão demandante na forma estabelecida neste Regulamento, quando o procedimento for por ele iniciado, devendo o órgão gerenciador ratificar os valores cotados.
 
