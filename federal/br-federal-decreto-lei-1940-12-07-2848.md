@@ -2880,6 +2880,12 @@ IV - de 1/3 (um terço) a 2/3 (dois terços), se o agente transmite à vítima d
 
 Art. 234-B. Os processos em que se apuram crimes definidos neste Título correrão em segredo de justiça.
 
+§ 1º O sistema de consulta processual tornará de acesso público o nome completo do réu, seu número de inscrição no Cadastro de Pessoas Físicas (CPF) e a  tipificação penal do fato a partir da condenação em primeira instância pelos crimes tipificados nos arts. 213, 216-B, 217-A, 218-B, 227, 228, 229 e 230 deste Código, inclusive com os dados da pena ou da medida de segurança imposta, ressalvada a possibilidade de o juiz fundamentadamente determinar a manutenção do sigilo.
+
+§ 2º Caso o réu seja absolvido em grau recursal, será restabelecido o sigilo sobre as informações a que se refere o § 1º deste artigo.
+
+§ 3º O réu condenado passará a ser monitorado por dispositivo eletrônico.
+
 Art. 234-C. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
 
 TÍTULO VII
