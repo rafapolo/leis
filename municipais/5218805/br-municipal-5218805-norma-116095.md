@@ -658,6 +658,7 @@ Secretário de Administração e Finanças
 | X a XII | Zootecnista |   |   |
 | X a XII | Fiscal Vigilância Sanitária (II) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) |   |   |
 | X a XII | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) |   |   |
+| X a XII | Fiscal de Edificações e Loteamentos (II) Fiscal de Edificações e Loteamentos |   |   |
 | X a XII | Fiscal de Posturas (II) |   |   |
 | X a XII | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) |   |   |
 | X a XII | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) |   |   |
@@ -6633,6 +6634,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Posturas (II) | 15 40 |
 | Fiscal de Edificações e Loteamento | 10 |
 | Fiscal de Edificações e Loteamento (I) [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | 0515 |
+| Fiscal de Edificações e Loteamento (II) Fiscal de Edificações e Loteamentos | 05 15 |
 | Fiscal de Tributos(Criadas Subclasses Fiscal de Tributos I e II pela Lei nº. 4.183, de 24 de outubro de 2001) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 30 |
 | Fiscal de Tributos (I) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 101525 |
 | Fiscal de Tributos (II) [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | 2030 |
@@ -6817,6 +6819,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Meio Ambiente I [(Extinto pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | \- |   |
 | Fiscal de Meio Ambiente II [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225) | \- |   |
 | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |   |
+| Fiscal de Edificações e Loteamentos II Fiscal de Edificações e Loteamentos | Fiscal de Edificações e Loteamentos |   |
 | Fiscal de Posturas I | Fiscal de Posturas |   |
 | Fiscal de Posturas II | Fiscal de Posturas |   |
 | Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | Fiscal Meio Ambiente II (Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) |   |
@@ -6886,6 +6889,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | Operacional | Fiscal de Meio Ambiente II (Modificado para Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006) | OP - 018-C |
 | Operacional | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-C |
 | Operacional | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | OP - 018-D |
+| Operacional | Fiscal de Edificações e Loteamentos II Fiscal de Edificações e Loteamentos | OP - 018-E |
 | Operacional | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-F |
 | Operacional | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | OP - 018-G |
 | Operacional | Fotógrafo | OP - 019 |
@@ -7065,6 +7069,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | Fiscal de Meio Ambiente I | \- |
 | \- | Fiscal de Meio Ambiente II | \-  |
 | Fiscal de Edificações e Loteamentos | Fiscal de Edificações e Loteamentos I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | Fiscal de Edificações e Loteamentos |
+| Fiscal de Edificações e Loteamentos | Fiscal de Edificações e Loteamentos II | Fiscal de Edificações e Loteamentos |
 | Fiscal de Posturas | Fiscal de Posturas I | Fiscal de Posturas |
 | Fiscal de Posturas | Fiscal de Posturas II | Fiscal de Posturas |
 | Fiscal de Meio Ambiente II | a-Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | Fiscal de Meio Ambiente II |
@@ -7341,6 +7346,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | 32 | FISCAL DE EDIFICAÇÕES E LOTEAMENTO  | R$ 1.051,08 | I | VIII - A  | R$ 1.465,15  |
 | R$ 1.681,73 | II | X - A | R$ 1.780,90 |
 | 33 | FISCAL DE EDIFICAÇÕES E LOTEAMENTOS | R$ 1.051,08 | I [(Extinto pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | XV - A | R$ 1.465,15 |
+| R$ 1.681,73 - | II sing. | XVII - A | R$ 1.780,90 - |
 | 34 | FISCAL DE POSTURAS | R$ 1.051,08 | I | VIII - A XV - A | R$ 1.465,15 |
 | R$ 1.681,73 | II | X – A XVII - A | R$ 1.780,90 |
 | 35 | FISCAL DE TRIBUTOS [(Transposto para a Lei Complementar n.º 319, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116560/lei-complementar-319) | R$ 1.437,71 | I | IX - A | R$ 1.615,33 |
@@ -7510,3 +7516,4 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Mecânico I | 01 |
 | Mecânico II | 03 |
 | Borracheiro | 01 |
+| Telefonista | 43 |
