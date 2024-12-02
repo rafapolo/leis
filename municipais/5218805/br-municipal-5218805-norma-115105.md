@@ -52,13 +52,9 @@ Art. 5º Depois de 5 (cinco) anos da concessão onerosa, estando em pleno funcio
 
 Art. 6º O Município poderá promover o chamamento público ou a licitação para a concessão de direito real de uso especificamente de área determinada e com destinação a um determinado ramo de atividade ou por porte econômico, ou pela combinação de ambos os critérios, a fim de adequar o desenvolvimento econômico na região ao interesse público.
 
-Art. 6º O Município poderá promover o chamamento público ou a licitação para a concessão de direito real de uso especificamente de área determinada e com destinação a um determinado ramo de atividade a fim de adequar o desenvolvimento econômico na região ao interesse público.
-
 Art. 7º Ficam reconhecidas como de relevante interesse público, para efeito da parte final do § 4º do art. 17 da Lei nº 8.666, de 21 de junho de 1993, e da Lei Orgânica Municipal, art. 101, I, e art. 102, parágrafo 1º, as concessões e alienações realizadas com fundamento nesta lei.
 
 Art. 8º A pessoa jurídica beneficiada pelo incentivo desta lei deverá iniciar a construção no prazo máximo de 120 (cento e vinte) dias a partir da assinatura do contrato de concessão, com a conclusão das obras em até 12 (doze) meses, prorrogável por uma única vez por até 06 (seis) meses, mediante justificativa a ser avaliada pela Secretaria de Desenvolvimento Econômico Sustentável.
-
-Art. 8º A pessoa jurídica beneficiada pelo incentivo desta lei deverá concluir as construções e instalar-se no prazo máximo de 6 (seis) meses da concessão de direito real de uso, prorrogável uma única vez por idêntico prazo.
 
 Art. 9º A Secretaria de Desenvolvimento Econômico Sustentável verificará se o empreendimento se enquadra no programa do DIMPE, nos termos do regulamento aprovado pelo Chefe do Executivo e do edital de chamamento público ou de licitação.
 
