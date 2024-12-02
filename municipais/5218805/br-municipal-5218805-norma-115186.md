@@ -306,8 +306,6 @@ Art. 21. Fica extinta a Secretaria Municipal de Políticas Estratégicas - SMPE,
 
 Art. 22. Fica estabelecida a vinculação da Agenda Executiva ao Gabinete do Prefeito.
 
-Art. 23. Fica extinta a Secretaria Municipal de Governo e Articulação Municipal – SMG e suas competências transferidas para o Gabinete do Prefeito.
-
 Art. 24. A Secretaria Municipal de Administração e Planejamento – SMAP passa a se denominar Secretaria Municipal de Planejamento e Gestão – SMPG.
 
 Art. 26. Fica extinta a Secretaria Municipal de Trabalho - SMT e suas competências transferidas para a Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES.
@@ -532,27 +530,9 @@ IV - a prestação de assistência ao Prefeito Municipal em suas relações pol�
 
 V - a execução de atividades relacionadas à segurança pessoal do Prefeito Municipal, providenciando meios e promovendo ações de vigilância e guarda do seu local de trabalho e residência, bem como nos eventos públicos e viagens;
 
-VI - o recebimento de reclamações, denúncias e sugestões sobre serviços da Administração Municipal, através de sistema da ouvidoria pública, e seu encaminhamento a outros Órgãos e Entidades Municipais para apuração, esclarecimento e tomada de providencias para correção de desvios, ou de omissões;
-
 VII - a execução das atividades de cerimonial público e condução e organização de eventos e solenidades da Prefeitura Municipal, garantindo qualidade e o cumprimento do protocolo oficial;
 
-VIII - promover o relacionamento intergovernamental e a articulação institucional entre a Administração Pública Municipal e o Poder Legislativo, as esferas Estadual e Federal de Governo, Municípios, Entidades da Sociedade Civil e colegiados instituídos por Lei;
-
-IX - a coordenação, a supervisão e o acompanhamento de proposições, projetos de lei, vetos e informações encaminhadas à apreciação dos membros da Câmara Municipal;
-
-X - a orientação geral a todos os Órgãos e Entidades da Administração Pública Municipal, garantindo o ordenamento das ações e a organização, direção e controle das atividades e dos processos administrativos, conforme a política aplicada e segundo a execução do Programa de Governo, inclusive nas relações com a Sociedade;
-
-XI - a aplicação de medidas para o cumprimento de prazos de pronunciamento e oferecimento de informações solicitadas ao Prefeito e Órgãos e Entidades da Administração Pública Municipal, em resposta à Câmara Municipal e ao Tribunal de Contas dos Municípios;
-
-XII - a coordenação da articulação com as lideranças políticas e autoridades dos Poderes Estadual e Federal;
-
-XIII - a coordenação das relações institucionais e a orientação política dos Órgãos e Entidades da Administração Pública Municipal com o Prefeito Municipal;
-
-XIV - acompanhar as proposituras encaminhadas pelas Associações Comunitárias, Entidades de Classe e Órgãos Colegiados junto aos Órgãos e Entidades da Administração Pública Municipal, e,
-
 XV - o registro e a publicidade dos atos administrativos.
-
-XVI - garantir, por meio de fiscalização efetiva, o cumprimento do Código de Posturas do Município que institui as normas disciplinadoras da higiene e do bem-estar público, da localização e funcionamento de estabelecimentos comerciais, industriais e prestadores de serviços, bem como as correspondentes relações jurídicas entre a Administração Pública Municipal e os Munícipes.
 
 Art. 49. Integram a área de competência do Gabinete do Prefeito:
 
@@ -863,6 +843,16 @@ I - assistir direta e imediatamente ao Chefe do Poder Executivo no desempenho de
 II - promover o relacionamento intergovernamental e a articulação institucional entre o Executivo Municipal e o Poder Legislativo, as esferas estadual e federal de governo, municípios, entidades da sociedade civil e colegiados instituídos por lei;
 
 III - coordenar, supervisionar e acompanhar as proposições, projetos de lei, vetos e informações encaminhados à apreciação dos membros da Câmara Municipal;
+
+IV - orientar todos os órgãos e entidades do Governo Municipal, garantindo o ordenamento das ações e a organização, direção e controle das atividades e dos processos administrativos, conforme a política aplicada e segundo a execução do Programa de Governo, inclusive nas relações com a sociedade;
+
+V - aplicar medidas para o cumprimento de prazos de pronunciamento e oferecimento de informações solicitadas ao Prefeito e órgãos da Administração Municipal, em resposta à Câmara Municipal e ao Tribunal de Contas dos Municípios;
+
+VI - coordenar a articulação com as lideranças políticas e autoridades dos Poderes estadual e federal;
+
+VII - coordenar as relações institucionais e a orientação política dos órgãos e entidades municipais junto ao Prefeito Municipal;
+
+VIII - acompanhar as proposituras encaminhadas pelas Associações Comunitárias, Entidades de Classe e Órgãos Colegiados junto aos órgãos e entidades da Administração Pública Municipal.
 
 Seção V
 
@@ -3384,6 +3374,7 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 |
 |   | Secretaria Municipal de Governo – SMG
 
+|
 |   | Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI
 
 |   | Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU
