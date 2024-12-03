@@ -144,7 +144,15 @@ d) a prevenção da transmissão das doenças verticalmente transmissíveis, com
 
 e) a atenção humanizada ao recém-nascido prematuro e de baixo peso, com a utilização do “Método Canguru”, ou outro que venha a ser comprovada e reconhecidamente tido como mais eficaz;
 
-f) [redação anterior não preservada na fonte]
+f) a qualificação da atenção neonatal na rede de saúde materna, neonatal e infantil, com especial atenção aos recém-nascidos graves ou potencialmente graves, mediante adoção das seguintes diretrizes:
+
+1\. formação e qualificação de recursos humanos para a atenção aos recém-nascidos graves ou potencialmente graves, que deverá ultrapassar exclusivamente a preocupação técnica/tecnológica, incorporando os referenciais conceituais e organizacionais do Sistema Único de Saúde (SUS);
+
+2\. implantação de mecanismos de regulação, fiscalização, controle e avaliação da assistência prestada aos recém-nascidos graves ou potencialmente graves no SUS;
+
+3\. atenção multiprofissional, com enfoque nas necessidades do recém-nascido; e
+
+4\. estímulo à participação e ao protagonismo da mãe e do pai nos cuidados ao recém-nascido;
 
 g) a alta qualificada do recém-nascido da maternidade, com vinculação da dupla mãe-bebê à Atenção Básica, de forma precoce, para continuidade do cuidado;
 
