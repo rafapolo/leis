@@ -24,7 +24,7 @@ II - estímulo à geração rápida de renda;
 
 II - combate ao etarismo;
 
-IV - [redação anterior não preservada na fonte]
+IV - estimular o empreendedorismo familiar rural da Pessoa Idosa que desenvolve atividades rurais, especialmente na agricultura familiar, associando os conhecimentos tradicionais às inovações tecnológicas e às ferramentas de gestão associativa.
 
 V - redução do isolamento social de pessoas idosas; e
 
