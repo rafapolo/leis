@@ -6,39 +6,51 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituída a Política Estadual Mulheres na Ciência no Estado de Pernambuco, com o objetivo de promover a igualdade de gênero e incentivar a participação de mulheres nas graduações e pós-graduações do campo das ciências.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. São consideradas ciências para os fins desta Lei:
+
+I - as ciências exatas, da terra, das engenharias e da tecnologia;
+
+II - as ciências biológicas;;
+
+III - as ciências da saúde;;
+
+IV - as ciências agrárias;;
+
+V - as ciências sociais; e;
+
+VI - as ciências humanas.;
 
 Art. 2º São diretrizes da Política de que trata esta Lei:
 
-I - [redação anterior não preservada na fonte]
+I - promover a igualdade de gênero e oportunidades para mulheres no acesso e permanência em cursos de graduação e de pós-graduação nas áreas das ciências, em especial nas ciência exatas;
 
-II - [redação anterior não preservada na fonte]
+II - fomentar ações afirmativas que contribuam para aumentar a representatividade feminina nas áreas do conhecimento de que trata o art. 1º;
 
-III - [redação anterior não preservada na fonte]
+III - articular parcerias com organizações públicas e privadas para incentivar a inserção de mulheres no mercado de trabalho nas áreas das ciências;
 
-IV - [redação anterior não preservada na fonte]
+IV - desenvolver campanhas de divulgação, realizar debates e seminários sobre os estereótipos de gênero e o machismo estrutural no contexto do meio científico, o acesso ao mercado de trabalho e a desigualdade das condições de trabalho entre homens e mulheres cientistas;
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º A implementação da Política de que trata esta Lei deve observar as seguintes linhas de ação:;
 
-I - [redação anterior não preservada na fonte]
+I - incentivo à criação de programas de bolsas de estudo e estágios específicos para mulheres nas áreas das ciências;
 
-II - [redação anterior não preservada na fonte]
+II - promoção à capacitação de professores e profissionais da educação para a abordagem de questões de gênero e incentivo à participação de meninas e mulheres nas áreas das ciências;
 
-III - [redação anterior não preservada na fonte]
+III - criação de campanhas de orientação profissional nas escolas públicas estaduais que abordem as oportunidades e perspectivas para mulheres nas áreas das ciências
 
-IV - [redação anterior não preservada na fonte]
+IV - fomento ao estabelecimento de prioridade ou regime de cotas para estudantes mães, negras ou provenientes de comunidades tradicionais nas áreas de que trata esta lei; e
 
 Art. 4º São objetivos da Política Estadual Mulheres na Ciência:
 
-I - [redação anterior não preservada na fonte]
+I - estimular o interesse de meninas e de mulheres nas ciências desde o ensino fundamental e médio, em especial nas ciências exatas;
 
-II - [redação anterior não preservada na fonte]
+II - ampliar a presença de mulheres em cursos de graduação e de pós-graduação nas áreas das ciências;
 
-III - [redação anterior não preservada na fonte]
+III - aumentar a representatividade feminina em cargos de liderança, pesquisa e inovação nas áreas das ciências;
 
-IV - [redação anterior não preservada na fonte]
+IV - fomentar a criação de redes de apoio e mentorias para mulheres estudantes e profissionais nas áreas das ciências;
 
 V - incentivar a realização de pesquisas e estudos sobre a participação e a contribuição das mulheres nas ciências exatas, bem como a análise dos desafios e barreiras enfrentadas por elas nesses campos; e
 
