@@ -18,6 +18,8 @@ Art. 1º A [Lei nº 14.270, de 24 de fevereiro de 2011](https://legis.alepe.pe.g
 
 Art. 2º O servidor poderá, havendo disponibilidade orçamentária, ter a cada ano, um mês de licença-prêmio convertido em verba indenizatória, observados os limites e condições estabelecidos na Lei Complementar nº 101, de 4 de maio de 2000.
 
+Parágrafo único. Os servidores efetivos da Assembleia Legislativa do Estado de Pernambuco fazem jus à licença-prêmio de três meses por quinquênio de serviço prestado ao Estado, ao Município ou à União.
+
 Art. 3º Esta Lei entra em vigor na data de sua publicação.
 
 Palácio Joaquim Nabuco, Recife, 15 de dezembro do ano de 2021, 205º da Revolução Republicana Constitucionalista e 200º da Independência do Brasil.
