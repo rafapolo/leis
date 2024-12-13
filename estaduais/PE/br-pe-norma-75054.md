@@ -16,7 +16,13 @@ II - integrante de equipe de apoio: R$ 1.800,00 (mil e oitocentos reais); e
 
 III - agente de fase preparatória: R$ 2.100,00 (dois mil e cem reais).
 
-§ 1° [redação anterior não preservada na fonte]
+§ 1° Os agentes de contratação/pregoeiro, previstos no inciso I, devem ser servidores efetivos, militares do Estado ou empregados públicos dos quadros permanentes da Administração Pública, podendo ser cedidos ao Poder Executivo Estadual.
+
+§ 2º O agente de fase preparatória poderá atuar como agente de contratação, desde que seja formalmente designado nos autos do processo que atuará nessa condição, atenda aos requisitos previstos para essa atribuição e seja observada a segregação de função, não se configurando a acumulação prevista no art. 4º.
+
+§ 3º Para fins remuneratórios, na hipótese do parágrafo anterior, o agente de fase preparatória não fará jus à gratificação prevista no inciso I, permanecendo enquadrado na gratificação prevista no inciso III.
+
+§ 4º O militar do Estado inativo, no exercício de cargo em comissão da Secretaria de Administração, pode ser designado como agente de contratação/pregoeiro, de que trata o inciso I.
 
 Art. 2º Os critérios e os quantitativos de designações dos servidores, militares do Estado e empregados públicos, para perceberem as gratificações previstas no art. 1º, serão definidos conforme parâmetros estabelecidos em decreto, ponderando-se o volume de processos licitatórios, contratações diretas e procedimentos auxiliares processados.
 
@@ -28,7 +34,7 @@ Art. 5º Em caso de afastamento ou impedimento do agente de contratação/pregoe
 
 Parágrafo único. Não haverá prejuízo à gratificação do substituído nos casos de férias, licença maternidade, licença paternidade e licença para tratamento de saúde.
 
-Art. 6º [redação anterior não preservada na fonte]
+Art. 6º Os servidores e empregados públicos cedidos à Secretaria de Administração, para atuação na Central de Contratações e Licitações do Estado e nas Centrais de Contratações e Licitações Setoriais subordinadas, nas funções previstas no art. 1º, estarão em pleno exercício de suas atividades funcionais, não devendo sofrer restrição de direitos e vantagens inerentes ao cargo de origem, inclusive no que tange à progressão funcional.
 
 Art. 7º Até 31 de dezembro de 2023, para fins remuneratórios, no âmbito das empresas públicas e sociedades de economia mista dependentes do Tesouro Estadual, poderão ser atribuídas as seguintes gratificações:
 
