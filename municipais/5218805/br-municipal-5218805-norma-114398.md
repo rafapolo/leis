@@ -16,8 +16,6 @@ Art. 2º A ACEGRV ficará vinculada ao Gabinete do Presidente da Guarda Civil Mu
 
 Art. 3º A coordenação da ACEGRV será exercida por membro efetivo do quadro de carreira da Guarda Civil Municipal de Rio Verde.
 
-Art. 3º A coordenação da ACEGRV será exercida preferencialmente por membro efetivo do quadro de carreira da Guarda Civil Municipal de Rio Verde.
-
 Art. 4º A formação de novos servidores decorrentes de concursos públicos para o cargo de Guarda Civil Municipal ficará a cargo da Academia de Ensino da Guarda Civil de Rio Verde – Goiás, observado o que dispuser o edital.
 
 **CAPÍTULO II**
@@ -214,15 +212,11 @@ Art. 14. A seleção do corpo docente será realizada por meio de processo selet
 
 § 1º Nos casos em que o Inspetor da Academia de Ensino ou Auxiliar Pedagógico da ACEGRV tiver interesse em participar do processo seletivo, este não comporá a banca que o avaliará.
 
-§ 1º Nos casos em que o Inspetor da Academia de Ensino tiver interesse em participar do processo seletivo, este não comporá a banca que o avaliará.
-
 § 2º A qualificação exigida para que os instrutores ministrem o curso serão as seguintes:
 
 I - formação de nível superior em Direito, preferencialmente com especialização na área, para as disciplinas de legislação;
 
 II - formação na área, naquelas disciplinas que envolvam treinamento físico ou conhecimentos específicos;
-
-II - formação na área, naquelas disciplinas que envolvam treinamento físico;
 
 III - comportamento ótimo na última avaliação de desempenho naquelas disciplinas que envolvam atividades de rotinas e operacionais.
 
@@ -304,8 +298,6 @@ II - monitoria: R$ 35,62 (trinta e cinco reais e sessenta e dois centavos) por h
 
 Art. 19. O corpo discente é formado por alunos regularmente matriculados, podendo ser composto por integrantes do quadro técnico da corporação, outros servidores da Administração Pública, candidatos ao ingresso ou ascensão de classe na carreira da Guarda Civil Municipal, integrantes de outras corporações ou de outras Guardas Civis Municipais.
 
-Art. 19. O corpo discente é formado por alunos regularmente matriculados, podendo ser composto por integrantes do quadro técnico da corporação, outros servidores da Administração Pública, candidatos ao ingresso ou ascensão de classe na carreira da Guarda Civil Municipal, integrantes de outras corporações ou de outras Guardas Civis Municipais ou membros da comunidade.
-
 Art. 19-A. Os cursos propostos pela ACEGRV e o edital do Curso de Formação seguirão as diretrizes do regimento interno, que disciplinará as penalidades e estabelecerá, dentre outros, as faltas disciplinares pedagógicas e a apuração, a classificação e a aplicação das penas.
 
 Art. 19-B. Os discentes de outros municípios matriculados na ACEGRV apenas poderão participar dos cursos por meio da assinatura de termo de compromisso.
@@ -381,6 +373,8 @@ V - as três estrelas representam os princípios fundamentais que guiam a atuaç
 Art. 29-B. É obrigatório o uso do Brasão da Academia de Ensino da Guarda Civil de Rio Verde:
 
 I - nos uniformes do corpo docente, discente e dos funcionários da área administrativa e de limpeza, conforme regulamento;
+
+I - nos uniformes do corpo docente, discente e dos funcionários da área administrativa e de limpeza;
 
 II - nos papéis de expedientes e em todas as publicações oficiais, juntamente com o Brasão do Município.
 
