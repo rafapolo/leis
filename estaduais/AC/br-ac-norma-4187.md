@@ -24,6 +24,8 @@ Dispõe sobre o parcelamento incentivado de débitos ficais relacionados ao Impo
 
 **a)** em parcela única, com redução de noventa e cinco por cento das multas punitivas e moratórias e dos juros de mora;
 
+**a)** em parcela única, com redução de noventa e cinco por cento das multas punitivas e moratórias e dos juros de mora;
+
 **b)** em até doze parcelas mensais e sucessivas, com redução de oitenta e cinco por cento das multas punitivas e moratórias e dos juros de mora;
 
 **c)** em até vinte e quatro parcelas mensais e sucessivas, com redução de oitenta por cento das multas punitivas e moratórias e dos juros de mora;
@@ -50,7 +52,25 @@ Dispõe sobre o parcelamento incentivado de débitos ficais relacionados ao Impo
 
 **f)** em até oitenta e quatro parcelas mensais e sucessivas, com redução de setenta por cento das multas punitivas e moratórias e dos juros de mora, inclusive para as empresas em processo de recuperação judicial, nos termos do Convênio ICMS 59, de 22 de junho de 2012.
 
+**III -** em hipótese de substituição tributária interna:
+
+**a)** em parcela única, com redução de noventa por cento das multas punitivas e moratórias e dos juros de mora;
+
+**b)** em até doze parcelas mensais e sucessivas, com redução de oitenta por cento das multas punitivas e moratórias e dos juros de mora;
+
+**c)** em até vinte e quatro parcelas mensais e sucessivas, com redução de setenta por cento das multas punitivas e moratórias e dos juros de mora.
+
 **Parágrafo único.** Considera-se regime normal para efeitos do inciso I deste artigo, os contribuintes que estejam enquadrados nos regimes de apuração normal com antecipação e beneficiários da Lei nº 1.358, de 29 de dezembro de 2000.
+
+**§ 1º** Serão considerados do regime normal, para efeitos do inciso I do _caput_, os contribuintes que estiverem enquadrados nos regimes de apuração normal com antecipação e beneficiários da Lei nº 1.358, de 29 de dezembro de 2000, e da Lei nº 3.495, de 2 de agosto de 2019.
+
+**§ 2º** Na hipótese de opção pelo pagamento do débito na forma das alíneas “b” e “c” do inciso III do _caput_, a primeira parcela será de, no mínimo, trinta por cento do saldo consolidado com o desconto correspondente.
+
+**Art. 2º-A** A penalidade tributária constante de auto de infração e notificação fiscal aplicadas com fundamento nas alíneas “o” ou “q”, isolada ou conjuntamente, do inciso III do _caput_ do art. 61 da Lei Complementar nº 55, de 9 de julho de 1997, na redação vigente até 26 de maio de 2020, decorrente da não emissão de documento fiscal correspondente a cada operação interna com mercadoria sujeita à substituição tributária ou à antecipação tributária com encerramento da fase de tributação, poderá, mediante requerimento do contribuinte, ser paga em parcela única, com redução de noventa e nove por cento, inclusive dos juros de mora, observado o disposto nos §§ 1º e 2º.
+
+**§ 1º** Na hipótese de no auto de infração e notificação fiscal constar crédito tributário de ICMS, de penalidade aplicada com outros fundamentos, ou ambos, para usufruir do desconto na forma do _caput_, o contribuinte deverá pagar também o auto de infração e notificação fiscal em parcela única, com redução de noventa e cinco por cento das multas punitivas e moratórias e dos juros de mora.
+
+**§ 2º** O contribuinte que tenha efetuado o parcelamento do débito a que se refere o _caput_ somente poderá requerer os benefícios a que se referem este artigo em relação ao saldo remanescente, vedada sua aplicação às parcelas já pagas.
 
 **Art. 3º** Sobre o saldo devedor serão acrescidos juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento e de um por cento no mês de pagamento.
 
