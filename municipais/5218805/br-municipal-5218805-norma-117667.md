@@ -2774,21 +2774,11 @@ Seção XIII
 
 Do preço público ou rendas sobre coleta de entulhos
 
-Seção XIII
-
-Do Preço Público ou Rendas Sobre Coleta de Lixo Domiciliar
-
 Subseção I
 
 Do Preço e do Sujeito Passivo
 
-Subseção I
-
-Do Preço e Sujeito Passivo
-
 Art. 151. O preço público ou renda desta seção tem como fonte geradora do crédito a prestação de serviço público de coleta de entulhos em imóveis edificados ou não, realizada pelo Município.
-
-Art. 151. O preço público ou renda desta seção tem como fonte geradora do crédito a prestação de serviço público de coleta de lixo domiciliar e entulhos em imóveis edificados ou não, realizada pelo Município.
 
 § 1º A cobrança incidirá sobre cada uma das economias autônomas existentes no imóvel.
 
@@ -2858,6 +2848,7 @@ Art. 153-F. O preço público ou renda desta subseção, incidente sobre o propr
 
 Art. 153-G. Os preços públicos tratados por esta Lei, comporão a tabela abaixo descrita:
 
+| **TABELA XVIII** **TABELA XVII** **PREÇOS PÚBLICOS INCIDENTES SOBRE UTILIZAÇÃO DE ESPAÇOS E SERVIÇOS AEROPORTUÁRIOS** |
 | --- |
 | Descrição da Tarifa | unidade | Valor R$ |
 | Embarque na estação aeroportuária | Passageiro | 20,35 |
@@ -2865,6 +2856,8 @@ Art. 153-G. Os preços públicos tratados por esta Lei, comporão a tabela abaix
 | Pouso na estação aeroportuária | Tonelada | 6 09 |
 | Permanência em pátio de manobras | Tonelada/hora | 1,22 |
 | Permanência em área de estadia | Tonelada/hora | 0,25 |
+| Transbordo de mercadorias - até 50 acessos / mês Transbordo de mercadorias | R$ até 50 acessos / mês | 1.195,64 |
+| Transbordo de mercadorias - acima de 50 acessos / mês Transbordo de mercadorias | R$ acima de 50 acessos / mês | 1.793,47 |
 
 Seção XV
 
@@ -5059,6 +5052,7 @@ Taxa de Vistoria e Inspeção Sanitária, Para Concessão de Alvará De Localiza
 | --- |
 | --- |
 
+| **TABELA XVIII** **TABELA XVII** **PREÇOS PÚBLICOS INCIDENTES SOBRE UTILIZAÇÃO DE ESPAÇOS E SERVIÇOS AEROPORTUÁRIOS** |
 | --- |
 | Descrição da Tarifa | Unidade | Valor R$ |
 | Embarque na estação aeroportuária | Passageiro | 20,35 |
@@ -5066,3 +5060,5 @@ Taxa de Vistoria e Inspeção Sanitária, Para Concessão de Alvará De Localiza
 | Pouso na estação aeroportuária | Tonelada | 6 09 |
 | Permanência em pátio de manobras | Tonelada/hora | 1,22 |
 | Permanência em área de estadia | Tonelada/hora | 0,25 |
+| Transbordo de mercadorias - até 50 acessos / mês Transbordo de mercadorias | R$ até 50 acessos / mês | 1.195,64 |
+| Transbordo de mercadorias - acima de 50 acessos / mês Transbordo de mercadorias | R$ acima de 50 acessos / mês | 1.793,47 |
