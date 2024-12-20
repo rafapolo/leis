@@ -42,6 +42,8 @@ Altera a Lei n° 1.787, de 3 de julho de 2006, que autoriza o Poder Executivo, a
 
 **Art. 2º** Esta Lei entra em vigor cento e vinte dias após a data de sua publicação.
 
+**Art. 2º** Esta Lei entra em vigor no dia 30 de junho de 2025.
+
 Rio Branco, 19 de agosto de 2024, 136º da República, 122º do Tratado de Petrópolis e 63º do Estado do Acre.
 
 **Deputado PEDRO LONGO**
