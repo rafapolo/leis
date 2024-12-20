@@ -12,49 +12,23 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 
 **DA COMPENSAÇÃO AMBIENTAL**
 
-**I -** áreas estratégicas e prioritárias para a conservação da biodiversidade: áreas cujos remanescentes florestais nativos ou outros atributos físicos ou biológicos determinem fragilidade ambiental. São consideradas de relevância, sendo sua conservação necessária para a garantia da manutenção da biodiversidade no Acre, assim definida em legislação específica, especialmente as inseridas em Unidades de Conservação de qualquer ente público;
-
-**II -** áreas estratégicas e prioritárias para a recuperação da biodiversidade: são aquelas essenciais para a manutenção dos fluxos biológicos, para a formação de corredores ecológicos e manutenção da estabilidade física do ambiente, assim definida em legislação específica;
-
-**III -** arrendamento de área: contrato pela qual uma pessoa se obriga a ceder à outra, por tempo determinado ou não, o uso e gozo do imóvel rural, ou parte dele, pelo regime de servidão ambiental;
-
-**IV -** cadastramento de área equivalente: é uma modalidade de compensação de Reserva Legal em que o proprietário utiliza excedente de Reserva Legal de outro imóvel rural de sua titularidade, ou de excedente adquirido de imóvel de terceiro, conforme definido no inciso IV, § 5º, art. 66 da Lei Federal nº 12.651, de 25 de maio de 2012;
-
-**V -** certidão de habilitação de imóvel para fins de compensação de RL: documento que certifica a aptidão de imóvel privado inserido no interior de Unidade de Conservação de domínio público pendente de regularização fundiária para ser recebido em doação pelo poder público, com a finalidade de compensar passivo de Reserva Legal - RL;
-
-**VI -** certidão de regularidade ambiental: É o documento emitido no caso dos imóveis que não possuem passivo de Área de Preservação Permanente - APP, área de Reserva Legal - RL ou área de Uso Restrito – UR, no momento da análise do Cadastro Ambiental Rural - CAR ou para aqueles que cumpriram com as obrigações assumidas no Termo de Compromisso Ambiental do Programa de Regularização Ambiental - PRA;
-
-**VII -** compensação de RL em Unidade de Conservação - UC: consiste na doação de áreas situadas no interior de UC de domínio público, pendentes de regularização fundiária, ao órgão ambiental competente, para fins de averbá-la como RL de imóvel situado fora dos limites da unidade de conservação regularizando assim o seu passivo ambiental, nos termos do inciso III, § 5º, art. 66 da Lei Federal nº 12.651, de 2012;
-
-**VIII -** Cota de Reserva Ambiental - CRA: título nominativo representativo de área com vegetação nativa existente ou em processo de recuperação, conforme disposto no art. 44 da Lei Federal nº 12.651, de 2012;
-
-**IX –** ganho ambiental: é toda prática, atividade ou ação associada com a conservação e restauração ecológica, que promova uma melhoria quali-quantitativa do meio ambiente e que um ambiente ecológico saudável e equilibrado para abrigar a vida em todas as suas formas;
-
-**X -** imóvel cedente: é o imóvel rural que possui remanescente de vegetação nativa excedente ao percentual mínimo exigido em Lei para RL;
-
-**XI -** imóvel receptor: é o imóvel rural que não possui vegetação suficiente para compor o mínimo exigido em Lei para RL;
-
-**XII -** imóvel rural: o prédio rústico de área contínua, qualquer que seja a localização, que se destine ou possa se destinar a exploração agrícola, pecuária, extrativa vegetal, florestal ou agroindustrial, conforme disposto no inciso I, do art. 4º, da Lei nº 8.629, de 25 de fevereiro de 1993, objetivo de um único CAR;
-
-**XIII -** Propriedade: é o direito real do proprietário, pessoa física ou jurídica, de usar, gozar e dispor do bem imóvel, bem como reivindicá-lo de quem injustamente o detenha, nos termos do art. 1.228 do Código Civil;
-
-**XIV -** Reserva Legal: área localizada no interior de uma propriedade ou posse rural, delimitada nos termos do art. 12, da Lei nº 12.651, de 2012, com a função de assegurar o uso econômico de modo sustentável dos recursos naturais do imóvel rural, auxiliar a conservação e a reabilitação dos processos ecológicos e promover a conservação da biodiversidade, bem como o abrigo e a proteção de fauna silvestre e da flora nativa;
-
-**XV -** Servidão Ambiental: é um instrumento previsto na política nacional de meio ambiente na qual o proprietário renúncia, em caráter permanente ou temporário, total ou parcialmente, a direito de uso, exploração ou supressão dos recursos naturais existentes em uma determinada área da sua propriedade, localizada fora das áreas de preservação permanente e reserva legal no qual estas áreas são averbadas à margem da inscrição da matrícula do imóvel, no Registro de Imóveis competente;
-
-**XVI -** Sistema de Cadastro Ambiental Rural – SICAR: sistema eletrônico de âmbito nacional destinado ao gerenciamento de informações ambientais dos imóveis rurais;
-
-**XVII -** Termo de Compromisso Ambiental: documento formal de adesão ao Programa de Regularização Ambiental – PRA das propriedades e posses rurais no âmbito do Estado, que estabelece os compromissos de manter, recuperar ou recompor as áreas de preservação permanente, de reserva legal e de uso restrito do imóvel rural, ou ainda de compensar áreas de reserva legal; e
-
-**XVIII -** Unidade de Conservação - UC: áreas assim definidas no Sistema Nacional de Unidades de Conservação - SNUC e Sistema Estadual de Unidade de Conservação - SEUC, nos termos da Lei Federal nº 9.985, de 18 de julho de 2000. É o espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo poder público, com objetivos de conservação e limites definidos, sob regime especial de administração, ao qual se aplicam garantias adequadas de proteção.
+**Art. 1º** Para os efeitos da compensação de Reserva Legal - RL, entende-se por: (Revogado)
 
 **Art. 2º** A compensação das áreas de RL deverá ser precedida pela inscrição da propriedade ou posse rural que detinha, em 22 de julho de 2008, área de RL em extensão inferior ao estabelecido no art. 12 da Lei Federal n° 12.651, de 2012, e poderá ser feita mediante:
+
+**Art. 2º** A compensação das áreas de reserva legal deverá ser precedida pela inscrição da propriedade ou posse rural que detinha, em 22 de julho de 2008, área de RL em extensão inferior ao estabelecido no art. 12 da Lei Federal n° 12.651, de 2012, e poderá ser feita, na forma prevista no Código Florestal, mediante:
 
 **I -** a aquisição de Cota de Reserva Ambiental - CRA;
 
 **II -** o arrendamento de área sob regime de servidão ambiental ou RL;
 
+**II -** o arrendamento de área sob regime de servidão ambiental ou reserva legal;
+
 **III -** a doação ao poder público de área localizada no interior de UC de domínio público pendente de regularização fundiária; e
+
+**III -** a doação ao poder público de área localizada no interior de unidade de conservação de domínio público pendente de regularização fundiária.
+
+**IV -** o cadastramento de outra área equivalente e excedente à RL, em imóvel de mesma titularidade ou adquirida em imóvel de terceiro, com vegetação nativa estabelecida, em regeneração ou recomposição, desde que localizada no mesmo bioma. (Revogado)
 
 **Art. 3º** As áreas a serem utilizadas para compensação de RL deverão:
 
@@ -66,17 +40,27 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 
 **Art. 4º** A aprovação definitiva da compensação de RL, integral ou complementar à área existente a fim de atingir a área mínima de RL exigida pela Lei Federal nº 12.651, de 2012, por quaisquer das formas definidas na legislação estará condicionada, cumulativamente, aos seguintes requisitos:
 
-**II -** todas as áreas no interior do imóvel receptor cobertas com vegetação nativa ou em regeneração sejam incluídas na RL; e
+**Art. 4º** A aprovação definitiva da compensação de RL, integral ou complementar à área existente a fim de atingir a área mínima de RL exigida pela Lei Federal nº 12.651, de 2012, por quaisquer das formas definidas na legislação, estará condicionada à análise e validação do CAR até a etapa de regularidade ambiental, tanto do imóvel receptor como do imóvel cedente.
 
-**III -** apresentação da documentação da propriedade, de acordo com o exigido nos itens referentes as alternativas de compensação.
+**I -** ter o CAR analisado e validado até a etapa de regularidade ambiental, tanto do imóvel receptor como do imóvel cedente; (Revogado)
+
+**Parágrafo único.** A adoção de qualquer das alternativas de compensação de reserva legal deverá ser averbada na matrícula dos imóveis no registro de imóveis competente, na forma da lei.
 
 **Art. 5º** A área cedida a título de compensação de RL seguirá o regime de proteção da RL previsto na Lei Federal nº 12.651, de 2012 e nesta Lei.
 
 **§ 1º** No caso de desmatamento ou degradação da área através de compensação de RL, o proprietário do imóvel rural cedente deverá oficializar a Secretaria de Estado do Meio Ambiente - SEMA e promover a sua recomposição, em prazo a ser estabelecido por esta Secretaria.
 
+**§ 1º** No caso de desmatamento ou degradação da área estabelecida na compensação de RL, o proprietário do imóvel rural cedente deverá oficializar a Secretaria de Estado do Meio Ambiente - SEMA e promover a sua imediata recomposição, em prazo a ser estabelecido por esta Secretaria, sem prejuízo de outras medidas legais cabíveis.
+
 **§ 2º** Verificada a infração ambiental decorrente do desmatamento, solidariamente o adquirente e o proprietário rural do imóvel cedente estarão sujeitos às infrações e sanções administrativas ao meio ambiente previstas no art. 51 do Decreto nº 6.514, de 22 de julho de 2008.
 
+**§ 2º** Verificada a infração ambiental na área estabelecida para compensação de RL, o cedido e o cedente estarão solidariamente sujeitos a sanções por infrações administrativas ao meio ambiente previstas na legislação.
+
 **§ 3º** A área de RL com excedente compensado, em nenhuma hipótese poderá ter sua destinação alterada.
+
+**§ 3º** Em nenhuma hipótese a área de compensação de RL, no imóvel cedente ou cedido, poderá ter sua destinação e natureza jurídica alterada, enquanto servir para fins de compensação.
+
+**Art. 6º** A aquisição de CRA, instituída pelo art. 44 da Lei nº 12.651, de 2012, para fins de regularização de RL, no âmbito do PRA - Acre, seguirá os procedimentos de emissão, registro, transferência, utilização e cancelamento segundo regulamentação do Poder Executivo Federal, disposto no Decreto Federal n° 9.640, de 27 de dezembro de 2018. (Revogado)
 
 **Art. 7º** O proprietário de imóvel rural, pessoa física ou jurídica, pode, por instrumento público ou particular ou por termo administrativo firmado perante a SEMA, limitar o uso de parte de sua propriedade para preservar, conservar ou recuperar os recursos ambientais existentes, instituindo servidão ambiental, na forma da Lei Federal nº 12.651, de 2012 e da Lei Federal nº 6.938, de 31 de agosto de 1981.
 
@@ -86,9 +70,23 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 
 **§ 3º** A área de RL averbada, com vegetação nativa e excedente ao mínimo exigido, poderá ser utilizada como servidão ambiental.
 
+**§ 3º** A área com vegetação nativa e excedente ao mínimo exigido de RL poderá ser utilizada como servidão ambiental.
+
 **§ 4º** A restrição ao uso ou à exploração da vegetação da área sob servidão ambiental deve ser, no mínimo, a mesma estabelecida para a RL.
 
+**§ 5º** As áreas que tenham sido instituídas na forma de servidão florestal, nos termos da Lei Federal nº 12.651, de 2012, passam a ser consideradas, pelo efeito desta Lei, como servidão ambiental. (Revogado)
+
 **Art. 8º** A servidão ambiental poderá ser onerosa ou gratuita, temporária ou perpétua.
+
+**Art. 8º** A servidão ambiental poderá ser onerosa ou gratuita, temporária ou perpétua, seguindo as regras estabelecidas na Lei Federal nº 6.938, de 31 de agosto de 1981.
+
+**§ 1º** O prazo mínimo da servidão ambiental temporária é de quinze anos. (Revogado)
+
+**§ 2º** A servidão ambiental perpétua equivale, para fins creditícios, tributários e de acesso aos recursos de fundos públicos, à Reserva Particular do Patrimônio Natural - RPPN, definida no art. 21 da Lei Federal nº 9.985, de 2000. (Revogado)
+
+**§ 3º** O detentor da servidão ambiental poderá aliená-la, cedê-la ou transferi-la, total ou parcialmente, por prazo determinado ou em caráter definitivo, em favor de outro proprietário ou de entidade pública ou privada que tenha a conservação ambiental como fim social. (Revogado)
+
+**§ 4º** Durante o prazo de vigência da servidão ambiental, é vedada a alteração da destinação da área, nos casos de transmissão do imóvel a qualquer título, de desmembramento ou de retificação dos limites do imóvel. (Revogado)
 
 **Art. 9º** O arrendamento de área sob servidão ambiental ensejará o cumprimento da obrigação de manutenção da RL durante a vigência do instrumento contratual de arrendamento, após o que o proprietário de imóvel rural com área de vegetação nativa em extensão inferior ao mínimo estabelecido para a RL deverá adotar, isolada ou conjuntamente, as alternativas previstas na Lei nº 3.349, de 18 de dezembro de 2017 e seus decretos regulamentadores.
 
@@ -128,6 +126,14 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 
 **Art. 13.** O proprietário de imóvel rural, pessoa natural ou jurídica, que desejar cadastrar imóvel de mesma titularidade ou área com vegetação nativa adquirida de terceiros, a fim de compensar o déficit de RL em sua propriedade, poderá fazê-lo diretamente no Sistema Nacional de Cadastro Rural - SICAR, de acordo com o **caput** do art. 66 da Lei Federal nº 12.651, de 2012, e apresentar a proposta de cadastramento no PRA - Acre.
 
+**Art. 14.** Para o cadastramento de outra área equivalente e excedente à RL em imóvel de mesma titularidade ou adquirida em imóvel de terceiro, com vegetação nativa, em regeneração ou recomposição deverão ser observados os seguintes critérios: (Revogado)
+
+**I -** ser equivalente em extensão à área de RL a ser compensada; (Revogado)
+
+**II -** estar localizada no mesmo bioma da área de RL a ser compensada; e (Revogado)
+
+**III -** estar previamente identificada como prioritária pela União ou pelo Estado de destino, se a propriedade ou posse rural estiver localizada no Estado e o proprietário ou o possuidor rural desejar fazer a compensação em outro Estado. (Revogado)
+
 **Art. 15.** Para fins de compensação da RL, o cadastramento de outra área equivalente e excedente à RL, em imóvel de mesma titularidade ou adquirida em imóvel de terceiro, poderá incidir sobre áreas com vegetação nativa em recuperação, conforme critérios técnicos a serem estabelecidos pela SEMA.
 
 **Art. 16.** A doação de imóvel, localizado no interior de UC de proteção integral e de uso sustentável, pendente de regularização fundiária, poderá ser realizada por parte da pessoa física, pessoa jurídica de direito privado ou pessoa jurídica de direito público a SEMA.
@@ -143,6 +149,8 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 **Parágrafo único.** No caso de área remanescente do imóvel parcialmente inserido na UC ser menor que a fração mínima de parcelamento, o imóvel, então, deve ser considerado na sua totalidade.
 
 **Art. 19.** A doação de imóvel localizado no interior de UC de proteção integral pendente de regularização fundiária, garante ao doador a utilização de mesma extensão doada, como excedente de RL a ser utilizada para compensação da RL entre o(s) imóvel(is) receptor(es) e o imóvel cedente, podendo a transmissão de domínio ao Estado, ser anterior ou posterior às compensações, e desde que cumpridos os requisitos estabelecidos nesta instrução normativa.
+
+**Art. 19** A doação de imóvel localizado no interior de UC de proteção integral pendente de regularização fundiária, garante ao doador a utilização de mesma extensão doada, como excedente de RL a ser utilizada para compensação da RL entre o imóvel receptor e o imóvel cedente, desde que cumpridos os requisitos estabelecidos na Lei e nas normas que a regulam.
 
 **Parágrafo único.** O imóvel cedente poderá ser adquirido em regime de condomínio para a compensação de RL de mais de um imóvel receptor.
 
@@ -160,25 +168,7 @@ Dispõe sobre a compensação ambiental e a reposição florestal no Estado, seu
 
 **Parágrafo único.** Poderão ser aceitas áreas em restauração desde que atendidos critérios estabelecidos pela SEMA para condução do PRADA.
 
-“**Art. 40.** A regularização dos imóveis rurais, para fins de recomposição da RL, poderá ser realizada por meio de uma das seguintes modalidades, isolada ou conjuntamente:
-
-**I -** por meio de plantio ou de condução da regeneração natural, dentro de cronograma que respeite os prazos e critérios estabelecidos no código Florestal e nesta norma;
-
-**II -** compensação por meio de servidão florestal ou de aquisição de floresta ou demais formas de vegetação nativa existentes em outro imóvel e que sejam excedentes à sua reserva legal; e
-
-**III -** desoneração das obrigações previstas nos incisos anteriores, adotando as seguintes medidas, isoladas ou conjuntamente:
-
-**a)** doação, em favor do poder público, de propriedade particular existente em Unidade de Conservação de domínio público cuja área de floresta ou outra forma de vegetação nativa exista em extensão equivalente ao passivo de Reserva Legal, de acordo com o art. 49 da Lei Federal nº 11.428, de 22 de dezembro de 2006 e do art. 66 da Lei Federal nº 12.651, de 2012;
-
-**b)** pagamento mediante depósito, em conta específica do Fundo Estadual de Meio Ambiente, de valor correspondente à área de mesma importância ecológica e extensão, destinando-se estes recursos exclusivamente à regularização fundiária de UC e a gestão dentro desta UC; e
-
-**c)** no caso de agricultura familiar, a desoneração será não onerosa e o órgão gestor da unidade fundiária deverá alocar uma área de floresta primária em extensão equivalente ao passivo de RL, para criação de novas unidades de conservação ou revisão de perímetro de terras legalmente protegidas.
-
-**§ 1º** A desoneração citada poderá ocorrer mediante a aquisição, pelo interessado, de imóvel rural situado no interior de UC de domínio público. O proprietário rural doador somente será desonerado da obrigação de recuperar a reserva legal de seu imóvel após a comprovação inequívoca ao órgão ambiental competente da plena aquisição e doação ao Estado de área correspondente ao seu passivo, contida no interior de UC, bem como após a averbação dessa compensação na matrícula do imóvel sob regularização.
-
-**§ 2º** O proprietário de imóvel rural com passivo ambiental florestal poderá regularizar seu imóvel mediante o pagamento ao fundo estadual de florestas de valor financeiro correspondente à aquisição de área de floresta com mesma extensão e importância ecológica, com critérios e procedimentos estabelecidos em norma específica criada em conjunto pela SEMA e Secretaria de Estado de Agricultura - SEAGRI e posteriormente aprovada pelo Conselho de Meio Ambiente.
-
-**§ 3º** A regularização poderá ser formalizada mediante plano para pagamento de, no mínimo, dez por cento do total do passivo por ano, devendo-se, neste caso, firmar termo de compromisso entre o interessado e o Instituto de Meio Ambiente do Acre - IMAC, com natureza de título executivo”.
+**Art. 25.** O art. 40 da Lei Estadual 1.904 de 5 de junho de 2007, passa a vigorar com a seguinte redação: (Revogado)
 
 **DA REPOSIÇÃO FLORESTAL**
 
@@ -226,6 +216,18 @@ documento contendo informações da propriedade na formatação de projeto técn
 
 **§ 7º** Em caso de transferência de propriedade do imóvel para pessoa física ou jurídica que possua área vinculada à reposição florestal, o novo detentor do imóvel assumirá a responsabilidade pelo plantio e, consequentemente, pela obrigação de reposição florestal.
 
+**Art. 28.** As áreas de plantio florestal destinadas à regularização de passivos ambientais desmatados antes de 22 de julho de 2008, em áreas de RL e em APP, conforme estabelecido no Termo de Compromisso Ambiental - TCA, instrumento do Programa de Regularização Ambiental – PRA/Acre, poderão ser utilizadas para reposição florestal, desde que essas áreas sejam devidamente analisadas, cadastradas e vinculadas para essa finalidade. (Revogado)
+
+**§ 1º** Para as áreas de plantio florestal vinculadas à regularização de área de passivo ambiental, no TCA, instrumento do PRA/Acre, serão concedidas as suas respectivas vinculações à Reposição Florestal, para todas as áreas em que forem utilizados métodos de recomposição florestal, exceto aqueles que utilizam da condução da regeneração natural desde o início do projeto. (Revogado)
+
+**§ 2º** A reposição florestal mediante plantio florestal direto ou plantio florestal indireto poderá ser realizada por meio de plantio futuro ou pré-existente de espécies nativas em ARL e/ou em APP, no processo de regularização ambiental, no âmbito do PRA/Acre. (Revogado)
+
+**§ 3º** Em havendo a vinculação das áreas de reposição florestal à recomposição de áreas de passivo ambiental no Termo de Compromisso Ambiental - TCA, instrumento do PRA, não será autorizado o fracionamento do plantio de recomposição em vinte anos para ARL e em dez anos para APP. (Revogado)
+
+**§ 4º** Nas áreas objeto de reposição florestal vinculadas à recomposição de áreas de passivo ambiental em ARL, no TCA, instrumento do PRA, as espécies exóticas não poderão exceder cinquenta por cento da área total a ser recuperada e em APP a recuperação deverá ser realizada integralmente com o plantio de espécies nativas, nos casos em que a lei assim permitir. (Revogado)
+
+**§ 5º** Nas áreas objeto de reposição florestal vinculadas à recomposição de áreas de passivo ambiental, no TCA, instrumento do PRA, as espécies exóticas não poderão exceder a cinquenta por cento da área total a ser recuperada, nos casos em que a lei assim permitir. (Revogado)
+
 **Art. 29.** Os responsáveis pelo cumprimento da reposição florestal mediante plantio florestal direto ou indireto deverão apresentar o relatório técnico contendo o inventário florestal e demonstrativo da evolução do Incremento Médio Anual - IMA da área reflorestada.
 
 **§ 1º** Quando se tratar de reflorestamento de plantio consolidado, no relatório técnico contendo o inventário florestal deverá ser informado o ano e a fase atual do plantio, observando a idade e ciclo de produção.
@@ -268,13 +270,31 @@ documento contendo informações da propriedade na formatação de projeto técn
 
 **Art. 32.** Os CRF serão concedidos observando-se o plantio de, no mínimo, oito indivíduos para cada indivíduo explorado.
 
+**Art. 32.** Para fins de reposição florestal, deverá ser plantado um número mínimo oito indivíduos para cada indivíduo explorado, podendo-se aumentar a exigência desse quantitativo quando necessário para assegurar a volumetria a ser reposta, observadas as diretrizes estabelecidas neste artigo e em norma regulamentar expedida pela Secretaria de Estado do Meio Ambiente - SEMA.
+
 **§ 1º** A reposição florestal em áreas de supressão de vegetação nativa para uso alternativo do solo que abrigue espécies da flora ameaçada de extinção, deverá ser realizada na mesma área da propriedade ou posse rural, mediante o plantio de indivíduos da mesma espécie objeto de exploração e comprovação de sobrevivência após vinte e quatro meses.
+
+**§ 1º** O projeto deve apresentar consistência quanto a produtividade esperada das florestas plantadas, levando em consideração as características específicas da espécie, o espaçamento, os ciclos de corte previstos, bem como os procedimentos de implantação e condução do povoamento florestal.
 
 **§ 2º** O IMAC deverá informar a volumetria necessária para fins de reposição florestal e expedirá a autorização para supressão de vegetação para uso alternativo do solo, após o requerente atender aos requisitos da reposição florestal e após a aprovação pela SEMA, do projeto técnico de reflorestamento e/ou projeto técnico de levantamento circunstanciado de reflorestamento.
 
+**§ 2º** No caso de supressão de espécies ameaçadas de extinção classificadas como vulneráveis, a reposição florestal prevista no _caput_ será realizada no mesmo imóvel rural em que ocorreu a supressão, mediante o plantio de indivíduos da mesma espécie suprimida.
+
 **§ 3º** O IMAC deverá informar previamente a volumetria, as espécies, a procedência e a quantidade de indivíduos classificados como “vulnerável” constantes na lista nacional das espécies da flora brasileira ameaçadas de extinção, objeto da supressão de vegetação para uso alternativo do solo, para fins do cálculo do número de indivíduos que deverão ser plantados para cada indivíduo explorado.
 
+**§ 3º** As espécies vulneráveis repostas não poderão ser suprimidas e deverão ter seu plantio priorizados nas proximidades de remanescentes florestais, visando promover a reprodução e a troca genética.
+
+**§ 4º** A implantação e condução das espécies vulneráveis deverão considerar suas exigências edafoclimáticas.
+
+**§ 5º** A comprovação de sobrevivência das espécies vulneráveis deverá ser realizada após um período mínimo de vinte e quatro meses contados do início da execução do projeto.
+
+**§ 6º** Admitir-se-á um percentual máximo de 5% (cinco por cento) de falhas na área reflorestada para fins de concessão de crédito de reposição florestal.
+
+**§ 7º** Caso o percentual mencionado na forma do § 6º seja ultrapassado, será obrigatório o replantio das mudas nas áreas onde ocorreram as falhas.
+
 **Art. 33.** Aquele que explorar ou suprimir vegetação, bem como o proprietário ou possuidor de área com exploração de vegetação, sob qualquer regime, sem autorização ou em desacordo com a autorização, deverá cumprir a reposição florestal por meio da apresentação de créditos de reposição florestal.
+
+**Art. 34.** As pessoas físicas ou jurídicas podem realizar o cadastro junto à SEMA de projeto técnico de reflorestamento e/ou projeto técnico de levantamento circunstanciado de reflorestamento para a habilitação em programa de fomento florestal e programa de pagamento por serviços ambientais - PSA, para geração de CRF. (Revogado)
 
 **Art. 35.** Nos casos em que ocorrer insucesso no plantio vinculado à reposição florestal, mediante justificativa, o responsável pelo plantio deverá repor o equivalente no calendário agrícola subsequente, mediante a comprovação por meio da apresentação de Relatório Técnico.
 
@@ -286,7 +306,11 @@ documento contendo informações da propriedade na formatação de projeto técn
 
 **§ 1º** Nas áreas destinadas ao uso alternativo ou em área rural consolidada, ao final do ciclo, o detentor poderá apresentar plano de corte, com base em inventário florestal realizado.
 
+**§ 2º** Na propriedade ou posse rural familiar com área de plantio de até dois hectares, em área de uso alternativo do solo ou área rural consolidada, o proprietário ou posseiro ficará dispensado da apresentação do inventário florestal, devendo, neste caso, apresentar estimativa de volume de corte, conforme procedimento simplificado a ser expedido pelo IMAC. (Revogado)
+
 **Art. 38.** A pessoa física ou jurídica que descumprir a obrigação de reposição florestal fica sujeita à suspensão do fornecimento do documento hábil para autorizar o transporte e o armazenamento de produto e subproduto florestal.
+
+**Art. 39.** A fiscalização e monitoramento dos plantios caberá à SEMA e ao IMAC, observadas as suas esferas de competência. (Revogado)
 
 **Art. 40.** Os órgãos ambientais poderão regulamentar, por meio de ato administrativo normativo, os fluxos administrativos e de instrução processual para reposição florestal.
 
