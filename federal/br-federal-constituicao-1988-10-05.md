@@ -4132,6 +4132,8 @@ d) medidas de ajuste, suspensões e vedações;
 
 e) planejamento de alienação de ativos com vistas à redução do montante da dívida. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
+IX - condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
+
 Parágrafo único. A lei complementar de que trata o inciso VIII do _caput_ deste artigo pode autorizar a aplicação das vedações previstas no art. 167-A desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
 
 Art. 163-A. A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e dados contábeis, orçamentários e fiscais, conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, de forma a garantir a rastreabilidade, a comparabilidade e a publicidade dos dados coletados, os quais deverão ser divulgados em meio eletrônico de amplo acesso público. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
@@ -4209,6 +4211,8 @@ III - aplica-se exclusivamente às despesas primárias discricionárias. [__](ht
 § 15. A União organizará e manterá registro centralizado de projetos de investimento contendo, por Estado ou Distrito Federal, pelo menos, análises de viabilidade, estimativas de custos e informações sobre a execução física e financeira. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-102-26-setembro-2019-789165-publicacaooriginal-159100-pl.html)
 
 § 16. As leis de que trata este artigo devem observar, no que couber, os resultados do monitoramento e da avaliação das políticas públicas previstos no § 16 do art. 37 desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2021/emendaconstitucional-109-15-marco-2021-791136-publicacaooriginal-162429-pl.html)
+
+§ 17. Para o cumprimento do disposto no inciso I do § 11 deste artigo, o Poder Executivo poderá reduzir ou limitar, na elaboração e na execução das leis orçamentárias, as despesas com a concessão de subsídios, subvenções e benefícios de natureza financeira, inclusive os relativos a indenizações e restituições por perdas econômicas, observado o ato jurídico perfeito. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 
@@ -5192,6 +5196,10 @@ XII - lei específica disporá sobre o piso salarial profissional nacional para 
 
 XIII - a utilização dos recursos a que se refere o § 5º do art. 212 desta Constituição para a complementação da União ao Fundeb, referida no inciso V do _caput_ deste artigo, é vedada. [__](https://www2.camara.leg.br/legin/fed/emecon/2020/emendaconstitucional-108-26-agosto-2020-790577-publicacaooriginal-161374-pl.html)
 
+XIV - no exercício de 2025, da complementação de que trata o inciso V do _caput_, até 10% (dez por cento) dos valores de cada uma das modalidades referidas nesse dispositivo poderão ser repassados pela União para ações de fomento à criação de matrículas em tempo integral na educação básica pública, considerados indicadores de atendimento, melhoria da qualidade e redução de desigualdades, mantida a classificação orçamentária do repasse como Fundeb, não se aplicando, para fins deste inciso, os critérios de que tratam as alíneas "a", "b" e "c" do inciso V deste artigo; [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
+
+XV - a partir do exercício de 2026, no mínimo 4% (quatro por cento) dos recursos dos fundos referidos no inciso I do _caput_ deste artigo serão destinados pelos Estados, pelo Distrito Federal e pelos Municípios à criação de matrículas em tempo integral na educação básica, conforme diretrizes pactuadas entre a União e demais entes da Federação, até o atingimento das metas de educação em tempo integral estabelecidas pelo Plano Nacional de Educação. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
+
 § 1º O cálculo do VAAT, referido no inciso VI do _caput_ deste artigo, deverá considerar, além dos recursos previstos no inciso II do _caput_ deste artigo, pelo menos, as seguintes disponibilidades:
 
 I - receitas de Estados, do Distrito Federal e de Municípios vinculadas à manutenção e ao desenvolvimento do ensino não integrantes dos fundos referidos no inciso I do _caput_ deste artigo;
@@ -5634,7 +5642,9 @@ Art. 239. A arrecadação decorrente das contribuições para o Programa de Inte
 
 § 2º Os patrimônios acumulados do Programa de Integração Social e do Programa de Formação do Patrimônio do Servidor Público são preservados, mantendo-se os critérios de saque nas situações previstas nas leis específicas, com exceção da retirada por motivo de casamento, ficando vedada a distribuição da arrecadação de que trata o _caput_ deste artigo, para depósito nas contas individuais dos participantes.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
+
+§ 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
 
 § 4º O financiamento do seguro-desemprego receberá uma contribuição adicional da empresa cujo índice de rotatividade da força de trabalho superar o índice médio da rotatividade do setor, na forma estabelecida por lei.
 
@@ -6277,6 +6287,10 @@ Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de
 § 3º __
 
 § 4º A desvinculação de que trata o _caput_ não se aplica às receitas das contribuições sociais destinadas ao custeio da seguridade social. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
+
+§ 5º A desvinculação de que trata o _caput_ deste artigo não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
+
+§ 6º A desvinculação de que trata o _caput_ deste artigo não se aplica às receitas destinadas ao fundo criado pelo art. 47 da Lei nº 12.351, de 22 de dezembro de 2010, e aos recursos a que se refere o art. 2º da Lei nº 12.858, de 9 de setembro de 2013. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
 
 Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. [_(“__Caput__” do artigo acrescido pela Emenda Constitucional nº 93, de 2016,_](http://www2.camara.leg.br/legin/fed/emecon/2016/emendaconstitucional-93-8-setembro-2016-783591-publicacaooriginal-151044-pl.html) _e_ [_com nova redação dada pela Emenda Constitucional nº 132, de 2023)_](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
@@ -7165,6 +7179,8 @@ IV - a contribuição instituída nos termos do _caput_ será extinta em 31 de d
 Parágrafo único. As receitas das contribuições mantidas nos termos deste artigo não serão consideradas como receita do respectivo Estado para fins do disposto nos arts. 130, II, "b", e 131, § 2º, I, "b", deste Ato das Disposições Constitucionais Transitórias. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
 Art. 137. Os saldos financeiros dos recursos transferidos pelo Fundo Nacional de Saúde e pelo Fundo Nacional de Assistência Social, para enfrentamento da pandemia de Covid-19 no período de 2020 a 2022, aos fundos de saúde e assistência social estaduais, municipais e do Distrito Federal poderão ser aplicados, até 31 de dezembro de 2024, para o custeio de ações e serviços públicos de saúde e de assistência social, observadas, respectivamente, as diretrizes emanadas do Sistema Único de Saúde e do Sistema Único de Assistência Social. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
+
+Art. 138. Até 2032, qualquer criação, alteração ou prorrogação de vinculação legal ou constitucional de receitas a despesas, inclusive na hipótese de aplicação mínima de montante de recursos, não poderá resultar em crescimento anual da respectiva despesa primária superior à variação do limite de despesas primárias, na forma prevista na lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022. [__](https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-publicacaooriginal-173870-pl.html)
 
 Brasília, 5 de outubro de 1988.
 
