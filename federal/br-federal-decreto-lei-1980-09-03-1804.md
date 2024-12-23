@@ -38,6 +38,12 @@ Parcela a Deduzir do Imposto de Importação (US$)
 
 US$ 20,00
 
+§ 2º-B. Ato do Ministro de Estado da Fazenda poderá alterar:
+
+I - as alíquotas para produtos acabados pertencentes a classes de medicamentos, importados por pessoa física para uso próprio ou individual, não se aplicando o limite de valor máximo previsto no § 2º nem os limites mínimos de alíquotas previstos no § 2º-A deste artigo; e
+
+II - as alíquotas previstas no § 2º-A deste artigo, inclusive para reduzi-las a zero na faixa de tributação de até US$ 50,00 (cinquenta dólares dos Estados Unidos da América) e a 30% (trinta por cento) na faixa de tributação de até US$ 3.000,00 (três mil dólares dos Estados Unidos da América), para diferenciar produtos importados por via postal ou via remessa expressa internacional ou, ainda, em função de adesão ou não a programa de conformidade estabelecido pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda.
+
 § 2º-C. No caso de produtos acabados pertencentes a classes de medicamentos sem similar nacional, importados por pessoa física para uso próprio ou individual, para tratamento de doenças raras ou negligenciadas:
 
 I - não se aplicam os limites previstos nos §§ 2º-A e § 2º-B aos medicamentos classificados pela Anvisa como sem similar nacional; e
@@ -93,6 +99,12 @@ Art. 2º-A. A empresa de comércio eletrônico que realizar remessas internacion
 I - prestar, no prazo estabelecido pela Secretaria Especial da Receita Federal do Brasil, as informações necessárias ao registro da declaração de importação de remessa previamente à chegada do veículo transportador da remessa ao País; e
 
 II - repassar, direta ou indiretamente, os valores dos tributos federais e estaduais, que deverão ser cobrados do destinatário, para o responsável pelo registro da declaração de importação de remessa no sistema informatizado da Secretaria Especial da Receita Federal do Brasil destinado ao controle das remessas internacionais.
+
+Parágrafo único. Considera-se empresa de comércio eletrônico a empresa nacional ou estrangeira que utiliza plataformas, sítios eletrônicos e meios digitais de intermediação de compra e venda de produtos, por meio de solução própria.
+
+Art. 2º-B. A Secretaria Especial da Receita Federal do Brasil disciplinará o procedimento para a restituição ao consumidor do imposto de importação pago no âmbito do regime de tributação simplificada de que dispõe esta Lei, nas hipóteses previstas na Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e no caso em que o importador desistir da compra feita por meio eletrônico que originou a remessa internacional, quando:
+
+I - houver a efetiva devolução do produto ao exterior; ou
 
 II - [(VETADO na Lei nº 15.071, de 23/12/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-15071-23-dezembro-2024-796799-veto-173905-pl.html)
 
