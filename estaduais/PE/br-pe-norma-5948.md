@@ -338,6 +338,8 @@ Art. 18. Os Núcleos da Defensoria Pública serão dirigidos por um Defensor Pú
 
 Art. 19. (REVOGADO)
 
+Art. 19-A. A criação, implantação, disposição e definição dos órgãos de execução das defensorias púbicas serão definidas em Resolução do Conselho Superior da Defensoria Pública, de acordo com fatores inerentes ao volume ou a demanda de ações e processos de interesse da população de baixa renda assistida, observado o necessário critério da regionalização e da divisão jurisdicional das comarcas.
+
 **Seção III**
 
 **Órgãos Auxiliares da Diretoria Administrativa e Financeira**
@@ -770,11 +772,15 @@ VI - auxílio alimentação.
 
 VII - auxílio-saúde.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A gratificação por acumulação será devida a cada Defensor Público, a critério da Defensoria Pública-Geral, desde que haja dotação orçamentária, em virtude de acumulação de Núcleos ou Defensorias Públicas, Unidades Jurisdicionais ou Unidades Prisionais, por mais de 30 dias, cujos valores encontram-se descritos no Anexo I desta Lei Complementar.
+
+§ 1º-A. Os valores de que trata o Anexo I poderão ser alterados na forma do § 5° desta Lei Complementar.
 
 § 2º O auxílio alimentação será regulamentado por Resolução do Conselho Superior da Defensoria Pública.
 
 § 3º O auxílio-saúde será regulamentado por Resolução do Conselho Superior da Defensoria Pública, desde que haja dotação orçamentária.
+
+§ 5° As verbas de caráter indenizatório deverão ser disciplinadas pela Defensoria Pública-Geral, mediante estudo de viabilidade da Coordenadoria de Gestão e desde que haja dotação orçamentária.
 
 **Seção II**
 
@@ -938,9 +944,9 @@ V _\-_ cassação de aposentadoria.
 
 § 5º A pena de demissão será aplicável nas hipóteses previstas em lei, e no caso de reincidência em falta punida com suspensão ou remoção compulsória.
 
-§ 6º [redação anterior não preservada na fonte]
+§ 6º As penas disciplinares serão aplicadas pela Defensoria Pública-Geral, garantida sempre a ampla defesa, sendo obrigatório processo administrativo disciplinar.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Os prazos prescricionais relativamente às faltas disciplinares observarão o disposto na legislação relativa aos servidores públicos estaduais.
 
 Art. 53. A qualquer tempo poderá ser requerida a revisão do processo disciplinar, quando se aduzirem fatos novos ou circunstâncias suscetíveis de provar, a inocência do apenado ou de justificar a imposição de pena mais branda.
 

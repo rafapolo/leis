@@ -10,7 +10,7 @@ Art. 1º Ficam criados, no Quadro de Pessoal dos Serviços Auxiliares da Defenso
 
 Art. 2° O Quadro de Pessoal de que trata esta Lei Complementar compreende, tão somente, os cargos de provimento em comissão de livre nomeação e exoneração.
 
-Art. 3° [redação anterior não preservada na fonte]
+Art. 3° A remuneração dos cargos de que trata esta Lei Complementar será constituída pelo vencimento básico e representação, acrescido de Auxílio Alimentação e Auxílio-Saúde, cuja disciplina será fixada através de Resolução do Conselho Superior da Defensoria Pública, desde que haja disponibilidade orçamentária.
 
 Art. 4° A verba de representação e a função gratificada gerencial, no âmbito da Defensoria Pública de Pernambuco, possuem natureza indenizatória.
 
