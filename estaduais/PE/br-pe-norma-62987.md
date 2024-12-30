@@ -70,6 +70,8 @@ Art. 3º-A [redação anterior não preservada na fonte]
 
 Art. 3º-B [redação anterior não preservada na fonte]
 
+Parágrafo único. O profissional obstetra deverá informar a gestante acerca das diferenças entre as medidas farmacológicas e não farmacológicas.
+
 Art. 4º A Secretaria de Estado da Saúde - SES poderá publicar, periodicamente, protocolos descrevendo as rotinas e procedimentos de assistência à gestante, descritos de modo conciso, claro e objetivo, bem como dados estatísticos atualizados sobre as modalidades de parto e os procedimentos adotados por opção da gestante.
 
 Art. 5º As unidades de saúde que prestam assistência à gestante, parturiente ou puérpera, informarão as gestantes e parturientes destes direitos.
