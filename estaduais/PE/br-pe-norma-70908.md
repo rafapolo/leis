@@ -8,7 +8,7 @@ Art. 1º [redação anterior não preservada na fonte]
 
 Art. 2º A Política estabelecida por esta Lei será executada segundo as seguintes diretrizes:
 
-I - [redação anterior não preservada na fonte]
+I - desenvolvimento de programas e ações que visem diagnosticar precocemente a síndrome de _Down_ e comorbidades relacionadas, durante a gestação e nos primeiros dias de vida da criança;
 
 II - desenvolvimento e participação da família da pessoa com síndrome de _Down_ na definição e controle das ações e serviços de saúde, nos termos da Constituição Federal;
 
@@ -19,6 +19,8 @@ IV - disponibilização de equipe multidisciplinar para o acompanhamento nas ár
 V - direito à medicação, nos termos dos protocolos técnicos do Sistema Único de Saúde; e,
 
 VI - desenvolvimento de instrumentos de informação, análise, avaliação e controle dos serviços de saúde, abertos à participação da sociedade civil.
+
+Parágrafo único. Para fins do disposto no inciso I do _caput_, as maternidades, hospitais e demais unidades de saúde deverão realizar, dentro de suas atribuições correspondentes, exames e demais procedimentos diagnósticos, em conformidade com as diretrizes estabelecidas pelo Sistema Único de Saúde (SUS).
 
 Art. 3º As ações programáticas de cumprimento ao disposto nesta Lei serão definidas em normas técnicas, garantida a participação de entidades públicas e privadas na sua elaboração.
 
