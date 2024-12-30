@@ -28,7 +28,13 @@ III - melhoramento contínuo da cobertura de investigação dos óbitos maternos
 
 IV - avaliação da assistência prestada às gestantes no pré-natal, parto e puerpério;
 
-V - [redação anterior não preservada na fonte]
+V - encaminhamento de investigação sobre as mortes maternas aos organismos competentes;
+
+VI - fomento a políticas de parto humanizado;
+
+VII - estímulo à divulgação de informações de interesse público sobre a gravidade das mortes maternas e infantis, suas causas e efeitos sociais e de saúde e as formas de evitá-las; e
+
+VIII - desenvolvimento de ações adequadas com busca ativa, cadastramento e atendimento domiciliar de gestantes, para o devido acompanhamento do pré e pós-natal.
 
 Art. 3º O Poder Público Estadual estimulará o desenvolvimento de atividades destinadas à conscientização da população acerca da mortalidade materna.
 
