@@ -226,6 +226,18 @@ f) [redação anterior não preservada na fonte]
 
 § 2º O Plano Estadual pela Primeira Infância deverá ser reavaliado com periodicidade mínima anual.
 
+§ 3º No atendimento à alínea ‘d’ do inciso VI, os programas e políticas públicas destinadas à primeira infância de crianças diagnosticadas com microcefalia devem priorizar a estimulação precoce, mediante acompanhamento e intervenção clínico-terapêutica multiprofissional, garantindo a inclusão social e escolar dessas crianças.
+
+§ 4º São objetivos das políticas públicas voltadas à primeira infância de crianças diagnosticadas com microcefalia:
+
+I - estabelecer mecanismos que acelerem e favoreçam a inclusão social;
+
+II - adotar estratégias de articulação com órgãos e entidades públicos e privados, e com organismos nacionais e estrangeiros para a implantação desta Política;
+
+III - garantir a capacitação dos profissionais de saúde que vão atuar na estimulação precoce; e
+
+IV - estruturar centros de reabilitação para atendimento especializado.
+
 Art. 6º Os Planos pela Primeira Infância, além das metas estabelecidas no artigo anterior, terão como finalidade a prevenção e o combate:
 
 I - à violação ou relativização dos direitos e garantias da criança durante a primeira infância;
