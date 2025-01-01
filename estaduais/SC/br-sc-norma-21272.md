@@ -30138,6 +30138,8 @@ Sociedade Esportiva e Recreativa Esmeralda [
 
 334
 
+Associação Comandos de Santa Catarina
+
 19.403, de 2025
 
 335
