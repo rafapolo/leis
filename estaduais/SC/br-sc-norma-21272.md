@@ -30082,6 +30082,8 @@ Associação Lar de Idosos Aconchego
 
 331
 
+Grupo Escoteiro Dom Pedro I – 25/SC
+
 19.299, de 2025
 
 332
