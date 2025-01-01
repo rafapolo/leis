@@ -34852,6 +34852,8 @@ Instituto Lions da Visão do Distrito LD-9
 
 124
 
+Rede Caixa Solidária Brasil [
+
 19.217, de 2025
 
 125
