@@ -41454,6 +41454,8 @@ Grêmio Recreativo e Cultural Escola de Samba Jardim das Palmeiras
 
 207
 
+Associação Têxtil Tecer
+
 19.454, de 2025
 
 208
