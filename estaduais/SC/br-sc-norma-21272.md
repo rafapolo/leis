@@ -8264,6 +8264,8 @@ Associação Projeto Sementes
 
 84
 
+Sociedade Esportiva e Recreativa Brusque - SER BRUSQUE
+
 19.562, de 2025
 
 85
