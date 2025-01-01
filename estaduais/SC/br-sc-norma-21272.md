@@ -40002,6 +40002,8 @@ Associação de Serviços Sociais Voluntários de São João do Itaperiú (Bombe
 
 4
 
+Associação de Serviços Sociais Voluntários de Proteção aos Animais de São João do Itaperiú – SC
+
 19.504, de 2025
 
 **
