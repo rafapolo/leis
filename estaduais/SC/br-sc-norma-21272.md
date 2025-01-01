@@ -26132,6 +26132,8 @@ Colégio Salesiano Itajaí
 
 204
 
+Associação Um Dia a Gente Se Vê
+
 19.538, de 2025
 
 205
