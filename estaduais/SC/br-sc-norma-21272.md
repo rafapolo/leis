@@ -30154,6 +30154,8 @@ Associação Catarinense de Portadores de Fibromialgia e Amigos (ACPFA)
 
 336
 
+Associação Um Polvo de Amor Joinville (UPDA)
+
 19.407, de 2025
 
 337
