@@ -8708,6 +8708,8 @@ Hospital Beneficente São José
 
 11
 
+Associação do Grupo Escoteiro Folhas Verdes – 112/SC
+
 19.164, de 2025
 
 **
