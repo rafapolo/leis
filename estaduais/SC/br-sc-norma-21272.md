@@ -22938,6 +22938,8 @@ Lei 18.956, de 2024
 
 32
 
+Instituto Casa da Mulher
+
 19.422, de 2025
 
 **GUARUJÁ DO SUL**
