@@ -21416,6 +21416,8 @@ Associação Catarinense de Escalada e Montanhismo (ACEM)
 
 1227
 
+Instituto Alke
+
 19.522, de 2025
 
 1228
