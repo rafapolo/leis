@@ -41468,6 +41468,8 @@ Associação Catarinense de Muay Thai - Box Tailandês
 
 209
 
+Associação Comunitária Picadas do Sul
+
 19.468, de 2025
 
 210
