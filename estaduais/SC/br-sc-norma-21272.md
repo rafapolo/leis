@@ -21170,6 +21170,8 @@ Instituto dos Advogados de Santa Catarina (IASC)
 
 1186
 
+Instituto de Ensino e Pesquisa Dr. Irineu May Brodbeck
+
 029, de 2019 e 19.490, de 2025
 
 1187
