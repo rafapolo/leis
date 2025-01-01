@@ -26588,6 +26588,8 @@ Associação da Terceira Idade Céu Azul do Pontal do Norte e Figueira
 
 6
 
+Associação de Pais e Amigos dos Autistas de Itapoá (AMA)
+
 19.414, de 2025
 
 **ITUPORANGA**
