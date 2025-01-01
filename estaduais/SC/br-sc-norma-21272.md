@@ -33630,6 +33630,8 @@ Casa do Idoso Benta da Silva Palumbo - Grupo Conviver
 
 31
 
+Grupo Escoteiro do Mar Navegantes
+
 19.536, de 2025
 
 32
