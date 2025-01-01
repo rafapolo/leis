@@ -58,6 +58,8 @@ III - realizar audiências públicas com representantes de órgãos e entidades 
 
 IV - realizar inspeções e diligências em órgãos da administração pública federal, das administrações estadual e municipal e em entidades privadas que recebam recursos ou administrem bens da União;
 
+V - editar normas complementares a esta Resolução, em especial quanto à análise de admissibilidade de emendas.
+
 Parágrafo único. A CMO deverá manter atualizadas as informações relativas aos subtítulos correspondentes a obras e serviços em que foram identificados indícios de irregularidades graves e relacionados em anexo à lei orçamentária anual.
 
 Art. 4º A CMO realizará audiências públicas para o debate e o aprimoramento dos projetos de lei orçamentária anual, de lei de diretrizes orçamentárias e de lei do plano plurianual e para o acompanhamento e a fiscalização da execução orçamentária e financeira.
@@ -306,9 +308,9 @@ Do Comitê de Admissibilidade de Emendas
 
 Art. 25. Ao Comitê de Admissibilidade de Emendas compete propor a inadmissibilidade das emendas apresentadas, inclusive as de Relator, aos projetos de lei orçamentária anual, de diretrizes orçamentárias e do plano plurianual.
 
-Parágrafo único. Os relatórios das matérias de que trata o caput não poderão ser votados pela CMO sem votação prévia do relatório do Comitê, salvo deliberação em contrário do Plenário da CMO.
-
 § 1º Os relatórios das matérias de que trata o caput não poderão ser votados pela CMO sem votação prévia do relatório do Comitê, salvo deliberação em contrário do Plenário da CMO. (Renumerado do Parágrafo único pela Resolução nº 1, de 2025)
+
+§ 2º O Comitê divulgará orientações e diretrizes a respeito da avaliação de admissibilidade antes da abertura do prazo para a apresentação de emendas.
 
 CAPÍTULO V
 
@@ -454,17 +456,21 @@ Da Classificação e Diretrizes Gerais sobre as Emendas à Despesa
 
 Art. 37. As emendas à despesa são classificadas como de remanejamento, de apropriação ou de cancelamento.
 
+Art. 37-A. As atas previstas neste Capítulo, referentes à apresentação, indicação e alteração de emendas, devem:
+
+I – ser elaboradas no sistema de apresentação de emendas, sempre que possível;
+
+II – permanecer disponíveis no sítio eletrônico oficial do Congresso Nacional, em local claramente identificado e de fácil acesso ao público geral.
+
 Art. 38. Emenda de remanejamento é a que propõe acréscimo ou inclusão de dotações e, simultaneamente, como fonte exclusiva de recursos, a anulação equivalente de dotações constantes do projeto, exceto as da Reserva de Contingência.
 
 § 1º A emenda de remanejamento somente poderá ser aprovada com a anulação das dotações indicadas na própria emenda, observada a compatibilidade das fontes de recursos.
-
-§ 2º Será inadmitida a emenda de remanejamento que não atenda ao disposto neste artigo e nos arts. 47 e 48.
 
 Art. 39. Emenda de apropriação é a que propõe acréscimo ou inclusão de dotações e, simultaneamente, como fonte de recursos, a anulação equivalente de:
 
 I - recursos integrantes da Reserva de Recursos a que se refere o art. 56;
 
-II - outras dotações, definidas no Parecer Preliminar.
+II – outras dotações, obedecido o disposto no [inciso II do § 3º do art. 166 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art166_par3_inc2).
 
 Art. 40. Emenda de cancelamento é a que propõe, exclusivamente, a redução de dotações constantes do projeto.
 
@@ -486,7 +492,7 @@ IV - não contrarie as normas desta Resolução, bem como as previamente aprovad
 
 Parágrafo único. Somente será aprovada emenda que proponha anulação de despesa mencionada nas alíneas do inciso II quando se referir à correção de erros ou omissões.
 
-Art. 42. A emenda ao projeto não será aprovada em valor superior ao solicitado, ressalvados os casos de remanejamento entre emendas individuais de mesmo autor, observado o limite global previsto no art. 52, II, i.
+Art. 42. A emenda ao projeto não será aprovada em valor superior ao solicitado, ressalvados os casos de remanejamento entre emendas de mesmo autor.
 
 SUBSEÇÃO III
 
@@ -496,15 +502,37 @@ Art. 43. As comissões permanentes do Senado Federal e da Câmara dos Deputados 
 
 Art. 44. As emendas de Comissão deverão:
 
-I - ser apresentadas juntamente com a ata da reunião que decidiu por sua apresentação;
+I – ser apresentadas juntamente com a ata da reunião que decidiu por sua apresentação, conforme modelo constante do Anexo I;
 
-II - ter caráter institucional e representar interesse nacional, observado o disposto no art. 47, incisos II a V, vedada a destinação a entidades privadas, salvo se contemplarem programação constante do projeto;
+II – ter caráter institucional e representar interesse nacional ou regional, observada a definição de ações estruturantes do § 1º do art. 2º da Lei Complementar nº 210, de 2024, vedada a destinação a entidades privadas, salvo se contemplarem programação constante do projeto ou relativa a ações e serviços públicos de saúde; e
 
-III - conter, na sua justificação, elementos, critérios e fórmulas que determinem a aplicação dos recursos, em função da população beneficiada pela respectiva política pública, quando se tratar de transferências voluntárias de interesse nacional.
+III – conter, na sua justificação, elementos que permitam aferir os benefícios sociais e econômicos para a população beneficiada pela respectiva política pública.
 
-§ 1º Poderão ser apresentadas, por comissão, até 8 (oito) emendas, sendo 4 (quatro) de apropriação e 4 (quatro) de remanejamento.
+§ 1º Poderão ser apresentadas, por comissão, até 6 (seis) emendas de apropriação e 2 (duas) de remanejamento.
 
-Art. 45. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações de caráter institucional e de interesse nacional, no âmbito do mesmo órgão orçamentário e do mesmo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos.
+§ 2º As Mesas Diretoras do Senado Federal e da Câmara dos Deputados poderão apresentar emendas, sendo até 4 (quatro) de apropriação e até 4 (quatro) de remanejamento.
+
+§ 3º Os parlamentares encaminharão as sugestões de emendas às comissões utilizando sistema disponibilizado para apresentação de emendas.
+
+§ 4º Será designado relator, no âmbito de cada comissão permanente, para proceder à análise das sugestões de emendas apresentadas.
+
+§ 5º O relatório aprovado será encaminhado à CMO juntamente com a ata da reunião e disponibilizado nas páginas da comissão permanente e da CMO.
+
+§ 6º As solicitações de alterações nas programações orçamentárias oriundas de emendas de comissão, nos termos do [§ 8º do art. 165 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art165_par8), deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo II.
+
+Art. 45. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações no âmbito do mesmo órgão orçamentário, observada a compatibilidade das fontes de recursos.
+
+Art. 45-A. As indicações das emendas de comissão:
+
+I – quando encaminhadas pelos líderes partidários para deliberação das comissões, constarão de ata da reunião da bancada partidária, aprovada pela maioria dos membros, conforme modelo constante do Anexo III;
+
+II – serão apreciadas pelas respectivas comissões temáticas, devendo as indicações aprovadas serem encaminhadas ao Poder Executivo, no prazo de 5 (cinco) dias, com a ata da reunião que as aprovou, conforme modelo constante do Anexo IV.
+
+§ 1º As atas das reuniões das comissões em que forem aprovadas as indicações serão encaminhadas à CMO para publicação.
+
+§ 2º Havendo alterações da competência regimental das comissões entre a apresentação das emendas e a deliberação sobre as indicações, o encaminhamento das propostas de indicações pelos líderes partidários, na forma do inciso II do caput, atenderá à nova vinculação entre emendas e competências dos colegiados.
+
+§ 3º Caso seja necessária alteração de indicação realizada em emenda de comissão, os ajustes deverão ser solicitados pelo Presidente da Comissão, conforme modelo constante do Anexo V.
 
 SUBSEÇÃO IV
 
@@ -512,43 +540,31 @@ Das Emendas de Bancada Estadual
 
 Art. 46. As Bancadas Estaduais no Congresso Nacional poderão apresentar emendas ao projeto, relativas a matérias de interesse de cada Estado ou Distrito Federal.
 
-Art. 47. As emendas de Bancada Estadual deverão:
+Art. 47. As emendas de Bancada Estadual:
 
-I - ser apresentadas juntamente com a ata da reunião que decidiu por sua apresentação, aprovada por 3/4 (três quartos) dos Deputados e 2/3 (dois terços) dos Senadores da respectiva Unidade da Federação;
+I – deverão ser apresentadas juntamente com a ata da reunião que decidiu por sua apresentação, aprovada, no mínimo, por três quartos dos Deputados e dois terços dos Senadores da respectiva unidade da Federação, conforme modelo constante do Anexo VI;
 
-II - identificar de forma precisa o seu objeto, vedada a designação genérica de programação que possa contemplar obras distintas ou possam resultar, na execução, em transferências voluntárias, convênios ou similares para mais de um ente federativo ou entidade privada;
+II – quando destinarem recursos a projetos de investimentos de obras, deverão identificar de forma precisa o seu objeto, não podendo resultar na execução por múltiplos entes ou entidades, ressalvados os projetos para região metropolitana ou região integrada de desenvolvimento;
 
-III - no caso de projetos, contemplar, alternativamente a:
+III – considerarão, no caso de demais projetos e ações estruturantes, aquelas definidas no § 3º do art. 2º da Lei Complementar nº 210, de 2024;
 
-a) projeto de grande vulto, conforme definido na lei do plano plurianual;
+IV – somente poderão destinar recursos para unidade da Federação não representada pela bancada quando se tratar de projetos de amplitude nacional;
 
-b) projeto estruturante, nos termos do Parecer Preliminar, especificando-se o seu objeto e a sua localização;
+V – deverão, em relação às demais ações e equipamentos públicos prioritários para a unidade da Federação representada pela bancada, observar o seguinte:
 
-IV - no caso de atividades ou operações especiais, restringir-se às modalidades de aplicação 30 (trinta - governo estadual) e 90 (noventa - aplicação direta);
+b) é admitida a destinação de recursos para outra unidade da Federação, desde que se trate da matriz da entidade e que ela tenha sede em Estado diverso do Estado da bancada onde será realizada a aquisição de equipamentos ou a realização dos serviços.
 
-V - em sua justificação, conter, no mínimo:
+VI – deverão, em sua justificação, conter, no mínimo, elementos que permitam identificar a relevância social e econômica da proposta, e os benefícios gerados para a população afetada.
 
-a) os elementos necessários para avaliar a relação custo-benefício da ação pretendida e seus aspectos econômico-sociais;
+§ 1º Poderão ser apresentadas até 11 (onze) emendas por bancada, sendo 3 (três) destinadas, exclusivamente, à continuidade de obras já iniciadas, até sua conclusão, desde que tenham objeto certo e determinado e constem do registro de que trata o [§ 15 do art. 165 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art165_par15).
 
-b) o valor total estimado, a execução orçamentária e física acumulada e o cronograma da execução a realizar, em caso de projeto;
+§ 2º Os projetos constantes de lei orçamentária anual, oriundos de aprovação de emendas de Bancada Estadual, uma vez iniciados, deverão ser, anualmente, objeto de emendas apresentadas pela mesma Bancada até a sua conclusão, salvo se:
 
-c) as demais fontes de financiamento da ação e as eventuais contrapartidas.
+I – constarem do projeto de lei orçamentária;
 
-§ 1º Poderão ser apresentadas no mínimo 15 (quinze) e no máximo 20 (vinte) emendas de apropriação, além de 3 (três) emendas de remanejamento, sendo que:
+II – os recursos inscritos em restos a pagar forem suficientes para a conclusão da obra; ou
 
-I - as Bancadas Estaduais com mais de 11 (onze) parlamentares poderão apresentar, além do mínimo de 15 (quinze) emendas, uma emenda de apropriação para cada grupo completo de 10 (dez) parlamentares da bancada que exceder a 11 (onze) parlamentares;
-
-II - nas Bancadas Estaduais integradas por mais de 18 (dezoito) parlamentares, caberá à representação do Senado Federal a iniciativa da apresentação de 3 (três) emendas de apropriação dentre aquelas de que trata o caput.
-
-§ 2º Os projetos constantes de lei orçamentária anual, oriundos de aprovação de emendas de Bancada Estadual, uma vez iniciados, deverão ser, anualmente, objeto de emendas apresentadas pela mesma Bancada Estadual até a sua conclusão, salvo se:
-
-I - constem do projeto de lei orçamentária; ou
-
-II - a execução física não tiver alcançado 20 % (vinte por cento) do total da obra; ou
-
-III - houver comprovado impedimento legal à continuidade da obra; ou
-
-IV - houver decisão em contrário da unanimidade da bancada.
+III – houver comprovado impedimento legal à continuidade da obra.
 
 § 3º Na hipótese do descumprimento do disposto no § 2º:
 
@@ -556,21 +572,43 @@ I - o Comitê de Admissibilidade de Emendas proporá a inadmissibilidade de emen
 
 II - o Relator-Geral substituirá a emenda de que trata o inciso I por emenda necessária à continuidade do projeto.
 
-Art. 48. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações no âmbito da respectiva Unidade da Federação, mesmo órgão e mesmo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos.
+§ 4º As solicitações de alterações nas programações orçamentárias oriundas de emendas de bancada, quando realizadas nos termos do [§ 8º do art. 165 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art165_par8), deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo VII.
+
+§ 5º Excluem-se da vedação prevista na alínea "a" do inciso V do caput as programações divisíveis, não podendo cada parte independente ser inferior a 10% (dez por cento) do valor da emenda.
+
+§ 6º Considera-se parte independente:
+
+I – a compra de equipamentos e material permanente por um mesmo ente federativo;
+
+II – a compra de equipamentos e material permanente, desde que possa ser executada na mesma ação orçamentária;
+
+III – as despesas com custeio, desde que possam ser executadas na mesma ação orçamentária.
+
+§ 7º No caso de aquisição de equipamentos e materiais permanentes por um único ente, o percentual referente a partes divisíveis abrange todos os equipamentos e matérias possíveis de serem adquiridos no âmbito da ação orçamentária, independentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos.
+
+Art. 48-A. As indicações serão feitas pela bancada, mediante registro em ata, e encaminhadas ao Poder Executivo pelos respectivos coordenadores, conforme modelo constante no Anexo VIII.
+
+§ 1º As indicações deverão observar as regras quanto à divisibilidade de emendas previstas no art. 47, quando for o caso.
+
+§ 2º As atas das bancadas estaduais que decidiram pela indicação de emendas serão encaminhadas à CMO para publicação.
+
+§ 3º Caso seja necessária a alteração de indicação realizada pela bancada, os ajustes deverão ser solicitados pelo coordenador da bancada, conforme modelo constante do Anexo IX.
 
 SUBSEÇÃO V
 
 Das Emendas Individuais
 
-Art. 49. As emendas individuais ao projeto de lei orçamentária terão como montante 1,2% (um inteiro e dois décimos por cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, distribuído pela quantidade de parlamentares no exercício do mandato.
+Art. 49. As emendas individuais ao projeto de lei orçamentária serão aprovadas no limite de 2% (dois por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, observado o disposto no § 4º do art. 11 da Lei Complementar nº 210 de 2024.
 
-Parágrafo único. Cada parlamentar poderá apresentar até 25 (vinte e cinco) emendas ao projeto de lei orçamentária anual.
+Parágrafo único. Do valor previsto no caput, 1,55% (um inteiro e cinquenta e cinco centésimos por cento) caberá às emendas de Deputados e 0,45% (quarenta e cinco centésimos por cento) às de Senadores, distribuídos de forma igualitária entre os parlamentares de cada Casa.
 
 Art. 50. As emendas individuais deverão:
 
 I - atender às disposições contidas na lei de diretrizes orçamentárias e na legislação aplicável;
 
 II - no caso de projetos, resultar, em seu conjunto, em dotação suficiente para conclusão da obra ou da etapa do cronograma de execução a que se refere.
+
+IV – no caso de transferências especiais, ser destinadas, preferencialmente, para a conclusão de obras inacabadas.
 
 SUBSEÇÃO VI
 
@@ -623,12 +661,6 @@ I - determinar o remanejamento de dotações em nível de função, subfunção,
 II - definir outras alterações e limites que contribuam para adequar a estrutura, a composição e a distribuição de recursos às necessidades da programação orçamentária;
 
 IV - autorizar o relator-geral a apresentar emendas que tenham por objetivo a inclusão de programação ou o acréscimo de valores em programações constantes do projeto, devendo nesse caso especificar seu limite financeiro total, assim como o rol de políticas públicas passível de ser objeto de emendas.
-
-§ 1º O limite financeiro de que trata o inciso IV não poderá ser superior ao valor total das emendas de que tratam os § 11 e § 12 do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144. (Renumerado do parágrafo único pela Resolução nº 1, de 2022).
-
-§ 2º Dos valores previstos no § 1º:.
-
-I - pelo menos 50% das indicações realizadas pelo Relator-Geral deverão ser executados em ações e serviços públicos de saúde, educação e de assistência social..
 
 Art. 54. O Relatório do Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária que analisar a consistência fiscal do projeto, nos termos do disposto no art. 22, II, será parte integrante do Parecer Preliminar.
 
@@ -709,24 +741,6 @@ b) do voto do Relator às emendas coletivas à despesa, por tipo de proposta de 
 c) das emendas com proposta de parecer pela inadmissibilidade;
 
 IV - anexar os espelhos das emendas de Relator, acompanhados dos respectivos fundamentos técnicos e legais e do demonstrativo dessas emendas por modalidade.
-
-Art. 69-A. O Relator-Geral poderá realizar indicações para execução das programações a que se refere o inciso IV do art. 53, oriundas exclusivamente de indicações cadastradas por parlamentares, as quais podem ser fundamentadas em demandas apresentadas por agentes públicos ou por representantes da sociedade civil.
-
-§ 1º As indicações e as solicitações que as fundamentaram, referidas no caput, serão publicadas individualmente e disponibilizadas em relatório em sítio eletrônico pela CMO e encaminhadas ao Poder Executivo.
-
-§ 2º As indicações somente poderão ser feitas quando compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias, e estiverem de acordo com a legislação aplicável à política pública a ser atendida.
-
-§ 3º As indicações do Relator-Geral das programações referidas no caput, obedecerão, em relação ao valor previsto no § 1º, do art. 53, a seguinte proporção:.
-
-I - até 5% oriundas de indicações conjuntas do Relator-Geral e do Presidente da CMO;.
-
-II - até 7,5% oriundas de indicações da Comissão Diretora do Senado Federal, formalizadas pelo respectivo Presidente ao Relator-Geral;.
-
-III - até 7,5% oriundas de indicações da Comissão Diretora da Câmara dos Deputados, formalizadas pelo respectivo Presidente ao Relator-Geral;.
-
-IV - até 23,33% oriundas de indicações cadastradas pelos senadores, obedecendo a proporcionalidade partidária e cabendo ao líder do partido a formalização ao Relator-Geral; e.
-
-V - até 56,66% oriundas de indicações cadastradas pelos deputados, obedecendo a proporcionalidade partidária e cabendo ao líder do partido a formalização ao Relator-Geral..
 
 SUBSEÇÃO XI
 
