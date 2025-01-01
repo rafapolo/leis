@@ -8926,6 +8926,8 @@ Lions Clube Camboriú
 
 26
 
+Associação Cultural e Esportiva Jogos Adaptados de Camboriú
+
 19.539, de 2025
 
 27
