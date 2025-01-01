@@ -641,6 +641,7 @@ determinado que não ultrapasse a 120 (cento e vinte) dias por sessão
 legislativa, podendo reassumir o exercício e a titularidade do mandato do
 término da licença;
 IV - nos casos previstos no art. 43, incisos I e III, desta Lei Orgânica.
+
 § 1º - para fins de remuneração, considerar-se-á como em exercício, o
 Vereador licenciado nos termos dos incisos I e II.
 § 2º - a licença, em qualquer hipótese, depende de autorização da
@@ -721,6 +722,7 @@ titular nas funções previstas neste artigo ou de licença por período
 superior a 120 (cento e vinte) dias, vedada a soma de períodos para esse
 efeito.
 § 2º O vereador investido em qualquer dos cargos previstos no inciso I
+poderá optar pela remuneração do mandato.
 Art. 44 - No caso de vaga ou de licença de Vereador, o Presidente convocará
 imediatamente o suplente.
 § 1º - O suplente convocado deverá tomar posse, dentro do prazo de 15
