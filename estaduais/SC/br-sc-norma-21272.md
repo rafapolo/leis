@@ -21258,6 +21258,8 @@ Instituto CoCriaris (ICCS)
 
 1213
 
+Associação Irmãos DAMF Animais de Assistência e Terapia (ASSIDAMF)
+
 19.166, de 2025
 
 1214
