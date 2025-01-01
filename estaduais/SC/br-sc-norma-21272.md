@@ -27764,6 +27764,8 @@ Sociedade Desportiva e Recreativa Rio da Luz II “Salão Centenário”
 
 80
 
+ADORI - Agremiação de Orquidofilia do Itapocu
+
 19.410, de 2025
 
 81
