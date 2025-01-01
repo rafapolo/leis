@@ -35132,6 +35132,8 @@ Centro Evangélico de Formação e Assessoria à Pastoral Popular (CEFAPP)
 
 32
 
+Associação dos Moradores do Balneário de Ilha Redonda
+
 19.163, de 2025
 
 **PAPANDUVA**
