@@ -4216,6 +4216,8 @@ Associação Balneário Camboriú de Voleibol
 
 85
 
+Círculo Argentino de Santa Catarina
+
 19.534, de 2025
 
 86
