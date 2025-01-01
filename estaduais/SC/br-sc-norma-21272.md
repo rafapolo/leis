@@ -11798,6 +11798,8 @@ Associação dos Deficientes Visuais de Concórdia (ADVC) [(Redação incluida p
 
 95
 
+Associação de Pais e Amigos do Voleibol (APAV)
+
 19.340, de 2025
 
 96
