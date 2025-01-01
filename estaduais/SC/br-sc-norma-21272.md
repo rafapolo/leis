@@ -4180,6 +4180,8 @@ Associação dos Padelistas Brasileiros
 
 81
 
+Associação Exousía School
+
 19.167, de 2025
 
 82
