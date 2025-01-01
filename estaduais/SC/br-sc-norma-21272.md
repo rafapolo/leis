@@ -31158,6 +31158,8 @@ Associação dos Amigos dos Autistas - AMA de Joaçaba, Herval d’Oeste, Catand
 
 146
 
+Associação de Voleibol Feminino de Lages (AVOFEL)
+
 19.354, de 2025
 
 147
