@@ -23132,6 +23132,8 @@ Casa de Acolhida Coração de Rua
 
 12
 
+Grêmio Recreativo Esportivo Cultural e Escola de Samba Unidos do Herval
+
 19.569, de 2025
 
 **IBIAM**
