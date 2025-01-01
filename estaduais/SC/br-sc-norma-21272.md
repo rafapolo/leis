@@ -2632,6 +2632,8 @@ Associação de Pais e Amigos dos Excepcionais de Antônio Carlos (APAE)
 
 7
 
+Associação Esportiva Istepô
+
 19.216, de 2025
 
 8
