@@ -22910,6 +22910,8 @@ Associação Guarujaense de Amparo à Vida (AGUA)
 
 7
 
+Sindicato dos Trabalhadores Rurais de Guarujá do Sul
+
 19.204, de 2025
 
 **GUATAMBÚ**
