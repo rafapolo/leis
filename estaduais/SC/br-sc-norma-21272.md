@@ -28158,6 +28158,8 @@ Fundação Centro Tecnológico de Produção Industrial e Inovação (CETEPI)
 
 55
 
+Associação dos Amigos dos Autistas - AMA Joaçaba
+
 19.491, de 2025
 
 56
@@ -31215,8 +31217,6 @@ Associação de Moradores do Bairro Triângulo (AMBT)
 19.131, de 2024
 
 145
-
-Associação dos Amigos dos Autistas - AMA de Joaçaba, Herval d’Oeste, Catanduvas e Luzerna
 
 146
 
