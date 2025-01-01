@@ -3604,6 +3604,8 @@ Federação de Jiu-Jitsu Olímpico do Estado de Santa Catarina (FJJO-SC)
 
 8
 
+Associação de Moradores Tríplice Aliança Esportiva Cultural e Recreativa, Educacional, Renovação e Eventos (AMOTA)
+
 19.644, de 2025
 
 9
