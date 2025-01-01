@@ -7226,6 +7226,8 @@ Associação de Pais e Professores da Escola Básica Municipal General Lúcio Es
 
 361
 
+Instituto Vinícius Ian
+
 19.386, de 2025
 
 362
