@@ -4210,6 +4210,8 @@ Associação de Apoio a Cultura e Esporte de Santa Catarina (AACESC)
 
 84
 
+Associação Balneário Camboriú de Voleibol
+
 19.384, de 2025
 
 85
