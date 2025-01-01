@@ -31302,6 +31302,8 @@ Associação Lageana de Apoio aos Crônicos Renais (ALACRE)
 
 149
 
+Associação de Handebol Lages (HANDLAGES)
+
 19.568, de 2025
 
 150
