@@ -8256,6 +8256,8 @@ Associação Educacional e Esportiva Além das 4 Linhas
 
 83
 
+Associação Projeto Sementes
+
 19.554, de 2025
 
 84
