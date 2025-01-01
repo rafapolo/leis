@@ -21410,6 +21410,8 @@ Associação Grupo de Idosos Continente (GIC)
 
 1226
 
+Associação Catarinense de Escalada e Montanhismo (ACEM)
+
 19.503, de 2025
 
 1227
