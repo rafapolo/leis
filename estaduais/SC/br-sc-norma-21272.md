@@ -30286,6 +30286,8 @@ Instituto do Câncer Oliveira (ICO)
 
 340
 
+Federação Catarinense de Patinação Artística
+
 19.642, de 2025
 
 341
