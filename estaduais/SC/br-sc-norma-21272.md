@@ -2390,6 +2390,8 @@ Fundação Alfredo Henrique Wagner
 
 6
 
+Associação Casa do Oleiro
+
 19.208, de 2025
 
 **
@@ -21183,8 +21185,6 @@ Associação Cultural, Recreativa, Esportiva e Social Chico Science
 18.843, de 2024
 
 1200
-
-ONG Autonomia
 
 18.845, de 2024; 19.756, de 2026
 
