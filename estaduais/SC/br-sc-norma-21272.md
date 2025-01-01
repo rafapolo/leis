@@ -7208,6 +7208,8 @@ Associação de Pais e Amigos do Basquetebol Feminino de Blumenau (BFB)
 
 360
 
+Associação de Pais e Professores da Escola Básica Municipal General Lúcio Esteves
+
 19.258, de 2025
 
 361
