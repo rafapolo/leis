@@ -39938,6 +39938,8 @@ Associação Beneficente Bem Viver
 
 20
 
+Associação Educacional e Assistencial Bethânia - Comunidade Bethânia
+
 19.441, de 2025
 
 21
