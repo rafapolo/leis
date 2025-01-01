@@ -34816,6 +34816,8 @@ Instituto Pedra Branca
 
 122
 
+Associação de Assistência Social e Educacional Você Tem Valor
+
 19.169, de 2025
 
 123
