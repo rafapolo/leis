@@ -764,6 +764,10 @@ XV - mudas, raízes, bulbos, cipós, folhas e sementes;
 
 XVI - carvão.
 
+XVII - cavacos. **__**
+
+§ 3º O transporte de resíduos da indústria madeireira, resíduo florestal e/ou de cavacos de origem nativa necessitará de Guia Florestal - GF não tributável, conforme disposto no Anexo III, Item 3.5 (Classificações Específicas), da Lei nº 11.179, de 24 de julho de 2020. **__**
+
 **Art. 41** A Guia Florestal será fornecida pela SEMA aos detentores de autorização de desmate, de planos aprovados de exploração e de manejo, bem como ao comprador e/ou consumidor identificado no contrato de compra e venda de matéria-prima, produto _in natura_, beneficiado ou semi-elaborado, carvão, lenha e demais produtos e subprodutos florestais.
 
 § 1º Não será fornecida Guia Florestal à pessoa física ou jurídica em débito de qualquer natureza com a SEMA ou com a Secretaria de Estado de Fazenda.
