@@ -490,7 +490,15 @@ III - não seja constituída de várias ações que devam ser objeto de emendas 
 
 IV - não contrarie as normas desta Resolução, bem como as previamente aprovadas pela CMO.
 
-Parágrafo único. Somente será aprovada emenda que proponha anulação de despesa mencionada nas alíneas do inciso II quando se referir à correção de erros ou omissões.
+§ 1º Somente será aprovada emenda que proponha anulação de despesa mencionada nas alíneas do inciso II do caput quando se referir à correção de erros ou omissões.
+
+§ 2º Caso a emenda de acréscimo ou de inclusão seja aprovada nos termos do § 5º do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024, as programações dela decorrentes:
+
+I - deverão receber os identificadores próprios das despesas discricionárias do Poder Executivo, em atenção aos §§ 2º e 5º, inciso I, do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024;
+
+II - não se sujeitam às indicações de que tratam o art. 3º, § 2º, e o art. 5º da Lei Complementar nº 210, de 25 de novembro de 2024; e
+
+III - serão consideradas como despesas discricionárias do Poder Executivo, sem distinção na execução orçamentária.
 
 Art. 42. A emenda ao projeto não será aprovada em valor superior ao solicitado, ressalvados os casos de remanejamento entre emendas de mesmo autor.
 
@@ -520,6 +528,10 @@ III – conter, na sua justificação, elementos que permitam aferir os benefíc
 
 § 6º As solicitações de alterações nas programações orçamentárias oriundas de emendas de comissão, nos termos do [§ 8º do art. 165 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art165_par8), deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo II.
 
+§ 7º A solicitação de alteração de programação decorrente de emenda somente será deliberada pela comissão quando proposta formalmente pelo parlamentar solicitante da emenda aprovada.
+
+§ 8º Os recursos alocados para complementação de transferências automáticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
+
 Art. 45. As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações no âmbito do mesmo órgão orçamentário, observada a compatibilidade das fontes de recursos.
 
 Art. 45-A. As indicações das emendas de comissão:
@@ -533,6 +545,18 @@ II – serão apreciadas pelas respectivas comissões temáticas, devendo as ind
 § 2º Havendo alterações da competência regimental das comissões entre a apresentação das emendas e a deliberação sobre as indicações, o encaminhamento das propostas de indicações pelos líderes partidários, na forma do inciso II do caput, atenderá à nova vinculação entre emendas e competências dos colegiados.
 
 § 3º Caso seja necessária alteração de indicação realizada em emenda de comissão, os ajustes deverão ser solicitados pelo Presidente da Comissão, conforme modelo constante do Anexo V.
+
+§ 4º A solicitação de alteração de indicação para a execução somente será deliberada pela comissão quando proposta formalmente pelo parlamentar solicitante da indicação que será objeto de modificação.
+
+§ 5º As indicações somente poderão contemplar como beneficiário entidade privada que atenda aos seguintes requisitos, sem prejuízo de outros contidos nas leis de diretrizes orçamentárias:
+
+I - ter sede em funcionamento contínuo nos últimos 3 (três) anos;
+
+II - ter comprovada capacidade gerencial, técnica e operacional, com corpo técnico próprio, para atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da emenda parlamentar;
+
+III - ter prestações de contas aprovadas dos recursos anteriormente recebidos, quando for o caso, nos prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e
+
+IV - comprometer-se a disponibilizar ao cidadão, em seu sítio eletrônico ou, na falta deste, em sua sede, consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamento da aplicação dos recursos.
 
 SUBSEÇÃO IV
 
@@ -551,6 +575,8 @@ III – considerarão, no caso de demais projetos e ações estruturantes, aquel
 IV – somente poderão destinar recursos para unidade da Federação não representada pela bancada quando se tratar de projetos de amplitude nacional;
 
 V – deverão, em relação às demais ações e equipamentos públicos prioritários para a unidade da Federação representada pela bancada, observar o seguinte:
+
+a) é vedada a apresentação de emendas cuja programação possa resultar, na execução, em transferências voluntárias, convênios ou similares para mais de um ente federativo ou entidade privada, ressalvada a destinação de recursos para o fundo estadual de saúde e para um ou mais fundos municipais de saúde;
 
 b) é admitida a destinação de recursos para outra unidade da Federação, desde que se trate da matriz da entidade e que ela tenha sede em Estado diverso do Estado da bancada onde será realizada a aquisição de equipamentos ou a realização dos serviços.
 
@@ -574,6 +600,8 @@ II - o Relator-Geral substituirá a emenda de que trata o inciso I por emenda ne
 
 § 4º As solicitações de alterações nas programações orçamentárias oriundas de emendas de bancada, quando realizadas nos termos do [§ 8º do art. 165 da Constituição Federal](https://normas.leg.br/?urn=urn:lex:br:federal:constituicao:1988-10-05;1988!art165_par8), deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo VII.
 
+§ 4º-A. A solicitação de alteração de programação decorrente de emenda somente será deliberada pela bancada quando proposta formalmente por parlamentar solicitante da emenda aprovada.
+
 § 5º Excluem-se da vedação prevista na alínea "a" do inciso V do caput as programações divisíveis, não podendo cada parte independente ser inferior a 10% (dez por cento) do valor da emenda.
 
 § 6º Considera-se parte independente:
@@ -586,6 +614,8 @@ III – as despesas com custeio, desde que possam ser executadas na mesma ação
 
 § 7º No caso de aquisição de equipamentos e materiais permanentes por um único ente, o percentual referente a partes divisíveis abrange todos os equipamentos e matérias possíveis de serem adquiridos no âmbito da ação orçamentária, independentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos.
 
+§ 8º Os recursos alocados para complementação de transferências automáticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
+
 Art. 48-A. As indicações serão feitas pela bancada, mediante registro em ata, e encaminhadas ao Poder Executivo pelos respectivos coordenadores, conforme modelo constante no Anexo VIII.
 
 § 1º As indicações deverão observar as regras quanto à divisibilidade de emendas previstas no art. 47, quando for o caso.
@@ -593,6 +623,18 @@ Art. 48-A. As indicações serão feitas pela bancada, mediante registro em ata,
 § 2º As atas das bancadas estaduais que decidiram pela indicação de emendas serão encaminhadas à CMO para publicação.
 
 § 3º Caso seja necessária a alteração de indicação realizada pela bancada, os ajustes deverão ser solicitados pelo coordenador da bancada, conforme modelo constante do Anexo IX.
+
+§ 4º A solicitação de alteração de indicação para a execução deverá ser aprovada pela maioria da bancada, vedada a individualização.
+
+§ 5º As indicações somente poderão contemplar como beneficiário entidade privada que atenda aos seguintes requisitos, sem prejuízo de outros contidos nas leis de diretrizes orçamentárias:
+
+I - ter sede em funcionamento contínuo nos últimos 3 (três) anos;
+
+II - ter comprovada capacidade gerencial, técnica e operacional, com corpo técnico próprio, para atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da emenda parlamentar;
+
+III - ter prestações de contas aprovadas dos recursos anteriormente recebidos, quando for o caso, nos prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e
+
+IV - comprometer-se a disponibilizar ao cidadão, em seu sítio eletrônico ou, na falta deste, em sua sede, consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamento da aplicação dos recursos.
 
 SUBSEÇÃO V
 
@@ -609,6 +651,20 @@ I - atender às disposições contidas na lei de diretrizes orçamentárias e na
 II - no caso de projetos, resultar, em seu conjunto, em dotação suficiente para conclusão da obra ou da etapa do cronograma de execução a que se refere.
 
 IV – no caso de transferências especiais, ser destinadas, preferencialmente, para a conclusão de obras inacabadas.
+
+V - no caso de destinarem recursos para ações e serviços públicos de saúde, observar a vedação de custeio de despesas com pessoal e encargos sociais relativos a ativos, inativos e pensionistas, constante do art. 166, § 10, e do art. 166-A, § 1º, inciso I, da Constituição Federal.
+
+Art. 50-A. As indicações serão feitas pelos parlamentares autores das emendas contendo, no mínimo, os beneficiários, os objetos e a ordem de prioridade em sistema disponibilizado pelo Poder Executivo.
+
+§ 1º A indicação de beneficiários de que trata o caput deverá observar o disposto no art. 166, § 9º, da Constituição Federal, no tocante à destinação obrigatória de, pelo menos, 50% (cinquenta por cento) dos valores para ações e serviços públicos de saúde.
+
+§ 2º No caso das emendas individuais na modalidade transferência com finalidade definida, quando da indicação de beneficiário, poderão ser associadas indicações de diferentes parlamentares para o mesmo plano de trabalho.
+
+§ 3º No caso das emendas individuais na modalidade transferência especial, quando da indicação de beneficiário, o autor da emenda deverá:
+
+I - informar o objeto, com destinação preferencial para obras inacabadas de sua autoria, conforme disposto no art. 7º da Lei Complementar nº 210, de 25 de novembro de 2024;
+
+II - observar os valores mínimos estabelecidos pelo Poder Executivo para cada objeto.
 
 SUBSEÇÃO VI
 
