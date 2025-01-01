@@ -43214,6 +43214,8 @@ Grupo Açor Sul Catarinense
 
 35
 
+Associação Esportiva Juventude
+
 19.596, de 2025
 
 36
