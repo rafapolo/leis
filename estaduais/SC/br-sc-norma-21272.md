@@ -38400,6 +38400,8 @@ Associação de Pais e Professores (APP) da Companhia de Dança Fabíula Morgana
 
 11
 
+Judô - Liga Catarinense de Judô
+
 19.430, de 2025
 
 **
