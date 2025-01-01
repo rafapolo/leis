@@ -21268,6 +21268,8 @@ Associação Irmãos DAMF Animais de Assistência e Terapia (ASSIDAMF)
 
 1214
 
+Associação de Pais e Professores da Escola Básica Municipal Professora Herondina Medeiros Zeferino
+
 19.191, de 2025
 
 1215
