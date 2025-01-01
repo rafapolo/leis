@@ -34950,6 +34950,8 @@ Grupo Escoteiro Cambirela 143/SC
 
 126
 
+Associação dos Socorristas da Palhoça
+
 19.357, de 2025
 
 127
