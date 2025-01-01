@@ -42628,6 +42628,8 @@ Associação Amigos do Bem
 
 83
 
+Associação Rádio Cultura Comunitária FM de São Miguel do Oeste
+
 19.647, de 2025
 
 84
