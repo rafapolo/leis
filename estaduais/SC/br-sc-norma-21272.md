@@ -27722,6 +27722,8 @@ Instituto Emílio Carlos Jordan (INECAJO)
 
 78
 
+Federação Catarinense de Taekwondo (FCTKD)
+
 19.325, de 2025
 
 79
