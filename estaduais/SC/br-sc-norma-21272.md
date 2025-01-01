@@ -35474,6 +35474,8 @@ LEIS
 
 8
 
+Liga Atlética Vale do Mampituba
+
 19.500, de 2025
 
 9
