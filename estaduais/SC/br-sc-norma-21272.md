@@ -36410,6 +36410,8 @@ Associação de Pais e Amigos dos Autistas de Porto Belo - AMA Porto Belo
 
 24
 
+Associação de Controle de Natalidade de Cães e Gatos de Rua ou Abandonados - Instituto Janaina Massaruti
+
 19.645, de 2025
 
 **PORTO UNIÃO**
