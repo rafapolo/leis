@@ -36372,6 +36372,8 @@ Grupo Escoteiro Pegasus
 
 23
 
+Associação de Pais e Amigos dos Autistas de Porto Belo - AMA Porto Belo
+
 19.559, de 2025
 
 24
