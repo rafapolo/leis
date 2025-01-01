@@ -27770,6 +27770,8 @@ ADORI - Agremiação de Orquidofilia do Itapocu
 
 81
 
+Centro de Tradições Gaúchas Velha Querência
+
 19.411, de 2025
 
 82
