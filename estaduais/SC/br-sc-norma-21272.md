@@ -20708,6 +20708,8 @@ Instituto de Pós-Graduação e Atualização em Odontologia (IPENO)
 
 1119
 
+Centro de Educação Popular [
+
 16.047, de 2013 e 19.221, de 2025
 
 1120
