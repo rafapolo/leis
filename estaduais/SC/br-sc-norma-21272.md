@@ -26894,6 +26894,8 @@ Centro Musical Assistencial e de Projetos Sócios-Educativos Koinonia (CEMUK)
 
 38
 
+Associação Caminho do Louvor
+
 19.555, de 2025
 
 39
