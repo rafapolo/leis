@@ -43676,6 +43676,8 @@ Associação de Pais e Amigos do Autista de Tijucas/SC (AMA)
 
 32
 
+Associação Comunitária do Jardim das Amendoeiras Loteamento I e II
+
 19.527, de 2025
 
 33
