@@ -35026,6 +35026,8 @@ Associação dos Artesãos de Palhoça
 
 128
 
+Instituto Casa Nobre (ICN)
+
 19.475, de 2025
 
 129
