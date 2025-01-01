@@ -39666,6 +39666,8 @@ Associação de Pais e Amigos do Autista de São Francisco do Sul (AMA SÃO CHIC
 
 47
 
+ABRATEX - Associação Brasileira de Telecomunicações e Inovações
+
 19.312, de 2025
 
 48
