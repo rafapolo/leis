@@ -21634,6 +21634,8 @@ Associação Beneficente O Bom Samaritano
 
 16
 
+Instituto Arns
+
 19.509, de 2025
 
 17
