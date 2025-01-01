@@ -39516,6 +39516,8 @@ Associação Amigos da Prainha
 
 28
 
+Associação de Moradores do Majorca
+
 12.191, de 2002; 19.267, de 2025
 
 29
