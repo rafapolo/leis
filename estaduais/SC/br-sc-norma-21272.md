@@ -21302,6 +21302,8 @@ Conselho de Bois de Mamão do Estado de Santa Catarina
 
 1217
 
+Grêmio Cultural Esportivo Recreativo Escola de Samba Protegidos da Princesa
+
 19.259, de 2025
 
 1218
