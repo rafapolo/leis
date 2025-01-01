@@ -25996,6 +25996,8 @@ Instituto Brigada do Reino
 
 202
 
+Instituto Crescer Movimento Cidadania e Juventude
+
 19.205, de 2025
 
 203
