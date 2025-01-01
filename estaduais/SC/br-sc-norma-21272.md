@@ -21392,6 +21392,8 @@ Associação Amigos do Futsal
 
 1224
 
+Associação Esporte Clube Corintians do Pantanal
+
 19.451, de 2025
 
 1225
