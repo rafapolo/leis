@@ -39242,6 +39242,8 @@ Grupo Escoteiro Desbravador
 
 65
 
+Grupo Teatral Arno Fendrich (GTAF)
+
 19.520, de 2025
 
 **SÃO BERNARDINO**
