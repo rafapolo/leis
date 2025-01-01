@@ -9008,6 +9008,8 @@ Clube do Bagaço
 
 12
 
+Instituto Luterano Campos Verdejantes
+
 19.412, de 2025
 
 **CAMPO BELO DO SUL**
