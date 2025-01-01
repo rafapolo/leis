@@ -26126,6 +26126,8 @@ Instituto Crescer Movimento Cidadania e Juventude
 
 203
 
+Colégio Salesiano Itajaí
+
 19.537, de 2025
 
 204
