@@ -21312,6 +21312,8 @@ Grêmio Cultural Esportivo Recreativo Escola de Samba Protegidos da Princesa
 
 1218
 
+Associação Pró-Volei de Educação, Esporte, Cultura e Lazer -Pró-Esporte/SC
+
 19.273, de 2025
 
 1219
