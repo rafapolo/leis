@@ -5018,6 +5018,8 @@ Instituto Amor Incondicional
 
 53
 
+Associação Amigos da Equoterapia de Biguaçu SC (AAEB)
+
 19.210, de 2025
 
 54
