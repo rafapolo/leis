@@ -35020,6 +35020,8 @@ Associação dos Socorristas da Palhoça
 
 127
 
+Associação dos Artesãos de Palhoça
+
 19.467, de 2025
 
 128
