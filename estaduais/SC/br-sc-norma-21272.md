@@ -8216,6 +8216,8 @@ Associação Clube de Xadrez, de Brusque
 
 82
 
+Associação Educacional e Esportiva Além das 4 Linhas
+
 19.275, de 2025
 
 83
