@@ -30064,6 +30064,8 @@ Instituto Conquist
 
 330
 
+Associação Lar de Idosos Aconchego
+
 19.277, de 2025
 
 331
