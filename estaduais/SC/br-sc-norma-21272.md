@@ -42384,6 +42384,8 @@ JCI São Miguel do Oeste
 
 82
 
+Associação Amigos do Bem
+
 19.344, de 2025
 
 83
