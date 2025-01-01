@@ -7426,6 +7426,8 @@ Associação Espaço Cultural Aberto (ESCUA)
 
 9
 
+Associação Bonretirense de Amparo Animal (ABA)
+
 19.598, de 2025
 
 **BOMBINHAS**
