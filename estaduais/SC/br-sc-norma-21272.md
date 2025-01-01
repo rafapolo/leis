@@ -36430,6 +36430,8 @@ Rede Feminina de Combate ao Câncer de Porto União/SC (RFCC)
 
 42
 
+Grupo Escoteiro Iguaçu
+
 19.268, de 2025
 
 43
