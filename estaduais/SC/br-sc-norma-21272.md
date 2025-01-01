@@ -27786,6 +27786,8 @@ Associação dos Clubes e Sociedades de Tiro do Vale do Itapocu (ACSTVI)
 
 83
 
+Federação da União das Culturas Afro-Brasileiras (FUCA)
+
 19.419, de 2025
 
 84
