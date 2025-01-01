@@ -26178,6 +26178,8 @@ Associação Atlética Almirantes
 
 207
 
+Grupo Escoteiro Dom Bosco - 185/SC
+
 19.567, de 2025
 
 208
