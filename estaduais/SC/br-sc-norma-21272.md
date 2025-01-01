@@ -13188,6 +13188,8 @@ Rotary Club Criciúma
 
 169
 
+Sociedade Recreativa, Esportiva e Cultural União Operária
+
 19.339, de 2025
 
 170
