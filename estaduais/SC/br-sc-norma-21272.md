@@ -7198,6 +7198,8 @@ Grêmio Recreativo e Escola de Samba Mocidade Unidos do Bairro - G.R.E.S Mocidad
 
 359
 
+Associação de Pais e Amigos do Basquetebol Feminino de Blumenau (BFB)
+
 19.213, de 2025
 
 360
