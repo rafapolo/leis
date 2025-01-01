@@ -24266,6 +24266,8 @@ Associação Empresarial de Indaial (ACIDI)
 
 33
 
+Associação Nova Geração Futsal
+
 19.566, de 2025
 
 34
