@@ -1262,11 +1262,13 @@ Art. 65 O uso dos recursos florestais instalados nas reservas legais das proprie
 
 § 1º Para os efeitos do _caput_ deste artigo, entende-se por limpeza de pastagens, a supressão manual ou mecânica de vegetação considerada invasora, herbácea ou arbustiva, para manutenção da atividade pecuária, mediante autorização disciplinada no regulamento. **__**
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A proteção, a conservação e o uso sustentável das áreas úmidas no Estado serão regulamentadas pelo CONSEMA, observado o disposto na legislação federal, incluindo os procedimentos para o licenciamento ambiental de atividades potencialmente poluidoras ou degradadoras, a supressão de vegetação e o licenciamento específico de obras de drenagem. **__**
 
 **Redação original,** acrescentado pela LC [232/05](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/8a43bec7d6df0c82042570f2004ab73c?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20232%2C%20DE%2021%20DE)
 
 § 2º A proteção das demais áreas úmidas existentes no Estado será regulamentada pelo CONSEMA, sem prejuízo da aplicação das normas federais pertinentes, exigindo-se o licenciamento ambiental específico para as obras de drenagem.
+
+**Art. 65-A** Para fins de aplicabilidade do art. 10 da Lei Federal nº 12.651, de 25 de maio de 2012, serão consideradas de uso restrito as áreas úmidas quando estiverem inseridas: **__**
 
 I - no Pantanal Mato-grossense nos limites da Planície Alagável da Bacia do Alto Paraguai de Mato Grosso;
 
