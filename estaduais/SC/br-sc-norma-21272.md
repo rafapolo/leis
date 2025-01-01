@@ -38110,6 +38110,8 @@ Associação de Pais e Amigos do Autista Rio Negrinho (AMAR)
 
 30
 
+Associação Grupo de Proteção aos Animais de Rio Negrinho
+
 19.435, de 2025
 
 **RIO RUFINO**
