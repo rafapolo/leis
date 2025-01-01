@@ -562,6 +562,8 @@ III - onde se lê Quadro de Praças Policial Militar (QPPM), leia-se Quadro de P
 
 Parágrafo único O número de vagas para a inclusão no Curso de Formação de Oficiais será fixado anualmente pelo Governador do Estado, mediante proposta do Comandante-Geral, conforme as necessidades da Instituição, respeitado o número de vagas previsto no Quadro de Oficiais do Estado Maior (QOEM) e observada a capacidade financeira e orçamentária do Estado.”
 
+**Art.22** (Revogado) **__**
+
 **Redação original.**
 
 **Art.22** Fica alterado o art. 19 da [Lei Complementar nº 529, de 31 de março de 2014](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/3d1966552293ef9084257cad0042de01?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20529%2C%20DE%2031%20DE), que passa a vigorar com a seguinte redação:
