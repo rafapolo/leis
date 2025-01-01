@@ -31212,6 +31212,8 @@ Associação de Voleibol Feminino de Lages (AVOFEL)
 
 147
 
+Associação de Pais e Amigos do Basquete de Lages (Apabla)
+
 19.440, de 2025
 
 148
