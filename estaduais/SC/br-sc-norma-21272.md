@@ -41460,6 +41460,8 @@ Associação Têxtil Tecer
 
 208
 
+Associação Catarinense de Muay Thai - Box Tailandês
+
 19.455, de 2025
 
 209
