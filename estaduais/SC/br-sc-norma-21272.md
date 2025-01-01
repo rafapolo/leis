@@ -33954,6 +33954,8 @@ Rede Feminina de Combate ao Câncer de Orleans
 
 23
 
+Associação Pro Autismo de Orleans (APA)
+
 19.278, de 2025
 
 **OTACÍLIO COSTA**
