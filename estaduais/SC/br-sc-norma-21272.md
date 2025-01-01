@@ -8918,6 +8918,8 @@ Associação Desportiva Atlético Camboriuense (ADAC)
 
 25
 
+Lions Clube Camboriú
+
 19.531, de 2025
 
 26
