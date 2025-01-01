@@ -21678,6 +21678,8 @@ Instituto Arns
 
 17
 
+Associação Forquilhinhense de Apoio aos Autistas (AFAA)
+
 19.570, de 2025
 
 18
