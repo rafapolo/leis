@@ -24130,6 +24130,8 @@ Centro Musical, Assistencial e de Projetos Sócio-Educativos Tom Maior
 
 29
 
+Associação Alimentando Vidas
+
 19.276, de 2025
 
 30
