@@ -39898,6 +39898,8 @@ Associação Atlética Juventus
 
 49
 
+SOS Bichos da Vila - Associação de Proteção e Defesa de Animais do Segundo Distrito do Saí
+
 19.572, de 2025
 
 50
