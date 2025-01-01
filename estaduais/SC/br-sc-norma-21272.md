@@ -9344,6 +9344,8 @@ Casa da Criança
 
 4
 
+Associação de Assistência Social e Religiosa Pia União de Santo Antônio Pia União de Santo Antônio
+
 1.858, de 1958; 19.260, de 2025
 
 5
