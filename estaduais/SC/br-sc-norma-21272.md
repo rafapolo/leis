@@ -17706,6 +17706,8 @@ Associação de Pais e Amigos dos Nadadores do Clube Doze de Agosto
 
 613
 
+Associação de Voluntários de Apoio e Assistência à Criança e ao Adolescente (AVOS)
+
 8.182, de 1990 e 19.356, de 2025
 
 614
