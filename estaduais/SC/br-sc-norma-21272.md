@@ -37912,6 +37912,8 @@ AMA Rio do Sul - AFADI - Associação de Familiares e Amigos de Pessoas com Auti
 
 99
 
+Agência de Desenvolvimento, Inovação e Tecnologia Sassafrás - Agência Sassafrás
+
 19.507, de 2025
 
 **RIO DOS CEDROS**
