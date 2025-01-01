@@ -35126,6 +35126,8 @@ Associação de Moradores Mar Aberto (AMMA)
 
 130
 
+Associação Palhoça de Karatê
+
 19.601, de 2025
 
 131
