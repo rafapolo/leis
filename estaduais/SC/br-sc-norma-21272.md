@@ -24226,6 +24226,8 @@ Grupo Escoteiro Indaiá 140/SC
 
 32
 
+Associação Empresarial de Indaial (ACIDI)
+
 19.529, de 2025
 
 33
