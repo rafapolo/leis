@@ -23292,6 +23292,8 @@ LEIS
 
 26
 
+Instituto Quem Ama Castra
+
 19.533, de 2025
 
 **IÇARA**
