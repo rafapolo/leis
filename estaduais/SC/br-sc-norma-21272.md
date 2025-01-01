@@ -26148,6 +26148,8 @@ Associação Um Dia a Gente Se Vê
 
 205
 
+Associação Náutica de Itajaí (ANI)
+
 19.552, de 2025
 
 206
