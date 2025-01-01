@@ -30106,6 +30106,8 @@ Associação Júpiter de Inclusão Social (AJIS)
 
 333
 
+Sociedade Esportiva e Recreativa Esmeralda [
+
 19.327, de 2025
 
 334
