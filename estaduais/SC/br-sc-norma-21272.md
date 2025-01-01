@@ -30170,6 +30170,8 @@ Associação Um Polvo de Amor Joinville (UPDA)
 
 337
 
+Instituto Esperança (IES)
+
 19.416, de 2025
 
 338
