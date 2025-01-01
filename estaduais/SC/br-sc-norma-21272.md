@@ -39762,6 +39762,8 @@ ABRATEX - Associação Brasileira de Telecomunicações e Inovações
 
 48
 
+Associação Atlética Juventus
+
 19.431, de 2025
 
 49
