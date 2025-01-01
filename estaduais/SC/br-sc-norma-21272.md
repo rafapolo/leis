@@ -33878,6 +33878,8 @@ Associação Rede Feminina de Combate ao Câncer de Nova Trento/SC (RFCC)
 
 23
 
+Associação Neotrentina do Turismo (NEOTUR)
+
 19.561, de 2025
 
 24
