@@ -11078,6 +11078,8 @@ Associação dos Atingidos Foz do Chapecó (AAFC)
 
 124
 
+Conselho da Comunidade da Comarca de Chapecó
+
 19.341, de 2025
 
 125
