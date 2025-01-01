@@ -35766,6 +35766,8 @@ Associação de Pais e Amigos do Autista - AMA Penha/SC
 
 16
 
+Associação Piçarras e Penha Esporte Clube (APPEC)
+
 19.651, de 2025
 
 17
