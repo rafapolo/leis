@@ -42920,6 +42920,8 @@ Obras Sociais da Paróquia Cristo Rei
 
 4
 
+Associação da Redeh de Beneficência Cristã
+
 4.033, de 1967
 
 19.197, de 2025
