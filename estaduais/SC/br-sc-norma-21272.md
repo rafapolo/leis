@@ -11768,6 +11768,8 @@ Grupo de Operações Resgate e Salvamento com Cães (GORSC)
 
 93
 
+Associação dos Grupos de Teatro de Concórdia
+
 19.220, de 2025
 
 94
