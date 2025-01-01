@@ -42378,6 +42378,8 @@ Associação Afro Descendentes de São Miguel do Oeste SC (AFRODESMO)
 
 81
 
+JCI São Miguel do Oeste
+
 19.343, de 2025
 
 82
