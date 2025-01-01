@@ -30088,6 +30088,8 @@ Grupo Escoteiro Dom Pedro I – 25/SC
 
 332
 
+Associação Júpiter de Inclusão Social (AJIS)
+
 19.302, de 2025
 
 333
