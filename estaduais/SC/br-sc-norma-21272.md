@@ -31860,6 +31860,8 @@ Associação de Pais e Amigos de Autistas do Município de Lauro Müller (AMA-LM
 
 16
 
+Associação Clube Recreativo Cruz de Malta
+
 19.348, de 2025
 
 17
