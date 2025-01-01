@@ -41798,6 +41798,8 @@ Associação Cultural de Artes Marciais Team Blasius
 
 5
 
+Rotary Club de São Ludgero
+
 19.328, de 2025
 
 6
