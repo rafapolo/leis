@@ -39196,6 +39196,8 @@ Associação Missão Social Águias
 
 64
 
+Grupo Escoteiro Desbravador
+
 19.439, de 2025
 
 65
