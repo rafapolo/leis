@@ -46314,6 +46314,8 @@ Associação dos Diabéticos de Xaxim
 
 20
 
+Associação de Pais e Amigos do Voleibol Feminino Xaxim SC - APAV XAXIM
+
 19.650, de 2025
 
 21
