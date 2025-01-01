@@ -30148,6 +30148,8 @@ Associação Comandos de Santa Catarina
 
 335
 
+Associação Catarinense de Portadores de Fibromialgia e Amigos (ACPFA)
+
 19.406, de 2025
 
 336
