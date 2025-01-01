@@ -34882,6 +34882,8 @@ Rede Caixa Solidária Brasil [
 
 125
 
+Grupo Escoteiro Cambirela 143/SC
+
 19.274, de 2025
 
 126
