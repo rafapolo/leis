@@ -21470,6 +21470,8 @@ Associação dos Cidadãos Luxemburgueses no Brasil (ACLUX)
 
 1230
 
+Associação Música SC
+
 19.643, de 2025
 
 1231
