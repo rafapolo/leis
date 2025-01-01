@@ -21436,6 +21436,8 @@ Instituto Alke
 
 1228
 
+Associação de Assistência Social e Educacional Resgatando Vidas
+
 19.542, de 2025
 
 1229
