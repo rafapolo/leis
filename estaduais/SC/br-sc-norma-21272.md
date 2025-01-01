@@ -12184,6 +12184,8 @@ Associação dos Bananicultores de Corupá (ASBANCO)
 
 14
 
+Associação Lux de Cultura e Arte
+
 19.437, de 2025
 
 15
