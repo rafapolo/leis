@@ -23610,6 +23610,8 @@ Amigos do Estado de Santa Catarina
 
 17
 
+Associação Catarinense em Prol do Esporte e Cultura (ASCPE)
+
 19.214, de 2025
 
 **IMBITUBA**
