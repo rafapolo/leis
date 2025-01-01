@@ -44898,6 +44898,8 @@ Instituto Chaves
 
 16
 
+Associação Desportiva Atlântico Futsal (ADAF)
+
 19.207, de 2025
 
 17
