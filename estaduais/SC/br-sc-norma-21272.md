@@ -8270,6 +8270,8 @@ Sociedade Esportiva e Recreativa Brusque - SER BRUSQUE
 
 85
 
+Associação Brusquense de Ginástica Rítmica
+
 19.563, de 2025
 
 86
