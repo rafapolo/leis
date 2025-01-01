@@ -8912,6 +8912,8 @@ Associação Projeto Alimentar
 
 24
 
+Associação Desportiva Atlético Camboriuense (ADAC)
+
 19.530, de 2025
 
 25
