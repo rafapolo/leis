@@ -13178,6 +13178,8 @@ Sociedade Esportiva e Recreativa Sul do Estado
 
 168
 
+Rotary Club Criciúma
+
 19.317, de 2025
 
 169
