@@ -30178,6 +30178,8 @@ Instituto Esperança (IES)
 
 338
 
+Instituto Humanitário, Educativo e Cultural OBDC
+
 19.421, de 2025
 
 339
