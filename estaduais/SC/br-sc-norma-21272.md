@@ -5042,6 +5042,8 @@ Associação Amigos da Equoterapia de Biguaçu SC (AAEB)
 
 54
 
+Associação Cultural do Hip-Hop de Biguaçu
+
 19.452, de 2025
 
 55
