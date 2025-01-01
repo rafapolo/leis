@@ -34830,6 +34830,8 @@ Associação de Assistência Social e Educacional Você Tem Valor
 
 123
 
+Instituto Lions da Visão do Distrito LD-9
+
 19.198, de 2025
 
 124
@@ -41093,6 +41095,8 @@ Associação de Pais, Amigos e Pessoas com Deficiência, de Funcionários do Ban
 15.794, de 2012
 
 183
+
+Instituto Lions do Distrito LD-9
 
 15.798, de 2012
 
