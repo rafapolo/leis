@@ -27756,6 +27756,8 @@ Federação Catarinense de Taekwondo (FCTKD)
 
 79
 
+Sociedade Desportiva e Recreativa Rio da Luz II “Salão Centenário”
+
 19.404, de 2025
 
 80
