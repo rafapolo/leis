@@ -37126,6 +37126,8 @@ Clube de Idosos Nova Vida de Toca Grande I
 
 8
 
+Associação de Pais e Mães de Pessoas com Deficiência Intelectual e Autismo de Rio do Oeste
+
 19.211, de 2025
 
 **RIO DO SUL**
