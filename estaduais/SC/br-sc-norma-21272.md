@@ -33716,6 +33716,8 @@ Associação de Pais e Amigos do Esporte Neotrentino
 
 22
 
+Associação Rede Feminina de Combate ao Câncer de Nova Trento/SC (RFCC)
+
 19.322, de 2025
 
 23
