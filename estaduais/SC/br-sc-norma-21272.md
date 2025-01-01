@@ -21378,6 +21378,8 @@ Instituto de Amparo Animal Anjos na Terra - Instituto Âmate
 
 1222
 
+Instituto Collaço Paulo - Centro de Arte e Educação
+
 19.438, de 2025
 
 1223
