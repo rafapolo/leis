@@ -44698,6 +44698,8 @@ Associação de Voleibol Tubaronense (AVT)
 
 125
 
+Associação Orquestra Santa Teresinha do Menino Jesus
+
 19.212, de 2025
 
 126
