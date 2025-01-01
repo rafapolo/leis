@@ -21386,6 +21386,8 @@ Instituto Collaço Paulo - Centro de Arte e Educação
 
 1223
 
+Associação Amigos do Futsal
+
 19.444, de 2025
 
 1224
