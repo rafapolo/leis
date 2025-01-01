@@ -30020,6 +30020,8 @@ GERAR - Geração de Emprego, Renda e Apoio ao Desenvolvimento Regional
 
 327
 
+Instituto Sempre Com Você
+
 19.215, de 2025
 
 328
