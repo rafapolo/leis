@@ -36542,6 +36542,8 @@ Grupo Escoteiro Iguaçu
 
 43
 
+Associação Cultural, Esportiva e Recreativa Tiradentes (ACERT)
+
 19.420, de 2025
 
 44
