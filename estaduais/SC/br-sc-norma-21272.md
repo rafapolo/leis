@@ -21480,6 +21480,8 @@ Associação Música SC
 
 1231
 
+Ações para Preservação dos Recursos Naturais e Desenvolvimento Econômico Racional (APRENDER)
+
 19.649, de 2025
 
 1232
