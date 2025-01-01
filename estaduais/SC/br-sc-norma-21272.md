@@ -26170,6 +26170,8 @@ Associação Náutica de Itajaí (ANI)
 
 206
 
+Associação Atlética Almirantes
+
 19.564, de 2025
 
 207
