@@ -2096,6 +2096,8 @@ Art. 127 A autoridade administrativa velará para que nenhum procedimento admini
 
 Parágrafo único A multa simples pode ser convertida em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, com redução de até 90% (noventa por cento), na forma do regulamento, excetuadas àquelas decorrentes de infrações que resultem em morte humana. **__**
 
+**Art.127**\-**A** Fica instituído, no âmbito do Estado de Mato Grosso, o Programa de Regularização Ambiental da Agricultura Familiar e da Pequena Propriedade Rural, com o objetivo de garantir tratamento diferenciado, simplificado e proporcional às infrações ambientais praticadas por agricultores familiares e em áreas de pequenas propriedades rurais, com até 04 (quatro) módulos fiscais que desenvolvam atividades agrossilvipastoris, nos termos desta Lei: **__**
+
 I - para fins deste Programa de Regularização Ambiental, considera-se agricultor familiar aquele que explore imóvel rural de até quatro módulos fiscais, nos termos do art. 4º, inciso II, da Lei Federal nº 8.629, de 25 de fevereiro de 1993, combinado com art. 3º da Lei Federal nº 11.326, de 24 de julho de 2006;
 
 II - para fins deste Programa de Regularização Ambiental, considera-se pequena propriedade ou posse rural aquela com até 04 (quatro) módulos fiscais em que seja exercida atividade agrossilvipastoril, nos termos do parágrafo único do art. 3º da Lei Federal nº 12.651, de 25 de maio de 2012 (Código Florestal Brasileiro);
@@ -2107,6 +2109,8 @@ IV - para fins deste Programa de Regularização Ambiental, a intervenção e a 
 V - para fins deste Programa de Regularização Ambiental, a intervenção e a supressão de vegetação nativa em Áreas de Preservação Permanente (APP) não serão admitidas por simples declaração, pela aplicação dos princípios da precaução e da preservação ambiental;
 
 VI - para fins deste Programa de Regularização Ambiental, as pequenas propriedades ou posses rurais de agricultura familiar e as pequenas propriedades ou posses que desenvolvam atividades agrossilvipastoris, que detenham até 04 (quatro) módulos fiscais na data do protocolo da simples declaração de supressão de Área Reserva Legal (ARL) ao órgão competente, não se enquadram na regra do art. 67 da Lei Federal nº 12.651, de 25 de maio de 2012 (Código Florestal Brasileiro).
+
+**Art.127**\-**B** O Poder Executivo regulamentará o Programa de Regularização Ambiental da Agricultura Familiar e da Pequena Propriedade Rural desta Lei, estabelecendo: **__**
 
 I - os procedimentos e os requisitos para a comprovação da condição de agricultura familiar e de pequena propriedade rural com até 04 (quatro) módulos fiscais e que desenvolva atividade agrossilvipastoril, necessariamente contemporânea ao protocolo da simples declaração de supressão da Área de Reserva Legal (ARL), observando os termos desta Lei, o art. 3º, inciso V e parágrafo único e o art. 52, _caput_, ambos da Lei Federal nº 12.651, de 25 de maio de 2012 (Código Florestal Brasileiro), bem como informar a inscrição estadual para agricultores familiares e registro no INDEA para o pequeno produtor rural;
 
