@@ -32446,6 +32446,8 @@ Associação Riomafrense do Amor Exigente (AMAE)
 
 49
 
+Organização da Sociedade Civil Voz do Rio
+
 19.436, de 2025
 
 **MAJOR GERCINO**
