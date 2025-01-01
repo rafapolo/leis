@@ -7188,6 +7188,8 @@ Instituto Metropolitano para o Desenvolvimento Desportivo e Social
 
 358
 
+Grêmio Recreativo e Escola de Samba Mocidade Unidos do Bairro - G.R.E.S Mocidade Unidos do Bairro
+
 19.168, de 2025
 
 359
