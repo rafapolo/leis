@@ -42028,6 +42028,8 @@ Rotary Club de São Ludgero
 
 6
 
+Centro de Tradição Gaúcha Beira Rio
+
 19.571, de 2025
 
 **
