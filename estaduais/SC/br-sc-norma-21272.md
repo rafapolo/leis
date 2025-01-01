@@ -7668,6 +7668,8 @@ Federação de Bocha Rafa Volo de Santa Catarina
 
 16
 
+Centro de Reabilitação Luz e Vida (CLV)
+
 19.385, de 2025
 
 17
