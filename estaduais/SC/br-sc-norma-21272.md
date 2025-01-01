@@ -11824,6 +11824,8 @@ Associação de Pais e Amigos do Voleibol (APAV)
 
 96
 
+Associação Concordiense de Futsal Feminino (ACOFF)
+
 19.442, de 2025
 
 97
