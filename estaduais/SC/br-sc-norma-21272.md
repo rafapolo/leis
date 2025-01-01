@@ -11106,6 +11106,8 @@ Conselho da Comunidade da Comarca de Chapecó
 
 125
 
+Associação das Câmaras Municipais do Oeste de Santa Catarina (ACAMOSC)
+
 19.525, de 2025
 
 126
