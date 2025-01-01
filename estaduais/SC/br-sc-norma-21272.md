@@ -19132,6 +19132,8 @@ Associação de Moradores da Freguesia de Canasvieiras (AMFREC)
 
 855
 
+Centro Cultural Anastácia
+
 11.163, de 1999; 19.266, de 2025
 
 856
