@@ -38104,6 +38104,8 @@ Grupo Escoteiro Arnaldo de Almeida Oliveira
 
 29
 
+Associação de Pais e Amigos do Autista Rio Negrinho (AMAR)
+
 19.434, de 2025
 
 30
