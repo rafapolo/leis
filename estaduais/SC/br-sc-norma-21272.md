@@ -24770,6 +24770,8 @@ Associação Cultural Polonesa
 
 12
 
+Casarão - Museu da Memória Regional
+
 19.195, de 2025
 
 **ITAJAÍ**
