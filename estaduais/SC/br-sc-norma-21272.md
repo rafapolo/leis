@@ -4200,6 +4200,8 @@ Federação Catarinense de Muay Thai Tradicional (FECAMTT)
 
 83
 
+Associação de Apoio a Cultura e Esporte de Santa Catarina (AACESC)
+
 19.326, de 2025
 
 84
