@@ -11040,6 +11040,8 @@ Associação de Artes Marciais Matsu Dojo [
 
 123
 
+Associação dos Atingidos Foz do Chapecó (AAFC)
+
 19.162, de 2025
 
 124
