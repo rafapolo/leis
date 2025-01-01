@@ -23544,6 +23544,8 @@ Associação Beneficente de Apoio ao Autista (ABAA)
 
 42
 
+Associação Desportiva Amigos do Sul (ADAS)
+
 19.511, de 2025
 
 43
