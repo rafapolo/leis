@@ -4430,6 +4430,8 @@ Comunidade Terapêutica Casa de Restauração (CTCR)
 
 3
 
+Associação de Serviços Sociais Voluntários de Balneário Rincão
+
 19.405, de 2025
 
 **BANDEIRANTE**
