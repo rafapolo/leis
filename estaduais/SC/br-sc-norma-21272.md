@@ -2870,6 +2870,8 @@ Rede Feminina de Combate ao Câncer de Araquari/SC
 
 29
 
+Centro de Tradições Gaúchas Campeiros da Amizade
+
 19.558, de 2025
 
 30
