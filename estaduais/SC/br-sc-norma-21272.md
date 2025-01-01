@@ -27954,6 +27954,8 @@ Comitê Intermunicipal de Clubes 4S
 
 34
 
+JCI - Joaçaba, Herval d’Oeste e Luzerna
+
 9.079, de 1993 e 19.297, de 2025
 
 35
