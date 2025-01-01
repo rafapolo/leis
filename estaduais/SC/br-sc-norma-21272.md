@@ -13262,6 +13262,8 @@ Sociedade Recreativa, Esportiva e Cultural União Operária
 
 170
 
+Clube de Caça e Pesca Alberto Scheidt
+
 19.648, de 2025
 
 171
