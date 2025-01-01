@@ -42612,6 +42612,8 @@ Associação de Serviços Sociais Voluntários de Schroeder
 
 8
 
+Associação de Pais e Amigos dos Excepcionais de Schroeder - Apae Schroeder
+
 19.418, de 2025
 
 **
