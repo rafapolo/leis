@@ -31142,6 +31142,8 @@ Associação de Moradores do Bairro Triângulo (AMBT)
 
 145
 
+Associação dos Amigos dos Autistas - AMA de Joaçaba, Herval d’Oeste, Catanduvas e Luzerna
+
 146
 
 19.354, de 2025
