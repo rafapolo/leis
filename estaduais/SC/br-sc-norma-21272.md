@@ -9368,6 +9368,8 @@ Rede Feminina de Combate ao Câncer de Canelinha
 
 11
 
+Associação Musical Maranata
+
 19.557, de 2025
 
 **CANOINHAS**
