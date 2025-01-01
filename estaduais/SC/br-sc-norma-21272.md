@@ -24764,6 +24764,8 @@ Centro Comunitário Paraguaçú
 
 11
 
+Associação Cultural Polonesa
+
 19.194, de 2025
 
 12
