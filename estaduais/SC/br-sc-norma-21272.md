@@ -21446,6 +21446,8 @@ Associação de Assistência Social e Educacional Resgatando Vidas
 
 1229
 
+Associação dos Cidadãos Luxemburgueses no Brasil (ACLUX)
+
 19.553, de 2025
 
 1230
