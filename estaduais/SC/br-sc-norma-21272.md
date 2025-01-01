@@ -4194,6 +4194,8 @@ Associação Exousía School
 
 82
 
+Federação Catarinense de Muay Thai Tradicional (FECAMTT)
+
 19.281, de 2025
 
 83
