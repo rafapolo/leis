@@ -25988,6 +25988,8 @@ Associação de Amigos do Museu Histórico e Arquivo Público de Itajaí
 
 201
 
+Instituto Brigada do Reino
+
 19.196, de 2025
 
 202
