@@ -3150,6 +3150,8 @@ União das Associações de Moradores de Araranguá (UAMA)
 
 46
 
+Associação da Pessoa com Deficiência Física de Araranguá
+
 14.393, de 2008 e 19.222, de 2025
 
 47
