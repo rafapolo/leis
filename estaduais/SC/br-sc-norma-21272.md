@@ -43372,6 +43372,8 @@ Associação dos Moradores e Agricultores Familiares de Ribeirão da Vargem II
 
 36
 
+Rede Feminina de Combate ao Câncer de Taió
+
 19.521, de 2025
 
 **
