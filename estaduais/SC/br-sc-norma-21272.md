@@ -39854,6 +39854,8 @@ Associação de Pais e Professores (APP) do Centro de Educação de Jovens e Adu
 
 4
 
+Centro Terapêutico Casa do Pai
+
 19.218, de 2025
 
 **
