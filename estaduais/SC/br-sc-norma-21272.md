@@ -30186,6 +30186,8 @@ Instituto Humanitário, Educativo e Cultural OBDC
 
 339
 
+Instituto do Câncer Oliveira (ICO)
+
 19.423, de 2025
 
 340
