@@ -4222,6 +4222,8 @@ Círculo Argentino de Santa Catarina
 
 86
 
+Núcleo de Apoio à Vida de Balneário Camboriú (NAVIBALC)
+
 19.543, de 2025
 
 87
