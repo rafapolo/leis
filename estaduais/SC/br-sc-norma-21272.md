@@ -38056,6 +38056,8 @@ Associação de Moradores do Bairro de Vila Nova e Bairro Industrial Sul
 
 28
 
+Grupo Escoteiro Arnaldo de Almeida Oliveira
+
 19.402, de 2025
 
 29
