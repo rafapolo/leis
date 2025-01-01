@@ -21248,6 +21248,8 @@ Instituto Comunitário Grande Florianópolis (ICOM)
 
 1212
 
+Instituto CoCriaris (ICCS)
+
 19.158, de 2025
 
 1213
