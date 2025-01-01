@@ -2409,6 +2409,8 @@ XII –
 dispor sobre o horário e dias de funcionamento do comércio local e de
 eventos comerciais temporários de natureza econômica. (Redação do inciso XII, incluída pela EC/51, de 2009).
 
+XIII – estabelecer acordos bilaterais de mútuo interesse entre Municípios catarinenses, e destes com outros Municípios das demais unidades da Federação, reconhecidos por legislação municipal como cidades-irmãs ou definição semelhante, destinados à cooperação institucional em caso de calamidade pública reconhecida, na forma de Lei específica.
+
 Parágrafo
 único. No exercício da competência de fiscalização de projetos,
 edificações e obras nos respectivos territórios, os Municípios poderão,
