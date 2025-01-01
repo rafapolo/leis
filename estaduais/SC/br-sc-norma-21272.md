@@ -41590,6 +41590,8 @@ Instituto Reconstruir
 
 212
 
+Associação Desportiva Recreativa e Cultural - Clube Atlético Catarinense
+
 19.595, de 2025
 
 213
