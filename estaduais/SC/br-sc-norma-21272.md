@@ -41608,6 +41608,8 @@ Grupo Escoteiro Ipê Amarelo - 14/SC
 
 214
 
+Associação Nova Esperança Esporte Lazer e Cultura (ANEELC)
+
 19.641, de 2025
 
 215
