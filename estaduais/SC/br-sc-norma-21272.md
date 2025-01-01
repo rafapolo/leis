@@ -33434,6 +33434,8 @@ Associação Esportiva Sócio Cultural Navegantes que Ginga pela Vida
 
 30
 
+Casa do Idoso Benta da Silva Palumbo - Grupo Conviver
+
 19.202, de 2025
 
 31
