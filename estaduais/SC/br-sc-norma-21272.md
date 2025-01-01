@@ -19404,6 +19404,8 @@ Centro Espiritual da Estrela Guia (CEUGUIA)
 
 902
 
+Associação de Estudos Filosóficos de Santa Catarina
+
 12.289, de 2002; 14.718, de 2009 e 19.219, de 2025
 
 903
