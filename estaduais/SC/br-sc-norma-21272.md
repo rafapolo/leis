@@ -35484,6 +35484,8 @@ Associação Beneficente Cultural e Assistencial dos Pescadores do Gravatá
 
 15
 
+Associação de Pais e Amigos do Autista - AMA Penha/SC
+
 19.206, de 2025
 
 16
