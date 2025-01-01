@@ -43886,6 +43886,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 
 5
 
+Associação de Pais e Amigos dos Autistas - AMA - Maria Alice
+
 19.426, de 2025
 
 **
