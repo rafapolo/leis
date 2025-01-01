@@ -21340,6 +21340,8 @@ Associação Reviva Floripa
 
 1221
 
+Instituto de Amparo Animal Anjos na Terra - Instituto Âmate
+
 19.316, de 2025
 
 1222
