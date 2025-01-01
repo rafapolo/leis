@@ -3690,6 +3690,8 @@ Associação de Cavaleiros da Barra (ACB)
 
 14
 
+Associação de Mulheres Trabalhadoras da Área da Pesca Artesanal de Balneário Barra do Sul
+
 19.280, de 2025
 
 15
