@@ -26876,6 +26876,8 @@ LEIS
 
 37
 
+Centro Musical Assistencial e de Projetos Sócios-Educativos Koinonia (CEMUK)
+
 19.541, de 2025
 
 38
