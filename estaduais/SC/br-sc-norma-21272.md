@@ -7526,6 +7526,8 @@ Associação Saragaço da Comunidade Tradicional do Município de Bombinhas ([Re
 
 17
 
+Associação Desportiva Bombinhas (ADEBOM)
+
 19.540, de 2025
 
 **BOTUVERÁ**
