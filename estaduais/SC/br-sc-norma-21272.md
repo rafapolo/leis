@@ -38012,6 +38012,8 @@ Instituto Carmelita de Assistência Social e Desenvolvimento
 
 5
 
+Associação de Pais e Amigos do Autista - AMA Rio dos Cedros "TEAmigos"
+
 19.565, de 2025
 
 **RIO FORTUNA**
