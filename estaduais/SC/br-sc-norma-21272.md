@@ -36024,6 +36024,8 @@ Grupo Escoteiro Pomerano
 
 19
 
+Grupo Folclórico Alpino Germânico
+
 19.408, de 2025
 
 **PONTE ALTA**
