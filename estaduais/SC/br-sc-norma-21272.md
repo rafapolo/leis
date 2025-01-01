@@ -37180,6 +37180,8 @@ Associação do Corpo de Bombeiros Voluntários
 
 5
 
+Associação Esportiva e Cultural de Rio das Antas (AERA)
+
 19.433, de 2025
 
 **RIO DO CAMPO**
