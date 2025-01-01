@@ -21402,6 +21402,8 @@ Associação Esporte Clube Corintians do Pantanal
 
 1225
 
+Associação Grupo de Idosos Continente (GIC)
+
 19.488, de 2025
 
 1226
