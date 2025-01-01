@@ -7232,6 +7232,8 @@ Instituto Vinícius Ian
 
 362
 
+Grupo Escoteiro Leões de Blumenau
+
 19.388, de 2025
 
 363
