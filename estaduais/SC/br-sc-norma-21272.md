@@ -13380,8 +13380,6 @@ Sociedade Beneficente Frei Rogério
 
 9
 
-Associação Cultural Brasil-Japão
-
 4.918, de 1973
 
 10
@@ -21777,6 +21775,8 @@ Associação dos Pequenos Produtores Rurais do Assentamento São João Maria II
 **LEIS**
 
 1
+
+Associação Cultural Brasil-Japão de Núcleo Celso Ramos
 
 19.318, de 2025
 
