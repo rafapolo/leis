@@ -15084,6 +15084,8 @@ Clube do Rádio Amador de Santa Catarina
 
 178
 
+Associação dos Militares Estaduais de Santa Catarina (AME/SC)
+
 4.453, de 1970 e 19.298, de 2025
 
 179
