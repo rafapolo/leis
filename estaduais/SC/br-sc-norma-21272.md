@@ -41484,6 +41484,8 @@ Associação Comunitária Picadas do Sul
 
 210
 
+Associação Renova Vidas
+
 19.501, de 2025
 
 211
