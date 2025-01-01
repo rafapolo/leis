@@ -24170,6 +24170,8 @@ Associação Autismo Indaial
 
 31
 
+Grupo Escoteiro Indaiá 140/SC
+
 19.346, de 2025
 
 32
