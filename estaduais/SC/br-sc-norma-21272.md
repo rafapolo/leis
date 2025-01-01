@@ -11404,6 +11404,8 @@ Associação dos Professores de Concórdia (APRODIA)
 
 29
 
+Associação de Serviços Sociais Voluntários de Concórdia
+
 6.271, de 1983;
 
 19.342, de 2025
