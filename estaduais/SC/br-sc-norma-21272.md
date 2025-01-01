@@ -7610,6 +7610,8 @@ Associação de Pais e Professores (APP) do Colégio Dom Joaquim
 
 5
 
+Fundação Médico Social Rural de Rio Fortuna (Troca de [município](https://leis.alesc.sc.gov.br/html/2021/18278_2021_lei.html#:~:text=9.531%2C%20de%201994-,3,-Funda%C3%A7%C3%A3o%20M%C3%A9dico%20Social))
+
 5.743, de 1980
 
 6
@@ -37919,6 +37921,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 9.531, de 1994
 
 3
+
+Fundação Médico Social Rural de Rio Fortuna
 
 5.743, de 1980
 
