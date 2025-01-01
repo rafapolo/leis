@@ -32124,6 +32124,8 @@ LEIS
 
 11
 
+Sociedade Esportiva e Recreativa Faixa Azul
+
 19.429, de 2025
 
 12
