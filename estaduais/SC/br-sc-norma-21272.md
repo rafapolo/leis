@@ -7250,6 +7250,8 @@ Grupo Escoteiro Leões de Blumenau
 
 363
 
+Associação Criança em Primeiro Lugar (ACPL)
+
 19.600, de 2025
 
 364
