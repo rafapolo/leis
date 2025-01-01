@@ -27780,6 +27780,8 @@ Centro de Tradições Gaúchas Velha Querência
 
 82
 
+Associação dos Clubes e Sociedades de Tiro do Vale do Itapocu (ACSTVI)
+
 19.415, de 2025
 
 83
