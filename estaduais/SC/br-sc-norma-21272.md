@@ -31922,6 +31922,8 @@ Associação Clube Recreativo Cruz de Malta
 
 17
 
+Associação dos Rotaryanos de Lauro Müller
+
 19.445, de 2025
 
 **LEBON RÉGIS**
