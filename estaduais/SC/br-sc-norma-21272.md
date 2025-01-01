@@ -43818,6 +43818,8 @@ associação beneficente Promoção e Assistência Social de Treviso (PROAST)
 
 3
 
+Andar Associação de Turismo de Treviso SC
+
 19.209, de 2025
 
 **
