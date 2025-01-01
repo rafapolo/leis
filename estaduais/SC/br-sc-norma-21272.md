@@ -3698,6 +3698,8 @@ Associação de Mulheres Trabalhadoras da Área da Pesca Artesanal de Balneário
 
 15
 
+Colônia de Pesca Z-03
+
 19.347, de 2025
 
 **BALNEÁRIO CAMBORIÚ**
