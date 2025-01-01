@@ -34196,6 +34196,8 @@ Associação Comunitária de Comunicação e Cultural de Otacílio Costa
 
 19
 
+Grupo Escoteiro Guardiões da Floresta 188/SC
+
 19.502, de 2025
 
 **OURO**
