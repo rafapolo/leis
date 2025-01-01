@@ -31844,6 +31844,8 @@ Sociedade Corpo de Bombeiros Voluntários
 
 5
 
+Associação de Saúde Lindóia do Sul
+
 19.159, de 2025
 
 **LONTRAS**
