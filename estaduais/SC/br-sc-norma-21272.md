@@ -24148,6 +24148,8 @@ Associação Alimentando Vidas
 
 30
 
+Associação Autismo Indaial
+
 19.307, de 2025
 
 31
