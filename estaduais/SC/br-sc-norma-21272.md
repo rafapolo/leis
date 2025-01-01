@@ -5048,6 +5048,8 @@ Associação Cultural do Hip-Hop de Biguaçu
 
 55
 
+Associação Escola de Esportes Pró-Foot
+
 19.453, de 2025
 
 56
