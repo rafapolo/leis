@@ -8936,6 +8936,8 @@ Associação Cultural e Esportiva Jogos Adaptados de Camboriú
 
 27
 
+Associação Programa Pintando a Alegria com as Cores da Vida
+
 19.544, de 2025
 
 28
