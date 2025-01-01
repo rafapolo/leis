@@ -33272,6 +33272,8 @@ Associação de Bombeiros Comunitários de Monte Carlo
 
 4
 
+Associação Adorável Vira-Lata (AAVL)
+
 19.510, de 2025
 
 **MONTE CASTELO**
