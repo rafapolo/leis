@@ -10204,6 +10204,8 @@ Instituto de Estudos, Pesquisas e Projetos (Instituto FUCAP)
 
 18
 
+Associação Rede Feminina de Combate ao Câncer do Capivari de Baixo - SC
+
 19.523, de 2025
 
 19
