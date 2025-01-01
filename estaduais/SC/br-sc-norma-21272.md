@@ -31228,6 +31228,8 @@ Associação de Pais e Amigos do Basquete de Lages (Apabla)
 
 148
 
+Associação Lageana de Apoio aos Crônicos Renais (ALACRE)
+
 19.476, de 2025
 
 149
