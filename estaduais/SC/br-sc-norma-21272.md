@@ -30296,6 +30296,8 @@ Federação Catarinense de Patinação Artística
 
 341
 
+Instituto Inspira Cultura e Educação (IICE)
+
 19.646, de 2025
 
 342
