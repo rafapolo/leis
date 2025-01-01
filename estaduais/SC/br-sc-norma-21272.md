@@ -26386,6 +26386,8 @@ Associação Protetoras em Ação
 
 42
 
+Instituto Desenvolvimento Social Esperança
+
 19.387, de 2025
 
 43
