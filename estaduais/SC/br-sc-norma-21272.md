@@ -7654,6 +7654,8 @@ Associação Rede Feminina de Combate ao Câncer de Braço de Norte
 
 15
 
+Federação de Bocha Rafa Volo de Santa Catarina
+
 19.288, de 2025
 
 16
