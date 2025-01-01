@@ -2452,6 +2452,8 @@ Centro de Tradições Gaúchas (CTG) Alto da Querência
 
 7
 
+Grupo Escoteiro Manduri - 184/SC
+
 19.330, de 2025
 
 **ANGELINA**
