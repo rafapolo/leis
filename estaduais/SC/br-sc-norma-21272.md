@@ -21320,6 +21320,8 @@ Associação Pró-Volei de Educação, Esporte, Cultura e Lazer -Pró-Esporte/SC
 
 1219
 
+Associação Onda Azul
+
 19.279, de 2025
 
 1220
