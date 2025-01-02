@@ -600,6 +600,10 @@ XXXIV - exercer outras atribuições compatíveis com suas funções consultivas
 
 Parágrafo único. Nos casos não previstos nesta lei complementar, a deliberação do Conselho Superior dar-se-á por votos da maioria absoluta de seus membros.
 
+**Art. 22-A** Será impedido de votar o membro do Conselho Superior que seja candidato ao cargo de Corregedor-Geral e de Diretor da Escola Superior da Defensoria Pública. **__**
+
+**Art. 22-B** É vedada a substituição do Corregedor-Geral junto ao Conselho Superior, quando este for candidato à recondução. **__**
+
 **Art. 23** O Conselho Superior da Defensoria Pública poderá ser dividido em órgãos especiais de consultas.
 
 **Seção III**
@@ -702,7 +706,7 @@ XIV - exercer outras atividades, compatíveis com suas atribuições, que lhe se
 
 XV - propor, fundamentadamente, o afastamento provisório de membro ou servidor da Defensoria Pública submetido à sindicância ou a processo administrativo disciplinar, quando cabível, ao Conselho Superior ou Defensor Público-Geral, respectivamente; **__**
 
-XVI - [redação anterior não preservada na fonte]
+XVI - apresentar à Defensoria Pública-Geral, em janeiro de cada ano, relatório das atividades desenvolvidas no ano anterior. **__**
 
 **Redação original,** acrescentado pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)
 
@@ -1066,7 +1070,7 @@ XXVI - interpor, concorrentemente com os Defensores Públicos de Segunda Instân
 
 **Art. 34** A carreira de Defensor Público é organizada em classes, sendo constituída de cargos de provimento efetivo assim estruturados: **_(Nova redação dada a íntegra do artigo pela LC_** [**_608/18_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)**_)_**
 
-I - [redação anterior não preservada na fonte]
+I - 28 (vinte e oito) cargos de Defensor Público de Segunda Instância, com atuação em segunda instância de jurisdição e nos Tribunais Superiores; **__**
 
 **Redação anterior** dada pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE), que alterou a integra do artigo
 
@@ -1544,6 +1548,8 @@ III - compulsória.
 
 **Art. 56** A remoção de Defensor Público, de um órgão de atuação para outro da mesma entrância, far-se-á a pedido, por permuta ou será compulsória, sendo esta última sempre por ato motivado do Defensor Público-Geral.
 
+**Art. 57** A remoção a pedido, para órgão de atuação declarado vago, far-se-á por ato da Defensoria Pública-Geral em processo regularmente instaurado, mediante requerimento do interessado feito no prazo de 05 (cinco) dias úteis, a contar da publicação do ato que declarou vago o órgão a ser preenchido, obedecida ordem contida na lista de antiguidade. **__**
+
 **Redação anterior,** dada ao caput pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)
 
 **Art. 57** A remoção a pedido, para órgão de atuação declarado vago, far-se-á por ato do Defensor Público-Geral em processo regularmente instaurado, mediante requerimento do interessado feito no prazo de 15 (quinze) dias, a contar da publicação do ato que declarou vago o órgão a ser preenchido, obedecida ordem contida na lista de antiguidade:
@@ -1858,6 +1864,8 @@ Parágrafo único. Quando no curso de investigação policial, houver indício d
 
 **Art. 78** O subsídio do membro da Defensoria Pública deverá ser fixado, observando-se o disposto nos arts. 37, XI, 135, 150, II e 153, III, da Constituição Federal, em nível condizente com a relevância da função e de forma a compensar as vedações e incompatibilidades específicas que lhe são impostas e a constituir real atrativo em relação às demais carreiras jurídicas.
 
+**Art. 79** Na fixação e reajuste do subsídio dos membros da Defensoria Pública, será respeitado o disposto no inciso V do art. 93, combinado com o § 4º do art. 134 da Constituição Federal, observando-se, quanto ao escalonamento, a diferença de até 10% (dez por cento) de um para outro cargo da carreira. **__**
+
 **Redação anterior,** dada ao caput pela LC [608/18](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/0644befa6ee8880f8425835b0058b4a8?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20608%2C%20DE)
 
 **Art. 79** Os subsídios dos membros da Defensoria Pública serão fixados a partir do cargo de Defensor Público de Segunda Instância, com diferença de 10% (dez por cento) de uma para outra classe, até o cargo de Defensor Público de 1ª Classe.
@@ -1873,6 +1881,8 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados a partir
 **Redação original:**
 
 Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com diferença de 10% (dez por cento) de uma para outra entrância, inclusive do Defensor Público Substituto para o Defensor Público de 1ª entrância, ou da entrância mais elevada para o cargo de Procurador, conforme Anexo Único.
+
+§ 1º (revogado) **__**
 
 **Redação anterior,** dada pela LC 377/09
 
@@ -1900,7 +1910,7 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com dife
 
 § 2º O Procurador investido no cargo de Subdefensor Público do Estado e Corregedor-Geral, fará jus ao acréscimo de 5% (cinco por cento) de seu subsídio.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º O membro da Defensoria Pública investido no cargo de Defensor Público-Geral do Estado fará jus a um acréscimo de 30% (trinta por cento) sobre o valor de seu subsídio. **__**
 
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -1910,7 +1920,7 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com dife
 
 § 3º O Procurador da Defensoria Pública investido no cargo de Defensor Público-Geral do Estado fará jus a um acréscimo de 15% (quinze por cento) sobre o valor de seu subsídio.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Os membros da Defensoria Pública investidos nos cargos de Subdefensores Públicos-Gerais e de Corregedor-Geral farão jus a um acréscimo de 25% (vinte e cinco por cento) sobre o valor de seus subsídios. **__**
 
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -1920,7 +1930,7 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com dife
 
 § 4º O Procurador da Defensoria Pública investido no cargo de Subdefensor Público-Geral e de Corregedor-Geral fará jus a um acréscimo de 10% (dez por cento) sobre o valor de seu subsídio.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º Os membros da Defensoria Pública investidos nos cargos de Subcorregedores-Gerais, Secretário Executivo e Diretor da Escola Superior farão jus a um acréscimo de 20% (vinte por cento) sobre o valor de seus subsídios. **__**
 
 **Redação anterior,** dada pela LC [398/10](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/eb16bac49c210fcd8425772a0057a3e7?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20398).
 
@@ -1936,7 +1946,7 @@ Art. 79 Os subsídios dos membros da Defensoria Pública serão fixados com dife
 
 § 6º O membro da Defensoria Pública investido no cargo de Coordenador de Núcleo com três ou mais membros, lotados ou designados, fará jus a um acréscimo de 5% (cinco por cento) sobre o valor de seu subsídio.
 
-§ 7º [redação anterior não preservada na fonte]
+§ 7º Os Núcleos da Defensoria Pública contarão com serviços de apoio, sob a supervisão dos Coordenadores de Núcleo designados pela Defensoria Pública-Geral. **__**
 
 **Seção III**
 
@@ -2518,7 +2528,7 @@ X - observar as normas e instruções da Defensoria Pública, assim como prestar
 
 XI - atender ao expediente forense e assistir aos atos judiciais, quando obrigatórios ou, conveniente a sua presença, salvo nos casos em que tenha de proceder diligências indispensáveis ao exercício de suas atribuições, quando deverá providenciar a necessária substituição;
 
-XII - [redação anterior não preservada na fonte]
+XII - pedir autorização para a Defensoria Pública-Geral para ausentar-se da comarca nos dias úteis; **__**
 
 **Redação original.**
 
@@ -2526,7 +2536,7 @@ XII - residir na sede do Juízo na qual servir, dela só podendo se ausentar, no
 
 XIII - atender com presteza à solicitação de outros membros da Defensoria Pública para acompanhar os atos judiciais ou diligências que devam se realizar na área que exerça suas atribuições.
 
-XIV - [redação anterior não preservada na fonte]
+XIV - residir na comarca a qual servir, salvo autorização expressa pela Defensoria Pública-Geral, com base em critérios estabelecidos pelo Conselho Superior. **__**
 
 **Art. 110** Além das proibições decorrentes do exercício de cargo público, aos membros da Defensoria Pública é vedado, especialmente:
 
@@ -3654,11 +3664,13 @@ Parágrafo único A prestação de contas da aplicação e da gestão financeira
 
 **Art. 180** No prazo de 90 (noventa) dias, contados da data da publicação desta lei complementar, o Poder Executivo encaminhará projeto de lei criando os cargos necessários a atender aos serviços administrativos da Defensoria Pública.
 
+**Art. 181** Do total dos cargos de provimento efetivo para a realização do concurso público no âmbito da Defensoria Pública do Estado, 10% (dez por cento) serão destinados a pessoas com deficiência física, contanto que esta deficiência não seja incompatível com o exercício da atividade profissional. **__**
+
 **Redação original.**
 
 **Art. 181** Do total dos cargos de provimento efetivo para a realização do concurso público no âmbito da Defensoria Pública do Estado, 5% (cinco por cento) serão destinados a pessoas portadoras de deficiência física, contanto que esta deficiência não seja incompatível com o exercício da atividade profissional.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único Na hipótese de não preenchimento de 10% (dez por cento) das vagas por deficientes físicos, poderá a Defensoria Pública convocar pessoas sem deficiência, desde que tenham sido aprovadas no referido concurso. **__**
 
 **Redação original.**
 
@@ -3675,6 +3687,8 @@ Parágrafo único. Na hipótese de não-preenchimento de 5% (cinco por cento) da
 Parágrafo único. Cabe ao Defensor Geral, com a modificação no quadro da Defensoria Pública, definir o final da excepcionalidade de que trata este artigo.
 
 **Art. 183-A** Os Defensores Públicos estão sujeitos ao regime jurídico desta lei complementar e gozam de independência no exercício de suas funções, aplicando-se-lhes, subsidiariamente, o instituído pela Lei Complementar nº 04, de 15 de outubro de 1990. **__**
+
+**Art. 183-B** Ficam criadas as Coordenadorias de Atuação Estratégica, vinculadas à Defensoria Pública-Geral, com a finalidade de fomentar ações estratégicas para a garantia integral dos direitos dos vulneráveis e auxílio na formulação de políticas públicas. **__**
 
 § 1º O membro da Defensoria Pública designado Coordenador de Atuação Estratégica pela Defensoria Pública-Geral fará jus a um acréscimo de 10% (dez por cento) sobre o valor de seu subsídio.
 
