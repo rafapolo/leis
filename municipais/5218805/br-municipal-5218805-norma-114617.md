@@ -309,7 +309,7 @@ IV - quando destinados ao cumprimento dos encargos previstos na alínea h, do in
 
 § 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) da área loteada como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
 
-§ 8º Estarão dispensados do pagamento da outorga onerosa de que trata o § 40 deste artigo, os loteadores que destinarem até 50% (cinquenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 180,00 m2 (cento e oitenta metros quadrados), respeitada a testada mínima de 7,50 m (sete metros e cinquenta centímetros).
+§ 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
 
 § 9º As pistas, passeios públicos e canteiros centrais, estes, no caso de vias de circulação de pista dupla, serão dimensionados levando-se em conta a classificação a que se refere o inciso VI deste artigo.
 
