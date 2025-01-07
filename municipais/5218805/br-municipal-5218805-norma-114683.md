@@ -128,13 +128,11 @@ II - a reforma ou a concessão de subsídios para a reforma de unidades habitaci
 
 III - a concessão de subsídios de até R$ 21.000,00 (vinte e um mil reais) por mutuário para auxílio no pagamento do financiamento habitacional e para custeio da escritura pública a ser outorgada, cujo pagamento se dará diretamente à construtora, exclusivamente nos programas habitacionais executados em parceria com o Município;
 
-III - a concessão de subsídios de até R$ 3.000,00 (três mil reais) para auxílio no pagamento de financiamentos contratados por meio de programas habitacionais executados em parceria com o Município; e
-
 IV - a doação ou venda a preço simbólico, a critério da Administração Municipal, de áreas públicas destinadas à implantação de programas habitacionais do Município financiados por recursos federais, sendo que, nos casos de venda simbólica, o valor será definido com base em avaliação técnica realizada pela Caixa Econômica Federal.
 
-IV - a venda de áreas públicas a preço simbólico a famílias beneficiárias de programas habitacionais do Município financiados por recursos federais.
-
 V - a concessão de subsídios complementares de até R$ 12.000,00 (doze mil reais) por unidade habitacional para empreendimentos habitacionais financiados por meio do Fundo de Arrendamento Residencial – FAR executados em parceria com o Município.
+
+.
 
 § 1º Na hipótese do inciso III deste artigo serão agraciadas com o subsídio as famílias com renda familiar de até 03 (três) salários mínimos.
 
@@ -142,7 +140,11 @@ V - a concessão de subsídios complementares de até R$ 12.000,00 (doze mil rea
 
 § 3º A concessão do subsídio de que trata o inciso V deste artigo fica condicionada à disponibilidade orçamentária e justificativa em instrumento orçamentário integrante da proposta do empreendimento habitacional previamente aprovada pela Caixa Econômica Federal – CEF, instituição financeira gestora do FAR.
 
+.
+
 § 4º O valor do subsídio, fixado conforme § 3º deste artigo, será depositado em conta específica destinada exclusivamente a este fim e será liberado de acordo com o cronograma estabelecido pela Caixa Econômica Federal - CEF.
+
+.
 
 Seção IV
 
