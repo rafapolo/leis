@@ -686,21 +686,9 @@ VIII - a gestão centralizada de compras e suprimentos de bens e serviços, cont
 
 IX - o planejamento e a coordenação das atividades relativas à tecnologia de informação, no que tange a sistemática, modelos, técnicas e ferramentas, bem como a definição e desenvolvimento da configuração física e lógica dos sistemas usados ou operados em rede pelos Órgãos e Entidades da Administração Pública Municipal, em conjunto com a Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial;
 
-IX - o planejamento e a coordenação das atividades relativas à tecnologia de informação, no que tange a sistemática, modelos, técnicas e ferramentas, bem como a definição e desenvolvimento da configuração física e lógica dos sistemas usados ou operados em rede pelos Órgãos e Entidades da Administração Pública Municipal;
-
-IX - o planejamento e a coordenação das atividades relativas à tecnologia de informação, no que tange a sistemática, modelos, técnicas e ferramentas, bem como a definição e desenvolvimento da configuração física e lógica dos sistemas usados ou operados em rede pelos Órgãos e Entidades da Administração Pública Municipal, em conjunto com a Secretaria de Ciência, Tecnologia e Inovação;
-
 X - a promoção da infraestrutura tecnológica de comunicação necessárias à integração e à operação de sistemas estruturadores das atividades administrativas e operacionais e da comunicação eletrônica oficial entre os Órgãos e Entidades da Administração Pública Municipal, em conjunto com a Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial;
 
-X - a promoção da infraestrutura tecnológica de comunicação necessárias à integração e à operação de sistemas estruturadores das atividades administrativas e operacionais e da comunicação eletrônica oficial entre os Órgãos e Entidades da Administração Pública Municipal;
-
-X - a promoção da infraestrutura tecnológica de comunicação necessárias à integração e à operação de sistemas estruturadores das atividades administrativas e operacionais e da comunicação eletrônica oficial entre os Órgãos e Entidades da Administração Pública Municipal, em conjunto com a Secretaria de Ciência, Tecnologia e Inovação;
-
 XI - o desenvolvimento e a implantação de soluções tecnológicas de tratamento da informação da Administração Pública Municipal, que subsidiem a tomada de decisões e o planejamento de políticas públicas, em conjunto com a Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial;
-
-XI - o desenvolvimento e a implantação de soluções tecnológicas de tratamento da informação da Administração Pública Municipal, que subsidiem a tomada de decisões e o planejamento de políticas públicas;
-
-XI - o desenvolvimento e a implantação de soluções tecnológicas de tratamento da informação da Administração Pública Municipal, que subsidiem a tomada de decisões e o planejamento de políticas públicas, em conjunto com a Secretaria de Ciência, Tecnologia e Inovação;
 
 XII - a organização e manutenção dos serviços de protocolo, tramitação e distribuição de documentos, correspondências e processos e a prestação dos serviços de manutenção e conservação de prédios públicos, locação, alienação, permissão e cessão de uso de bens municipais e a negociação para uso de imóveis de propriedade do Estado, da União ou de terceiros pelo Município;
 
@@ -902,35 +890,25 @@ Seção VI
 
 **Da Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETIA**
 
-Seção VI
-
-Da Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI
-
 Art. 58-A. A Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETIA tem como objetivo principal o desenvolvimento e a implementação de políticas públicas voltadas para a tecnologia, inteligência artificial, a inovação, a gestão da infraestrutura tecnológica municipal, o fomento à inovação no setor público, o apoio à digitalização dos serviços municipais e a promoção da educação e capacitação em tecnologia e inteligência artificial, garantindo ainda a segurança cibernética no âmbito do Município, competindo-lhe, dentre outras atribuições regimentais:
 
-Art. 58-A. A Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI tem como objetivo principal o desenvolvimento e a implementação de políticas públicas voltadas para a tecnologia e a inovação, a gestão da infraestrutura tecnológica municipal, o fomento à inovação no setor público, o apoio à digitalização dos serviços municipais e a promoção da educação e capacitação em tecnologia, garantindo ainda a segurança cibernética no âmbito do Município, competindo-lhe, dentre outras atribuições regimentais:
+I - a formulação, coordenação, implementação, articulação e execução de políticas públicas de inovação, modernização e transformação digital que contribuam para a qualidade de vida do cidadão e desenvolvimento econômico e social do Município;
 
 II - a promoção e definição de diretrizes nas áreas da inovação, inteligência artificial e da transformação digital;
-
-II - a promoção e definição de diretrizes nas áreas da inovação e da transformação digital;
 
 III - a revisão de processos de trabalho no âmbito dos órgãos da Administração Direta e Autárquica visando à simplificação, desburocratização e a digitalização de serviços públicos a fim de subsidiar a formulação das bases da transformação digital do Município;
 
 IV - a integração dos órgãos e entidades que executam atividades ligadas aos segmentos de inovação, ciência, tecnologia, inteligência artificial e transformação digital do Município, sociedade civil, setor produtivo e instituições de ensino e pesquisa para que atuem de forma coesa e alinhada com os objetivos estratégicos do Governo Municipal no que tange à área;
 
-IV - a integração dos órgãos e entidades que executam atividades ligadas aos segmentos de inovação, ciência, tecnologia e transformação digital do Município, sociedade civil, setor produtivo e instituições de ensino e pesquisa para que atuem de forma coesa e alinhada com os objetivos estratégicos do Governo Municipal no que tange à área;
+V - a formulação e execução da política municipal voltada à atração de investimentos nacionais e internacionais com foco em iniciativas de base tecnológica, promovendo o desenvolvimento e a modernização do setor;
 
 VI - o incentivo e apoio a ambientes que oportunizem a atração de empreendedores, investimentos e empresas inovadoras no Município, observadas as políticas públicas estabelecidas para a área de inovação, inteligência artificial e transformação digital, assim como o desenvolvimento de iniciativas e de empresas locais, observadas as políticas públicas estabelecidas para as áreas de ciência, tecnologia, inovação, inteligência artificial e transformação digital do Município;
-
-VI - o incentivo e apoio a ambientes que oportunizem a atração de empreendedores, investimentos e empresas inovadoras no Município, observadas as políticas públicas estabelecidas para a área de inovação e transformação digital, assim como o desenvolvimento de iniciativas e de empresas locais, observadas as políticas públicas estabelecidas para as áreas de ciência, tecnologia, inovação e transformação digital do Município;
 
 VII - a promoção de políticas públicas voltadas para o âmbito de “Cidade Inteligente” visando a busca por soluções, tecnologias e modernização de áreas como segurança pública, educação, mobilidade urbana, entre outras;
 
 VIII - o incentivo e a coordenação de ações entre os órgãos e entidades municipais para a modernização e inovação dos serviços públicos, transformação e inclusão digital da população, além de fomentar o desenvolvimento urbano sob a ótica de cidades inteligentes;
 
 IX - a formulação, promoção e coordenação de políticas públicas de ciência, tecnologia, inovação e inteligência artificial em alinhamento com as diretrizes do Estado de Goiás e do Ministério da Ciência, Tecnologia e Inovação (MCTI), garantindo a integração e o fortalecimento das ações científicas com as iniciativas de inovação, inteligência artificial e transformação digital do Município;
-
-IX - a formulação, promoção e coordenação de políticas públicas de ciência em alinhamento com as diretrizes do Estado de Goiás e do Ministério da Ciência, Tecnologia e Inovação (MCTI), garantindo a integração e o fortalecimento das ações científicas com as iniciativas de inovação e transformação digital do Município;
 
 X - o controle da prestação de serviços da inovação e transformação digital, aprimorando os bens e serviços ofertados à sociedade e elevando os padrões de qualidade.
 
@@ -1033,6 +1011,8 @@ IV - a articulação de parceria com as organizações dos produtores rurais vis
 Seção IV
 
 **Da Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU**
+
+Art. 61-A. A Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SDMU tem como objetivo principal o planejamento, gestão e implementação de políticas públicas voltadas ao desenvolvimento urbano, com vistas à mobilidade, acessibilidade, à eficiência e segurança das vias, da circulação viária e do transporte público no Município de Rio Verde, competindo-lhe, dentre outras atribuições a serem definidas em decreto regulamentar:
 
 **CAPÍTULO IV**
 
@@ -2103,13 +2083,23 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | Assessor de Gabinete - Nível 1
 
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento nas diversas Secretarias e Órgãos e Entidades da Administração Municipal, por meio de articulações político administrativas com a população, Órgãos e Entidades da Administração Pública Municipal, além de desempenhar atividades de assistência administrativa à unidade organizacional em que estiver lotado, bem como outras atribuições definidas em regulamento interno específico.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-10
 
 | Assessor de Gabinete – Nível 3
 
 | DAS-11
 
+| Assessor de Gabinete - Nível 2
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) | Exercer atividades de assessoramento nas diversas Secretarias e Órgãos e Entidades da Administração Municipal, por meio de articulações político administrativas com a população, Órgãos e Entidades da Administração Pública Municipal, além de desempenhar atividades de assistência administrativa à unidade organizacional em que estiver lotado, bem como outras atribuições definidas em regulamento interno específico.
+
+(Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-11
+
+| Assessor de Gabinete – Nível 4
 
 **ANEXO V**
 
@@ -2281,6 +2271,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 148
 
+158
+
 | TOTAL | 998
 
 773
@@ -2355,6 +2347,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | FG-3 | 20
 
+| 2.100,00 |
 | FG-4 | 89
 
 62
@@ -2379,8 +2372,10 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 33
 
+| 787,50 |
 | FG-7 | 45
 
+29 | 525,00 |
 | Total | 323
 
 219
@@ -2388,6 +2383,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 239
 
 292
+
+307
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2444,6 +2441,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 16
 
+18
+
 | FG-2 | 19
 
 12
@@ -2460,13 +2459,17 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 08
 
+| 787,50 |
 | FG-7 | 56
 
 46
 
+| 525,00 |
 | TOTAL | 268
 
 182
+
+210
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2599,6 +2602,7 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de alta complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 14
 
+|
 | FG-1
 
 | Gestor de Pessoas, Pagamento e Carreiras
@@ -2619,6 +2623,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 52
 
+|
 | FG-2 | Gestor de Folha de Pagamento Gestor de Pessoas e Folha de Pagamento Nível I
 
 | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão da folha de pagamento de pessoal. Tem a função de administrar diariamente a folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. Exercer atividades estratégicas relevantes para a Administração Pública Municipal junto à Diretoria de Gestão de Pessoas, que envolvem a gestão de pessoas e de folha de pagamento de pessoal. Tem a função de administrar diariamente as atividades relativas a gestão de pessoas, folha de pagamento e suas variações. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos na função para a qual será designado. Necessária experiência mínima de 01 (um) ano na área de Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
@@ -2691,6 +2696,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de alta complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 6
 
+16
+
 | FG-3
 
 | FG-3
@@ -2700,6 +2707,8 @@ FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 49
 
 70
+
+40
 
 | FG-4 | Agente de Compras Governamentais Agente de Compras Governamentais Nível I
 
@@ -2746,6 +2755,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 58
 
+29
+
 | FG-5
 
 | Agente de Benefícios e Carreira
@@ -2781,6 +2792,8 @@ FG-5
 
 33
 
+29
+
 | FG-6
 
 | Monitor de vigilância Patrimonial
@@ -2805,6 +2818,7 @@ FG-5
 
 45
 
+|
 | FG-7 | Agente de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de departamento de pessoal. Tem a função de realizar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de departamento de pessoal. Tem a função de realizar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2
@@ -2921,6 +2935,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 14
 
 15
+
+17
 
 | FG-1
 
@@ -3053,6 +3069,7 @@ Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúd
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 9
 
+|
 | FG-7
 
 | Agente de Serviços de Saúde
@@ -3060,6 +3077,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo administrativo da Saúde. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Secretaria Municipal da Saúde que exercem atividades no processo. E responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. E atribuída a Servidores Públicos Municipais com nível médio de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | 32
+
+3
 
 31
 
@@ -3344,6 +3363,7 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 | Procuradoria-Geral do Município – PGM Agenda Executiva | Procuradoria-Geral do Município – PGM |
 | Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano - SMIDU Secretaria Municipal de Habitação e Regularização Fundiária – SMHRF | Secretaria Municipal de Infraestrutura Urbana – SMIU
 
+Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano – SMIDU |
 | Secretaria Municipal de Ação Urbana e Serviços Públicos – SMAUSP | Secretaria Municipal de Ação Urbana e Serviços Públicos – SMAUSP |
 | Secretaria Municipal de Infraestrutura Rural – SMIR | Secretaria Municipal de Infraestrutura Rural – SMIR |
 | Desenvolvimento Econômico Sustentável – SMDES Secretaria Municipal de Trabalho – SMT Secretaria Municipal de Turismo – SMTUR Secretaria Municipal de Políticas Estratégicas – SMPE | Secretaria Municipal de Desenvolvimento Econômico Sustentável e Turismo – SMDEST Secretaria Municipal de Desenvolvimento Econômico Sustentável - SMDES
@@ -3377,7 +3397,11 @@ TABELA RESUMO DE ALTERAÇÕES NA ESTRUTURA ORGÂNICA BÁSICA
 |
 |   | Secretaria Municipal de Ciência, Tecnologia e Inovação – SMCTI
 
+Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETIA
+
 |   | Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU
+
+(Extinta pela Lei Complementar nº 451, de 19 de fevereiro de 2026) |
 
 | CARGOS DE CONFIANÇA (CC) | ESPÉCIE/NÍVEL | CARGO DE REFERÊNCIA | QUANTITATIVO | VALOR |
 | --- | --- | --- | --- | --- |
