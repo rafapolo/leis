@@ -1128,6 +1128,8 @@ Art. 83 – Compete ao Estado, por intermédio da Funfip, o pagamento dos demais
 
 Art. 84 – (Vetado).
 
+Art. 85 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 85 – O Ipsemg prestará assistência médica, hospitalar e odontológica, bem como social, farmacêutica e complementar aos segurados referidos no art. 3º desta lei complementar, aos servidores detentores exclusivamente de cargo de provimento em comissão, declarado em lei de livre nomeação e exoneração, aos agentes políticos e aos servidores admitidos nos termos do art. 10 da Lei nº 10.254, de 20 de julho de 1990, extensiva aos seus dependentes, observadas as coberturas e os fatores moderadores definidos em regulamento.
@@ -1179,6 +1181,8 @@ Art. 86 – Fica vedada a celebração de convênio, consórcio ou outra forma d
 Parágrafo único – Os benefícios previdenciários dos servidores municipais cujos requisitos necessários a sua concessão tenham sido implementados após 27 de novembro de 1998 deverão ser custeados pelo Regime Próprio de Previdência, mediante acordo de encontro de contas a ser promovido entre o Tesouro do Estado, o Ipsemg e os municípios, nos termos do regulamento.
 
 Art. 87 – Fica o Poder Executivo autorizado a abrir crédito especial no valor de R$ 297.500.000,00 (duzentos e noventa e sete milhões e quinhentos mil reais), destinado ao cumprimento do disposto nesta lei complementar.
+
+Art. 88 – (Revogado)
 
 Dispositivo revogado:
 

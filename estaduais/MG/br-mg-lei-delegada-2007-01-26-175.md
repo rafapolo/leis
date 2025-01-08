@@ -660,6 +660,8 @@ Dispositivo revogado:
 
 Denominação Quantitativo Jornada de Trabalho FGA - Função Gratificada de Auditoria 151 40 horas semanais"
 
+V.11.5 - (Revogado)
+
 Dispositivo revogado:
 
 "V.11.5 - DIREÇÃO E ASSESSORAMENTO DA ASSISTÊNCIA À SAÚDE - DAI-AS
