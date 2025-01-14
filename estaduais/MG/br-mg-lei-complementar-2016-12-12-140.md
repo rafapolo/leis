@@ -8,6 +8,8 @@ CAPÍTULO I
 
 DA ENTIDADE E SEUS FINS
 
+Art. 1° – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 1º – Fica a Assembleia Legislativa do Estado de Minas Gerais autorizada a criar entidade fechada de previdência complementar, sob a forma de fundação pública de direito privado, dotada de autonomia administrativa, financeira, patrimonial e de gestão de recursos humanos, com sede e foro no Município de Belo Horizonte, nos termos das Leis Complementares federais nos 108 e 109, de 29 de maio de 2001.
@@ -18,6 +20,8 @@ CAPÍTULO II
 
 DO OBJETO
 
+Art. 2° – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 2º – A entidade fechada de previdência complementar tem por objeto a implantação, a concessão e a manutenção dos benefícios previstos no art. 8º desta lei complementar, mediante contribuição de seu patrocinador e de seus participantes, a que se referem, respectivamente, os incisos I e II do art. 3º.
@@ -27,6 +31,8 @@ Parágrafo único – O plano de benefícios terá caráter facultativo, contrib
 CAPÍTULO III
 
 DOS MEMBROS DA ENTIDADE
+
+Art. 3° – (Revogado)
 
 Dispositivo revogado:
 
@@ -43,6 +49,8 @@ Parágrafo único – Para os efeitos desta lei complementar, são considerados 
 Seção I
 
 Dos Participantes
+
+Art. 4° – (Revogado)
 
 Dispositivo revogado:
 
@@ -62,6 +70,8 @@ III – o ex-deputado estadual inscrito no plano.
 
 § 4º – Nos demais casos de licença ou afastamento do participante, poderá ele permanecer filiado ao plano de benefícios, na forma e nas condições definidas no regulamento do referido plano.”
 
+Art. 5° – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 5º – Para se tornar participante, o deputado estadual deverá formalizar a sua adesão ao plano de benefícios mediante o pagamento da contribuição devida.
@@ -71,6 +81,8 @@ Parágrafo único – O participante de que trata o inciso III do caput do art. 
 Seção II
 
 Dos Dependentes
+
+Art. 6° – (Revogado)
 
 Dispositivo revogado:
 
@@ -120,6 +132,8 @@ a) por cessação da invalidez;
 
 b) por óbito.”
 
+Art. 7° – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 7º – Somente terá direito ao benefício o dependente previamente inscrito no plano de benefícios.”
@@ -127,6 +141,8 @@ Dispositivo revogado:
 CAPÍTULO IV
 
 DOS BENEFÍCIOS
+
+Art. 8° – (Revogado)
 
 Dispositivo revogado:
 
@@ -138,11 +154,15 @@ II – renda mensal de aposentadoria por invalidez permanente;
 
 III – renda mensal de pensão por morte.”
 
+Art. 9° – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 9º – A Assembleia Legislativa aprovará os planos de custeio e de benefícios e o estatuto da entidade fechada de previdência complementar de que trata esta lei complementar, nos termos de regulamento.
 
 Parágrafo único – Os planos de benefícios serão elaborados por consultoria atuarial especializada.”
+
+Art. 10° – (Revogado)
 
 Dispositivo revogado:
 
@@ -160,6 +180,8 @@ V – atender aos requisitos exigidos pelo regulamento do plano de benefícios.
 
 Parágrafo único – Fará jus aos benefícios de renda mensal de aposentadoria por invalidez e de pensão por morte o participante que requerer o benefício e cumprir os requisitos de elegibilidade previstos nos incisos I, III e V do caput.”
 
+Art. 11 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 11 – Para os benefícios decorrentes de invalidez permanente e de morte, o regulamento do plano de benefícios assegurará a contratação, por meio de sociedade seguradora autorizada a funcionar no país, de capital destinado a cobrir os riscos atuariais.
@@ -170,6 +192,8 @@ Dispositivo revogado:
 
 § 3º – O capital contratado comporá as rendas mensais de aposentadoria por invalidez permanente e de pensão por morte na forma estabelecida no regulamento do plano de benefícios.”
 
+Art. 12 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 12 – O valor da renda mensal relativa aos benefícios previstos no art. 8º será calculado observado o montante das contribuições pagas pelo participante e pelo patrocinador acrescido do resultado de investimentos e, do capital destinado a cobrir os riscos atuariais, nos casos previstos no art. 11.
@@ -178,9 +202,13 @@ Dispositivo revogado:
 
 § 2º – Não se incluem na base de contribuição as parcelas de caráter indenizatório e a parcela de que trata o § 1º do art. 1º da Resolução nº 5.459, de 2 de janeiro de 2014.”
 
+Art. 13 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 13 – A condição de dependente deverá subsistir quando do evento gerador do benefício de renda mensal de pensão por morte, não se admitindo inscrição em face de condição superveniente.”
+
+Art. 14 – (Revogado)
 
 Dispositivo revogado:
 
@@ -189,6 +217,8 @@ Dispositivo revogado:
 CAPÍTULO V
 
 DAS FONTES DE RECEITA
+
+Art. 15 – (Revogado)
 
 Dispositivo revogado:
 
@@ -210,6 +240,8 @@ VII – as receitas patrimoniais e financeiras.
 
 Parágrafo único – No caso previsto no inciso IV do caput, o participante arcará com a sua contribuição, calculada nos termos previstos no § 1º do art. 12, e com a contribuição que ficaria a cargo do patrocinador.”
 
+Art. 16 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 16 – São fontes de receita para a cobertura da renda mensal de aposentadoria por invalidez e da renda mensal de pensão por morte:
@@ -220,13 +252,19 @@ II – a contribuição do patrocinador correspondente a 50% (cinquenta por cent
 
 Parágrafo único – A contribuição prevista no inciso I do caput corresponde ao prêmio pago pela cobertura do capital segurado na forma prevista no § 1º do art. 11 e será anualmente revista em função do valor ajustado do capital, da idade do participante ou dependente e do tempo restante para a concessão do benefício de renda mensal de aposentadoria voluntária.”
 
+Art. 17 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 17 – O valor da contribuição do patrocinador será igual à do participante, observado o disposto no regulamento do plano de benefícios.”
 
+Art. 18 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 18 – Os percentuais de contribuição a que se refere o art. 15 serão anualmente revistos, mediante avaliação atuarial.”
+
+Art. 19 – (Revogado)
 
 Dispositivo revogado:
 
@@ -238,6 +276,8 @@ CAPÍTULO VI
 
 DA APLICAÇÃO DOS RECURSOS
 
+Art. 20 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 20 – As reservas e disponibilidades do plano de benefícios serão aplicadas tendo em vista o interesse social, a segurança, a manutenção do valor real do patrimônio e a obtenção de rentabilidade satisfatória para o cumprimento das finalidades do plano.
@@ -247,6 +287,8 @@ Parágrafo único – Os recursos disponíveis serão aplicados em inversões re
 CAPÍTULO VII
 
 DO PATRIMÔNIO
+
+Art. 21 – (Revogado)
 
 Dispositivo revogado:
 
@@ -262,6 +304,8 @@ CAPÍTULO VIII
 
 DA ADMINISTRAÇÃO E FISCALIZAÇÃO DA ENTIDADE fechada DE PREVIDÊNCIA COMPLEMENTAR
 
+Art. 22 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 22 – São órgãos da entidade fechada de previdência complementar:
@@ -272,9 +316,13 @@ II – o Conselho Fiscal;
 
 III – a Diretoria Executiva.”
 
+Art. 23 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 23 – Os membros do Conselho Deliberativo e do Conselho Fiscal não receberão remuneração pelo exercício de suas funções.”
+
+Art. 24 – (Revogado)
 
 Dispositivo revogado:
 
@@ -283,6 +331,8 @@ Dispositivo revogado:
 Seção I
 
 Do Conselho Deliberativo
+
+Art. 25 – (Revogado)
 
 Dispositivo revogado:
 
@@ -300,6 +350,8 @@ II – três membros e seus respectivos suplentes, eleitos diretamente e pelos p
 
 § 4º – O afastamento de que trata o § 3º não implica prorrogação ou permanência no cargo além da data inicialmente prevista para o término do mandato.”
 
+Art. 26 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 26 – O Conselho Deliberativo terá um presidente e um vice-presidente, indicados pelo patrocinador entre os membros de que trata o inciso I do art. 25.
@@ -310,6 +362,8 @@ Dispositivo revogado:
 
 § 3º – Compete ao presidente do Conselho Deliberativo convocar e presidir as reuniões.”
 
+Art. 27 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 27 – O Conselho Deliberativo reunir-se-á:
@@ -319,6 +373,8 @@ I – ordinariamente, no mínimo uma vez por mês, por convocação de seu presi
 II – extraordinariamente, sempre que se fizer necessário, por convocação do seu presidente, do Conselho Fiscal ou de um terço dos componentes do Conselho Deliberativo.
 
 Parágrafo único – A convocação do Conselho Deliberativo far-se-á mediante comunicação a seus membros.”
+
+Art. 28 – (Revogado)
 
 Dispositivo revogado:
 
@@ -344,6 +400,8 @@ Seção II
 
 Do Conselho Fiscal
 
+Art. 29 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 29 – O Conselho Fiscal da entidade fechada de previdência complementar é constituído por quatro membros efetivos e seus respectivos suplentes, escolhidos na forma do art. 15 da Lei Complementar federal nº 108, de 2001, para mandato de quatro anos, vedada sua recondução, sendo:
@@ -357,6 +415,8 @@ II – dois membros, e seus respectivos suplentes, eleitos diretamente pelos par
 § 2º – Caberá ao presidente do Conselho Fiscal, além do seu voto, o voto de qualidade.
 
 § 3º – Em caso de empate, assumirá o cargo o membro mais idoso.”
+
+Art. 30 – (Revogado)
 
 Dispositivo revogado:
 
@@ -373,6 +433,8 @@ IV – examinar, a qualquer época, os livros e documentos fiscais do plano de b
 Seção III
 
 Da Diretoria Executiva
+
+Art. 31 – (Revogado)
 
 Dispositivo revogado:
 
@@ -392,6 +454,8 @@ III – não ter sofrido penalidade administrativa como servidor público ou por
 
 IV – ter formação de nível superior.”
 
+Art. 32 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 32 – Aos membros da Diretoria Executiva é vedado:
@@ -404,6 +468,8 @@ III – prestar serviços a instituições integrantes do sistema financeiro ao 
 
 Parágrafo único – O ex-membro da Diretoria Executiva só poderá exercer mandato no Conselho Deliberativo ou no Conselho Fiscal após a aprovação de suas contas relativas ao mandato na diretoria.”
 
+Art. 33 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 33 – Nos doze meses seguintes ao término do exercício do cargo, o ex-membro da Diretoria Executiva estará impedido de prestar, direta ou indiretamente, independentemente da forma ou natureza do contrato, qualquer tipo de serviço às empresas do sistema financeiro que impliquem a utilização das informações a que teve acesso em decorrência do cargo exercido, sob pena de responsabilização civil e penal.
@@ -412,6 +478,8 @@ Dispositivo revogado:
 
 § 2º – Incorre na prática de advocacia administrativa, sujeitando-se às penas da lei, o ex-membro da Diretoria Executiva que violar o impedimento previsto neste artigo, exceto se retornar ao exercício de cargo ou emprego que ocupava junto ao patrocinador anteriormente à indicação para a Diretoria Executiva, ou se for nomeado para exercício em órgão da administração pública.”
 
+Art. 34 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 34 – A entidade fechada de previdência complementar informará ao órgão regulador e fiscalizador o dirigente responsável pelas aplicações dos recursos da entidade.
@@ -419,6 +487,8 @@ Dispositivo revogado:
 § 1º – O dirigente a que se refere o caput será escolhido entre os membros da Diretoria Executiva.
 
 § 2º – Os demais membros da Diretoria Executiva responderão solidariamente com o dirigente a que se refere o caput pelos danos e prejuízos causados à entidade para os quais tenham concorrido.”
+
+Art. 35 – (Revogado)
 
 Dispositivo revogado:
 
@@ -450,6 +520,8 @@ CAPÍTULO IX
 
 DISPOSIÇÕES FINAIS
 
+Art. 36 – (Revogado)
+
 Dispositivo revogado:
 
 “Art. 36 – É facultada à Assembleia Legislativa a cessão de pessoal à entidade fechada de previdência complementar, desde que ressarcidos os custos correspondentes.”
@@ -462,19 +534,27 @@ Art. 37 – O Instituto de Previdência do Legislativo do Estado de Minas Gerais
 
 § 3º – Ficam mantidas as autonomias administrativa e financeira do Iplemg, personalidade jurídica autárquica, sua estrutura organizacional e administrativa, seus regulamentos e seus ativos financeiros e patrimoniais, para cumprimento de suas obrigações, até o encerramento da entidade, que se dará após pagamento do último benefício previdenciário ou assistencial devido ao último beneficiário.
 
+§ 4º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 4º – Fica facultado aos segurados de que trata o caput optarem pelos planos de benefícios da entidade fechada de previdência complementar criada por esta lei complementar no prazo de trinta dias contados da data de aprovação, nos termos do inciso I do art. 33 da Lei Complementar federal nº 109, de 2001, do regulamento dos planos de benefícios pelo órgão regulador e fiscalizador.”
 
+§ 5º – (Revogado)
+
 Dispositivo revogado:
 
 “§ 5º – Na hipótese de que trata o § 4º, o valor das contribuições patronais, bem como aquelas pagas pelo segurado nos termos do § 2º serão computadas para fins de cálculo dos benefícios do plano da entidade fechada de previdência complementar de que trata esta lei complementar, nos termos de regulamento.”
+
+Art. 38 – (Revogado)
 
 Dispositivo revogado:
 
 “Art. 38 – O deputado estadual que for investido em novo mandato no cargo e que esteja em gozo de renda mensal de aposentadoria voluntária instituída pelo plano de benefícios da entidade fechada de previdência complementar de que trata esta lei complementar poderá vincular-se novamente à entidade.
 
 Parágrafo único – Na hipótese do caput, o deputado estadual terá recalculado, ao final do mandato, o valor do seu benefício em função das contribuições feitas por ele e pelo patrocinador, respeitadas as normas estabelecidas nesta lei complementar.”
+
+Art. 39 – (Revogado)
 
 Dispositivo revogado:
 
