@@ -406,6 +406,8 @@ Decreto-Lei nº 2.472, de 1/9/1988)](http://www2.camara.leg.br/legin/fed/declei/
 
 Art. 44. Toda mercadoria procedente do exterior por qualquer via, destinada a consumo ou a outro regime, sujeita ou não ao pagamento do imposto, deverá ser submetida a despacho aduaneiro, que será processado com base em declaração apresentada à repartição aduaneira no prazo e na forma prescritos em regulamento.
 
+Parágrafo único. As informações prestadas pelo sujeito passivo na declaração de importação constituem confissão de dívida pelo contribuinte e instrumento hábil e suficiente para a exigência do valor dos tributos incidentes sobre as operações nela consignadas, restando constituído o crédito tributário.
+
 Art. 45. As declarações do importador subsistem para quaisquer efeitos fiscais, ainda quando o despacho seja interrompido e a mercadoria abandonada.
 
 Art. 46. Além da declaração de que trata o artigo 44 deste Decreto-Lei e de outros documentos previstos em leis ou regulamentos, serão exigidos, para o processamento do despacho aduaneiro, a prova de posse ou propriedade da mercadoria e a fatura comercial, com as exceções que estabelecer o regulamento.

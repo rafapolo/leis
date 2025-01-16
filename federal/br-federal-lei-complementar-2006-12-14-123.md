@@ -24,7 +24,7 @@ III - ao acesso a crédito e ao mercado, inclusive quanto à preferência nas aq
 
 IV - ao cadastro nacional único de contribuintes a que se refere o inciso IV do parágrafo único do [art. 146, in fine, da Constituição Federal](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm#art146). [](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art1)
 
-IV - [redação anterior não preservada na fonte]
+IV - ao cadastro nacional único de contribuintes a que se refere o [inciso IV do § 1º do art. 146 da Constituição Federal.](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm#art146§1iv)
 
 § 1º Cabe ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
 
@@ -44,13 +44,11 @@ Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempres
 
 I - Comitê Gestor do Simples Nacional, vinculado ao Ministério da Fazenda, composto por 4 (quatro) representantes da Secretaria da Receita Federal do Brasil, como representantes da União, 2 (dois) dos Estados e do Distrito Federal e 2 (dois) dos Municípios, para tratar dos aspectos tributários; e
 
-I - Comitê Gestor do Simples Nacional, vinculado ao Ministério da Economia, composto de 4 (quatro) representantes da União, 2 (dois) dos Estados e do Distrito Federal, 2 (dois) dos Municípios, 1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e 1 (um) das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos aspectos tributários;
+I - Comitê Gestor do Simples Nacional, vinculado ao Ministério da Fazenda, composto de 4 (quatro) representantes da União, 2 (dois) dos Estados e do Distrito Federal, 2 (dois) dos Municípios, 1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) e 1 (um) das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte referidas no [art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art11), para tratar dos aspectos tributários;
 
 II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos demais aspectos, ressalvado o disposto no inciso III do caput deste artigo;
 
-III - Comitê para Gestão da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios, vinculado ao Ministério do Desenvolvimento, Indústria e Comércio Exterior, composto por representantes da União, dos Estados e do Distrito Federal, dos Municípios e demais órgãos de apoio e de registro empresarial, na forma definida pelo Poder Executivo, para tratar do processo de registro e de legalização de empresários e de pessoas jurídicas.
-
-III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado à Secretaria da Micro e Pequena Empresa da Presidência da República, composto por representantes da União, dos Estados e do Distrito Federal, dos Municípios e demais órgãos de apoio e de registro empresarial, na forma definida pelo Poder Executivo, para tratar do processo de registro e de legalização de empresários e de pessoas jurídicas. [(Redação pela Lei Complementar nº 147, de 2014)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#art1)
+III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos atos cadastrais tributários e do processo de registro e de legalização de empresários e de pessoas jurídicas.
 
 § 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão presididos e coordenados por representantes da União.
 
@@ -60,7 +58,7 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 
 § 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo.
 
-§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de 3/4 (três quartos) dos componentes, dos quais um deles será necessariamente o Presidente.
+§ 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de 3/4 (três quartos) dos membros, dos quais um deles será necessariamente o Presidente ou seu substituto.
 
 § 4º-B. As deliberações do CGSN serão tomadas por 3/4 (três quartos) dos componentes presentes às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a exclusão de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a deliberação deverá ser unânime.
 
@@ -72,9 +70,9 @@ III - Comitê para Gestão da Rede Nacional para Simplificação do Registro e d
 
 § 8º Os membros dos Comitês de que tratam os incisos I e III do caput deste artigo serão designados, respectivamente, pelos Ministros de Estado da Fazenda e do Desenvolvimento, Indústria e Comércio Exterior, mediante indicação dos órgãos e entidades vinculados.
 
-§ 8º Os membros dos comitês de que tratam os incisos I e III do caput deste artigo serão designados pelo Ministro de Estado da Economia, mediante indicação dos órgãos e entidades vinculados.
+§ 8º Os membros do CGSN e do CGSIM serão designados pelo Ministro de Estado da Fazenda, mediante indicação dos órgãos e entidades vinculados.
 
-§ 8º-A. Dos membros da União que compõem o comitê de que trata o inciso I do caput deste artigo, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) da Subsecretaria de Desenvolvimento das Micro e Pequenas Empresas, Empreendedorismo e Artesanato da Secretaria Especial de Produtividade e Competitividade ou do órgão que vier a substituí-la.
+§ 8º-A. Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo.
 
 § 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de rodízio anual entre as confederações.
 
@@ -102,7 +100,7 @@ I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igua
 
 II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais).
 
-§ 1º Considera-se receita bruta, para fins do disposto no caput deste artigo, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados e o resultado nas operações em conta alheia, não incluídas as vendas canceladas e os descontos incondicionais concedidos.
+§ 1º Considera-se receita bruta, para fins do disposto no caput, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações em conta alheia e as demais receitas da atividade ou objeto principal das microempresas ou das empresas de pequeno porte, não incluídas as vendas canceladas e os descontos incondicionais concedidos.
 
 § 2º No caso de início de atividade no próprio ano-calendário, o limite a que se refere o caput deste artigo será proporcional ao número de meses em que a microempresa ou a empresa de pequeno porte houver exercido atividade, inclusive as frações de meses.
 
@@ -118,7 +116,7 @@ III - de cujo capital participe pessoa física que seja inscrita como empresári
 
 IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
 
-V - cujo sócio ou titular seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput;
 
 VI - constituída sob a forma de cooperativas, salvo as de consumo;
 
@@ -131,6 +129,8 @@ IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembrame
 X - constituída sob a forma de sociedade por ações.
 
 XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade.
+
+XII - que tenha filial, sucursal, agência ou representação no exterior.
 
 § 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
 
@@ -161,6 +161,8 @@ XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do s
 § 17. [(VETADO)](https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Msg/VEP-589.htm).
 
 § 18. [(VETADO)](https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Msg/VEP-589.htm).
+
+§ 19. Para fins do disposto nesta Lei Complementar, devem ser consideradas todas as atividades econômicas exercidas, as receitas brutas auferidas e os débitos tributários das entidades de que trata o caput e o art. 18-A, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, em um mesmo ano-calendário.
 
 Art. 3º-A. Aplica-se ao produtor rural pessoa física e ao agricultor familiar conceituado na [Lei nº 11.326, de 24 de julho de 2006](https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11326.htm), com situação regular na Previdência Social e no Município que tenham auferido receita bruta anual até o limite de que trata o inciso II do caput do art. 3º o disposto nos arts. 6º e 7º, nos Capítulos V a X, na Seção IV do Capítulo XI e no Capítulo XII desta Lei Complementar, ressalvadas as disposições da [Lei nº 11.718, de 20 de junho de 2008](https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2008/Lei/L11718.htm).
 
@@ -302,7 +304,11 @@ Da Instituição e Abrangência
 
 Art. 12. Fica instituído o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.
 
-Parágrafo único. [(VETADO)](https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Msg/VEP-589.htm).
+§ 1º (Vetado).
+
+§ 2º O Simples Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e integração das administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios e da defesa do meio ambiente.
+
+§ 3º A União, os Estados, o Distrito Federal e os Municípios exercerão a administração tributária do Simples Nacional de forma integrada, nos termos e limites estabelecidos pela Constituição Federal e por esta Lei Complementar.
 
 Art. 13. O Simples Nacional implica o recolhimento mensal, mediante documento único de arrecadação, dos seguintes impostos e contribuições:
 
@@ -335,6 +341,8 @@ IV - Imposto sobre a Propriedade Territorial Rural - ITR;
 V - Imposto de Renda, relativo aos rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável;
 
 VI - Imposto de Renda relativo aos ganhos de capital auferidos na alienação de bens do ativo permanente;
+
+VII - Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira - CPMF; (Revogado)
 
 VIII - Contribuição para o Fundo de Garantia do Tempo de Serviço - FGTS;
 
@@ -452,7 +460,7 @@ Art. 17. Não poderão recolher os impostos e contribuições na forma do Simple
 
 I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito;
 
-II - que tenha sócio domiciliado no exterior;
+II - cujo titular ou sócio seja domiciliado no exterior;
 
 III - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal;
 
@@ -498,7 +506,7 @@ XIII - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp147.htm#ar
 
 XIV - que se dedique ao loteamento e à incorporação de imóveis.
 
-XV - que realize atividade de locação de imóveis próprios, exceto quando se referir a prestação de serviços tributados pelo ISS.
+XV - que realize atividade de locação de imóveis próprios;
 
 XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
 
@@ -1240,11 +1248,17 @@ Art. 25. A microempresa ou empresa de pequeno porte optante pelo Simples Naciona
 
 § 5º A declaração de que trata o caput, a partir das informações relativas ao ano-calendário de 2012, poderá ser prestada por meio da declaração de que trata o § 15-A do art. 18 desta Lei Complementar, na periodicidade e prazos definidos pelo CGSN.
 
+Art. 25-A. Os dados dos documentos fiscais e declarações de qualquer espécie serão compartilhados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, na forma estabelecida pelo CGSN.
+
+Art. 25-B. O MEI, definido no art. 18-A, deverá apresentar anualmente à Secretaria Especial da Receita Federal do Brasil declaração única e simplificada de informações socioeconômicas e fiscais, observados prazo e modelo aprovados pelo CGSN.
+
+Parágrafo único. As informações da declaração referida no caput têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nela prestadas.
+
 Art. 26. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional ficam obrigadas a:
 
 I - emitir documento fiscal de venda ou prestação de serviço, de acordo com instruções expedidas pelo Comitê Gestor;
 
-II - manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e contribuições devidos e o cumprimento das obrigações acessórias a que se refere o art. 25 desta Lei Complementar enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes.
+II - manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e contribuições devidos e o cumprimento das obrigações acessórias a que se referem os arts. 25 e 25-B desta Lei Complementar enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes.
 
 § 1º O MEI fará a comprovação da receita bruta mediante apresentação do registro de vendas ou de prestação de serviços na forma estabelecida pelo CGSN, ficando dispensado da emissão do documento fiscal previsto no inciso I do caput, ressalvadas as hipóteses de emissão obrigatória previstas pelo referido Comitê.
 
@@ -1256,7 +1270,7 @@ III - (REVOGADO)
 
 § 2º As demais microempresas e as empresas de pequeno porte, além do disposto nos incisos I e II do caput deste artigo, deverão, ainda, manter o livro-caixa em que será escriturada sua movimentação financeira e bancária.
 
-§ 3º A exigência de declaração única a que se refere o caput do art. 25 desta Lei Complementar não desobriga a prestação de informações relativas a terceiros.
+§ 3º A exigência das declarações a que se referem os arts. 25 e 25-B não desobriga a prestação de informações relativas a terceiros.
 
 § 4º É vedada a exigência de obrigações tributárias acessórias relativas aos tributos apurados na forma do Simples Nacional além daquelas estipuladas pelo CGSN e atendidas por meio do Portal do Simples Nacional, bem como, o estabelecimento de exigências adicionais e unilaterais pelos entes federativos, exceto os programas de cidadania fiscal.
 
@@ -1264,7 +1278,7 @@ III - (REVOGADO)
 
 I - autorização específica do CGSN, que estabelecerá as condições para a obrigatoriedade;
 
-II - disponibilização por parte da administração tributária estipulante de aplicativo gratuito para uso da empresa optante.
+II - disponibilização por parte da administração tributária estipulante de programa gratuito para uso da empresa optante.
 
 § 4º-B. A exigência de apresentação de livros fiscais em meio eletrônico aplicar-se-á somente na hipótese de substituição da entrega em meio convencional, cuja obrigatoriedade tenha sido prévia e especificamente estabelecida pelo CGSN.
 
@@ -1289,6 +1303,8 @@ II - será obrigatória a emissão de documento fiscal nas vendas e nas prestaç
 § 11. Os dados dos documentos fiscais de qualquer espécie podem ser compartilhados entre as administrações tributárias da União, Estados, Distrito Federal e Municípios e, quando emitidos por meio eletrônico, na forma estabelecida pelo CGSN, a microempresa ou empresa de pequeno porte optante pelo Simples Nacional fica desobrigada de transmitir seus dados às administrações tributárias.
 
 § 12. As informações a serem prestadas relativas ao ICMS devido na forma prevista nas alíneas a, g e h do inciso XIII do § 1º do art. 13 serão fornecidas por meio de aplicativo único.
+
+§ 12-A. A escrituração fiscal, nos termos do § 4º-A, acarreta a dispensa de prestação da informação prevista no § 12.
 
 § 13. Fica estabelecida a obrigatoriedade de utilização de documentos fiscais eletrônicos estabelecidos pelo Confaz nas operações e prestações relativas ao ICMS efetuadas por microempresas e empresas de pequeno porte nas hipóteses previstas nas alíneas a, g e h do inciso XIII do § 1º do art. 13.
 
@@ -1512,17 +1528,25 @@ II - a 75% (setenta e cinco por cento), se houver a apresentação da declaraç�
 
 Art. 38-A. O sujeito passivo que deixar de prestar as informações no sistema eletrônico de cálculo de que trata o § 15 do art. 18, no prazo previsto no § 15-A do mesmo artigo, ou que as prestar com incorreções ou omissões, será intimado a fazê-lo, no caso de não apresentação, ou a prestar esclarecimentos, nos demais casos, no prazo estipulado pela autoridade fiscal, na forma definida pelo CGSN, e sujeitar-se-á às seguintes multas, para cada mês de referência:
 
-I - de 2% (dois por cento) ao mês-calendário ou fração, a partir do primeiro dia do quarto mês do ano subsequente à ocorrência dos fatos geradores, incidentes sobre o montante dos impostos e contribuições decorrentes das informações prestadas no sistema eletrônico de cálculo de que trata o § 15 do art. 18, ainda que integralmente pago, no caso de ausência de prestação de informações ou sua efetuação após o prazo, limitada a 20% (vinte por cento), observado o disposto no § 2º deste artigo; e
+I - de 2% (dois por cento) ao mês-calendário ou fração, a partir do dia seguinte ao término do prazo originalmente fixado para a entrega da declaração, incidentes sobre o montante dos impostos e contribuições decorrentes das informações prestadas no sistema eletrônico de cálculo de que trata o § 15 do art. 18, ainda que integralmente pago, no caso de ausência de prestação de informações ou sua efetuação após o prazo, limitada a 20% (vinte por cento), observado o disposto no § 2º deste artigo; e
 
 II - de R$ 20,00 (vinte reais) para cada grupo de 10 (dez) informações incorretas ou omitidas.
 
-§ 1º Para efeito de aplicação da multa prevista no inciso I do caput, será considerado como termo inicial o primeiro dia do quarto mês do ano subsequente à ocorrência dos fatos geradores e como termo final a data da efetiva prestação ou, no caso de não prestação, da lavratura do auto de infração.
+§ 1º Para fins de aplicação da multa prevista no inciso I do caput, será considerado como termo inicial o dia seguinte ao término do prazo originalmente fixado para a entrega da declaração e como termo final a data da efetiva prestação ou, no caso de não prestação, da lavratura do auto de infração.
 
 § 2º A multa mínima a ser aplicada será de R$ 50,00 (cinquenta reais) para cada mês de referência.
 
-§ 3º Aplica-se ao disposto neste artigo o disposto nos §§ 2º, 4º e 5º do art. 38.
+§ 3º Observado o disposto no § 2º, as multas serão reduzidas:
+
+I - à metade, quando a declaração for apresentada após o prazo, mas antes de qualquer procedimento de ofício;
+
+II - a 75% (setenta e cinco por cento), caso haja apresentação da declaração no prazo fixado em intimação.
 
 § 4º O CGSN poderá estabelecer data posterior à prevista no inciso I do caput e no § 1º.
+
+§ 5º Considerar-se-á não entregue a declaração que não atender às especificações técnicas estabelecidas pelo CGSN.
+
+§ 6º Na hipótese prevista no § 5º, o sujeito passivo será intimado a apresentar nova declaração, no prazo de 10 (dez) dias, contado da ciência da intimação, e sujeitar-se-á à multa prevista no inciso I do caput, observado o disposto nos §§ 1º e 2º.
 
 Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando em valor fixo ou mínimo, e na ausência de previsão legal de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
 
@@ -1570,7 +1594,7 @@ Art. 41. Os processos relativos a impostos e contribuições abrangidos pelo Sim
 
 § 3º Mediante convênio, a Procuradoria-Geral da Fazenda Nacional poderá delegar aos Estados e Municípios a inscrição em dívida ativa estadual e municipal e a cobrança judicial dos tributos estaduais e municipais a que se refere esta Lei Complementar.
 
-§ 4º Aplica-se o disposto neste artigo aos impostos e contribuições que não tenham sido recolhidos resultantes das informações prestadas:
+§ 4º Aplica-se o disposto neste artigo aos impostos e contribuições que não tenham sido recolhidos resultantes das informações prestadas nas declarações a que se referem os arts. 25 e 25-B.
 
 I - [redação anterior não preservada na fonte]
 

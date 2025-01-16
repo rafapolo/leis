@@ -548,6 +548,8 @@ II - às alíquotas estabelecidas na Resolução nº 22, de 19 de maio de 1989, 
 
 § 6º Para fins do disposto no § 5º, as deliberações serão aprovadas por maioria simples dos votos.
 
+§ 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+
 Art. 32. A partir da data de publicação desta Lei Complementar:
 
 I - o imposto não incidirá sobre operações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semi-elaborados, bem como sobre prestações de serviços para o exterior;
