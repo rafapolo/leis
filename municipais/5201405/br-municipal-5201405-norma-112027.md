@@ -218,27 +218,19 @@ Seção I
 
 Da Aposentadoria Por Idade e Tempo De Contribuição
 
-.
-
 Seção II
 
 Da Aposentadoria por Idade
 
-Art. 19 - O segurado fará jus à aposentadoria por idade, com proventos proporcionais ao tempo de contribuição, desde que preencha, cumulativamente, os seguintes requisitos:
-
-I - tempo mínimo de dez anos de exercício no serviço público;
-
-II - tempo mínimo de cinco anos de efetivo exercício no cargo em que se dará a aposentadoria; e
-
-III - sessenta e cinco anos de idade, se homem, e sessenta anos de idade, se mulher.
-
-Parágrafo único - Para o cálculo dos proventos proporcionais será considerado um trinta e cinco avos por ano de contribuição, se homem, e um trinta avos, se mulher e observado o que dispõem o art. 25.
+. (Revogado)
 
 Seção III
 
 Das Aposentadorias Pela Regra de Transição
 
 (R​evogado pela Lei Complementar nº 237, de 19 de fevereiro de 2025).
+
+. (Revogado)
 
 CAPÍTULO V
 
@@ -839,6 +831,8 @@ II -    aos benefícios previdenciários de responsabilidade do regime pagos 
 
 Art. 80-A. As contribuições devidas ao APARECIDAPREV, descontadas do servidor segurado e da parte de responsabilidade do Ente, deverão ser repassadas até o dia 15 (quinze) do mês subsequente da apuração.
 
+.
+
 Art. 81 -    Os déficits do sistema apurados nas avaliações atuariais anuais e destinados à composição de sua reserva matemática de tempo passado, serão objeto de negociação entre o APARECIDAPREV, representado pelo Conselho Municipal de Previdência, e a Administração Municipal.
 
 Art. 82 -    Fica o Poder Executivo Municipal autorizado a parcelar o pagamento, com atualização monetária pelo IPCA e juros de seis por cento ao ano, da dívida junto ao regime próprio de previdência decorrente das contribuições previdenciárias inadimplidas.
@@ -872,6 +866,8 @@ III -    3 (três) conselheiros representantes dos segurados ativos e seus re
 IV -    2 (dois) conselheiros representantes dos inativos e pensionistas e seus respectivos suplentes, também eleito em assembléia dos seus pares.
 
 § 1º Caberá ao Prefeito Municipal a nomeação dos membros do CMP, para um mandato de 04 (quatro) anos, admitida uma única recondução.
+
+.
 
 §2º - Os membros dos Conselhos vinculados ao APARECIDAPREV e Comitê de Investimento não serão remunerados, porém, cada um deles fará jus a jetons, em caráter indenizatório, nos valores e limites constantes no art. 79, da Lei 1.353/94.
 
