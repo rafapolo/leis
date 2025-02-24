@@ -54,45 +54,29 @@ II - prazo de pagamento do crédito em até 15 (quinze) meses, com carência de 
 
 III - acesso a capacitações e treinamentos exclusivos realizados por entidades técnicas, como instituições do Sistema S e de ensino superior, associações e outras organizações especializadas;
 
-Art. 4º Poderão ser concedidas, no âmbito do Programa Juro Zero, operações de crédito não simultâneas para cada empreendimento com enquadramento nesta lei, desde que esteja formalizado e ativo no município há pelo menos 06 (seis) meses, de acordo com os seguintes limites e critérios:
+IV - visitas a empreendedoras de sucesso;
 
-Art. 4º Poderão ser concedidas, no âmbito do Programa Juro Zero, até 2 (duas) operações de crédito não simultâneas para cada empreendimento com enquadramento nesta lei, desde que esteja formalizado e ativo no município há pelo menos 06 (seis) meses, de acordo com os seguintes limites e critérios:
+V - acesso a orientações, de forma individual ou coletiva, sobre gestão de negócios e mentorias com empreendedoras de destaque de Rio Verde e região.
+
+Art. 4º Poderão ser concedidas, no âmbito do Programa Juro Zero, operações de crédito não simultâneas para cada empreendimento com enquadramento nesta lei, desde que esteja formalizado e ativo no município há pelo menos 06 (seis) meses, de acordo com os seguintes limites e critérios:
 
 I - Microempreendedores Individuais - MEI: de R$ 500,00 (quinhentos reais) até R$ 7.500,00 (sete mil e quinhentos reais);
 
-I - Microempreendedores Individuais - MEI: de R$ 500,00 (quinhentos reais) até R$ 5.000,00 (cinco mil reais);
-
 II - Microempresa - ME: de R$ 500,00 (quinhentos reais) até R$ 15.000,00 (quinze mil reais);
-
-II - Microempresa - ME: de R$ 500,00 (quinhentos reais) até R$ 10.000,00 (dez mil reais);
 
 III - Pequenos Produtores Rurais inscritos no Cadastro Nacional da Agricultura Familiar - CAF: de R$ 500,00 (quinhentos reais) até R$ 15.000,00 (quinze mil reais).
 
-III - Pequenos Produtores Rurais inscritos no Cadastro Nacional da Agricultura Familiar - CAF: de R$ 500,00 (quinhentos reais) até R$ 10.000,00 (dez mil reais);
-
 § 1º Após a quitação da primeira operação, o empreendedor poderá solicitar contratação de novas operações no Programa Juro Zero de Rio Verde, de acordo com os seguintes limites e critérios:
-
-§ 1º Após a quitação da primeira operação o empreendedor poderá solicitar contratação de uma segunda operação no Programa Juro Zero de Rio Verde, de acordo o observado nas seguintes condicionantes:
 
 I - para o Microempreendedor Individual até R$ 15.000,00 (quinze mil reais);
 
-I - para o Microempreendedor Individual até R$ 7.500,00 (sete mil e quinhentos reais);
-
 II - para o Microempreendedor Individual que mudar de categoria e for classificado como Microempresa - ME, até R$ 20.000,00 (vinte mil reais).
-
-II - para o Microempreendedor Individual que mudar de categoria e for classificado como Microempresa - ME, até R$10.000,00 (dez mil reais).
 
 III - para a Microempresa que cumprir com todas as obrigações referentes a primeira operação de crédito, até R$ 20.000,00 (vinte mil reais);
 
-III - para a Microempresa que cumprir com todas as obrigações referentes a primeira operação de crédito, até R$15.000,00 (quinze mil reais);
-
 IV - para Pequenos Produtores Rurais inscritos no Cadastro Nacional da Agricultura Familiar - CAF, até R$ 20.000,00 (vinte mil reais).
 
-IV - para Pequenos Produtores Rurais inscritos no Cadastro Nacional da Agricultura Familiar - CAF, até R$15.000,00 (quinze mil reais);
-
 § 2º O acesso a operações posteriores fica condicionado à quitação integral da operação anterior, de acordo com as condições estabelecidas no Programa de Juro Zero.
-
-§ 2º O acesso à segunda operação fica condicionado à quitação integral da primeira de acordo com as condições estabelecidas no Programa de Juro Zero.
 
 § 3º As condições gerais do crédito serão estabelecidas por Decreto do Poder Executivo com parâmetros que deverão ser observados pelos agentes financeiros e/ou operadores credenciados na avaliação da necessidade de crédito, viabilidade econômica e capacidade de pagamento.
 
