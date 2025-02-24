@@ -326,8 +326,6 @@ Art. 20-A. A Diretoria de Regulação é o órgão da AMAE responsável pela exe
 
 § 2º O Diretor de Regulação da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
 
-§ 2º O Diretor de Regulação e Fiscalização da AMAE será nomeado para mandato fixo de 5 (cinco) anos, vedada a recondução, devendo satisfazer, simultaneamente, as seguintes condições:
-
 I - ser brasileiro;
 
 II - possuir reputação ilibada;
@@ -345,8 +343,6 @@ VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linh
 § 3º As atribuições do cargo de Diretor de Regulação da AMAE estão previstas no Anexo II desta Lei Complementar.
 
 § 5º As hipóteses de perda do mandato do Diretor de Regulação da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
-
-§ 5º As hipóteses de perda do mandato do Diretor de Regulação e Fiscalização da AMAE são restritas às situações de renúncia, condenação judicial transitada em julgado, condenação em processo administrativo disciplinar que assim determinar ou a prevista no §1º do art. 18 desta lei.
 
 Art. 20-B. A Diretoria Colegiada é composta por, no mínimo, 3 (três) membros, sempre em número ímpar, e deliberará por maioria absoluta dos votos de seus membros, cabendo ao dirigente máximo da AMAE o voto de qualidade.
 
@@ -402,11 +398,7 @@ VIII - prestar qualquer serviço aos prestadores de serviços regulados pela AMA
 
 Art. 20-C. A Coordenação de Fiscalização, vinculada à Diretoria de Fiscalização, é o setor responsável pela execução da fiscalização dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e possui entre suas atribuições:
 
-Art. 20-C. A Coordenação de Fiscalização, vinculada à Diretoria de Regulação e Fiscalização, é o setor responsável pela execução da fiscalização dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
-
 I - assessorar o Diretor de Fiscalização no cumprimento de suas atribuições e competências;
-
-I – assessorar o Diretor de Regulação e Fiscalização no cumprimento de suas atribuições e competências;
 
 II - criar e executar mecanismos de fiscalização, controle e padronização da prestação dos serviços de saneamento básico;
 
@@ -421,8 +413,6 @@ VI - fiscalizar, monitorar e auxiliar na avaliação do cumprimento das resoluç
 VII - fiscalizar, monitorar e auxiliar na avaliação do cumprimento de ajustes de conduta firmados por prestadores de serviços de saneamento básico junto à AMAE;
 
 VIII - propor à Diretoria de Regulação a elaboração de normas para execução das atividades reguladas e/ou fiscalizadas pela AMAE;
-
-VIII – propor à Diretoria de Regulação e Fiscalização a elaboração de normas para execução das atividades reguladas e/ou fiscalizadas pela AMAE;
 
 IX - participar da elaboração de resoluções, estudos e da edição outros documentos técnicos da AMAE;
 
@@ -443,8 +433,6 @@ V - ter experiência profissional de, no mínimo, 1 (um) ano, em atividades iner
 VI - não ter relação de parentesco, por consanguinidade ou afinidade, em linha reta ou colateral, até o terceiro grau, com o Prefeito Municipal, com sócio, dirigente, administrador ou conselheiro de prestador de serviços regulados pela AMAE, ou ainda, com pessoa que detenha mais de 1% (um por cento) do respectivo capital social.
 
 Art. 20-D. A Coordenação de Regulação, vinculada à Diretoria de Regulação, é o setor responsável pela execução das atividades relativas à regulação normativa, contratual e econômica dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
-
-Art. 20-D. A Coordenação de Regulação, vinculada à Diretoria de Regulação e Fiscalização, é o setor responsável pela execução das atividades relativas à regulação normativa, contratual e econômica dos serviços de saneamento básico nos municípios regulados ou fiscalizados pela AMAE, e, possui entre suas atribuições:
 
 I - assessorar o Diretor de Regulação no cumprimento de suas atribuições e competências;
 
@@ -659,8 +647,6 @@ XII - rendas eventuais.
 Art. 25-A. Os créditos da AMAE decorrentes da cobrança da taxa de regulação e fiscalização prevista no inciso IX do art. 25, desta lei, e os créditos decorrentes de valores não tributários constituídos em seu favor, quando não pagos nos prazos fixados para o recolhimento, serão inscritos como dívida ativa tributária ou não tributária da Agência, conforme o caso, para efeito de cobrança judicial a ser promovida por sua assessoria jurídica, nos termos da Lei Federal nº 6.830, de 22 de setembro de 1980.
 
 Art. 25-B. Os créditos da AMAE, de natureza não tributária, não pagos nos prazos fixados pela legislação, em normas ou em atos expedidos pela Agência, além das penalidades capituladas para cada caso, estarão sujeitos a atualização monetária com base pelo INPC/IBGE (Índice Nacional de Preços ao Consumidor/ Instituto Brasileiro de Geografia e Estatística) ou outro que vier a o substituir, acrescidos de multa moratória de 0,33% (zero, trinta e três por cento) por dia limitada a 20% (vinte por cento) do valor total do débito e juros moratórios de 1% (um por cento) ao mês pro rata die.
-
-Parágrafo único. Sobre valores decorrentes de autuações por infrações não haverá incidência de multa moratória.
 
 § 1º Sobre valores decorrentes de autuações por infrações não haverá incidência de multa moratória.
 
@@ -972,6 +958,15 @@ Procurador-Geral
 
 | **CARGO** | **CARGO COMISSIONADO** | **QUANTITATIVO** | **NÍVEL** | **VENCIMENTO** |
 | --- | --- | --- | --- | --- |
+| Cargo de Presidente da AMAE | Presidente da AMAE | 01 | CPA-I | CC-2 R$ 29.500,00 |
+| Cargos de Direção e Assessoramento da AMAE (CDA) | Diretor de Administração e Finanças | 01 | CDA-I | DAS-3 R$ 16.569,38 |
+| Diretor de Regulação e Fiscalização Diretor de Regulação | 01 | CDA-I | DAS-3 R$ 16.569,38 |
+| Diretor de Fiscalização | 01 | CDA-I | R$ 16.569,38 |
+| Coordenador de Fiscalização | 01 | CDA-II | DAS-4 R$ 9.205,21 |
+| Coordenador de Regulação | 01 | CDA-II | DAS-4 R$ 9.205,21 |
+| Coordenador de Assuntos Institucionais | 01 | CDA-II | DAS-4 R$ 9.205,21 |
+| Ouvidor da AMAE | 01 | CDA-III | DAS-7 R$ 4.773,80 |
+| Assessor Institucional | 01 | CDA-IV | DAS-7 R$ 3.700,40 |
 
 **ANEXO II**
 
@@ -1191,6 +1186,8 @@ VIII - auxiliar no planejamento e controle das atividades da área de atuação;
 
 IX – redigir e emitir resoluções normativas, informações, pareceres, ofícios, memorando, relatórios e demais expedientes;
 
+IX - elaborar e propor resoluções normativas, informações, pareceres, ofícios, memorando, relatórios e demais expedientes;
+
 X - outras atribuições de coordenação inerentes ao cargo e as previstas em Regimento Interno.
 
 XI - julgar, em primeira instância administrativa, as impugnações aos autos de infração e aos lançamentos tributários.
@@ -1239,8 +1236,6 @@ IV - supervisionar a implementação e a execução de políticas, planos, inici
 
 V - elaborar, com o apoio das áreas finalísticas, diagnósticos, apresentações, compilação e análise de dados sobre o desempenho das atividades desenvolvidas pela AMAE, para fornecer os insumos e os subsídios à elaboração de planos e programas setoriais;
 
-V - elaborar com o apoio das áreas finalísticas, diagnósticos, relatórios, apresentações, compilação e análise de dados sobre o desempenho das atividades desenvolvidas pela AMAE, para fornecer os insumos e os subsídios à elaboração de planos e programas setoriais;
-
 VI - assessorar a definição de diretrizes, metas e prioridades organizacionais;
 
 VII - gerir a demanda de estagiários por área de atuação e os processos de concessão de estágio na AMAE;
@@ -1257,8 +1252,6 @@ XII - coordenar, acompanhar e supervisionar as atividades relacionadas à comuni
 
 XIII - auxiliar nas atividades inerentes ao Fundo Municipal de Saneamento Básico do Município;
 
-XIII - exercer a gestão do Fundo Municipal de Saneamento Básico do Município;
-
 XIV - gerir a concessão de bolsas de pesquisa de âmbito da AMAE;
 
 XV - outras atribuições de coordenação inerentes ao cargo e as previstas em Regimento Interno.
@@ -1273,6 +1266,8 @@ XV - outras atribuições de coordenação inerentes ao cargo e as previstas em 
 | --- | --- | --- |
 | Analista de Planejamento, Gestão, Orçamento e Financeiro | 40h | 01 |
 | Analista de Tarifas e Subsídios [(Extinto pela Lei Complementar nº. 335, de 22 de dezembro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/115773/lei-complementar-335) | 40h | 01 |
+| Analista de Normatização e Regulação Analista de Regulação | 40h | 04 05 09 |
+| Analista de Fiscalização | 40h | 04 08 |
 | Procurador Autárquico | 40h | 01 |
 | Analista Jurídico | 40h | 01 |
 
