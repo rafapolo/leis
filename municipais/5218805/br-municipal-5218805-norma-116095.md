@@ -6577,6 +6577,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auditor | 01 |
 | Auditor Fiscal Ambiental [(Extinto pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
 | Auditor Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 02 |
+| Auxiliar Administrativo | 155225 3253751000 1.149 |
 | Auxiliar de Agrimensor(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019) | 03 |
 | Auxiliar de Apoio da Educação Especial | 100 |
 | Auxiliar de Contabilidade | 10 |
@@ -6594,12 +6595,14 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Analista Jurídico | 151920 21 |
 | Arquivista | 02 |
+| Atendente Plantonista | 225092120 160 |
 | Auxiliar de Copa e Cozinha | 50 100 |
 | Auxiliar de Fiscalização | 10 15 |
 | Auxiliar de Limpeza Predial [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 251 |
 | Auxiliar de Patrimônio e Almoxarifado | 12 19 |
 | Auxiliar de Serviços Públicos [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 40 |
 | Auxiliar de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
+| Auxiliar de Manutenção e Serviços Pesados | 100 258 |
 | Bibliotecário | 05 |
 | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020707 |
 | Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 051010 |
@@ -6670,6 +6673,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Médico(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 46 146 146 |
 | Médico Veterinário(Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 |
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
+| Monitor de Transporte Coletivo Urbano | 09 15 |
 | Monitor de Transporte Escolar | 7 20 |
 | Motorista de Veículos pesados [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 60 61 |
 | Motorista de Veículos | 30 |
@@ -6712,6 +6716,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Topógrafo [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Zelador | 280 |
 | Zootecnista | 03 08 |
+| Vigia Guarda Patrimonial Municipal | 200 350 450 |
 | Equitador de animais | 01 |
 | Condutor e Tratador de Animais | 10 |
 
