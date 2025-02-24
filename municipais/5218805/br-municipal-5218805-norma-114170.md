@@ -1144,7 +1144,7 @@ Art. 125. Salvo por disposição legal ou judicial, nenhum desconto ou redução
 
 § 1º Mediante autorização do servidor, se não houver vedação legal, poderá haver consignação em folha de pagamento a favor de terceiros, a critério da Administração.
 
-§ 2º O total de consignações facultativas de que trata o § 1º deste artigo não excederá a 30% (trinta por cento) da remuneração mensal do servidor, nos termos do regulamento, podendo este acrescentar outros limites de definição da margem consignável.
+§ 2º O total de consignações facultativas de que trata o § 1º deste artigo não excederá a 40% (quarenta por cento) da remuneração mensal do servidor, nos termos do regulamento, podendo este acrescentar outros limites de definição da margem consignável.
 
 Art. 126. A indenização ou restituição devida pelo funcionário à Fazenda Municipal será descontada em parcelas mensais não excedentes à décima parte do valor do vencimento ou remuneração.
 
