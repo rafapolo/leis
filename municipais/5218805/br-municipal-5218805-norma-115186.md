@@ -1770,8 +1770,6 @@ Art. 85-D. Compete ao Prefeito Municipal prover as Funções de Confiança (FC) 
 
 Art. 85-E. A designação para o desempenho de Função de Confiança (FC) importa a obrigatoriedade de cumprimento de jornada de trabalho de 8 (oito) horas diárias, podendo essa jornada ser cumprida sob regime de escala ou plantão, inclusive aos sábados, domingos e feriados, quando a natureza das atribuições de direção, chefia ou assessoramento assim o exigir, sem descaracterização das atribuições da função.
 
-Art. 85-E. A designação para o desempenho de Função de Confiança (FC) implica a obrigatoriedade de cumprimento de jornada de trabalho de 8 (oito) horas diárias.
-
 Art. 85-F. Os Servidores Públicos Municipais designados para Funções de Confiança (FC) são, em regra geral, regidos pelo (s) Estatuto (s) dos Servidores Públicos do Município de Rio Verde, e pela legislação específica que lhes seja aplicável, respeitado o regime jurídico da respectiva vinculação ao serviço público.
 
 Parágrafo único. O Servidor Público Municipal, quando designado para desempenho de Função de Confiança (FC), fará jus à reposição anual de remuneração nos termos do art. 4º da Lei 6.498 de 03 de março de 2015.
@@ -2337,6 +2335,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 16
 
+| 3.150,00 |
 | FG-2 | 57
 
 48
@@ -2345,6 +2344,7 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 53
 
+| 2.625,00 |
 | FG-3 | 20
 
 | 2.100,00 |
@@ -2385,6 +2385,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 292
 
 307
+
+313
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2443,18 +2445,23 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 18
 
+| 3.641,72 |
 | FG-2 | 19
 
 12
 
+| 2.625,00 |
 | FG-3 | 20
 
 12
 
+| 2.427,81 |
 | FG-4 | 99
 
+| 1.820,86 |
 | FG-5 | 35
 
+| 1.213,91 |
 | FG-6 | 16
 
 08
@@ -2470,6 +2477,8 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 182
 
 210
+
+|   |
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2619,6 +2628,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de alta complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. |  27
 
+4121
+
 23
 
 52
@@ -2692,12 +2703,14 @@ Presidente da Comissão Disciplinar e Atos de Pessoal Presidente da Comissão de
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Planejamento e Gestão, que envolvem a presidência da Comissão na condução de processos disciplinares e de atos que pessoal que envolvem os Servidores Públicos Municipais. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 02
 
+1 |
 | FG-3
 
 FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de alta complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 6
 
 16
 
+|
 | FG-3
 
 | FG-3
@@ -2709,6 +2722,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 70
 
 40
+
+44
 
 | FG-4 | Agente de Compras Governamentais Agente de Compras Governamentais Nível I
 
@@ -2757,6 +2772,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 29
 
+30
+
 | FG-5
 
 | Agente de Benefícios e Carreira
@@ -2794,6 +2811,7 @@ FG-5
 
 29
 
+|
 | FG-6
 
 | Monitor de vigilância Patrimonial
@@ -2815,6 +2833,8 @@ FG-5
 
 |
 | FG-7 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal que envolvem a gestão dos processos administrativos de baixa complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria de Planejamento e gestão. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de baixa complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 38
+
+6222
 
 45
 
@@ -2938,6 +2958,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 17
 
+|
 | FG-1
 
 FG-2
@@ -2962,6 +2983,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 05
 
+|
 | FG-2
 
 | Gestor de Compras Governamentais
@@ -3019,6 +3041,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 05
 
+|
 | FG-4
 
 | Agente de Compras Governamentais
@@ -3048,6 +3071,7 @@ Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúd
 
 74
 
+|
 | FG-5
 
 | Gestor de Processos Estratégicos
@@ -3062,6 +3086,7 @@ Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúd
 
 30
 
+|
 | FG-6 | Gestor Geral de Área de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o planejamento das ações municipais de vigilância epidemiológica e combate aos vetores e endemias, a programação das atividades dos agentes de combate às endemias, realização de avaliação permanente de resultados, planejamento de estratégias, programas e ações comunitárias, mobilizações e campanhas preventivas, em conformidade com as diretrizes do SUS. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 7
 
 |
@@ -3690,6 +3715,8 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 
 | FCAI | Função de Confiança de Assessoramento Intermediária | 08 | R$ 5.384,59 |
 | FCCS FCCI
+
+| Função de Confiança de Coordenação Intermediária | 58
 
 | FCGE | Função de Confiança de Gestão | 19 | R$ 3.330,37 |
 | FCCG | Função de Confiança de Chefia de Gabinete | 14 | R$ 3.330,37 |
