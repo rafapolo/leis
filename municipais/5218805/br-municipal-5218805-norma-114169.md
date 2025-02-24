@@ -44,8 +44,6 @@ Parágrafo Único. Em obediência à Lei Complementar nº. 101/2000 - Lei de Res
 
 Art. 4º O auxílio-alimentação será concedido no valor mensal de R$ 300,00 (trezentos reais) ao servidor com remuneração no valor bruto de até R$ 3.000,00 (três mil reais).
 
-Art. 4º O auxílio-alimentação será concedido no valor mensal de R$ 300,00 (trezentos reais) ao servidor com remuneração no valor bruto de até R$ 2.640,00 (dois mil seiscentos e quarenta reais).
-
 § 1º Os valores previstos no caput deste artigo poderão ser reajustados anualmente, adotando-se o IPCA como índice de correção monetária.
 
 § 2º Para fins do caput deste artigo, o vencimento bruto do servidor para habilitá-lo à percepção do auxílio alimentação não considerará a remuneração decorrente do trabalho em jornada extraordinária.
@@ -61,8 +59,6 @@ II - suspensão decorrente de sindicância ou instauração do processo discipli
 III - cessão a qualquer outro órgão, sem ônus para a Prefeitura.
 
 Art. 6º Os servidores ocupantes de cargos comissionados, os agentes políticos e os servidores efetivos com remuneração de valor bruto superior a R$ 3.000,00 (três mil reais) não farão jus ao benefício previsto no art. 1º desta Lei, exceto ocupantes de cargos efetivos que estejam exercendo cargos comissionados, cuja remuneração não ultrapasse o valor previsto neste artigo.
-
-Art. 6º Os servidores ocupantes de cargos comissionados, os agentes políticos e os servidores efetivos com remuneração de valor bruto superior a R$ 2.640,00 (dois mil seiscentos e quarenta reais) não farão jus ao benefício previsto no art. 1º desta Lei, exceto ocupantes de cargos efetivos que estejam exercendo cargos comissionados, cuja remuneração não ultrapasse o valor previsto neste artigo.
 
 Art. 7º As despesas decorrentes do cumprimento desta Lei serão levadas à conta própria do Orçamento Municipal, através da abertura de crédito especial no valor de R$ 800.000,00 (oitocentos mil reais).
 
