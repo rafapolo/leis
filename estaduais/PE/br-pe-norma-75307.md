@@ -2,15 +2,17 @@
 
 (Regulamentada pelo [Decreto n° 56.131, de 9 de fevereiro de 2024](https://legis.alepe.pe.gov.br/?de561312024).)
 
+Dispõe sobre a criação das gratificações de representação exclusivas de direção, superintendência, gerência, coordenação e chefia dos Hospitais Regionais, dos Hospitais de Grande Porte, do Hospital dos Servidores do Estado, da Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE e do Complexo Hospitalar da Universidade de Pernambuco.
+
 A GOVERNADORA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que a Assembleia Legislativa decretou e eu sanciono a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Ficam criadas as gratificações de representação atribuídas aos servidores efetivos pelo desempenho e de função de gestão hospitalar, exclusivas aos hospitais pertencentes à estrutura da Secretaria de Saúde, ao Hospital dos Servidores do Estado, à Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE e ao Complexo Hospitalar da Universidade de Pernambuco, conforme Anexo Único.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º São considerados como funções de gestão hospitalar, para fins da percepção da gratificação prevista no _caput_, as funções de Diretor, Superintendente, Gerente, Coordenador e Chefe de Unidade dos Hospitais Regionais, dos Hospitais de Grande Porte, do Hospital dos Servidores do Estado, da Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE e do Complexo Hospitalar da Universidade de Pernambuco.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Os servidores, em exercício nas funções de Diretor, Superintendente, Gerente, Coordenador e Chefe de Unidade dos Hospitais Regionais, dos Hospitais de Grande Porte, do Hospital dos Servidores do Estado, da Fundação de Hematologia e Hemoterapia de Pernambuco – HEMOPE e do Complexo Hospitalar da Universidade de Pernambuco, cumprirão jornada de trabalho em regime integral, sem prejuízo das hipóteses previstas no inciso XVI do art. 37 da Constituição Federal, desde que haja compatibilidade de horários.
 
 § 3º Os valores, percebidos a título da gratificação ora instituída, não serão considerados para fins de qualquer vantagem ou indenização, nem serão incorporados aos proventos de aposentadoria.
 
@@ -148,6 +150,8 @@ CHEFE DE UNIDADE
 
 R$ 2.000,00
 
+FUNDAÇÃO DE HEMATOLOGIA E HEMOTERAPIADE PERNAMBUCO - HEMOPE
+
 FUNÇÃO
 
 QUANTITATIVO TOTAL
@@ -171,6 +175,8 @@ CHEFE DE UNIDADE
 20
 
 R$ 2.000,00
+
+COMPLEXO HOSPITALAR DA UNIVERSIDADE DE PERNAMBUCO PROF. ENIO LUSTOSA CANTARELLI
 
 FUNÇÃO
 
