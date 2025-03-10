@@ -42,6 +42,16 @@ II - o atendimento psicológico grupal e individual e a orientação psíquico-s
 
 III - o encaminhamento aos serviços de saúde para acompanhamento pré-natal.
 
+Art. 2º-A. No âmbito da Política Estadual de Atendimento à Gestante, enfatiza-se a importância da comunicação humanizada entre profissionais de saúde e gestantes, objetivando:
+
+I - a conscientização e capacitação dos profissionais de saúde para realizarem uma comunicação eficaz e empática com as pacientes gestantes;
+
+II - a preparação dos profissionais de saúde para lidar com situações emocionalmente delicadas, especialmente na comunicação de uma gravidez de alto risco e nos cuidados especiais necessários para crianças com deficiência;
+
+III - a promoção da autonomia e do autocuidado das gestantes, combatendo preconceito e discriminação; e
+
+IV - a divulgação de informações sobre os serviços de apoio disponíveis para as gestantes, especialmente aquelas que serão mães de pessoas com deficiência.
+
 Art. 3º São direitos básicos das gestantes e dever do Estado:
 
 I - a proteção da saúde, entendida como o desfrute do mais alto nível de bem-estar físico, psíquico e social;
