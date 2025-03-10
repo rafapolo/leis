@@ -1,32 +1,48 @@
 **LEI Nº 17.884, DE 13 DE JULHO DE 2022.**
 
+Institui, no âmbito do Estado de Pernambuco, o Programa Código de Sinais, como medida de combate e prevenção à violência contra pessoas em situação de vulnerabilidade
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituído, no âmbito do Estado de Pernambuco, o Programa Código de Sinais, como medida de combate e prevenção à violência contra pessoas em situação de vulnerabilidade.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º São considerados pessoas em situação de vulnerabilidade, para os fins desta Lei, crianças, adolescente, mulheres, idosos e pessoas com deficiência.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Serão considerados Códigos de Sinais de combate e prevenção à violência contra pessoas em situação de vulnerabilidade:
 
-I - [redação anterior não preservada na fonte]
+I - o Código “Sinal Vermelho”: forma de denúncia ou de pedido de ajuda para a mulher em situação de violência doméstica ou familiar, a ser recebida por instituições ou estabelecimentos públicos e privados que aderirem ao Programa;
 
-II - [redação anterior não preservada na fonte]
+II - o Código “Sinal de Vida”: forma de denúncia ou de pedido de ajuda para a criança, para o adolescente, para o idoso e para a pessoa com deficiência, em situação de violência, a ser recebida por instituições ou estabelecimentos públicos e privados que aderirem ao Programa.
 
-Art. 2º [redação anterior não preservada na fonte]
+§ 3º Será considerada violência, para os fins desta Lei, qualquer ação ou omissão que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, tanto no âmbito público como no privado.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 4º Serão participantes do Programa “Código de Sinais” as instituições ou estabelecimentos públicos ou privados que aderirem voluntariamente ao protocolo de atendimento de que trata o art. 2º.
 
-I - [redação anterior não preservada na fonte]
+Art. 2º As instituições ou estabelecimentos públicos ou privados participantes do Programa “Código Sinais” deverão assistir às pessoas em situação de vulnerabilidade conforme protocolo de atendimento regulamentado em ato do Poder Executivo.
 
-II - [redação anterior não preservada na fonte]
+§ 1º O protocolo de atendimento referido no caput deverá observar as seguintes diretrizes:
+
+I - a mulher em situação de violência doméstica ou familiar deverá ser assistida pelo conveniado ao Programa após a sinalização verbal da expressão “sinal vermelho” ou a exposição, em uma das mãos, de marca na forma de “X” desenhada, se possível na cor vermelha, a ser mostrada com a palma da mão aberta e voltada ao responsável pela assistência;
+
+II - a criança, o adolescente, o idoso e a pessoa com deficiência deverá ser assistida pelo conveniado ao Programa após a sinalização verbal da expressão “sinal de vida” ou mediante a abertura de uma das mãos com o polegar ao centro, abraçado pelos demais dedos, e voltada ao responsável pela assistência.
+
+§ 2º Ao identificar o pedido de socorro mediante um dos sinais descritos no § 1º ou sinais análogos, o responsável pelo atendimento do estabelecimento participante do Programa ‘Código de Sinais’ deverá:
+
+I - registrar o nome completo da vítima, bem como seu endereço e número de telefone para contato;
+
+II - realizar imediatamente a denúncia, por meio telefônico, à Polícia Militar de Pernambuco (190) ou à Central de Atendimento à Mulher (180); e
+
+III - se possível, assegurar o imediato atendimento à vítima, colocando-a em segurança, e somente liberá-la após a chegada da autoridade competente.
+
+§ 3º Os procedimentos de encaminhamento devem observar o que estabelecem os diplomas legais específicos, tais como o Estatuto da Criança e do Adolescente (Lei Federal nº 8.069, de 13 de julho de 1990), a Lei Maria da Penha (Lei Federal nº 11.340, de 7 de agosto de 2006), o Estatuto da Pessoa Idosa (Lei Federal nº 10.741, de 1º de outubro de 2003), e o Estatuto da Pessoa com Deficiência (Lei Federal nº 13.146, de 6 de julho de 2015).
 
 a) registrar o nome completo da vítima, bem como seu endereço e número de telefone para contato; e,
 
 b) realizar imediatamente a denúncia, por meio telefônico, à Polícia Militar de Pernambuco (190) ou à Central de Atendimento à Mulher (180).
 
-Art. 3º [redação anterior não preservada na fonte]
+Art. 3º O Poder Executivo poderá firmar parceria com os demais Poderes, associações e entidades representativas a fim de promover ações que visem à integração e à cooperação de toda a sociedade para que o pedido de ajuda realizado por meio dos códigos de que trata esta Lei seja efetivo para coibir a violência contra pessoas em situação de vulnerabilidade.
 
 Art. 4º [redação anterior não preservada na fonte]
 
