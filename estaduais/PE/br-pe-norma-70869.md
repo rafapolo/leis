@@ -38,9 +38,23 @@ XII - apoiar o acesso das mulheres aos programas de compras públicas da agricul
 
 XIII - apoiar o desenvolvimento e a divulgação de tecnologias sociais e sustentáveis de uso do solo, da água e da biodiversidade conduzidas por mulheres rurais;
 
-XIV - [redação anterior não preservada na fonte]
+XIV - elaborar estudos e realizar pesquisas sobre o trabalho das mulheres e a contribuição para a economia rural;
 
-XV - [redação anterior não preservada na fonte]
+XV - fomento do uso de equipamentos de proteção individual (EPI) específico para as mulheres;
+
+XVI - favorecer a condição cidadã das mulheres trabalhadoras rurais através da garantia da cidadania formal, minimizando a ausência de documentação civil no campo, fortalecendo as iniciativas dos movimentos sociais na área e promovendo ação articulada com os órgãos da administração direta e indireta do Poder Público Estadual;
+
+XVII - possibilitar o acesso das mulheres trabalhadoras rurais às políticas públicas, especialmente da agricultura familiar e da reforma agrária, através do atendimento das condições básicas para a sua inclusão;
+
+XVIII - orientar as trabalhadoras rurais sobre seus direitos e as políticas públicas por elas conquistadas;
+
+XIX - firmar termos de parceria, cooperação técnica, convênios e/ou instrumentos correlatos com vistas à ampliação do acesso a documentos pessoais, civis e trabalhistas;
+
+XX - estimular parcerias entre órgãos públicos e privados, com instituições de assistência técnica e extensão rural, pesquisa, saúde e educacionais para que auxiliem na implementação da Política Estadual de Valorização da Mulher no Campo;
+
+XXI - organizar e manter banco de dados atualizado com as informações cadastrais das agricultoras familiares, quilombolas, pescadoras artesanais, extrativistas, indígenas, assentadas da reforma agrária, ribeirinhas, aquicultoras, silvicultoras, povos de terreno e artesãs; e
+
+XXII - incluir a assistência integral às crianças que vivem no campo, contemplando as crianças com deficiência, para possibilitar a participação das mulheres nas atividades objeto da Política Pública de que trata esta Lei.
 
 Art. 4° Nos programas de regularização fundiária promovidos pelo Estado, o estabelecimento rural deverá ser registrado em nome da mulher chefe de família.
 
