@@ -26,9 +26,19 @@ II - promoção da criatividade e da participação no desenvolvimento do País;
 
 III - promoção do bem-estar, da experimentação e do desenvolvimento integral do jovem;
 
-IV - [redação anterior não preservada na fonte]
+IV - integração e sistematização com outras políticas, programas, projetos e ações desenvolvidos pelo Poder Público estadual, municipal e federal;
 
-V - [redação anterior não preservada na fonte]
+V - promoção da inclusão social e econômica dos jovens empreendedores;
+
+VI - estabelecimento de programas de capacitação em empreendedorismo em escolas públicas e instituições de ensino superior em todo o estado, abrangendo desenvolvimento de ideias, planejamento de negócios, marketing, finanças e gestão;
+
+VII - fomento à criação de incubadoras de empresas juvenis, oferecendo suporte, espaço de trabalho compartilhado, mentoria, acesso a recursos financeiros e networking;
+
+VIII - estabelecimento de incentivos financeiros e fiscais para jovens empreendedores, incluindo linhas de crédito especiais, isenções fiscais para startups e subsídios para desenvolvimento de protótipos;
+
+IX - promoção da cultura empreendedora, incluindo o desenvolvimento de campanhas de conscientização, realização de feiras e eventos de empreendedorismo e envolvimento da comunidade empresarial e acadêmica; e
+
+X - implementação de um sistema de avaliação e monitoramento para acompanhar o progresso e os resultados das iniciativas de empreendedorismo jovem.
 
 Art. 3º Para a consecução dos objetivos desta Lei poderão ser celebrados convênios, ajustes e parcerias com escolas públicas e particulares, pessoas físicas, jurídicas de direito público e privado, nacionais, estrangeiras ou internacionais, cujos objetivos tenham afinidade com os temas abrangidos pelo objeto desta Lei.
 
