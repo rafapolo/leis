@@ -2612,16 +2612,8 @@ Secretário de Administração e Finanças
 
 ...................................................................................................
 
-Art. 2º O servidor que já dispuser do direito adquirido de gozar de uma ou mais licenças prêmio e com período concessivo vencido quando da entrada em vigor desta lei deverá gozá-las nos seguintes prazos:
-
-a) para uma licença-prêmio adquirida e ainda não usufruída o servidor deverá gozá-la no prazo máximo de 05 (cinco) anos contados da entrada em vigor desta lei;
-
-b) para duas licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 08 (oito) anos contados da entrada em vigor desta lei e,
-
-c) para três licenças-prêmio adquiridas e ainda não usufruídas o servidor deverá gozá-las no prazo máximo de 11 (onze) anos contados da entrada em vigor desta lei.
+Art. 2º As licenças-prêmio com período concessivo vencido ou a vencer até o dia 31 de dezembro de 2030 deverão ser usufruídas até esta data, sem prejuízo do disposto no § 12 do art. 194 da Lei Complementar Municipal nº. 3.968, de 31 de agosto de 2000.
 
 §1º As licenças-prêmio adquiridas e não usufruídas que superar a três quando da entrada em vigor desta lei serão indenizadas ao servidor, sempre que possível, em seu mês de aniversário, de conformidade com cronograma a ser definido pela Administração.
 
 §2º A licença-prêmio vencida em período anterior à vigência desta lei, se por qualquer razão vier a ser indenizada, será paga conforme a remuneração do servidor, inclusive com as vantagens permanentes do cargo, afastadas as verbas de natureza transitória e as parcelas de natureza comissionada.
-
-Art. 3º. Para o servidor que, quando da entrada em vigor desta Lei, estiver em período concessivo de licença-prêmio com tempo inferior a 5 (cinco) anos, o prazo para concessão de que trata o § 4º do art. 194 do Estatuto dos Servidores passará a ser computado a partir da vigência desta Lei.
