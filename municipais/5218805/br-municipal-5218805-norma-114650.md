@@ -146,8 +146,6 @@ Art. 13. Na REURB-E, promovida sobre bem público, e na forma do art. 7º desta 
 
 I - 40% (quarenta por cento) sobre o valor da avaliação para ocupantes com renda familiar:
 
-I - 40% (quarenta por cento) sobre o valor da avaliação para ocupantes com renda familiar superior a 5 (cinco) e inferior a 7 (sete) salários-mínimos;
-
 a) de até 5 (cinco) salários mínimos que possuam mais de um imóvel urbano;
 
 b) superior a 5 (cinco) e inferior a 7 (sete) salários-mínimos.
