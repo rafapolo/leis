@@ -130,6 +130,8 @@ XIII - auditar a execução dos programas oficiais de defesa agropecuária e in
 
 XIV - a consecução das demais atividades inerentes às competências do IDAF, ressalvadas as competências privativas de outras carreiras.
 
+**Parágrafo Único.** Os cargos de diretor técnico, chefes de departamento animal e vegetal, chefe do departamento de operações táticas animal e vegetal serão ocupados exclusivamente por auditor fiscal estadual agropecuário. (Revogado)
+
 **Art. 6º** Os cargos integrantes da carreira de auditor fiscal estadual agropecuário, são classificados nas seguintes especialidades, correspondente a formação especifica:
 
 I - médico veterinário: para a qual se exigirá formação superior em Medicina Veterinária e regular inscrição na entidade de classe fiscalizadora do exercício da profissão;
