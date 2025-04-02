@@ -45,8 +45,11 @@ X – estimular na área de saúde a criação de parcerias público-privadas pa
 Art. 5º-C. Fica autorizada a criação de aplicativo para o Mapeamento da Pessoa com Transtorno do Espectro Autista no estado do Rio de Janeiro.
 
 Art. 5º-D. O Censo Quadrienal, previsto na Lei nº 7.674, de 28 de agosto de 2017, poderá aproveitar os dados do mapeamento previsto nesta Lei.
+\\*Art. 5º-E. O Cordão de quebra-cabeça poderá ser utilizado como identificador de pessoas com Transtorno do Espectro Autista (TEA), para fins de reconhecimento da prioridade de atendimento prevista na Lei Federal n.º 13.977, de 8 de janeiro de 2020. ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I5ZGRhYzcwNzEzZWIzNzMwMzI1OGM2MTAwNDVmYzQwP09wZW5Eb2N1bWVudA==)
 
 Parágrafo único. A utilização do Cordão de quebra-cabeça fica restrita às pessoas comprovadamente diagnosticadas com TEA, sendo vedada sua utilização por pessoas não autistas.
+
+\\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I5ZGRhYzcwNzEzZWIzNzMwMzI1OGM2MTAwNDVmYzQwP09wZW5Eb2N1bWVudA==)
 
 **Art. 6º** O Poder Público fomentará parcerias com entidades e instituições, públicas ou privadas, com vistas à promoção de atividades para a consecução dos objetivos previstos nesta Lei.
 
@@ -78,8 +81,9 @@ Art. 10-A. A mãe, quando tiver dedicação integral ao cuidado da pessoa com tr
 
 \\* Art. 10-B. O ingresso e permanência em qualquer local público ou privado portando utensílios de uso pessoal e alimentos para consumo próprio, ficará condicionado à apresentação de laudo médico, e/ou carteira de identificação que ateste a condição de pessoa com autismo, conforme preceitua a lei Romeu Mion, de nº 13.977 de 08 de janeiro de 2020. (NR)
 
-Parágrafo único. Poderá, ainda, apresentar o cordão girassol, acompanhado do documento que comprove a condição, caso seja solicitado.
 \\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzM2ZmRiOWQ0NzIyNTNiZDYwMzI1OGIzOTAwNzgwNWQ2P09wZW5Eb2N1bWVudA==)
+
+Parágrafo único. Poderá ainda, ser apresentado o cordão girassol ou o cordão de quebra-cabeça, acompanhado do documento que comprove a condição, caso seja solicitado**_._** ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzQxMGFmODdiMjRlZWNlYTQwMzI1OGMxNDAwNzE5ZTY3P09wZW5Eb2N1bWVudA==)
 
 **Art. 11.** Serão concedidos benefícios fiscais na aquisição de veículos a toda pessoa com transtorno do espectro autista, sob a forma de isenção do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação (ICMS), conforme Convênio ICMS 38/2012, de 30 de março de 2012, celebrado pelo Conselho Nacional de Política Fazendária (CONFAZ), e isenção do Imposto sobre Produtos Industrializados (IPI), nos termos da Lei nº 8.989/1995, de 24 de fevereiro de 1995.
 
