@@ -18,7 +18,7 @@ II - [redação anterior não preservada na fonte]
 
 III - [redação anterior não preservada na fonte]
 
-IV - [redação anterior não preservada na fonte]
+IV - o incentivo à formação e à capacitação de profissionais especializados no atendimento à pessoa com Fibromialgia e a seus familiares, bem como à criação de Centros Especializados no diagnóstico, controle e tratamento da doença.
 
 V - [redação anterior não preservada na fonte]
 
