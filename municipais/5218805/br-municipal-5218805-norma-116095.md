@@ -6648,6 +6648,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Fiscal de Meio Ambiente (II) [(Convertido em Fiscal Ambiental pela Lei Complementar nº. 5.225, de 24 de novembro de 2006)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116328/lei-complementar-5225)  | 05 15 |
 | Fiscal Ambiental [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 08 16 |
 | Fiscal Agropecuário [(Em extinção pela Lei Complementar nº 242, de 1º de abril de 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114352/lei-complementar-242) | 05 |
+| Fiscal de Proteção e Defesa do Consumidor | 04 05 |
 | Fisioterapeuta (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 202030 |
 | Fonoaudiólogo (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 10 |
 | Gari | 115 |
@@ -6675,7 +6676,9 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Merendeira (o) [(Em extinção pela Lei Complementar nº. 435, de 15 de dezembro de 2025)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/114024/lei-complementar-435) | 180 |
 | Monitor de Transporte Coletivo Urbano | 09 15 |
 | Monitor de Transporte Escolar | 7 20 |
+| Motorista de Veículos Leves | 40 90   96 |
 | Motorista de Veículos pesados [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 60 61 |
+| Motorista de Veículos Pesados Motorista de Veículos Pesados II [(Nomenclatura alterada para Motorista de Veículos Pesados II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 120 229 |
 | Motorista de Veículos | 30 |
 | Motorista do PSF (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 |
 | Nutricionista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 02 07 07 13 17 |
@@ -6684,6 +6687,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Operador de Máquinas Leves [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 15 |
 | Operador de Máquinas Leves Operador de Máquinas Leves II [(Nomenclatura alterada para Operador de Máquinas Leves II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 10 |
 | Operador de Máquinas Pesadas [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 30 |
+| Operador de Máquinas Pesadas Operador de Máquinas Pesadas II [(Nomenclatura alterada para Operador de Máquinas Pesadas II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | 40 50 113 |
 | Orientador Esportivo | 20 40 |
 | Orientador Social | 21 |
 | Padeiro | 03 10 |
