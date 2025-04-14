@@ -4145,6 +4145,8 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | **CARGO** | **QUANTITATIVO** | **CARGA HORÁRIA** **SEMANAL** | **VENCIMENTO MENSAL** **INICIAL** |
 | --- | --- | --- | --- |
 | Acupunturista | 02 | 30 horas | R$ 2.835,00 |
+| Agente Comunitário de Saúde | 93 235 | 40 horas | R$ 1.175,82 |
+| Agende de Combate a Endemias Agente de Combate às Endemias | 128 160 | 40 horas | R$ 1.175,82 |
 | Assistente Social Hospitalar | 05 | 30 horas | R$ 2.126,25 |
 | Auxiliar de Saúde Bucal em família e Comunidade | 10 | 40 horas | R$ 1.350,00 |
 | Auxiliar de Farmácia II | 30 40 | 40 horas | R$ 1.794,45 |
