@@ -720,6 +720,8 @@ Art. 215. Os deficientes físicos e os idosos acima de 65 anos terão acesso gra
 
 Art. 216. O Estado e os Municípios, visando a estimular a prática do desporto escolar e do rendimento, deverão realizar, anualmente, pelo menos uma competição desportiva. Parágrafo único. A participação do servidor ou estudante na rede oficial de ensino, em competições oficiais, no âmbito estadual, nacional e internacional, será apoiada pelo Poder Público e considerada de relevante interesse público.
 
+Art. 217. O Poder Público estimulará a pesquisa, o intercâmbio, os cursos na área de educação física, do desporto e do lazer, visando a atualizar a capacitação técnica de seus profissionais no desempenho de suas atividades. § 1° O Poder Público apoiará e incentivará o lazer, reconhecendo-o como forma de promoção social. § 2° O Poder Público dará tratamento diferenciado para o desporto profissional e não profissional. § 3º A destinação de recursos para o Desporto Profissional e Amador será regulamentada por Lei específica.
+
 SEÇÃO V DO MEIO AMBIENTE
 
 Art. 218. A preservação do meio ambiente, a proteção dos recursos naturais, de forma a evitar o seu esgotamento e a manutenção do equilíbrio ecológico são de responsabilidade do Poder Público e da comunidade, para uso das gerações presentes e futuras. Parágrafo único. Os valores ambientais e os recursos naturais serão considerados bens de uso comum do povo e essenciais à sadia qualidade de vida.
