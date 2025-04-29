@@ -780,6 +780,8 @@ VII - auxílio-saúde.
 
 § 3º O auxílio-saúde será regulamentado por Resolução do Conselho Superior da Defensoria Pública, desde que haja dotação orçamentária.
 
+§ 4° O membro da Defensoria Pública terá direito à compensação de plantão e de jornada extraordinária ou sua indenização em pecúnia, desde que realizados no interesse da administração e previamente autorizados pela Defensoria Pública-Geral, na forma a ser disciplinada em Resolução do Conselho Superior da Defensoria Pública.
+
 § 5° As verbas de caráter indenizatório deverão ser disciplinadas pela Defensoria Pública-Geral, mediante estudo de viabilidade da Coordenadoria de Gestão e desde que haja dotação orçamentária.
 
 **Seção II**

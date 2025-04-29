@@ -18,6 +18,10 @@ Art. 5° O Defensor Público-Geral do Estado e a Coordenadora da Unidade de Recu
 
 Art. 6° A carga horária de trabalho a que estão obrigados os servidores da Defensoria Pública do Estado de Pernambuco será de 40 (quarenta) horas semanais.
 
+Art. 6°-A. Os motoristas do estado cedidos à Defensoria Pública de Pernambuco perceberão uma gratificação pelo Exercício de Atividades de Transportes, no valor de R$ 3.000,00 (três mil reais).
+
+Parágrafo único. A gratificação de que trata esta Lei Complementar não se aplica para efeitos de aposentadoria e pensão, sendo de caráter indenizatório.
+
 **ANEXO I-A**
 
 CARGO
