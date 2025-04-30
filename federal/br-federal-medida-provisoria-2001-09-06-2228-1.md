@@ -596,7 +596,7 @@ VI – (VETADO na Lei nº 13.594, de 5/1/2018)
 
 § 8º Para os fins deste artigo, aplica-se a definição de empresa brasileira constante no § 1º do art. 1º desta Medida Provisória.
 
-Art. 44 [redação anterior não preservada na fonte]
+Art. 44. Até o período de apuração relativo ao ano-calendário de 2029, inclusive, as pessoas físicas e jurídicas tributadas pelo lucro real poderão deduzir do imposto de renda devido as quantias aplicadas na aquisição de cotas dos Funcines.
 
 § 1º A dedução referida no caput deste artigo pode ser utilizada de forma alternativa ou conjunta com a referida nos arts. 1º e 1º-A da Lei nº 8.685, de 20 de julho de 1993. [(Parágrafo único transformado em § 1º com redação dada pela Lei nº 11.437, de 28/12/2006)](http://www2.camara.gov.br/legin/fed/lei/2006/lei-11437-28-dezembro-2006-548875-publicacaooriginal-64088-pl.html)
 
