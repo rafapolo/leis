@@ -1136,6 +1136,10 @@ VI -
 
 VII - contra:
 
+a) autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até o terceiro grau, em razão dessa condição;
+
+b) membro do Poder Judiciário, do Ministério Público, da Defensoria Pública  ou da Advocacia Pública, de que tratam os arts. 131 e 132 da Constituição Federal, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição;
+
 VIII - com emprego de arma de fogo de uso restrito ou proibido: [(Inciso vetado pelo Presidente da República na Lei nº 13.964, de 24/12/2019, mantido pelo Congresso Nacional e publicado no DOU de 30/4/2021)](https://www2.camara.leg.br/legin/fed/lei/2019/lei-13964-24-dezembro-2019-789639-promulgacaodevetos-162751-pl.html)
 
 Homicídio contra menor de 14 (quatorze) anos
@@ -1361,6 +1365,10 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 § 11. Na hipótese do § 9º deste artigo, a pena será aumentada de um terço se o crime for cometido contra pessoa portadora de deficiência.
 
 § 12. Aumenta-se a pena de:
+
+I - 1/3 (um terço) a 2/3 (dois terços) se a lesão dolosa for praticada:
+
+II - 2/3 (dois terços) ao dobro se a lesão dolosa for praticada nas dependências de instituição de ensino e:
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
