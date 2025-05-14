@@ -1986,7 +1986,7 @@ Art. 150 – A taxa, que independe de lançamento de ofício e será arrecadada 
 
 § 8º Nas situações em que o feirante participar de mais de uma feira, havendo diferença na metragem da área, será considerada para a base de cálculo a maior delas.” (NR)
 
-Parágrafo único. No cálculo da taxa, considera-se como mínimo de ocupação, o espaço de 1 (um) metro quadrado.
+.
 
 Subseção III
 
