@@ -346,6 +346,8 @@ Art. 26 - O Auto de Infração será expedido para apuração de infrações às
 
 § 3º Compõem o Auto de Infração os mapas de apuração fiscal, a guia de fiscalização, a notificação, os demonstrativos dos levantamentos que fundamentaram o procedimento e demais documentos aos quais o mesmo fizer referência.
 
+.
+
 § 3º - Ao Auto de Infração será anexado, quando for o caso, demonstrativo dos levantamentos que fundamentaram o procedimento.
 
 Art. 27 – o órgão prepador do processo ligado a Secretaria a que pertencer o servidor auto do procedimento fiscal, ao receber o Auto de infração formalizara o processo e procedera o seu encaminhamento, ao julgamento de primeira Instancia, na forma e prazos previstos nesta Lei.
@@ -539,6 +541,8 @@ Art. 46 Os processos encaminhados à segunda instância, com recurso de ofício,
 .
 
 Parágrafo único. O Presidente do Colegiado de Recursos Tributários - CRT, com base em sua competência saneadora, poderá devolver os autos, em diligência, ao órgão de Primeira Instância, à Procuradoria-Geral do Município ou a quaisquer outros órgãos, conforme necessidade, ou manifestar-se pela reforma da decisão recorrida, devendo, neste caso, o processo ser submetido a julgamento em Segunda Instância.
+
+.
 
 Art. 47 Nos processos com recurso de ofício a serem apreciados pelas Câmaras Julgadoras deverá ser cientificado o sujeito passivo, facultando-lhe oportunidade para, no prazo legal, contraditar o pedido.
 
@@ -797,8 +801,6 @@ IV - Ordem dos Advogados do Brasil – OAB, com 04 (quatro) representantes.
 § 2º Os Membros/Conselheiros serão nomeados pelo Prefeito Municipal, dentre brasileiros, com comprovada idoneidade moral e relativos conhecimentos tributários e fiscais.
 
 § 3º O Secretário da Fazenda indicará, em lista simples, os membros/conselheiros representantes da Fazenda Pública, sendo que, no mínimo, 80% (oitenta por cento) destes deverão ser Auditores Fiscais Tributários, Fiscais de Tributos e Auditores Fiscais, com, pelo menos, 3 (três) anos de exercício na função ou no cargo.
-
-.
 
 § 4º A renovação e/ou substituição dos membros/conselheiros do Colegiado de Recursos Tributários deverá ser feita gradualmente, atingindo, no máximo, 50% (cinquenta por cento) a cada vez, não se aplicando, nesta hipótese, a vedação do § 5º deste artigo.
 
