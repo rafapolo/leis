@@ -4173,6 +4173,7 @@ TABELA DE CARGOS, QUANTITATIVOS, VENCIMENTOS E CARGA HORÁRIA DO QUADRO PERMANEN
 | Médico infectologista | 02 | 20 horas | R$ 4.856,99 |
 | Médico psiquiátrico | 02 | 20 horas | R$ 4.856,99 |
 | Médico radiologista | 02 | 20 horas | R$ 4.856,99 |
+| Motorista da Saúde | 15 45 60 98 | 40 horas | R$ 1.737,16 |
 | Nutricionista em Atenção Primária | 02 | 40 horas | R$ 2.835,00 |
 | Psicólogo em Saúde Mental | 03 | 40 horas | R$ 2.835,00 |
 | Técnico em Enfermagem da família e comunidade | 30 | 40 horas | R$ 1.400,00 |
