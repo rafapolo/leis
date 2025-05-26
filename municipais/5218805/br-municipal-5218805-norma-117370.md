@@ -380,17 +380,11 @@ II – Nível II;
 
 § 2º Para progressão do nível I para o nível II do cargo de Guarda Civil Municipal de Rio Verde, aplicar-se-á o disposto no § 4º do art. 16-I da [Lei Complementar n° 3.853](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/116095), de 22 de setembro de 1999.
 
-§2º O quantitativo de vagas para provimento das graduações GCMRV II será limitado ao máximo de 30% (trinta por cento) do quantitativo de vagas para o Nível I e será preenchido por meio de processo seletivo, atendidos os demais requisitos da lei.
-
 CAPÍTULO VIII
 
 DA JORNADA DE TRABALHO
 
 (Redação dada Lei Complementar nº 188, de 21 de dezembro de 2020)
-
-CAPÍTULO V
-
-DA JORNADA DE TRABALHO
 
 Art. 24. Os cargos que compõem a Guarda Civil Municipal possuem carga horária de 40 (quarenta) horas semanais ou 180 (cento e oitenta) horas mensais..
 
