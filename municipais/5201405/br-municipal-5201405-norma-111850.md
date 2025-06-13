@@ -6,7 +6,7 @@ FAÇO SABER QUE A CAMARA MUNICIPAL DE APARECIDA DE GOIÂNIA APROVOU E EU, PREFEI
 
 Art. 1º Fica instituído o Regime Especial de Trabalho da Secretaria Municipal de Educação de Aparecida de Goiânia para os servidores efetivos e contratados através de processo seletivo para o cargo de Agente Educativo, nos termos da Lei Complementar nº 95, de 17 de outubro de 2014, pelo efetivo cumprimento das atribuições.
 
-Art. 1º Fica instituído o Regime Especial de Trabalho da Secretaria Municipal de Educação e Cultura de Aparecida de Goiânia, para os servidores admitidos no cargo efetivo de Agente Educativo, e que foram enquadrados no cargo de Agente de Apoio Educacional, nos termos da Lei Complementar nº 95, de 17 de outubro de 2014, pelo efetivo cumprimento das atribuições.
+.
 
 Parágrafo único. Por efetivo cumprimento das atribuições, será admitido somente o exercício concreto do trabalho, não sendo considerada para a concessão da gratificação prevista no art. 2º desta Lei qualquer espécie de afastamento, licença, cessão, férias e demais hipóteses previstas em lei, sendo relevadas somente até 3 (três) faltas durante o mês, desde que motivadas por doença comprovada por atestado médico, além das ausências previstas no art. 115 da Lei Complementar n° 003/2001 – Estatuto dos Servidores da Prefeitura e da Câmara de Aparecida de Goiânia.
 
