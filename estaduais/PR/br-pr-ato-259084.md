@@ -71,6 +71,10 @@ DECRETA:<br>
 
 **XIX -** Consulta pública – processo que objetiva receber sugestões do administrado para auxiliar a Administração Pública em licitações, contratações, normas e orientações a respeito de licitações e contratações públicas;
 
+**XX -** Convenente - órgão ou entidade da Administração Pública direta ou indireta, de qualquer esfera de governo, e pessoa jurídica de direito privado com o qual a Administração Pública Estadual pactua a execução de programa, projeto, ação, atividade ou evento mediante a celebração de convênio ou termo de cooperação;
+
+**XXI -** Convênio – instrumento que formaliza qualquer acordo que envolva a transferência de recursos e que tenha como partícipe de um lado, órgão ou entidade da Administração Pública Estadual e, de outro, órgão ou entidade da Administração Pública Federal, Estadual, Distrital ou Municipal, ou entidades privadas que não se caracterizem como organizações da sociedade civil, visando à execução de ação ou programa de governo, que compreenda a realização de projeto, atividade, serviço, aquisição de bens ou evento de interesse recíproco, em regime de mútua cooperação;
+
 **XXII -** Contrapartida - recursos financeiros, bens ou serviços economicamente mensuráveis próprios do convenente a serem alocados no projeto;
 
 **XXIII -** Coordenador BIM - responsável pelo processo de gestão da informação geométrica e não geométrica do projeto durante a elaboração do mesmo;
@@ -238,6 +242,8 @@ DECRETA:<br>
 **XCV -** Sistema de Informações Geográficas – SIG - conjunto de sistemas de softwares e hardwares capazes de produzir, armazenar, processar, analisar e representar inúmeras informações sobre o espaço geográfico, tendo como produto final mapas temáticos, imagens de satélites, cartas topográficas, gráficos e tabelas;
 
 **XCVI -** Sistemas estruturantes de tecnologia da informação – sistema com suporte de tecnologia da informação fundamental e imprescindível para planejamento, coordenação e execução de ações no âmbito da Administração Pública do Estado do Paraná, incluindo atividades auxiliares, desde que comum a dois ou mais órgãos e que necessite de coordenação central ou que esteja relacionado diretamente à execução das competências institucionalmente cominadas por lei ou decreto;
+
+**XCVII -** Soluções baseadas em software de uso disseminado - relação de soluções de TIC, ofertadas no mercado, por grandes fabricantes de software, com uso difundido nos órgãos e entidades da Administração Pública Estadual, que possuem condições padronizadas, tais como nome da solução, descrição, níveis de serviço, preço máximo de compra de item de TIC, entre outros, definidas pelo Conselho Estadual de Governança Digital e Segurança da Informação – CGD-SI;
 
 **XCVIII -** Tecnologias compatíveis com o BIM - equipamentos utilizados para apoiar o processo BIM, podendo ser utilizadas em diferentes fases do ciclo de vida do empreendimento;
 
@@ -407,6 +413,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **§ 3º** O fiscal de contrato de obras e serviços de engenharia deverá ter formação nas áreas de engenharia ou arquitetura.
 
+**§ 4º** Ao término da vigência dos contratos, o fiscal deverá proceder em conformidade com o art. 17D deste Regulamento.
+
 **Art. 12.** A função de fiscal de contrato deve ser atribuída a servidor com experiência e conhecimento na área relativa ao objeto contratado, designado para auxiliar o gestor do contrato quanto à fiscalização dos aspectos administrativos e técnicos do contrato, e especialmente:
 
 **I -** esclarecer prontamente as dúvidas administrativas e técnicas e divergências surgidas na execução do objeto contratado;
@@ -571,7 +579,51 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **Do Estudo Técnico Preliminar**
 
+**Art. 15.** Estudo Técnico Preliminar - ETP é o documento constitutivo da primeira etapa do planejamento de uma contratação que caracteriza o interesse público envolvido e a sua melhor solução e dá base aos projetos a serem elaborados caso se conclua pela viabilidade da contratação, devendo observar, quando da sua confecção, o art. 335 deste Regulamento.
+
+**Parágrafo único.** O estudo técnico preliminar deverá ser devidamente aprovado pela autoridade máxima do órgão ou entidade demandante ou a quem ela delegar, por meio de despacho motivado, indicando os elementos técnicos fundamentais que o apoiam, bem como os elementos contidos no orçamento estimativo e no cronograma físico-financeiro de desembolso, se for o caso.
+
+**§ 1º** O estudo técnico preliminar a que se refere o caput deste artigo deverá evidenciar o problema a ser resolvido e a sua melhor solução, de modo a permitir a avaliação da viabilidade técnica socioeconômica, sociocultural e ambiental da contratação, abordando todas as questões técnicas, mercadológicas e de gestão da contratação, e conterá os seguintes elementos: (Revogado)
+
+**I -** descrição da necessidade da contratação, considerado o problema a ser resolvido sob a perspectiva do interesse público; (Revogado)
+
+**II -** demonstração da previsão da contratação no plano de contratações anual, sempre que elaborado, de modo a indicar o seu alinhamento com o planejamento da Administração; (Revogado)
+
+**III -** requisitos da contratação; (Revogado)
+
+**IV -** estimativas das quantidades para a contratação, acompanhadas das memórias de cálculo e dos documentos que lhes dão suporte, que considerem interdependências com outras contratações, de modo a possibilitar economia de escala; (Revogado)
+
+**V -** levantamento de mercado, que consiste na análise das alternativas possíveis para a contratação, e justificativa técnica e econômica da escolha do tipo de solução a contratar, podendo, entre outras opções: (Revogado)
+
+**a)** ser consideradas contratações similares feitas por outros órgãos e entidades, com objetivo de identificar a existência de novas metodologias, tecnologias ou inovações que melhor atendam às necessidades da administração; e (Revogado)
+
+**b)** ser realizada consulta, audiência pública ou diálogo transparente com potenciais contratadas, para coleta de contribuições. (Revogado)
+
+**VI -** estimativa do valor da contratação, acompanhada, quando couber, dos preços unitários referenciais, das memórias de cálculo e dos documentos que lhe dão suporte, que poderão constar de anexo classificado, se a Administração optar por preservar o seu sigilo até a conclusão da licitação; (Revogado)
+
+**VII -** descrição da solução como um todo, inclusive das exigências relacionadas à manutenção e à assistência técnica, quando for o caso; (Revogado)
+
+**VIII -** justificativas para o parcelamento ou não da contratação; (Revogado)
+
+**IX -** demonstrativo dos resultados pretendidos em termos de economicidade e de melhor aproveitamento dos recursos humanos, materiais e financeiros disponíveis; (Revogado)
+
+**X -** providências a serem adotadas pela Administração previamente à celebração do contrato, inclusive quanto à capacitação de servidores ou de empregados para fiscalização e gestão contratual; (Revogado)
+
+**XI -** contratações correlatas e/ou interdependentes; (Revogado)
+
+**XII -** descrição de possíveis impactos ambientais e respectivas medidas mitigadoras, incluídos requisitos de baixo consumo de energia e de outros recursos, bem como logística reversa para desfazimento e reciclagem de bens e refugos, quando aplicável; (Revogado)
+
+**XIII -** posicionamento conclusivo sobre a adequação da contratação para o atendimento da necessidade a que se destina. (Revogado)
+
+**§ 2º** A Administração, independentemente da formulação ou implementação de matriz de risco, deverá proceder a uma análise dos riscos que possam comprometer o sucesso da licitação ou da contratação direta e da boa execução contratual. (Revogado)
+
+**§ 3º** A análise a que se refere o §2º deste artigo, sempre que possível, deve levar em consideração o histórico de licitações, inclusive as desertas ou frustradas, e contratações anteriores com objeto semelhante, aferindo-se e sanando-se, de antemão, eventuais questões controversas, erros ou incongruências do procedimento (Revogado)
+
 **§ 4º** Desde que, conforme demonstrado em estudo técnico preliminar, não sejam causados prejuízos à competitividade do processo licitatório e à eficiência do respectivo contrato, o edital poderá prever a utilização de mão de obra, materiais, tecnologias e matérias-primas existentes no local da execução, conservação e operação do bem, serviço ou obra. (Revogado)
+
+**§ 5º** Entende-se por contratações correlatas, de que trata o inciso XI do caput deste artigo, aquelas cujos objetos sejam similares ou correspondentes entre si e contratações interdependentes aquelas em que a execução da contratação tratada poderá afetar ou ser afetada por outras contratações da Administração Pública. (Revogado)
+
+**§ 6º** Ao final da elaboração dos ETP, deve-se avaliar a necessidade de classificá-los nos termos da Lei nº 12.527, de 18 de novembro de 2011. (Revogado)
 
 **Art. 16.** É obrigatória a elaboração de ETP para a aquisição de bens e a contratação de serviços, na fase de planejamento dos seguintes processos licitatórios e contratações diretas:
 
@@ -635,6 +687,120 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **Dos Critérios para as Contratações Centradas no Desenvolvimento Sustentável**
 
+**Art. 17A.** Os órgãos da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná deverão adotar todas as condutas necessárias para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de:
+
+**I -** obter a excelência nos resultados das contratações celebradas;
+
+**II -** evitar inexecuções contratuais que possam comprometer os objetivos de gestão pretendidos;
+
+**III-** evitar sobrepreço e superfaturamento quando das execuções contratuais;
+
+**IV -** prevenir e reprimir práticas corruptas, práticas fraudulentas, práticas colusivas ou práticas obstrutivas nos processos de contratação pública;
+
+**V -** garantir que a contratação pública constitua efetivo instrumento de fomento da sustentabilidade em suas dimensões ambiental, social e econômica;
+
+**VI -** realizar o gerenciamento dos riscos das licitações e das contratações;
+
+**VII -** reduzir os riscos a que estão sujeitas as licitações e as contratações, como, dentre outros:
+
+**a)** identificação incorreta, imprecisa ou insuficiente da necessidade pública a ser atendida com a contratação;
+
+**b)** descrição incorreta, imprecisa ou insuficiente do objeto da contratação;
+
+**c)** erros na elaboração do orçamento estimativo;
+
+**d)** definição incorreta ou inadequada dos requisitos de habilitação técnica ou de habilitação econômico-financeira;
+
+**e)** estabelecimento de condições de participação que restrinjam de modo injustificado o universo de potenciais licitantes;
+
+**f)** decisões ou escolhas sem a devida e suficiente motivação;
+
+**g)** definição incorreta, imprecisa ou insuficiente dos encargos contratuais;
+
+**h)** defeitos no controle da execução contratual ou no recebimento definitivo do objeto.
+
+**Parágrafo único.** O descumprimento das obrigações previstas nos incisos I a IV do caput deste artigo poderá culminar na aplicação das sanções aos agentes públicos responsáveis pela gestão de riscos, assegurado o devido processo legal, sem prejuízo da responsabilização penal, civil e por improbidade administrativa.
+
+**Art. 17B.** Será realizado o gerenciamento dos riscos envolvidos em todas as etapas do processo da contratação.
+
+**§ 1º** O gerenciamento dos riscos de que trata o caput deste artigo tem por objetivos:
+
+**I -** aumentar a probabilidade de atingimento dos objetivos estratégicos e operacionais pretendidos por intermédio da execução contratual;
+
+**II -** fomentar uma gestão proativa de todas as etapas do processo da contratação;
+
+**III-** atentar para a necessidade de se identificarem e tratarem todos os riscos que possam comprometer a qualidade dos processos de contratação;
+
+**IV-** facilitar a identificação de oportunidades e ameaças que possam comprometer as licitações e a execução dos contratos;
+
+**V-** prezar pela conformidade legal e normativa dos processos de contratação;
+
+**VI-** aprimorar os mecanismos de controle da contratação pública;
+
+**VII -** estabelecer uma base confiável para a tomada de decisão e para o planejamento das contratações;
+
+**VIII-** alocar e utilizar eficazmente os recursos para o tratamento de riscos a que estão sujeitas as licitações e as execuções contratuais;
+
+**IX-** aumentar a capacidade de planejamento eficaz e eficiente das contratações por intermédio do controle dos níveis de risco.
+
+**§ 2º** É dispensado o gerenciamento de riscos no caso de contratações de valor abaixo de cinco vezes os valores compreendidos nos incisos I e II do art. 75 da Lei Federal nº 14.133, de 2021.
+
+**§ 3º** O gerenciamento dos riscos também poderá ser dispensado, mediante justificativa que leve em consideração o seu custo-benefício, especialmente em razão da baixa complexidade da contratação.
+
+**§ 4º** O nível de detalhamento e de aprofundamento do gerenciamento dos riscos será proporcional à complexidade, relevância e valor significativo do objeto da contratação.
+
+**§ 5º** O principal objetivo do gerenciamento dos riscos é avaliar as incertezas e prover opções de resposta que representem as melhores decisões relacionadas com a excelência das licitações e das execuções contratuais.
+
+**§ 6º** Os riscos serão avaliados de acordo com a seguinte escala de probabilidade:
+
+**I -** raro: acontece apenas em situações excepcionais; não há histórico conhecido do evento ou não há indícios que sinalizem sua ocorrência;
+
+**II -** pouco provável: o histórico conhecido aponta para baixa frequência de ocorrência no prazo associado ao objetivo;
+
+**III -** provável: repete-se com frequência razoável no prazo associado ao objetivo ou há indícios que possa ocorrer nesse horizonte;
+
+**IV-** muito provável: repete-se com elevada frequência no prazo associado ao objetivo ou há muitos indícios que ocorrerá nesse horizonte;
+
+**V-** praticamente certo: ocorrência quase garantida no prazo associado ao objetivo.
+
+**§ 7º** Os riscos serão avaliados de acordo com a seguinte escala de impacto:
+
+**I -** muito baixo: compromete minimamente o atingimento do objetivo; para fins práticos, não altera o alcance do objetivo/resultado;
+
+**II -** baixo: compromete em alguma medida o alcance do objetivo, mas não impede o alcance da maior parte do objetivo/resultado;
+
+**III -** médio: compromete razoavelmente o alcance do objetivo/resultado;
+
+**IV -** alto: compromete a maior parte do atingimento do objetivo/resultado;
+
+**V -** muito alto: compromete totalmente ou quase totalmente o atingimento do objetivo/resultado.
+
+**§8** Após a avaliação, o tratamento dos riscos deve contemplar as seguintes providências:
+
+**I -** identificar as causas e consequências dos riscos priorizados;
+
+**II -** levantadas as causas e consequências, registrar as possíveis medidas de resposta ao risco;
+
+**III -** avaliar a viabilidade da implantação dessas medidas - custo-benefício, viabilidade técnica, tempestividade, efeitos colaterais do tratamento etc;
+
+**IV -** decidir quais medidas de resposta ao risco serão implementadas;
+
+**V -** elaborar plano de implementação das medidas eleitas para resposta aos riscos identificados e avaliados.
+
+**§9º** O gerenciamento de riscos materializa-se no documento denominado Mapa de Riscos, que será elaborado de acordo com a probabilidade e com o impacto de cada risco identificado, por evento significativo, e deve ser atualizado e juntado aos autos do processo de contratação, pelo menos:
+
+**I -** ao final da elaboração do estudo técnico preliminar;
+
+**II -** ao final da elaboração do projeto de que trata o inciso LXXXVIII do art. 2º deste Regulamento;
+
+**III-** após a fase de seleção do fornecedor;
+
+**IV-** após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização.
+
+**Art. 17C.** A autoridade responsável pela contratação designará os agentes públicos encarregados do gerenciamento de riscos.
+
+**Art. 17D.** Ao término da vigência dos contratos, os agentes designados para a fiscalização da execução comunicarão à autoridade superior todas as ocorrências significativas que possam auxiliar no controle dos riscos de contratações similares futuras.
+
 **Subseção I**<br>
 
 **Dos Critérios para as Contratações Centradas no Desenvolvimento** **Sustentável**
@@ -652,6 +818,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 **Do Termo de Referência**
 
 **Art. 19.** O Termo de Referência é o documento elaborado a partir de estudos técnicos preliminares e deve conter o conjunto de elementos necessários e suficientes, com nível de precisão adequado, para caracterizar os serviços a serem contratados ou os bens a serem fornecidos, capazes de permitir à Administração a adequada avaliação dos custos com a contratação e orientar a correta execução, gestão e fiscalização do contrato.
+
+**§ 1º** O termo de referência deverá ser elaborado pelo órgão ou entidade demandante, podendo ser auxiliado por outros órgãos ou entidades da Administração Pública com capacidade técnica relativa ao objeto que se pretende contratar, observados os requisitos previstos no inciso XXIII do caput do art. 6º e § 1º do art. 40 da Lei Federal nº 14.133, de 2021, bem como o prescrito no art. 336 e seguintes deste Decreto.
 
 **I -** definição do objeto, incluídos sua natureza, os quantitativos, o prazo do contrato e, se for o caso, a possibilidade de sua prorrogação; (Revogado)
 
@@ -682,6 +850,10 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 **XIV -** avaliação da necessidade de inserir como obrigação do contratado a execução de logística reversa;
 
 **XV -** formas, condições e prazos de pagamento, bem como o critério de reajuste, quando for o caso.
+
+**§ 2º** O termo de referência deverá ser elaborado pelo órgão ou entidade demandante, podendo ser auxiliado por outros órgãos ou entidades da Administração Pública com expertise relativa ao objeto que se pretende contratar. (Revogado)
+
+**§ 3º** O termo de referência deverá ser devidamente aprovado pela autoridade máxima do órgão ou entidade demandante ou a quem ela delegar, por meio de despacho motivado, indicando os elementos técnicos fundamentais que o apoiam, bem como os elementos contidos no orçamento estimativo e no cronograma físico-financeiro de desembolso, se for o caso.
 
 **Seção III**<br>
 
@@ -885,6 +1057,8 @@ Disposições Gerais
 **III -** prestação de serviços; ou
 
 **IV -** realização de obras.
+
+**Art. 39.** A ordem cronológica de exigibilidade terá como marco inicial, para efeito de inclusão do crédito na sequência de pagamentos, a liquidação de despesa.
 
 **§ 1º** O critério disposto no caput não se aplica aos casos em que a obrigação de pagamento for exigível antecipadamente, nos termos deste Regulamento, sem prejuízo da ordem cronológica por categoria contratual.
 
@@ -1704,6 +1878,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **II -** no contrato a ser celebrado pelo consórcio vencedor.
 
+**§ 2º** No consórcio de empresas brasileiras e estrangeiras, a liderança caberá, obrigatoriamente, à empresa brasileira, observado o disposto no inciso II do caput deste artigo. (Revogado)
+
 **§ 3º** O licitante vencedor fica obrigado a promover, antes da celebração do contrato, a constituição e o registro do consórcio, nos termos do compromisso referido no inciso I do caput, devendo comprovar o arquivamento na Junta Comercial e a inscrição no Cadastro Nacional de Pessoa Jurídica – CNPJ.
 
 **§ 4º** A substituição de consorciado deverá ser expressamente autorizada pelo órgão ou entidade contratante.
@@ -2059,6 +2235,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **III -** indicar os membros da comissão especial, que no caso de projetos de engenharia e/ou arquitetura poderá ser composta por arquitetos e urbanistas e/ou engenheiros, agentes públicos ou não;
 
+**IV -** indicar como presidente da comissão especial servidor efetivo ou empregado público dos quadros permanentes da Administração Pública; (Revogado)
+
 **V -** estabelecer que a decisão da comissão especial é soberana;
 
 **VI -** no caso de concurso para a contratação de projetos exigir, conforme os arts. 513 ao 526 deste Regulamento, a adoção preferencial da Modelagem da Informação da Construção (Building Information Modelling - BIM) ou tecnologias e processos integrados similares ou mais avançados que venham a substituí-la, para entrega dos projetos a serem contratados.
@@ -2209,9 +2387,15 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **Art. 149.** São competentes para autorizar a inexigibilidade e a dispensa de licitação as autoridades máximas dos órgãos e entidades públicas, admitida a delegação
 
+**§ 1º** Aplica-se o disposto no art. 71 da Lei Federal nº 14.133, de 2021, no que couber, aos processos de contratação direta.
+
+**§ 2º** A autoridade máxima do órgão ou entidade pública contratante deverá designar agente público responsável por instruir e conduzir o procedimento para contratação direta, observando o disposto no art. 7º da Lei Federal n º 14.133, de 2021.
+
 **Art.150.** Na contratação direta por inexigibilidade ou por dispensa de licitação, quando não for possível estimar o valor do objeto na forma estabelecida no art. 23 da Lei Federal nº 14.133, de 2021, o contratado deverá comprovar previamente que os preços estão em conformidade com os praticados em contratações semelhantes de objetos de mesma natureza, por meio da apresentação de notas fiscais emitidas para outros contratantes no período de até 1 (um) ano anterior à data da contratação pela Administração, ou por outro meio idôneo.
 
 **Art. 151.** Nas hipóteses de inexigibilidade e de dispensa de licitação para a aquisição de bens ou para a contratação de serviços por mais de um órgão ou entidade, poderá ser utilizado o sistema de registro de preços, na forma prevista na Seção IV, do Capítulo XVII, do Título I, deste Regulamento.
+
+**Parágrafo único.** O registro de preços também poderá ser utilizado na hipótese de contratação direta, por inexigibilidade de licitação e por um único órgão ou entidade, para cumprimento de decisão judicial na área da saúde.
 
 **Art.152.** Fica dispensada a análise jurídica dos processos de contratação direta nas hipóteses previamente definidas por ato do Procurador-Geral do Estado do Paraná, nos termos do §5º, do art. 53 da Lei Federal n.º 14.133, de 2021.
 
@@ -2283,6 +2467,8 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **III -** bens e serviços especiais, incluídos os serviços de engenharia.
 
+**§ 4º** Poderá ser afastado o procedimento de dispensa eletrônica quando sua utilização se mostrar desvantajosa para a Administração em razão do baixo valor da contratação comparado ao custo administrativo ou duração do processo ou outra circunstância devidamente justificada pelo órgão ou entidade.
+
 CAPÍTULO XI<br>
 **DO RELATÓRIO FINAL COM INFORMAÇÕES SOBRE A**
 
@@ -2328,11 +2514,33 @@ CAPÍTULO XI<br>
 
 **VII -** as sanções, glosas e extinção do contrato.
 
+**Art.165.** O termo de referência, além dos elementos descritos no art. 19 deste Regulamento, conterá os elementos necessários à gestão do contrato, incluindo: (Revogado)
+
 **I -** cronograma de execução física com os principais serviços ou bens que a compõem e a previsão estimada do desembolso financeiro para cada etapa ou fase que detalha a solução a ser contratada;
+
+**II -** indicação da área gestora do contrato; (Revogado)
+
+**III -** fixação de critérios de avaliação dos serviços prestados; (Revogado)
+
+**IV -** quantificação ou estimativa prévia do volume da solução demandada para planejamento e gestão das necessidades da contratante; (Revogado)
+
+**V -** garantia de inspeções e diligências, quando aplicável, e sua forma de exercício; (Revogado)
+
+**VI -** termo de compromisso e de confidencialidade, contendo declaração de manutenção de sigilo e ciência das normas de segurança do contratante a ser assinada pela contratada, devendo exigir-se que a contratada obtenha esse compromisso junto aos seus funcionários, diretamente envolvidos na contratação; (Revogado)
+
+**VII -** definição de mecanismos formais, em meio físico ou digital, de comunicação a serem utilizados para troca de informações entre o contratante e a contratada; (Revogado)
+
+**VIII -** exigência ou não de garantia contratual, na forma do Capítulo II do Título III da Lei Federal n.º 14.133, de 2021; (Revogado)
+
+**IX -** a análise de riscos conhecidos. (Revogado)
 
 **Art. 166.** O pagamento a ser dispendido pelo contratante deverá ser, preferencialmente, por resultados.
 
+**§ 1º** O termo de referência deverá definir o modelo de execução que contemple pagamento de resultados, de forma que o contratado seja remunerado pela entrega de produtos e serviços e não pela alocação de postos de trabalho; (Revogado)
+
 **§ 2º** Excepcionalmente, será admitido o pagamento por hora trabalhada ou por posto de serviço, quando as características do objeto não o permitirem ou as condições forem mais vantajosas para a Administração, hipótese em que deve estar prévia e adequadamente justificada nos respectivos processos.
+
+**§ 3º** No termo de referência deverá constar, objetivamente, os parâmetros para a avaliação da conformidade e a mensuração dos produtos e serviços entregues. (Revogado)
 
 **§ 4º** Para os fins do disposto no caput deste artigo poderá ser contemplado mecanismo contratual de redução do pagamento por meio de Instrumento de Medição de Resultados - IMR quando, apesar da utilidade da solução entregue, não forem atingidas as metas ou índices de qualidade estabelecidos.
 
@@ -2622,7 +2830,115 @@ CAPÍTULO XI<br>
 
 **DAS PRÁTICAS CONTÍNUAS E PERMANENTES DE CONTROLE PREVENTIVO**
 
+**Art. 185.** Os órgãos da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná deverão adotar todas as condutas necessárias para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de: (Revogado)
+
+**I -** obter a excelência nos resultados das contratações celebradas; (Revogado)
+
+**II -** evitar inexecuções contratuais que possam comprometer os objetivos de gestão pretendidos; (Revogado)
+
+**III -** evitar sobrepreço e superfaturamento quando das execuções contratuais; (Revogado)
+
+**IV -** prevenir e reprimir práticas corruptas, práticas fraudulentas, práticas colusivas ou práticas obstrutivas nos processos de contratação pública; (Revogado)
+
+**V -** garantir que a contratação pública constitua efetivo instrumento de fomento da sustentabilidade em suas dimensões ambiental, social e econômica; (Revogado)
+
+**VI -** realizar o gerenciamento dos riscos das licitações e das contratações; (Revogado)
+
+**VII -** reduzir os riscos a que estão sujeitas as licitações e as contratações, como, dentre outros: (Revogado)
+
+**a)** identificação incorreta, imprecisa ou insuficiente da necessidade pública a ser atendida com a contratação; (Revogado)
+
+**b)** descrição incorreta, imprecisa ou insuficiente do objeto da contratação; (Revogado)
+
+**c)** erros na elaboração do orçamento estimativo; (Revogado)
+
+**d)** definição incorreta ou inadequada dos requisitos de habilitação técnica ou de habilitação econômico-financeira; (Revogado)
+
+**e)** estabelecimento de condições de participação que restrinjam de modo injustificado o universo de potenciais licitantes; (Revogado)
+
+**f)** decisões ou escolhas sem a devida e suficiente motivação; (Revogado)
+
+**g)** definição incorreta, imprecisa ou insuficiente dos encargos contratuais; (Revogado)
+
+**h)** defeitos no controle da execução contratual ou no recebimento definitivo do objeto. (Revogado)
+
 **Parágrafo único.** O descumprimento das obrigações previstas nos incisos I a IV do caput deste artigo poderá culminar na aplicação das sanções aos agentes públicos responsáveis pela gestão de riscos, assegurado o devido processo legal, sem prejuízo da responsabilização penal, civil e por improbidade administrativa.
+
+**Art. 186.** Será realizado o gerenciamento dos riscos envolvidos em todas as etapas do processo da contratação. (Revogado)
+
+**§ 1º** O gerenciamento dos riscos de que trata o caput tem por objetivos: (Revogado)
+
+**I -** aumentar a probabilidade de atingimento dos objetivos estratégicos e operacionais pretendidos por intermédio da execução contratual; (Revogado)
+
+**II -** fomentar uma gestão proativa de todas as etapas do processo da contratação; (Revogado)
+
+**III -** atentar para a necessidade de se identificarem e tratarem todos os riscos que possam comprometer a qualidade dos processos de contratação; (Revogado)
+
+**IV -** facilitar a identificação de oportunidades e ameaças que possam comprometer as licitações e a execução dos contratos; (Revogado)
+
+**V -** prezar pela conformidade legal e normativa dos processos de contratação; (Revogado)
+
+**VI -** aprimorar os mecanismos de controle da contratação pública; (Revogado)
+
+**VII -** estabelecer uma base confiável para a tomada de decisão e para o planejamento das contratações; (Revogado)
+
+**VIII -** alocar e utilizar eficazmente os recursos para o tratamento de riscos a que estão sujeitas as licitações e as execuções contratuais; (Revogado)
+
+**IX -** aumentar a capacidade de planejamento eficaz e eficiente das contratações por intermédio do controle dos níveis de risco. (Revogado)
+
+**§ 2º** O gerenciamento dos riscos poderá ser dispensado, mediante justificativa, nos casos envolvendo contratação de objetos de baixo valor ou baixa complexidade. (Revogado)
+
+**§ 3º** O nível de detalhamento e de aprofundamento do gerenciamento dos riscos será proporcional à complexidade, relevância e valor significativo do objeto da contratação. (Revogado)
+
+**§ 4º** O principal objetivo do gerenciamento dos riscos é avaliar as incertezas e prover opções de resposta que representem as melhores decisões relacionadas com a excelência das licitações e das execuções contratuais. (Revogado)
+
+**§ 5º** Os riscos serão avaliados de acordo com a seguinte escala de probabilidade: (Revogado)
+
+**I -** raro: acontece apenas em situações excepcionais; não há histórico conhecido do evento ou não há indícios que sinalizem sua ocorrência; (Revogado)
+
+**II -** pouco provável: o histórico conhecido aponta para baixa frequência de ocorrência no prazo associado ao objetivo; (Revogado)
+
+**III -** provável: repete-se com frequência razoável no prazo associado ao objetivo ou há indícios que possa ocorrer nesse horizonte; (Revogado)
+
+**IV -** muito provável: repete-se com elevada frequência no prazo associado ao objetivo ou há muitos indícios que ocorrerá nesse horizonte; (Revogado)
+
+**V -** praticamente certo: ocorrência quase garantida no prazo associado ao objetivo. (Revogado)
+
+**§ 6º** Os riscos serão avaliados de acordo com a seguinte escala de impacto: (Revogado)
+
+**I -** muito baixo: compromete minimamente o atingimento do objetivo; para fins práticos, não altera o alcance do objetivo/resultado; (Revogado)
+
+**II -** baixo: compromete em alguma medida o alcance do objetivo, mas não impede o alcance da maior parte do objetivo/resultado; (Revogado)
+
+**III -** médio: compromete razoavelmente o alcance do objetivo/resultado; (Revogado)
+
+**IV -** alto: compromete a maior parte do atingimento do objetivo/resultado; (Revogado)
+
+**V -** muito alto: compromete totalmente ou quase totalmente o atingimento do objetivo/resultado. (Revogado)
+
+**§ 7º** Após a avaliação, o tratamento dos riscos deve contemplar as seguintes providências: (Revogado)
+
+**I -** identificar as causas e consequências dos riscos priorizados; (Revogado)
+
+**II -** levantadas as causas e consequências, registrar as possíveis medidas de resposta ao risco; (Revogado)
+
+**III -** avaliar a viabilidade da implantação dessas medidas (custo-benefício, viabilidade técnica, tempestividade, efeitos colaterais do tratamento etc); (Revogado)
+
+**IV -** decidir quais medidas de resposta ao risco serão implementadas; (Revogado)
+
+**V -** elaborar plano de implementação das medidas eleitas para resposta aos riscos identificados e avaliados. (Revogado)
+
+**§ 8º** O gerenciamento de riscos materializa-se no documento denominado Mapa de Riscos, que será elaborado de acordo com a probabilidade e com o impacto de cada risco identificado, por evento significativo, e deve ser atualizado e juntado aos autos do processo de contratação, pelo menos: (Revogado)
+
+**I -** ao final da elaboração do estudo técnico preliminar; (Revogado)
+
+**II -** ao final da elaboração do projeto de que trata o inciso LXXXVIII do art. 2º deste Regulamento; (Revogado)
+
+**III -** após a fase de seleção do fornecedor; e (Revogado)
+
+**IV -** após eventos relevantes, durante a gestão do contrato pelos servidores responsáveis pela fiscalização. (Revogado)
+
+**Art. 187.** A responsabilidade pelo gerenciamento de riscos compete aos agentes públicos responsáveis pelo planejamento da contratação. (Revogado)
 
 **Art. 188.** As contratações públicas sujeitam-se às seguintes linhas de defesa:
 
@@ -2820,11 +3136,17 @@ CAPÍTULO XI<br>
 
 **§ 4º** Se não houver retratação, o pedido de reconsideração se converterá em recurso, que ficará retido e será apreciado quando do julgamento do processo.
 
+**Art. 204.** Finda a instrução, o acusado poderá apresentar alegações finais em 15 dias úteis, contados de sua intimação.
+
+**Art. 205.** Transcorrido o prazo previsto no art. 204 deste Regulamento, a Comissão Processante elaborará relatório, no prazo de 15 dias úteis, no qual mencionará os fatos imputados, os dispositivos legais e regulamentares infringidos, as penas a que está sujeito o infrator, as peças principais dos autos, analisará as manifestações da defesa e indicará as provas em que se baseou para formar sua convicção, fazendo referência às folhas do processo onde se encontram.
+
 **§ 1º** O relatório será sempre conclusivo quanto à inocência ou à responsabilidade do licitante ou contratado e informará, quando for o caso, se houve falta capitulada como crime e se houve danos aos cofres públicos, sugerindo à autoridade julgadora a remessa de cópia do processo ao setor competente para as providências cabíveis.
 
 **§ 2º** O relatório poderá, ainda, propor a absolvição por insuficiência de provas quanto à autoria e ou materialidade.
 
 **§ 3º** O relatório poderá conter sugestões sobre medidas que podem ser adotadas pela Administração, objetivando evitar a repetição de fatos ou irregularidades semelhantes aos apurados no Processo.
+
+**§ 4º** O Processo Administrativo, com o relatório da Comissão, será remetido para deliberação da autoridade competente.
 
 **§ 5º** Apresentado o relatório, a comissão ficará à disposição da autoridade responsável pela instauração do processo para prestação de qualquer esclarecimento necessário.
 
@@ -2835,6 +3157,8 @@ CAPÍTULO XI<br>
 **Seção III**<br>
 
 **Prova Emprestada**
+
+**§ 8º** Quando o relatório da Comissão Processante sugerir a aplicação da sanção prevista no inciso IV do caput do art. 156 da Lei Federal nº 14.133, de 2021, os autos serão submetidos à análise jurídica da PGE, ou do integrante da Carreira dos Advogados do Estado, em extinção, antes da remessa para deliberação da autoridade competente.
 
 **Seção III**<br>
 
@@ -3001,6 +3325,8 @@ CAPÍTULO XI<br>
 
 **IV -** quando do julgamento do de apuração de responsabilidade.
 
+**Art. 222.** Os atos previstos como infrações administrativas na Lei Federal nº 14.133, de 2021, ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei Federal nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade competente definidos na lei anticorrupção.
+
 **Art. 223.** Os órgãos e entidades da Administração Pública do Estado do Paraná deverão, no prazo máximo 15 (quinze) dias úteis, contados da data da aplicação da sanção da qual não caiba mais recurso, informar e manter atualizados os dados relativos às sanções por eles aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e Suspensas (Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep), instituídos no âmbito do Poder Executivo federal e no Sistema Gestão de Materiais e Serviços – GMS.
 
 **Seção IX**<br>
@@ -3091,7 +3417,11 @@ CAPÍTULO XI<br>
 
 **Art. 235.** O edital deverá conter as exigências de habilitação, em conformidade com o Capítulo VI do Título II da Lei Federal n.º 14.133, de 2021, exigências específicas de qualificação técnica, regras da contratação, valores fixados para remuneração por categoria de atuação, minuta de termo contratual ou instrumento equivalente e modelos de declarações.
 
+**Parágrafo único.** O edital poderá vedar, restringir ou estabelecer condições para a subcontratação parcial do objeto.
+
 **Art. 236.** O interessado que atender a todos os requisitos previstos no edital de credenciamento, se habilitado, será credenciado no órgão ou entidade contratante, encontrando-se apto a ser contratado para executar o objeto quando convocado.
+
+**§ 1º** O resultado do credenciamento será publicado no Portal Nacional de Contratações Públicas – PNCP e no sítio eletrônico oficial do Estado do Paraná e do órgão ou entidade contratante em prazo não superior a cinco dias úteis.
 
 **§ 2º** Caberá recurso, com efeito suspensivo, nos casos de habilitação ou inabilitação no cadastramento para o credenciamento, no prazo de 5 (cinco) dias úteis, contados da data da publicação, na forma do §1º deste artigo.
 
@@ -3191,6 +3521,10 @@ CAPÍTULO XI<br>
 
 **Art. 249.** A contratação decorrente do credenciamento obedecerá às regras da Lei Federal n.º 14.133, de 2021, deste Regulamento e dos termos da minuta do instrumento contratual/ordem de serviço, anexa ao respectivo edital.
 
+**§ 1º** A fixação da vigência dos contratos decorrentes do credenciamento será estabelecida no edital, observando-se as normas do Capítulo V do Título III da Lei Federal nº 14.133, de 2021.
+
+**§ 2º** Os contratos decorrentes de credenciamento poderão ser alterados, observado o disposto no art. 124 da Lei Federal nº 14.133, de 2021.
+
 **Art. 250.** A Administração convocará o credenciado no prazo definido no edital de credenciamento, para assinar ou retirar o instrumento contratual, dentro das condições estabelecidas na legislação e no edital, e dar início à execução do serviço, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nos arts. 156 e seguintes da Lei Federal n.º 14.133, de 2021 e no edital de credenciamento.
 
 **Parágrafo único.** O credenciado contratado deverá indicar e manter preposto, aceito pelo órgão ou entidade contratante, para representá-lo na execução do contrato.
@@ -3227,7 +3561,17 @@ CAPÍTULO XI<br>
 
 **III -** tempo e valores estimados de contratação, incluindo os elementos técnicos sobre os quais estiverem apoiados e o memorial de cálculo;
 
+**IV -** número de credenciados necessários para a realização do serviço ou fornecimento de bens;
+
+**V -** cronograma de atividades, com previsão das datas de início e de conclusão dos trabalhos ou da entrega dos bens;
+
+**VI -** localidade/região em que será realizada a execução do serviço ou entrega dos bens.
+
 **§ 2º** As demandas deverão seguir, necessariamente, os parâmetros do objeto a ser executado e exigências de qualificação definidos pelo edital de credenciamento às quais se referem.
+
+**§ 3º** As demandas, para a hipótese do caput deste artigo, caso não se pretenda a convocação, ao mesmo tempo, de todos os credenciados para a execução do serviço ou fornecimento do bem, serão providas por meio de critério objetivo estipulado no edital, admitindo-se o sorteio, para conferir tratamento igualitário entre os credenciados, observadas as peculiaridades do objeto da contratação.
+
+**I -** os credenciados serão chamados para executar o objeto de acordo com sua posição na lista a que se refere o §2º deste artigo; (Revogado)
 
 **II -** o credenciado só será chamado para executar novo objeto após os demais credenciados que já estejam na lista forem chamados;
 
@@ -3235,9 +3579,163 @@ CAPÍTULO XI<br>
 
 **IV -** o órgão ou entidade contratante observará, quando da alocação da demanda, as condições técnicas dos credenciados e do serviço, bem como a localidade ou região onde serão executados os trabalhos.
 
+**§ 4º** É vedada a indicação, pelo órgão ou entidade contratante, de credenciado para atender demandas.
+
+**§ 5º** O edital definirá a metodologia de prestação de serviços ou fornecimento de bens, incluindo a sistemática de convocação dos interessados para distribuição das demandas.
+
+**§ 6º** Concluído o credenciamento e ao surgir a necessidade de contratação, os credenciados serão comunicados por meio eletrônico da sessão pública do sorteio das demandas. (Revogado)
+
+**§ 7º** A comunicação da sessão de sorteio ou a convocação geral de todos os credenciados para a realização do serviço ou fornecimento do bem deverá apresentar o seguinte: (Revogado)
+
+**I -** descrição da demanda; (Revogado)
+
+**II -** tempo, hora ou fração e valores estimados para a contratação; (Revogado)
+
+**III -** número de credenciados necessários; (Revogado)
+
+**IV -** cronograma de atividades, com previsão das datas de início e de conclusão dos trabalhos; (Revogado)
+
+**V -** localidade/região onde será realizado o serviço. (Revogado)
+
+**§ 8º** O prazo mínimo de antecedência para a comunicação da realização da sessão do sorteio ou da convocação de todos os credenciados será de 3 (três) dias úteis. (Revogado)
+
+**§ 9º** O credenciado que se declarar impedido de atender às demandas deverá solicitar seu descredenciamento em até 1 (um) dia útil antes do início da sessão de sorteio, sendo seu deferimento automático. (Revogado)
+
+**§ 10.** Não há óbice que ao se descredenciar na forma descrita no §9º deste artigo, o interessado, em momento oportuno, requeira novo credenciamento para o mesmo ou outro objeto a ser contratado. (Revogado)
+
+**§ 11.** É condição indispensável para a participação na sessão de sorteio ou para atender à convocação geral que os credenciados estejam cumprindo as condições de habilitação do credenciamento, podendo o agente de contratação ou a comissão especial de credenciamento designada exigir do credenciado a comprovação documental do atendimento das exigências de habilitação, observando o seguinte: (Revogado)
+
+**I -** serão exigidos os documentos relativos à regularidade fiscal, em qualquer caso, somente como requisito para a contratação; (Revogado)
+
+**II -** para a comprovação de regularidade fiscal e trabalhista das microempresas e as empresas de pequeno porte será observado o disposto nos artigos 42 e 43 da Lei Complementar Federal nº 123, de 2006; (Revogado)
+
+**III -** o comparecimento à sessão pública de sorteio é facultativo; (Revogado)
+
+**IV -** o órgão ou entidade contratante pode, em virtude do interesse público, devidamente justificado, cancelar total ou parcialmente a sessão de sorteio ou a convocação geral de todos os credenciados; (Revogado)
+
+**V -** as demandas cuja sessão tenha sido cancelada poderão ser submetidas a novo sorteio, ou à convocação de todos os credenciados, em data a ser estabelecida e comunicada a todos os credenciados por meio eletrônico. (Revogado)
+
+**§ 12.** É vedada a indicação, pelo órgão ou entidade contratante, de credenciado para atender demandas. (Revogado)
+
+**§ 13.** Após a realização do sorteio, todos os presentes assinarão a ata do evento. (Revogado)
+
+**§ 14.** A ata contendo o resultado da sessão será divulgada no sítio eletrônico oficial do Estado do Paraná e do órgão ou entidade licitante após o seu encerramento. (Revogado)
+
+**§ 15.** Verificando-se após a realização do sorteio qualquer impedimento para que o credenciado seja contratado para o serviço com que foi contemplado, será refeita a lista na ordem do sorteio para aquela demanda específica com a exclusão do impedido. (Revogado)
+
+**§ 16.** Encerrada a seção e elaborada a lista dos credenciados por ordem de sorteio, o processo será encaminhado à autoridade superior que poderá: (Revogado)
+
+**I -** determinar o retorno dos autos para saneamento de irregularidades; (Revogado)
+
+**II -** revogar o procedimento de credenciamento por motivo de conveniência e oportunidade; (Revogado)
+
+**III -** proceder à anulação do procedimento de credenciamento, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável; (Revogado)
+
+**IV -** homologar o procedimento para o credenciamento. (Revogado)
+
+**§ 17.** Os contratos terão sua execução iniciada mediante a emissão da ordem de serviço ou outro instrumento contratual congênere, devendo os trabalhos serem desenvolvidos na forma estabelecida no edital, observada a Lei Federal n.º 14.133, de 2021 e este Regulamento. (Revogado)
+
+**§ 18.** A ordem de serviço descreverá, no mínimo, a demanda específica a ser executada, relacionando: (Revogado)
+
+**I -** descrição da demanda; (Revogado)
+
+**II -** tempo, horas ou fração e valores de contratação; (Revogado)
+
+**III -** credenciados e/ou serviços necessários; (Revogado)
+
+**IV -** cronograma de atividade, com indicação das datas de início e conclusão dos trabalhos; (Revogado)
+
+**V -** localidade/região em que será realizado o serviço. (Revogado)
+
+**§ 19.** O objeto do contrato deverá ter como limite de gastos o tempo, horas ou fração e o prazo definido na demanda e a localidade para a qual o credenciado foi sorteado, para cada tipo de objeto, conforme o caso. (Revogado)
+
+**§ 20.** O contratado deve apresentar, logo após a assinatura ou retirada do instrumento contratual, e a critério do órgão ou entidade contratante, planejamento dos trabalhos para confirmar a utilização da estimativa do tempo e do serviço contratado. (Revogado)
+
+**§ 21.** O edital poderá vedar, restringir ou estabelecer condições para a subcontratação parcial do objeto. (Revogado)
+
+**§ 22.** A fixação da vigência dos contratos decorrentes do credenciamento, quando couber, deverá levar em consideração o prazo efetivo para execução do objeto, disciplinado no edital. (Revogado)
+
+**§ 23.** Os contratos decorrentes do credenciamento poderão ser prorrogados, desde que justificadamente, pelo prazo necessário à conclusão do objeto contratado. (Revogado)
+
+**§ 24.** Nas alterações unilaterais, na forma da Lei Federal n.º 14.133, de 2021, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem no objeto. (Revogado)
+
 **Subseção II**<br>
 
 **Contratação Com Seleção a Critério de Terceiros**
+
+**Art. 257A.** Caso seja adotado o critério do sorteio como mecanismo de distribuição igualitário das demandas, serão observadas as regras constantes no presente dispositivo.
+
+**§ 1º** Deverá ser formada lista para ordem de chamada para execução de cada objeto, observando-se o critério da rotatividade e os seguintes requisitos:
+
+**I -** os credenciados serão chamados para executar o objeto de acordo com sua posição na lista;
+
+**II -** o credenciado só será chamado para executar novo objeto após os demais credenciados que já estejam na lista forem chamados;
+
+**III-** a qualquer tempo um interessado poderá requerer seu credenciamento e, se ocorrer após o sorteio, será posicionado logo após o(s) credenciado(s) com menor número de demandas;
+
+**IV-** o órgão ou entidade contratante observará, quando da alocação da demanda, as condições técnicas dos credenciados e do serviço, bem como a localidade ou região onde serão executados os trabalhos.
+
+**§ 2º** As demandas, se heterogêneas, serão apresentadas em listas específicas por objeto a ser contratado, seguindo a ordem iniciada no primeiro sorteio do exercício.
+
+**§ 3º** Concluído o credenciamento e ao surgir à necessidade de contratação, os credenciados serão comunicados por meio eletrônico da sessão pública do sorteio das demandas.
+
+**§ 4º** A comunicação da sessão de sorteio para a realização do serviço ou fornecimento do bem deverá apresentar o seguinte:
+
+**I -** descrição da demanda;
+
+**II -** tempo, hora ou fração e valores estimados para a contratação;
+
+**III -** número de credenciados necessários;
+
+**IV -** cronograma de atividades, com previsão das datas de início e de conclusão dos trabalhos;
+
+**V -** localidade/região onde será realizado o serviço.
+
+**§ 5º** O prazo mínimo de antecedência para a comunicação da realização da sessão do sorteio dos credenciados será de três dias úteis.
+
+**§ 6º** O credenciado que se declarar impedido de atender às demandas deverá solicitar seu descredenciamento em até um dia útil antes do início da sessão de sorteio, sendo seu deferimento automático.
+
+**§ 7º** Não há óbice que ao se descredenciar na forma descrita no § 6º deste artigo, o interessado, em momento oportuno, requeira novo credenciamento para o mesmo ou outro objeto a ser contratado.
+
+**§ 8º** É condição indispensável para a participação na sessão de sorteio que os credenciados estejam cumprindo as condições de habilitação do credenciamento, podendo o agente de contratação ou a comissão especial de credenciamento designada exigir do credenciado a comprovação documental do atendimento das exigências de habilitação, observando o seguinte:
+
+**I -** serão exigidos os documentos relativos à regularidade fiscal, em qualquer caso, somente como requisito para a contratação;
+
+**II -** para a comprovação de regularidade fiscal e trabalhista das microempresas e as empresas de pequeno porte será observado o disposto nos arts. 42 e 43 da Lei Complementar Federal nº 123, de 2006;
+
+**III -** o comparecimento à sessão pública de sorteio é facultativo;
+
+**IV -** o órgão ou entidade contratante pode, em virtude do interesse público, devidamente justificado, cancelar total ou parcialmente a sessão de sorteio;
+
+**V -** as demandas cuja sessão tenha sido cancelada poderão ser submetidas a novo sorteio, em data a ser estabelecida e comunicada a todos os credenciados por meio eletrônico.
+
+**§ 9º** Após a realização do sorteio, todos os presentes assinarão a ata do evento.
+
+**§ 10.** A ata contendo o resultado da sessão será divulgada no sítio eletrônico oficial do Estado do Paraná e do órgão ou entidade licitante após o seu encerramento.
+
+**§ 11.** Verificando-se após a realização do sorteio qualquer impedimento para que o credenciado seja contratado para o serviço com que foi contemplado, será refeita a lista na ordem do sorteio para aquela demanda específica com a exclusão do impedido.
+
+**§ 12.** Encerrada a seção e elaborada a lista dos credenciados por ordem de sorteio, o processo será encaminhado à autoridade superior que poderá:
+
+**I -** determinar o retorno dos autos para saneamento de irregularidades;
+
+**II -** revogar o procedimento de credenciamento por motivo de conveniência e oportunidade;
+
+**III -** proceder à anulação do procedimento de credenciamento, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável;
+
+**IV -** homologar o procedimento para o credenciamento.
+
+**§ 13.** No caso de utilização de ordem de serviço, o documento descreverá, no mínimo, a demanda específica a ser executada, relacionando:
+
+**I -** descrição da demanda;
+
+**II-** tempo, horas ou fração e valores de contratação;
+
+**III-** credenciados e/ou serviços necessários;
+
+**IV-** cronograma de atividade, com indicação das datas de início e conclusão dos trabalhos;
+
+**V-** localidade/região em que será realizado o serviço.
 
 **Subseção II**<br>
 
@@ -3563,6 +4061,8 @@ CAPÍTULO XI<br>
 
 **§ 3º** O prazo de publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser reduzido para prazo não inferior a dois dias úteis quando houver solicitação de urgência pelo órgão demandante.
 
+**§ 4º** Para procedimentos iniciados pelo órgão gerenciador, este terá a atribuição de confeccionar o ETP, podendo exigir dos órgãos participantes o preenchimento de apenas alguns dos itens do art. 15 deste Decreto, ou ainda a simples declaração de adesão integral ao ETP.
+
 **§ 3º** O prazo de publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser reduzido para prazo não inferior a dois dias úteis quando houver solicitação de urgência pelo órgão demandante.
 
 **§ 1º** Os órgãos gerenciadores, juntamente com a Casa Civil, definirão os objetos considerados estruturais.
@@ -3585,6 +4085,8 @@ CAPÍTULO XI<br>
 
 **IV -** a fase do processo licitatório ou de contratação direta em andamento e a data provável da sua conclusão.
 
+**§ 4º** Para procedimentos iniciados pelo órgão gerenciador, este terá a atribuição de confeccionar o ETP, podendo exigir dos órgãos participantes o preenchimento de apenas alguns dos itens do art. 15 deste Decreto, ou ainda a simples declaração de adesão integral ao ETP.
+
 **Subseção II**<br>
 
 **Dos Órgãos, Entidades Participantes**
@@ -3603,11 +4105,15 @@ CAPÍTULO XI<br>
 
 **VI -** cronograma de contratação.
 
+**§ 1º** O ETP também deverá ser encaminhado pelo órgão ou entidade interessado, quando o procedimento for por ele iniciado.
+
 **§ 2º** A pesquisa de mercado e cotações de preços, formando o preço máximo do bem ou serviço deverá ser realizada pelo órgão demandante na forma estabelecida neste Regulamento, quando o procedimento for por ele iniciado, devendo o órgão gerenciador ratificar os valores cotados.
 
 **§ 3º** Havendo alteração no quantitativo após a realização de procedimento público de intenção de registro de preços, o órgão gerenciador deverá analisar e revisar as cotações encaminhadas pelo órgão participante, levando em consideração a economia de escala.
 
 **Art. 294.** Compete ao órgão ou entidade participante:
+
+**I -** registrar o interesse em participar do registro de preços no Sistema GMS – Previsão de Consumo, informando estimativa de contratação, justificando a contratação e os quantitativos previstos, local de entrega, além de outros itens do ETP, quando solicitado pelo órgão gerenciador, e, quando couber, cronograma de contratação, especificações técnicas ou projeto, na forma do inciso LXXXVIII do art. 2º deste Regulamento, visando à instauração do procedimento licitatório;
 
 **II -** garantir que os atos relativos a sua inclusão no registro de preços estejam formalizados e aprovados pela autoridade competente, no prazo estabelecido pelo órgão gerenciador;
 
@@ -3633,9 +4139,35 @@ CAPÍTULO XI<br>
 
 **Art. 295.** O processo licitatório para o Sistema de Registro de Preços será realizado na modalidade de concorrência ou de pregão, preferencialmente eletrônicos, do tipo menor preço ou de maior desconto, nos termos da Lei Federal n.º 14.133, de 2021 e deste Regulamento.
 
+**Parágrafo único.** O sistema de registro de preços poderá, na forma deste Regulamento, ser utilizado nas hipóteses de inexigibilidade e de dispensa de licitação para a aquisição de bens ou para a contratação de serviços por mais de um órgão ou entidade. (Revogado)
+
+**Art. 296.** O processo licitatório será precedido de ampla pesquisa de mercado, nos moldes dos arts. 368 e 471 deste Regulamento.
+
+**I -** os preços existentes nos bancos de preços do Sistema GMS; (Revogado)
+
+**II -** os preços obtidos por outros órgãos ou entidades públicas; (Revogado)
+
+**III -** preços constantes de banco de preços e homepages; e (Revogado)
+
+**IV -** consulta ao aplicativo Menor Preço desenvolvido pelo Governo do Estado do Paraná ou a outra ferramenta que o substitua para se estabelecer o preço estimado ou de referência do objeto licitado, sem prejuízo do uso combinado de outras ferramentas para o mesmo objetivo. (Revogado)
+
+**§ 1º** No processo licitatório para contratação de obras e serviços de engenharia, o valor estimado será acrescido do percentual de Benefícios e Despesas Indiretas (BDI) de referência e dos Encargos Sociais (ES) cabíveis, conforme art. 471 deste Regulamento. (Revogado)
+
+**§ 2º** Deverá ser observado o intervalo temporal máximo de 6 (seis) meses entre a data das cotações e a divulgação do edital de licitação, e caso seja ultrapassado o referido intervalo temporal máximo, as cotações deverão ser atualizadas. (Revogado)
+
+**§ 3º** Excepcionalmente, mediante justificativa da autoridade competente, será admitida a pesquisa com menos de três preços. (Revogado)
+
+**§ 4º** Para a obtenção do resultado da pesquisa de preços, não poderão ser considerados os preços inexequíveis ou os excessivamente elevados, conforme critérios fundamentados e descritos no processo administrativo. (Revogado)
+
+**§ 5º** O responsável pela pesquisa deverá elaborar mapa de formação de preços que refletirá a pesquisa, a metodologia adotada e o resultado obtido. (Revogado)
+
 **§ 6º** Na licitação para registro de preços não é necessária a indicação de dotação orçamentária, que somente será exigida para a efetivação da contratação.
 
 **§ 7º** A licitação para o registro de preços para obras poderá prever que no mesmo contrato sejam adotados, simultaneamente e em serviços diversos, dois regimes de empreitada previstos em lei, conforme o § 2.º do art. 491 deste Regulamento.
+
+**§ 8º** Quando a pesquisa de preços for realizada com os fornecedores e prestadores de serviços, estes deverão receber solicitação formal para apresentação de cotação, preferencialmente por meio eletrônico. (Revogado)
+
+**§ 9º** Não serão admitidas estimativas de preços obtidas em sítios de leilão ou de intermediação de vendas. (Revogado)
 
 **§ 10.** O servidor responsável pela realização da pesquisa de preços deverá ser identificado nos autos do processo e assinar o mapa de formação de preços, responsabilizando-se pela pesquisa de preços realizada e pelo preço estabelecido no instrumento convocatório ou no instrumento oriundo de contratação direta.
 
@@ -3769,6 +4301,18 @@ CAPÍTULO XI<br>
 **Art. 307.** No caso de cancelamento da ata ou do registro do preço por iniciativa da Administração, será assegurado o contraditório e a ampla defesa.
 
 **Parágrafo único.** O fornecedor ou prestador será notificado por meio eletrônico para apresentar defesa no prazo de 5 (cinco) dias, a contar do recebimento da comunicação.
+
+**Art. 307A.** As quantidades previstas para os itens com preços registrados nas atas de registro de preços poderão ser remanejadas pelo órgão ou pela entidade gerenciadora entre os órgãos ou as entidades participantes.
+
+**§ 1º** O remanejamento de que trata o caput deste artigo somente será feito de órgão ou entidade participante para órgão ou entidade participante.
+
+**§ 2º** O órgão ou a entidade gerenciadora que tiver estimado as quantidades que pretende contratar será considerado participante para fins do remanejamento de que trata o caput deste artigo.
+
+**§ 3º** Para fins do disposto no caput deste artigo, competirá ao órgão ou à entidade gerenciadora autorizar o remanejamento solicitado, com a redução do quantitativo inicialmente informado pelo órgão ou pela entidade participante, desde que haja prévia anuência da autoridade competente do órgão ou da entidade que sofrer redução dos quantitativos informados.
+
+**§ 4º** Caso o remanejamento implique alteração do município em que será fornecido o bem ou prestado o serviço, caberá ao fornecedor beneficiário da ata de registro de preços, observadas as condições nela estabelecidas, optar pela aceitação ou não do fornecimento decorrente do remanejamento dos itens.
+
+**§ 5º** O remanejamento não poderá ser utilizado quando se tratar de obras e serviços de engenharia.
 
 **Subseção VI**<br>
 
@@ -4035,15 +4579,43 @@ CAPÍTULO XI<br>
 
 **Art. 334.** As licitações para aquisições de bens e prestação de serviços, inclusive as contratações diretas quando for o caso, deverão ser precedidas de estudo técnico preliminar e instruídas com termo de referência, na forma estabelecida neste Regulamento.
 
+**Parágrafo único.** O estudo técnico preliminar e o termo de referência deverão ser previamente aprovados pelas autoridades máximas dos órgãos ou entidades demandantes ou a quem elas delegarem competência, por meio de despacho motivado, atestando o alinhamento ao planejamento estratégico e ao plano de contratações anual, e deverá indicar: (Revogado)
+
+**I -** os elementos técnicos fundamentais que o apoiam; (Revogado)
+
+**II -** os elementos contidos no orçamento estimativo e no cronograma físico-financeiro de desembolso. (Revogado)
+
 **CAPÍTULO II**<br>
 
 **DO ESTUDO TÉCNICO PRELIMINAR**
+
+**Art. 335.** O estudo técnico preliminar deverá evidenciar o problema a ser resolvido e a sua melhor solução, de modo a permitir a avaliação da viabilidade técnica socioeconômica, sociocultural e ambiental da contratação, abordando todas as questões técnicas, mercadológicas e de gestão da contratação, e conterá os elementos do §1º do art. 18, da Lei Federal n º 14.133, de 2021.
+
+**§ 1º** O estudo técnico preliminar será elaborado com fundamento nos princípios da razoabilidade e da proporcionalidade, com aprofundamento e complexidade proporcionais às características da necessidade a ser atendida, e deverá conter ao menos os elementos previstos nos incisos I, IV, VI, VIII e XIII do art. 18, §1º da Lei Federal nº 14.133, de 2021, e, quando não contemplar os demais elementos, serão apresentadas as devidas justificativas.
+
+**§ 2º** Quando houver a possibilidade de mais de uma espécie de contratação com finalidade semelhante, a exemplo de compra, locação ou comodato de bens, o estudo técnico preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa.
+
+**§ 3º** Na realização do levantamento de mercado, que consiste na análise das alternativas possíveis para a contratação, à equipe de planejamento poderá:
+
+**I -** considerar contratações similares feitas por outros órgãos e entidades, com objetivo de identificar a existência de novas metodologias, tecnologias ou inovações que melhor atendam às necessidades da administração;
+
+**II-** realizar consulta, audiência pública ou diálogo transparente com potenciais contratadas, para coleta de contribuições.
+
+**§ 4º** Caso, após o levantamento de mercado, a quantidade de fornecedores for considerada restrita, deve-se verificar se os requisitos que limitam a participação são realmente indispensáveis, flexibilizando-os sempre que possível e de forma justificada.
+
+**§ 5º** Entende-se por contratações correlatas aquelas cujos objetos sejam similares ou correspondentes entre si e contratações interdependentes aquelas em que a execução da contratação tratada poderá afetar ou ser afetada por outras contratações da Administração Pública.
+
+**§ 6º** Ao final da elaboração dos ETP, deve-se avaliar a necessidade de classificá-los nos termos da Lei Federal nº 12.527, de 2011.
 
 **CAPÍTULO III**<br>
 
 **DO TERMO DE REFERÊNCIA**
 
+**Art. 336.** Constituem elementos do termo de referência, além dos enumerados no inciso XXIII do caput do art. 6º e § 1º do art. 40, ambos da Lei Federal nº 14.133, de 2021, e observado o disposto no art. 19 deste Decreto:
+
 **I -** justificativa a respeito do não parcelamento do objeto, se for o caso;
+
+**II -** a adequação orçamentária e compatibilidade com a lei de diretrizes orçamentárias e com o plano plurianual;
 
 **III -** sustentabilidade;
 
@@ -4054,6 +4626,56 @@ CAPÍTULO XI<br>
 **VI -** alteração subjetiva;
 
 **VII -** sanções administrativas;
+
+**VIII -** a marca e similaridade, quando for o caso;
+
+**IX -** a padronização, quando for o caso;
+
+**X-** avaliação da necessidade de inserir como obrigação do contratado a execução de logística reversa;
+
+**XI-** formas, condições e prazos de pagamento, bem como o critério de reajuste, quando for o caso;
+
+**XII-** a obrigação do contratado de manter, durante toda a execução do contrato, em compatibilidade com as obrigações por ele assumidas, todas as condições exigidas para a habilitação na licitação, ou para a qualificação, na contratação direta; e
+
+**XIII-** a obrigação do contratado cumprir as exigências de reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social e para aprendiz.
+
+**§ 1º** O termo de referência, além dos elementos descritos no caput deste artigo, conterá os elementos necessários à gestão do contrato, incluindo:
+
+**I -** cronograma de execução física com os principais serviços ou bens que a compõem e a previsão estimada do desembolso financeiro para cada etapa ou fase que detalha a solução a ser contratada;
+
+**II -** indicação da área gestora do contrato;
+
+**III -** fixação de critérios de avaliação dos serviços prestados;
+
+**IV -** quantificação ou estimativa prévia do volume da solução demandada para planejamento e gestão das necessidades da contratante;
+
+**V -** garantia de inspeções e diligências, quando aplicável, e sua forma de exercício;
+
+**VI -** termo de compromisso e de confidencialidade, contendo declaração de manutenção de sigilo e ciência das normas de segurança do contratante a ser assinada pela contratada, devendo exigir-se que a contratada obtenha esse compromisso junto aos seus funcionários, diretamente envolvidos na contratação;
+
+**VII -** definição de mecanismos formais, em meio físico ou digital, de comunicação a serem utilizados para troca de informações entre o contratante e a contratada;
+
+**VIII-** exigência ou não de garantia contratual, na forma do Capítulo II do Título III da Lei Federal n º 14.133, de 2021.
+
+**§ 2º** O termo de referência deverá definir o modelo de execução que priorize o pagamento por resultados, de forma que o contratado seja remunerado pela entrega de produtos e serviços e não pela alocação de postos de trabalho, admitindo-se, mediante justificativa, a adoção desse último parâmetro de forma isolada ou combinada com a remuneração por resultados.
+
+**§ 3º** No termo de referência deverá constar, objetivamente, os parâmetros para a avaliação da conformidade e a mensuração dos produtos e serviços entregues.
+
+**Art. 336A.** O termo de referência para manutenções de equipamentos deverá descrever de forma completa o equipamento que será objeto de manutenção, trazendo no mínimo os seguintes elementos:
+
+**I -** se o objeto consiste em manutenção preventiva e/ou corretiva;
+
+**II -** a periodicidade de realização das manutenções preventivas;
+
+**III -** o prazo para o atendimento das chamadas de manutenção corretiva;
+
+**IV -** se o serviço, conforme a natureza da manutenção e periodicidade consiste em serviço contínuo ou por escopo;
+
+**V -** a formação profissional do responsável técnico;
+
+**VI-** a forma de aquisição de peças, conforme justificativa de viabilidade e economicidade que conste nos autos.
+
+**VI-** O critério de adjudicação deverá ser preferencialmente por item, devendo ser justificado nos autos a adjudicação por lote.
 
 **Art. 337.** O termo de referência poderá contemplar, segundo os termos da legislação vigente e em correlação com os demais elementos da contratação, as seguintes disposições, sempre de forma justificada:
 
@@ -4096,6 +4718,8 @@ CAPÍTULO XI<br>
 **Seção II**<br>
 
 **Da Fundamentação da Contratação**
+
+**Art. 339.** As condições, requisitos e decisões serão objeto de motivação circunstanciada, com fundamento no estudo técnico preliminar, contemplando, no mínimo as razões:
 
 **I -** da necessidade da aquisição de bens ou contratação dos serviços; e
 
@@ -4511,6 +5135,8 @@ CAPÍTULO XI<br>
 
 **Do Orçamento Estimativo para Contratação de Bens e Serviços**
 
+**Art. 368.** No processo licitatório para aquisição de bens e contratação de serviços em geral, o valor estimado da contratação será definido com base no melhor preço aferido, observadas a potencial economia de escala e as peculiaridades do local de execução do objeto, por meio da utilização dos seguintes parâmetros, adotados de forma combinada ou não:
+
 **I -** a composição de custos unitários menores ou iguais à mediana do item correspondente no painel para consulta de preços, nos bancos de preços do Sistema GMS, ou no banco de preços em saúde disponíveis no Portal Nacional de Contratações Públicas (PNCP);
 
 **II -** os preços praticados em contratações similares feitas pela Administração Pública, em execução ou concluídas no período máximo de 1 (um) ano anterior à data da pesquisa, inclusive mediante sistema de registro de preços, observado o índice de atualização de preços correspondente;
@@ -4523,11 +5149,23 @@ CAPÍTULO XI<br>
 
 **VI -** os preços de tabelas oficiais.
 
+**§ 1º** A utilização dos parâmetros previstos nos incisos I a IV do caput deste artigo tem por função a elaboração de orçamento estimativo que possa servir de base para evitar sobrepreço, superfaturamento ou preço inexequível, e se dará da seguinte forma:
+
+**I -** deverão ser priorizados os parâmetros previstos nos incisos I e II do caput deste artigo;
+
+**II -** a pesquisa com fornecedores deverá ser realizada sempre que, a critério do órgão administrativo, puder contribuir efetivamente para a formação de preço que reflita a realidade de mercado;
+
+**III -** caso a pesquisa com fornecedores possa comprometer a celeridade e a eficiência do processo da contratação, poderá ser dispensada, mediante justificativa.
+
+**§ 2º** Nos casos dos incisos I, III, IV, V e VI do caput deste artigo, somente serão admitidos os preços cujas datas não ultrapassem seis meses da data da divulgação do edital, e caso seja ultrapassado o referido intervalo temporal máximo, as cotações deverão ser atualizadas.
+
 **§ 3º** Para a obtenção do valor estimado da contratação, serão utilizados como métodos a média, a mediana ou o menor dos valores obtidos na pesquisa de preços e previamente condensados no mapa de formação de preços, sempre de forma justificada, e desde que o cálculo incida sobre um conjunto de três ou mais preços, oriundos de um ou mais dos parâmetros de que trata os incisos I a VI do caput deste artigo.
 
 **§ 4º** Excepcionalmente, será admitida a obtenção do valor estimado da contratação prevista no §3º deste artigo com base em menos de três preços, desde que devidamente justificada nos autos pelo servidor responsável e aprovada pela autoridade competente.
 
 **§ 5º** Deverão ser desconsiderados para os fins do contido no §§3º e 4º deste artigo os valores inexequíveis, inconsistentes e os excessivamente elevados, conforme critérios fundamentados e descritos no processo administrativo.
+
+**§ 6º** Tanto a pesquisa de preços quanto a elaboração do mapa de formação de preços deverão ser realizadas e acostadas nos autos do processo por servidor devidamente identificado, o qual se responsabilizará pela veracidade das informações que serão inseridas no instrumento convocatório ou no instrumento oriundo de contratação direta.
 
 **§ 7º** O mapa de formação de preços, devidamente assinado pelo servidor mencionado no §6º, deste artigo deverá refletir a pesquisa de preços com os parâmetros e método adotados, além do resultado obtido e correspondente ao valor estimado da contratação.
 
@@ -4600,6 +5238,16 @@ CAPÍTULO XI<br>
 **Art. 376.** Os requisitos da contratação consistem nas exigências de diversas ordens a serem atendidas, objetivando, ao final, a aquisição do bem ou a prestação do serviço, dentre elas a exigência de fixação dos requisitos de habilitação necessários e suficientes à demonstração da capacidade do licitante e do contratado de realizar o objeto.
 
 **Art. 377.** Para a habilitação nas licitações e, no que couber, nas contratações diretas, a elaboração do termo de referência e do edital deverão observar as regras e documentação constantes no Capítulo VI do Título II da Lei Federal n.º 14.133, de 2021 e neste Regulamento.
+
+**Parágrafo único.** A documentação referida no caput deste artigo poderá ser: (Revogado)
+
+**I -** apresentada em original, por cópia ou por qualquer outro meio expressamente admitido pela Administração; (Revogado)
+
+**II -** substituída por registro cadastral emitido por órgão ou entidade pública, desde que previsto no edital e que o registro tenha sido feito em obediência ao disposto neste Regulamento; e (Revogado)
+
+**III -** dispensada, total ou parcialmente, nas contratações para entrega imediata, nas contratações em valores inferiores a 1/4 (um quarto) do limite para dispensa de licitação para compras em geral e nas contratações de produto para pesquisa e desenvolvimento até o valor de R$ 300 000,00 (trezentos mil reais). (Revogado)
+
+**Art. 378.** O termo de referência deverá prever que o contratado, durante toda a execução do contrato, em compatibilidade com as obrigações assumidas, deverá manter todas as condições de habilitação e qualificação exigidas na licitação. (Revogado)
 
 **Seção XIII**<br>
 
@@ -4682,6 +5330,12 @@ CAPÍTULO XI<br>
 **Capítulo IV**<br>
 
 **DAS REGRAS ESPECÍFICAS PARA A ELABORAÇÃO DE TERMO DE REFERÊNCIA PARA AQUISIÇÃO DE BENS**
+
+**Art. 382.** O termo de referência que precede e instrui a aquisição de bens, além dos elementos descritos nos arts. 19 e 336 deste Regulamento deverá conter, quando for o caso, os seguintes itens e informações:
+
+**I -** a indicação dos prazos e locais de entrega do produto e os critérios de aceitação do objeto;
+
+**II -** as condições de manutenção e assistência técnica, caso previsto.
 
 **III -** a padronização;
 
@@ -4793,15 +5447,29 @@ CAPÍTULO XI<br>
 
 **REGRAS ESPECÍFICAS PARA A ELABORAÇÃO DE TERMO DE REFERÊNCIA PARA PRESTAÇÃO DE SERVIÇOS**
 
+**Art. 391.** O termo de referência que precede e instrui a contratação para a prestação de serviços, além dos elementos descritos nos arts. 19 e 336 deste Regulamento deverá conter os seguintes itens e informações, no que couber:
+
+**I -** a justificativa da necessidade da contratação, dispondo, dentre outros, sobre: (Revogado)
+
+**a)** natureza do serviço; (Revogado)
+
+**b)** referências a estudos preliminares, se houver. (Revogado)
+
 **II -** a descrição detalhada dos serviços a serem executados, e das metodologias de trabalho, notadamente a necessidade, a localidade, o horário de funcionamento, com a definição da rotina de execução, evidenciando:
 
 **a)** a frequência e periodicidade;
+
+**b)** a ordem de serviço, quando couber;
 
 **c)** os procedimentos, metodologias e tecnologias a serem empregadas quando for o caso;
 
 **d)** os deveres e disciplina exigidos; e
 
 **e)** as demais especificações que se fizerem necessárias.
+
+**§ 1º** Na licitação de serviços de manutenção e assistência técnica, o edital deverá definir o local de realização dos serviços, admitida a exigência de deslocamento de técnico ao local da repartição ou a exigência de que o contratado tenha unidade de prestação de serviços em distância compatível com as necessidades da Administração. (Revogado)
+
+**III -** a justificativa da relação entre a demanda e a quantidade de serviço a ser contratada, acompanhada, no que couber, dos critérios de medição utilizados e de documentos comprobatórios que se fizerem necessários; (Revogado)
 
 **IV -** o modelo de ordem de serviço, sempre que houver a previsão de que as demandas contratadas ocorrerão durante a execução contratual, e que deverá conter os seguintes campos:
 
@@ -4821,10 +5489,16 @@ CAPÍTULO XI<br>
 
 **h)** a identificação dos responsáveis pela solicitação, pela avaliação da qualidade e pela ateste dos serviços realizados, os quais não podem ter nenhum vínculo com a empresa contratada.
 
+**V -** a metodologia de avaliação da qualidade e aceite dos serviços executados; (Revogado)
+
+**VI -** a necessidade de vistoria prévia pelos licitantes, quando for o caso, devidamente justificada, dos locais de execução dos serviços, devendo tal exigência, sempre que possível, ser substituída por declaração de conhecimento das condições, pela divulgação de fotografias, plantas, desenhos técnicos e congêneres;
+
 **VII -** a possibilidade, em caráter excepcional, dos serviços com regime de dedicação exclusiva de mão de obra serem prestados fora das dependências do órgão ou entidade, desde que não seja nas dependências do contratado e presentes os requisitos das alíneas “b” e “c”, do inciso IV, do art. 392 deste Regulamento;
 
 **VIII -** a unidade de medida utilizada para o tipo de serviço a ser contratado, incluindo as métricas, metas e formas de mensuração adotadas, dispostas, sempre que possível, na forma de Instrumento de Medição de Resultado, conforme disposto nos arts. 417 a 419 deste Regulamento;**<br>
 **
+
+**IX -** o custo estimado da contratação, o valor máximo global e mensal estabelecido em decorrência da identificação dos elementos que compõem o preço dos serviços; (Revogado)
 
 **X -** a quantidade estimada de deslocamentos e a necessidade de hospedagem dos empregados, com as respectivas estimativas de despesa, nos casos em que a execução de serviços eventualmente venha a ocorrer em localidades distintas da sede habitual da prestação do serviço;
 
@@ -4846,6 +5520,8 @@ CAPÍTULO XI<br>
 
 **b)** o horário de funcionamento do órgão e horário em que deverão ser prestados os serviços;
 
+**c)** as restrições de área, identificando questões de segurança institucional, privacidade, segurança, medicina do trabalho, dentre outras;
+
 **d)** as disposições normativas internas; e
 
 **e)** as instalações, especificando-se a disposição de mobiliário e equipamentos, arquitetura, decoração, dentre outras.
@@ -4861,6 +5537,8 @@ CAPÍTULO XI<br>
 **XIV -** os critérios técnicos de julgamento das propostas, nas licitações do tipo técnica e preço, conforme estabelecido pelo artigo 36 da Lei Federal nº 14.133, de 2021.
 
 **XV -** a vedação de que familiar de agente público, assim caracterizado pela norma que versa sobre nepotismo no Estado, preste serviços, por meio de empresa prestadora de serviço terceirizado, no órgão ou entidade em que o agente público exerça cargo em comissão ou função de confiança.<br>
+
+**Parágrafo único.** Na licitação de serviços de manutenção e assistência técnica, o edital deverá definir o local de realização dos serviços, admitida a exigência de deslocamento de técnico ao local da repartição ou a exigência de que o contratado tenha unidade de prestação de serviços em distância compatível com as necessidades da Administração.
 
 **Seção I**<br>
 
@@ -5015,6 +5693,8 @@ CAPÍTULO XI<br>
 **Seção II**<br>
 
 **Da Duração dos Contratos**
+
+**Art. 404.** A duração dos contratos será a prevista no termo de referência e no edital de licitação e seus anexos, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro. (Revogado)
 
 **Art. 405.** A Administração poderá celebrar contratos com prazo de até 5 (cinco) anos nas hipóteses de serviços e fornecimentos contínuos, observadas as seguintes diretrizes:
 
@@ -5445,6 +6125,8 @@ CAPÍTULO XI<br>
 
 **II -** anteprojeto de arquitetura e engenharia;
 
+**III -** licitação para projetos básico e executivo e para a execução de obras e serviços de engenharia e/ou arquitetura;
+
 **IV -** contratação dos projetos básico e executivo e da execução de obras e serviços de engenharia e/ou arquitetura;
 
 **V -** pós-ocupação.
@@ -5452,6 +6134,10 @@ CAPÍTULO XI<br>
 **Seção I**<br>
 
 **Do Estudo Técnico Preliminar**
+
+**Art. 443.** Recebida a demanda interna ou externa para execução de obra ou serviço de engenharia pelo órgão ou entidade, a autoridade competente deverá decidir sobre o deferimento e encaminhamento para elaboração do estudo técnico preliminar na forma do disposto nos arts. 15 ao 17 deste Regulamento.
+
+**Parágrafo único.** O órgão ou entidade demandada deverá comunicar ao demandante se a solicitação foi deferida e o processo encaminhado para elaboração de estudo técnico preliminar.
 
 **Art. 444.** O estudo técnico preliminar deverá ser realizado por profissional. ou por equipe ou comissão de profissionais com prerrogativa legal na área de engenharia ou arquitetura, de acordo com regulamentação federal das referidas profissões, ou por equipe técnica coordenada por profissional com essas características, e observar os critérios estabelecidos no §1º do art. 441 deste Regulamento, para fins de recomendação de aprovação.
 
@@ -5555,15 +6241,21 @@ CAPÍTULO XI<br>
 
 **Art. 451.** A licitação e contratação de projetos básico e executivo deverá ser precedida e instruída com termo de referência, na forma estabelecida neste Regulamento.
 
+**§ 1º** O termo de referência deverá conter os elementos técnicos necessários e suficientes, com nível de precisão adequado, para caracterizar o serviço a ser contratado e orientar a execução e a fiscalização contratual, capazes de propiciar a avaliação pela Administração dos critérios estabelecidos neste Regulamento. (Revogado)
+
 **§ 2º** Após realizado o termo de referência, o responsável pela sua elaboração ou o coordenador da equipe responsável, o submeterá a análise e deliberação da autoridade superior do órgão ou entidade interessada pelo empreendimento.
 
 **§ 3º** O termo de referência deverá ser realizado por profissional com prerrogativa legal na área de engenharia ou arquitetura, de acordo com regulamentação federal das referidas profissões, ou equipe técnica coordenada por profissional com essas características.
+
+**§ 4º** O termo de referência deverá ser aprovado pela autoridade máxima do órgão ou entidade responsável por sua elaboração, com a anuência da autoridade máxima do órgão ou entidade interessada pelo empreendimento, podendo esses atos serem delegados por meio de despacho motivado. (Revogado)
 
 **Subseção I**<br>
 
 **Do Objetivo e das Atividades do Termo de Referência**
 
 **Art. 452.** O termo de referência tem o objetivo de estabelecer os aspectos necessários e as condições mínimas que orientarão à contratação dos projetos de engenharia e/ou arquitetura e nortear o desenvolvimento dos projetos.
+
+**Art. 453.** O termo de referência para a contratação de projetos básico e executivo deverá ser elaborado de acordo com os requisitos previstos no inciso XXIII do caput do art. 6º, no art. 40, § 1º da Lei Federal n º 14.133, de 2021, nos arts. 19 e 336 deste Regulamento e deverá conter ainda as seguintes informações:
 
 **I -** a justificativa da necessidade da contratação, dispondo, dentre outros, sobre:
 
@@ -5613,13 +6305,21 @@ CAPÍTULO XI<br>
 
 **VIII -** o enquadramento ou não do serviço contratado como serviço comum, quando couber;
 
+**IX -** o quantitativo da contratação; (Revogado)
+
+**X -** o valor máximo da contratação, global e por etapa realizada, estabelecido em decorrência da identificação dos elementos que compõem o preço dos serviços; (Revogado)
+
 **XI -** condições do local onde o projeto será implantado e croquis de localização e informações complementares;
 
 **XII -** deveres da contratada e do contratante;
 
+**XIII -** forma de pagamento; (Revogado)
+
 **XIV -** critérios técnicos de julgamento das propostas, nas licitações dos tipos melhor técnica e técnica e preço, conforme estabelecido em lei.
 
 **Parágrafo único.** Nas licitações de obras e serviços de engenharia e/ou arquitetura, sempre que adequada ao objeto licitação, poderá, a critério do órgão ou entidade licitante, ser adotada a Modelagem da Informação da Construção (Building Information Modelling- BIM), ou de tecnologias e processos integrados similares ou mais avançados que venham a substituí-la, nos termos do art. 513 ao 526 deste Regulamento.
+
+**Art. 454.** O termo de referência para contratação de projetos deve ser elaborado levando-se em consideração, no mínimo, os parâmetros definidos no estudo técnico preliminar. (Revogado)
 
 **Seção III**<br>
 
@@ -5780,6 +6480,8 @@ CAPÍTULO XI<br>
 **§ 6º** Os preços relativos à elaboração dos projetos arquitetônico e complementares, bem como os demais serviços de engenharia e/ou arquitetura deverão ser definidos com base em tabela de custos adotada pelo órgão ou entidade licitante.
 
 **§ 7º** As tabelas de referência deverão ser divulgadas nos sítios oficiais dos órgãos e entidades competentes, como forma de proporcionar acesso à população em geral e aos órgãos de controle interno e externo.
+
+**§ 8º** Na hipótese de realização de pesquisa de preços para obras ou serviços enquadrados como de engenharia, se devidamente justificada a insuficiência e/ou a impossibilidade de utilização dos parâmetros estabelecidos neste artigo, será admitida a utilização dos critérios previstos no art. 368 deste Decreto, aplicáveis à formação de preços para aquisições e serviços em geral.
 
 **Art. 472.** Nas contratações diretas, quando não for possível estimar o valor do objeto na forma estabelecida o art. 471 deste Regulamento, o contratado deverá comprovar previamente que os preços estão em conformidade com os praticados em contratações semelhantes de objetos de mesma natureza, por meio da apresentação de notas fiscais emitidas para outros contratantes no período de até 1 (um) ano anterior à data da contratação pela Administração, ou por outro meio idôneo.
 
@@ -6254,6 +6956,26 @@ CAPÍTULO XI<br>
 
 **DAS MANUTENÇÕES DE EQUIPAMENTOS ENQUADRADAS EM SERVIÇO DE ENGENHARIA**<br>
 <br>
+
+**Art. 511.** Aplica-se, no que couber, as disposições deste Título às manutenções de equipamentos que sejam enquadradas em serviços de engenharia. (Revogado)
+
+**Parágrafo único.** O enquadramento do serviço de manutenção em serviço de engenharia deverá ser feito pelo órgão demandante da licitação. (Revogado)
+
+**Art. 512.** O termo de referência para manutenções de equipamentos enquadradas em serviços de engenharia deverá descrever de forma completa o equipamento que será objeto de manutenção, trazendo no mínimo os seguintes elementos: (Revogado)
+
+**I -** se o objeto consiste em manutenção preventiva e/ou corretiva; (Revogado)
+
+**II -** a periodicidade de realização das manutenções corretivas; (Revogado)
+
+**III -** o prazo para o atendimento das chamadas de manutenção corretiva; (Revogado)
+
+**IV -** se o serviço, conforme a natureza da manutenção e periodicidade, consiste em serviço contínuo ou por escopo; (Revogado)
+
+**V -** a formação profissional do responsável técnico; (Revogado)
+
+**VI -** a forma de aquisição de peças, conforme justificativa de viabilidade e economicidade que conste nos autos. (Revogado)
+
+**Parágrafo único.** O critério de adjudicação deverá ser preferencialmente por item, devendo ser justificado nos autos a adjudicação por lote. (Revogado)
 
 **Capítulo VIII**<br>
 
@@ -7186,6 +7908,8 @@ DOS BENS IMÓVEIS<br>
 
 **LOCAÇÃO SOB DEMANDA**
 
+**Art. 608.** A Administração Pública poderá firmar contratos de locação de bens móveis e imóveis, nos quais o locador realiza construção ou reforma substancial, com ou sem aparelhamento de bens, por si mesmo ou por terceiros, do bem especificado pela Administração, o qual não se encontrará limitados aos prazos do caput do art. 585 deste Regulamento.
+
 **§ 1º** A contratação referida no caput deste artigo sujeita-se à mesma disciplina de inexigibilidade e de licitação aplicável às locações comuns.
 
 **§ 2º** Ressalvado o disposto no inciso V do caput do art. 74 da Lei Federal n.º 14.133, de 2021, a locação de imóveis sob demanda deverá ser precedida de licitação e avaliação prévia do bem, e no caso de reforma substancial, do seu estado de conservação, dos custos de adaptações e, em todos os casos, do prazo de amortização dos investimentos necessários.
@@ -7193,6 +7917,8 @@ DOS BENS IMÓVEIS<br>
 **§ 3º** O estudo técnico preliminar deverá definir o preço a ser pago pelos alugueres e as regras de atualização do contrato;
 
 **§ 4º** O valor da locação sob demanda de que trata o caput deste artigo, no caso da locação sob demanda sem a reversão dos bens à Administração, não poderá exceder, ao mês, 1% (um por cento) do valor do bem locado.
+
+**§ 5º** Se previsto no contrato, poderá ocorrer a reversão dos bens à Administração Pública, caso em que o valor da locação não se sujeita ao limite estabelecido no § 4º desse artigo, devendo a Administração estabelecer as condições de amortização do bem ao longo do contrato, atendendo à sua capacidade econômica e os critérios financeiros que resultem em maior vantajosidade no negócio.
 
 **§ 6º** Quando o terreno onde será construído o imóvel for de propriedade da Administração, o contrato sob demanda será, obrigatoriamente, com reversão do bem à Administração.
 
@@ -7219,6 +7945,8 @@ DOS BENS IMÓVEIS<br>
 **VII -** estabelecimento antecipado dos valores máximo e mínimo admitidos, em razão da necessária previsão de dotação orçamentária;
 
 **VIII -** demonstração de que as necessidades de instalação e localização condicionam a escolha de determinado imóvel, nos casos que a licitação for inexigível, em respeito ao inciso IV, do art. 67, da Lei nº 20.656, de 2021.
+
+**Parágrafo único.** As regras do Capítulo II do Título IV deste Decreto aplicam-se, no que couber, às locações sob demanda.
 
 **Capítulo IV**<br>
 
@@ -7501,6 +8229,10 @@ DOS BENS IMÓVEIS<br>
 
 **Da Tecnologia da Informação e de Comunicação**
 
+**Art. 646.** Considera-se solução de Tecnologia da Informação e Comunicação – TIC bens e/ou serviços que, isolada ou conjuntamente, comportem elementos de tecnologia para processamento de dados e informações corporativas, incluindo software, hardware, tecnologias de comunicação e serviços relacionados.
+
+**Parágrafo único.** Excluem-se da categoria de Tecnologia da Informação e Comunicação as soluções cuja automação, ainda que integrada por componentes de software ou hardware, não visem à gestão de informação e comunicação de dados de interesse corporativo.
+
 **Art. 647.** O suporte, bem como a consultoria técnica aos processos de planejamento e avaliação da qualidade dos serviços de Tecnologia da Informação e Comunicação – TIC poderão ser objeto de contratação, desde que sob supervisão de servidores do órgão ou entidade da Administração Pública Estadual.
 
 **Art. 648.** O planejamento em Tecnologia da Informação e Comunicação deve ser instrumentalizado mediante Plano Estratégico Institucional e Plano Diretor de Tecnologia de Informação – PDTI - aprovados pela autoridade máxima de cada órgão ou entidade.
@@ -7511,7 +8243,13 @@ DOS BENS IMÓVEIS<br>
 
 **DO ESTUDO TÉCNICO PRELIMINAR**
 
+**Art. 649.** O estudo técnico preliminar da contratação poderá considerar, além do disposto no art. 18, §§ 1º e 2º da Lei Federal n º 14.133, de 2021, e das diretrizes contidas no art. 335 deste Regulamento, os seguintes elementos:
+
 **I -** definição e especificação das necessidades de negócio e tecnológicas, e dos requisitos necessários e suficientes à escolha da solução de TIC;
+
+**II -** levantamento da demanda, contendo discriminação dos quantitativos e análise de estimativas anteriores que justificam a dimensão do objeto da contratação; (Revogado)
+
+**III -** identificação do mercado potencial de fornecimento; (Revogado)
 
 **IV -** análise comparativa de possíveis soluções, que deve considerar, além do aspecto econômico, os aspectos qualitativos em termos de benefícios para o alcance dos objetivos da contratação visando a obtenção da melhor relação de Value for Money (VfM), observando no que couber:
 
@@ -7545,6 +8283,14 @@ DOS BENS IMÓVEIS<br>
 
 **o)** boas práticas e tendências de mercado.
 
+**V -**  análise comparativa de custos, que poderá ter por parâmetros:
+
+**a)** memória de cálculo que referencie os preços e os custos utilizados na análise, com vistas a permitir a verificação da origem dos dados;
+
+**b)** comparação de custos totais de propriedade Total Cost Ownership – TCO, por meio da obtenção dos custos inerentes ao ciclo de vida dos bens e serviços de cada solução, a exemplo dos valores de aquisição dos ativos, insumos, garantia técnica estendida, manutenção, migração e treinamento;
+
+**c)** análise do retorno do investimento - RoI;
+
 **VI -** análise dos aspectos de sustentação da solução, englobando:
 
 **a)** estratégia de independência da contratante em relação à contratada, por meio da descrição da forma como ocorrerá a transferência de conhecimento e direitos de propriedade da solução de TIC em favor da Administração Pública;
@@ -7552,6 +8298,14 @@ DOS BENS IMÓVEIS<br>
 **b)** definição da forma de transição e o tratamento do encerramento do contrato, a fim de enumerar as ações necessárias para garantir a segurança da transição contratual;
 
 **c)** delimitação da forma de continuidade da prestação do serviço ou fornecimento do bem em caso de eventual interrupção, com delimitação dos mecanismos possíveis para evitar solução de continuidade.
+
+**VII -** Indicação de custos estimados, viabilidade orçamentária e cronograma físico-financeiro; (Revogado)
+
+**VIII -** declaração da viabilidade da contratação, contendo a justificativa da solução escolhida, que deverá abranger a identificação dos benefícios a serem alcançados em termos de eficácia, eficiência, efetividade e economicidade. (Revogado)
+
+**§ 1º** As soluções identificadas no inciso IV deste artigo consideradas inviáveis deverão ser registradas no estudo técnico preliminar da contratação. (Revogado)
+
+**§ 2º** Nas contratações de que tratam os incisos II e VIII do art. 75 da Lei Federal n.º 14.133, de 2021, devem ser observadas as exigências contidas nos incisos I, II e VII do caput e IX do §1º do art. 15 deste Regulamento, sendo facultado o tratamento dos demais requisitos, observando-se, na maior medida possível, o alinhamento com o planejamento estratégico, plano de contratações anual e PDTI. (Revogado)
 
 **Capítulo II**<br>
 
@@ -7564,6 +8318,8 @@ DOS BENS IMÓVEIS<br>
 **Art. 650.** As contratações de soluções em tecnologia da informação e comunicação deverão ser precedidas e instruídas com termo de referência, cuja confecção, conduzida pelo setor de TIC e elaborada a partir do estudo técnico preliminar, deverá observar o disposto nesta Seção, sem prejuízo da observância das disposições constantes nos Capítulos III, IV e V do Título II deste Regulamento, no que for pertinente.
 
 **§ 1º** Na fundamentação da contratação, o órgão ou entidade deverá indicar o alinhamento da contratação com o respectivo planejamento estratégico, plano de compras e PDTI.
+
+**§ 2º** Concluído o termo de referência, o procedimento de contratação será submetido ao CETIC-PR, para os fins do art. 6º da Lei n.º 17.480, de 2013. (Revogado)
 
 **Subseção I**<br>
 
@@ -7587,15 +8343,45 @@ DOS BENS IMÓVEIS<br>
 
 **c)** implantação, alusiva ao processo de disponibilização da solução em ambiente de produção, dentre outros;
 
+**d)** garantia e manutenção, com definição da forma que será conduzida a manutenção e a comunicação entre as partes; (Revogado)
+
 **e)** capacitação, definindo o ambiente tecnológico dos treinamentos a serem ministrados, perfis e outros;
 
 **f)** outros requisitos aplicáveis.
+
+**VI -** previsão de que os direitos de propriedade intelectual e direitos autorais da solução de TIC sobre os diversos artefatos e produtos a serem criados por decorrência do contrato a ser firmado pertencerão à Administração Pública, incluindo, dentre outros, documentação, código-fonte de aplicações, modelos de dados e bases de dados. (Revogado)
 
 **§ 1º** Quando se tratar de contratação de licenciamento de software, devem também ser observados:
 
 **I -** a necessidade de avaliar a contratação de serviços agregados, a exemplo dos serviços de atualização de versão, manutenção e suporte técnico;
 
 **II -** a prospecção de alternativas de atendimento aos requisitos junto a fabricantes distintos no que couber, de forma a viabilizar a ampliação da participação no procedimento licitatório.
+
+**§ 2º** Na definição das obrigações do contratado deve constar, além do que for pertinente considerando o disposto no art. 349 deste Regulamento, as seguintes obrigações: (Revogado)
+
+**I -** ceder os direitos de propriedade intelectual e direitos autorais da solução de TIC sobre os diversos artefatos e produtos criados em decorrência da relação contratual, na forma do inciso VI do caput deste artigo; (Revogado)
+
+**II -** observar as normas, processos e procedimentos internos do contratante no que concerne a Políticas e Metodologias aplicáveis à Governança de Tecnologia da Informação e Comunicação, Gestão de Serviços de Tecnologia da Informação e Comunicação, Desenvolvimento e Sustentação de Software, Segurança da Informação e Privacidade de Dados; (Revogado)
+
+**III -** apresentar termo de compromisso e confidencialidade relativo às exigências do inciso anterior, quando solicitado pela contratante; (Revogado)
+
+**§ 3º** Nas contratações que envolvam acesso ou tratamento de dados pessoais controlados pelo contratante deverá haver cláusulas relativas à proteção dessas informações, com estabelecimento de obrigações específicas do contratado, cuja previsão incluirá exemplificativamente: (Revogado)
+
+**I -** apresentar evidências que indicam a aplicação de um conjunto de medidas técnicas e administrativas de segurança, para proteção de dados pessoais, conforme legislação de regência; (Revogado)
+
+**II -** manter registros de tratamento de dados pessoais que realizar, com condições de rastreabilidade e de prova eletrônica a qualquer tempo; (Revogado)
+
+**III -** facultar acesso a dados pessoais somente para o pessoal autorizado, cuja necessidade esteja pautada no exercício das atribuições inerentes à execução do objeto contratual e que tenha assumido compromisso formal de preservação da confidencialidade e segurança de tais dados, disponibilizando tal compromisso caso exigido pelo contratante; (Revogado)
+
+**IV -** permitir a realização de auditorias, bem como disponibilizar toda informação necessária para demonstrar o cumprimento das obrigações firmadas em torno da proteção de dados pessoais; (Revogado)
+
+**V -** auxiliar o contratante no atendimento de obrigações perante titulares de dados pessoais, legítimos interessados e autoridades competentes; (Revogado)
+
+**VI -** comunicar, formal e tempestivamente, o contratante sobre a ocorrência de riscos, ameaças ou incidentes de segurança que possam acarretar comprometimento ou dano a titular de dados pessoais; (Revogado)
+
+**VII -** descartar, de forma irrecuperável, ou devolver ao contratante, todos os dados pessoais e as cópias existentes, após a satisfação da finalidade contratual que justificava a manutenção dos referidos dados; (Revogado)
+
+**VIII -** Indicar encarregado pelo tratamento de dados pessoais. (Revogado)
 
 **Subseção II**<br>
 
@@ -7617,6 +8403,8 @@ DOS BENS IMÓVEIS<br>
 
 **II -** apresentar termo de compromisso e confidencialidade relativo às exigências do inciso anterior, quando solicitado pela contratante.
 
+**§ 2º** Nas contratações que envolvam acesso ou tratamento de dados pessoais controlados pelo contratante deverá haver cláusulas relativas à proteção dessas informações, com estabelecimento de obrigações específicas do contratado.
+
 **I -** apresentar evidências que indicam a aplicação de um conjunto de medidas técnicas e administrativas de segurança, para proteção de dados pessoais, conforme legislação de regência;
 
 **II -** manter registros de tratamento de dados pessoais que realizar, com condições de rastreabilidade e de prova eletrônica a qualquer tempo;
@@ -7633,9 +8421,27 @@ DOS BENS IMÓVEIS<br>
 
 **VIII -** indicar encarregado pelo tratamento de dados pessoais.
 
+**§ 3º** No caso de soluções de softwares previamente desenvolvidos e disponíveis no mercado para utilização na forma em que se encontram ou com modificações, deve-se aferir a necessidade de inserir metodologia de migração de bases de dados e transferência de conhecimento indispensável para sua operacionalização no caso de transição contratual, bem como procedimentos para assegurar tal transição.
+
+**§ 4º** Na hipótese tratada no inciso I do § 1º deste artigo compete ao contratante estipular prazo razoável no Termo de Referência para que o contratado possa se adequar às normas, processos e procedimentos internos quando da contratação, bem como em razão de eventuais alterações durante a execução contratual.
+
+**§ 5º** O prazo a que se refere o § 4º deste artigo, quando se tratar de alteração no curso da execução contratual, depende de prévia comunicação formal do contratante ao contratado, que deve ser acompanhada das normas, processos e procedimentos atualizados.
+
 **Subseção III**<br>
 
 **Do Modelo de Gestão do Contrato de TIC**
+
+**Art. 653.** O modelo de gestão de contrato para TIC deverá estar de acordo com os arts. 163 ao 166 deste Regulamento, observando-se, no que couber, os seguintes procedimentos de teste e inspeção, para fins de elaboração de termos de recebimento provisório e definitivo, com metodologia, formas de avaliação da qualidade e adequação da solução de TIC às especificações funcionais e tecnológicas, observando: (Revogado)
+
+**I -** definição de mecanismos de inspeção e avaliação da solução, a exemplo de inspeção por amostragem ou total do fornecimento de bens ou da prestação de serviços; (Revogado)
+
+**II -** adoção de ferramentas, computacionais ou não, para implantação e acompanhamento dos indicadores estabelecidos; (Revogado)
+
+**III -** origem e formas de obtenção das informações necessárias à gestão e à fiscalização do contrato; (Revogado)
+
+**IV -** definição de listas de verificação e de roteiros de testes para subsidiar a ação dos Fiscais do contrato; e (Revogado)
+
+**V -** garantia de inspeções e diligências, quando aplicáveis, e suas formas de exercício. (Revogado)
 
 **Subseção IV**<br>
 
@@ -7655,7 +8461,11 @@ DOS BENS IMÓVEIS<br>
 
 **Das Estimativas do valor da contratação**
 
+**Art. 655.** A estimativa de preços considerará a solução da Tecnologia da Informação e Comunicação a partir dos parâmetros estabelecidos no art. 368 deste Regulamento.
+
 **§ 1º** Poderá ser utilizada tabela oficial, hipótese em que será admitida a utilização de um único preço de referência, inclusive para os fins do inciso IX do art. 75 da Lei Federal n.º 14.133, de 2021.
+
+**§ 2º** Nas contratações realizadas com empresas estatais de TIC, os órgãos e entidades deverão solicitar, junto com a proposta comercial, os demonstrativos de formação de preços de cada serviço e sistema objeto da proposta, em nível de detalhamento que permita a identificação das respectivas quantidades e custos unitários.
 
 **§ 3º** A proposta comercial apresentada pelas empresas estatais deve atender ao disposto no §2º deste artigo, devendo ser formulada de modo a explicitar os critérios de formação dos preços dos serviços, margens utilizadas e as metodologias aplicáveis a essas margens.
 
@@ -7673,6 +8483,8 @@ DOS BENS IMÓVEIS<br>
 
 **DO PROCESSO DE GESTÃO ESTRATÉGICA DAS CONTRATAÇÕES DE SOLUÇÕES BASEADAS EM SOFTWARE DE USO DISSEMINADO**
 
+**Art. 657.** O processo de gestão estratégica de contratações envolvendo soluções de TIC vinculadas a software de uso disseminado será pormenorizado em atos a serem editados pelo Conselho Estadual de Governança Digital e Segurança da Informação – CGD-SI, devendo balizar-se pelas seguintes diretrizes:
+
 **I -** levantamento periódico de despesas relacionadas a grandes fabricantes de softwares, a fim de identificar possíveis discrepâncias de preços;
 
 **II -** prestígio às contratações centralizadas, a partir de acordos prévios com os grandes fornecedores, em que serão estabelecidos referências e preços, além de levar em consideração a escala de compras do governo como um todo;
@@ -7687,17 +8499,35 @@ DOS BENS IMÓVEIS<br>
 
 **VII -** planejamento de soluções alternativas de modo a diminuir a dependência entre o serviço público e as soluções contratadas;
 
+**VIII -** explicitação das atribuições a serem desempenhadas pelo CGD-SI e pelos órgãos e entidades envolvidos nas contratações.
+
 **§ 1º** Os acordos prévios referidos no inciso II do caput deste artigo devem levar em conta licenças e serviços agregados, quando for o caso.
+
+**§ 2º** O CGD-SI poderá utilizar os parâmetros insertos em acordos feitos no âmbito da União, para os fins do inciso II do caput deste artigo, desde que devidamente aferida sua adequação ao contexto das contratações do Estado do Paraná.
+
+**§ 3º** A partir dos acordos de que trata o inciso II do caput e o §1º deste artigo poderá o CGD-SI elaborar Catálogo de Soluções de TIC, que aglutine preços máximos de compra, especificações técnicas, níveis de serviços, percentuais de multa, códigos de catalogação e outros aspectos padronizáveis, a fim de uniformar o tratamento das contratações de softwares de uso disseminado.
+
+**§ 4º** Na ausência de acordos corporativos, o CGD-SI poderá elaborar o Catálogo de Soluções de TIC de forma unilateral, podendo utilizar como parâmetro o mecanismo tratado no §2º deste artigo, os dados oriundos de contratações feitas no âmbito do Estado do Paraná, pesquisas de mercado e outros elementos.
 
 **§ 5º** Caso a solução de TIC escolhida pelo órgão ou entidade responsável pela contratação, resultado do estudo técnico preliminar, contenha item presente no catálogo a que se referem os §§3º e 4º deste artigo, os documentos de planejamento deverão considerar os preços máximos, as especificações técnicas, níveis de serviços, percentuais de multa, códigos de catalogação e outros elementos padronizados, salvo se tecnicamente demonstrado a inadequação da adoção desses parâmetros.
 
 **§ 6º** Os preços máximos a que se refere o §5º deste artigo só poderão ser desconsiderados caso a pesquisa de preços revele valor inferior ao estabelecido no Catálogo de Soluções de TIC.
+
+**§ 7º** O CGD-SI manterá atualizada a base de dados do Catálogo de Soluções de TIC.
 
 **§ 8º** As diretrizes expostas no caput deste artigo e as regras delas decorrentes não se aplicam às soluções de TIC baseadas em softwares de uso disseminado que já estejam contratadas por órgãos ou entidades do Estado do Paraná, ressalvada a possibilidade de aplicação na análise da viabilidade e vantajosidade da prorrogação no caso de serviços ou fornecimentos contínuos.
 
 **Título I**<br>
 
 **DAS CONTRATAÇÕES DE SOLUÇÕES INOVADORAS**
+
+**Art. 658.** Aplica-se este Regulamento, no que couber, às licitações na modalidade especial incluída no Capítulo VI pela Lei Complementar Federal nº 182, de 1º de junho de 2021. (Revogado)
+
+**Parágrafo único.** Caberá à Superintendência Geral de Ciência, Tecnologia e Ensino Superior – SETI - elaborar a Estratégia Estadual de Inovação, considerando que as ações de cada plano de contratação devem abarcar os diversos ecossistemas de inovação, com prioridade para os Eixos de Fomento, Bases Tecnológicas, Cultura e Inovação, bem como sejam voltadas para contratações no mercado de produtos e serviços inovadores. (Revogado)
+
+**Art. 659.** Os órgãos e entidades referidos no art. 1º deste Regulamento ao realizar contratações de soluções inovadoras poderão contratar pessoas físicas ou jurídicas, isoladamente ou em consórcio, para o teste de soluções inovadoras por elas desenvolvidas ou a ser desenvolvidas. (Revogado)
+
+**Art. 660.** A contratação da solução inovadora, ainda que prevista no plano de contratações anual do órgão ou entidade, poderá ser dispensada caso a evolução do projeto demonstre a inviabilidade tecnológica de algum componente, o cenário de disponibilidade de alternativas se altere com a introdução de nova tecnologia mais inovadora, ou ainda as variáveis macroeconômicas tornem a viabilidade econômica e financeira do projeto menos vantajosas para a administração pública ou para os demais participantes. (Revogado)
 
 **Título VII**<br>
 
@@ -7851,6 +8681,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **V -** no caso de repasse para cada convenente de valor até o limite previsto nos incisos I e II do art. 75 da Lei Federal n.º 14.133, de 2021.
 
+**VI -** para celebração de termo de cooperação.
+
 **Parágrafo único.** Compete à autoridade máxima do órgão ou entidade convenente autorizar a dispensa ou a inexigibilidade de chamamento público.
 
 **Art. 674.** Será considerado inexigível o chamamento público na hipótese de inviabilidade de competição entre as entidades privadas, em razão da natureza singular do objeto do convênio ou quando as metas somente puderem ser alcançadas por uma entidade específica, especialmente quando:
@@ -7858,6 +8690,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **I -** o objeto do convênio constituir incumbência prevista em acordo, ato ou compromisso internacional, no qual sejam indicadas as instituições que utilizarão os recursos;
 
 **II -** o convênio decorrer de transferência para entidade pública ou privada que esteja autorizada em lei na qual seja identificada expressamente a entidade beneficiária, observado o disposto no art. 26 da Lei Complementar Federal n.º 101, de 2000.
+
+**III -** a entidade for beneficiada diretamente por transferência de recursos financeiros decorrentes de emendas parlamentares às leis orçamentárias anuais, nos termos previstos na Constituição Federal.
 
 **Art. 675.** O edital do chamamento público especificará, no mínimo:
 
@@ -7939,11 +8773,19 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **b)** certidão ou documento equivalente expedido pelo concedente atestando que o interessado está em dia com as prestações das contas de transferências dos recursos dele recebidos;
 
+**c)** certidão negativa conjunta emitida pela Secretaria da Receita Federal do Brasil e pela Procuradoria-Geral da Fazenda Nacional quanto a tributos federais e regularidade perante a Seguridade Social;
+
+**d)** prova de regularidade do convenente para com o Fundo de Garantia por Tempo de Serviço - FGTS, mediante a apresentação do Certificado de Regularidade de Situação - CRS;
+
+**e)** prova de regularidade do convenente para com a Seguridade Social (INSS), mediante a apresentação da Certidão Negativa de Débitos (CND), e o Fundo de Garantia por Tempo de Serviço (FGTS), mediante a apresentação do Certificado de Regularidade de Situação (CRS); (Revogado)
+
 **f)** certidão negativa de débitos trabalhistas exigível, nos termos da Lei 12.440, de 7 de julho de 2011.
 
 **g)** consulta ao Cadin-PR.
 
 **IV -** orçamento devidamente detalhado em planilhas nos termos dos arts. 368 a 372 e dos arts. 484 a 486, todos deste Regulamento.
+
+**V -** plano de aplicação dos recursos financeiros e correspondente cronograma de desembolso: (Revogado)
 
 **a)** o plano de aplicação dos recursos não pode ser genérico, devendo observar as metas quantitativas e qualificativas constantes do plano de trabalho;
 
@@ -7961,11 +8803,17 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **d)** declaração do ordenador de despesa de que existe disponibilidade de caixa para pagamento das despesas decorrentes de convênio a ser celebrado nos dois últimos quadrimestres do mandato;
 
+**e)** indicação do crédito e o respectivo empenho para atender à despesa no exercício em curso, bem como apontamento de cada parcela da despesa relativa à parte a ser executada em exercício futuro, mediante apostilamento, nos instrumentos cuja duração ultrapasse um exercício financeiro; (Revogado)
+
+**f)** previsão de execução de créditos orçamentários em exercícios futuros de que trata a alínea “e” deste inciso, acarretará a responsabilidade da concedente de incluir a dotação necessária à execução do instrumento em suas propostas orçamentárias para os exercícios seguintes; (Revogado)
+
 **VII -** plano de trabalho detalhado, nos termos do disposto no art. 681 deste Regulamento, e a prévia e expressa aprovação pela autoridade competente;
 
 **VIII -** certidão expedida pelo Tribunal de Contas para obtenção de recursos públicos.
 
 **§ 1º** Quaisquer documentos que venham a ser exigidos por legislação específica como condição para o recebimento de recursos públicos passarão automaticamente a fazer parte do rol deste artigo e deverão complementar o processo do concedente para as transferências vigentes.
+
+**§ 2º** O termo de cooperação poderá prescindir das condições previstas nos incisos III, IV, VII, e VIII deste artigo.
 
 **§ 3º** A verificação dos requisitos para o recebimento dos recursos financeiros deverá ser feita no momento da assinatura do respectivo instrumento, bem como na assinatura dos correspondentes aditamentos de valor.
 
@@ -7985,6 +8833,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **§ 3º** Na celebração de termo aditivo, o serviço adicionado ao contrato ou que sofra alteração em seu quantitativo ou preço deverá apresentar preço unitário inferior ao preço de referência da Administração Pública, mantida a proporcionalidade entre o preço global contratado e o preço de referência.
 
+**§ 4º** O preço de referência a que se refere o §1º deste artigo deverá ser obtido na forma dos arts. 484 a 486 e 500, considerando a data-base de elaboração do orçamento de referência da Administração.
+
 **Capítulo V**<br>
 
 **DO PLANO DE TRABALHO**
@@ -8003,6 +8853,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **VI -** cronograma físico-financeiro e de desembolso;
 
+**VII -** justificativa para a exigência de contrapartida e a comprovação de que está devidamente assegurada, quando for o caso;
+
 **VIII -** previsão, se for o caso, de receitas e de despesas a serem realizadas na execução das atividades ou dos projetos abrangidos pela parceria;
 
 **IX -** forma de execução das atividades ou dos projetos e de cumprimento das metas a eles atreladas;
@@ -8013,9 +8865,17 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **XII -** comprovação do exercício pleno dos poderes referentes à propriedade do imóvel, mediante certidão emitida por cartório competente, sempre que o objeto do convênio seja a execução de obras ou benfeitorias em imóvel;
 
+**XIII -** justificativa da relação entre custos e resultados, inclusive para análise da equação custo/benefício do desembolso a ser realizado pela Administração em decorrência do convênio ou termo de cooperação.
+
+**XIV -** forma de aferição da correspondência entre o valor atribuído aos bens ou serviços com o praticado no mercado ou, no caso de objetos padronizados, mediante parâmetros previamente estabelecidos;
+
 **§ 1º** A transferência de recursos financeiros destinados ao cumprimento do objeto do convênio obedecerá ao plano de trabalho previamente aprovado, tendo por base o cronograma de desembolso, cuja elaboração terá como parâmetro para a definição das parcelas, o detalhamento da execução física do objeto e a programação financeira estadual.
 
+**§ 2º** O termo de cooperação poderá prescindir das condições previstas nos incisos V, VI, VII, VIII, X, XI e XIV deste artigo.
+
 **§ 3º** Quando o objeto não puder ser definido por metas quantitativas e/ou qualitativas, conforme descrito no inciso III deste artigo, a autoridade competente do Órgão ou Entidade poderá, mediante justificativa, estabelecer parâmetros alternativos para avaliar o desempenho do acordo de acordo com a natureza específica do objeto em questão.
+
+**§ 4º** O plano de aplicação dos recursos financeiros e correspondente cronograma de desembolso não poderão ser genéricos, devendo observar as metas quantitativas e qualitativas constantes no plano de trabalho.
 
 **Art. 682.** Quando o objeto do convênio envolver a aquisição de bens ou a prestação de serviços em geral, deverá ser apresentado orçamento preliminar que demonstre a compatibilidade com os valores praticados no mercado.
 
@@ -8044,6 +8904,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **Art.684.** A minuta de convênio e de termo de cooperação deverá conter:
 
 **I -** o objeto e seus elementos característicos em consonância com o plano de trabalho, que integrará o termo celebrado independentemente de transcrição;
+
+**II -** a especificação das ações, item por item, do plano de trabalho, principalmente as que competirem às entidades desenvolver, com a devida explicitação das metas; (Revogado)
 
 **III -** as obrigações de cada partícipe;
 
@@ -8092,6 +8954,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **XXV -** cláusula de inalienabilidade;
 
 **XXVI -** hipóteses de extinção do ajuste.
+
+**Parágrafo único.** O termo de cooperação poderá prescindir das condições previstas nos incisos V, VI, VII, XV, XVI, XVII, XX, XXI e XXV deste artigo.
 
 **Art. 685.** É vedada a inclusão na minuta do convênio, sob pena de nulidade ou de sustação do ato, de cláusulas ou de condições que prevejam ou permitam:
 
@@ -8164,6 +9028,10 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **§ 1º** O valor da contrapartida do convenente, quando prevista em bens ou serviços, deverá ser expresso em moeda corrente nacional.
 
+**§ 2º** A justificativa para a exigência de contrapartida, bem como a forma de aferição da correspondência entre o valor atribuído aos bens ou serviços com o praticado no mercado ou, no caso de objetos padronizados, mediante parâmetros previamente estabelecidos, deverão integrar o plano de trabalho. (Revogado)
+
+**§ 3º** O termo de convênio deverá conter cláusula que expresse o valor da contrapartida. (Revogado)
+
 **Art. 691.** O saldo final da conta específica deverá ser recolhido pelo convenente à conta do concedente ou de acordo com o estipulado pelo termo de convênio, observada a legislação aplicável. (Revogado)
 
 **Parágrafo único.** Para determinação do saldo a ser restituído, a comprovação das despesas ocorrerá, primeiramente, sobre o montante da contrapartida financeira. (Revogado)
@@ -8201,6 +9069,8 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **DA GESTÃO E FISCALIZAÇÃO DO CONVÊNIO E DO TERMO DE COOPERAÇÃO**
 
 **Art. 697.** O gestor de convênio ou termo de cooperação é o gerente funcional e tem a missão de administrar o convênio ou termo de colaboração, desde sua formalização até o termo de cumprimento dos objetivos.
+
+**Parágrafo único.** O termo de cooperação poderá ser acompanhado por um único agente público que desempenhará as funções de gestor e fiscal.
 
 **Art. 698.** A execução do convênio deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º da Lei Federal n.º 14.133, de 2021. (Revogado)
 
