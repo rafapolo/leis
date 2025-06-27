@@ -328,7 +328,7 @@ X - zelar pela integração das políticas setoriais urbanísticas;
 
 XI - emitir parecer sobre medidas que possam comprometer a mobilidade em virtude de ocupação ou uso de imóveis urbanos ou rurais.
 
-****
+**** (Revogado)
 
 Parágrafo único. Em consonância com as resoluções a serem emitidas pelo CONCIAG, o Chefe do Poder Executivo disciplinará, no âmbito de suas competências, as matérias relativas à aplicação do Plano Diretor e dos demais atos normativos relacionados ao desenvolvimento urbano.
 
@@ -1620,13 +1620,23 @@ Art. 224-B. É facultado ao poder público, mediante análise de conveniência e
 
 Art. 224-C. A reserva da área urbanizável destinada para área institucional prevista no art. 224-A, a critério da administração municipal e mediante análise de conveniência, poderá ser substituída, no todo ou em parte, em contrapartida por obras civis e de infraestrutura urbana, atendida a demanda da região e do novo projeto de parcelamento por equipamentos públicos comunitários.
 
+****
+
 § 1º A contrapartida de que trata o caput deverá garantir a equivalência em relação ao valor de mercado área urbanizável do parcelamento.
+
+****
 
 § 2º A contrapartida de que trata o caput deverá atender às áreas da educação, da saúde, da assistência social, da segurança pública, do esporte, do lazer, da cultura, da mobilidade urbana, da infraestrutura e outras atividades de interesse coletivo ou atividades públicas Estaduais e Federais de interesse do Município, devendo sua localização atender os critérios de acessibilidade fundados na abrangência do atendimento social em relação à moradia.
 
+****
+
 § 3º A contrapartida em obras civis e de infraestrutura urbana, formalizada por meio de Termo de Compromisso firmado entre o interessado e a Administração Pública estabelecendo as obrigações e os prazos para implementação das contrapartidas, deverá ser cumprida em um prazo máximo de 2 (dois) anos contados a partir da emissão do decreto de aprovação do projeto de parcelamento.
 
+****
+
 § 4º O Poder Executivo regulamentará os requisitos mínimos relativos às obras civis e de infraestrutura urbana, os critérios de recebimento e da prestação de contas da contrapartida.
+
+****
 
 Art. 225 - As áreas classificadas pelo Zoneamento, Uso e Ocupação do Solo como Zona Parque, além do limite da APP, poderão ser parte das áreas institucionais e áreas verdes doadas ao Município na ocasião do parcelamento do solo, desde que limitada a 3% (três por cento) da área urbanizada total da gleba, mediante análise de conveniência e interesse público com parecer do Comitê Técnico de Análise de Uso e Ocupação do Solo e Diretrizes Viárias.
 
@@ -1888,7 +1898,7 @@ Art. 271 - Os condomínios edilícios horizontais, em loteamento aprovados anter
 
 Art. 272 - Vetado.
 
-Art. 272-A Nos Eixos de Integração I, II, III e de Desenvolvimento Econômico, os Condomínios Edilícios deverão respeitar uma faixa de 30m (trinta metros) de afastamento para cada lado considerada a largura final do mesmo, não sendo permitido arruamento nesta faixa. ****
+**** (Revogado)
 
 Art. 273. É facultada a execução de portaria de acesso aos condomínios edilícios horizontais, junto aos eixos de integração, desde que apresente faixa de desaceleração e extensão máxima de 100 m (cem metros).
 
