@@ -462,8 +462,6 @@ III - superintendências;
 
 IV - diretorias;
 
-IV - diretorias, e,
-
 V - coordenadorias;
 
 VI - gestões;
@@ -479,8 +477,6 @@ I - presidência;
 II - assessoria;
 
 III - diretorias;
-
-III - diretorias, e,
 
 IV - coordenadorias;
 
@@ -1676,13 +1672,9 @@ II - pela remuneração de seu cargo efetivo ou função pública acrescida de 6
 
 Art. 79. Os Cargos de Provimento em Comissão (DAS) são graduados em 11 (onze) níveis, conforme Anexo IV desta Lei, que contém o Quadro de Classificação, Quantitativo e valores dos Cargos de Provimento em Comissão (DAS).
 
-Art. 79. Os Cargos de Provimento em Comissão (DAS) são graduados em 8 (oito) níveis, conforme Anexo IV desta Lei, que contém o Quadro de Classificação, Quantitativo e valores dos Cargos de Provimento em Comissão (DAS).
-
 §1º A descrição dos Cargos mencionados no caput deste artigo está no Anexo IV desta Lei.
 
 § 2º Os ocupantes dos cargos mencionados no caput deste artigo terão jornada de trabalho de 8 (oito) horas diárias e 40 (quarenta) horas semanais, podendo essa jornada ser cumprida sob regime de escala ou plantão, inclusive aos sábados, domingos e feriados, quando a natureza e a necessidade do serviço assim exigir, exclusivamente para assegurar a continuidade da direção, coordenação ou assessoramento institucional, vedada a designação para atividades de natureza meramente operacional.
-
-§2º Os ocupantes dos Cargos mencionados no caput deste artigo terão jornada de trabalho de 8 (oito) horas diárias e 40 (quarenta) horas semanais.
 
 §3º O Servidor Público ocupante de cargo de provimento efetivo ou de função pública nomeado ou designado para o exercício dos Cargos mencionados no caput deste artigo poderá optar:
 
@@ -2026,6 +2018,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 (Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-6 | Assessor de Gabinete – Nível 1
 
+| Exercer atividades de assessoramento direto e de aconselhamento ao Prefeito, Vice-Prefeito, Secretários Municipais, bem como a Superintendências, Diretorias ou Coordenações, no âmbito da unidade organizacional em que estiver lotado ou fora dela, compreendendo o planejamento, a coordenação, o controle e a execução de tarefas que demandem conhecimentos especializados ou específicos. Requisito: Ensino Fundamental completo.
+
+|
 | DAS-6 | Supervisor
 
 | Exercer a supervisão operacional das unidades de sua competência, competindo-lhe supervisionar, orientar e acompanhar as atividades, ações e projetos desenvolvidos pelos servidores em seu setor, bem como auxiliar os superiores no cumprimento das suas atividades.
@@ -2034,7 +2029,11 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | DAS-7 | Assessor Institucional | Exercer funções de articulação e apoio institucional, abrangendo atividade de recepção, secretaria, encaminhamento das demandas do público interno e externo ao seu superior imediato, auxiliar no preparo e recebimento de correspondências internas e externas, auxiliar na execução de contatos Órgãos, Entidades e Autoridades, mantendo atualizada a agenda diária como executar outras atividades afins. Seus atributos complementares deverão ser especificados no Decreto de nomeação. |
 | DAS-7 | Chefe de Equipe ou Setor – Nível 1
 
+Chefe de Equipe ou Setor
+
 | Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua competência, de média complexidade, competindo-lhe supervisionar, orientar e acompanhar as atividades desenvolvidas pelos servidores em seu setor, bem como auxiliar a Coordenação e a Direção no cumprimento das suas atividades. Requisito: Ensino Fundamental completo.
+
+Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua competência, competindo-lhe supervisionar, orientar e acompanhar as atividades desenvolvidas pelos servidores em seu setor, bem como auxiliar a Coordenação e a Direção no cumprimento das suas atividades.
 
 |
 | DAS-7 | Ouvidor | Receber dos cidadãos a comunicação de denúncias, irregularidades, críticas, sugestões, informações sobre atos dos agentes públicos ou sobre serviços por ele prestados, em caráter anônimo ou não, mediando e facilitando comunicação entre o cidadão e a Administração Pública, promovendo relação equilibrada e transparente e encaminhando as demandas par Órgãos ou Entidades responsáveis, com o fim de buscar a solução para que lhe foi apresentado. Monitorar as providências adotadas encaminhadas pelas Secretarias e Órgãos Municipais, a partir das dema encaminhadas pelos cidadãos, efetuando o registro e o controle dos resultados. |
@@ -2052,6 +2051,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 (Extinto pela Lei Complementar nº 400, de 30 de junho de 2025) |
 | DAS-8 | Assessor de Gabinete – Nível 2
 
+| Exercer atividades de assessoramento direto à unidade organizacional de lotação, bem como prestar apoio técnico e institucional às diversas Secretarias, Órgãos e Entidades da Administração Pública Municipal, por meio de articulações político-administrativas com a população e com os demais entes da administração. Requisito: Ensino Fundamental completo.
+
+|
 | DAS-9
 
 | Assessor de Eventos
@@ -2070,6 +2072,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | Chefe de Equipe ou Setor – Nível 2
 
+| Exercer atividades de assessoramento e apoio em assuntos administrativos de sua competência, de baixa complexidade, competindo-lhe supervisionar, orientar e acompanhar as atividades desenvolvidas pelos servidores em seu setor, bem como auxiliar a Coordenação e a Direção no cumprimento das suas atividades. Requisito: Ensino Fundamental completo.
+
+|
 | DAS-10
 
 | Assessor Técnico de Gabinete - Nível 3
@@ -2088,6 +2093,9 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 
 | Assessor de Gabinete – Nível 3
 
+| Exercer atividades de assessoramento direto e de aconselhamento as Autoridades Municipais, colaborando com as Secretarias, Órgãos e Entidades, bem como auxiliando na mediação e comunicação entre a população e os setores públicos. Requisito: Ensino Fundamental completo.
+
+|
 | DAS-11
 
 | Assessor de Gabinete - Nível 2
@@ -2098,6 +2106,10 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | DAS-11
 
 | Assessor de Gabinete – Nível 4
+
+| Exercer atividades de assessoramento direto aos gestores, no desempenho de suas atividades, colaborando com as Secretarias, Órgãos e Entidades da Administração Municipal no relacionamento com a população e na articulação com os demais setores da Prefeitura. Requisito: Ensino Fundamental completo.
+
+|
 
 **ANEXO V**
 
@@ -2498,14 +2510,24 @@ Exercer atividades de assessoramento direto de média complexidade e de nível t
 | FG-2 | 1 | 2.625,00 |
 | FG-3 | 04
 
+1 | 2.100,00 |
 | FG-4 | 11
 
+2 | 1.575,00 |
 | FG-5
 
+| 04
+
+| R$ 1.429,41
+
+|
 | FG-6 | 17
 
+3 | 787,50 |
 | FG-7 | 7 | 525,00 |
 | Total: | 45
+
+15  |   |
 
 5\. Tabela 6 - Procuradoria-Geral do Município – PGM
 
@@ -3127,6 +3149,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo orçamentário e financeiro da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Fazenda e da Secretaria Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo da Secretaria. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
+1 |
 | FG-4 | Gestor do Centro de Referência Especializado de Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a articulação, acompanhamento e avaliação do processo de implantação do CREAS e seus serviços, quando for o caso, a coordenação das rotinas administrativas, dos processos de trabalho e dos recursos humanos da Unidade, o fornecimento de subsídios e participação na elaboração dos mapeamentos da área de vigilância socioassistencial da Secretaria e a coordenação da relação cotidiana entre CREAS e as unidades referenciadas ao CREAS no seu território de abrangência. É atribuída a Servidores Públicos Municipais com o nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 1 |
 | FG-4
 
@@ -3139,14 +3162,29 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 |
 | FG-4
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Secretaria de Assistência Social, que envolvem a gestão de projetos únicos de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 09
+
+|
 | FG-5
 
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Secretaria de Assistência Social que envolvem a gestão dos processos administrativos de média complexidades. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria de Assistência Social. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 04
+
+|
 | FG-6 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo do Cadastro Único de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão do processo de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | 17
 
+3 |
 | FG-7 | Gestor de Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a realização de estudos e pesquisas para avaliar a realidade social, além de produzir parecer social e propor medidas e políticas sociais, o planejamento, a elaboração e execução de planos, programas e projetos sociais, orientação de indivíduos e grupos, auxiliando na identificação de recursos e proporcionando o acesso aos direitos sociais e realização de estudos socioeconômicos com indivíduos e grupos para fins de acesso a benefícios e serviços sociais. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-7 | Gestor do Centro de Referência da Assistência Social | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a articulação, acompanhamento e avaliação do processo de implantação do CRAS, a implementação dos programas, serviços, projetos de proteção social básica operacionalizadas na unidade, a coordenação, a execução e o monitoramento dos serviços, o registro de informações e a avaliação das ações, programas, projetos, serviços e benefícios, a participação na elaboração, acompanhamento e avaliação dos fluxos e procedimentos para garantir a efetivação da referência e contra referência, coordenação da execução das ações, de forma a manter o diálogo e garantir a participação dos profissionais, bem como das famílias inseridas nos serviços ofertados pelo CRAS e pela rede prestadora de serviços no Município de Rio Verde e a definição da participação da equipe de profissionais, os critérios de inclusão, acompanhamento e desligamento das famílias, dos serviços ofertados no CRAS. É atribuída a Servidores Públicos Municipais com o nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-7 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Assistência Social, que envolvem a gestão dos processos administrativos de Assistência Social. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
@@ -3741,6 +3779,8 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 | FCDS | Função de Confiança de Direção Superior | Exercer atividades estratégicas de direção e supervisão de alto nível da Administração Pública Municipal, garantindo a eficiência e eficácia dos programas e ações. É responsável pela definição de metas, coordenação de equipes de alto desempenho e pela tomada de decisões estratégicas em alinhamento com as diretrizes do Executivo Municipal. | 27
 
 20
+
+24
 
 | FCDI | Função de Confiança de Direção Intermediária | Exercer atividades de direção em níveis intermediários da Administração Pública Municipal, promovendo a execução eficiente das políticas públicas e garantindo o cumprimento das metas estabelecidas. É responsável pela organização e acompanhamento das atividades de equipes específicas, visando a melhoria contínua dos processos administrativos. | 28
 
