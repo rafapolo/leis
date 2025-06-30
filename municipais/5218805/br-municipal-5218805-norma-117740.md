@@ -139,6 +139,7 @@ Reitor da Universidade de Rio Verde
 | --- |
 | **Carga Horária:** 30 (trinta) horas semanais |
 | --- |
+| **Quantitativo:** 07 (sete) 06 (seis) |
 | --- |
 | **Vencimentos** R$ 4.198,74 (quatro mil, cento e noventa e oito reais e setenta e quatro centavos) |
 | --- |
@@ -155,6 +156,7 @@ Reitor da Universidade de Rio Verde
 | --- |
 | **Carga Horária:** 20 (vinte) horas semanais |
 | --- |
+| **Quantitativo**   06 (seis) |
 | --- |
 | **Vencimentos** R$ 1.800,00 (um mil e oitocentos reais) |
 | --- |
