@@ -1510,7 +1510,9 @@ I - servidor designado pela autoridade para proceder à sindicância preliminar 
 
 II - servidor designado como defensor dativo em processo disciplinar (art. 247, § 3º), observando-se a limitação prevista no caput deste artigo.
 
-§ 2º A designação de servidor, na forma dos incisos I ou II do § 1º deste artigo, que esteja participando de comissão nos termos do art. 3º deste Estatuto, não impede a percepção cumulativa das correspondentes gratificações previstas em lei.
+III - servidor integrante de comissão de heteroidentificação, observando-se a limitação prevista no caput deste artigo.
+
+§ 2º A designação de servidor, na forma dos incisos I, II ou III do § 1º deste artigo, que esteja participando de comissão nos termos do art. 3º deste Estatuto, não impede a percepção cumulativa das correspondentes gratificações previstas em lei.
 
 Art. 162-C. O valor previsto no caput do artigo anterior será reajustado na data-base e pelo mesmo índice de reajuste dos servidores municipais.
 
