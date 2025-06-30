@@ -2,8 +2,6 @@ LEI Nº 7.651, DE 26 DE MAIO DE 2025.
 
 Autoriza a concessão do auxílio-fardamento aos Agentes de Trânsito, Guardas Civis Municipais e Fiscais de Posturas do Município de Rio Verde e dá outras providências.
 
-Autoriza a concessão do auxílio-fardamento aos Agentes de Trânsito e Guardas Civis Municipais de Rio Verde e dá outras providências.
-
 CONSOLIDADA COM A LEI:
 
 Lei nº 7.684/2025............................................. 30/06/2025
@@ -11,8 +9,6 @@ Lei nº 7.684/2025............................................. 30/06/2025
 **A CÂMARA MUNICIPAL DE RIO VERDE-GO APROVA E EU SANCIONO A SEGUINTE LEI:**
 
 Art. 1º Fica autorizada a concessão de auxílio-fardamento aos Agentes Municipais de Trânsito, aos Guardas Civis Municipais e aos Fiscais de Posturas do Município de Rio Verde, com a finalidade exclusiva da aquisição de fardamento e uniforme indispensáveis ao desempenho de suas funções.
-
-Art. 1º Fica autorizada a concessão de auxílio-fardamento aos Agentes Municipais de Trânsito e aos Guardas Civis Municipais de Rio Verde, com a finalidade exclusiva da aquisição de fardamento e uniforme indispensáveis ao desempenho de suas funções.
 
 § 1º Para os fins desta lei, considera-se:
 
@@ -22,8 +18,6 @@ II - uniforme: conjunto de vestimentas e calçados utilizados para a prática de
 
 § 2º Caberá à Agência Municipal de Mobilidade e Trânsito, à Guarda Civil Municipal e à Fiscalização de Posturas definir, mediante regulamento, as especificações do fardamento e do uniforme a serem adquiridos.
 
-§ 2º Caberá à Agência Municipal de Mobilidade e Trânsito – AMT e à Guarda Civil Municipal – GCM definir, mediante regulamento, as especificações do fardamento e do uniforme a ser adquirido.
-
 Art. 2º O valor do auxílio-fardamento será de R$ 2.900,00 (dois mil e novecentos reais) por servidor, a ser pago em parcela única anual, no mês de janeiro de cada exercício.
 
 Parágrafo único. Fica autorizada a inclusão do auxílio-fardamento na folha de pagamento do servidor.
@@ -32,11 +26,7 @@ Art. 3º O valor poderá ser atualizado anualmente por ato do Chefe do Poder Exe
 
 Art. 4º Somente terão direito ao benefício os Agentes Municipais de Trânsito, os Guardas Civis Municipais e os Fiscais de Posturas que estiverem no efetivo exercício de funções que exijam o uso de fardamento ou uniforme, excluindo-se aqueles:
 
-Art. 4º Somente terão direito ao benefício os Agentes Municipais de Trânsito e os Guardas Civis Municipais que estiverem no efetivo exercício de funções que exijam o uso de fardamento ou uniforme, excluindo-se aqueles:
-
 I - afastados da Agência Municipal de Mobilidade e Trânsito, da Guarda Civil Municipal ou da Fiscalização de Posturas;
-
-I - afastados da Agência Municipal de Mobilidade e Trânsito ou a Guarda Civil Municipal;
 
 II - cedidos a outros órgãos ou secretarias;
 
@@ -71,8 +61,6 @@ Art. 8º Em caso de dano irreparável ao fardamento ou ao uniforme ocorrido dura
 § 2º O requerimento deverá ser acompanhado da comprovação da ocorrência do dano durante o desempenho da atividade funcional e será analisado e decidido pelo titular do órgão de lotação do servidor.
 
 Art. 9º Compete à Agência Municipal de Mobilidade e Trânsito, à Guarda Civil Municipal e à Fiscalização de Posturas o controle e a fiscalização da correta utilização dos recursos públicos concedidos a título de auxílio-fardamento, devendo adotar as medidas administrativas cabíveis para a apuração de eventuais irregularidades, no âmbito de sua competência.
-
-Art. 9º Compete à Agência Municipal de Mobilidade e Trânsito e à Guarda Civil Municipal o controle e a fiscalização da correta utilização dos recursos públicos concedidos a título de auxílio-fardamento, devendo adotar as medidas administrativas cabíveis para a apuração de eventuais irregularidades, no âmbito de sua competência.
 
 Art. 10. Em caso de desligamento, exoneração ou qualquer forma de vacância do cargo, o servidor deverá devolver o fardamento ou uniforme que tenha sido adquirido com o auxílio de que trata esta lei.
 
