@@ -6590,6 +6590,8 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar de Serviços Gerais [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | 350450650 750 |
 | Auxiliar de Serviços de Saúde (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 50 |
 | Auxiliar de Educação Infantil | 660 |
+| Auxiliar de Cuidados com Animais | 06 |
+| Analista Administrativo | 90120125 134 |
 | Analista de Planejamento, Gestão e Controle | 10 |
 | Analista de Projetos de Cartografia | 01 02 |
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
@@ -7293,6 +7295,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | \- | AUXILIAR DE LIMPEZA PREDIAL [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
 | \- | AUXILIAR DE COPA E COZINHA | \- | sing. | I-A | \- |
+| \- | AUXILIAR DE CUIDADOS COM ANIMAIS | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE FISCALIZAÇÃO | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE PATRIMÔNIO E ALMOXARIFADO | \- | sing. | IV-A | \- |
 | \- | AUXILIAR DE SERVIÇOS PÚBLICOS [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
