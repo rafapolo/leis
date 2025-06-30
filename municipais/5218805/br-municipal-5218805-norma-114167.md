@@ -30,8 +30,6 @@ Parágrafo único. Os empreendimentos já instalados no Município poderão part
 
 Art. 2º Para os efeitos desta Lei, considera-se como empreendimento de médio e grande porte aquele que demande investimento mínimo de R$ 1.550.000,00 (um milhão e quinhentos e cinquenta mil reais) e que seja capaz de gerar, no mínimo, 10 (dez) empregos formais diretos.
 
-Parágrafo único. As condições de investimento mínimo e de geração de empregos formais diretos previstos no caput deste artigo terão redução de 80% (oitenta por cento) e de 30% (trinta por cento), respectivamente, para a instalação de empreendimentos em áreas localizadas a até 5km (cinco quilômetros) da sede dos distritos de Lagoa do Bauzinho, Riverlândia ou Ouroana, observada a proporcionalidade prevista no art. 11 - A desta Lei.
-
 Parágrafo único. As condições de investimento mínimo e de geração de empregos formais diretos previstos no caput deste artigo terão redução de 80% (oitenta por cento) e de 40% (quarenta por cento), respectivamente, para a instalação de empreendimentos em áreas localizadas a até 5km (cinco quilômetros) da sede dos distritos de Lagoa do Bauzinho, Riverlândia ou Ouroana, observada a proporcionalidade prevista no art. 11 - A desta Lei.
 
 Art. 3º Para a consecução dos fins previstos no PRODEN-RV, o Município fica autorizado a realizar a concessão de direito real de uso de áreas públicas de seu patrimônio disponível para pessoas jurídicas que se enquadrarem nas condições previstas nesta Lei.
