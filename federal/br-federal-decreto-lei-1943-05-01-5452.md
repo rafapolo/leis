@@ -2142,6 +2142,8 @@ II - dispensa do horário de trabalho pelo tempo necessário para a realização
 
 § 5º [(VETADO na Lei nº 10.421, de 15/4/2002)](http://www2.camara.leg.br/legin/fed/lei/2002/lei-10421-15-abril-2002-453383-veto-13926-pl.html)
 
+§ 6º A licença-maternidade de que trata o caput deste artigo será prorrogada por 60 (sessenta) dias em razão de nascimento ou de adoção de criança com deficiência permanente decorrente de síndrome congênita associada à infecção pelo vírus Zika.
+
 § 8º
 
 Art. 392-A. À empregada que adotar ou obtiver guarda judicial para fins de adoção de criança ou adolescente será concedida licença-maternidade nos termos do art. 392 desta Lei.
@@ -2747,6 +2749,8 @@ XI - por 1 (um) dia por ano para acompanhar filho de até 6 (seis) anos em consu
 XII - até 3 (três) dias, em cada 12 (doze) meses de trabalho, em caso de realização de exames preventivos de câncer devidamente comprovada.
 
 § 1º O prazo a que se refere o inciso III do caput deste artigo será contado a partir da data de nascimento do filho.
+
+§ 2º Na hipótese de nascimento ou de adoção de criança com deficiência permanente decorrente de síndrome congênita associada à infecção pelo vírus Zika, o prazo a que se refere o inciso III do caput deste artigo será ampliado para 20 (vinte) dias.
 
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
