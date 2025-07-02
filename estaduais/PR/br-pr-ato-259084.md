@@ -9254,17 +9254,101 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 
 **Orientações Gerais**
 
+**Art. 716.** A regulamentação do uso de meios alternativos de resolução de controvérsias será objeto de Decreto específico.
+
+**§ 1º** A utilização dos meios referidos no caput deste artigo poderá ser prevista quanto à totalidade ou parcela de quaisquer direitos patrimoniais disponíveis decorrentes do contrato, incluindo-se as questões relacionadas ao restabelecimento do equilíbrio econômico-financeiro do contrato, ao inadimplemento de obrigações contratuais por quaisquer das partes e ao cálculo de indenizações. (Revogado)
+
+**§ 2º** Poderá a Procuradoria Geral do Estado, mediante Resolução, aprovar modelo padronizado de cláusula contratual para aplicação dos meios alternativos de prevenção e resolução de controvérsias. (Revogado)
+
+**§ 3º** No caso dos contratos previstos no §3º do art. 1º da Lei Federal nº 14.133, de 2021, é válida a adoção de condições peculiares ou próprias de agências ou organismos internacionais sobre os procedimentos de prevenção e resolução de controvérsias. (Revogado)
+
+**§ 4º** s servidores e empregados públicos que fizerem uso de meios alternativos de prevenção e resolução de controvérsias terão autonomia negocial, somente podendo ser responsabilizados civil, administrativa ou criminalmente quando, mediante dolo ou fraude, receberem qualquer vantagem patrimonial indevida, permitirem ou facilitarem sua recepção por terceiro, ou para tal concorrerem. (Revogado)
+
+**Art. 717.** Os contratos poderão ser aditados para permitir a adoção de meios alternativos de resolução de controvérsias. (Revogado)
+
+**Parágrafo único.** Quando não se fizer necessário o aditamento, as partes poderão se valer de mecanismos alternativos de resolução de controvérsias independentemente de previsão contratual. (Revogado)
+
 **Seção II**<br>
 
 **Da Conciliação e Mediação**
+
+**Art. 718.** Os conflitos envolvendo os direitos patrimoniais disponíveis de que trata a Lei Federal n.º 14.133, de 2021, judicializados ou não, sempre que possível, serão solucionados por métodos consensuais, dentre os quais a negociação, a conciliação e a mediação. (Revogado)
+
+**§ 1º** As hipóteses de escolha de mediadores e de Câmaras de Mediação, bem como os critérios para esta seleção, serão estabelecidos por ato do Procurador-Geral do Estado, observada, preliminarmente, se já criada, a competência da Câmara de prevenção e resolução administrativa de conflitos prevista no artigo 32 da Lei Federal nº 13.140, de 26 de junho de 2015. (Revogado)
+
+**§ 2º** Os procedimentos de negociação, conciliação e mediação deverão contar com a participação ativa de um advogado público previamente designado, o qual terá autonomia negocial dentro da esfera de sua competência. (Revogado)
+
+**§ 3º** A conciliação e a mediação poderão ser realizadas na Câmara Administrativa de Solução de Conflitos da Procuradoria-Geral do Estado – CASC/PGE-PR, criada pelo Decreto n.º 8473, de 2021, desde que devidamente competente, nos termos do seu regulamento específico. (Revogado)
+
+**Art. 719.** O procedimento de negociação, conciliação e mediação observará o princípio da publicidade. (Revogado)
+
+**§ 1º** O procedimento poderá contar com momentos de confidencialidade, com registro em ata. (Revogado)
+
+**§ 2º** As sessões não serão abertas ao público. (Revogado)
+
+**§ 3º** Durante o curso do procedimento, os atos não poderão ser publicizados, permitida a divulgação de informação sobre a sua existência, abrangendo as partes e o seu objeto. (Revogado)
+
+**§ 4º** Após o término do procedimento, os atos poderão ser publicizados, respeitando-se os momentos de confidencialidade e os limites legais de compartilhamento de dados. (Revogado)
 
 **Seção III**<br>
 
 **Do Comitê de Prevenção e Resolução de Disputas**
 
+**Art. 720.** Os editais e os contratos de obras, serviços de engenharia, concessões de serviço público, concessões patrocinadas e administrativas, cujo valor exceda a R$ 100.000.000,00 (cem milhões de reais), poderão prever a adoção de Comitê de Prevenção e Resolução de Disputas. (Revogado)
+
+**Art. 721.** O Comitê de Prevenção e Solução de Disputas poderá ter natureza revisora, adjudicativa ou híbrida, conforme os incisos deste artigo, a depender dos poderes que lhe forem outorgados pelo contrato administrativo celebrado: (Revogado)
+
+**I -** ao Comitê por Revisão é conferido o poder de emitir recomendações não vinculantes às partes em litígio; (Revogado)
+
+**II -** ao Comitê por Adjudicação é conferido o poder de emitir decisões contratualmente vinculantes às partes em litígio; e (Revogado)
+
+**III -** o Comitê Híbrido poderá tanto recomendar quanto decidir sobre os conflitos, cabendo à parte requerente estabelecer a sua competência revisora ou adjudicativa. (Revogado)
+
+**Parágrafo único.** As decisões emitidas pelos Comitês com poderes de adjudicação poderão ser submetidas à jurisdição judicial ou arbitral em caso de inconformidade de uma das partes. (Revogado)
+
+**Art. 722.** No desempenho de suas funções, os membros do comitê deverão proceder com imparcialidade, independência, competência, diligência e discrição. (Revogado)
+
+**§ 1º** Estão impedidos de funcionar como membros do comitê as pessoas que tenham, com as partes ou com o litígio que lhes for submetido, algumas das relações que caracterizam os casos de impedimento ou suspeição de juízes, aplicando-se lhes, no que couber, os mesmos deveres e responsabilidades, conforme previsto na Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil). (Revogado)
+
+**§ 2º** As pessoas indicadas para funcionar como membro do comitê têm o dever de revelar, antes da aceitação da função, qualquer fato que denote dúvida justificada quanto à sua imparcialidade e independência. (Revogado)
+
+**Art. 723.** Reportando-se o edital de licitação às regras de instituição especializada, o Comitê será instituído e processado de acordo com as regras de tal instituição, podendo-se, igualmente, definir em anexo contratual a regulamentação própria para a instalação e processamento. (Revogado)
+
+**Art. 724.** O Comitê de Prevenção e Resolução de Disputas observará o princípio da publicidade, cabendo à instituição responsável disponibilizar as peças e decisões proferidas nos respectivos procedimentos mediante a adequada solicitação e prévia ciência das partes, ressalvados os limites legais de compartilhamento de dados. (Revogado)
+
+**Art. 725.** A Procuradoria Geral do Estado Poderá elaborar modelo padronizado de cláusula contratual de Comitê de Prevenção e Resolução de Disputas. (Revogado)
+
 **Seção IV**<br>
 
 **Da Arbitragem**
+
+**Art. 726.** Os contratos de concessão de serviços públicos, as concessões patrocinadas e administrativas poderão conter cláusula compromissória. (Revogado)
+
+**§ 1º** Poderá, ainda, conter cláusula compromissória qualquer outro contrato ou ajuste cujo valor exceda a R$ 20.000.000,00 (vinte milhões de reais). (Revogado)
+
+**§ 2º** A Procuradoria-Geral do Estado padronizará, mediante Resolução, o texto das cláusulas compromissórias. (Revogado)
+
+**§ 3º** As cláusulas compromissórias adotarão a forma escalonada, devendo as partes submeter-se à mediação prévia à instauração da arbitragem. (Revogado)
+
+**§ 4º** A mediação prévia poderá ser realizada na Câmara Administrativa de Solução de Conflitos da Procuradoria-Geral do Estado – CASC/PGE-PR, criada pelo Decreto Estadual nº 8473, de 2021, desde que devidamente competente, nos termos do seu regulamento específico. (Revogado)
+
+**Art. 727.** A arbitragem deverá observar as seguintes condições: (Revogado)
+
+**I -** será sempre de direito, adotando-se a legislação brasileira; (Revogado)
+
+**II -** será preferencialmente institucional, admitindo-se, excepcionalmente, a arbitragem ad hoc, desde que mediante escolha motivada; (Revogado)
+
+**III -** a escolha da câmara será precedida de cadastramento de incumbência do Procurador-Geral do Estado, nos termos do regulamento próprio; (Revogado)
+
+**IV -** no momento da contratação, caberá ao contratado escolher, dentre as câmaras cadastradas pelo Procurador-Geral do Estado, a instituição responsável pela arbitragem; (Revogado)
+
+**V -** será realizada por painel arbitral, vedado o árbitro único; (Revogado)
+
+**VI -** observará o princípio da publicidade, cabendo à instituição arbitral disponibilizar as peças e decisões proferidas nos processos arbitrais mediante a adequada solicitação e prévia ciência das partes, ressalvados os limites legais de compartilhamento de dados; (Revogado)
+
+**VII -** será realizada no Brasil e em língua portuguesa. (Revogado)
+
+**Parágrafo único.** A Procuradoria Geral do Estado poderá estabelecer outras condições para a aplicação da arbitragem. (Revogado)
 
 **TÍTULO IX**<br>
 
