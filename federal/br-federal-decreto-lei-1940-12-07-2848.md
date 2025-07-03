@@ -602,7 +602,7 @@ Circunstâncias atenuantes
 
 Art. 65. São circunstâncias que sempre atenuam a pena:
 
-I - [redação anterior não preservada na fonte]
+I - ser o agente menor de 21 (vinte e um) anos, na data do fato, ou maior de 70 (setenta) anos, na data da sentença, salvo se o crime envolver violência sexual contra a mulher;
 
 II - o desconhecimento da lei;
 
@@ -1052,7 +1052,7 @@ II - no mesmo prazo estabelecido para prescrição da pena privativa de liberdad
 
 Redução dos prazos de prescrição
 
-Art. 115 [redação anterior não preservada na fonte]
+Art. 115. São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos ou, na data da sentença, maior de 70 (setenta) anos, salvo se o crime envolver violência sexual contra a mulher.
 
 Causas impeditivas da prescrição
 
