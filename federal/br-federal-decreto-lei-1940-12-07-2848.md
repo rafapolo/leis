@@ -574,6 +574,8 @@ j) em ocasião de incêndio, naufrágio, inundação ou qualquer calamidade púb
 
 l) em estado de embriaguez preordenada.
 
+m) nas dependências de instituição de ensino.
+
 Agravantes no caso de concurso de pessoas
 
 Art. 62. A pena será ainda agravada em relação ao agente que:
@@ -1146,6 +1148,8 @@ Homicídio contra menor de 14 (quatorze) anos
 
 IX - contra menor de 14 (quatorze) anos:
 
+X - nas dependências de instituição de ensino:
+
 Pena - reclusão, de doze a trinta anos.
 
 § 2º\-A.
@@ -1161,6 +1165,8 @@ III - 2/3 (dois terços) se o crime for praticado em instituição de educação
 § 2º-C. A pena do homicídio cometido nas dependências de instituição de ensino é aumentada de:
 
 I - 1/3 (um terço) até a metade se a vítima é pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental;
+
+II - 2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tem autoridade sobre ela ou, ainda, se é professor ou funcionário da instituição de ensino.
 
 § 2º-D. Se o homicídio doloso é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
 
@@ -1368,7 +1374,17 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
 
 I - 1/3 (um terço) a 2/3 (dois terços) se a lesão dolosa for praticada:
 
+a) contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição Federal ou integrantes do sistema prisional ou da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente consanguíneo até terceiro grau, em razão dessa condição;
+
+b) contra membro do Poder Judiciário, do Ministério Público, da Defensoria Pública ou da Advocacia Pública, de que tratam os arts. 131 e 132 da Constituição Federal, ou oficial de justiça, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente, inclusive por afinidade, até o terceiro grau, em razão dessa condição; ou
+
+c) nas dependências de instituição de ensino;
+
 II - 2/3 (dois terços) ao dobro se a lesão dolosa for praticada nas dependências de instituição de ensino e:
+
+a) a vítima for pessoa com deficiência ou com doença que acarrete condição limitante ou de vulnerabilidade física ou mental; ou
+
+b) o autor for ascendente, padrasto ou madrasta, tio, irmão, cônjuge, companheiro, tutor, curador, preceptor ou empregador da vítima ou por qualquer outro título tiver autoridade sobre ela ou, ainda, for professor ou funcionário da instituição de ensino.
 
 § 13. Se a lesão é praticada contra a mulher, por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código:
 
