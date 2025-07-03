@@ -8,19 +8,17 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 
 **Art. 1º**\- O poder de polícia, em especial ambiental, sobre a atividade de exploração e produção de Petróleo e Gás no Estado do Rio de Janeiro será exercido pelo órgão ambiental competente mediante controle, registro, monitoramento, avaliação e fiscalização das atividades da indústria petrolífera, consoante competência estabelecida nos incisos VI, VII e XI do art. 23, nos incisos VI e VIII do art. 24, no inciso VI do art. 170 e no art. 225, § 1º, da Constituição da República, bem como nos incisos VI do art. 73, VI e VIII do art. 74 e art. 261 da Constituição do Estado do Rio de Janeiro, e observando-se o disposto na Lei Complementar Federal nº 140/2011.
 
-§ 1º- No exercício do poder de polícia, o órgão ambiental competente poderá contar com o apoio técnico e operacional de órgãos e entidades da administração estadual, observadas as respectivas competências legais.
-
-§ 2º- O órgão ambiental estadual, poderá celebrar convênios ou outros instrumentos com pessoas jurídicas de direito público, tendo como objeto a execução conjunta de atividades específicas objeto da presente Lei.
-
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º O poder de polícia atribuído ao controle, registro, monitoramento, avaliação e fiscalização das atividades da indústria petrolífera observará as competências estabelecidas nos incisos VI, VII e XI do art. 23, nos incisos VI e VIII do art. 24, no inciso VI do art. 170 e no art. 225, § 1º, da Constituição da República, bem como nos incisos VI do art. 73, VI e VIII do art. 74 e art. 261 da Constituição do Estado do Rio de Janeiro, e o disposto na Lei Complementar Federal n.º 140, de 08 de dezembro de 2011..
 
 § 1º A fiscalização da TFPG será exercida de forma conjunta pelo órgão ambiental competente e pela Secretaria de Estado de Fazenda, dentro das suas atribuições específicas.
 
 § 2º O órgão ambiental estadual e a Secretaria de Estado de Fazenda poderão celebrar convênios ou outros instrumentos com pessoas jurídicas de direito público, tendo como objeto a execução conjunta de atividades específicas objeto da presente lei.
 
-§ 3º [redação anterior não preservada na fonte]
+.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 3º O produto da arrecadação da TFPG será igualmente repartido entre os órgãos referidos no parágrafo anterior..
+
+§ 4º No exercício do poder de polícia, o órgão ambiental competente e a Secretaria de Estado de Fazenda poderão contar com o apoio técnico e operacional de outros órgãos e entidades da administração estadual, observadas as respectivas competências legais..
 
 **Art. 2º**\- Constituem objetivos do poder de polícia sobre as atividades da indústria petrolífera:
 
@@ -48,9 +46,9 @@ XI – proteger a saúde, a segurança e o bem-estar da população;
 
 XII – proteger as atividades econômicas e sociais realizadas na região.
 
-XIII – [redação anterior não preservada na fonte]
+XIII – assegurar a arrecadação de receitas tributárias provenientes das atividades econômicas relacionadas ao petróleo e gás, de modo a fomentar o equilíbrio fiscal do Estado;.
 
-XIV – [redação anterior não preservada na fonte]
+XIV – implementar mecanismos de acompanhamento e fiscalização tributária com vistas à prevenção de fraudes e irregularidades nas atividades econômicas vinculadas à exploração e produção de petróleo e gás..
 
 **Art. 3º-** O poder de polícia será exercido sobre:
 
@@ -95,8 +93,6 @@ XIII – o trajeto e o destino das exportações de petróleo cru e gás natural
 XIV – os diagnósticos ambientais da área de influência das atividades, estudos ambientais, relatórios de impacto e avaliação ambiental, medidas mitigadoras, levantamento de dados sísmicos, licenças ambientais concedidas, planos de controle ambiental.
 
 § 2º- O poder de polícia de que trata esta Lei inclui ampla atribuição para a fiscalização e aplicação de medidas acauteladoras e, observada a competência estadual fixada na Constituição Federal e na Lei Complementar Federal nº 140/11, a atribuição para aplicação de sanções administrativas observada a legislação pertinente.
-
-§ 3º- O poder de polícia disciplinado nesta Lei não se confunde com a fiscalização quanto ao recolhimento dos royalties, participações especiais e outras receitas tributárias e não tributárias relacionadas, que compete privativamente aos Auditores Fiscais das Receitas Estaduais da Secretaria de Estado de Fazenda. (Revogado expressamente pela [Lei nº. 10.866 de 03 de julho de 2025](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzNlYjE4NmYxYTEwYTM0NzUwMzI1OGNjYTAwNGQ0MDU2P09wZW5Eb2N1bWVudA==)).
 
 § 4º- No exercício do poder de polícia previsto nesta Lei, será possível a fiscalização remota ou em campo, no local das atividades, devendo a fiscalização em campo ser custeada pelo órgão ambiental competente, cabendo à administração pública o estrito cumprimento e observância às normas de segurança e suas melhores práticas aplicadas nas operações de exploração e produção de petróleo e gás, incluindo treinamentos e capacitações dos funcionários que atuarão nas atividades específicas objeto da presente Lei.
 
