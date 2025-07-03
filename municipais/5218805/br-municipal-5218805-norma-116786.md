@@ -2,8 +2,6 @@ LEI Nº 4.536, DE 31 DE DEZEMBRO DE 2002
 
 Dispõe sobre a Contribuição de Iluminação Pública e de Sistemas de Monitoramento para Segurança e Preservação de Logradouros Públicos e dá outras providências.
 
-Dispõe sobre a Contribuição de Iluminação Pública e dá outras providências.
-
 **CONSOLIDADA COM AS LEIS:**
 
 [Lei nº 6.585](https://admin.legisla.casacivil.go.gov.br/pesquisa_legislacao/116784)[/2016](https://admin.legisla.casacivil.go.gov.br/pesquisa_legislacao/116784)....................................... 24/02/2016
@@ -14,11 +12,7 @@ A CÂMARA MUNICIPAL DE RIO VERDE-GO APROVA:
 
 Art. 1º Fica instituída a Contribuição para o Custeio do Serviço de Iluminação Pública e de Sistemas de Monitoramento para a Segurança e Preservação de Logradouros Públicos prestados à coletividade.
 
-Art. 1º Fica instituída a Contribuição de Iluminação Pública – CIP, para o custeio dos serviços de iluminação pública prestados aos contribuintes nas vias e logradouros públicos.
-
 Parágrafo único. Para os fins do disposto no caput deste artigo considera-se:
-
-Parágrafo único. Entende-se como iluminação pública aquela que esteja direta e regularmente ligada à rede de distribuição de energia elétrica e que sirva às vias e logradouros públicos.
 
 I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, implantação, instalação, expansão, manutenção, operação, gestão, desenvolvimento de projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços inerentes, associados ou complementares à rede de iluminação pública, de caráter temporário ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos situados em perímetro urbano, distritos, vilas e povoados, inclusive os situados na zona rural, e prover as cidades de tecnologias associadas, de acordo com as normas vigentes; e
 
@@ -26,23 +20,13 @@ II - custeio, expansão e melhoria de sistemas de monitoramento para segurança 
 
 Art. 2º A Contribuição tem como fato gerador o custeio, a expansão e a melhoria dos serviços de iluminação pública e dos sistemas de monitoramento para segurança e preservação de logradouros públicos, prestados de forma contínua e indivisível à coletividade.
 
-Art. 2º A Contribuição incidirá sobre a prestação do serviço de iluminação pública, efetuada pelo Município no âmbito do seu território urbano.
-
 Art. 3º Contribuinte é o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, de unidade imobiliária situada em logradouro servido por iluminação pública ou abrangido por sistemas de monitoramento para segurança e preservação.
-
-Art. 3º Contribuinte é o proprietário, o titular do domínio útil ou o possuidor, a qualquer título, de unidade imobiliária servida por iluminação pública.
 
 Art. 4º A base de cálculo da Contribuição é o resultado do rateio dos custos dos serviços de iluminação e de sistemas de monitoramento para segurança e preservação de logradouros públicos pelos contribuintes, em função do número de unidades imobiliárias servidas pelo sistema de iluminação pública e sistemas de monitoramento para segurança.
 
-Art. 4º A base de cálculo da Contribuição é o resultado do rateio dos custos dos serviços de iluminação das vias e logradouros públicos pelos contribuintes, em função do número de unidades imobiliárias servidas pelo sistema de iluminação pública.
-
 § 1º O valor do rateio da Contribuição, apurado com base no custeio anual do serviço de iluminação e de sistemas de monitoramento para segurança das vias e logradouros públicos, observará a distinção entre contribuintes de natureza industrial, comercial, residencial, serviços públicos e poder público e será pago em 12 (doze) parcelas mensais, fixadas em ato do Poder Executivo.
 
-§ 1º O valor do rateio da Contribuição, apurado com base no custeio anual do serviço de iluminação das vias e logradouros públicos, observará a distinção entre contribuintes de natureza industrial, comercial, residencial, serviços públicos e poder público e será pago em 12 (doze) parcelas mensais, fixadas em ato do Poder Executivo.
-
 § 2º O custeio do serviço de iluminação pública e sistemas de monitoramento para segurança compreende:
-
-§ 2º O custeio do serviço de iluminação pública compreende:
 
 a) despesas com energia consumida pelos serviços de iluminação pública;
 
