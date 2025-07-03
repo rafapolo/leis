@@ -208,8 +208,6 @@ V - escola primária ou posto de saúde, a uma distância máxima de 03 (três) 
 
 § 2º Considera-se também zona urbana as áreas urbanizáveis de Expansão Urbana, as Zonas Urbanas Específicas e as Zonas Industriais e de Serviços, assim definidas em Lei municipal, destinadas à habitação, às atividades econômicas, a sítios de recreio e congêneres, independentemente da existência dos melhoramentos elencados no § 1º deste artigo.
 
-§ 2º Considera-se também zona urbana as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelo Município, desde a expedição do decreto da aprovação do novo loteamento, destinados à habitação, ou atividades econômicas, inclusive glebas de terras com destinação rural ou não, sítios de recreio, desde que localizadas dentro das zonas urbanas ou de expansão urbana, assim definidas em Lei municipal, que atendam os requisitos contidos no §1º deste artigo.
-
 § 3º Na expedição de decreto de aprovação de novos loteamentos, o imposto será lançado na condição de gleba, até o cumprimento dos requisitos mínimos, previstos no art. 8°, §1º, dentro do perímetro do loteamento, ainda que parcial, quando ocorrerá o lançamento do imposto para cada unidade imobiliária beneficiada pelos citados equipamentos mínimos.
 
 Art. 9º. A incidência do imposto independe do cumprimento de quaisquer exigências legais, regulamentares ou administrativas, sem prejuízo das penalidades cabíveis.
@@ -604,8 +602,6 @@ II - nas transmissões em que figurem como adquirentes os partidos políticos, i
 
 III - sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica;
 
-III - sobre as transmissões de bens ou direitos incorporados ao património de pessoa jurídica em realização de integralização de capital social, independentemente do valor atribuído em contrato social, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica;
-
 IV - nas transmissões em que figurem como adquirentes templos de qualquer culto.
 
 V - Nas ações de usucapião.
@@ -700,7 +696,7 @@ VI - outro documento de prova inequívoca do fato.
 
 Art. 31. Nas transmissões da nua propriedade, dos direitos reais de usufruto, uso, habitação, superfície, servidão ou renda expressamente constituída sobre imóveis, em caráter temporário ou vitalício, a base de cálculo do imposto corresponderá a 50% (cinquenta por cento) do valor venal da respectiva propriedade plena, salvo quando houver concomitância de tais institutos, situação em que a base de cálculo será de 100% (cem por cento).
 
-Art. 31. Nas transmissões dos direitos reais de usufruto, uso, habitação, ou renda expressamente constituída sobre imóveis, em caráter temporário ou vitalício, a base de cálculo do imposto será o valor destes direitos, apurados com aplicação de percentual próprio para cada caso, sobre o valor da propriedade plena, apurado com base na Pauta de Valores Gerais Mínimos, ou em avaliação específica, levando em conta a abrangência do direito, o rendimento presumido do bem e o preço de mercado, conforme for definido em regulamento.
+.
 
 Art. 32. O valor da transação declarado pelo contribuinte no instrumento de aquisição dos bens ou dos direitos transmitidos ou cedidos ou no documento instituído pela administração tributária para a apuração do imposto, goza da presunção de ser o valor que reflete as condições normais de mercado podendo ser afastado mediante regular instauração de processo administrativo próprio de arbitramento de base de cálculo.
 
@@ -816,52 +812,6 @@ Art. 40. O imposto poderá ser pago em até 6 (seis) parcelas iguais, mensais e 
 
 Parágrafo único. O não cumprimento do parcelamento, sujeita o contribuinte a nova apuração do imposto.
 
-Subseção II
-
-Pauta de Valores
-
-§ 4º A Pauta de Valores será revista total ou parcialmente, sempre que ocorrer alterações substanciais, gerais ou localizadas, nos preços de mercado dos imóveis urbanos ou rurais, inclusive nas construções, independentemente de ter transcorrido o período previsto no §1º deste artigo.
-
-Art. 33. Se o imóvel estiver localizado na zona urbana ou de expansão urbana, o valor venal do imóvel não poderá ser inferior ao da Planta de Valores Genéricos de Imóveis do Município de Rio Verde, atualizada; sendo menor a avaliação deverá ser, obrigatoriamente, referendada pelo Secretário da Fazenda, sob pena de responsabilidade funcional do avaliador.
-
-Art. 34. O Secretário da Fazenda adotará as providências administrativas necessárias para operacionalizar o sistema de avaliação de imóveis rurais e urbanos.
-
-Subseção III
-
-Revisão da Base de Cálculo e Lançamento
-
-Art. 35. O contribuinte em caso específico, poderá pedir revisão da base de cálculo e lançamento do imposto, mediante impugnação, cujo processo terá a tramitação prevista no Livro Quatro desta Lei.
-
-Art. 36. O pagamento do imposto será efetuado:
-
-I - nas transmissões e cessões por títulos públicos:
-
-a) antes da lavratura da respectiva escritura, quando ocorrida no Município;
-
-b) nos prazos estabelecidos no artigo seguinte, quando lavrada em outros Municípios, Estado ou País;
-
-II - nas transmissões e cessões por título particular, inclusive os do Sistema Financeiro de Habitação mediante a apresentação do instrumento transmissor à repartição fiscal competente, no prazo de 10 (dez) dias, quando celebrado no Município, sendo o caso, o prazo será o disposto no artigo seguinte;
-
-III - nas arrematações, adjudicações ou remissões, antes da expedição das respectivas cartas;
-
-IV - no fideicomisso, dentro de 10 (dez) dias de sua efetivação, e em 60 (sessenta) dias, contados de sua extinção.
-
-Art. 37. Quando o instrumento de transmissão for lavrado em outro Município, Estado ou País, o prazo para pagamento do imposto será de 30 (trinta), 60 (sessenta) e 90 (noventa) dias, respectivamente.
-
-Art. 38. O recolhimento do imposto será feito mediante apresentação, ao órgão recebedor, do documento de arrecadação municipal e da guia de informação, instituído em regulamento por ato do Secretário da Fazenda, que serão preenchidos:
-
-I - pelo tabelião que lavrar, neste Município, a escritura de transmissão ou cessão;
-
-II - pelo oficial de registro de imóveis, antes do registro, quando a escritura houver sido lavrada em outro Município, Estado ou País;
-
-III - pelo escrivão, nas transmissões “inter vivos”, a título oneroso, ocorridas em razão de processo judicial;
-
-IV - pelo adquirente, nas transmissões ou cessões lavradas por título particular.
-
-Art. 39. O órgão arrecadador não poderá receber o imposto quando os documentos necessários ao recolhimento não estiverem preenchidos de acordo com as prescrições desta lei e regulamento.
-
-Art. 40. Nos contratos de compra e venda e nas cessões de direitos celebrados por instrumento particular, todas as vias deverão ser levadas ao órgão arrecadador, que nelas certificará o recolhimento do imposto.
-
 Seção VIII
 
 Do Contribuinte
@@ -913,12 +863,6 @@ I - de 100% (cem por cento) do valor do imposto devido, mediante qualquer ação
 a) total ou parcialmente omitido o pagamento do imposto devido;
 
 b) ocultada a existência de frutos pendentes ou outra circunstância que influa positivamente no valor do imóvel;
-
-II - o valor a ser pago, é o constante da tabela XIV anexa e serão corrigidos anualmente através do índice oficial adotado pelo Município:
-
-a) servidor do fisco que não observar as disposições do § 5° do art. 32, dos artigos 33, 39 e 40 desta Lei;
-
-b) serventuário da Justiça que infringir as disposições do art. 43, do § 2° do art. 45 e dos artigos 46 e 47;
 
 § 1º Na denúncia espontânea decorrente de omissão de recolhimento do imposto ou descumprimento de obrigação acessória, em que não haja fraude, dolo, má-fé ou simulação, não haverá incidência de multa.
 
@@ -1614,8 +1558,6 @@ Art. 63. A base de cálculo do imposto é o preço do serviço, sem nenhuma dedu
 
 I - o valor dos materiais empregados produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência do ICMS, na prestação dos serviços previstos nos itens 7.02 e 7.05 da lista de serviços tributáveis constante do art. 55 desta Lei, cuja forma de apuração poderá ser regulamentada em ato normativo;
 
-I - o valor dos materiais fornecidos pelo prestador dos serviços, previstos nos itens 7.02 e 7.05 da Lista de Serviços Tributáveis, a ser regulamentado por ato normativo;
-
 II - o valor das sub empreitadas já tributadas pelo imposto, exceto as de contribuintes com domicílio tributário fora de Rio Verde;
 
 § 3º O montante do imposto é considerado parte integrante indissociável do preço referido neste artigo, constituindo o respectivo destaque nos documentos fiscais mera indicação de controle.
@@ -1746,7 +1688,7 @@ b) 04% (quatro por cento): subitens “04.01 a 04.21”, quando o faturamento n�
 
 c) 03% (três por cento): itens “01” (um) - “06” (seis), exceto o subitem “6.05” - “08” (oito) - “11” (onze) - “16” (dezesseis) - “17” (dezessete), exceto os subitens “17.05, 17.08, 17.11, 17.22 e 17.23” - “20” (vinte) - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
 
-c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem “6.05” - “08” (oito) “11” (onze) - “16” (dezesseis) - “17” (dezessete) exceto os subitens “17.08, 17.11, 17.22 e 17.23” - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
+c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem “6.05” - “08” (oito) - “11” (onze) - “16” (dezesseis) - “17” (dezessete) exceto os subitens “17.08, 17.11, 17.22 e 17.23” - “20” (vinte) - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
 
 d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (sete) - “10” (dez) - “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” - “13” (treze) - “15” (quinze) - “17.05, 17.08, 17.11, 17.22 e 17.23” - “18” (dezoito) - “19” (dezenove) - “21” (vinte e um) - “22” (vinte de dois) -“23” (vinte e três) - “25” (vinte e cinco) - “26” (vinte e seis) - “28” (vinte e oito) - “32” (trinta e dois) e “34” (trinta e quatro);
 
@@ -2993,8 +2935,6 @@ Art. 163. A contribuição de melhoria poderá ser paga de uma única vez, ou pa
 
 § 1º O pagamento parcelado importará no acréscimo do valor pelos juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic, nos termos deste Código.
 
-§ 1º O pagamento parcelado importará no acréscimo de juros de 1% (um) por cento ao mês, e correção monetária.
-
 § 2º O atraso no pagamento de duas ou mais parcelas implica no cancelamento do parcelamento e vencimento automático da totalidade do débito, que será inscrito em dívida ativa para execução, descontando-se os juros embutidos nas parcelas vencidas por antecipação, decorrente do inadimplemento.
 
 § 3º A arrecadação será feita através da rede bancária autorizada a arrecadar os tributos municipais.
@@ -3099,8 +3039,6 @@ Art. 176. Com as ressalvas previstas neste Código, considera-se estabelecimento
 
 § 1º Todos os estabelecimentos do mesmo titular são considerados em conjunto para efeito de responder a empresa pelos débitos, multas, acréscimos de juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic, referente a quaisquer deles.
 
-§ 1º Todos os estabelecimentos do mesmo titular são considerados em conjunto para efeito de responder a empresa pelos débitos, acréscimos, multas, correção monetária e juros referentes a quaisquer deles.
-
 § 2º O titular do estabelecimento é responsável pelo cumprimento de todas as obrigações principais e acessórias que este Código atribui ao estabelecimento.
 
 Seção V
@@ -3187,8 +3125,6 @@ b) para imóvel edificado que não seja destinada a residência do proprietário
 
 Art. 185. O despacho que conceder a remissão não gera direito adquirido e será revogado de ofício sempre que se apure que o beneficiário deixou de satisfazer as condições exigidas, ou não cumpriu os requisitos para concessão do favor, cobrando-se o crédito com acréscimo de multas e juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic.
 
-Art. 185. O despacho que conceder a remissão não gera direito adquirido e será revogado de ofício sempre que se apure que o beneficiário deixou de satisfazer as condições exigidas, ou não cumpriu os requisitos para concessão do favor, cobrando-se o crédito com acréscimo de multas, juros de mora e correção monetária.
-
 Seção VIII
 
 Da Prescrição e da Decadência
@@ -3239,11 +3175,11 @@ Art. 190. Poderá ser concedido parcelamento de débitos fiscais provenientes de
 
 § 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados:
 
-§ 2º No ato do parcelamento os débitos serão consolidados, com os acréscimos previstos nesta Lei e, a partir de então, serão aplicados juros compensatórios de 1% (um por cento) ao mês, mais correção monetária, caso o parcelamento seja superior a 4 (quatro) parcelas.
-
 I - em até 04 (quatro) parcelas, não haverá acréscimo;
 
 II - acima de 4 (quatro) parcelas, correção pela taxa referencial do Sistema Especial de Liquidação e de Custódia (SELIC), contada a partir do mês subsequente ao da consolidação do débito até o mês anterior ao pagamento, acrescentando-se 1% (um por cento) relativamente ao mês em que o pagamento for efetuado;
+
+II - a partir de 04 (quatro) parcelas, correção pela Taxa Referencial do Sistema Especial de Liquidação e de Custódia - Selic contada a partir do mês subsequente ao da consolidação do débito até a do mês anterior ao do pagamento, acrescentando-se 1% (um por cento) relativamente ao mês em que o pagamento for efetuado;
 
 III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e cinco centésimos por cento), por dia de atraso, até o limite de 20% (vinte por cento).
 
@@ -3251,7 +3187,7 @@ III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e
 
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
-§ 5º O não pagamento de 3 (três) ou mais parcelas determina o vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial, devendo ser excluído os juros compensatórios sobre estas, voltando a incidir atualização monetária e juros moratórios desde a data do parcelamento.
+§ 5º O não pagamento de 03 (três) ou mais parcelas implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
 § 8º Ocorrendo o vencimento antecipado previsto no §5º deste artigo, o contribuinte perderá o benefício da redução da multa, ou se for o caso da espontaneidade, aplicando-se em ambos os casos o valor integral da multa que fora reduzida ou exonerada.
 
@@ -3349,15 +3285,9 @@ Art. 199. O contribuinte que deixar de pagar o tributo, o preço público ou ren
 
 IV - multa de mora, calculada à taxa de 0,25% (vinte e cinco centésimos por cento), por dia de atraso; e
 
-IV - multa.
-
 V - juros de mora, calculados à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), a partir do primeiro dia do mês subsequente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês de pagamento.
 
 § 4º A multa de que trata este artigo será calculada a partir do primeiro dia subsequente do vencimento, até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento).
-
-§ 4º A multa de que trata este artigo será de 0,33% (trinta e três centésimos por cento) por dia de atraso, calculada a partir do primeiro dia subsequente do vencimento, até o dia em que ocorrer o seu pagamento, limitada a 20% (vinte por cento).
-
-§ 5º No caso de IPTU, quando o contribuinte efetuar o pagamento do imposto após o prazo de vencimento, terá uma redução de 50% no valor da multa prevista neste artigo, caso o recolhimento seja integral.
 
 Art. 199-A. Sobre as multas por descumprimento de obrigações acessórias aplicam- se os acréscimos legais previstos no artigo anterior, exceto a multa do inciso IV.
 
@@ -3388,10 +3318,6 @@ I - não exclui:
 a) o pagamento do tributo;
 
 b) juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic;
-
-b) a fluência de juros de mora;
-
-c) a correção monetária do débito.
 
 II - não exime o infrator:
 
@@ -3543,8 +3469,6 @@ IV - a importância total do débito e o exercício correspondente;
 
 V - a multa e juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic, a que estiver sujeito o débito;
 
-V - a multa, os juros de mora e a correção monetária a que estiver sujeito o débito;
-
 VI - as custas judiciais;
 
 VII - outras despesas legais.
@@ -3574,8 +3498,6 @@ III - que estejam garantidos através de caução;
 IV - que estejam prescritos.
 
 Art. 225. Ressalvadas as hipóteses previstas em lei e as expressas neste código, não se efetuará o recebimento de créditos inscritos na dívida ativa com dispensa de multas e juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic, salvo nos casos expressamente previstos neste código.
-
-Art. 225. Ressalvadas as hipóteses previstas em lei e as expressas neste código. Não se efetuará o recebimento de créditos inscritos na dívida ativa com dispensa de multas, juros de mora e correção monetária, salvo nos casos expressamente previstos neste código.
 
 Parágrafo único. Verificada a qualquer tempo a inobservância do disposto neste artigo, fica o funcionário responsável obrigado, além de a pena disciplinar a que estiver sujeito, a recolher aos cofres municipais o valor da quantia que houver dispensado.
 
@@ -3979,8 +3901,6 @@ Art. 273. As disposições relativas ao funcionamento, turmas de deliberação e
 
 Art. 274. O acórdão proferido pelo Conselho Administrativo de Recursos Fiscais, no que tiver sido objeto de recurso, substituirá a decisão proferida.
 
-Art. 275. Não caberá pedido de reconsideração da decisão de Segunda Instância.
-
 Art. 275-A. Caberá pedido de revisão no prazo de 10 (dez) dias, com efeito suspensivo, ao Colegiado Especial do Conselho Administrativo de Recursos Fiscais, de suas decisões não unânimes, quando o crédito municipal em litígio for superior a R$ 20.000,00 (vinte mil reais), constante da Tabela XVII anexa a este Código, atualizado anualmente pelo índice oficial do município, desde que atenda pelo menos um dos seguintes requisitos:
 
 I - violar literal disposição de lei tributária;
@@ -4143,23 +4063,17 @@ Art. 293. Consideradas as circunstancias especiais em que foi praticada a omiss�
 
 Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza, não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos aos juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia – Selic, salvo regra especial prevista nesta Lei.
 
-Art. 294. Os créditos da Fazenda Pública Municipal, de qualquer natureza não pagos nos prazos legais, além das penalidades capituladas para cada caso, estarão sujeitos a juros de mora de 1% (um) por cento ao mês, e atualização monetária com base em índice legalmente permitido.
-
 Art. 295. O Conselho Administrativo de Recursos Fiscais elaborará o seu regimento interno, no prazo de 30 (trinta) dias, contados da nomeação dos seus membros.
 
 Art. 296. O recolhimento dos tributos e multas estabelecidos nesta Lei poderão ser realizados em instituições financeiras ou em estabelecimentos que as represente, em espécie ou cheque visado, em caixa eletrônico de autoatendimento, ou ainda, pela rede mundial de computadores (internet) ou diretamente na Secretaria Municipal da Fazenda, através de cartão de crédito ou cartão de débito, conforme definido em regulamento.
 
 Art. 297. No mês de janeiro de cada ano, o Chefe do Poder Executivo, por ato próprio, fará a atualização das tabelas das taxas, vistorias, preços públicos, impostos, valores das multas e demais valores constantes deste código, expressos em moeda corrente, adotando-se o IPCA (Índice de Preço ao Consumidor Amplo) como índice oficial, com exceção dos casos expressos neste Código.
 
-Art. 297. No mês de janeiro de cada ano, o Chefe do Poder Executivo, por ato próprio, fará a atualização das tabelas das taxas, vistorias, preços públicos, impostos e valores das multas constantes deste código expressas em moeda corrente, com base no índice oficial adotado.
-
 Art. 298. Para os efeitos de incidência dos juros moratórios previstos neste Código, considera-se como mês completo qualquer fração.
 
 Art. 299. A atualização a que se refere o artigo 297 poderá ser antecipada, sempre que a inflação apurada em índices oficiais ultrapassar a 10 (dez) pontos percentuais, passando os valores corrigidos a vigorar a partir do mês seguinte ao da correção.
 
 Art. 300. Fica o Poder Executivo autorizado a fixar normas para execução deste Código, com base na Lei, e a deliberar sobre a forma de atualização dos tributos, preços públicos, multas e demais valores constantes desta Lei, expressos em moeda corrente.
-
-Art. 300. Fica o Poder Executivo autorizado a fixar normas para execução deste Código, com base na Lei.
 
 Art. 301. Fica o Secretário da Fazenda autorizado a expedir todas as instruções que se fizerem necessárias à execução deste Código.
 
@@ -4760,6 +4674,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 05.14 | Fornecimento de cópia de Relatório ou Boletim de Ocorrência de Acidente de Trânsito | 30,00 |
 | **6.** | **ATOS PRÓPRIOS DA SMT – RECEITA PRÓPRIA** |
 | 06.01 | Multas aplicadas a condutor e proprietário de veículo |   |
+| 06.02 | Cobrança administrativa de dano na sinalização, provocado por veículo ou pessoa, mais multa de 30% (trinta) por cento, acréscimos de juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic, contados da data do sinistro. Cobrança administrativa de dano na sinalização, provocado por veículo ou pessoa, mais multa de 30% (trinta) por cento, juros de mora de 1% (um) por cento ao mês e correção monetária, contados da data do sinistro. | Valor avaliado do dano mais acréscimos legais. |
 | 06.03 | Serviço de produção, reparação e manutenção de sinalização, realizado para a Prefeitura ou para terceiros, conforme regulamento | Preço do regulamento |
 | **ITEMVI** | **ATOS DA SECRETARIA DE MEIO AMBIENTE** | **P R E Ç O** |
 | 01 | Guarda de mercadorias e outros bens apreendidos, por dia ou fração. | 7,40 |
@@ -4783,6 +4698,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 01.07 | Remanejamento de lote | 153,67 |
 | 01.08 | Extinção de formigueiros | 14,75 |
 | 01.09 | Alinhamento e nivelamento, por metro linear. | 1,46 |
+| 01.10 | Cobrança administrativa de danos ou destruição de pavimentação, guias, passeios, pontes, galerias, canais, bueiros, muralhas, balaústres, bancos, árvores, lâmpadas e em qualquer obra ou bens públicos, mais multa de 30% (trinta) por cento sobre o custo, acréscimos de juros de mora equivalentes à Taxa Referencial do Sistema de Liquidação e de Custódia - Selic, contados da data do sinistro. Quando o dano foi autorizado, para o interessado realizar serviços ou obras, não há multa se a recuperação do bem for por ele realizada dentro de 10 (dez) dias, após a conclusão de seu serviço. Caso contrário ela será cobrada. Cobrança administrativa de danos ou destruição de pavimentação, guias, passeios, pontes, galerias, canais, bueiros, muralhas, balaústres, bancos, árvores, lâmpadas e em qualquer obra ou bens públicos, mais multa de 30% (trinta) por cento sobre o custo, juros de mora de 1% (um) por cento ao mês e correção monetária, contados da data do sinistro. Quando o dano foi autorizado, para o interessado realizar serviços ou obras, não há multa se a recuperação do bem for por ele realizada dentro de 10 (dez) dias, após a conclusão de seu serviço. Caso contrário ela será cobrada. | VALOR avaliado do DANO, mais acréscimos legais. |
 | 01.11 | Remembramento de lote, por unidade remembrada. | 153,67 |
 | 01.12 | Desmembramento de lote, por unidade desmembrada Desmembramento de lote | 205,50 162,00 |
 | 01.13 | Desarquivamento de processos de desmembramento/remembramento, loteamentos e edificações | 22,00 |
@@ -4882,6 +4798,14 @@ A prefeitura fará, também, coleta do lixo produzido por lotes vagos, com redu�
 | 03.07 | COMERCIAL E PRESTAÇÃO DE SERVIÇOS - 41 - 50 M³ | R$ 234,78 |
 | 03.08 | COMERCIAL E PRESTAÇÃO DE SERVIÇOS - ACIMA 50 M³ | R$ 239,47 |
 | 04 | COMERCIAL II |
+| 04.01 06.01 | COMERCIAL II - 0 - 10 M³ | R$ 20,83 |
+| 04.02 06.02 | COMERCIAL II - 11 - 15 M³ | R$ 31,86 |
+| 04.03 06.03 | COMERCIAL II - 16 - 20 M³ | R$ 43,33 |
+| 04.04 06.04 | COMERCIAL II - 21 - 25 M³ | R$ 55,25 |
+| 04.05 06.05 | COMERCIAL II - 26 - 30 M³ | R$ 67,63 |
+| 04.06 06.06 | COMERCIAL II - 31 - 40 M³ | R$ 91,97 |
+| 04.07 06.07 | COMERCIAL II - 41 - 50 M³ | R$ 117,27 |
+| 04.08 06.08 | COMERCIAL II - ACIMA DE 50 M³ | R$ 119,61 |
 | 05 | INDUSTRIAL |
 | 05.01 | INDUSTRIAL - 0 - 10 M³ | R$ 41,69 |
 | 05.02 | INDUSTRIAL - 11 - 15 M³ | R$ 63,79 |
@@ -5049,8 +4973,13 @@ Taxa de Vistoria e Inspeção Sanitária, Para Concessão de Alvará De Localiza
 | b) habilitados de nível médio. | 118,20 35,74 |
 | c) outros profissionais não habilitados. | 59,10 23,45 |
 
+| **TABELA XVIIVALORES ESTABELECIDOS PARA:** **TABELA XVII****VALOR PARA IMPETRAR RECURSO DE OFÍCIO**   I – INTERPOSIÇÃO DE RECURSO DE OFÍCIO PELA 1ª (PRIMEIRA) INSTÂNCIA (Art. 264);   II – PEDIDO DE RECONSIDERAÇÃO AO COLEGIADO ESPECIAL DO CARF (Art. 275-A);   III – LIMITE DE VALOR DE DISPENSA DE RETENÇÃO E RECOLHIMENTO DO ISSQN POR ÓRGÃOS PÚBLICOS QUE POSSUAM VERBAS DE SUPRIMENTO DE FUNDO, DESTINADOS A ADIANTAMENTO PARA PEQUENAS DESPESAS, NA CONDIÇÃO DE SUBSTITUTO TRIBUTÁRIO DAQUELES SERVIÇOS (Art. 85, § 2º, II, “a”). |
 | --- |
+| Os valores fixados nesta tabela deverão ser corrigidos anualmente, aplicando-se o índice oficial adotado pelo Município. Esta tabela fixa o valor mencionado no art. 264 (Livro Quatro, Título único, Capítulo II, Seção VII) usado como parâmetro para os recursos de ofício impetrados pelo Município.O valor fixado nesta tabela deverá ser corrigido anualmente, aplicando-se o índice oficial adotado pelo Município. |
 | --- |
+| I - A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de débito de valor superior a: A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o contribuinte do pagamento de crédito tributário de valor superior a: | 3.000,00 R$ 1.000,00R$ 3.000,00 R$ |
+| II - Caberá pedido de reconsideração no prazo de 10 (dez) dias, com efeito suspensivo, ao Colegiado Especial do Conselho Administrativo de Recursos Fiscais, de suas decisões não unânimes, quando o crédito municipal em litígio seja superior a: | R$ 20.000,00 |
+| III - Os órgãos públicos que possuam verbas de suprimento de fundo, destinados a adiantamento para pequenas despesas, ficam dispensados de efetuar a retenção e o recolhimento do ISSQN, na condição de substituto tributário, daqueles serviços cujo valor não exceda o limite de: | R$ 1.182,29 |
 
 | **TABELA XVIII** **TABELA XVII** **PREÇOS PÚBLICOS INCIDENTES SOBRE UTILIZAÇÃO DE ESPAÇOS E SERVIÇOS AEROPORTUÁRIOS** |
 | --- |
