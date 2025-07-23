@@ -2702,6 +2702,8 @@ Art. 469-A. Os empregados da administração pública têm direito à transferê
 
 § 2º O deferimento do pedido referido no § 1º deste artigo dependerá da existência de filial ou de representação na localidade para a qual se pretende a transferência.
 
+§ 3º A transferência deverá ser horizontal, dentro do mesmo quadro de pessoal.
+
 Art. 470. As despesas resultantes da transferência correrão por conta do empregador.
 
 # CAPÍTULO IV
