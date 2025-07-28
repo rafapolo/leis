@@ -1906,6 +1906,8 @@ III - com emprego de chave falsa;
 
 IV - mediante concurso de duas ou mais pessoas.
 
+V - contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços essenciais.
+
 § 4º\-A. A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se houver emprego de explosivo ou de artefato análogo que cause perigo comum.
 
 § 4º-B. A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se o furto mediante fraude é cometido por meio de dispositivo eletrônico ou informático, conectado ou não à rede de computadores, com ou sem a violação de mecanismo de segurança ou a utilização de programa malicioso, ou por qualquer outro meio fraudulento análogo.
@@ -1921,6 +1923,8 @@ II - aumenta-se de 1/3 (um terço) ao dobro, se o crime é praticado contra idos
 § 6º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
 
 § 7º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
+
+§ 8º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários, aplicável, em qualquer caso, o disposto no § 2º deste artigo.
 
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
@@ -1962,6 +1966,8 @@ Art. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave a
 
 § 1º Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, afim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.
 
+§ 1º-A. A pena é de reclusão, de 6 (seis) a 12 (doze) anos, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços públicos essenciais.
+
 § 2º A pena aumenta-se de 1/3 (um terço) até metade:
 
 I - (Revogado)
@@ -1977,6 +1983,8 @@ V - se o agente mantém a vítima em seu poder, restringindo sua liberdade;
 VI - se a subtração for de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;
 
 VII -  se a violência ou grave ameaça é exercida com emprego de arma branca;
+
+VIII - se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários.
 
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
@@ -2339,6 +2347,8 @@ Pena - detenção, de um mês a um ano, ou multa, ou ambas as penas.
 § 5º
 
 § 6º Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.
+
+§ 7º Se a receptação for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia, transferência de dados, ou de cargas transportadas em modais logísticos ferroviários ou metroviários, aplica-se em dobro a pena prevista no caput ou no § 1º deste artigo, conforme o caso.
 
 Receptação de animal
 
