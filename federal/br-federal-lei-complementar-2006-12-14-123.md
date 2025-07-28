@@ -1226,6 +1226,8 @@ IV - o remetente da operação ou prestação considerar, por opção, que a al�
 
 § 6º O Comitê Gestor do Simples Nacional disciplinará o disposto neste artigo.
 
+§ 7º Para os exercícios de 2025 e 2026, o disposto no caput deste artigo não se aplicará à hipótese de apuração de crédito realizada a título de devolução total ou parcial de resíduo tributário remanescente na cadeia de produção de bens exportados, na forma prevista nos [arts. 21 a 29 da Lei nº 13.043, de 13 de novembro de 2014](https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2014/Lei/L13043.htm#art21).
+
 Art. 24. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não poderão utilizar ou destinar qualquer valor a título de incentivo fiscal.
 
 § 1º Não serão consideradas quaisquer alterações em bases de cálculo, alíquotas e percentuais ou outros fatores que alterem o valor de imposto ou contribuição apurado na forma do Simples Nacional, estabelecidas pela União, Estado, Distrito Federal ou Município, exceto as previstas ou autorizadas nesta Lei Complementar.
@@ -1440,7 +1442,7 @@ b) a partir de 1º de janeiro do ano-calendário subsequente, na hipótese de n�
 
 § 1º Na hipótese prevista no inciso III do caput do art. 30 desta Lei Complementar, a microempresa ou empresa de pequeno porte não poderá optar, no ano-calendário subseqüente ao do início de atividades, pelo Simples Nacional.
 
-§ 2º Na hipótese dos incisos V e XVI do caput do art. 17, será permitida a permanência da pessoa jurídica como optante pelo Simples Nacional mediante a comprovação da regularização do débito ou do cadastro fiscal no prazo de até 30 (trinta) dias contados a partir da ciência da comunicação da exclusão.
+§ 2º Na hipótese dos incisos V e XVI do caput do art. 17 desta Lei Complementar, será permitida a permanência da pessoa jurídica como optante pelo Simples Nacional mediante a comprovação da regularização do débito ou do cadastro fiscal no prazo de até 90 (noventa) dias contados a partir da ciência da comunicação da exclusão.
 
 § 3º O CGSN regulamentará os procedimentos relativos ao impedimento de recolher o ICMS e o ISS na forma do Simples Nacional, em face da ultrapassagem dos limites estabelecidos na forma dos incisos I ou II do art. 19 e do art. 20.
 
