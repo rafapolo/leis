@@ -98,6 +98,10 @@ VI – executar outras atividades que, por sua natureza, estejam inseridas no â
 
 **Parágrafo único.** **Além das alterações de que tratam o _caput_, ficam excluídas, em razão da edição da Lei nº 3.226, de 15 de março de 2017, todas as menções ao extinto cargo de advogado dos Anexos da Lei de nº 2.180, de 2009.**
 
+**Art. 8º-A** Os atuais ocupantes do cargo de Motorista Penitenciário Oficial passam a integrar quadro próprio em extinção.
+
+**Parágrafo único.** Aplica-se aos servidores de que trata o _caput_, no que couber, o disposto nos §§ 1º a 5º do art. 39 da Lei Complementar nº 392, de 17 de dezembro de 2021, mantida a denominação Motorista Penitenciário Oficial e as atribuições estabelecidas no art. 3º.
+
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.
 
 Rio Branco-Acre, 20 de junho de 2017, 129º da República, 115º do Tratado de Petrópolis e 56º do Estado do Acre.
