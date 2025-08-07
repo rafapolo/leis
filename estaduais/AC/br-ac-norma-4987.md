@@ -70,6 +70,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **XVIII -** autorização de uso: ato precário pelo qual é autorizada a utilização gratuita ou onerosa de bem de imóvel público, por prazo não superior a trinta dias, para a realização de atividades de curta duração, tais como, sociais, culturais, recreativas, esportivas e religiosas;
 
+**XVIII -** autorização de uso: ato precário pelo qual é autorizada a utilização gratuita ou onerosa de bem de imóvel público, para a realização de atividades de curta duração;
+
 **XIX -** alienação: transmissão onerosa do direito de propriedade de bens imóveis públicos;
 
 **XIX -** venda: transmissão onerosa do direito de propriedade de bens imóveis públicos;
@@ -418,6 +420,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **II -** duração não superior a trinta dias;
 
+**II -** duração não superior a noventa dias;
+
 **III -** definição de direitos e de obrigações das partes;
 
 **IV -** publicação do extrato do termo de permissão de uso até o quinto dia útil do mês seguinte à assinatura, como condição de validade.
@@ -427,6 +431,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 **§ 1º** Quando a atividade a ser desenvolvida tiver finalidade comercial, a autorização será, obrigatoriamente, onerosa.
 
 **§ 2º** A decisão sobre a autorização de uso caberá ao órgão ou entidade responsável pelo bem imóvel público estadual, submetida à homologação do órgão central de gestão.
+
+**§ 3º** Mediante justificativa de interesse público, poderá ser prorrogado o prazo de que trata o inciso II do _caput_.
 
 **SEÇÃO VI**
 
