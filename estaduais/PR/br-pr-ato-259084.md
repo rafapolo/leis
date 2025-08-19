@@ -283,6 +283,22 @@ DECRETA:<br>
 
 Os agentes públicos encarregados das funções essenciais à execução da Lei nº 14.133 de 2021 serão designados pela autoridade competente dentre os titulares de cargos de provimento efetivo ou emprego público do quadro permanente da Administração.
 
+**§ 1º** Nos casos em que a Lei nº 14.133 de 2021 indicar que o agente público deve ser preferencialmente titular de cargo de provimento efetivo ou emprego público do quadro permanente da Administração, excepcionalmente, por ato devidamente motivado, e fundado no interesse público, diante da insuficiência ou inexistência destes servidores, poderão ser designados para as funções essenciais de que trata o caput, servidores titulares de cargo em comissão.
+
+**§ 2º** Salvo motivação expressa, fundada em razão de relevante interesse público, as funções abaixo relacionadas serão atribuídas a agentes públicos aprovados em programa de treinamento disponibilizado pelo Poder Executivo Estadual:
+
+**I -** agente de planejamento de contratação;
+
+**II -** agente de contratação ou pregoeiro;
+
+**III -** membro de comissão de contratação;
+
+**IV -** integrante de equipe de apoio ao agente de contratação, pregoeiro ou comissão de contratação;
+
+**V -** fiscal de contrato;
+
+**VI -** gestor de contrato.
+
 **§ 1º** Somente poderá atuar como membro de comissão de contratação, agente de contratação, inclusive pregoeiro, o servidor que tenha realizado capacitação específica atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público para exercer tal atribuição. (Revogado)
 
 **§ 2º** Os agentes públicos para o exercício de funções essenciais deverão ser designados pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação. (Revogado)
