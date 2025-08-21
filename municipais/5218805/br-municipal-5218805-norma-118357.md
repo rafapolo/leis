@@ -42,17 +42,13 @@ Art. 2º São órgãos do IPARV:
 
 I - Presidência;
 
-I - Superintendência;
-
 II - Conselho Gestor;
-
-II - Conselho Gestor; e
 
 III - Conselho Fiscal;
 
-III - Conselho Fiscal.
-
 IV - Comitê de investimentos.
+
+Parágrafo único. A estrutura orgânica complementar do IPARV será definida em regulamento expedido pelo Chefe do Executivo.
 
 Art. 3º O IPARV contará com auditoria externa independente.
 
@@ -220,7 +216,11 @@ Vencimento – Padrão originário (Anexo IX da [Lei Complementar nº 3.853](htt
 
 Carga horária semanal: 15h
 
+Requisitos:
+
 \- Diploma devidamente registrado de conclusão de curso de graduação em Medicina, fornecido por instituição credenciada pelo MEC;
+
+\- Registro Profissional no Conselho Regional de Medicina e certidão negativa do Respectivo Conselho;
 
 \- Experiência profissional mínima de 02 (dois) anos na área de auditoria de procedimentos médicos.
 
@@ -282,18 +282,6 @@ DA SUPERINTENDÊNCIA
 
 Art. 8º A Presidência é o órgão de administração e direção do IPARV, cujo titular será nomeado pelo Prefeito Municipal.
 
-Art. 8º A Superintendência é o órgão de administração e direção do IPARV, sendo composto por um Superintendente, um Tesoureiro, um Secretário e um Assessor Jurídico.
-
-Parágrafo Único. Os membros da Superintendência serão nomeados livremente pelo Prefeito Municipal, indicados na forma seguinte:
-
-I - o Superintendente, pelo Chefe do Executivo Municipal;
-
-II - o Tesoureiro, pelo Presidente da FESURV;
-
-III - o Secretário, pelo Presidente da Câmara de Vereadores;
-
-IV - o Assessor Jurídico, pelo Superintendente do IPARV.
-
 § 1º São requisitos para a nomeação e permanência no cargo de Presidente do IPARV:
 
 I - não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inciso I do caput do art. 1º da Lei Complementar nº 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar;
@@ -312,8 +300,6 @@ IV - ter formação acadêmica em nível superior.
 
 Art. 9º Compete ao Presidente, além das atribuições previstas em regulamento:
 
-Art. 9º Compete ao Superintendente:
-
 I - exercer a direção, coordenação e administração do Instituto;
 
 II - determinar e executar a política de previdência e assistência médica dos segurados e dependentes;
@@ -321,10 +307,6 @@ II - determinar e executar a política de previdência e assistência médica do
 III - zelar pelo cumprimento das leis, normas e regulamentos pertinentes ao Instituto;
 
 IV - decidir sobre os requerimentos relativos à previdência e assistência médica;
-
-IV - julgar, em grau de recurso, os processos administrativos relativos à previdência e assistência médica;
-
-V - revisar e homologar as decisões do Secretário que deferirem benefícios previdenciários;
 
 VI - firmar termos de convênios e credenciamentos com entidades públicas ou privadas, jurídicas ou físicas, da área de assistência médico-hospitalar, odontológica e afins, para a prestação dos serviços de assistência médica aos contribuintes e dependentes;
 
@@ -340,11 +322,7 @@ XI - convocar o Conselho Fiscal sempre que necessário;
 
 XII - assinar as Certidões de Tempo de Contribuição;
 
-XII - assinar, juntamente com o Secretário do IPARV, as certidões de tempo de contribuição;
-
 XIII - firmar os instrumentos que implicarem movimentação de recursos financeiros, especialmente os cheques, empenhos, ordem de pagamento e autorização para aplicação financeira;
-
-XIII - firmar, juntamente com o Tesoureiro, os instrumentos que implicarem movimentação de recursos financeiros, especialmente os cheques, empenhos, ordem de pagamento e autorização para aplicação financeira;
 
 XIV - representar o IPARV judicial e extrajudicialmente;
 
@@ -358,57 +336,9 @@ XVIII - prover as funções executivas com os servidores cedidos dos entes públ
 
 XIX - empossar o seu substituto, dentre servidores lotados no Instituto, para substituí-lo nos seus afastamentos por prazos superiores a 15 (quinze) dias.
 
-Art. 10. Compete ao Tesoureiro:
-
-I - a coordenação, orientação e controle das atividades econômicas, financeiras e patrimoniais do Instituto;
-
-II - controlar diariamente as receitas e despesas do Instituto, verificando a regularidade da documentação;
-
-III - manter conta corrente de todos os credores do Instituto, a qualquer título;
-
-IV - separar as contas da previdência e assistência médica, providenciando escrituração em separado;
-
-V - levantar balancetes diários do movimento financeiro;
-
-VI - manter rigorosamente em dia o controle das contas bancárias;
-
-VII - realizar recebimentos e pagamentos;
-
-VIII - firmar, juntamente com o Superintendente, os instrumentos que implicarem movimentação de recursos financeiros, especialmente os cheques, empenhos, ordem de pagamento e autorização para aplicação financeira;
-
-IX - solicitar e organizar os extratos bancários;
-
 X - organizar e remeter a documentação para o serviço de contabilidade;
 
-Art. 11. Compete ao Secretário:
-
-I - o controle das correspondências oficiais do IPARV;
-
-II - processar e julgar, em primeira instância, os processos administrativos, relativos à previdência e à assistência médica;
-
-III - remeter, para homologação e revisão do Superintendente, os processos, cujos pedidos relativos à previdência e assistência médica forem deferidos;
-
-IV - remeter ao Superintendente os recursos contra suas decisões;
-
-V - emitir certidões de tempo de contribuição e assiná-la, juntamente com o Superintendente;
-
-VI - organizar e manter atualizado arquivo cadastral dos segurados;
-
-VII - autuar os processos administrativos, numerando e vistando todas as folhas dos autos;
-
-VIII - proceder o cálculo dos benefícios previdenciários dos segurados e seus dependentes, solicitando os documentos e as informações necessárias aos setores competentes dos entes estatais;
-
-IX - comunicar, imediatamente, o ente público municipal da concessão de aposentadoria do respectivo servidor;
-
-X - atender as solicitações do Superintendente, no que for de interesse do Município.
-
-Art. 12. Compete ao Assessor Jurídico:
-
-I - a defesa dos interesses do IPARV, judicial e extrajudicialmente, cabendo-lhe as atividades de consultoria e assessoramento jurídico do Instituto;
-
-II - orientar o IPARV em assuntos ligados às suas finalidades;
-
-III - emitir pareceres em processos administrativos ou quando solicitado pelo Superintendente.
+XI - atender as solicitações do Superintendente, no que for de interesse do Instituto. (Revogado)
 
 SEÇÃO III
 
@@ -700,9 +630,12 @@ Superintendente do IPARV
 | II | V - A | R$ 1.093,32 |
 | **8** | OPERADOR DE COMPUTADOR | R$ 798,78 | I | III - A | R$ 899,47 |
 | II | V - A | R$ 1.093,32 |
+| **9** | TÉCNICO EM BENEFÍCIOS ANALISTA DE BENEFÍCIOS PREVIDENCIÁRIOS | R$ 1.572,08 | I | X - A | R$ 1.780,90 |
 | II | XI - A | R$ 1.963,44 |
+| Sing. | XV- A | \----- |
 | **10** | TÉCNICO EM CONTABILIDADE | R$ 893,38 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| **11** | MÉDICO AUDITOR | \----- | Sing. | XVII-A | \----- |
 
 **ANEXO II**
 
