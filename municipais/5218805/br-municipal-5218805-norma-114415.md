@@ -2,8 +2,6 @@ LEI COMPLEMENTAR Nº 342, DE 25 DE MARÇO DE 2024.
 
 Cria Zona Urbana Específica para implantação de condomínio de lotes - Fazenda São Tomaz - Abóboras "Retiro", inscrita na matrícula do Cartório de Registro de Imóveis nº 93.664.
 
-Cria Zona Urbana Específica para implantação de sítios ou chácaras de recreio na modalidade de condomínio de lotes - Fazenda São Tomaz - Abóboras "Retiro", inscrita na matrícula do Cartório de Registro de Imóveis nº 93.664.
-
 **CONSOLIDADA COM A LEI:**
 
 [LEI COMPLEMENTAR nº 394](https://legisla.casacivil.go.gov.br/pesquisa_legislacao/114414).....................................................21/08/2025
@@ -11,8 +9,6 @@ Cria Zona Urbana Específica para implantação de sítios ou chácaras de recre
 **A CÂMARA MUNICIPAL DE RIO VERDE-GO APROVA E EU SANCIONO A SEGUINTE LEI:**
 
 Art. 1º Fica caracterizada como Zona Urbana Específica, o imóvel rural transcrito no Cartório de Registro de Imóveis - CRI local na matrícula nº 93.664, com área total de 41,9663 hectares, denominado de Fazenda São Tomaz - Abóboras - Retiro, neste Município, cuja destinação será a implantação de condomínio de lotes, com fundamento na Lei Complementar Municipal nº 6.167, de 18 de junho de 2012, delimitado pelas seguintes coordenadas geográficas:
-
-Art. 1º Fica caracterizada como Zona Urbana Específica, o imóvel rural transcrito no Cartório de Registro de Imóveis – CRI local na matrícula nº 93.664, com área total de 41,9663 hectares, denominado de Fazenda São Tomaz - Abóboras - Retiro, neste Município, cuja destinação será a implantação de sítios ou chácaras de recreio na modalidade de condomínio de lotes, com fundamento na Lei Complementar Municipal nº 208, de 06 de maio de 2021, delimitado pelas seguintes coordenadas geográficas:
 
 "Inicia-se a descrição deste imóvel no vértice BM5-M-3676, (Longitude: 50°59'42.228", Latitude: -17°47'51.557" e Altitude 745.26 m), deste segue confrontando com CNS: 02.612-0, Mat. 28.636, Leonir Vian no azimute 180°51'32" e distância de 632,764 m até o vértice BS2-M-3280, (Longitude: -50°59'42.550", Latitude: -17°48'12.134" e Altitude 738.77 m); deste segue confrontando com CNS: 02.612, Mat. 88.512, Ass. dos Prop. das Chácaras Recanto dos Sonhos no azimute 267°21'39" e distância 31,372 m até o vértice BM5- M-4231, (Longitude: -50°59'43.614", Latitude: -17°48′12.181" e Altitude 742.82 m); no azimute 184°03'12" e distância 12,916 m até o vértice BM5-M-4232, (Longitude:- 50°59'43.645", Latitude: -17°48'12.600" e Altitude 742.77 m); no azimute 234°47′32′′ e distância 223,031 m até o vértice BM5-M-4233, (Longitude: -50°59'49.832", Latitude: - 17°48'16.782" e Altitude 744.82 m); no azimute 195°05'09" e distância 407,393 m até o vértice
 

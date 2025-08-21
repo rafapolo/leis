@@ -8,8 +8,6 @@ Dispõe sobre criação de Zona Urbana Específica no município de Rio Verde e 
 
 Art. 1º Fica considerado Zona Urbana Específica o imóvel rural transcrito no Cartório de Registro de Imóveis - CRI local sob a matrícula nº 28.645, de propriedade da empresa SÃO TOMAZ RETIRO SPE LTDA, cuja destinação é a implantação de condomínio de lotes, em atendimento às disposições da Lei Complementar Municipal nº 6.167, de 18 de junho de 2012, delimitada pelas seguintes coordenadas geográficas:
 
-Art. 1º. Fica considerado Zona Urbana Específica o imóvel rural transcrito no Cartório de Registro de Imóveis - CRI local sob a matrícula nº 28.645, de propriedade da empresa SÃO TOMAZ RETIRO SPE LTDA, cuja destinação é a implantação de sítios ou chácaras de recreio na modalidade de condomínio de lotes, em atendimento às disposições da Lei Complementar Municipal n. 208, de 06 de maio de 2021, delimitada pelas seguintes coordenadas geográficas:
-
 “Um quinhão de terras com a área total de 39 hectares 25 ares 11 centiares, com as seguintes divisas e confrontações: “Começa no marco
 
 I – M-1 de coordenada E=501352.580 e N=8032299.963, cravado na margem direita do ribeirão abóboras na divisa da estrada vicinal, seque com azimute 85°02'17"SW na distância de 863,89 metros até o marco
