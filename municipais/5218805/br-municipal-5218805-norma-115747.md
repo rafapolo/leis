@@ -16,10 +16,6 @@ Art. 3º As áreas cujos usos serão concedidos constarão do edital de licitaç
 
 Art. 4º O prazo de concessão será de 15 (quinze) anos, prorrogável por até 10 (dez) anos, mediante termo aditivo, a critério da Administração Pública.
 
-Art. 4º O prazo de concessão será de 15 (quinze) anos, prorrogável por igual período, mediante termo aditivo, a critério da Administração Pública.
-
-Parágrafo único. As benfeitorias edificadas nas áreas concedidas, ao final da concessão, incorporar-se-ão ao Patrimônio Municipal sem qualquer direito de indenização e não poderão ser levantadas pelos concessionários, exceto as benfeitorias voluptuárias, mas desde que sua retirada não danifique e nem traga menos valia à edificação.
-
 § 1º As benfeitorias edificadas nas áreas concedidas, ao final da concessão, incorporar-se-ão ao Patrimônio Municipal sem qualquer direito de indenização e não poderão ser levantadas pelos concessionários, exceto as benfeitorias voluptuárias, mas desde que sua retirada não danifique e nem traga menos valia à edificação.
 
 § 2º O prazo da concessão, incluindo eventual prorrogação, não poderá exceder o prazo estabelecido na outorga de exploração da infraestrutura aeroportuária.
