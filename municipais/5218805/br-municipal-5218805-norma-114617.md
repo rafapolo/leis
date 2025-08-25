@@ -309,8 +309,6 @@ IV - quando destinados ao cumprimento dos encargos previstos na alínea h, do in
 
 § 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) da área loteada como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
 
-§ 8° Estarão dispensados do pagamento da outorga onerosa de que trata o § 4º deste artigo, os loteadores que destinarem até 70% (setenta por cento) do número total de lotes como imóveis que tenham por finalidade habitações de interesse social, com dimensão mínima de 125,00 m² (cento e vinte e cinco metros quadrados), respeitada a testada mínima de 6,50 m (seis metros e cinquenta centímetros).
-
 § 9º As pistas, passeios públicos e canteiros centrais, estes, no caso de vias de circulação de pista dupla, serão dimensionados levando-se em conta a classificação a que se refere o inciso VI deste artigo.
 
 § 10. Os loteamentos e conjuntos habitacionais de interesse social implantados pelo Poder Público na Zona Especial de Interesse Social destinarão 5% (cinco por cento) de sua área para área verde e 7% (sete por cento) para a implantação de equipamentos urbanos e comunitários, dispensada esta última caso o entorno já os possua.
@@ -592,8 +590,6 @@ VI - utilizar modelo de Contrato de Compra e Venda, conforme exigência do §8º
 § 1º As obras que constam no presente Artigo deverão ser previamente aprovadas pelos órgãos competentes.
 
 § 2º O prazo para execução das obras e serviços a que se referem os incisos I e II deste artigo será ajustado entre o loteador e o Município, quando da aprovação do loteamento, não podendo ser superior a 4 (quatro) anos, prorrogáveis por mais 4 (quatro) anos.
-
-§ 2° O prazo para execução das obras e serviços a que se referem os incisos I e II deste artigo será combinado entre o loteador e o Município quando da aprovação do loteamento, não podendo ser superior a 4 (quatro) anos.
 
 Art. 18. No Termo de Compromisso deverão constar especificamente as obras e serviços que o loteador é obrigado a executar e prazo fixado para a sua execução.
 
