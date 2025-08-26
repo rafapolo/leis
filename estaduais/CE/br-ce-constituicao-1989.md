@@ -632,7 +632,7 @@ Art. 130. São funções institucionais do Ministério Público:61 III – os Pr
 
 76 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025
 
-III – [redação anterior não preservada na fonte]
+III – o Conselho Superior do Ministério Público; Art. 132. O Conselho Superior do Ministério Público, sob a pre- sidência do Procurador-Geral de Justiça, exercerá o controle. hierárquico de ordem administrativa e disciplinar sobre todos IV – os Curadores Especiais. os membros da instituição e será constituído por membros do Ministério Público, observados os limites e as condições previstos IV – a Corregedoria-Geral do Ministério Público; em lei complementar...
 
 V – os Procuradores de Justiça; Art. 133. Integram a estrutura organizacional do Ministério Público as seguintes curadorias:.
 
