@@ -116,7 +116,13 @@ II - as contribuições parceladas devidas ao Regime Geral de Previdência Socia
 
 III - as contribuições parceladas devidas ao respectivo regime próprio de previdência social."
 
-Art. 3º Nas discussões e nas condenações que envolvam a Fazenda Pública, independentemente de sua natureza e para fins de atualização monetária, de remuneração do capital e de compensação da mora, inclusive do precatório, haverá a incidência, uma única vez, até o efetivo pagamento, do índice da taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic), acumulado mensalmente.
+Art. 3º Nos requisitórios que envolvam a Fazenda Pública federal, a partir da sua expedição até o efetivo pagamento, a atualização monetária será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), e, para fins de compensação da mora, incidirão juros simples de 2% a.a. (dois por cento ao ano), vedada a incidência de juros compensatórios.
+
+§ 1º Caso o percentual a ser aplicado a título de atualização monetária e juros de mora, apurado na forma do caput deste artigo, seja superior à variação da taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para o mesmo período, esta deve ser aplicada em substituição àquele.
+
+§ 2º Nos processos de natureza tributária serão aplicados os mesmos critérios de atualização e remuneração da mora pelos quais a Fazenda Pública remunera seu crédito tributário.
+
+§ 3º Durante o período previsto no [§ 5º do art. 100 da Constituição Federal,](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#art100§5) não incidem juros de mora sobre os precatórios que nele sejam pagos.
 
 Art. 4º Os limites resultantes da aplicação do disposto no [inciso II do § 1º do art. 107 do Ato das Disposições Constitucionais Transitórias](https://www.planalto.gov.br/ccivil_03/constituicao/Constituicao.htm#adctart107§1ii) serão aplicáveis a partir do exercício de 2021, observado o disposto neste artigo.
 
