@@ -9,7 +9,8 @@
 **Art. 2º** Considera-se crédito tributário de IPVA, a soma do principal, da atualização monetária, e demais acréscimos previstos na legislação.
 
 **Art. 3º** O Programa “IPVA EM DIA” permitirá o parcelamento dos débitos dos exercícios de 2020, 2021, 2022 e 2023.
-Parágrafo único. O Programa “IPVA EM DIA” permitirá o parcelamento dos débitos do exercício de 2024.
+
+Parágrafo único. O Programa “IPVA EM DIA” permitirá o parcelamento dos débitos do exercício de 2024 e 2025..](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzg4OGI4MDVkNWU2ZTYyMmMwMzI1OGQwMjAwNDQ0YzQ0P09wZW5Eb2N1bWVudA==) **Art. 4º** Fica autorizada a concessão, mediante ato do Poder Executivo, do parcelamento em até 12 (doze) parcelas mensais e sem juros dos créditos tributários de IPVA elencados no art. 3º.
 
 **Parágrafo único.** O disposto no § 3º do artigo 173 do Decreto-Lei nº 5/1975 aplica-se somente sobre o valor da parcela paga em atraso.
 
@@ -18,8 +19,8 @@ Parágrafo único. O Programa “IPVA EM DIA” permitirá o parcelamento dos d�
 **§ 1º** É condição prévia de ingresso neste programa que os débitos de IPVA referentes ao exercício de 2024 estejam quitados. (Revogado)
 
 **§ 2º** O pedido de ingresso ao programa poderá ser apresentado até 29 de novembro de 2024.
-§ 2º O pedido de ingresso ao programa poderá ser apresentado até 30 de junho de 2025.
 
+§ 2º O pedido de ingresso ao Programa poderá ser apresentado até 30 de novembro de 2025..](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzg4OGI4MDVkNWU2ZTYyMmMwMzI1OGQwMjAwNDQ0YzQ0P09wZW5Eb2N1bWVudA==)
 **Art. 6º** O parcelamento previsto nesta Lei será cancelado nas seguintes hipóteses:
 
 **I –** inadimplência de três parcelas consecutivas ou alternadas;
