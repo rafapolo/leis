@@ -2536,8 +2536,11 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | FG-1 | 2 | 3.150,00 |
 | FG-3 | 2
 
+1 | 2.100,00 |
 | FG-4 | 30 | 1.575,00 |
 | Total: | 34
+
+33 |   |
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -3209,6 +3212,7 @@ Tabela 5 – Procuradoria-Geral do Município – PGM
 | FG-1 | Procurador do Município | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, sob a coordenação da Procuradoria-Geral do Município e por meio de designação para gerir o assessoramento jurídico diretamente nas Secretarias Municipais, em período integral. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-3 | Gestor de Cobrança Administrativa e Protestos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Procuradoria-Geral do Município, que envolvem a coordenação da cobrança administrativa relativamente às Certidões da Dívida Ativa encaminhada à Procuradoria, a coordenação do setor de protesto das Certidões da Dívida Ativa, execução de cobrança administrativa e protesto de débitos tributários e não tributários, conforme diretrizes traçadas pelo Coordenador da Procuradoria Tributária, pelo Diretor-Geral da Procuradoria e pelo Procurador-Geral do Município. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. |  02
 
+1 |
 | FG-4 | Agente de Assessoramento Jurídico | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a realização de atividades relacionadas ao apoio no assessoramento jurídico. Além do elemento de confiança da autoridade que o designar para a função, compete acompanhar todos os processos administrativos que dependam de parecer jurídico, auxiliar na elaboração de projetos de leis, decretos e portarias e apoiar o Procurador-Geral do Município e aos demais Procuradores de forma geral. É atribuída a Servidores Públicos Municipais com nível superior de Escolaridade (Bacharel em Direito). Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 30 |
 
 Tabela 6 – Controladoria-Geral do Município – CGM
