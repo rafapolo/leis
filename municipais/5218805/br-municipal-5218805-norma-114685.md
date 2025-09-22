@@ -22,8 +22,6 @@ Art. 2º Farão jus ao Alvará Social de Construção os proprietários que pret
 
 I - renda familiar do beneficiário não superior a 5 (cinco) salários mínimos;
 
-I - renda familiar do beneficiário limitada a R$ 3.000,00 (três mil reais);
-
 II - destinação da edificação à moradia da família do proprietário;
 
 III - o projeto de construção ou reconstrução não poderá exceder 70,00 m2 (setenta metros quadrados);
