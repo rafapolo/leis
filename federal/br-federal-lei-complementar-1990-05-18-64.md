@@ -12,13 +12,13 @@ I - para qualquer cargo:
 
 a) os inalistáveis e os analfabetos;
 
-b) [redação anterior não preservada na fonte]
+b) os membros do Congresso Nacional, das Assembleias Legislativas, da Câmara Legislativa e das Câmaras Municipais que tenham perdido os respectivos mandatos por infringência do disposto nos incisos I e II do caput do art. 55 da Constituição Federal ou dos dispositivos equivalentes sobre perda de mandato das Constituições Estaduais e das Leis Orgânicas dos Municípios e do Distrito Federal, nos 8 (oito) anos subsequentes à data da decisão que decretar a perda do cargo eletivo;
 
-c) [redação anterior não preservada na fonte]
+c) o Governador e o Vice-Governador de Estado e do Distrito Federal e o Prefeito e o Vice-Prefeito que perderem seus cargos eletivos por infringência do disposto na Constituição Estadual, na Lei Orgânica do Distrito Federal ou na Lei Orgânica do Município, nos 8 (oito) anos subsequentes à data da decisão que decretar a perda do cargo eletivo;
 
 d) os que tenham contra sua pessoa representação julgada procedente pela Justiça Eleitoral, em decisão transitada em julgado ou proferida por órgão colegiado, em processo de apuração de abuso do poder econômico ou político, para a eleição na qual concorrem ou tenham sido diplomados, bem como para as que se realizarem nos 8 (oito) anos seguintes;
 
-e) [redação anterior não preservada na fonte]
+e) os que forem condenados em decisão transitada em julgado ou proferida por órgão judicial colegiado, desde a referida condenação até o transcurso do prazo de 8 (oito) anos, pelos crimes a seguir, ressalvados os itens 6 a 10 e os crimes contra a administração pública, cuja inelegibilidade ocorrerá desde a condenação por órgão colegiado até o transcurso do prazo de 8 (oito) anos após o cumprimento da pena:
 
 1\. contra a economia popular, a fé pública, a administração pública e o patrimônio público;
 
@@ -110,7 +110,7 @@ e) os que, até 6 (seis) meses antes da eleição, tenham exercido cargo ou fun�
 
 f) os que, detendo o controle de empresas ou grupo de empresas que atuem no Brasil, nas condições monopolísticas previstas no parágrafo único do art. 5° da lei citada na alínea anterior, não apresentarem à Justiça Eleitoral, até 6 (seis) meses antes do pleito, a prova de que fizeram cessar o abuso apurado, do poder econômico, ou de que transferiram, por força regular, o controle de referidas empresas ou grupo de empresas;
 
-g) [redação anterior não preservada na fonte]
+g) os que tenham, dentro dos 6 (seis) meses anteriores ao pleito, ocupado cargo ou função de direção, administração ou representação em entidades representativas de classe mantidas, total ou parcialmente, por contribuições impostas pelo poder público ou com recursos arrecadados e repassados pela Previdência Social;
 
 h) os que, até 6 (seis) meses depois de afastados das funções, tenham exercido cargo de Presidente, Diretor ou Superintendente de sociedades com objetivos exclusivos de operações financeiras e façam publicamente apelo à poupança e ao crédito, inclusive através de cooperativas e da empresa ou estabelecimentos que gozem, sob qualquer forma, de vantagens asseguradas pelo poder público, salvo se decorrentes de contratos que obedeçam a cláusulas uniformes;
 
@@ -118,7 +118,7 @@ i) os que, dentro de 6 (seis) meses anteriores ao pleito, hajam exercido cargo o
 
 j) os que, membros do Ministério Público, não se tenham afastado das suas funções até 6 (seis)) meses anteriores ao pleito;
 
-l) [redação anterior não preservada na fonte]
+l) os que, servidores públicos, estatutários ou não, dos órgãos ou entidades da administração direta ou indireta da União, dos Estados, do Distrito Federal, dos Municípios e dos Territórios, inclusive das fundações mantidas pelo poder público, não se afastarem até 3 (três) meses anteriores ao pleito, garantido o direito à percepção dos seus vencimentos integrais e permitida a continuidade do afastamento até 10 (dez) dias após a realização do segundo turno, caso dele participem;
 
 III - para Governador e Vice-Governador de Estado e do Distrito Federal;
 
@@ -136,11 +136,11 @@ b) até 6 (seis) meses depois de afastados definitivamente de seus cargos ou fun
 
 IV - para Prefeito e Vice-Prefeito:
 
-a) [redação anterior não preservada na fonte]
+a) no que lhes for aplicável, por identidade de situações, os inelegíveis para os cargos de Presidente e Vice-Presidente da República e de Governador e Vice-Governador de Estado e do Distrito Federal, observado o prazo de 6 (seis) meses para a desincompatibilização;
 
-b) [redação anterior não preservada na fonte]
+b) os membros do Ministério Público e da Defensoria Pública em exercício na Comarca, nos 6 (seis) meses anteriores ao pleito, sem prejuízo dos vencimentos integrais;
 
-c) [redação anterior não preservada na fonte]
+c) as autoridades policiais, civis ou militares, em exercício no Município, nos 6 (seis) meses anteriores ao pleito;
 
 V - para o Senado Federal:
 
@@ -166,11 +166,23 @@ b) em cada Município, os inelegíveis para os cargos de Prefeito e Vice-Prefeit
 
 § 4º-A. A inelegibilidade prevista na alínea "g" do inciso I do caput deste artigo não se aplica aos responsáveis que tenham tido suas contas julgadas irregulares sem imputação de débito e sancionados exclusivamente com o pagamento de multa.
 
+§ 4º-B. Para fins de incidência das alíneas "g" e "l" do inciso I do caput deste artigo, considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado exclusiva e cumulativamente nos arts. 9º e 10 da Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa), não bastando a voluntariedade do agente.
+
+§ 4º-C. O mero exercício da função ou o desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa, impedindo a incidência do disposto nas alíneas "g" e "l" do inciso I do caput deste artigo.
+
+§ 4º-D. As ações judiciais ajuizadas pelos mesmos fatos, ou por fatos a eles conexos, que possam acarretar a suspensão dos direitos políticos e a aplicação do disposto nas alíneas "e" e "l" do inciso I do caput deste artigo gerarão a inelegibilidade a partir da primeira condenação proferida por órgão colegiado, vedada a incidência de nova restrição à elegibilidade, ainda que tenham sido impostas sanções ulteriores mais gravosas.
+
+§ 4º-E. Na hipótese de ocorrência de fatos ímprobos conexos, assim considerados segundo as regras previstas na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), se o autor optar por promover as respectivas ações de improbidade administrativa em processos separados, será observada a contagem do prazo prevista na alínea "l" do inciso I do caput deste artigo a partir da primeira condenação proferida ou confirmada por órgão judicial colegiado, ainda que haja decisões colegiadas posteriores, inclusive com sanções mais gravosas.
+
 § 4º-F. [(VETADO na Lei Complementar nº 219, de 29/9/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html)
 
 § 5º A renúncia para atender à desincompatibilização com vistas a candidatura a cargo eletivo ou para assunção de mandato não gerará a inelegibilidade prevista na alínea k, a menos que a Justiça Eleitoral reconheça fraude ao disposto nesta Lei Complementar.
 
 § 6º [(VETADO na Lei Complementar nº 219, de 29/9/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html)
+
+§ 7º Os servidores públicos que se licenciarem para concorrer a cargo eletivo deverão retornar imediatamente às suas funções, sob pena de responsabilização administrativa, nas hipóteses em que a agremiação partidária não formalizar o pedido de registro de sua candidatura ou o pedido tiver sido indeferido ou cassado, a partir do trânsito em julgado da decisão.
+
+§ 8º Durante o transcurso do prazo de inelegibilidade decorrente de improbidade administrativa, o acúmulo com eventuais condenações posteriores que impliquem restrição à capacidade eleitoral passiva deve ser unificado para atender o limite máximo de 12 (doze) anos, observado o disposto no § 4º-E.
 
 § 9º [(VETADO na Lei Complementar nº 219, de 29/9/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html)
 
@@ -327,6 +339,8 @@ Art. 26-C. O órgão colegiado do tribunal ao qual couber a apreciação do recu
 § 2º Mantida a condenação de que derivou a inelegibilidade ou revogada a suspensão liminar mencionada no caput, serão desconstituídos o registro ou o diploma eventualmente concedidos ao recorrente.
 
 § 3º A prática de atos manifestamente protelatórios por parte da defesa, ao longo da tramitação do recurso, acarretará a revogação do efeito suspensivo.
+
+Art. 26-D. As condições de elegibilidade e as causas de inelegibilidade devem ser aferidas no momento de formalização do registro de candidatura, sem prejuízo do reconhecimento pela Justiça Eleitoral, de ofício ou mediante provocação, das alterações fáticas ou jurídicas supervenientes que afastem ou extingam a inelegibilidade, incluído o encerramento do seu prazo, desde que constituídas até a data da diplomação.
 
 Art. 26-E. [(VETADO na Lei Complementar nº 219, de 29/9/2025)](https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html)
 
