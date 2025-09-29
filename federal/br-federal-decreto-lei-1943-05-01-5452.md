@@ -2144,6 +2144,8 @@ II - dispensa do horário de trabalho pelo tempo necessário para a realização
 
 § 6º A licença-maternidade de que trata o caput deste artigo será prorrogada por 60 (sessenta) dias em razão de nascimento ou de adoção de criança com deficiência permanente decorrente de síndrome congênita associada à infecção pelo vírus Zika.
 
+§ 7º Em caso de internação hospitalar que supere o prazo de 2 (duas) semanas previsto no § 2º deste artigo, desde que comprovado o nexo com o parto, a licença-maternidade poderá se estender em até 120 (cento e vinte) dias após a alta da mãe e do recém-nascido, descontado o tempo de repouso anterior ao parto.
+
 § 8º
 
 Art. 392-A. À empregada que adotar ou obtiver guarda judicial para fins de adoção de criança ou adolescente será concedida licença-maternidade nos termos do art. 392 desta Lei.
