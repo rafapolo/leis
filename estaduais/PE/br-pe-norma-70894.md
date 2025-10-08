@@ -10,6 +10,30 @@ Art. 1º Fica instituída a Política Estadual de Apoio à Agricultura Urbana e 
 
 Parágrafo único. Para os fins desta Lei, entende-se por agricultura urbana e periurbana as atividades agrícolas e pequenas criações de animais desenvolvidas em áreas urbanas e seus perímetros, compreendendo: produção, processamento, distribuição e comercialização de alimentos, plantas medicinais, aromáticas, ornamentais, fitoterápicos e insumos, gestão e reaproveitamento de resíduos orgânicos e não orgânicos de forma sustentável.
 
+Art. 1º-A. São princípios da Política Estadual de Agricultura Urbana e Periurbana:
+
+I - o direito humano à alimentação adequada;
+
+II - o direito à saúde;
+
+III - o direito à cidade e ao uso social dos espaços urbanos;
+
+IV - a participação popular e controle social;
+
+V - a economia popular e solidária;
+
+VI - o cooperativismo, o associativismo e o trabalho comunitário;
+
+VII - a agroecologia e a produção orgânica;
+
+VIII - os sistemas alimentares sustentáveis e diversificados;
+
+IX - os circuitos curtos de comercialização;
+
+X - a bioeconomia e a agrossociobiodiversidade;
+
+XI - o respeito à diversidade socioambiental e cultural.
+
 Art. 2º A Política Estadual de Apoio à Agricultura Urbana e Periurbana no Estado de Pernambuco observará os seguintes objetivos:
 
 I - promover produção de produtos para autoconsumo, troca, doação ou comercialização;
@@ -47,6 +71,16 @@ XVI - gerar e preservar tecnologias e conhecimentos;
 XVII - assegurar qualidade higiênico-sanitária e nutricional dos produtos; e,
 
 XVIII - disseminar para a população os benefícios da atividade.
+
+XIX - promover a inclusão de jovens, mulheres, idosos e pessoas em vulnerabilidade social;
+
+XX - apoiar o funcionamento de feiras livres, mercados e plataformas de comercialização direta;
+
+XXI - fomentar a agroindustrialização de produtos locais e o valor agregado;
+
+XXII - apoiar bancos de sementes e conservação da biodiversidade cultivada;
+
+XXIII - incentivar certificação ecológica de produtos e gestão sustentável do solo.
 
 Parágrafo único. Para efeito desta Lei, entendem-se como tecnologias de agroecologia aquelas que procurem maximizar a reciclagem de energia e nutrientes, de modo a reduzir a dependência de insumos externos, com sistemas produtivos diversificados que busquem condições de equilíbrio entre os organismos e minimizem os impactos ao meio ambiente.
 
@@ -91,6 +125,32 @@ IV - estimular a criação e apoiar o funcionamento de feiras livres e de outras
 V - prestar apoio técnico para a certificação de origem e de qualidade dos produtos da agricultura urbana e periurbana;
 
 VI - promover campanhas de valorização e de divulgação de alimentos e produtos provenientes da agricultura urbana e periurbana.
+
+VII - incentivar a implantação e a manutenção de hortas comunitárias, escolares e institucionais, promovendo a educação ambiental e a segurança alimentar;
+
+VIII - oferecer capacitações e assistência técnica contínua voltadas à produção de alimentos saudáveis, de baixo custo e com práticas sustentáveis;
+
+IX - apoiar a criação e o fortalecimento de cooperativas, associações e redes solidárias de produtores para a comercialização coletiva e o intercâmbio de saberes;
+
+X - fomentar a agroindustrialização de produtos da agricultura urbana e periurbana, visando à agregação de valor e à diversificação da renda das famílias produtoras;
+
+XI - apoiar a implementação de tecnologias sustentáveis, inclusive sistemas de irrigação eficiente, captação e reuso de águas pluviais e energias renováveis;
+
+XII - promover práticas de gestão de resíduos orgânicos, com incentivo à compostagem e à produção de insumos naturais para uso agrícola;
+
+XIII - estimular a conservação e o uso sustentável da agrobiodiversidade, incluindo a criação de bancos comunitários de sementes crioulas e nativas;
+
+XIV - fomentar políticas de compras institucionais que priorizem alimentos oriundos da agricultura urbana e periurbana em escolas, hospitais, restaurantes populares e outras instituições públicas;
+
+XV - desenvolver ferramentas digitais e plataformas de comercialização que aproximem diretamente produtores urbanos e periurbanos dos consumidores;
+
+XVI - promover a inclusão de jovens, mulheres, idosos e grupos em situação de vulnerabilidade nas cadeias produtivas da agricultura urbana e periurbana, com foco na geração de trabalho e renda;
+
+XVII - estimular parcerias com universidades, centros de pesquisa e organizações da sociedade civil para desenvolvimento tecnológico, extensão rural e inovação na agricultura urbana;
+
+XVIII - implementar ações de manejo sustentável do solo, controle biológico de pragas e conservação ambiental, alinhadas aos princípios da agroecologia e da saúde do solo;
+
+XIX - estabelecer mecanismos de fomento à comercialização justa que garantam renda digna aos agricultores urbanos e periurbanos.
 
 Art. 5º O direito à instalação de hortas urbanas, jardinagem urbana, silvicultura urbana e paisagismo produtivo, de caráter comunitário, sem restrições de acesso ou uso, em espaços ou terrenos públicos fica assegurado após a autorização do órgão público competente, ou de seu proprietário ou detentor, e a observância das regras de uso e ocupação do solo estabelecidas pelos municípios.
 
