@@ -10,19 +10,41 @@ Art. 1º Fica instituída a Política Estadual de Proteção dos Direitos da Pes
 
 Parágrafo único. Para os efeitos desta Lei, é considerada pessoa com fibromialgia aquela que, avaliada por médico, possua os sintomas e o diagnóstico da enfermidade.
 
-Art. 2º [redação anterior não preservada na fonte]
+Art. 2º Na formulação da Política Estadual de Proteção dos Direitos da Pessoa com Fibromialgia, o Poder Executivo deverá observar, dentre outras, as seguintes diretrizes:
 
-I - [redação anterior não preservada na fonte]
+I - intersetorialidade no desenvolvimento das ações e das políticas e no atendimento à pessoa com fibromialgia;
 
-II - [redação anterior não preservada na fonte]
+II - participação da comunidade na formulação de políticas públicas voltadas para as pessoas com fibromialgia e o controle social da sua implantação, acompanhamento e avaliação;
 
-III - [redação anterior não preservada na fonte]
+III - disseminação de informações relativas à fibromialgia e suas implicações, mediante, dentre outros:
+
+a) campanhas educativas, especialmente durante a Semana Estadual de Conscientização, Diagnóstico e Tratamento da Fibromialgia, iniciada em 12 de maio de cada ano;
+
+b) elaboração e divulgação de cartilhas informativas gratuitas, inclusive em formato digital;
+
+c) aquisição de acervo bibliográfico a ser disponibilizado para consulta pública nas bibliotecas públicas.
 
 IV - o incentivo à formação e à capacitação de profissionais especializados no atendimento à pessoa com Fibromialgia e a seus familiares, bem como à criação de Centros Especializados no diagnóstico, controle e tratamento da doença.
 
-V - [redação anterior não preservada na fonte]
+V - estímulo à inserção da pessoa com fibromialgia no mercado de trabalho, observadas as peculiaridades da doença e a garantia de pleno tratamento sem discriminação;
 
-VI - [redação anterior não preservada na fonte]
+VI - estímulo à pesquisa científica, com prioridade para estudos epidemiológicos tendentes a dimensionar a magnitude e as características do problema relativo à fibromialgia no Estado;
+
+§ 1º Para cumprimento das diretrizes de que trata este artigo, o Poder Público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado.
+
+Art. 2º-A. São direitos da pessoa com fibromialgia:
+
+I - garantia de oferta de tratamento em todo o Estado de Pernambuco;
+
+II - atendimento multidisciplinar e por profissionais especializados;
+
+III - acesso às práticas terapêuticas integrativas e complementares adaptadas à sua particular condição de saúde, sempre que possível;
+
+IV - permanência, em tempo integral, de um acompanhante durante o internamento em instituições da rede pública e privada de saúde, nos termos da [Lei nº 12.770, de 8 de março de 2005](https://legis.alepe.pe.gov.br/?lo127702005), podendo tal direito ser restringido, excepcionalmente, por critérios médicos ou de segurança assistencial, devidamente justificados no prontuário.
+
+Art. 2º-B. A pessoa com fibromialgia que se enquadre no conceito definido no art. 2º da Lei Federal nº 13.146, de 6 de julho de 2015, é considerada pessoa com deficiência, para todos os efeitos legais.
+
+Art. 2º-C. A pessoa com Fibromialgia não será submetida a tratamento desumano ou degradante, não será privada de sua liberdade ou do convívio familiar nem sofrerá discriminação por motivo de sua doença.”
 
 Art. 3º Esta Lei entra em vigor cento e oitenta dias após sua publicação.
 
