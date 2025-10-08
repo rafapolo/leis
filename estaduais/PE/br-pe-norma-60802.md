@@ -32,6 +32,8 @@ VI - estímulo à pesquisa científica, com prioridade para estudos epidemiológ
 
 § 1º Para cumprimento das diretrizes de que trata este artigo, o Poder Público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado.
 
+§ 2º As diretrizes da Política Estadual de Proteção dos Direitos da Pessoa Fibromialgia dar-se-ão em conformidade com os protocolos clínicos e diretrizes terapêuticas estabelecidos no âmbito do Sistema Único de Saúde - SUS.
+
 Art. 2º-A. São direitos da pessoa com fibromialgia:
 
 I - garantia de oferta de tratamento em todo o Estado de Pernambuco;
