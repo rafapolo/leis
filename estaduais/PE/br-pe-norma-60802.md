@@ -30,6 +30,8 @@ V - estímulo à inserção da pessoa com fibromialgia no mercado de trabalho, o
 
 VI - estímulo à pesquisa científica, com prioridade para estudos epidemiológicos tendentes a dimensionar a magnitude e as características do problema relativo à fibromialgia no Estado;
 
+VII - acesso a exames complementares, assistência farmacêutica e modalidades terapêuticas reconhecidas, inclusive fisioterapia e atividade física, nos termos da Lei Federal nº 14.705, de 25 de outubro de 2023.
+
 § 1º Para cumprimento das diretrizes de que trata este artigo, o Poder Público poderá firmar contrato de direito público ou convênio com pessoas jurídicas de direito privado.
 
 § 2º As diretrizes da Política Estadual de Proteção dos Direitos da Pessoa Fibromialgia dar-se-ão em conformidade com os protocolos clínicos e diretrizes terapêuticas estabelecidos no âmbito do Sistema Único de Saúde - SUS.
