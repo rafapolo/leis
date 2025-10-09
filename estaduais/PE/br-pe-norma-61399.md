@@ -238,6 +238,8 @@ III - garantir a capacitação dos profissionais de saúde que vão atuar na est
 
 IV - estruturar centros de reabilitação para atendimento especializado.
 
+§ 5º O Plano Estadual pela Primeira Infância incluirá a obrigatoriedade de os estabelecimentos públicos e privados de saúde e educação, no âmbito do Estado de Pernambuco, comunicarem imediatamente à Secretaria Estadual de Saúde e às demais autoridades competentes, nos termos da legislação aplicável, os casos de desnutrição e obesidade infantil, com nome, idade, sexo e domicílio da criança, assegurado o absoluto respeito à sua dignidade.
+
 Art. 6º Os Planos pela Primeira Infância, além das metas estabelecidas no artigo anterior, terão como finalidade a prevenção e o combate:
 
 I - à violação ou relativização dos direitos e garantias da criança durante a primeira infância;
