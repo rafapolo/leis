@@ -78,6 +78,8 @@ VI - garantir uma atenção à saúde humanizada, baseada em evidências, abrang
 
 Art. 7º O disposto nessa Lei não exclui as demais normas relativas aos cuidados paliativos, notadamente o disposto na Resolução nº 41, de 31 de outubro de 2018, do Ministério da Saúde.
 
+Art. 7º-A. Deverá ser disponibilizado, no sítio eletrônico da Secretaria Estadual de Saúde ou outra que vier a substituí-la, o Manual de Cuidados Paliativos do Ministério da Saúde, com suas respectivas atualizações, ou outro material com a mesma finalidade, a critério da autoridade estadual competente.
+
 Art. 8º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários à sua execução.
 
 Art. 9º Esta Lei entra em vigor na data de sua publicação.
