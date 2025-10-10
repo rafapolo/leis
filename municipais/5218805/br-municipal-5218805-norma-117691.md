@@ -16,8 +16,6 @@ Do Fundo Municipal do Meio Ambiente
 
 Art. 1º Fica reestruturado o Fundo Municipal de Meio Ambiente - FMMAm, de natureza contábil e financeira, vinculado à Secretaria Municipal de Meio Ambiente, instituído com o objetivo de captar e aplicar recursos em ações, programas e projetos que visem à proteção, conservação, recuperação do meio ambiente, à promoção da educação ambiental, ao bem-estar animal e à implementação dos Objetivos de Desenvolvimento Sustentável – ODS.
 
-Art. 1º Esta Lei reformula a Lei 3.473/1997, que criou o Fundo Municipal do Meio Ambiente - FMMAm, com o objetivo de implementar ações destinadas a uma adequada gestão dos recursos naturais, incluindo a manutenção, melhoria e recuperação da qualidade ambiental, de forma a garantir um desenvolvimento integrado e sustentável e a elevação da qualidade de vida da população local.
-
 § 1º O Fundo Municipal de Meio Ambiente tem como gestor financeiro o Presidente do Conselho Municipal do Meio Ambiente – COMMAm.
 
 § 2º O órgão ao qual está vinculado o Fundo fornecerá os recursos humanos e materiais necessários à consecução dos seus objetivos.
@@ -30,17 +28,11 @@ II - créditos adicionais suplementares a ele destinados;
 
 III - produto de multas impostas por infração à Legislação Ambiental, lavradas pelo Município ou repassadas pelo Fundo Estadual do Meio Ambiente;
 
-IV - produto de licenças ambientais emitidas pelo Município;
-
 V - doações de pessoas físicas e jurídicas;
 
 VI - doações de entidades nacionais e internacionais;
 
 VII - recursos provenientes de convênios, acordos, consórcios e contratos celebrados com órgãos e entidades públicas ou privadas, nacionais ou internacionais;
-
-VII - recursos oriundos de acordos, contratos, consórcios e convênios;
-
-VIII - preços públicos cobrados por análises de projetos ambientais e/ou dados requeridos junto ao cadastro de informações ambientais do Município;
 
 IX - recursos oriundos de repasse da Taxa de Controle e Fiscalização Ambiental (TCFA);
 
@@ -93,6 +85,8 @@ IV - criação, manutenção e gerenciamentos de praças, unidades de conservaç
 V - uso de tecnologia, aplicativos e sistemas para desenvolvimento, aperfeiçoamento de instrumentos de gestão, planejamento, controle e fiscalização ambiental;
 
 VI - pesquisas e desenvolvimento científico e tecnológico;
+
+VII - manejo dos ecossistemas e extensão florestal;
 
 VIII - aproveitamento econômico racional e sustentável da flora e fauna nativas;
 
