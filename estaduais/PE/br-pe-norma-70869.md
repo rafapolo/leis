@@ -56,6 +56,8 @@ XXI - organizar e manter banco de dados atualizado com as informações cadastra
 
 XXII - incluir a assistência integral às crianças que vivem no campo, contemplando as crianças com deficiência, para possibilitar a participação das mulheres nas atividades objeto da Política Pública de que trata esta Lei.
 
+XXIII - viabilizar o processo produtivo e promover a geração de renda, por meio da exposição e comercialização de produtos.
+
 Art. 4° Nos programas de regularização fundiária promovidos pelo Estado, o estabelecimento rural deverá ser registrado em nome da mulher chefe de família.
 
 Art. 5º Promover-se-á estudos acerca dos impactos no uso prolongado de pesticidas/agrotóxicos nos índices de depressão e suicídio entre as mulheres do campo.
