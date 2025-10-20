@@ -32,6 +32,28 @@ II - propiciar o acesso a terra e a oportunidades de trabalho e renda; e,
 
 III - ampliar e qualificar a participação da juventude rural nos espaços decisórios de negociação e debate, instâncias de controle e representação social e popular, que forem instituídas para elaborar, implementar e monitorar a execução das ações prevista nesta política.
 
+Art. 4º-A. São instrumentos do Plano Estadual de Juventude e Sucessão Rural:
+
+I - a implementação de medidas de incentivo econômico destinadas à juventude rural, com o propósito de estimular a permanência do jovem no campo, tais como a criação de linhas de crédito específicas com condições favoráveis para jovens empreendedores rurais, além de incentivos fiscais para empreendimentos rurais liderados por jovens;
+
+II - a promoção da organização produtiva da juventude rural por meio do fortalecimento do associativismo e cooperativismo, da agroindustrialização, da inserção em mercados públicos e privados, da diversificação das atividades e da garantia de trabalho;
+
+III - o apoio a estruturação de redes de economia solidária de jovens rurais;
+
+IV - a promoção de assistência técnica especializada direcionada à juventude rural;
+
+V - a promoção da inclusão de conteúdos relacionados ao empreendedorismo, gestão rural e tecnologias aplicadas à agricultura, agroecologia, convivência com o semiárido e economia solidária nos currículos escolares das escolas rurais;
+
+VI - o fomento à implementação de políticas de inclusão digital no meio rural, assegurando o acesso à internet e às tecnologias da informação e comunicação para a juventude rural, facilitando o acesso a informações, mercados e oportunidades de capacitação e desenvolvimento;
+
+VII - a valorização da cultura, dos conhecimentos, dos saberes, dos hábitos e costumes da juventude rural, especialmente entre os quilombolas, indígenas e outros grupos de povos e comunidades tradicionais;
+
+VIII - o apoio a projetos de infraestrutura produtiva e de comercialização para a juventude;
+
+IX - a implementação de medidas específicas destinadas a fortalecer o protagonismo e a capacitação da juventude rural feminina;
+
+X - o estabelecimento de parcerias com organizações da sociedade civil, instituições de ensino e pesquisa, e outros órgãos governamentais para viabilizar a implementação das ações previstas neste Plano.
+
 Art. 5º O Plano Estadual de Juventude e Sucessão Rural será decenal, com revisões, no mínimo, a cada quatro anos.
 
 Art. 6º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
