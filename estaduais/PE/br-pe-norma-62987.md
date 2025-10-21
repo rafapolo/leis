@@ -34,6 +34,12 @@ XI - a proteção e a concretização dos direitos humanos; e
 
 XII - a organização da Rede de Atenção à Saúde Materna e Infantil para que, por meio de uma abordagem integrada e coordenada, se garanta assistência mais eficiente e abrangente às mães e bebês.
 
+XIII - a promoção e conscientização sobre a saúde mental da mulher no período da gravidez e do puerpério;
+
+XIV - o desenvolvimento de pesquisas direcionadas ao diagnóstico da depressão pós-parto (DPP);
+
+XV - a prevenção e informação das gestantes sobre a depressão pós-parto.
+
 Parágrafo único. Incluem-se entre as gestantes em situação de vulnerabilidade social, referidas no inciso VII deste artigo, aquelas em situação de rua e dependentes químicas, considerando-se atenção especial a previsão de ações voltadas para:
 
 I - a orientação quanto aos métodos contraceptivos;
@@ -60,7 +66,7 @@ II - a realização de consultas médicas periódicas;
 
 III - a realização de exames laboratoriais periódicos;
 
-IV - [redação anterior não preservada na fonte]
+IV - se necessário, a prestação de auxílios psicológico e assistencial, inclusive em rede especialmente capacitada ao atendimento durante o ciclo gravídico e puerperal;
 
 V - a presença de um acompanhante, em todos os procedimentos médicos e laboratoriais, relacionados à gestação e ao parto;
 
@@ -70,7 +76,11 @@ VII - o fornecimento de informações à gestante, assim como ao pai e demais fa
 
 VIII - o atendimento preferencial, nos termos da Lei Federal nº 10.048, de 8 de novembro de 2000.
 
-Art. 3º-A [redação anterior não preservada na fonte]
+IX - o atendimento multidisciplinar nos casos de depressão pós-parto;
+
+X - a atenção especial às puérperas em depressão pós-parto que estejam em situação de vulnerabilidade social e/ou expostas à violência doméstica.
+
+Art. 3º-A. Visando à promoção e proteção da saúde física e mental da mulher e da criança, toda gestante, parturiente e puérpera, tem direito ao acompanhamento psicológico e psiquiátrico desde o início do pré-natal, bem como após o parto e durante o estado puerperal, para fins de prevenção ao desenvolvimento de Depressão Pós-Parto (DPP) e outros agravos de saúde mental.
 
 § 1º Toda mulher deverá ser monitorada pela equipe médica responsável quanto à presença de sintomas depressivos durante o pré-natal, pós-parto e puerpério, e os dados armazenados pela respectiva unidade de saúde deverão ser repassados à Secretaria de Saúde do Estado de Pernambuco, quando solicitado, para auxiliar na construção de políticas públicas de prevenção à Depressão Pós-Parto (DPP) e outros transtornos mentais correlatos.
 
@@ -78,7 +88,7 @@ Art. 3º-A [redação anterior não preservada na fonte]
 
 § 3º O direito assegurado pelo § 2º também se estende à gestante em cujo nascituro se tenha identificado anomalia, deficiência, doença rara ou crônica e/ou qualquer outra condição que a ele represente risco de vida.
 
-Art. 3º-B [redação anterior não preservada na fonte]
+Art. 3º-B. Poderão ser criadas campanhas de conscientização sobre a saúde mental da mulher, abordando a importância do diagnóstico precoce e tratamento dos transtornos mentais durante o período gravídico, perinatal e puerperal.
 
 Parágrafo único. O profissional obstetra deverá informar a gestante acerca das diferenças entre as medidas farmacológicas e não farmacológicas.
 
