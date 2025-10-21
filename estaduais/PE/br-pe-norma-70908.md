@@ -1,10 +1,14 @@
 **LEI Nº 18.100, DE 28 DE DEZEMBRO DE 2022.**
 
+Institui, no âmbito do Estado de Pernambuco, a Política Estadual das Pessoas com Síndrome de Down.
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituída, no âmbito do Estado de Pernambuco, a Política Estadual das pessoas com síndrome de _Down_.
+
+Parágrafo único. A presente Política Pública dar-se-á sem prejuízo do disposto na Política Estadual da Pessoa com Deficiência [(Lei nº 14.789, de 1º de outubro de 2012)](https://legis.alepe.pe.gov.br/?lo147892012) e das demais normas e direitos das pessoas com deficiência.
 
 Art. 2º A Política estabelecida por esta Lei será executada segundo as seguintes diretrizes:
 
@@ -19,6 +23,8 @@ IV - disponibilização de equipe multidisciplinar para o acompanhamento nas ár
 V - direito à medicação, nos termos dos protocolos técnicos do Sistema Único de Saúde; e,
 
 VI - desenvolvimento de instrumentos de informação, análise, avaliação e controle dos serviços de saúde, abertos à participação da sociedade civil.
+
+VII - promoção da integração e participação efetiva das pessoas com Síndrome de Down, nos jogos e atividades recreativas, esportivas e de lazer, inclusive em ambiente escolar.
 
 Parágrafo único. Para fins do disposto no inciso I do _caput_, as maternidades, hospitais e demais unidades de saúde deverão realizar, dentro de suas atribuições correspondentes, exames e demais procedimentos diagnósticos, em conformidade com as diretrizes estabelecidas pelo Sistema Único de Saúde (SUS).
 
