@@ -58,6 +58,18 @@ III - a promoção da autonomia e do autocuidado das gestantes, combatendo preco
 
 IV - a divulgação de informações sobre os serviços de apoio disponíveis para as gestantes, especialmente aquelas que serão mães de pessoas com deficiência.
 
+Art. 2º-B. ficam estabelecidas medidas de orientação e prevenção à pré-eclâmpsia no Estado de Pernambuco, com o objetivo de reduzir a incidência e os impactos da pré-eclâmpsia entre gestantes, seguindo as seguintes diretrizes:
+
+I - promoção da educação e conscientização sobre a pré-eclâmpsia entre gestantes, familiares e profissionais de saúde, ofertando informações sobre os sinais de alerta para complicações na gravidez;
+
+II - identificação precoce de gestantes em risco de desenvolver pré-eclâmpsia, por meio de triagem e acompanhamento contínuo, para que possam receber as medidas preventivas e maior vigilância materno-fetal já no primeiro trimestre de gestação;
+
+III - implementação de protocolos clínicos para a prevenção e manejo da pré-eclâmpsia, baseados nas melhores evidências científicas disponíveis;
+
+IV - integração de ações entre os diferentes níveis de atenção à saúde, garantindo um fluxo contínuo e eficiente de cuidado às gestantes;
+
+V - monitoramento e avaliação periódica das ações implementadas, visando a melhoria contínua dos serviços prestados.
+
 Art. 3º São direitos básicos das gestantes e dever do Estado:
 
 I - a proteção da saúde, entendida como o desfrute do mais alto nível de bem-estar físico, psíquico e social;
