@@ -8,7 +8,7 @@ Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Cons
 
 Art. 1º Fica instituída a Política de Atenção à Saúde Reprodutiva da Mulher Soropositiva e Prevenção da Transmissão Vertical do HIV no Estado de Pernambuco.
 
-I - [redação anterior não preservada na fonte]
+I - garantir o acesso integral, gratuito e de qualidade aos serviços de saúde para mulheres soropositivas, ou que, embora não portem o vírus, convivam com parceiros que sejam soropositivos, especialmente no que tange à saúde reprodutiva;
 
 II - promover ações educativas para a prevenção da transmissão do HIV de mãe para filho;
 
@@ -26,11 +26,11 @@ IX - implementar e fortalecer redes de apoio para mulheres soropositivas, promov
 
 Art. 3º Para o cumprimento dos objetivos desta Lei, serão implementados os seguintes instrumentos de ação:
 
-I - [redação anterior não preservada na fonte]
+I - campanhas de informação e educação para a saúde reprodutiva, dirigidas às mulheres soropositivas e seus parceiros, e às mulheres cujos parceiros sejam soropositivos;
 
-II - [redação anterior não preservada na fonte]
+II - treinamento e capacitação contínua dos profissionais de saúde para atendimento especializado às mulheres soropositivas, ou cujos parceiros sejam soropositivos, com ênfase na saúde reprodutiva e prevenção da transmissão vertical;
 
-III - [redação anterior não preservada na fonte]
+III - criação de serviços especializados para o atendimento integral à saúde da mulher soropositiva, ou cujo parceiro seja soropositivo, incluindo consultas de pré-natal, parto e pós-parto especializados;
 
 IV - desenvolvimento de programas de apoio psicossocial para mulheres soropositivas e suas famílias; e
 
