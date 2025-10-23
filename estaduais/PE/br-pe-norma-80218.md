@@ -32,6 +32,8 @@ Art. 5º Os procedimentos da triagem neonatal deverão ser realizados nos hospit
 
 Art. 6º Fica o Poder Executivo autorizado a celebrar convênios com a União, outros Estados, Municípios e entidades privadas, para a implementação e o financiamento das ações previstas nesta Lei.
 
+Art. 6º-A. Poder Executivo poderá realizar campanhas anuais de conscientização sobre a Política Estadual de Triagem Neonatal para a população e profissionais de saúde com o objetivo de informar sobre o diagnóstico precoce, tratamento e cuidados, incluindo dados sobre diversas doenças genéticas, metabólicas e congênitas, sintomáticas e assintomáticas, utilizando também plataformas digitais para ampla divulgação.
+
 Art. 7º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
 Art. 8º O art. 1º da [Lei nº 17.209, de 15 de abril de 2021](https://legis.alepe.pe.gov.br/?lo172092021), passa a vigorar com as seguintes alterações:
