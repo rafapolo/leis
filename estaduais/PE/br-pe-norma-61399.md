@@ -174,6 +174,8 @@ o) garantia de vacinas para toda população infantil, conforme as recomendaçõ
 
 p) o desenvolvimento de ações que garantam o direito à amamentação nos locais de trabalho, bem como em locais públicos ou privados, além do aconselhamento qualificado para a amamentação nas instalações de saúde.
 
+q) o desenvolvimento de ações de orientação de pais, responsáveis e profissionais da Saúde e da Assistência Social sobre vulnerabilidade das crianças prematuras e a necessidade de cuidados especiais para garantir sua saúde, inclusive o cumprimento do calendário vacinal específico, em conformidade com o Programa Nacional de Imunizações.
+
 IV - No aspecto específico da assistência social:
 
 a) o fortalecimento dos vínculos afetivos entre a criança e a família, inclusive nos casos em que a criança permanece em abrigos ou sob o atendimento de programas sociais de inserção;
