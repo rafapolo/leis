@@ -16,7 +16,7 @@ II - a autonomia da vontade das gestantes e das famílias;
 
 III - a humanização na atenção obstétrica;
 
-IV - [redação anterior não preservada na fonte]
+IV - a transparência da equipe de saúde no sentido de fornecer à gestante todas as informações necessárias a respeito da gestação, das diversas formas de parto, dos fatores de risco associados ao parto prematuro, e da amamentação;
 
 V - a obrigatoriedade da intervenção estatal no sentido de assegurar que todas as cautelas sejam tomadas para o bem-estar da gestante;
 
@@ -99,6 +99,8 @@ Art. 3º-A. Visando à promoção e proteção da saúde física e mental da mul
 § 2º Às gestantes, parturientes ou puérperas identificadas com sintomas depressivos, deverá ser aconselhado pela equipe médica responsável o acompanhamento psicoterápico e/ou psiquiátrico, ficando a elas assegurado o direito ao encaminhamento imediato e prioritário para avaliação por profissionais destas áreas.
 
 § 3º O direito assegurado pelo § 2º também se estende à gestante em cujo nascituro se tenha identificado anomalia, deficiência, doença rara ou crônica e/ou qualquer outra condição que a ele represente risco de vida.
+
+§ 4º O direito assegurado pelo § 2º também se estende às puérperas de bebês prematuros.
 
 Art. 3º-B. Poderão ser criadas campanhas de conscientização sobre a saúde mental da mulher, abordando a importância do diagnóstico precoce e tratamento dos transtornos mentais durante o período gravídico, perinatal e puerperal.
 
