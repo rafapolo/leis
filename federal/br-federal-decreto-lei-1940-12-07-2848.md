@@ -3492,7 +3492,9 @@ Art. 288. Associarem-se 3 (três) ou mais pessoas, para o fim específico de com
 
 Pena - reclusão, de 1 (um) a 3 (três) anos.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º A pena aumenta-se até a metade se a associação é armada ou se houver a participação de criança ou adolescente.
+
+§ 2º Incorre na pena prevista no caput deste artigo quem, de qualquer modo, solicitar ou contratar o cometimento de crime a integrante de associação criminosa, independentemente da aplicação da pena correspondente ao crime solicitado ou contratado.
 
 Constituição de milícia privada
 
