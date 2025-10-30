@@ -28,57 +28,109 @@ Institui o Conselho Estadual de Segurança Pública e Defesa Social – CONESPDS
 
 **VI -** articular com o Conselho Nacional de Segurança Pública e Defesa Social, zelando pela implementação de suas deliberações em nível estadual.
 
+**VII -** aprovar os relatórios de gestão referente às metas estabelecidas no plano de aplicação, bem como a destinação dos recursos no exercício.
+
 **Art. 3°** O CONESPDS, órgão vinculado ao Poder Executivo e integrante da SEJUSP, compõe-se de:
+
+**Art. 3º** O CONESPDS será composto por representantes:
 
 **I -** um representante da SEJUSP;
 
+**I -** da Secretaria de Estado de Justiça e Segurança Pública - SEJUSP;
+
 **II -** um representante da Secretaria de Estado Assistência Social, Direitos Humanos e Política para as Mulheres - SEASDHM;
 
-**III -** um representante da Secretaria de Estado de Planejamento e Gestão Administrativa - SEPLAG;
+**II -** da Secretaria de Estado da Mulher - SEMULHER;
 
 **III -** um representante da Secretaria de Estado de Planejamento - SEPLAN;
 
+**III -** da Secretaria de Estado de Assistência Social e Direitos Humanos - SEASDH;
+
 **IV -** um representante da Secretaria de Estado da Fazenda - SEFAZ;
+
+**IV -** da Secretaria de Estado de Planejamento - SEPLAN;
 
 **V -** um representante da Polícia Civil - PCAC;
 
+**V -** da Secretaria de Estado de Administração - SEAD;
+
 **VI -** um representante da Polícia Militar - PMAC;
+
+**VI -** da Secretaria de Estado da Fazenda - SEFAZ;
 
 **VII -** um representante do Corpo de Bombeiros Militar CBMAC;
 
+**VII -** da Polícia Civil do Estado do Acre - PCAC;
+
 **VIII -** um representante do Instituto de Administração Penitenciária - IAPEN;
+
+**VIII -** da Polícia Militar do Estado do Acre - PMAC;
 
 **IX -** um representante do Instituto Socioeducativo do Estado do Acre - ISE;
 
+**IX -** do Corpo de Bombeiros Militar do Estado do Acre - CBMAC;
+
 **X -** um representante do Poder Judiciário;
+
+**X -** do Instituto de Administração Penitenciária - IAPEN;
 
 **XI -** um representante do Ministério Público - MPE/AC;
 
+**XI -** do Instituto Socioeducativo do Estado do Acre - ISE;
+
 **XII -** um representante da Defensoria Pública - DPE/AC;
+
+**XII -** do Tribunal de Justiça do Estado do Acre - TJAC;
 
 **XIII -** um representante da Ordem dos Advogados do Brasil - OAB (Seccional Acre);
 
+**XIII -** do Ministério Público do Estado do Acre - MPAC;
+
 **XIV -** um representante das entidades de profissionais de justiça e segurança pública;
+
+**XIV -** da Defensoria Pública do Estado do Acre - DPE/AC;
 
 **XV -** um representante da Comissão de Direitos Humanos e Cidadania da Assembleia Legislativa do Estado do Acre;
 
+**XV -** da Ordem dos Advogados do Brasil, Seccional Acre - OAB/AC;
+
 **XVI -** um representante da Comissão de Segurança Pública e Combate à Violência e Narcotráfico da Assembleia Legislativa do Estado do Acre;
+
+**XVI -** das entidades dos profissionais de justiça e segurança pública;
 
 **XVII -** um representante das entidades e organizações da sociedade civil, cuja finalidade esteja relacionada com a política de segurança pública e defesa social;
 
+**XVII -** da Comissão de Direitos Humanos e Cidadania - CDHC da Assembleia Legislativa do Estado do Acre - ALEAC;
+
 **XVIII -** um representante da Associação dos Municípios do Acre - AMAC; e
+
+**XVIII -** da Comissão de Segurança Pública - CSPCVN e Combate à Violência e Narcotráfico da Assembleia Legislativa do Estado do Acre - ALEAC;
 
 **XIX -** um representante das entidades que representam as classes empresariais.
 
+**XIX -** das entidades e organizações da sociedade civil cuja finalidade esteja relacionada com as políticas de segurança pública e defesa social;
+
+**XX -** da Associação dos Municípios do Acre - AMAC;
+
+**XXI -** das entidades que representam as classes empresariais.
+
 **§ 1º** Os representantes das entidades de que tratam os incisos XIV e XVII deste artigo, serão eleitos por meio de processo aberto e transparente a todas as entidades dos profissionais de justiça e segurança pública e das entidades e organizações cuja finalidade seja relacionada com as políticas de segurança pública, conforme convocação pública e critérios objetivos previamente definidos pelo conselho.
+
+**§ 1º** Os representantes das entidades de que tratam os incisos XVI e XIX do _caput_ serão eleitos por meio de processo aberto e transparente a todas as entidades dos profissionais de justiça e segurança pública e das entidades e organizações da sociedade civil cuja finalidade esteja relacionada com as políticas de segurança pública e defesa social, conforme convocação pública e critérios objetivos previamente definidos pelo conselho.
 
 **§ 2º** O representante da classe empresarial, de que trata o inciso XIX deste artigo, será indicado pelo conjunto dessas instituições, mediante processo seletivo interno.
 
+**§ 2º** O representante das entidades de que trata o inciso XXI do _caput_ será indicado pelo conjunto dessas instituições, mediante processo seletivo interno.
+
 **§ 3º** Caberá aos titulares dos órgãos e entidades constantes dos incisos I a XIII, XV, XVI e XVIII indicar os respectivos representantes para integrar o conselho, bem como um suplente, que substituirá o titular nas suas faltas e impedimentos.
+
+**§ 3º** Caberá aos titulares dos Poderes, Instituições, órgãos e entidades de que tratam os incisos I a XV, XVII, XVIII e XX, todos do _caput_, indicar os respectivos representantes para integrar o conselho, bem como seus suplentes, que substituirão os titulares em suas faltas e impedimentos.
 
 **§ 4°** Os conselheiros serão nomeados pelo governador, após indicação feita pelos dirigentes dos órgãos e entidades representadas, para mandato de dois anos, permitida uma recondução ou reeleição por igual período,
 
 **§ 5°** Para recondução ao cargo dos representantes referidos nos incisos XIV, XVII e XIX, há necessidade da participação destes em novo processo eletivo e de indicação, conforme previsto no § 1º.
+
+**§ 5°** A recondução ao cargo dos representantes de que tratam os incisos XVI, XIX e XXI do _caput_ será condicionada à sua participação em novo processo eletivo e de indicação, conforme previsto no § 1º.
 
 **§ 6º** Quando a indicação do membro efetivo não ocorrer no prazo de até quinze dias após a notificação da instituição a ser representada, caberá ao governador a escolha e nomeação de seu representante, assim como de seu respectivo suplente.
 
