@@ -18,11 +18,7 @@ Art. 3º Fica instituído o REGIME ESPECIAL DE TRABALHO DOS SERVIDORES EFETIVOS 
 
 §3º. O Regime Especial de Trabalho dos Servidores Efetivos da Estratégia da Família e do NASF não integram para qualquer efeito o vencimento ou a remuneração do servidor, exceto para efeito de férias e gratificação natalina, na forma prevista no Estatuto dos Servidores do Município de Aparecida de Goiânia.
 
-Art. 4º - Fica criada a Gratificação de Produtividade da Saúde, destinada aos cargos de Auxiliar de Saúde – Agente Comunitário de Saúde, conforme Anexo III desta Lei.
-
-§1º. Os critérios para concessão da gratificação prevista no caput deste artigo serão definidos em ato próprio do Secretário Municipal de Saúde.
-
-§2º. Até que seja editado o ato mencionado no § 1º, será pago aos profissionais o valor máximo previsto no Anexo III desta Lei.
+. (Revogado)
 
 Art. 5º - As despesas decorrentes da execução desta lei obedecerão as metas fiscais estabelecidas da Lei de Diretrizes Orçamentárias para cada exercício.
 
@@ -568,14 +564,6 @@ NASF
 
 R$ 708,00
 
-ANEXO III
-
 GRATIFICAÇÃO DE PRODUTIVIDADE DA SAÚDE
 
-**CARGO**
-
-** VALOR**
-
-*Auxiliar de Saúde – Agente Comunitário de Saúde*
-
-R$ 270,00
+. (Revogado)
