@@ -6643,6 +6643,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Engenheiro Eletricista | 03 |
 | Engenheiro Mecânico | 01 |
 | Especialista em Serviços Ambientais | 15 |
+| Especialista em Serviços de Inspeção Municipal | 02 03 |
 | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020717 17 |
 | Fotógrafo | 02 |
 | Fiscal de Serviços | 30 | (Revogado)
