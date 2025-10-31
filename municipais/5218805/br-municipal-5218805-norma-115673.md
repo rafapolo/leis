@@ -160,6 +160,8 @@ XIV- implantação de obras sistemas de escoamento de águas pluviais compreende
 
 XV - o sistema viário do empreendimento contará com:
 
+construção de bacias de contenção ou curvas de nível, a ser implantado no ponto mais baixo do empreendimento, cujo projeto será analisado e aprovado pelo órgão ambiental municipal, em conjunto com o órgão municipal responsável pela infraestrutura e desenvolvimento urbano; (Revogado)
+
 XVI- o empreendedor apresentará estudo de impacto de fauna, que será submetido à apreciação do órgão ambiental para a proposta de mitigação dos impactos causados pelo uso e ocupação do solo;
 
 XVII- o empreendedor apresentará plano de prevenção e combate a incêndios florestal;
