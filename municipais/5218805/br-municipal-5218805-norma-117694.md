@@ -122,8 +122,6 @@ Da jornada de trabalho
 
 Art. 12. A jornada de trabalho dos Agentes de Trânsito é de 160 (cento e sessenta) horas mensais, distribuídas em turnos, conforme escala elaborada pela Agência Municipal de Mobilidade e Trânsito – AMT.
 
-Art. 12. A jornada de trabalho do Agente é de 135 (cento e trinta e cinco) horas/mês, divididas em turnos, conforme escala a ser elaborada pela Superintendência Municipal de Trânsito.
-
 § 1º Poderá haver permutas entre os Agentes de Trânsito, de ponto, de área e turnos, desde que não traga prejuízo no desempenho das atividades e que seja informado ao Diretor da área Operacional, com 48 (quarenta e oito) horas de antecedência, para posterior liberação.
 
 § 2º O interesse no trabalho antecipado para folgas ou concessão de folgas antecipadas e posterior reposição deverá ocorrer nos moldes do parágrafo anterior.
@@ -467,8 +465,6 @@ LXX - exibir publicamente ou de forma ostensiva, sem necessidade, instrumentos d
 Parágrafo único. Em caso de reincidência em transgressão prevista neste artigo, será aplicada penalidade mais grave, respeitando-se, sempre, as circunstâncias atenuantes e agravantes.
 
 Art. 20. A penalidade de suspensão terá duração limitada a, no máximo, 90 (noventa) dias.
-
-Art. 20. A pena de suspensão poderá ser de 10 (dez) à 90 (noventa) dias.
 
 § 1º A variação do grau de suspensão entre o mínimo e o máximo fica a cargo da discricionariedade do julgador, que decidirá fundamentadamente de acordo com as circunstâncias atenuantes a agravantes.
 
