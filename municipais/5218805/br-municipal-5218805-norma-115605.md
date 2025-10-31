@@ -1186,8 +1186,6 @@ VIII - auxiliar no planejamento e controle das atividades da área de atuação;
 
 IX – redigir e emitir resoluções normativas, informações, pareceres, ofícios, memorando, relatórios e demais expedientes;
 
-IX - elaborar e propor resoluções normativas, informações, pareceres, ofícios, memorando, relatórios e demais expedientes;
-
 X - outras atribuições de coordenação inerentes ao cargo e as previstas em Regimento Interno.
 
 XI - julgar, em primeira instância administrativa, as impugnações aos autos de infração e aos lançamentos tributários.
