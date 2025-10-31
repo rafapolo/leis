@@ -3100,6 +3100,8 @@ O Técnico em Segurança do Trabalho atua diretamente na execução das atividad
 
 • Investigar acidentes ocorridos para identificar as causas e propor as providências necessárias para aperfeiçoar o sistema existente;
 
+[
+
 • Registrar as irregularidades ocorridas, anotando-as em formulários próprios e elaborando estatísticas de acidentes;
 
 • Especificar os equipamentos de proteção individual e coletiva para aquisição pelo Município e supervisionar, em conjunto com o órgão de suprimento, os níveis de estoques, distribuição e manutenção destes equipamentos;
@@ -6594,8 +6596,10 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Analista Administrativo | 90120125 134 |
 | Analista de Planejamento, Gestão e Controle | 10 |
 | Analista de Projetos de Cartografia | 01 02 |
+| Analista de Projetos Urbanísticos | 0611 12 |
 | Analista de Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Analista Jurídico | 151920 21 |
+| Arquiteto Urbanista | 01 |
 | Arquivista | 02 |
 | Atendente Plantonista | 225092120 160 |
 | Auxiliar de Copa e Cozinha | 50 100 |
@@ -6605,11 +6609,13 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Auxiliar de Serviços Públicos [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | 40 |
 | Auxiliar de Suporte em Tecnologia da Informação [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | 04 |
 | Auxiliar de Manutenção e Serviços Pesados | 100 258 |
+| Auxiliar de Topografia | 13 |
 | Bibliotecário | 05 |
 | Biomédico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020707 |
 | Bioquímico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 051010 |
 | Borracheiro [(Em extinção pela Lei Complementar nº. 346, de 29 de abril de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116565/lei-complementar-346) | 03 |
 | Cabo de Fogo | 02 |
+| Cadista | 06 |
 | Coordenador de Projeto | 13 |
 | Cirurgião Dentista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 15658585 |
 | Cirurgião Dentista de Família (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 |
@@ -6629,7 +6635,13 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Encanador [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Enfermeiro (a) (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10305070 |
 | Engenheiro Agrônomo | 02 |
+| Engenheiro Ambiental | 03 |
 | Engenheiro Civil [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | 03 |
+| Engenheiro Civil | 16 |
+| Engenheiro de Segurança do Trabalho | 01 |
+| Engenheiro de Tráfego | 01 |
+| Engenheiro Eletricista | 03 |
+| Engenheiro Mecânico | 01 |
 | Especialista em Serviços Ambientais | 15 |
 | Farmacêutico (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 020717 17 |
 | Fotógrafo | 02 |
@@ -6663,6 +6675,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Jornalista | 02 |
 | Laboratorista | 06 |
 | Laboratorista (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 16 36 36 56 |
+| Laboratorista de Pavimentação | 01 |
 | Lanterneiro | 03 |
 | Laçador (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 10 |
 | Lavador | 02 |
@@ -6711,6 +6724,7 @@ QUADRO DE QUANTITATIVOS DE CARGOS POR FUNÇÃO
 | Servente de Pedreiro [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 10 |
 | Soldador [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | 05 |
 | Técnico Agrícola | 05 |
+| Técnico em Agrimensura | 06 |
 | Técnico em Contabilidade | 04 |
 | Técnico em Edificações | 03 |
 | Técnico em Enfermagem (Transposto para a Lei Complementar n.º 6.111, de 19 de março de 2012) | 05 205 255 255 |
@@ -7277,6 +7291,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| **\-** | ARQUITETO URBANISTA | **\-** | sing. | XVII | **\-** |
 | \- | ARQUIVISTA | \- | sing. | IX-A | \- |
 | \- | ATENDENTE PLANTONISTA | \- | sing. | IV-A | \- |
 | 5 | AUDITOR | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
@@ -7293,6 +7308,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 12 | AUXILIAR DE SERVIÇOS GERAIS [(Em extinção pela Lei Complementar nº 192, de 31 de agosto de 2020)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116467/lei-complementar-192) | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | AUXILIAR DE TOPOGRAFIA | \- | sing. | IV | \- |
 | \- | AUXILIAR DE LIMPEZA PREDIAL [(Em extinção pela Lei Complementar nº. 290, de 30 de março de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116538/lei-complementar-290) | \- | sing. | I-A | \- |
 | \- | AUXILIAR DE COPA E COZINHA | \- | sing. | I-A | \- |
 | \- | AUXILIAR DE CUIDADOS COM ANIMAIS | \- | sing. | IV-A | \- |
@@ -7309,6 +7325,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 15 | CABO DE FOGO | R$ 659,82 | I | I - A | R$ 740,00 |
 | II | II - A | R$ 815,85 |
+| \- | CADISTA | \- | sing. | IV | \- |
 | \- | CONDUTOR (A) E TRATADOR (A) DE ANIMAIS | \- | I | IV | \- |
 | II | V | \- |
 | 16 | CONFEITEIRO | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7341,15 +7358,23 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | II - A | R$ 815,85 |
 | 28 | ENCANADOR [(Extinto pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 659,82 | I | II - A | R$ 815,85 |
 | II | III - A | R$ 899,47 |
+| 29 | ENGENHEIRO AGRÔNOMO | R$ 1.681,73 - | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| sing. | XVII | \- |
+| \- | ENGENHEIRO AMBIENTAL | \- | sing. | XVII | \- |
 | 30 | ENGENHEIRO CIVIL [(Extinto pela Lei Complementar n. 316, de 02 de outubro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116558/lei-complementar-316) | R$ 1.681,73 | I | XV - A | R$ 2.900,90 |
 | II | XVI - A | R$ 3.198,24 |
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| \- | ENGENHEIRO CIVIL | \- | sing. | XVII | \- |
+| \- | ENGENHEIRO DE SEGURANÇA DO TRABALHO | \- | sing. | XVII | \- |
+| **\-** | ENGENHEIRO DE TRÁFEGO | **\-** | sing. | XVII | \- |
+| **\-** | ENGENHEIRO ELETRICISTA | **\-** | sing. | XVII | \- |
+| **\-** | ENGENHEIRO MECÂNICO | **\-** | sing. | XVII | \- |
 | \- | ESPECIALISTA EM SERVIÇOS AMBIENTAIS | \- | sing. | XI-A | \- |
 | \- | ESPECIALISTA EM SERVIÇOS DE INSPEÇÃO MUNICIPAL | \- | sing. | XI-A | \- |
 | \- | EQUITADOR (A) DE ANIMAIS | \- | I | VI | \- |
@@ -7381,6 +7406,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | III | XVII - A | R$ 3.526,06 |
 | IV | XVIII - A | R$ 3.887,48 |
 | V | XIX - A | R$ 4.285,94 |
+| \- | LABORATORISTA DE PAVIMENTAÇÃO | \- | sing. | IX | \- |
 | 42 | LANTERNEIRO | R$ 659,82 | I | II - A | R$ 815,85 |
 | II | III - A | R$ 899,47 |
 | 43 | LAVADOR | R$ 659,82 | I | I - A | R$ 740,00 |
@@ -7453,10 +7479,12 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | II | III - A | R$ 899,47 |
 | 70 | TÉCNICO AGRÍCOLA | R$ 945,95 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | TÉCNICO EM AGRIMENSURA | \- | sing. | IX | \- |
 | 71 | TÉCNICO EM CONTABILIDADE | R$ 893,38 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
 | 72 | TÉCNICO EM EDIFICAÇÕES | R$ 893,38 | I | V - A | R$ 1.093,32 |
 | II | VI - A | R$ 1.205,38 |
+| \- | TÉCNICO EM SEGURANÇA DO TRABALHO | \- | sing. | IX | \- |
 | \- | TÉCNICO DE SUPORTE EM TECNOLOGIA DA INFORMAÇÃO [(Extinto pela Lei Complementar nº. 266, de 25 de novembro 2022)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116492/lei-complementar-266) | \- | sing. | VII-A | \- |
 | \- | TÉCNICO EM SEGURANÇA DO TRABALHO | \- | sing. | V-A | \- |
 | 73 | TELEFONISTA [(Em extinção pela Lei Complementar nº 368, de 2 de dezembro de 2024)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116576/lei-complementar-368) | R$ 659,82 | I | II - A | R$ 815,85 |
@@ -7529,3 +7557,4 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Mecânico II | 03 |
 | Borracheiro | 01 |
 | Telefonista | 43 |
+| Analista de Projetos | 01 |
