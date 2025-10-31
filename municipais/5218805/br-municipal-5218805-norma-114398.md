@@ -374,8 +374,6 @@ Art. 29-B. É obrigatório o uso do Brasão da Academia de Ensino da Guarda Civi
 
 I - nos uniformes do corpo docente, discente e dos funcionários da área administrativa e de limpeza, conforme regulamento;
 
-I - nos uniformes do corpo docente, discente e dos funcionários da área administrativa e de limpeza;
-
 II - nos papéis de expedientes e em todas as publicações oficiais, juntamente com o Brasão do Município.
 
 Parágrafo único. No caso do inciso II deste artigo, não é permitido que o Brasão da Academia de Ensino seja maior que o Brasão do Município, nem deve ser posicionado no lado esquerdo da folha.
