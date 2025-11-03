@@ -8,6 +8,10 @@ Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Cons
 
 Art. 1º Ficam criados, no Quadro de Pessoal dos Serviços Auxiliares da Defensoria Pública do Estado de Pernambuco, os cargos de provimento em comissão de Assessor de Membro da Defensoria Pública e os cargos de provimento em comissão da Administração Superior, com simbologias, vencimentos, quantitativos e atribuições constantes dos Anexos I, II e III.
 
+Art. 1°-A. Fica criado, no Quadro de Pessoal dos Serviços Auxiliares da Defensoria Pública do Estado de Pernambuco, o cargo de provimento em comissão de Diretor de Engenharia, com simbologia, quantitativo e atribuições constantes dos Anexos I-A e II-A desta Lei Complementar.
+
+Parágrafo único. Os vencimentos do cargo de que trata o caput são os correspondentes ao respectivo símbolo constante do Anexo III desta Lei.
+
 Art. 2° O Quadro de Pessoal de que trata esta Lei Complementar compreende, tão somente, os cargos de provimento em comissão de livre nomeação e exoneração.
 
 Art. 3° A remuneração dos cargos de que trata esta Lei Complementar será constituída pelo vencimento básico e representação, acrescido de Auxílio Alimentação e Auxílio-Saúde, cuja disciplina será fixada através de Resolução do Conselho Superior da Defensoria Pública, desde que haja disponibilidade orçamentária.
@@ -21,6 +25,8 @@ Art. 6° A carga horária de trabalho a que estão obrigados os servidores da De
 Art. 6°-A. Os motoristas do estado cedidos à Defensoria Pública de Pernambuco perceberão uma gratificação pelo Exercício de Atividades de Transportes, no valor de R$ 3.000,00 (três mil reais).
 
 Parágrafo único. A gratificação de que trata esta Lei Complementar não se aplica para efeitos de aposentadoria e pensão, sendo de caráter indenizatório.
+
+Art. 6°-B. Ao pregoeiro da Defensoria Pública de Pernambuco será concedida a gratificação de representação DEF-2, nos termos do Anexo III desta Lei.
 
 **ANEXO I-A**
 

@@ -540,7 +540,7 @@ XII - Zelar pelo cumprimento dos regulamentos de disciplina no tocante ao efetiv
 
 § 3° Aos componentes da Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco mencionados nos incisos I a IV fica assegurada a representação de Simbologia DAS-2.
 
-§ 4° [redação anterior não preservada na fonte]
+§ 4° Aos militares estaduais da reserva remunerada vinculados à Assessoria de Segurança Institucional da Defensoria Pública do Estado de Pernambuco, que atuam na segurança aproximada, no quantitativo de até 10 (dez), fica assegurada a percepção de ajuda de custo de caráter indenizatório no valor de R$ 3.000,00 (três mil reais).
 
 § 5° As vantagens de que trata esta Lei são asseguradas aos policiais que desempenham suas funções em regime de dedicação efetiva e integral de natureza policial, da segurança das autoridades e das instalações físicas da Defensoria Pública do Estado de Pernambuco.
 
@@ -772,6 +772,10 @@ VI - auxílio alimentação.
 
 VII - auxílio-saúde.
 
+VIII - acúmulo de acervo processual;
+
+IX - auxílio-tecnologia.
+
 § 1º A gratificação por acumulação será devida a cada Defensor Público, a critério da Defensoria Pública-Geral, desde que haja dotação orçamentária, em virtude de acumulação de Núcleos ou Defensorias Públicas, Unidades Jurisdicionais ou Unidades Prisionais, por mais de 30 dias, cujos valores encontram-se descritos no Anexo I desta Lei Complementar.
 
 § 1º-A. Os valores de que trata o Anexo I poderão ser alterados na forma do § 5° desta Lei Complementar.
@@ -784,19 +788,41 @@ VII - auxílio-saúde.
 
 § 5° As verbas de caráter indenizatório deverão ser disciplinadas pela Defensoria Pública-Geral, mediante estudo de viabilidade da Coordenadoria de Gestão e desde que haja dotação orçamentária.
 
+§ 6º A gratificação de acúmulo de acervo processual será devida a cada Defensor Público e disciplinada pelo Conselho Superior da Defensoria Pública.
+
+§ 7º O reembolso do auxílio-tecnologia será devido a cada Defensor Público e disciplinado pelo Conselho Superior da Defensoria Pública.
+
 **Seção II**
 
 **Das Férias e do Afastamento**
 
-Art. 43 [redação anterior não preservada na fonte]
+Art. 43. Os Defensores Públicos do Estado terá direito a férias de 30 (trinta) dias por ano, salvo acumulo por necessidade de serviço e pelo prazo máximo de dois anos, na forma prevista no inciso XVII, do art. 7º da Constituição da República, contadas em dobro para todos os fins de direito, quando não gozadas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º As férias poderão ser fracionadas em até 3 (três) períodos, não inferiores a 10 (dez) dias, desde que assim requerido pelo interessado, e no interesse da administração pública.
+
+§ 2º Para o primeiro período aquisitivo de férias serão exigidos 12 (doze) meses de efetivo exercício.
+
+§ 3º É vedado levar à conta de férias qualquer falta ao serviço. )
+
+§ 4º Não serão concedidas férias ao membro da Defensoria Pública que estiver respondendo à sindicância ou a processo administrativo disciplinar, salvo quando a fase de instrução já tiver sido encerrada.
+
+Art. 43-A. O membro da Defensoria Pública receberá, quando do gozo de suas férias, adicional correspondente a 1/3 (um terço) de sua remuneração, nos termos do art. 7º, XVII, da Constituição Federal.
+
+§ 1º A base de cálculo do adicional previsto neste artigo é a remuneração do mês de fruição das férias.
+
+§ 2º Se, após o pagamento do adicional de férias, ocorrer alteração com reflexo sobre a remuneração correspondente ao período de fruição, serão realizadas complementações, compensações e ajustes necessários, na proporção dos dias sujeitos à incidência da alteração remuneratória.
+
+Art. 43-B. As férias dos membros da Defensoria Pública do Estado serão concedidas pelo Defensor Público-Geral ou a quem este delegar.
+
+Art. 43-C. Observada a imperiosa necessidade do serviço e a disponibilidade orçamentária e financeira, é facultada a conversão em abono pecuniário de até 1/3 (um terço) das férias não gozadas dos membros da Defensoria Pública, para cada período de 30 (trinta) dias, nos termos de ato normativo regulamentador expedido pelo Defensor Público-Geral.
 
 Art. 44. As licenças e afastamentos dos Defensores Públicos do Estado reger-se-ão pelas normas aplicáveis aos funcionários públicos civis do Estado.
 
 § 1º Os afastamentos para missão ou estudo, no interesse da Defensoria Pública do Estado, serão autorizados pelo Defensor Público Geral do Estado.
 
 § 2º Excetuadas as hipóteses de afastamento para exercício de cargo de Secretário de Estado, Secretário Adjunto ou dirigente máximo de órgãos da administração direta e indireta estadual ou municipal, o afastamento de que trata o parágrafo anterior somente poderá ocorrer após o período de estágio probatório e com prévia anuência do Conselho Superior da Defensoria Pública do Estado.
+
+§ 3º A gratificação por acumulação será mantida quando da concessão da licença-maternidade.
 
 **CAPÍTULO II**
 
