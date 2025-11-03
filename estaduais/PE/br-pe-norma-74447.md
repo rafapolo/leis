@@ -16,9 +16,17 @@ II - garantir o acesso ao diagnóstico precoce e tratamento adequado;
 
 III - estimular a pesquisa científica e o desenvolvimento tecnológico na área;
 
-IV - [redação anterior não preservada na fonte]
+IV - fomentar a capacitação e a atualização dos profissionais de saúde envolvidos no atendimento às mulheres com endometriose;
 
-V - [redação anterior não preservada na fonte]
+V - promover a integração das políticas e ações de enfrentamento à endometriose no âmbito estadual;
+
+VI - sensibilizar todos os setores da sociedade sobre a importância de apoiar mulheres com endometriose;
+
+VII - divulgar informações sobre alternativas disponíveis para o tratamento da infertilidade associada à endometriose;
+
+VIII - garantir acesso universal aos exames diagnósticos essenciais para diagnóstico e manejo da endometriose;
+
+IX - assegurar tratamento adequado e integral na rede pública estadual às mulheres diagnosticadas.
 
 Art. 3º São instrumentos da Política Estadual de Enfrentamento à Endometriose:
 
@@ -30,9 +38,15 @@ III - a promoção de cursos e eventos de capacitação e atualização profissi
 
 IV - a articulação com entidades de pesquisa e desenvolvimento científico e tecnológico;
 
-V - [redação anterior não preservada na fonte]
+V - a celebração de convênios e parcerias com organizações públicas e privadas, nacionais e internacionais, para a troca de experiências e a cooperação técnica;
 
-VI - [redação anterior não preservada na fonte]
+VI - o monitoramento e a avaliação periódica das ações e resultados alcançados;
+
+VII - campanhas contínuas de sensibilização sobre o impacto social da endometriose;
+
+VIII - criação de canais informativos que orientem sobre opções terapêuticas e assistenciais em infertilidade relacionada à endometriose;
+
+IX - oferta permanente de suporte psicológico às pacientes diagnosticadas com endometriose.
 
 Art. 4º São diretrizes da Política Estadual de Enfrentamento à Endometriose:
 
@@ -48,9 +62,13 @@ V - o estímulo à inserção da pessoa com endometriose no mercado de trabalho;
 
 VI - o estímulo à pesquisa científica, contemplando estudos ginecológicos para dimensionar a magnitude e as características da endometriose no Brasil;
 
-VII - [redação anterior não preservada na fonte]
+VII - o incentivo à realização de exame ginecológico clínico por profissional capacitado para realização de diagnóstico;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - a promoção da articulação entre os serviços e programas já existentes na área de saúde, assistência social e direitos humanos;
+
+IX - promover o acesso à orientação psicológica especializada às pacientes com endometriose;
+
+X - facilitar o acesso a informações sobre prevenção, tratamento e reabilitação em endoscopia ginecológica e endometriose.
 
 Art. 5º O descumprimento do disposto nesta Lei pelos agentes ou estabelecimentos públicos ensejará a sua responsabilização administrativa ou de seus dirigentes, em conformidade com a legislação aplicável.
 
