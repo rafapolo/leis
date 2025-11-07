@@ -85,6 +85,10 @@ Art. 10-A. A mãe, quando tiver dedicação integral ao cuidado da pessoa com tr
 
 Parágrafo único. Poderá ainda, ser apresentado o cordão girassol ou o cordão de quebra-cabeça, acompanhado do documento que comprove a condição, caso seja solicitado**_._** ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmLzQxMGFmODdiMjRlZWNlYTQwMzI1OGMxNDAwNzE5ZTY3P09wZW5Eb2N1bWVudA==)
 
+Art. 10-C. A nutrição adequada e a terapia alimentar e nutricional, garantidas como direito da pessoa com transtorno do espectro autista, devem ser realizadas por profissional de saúde legalmente habilitado, observados os protocolos clínicos e as diretrizes terapêuticas previstas na legislação em vigor, e compreendem todas as ações de promoção e de proteção sob o ponto de vista nutricional..
+
+Art. 10-D. Fica assegurado o acesso à terapia para tratamento da seletividade alimentar da pessoa com transtorno do espectro autista na Rede de Saúde do estado, pública e privada..
+
 **Art. 11.** Serão concedidos benefícios fiscais na aquisição de veículos a toda pessoa com transtorno do espectro autista, sob a forma de isenção do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação (ICMS), conforme Convênio ICMS 38/2012, de 30 de março de 2012, celebrado pelo Conselho Nacional de Política Fazendária (CONFAZ), e isenção do Imposto sobre Produtos Industrializados (IPI), nos termos da Lei nº 8.989/1995, de 24 de fevereiro de 1995.
 
 Art. 11-A. Fica garantido a pessoa com transtorno do espectro autista os mesmos direitos no recebimento do vale social que as pessoas com deficiência.
