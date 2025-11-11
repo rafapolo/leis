@@ -192,11 +192,7 @@ VII – acima de R$ 1.000.000,01, alíquota de 3%.
 
 § 3º A fruição dos benefícios previstos nos §§ 1º e 2º dependerá de requerimento formal, por meio de processo administrativo, instruído com a documentação probatória e protocolado até a data de vencimento do imposto.
 
-Art. 12 – O imposto será calculado aplicando-se, sobre o valor venal do imóvel, encontrado para efeito de base de cálculo nos termos da Planta de Valores Genéricos, a alíquota de 1,5% (um inteiro e cinco décimos por cento), para terreno e gleba;
-
-§ 1º. Visando promover a função social do solo urbano não edificado, ou não utilizado caracterizado pelos vazios urbanos e lotes vagos existentes na área urbana, as alíquotas deverão ainda obedecer ao previsto no artigo 11 da Lei Municipal n. 2.888 de 22 de dezembro de 2009.
-
-§ 2º. Quando se tratar de terreno que não esteja atendendo a função social, conforme definido no Plano Diretor, serão aplicadas as alíquotas definidas nos incisos I ao V, do artigo 11 Lei Municipal n. 2.888 de 22/12/2009, acrescentando-se o percentual de cada ano, até o máximo de 5 (cinco) anos, quando a partir de então, aplicar-se-á a alíquota de 10%, enquanto não for promovida a edificação ou utilizada para um fim social, público ou privado.
+.
 
 § 3º - suprimido.
 
@@ -398,13 +394,23 @@ Art. 29 – O lançamento do imposto, feito por ato da autoridade administrativa
 
 Art. 29-A Nos casos de loteamento, a partir do exercício de 2026, o lançamento do ITU ou do IPTU relativo aos 4 (quatro) exercícios fiscais seguintes à data da expedição do decreto de sua aprovação, será realizado na inscrição cadastral da gleba, considerando as características fáticas existentes antes do registro da configuração urbanística decorrente do loteamento.
 
+.
+
 § 1º Para os loteamentos aprovados após a publicação da Lei nº 14.620, de 13 de julho de 2023, o lançamento do ITU ou do IPTU, a partir do exercício de 2026, será efetuado na forma do disposto no caput.
+
+.
 
 § 2º O lançamento na forma de que trata o caput será interrompido caso, antes do decurso de 3 (três) exercícios fiscais, seja emitido termo de vistoria, certidão de conclusão de obra ou documento similar, que ateste a realização de todas as obras e serviços, com plena quitação das obrigações assumidas pelo loteador.
 
+.
+
 § 3º Após o prazo do caput, ou ocorrida a interrupção prevista no § 2º, o lançamento do ITU ou IPTU será realizado para cada imóvel ou unidade imobiliária, ainda que contíguo, levando em conta sua situação cadastral à época do fato gerador.
 
+.
+
 § 4º O lançamento do ITU ou IPTU realizado na forma prevista no caput não impede que a administração tributária crie inscrições cadastrais para cada imóvel ou unidade imobiliária com a configuração urbanística resultante do loteamento, registradas em cartório, as quais serão utilizadas para fins de lançamento do ITBI.
+
+.
 
 Art. 30 – O lançamento do imposto será procedido, no caso de condomínio, em nome de cada proprietário, titular do domínio útil ou possuidor da unidade autônoma.
 
@@ -441,6 +447,8 @@ Art. 36 – O imposto será pago de uma só vez ou parceladamente na forma e pra
 § 3º. A parcela paga com atraso fica sujeita a juros de 1% (um por cento) ao mês, pro rata die, e à multa moratória neste Código para todos os tributos.
 
 § 4º. O Poder Executivo poderá conceder desconto de até 20% (vinte por cento) para o pagamento em cota única, até a data de vencimento da primeira cota, conforme previsto no Calendário Fiscal.
+
+. (Revogado)
 
 SEÇÃO VI
 
@@ -986,6 +994,8 @@ II – da instalação dos andaimes, palcos, coberturas e outras estruturas, no 
 
 III - da execução da obra, no caso dos serviços descritos no subitem 7.02, 7.17 e 14.14 da lista anexa;
 
+.
+
 IV – da demolição, no caso dos serviços descritos no subitem 7.04 da lista anexa;
 
 V – das edificações em geral, estradas, pontes, portos e congêneres, no caso dos serviços descritos no subitem 7.05 da lista anexa;
@@ -1168,9 +1178,13 @@ Art. 84. Na prestação dos serviços a que se refere os subitens 7.02, 7.05 e 7
 
 I – os materiais empregados produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência de ICMS;
 
+.
+
 II - o valor das subempreitadas já tributadas pelo imposto neste município.
 
 § 1º-A  A norma prevista no inciso I deste artigo vigorará a partir de 1º de julho de 2026.
+
+.
 
 § 2º. Equipara-se à construção civil e obras de construção hidráulicas, para efeitos de incidência do imposto, o fornecimento de concreto preparado para as obras e as mercadorias produzidas pelo prestador do serviço dentro do canteiro de obras.
 
@@ -2644,6 +2658,8 @@ IV - outras atividades correlatas.
 
 § 3º Considera-se custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: aquisição, implantação, instalação, expansão, manutenção, operação, gestão e desenvolvimento de projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos, todos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluindo os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela Administração Pública.
 
+.
+
 Art. 234 O valor mensal da COSIP corresponde, para as unidades consumidoras, a 10% (dez por cento) do valor líquido da conta de consumo da energia elétrica do contribuinte no respectivo mês, excluído ICMS, PIS e COFINS.
 
 § 1º. O valor da COSIP calculado como previsto no caput não poderá exceder a:
@@ -3388,7 +3404,7 @@ I – pelo despacho do juiz que ordenar a citação em execução fiscal;
 
 II – pelo protesto judicial ou extrajudicial;
 
-II – pelo protesto judicial;
+.
 
 III – por qualquer ato judicial que constitua em mora o devedor;
 
