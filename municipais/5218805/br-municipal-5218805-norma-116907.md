@@ -231,11 +231,16 @@ Art. 19. Ficam criadas as Gratificações de Função, nos valores equivalentes 
 | FG-2 | 100% | 01 | Presidente da Comissão Permanente de Processo Administrativo Disciplinar |
 | FG-2 | 100% | 01 | Presidente da Comissão de Concurso Público, Processo Seletivo Público ou Processo Seletivo Simplificado |
 | FG-2 | 100% | 04 | Assessorar a Diretoria Executiva da Procuradoria Especial da Mulher, nas áreas Advocacia, Assistência Social, Psicologia e Área Administrativa. |
+| FG-2 | 100 % | 03 | Fiscal de contratos |
+| FG-2 | 100% | 01 | Coordenador do Núcleo de Apoio à CEAP |
+| FG-3 | 80% | 13 08 | Apoio e assessoramento às Diretorias e atendimento ao público Apoio Técnico ou Administrativo às Diretorias |
 | FG-3 | 80% | 02 | Responsável pela Ouvidoria e Transparência |
 | FG-3 | 80% | 04 | Membro da Equipe de Apoio ao Pregoeiro |
 | FG-3 | 80% | 03 | Membro da Comissão Permanente de Avaliação e Desempenho |
 | FG-3 | 80% | 02 | Membro da Comissão Permanente de Processo Administrativo Disciplinar |
 | FG-3 | 80% | 03 | Membro da Comissão de Concurso Público |
+| FG-3 | 80% | 03 | Assessor do Núcleo de Apoio à CEAP |
+| FG-4 | 60% | 10 06 | Apoio e acompanhamento das sessões noturnas ordinárias, extraordinárias e especiais |
 
 Art. 19-A. Ficam criadas as Funções Comissionadas, com valor remuneratório fixo e que comporão quadro único, destinadas exclusivamente a servidores ocupantes de cargo efetivo, estáveis, para o desempenho de atividades técnicas e administrativas de média e alta complexidade que demandem maiores responsabilidades e atribuições além daquelas inerentes ao cargo efetivo:
 
