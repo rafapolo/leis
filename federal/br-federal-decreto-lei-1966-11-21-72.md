@@ -16,9 +16,15 @@ Art. 4º O INPS será dirigido por um presidente, nomeado em comissão pelo Pres
 
 Art. 5º Ao presidente do INPS são conferidas atribuições gerais de gestão do Instituto, na forma que o regulamento dispuser.
 
+Art. 6º (Revogado)
+
+I – (Revogado)
+
 a)
 
 b)
+
+II – (Revogado)
 
 Parágrafo único.
 
@@ -106,15 +112,25 @@ X - Organizar os seus serviços administrativos;
 
 XI - Rever as próprias decisões.
 
+Art. 13. (Revogado)
+
+§ 1º (Revogado)
+
+§ 2º (Revogado)
+
 § 3.º
 
 § 4.º
 
 § 5º
 
+Art. 14. (Revogado)
+
 § 1º
 
 § 2º
+
+Art. 15. (Revogado)
 
 Art. 16. As Turmas do CRPS não conhecerão de recurso sôbre matéria definida como prejulgado pelo Conselho Pleno ou pelo Ministro de Estado.
 
@@ -207,6 +223,8 @@ Art. 38. O Poder Executivo, por proposta do Ministério do Trabalho e Previdênc
 § 2º Para o custeio das despesas administrativas, o SAPS utilizará a receita de seus próprios serviços, excepcionalmente complementada, quando necessário, por recursos fornecidos pelo DNPS, através do FLPS.
 
 § 3º A complementação, de que trata o parágrafo anterior, só poderá ser concedida para custeio de despesas, devidamente justificadas, de pessoal atualmente existente e até a promulgação da Lei prevista no artigo.
+
+Art. 39. (Revogado)
 
 Art. 40. Os atuais servidores aos Institutos de Aposentadoria e Pensões e do SAMDU passam, sem alteração do regime jurídico a que estiverem sujeitos, a ser servidores do INPS.
 
