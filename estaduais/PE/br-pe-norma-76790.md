@@ -1,24 +1,42 @@
 **LEI Nº 18.493, DE 11 DE MARÇO DE 2024.**
 
+Institui a Política Estadual de Combate ao Trabalho em Condição Análoga à de Escravo e de Amparo a Trabalhadores Resgatados dessa condição no Estado de Pernambuco.
+
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO:
 
 Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Constituição do Estado, o Poder Legislativo decreta e eu promulgo a seguinte Lei:
 
-Art. 1º [redação anterior não preservada na fonte]
+Art. 1º Fica instituída a Política Estadual de Combate ao Trabalho em Condição Análoga à de Escravo e de Amparo a Trabalhadores Resgatados dessa Condição no Estado de Pernambuco.
 
-Art. 2º A Política terá como diretrizes:
+Parágrafo único. Para os fins desta Lei, consideram-se condições análogas à de escravo aquelas previstas no art. 149 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal ou em outra norma que vier a substituí-lo.
 
-I - [redação anterior não preservada na fonte]
+Art. 2º A política de que trata esta Lei possui como princípios:
 
-II - [redação anterior não preservada na fonte]
+I - a dignidade dos trabalhadores;
 
-III - a difusão de informações sobre as consequências legais para os exploradores, incluindo a possibilidade de expropriação das propriedades, conforme previsto no art. 243 da Constituição Federal; e
+II - a valorização do trabalho humano;
 
-IV - [redação anterior não preservada na fonte]
+III - os valores sociais do trabalho e da livre iniciativa;
 
-Art. 3º [redação anterior não preservada na fonte]
+IV - a função social da propriedade;
 
-Art. 4º [redação anterior não preservada na fonte]
+V - a redução das desigualdades regionais e sociais;
+
+VI - a busca do pleno emprego.
+
+Art. 3º A Política terá como diretrizes:
+
+I - o incentivo à denúncia de casos de trabalho análogo à escravidão;
+
+II - a proteção dos denunciantes;
+
+III - a difusão de informações sobre as consequências legais para os infratores;
+
+IV - a participação da sociedade civil na elaboração e implementação das ações de conscientização;
+
+V - o acolhimento dos trabalhadores resgatados em condição Análoga à de Escravo.
+
+Art. 4º As ações de conscientização poderão ser realizadas através das seguintes atividades::
 
 I - campanhas publicitárias;
 
@@ -28,7 +46,7 @@ III - distribuição de material informativo;
 
 IV - redes sociais e outras plataformas digitais; e
 
-V - [redação anterior não preservada na fonte]
+V - palestras e seminários.
 
 Art. 5º Poderá ser criado um canal de denúncias específico para casos de trabalho análogo à escravidão, visando facilitar o processo de denúncia e oferecer proteção aos denunciantes.
 
@@ -40,7 +58,7 @@ II - os resultados alcançados; e
 
 III - as metas para o próximo ano.
 
-Art. 7º [redação anterior não preservada na fonte]
+Art. 7º A Política de que trata esta Lei será avaliada anualmente, visando o seu aprimoramento e a eficácia das ações implementadas.
 
 Art. 8º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
