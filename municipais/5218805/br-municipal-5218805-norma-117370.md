@@ -1066,8 +1066,6 @@ Art. 48-Q. A prescrição das penalidades disciplinares previstas nesta lei rege
 
 **DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
 
-Art. 49. Fica vedada a lotação e a cessão dos servidores de carreira da GCMRV fora dos órgãos da Guarda.
-
 Art. 50. As licenças remuneradas e as concedidas para o exercício de mandato eletivo ou de dirigente sindical serão consideradas como efetivo exercício do cargo e não poderão servir de critério para suspensão do pagamento de benefícios que o servidor fizer jus ou para não concessão de progressão funcional na carreira.
 
 Art. 51. O cargo de provimento efetivo de Guarda Municipal passa a integrar o Plano de Cargos, Carreiras e Vencimentos da Administração Direta do Município de Rio Verde - GO.
