@@ -54,9 +54,11 @@ XVI - participação, sempre que possível, da criança na definição das açõ
 
 XVII - respeito à individualidade e ao ritmo próprio de cada criança;
 
-XVIII - [redação anterior não preservada na fonte]
+XVIII - realização de ações com vistas ao atendimento integral e integrado da criança, inclusive e prioritariamente aquelas com deficiência, transtornos ou superdotação;
 
-XIX - [redação anterior não preservada na fonte]
+XIX - corresponsabilidade da família, da comunidade e da sociedade na atenção, proteção e promoção do desenvolvimento integral da criança;
+
+XX - combate ao racismo e promoção da igualdade racial.
 
 Art. 3º-A. São diretrizes para a formulação, elaboração, implementação e avaliação da política pública instituída por esta Lei:
 
@@ -130,7 +132,11 @@ b) a ampliação da participação da família no processo educacional escolar;
 
 c) o cumprimento dos padrões de qualidade na alimentação escolar recomendados pelos órgãos competentes durante toda a primeira infância, de forma a satisfazer as necessidades das crianças em cada fase da vida;
 
-d) [redação anterior não preservada na fonte]
+d) formação e educação permanente dos profissionais, conselheiros tutelares e conselheiros de direitos que atuam na Política Estadual da Primeira Infância, incluindo o preparo para a atuação intersetorial e a especialização para atendimento das diferentes infâncias e das crianças com deficiência, incluindo a detecção precoce de sinais de risco ao desenvolvimento psíquico;
+
+e) incentivo à educação para a equidade racial e ao ensino antirracista desde os primeiros anos de vida;
+
+f) capacitação de educadores para reconhecer e combater atitudes racistas e discriminatórias e incorporação de práticas pedagógicas que valorizem a diversidade étnico-racial.
 
 III - No aspecto específico da saúde:
 
@@ -222,7 +228,9 @@ d) promoção de meios e oportunidades para as crianças na primeira infância p
 
 e) criação de espaços lúdicos que propiciem o bem-estar, o brincar e o exercício da criatividade em locais públicos e privados onde haja circulação de crianças, bem como a fruição de ambientes livres e seguros em suas comunidades; e,
 
-f) [redação anterior não preservada na fonte]
+f) criação de acessibilidade e adaptação dos espaços públicos para favorecer a participação de qualquer criança, oferecendo espaços seguros e livres de riscos e de acidentes;
+
+g) a realização de ações voltadas à conscientização sobre diversidade étnica e justiça racial das crianças já no período da primeira infância.
 
 § 1º O Plano Estadual pela Primeira Infância deverá conter a definição da assistência técnica e financeira aos municípios para que elaborem seus respectivos Planos Municipais pela Primeira Infância e os ponham em prática.
 
