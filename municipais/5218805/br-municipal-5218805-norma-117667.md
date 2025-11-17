@@ -322,8 +322,6 @@ e) alíquota de 0,4200% para imóveis com valor venal acima de R$ 1.500.000,00.
 
 IV - para imóveis em fase de edificação com Alvará de Construção vigente:
 
-IV - para as glebas, em conformidade com o inciso III do art. 12, aplicar-se-á a alíquota de 2% (dois) por cento.
-
 a) alíquota de 0,1920% para imóveis com valor venal de até R$ 250.000,00;
 
 b) alíquota de 0,3360% para imóveis com valor venal de R$ 250.000,01 até R$ 500.000,00;
@@ -339,8 +337,6 @@ f) alíquota de 0,7000% para imóveis com valor venal de R$ 2.000.000,01 até R$
 g) alíquota de 0,7280% para imóveis com valor venal acima de R$ 3.000.000,00.
 
 V - para imóveis não edificados, assim considerados os definidos no § 2º do art. 21 deste código:
-
-V - para os imóveis edificados ou não, que não atendem às finalidades sociais da propriedade e não estão conforme as exigências deste código; da legislação de parcelamento do solo urbano e da legislação de posturas municipais, as alíquotas de cálculo do imposto serão progressivas no tempo.
 
 a) alíquota de 0,2400% para imóveis com valor venal de até R$ 250.000,00;
 
@@ -479,10 +475,6 @@ Seção X
 Do Recolhimento
 
 Art. 20. O imposto poderá ser pago em até 03 (três) parcelas com desconto de 10% (dez por cento) até 20% (vinte por cento), quando o contribuinte satisfizer a obrigação até o seu vencimento, ou em até 10 (dez) parcelas, mensais e sucessivas, na forma, local e prazos definidos no calendário fiscal a ser baixado pelo Secretário da Fazenda.
-
-Art. 20. O imposto será pago de uma só vez com desconto de 10% (dez) até 20% (vinte por cento), quando o contribuinte satisfizer a obrigação até o seu vencimento; ou em até 10 (dez) parcelas, mensais e sucessivas, na forma, local e prazos definidos no calendário fiscal a ser baixado pelo Secretário da Fazenda.
-
-Parágrafo único. O desconto deverá ser igual para todos os contribuintes.
 
 § 1º O desconto deverá ser igual para todos os contribuintes, salvo o disposto no § 2º deste artigo.
 
