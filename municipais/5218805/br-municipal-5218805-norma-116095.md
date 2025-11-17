@@ -7559,3 +7559,4 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Borracheiro | 01 |
 | Telefonista | 43 |
 | Analista de Projetos | 01 |
+| Coveiro | 06 |
