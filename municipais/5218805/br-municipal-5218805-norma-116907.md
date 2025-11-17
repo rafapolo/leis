@@ -283,11 +283,7 @@ Parágrafo único. A designação para o desempenho da função comissionada imp
 
 Art. 20. A Gratificação de Função e a Função Comissionada será atribuída por ato administrativo do Presidente da Câmara Municipal, sendo obrigatório nele constar as justificativas que comprovem a real necessidade de sua concessão, bem como a descrição das atribuições a serem desempenhadas.
 
-Art. 20. A Gratificação de Função será atribuída por ato administrativo do Presidente da Câmara Municipal, sendo obrigatório nele constar as justificativas que comprovem a real necessidade de sua concessão, bem como a descrição das atribuições a serem desempenhadas.
-
 § 1º A Gratificação de Função e a Função Comissionada não integrará a remuneração do servidor nos casos de concessão do benefício previdenciário de aposentadoria.
-
-§1º A Gratificação de Função não integrará a remuneração do servidor nos casos de concessão do benefício previdenciário de aposentadoria.
 
 § 2º Os Servidores Públicos da Administração Pública Municipal são, em regra geral, regidos pelo Estatuto dos Servidores Públicos do Município de Rio Verde, e pela legislação específica que lhes seja aplicável, respeitado o regime jurídico da respectiva vinculação ao serviço público.
 
