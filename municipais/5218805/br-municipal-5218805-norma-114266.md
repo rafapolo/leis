@@ -10,8 +10,6 @@ Institui o “Dia Municipal do Plantio” no Município de Rio Verde e dá outra
 
 Art. 1º Fica instituído, no âmbito do Município de Rio Verde, o ‘Dia Municipal do Plantio’, a ser comemorado anualmente no dia 29 de agosto, com o objetivo de promover a valorização da agricultura, o plantio sustentável, a preservação ambiental e a tradição de bênção da terra.
 
-Art. 1º Fica instituído, no âmbito do Município de Rio Verde, o “Dia Municipal do Plantio”, a ser comemorado anualmente no dia 20 de janeiro, com o objetivo de promover a valorização da agricultura, do plantio sustentável, da preservação ambiental e da tradição de bênção da terra.
-
 Art. 2º As atividades comemorativas poderão contemplar:
 
 I - realização de celebração religiosa para a bênção da terra destinada ao plantio e ao produtor rural, que poderá ocorrer por meio de cultos, missas ou outras manifestações de fé, garantindo-se o respeito à diversidade religiosa e cultural da comunidade;
