@@ -18,6 +18,12 @@ III - diminuir os custos sociais e econômicos decorrentes das doenças renais; 
 
 IV - fortalecer a rede pública de saúde na atenção à saúde renal.
 
+V - promover o diagnóstico precoce da Doença Renal Crônica em bebês e crianças, prevenindo diagnósticos tardios;
+
+VI - capacitar profissionais de saúde, em especial pediatras e equipes da atenção básica, para o reconhecimento precoce da doença;
+
+VII - assegurar equidade no acesso ao diagnóstico e tratamento da Doença Renal Crônica em todo o território estadual.
+
 Art. 3º São diretrizes da Política Pública de Prevenção de Doenças Renal:
 
 I - estimular a adoção de hábitos saudáveis que contribuam para a prevenção das doenças renais, tais como alimentação equilibrada, hidratação adequada, prática regular de atividade física, controle do peso corporal, cessação do tabagismo e redução do consumo de álcool e sal;
@@ -28,6 +34,12 @@ III - incentivar a pesquisa científica e a produção de conhecimento sobre as 
 
 IV - integrar as ações das políticas públicas estaduais de saúde, educação e assistência social.
 
+V - assegurar, em conformidade com protocolos clínicos e diretrizes do Sistema Único de Saúde - SUS, a realização de exames básicos e complementares, inclusive na triagem neonatal e no acompanhamento de crianças em grupos de risco;
+
+VI - ofertar acompanhamento periódico com nefrologistas pediátricos ou outros profissionais especializados, conforme necessidade clínica;
+
+VII - integrar as ações de prevenção e diagnóstico precoce da Doença Renal Crônica em bebês e crianças com as políticas de saúde materno-infantil, educação e assistência social.
+
 Art. 4º A Política Pública de Prevenção de Doenças Renais terá como linhas de ação:
 
 I - capacitação dos profissionais da rede pública de saúde para o diagnóstico precoce e o tratamento adequado das doenças renais, bem como para o encaminhamento dos casos mais graves para os serviços especializados;
@@ -35,6 +47,10 @@ I - capacitação dos profissionais da rede pública de saúde para o diagnósti
 II - realização de rastreamento das doenças renais por meio de exames simples e acessíveis, tais como urina, creatinina e pressão arterial, especialmente nos grupos de risco, como pessoas com diabetes, hipertensão, obesidade, histórico familiar de doença renal ou idade acima de 60 anos; e
 
 III - oferecimento de tratamento integral e humanizado aos portadores de doenças renais, garantindo o acesso aos medicamentos, aos procedimentos e às terapias substitutivas da função renal, como diálise e transplante.
+
+IV - incorporação, no calendário de acompanhamento pediátrico, de exames preventivos voltados à saúde renal;
+
+V - capacitação continuada e campanhas educativas sobre prevenção e diagnóstico da Doença Renal Crônica na infância.
 
 Art. 5º A Política Pública será implantada gradativamente em todo o território estadual, priorizando as regiões com maior demanda e carência de serviços públicos de saúde renal.
 
