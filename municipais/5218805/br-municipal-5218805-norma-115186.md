@@ -3785,6 +3785,8 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 
 10
 
+11
+
 | FCDS | Função de Confiança de Direção Superior | Exercer atividades estratégicas de direção e supervisão de alto nível da Administração Pública Municipal, garantindo a eficiência e eficácia dos programas e ações. É responsável pela definição de metas, coordenação de equipes de alto desempenho e pela tomada de decisões estratégicas em alinhamento com as diretrizes do Executivo Municipal. | 27
 
 20
