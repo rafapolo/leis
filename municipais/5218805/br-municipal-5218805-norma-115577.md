@@ -76,6 +76,8 @@ III – insalubridade; ​ ocorrência de eventos determinantes de desabamento, 
 
 c) ocorrência de eventos determinantes de desabamento, alagamento ou outros, advindos de casos fortuitos ou força maior, a serem devidamente analisados e considerados pela Superintendência Municipal de Habitação, além do laudo elaborado por assistente social.
 
+- relacionados ao perfil do requerente: número de membros da família; existência de pessoas idosas e portadoras de necessidades especiais.
+
 §1º A infraestrutura a que se refere a alínea “a”, inciso I deste artigo será avaliado por engenheiro civil, membro da equipe executora, que deverá emitir laudo técnico acerca da necessidade de demolição ou reforma do imóvel.
 
 §2º Concluindo o laudo elaborado por assistente social por prioridades iguais por dois ou mais grupos familiares, terá preferência aquele que primeiro requereu o benefício.
