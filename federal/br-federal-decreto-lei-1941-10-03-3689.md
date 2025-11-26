@@ -1838,9 +1838,15 @@ IV - ter o agente praticado a infração penal na pendência de inquérito ou a�
 
 V - ter havido fuga ou haver perigo de fuga; ou
 
+VI - haver perigo de perturbação da tramitação e do decurso do inquérito ou da instrução criminal, bem como perigo para a coleta, a conservação ou a incolumidade da prova.
+
+§ 6º A decisão de que trata o caput deste artigo deve ser motivada e fundamentada, sendo obrigatório o exame, pelo juiz, das circunstâncias previstas nos §§ 2º e 5º deste artigo e dos critérios de periculosidade previstos no § 3º do art. 312.
+
 Art. 310-A. No caso de prisão em flagrante por crime praticado com violência ou grave ameaça contra a pessoa, por crime contra a dignidade sexual ou por crime praticado por agente em relação ao qual existam elementos probatórios que indiquem integrar organização criminosa que utilize ou tenha à sua disposição armas de fogo ou em relação ao qual seja imputada a prática de crime previsto no art. 1º da Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), o Ministério Público ou a autoridade policial deverá requerer ao juiz a coleta de material biológico para obtenção e armazenamento do perfil genético do custodiado, na forma da Lei nº 12.037, de 1º de outubro de 2009.
 
 § 1º A coleta de material biológico para a obtenção do perfil genético deverá ser feita, preferencialmente, na própria audiência de custódia ou no prazo de 10 (dez) dias, contado de sua realização.
+
+§ 2º A coleta de material biológico será realizada por agente público treinado e respeitará os procedimentos de cadeia de custódia definidos pela legislação em vigor e complementados pelo órgão de perícia oficial de natureza criminal.
 
 CAPÍTULO III
 
@@ -1861,6 +1867,10 @@ I - o modus operandi, inclusive quanto ao uso reiterado de violência ou grave a
 II - a participação em organização criminosa;
 
 III - a natureza, a quantidade e a variedade de drogas, armas ou munições apreendidas; ou
+
+IV - o fundado receio de reiteração delitiva, inclusive à vista da existência de outros inquéritos e ações penais em curso.
+
+§ 4º É incabível a decretação da prisão preventiva com base em alegações de gravidade abstrata do delito, devendo ser concretamente demonstrados a periculosidade do agente e seu risco à ordem pública, à ordem econômica, à regularidade da instrução criminal e à aplicação da lei penal, conforme o caso.
 
 Art. 313. Nos termos do art. 312 deste Código, será admitida a decretação da prisão preventiva:
 
