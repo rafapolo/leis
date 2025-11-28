@@ -144,8 +144,6 @@ DAS DISPOSIÇÕES FINAIS
 
 Art. 16. O Fundo Municipal de Segurança Pública da Guarda Civil Municipal de Aparecida de Goiânia terá vigência por tempo indeterminado.
 
-Art. 17. O saldo financeiro apurado no balanço do Fundo será incorporado ao seu orçamento e poderá ser utilizado no exercício subsequente.
-
 Art. 18. O Poder Executivo poderá regulamentar esta Lei por meio de Decreto.
 
 Art. 19. Esta Lei entrará em vigor na data de sua publicação.
