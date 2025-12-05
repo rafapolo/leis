@@ -2708,6 +2708,8 @@ Corrupção de menores
 
 Art. 218. Induzir alguém menor de 14 (catorze) anos a satisfazer a lascívia de outrem:
 
+Pena - reclusão, de 6 (seis) a 14 (quatorze) anos, e multa.
+
 Parágrafo único. [(VETADO na Lei nº 12.015, de 7/8/2009)](http://www2.camara.leg.br/legin/fed/lei/2009/lei-12015-7-agosto-2009-590268-veto-115436-pl.html)
 
 Satisfação de lascívia mediante presença de criança ou adolescente
@@ -4246,6 +4248,8 @@ Art. 338. Reingressar no território nacional o estrangeiro que dele foi expulso
 
 Pena - reclusão, de um a quatro anos, sem prejuízo de nova expulsão após o cumprimento da pena.
 
+Descumprimento de medidas protetivas de urgência
+
 Art. 338-A. Descumprir decisão judicial que defere medidas protetivas de urgência:
 
 Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
@@ -4253,6 +4257,8 @@ Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
 § 1º A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas.
 
 § 2º Na hipótese de prisão em flagrante, apenas a autoridade judicial pode conceder fiança.
+
+§ 3º O disposto neste artigo não exclui a aplicação de outras sanções cabíveis.
 
 Denunciação caluniosa
 

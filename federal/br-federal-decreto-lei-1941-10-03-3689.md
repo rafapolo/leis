@@ -1768,6 +1768,8 @@ Art. 300. As pessoas presas provisoriamente ficarão separadas das que já estiv
 
 Parágrafo único. O militar preso em flagrante delito, após a lavratura dos procedimentos legais, será recolhido a quartel da instituição a que pertencer, onde ficará preso à disposição das autoridades competentes.
 
+Art. 300-A. O investigado por crimes contra a dignidade sexual, quando preso cautelarmente, e o condenado pelos mesmos crimes deverão ser submetidos obrigatoriamente à identificação do perfil genético, mediante extração de DNA (ácido desoxirribonucleico), por técnica adequada e indolor, por ocasião do ingresso no estabelecimento prisional.
+
 CAPÍTULO II
 
 DA PRISÃO EM FLAGRANTE
@@ -2147,6 +2149,10 @@ VII - acompanhamento psicossocial do autor, por meio de atendimento individual e
 § 4º Aplica-se às hipóteses previstas neste artigo, no que couber, o disposto na Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
 § 5º Nos casos previstos neste artigo, a medida protetiva de urgência será cumulada com a sujeição do autor a monitoração eletrônica, disponibilizando-se à vítima dispositivo de segurança que alerte sobre sua eventual aproximação.
+
+§ 6º O disposto neste artigo aplica-se, ainda, aos crimes cuja vítima esteja em situação de vulnerabilidade, como crianças, adolescentes, pessoas com deficiência ou incapazes, qualquer que seja o crime investigado.
+
+Art. 350-B. Em qualquer fase da investigação policial ou do processo penal, a pedido da autoridade policial, do Ministério Público ou da vítima, o juiz poderá determinar a proibição do autor de exercer atividades que envolvam contato direto com pessoa em situação de vulnerabilidade, quando houver prova da existência do crime, indício suficiente de autoria e perigo gerado pelo estado de liberdade do imputado.
 
 TÍTULO X
 
