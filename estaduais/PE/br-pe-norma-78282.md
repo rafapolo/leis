@@ -24,15 +24,17 @@ I - promover a educação e a conscientização sobre a pedofilia;
 
 II - fortalecer a rede de proteção às vítimas; e
 
-III - [redação anterior não preservada na fonte]
+III - incentivar a articulação de políticas públicas, com a implementação de estratégias que estimulem ações contínuas de prevenção e enfrentamento aos crimes sexuais contra crianças e adolescentes;
+
+IV - apoiar iniciativas que viabilizem o fortalecimento das atividades de prevenção e repressão aos crimes de pedofilia no Estado.
 
 Art. 4º As diretrizes desta Política são:
 
-I - [redação anterior não preservada na fonte]
+I - promover campanhas de conscientização e educação da população sobre os riscos da pedofilia e a importância da denúncia;
 
-II - [redação anterior não preservada na fonte]
+II - capacitar profissionais para identificação e atendimento adequado de vítimas de abuso sexual;
 
-III - [redação anterior não preservada na fonte]
+III - fomentar a cooperação entre os órgãos públicos para otimizar a identificação e punição de criminosos que pratiquem abuso sexual infantil.
 
 Art. 5º Ficam estabelecidos os seguintes instrumentos para a implementação desta Política:
 
@@ -40,7 +42,13 @@ I - criação de programas educativos;
 
 II - estabelecimento de protocolos de atendimento; e
 
-III - [redação anterior não preservada na fonte]
+III - incentivo à pesquisa e ao desenvolvimento tecnológico;
+
+IV - disponibilização de atendimento psicossocial e jurídico especializado para vítimas de abuso e seus familiares;
+
+V - aprimoramento dos canais estaduais de denúncia, assegurado o sigilo das informações e a segurança das vítimas e dos denunciantes;
+
+VI - oferecimento de suporte técnico e estrutural aos Conselhos Tutelares, órgãos de proteção à infância e demais instituições que atuam na defesa dos direitos das crianças e adolescentes.
 
 Art. 6º O Poder Executivo poderá estabelecer parcerias com organizações da sociedade civil para a realização das ações previstas nesta Lei.
 
