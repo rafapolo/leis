@@ -3770,6 +3770,8 @@ c) plataformas suscetíveis de se locomoverem na água por meios próprios, incl
 
 d) tratores e máquinas agrícolas. [__](https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html)
 
+e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. [__](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-137-9-dezembro-2025-798457-publicacaooriginal-177326-pl.html)
+
 ####
 
 #### Seção V
