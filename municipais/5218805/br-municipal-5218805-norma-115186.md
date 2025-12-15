@@ -602,6 +602,8 @@ II - promover a ampla participação da comunidade nas ações de proteção e d
 
 III - elaborar e implementar planos de contingências e planos de operações de proteção e defesa civil, plano de implantação de obras e serviços para a redução de riscos de desastre, bem como projetos e programas relacionados com o assunto;
 
+IV - elaborar o Plano ou Programa de Ação Plurianual, objetivando o atendimento de ações em tempo de normalidade, bem como em situações emergenciais;
+
 V - capacitar recursos humanos para as ações de proteção e defesa civil;
 
 VI - solicitar aos órgãos competentes vistorias e intervenções nas edificações e áreas de risco, bem como o isolamento e a evacuação da população das áreas de risco intensificado e das edificações vulneráveis;
@@ -651,6 +653,8 @@ III - assessorar diretamente o Prefeito Municipal quanto à promoção de polít
 IV - promover a articulação do órgão municipal no Sistema Estadual e Nacional de Proteção e Defesa Civil;
 
 V - promover a ampla participação da comunidade nas ações de proteção e de defesa, especialmente nas atividades de planejamento e nas ações de respostas a desastres e reconstrução;
+
+VI - convocar Secretarias, Coordenadorias e órgãos públicos e privados para atuação em Proteção e Defesa Civil.
 
 Art. 52-G. Fica estabelecida a vinculação da Defesa Civil Municipal ao Gabinete do Prefeito.
 
@@ -2228,6 +2232,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 51
 
+| 3.150,00 |
 | FG-2 | 99
 
 80
@@ -2238,6 +2243,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 92
 
+| 2.625,00 |
 | FG-3 | 51
 
 41
@@ -2248,6 +2254,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 43
 
+| 2.100,00 |
 | FG-4 | 269
 
 208
@@ -2260,6 +2267,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 249
 
+| 1.575,00 |
 | FG-5 | 164
 
 139
@@ -2270,6 +2278,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 154
 
+| 1.050,00 |
 | FG-6 | 201
 
 171
@@ -2280,6 +2289,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 192
 
+| 787,50 |
 | FG-7 | 131135
 
 131
@@ -2305,6 +2315,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 923
 
 929
+
+|   |
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2346,6 +2358,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | --- | --- | --- |
 | FG-1 | 20
 
+7
+
 10
 
 12
@@ -2355,6 +2369,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | 3.150,00 |
 | FG-2 | 57
 
+41
+
 48
 
 52
@@ -2363,6 +2379,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 | 2.625,00 |
 | FG-3 | 20
+
+1922
 
 | 2.100,00 |
 | FG-4 | 89
@@ -2375,6 +2393,7 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 84
 
+| 1.575,00 |
 | FG-5 | 64
 
 47
@@ -2383,7 +2402,10 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 59
 
+| 1.050,00 |
 | FG-6 | 28
+
+20
 
 24
 
@@ -2404,6 +2426,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 307
 
 313
+
+|   |
 
 | ESPÉCIE/ NÍVEL | QUANTITATIVO | VALOR (R$) |
 | --- | --- | --- |
@@ -2641,6 +2665,8 @@ Tabela 1 – Prefeitura Municipal de Rio Verde
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de alta complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 14
 
+612
+
 |
 | FG-1
 
@@ -2653,6 +2679,13 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 |
 | FG-1
 
+| Gestor de Pessoas, Pagamento e Carreiras – Nível I
+
+| Planejar, coordenar e executar atividades de alta complexidade na gestão de pessoas, admissão, pagamento e carreiras no órgão central de pessoal, alinhando as competências dos servidores às estratégias organizacionais do município. Administrar processos de remuneração, benefícios, folha de pagamento, encargos sociais, legislação estatutária e prestação de contas. Implementar políticas e programas de carreira, progressão, reconhecimento e desenvolvimento de talentos. Liderar equipes e frentes de trabalho, acompanhando indicadores de desempenho, clima organizacional, rotatividade e absenteísmo, contribuindo para uma cultura ética, positiva e orientada ao bom funcionamento dos serviços públicos. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis experiência na área, conhecimentos em informática e legislação estatutária local, e habilidades de liderança, comunicação, negociação e resolução de problemas. Requer comprovação de experiência mínima de 2 (dois) anos em Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 5
+
+|
 | FG-2 | Gestor de Departamento Pessoal | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão do departamento de pessoal. Tem a função de coordenar o processo de admissão, demissão e aposentadoria de Servidores Públicos Municipais e prestar auxílio na administração de pessoal como folha de pagamento, rescisão, folha de ponto e benefícios. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Extinto pela Lei Complementar nº 239, de 1º de abril de 2022) | 3 |
 | FG-2 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de alta complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
@@ -2698,8 +2731,22 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 | FG-2 | Pregoeiro | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a atividade de pregoeiro. Exerce as atividades de coordenação dos trabalhos da equipe de apoio e a condução do procedimento licitatório, o credenciamento dos interessados, o recebimento da declaração dos licitantes do pleno atendimento aos requisitos de habilitação, bem como dos envelopes contendo as propostas e os documentos de habilitação, a abertura dos envelopes-proposta, a análise e desclassificação das propostas que não atenderem às especificações do objeto ou as condições e prazos de execução ou fornecimento fixadas no edital, a ordenação das propostas não desclassificadas e a seleção dos licitantes que participarão da fase de lances, a classificação das ofertas, conjugadas as propostas e os lances, a negociação do preço, visando à sua redução, a verificação e a decisão motivada a respeito da aceitabilidade do menor preço, a análise dos documentos de habilitação do autor da oferta de melhor preço, a adjudicação do objeto ao licitante vencedor, se não tiver havido manifestação de recorrer por parte de algum licitante, a elaboração da ata da sessão pública, a análise dos recursos eventualmente apresentados, reconsiderando o ato impugnado ou promovendo o encaminhamento do processo instruído com a sua manifestação à decisão da autoridade competente e propor à autoridade competente a homologação, anulação ou revogação do procedimento licitatório. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 2 |
 | FG-2
 
+| Gestor de Pessoas, Pagamento e Carreiras – Nível II
+
+| Planejar, coordenar e executar atividades de alta complexidade na gestão de pessoas, admissão, pagamento e carreiras no órgão central de pessoal, alinhando as competências dos servidores às estratégias organizacionais do município. Administrar processos de remuneração, benefícios, folha de pagamento, encargos sociais, legislação estatutária e prestação de contas. Implementar políticas e programas de carreira, progressão, reconhecimento e desenvolvimento de talentos. Liderar equipes e frentes de trabalho, acompanhando indicadores de desempenho, clima organizacional, rotatividade e absenteísmo, contribuindo para uma cultura ética, positiva e orientada ao bom funcionamento dos serviços públicos. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis experiência na área, conhecimentos em informática e legislação estatutária local, e habilidades de liderança, comunicação, negociação e resolução de problemas. Requer comprovação de experiência mínima de 1 (um) ano e 6 (meses) em Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 16
+
+|
 | FG-2
 
+| Gestor de Compras, Contratos e Licitações – Nível I
+
+| Exercer atividades estratégicas relevantes para a Administração Pública, que envolvem a gestão de processos de compras, licitações e contratos de alta complexidade. É responsável por supervisionar a condução de cotações, aquisições e licitações, zelando pelo desempenho e pela melhoria contínua dos processos. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão e gerencia o desempenho por meio de indicadores. É atribuída aos Servidores Públicos Municipais com nível superior de escolaridade, com conhecimentos técnicos e experiência na função. Requer comprovação de experiência mínima de 2 (dois anos) na área de compras, contratos ou licitações.
+
+| 8
+
+|
 | FG-3
 
 | Gestor de Almoxarifado e Patrimônio
@@ -2738,13 +2785,29 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de alta complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 6
 
+1322
+
 16
 
 |
 | FG-3
 
+| Gestor de Pessoas, Pagamento e Carreiras – Nível III
+
+| Planejar, coordenar e executar atividades de alta complexidade na gestão de pessoas, admissão, pagamento e carreiras no órgão central de pessoal, alinhando as competências dos servidores às estratégias organizacionais do município. Administrar processos de remuneração, benefícios, folha de pagamento, encargos sociais, legislação estatutária e prestação de contas. Implementar políticas e programas de carreira, progressão, reconhecimento e desenvolvimento de talentos. Liderar equipes e frentes de trabalho, acompanhando indicadores de desempenho, clima organizacional, rotatividade e absenteísmo, contribuindo para uma cultura ética, positiva e orientada ao bom funcionamento dos serviços públicos. É atribuída a Servidores Públicos Municipais com nível técnico de escolaridade, no mínimo. Desejáveis experiência na área, conhecimentos em informática e legislação estatutária local, e habilidades de liderança, comunicação, negociação e resolução de problemas. Requer comprovação de experiência mínima de 1 (um) ano em Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 2
+
+|
 | FG-3
 
+| Gestor de Compras, Contratos e Licitações – Nível II
+
+| Exercer atividades estratégicas relevantes para a Administração Pública, que envolvem a gestão de processos de compras, licitações e contratos de alta complexidade. É responsável por supervisionar a condução de cotações, aquisições e licitações, zelando pelo desempenho e pela melhoria contínua dos processos. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão e gerencia o desempenho por meio de indicadores. É atribuída aos Servidores Públicos Municipais com nível superior de escolaridade, com conhecimentos técnicos e experiência na função. Requer comprovação de experiência mínima de 1 (um) ano e 6 (seis) meses na área de compras, contratos ou licitações.
+
+| 6
+
+|
 | FG-4 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 49
@@ -2755,6 +2818,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 44
 
+|
 | FG-4 | Agente de Compras Governamentais Agente de Compras Governamentais Nível I
 
 | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de compras governamentais. É responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos, para a qual será designado. Necessária experiência mínima de 06 (seis) meses. Seus atributos complementares deverão ser especificados no Decreto de designação.
@@ -2782,8 +2846,22 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 |
 | FG-4
 
+| Gestor de Compras, Contratos e Licitações – Nível III
+
+| Exercer atividades estratégicas relevantes para a Administração Pública, que envolvem a gestão de processos de compras, licitações e contratos de média complexidade. É responsável pela execução da cotação e aquisição de produtos e serviços específicos, bem como pela instrução e organização dos processos correspondentes. É atribuída aos Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade, com conhecimentos técnicos e experiência na função. Requer comprovação de experiência mínima de 1 (um) ano na área de compras, contratos ou licitações.
+
+| 14
+
+|
 | FG-4
 
+| Gestor de Pessoas, Pagamento e Carreiras – Nível IV
+
+| Planejar, coordenar e executar atividades de alta complexidade na gestão de pessoas, admissão, pagamento e carreiras no órgão central de pessoal, alinhando as competências dos servidores às estratégias organizacionais do município. Administrar processos de remuneração, benefícios, folha de pagamento, encargos sociais, legislação estatutária e prestação de contas. Implementar políticas e programas de carreira, progressão, reconhecimento e desenvolvimento de talentos. Liderar equipes e frentes de trabalho, acompanhando indicadores de desempenho, clima organizacional, rotatividade e absenteísmo, contribuindo para uma cultura ética, positiva e orientada ao bom funcionamento dos serviços públicos. É atribuída a Servidores Públicos Municipais com nível médio de escolaridade. Desejáveis experiência na área, conhecimentos em informática e legislação estatutária local, e habilidades de liderança, comunicação, negociação e resolução de problemas. Requer comprovação de experiência mínima de 6 (seis) meses em Gestão de Pessoas. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 18
+
+|
 | FG-5 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de contratos públicos de média complexidade. Tem a função de apoiar a gestão dos contratos, acompanhamento de cronogramas financeiro, serviços executados, medições de pagamento junto aos fornecedores e elaboração de relatórios de diários e semanais de gestão. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 13 |
 | FG-5
 
@@ -2804,6 +2882,7 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 30
 
+|
 | FG-5
 
 | Agente de Benefícios e Carreira
@@ -2833,7 +2912,16 @@ FG-5
 4 |
 | FG-5
 
+| Gestor de Compras, Contratos e Licitações – Nível IV
+
+| Exercer atividades estratégicas relevantes para a Administração Pública, que envolvem a gestão de processos de compras, licitações e contratos de baixa complexidade. É responsável pelo apoio à cotação e aquisição de produtos e serviços, além da organização e instrução de processos. É atribuída aos Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade, com conhecimentos técnicos e experiência na função. Requer comprovação de experiência mínima de 6 (seis) meses na área de compras, contratos ou licitações.
+
+| 12
+
+|
 | FG-6 | Gestor de Projetos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
+
+47
 
 20
 
@@ -3750,21 +3838,26 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 
 11
 
+| R$ 7.600,00 |
 | FCDS | Função de Confiança de Direção Superior | 27
 
 20
 
 24
 
+| R$ 6.523,12 |
 | FCDI | Função de Confiança de Direção Intermediária | 28
 
+38 | R$ 5.523,12 |
 | FCCS | Função de Confiança de Coordenação Superior | 23
 
+21 | R$ 5.440,48 |
 | FCAI | Função de Confiança de Assessoramento Intermediária | 08 | R$ 5.384,59 |
 | FCCS FCCI
 
 | Função de Confiança de Coordenação Intermediária | 58
 
+68 | R$ 4.440,48 |
 | FCGE | Função de Confiança de Gestão | 19 | R$ 3.330,37 |
 | FCCG | Função de Confiança de Chefia de Gabinete | 14 | R$ 3.330,37 |
 | FCSU | Função de Confiança de Supervisão | 16 | R$ 2.864,28 |
@@ -3774,6 +3867,8 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 229
 
 217
+
+|   |
 
 **ANEXO XVIII**
 
@@ -3787,19 +3882,24 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 
 11
 
+|
 | FCDS | Função de Confiança de Direção Superior | Exercer atividades estratégicas de direção e supervisão de alto nível da Administração Pública Municipal, garantindo a eficiência e eficácia dos programas e ações. É responsável pela definição de metas, coordenação de equipes de alto desempenho e pela tomada de decisões estratégicas em alinhamento com as diretrizes do Executivo Municipal. | 27
 
 20
 
 24
 
+|
 | FCDI | Função de Confiança de Direção Intermediária | Exercer atividades de direção em níveis intermediários da Administração Pública Municipal, promovendo a execução eficiente das políticas públicas e garantindo o cumprimento das metas estabelecidas. É responsável pela organização e acompanhamento das atividades de equipes específicas, visando a melhoria contínua dos processos administrativos. | 28
 
+38 |
 | FCCS | Função de Confiança de Coordenação Superior | Exercer atividades de coordenação estratégica de alto nível no âmbito da Administração Pública Municipal, promovendo o alinhamento das ações administrativas às diretrizes institucionais. É responsável por coordenar equipes multidisciplinares, planejar e acompanhar a execução de projetos e programas estratégicos, além de propor soluções para melhoria contínua dos processos. | 23
 
+21 |
 | FCAI | Função de Confiança de Assessoramento Intermediária | Exercer atividades de assessoramento técnico e operacional em níveis intermediários da Administração Pública Municipal. É responsável por fornecer suporte direto a gestores e pela elaboração de relatórios, pareceres e soluções administrativas em sua área de atuação. | 08 |
 | FCCI | Função de Confiança de Coordenação Intermediária | Exercer atividades de coordenação em níveis intermediários da Administração Pública Municipal, promovendo a execução eficiente de ações, projetos e programas de sua responsabilidade. É responsável pela organização de equipes e pela integração entre setores, buscando a melhoria contínua dos processos e o cumprimento das metas estabelecidas. | 58
 
+68 |
 | FCGE | Função de Confiança de Gestão | Exercer atividades de gestão estratégica de programas, processos e equipes no âmbito da Administração Pública Municipal. É responsável pela definição e acompanhamento de metas, alinhando as atividades ao planejamento institucional. Promove o desenvolvimento de soluções inovadoras para otimização dos serviços públicos. | 19 |
 | FCCG | Função de Confiança de Chefia de Gabinete | Exercer atividades de direção e controle administrativo em gabinetes, assegurando o suporte técnico e estratégico às demandas institucionais. É responsável pela interlocução entre o gabinete local e demais áreas administrativas, pela organização de agendas e pela coordenação de equipes subordinadas. | 14 |
 | FCSU | Função de Confiança de Supervisão | Exercer atividades de supervisão técnica e administrativa, acompanhando a execução das tarefas atribuídas às equipes sob sua responsabilidade. Garante o cumprimento das metas e prazos estabelecidos, bem como a aplicação de boas práticas na execução dos serviços. | 16 |
