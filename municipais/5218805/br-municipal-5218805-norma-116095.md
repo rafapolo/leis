@@ -7560,3 +7560,4 @@ TABELA DO QUADRO DE CARGOS EM EXTINÇÃO GERAL
 | Telefonista | 43 |
 | Analista de Projetos | 01 |
 | Coveiro | 06 |
+| Merendeira | 147 |
