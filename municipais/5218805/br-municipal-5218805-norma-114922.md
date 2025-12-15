@@ -128,8 +128,6 @@ XII - manutenção e cuidados básicos de animais recolhidos em estabelecimento 
 
 XIII - destinação adequada dos animais recolhidos;
 
-XIII - destinação adequada dos animais recolhidos em situação de vulnerabilidade;
-
 XIV - investigação, por meio de necropsia, coleta e encaminhamento de amostras laboratoriais ou outros procedimentos pertinentes, de morte de animais suspeitos de zoonoses de relevância para saúde pública.
 
 Art. 8º É proibido o acúmulo de lixo, água parada, materiais inservíveis ou outros materiais que propiciem a instalação e a proliferação de artrópodes, vetores, animais sinantrópicos, peçonhentos ou outros animais nocivos em áreas públicas e privadas.
@@ -170,8 +168,6 @@ Parágrafo único. Nas castrações de animais serão atendidas prioritariamente
 
 Art. 12. É proibida a permanência, a manutenção e o trânsito de animais tutorados nos logradouros públicos ou locais de livre acesso ao público sem o acompanhamento do tutor, sendo obrigatória a supervisão do animal em tempo integral.
 
-Art. 12. É proibida a permanência, manutenção e o trânsito de animais nos logradouros públicos ou locais de livre acesso ao público sem o acompanhamento do tutor, sendo obrigatória a supervisão do animal em tempo integral.
-
 § 1º A permanência e o trânsito de animais em logradouros públicos são permitidos quando:
 
 I - se tratar de cães e gatos vacinados, com registros atualizados e conduzidos com coleira e guia pelo tutor ou responsável, com idade e força física suficiente para controlar os movimentos do animal;
@@ -199,8 +195,6 @@ Parágrafo único. O não recolhimento dos dejetos em caso de fiscalização ens
 Art. 15. É proibido abandonar animais em qualquer área pública ou privada.
 
 Art. 16. Em caso de falecimento do animal criado no perímetro urbano, cabe ao seu tutor dar destinação adequada ao cadáver.
-
-Art. 16. Em caso de falecimento do animal criado no perímetro urbano, cabe ao seu tutor dar destinação adequada ao cadáver ou encaminhá-lo ao órgão municipal competente.
 
 § 1º Fica o tutor ou responsável legal obrigado a notificar à Unidade de Vigilância e Zoonose e à Vigilância Sanitária o óbito de animal quando este decorrer de zoonoses que podem ser transmitidas de animais para outros animais e para humanos.
 
@@ -1326,11 +1320,7 @@ II - nas infrações médias, de R$ 2.000,00 (dois mil reais) a 4.000,00 (quatro
 
 III - nas infrações graves, de 4.000,00 (quatro mil reais) a 10.000,00 (dez mil reais);
 
-III - nas infrações graves, de 4.000,00 (quatro mil reais) a 30.000,00 (trinta mil reais);
-
 IV - nas infrações gravíssimas, de 10.000,00 (dez mil reais) a 100.000,00 (cem mil reais).
-
-IV - nas infrações gravíssimas, de 30.000,00 (trinta mil reais) a 50.000,00 (cinquenta mil reais).
 
 § 1º Por decreto do Chefe do Poder Executivo, os valores acima descritos, no mês de janeiro de cada ano, serão atualizados anualmente pelo Índice Nacional de Preço ao Consumidor (INPC) acumulado nos últimos 12 (doze) meses ou, na extinção deste índice, por outro oficial.
 
@@ -1346,13 +1336,9 @@ Parágrafo único. Na hipótese do inciso I, caso não seja possível constar o 
 
 Art. 131. Além dos casos previstos no art. 130 desta lei, a multa poderá ser reduzida em 20% (vinte por cento) quando o autuado comprovar, mediante certificado emitido por órgãos, empresas ou profissionais qualificados, sua participação efetiva em curso de educação sanitária em procedimentos operacionais e de boas práticas que envolvam direta ou indiretamente o fato gerador da penalidade aplicada, com duração mínima de 06 (seis) horas.
 
-Art. 131. Além dos casos previstos no art. 130 desta lei, a multa poderá ser reduzida em 20% (vinte por cento) quando o autuado comprovar participação efetiva em curso de educação sanitária em procedimentos operacionais e de boas práticas que envolvam direta ou indiretamente o fato gerador da penalidade aplicada.
-
 § 1º Se o autuado for pessoa jurídica, o curso de trata o caput deste artigo deverá ter a participação do representante legal e da equipe envolvida, se houver.
 
 § 2º A participação em curso de educação sanitária exigida para a redução da multa estabelecida no caput deste artigo deverá ocorrer entre a data notificação e o prazo final de defesa.
-
-§ 2º A participação em curso de educação sanitária exigida para a redução estabelecida no caput deste artigo deverá ocorrer após a data de cometimento da infração.
 
 § 3º O benefício deste artigo não valerá após a inscrição do débito em dívida ativa.
 
@@ -1623,8 +1609,6 @@ III - quando houver resistência à fiscalização ou à qualificação do respo
 § 2º As medidas acauteladoras previstas neste artigo durarão no máximo 60 (sessenta) dias, contados da data da lavratura do termo, findo o qual será cancelada a medida ou procedida a interdição definitiva até que sejam sanadas as irregularidades.
 
 § 3º Para possível desinterdição, a autoridade, quando solicitada, deverá proceder a vistoria de análise no prazo de até 24 (vinte e quatro) horas úteis.
-
-§ 3º A autoridade, quando solicitada, deverá proceder à vistoria de análise no prazo de 24 (vinte e quatro) horas para possível desinterdição.
 
 § 4º A suspensão da interdição somente poderá ocorrer após findo o prazo legal ou após manifestação do órgão sanitário competente.
 
