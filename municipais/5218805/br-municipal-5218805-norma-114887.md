@@ -230,11 +230,7 @@ IV - por solicitação formal da própria família acolhedora.
 
 Art. 21. Fica o Executivo Municipal autorizado a conceder às famílias acolhedoras, por meio do membro designado no Termo de Guarda e Responsabilidade, uma bolsa-auxílio mensal no valor equivalente a 1 (um) salário-mínimo vigente, para cada criança ou adolescente acolhido, durante o período que perdurar o acolhimento, nos termos da regulamentação da lei.
 
-Art. 21. Fica o Executivo Municipal autorizado a conceder às famílias acolhedoras, por meio do membro designado no Termo de Guarda e Responsabilidade, uma bolsa-auxílio mensal no valor equivalente a 50% (cinquenta por cento) do salário mínimo vigente, para cada criança ou adolescente acolhido, durante o período que perdurar o acolhimento, nos termos da regulamentação da lei.
-
 § 1º Para crianças ou adolescentes com deficiência ou com demandas específicas de saúde, devidamente comprovadas com laudo médico e/ou avaliação conjunta da equipe técnica do Serviço de Acolhimento em Família Acolhedora, o valor previsto no caput deste artigo poderá ser ampliado para o equivalente a até 1,5 (um e meio) salário-mínimo, a critério da Administração Municipal.
-
-§ 1° Para crianças ou adolescentes com deficiência ou com demandas específicas de saúde, devidamente comprovadas com laudo médico e/ou avaliação conjunta da equipe técnica do Serviço de Acolhimento em Família Acolhedora, o valor previsto no caput deste artigo poderá ser ampliado para o equivalente a até 01 (um) salário mínimo, a critério da Administração Municipal.
 
 § 2° Caso o número de acolhidos pela mesma família seja superior a 3 (três) crianças e/ou adolescentes, o valor da bolsa-auxílio será limitado e será proporcional ao número de acolhidos até o limite máximo de 4 (quatro) bolsas, observado o disposto no § 1º deste artigo.
 
