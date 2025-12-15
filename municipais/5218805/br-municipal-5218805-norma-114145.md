@@ -22,8 +22,6 @@ Art. 2º O auxílio-moradia tem por finalidade auxiliar nas despesas básicas de
 
 Art. 3º Os recursos destinados ao pagamento do auxílio-moradia correrão à conta do orçamento da Universidade de Rio Verde – UniRV, observada a disponibilidade orçamentária e financeira do exercício.
 
-Art. 4º Fica revogada a Lei Municipal nº 7.484, de 24 de abril de 2024, e demais disposições em contrário.
-
 Art. 4º Fica revogada a Lei Municipal nº 7.484, de 26 de fevereiro de 2024, e demais disposições em contrário.
 
 Art. 5º Esta Lei entra em vigor na data de sua publicação.
