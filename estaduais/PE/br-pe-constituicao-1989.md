@@ -553,12 +553,14 @@ assessoramento no exercício da função de controle externo;
 consultoria e o assessoramento técnico-jurídico do Poder Legislativo.
 
 III - a
+consultoria e o assessoramento técnico-jurídico do Poder Legislativo; e
 
 IV - a
 representação judicial e extrajudicial dos membros da Mesa Diretora, dos
 Deputados, dos dirigentes e servidores da Assembleia Legislativa, nas ações
 judiciais e nos processos administrativos em que figurem na posição de sujeito
 passivo em razão do exercício do mandato ou do cargo, nos termos disciplinados
+em lei.
 
 Parágrafo
 único. Aplica-se o disposto no § 1º do art. 72 quanto à investidura nos cargos
@@ -566,20 +568,25 @@ de Procurador-Geral e Procurador-Geral Adjunto da Assembleia Legislativa.
 
 Art. 13-B. À
 Consultoria-Geral da Assembleia Legislativa do Estado de Pernambuco,
+instituição permanente, instituída e regulamentada em Lei, compete exercer:
 
 I - consultoria
 e assessoramento especializado à Mesa, às Comissões e aos Deputados para o
+desempenho de suas funções legislativa, parlamentar e fiscalizadora;
 
 II - subsidiar
 todas as fases do processo legislativo, pautando suas manifestações pelo
+caráter técnico-legislativo; e
 
 III - prestar
 suporte técnico na fiscalização das contas públicas e no acompanhamento da
+execução dos planos e orçamentos.
 
 Parágrafo
 único. A Consultoria-Geral tem por chefe o Consultor-Geral, de livre nomeação pelo
 Presidente da Assembleia Legislativa do Estado de Pernambuco, escolhido dentre
 os Consultores Legislativos integrantes da carreira, ativos estáveis ou
+inativos.
 
 **Seção II **
 
@@ -5822,10 +5829,12 @@ Legislativa e 45% (quarenta e cinco por cento) ao Tribunal de Contas do Estado.
 § 9º O limite
 da despesa de pessoal da Assembleia Legislativa e do Tribunal de Contas do
 Estado, estabelecido pela lei complementar federal de que trata o caput,
+será definido em Resolução conjunta de que trata o § 10.
 
 § 10. A
 Resolução de que trata o § 9° será apresentada conjuntamente pelos Presidentes
 da Assembleia Legislativa e do Tribunal de Contas do Estado, e apreciada pelos
+respectivos Plenários.
 
 Art. 132. As operações de
 câmbio realizadas por órgãos e por entidades do Estado e dos Municípios
