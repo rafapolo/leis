@@ -4568,6 +4568,20 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | **03** | **Vistoria para instalação vitrine, toldo e estore, por metro quadrado.** | 7,40 |
 | **04** | **Depósito de bens apreendidos, por dia ou fração.** | 7,40 |
 | **05** | **Liberação de bens e mercadorias apreendidos** | 7,40 |
+| **06.** | **DE CEMITÉRIOS:** |   |
+| 06.01 | Inumação ou reinumação de adulto em sepultura | 150,37 |
+| 06.02 | Inumação ou reinumação de criança em sepultura | 101,23 |
+| 06.03 | Inumação ou reinumação em jazigo sem alvenaria | 198,14 |
+| 06.04 | Inumação ou reinumação em sepultura com alvenaria (carneiro adulto) | 804,18 |
+| 06.05 | Inumação ou reinumação em sepultura com alvenaria (carneiro criança) | 398,01 |
+| 06.06 | Exumação antes de vencido o prazo de decomposição (com autorização judicial) | 451,16 |
+| 06.07 | Exumação depois de vencido o prazo de decomposição (obedecidos os requisitos legais) | 203,18 |
+| 06.08 | Ocupação de ossuário por cinco anos | 286,44 |
+| 06.09 | Depósito, retirada ou remoção de ossada | 155,92 |
+| 06.10 | Título de perpetuidade (terreno jazigo 2,24 x 2,50m) | 9.876,65 |
+| 06.12 | Título de perpetuidade (terreno criança 1,20 x 0,80m) | 316,12 |
+| 06.14 | Aluguel de sala para velório | 304,54 |
+| 06.15 | Título de perpetuidade (terreno jazigo 3,00 x 2,80m) | 10.231,77 |
 | **ITEMV** | **TAXA DE EXPEDIENTE QUE COMPÕE A RECEITA DO TESOURO, COBRADA PELA SMT.** | **P R E Ç O** |
 | **01.** | **QUANTO A CADASTRO, REVALIDAÇÃO, TRANSFERÊNCIA DE CADASTRO E BAIXA DE VEÍCULO DE TRANSPORTE DE PESSOAS E CARGAS E DE EQUIPAMENTOS.** |
 | 01.01 | Moto Táxi  | 17,56 |
@@ -4694,6 +4708,21 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 01.11 | Remembramento de lote, por unidade remembrada. | 153,67 |
 | 01.12 | Desmembramento de lote, por unidade desmembrada Desmembramento de lote | 205,50 162,00 |
 | 01.13 | Desarquivamento de processos de desmembramento/remembramento, loteamentos e edificações | 22,00 |
+| **02.** | **DE CEMITÉRIOS:** | (Revogado)
+| 02.01 | Inumação ou reinumação de adulto em sepultura | 27,04 | (Revogado)
+| 02.02 | Inumação ou reinumação de criança em sepultura | 18,44 | (Revogado)
+| 02.03 | Inumação ou reinumação em jazigo sem alvenaria | 52,88 | (Revogado)
+| 02.04 | Inumação ou reinumação em sepultura com alvenaria (carneiro adulto) | 184,40 | (Revogado)
+| 02.05 | Inumação ou reinumação em sepultura com alvenaria (carneiro criança) | 83,56 | (Revogado)
+| 02.06 | Exumação antes de vencido o prazo, de decomposição (com autorização judicial) | 92,15 | (Revogado)
+| 02.07 | Exumação depois de vencido o prazo de decomposição (obedecido os requisitos legais) | 36,88 | (Revogado)
+| 02.08 | Ocupação de ossuário por cinco anos | 76,11 | (Revogado)
+| 02.09 | Depósito, retirada ou remoção de ossada | 30,69 | (Revogado)
+| 02.10 | Título de perpetuidade (terreno jazigo 2,24 x 2,50m) | 399,59 | (Revogado)
+| 02.11 | Título de perpetuidade (terreno adulto 1,10 x 2,50m) | 106,94 | (Revogado)
+| 02.12 | Título de perpetuidade (terreno criança 1,20 x 0m80)   | 52,88 | (Revogado)
+| 02.13 | Licença para obras | 21,05 | (Revogado)
+| 02.14 | Aluguel de sala para velório | 25,79 | (Revogado)
 | 02.15 | Título de perpetuidade (terreno jazigo 3,00 x 2,80m) | 658,00 |
 
 | TABELA XII
