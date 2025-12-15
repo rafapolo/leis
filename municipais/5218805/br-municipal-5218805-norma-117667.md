@@ -1680,8 +1680,6 @@ b) 04% (quatro por cento): subitens “04.01 a 04.21”, quando o faturamento n�
 
 c) 03% (três por cento): itens “01” (um) - “06” (seis), exceto o subitem “6.05” - “08” (oito) - “11” (onze) - “16” (dezesseis) - “17” (dezessete), exceto os subitens “17.05, 17.08, 17.11, 17.22 e 17.23” - “20” (vinte) - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
 
-c) 03% (três por cento): itens “01” (um) - “06” (seis) exceto o subitem “6.05” - “08” (oito) - “11” (onze) - “16” (dezesseis) - “17” (dezessete) exceto os subitens “17.08, 17.11, 17.22 e 17.23” - “20” (vinte) - “24” (vinte e quatro) - “27” (vinte e sete) - “29” (vinte e nove) - “30” (trinta) - “33” (trinta e três) - “35” (trinta e cinco) - “36” (trinta e seis) - “37” (trinta e sete) - “38” (trinta e oito) - “39” (trinta e nove) e “40” (quarenta); subitens “12.01, 12.02 e 12.08”;
-
 d) 5% (cinco por cento): itens “02” (dois) - “03” (três) - “07” (sete) - “10” (dez) - “12” (doze) exceto os subitens “12.01, 12.02 e 12.08” - “13” (treze) - “15” (quinze) - “17.05, 17.08, 17.11, 17.22 e 17.23” - “18” (dezoito) - “19” (dezenove) - “21” (vinte e um) - “22” (vinte de dois) -“23” (vinte e três) - “25” (vinte e cinco) - “26” (vinte e seis) - “28” (vinte e oito) - “32” (trinta e dois) e “34” (trinta e quatro);
 
 III - profissionais autônomos, como definidos no inciso II, do artigo 77:
@@ -4867,6 +4865,7 @@ A prefeitura fará, também, coleta do lixo produzido por lotes vagos, com redu�
 | **09** | **OUTROS SERVIÇOS** |
 | 09.01 | Capinação e roçagem, por m² (metro quadrado) de área trabalhada. | 0,93 |
 | 09.02 | Construção e reparo de calçada e muro, por m² (metro quadrado). | 115,59 |
+| 09.03 | Recepção de entulhos (resíduos de construção civil, resíduos de poda e jardinagem) diversos de terceiros em local mantido pelo município para tal finalidade, por m³ (metro cúbico). Recepção de lixo e entulho de terceiros no aterro sanitário da Prefeitura, por m³ (metro cúbico). | 2,24 5,17 |
 
 | **TABELA XIIIPREÇO PÚBLICO E RENDAS PELA OCUPAÇÃO E USO DE ÁREAS EM BENS INTEGRANTES DO PATRIMÔNIO PÚBLICO** **PREÇO PÚBLICO PELA OCUPAÇÃO E USO DE ÁREA EM VIA ELOGRADOURO PÚBLICO; ESPAÇO AÉREO E SOLOSUBTERRÂNEO DE DOMÍNIO MUNICIPAL.** |
 | --- |
