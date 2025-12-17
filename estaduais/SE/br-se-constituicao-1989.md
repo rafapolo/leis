@@ -2426,7 +2426,6 @@ abranger texto integral de artigo, de parágrafo, de inciso ou de alínea.
 Decorrido o prazo de quinze dias úteis, o silêncio do Governador do Estado
 importará em sanção.
 
-§ 4º O veto será
 apreciado em sessão plenária da Assembleia Legislativa dentro de trinta dias a
 contar do seu recebimento, só podendo ser rejeitado pelo voto da maioria
 absoluta de seus membros, em escrutínio secreto.
@@ -2434,6 +2433,7 @@ absoluta de seus membros, em escrutínio secreto.
 § 4º
 O veto será apreciado em sessão plenária da Assembleia Legislativa dentro de
 trinta dias a contar do seu recebimento, só podendo ser rejeitado pelo voto da
+maioria absoluta de seus membros.
 
 § 5º Se o
 veto for rejeitado, será o projeto enviado, para promulgação, ao Governador do
