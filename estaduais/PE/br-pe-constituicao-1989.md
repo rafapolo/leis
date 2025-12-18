@@ -5264,6 +5264,7 @@ Orçamentária Anual, resultantes de emendas parlamentares, financiadas
 exclusivamente com recursos consignados na reserva parlamentar, no montante de
 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente
 líquida realizada no exercício anterior ao do encaminhamento do Projeto de Lei
+Orçamentária Anual.
 
 Aplicam-se aos créditos decorrentes das emendas parlamentares de que trata
 o *caput *as mesmas normas e obrigações acessórias de execução
@@ -5384,6 +5385,7 @@ Art. 123-B. O Estado disponibilizará suas informações e dados contábeis,
 orçamentários e fiscais, conforme periodicidade, formato e sistema
 estabelecidos pelo órgão central de contabilidade da União, de forma a garantir
 a rastreabilidade, a comparabilidade e a publicidade dos dados coletados, os
+quais deverão ser divulgados em meio eletrônico de amplo acesso público.
 
 Art. 124.
 Os projetos de lei relativos ao plano plurianual, as diretrizes orçamentárias,
@@ -9368,6 +9370,7 @@ de abril de 2023.)
 
 V - 1,3% (um
 inteiro e três décimos por cento), para o projeto de lei orçamentária
+apresentado no exercício financeiro de 2027.
 
 (um inteiro e dois décimo por cento), para o projeto de lei orçamentária
 apresentado no exercício financeiro de 2028. (Acrescido
