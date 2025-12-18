@@ -429,7 +429,6 @@ Território, Secretário de Estado, do Distrito Federal, de Território e da
 Prefeitura da Capital, ou desempenhando, com previa licença da Assembléia
 Legislativa, missão temporária de caráter diplomático;
 
-II - licenciado pela Assembléia Legislativa por
 motivo de doença ou para tratar, sem remuneração, de interesse particular. (Declarado inconstitucional, sem redução de texto, fixando
 exegese no sentido de que o afastamento do Deputado Estadual, por razões de
 interesse particular, superior a 120 (cento e vinte) dias, acarreta a perda do
@@ -446,6 +445,7 @@ julgado, no dia 18 de abril de 2024.)
 II - Licenciado
 pela Assembleia Legislativa por motivo de doença, ou para tratar, sem
 remuneração, de interesse particular, desde que, neste caso, o afastamento não
+ultrapasse 120 (cento e vinte dias) por sessão legislativa.
 
 § 1º O suplente será convocado nos casos de vaga de
 investidura nas funções previstas neste artigo ou de licença superior a cento e
@@ -515,7 +515,6 @@ manifestarem o propósito de expor assunto de interesse público.
 comparecer às comissões ou ao plenário da Assembléia Legislativa e discutir
 projetos relacionados com a respectiva Secretaria.
 
-§ 2º Os Secretários de Estado, o Corregedor Geral da Justiça,
 os Procuradores Gerais da Justiça, do Estado e da Defensoria Pública e os
 dirigentes da administração direta, indireta ou fundacional são obrigados a
 comparecer perante a Assembléia Legislativa, quando convocados, por deliberação
@@ -534,6 +533,7 @@ trânsito em julgado, no dia 14 de setembro de 2022.)
 Assembleia Legislativa ou qualquer de suas Comissões poderão convocar
 Secretário de Estado, Procurador-Geral do Estado e quaisquer titulares de
 órgãos diretamente subordinados ao Governador do Estado para prestarem,
+pessoalmente, informações acerca de assunto previamente determinado.
 
 § 3º A falta de comparecimento, sem justificativa adequada,
 a recusa, o não-atendimento de pedido de informações no prazo de trinta dias e
@@ -638,8 +638,10 @@ ADI nº 1779/1998, no dia 1º de agosto de 2001, publicada no dia 14 de setembro
 de 2001, no DJ, com trânsito em julgado, no dia 26 de setembro de 2001.)
 
 VII-A - emitir parecer prévio
+quanto às contas do Tribunal de Contas do Estado de Pernambuco;
 
 VII - B - julgar as contas do
+Interventor, nos termos do § 7º do art. 91 desta Constituição;
 
 VIII - dar posse ao Governador e ao Vice-Governador do Estado,
 conhecer-lhes da renúncia e apreciar os seus pedidos de licença;
@@ -897,119 +899,102 @@ Art. 18. As leis
 complementares serão aprovadas por maioria absoluta dos membros da Assembléia
 Legislativa, observados os demais termos de votação das leis ordinárias.
 
-Parágrafo
 único.
-São leis complementares as que disponham sobre normas
 gerais referentes à:
 
 Parágrafo
 único. São reservadas a lei complementar as matérias assim previstas na
+Constituição da República.
 
-I -
 organização judiciária;
 
-II -
+I - (REVOGADO)
+
 organização do Ministério Público;
 
 II - (REVOGADO)
 
-III -
 Procuradoria-Geral do Estado;
 
 III -
+(REVOGADO)
 
-IV -
 Defensoria Pública;
 
 IV - (REVOGADO)
 
-V -
 servidores civis do Estado;
 
-V -
 servidores públicos do Estado;
 
-VI - servidores
+V - (REVOGADO)
+
 militares;
 
-VI - militares
 do Estado;
 
 VI - (REVOGADO)
 
-VII - Polícia
 Civil;
 
-VII -
 Polícia Civil; (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
 VII -
+(REVOGADO)
 
-VIII - entidades
 descentralizadas;
 
-VIII -
 limites de remuneração e despesas com pessoal; ((Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
 VIII -
+(REVOGADO)
 
-IX - educação;
-
-IX -
 criação, incorporação, fusão e desmembramento de municípios;
 
 IX - (REVOGADO)
 
-X - saúde;
-
-X - regiões
 metropolitanas ou administrativas, aglomerações urbanas e micro regiões, para o
 planejamento e desenvolvimento regionais; (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
-XI -
+X - (REVOGADO)
+
 paridade de remuneração de servidores públicos civis;
 
-XI -
 finanças pública e exercício financeiro; (Redação
 alterada pelo art. 1º da Emenda Constitucional
 n˚ 16, de 4 de junho de 1999.)
 
 XI - (REVOGADO)
 
-XII - finanças
 públicas e exercício financeiro;
 
-XII -
 técnicas sobre a elaboração, redação, alteração e consolidação das leis.
 
 XII -
+(REVOGADO)
 
-XIII - limites
 para despesas com pessoal;
 
 XIII –
 (SUPRIMIDO)
 
-XIV - criação,
 incorporação, fusão e desmembramento dos Municípios;
 
 XIV –
 (SUPRIMIDO)
 
-XV - regiões
 metropolitanas ou administrativas, aglomerações urbanas e microrregiões, para o
 planejamento e o desenvolvimento regionais;
 
 XV –
 (SUPRIMIDO)
 
-XVI - técnicas
 sobre a elaboração, redação, alteração e consolidação das leis.
 
 XVI –
@@ -1327,7 +1312,6 @@ Art. 30. O controle externo,
 a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de
 Contas do Estado, ao qual compete:
 
-I - a apreciação das contas prestadas anualmente
 pelo Governador, mediante parecer prévio a ser elaborado em sessenta dias a
 contar do seu recebimento;
 
@@ -1581,13 +1565,13 @@ o Presidente do Tribunal de Justiça.
 § 2º Vagando os cargos de Governador e Vice-Governador do
 Estado, far-se-á eleição noventa dias depois de aberta a última vaga.
 
-§ 3º Ocorrendo a vaga no penúltimo ano do período
 governamental, a eleição para qualquer dos cargos será feita trinta dias depois
 da data da última vaga, pela Assembléia Legislativa, na forma da lei.
 
 § 3º Ocorrendo
 a vacância de que trata o §2º nos últimos 2 (dois) anos do período
 governamental, a eleição para ambos os cargos será feita 30 (trinta) dias
+depois da data da última vaga, pela Assembleia Legislativa, na forma da lei.
 
 § 4º Se a vaga ocorrer nos últimos doze meses do quadriênio,
 o período governamental será completado de acordo com o disposto no § 1º deste
@@ -1596,7 +1580,6 @@ proferida na ADI nº 7139/2022, no dia 3 de novembro de 2022, publicada no dia
 22 de novembro de 2022, no DJE, com trânsito em julgado, no dia 29 de dezembro
 de 2022.)
 
-§ 5º Em qualquer dos casos, o sucessor exercerá o
 cargo pelo prazo que faltar para completar o quadriênio.
 
 § 5º Em
@@ -1743,7 +1726,6 @@ Responsabilidade do Governador**
 Art. 38. São crimes de responsabilidade
 do Governador os definidos em lei federal.
 
-Art. 39. Admitida a
 acusação contra o Governador, por dois terços da Assembléia Legislativa, será
 ele submetido a julgamento perante o Superior Tribunal de Justiça, nas
 infrações penais comuns, ou perante o Tribunal Especial, nos crimes de
@@ -1753,6 +1735,7 @@ Art. 39.
 Admitida a acusação contra o Governador, por dois terços da Assembleia
 Legislativa, será ele submetido a julgamento perante o Superior Tribunal de
 Justiça, nas infrações penais comuns, ou perante o Tribunal Especial, previsto
+em legislação federal, nos crimes de responsabilidade.
 
 § 1º O Governador ficará suspenso de suas funções:
 
@@ -1775,7 +1758,6 @@ inconstitucional por decisão do STF, proferida na ADI nº 1028/1994, no dia 19
 de outubro de 1995, publicada no dia 24 de novembro de 1995, no DJ, com
 trânsito em julgado, no dia 6 de dezembro de 1995.)
 
-§ 4º O Tribunal Especial de que trata este artigo,
 constituído por quinze membros, sendo sete Deputados eleitos, mediante o voto
 secreto, pela Assembléia Legislativa, e sete Desembargadores escolhidos
 mediante sorteio, será presidido pelo Presidente do Tribunal de Justiça, que
@@ -1852,16 +1834,18 @@ subordinados;
 VII - praticar os atos pertinentes às atribuições que lhes
 forem outorgadas pelo Governador.
 
-Art. 43. Os
 Secretários de Estado, nos crimes comuns e nos de responsabilidade, serão
 processados e julgados pelo Tribunal de Justiça e, nos últimos, quando conexos
 com os do Governador, pelo Tribunal Especial.
 
 Art. 43. Os
+Secretários de Estado serão processados e julgados:
 
 I - nos crimes comuns, pelo
+Tribunal de Justiça;
 
 II - nos crimes de
+responsabilidade, na forma estabelecida em lei federal.
 
 Parágrafo único.
 São crimes de responsabilidade dos Secretários de Estado os definidos na
@@ -1964,7 +1948,6 @@ extinção de tribunais inferiores;
 c) a criação e a
 extinção de cargos, inclusive de juiz, bem como de comarcas;
 
-d) a
 fixação dos vencimentos de seus membros, dos juízes e dos servidores dos
 serviços auxiliares;
 
@@ -1998,7 +1981,6 @@ X - indicar, pelo voto secreto, seis advogados de notável
 saber jurídico e reputação ilibada para, mediante nomeação do Presidente da
 República, integrarem o Tribunal Regional Eleitoral;
 
-XI - indicar, mediante sorteio, os sete
 Desembargadores que integrarão o Tribunal Especial de que trata o § 4º do art.
 39;
 
@@ -2197,7 +2179,6 @@ as disciplinares de natureza originária ou recursal.
 **Do Tribunal de
 Justiça**
 
-Art. 58. O Tribunal
 de Justiça do Estado, com sede na capital e jurisdição em todo o Território do
 Estado, compõe-se de vinte e cinco Desembargadores. (Expressão
 “vinte e cinco” suspensa por decisão liminar do STF, proferida na ADI nº
@@ -2210,8 +2191,8 @@ julgado, no dia 6 de junho de 1995.)
 Art. 58. O
 Tribunal de Justiça do Estado, com sede na capital e jurisdição em todo o
 Território do Estado, terá sua composição definida em lei de sua
+iniciativa.
 
-§ 1º
 Esse número não poderá ser reduzido, cabendo a lei elevá-lo, por proposta do
 Tribunal de Justiça. (Expressão “vinte e cinco”
 suspensa por decisão liminar do STF, proferida na ADI nº 274/1990, no dia 16 de
@@ -2223,11 +2204,11 @@ junho de 1995.)
 § 1º O acesso
 ao cargo de Desembargador far-se-á por antiguidade e merecimento,
 alternadamente, apurados na última entrância, em sessão pública, com votação
+nominal, aberta e fundamentada.
 
 (Vide Decreto
 Legislativo nº 4, de 16 de novembro de 1993.)
 
-§ 2º O
 acesso ao Tribunal de Justiça e outros Tribunais far-se-á alternadamente, por
 antigüidade e merecimento, apurados na ultima entrância, sendo a promoção por
 merecimento mediante lista tríplice elaborada pelo Tribunal de Justiça,
@@ -2317,6 +2298,7 @@ Vice-Governador, os Secretários de Estado, os Prefeitos, os Juízes Estaduais,
 os membros do Ministério Público, o Procurador-Geral do Estado, o
 Comandante-Geral da Polícia Militar e o Comandante-Geral do Corpo de Bombeiros
 Militar, nos crimes comuns e de responsabilidade, ressalvada a competência da
+Justiça da União;
 
 b) os Deputados
 Estaduais, nos crimes comuns, ressalvada a competência da Justiça da União;
@@ -2389,6 +2371,7 @@ em julgado, no dia 1º de setembro de 2021.)
 
 l) a ação
 direta de inconstitucionalidade de lei ou ato normativo estadual ou municipal,
+em face desta Constituição;
 
 m) a reclamação
 para preservação de sua competência e garantia da autoridade de suas decisões;
@@ -2481,7 +2464,6 @@ Constituição Estadual, ou de Lei Orgânica, será dada ciência ao Poder
 competente para a adoção das providências necessárias e, em se tratando de órgão
 administrativo, para fazê-lo em trinta dias.
 
-§ 3º Declarada a inconstitucionalidade, a decisão
 será comunicada à Assembléia Legislativa para promover a suspensão da eficácia
 da lei, em parte ou no seu todo, quando se tratar de afronta à Constituição Estadual,
 ou à Câmara Municipal quando a afronta for à Lei Orgânica respectiva. ((Expressão “ou de lei ou ato normativo municipal em face da
@@ -2592,7 +2574,6 @@ a consultoria jurídica de entidades públicas.
 por integrantes da carreira, que deverão residir na Comarca da respectiva
 lotação.
 
-Art. 68. Ao
 Ministério Público é assegurada autonomia funcional e administrativa, podendo,
 observado o disposto no art. 169 da Constituição da República, propor ao Poder
 Legislativo a criação e a extinção de seus cargos e serviços auxiliares,
@@ -2624,7 +2605,6 @@ salvo por motivo de interesse público, mediante decisão do órgão colegiado
 competente do Ministério Público, por voto de dois terços de seus membros,
 assegurada ampla defesa;
 
-c)
 irredutibilidade de vencimentos, observado, quanto à remuneração, o que dispõe
 os arts. 37, XI, 150, II, 153, § 2º, I, da Constituição da República;
 
@@ -2867,7 +2847,6 @@ MUNICIPAL E REGIONAL**
 **Disposições
 Preliminares**
 
-Art. 75. O
 Território do Estado é dividido em Municípios como unidades territoriais
 dotadas de autonomia política, normativa, administrativa e financeira, nos
 termos assegurados pela Constituição da República, por esta Constituição, por
@@ -2879,6 +2858,7 @@ Território do Estado é dividido em Municípios como unidades territoriais
 dotadas de autonomia política, normativa, administrativa e financeira, nos
 termos assegurados pela Constituição da República, por esta Constituição e
 pelas Leis Orgânicas dos Municípios e é também formado pelo Distrito Estadual
+de Fernando de Noronha.
 
 § 1º O território dos Municípios poderá ser dividido, para
 fins administrativos, em distritos, e suas circunscrições urbanas se
@@ -2888,7 +2868,6 @@ classificarão em cidades, vilas e povoados;
 nomes das cidades e vilas que lhe servem de sede, vedado o uso do mesmo nome
 para mais de uma cidade ou vila.
 
-§ 3º A
 criação de Municípios, distritos e suas alterações só poderá ser feita à época
 determinada pela lei complementar estadual, atendidos os demais requisitos
 previstos nesta Constituição.
@@ -2909,7 +2888,6 @@ mínimo de dez dias e aprovada por dois terços dos membros da Câmara Municipal
 que a promulgará, segundo os princípios estabelecidos na Constituição da
 República e nesta Constituição.
 
-Parágrafo único.
 A criação, a incorporação, a fusão e o desmembramento de Municípios,
 preservadas a continuidade e a unidade histórico-cultural do ambiente urbano, far-se-ão
 por lei estadual, obedecidos os requisitos previstos em lei complementar
@@ -2917,6 +2895,7 @@ estadual, e dependerão de consulta prévia, mediante plebiscito, às populaçõ
 diretamente interessadas.
 
 Parágrafo único.
+(REVOGADO)
 
 (Vide §
 4º do art. 18 da Constituição Federal com redação dada pela Emenda
@@ -3066,8 +3045,6 @@ Poderes e órgãos constitucionais.
 **Da Câmara
 Municipal e dos Vereadores**
 
-Art. 82.
-A Câmara Municipal será constituída de um número variável de
 Vereadores, proporcionalmente à população do Município, observados os seguintes
 limites:
 
@@ -3076,17 +3053,16 @@ Câmara Municipal será constituída de um número variável de Vereadores,
 proporcionalmente à população do Município, observados os limites estabelecidos
 no inciso IV do art. 29 da Constituição da República.
 
-I -
 mínimo de nove e máximo de vinte e um, nos Municípios de até um milhão de
 habitantes;
 
-II -
+I - (REVOGADO)
+
 mínimo de trinta e três e máximo de quarenta e um, nos Municípios de mais de um
 milhão e menos de cinco milhões de habitantes;
 
 II - (REVOGADO)
 
-III -
 mínimo de quarenta e dois e máximo de cinqüenta e cinco, nos Municípios de mais
 de cinco milhões de habitantes.
 
@@ -3126,6 +3102,7 @@ o subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio
 dos Deputados Estaduais;
 
 a)
+(REVOGADO)
 
 b) em Municípios de dez mil e um a cinquenta
 mil habitantes, o subsídio máximo dos Vereadores corresponderá a trinta por
@@ -3134,6 +3111,7 @@ pelo art. 1° da Emenda
 Constitucional n° 34, de 29 de agosto de 2012.)
 
 b)
+(REVOGADO)
 
 c) em Municípios de cinquenta mil e um a cem
 mil habitantes, o subsídio máximo dos Vereadores corresponderá a quarenta por
@@ -3142,6 +3120,7 @@ pelo art. 1° da Emenda
 Constitucional n° 34, de 29 de agosto de 2012.)
 
 c)
+(REVOGADO)
 
 d) em Municípios de cem mil e um a trezentos
 mil habitantes, o subsídio máximo dos Vereadores corresponderá a cinquenta por
@@ -3150,12 +3129,14 @@ pelo art. 1° da Emenda
 Constitucional n° 34, de 29 de agosto de 2012.)
 
 d)
+(REVOGADO)
 
 e) em Municípios de trezentos mil e um a
 quinhentos mil habitantes, o subsídio máximo dos Vereadores corresponderá a
 sessenta por cento do subsídio dos Deputados Estaduais;
 
 e)
+(REVOGADO)
 
 f) em Municípios de mais de quinhentos mil
 habitantes, o subsídio máximo dos Vereadores corresponderá a setenta e cinco
@@ -3164,6 +3145,7 @@ pelo art. 1° da Emenda
 Constitucional n° 34, de 29 de agosto de 2012.)
 
 f)
+(REVOGADO)
 
 Art. 84. Aplica-se aos
 Vereadores o disposto nos incisos I e II do art. 9º, e nos incisos I a VI do art.
@@ -3206,7 +3188,6 @@ Executivo Municipal, na forma da lei.
 § 1º O controle externo exercido pela Câmara Municipal, com
 o auxílio do Tribunal de Contas do Estado, também compreenderá:
 
-I - a fiscalização de quaisquer recursos repassados
 pela União, mediante convênio, acordo, ajuste ou outros instrumentos congêneres
 aos Municípios;
 
@@ -3217,14 +3198,13 @@ competência do Tribunal de Contas da União; (Redação
 alterada pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-II - o julgamento, em caráter originário, das
 contas relativas à aplicação dos recursos recebidos pelos Municípios, por parte
 do Estado;
 
 II - a
 fiscalização da aplicação dos recursos recebidos pelos Municípios por parte do
+Estado;
 
-III - a emissão dos pareceres prévios nas contas das
 Prefeituras e das Mesas Diretoras das Câmaras Municipais, até o último dia útil
 do mês de dezembro de cada ano; (Expressão “e das Mesas
 das Câmaras Municipais” suspensa por decisão liminar do STF, proferida na ADI
@@ -3252,7 +3232,6 @@ exonerar servidor público, estatutário ou não, contratar obras e serviços, n
 Administração Pública direta e indireta incluídas as fundações e sociedades
 instituídas ou mantidas pelo Poder Público Municipal.
 
-§ 2º O parecer prévio, emitido pelo Tribunal de
 Contas sobre as contas que o Prefeito e a Mesa Diretora da Câmara Municipal
 devem, anualmente, prestar, só deixará de prevalecer por decisão de dois terços
 dos membros da Câmara Municipal, que sobre ele deverão pronunciar-se, no prazo
@@ -3289,7 +3268,6 @@ Vice-Prefeito**
 Art. 87. O Prefeito é o Chefe
 do Governo Municipal.
 
-§ 1º A eleição de Prefeito e de Vice-Prefeito será
 feita mediante sufrágio direto, secreto e universal, simultaneamente realizado
 em todo o País, até noventa dias antes do término do mandato dos seus
 antecessores, com mandato de quatro anos, sendo a posse dos eleitos no dia 1º
@@ -3300,6 +3278,7 @@ de Prefeito e de Vice-Prefeito será feita mediante sufrágio direto, secreto e
 universal, simultaneamente realizado em todo o País, no primeiro domingo de
 outubro do ano anterior ao término do mandato dos que devam suceder, com
 mandato de quatro anos, sendo a posse dos eleitos no dia 1º de janeiro do ano
+subsequente.
 
 § 2º Nos casos de Municípios com mais de duzentos mil
 eleitores, será considerado eleito o candidato que, registrado por partido
@@ -3513,31 +3492,29 @@ Responsabilidade do Prefeito**
 Art. 92. São crimes de
 responsabilidade do Prefeito os definidos em Lei Federal.
 
-Art. 93. Admitida a
 acusação contra o Prefeito, por dois terços da Câmara Municipal, será ele
 submetido a julgamento pelos crimes comuns e de responsabilidade perante o
 Tribunal de Justiça.
 
 Art. 93. O
 Prefeito será submetido a julgamento pelos crimes comuns e de responsabilidade
-
-§ 1º O Prefeito ficará suspenso de suas funções:
+perante o Tribunal de Justiça.
 
 § 1° (REVOGADO)
 
-I - nas infrações penais comuns, se recebida a
 denúncia ou queixa-crime pelo Tribunal de Justiça,
 
-II - nos crimes de responsabilidade, após a
+I - (Revogado)
+
 instauração do processo pelo Tribunal de Justiça.
 
-§ 2º Se, decorrido o prazo de cento e oitenta
+II - (Revogado)
+
 dias, o julgamento não estiver concluído, cessará o afastamento do Prefeito,
 sem prejuízo do regular prosseguimento do processo.
 
 § 2° (REVOGADO)
 
-§ 3º Enquanto não sobrevier sentença condenatória,
 nas infrações comuns, o Prefeito não estará sujeito à prisão.
 
 § 3° (REVOGADO)
@@ -3547,51 +3524,59 @@ ADI nº 1028/1994, do Supremo Tribunal Federal, no dia 19 de outubro de 1995,
 publicada no dia 17 de novembro de 1995, no Diário da Justiça, que declarou a
 inconstitucionalidade de disposição similar no que se refere ao Governador.)
 
-§ 4º O Prefeito, na vigência do seu mandato, não
 pode ser responsabilizado por atos estranhos ao exercício de suas funções.
 
 § 4° (REVOGADO)
 
-Art. 94.
 São infrações político-administrativas dos Prefeitos, sujeitas ao julgamento
 pela Câmara de Vereadores e sancionadas com a cassação do mandato pelo voto de,
 dois terços, pelo menos, de seus membros:
 
 Art. 94
+(REVOGADO)
 
-I - impedir o funcionamento regular da Câmara;
+I - (REVOGADO)
 
-II -
 impedir o exame de livros, folhas de pagamento e demais documentos que devam
 constar dos arquivos da Prefeitura;
 
-III -
+II - (REVOGADO)
+
 desatender, sem motivo justo e comunicado no prazo de trinta dias, as
 convocações ou os pedidos de informações da Câmara, quando feitos na forma
 regular;
 
-IV - retardar a publicação ou deixar de publicar as
+III - (REVOGADO)
+
 leis e atos sujeitos a essa formalidade;
 
-V -
+IV - (REVOGADO)
+
 deixar de apresentar à Câmara, no devido tempo e em forma regular a proposta de
 diretrizes orçamentárias e as propostas orçamentárias anuais e plurianuais;
 
-VI -
+V - (REVOGADO)
+
 descumprir o orçamento aprovado para o exercício financeiro;
 
-VII - praticar, contra expressa disposição de lei,
+VI - (REVOGADO)
+
 ato de sua competência ou omitir-se de sua prática;
 
-VIII -
+VII - (REVOGADO)
+
 omitir-se ou negligenciar na defesa de bens, rendas, direitos ou interesses do
 Município, sujeitos à administração da Prefeitura;
 
-IX - ausentar-se do Município, por tempo superior a
+VIII - (REVOGADO)
+
 quinze dias, sem autorização da Câmara de Vereadores;
 
-X -
+IX - (REVOGADO)
+
 proceder de modo incompatível com a dignidade e o decoro do cargo.
+
+X - (REVOGADO)
 
 **CAPÍTULO II**
 
@@ -3658,7 +3643,6 @@ concomitantemente com as eleições de Governador do Estado, sete conselheiros, 
 mandato de quatro anos, para formação do Conselho Distrital, órgão que terá
 funções consultivas e de fiscalização, na forma da lei.
 
-§ 3º O
 Distrito Estadual de Fernando de Noronha deverá ser transformado em Município
 quando alcançar os requisitos e exigências mínimas, previstos em lei
 complementar estadual.
@@ -3666,6 +3650,7 @@ complementar estadual.
 § 3º O Distrito
 Estadual de Fernando de Noronha deverá ser transformado em Município quando
 alcançar os requisitos e exigências mínimas, previstos em lei complementar
+federal.
 
 **TÍTULO IV**
 
@@ -4802,7 +4787,6 @@ específica, estadual ou municipal, de iniciativa do respectivo Poder Executivo.
 diferenças tributárias entre bens e serviços de qualquer natureza, em razão de
 sua procedência ou destino.
 
-Art. 108. Quando
 for concedida, através de lei, pelo Estado, anistia ou remissão de créditos
 tributários envolvendo principal, multas e acessórios, fica assegurado aos
 contribuintes que tenham pago os seus débitos regularmente, por ocasião dos
@@ -4811,7 +4795,6 @@ ressarcimento financeiro compensatório, dos valores correspondentes à
 atualização monetária relativa à diferença entre o montante recolhido e o
 benefício financeiro que seria resultante da anistia ou da remissão.
 
-Art.
 108. A concessão de remissão ou anistia, de crédito tributário e seus
 acessórios, incluindo multa e juros, pelo Estado, dependerá da lei complementar
 de iniciativa do Poder Executivo, aprovada pela maioria absoluta da Assembléia
@@ -4820,15 +4803,14 @@ Legislativa, na forma prescrita pelo art. 18, e inciso XII de seu parágrafo
 
 Art. 108. A concessão de remissão ou anistia, de crédito
 tributário e seus acessórios, incluindo multa e juros, pelo Estado, dependerá
+de lei.
 
-Parágrafo único. Quando a anistia ou remissão houver sido
 concedida para determinadas classes de contribuintes ou setores específicos de
 atividades econômicas, ou, ainda, em função da localidade do estabelecimento,
 somente poderão requerer o ressarcimento previsto no *caput* deste artigo,
 os contribuintes enquadrados nas classes, setores ou localidades específicos
 abrangidos pela lei concessiva do benefício.
 
-Parágrafo
 único. Os efeitos das exonerações tributárias previstas no *caput *deste
 artigo, não poderão ser estendidos a contribuintes ou classes de contribuintes
 que não tenham sido expressamente beneficiados pela respectiva lei
@@ -4839,6 +4821,7 @@ Constitucional n˚ 18, de 28 de outubro de 1999.)
 Parágrafo único. Os efeitos das exonerações tributárias
 previstas no caput deste artigo, não poderão ser estendidos a contribuintes ou
 classes de contribuintes que não tenham sido expressamente beneficiados pela
+respectiva Lei.
 
 Art. 109. A
 revogação de isenções, incentivos ou benefícios relativos a tributos estaduais,
@@ -4904,7 +4887,6 @@ operações e as prestações se iniciem no exterior;
 III - propriedade de
 veículos automotores;
 
-IV -
 adicional ao imposto sobre renda e proventos de qualquer natureza, incidente
 sobre lucros, ganhos e rendimentos de capital, até o limite de cinco por cento
 do imposto pago à União por pessoas físicas ou jurídicas domiciliadas em seu
@@ -4914,9 +4896,11 @@ IV - adicional
 ao imposto sobre renda e proventos de qualquer natureza, incidente sobre
 lucros, ganhos e rendimentos de capital, até o limite de cinco por cento do
 imposto pago à União por pessoas físicas ou jurídicas domiciliadas em seu
+Território;
 
 V - sobre bens
 e serviços, de competência compartilhada entre Estados, Distrito Federal e
+Municípios.
 
 Art. 113. O imposto de que
 trata o inciso I do artigo anterior, cujas alíquotas máximas serão fixadas pelo
@@ -4926,7 +4910,6 @@ I -
 de bens imóveis situados no território de Pernambuco e dos direitos a eles
 relativos;
 
-II - de bens móveis, de títulos e de créditos, cujo
 arrolamento ou inventário se processar em seu território ou, no caso de doação,
 se o doador tiver domicílio neste Estado.
 
@@ -4936,7 +4919,6 @@ caso de doação, tiver domicílio neste Estado. (Redação
 alterada pelo art. 1° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
-Parágrafo único. Nos casos em que o doador tiver domicílio ou
 residência no exterior, ou em que o *de cujus* houver residido, sido
 domiciliado ou tiver seu inventário processado no exterior, a competência para
 a instituição do imposto de transmissão obedecerá ao que dispuser a lei
@@ -4950,14 +4932,17 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 I - não incidirá sobre as doações
 destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais
 ou destinados a mitigar os efeitos das mudanças climáticas e às instituições
+federais de ensino;
 
 II - será progressivo em razão do
+valor do quinhão, do legado ou da doação; )
 
 III - não incidirá sobre as
 transmissões e as doações para as instituições sem fins lucrativos com
 finalidade de relevância pública e social, inclusive as organizações
 assistenciais e beneficentes de entidades religiosas e institutos científicos e
 tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais,
+observadas as condições estabelecidas em lei complementar federal.
 
 (Vide art. 3° da Emenda Constitucional n° 68, de
 18 de dezembro de 2025 - As alterações do art. 113 promovidas pelo
@@ -5058,49 +5043,62 @@ artigo, não se aplica aos serviços de televisão por assinatura**. **
 
 Art. 114-A. O
 imposto previsto no inciso V do art. 112 será informado pelo princípio da
+neutralidade e atenderá ao seguinte:
 
 I - incidirá
 sobre operações com bens materiais ou imateriais, inclusive direitos, ou com
+serviços;
 
 II - incidirá
 também sobre a importação de bens materiais ou imateriais, inclusive direitos,
 ou de serviços realizada por pessoa física ou jurídica, ainda que não seja
+sujeito passivo habitual do imposto, qualquer que seja a sua finalidade;
 
 III - não
 incidirá sobre as exportações, assegurados ao exportador a manutenção e o
 aproveitamento dos créditos relativos às operações nas quais seja adquirente de
+bem material ou imaterial, inclusive direitos, ou serviço;
 
 IV - terá sua
 alíquota própria vigente no âmbito do Estado de Pernambuco fixada por lei
+específica;
 
 V - será não
 cumulativo, compensando-se o imposto devido pelo contribuinte com o montante
 cobrado sobre todas as operações nas quais seja adquirente de bem material ou
 imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as
 consideradas de uso ou consumo pessoal especificadas em lei complementar
+federal e as hipóteses previstas na Constituição da República;
 
 VI - não
 integrará sua própria base de cálculo nem a dos tributos previstos nos arts.
 153, VIII, e 195, I, "b", IV e V, e da contribuição para o Programa
 de Integração Social de que trata o art. 239, todos da Constituição da
+República;
 
 VII - não será
 objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos
 ao imposto ou de regimes específicos, diferenciados ou favorecidos de
+tributação, excetuadas as hipóteses previstas na Constituição da República;
 
 VIII - não
 incidirá nas prestações de serviço de comunicação nas modalidades de
+radiodifusão sonora e de sons e imagens de recepção livre e gratuita; e
 
 IX - sempre que
 possível, terá seu valor informado, de forma específica, no respectivo
+documento fiscal.
 
 § 1º Enquanto
 não fixada a alíquota de que trata o inciso IV do caput, será aplicada a
+alíquota de referência prevista em resolução do Senado Federal.
 
 § 2º A isenção
+e a imunidade:
 
 I - não
 implicarão crédito para compensação com o montante devido nas operações
+seguintes;
 
 II - acarretarão
 a anulação do crédito relativo às operações anteriores, salvo, na hipótese da
@@ -5112,17 +5110,21 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 § 3º Qualquer
 alteração na legislação federal que reduza ou eleve a arrecadação do imposto
 somente entrará em vigor com o início da produção de efeitos do ajuste das
+alíquotas de referência.
 
 § 4º O Estado
 de Pernambuco poderá optar por vincular sua alíquota à alíquota de referência
+de que trata o § 1º.
 
 Art. 114-B. O
 Estado de Pernambuco exercerá, de forma integrada aos demais Estados, ao
 Distrito Federal e aos Municípios, exclusivamente por meio do Comitê Gestor do
 Imposto sobre Bens e Serviços, nos termos e limites estabelecidos na
 Constituição da República e em lei complementar federal, as competências
+administrativas relativas ao imposto de que trata o inciso V do art. 112.
 
 Art. 114-C. O
+imposto de que trata o inciso III do art. 112 atenderá ao seguinte:
 
 I - terá
 alíquotas mínimas fixadas pelo Senado Federal; (Acrescido
@@ -5131,11 +5133,14 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 
 II - poderá ter
 alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto
+ambiental;
 
 III - incidirá
 sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos,
+excetuados:
 
 a) aeronaves
+agrícolas e de operador certificado para prestar serviços aéreos a terceiros;
 
 b) embarcações
 de pessoa jurídica que detenha outorga para prestar serviços de transporte
@@ -5148,8 +5153,10 @@ c) plataformas
 suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas
 cuja finalidade principal seja a exploração de atividades econômicas em águas
 territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma
+finalidade principal;
 
 d) tratores e
+máquinas agrícolas.
 
 Art. 115. O Estado adotará providências
 para conceder à bubalinocultura tratamento tributário idêntico ao dispensado a
@@ -5527,25 +5534,22 @@ populacional.
 terão os seus orçamentos integrados ao orçamento fiscal do Estado, obedecida a
 classificação funcional-programática específica.
 
-Art. 126. Observados
 os princípios estabelecidos na Constituição da República e em lei complementar
 federal, o Estado legislará, também por lei complementar, sobre normas gerais,
 para:
 
-I -
 dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a
 organização do plano plurianual, da lei de diretrizes orçamentárias e do
 orçamento anual;
 
-II - estabelecer normas de gestão financeira e
 patrimonial da administração direta e indireta e das fundações instituídas ou
 mantidas pelo Estado;
 
-III - fixar condições para o regular funcionamento do
 Fundo para Fomento e Programas Especiais de Pernambuco - FUPES-PE, inclusive
 quanto a seus objetivos, fontes e aplicações de recursos.
 
 Art. 126
+(REVOGADO)
 
 Art. 127. Os projetos de lei
 relativos ao plano plurianual, as diretrizes orçamentárias, ao orçamento anual
@@ -5816,6 +5820,7 @@ férias e licença-prêmio não gozadas, salvo, quanto a esta última, por motiv
 falecimento do servidor em atividade.
 
 III -
+(REVOGADO)
 
 § 8º Aplicam-se
 ao militar do Estado as vedações contidas nos incisos I e III do parágrafo
@@ -6711,6 +6716,7 @@ Art. 171. O
 regime próprio de previdência social dos servidores titulares de cargos
 efetivos terá caráter contributivo e solidário, mediante contribuição do Estado
 e dos Municípios, de servidores ativos, de aposentados e de pensionistas,
+observados critérios que preservem o equilíbrio financeiro e atuarial.
 
 aposentadoria compulsória, por invalidez permanente ou por tempo de serviço;
 
@@ -6759,6 +6765,7 @@ pelo art. 1º da Emenda Constitucional n˚ 16,
 de 4 de junho de 1999.)
 
 § 1º O servidor
+abrangido por regime próprio de previdência social será aposentado:
 
 invalidez permanente, sendo os proventos proporcionais ao tempo de
 contribuição, exceto se decorrente de acidente em serviço, moléstia
@@ -6768,6 +6775,7 @@ I - por
 incapacidade permanente para o trabalho, no cargo em que estiver investido,
 quando insuscetível de readaptação, hipótese em que será obrigatória a
 realização de avaliações periódicas para verificação da continuidade das
+condições que ensejaram a concessão da aposentadoria, na forma de lei;
 
 (Vide
 inciso I do § 1º do art. 40 da Constituição Federal com redação dada pela Emenda
@@ -6779,6 +6787,7 @@ tempo de contribuição;
 II -
 compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70
 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma da
+lei complementar federal;
 
 III -
 voluntariamente, desde que cumprido tempo mínimo de dez anos de efetivo
@@ -6801,6 +6810,7 @@ se deu a aposentadoria ou que serviu de referência para a concessão da pensão
 proventos de aposentadoria não poderão ser inferiores ao valor mínimo a que se
 refere o § 2º do art. 201 da Constituição da República ou superiores ao limite
 máximo estabelecido para o Regime Geral de Previdência Social, observado o
+disposto nos §§ 13 a 15.
 
 proventos de aposentadoria, por ocasião de sua concessão, serão calculados com
 base na remuneração do servidor no cargo efetivo em que se der a aposentadoria
@@ -6808,6 +6818,7 @@ e, na forma da lei, corresponderão à totalidade da remuneração.
 
 § 3º As regras
 para cálculo de proventos de aposentadoria serão disciplinadas em leis do
+Estado e dos Municípios.
 
 (Vide § 3º
 do art. 40 da Constituição Federal com redação dada pela Emenda Constitucional
@@ -6821,6 +6832,7 @@ prejudiquem a saúde ou a integridade física, definidos em lei complementar.
 § 4º É vedada a
 adoção de requisitos ou critérios diferenciados para concessão de benefícios em
 regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B,
+4º-C e 5º.
 
 (Vide § 4º
 do art. 40 da Constituição Federal com redação dada pela Emenda Constitucional
@@ -6838,12 +6850,14 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 ser estabelecidos por leis complementares do Estado e dos Municípios idade e
 tempo de contribuição diferenciados para aposentadoria de ocupantes do cargo de
 agente socioeducativo ou de policial dos órgãos de que tratam o inciso III do
+art. 14, e os incisos I e IV do art. 101 desta Constituição.
 
 § 4º-C. Poderão
 ser estabelecidos por leis complementares do Estado e dos Municípios idade e
 tempo de contribuição diferenciados para aposentadoria de servidores cujas
 atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e
 biológicos prejudiciais à saúde, ou associação desses agentes, vedada a
+caracterização por categoria profissional ou ocupação.
 
 requisitos de idade e de tempo de contribuição reduzidos em cinco anos, em
 relação ao disposto no § 1º, III, a, para o professor que comprove
@@ -6878,6 +6892,7 @@ se tratar da única fonte de renda formal auferida pelo dependente, o benefício
 de pensão por morte será concedido nos termos de leis do Estado e dos
 Municípios, as quais tratarão de forma diferenciada a hipótese de morte dos
 servidores de que trata o § 4º-B decorrente de agressão sofrida no exercício ou
+em razão da função.
 
 Observado o disposto no art. 37, XI, os proventos de aposentadoria e as pensões
 serão revistos na mesma proporção e na mesma data, sempre que se modificar a
@@ -6919,6 +6934,7 @@ de 4 de junho de 1999.)
 contribuição federal, estadual, distrital ou municipal será contado para fins
 de aposentadoria, observado o disposto nos §§ 9º e 9º-A do art. 201 da
 Constituição da República, e o tempo de serviço correspondente será contado
+para fins de disponibilidade.
 
 § 9º A
 lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição
@@ -6962,6 +6978,7 @@ fixados para o regime de previdência social.
 § 11. Além do
 disposto neste artigo, serão observados, em regime próprio de previdência
 social, no que couber, os requisitos e critérios fixados para o Regime Geral de
+Previdência Social.
 
 servidor ocupante, exclusivamente, de cargo em comissão declarado em lei de
 livre nomeação e exoneração bem como de outro cargo temporário ou de emprego
@@ -6972,6 +6989,7 @@ de 4 de junho de 1999.)
 § 12. Aplica-se
 ao agente público ocupante, exclusivamente, de cargo em comissão declarado em
 lei de livre nomeação e exoneração, de outro cargo temporário, inclusive
+mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social.
 
 Estado e os Municípios, desde que instituam regime de previdência complementar
 para os seus respectivos servidores titulares de cargo efetivo, poderão fixar,
@@ -6985,6 +7003,7 @@ e os Municípios instituirão, por lei de iniciativa do respectivo Poder
 Executivo, regime de previdência complementar para servidores públicos
 ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime
 Geral de Previdência Social para o valor das aposentadorias e das pensões em
+regime próprio de previdência social, ressalvado o disposto no § 15.
 
 Observado o disposto no art. 202, da Constituição da República, lei
 complementar disporá sobre a instituição de regime de previdência complementar
@@ -6996,6 +7015,7 @@ de previdência complementar de que trata o § 13 oferecerá plano de benefício
 somente na modalidade contribuição definida, observará o disposto no art. 202
 da Constituição da República e será efetivado por intermédio de entidade
 fechada de previdência complementar ou de entidade aberta de previdência
+complementar.
 
 § 15. Somente
 mediante sua prévia e expressa opção, o disposto nos §§ 13 e 14 poderá ser
@@ -7016,6 +7036,7 @@ trânsito em julgado, no dia 4 de dezembro de 2019.)
 § 17. Todos os
 valores de remuneração considerados para o cálculo do benefício previsto no §
 3° serão devidamente atualizados, na forma da lei de que trata o § 17 do art.
+40 da Constituição da República.
 
 § 18. Incidirá
 contribuição sobre os proventos de aposentadorias e pensões concedidas pelo
@@ -7032,12 +7053,14 @@ o servidor titular de cargo efetivo que tenha completado as exigências para a
 aposentadoria voluntária e que opte por permanecer em atividade poderá fazer
 jus a um abono de permanência equivalente, no máximo, ao valor da sua
 contribuição previdenciária, até completar a idade para aposentadoria
+compulsória.
 
 § 20. É vedada
 a existência de mais de um regime próprio de previdência social e de mais de um
 órgão ou entidade gestora desse regime no Estado e nos Municípios, abrangidos
 todos os poderes, órgãos e entidades autárquicas e fundacionais, que serão
 responsáveis pelo seu financiamento, observados os critérios, os parâmetros e a
+natureza jurídica definidos na lei complementar de que trata o § 21.
 
 § 21. Vedada a
 instituição de novos regimes próprios de previdência social, o Estado e os
@@ -7592,7 +7615,6 @@ V - incentivo e apoio
 à construção de instalações desportivas comunitárias, para a prática de todas
 as atividades previstas neste artigo;
 
-VI - garantia,
 às pessoas portadoras de deficiências, de condições para a prática da educação
 física, do esporte e lazer, incentivando o esporte não-profissional e as
 competições esportivas, assim como a prática de esporte nas escolas e espaços
@@ -7601,9 +7623,11 @@ públicos.
 VI - garantia,
 às pessoas com deficiência, de condições para a prática da educação física, do
 esporte e lazer, incentivando o esporte não profissional e as competições
+esportivas, assim como a prática de esporte nas escolas e espaços públicos;
 
 VII - vedação a
 práticas que coloquem em risco a função ecológica da fauna e flora, provoquem a
+extinção de espécies ou submetam os animais a crueldade.
 
 Parágrafo
 único. Nos termos estabelecidos no § 7º do art. 225 da Constituição da
@@ -8526,7 +8550,6 @@ Art. 10.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 11.
 Fica assegurada aos substitutos das serventias extrajudiciais e do foro
 judicial, na vacância, a efetivação no cargo de titular, desde que, investidos
 na forma da lei, contem, nessa mesma condição e nessa mesma serventia, cinco
@@ -8548,7 +8571,6 @@ Art. 12.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 13. O
 Poder Executivo, no prazo de um ano contado da promulgação da Constituição do
 Estado, encaminhará à Assembléia Legislativa projeto de lei dispondo sobre a
 organização e o funcionamento da Procuradoria Geral do Estado.
@@ -8608,13 +8630,11 @@ Pernambuco.
 
 § 2º (REVOGADO)
 
-Art. 18. Os atuais
 cargos efetivos de Advogado de Oficio, Curador e Defensor de Indiciados
 passarão a integrar a carreira de Defensor Público, assim denominados.
 
 Art. 18. (REVOGADO)
 
-§ 1º
 Os atuais Assessores Jurídicos, com exercício na Assistência Judiciária do
 Estado e na Superintendência do Sistema Penitenciário de Pernambuco, titulares
 de cargos efetivos, que contem com mais de dez anos de exercício na função e
@@ -8625,14 +8645,12 @@ estabelecidas no parágrafo único do art. 134 da Constituição da República.
 
 § 1º (REVOGADO)
 
-§ 2º
 Os ocupantes de cargos finais da carreira de Assessor Jurídico do Estado terão
 acesso à metade das vagas dos cargos iniciais da carreira de Defensor Público,
 na forma que a lei estabelecer.
 
 § 2º (REVOGADO)
 
-§ 3º
 Fica assegurado aos Assessores Jurídicos adicional de representação, já
 conferido a membros da categoria, até que se implemente o regime jurídico
 único, nos termos do art. 24 ao Ato das Disposições Transitórias da
@@ -8832,7 +8850,6 @@ Art. 29.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 30. A
 ampliação dos benefícios garantidos no Capítulo da Seguridade Social far-se-á
 conforme o estabelecido em plano a ser elaborado pelo Poder Executivo, no prazo
 de seis meses.
@@ -8946,7 +8963,6 @@ requisitos legais.
 
 II - (REVOGADO)
 
-Art. 36. Os
 atuais ocupantes dos cargos efetivos de que tratam as leis nºs 6.797, de 4 de
 dezembro de 1974, e 7.411, de 8 de julho de 1977, serão obrigatoriamente
 aproveitados em cargos correspondentes, de igual símbolo de vencimentos e
@@ -8991,7 +9007,6 @@ Art. 38.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 39. As escolas
 estaduais e municipais terão o prazo máximo de cinco anos, a contar da data da
 promulgação da Constituição do Estado, para oferecerem jornada escolar diária
 com, no mínimo, quatro horas de duração.
@@ -9025,7 +9040,6 @@ Art. 42.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 43. A partir
 da data da promulgação da Constituição do Estado nenhuma taxa ou emolumento
 poderá ser exigido pela expedição da primeira via do documento de identificação
 civil.
@@ -9074,7 +9088,6 @@ Art. 47.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 48. Enquanto a
 legislação estadual e a municipal não fixarem normas específicas, obedecer-se-á
 aos níveis de decibéis adotados na legislação federal para controle da poluição
 sonora.
@@ -9255,7 +9268,6 @@ de noventa dias a contar da data da promulgação da Constituição.
 
 § 2º (REVOGADO)
 
-Art. 58. O Hotel
 Monte Sinai, propriedade de Estado, na cidade de Garanhuns, terá destinação
 exclusiva para fins turísticos, culturais ou educacionais.
 
@@ -9264,7 +9276,6 @@ Art. 58.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Parágrafo
 único. Para o cumprimento do disposto no *caput,* o
 Poder Executivo adotará as providências necessárias para a transferência do 9º
 Batalhão da Polícia Militar para instalações próprias necessárias ao seu
@@ -9312,7 +9323,6 @@ Art. 62.
 pelo art. 6º da Emenda
 Constitucional n˚ 16, de 4 de junho de 1999.)
 
-Art. 63.
 A Revisão constitucional será realizada noventa dias após a Revisão da
 Constituição da República, pelo voto da maioria absoluta da Assembléia
 Legislativa deste Estado.
@@ -9386,25 +9396,31 @@ Constitucional n° 67, de 18 de dezembro de 2025.)
 Art. 66. Fica
 extinto, a partir de 2033, o imposto previsto no inciso II do art. 112,
 da Constituição do Estado de
+Pernambuco.
 
 Art. 67. Os
 saldos credores relativos ao imposto previsto no inciso II do art. 112,
 da Constituição do Estado de
 Pernambuco, existentes ao final de 2032, serão aproveitados pelos
+contribuintes na forma deste artigo e nos termos de lei complementar federal.
 
 § 1º O disposto
 neste artigo alcança os saldos credores cujos aproveitamento ou ressarcimento
 sejam admitidos pela legislação em vigor em 31 de dezembro de 2032 e que tenham
+sido homologados pela Fazenda Estadual, observadas as seguintes diretrizes:
 
 I - apresentado
 o pedido de homologação, a Fazenda Estadual deverá se pronunciar no prazo
+estabelecido na lei complementar federal a que se refere o caput;
 
 II - na
 ausência de resposta ao pedido de homologação no prazo a que se refere o inciso
 I deste parágrafo, os respectivos saldos credores serão considerados
+homologados.
 
 § 2º Aplica-se
 o disposto neste artigo também aos créditos reconhecidos após o prazo previsto
+no caput.
 
 § 3º O saldo
 dos créditos homologados será informado pela Fazenda Estadual ao Comitê Gestor
@@ -9421,15 +9437,18 @@ pelo art. 2° da Emenda
 Constitucional n° 68, de 18 de dezembro de 2025.)
 
 II - em 240
+(duzentos e quarenta) parcelas mensais, iguais e sucessivas, nos demais casos.
 
 § 4º A partir
 de 2033, os saldos credores serão atualizados pelo IPCA ou por outro índice que
+venha a substituí-lo.
 
 Art. 68. Até
 que lei complementar federal regule o disposto no art. 155, § 1º, III, da
 Constituição da República, o imposto de que trata o inciso I do art. 112
 da Constituição do Estado de
 Pernambuco, incidente nas hipóteses de que trata o referido
+dispositivo competirá:
 
 I - se o doador
 tiver domicílio ou residência no exterior: (Acrescido
@@ -9443,10 +9462,12 @@ Constitucional n° 68, de 18 de dezembro de 2025.)
 
 b) se o
 donatário tiver domicílio ou residir no exterior, ao Estado de Pernambuco
+relativamente a bens imóveis e respectivos direitos que nele se encontrar;
 
 II -
 relativamente aos bens do de cujus, ainda que situados no exterior, ao Estado
 onde era domiciliado, ou, se domiciliado ou residente no exterior, onde tiver
+domicílio o sucessor ou legatário, ou ao Distrito Federal.
 
 RECIFE, 5 DE OUTUBRO
 DE 1989.
