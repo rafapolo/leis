@@ -1166,7 +1166,7 @@ XVI - é vedada a acumulação remunerada de cargos públicos, exceto, quando ho
 
 a) a de dois cargos de professor;
 
-b) [redação anterior não preservada na fonte]
+b) a de um cargo de professor com outro de qualquer natureza; [__](https://www2.camara.leg.br/legin/fed/emecon/2025/emendaconstitucional-138-19-dezembro-2025-798508-publicacaooriginal-177473-pl.html)
 
 c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas; [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=427152&PalavrasDestaque=)
 
