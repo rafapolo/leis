@@ -234,6 +234,14 @@ Art. 41. Cabe ao Estado assegurar o registro e o atendimento às demandas da pop
 
 **Da Reserva de Vagas em Concursos Públicos e Processos Seletivos Simplificados**
 
+Art. 41-A. É obrigatória a reserva de percentual das vagas oferecidas às pessoas pretas e pardas, indígenas e quilombolas, nos seguintes certames:
+
+I - concursos públicos para provimento de cargos efetivos e empregos públicos no âmbito da administração pública estadual direta, das autarquias, das fundações públicas, das empresas públicas e das sociedades de economia mista, de que trata a [Lei nº 14.538, de 14 de dezembro de 2011](https://legis.alepe.pe.gov.br/?lo145382011);
+
+II - nos processos seletivos simplificados para o recrutamento de pessoal nas hipóteses de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público, de que trata a [Lei nº 14.547, de 21 de dezembro de 2011](https://legis.alepe.pe.gov.br/?lo145472011).
+
+Parágrafo único. O percentual de vagas a serem oferecidas nos certames a que se refere este artigo serão disciplinadas nas leis específicas que tratam de concurso público e processos seletivos simplificados, respectivamente, [Lei nº 14.538, de 2011](https://legis.alepe.pe.gov.br/?lo145382011) e [Lei nº 14.547, de 2011](https://legis.alepe.pe.gov.br/?lo145472011).
+
 **TÍTULO III**
 
 **DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
