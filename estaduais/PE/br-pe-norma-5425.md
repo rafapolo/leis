@@ -348,7 +348,7 @@ VII - (REVOGADO)
 
 VIII - outros recursos eventuais ou permanentes oriundos de fontes públicas ou privadas, inclusive aqueles advindos de contribuição voluntária por parte dos servidores do Estado, os quais serão destinados à reestruturação física do Hospital dos Servidores do Estado - HSE.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Não integram a base de cálculo da contribuição mensal de que trata o inciso I do caput, o adicional de férias de que trata o inciso XVII do art. 7º da Constituição Federal, bem como aqueles referentes a períodos anteriores à data de adesão do beneficiário ao SASSEPE.
 
 § 1º-A. Para fins de determinação da base de cálculo da contribuição mensal referida no inciso I, considerar-se-á como remuneração o conceito definido na alínea “a” do § 2º do art. 1º da [Lei Complementar nº 13, de 30 de janeiro 1995](https://legis.alepe.pe.gov.br/?lc131995), bem como as gratificações a título de incentivo, produtividade ou condição de exercício, excluído o adicional de férias previsto no inciso XVII do art. 7º da Constituição Federal, o vale-refeição e a diária, sendo ainda considerado, para essa finalidade, a incidência sobre a remuneração de mais de um vínculo funcional, nas hipóteses de acumulação legal de mais de um cargo público. (Acrescdo pelo art. 4° da [Lei Complementar 570, de 23 de dezembro de 2025](https://legis.alepe.pe.gov.br/?lc570).)
 

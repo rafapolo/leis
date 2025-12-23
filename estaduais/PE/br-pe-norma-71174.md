@@ -238,9 +238,9 @@ Art. 6º Ao servidor público da administração direta e indireta do Estado no 
 
 Art. 7º Os servidores e empregados públicos da União, dos Estados, dos Municípios e do Distrito Federal, cedidos para o exercício do cargo de Secretário de Estado e Cargo de Direção e Assessoramento Superior-1 (DAS-1), que permanecerem com a remuneração do órgão, empresa ou entidade de origem, poderão optar por receber verbas indenizatórias correspondentes, respectivamente, a 80% (oitenta por cento) do valor do subsídio ou da verba de representação dos cargos a serem ocupados.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Aplicam-se as disposições do _caput_ também ao servidor ou empregado público pertencente ao quadro permanente do próprio órgão ou entidade, quando nomeado para o exercício do cargo de Secretário de Estado ou de Cargo de Direção e Assessoramento Superior - 1 (DAS-1), hipótese em que poderá optar pelo recebimento da verba indenizatória prevista neste artigo, observados os mesmos percentuais e condições.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Fica autorizado o pagamento adicional de 1/3 (um terço) do valor da verba indenizatória de que tratam o _caput_ e o § 1º, quando da concessão do abono de férias, bem como a percepção, adicionalmente, quando do pagamento da gratificação natalina, no mesmo valor e sem prejuízo da parcela ordinária do mês de referência.
 
 Art. 8º Ficam criados, no âmbito da Procuradoria Geral do Estado, 6 (seis) cargos em comissão de Coordenador de Procuradoria e 1 (um) cargo em comissão de Procurador-Chefe Adjunto, a serem remunerados pela gratificação de representação do cargo de Procurador do Estado de símbolo PE-I e PE-II, respectivamente, privativos de Procuradores do Estado, ativos ou inativos, cujas sínteses das atribuições e respectivas alocações serão definidas em decreto.
 
