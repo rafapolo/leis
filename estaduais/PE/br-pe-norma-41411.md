@@ -84,11 +84,13 @@ Art. 10. Consideram-se obrigações de pequeno valor, cujo pagamento independe d
 
 § 2º É vedada a expedição de precatório complementar ou suplementar de valor pago através de RPV, bem como o fracionamento do valor da execução, para pagamento em parte por RPV e em parte mediante expedição de precatório.
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. As obrigações definidas como de pequeno valor serão pagas no prazo de 2 (dois) meses, contados da data de recebimento, na Procuradoria Geral do Estado, do ofício requisitório expedido pela autoridade judiciária competente.
 
 § 1º A requisição de que trata o _caput_ será expedida após o regular processo de execução definitiva e trânsito em julgado de eventual ação de embargos do devedor, ressalvada a hipótese de pagamento da parte incontroversa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A Procuradoria Geral do Estado manifestar-se-á acerca da regularidade das requisições e elaborará a lista das obrigações de pequeno valor devidas pelo Estado e suas entidades autárquicas e fundações públicas, cuja representação seja atribuída à Procuradoria Geral do Estado, observados os princípios da igualdade e da impessoalidade, encaminhando-a à Câmara de Programação Financeira, ou órgão correlato, para autorizar a liberação dos recursos solicitados, no prazo fixado no _caput_.
+
+§ 3º (REVOGADO)
 
 **Seção V**
 
