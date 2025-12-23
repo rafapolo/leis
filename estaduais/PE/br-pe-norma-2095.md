@@ -230,11 +230,23 @@ I - cumprimento do estágio probatório;
 
 II - cumprimento do interstício mínimo de 1 (um) ano de exercício efetivo na referência ocupada;
 
-III - [redação anterior não preservada na fonte]
+III - participação, como docente ou discente, em cursos, na respectiva área de atuação e nas áreas correlacionadas às atividades da ARPE, com no mínimo 60 (sessenta) horas-aula anuais, considerado o somatório das horas-aula referentes às duas formas de participação;
 
-Art. 24 [redação anterior não preservada na fonte]
+IV - obtenção de resultado satisfatório na avaliação de desempenho funcional de que trata o inciso II do art. 21.
 
-§ 1º [redação anterior não preservada na fonte]
+1º As áreas dos cursos consideradas para efeito do disposto no inciso III do caput serão definidas em decreto.
+
+§ 2º Os Especialistas em Regulação ocupantes de cargos comissionados com simbologia DAS, DAS-1 a DAS-5 ou de Funções Gratificadas de Direção e Assessoramento com simbologia FDA, FDA-1 a FDA-3 serão, para fins de progressão, dispensados do cumprimento do requisito exigido no inciso III, na seguinte proporção:
+
+I - a cada 4 (quatro) meses de investidura, por exercício, serão dispensadas 20 (vinte) horas-aula;
+
+II - a cada 8 (oito) meses de investidura, por exercício, serão dispensadas 40 (quarenta) horas-aula;
+
+III - a cada 12 (doze) meses de investidura, por exercício, serão dispensadas 60 (sessenta) horas-aula.
+
+Art. 24. O quantitativo para progressão será em número equivalente ao total de Especialistas em Regulação habilitados.
+
+§ 1º Serão habilitados à progressão os servidores que tenham obtido resultado satisfatório na avaliação de desempenho funcional de que trata o inciso II do art. 21 e atendido aos requisitos.
 
 § 2º Serão progredidos os servidores que obtiverem as melhores classificações na avaliação de desempenho, da maior para a menor nota, observado o disposto no _caput_.
 
@@ -252,7 +264,21 @@ IV - maior prole.
 
 Art. 27. A progressão da referência 8 (oito) para a referência 9 (nove) do cargo de Analista de Regulação de Serviços Públicos Delegados fica condicionada à conclusão de curso de pós-graduação na respectiva área de atuação, nos prazos e áreas definidos em Decreto.
 
-Art. 28 [redação anterior não preservada na fonte]
+Art. 28. Fica instituída, no âmbito da Agência de Regulação de Pernambuco - ARPE, Comissão Administrativa Permanente de Avaliação e Acompanhamento do Plano de Cargos, Carreiras e Vencimentos - CAP para os servidores do cargo de que trata esta Lei Complementar, a qual compete:
+
+I - zelar pelo cumprimento das diretrizes do Plano de Cargos, Carreiras e Vencimentos (PCCV) e de outras legislações pertinentes;
+
+II - acompanhar a implantação do PCCV e o desenvolvimento dos servidores na carreira de que trata esta Lei Complementar;
+
+III - deliberar sobre eventuais recursos e/ou requerimentos dos servidores relacionados ao PCCV, no prazo de até 30 (trinta) dias úteis.
+
+§ 1º A Comissão de que trata o caput terá composição paritária e caráter permanente, e seus membros serão indicados por portaria do dirigente máximo do órgão, para mandato de 2 (dois) anos, podendo ser reconduzidos, uma única vez, por igual período.
+
+§ 2º Para composição da CAP, serão designados, preferencialmente, representantes das áreas jurídicas e de recursos humanos do órgão, bem como representantes dos servidores indicados pela entidade de classe a que pertençam, num total de até 8 (oito) membros, somados os titulares e os suplentes.
+
+§ 3º Os membros, titulares e suplentes, da Comissão mencionada neste artigo não farão jus a qualquer remuneração adicional por esta participação.
+
+§ 4º Em caso de substituição de algum membro, o substituto deverá atuar pelo período remanescente do mandato do antecessor.
 
 **CAPÍTULO III**
 
