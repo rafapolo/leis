@@ -46438,6 +46438,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 
 3
 
+Instituto Crescer (IC)
+
 19.827, de 2026
 
 **
