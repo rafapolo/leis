@@ -21540,6 +21540,8 @@ Associação Brasileira de Incentivo ao Esporte e Cultura de Santa Catarina (ABI
 
 1238
 
+Associação dos Técnicos Agrícolas de Santa Catarina (ATASC)
+
 6.685, de 1985; 19.790, de 2026
 
 1239
