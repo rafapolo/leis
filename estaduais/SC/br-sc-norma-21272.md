@@ -13330,6 +13330,8 @@ Associação Caritativa Casa Mãe de Deus
 
 173
 
+Stabile Associação Parkinson Sul
+
 19.894, de 2026
 
 174
