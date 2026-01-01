@@ -7734,6 +7734,8 @@ Associação de Apoio ao Direito à Saúde Natural (Apoiar)
 
 18
 
+Federação Interestilos Catarinense de Karatê (FICK)
+
 19.893, de 2026
 
 19
