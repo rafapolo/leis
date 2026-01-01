@@ -7280,6 +7280,8 @@ Olakunde: Associação Educacional de Formação Intercultural Cidadã
 
 365
 
+Associação Catarinense dos Parentes, Amigos e Portadores de Epidermólise Bolhosa (ACPAPEB)
+
 19.841, de 2026
 
 366
