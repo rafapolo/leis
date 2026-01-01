@@ -22684,6 +22684,8 @@ LEIS
 
 11
 
+Associação Cultural de Gravatal
+
 19.784, de 2026
 
 **GUABIRUBA**
