@@ -31384,6 +31384,8 @@ Associação de Handebol Lages (HANDLAGES)
 
 150
 
+Associação Cultural Matakiterani
+
 19.814, de 2026
 
 151
