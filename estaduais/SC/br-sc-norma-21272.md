@@ -21602,6 +21602,8 @@ Federação de Montanhismo e Escalada do Estado de Santa Catarina (FEMESC)
 
 1244
 
+Grupo Escoteiro Continente
+
 19.872, de 2026
 
 1245
