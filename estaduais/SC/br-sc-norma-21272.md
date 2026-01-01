@@ -13302,6 +13302,8 @@ Associação Beneficente Parceiros da Vida - SC
 
 172
 
+Associação Caritativa Casa Mãe de Deus
+
 19.850, de 2026
 
 173
