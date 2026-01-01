@@ -13342,6 +13342,8 @@ Stabile Associação Parkinson Sul
 
 174
 
+Centro Educacional Pequeno Milagre
+
 19.906, de 2026
 
 **CUNHA PORÃ**
