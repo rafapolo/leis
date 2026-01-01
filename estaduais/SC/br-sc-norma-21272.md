@@ -21498,6 +21498,8 @@ Associação Science Hub
 
 1233
 
+Associação do Bairro de Sambaqui (ABS)
+
 19.713, de 2026
 
 1234
