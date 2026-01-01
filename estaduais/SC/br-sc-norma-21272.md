@@ -35248,6 +35248,8 @@ Associação Palhoça de Karatê
 
 131
 
+Rede Feminina de Combate ao Câncer de Palhoça
+
 19.861, de 2026
 
 132
