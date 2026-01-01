@@ -40164,6 +40164,8 @@ Associação Educacional e Assistencial Bethânia - Comunidade Bethânia
 
 21
 
+SJB Rugby Clube
+
 19.826, de 2026
 
 **
