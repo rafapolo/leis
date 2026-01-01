@@ -30430,6 +30430,8 @@ Instituto Bike Ação e Cultura
 
 347
 
+Grupo Escoteiro Pirabeiraba
+
 19.873, de 2026
 
 348
