@@ -30480,6 +30480,8 @@ Grupo Escoteiro Pirabeiraba
 
 348
 
+ONG Com Fé Pela Vida
+
 19.911, de 2026
 
 349
