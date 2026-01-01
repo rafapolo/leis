@@ -21708,6 +21708,8 @@ Associação Assistência Social Educacional Projeto Acreditar Ingleses (AASEPAI
 
 1250
 
+Associação Cultural Bloco Espartano
+
 20.040, de 2026
 
 1251
