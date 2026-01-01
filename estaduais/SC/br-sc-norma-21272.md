@@ -7258,6 +7258,8 @@ Associação Criança em Primeiro Lugar (ACPL)
 
 364
 
+Olakunde: Associação Educacional de Formação Intercultural Cidadã
+
 19.701, de 2026
 
 365
