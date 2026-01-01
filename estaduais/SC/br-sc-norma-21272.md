@@ -44064,6 +44064,8 @@ Associação Recreativa e Esportiva Everton Rodrigues de Bastos [
 
 35
 
+Associação Miranda de Artes Marciais (AMAM)
+
 20.014, de 2026
 
 **
