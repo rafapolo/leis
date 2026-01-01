@@ -7336,6 +7336,8 @@ Associação de Pais e Professores da Escola de Educação Básica Bruno Hoeltge
 
 370
 
+Associação de Moradores da Rua Coronel Feddersen e Transversais (AMOCELF)
+
 20.041, de 2026
 
 **BOCAINA DO SUL**
