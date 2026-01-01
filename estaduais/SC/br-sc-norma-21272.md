@@ -44144,6 +44144,8 @@ LEIS
 
 30
 
+Clube Caça e Tiro Frederico Donner
+
 19.834, de 2026
 
 **
