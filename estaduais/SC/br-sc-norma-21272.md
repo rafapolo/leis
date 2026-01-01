@@ -11250,6 +11250,8 @@ Rotary Club de Chapecó São Cristóvão
 
 131
 
+Associação Amigos da Orquestra Sinfônica de Chapecó (AAOSC)
+
 20.037, de 2026
 
 132
