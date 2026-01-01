@@ -44240,6 +44240,8 @@ Associação dos Clubes de Caça e Tiro e Associações Esportivas e Culturais d
 
 29
 
+S.L.M.B. Superliga de Mountain Bike
+
 19.921, de 2026
 
 **
