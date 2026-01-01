@@ -43184,6 +43184,8 @@ Grupo Folclórico Freude Der Schmetterlinge e Volkstanzgruppe Aus Seara
 
 9
 
+Associação Esportiva e Recreativa Estrela
+
 20.061, de 2026
 
 **
