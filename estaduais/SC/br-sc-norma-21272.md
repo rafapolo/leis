@@ -4238,6 +4238,8 @@ Núcleo de Apoio à Vida de Balneário Camboriú (NAVIBALC)
 
 87
 
+Associação dos Pacientes Renais BC (APARBC)
+
 19.787, de 2026
 
 88
