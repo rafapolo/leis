@@ -12240,6 +12240,8 @@ Associação Lux de Cultura e Arte
 
 15
 
+Instituto Catarina Brasilis
+
 19.714, de 2026
 
 **CRICIÚMA**
