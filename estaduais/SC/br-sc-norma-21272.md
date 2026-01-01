@@ -21650,6 +21650,8 @@ Associação Pedal da Grande Florianópolis
 
 1246
 
+Instituto Taffarel Lopes
+
 19.984, de 2026
 
 1247
