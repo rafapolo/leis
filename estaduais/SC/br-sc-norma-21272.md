@@ -11894,6 +11894,8 @@ Associação Concordiense de Futsal Feminino (ACOFF)
 
 97
 
+União Municipal das Associações de Moradores de Concórdia (UMAMC)
+
 19.848, de 2026
 
 98
