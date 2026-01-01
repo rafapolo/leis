@@ -3464,6 +3464,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE) de Arroio Trinta
 
 5
 
+Grupo Escoteiro Guardiões do Arroio - 174/SC
+
 19.821, de 2026
 
 **ASCURRA**
