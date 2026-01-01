@@ -41670,6 +41670,8 @@ DS Team Associação Sócio-Esportiva
 
 216
 
+Associação Rede Feminina de Combate ao Câncer de São José do Estado de Santa Catarina
+
 19.767, de 2026
 
 217
