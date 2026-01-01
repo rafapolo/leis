@@ -11320,6 +11320,8 @@ Associação de Aposentados e Pensionistas de Cocal do Sul
 
 19
 
+Associação Empresarial de Cocal do Sul (AECS)
+
 19.886, de 2026
 
 **CONCÓRDIA**
