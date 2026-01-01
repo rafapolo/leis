@@ -12154,6 +12154,8 @@ Grupo Escoteiro Molina
 
 26
 
+Associação de Pais e Amigos dos Autistas de Correia Pinto - AMA Wagner Pessoa
+
 19.815, de 2026
 
 **CORUPÁ**
