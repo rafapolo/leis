@@ -26658,6 +26658,8 @@ Dinâmica Associação de Esporte, Cultura, Lazer e Social
 
 44
 
+Instituto Dago de Desenvolvimento Esportivo
+
 19.995, de 2026
 
 **ITAPIRANGA**
