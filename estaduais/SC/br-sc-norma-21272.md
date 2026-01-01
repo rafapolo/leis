@@ -9020,6 +9020,8 @@ Centro de Excelência UNI G.R.
 
 31
 
+Associação Proteção Amor Integral (PAI)
+
 19.990, de 2026
 
 **CAMPO ALEGRE**
