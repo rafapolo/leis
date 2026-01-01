@@ -22518,6 +22518,8 @@ Federação Catarinense de Corrida de Aventura
 
 41
 
+Associação Vida Inclusiva (AVI)
+
 19.879, de 2026
 
 **GOVERNADOR CELSO RAMOS**
