@@ -36756,6 +36756,8 @@ Associação Cultural, Esportiva e Recreativa Tiradentes (ACERT)
 
 44
 
+Associação de Catadores e Recicladores de Desenvolvimento Eco Sustentável (ACREDES)
+
 19.812, de 2026
 
 **POUSO REDONDO**
