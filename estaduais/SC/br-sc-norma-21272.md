@@ -42270,6 +42270,8 @@ Associação Protetora dos Animais de São Lourenço do Oeste - FÊNIX ([Redaç�
 
 27
 
+Associação São Lourenço Futsal Feminino
+
 20.007, de 2026
 
 28
