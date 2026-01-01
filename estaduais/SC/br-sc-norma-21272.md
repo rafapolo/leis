@@ -21788,6 +21788,8 @@ Associação Forquilhinhense de Apoio aos Autistas (AFAA)
 
 18
 
+Associação Caminho do Amanhã (C.D.A.)
+
 19.896, de 2026
 
 19
