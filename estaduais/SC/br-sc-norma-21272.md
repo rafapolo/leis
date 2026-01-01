@@ -36032,6 +36032,8 @@ Associação Assistencial, Beneficente e Cultural dos Pescadores Artesanais do M
 
 19
 
+Câmara de Dirigentes Lojistas de Penha - CDL
+
 20.036, de 2026
 
 **PERITIBA**
