@@ -11202,6 +11202,8 @@ Associação Escola de Vencedores
 
 127
 
+Centro de Tradições Gaúchas Sangue de Farrapos SC
+
 19.980, de 2026
 
 128
