@@ -13276,6 +13276,8 @@ Clube de Caça e Pesca Alberto Scheidt
 
 171
 
+Associação Beneficente Parceiros da Vida - SC
+
 19.751, de 2026
 
 172
