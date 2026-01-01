@@ -37240,6 +37240,8 @@ Associação 20 Falar de Jesus
 
 28
 
+Associação dos Bombeiros Comunitários de Quilombo
+
 19.758, de 2026
 
 **RANCHO QUEIMADO**
