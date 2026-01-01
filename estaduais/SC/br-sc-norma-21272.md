@@ -21716,6 +21716,8 @@ Associação Cultural Bloco Espartano
 
 1251
 
+Associação de Movimento Esportivo Cultural (AMEC)
+
 20.057, de 2026
 
 1252
