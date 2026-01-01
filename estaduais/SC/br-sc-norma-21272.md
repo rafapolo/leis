@@ -3346,6 +3346,8 @@ Clube de Caça e Tiro Combate
 
 76
 
+Associação Araranguaense de Natação (A.A.N.)
+
 19.899, de 2026
 
 77
