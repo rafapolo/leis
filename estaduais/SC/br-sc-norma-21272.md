@@ -30400,6 +30400,8 @@ Instituto Hombridade (IH)
 
 345
 
+Associação de Ginástica Rítmica Desportiva de Joinville (AGRDJ)
+
 19.844, de 2026
 
 346
