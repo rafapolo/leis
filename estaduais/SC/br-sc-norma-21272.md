@@ -21722,6 +21722,8 @@ Associação de Movimento Esportivo Cultural (AMEC)
 
 1252
 
+Grupo Escoteiro do Ar Hercílio Luz (GEAHL)
+
 20.064, de 2026
 
 **FORMOSA DO SUL**
