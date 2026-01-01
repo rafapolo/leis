@@ -3340,6 +3340,8 @@ Associação de Apoio às Atividades Equestres (ASAPATE)
 
 75
 
+Clube de Caça e Tiro Combate
+
 19.888, de 2026
 
 76
