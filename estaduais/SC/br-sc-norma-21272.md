@@ -31494,6 +31494,8 @@ Associação Lageana de Futsal (ALF)
 
 152
 
+Associação Musical Facsol
+
 19.913, de 2026
 
 **LAGUNA**
