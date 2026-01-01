@@ -31486,6 +31486,8 @@ Associação Cultural Matakiterani
 
 151
 
+Associação Lageana de Futsal (ALF)
+
 19.910, de 2026
 
 152
