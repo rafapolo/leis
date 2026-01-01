@@ -10274,6 +10274,8 @@ Associação Rede Feminina de Combate ao Câncer do Capivari de Baixo - SC
 
 19
 
+Associação dos Clubes de Mães de Capivari de Baixo
+
 19.885, de 2026
 
 20
