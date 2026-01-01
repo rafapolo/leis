@@ -21642,6 +21642,8 @@ Grupo Escoteiro Continente
 
 1245
 
+Associação Pedal da Grande Florianópolis
+
 19.979, de 2026
 
 1246
