@@ -28034,6 +28034,8 @@ Sociedade Esportiva João Pessoa
 
 85
 
+Sociedade Cultural, Esportiva e Recreativa Aliança
+
 19.914, de 2026
 
 86
