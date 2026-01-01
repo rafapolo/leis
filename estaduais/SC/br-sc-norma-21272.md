@@ -11162,6 +11162,8 @@ Associação das Câmaras Municipais do Oeste de Santa Catarina (ACAMOSC)
 
 126
 
+Associação Escola de Vencedores
+
 19.832, de 2026
 
 127
