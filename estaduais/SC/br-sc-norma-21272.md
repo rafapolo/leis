@@ -24358,6 +24358,8 @@ Associação Nova Geração Futsal
 
 34
 
+Centro Cultural, Educacional e Assistencial Ile AxeIjoba Ode Erin-Reino de Osoossi (ARO)
+
 19.854, de 2026
 
 **IOMERÊ**
