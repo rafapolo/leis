@@ -33918,6 +33918,8 @@ Associação Neotrentina do Turismo (NEOTUR)
 
 24
 
+Associação Neotrentina de Taekwondo
+
 19.702, de 2026
 
 **NOVA VENEZA**
