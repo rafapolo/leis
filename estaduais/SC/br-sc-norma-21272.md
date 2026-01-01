@@ -41770,6 +41770,8 @@ Associação Rede Feminina de Combate ao Câncer de São José do Estado de Sant
 
 217
 
+Ação Social de Barreiros
+
 19.864, de 2026
 
 218
