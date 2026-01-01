@@ -23366,6 +23366,8 @@ Grupo Repartir
 
 20
 
+Associação das Voluntárias do Hospital Doutor Waldomiro Colautti
+
 14.313, de 2008;
 
 19.876, de 2026
