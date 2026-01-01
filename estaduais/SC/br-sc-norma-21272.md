@@ -27910,6 +27910,8 @@ Federação da União das Culturas Afro-Brasileiras (FUCA)
 
 84
 
+Sociedade Esportiva João Pessoa
+
 19.750, de 2026
 
 85
