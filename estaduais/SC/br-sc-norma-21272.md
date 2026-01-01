@@ -10356,6 +10356,8 @@ Sociedade Corpo de Bombeiros Comunitário Intermunicipal de Catanduvas, Jaborá 
 
 6
 
+Sindicato Rural de Catanduvas, Jaborá, Vargem Bonita (SC)
+
 20.031, de 2026
 
 **CAXAMBU DO SUL**
