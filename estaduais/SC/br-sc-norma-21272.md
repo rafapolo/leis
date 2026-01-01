@@ -27028,6 +27028,8 @@ Associação de Pais Atípicos de Ituporanga SC
 
 40
 
+Associação Recreativa Esportiva Assistencial Ituporanga (AREAI)
+
 19.877, de 2026
 
 **JABORÁ**
