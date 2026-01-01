@@ -26342,6 +26342,8 @@ Clube Esportivo Sab Vôlei Santa Catarina
 
 211
 
+Instituto - Inclusivo Social de Esportes Radicais (ISER)
+
 19.919, de 2026
 
 212
