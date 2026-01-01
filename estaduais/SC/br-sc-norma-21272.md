@@ -21518,6 +21518,8 @@ Associação Folclórica Boi de Mamão do Pantanal
 
 1235
 
+Academia de Medicina do Estado de Santa Catarina (ACAMESC)
+
 19.770, de 2026
 
 1236
