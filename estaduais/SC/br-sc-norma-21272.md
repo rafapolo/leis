@@ -21568,6 +21568,8 @@ Associação Desportiva Saca Essa (ADESE)
 
 1241
 
+Instituto de Formação Popular Caeté
+
 19.830, de 2026
 
 1242
