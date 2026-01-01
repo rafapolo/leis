@@ -33800,6 +33800,8 @@ Grupo Escoteiro do Mar Navegantes
 
 32
 
+Grupo Escoteiro Plácido Marcondes 141/SC
+
 19.859, de 2026
 
 **NOVA ERECHIM**
