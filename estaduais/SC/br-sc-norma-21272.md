@@ -40192,6 +40192,8 @@ Associação Rede ao Mar
 
 53
 
+Associação Craques da Ilha
+
 20.021, de 2026
 
 **
