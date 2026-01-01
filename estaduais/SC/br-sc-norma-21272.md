@@ -3612,6 +3612,8 @@ Associação de Moradores Tríplice Aliança Esportiva Cultural e Recreativa, Ed
 
 9
 
+Associação Campeiras do Litoral Balneário Arroio do Silva
+
 19.711, de 2026
 
 **BALNEÁRIO BARRA DO SUL**
