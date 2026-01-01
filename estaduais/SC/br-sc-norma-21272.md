@@ -26368,6 +26368,8 @@ Associação Cultural de Maestros do Estado de Santa Catarina (AMMESC)
 
 214
 
+Instituto Educar e Preservar (IEP)
+
 19.986, de 2026
 
 **ITAPEMA**
