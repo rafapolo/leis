@@ -11930,6 +11930,8 @@ União Municipal das Associações de Moradores de Concórdia (UMAMC)
 
 98
 
+Associação de Moradores Bairro das Nações
+
 19.916, de 2026
 
 **CORONEL FREITAS**
