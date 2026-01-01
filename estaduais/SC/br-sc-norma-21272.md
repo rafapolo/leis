@@ -30420,6 +30420,8 @@ Associação de Ginástica Rítmica Desportiva de Joinville (AGRDJ)
 
 346
 
+Instituto Bike Ação e Cultura
+
 19.869, de 2026
 
 347
