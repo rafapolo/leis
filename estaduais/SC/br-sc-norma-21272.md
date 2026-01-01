@@ -40386,6 +40386,8 @@ Associação de Produtores de Maçã e Pera de Santa Catarina
 
 25
 
+Grupo de Arte e Cultura Raízes do Tempo
+
 19.808, de 2026
 
 26
