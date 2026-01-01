@@ -2408,6 +2408,8 @@ Art. 235.Será concedida licença à Servidora gestante por 120 (cento e vinte) 
 
 § 6º No caso de rescém-nascido com deficiência visual, auditiva, mental, motora ou que sofra de má-formação congênita, o período da licença-maternidade estabelecido no _caput_ deste artigo será prorrogado por mais 120 (cento e vinte) dias, mediante necessidade fundamentada em laudo clínico pelo médico assistente.
 
+**Art. 236** Pelo nascimento ou adoção de filho, o servidor terá direito à licença-paternidade de 20 (vinte) dias consecutivos, mediante apresentação de documento oficial comprobatório do nascimento ou termo oficial de adoção ou guarda. **__**
+
 **Redação anterior,** dada pela LC 263/06
 
 **Art. 236** Pelo nascimento ou adoção de filho, o servidor terá direito à licença-paternidade de 05 (cinco) dias consecutivos.

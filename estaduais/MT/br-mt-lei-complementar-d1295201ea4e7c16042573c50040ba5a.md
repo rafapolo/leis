@@ -114,7 +114,7 @@ Parágrafo único A Fundação poderá receber doações, legados, auxílios e c
 
 **Art. 9º** São órgãos da Fundação o Conselho Curador e a Presidência.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único O Conselho Curador é o órgão superior consultivo e a Presidência, o órgão executivo. **__**
 
 **Redação original.**
 
@@ -160,6 +160,8 @@ VI - 2 (dois) membros de livre escolha do Governador do Estado.
 
 § 3º A função de Membro do Conselho Curador não será remunerada.
 
+§ 4º O mandato dos membros do Conselho Curador será de 2 (dois) anos, podendo ser renovado pelo mesmo período. **__**
+
 **Seção III**
 
 **Da Presidência**
@@ -167,6 +169,8 @@ VI - 2 (dois) membros de livre escolha do Governador do Estado.
 **Subseção I**
 
 **Dos órgãos da Presidência**
+
+**Art. 11** A Presidência da Fundação, órgão executivo, será integrada pelo: **__**
 
 1 - Gabinete da Presidência;
 
@@ -235,6 +239,8 @@ III - executar tarefas relacionadas com seu campo de atividades, determinadas pe
 **Subseção V**
 
 **Disposições Gerais**
+
+**Art. 15** _(revogado)_ **__**
 
 **Redação Original.**
 
