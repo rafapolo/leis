@@ -21794,6 +21794,8 @@ Associação Caminho do Amanhã (C.D.A.)
 
 19
 
+Associação de Pais e Professores do Centro de Educação Infantil Sonho Mágico (C.D.A.)
+
 19.898, de 2026
 
 **FRAIBURGO**
