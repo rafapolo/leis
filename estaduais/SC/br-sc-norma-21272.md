@@ -24176,6 +24176,8 @@ Associação Alternativa de Apoio à Cannabis Medicinal (AAACMB)
 
 50
 
+Associação Atlética Cultural Juventus
+
 19.902, de 2026
 
 **IMBUIA**
