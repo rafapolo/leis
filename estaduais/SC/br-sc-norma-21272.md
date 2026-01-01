@@ -26204,6 +26204,8 @@ Grupo Escoteiro Dom Bosco - 185/SC
 
 208
 
+Grupo de Estudos e Apoio à Adoção de Itajaí - Laços Encontrados
+
 19.709, de 2026
 
 209
