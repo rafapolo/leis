@@ -22100,6 +22100,8 @@ Associação de Dança de Garopaba (ADAG)
 
 27
 
+Associação Protetora dos Animais de Garopaba (APAG)
+
 19.791, de 2026
 
 **GARUVA**
