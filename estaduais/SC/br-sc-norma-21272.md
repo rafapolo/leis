@@ -2650,6 +2650,8 @@ Associação Coral Poesis
 
 9
 
+Associação Catarinense de Defesa da Vida (ACADEVI)
+
 20.023, de 2026
 
 **APIÚNA**
