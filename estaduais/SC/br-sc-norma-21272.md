@@ -42950,6 +42950,8 @@ Instituto Parceiro Anjo
 
 85
 
+Associação Cultural e Desportiva de Capoeira de São Miguel do Oeste/SC (CAPOESMO)
+
 20.056, de 2026
 
 **
