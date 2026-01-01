@@ -21556,6 +21556,8 @@ Associação dos Técnicos Agrícolas de Santa Catarina (ATASC)
 
 1239
 
+Associação Catarinense de Esportes Acessíveis (ACESA)
+
 19.825, de 2026
 
 1240
