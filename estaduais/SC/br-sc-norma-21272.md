@@ -26360,6 +26360,8 @@ Associação Itajaí Pró Vôlei
 
 213
 
+Associação Cultural de Maestros do Estado de Santa Catarina (AMMESC)
+
 19.981, de 2026
 
 214
