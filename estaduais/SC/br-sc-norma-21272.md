@@ -21488,6 +21488,8 @@ Ações para Preservação dos Recursos Naturais e Desenvolvimento Econômico Ra
 
 1232
 
+Associação Science Hub
+
 19.703, de 2026
 
 1233
