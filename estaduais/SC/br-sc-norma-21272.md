@@ -2564,6 +2564,8 @@ Associação Beneficente Frei Rogério
 
 8
 
+Associação dos Pais e Amigos dos Autistas de Anita Garibaldi (TEAMA)
+
 19.809, de 2026
 
 **ANITÁPOLIS**
