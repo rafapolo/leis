@@ -10288,6 +10288,8 @@ Associação dos Clubes de Mães de Capivari de Baixo
 
 20
 
+Associação de Amparo aos Necessitados de Capivari de Baixo (ASANC)
+
 19.895, de 2026
 
 **CATANDUVAS**
