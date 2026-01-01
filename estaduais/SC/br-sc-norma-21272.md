@@ -36218,6 +36218,8 @@ Associazone Bellunesi Nel Mondo Famiglia di Pinhalzinho-SC
 
 19
 
+Associação Coral Pinhalzinho
+
 20.034, de 2026
 
 **PINHEIRO PRETO**
