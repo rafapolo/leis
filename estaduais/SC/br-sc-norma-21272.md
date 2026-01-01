@@ -8284,6 +8284,8 @@ Associação Brusquense de Ginástica Rítmica
 
 86
 
+Lions Clube de Brusque Berço da Fiação
+
 19.707, de 2026
 
 87
