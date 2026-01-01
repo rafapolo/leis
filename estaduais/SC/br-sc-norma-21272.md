@@ -8994,6 +8994,8 @@ Associação Camboriúense de Jiu Jitsu
 
 30
 
+Centro de Excelência UNI G.R.
+
 19.881, de 2026
 
 31
