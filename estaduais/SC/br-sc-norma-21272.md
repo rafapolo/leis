@@ -3428,6 +3428,8 @@ Associação Rede Feminina de Combate ao Câncer de Armazém (RFCC).
 
 14
 
+Conselho Comunitário de Sertão dos Corrêas
+
 19.757, de 2026
 
 **ARROIO TRINTA**
