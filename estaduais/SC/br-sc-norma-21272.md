@@ -8770,6 +8770,8 @@ Sindicato dos Produtores Rurais de Caçador
 
 68
 
+Associação de Pais Pró Autistas
+
 20.038, de 2026
 
 **CAIBI**
