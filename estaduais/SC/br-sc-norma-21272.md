@@ -32466,6 +32466,8 @@ Sociedade Esportiva e Recreativa Faixa Azul
 
 12
 
+Associação dos Amigos Autistas de Luiz Alves (AMA Luiz Alves)
+
 20.030, de 2026
 
 **LUZERNA**
