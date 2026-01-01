@@ -35868,6 +35868,8 @@ Associação Piçarras e Penha Esporte Clube (APPEC)
 
 17
 
+Associação Beneficente Aconchego
+
 19.847, de 2026
 
 18
