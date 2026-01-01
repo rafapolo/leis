@@ -30526,6 +30526,8 @@ Instituto Somos do Bem (ISB)
 
 351
 
+Instituto de Intervenção por Imagem e Inovação – Instituto Sarar – São Rafael Arcanjo
+
 19.991, de 2026
 
 **JOSÉ BOITEUX**
