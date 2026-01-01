@@ -4648,6 +4648,8 @@ Associação de Capoeira CHAMAÊ Barra Velha
 
 24
 
+Associação Beneficente Pernas Solidárias Barra Velha
+
 19.994, de 2026
 
 **BELA VISTA DO TOLDO**
