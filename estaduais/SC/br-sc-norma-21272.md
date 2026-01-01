@@ -3328,6 +3328,8 @@ Casa do Oleiro
 
 73
 
+Associação de Vôlei do Vale do Araranguá (AVVA)
+
 19.884, de 2026
 
 74
