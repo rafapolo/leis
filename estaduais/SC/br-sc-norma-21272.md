@@ -36840,6 +36840,8 @@ Associação Anti-Álcool e Dependência Química de Apoio às Famílias do Extr
 
 7
 
+Associação dos Remanescentes de Quilombos de São Roque
+
 19.712, de 2026
 
 **PRESIDENTE CASTELO BRANCO**
