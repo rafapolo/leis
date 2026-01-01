@@ -3334,6 +3334,8 @@ Associação de Vôlei do Vale do Araranguá (AVVA)
 
 74
 
+Associação de Apoio às Atividades Equestres (ASAPATE)
+
 19.887, de 2026
 
 75
