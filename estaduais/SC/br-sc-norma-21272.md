@@ -8354,6 +8354,8 @@ Associação de Pais, Profissionais e Amigos dos Autistas de Brusque-SC e Regiã
 
 88
 
+Associação de Surdos de Brusque (ASBRU) [
+
 20.065, de 2026
 
 **CAÇADOR**
