@@ -37064,6 +37064,8 @@ LEIS
 
 17
 
+Grupo Escoteiro Guajapirá 75/SC
+
 19.865, de 2026
 
 **PRESIDENTE NEREU**
