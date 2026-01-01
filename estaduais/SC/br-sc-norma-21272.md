@@ -41868,6 +41868,8 @@ Ação Social de Barreiros
 
 218
 
+Associação Desportiva e Cultural Xadrez São José (ADCXSJ)
+
 19.985, de 2026
 
 219
