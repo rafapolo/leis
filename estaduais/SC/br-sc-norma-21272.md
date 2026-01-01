@@ -7728,6 +7728,8 @@ Centro de Reabilitação Luz e Vida (CLV)
 
 17
 
+Associação de Apoio ao Direito à Saúde Natural (Apoiar)
+
 19.891, de 2026
 
 18
