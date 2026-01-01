@@ -24784,6 +24784,8 @@ Associação Social Municipal de Irani (ASMI)
 
 6
 
+Associação Brasileira Cristã de Saúde (ASBRACS)
+
 19.851, de 2026
 
 **IRATI**
