@@ -26956,6 +26956,8 @@ Associação Caminho do Louvor
 
 39
 
+Associação de Pais Atípicos de Ituporanga SC
+
 19.768, de 2026
 
 40
