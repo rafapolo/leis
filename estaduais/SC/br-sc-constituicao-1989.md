@@ -1085,12 +1085,6 @@ III – notórios conhecimentos jurídicos, contábeis, econômicos e financeiro
 
 IV – mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
 
-§ 2º Os Conselheiros do Tribunal de Contas do Estado serão escolhidos:
-
-I – dois pelo Governador do Estado, com a aprovação da Assembleia Legislativa, sendo um alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal de Contas, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
-
-II – cinco pela Assembleia Legislativa.
-
 ADI STF 1566, de 1997 (incisos I e II do § 2º e § 3º, do art. 61). – procedente. DJ. 23.4.1999.
 
 § 2º Os Conselheiros do Tribunal de Contas do Estado serão escolhidos:
@@ -1098,8 +1092,6 @@ ADI STF 1566, de 1997 (incisos I e II do § 2º e § 3º, do art. 61). – proce
 I – três pelo Governador do Estado, com a aprovação da Assembleia Legislativa, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em listra tríplice pelo Plenário, segundo os critérios de antigüidade e merecimento;
 
 II – quatro pela Assembleia Legislativa. (Redação do § 2º, dada pela EC/17, de 1999).
-
-§ 3º Caberá a Assembleia Legislativa indicar Conselheiros para a primeira, segunda, quarta, sexta e sétima vagas e ao Poder Executivo para a terceira e quinta vagas.
 
 § 3º O processo de escolha de Conselheiro do Tribunal de Contas do Estado, obedecerá ao seguinte critério:
 
@@ -2742,7 +2734,7 @@ Orçamentária Anual (LOA) serão aprovadas no limite de 1% (um inteiro
 por cento) da receita corrente líquida prevista no projeto de lei
 encaminhado pelo Poder Executivo.
 
-§ 9° As emendas individuais de parlamentares ao projeto de Lei Orçamentária Anual (LOA) serão aprovadas no limite de 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente líquida prevista no projeto de lei encaminhado pelo Poder Executivo.
+§ 9º As emendas individuais de parlamentares ao projeto de Lei Orçamentária Anual (LOA) serão aprovadas no limite de 1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente líquida do exercício anterior ao do encaminhamento do projeto de lei pelo Poder Executivo, observado que a metade desse percentual será destinada a ações e serviços públicos de saúde.
 
 § 10. É
 obrigatória a execução orçamentária e financeira das programações a que
@@ -5911,6 +5903,8 @@ II – será devida parcela de complemento remuneratório ao integrante da carre
 Art. 59. A transição para o imposto de que trata o art. 132-A da Constituição do Estado observará o disposto nos arts. 125, 126, 127, 128, 129, 130, 131, 132 e 133 do Ato das Disposições Constitucionais Transitórias da Constituição da República e em lei complementar federal.
 
 Art. 60. O aproveitamento dos saldos credores existentes ao final de 2032 relativos ao imposto de que trata o art. 131 da Constituição do Estado observará o disposto nos arts. 134 e 135 do Ato das Disposições Constitucionais Transitórias da Constituição da República e em lei complementar federal.
+
+Art. 61. O disposto no § 9º do art. 120 e no § 7º do art. 120-C da Constituição do Estado não se aplica às emendas parlamentares impositivas da Lei Orçamentária Anual do exercício de 2026.
 
 Florianópolis, em 05 de outubro de 1989
 
