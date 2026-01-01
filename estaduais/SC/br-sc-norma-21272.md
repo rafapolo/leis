@@ -7288,6 +7288,8 @@ Associação Catarinense dos Parentes, Amigos e Portadores de Epidermólise Bolh
 
 366
 
+Instituto Movimento Orgânico (IMO)
+
 19.863, de 2026
 
 367
