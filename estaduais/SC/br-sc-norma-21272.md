@@ -8340,6 +8340,8 @@ Lions Clube de Brusque Berço da Fiação
 
 87
 
+Associação de Pais, Profissionais e Amigos dos Autistas de Brusque-SC e Região (AMA BRUSQUE)
+
 20.019, de 2026
 
 88
