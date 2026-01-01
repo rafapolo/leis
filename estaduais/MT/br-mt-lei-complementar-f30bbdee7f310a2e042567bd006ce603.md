@@ -788,6 +788,8 @@ Parágrafo único. No caso de férias proporcionais, o servidor perceberá uma r
 
 **__**
 
+**Art. 102-A** O Poder Executivo fica autorizado a instituir gratificação por eficiência e resultado, de natureza indenizatória, destinada aos servidores públicos civis e militares, a ser regulamentada por decreto, observadas as especificidades de cada órgão ou entidade e a disponibilidade orçamentária e financeira. **__**
+
 § 1º A gratificação de que trata este artigo não se incorpora à remuneração, ao subsídio ou a qualquer outra vantagem, para quaisquer efeitos legais ou previdenciários.
 
 § 2º O regulamento definirá os critérios objetivos, os mecanismos de avaliação e mensuração e demais condições para a concessão da gratificação.
@@ -929,6 +931,8 @@ Parágrafo único. As faltas injustificadas ao serviço retardarão a concessão
 **SEÇÃO VII**
 
 **Da Licença para Tratar de Interesses Particulares**
+
+**Art. 114** A pedido do servidor estável e sem prejuízo do serviço, poderá ser concedida licença para tratar de interesses particulares, sem remuneração, pelo prazo de até 02 (dois) anos consecutivos, admitida prorrogação. **__**
 
 **Redação original.**
 
