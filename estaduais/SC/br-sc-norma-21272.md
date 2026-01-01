@@ -43908,6 +43908,8 @@ Associação Comunitária do Jardim das Amendoeiras Loteamento I e II
 
 33
 
+Rede Feminina de Combate ao Câncer Tijuquense - RFCC Tijuquense [
+
 19.857, de 2026
 
 34
