@@ -39560,6 +39560,8 @@ Rede Feminina de Combate ao Câncer de São Carlos
 
 27
 
+Câmara de Dirigentes Lojistas – CDL de São Carlos
+
 19.705, de 2026
 
 **
