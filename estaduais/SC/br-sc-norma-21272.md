@@ -43428,6 +43428,8 @@ Associação Esportiva Juventude
 
 36
 
+Associação de Apoio e Desenvolvimento Integral da Pessoa com Deficiência (AADIPED)
+
 19.897, de 2026
 
 **SUL BRASIL**
