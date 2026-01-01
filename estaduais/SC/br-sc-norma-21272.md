@@ -23716,6 +23716,8 @@ Associação Desportiva Amigos do Sul (ADAS)
 
 43
 
+Associação Esportiva e Recreativa Caiçara
+
 19.905, de 2026
 
 **ILHOTA**
