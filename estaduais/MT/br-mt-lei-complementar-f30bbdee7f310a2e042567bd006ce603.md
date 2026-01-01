@@ -946,6 +946,8 @@ Parágrafo único. As faltas injustificadas ao serviço retardarão a concessão
 
 § 4º O requerente aguardará, em exercício no cargo, a publicação, no diário oficial, do ato decisório sobre a licença solicitada.
 
+§ 5º Não será concedida a licença de que trata este artigo ao servidor que responda sindicância administrativa ou processo administrativo disciplinar. **__**
+
 **SEÇÃO VIII**
 
 **De Licença para o Desempenho de Mandato Classista**
@@ -1114,6 +1116,8 @@ Parágrafo único O disposto neste artigo estende-se ao cônjuge ou companheiro,
 
 Parágrafo único Feita a conversão, os dias restantes até 182 (cento o oitenta a dois), não serão computados, arredondando-se para 01 (um) ano quando excederem deste número, para efeito de aposentadoria.
 
+**Art. 129** Além das ausências ao serviço previstas no art. 124 desta Lei Complementar, serão considerados como de efetivo exercício os afastamentos em virtude de: **__**
+
 **Redação original.**
 
 **Art. 129**. Além das ausências ao serviço previstas no artigo 125, serão considerados como de efetivo exercício os afastamentos em virtude de:
@@ -1240,6 +1244,8 @@ Parágrafo único Interrompida a prescrição, o prazo recomeçará a correr pel
 
 **Dos Deveres**
 
+**Art. 143** São deveres do servidor: **__**
+
 **Redação original.**
 
 Art. 143. São deveres do funcionário:
@@ -1260,7 +1266,7 @@ b) a expedição de certidões requeridas para defesa de direito ou esclarecimen
 
 c) as requisições para a defesa da fazenda pública.
 
-VI - [redação anterior não preservada na fonte]
+VI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração; **__**
 
 **Redação original.**
 
@@ -1276,13 +1282,13 @@ X - ser assíduo e pontual ao serviço;
 
 XI - tratar com urbanidade as pessoas;
 
-XII - [redação anterior não preservada na fonte]
+XII - representar contra ilegalidade, omissão ou abuso de Poder. **__**
 
 **Redação original.**
 
 XII - representar contra ilegalidade ou abuso de Poder.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único A representação de que trata o inciso XII será encaminhada pela via hierárquica e apreciada pela autoridade superior àquela contra a qual é formulada, assegurando-se ao representando ampla defesa. **__**
 
 **Redação original.**
 
@@ -1291,6 +1297,8 @@ Parágrafo único A representação do que trata o inciso XII, será encaminhada
 **CAPÍTULO II**
 
 **Das Proibições**
+
+**Art. 144** Ao servidor é proibido: **__**
 
 **Redação original.**
 
@@ -1304,7 +1312,7 @@ III - recusar fé a documentos públicos;
 
 IV - opor resistência injustificada ao andamento de documento e processo ou execução de serviço;
 
-V - [redação anterior não preservada na fonte]
+V - promover manifestação de apreço ou desapreço no recinto da repartição; **__**
 
 **Redação original.**
 
@@ -1312,7 +1320,7 @@ V - referir-se de modo depreciativo ou desrespeitoso, à autoridades públicas o
 
 VI - cometer a pessoa estranha à repartição, fora dos casos previstos em lei, o desempenho de atribuições que seja sua responsabilidade ou de seu subordinado;
 
-VII - [redação anterior não preservada na fonte]
+VII - coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político; **__**
 
 **Redação original.**
 
@@ -1326,7 +1334,7 @@ VIII - manter sob sua chefia imediata, cônjuge, companheiro ou parente até o s
 
 IX - valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública;
 
-X - [redação anterior não preservada na fonte]
+X - participar de gerência ou administração de sociedade privada, personificada ou não personificada, exercer atividade empresarial, exceto na qualidade de acionista, cotista ou comanditário; **__**
 
 **Redação original.**
 
@@ -1348,13 +1356,27 @@ XVII - cometer a outro servidor atribuições estranhas às do cargo que ocupa, 
 
 XVIII - exercer quaisquer atividades que sejam incompatíveis com o exercício do cargo ou função e com o horário de trabalho;
 
-XIX - [redação anterior não preservada na fonte]
+XIX - praticar ato de assédio sexual ou moral; **__**
 
 **Redação original** acrescentado pela LC [347/09](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/7f299af3cc35babb042575850072890f?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20347%2C).
 
 XIX - assediar sexualmente ou moralmente outro servidor público.
 
 XX - violar prerrogativas e direitos dos advogados no exercício de sua função. **__**
+
+XXI - recusar-se a atualizar seus dados cadastrais quando solicitado; **__**
+
+XXII - permitir, facilitar e/ou colaborar com a entrada de celulares, dispositivos eletrônicos, armas, drogas e bebidas alcoólicas nos estabelecimentos e unidades prisionais e socioeducativas; **__**
+
+XXIII - permitir, facilitar e/ou contribuir com qualquer tipo de comunicação do apenado/reeducando/menor em conflito com a lei com ambiente externo, sem a devida permissão; **__**
+
+XXIV - falsificar ou utilizar-se de atestado médico, certificados, diplomas e congêneres sabidamente falsos, em benefício próprio ou de outrem; **__**
+
+XXV - fraudar ou de qualquer forma concorrer dolosamente para fraudes em contrato administrativo, procedimento licitatório e/ou procedimento de aquisição de bens ou serviços; **__**
+
+XXVI - praticar, de forma dolosa, ato tipificado em lei como crime contra o patrimônio, crime doloso contra a vida, crime hediondo, tráfico ilícito de entorpecentes e drogas afins, tortura, terrorismo, crimes contra a liberdade sexual, ou qualquer outro crime cuja pena imposta seja superior a 4 (quatro) anos de reclusão, independentemente de os fatos estarem relacionados ao cargo ou à função pública; **__**
+
+XXVII - participar ou integrar associação ou organização criminosa. **__**
 
 § 1º A vedação de que trata o inciso X do _caput_ deste artigo não se aplica nos seguintes casos: **_(Renumerado de parágrafo único, para § 1º, com nova redação dada pela Lei Complementar_** [**_845/2026_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c09c8c980124c8903258e12005e079a?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20845%2C%20DE%209)**_)_**
 
@@ -1368,6 +1390,8 @@ III - participação em sociedade unipessoal, sociedade simples e/ou atuação c
 
 Parágrafo único A vedação de que trata o inciso X do _caput_ deste artigo não se aplica para atuação como microempreendedor individual, salvo quando ocupante de cargo em comissão ou função de confiança, e observada a legislação sobre conflito de interesses.
 
+§ 2º Para caracterização das hipóteses previstas nos incisos XXVI e XXVII deve haver condenação penal transitada em julgado. **__**
+
 **CAPÍTULO III**
 
 **Da Acumulação**
@@ -1378,11 +1402,19 @@ Parágrafo único A vedação de que trata o inciso X do _caput_ deste artigo n�
 
 § 2º A acumulação de cargos, ainda que lícita, fica condicionada à comprovoção da compatibilidade de horários.
 
+§ 3**º** Considera-se acumulação proibida a percepção de vencimento de cargo ou emprego público efetivo com proventos da inatividade, salvo quando os cargos de que decorram essas remunerações forem acumuláveis na atividade, cargos eletivos e cargos em comissão declarados em lei de livre nomeação e exoneração. **__**
+
 **Art. 146**. O servidor não poderá exercer mais de um cargo em comissão nem ser remunerado pela participação em órgão de deliberação coletiva.
+
+Parágrafo único O disposto neste artigo não se aplica à remuneração devida pela participação em conselhos de administração e fiscal das empresas públicas e sociedades de economia mista, suas subsidiárias e controladas, bem como quaisquer empresas ou entidades em que o Estado, direta ou indiretamente, detenha participação no capital social, observado o que, a respeito, dispuser legislação específica. **__**
+
+**Art. 147 O** servidor vinculado ao regime desta Lei Complementar, que acumular licitamente dois cargos efetivos, quando investido em cargo de provimento em comissão, ficará afastado de ambos os cargos efetivos, salvo na hipótese em que houver compatibilidade de horário e local com o exercício de um deles, declarada pelas autoridades máximas dos órgãos ou entidades envolvidos. **__**
 
 **Redação original.**
 
 **Art. 147**. O servidor vinculado ao regime desta lei, que acumular licitamente dois cargos de carreira, quando investido em cargo de provimento em comissão, ficará afastado de ambos os cargos efetivos recebendo a remuneração do cargo em comissão, facultando-lhe a opção pela remuneração.
+
+Parágrafo único. **_(Revogado) _**
 
 **Redação original.**
 
@@ -1404,15 +1436,21 @@ Parágrafo único. O afastamento previsto neste artigo ocorrerá apenas em rela�
 
 **Art. 150** A responsabilidade penal abrange os crimes e contravenções imputados ao servidor, nessa qualidade.
 
+**Art. 151** A responsabilidade civil-administrativa resulta de ato omissivo ou comissivo praticado no desempenho do cargo ou função. **__**
+
 **Redação original.**
 
 **Art. 151**. A resposabilidade administrativa resulta do ato omissivo ou comissivo praticado no desempenho de cargo ou função.
 
 **Art. 152**. As sanções civis penais e administrativas poderão cumular-se sendo independentes entre sí.
 
+**Art. 153** A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria. **__**
+
 **Redação original.**
 
 **Art. 153**. A responsabilidade civil ou administrativa do servidor será afastada no caso da absolvição criminal que negue a existência do fato ou de sua autoria.
+
+**Art. 153-A** Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública. **__**
 
 **CAPÍTULO V**
 
@@ -1420,7 +1458,7 @@ Parágrafo único. O afastamento previsto neste artigo ocorrerá apenas em rela�
 
 **Art. 154**. São penalidades disciplinares:
 
-I - [redação anterior não preservada na fonte]
+I - advertência; **__**
 
 **Redação original.**
 
@@ -1570,6 +1608,10 @@ Parágrafo único. Não poderá retornar ao serviço público estadual o servido
 
 **Art. 166**. Entende-se por inassiduidade habitual, a falta ao serviço sem causa justificada por 60 (sessenta) dias, interpoladamente, durante o período de 12 (doze) meses.
 
+Parágrafo único Para o fim do disposto no _caput_, a cada final de mês, as unidades de gestão de pessoas deverão efetuar a somatória de faltas dos servidores nos últimos 12 (doze) meses. **__**
+
+**Art. 167**. **_(Revogado) _**
+
 **Redação original.**
 
 **Art. 167**. O ato de imposição da penalidade mencionará sempre o fundamento legal e a causa da sanção disciplinar.
@@ -1606,6 +1648,8 @@ II - em 3 (três) anos, quanto à suspensão; **_(Nova redaçao dada pela Lei Co
 
 II - em 2 (dois) anos, quanto à representação e suspensão;
 
+III - em 2 (dois) anos, quanto à advertência. **__**
+
 § 1º O prazo de prescrição inicia-se na data de conhecimento do fato pela autoridade competente para instauração do procedimento disciplinar indicada no art. 170, §§ 3º e 4º, desta Lei Complementar. **_(Nova redaçao dada pela Lei Complementar_** [**_845/2026_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c09c8c980124c8903258e12005e079a?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20845%2C%20DE%209)**_)_**
 
 **Redação original.**
@@ -1632,6 +1676,12 @@ II - em 2 (dois) anos, quanto à representação e suspensão;
 
 § 5º Se decorrido o prazo legal para o disposto no parágrafo terceiro, sem a conclusão e o julgamento, recomeçará a correr o curso da prescrição.
 
+§ 6º A abertura de sindicância administrativa ou a instauração de processo disciplinar interrompe a prescrição. **__**
+
+§ 7º Interrompido o curso da prescrição, o prazo recomeçará a correr por inteiro a partir do dia em que cessar a interrupção. **__**
+
+§ 8º Considera-se cessada a interrupção do prazo prescricional: **__**
+
 I - quando publicada a decisão de que tratam os arts. 174-B, § 4º, e 194 desta Lei Complementar; ou
 
 II - no dia seguinte ao decurso do prazo estipulado para decisão final da autoridade julgadora.
@@ -1655,6 +1705,18 @@ II - no dia seguinte ao decurso do prazo estipulado para decisão final da autor
 **Redação original.**
 
 **Art. 170**. A autoridade que tiver ciência de irregularidade no serviço público é obrigada a promover a sua apuração imediata, mediante sindicância ou processo disciplinar, assegurado ao acusado ampla defesa.
+
+§ 1º A investigação preliminar sumária (IPS) é procedimento investigativo de caráter preparatório, não contraditório e não punitivo, que objetiva a coleta de informações para a análise acerca da existência dos elementos de autoria e de materialidade. **__**
+
+§ 2º A sindicância administrativa é o instrumento destinado a apurar responsabilidade de servidor por infração punível com as penalidades de advertência ou suspensão, praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido. **__**
+
+§ 3º São competentes para determinar a instauração dos procedimentos de sindicância administrativa e de processo administrativo disciplinar os Presidentes do Poder Legislativo e dos Tribunais Estaduais, o Procurador Geral da Justiça e o Defensor Público-Geral. **__**
+
+§ 4º No âmbito do Poder Executivo, são competentes para instaurar e julgar procedimentos disciplinares o Governador do Estado, os Secretários de Estado e os dirigentes superiores de autarquias e fundações, observada a competência concorrente da Controladoria-Geral do Estado e a competência para julgamento prevista no art. 168, I, desta Lei Complementar. **__**
+
+§ 5º A competência para a instauração e o julgamento dos procedimentos tratados neste artigo poderá ser delegada, vedada a subdelegação. **__**
+
+§ 6**º** A instauração e o trâmite dos procedimentos administrativos disciplinares deverão observar os seguintes critérios de priorização: **__**
 
 I - gravidade da conduta apurada;
 
@@ -1685,6 +1747,10 @@ II - aplicação de penalidade de advertência ou suspensão; (**_Nova redaçao 
 II - aplicação de penalidade de repreensão ou suspensão de até 30 (trinta) dias;
 
 III - instauração de processo dinciplinar.
+
+IV - proposição de solução consensual. **__**
+
+**Art. 172-A** Como medida cautelar e a fim de que o servidor não venha a influir na apuração da irregularidade, as autoridades tratadas no art. 168, I e II, desta Lei Complementar poderão ordenar o seu afastamento do exercício do cargo, pelo prazo de até 60 (sessenta) dias, sem prejuízo da remuneração. **__**
 
 § 1º O afastamento poderá ser prorrogado por igual prazo, findo o qual cessarão os seus efeitos, ainda que não concluído o processo.
 
@@ -1718,19 +1784,37 @@ III - instauração de processo dinciplinar.
 
 Parágrafo único O afastamento poderá ser prorrogado por igual prazo, findo o qual cassarão os seus efeitos, ainda que não concluído o processo.
 
+§ 2º Da investigação preliminar sumária não poderá resultar a aplicação de sanção. **__**
+
+§ 3 No curso da investigação preliminar sumária, os responsáveis pela condução do procedimento poderão requisitar documentos e esclarecimentos relacionados aos fatos em apuração, bem como solicitar a manifestação do investigado e de terceiros porventura envolvidos, para esclarecimentos. **__**
+
+§ 4º Os documentos produzidos no procedimento de investigação preliminar sumária passam a ter validade legal, devendo, obrigatoriamente, serem acostados aos respectivos autos de sindicância administrativa ou processo administrativo disciplinar. **__**
+
+§ 5º Finalizada a instrução procedimental necessária, havendo ou não enquadramento em hipótese infracional prevista em lei, a unidade de correição ou o servidor designado para o processamento da investigação preliminar sumária deverá elaborar fundamentado relatório, que apontará os fatos e tipificações, sugerindo: **__**
+
 I - a instauração de sindicância administrativa ou de processo administrativo disciplinar, caso os elementos colhidos denotem indícios da autoria e materialidade da infração apurada e apontem para a viabilidade da aplicação de penalidade administrativa;
 
 II - a proposição de solução consensual, se cabível, na forma do regulamento; ou
 
 III - o arquivamento do procedimento, caso os elementos instrutórios não sejam suficientes para indicação da autoria e da materialidade da transgressão objeto da apuração.
 
+§ 6º Observar-se-á o disposto no art. 32 da Lei Complementar nº 550, de 27 de novembro de 2014, sempre que o relatório de que trata o § 5º deste artigo sugerir a instauração de sindicância administrativa ou processo administrativo disciplinar, antes da manifestação conclusiva da autoridade de que trata o § 7º. **__**
+
+§ 7º O relatório de que trata o § 5º deste artigo deverá ser encaminhado a autoridade que determinou a instauração da investigação preliminar sumária, que poderá: **__**
+
 I - acolher as conclusões proferidas, determinando a adoção de medidas para seu cumprimento, ou
 
 II - justificar, de forma fundamentada, decisão contrária.
 
+§ 8º Caso o procedimento tenha sido instaurado pelo titular da unidade de correição, este último ficará encarregado de encaminhar o feito, com o relatório de que trata o § 5º deste artigo, à autoridade máxima do órgão ou entidade para providências mencionadas no § 7º**_.___**
+
 **CAPÍTULO II-A**
 
+**__**
+
 **DA SINDICÂNCIA ADMINISTRATIVA**
+
+**Art. 174-A** A sindicância administrativa será iniciada por determinação das autoridades competentes, observado o disposto no art. 168 e no art. 170 desta Lei Complementar. **__**
 
 § 1º O prazo para conclusão da sindicância não excederá 30 (trinta) dias, podendo ser prorrogado por igual período, a critério da autoridade superior, observado o disposto no § 5º do art. 179 desta Lei Complementar.
 
@@ -1748,7 +1832,11 @@ II - justificar, de forma fundamentada, decisão contrária.
 
 **CAPÍTULO II-B**
 
+**__**
+
 **DO RITO PROCEDIMENTAL SUMÁRIO**
+
+**Art. 174-B** Detectada a qualquer tempo a acumulação ilegal de cargos, empregos ou funções públicas, a autoridade a que se refere o art. 170 desta Lei Complementar notificará o servidor, por intermédio de sua chefia imediata, para apresentar opção no prazo improrrogável de 10 (dez) dias, contados da data da ciência e, na hipótese de omissão, adotará procedimento sumário para a sua apuração e regularização imediata, cujo processo administrativo disciplinar se desenvolverá nas seguintes fases: **__**
 
 I - instauração, com a publicação do ato que constituir a comissão, a ser composta por dois servidores estáveis, e simultaneamente indicar a autoria e a materialidade da transgressão objeto da apuração;
 
@@ -1772,6 +1860,10 @@ III - julgamento.
 
 § 8º O procedimento sumário rege-se pelas disposições deste artigo, observando-se, no que lhe for aplicável, subsidiariamente, as disposições dos Títulos IV e V desta Lei Complementar.
 
+**Art. 174-C** Na apuração de abandono de cargo ou inassiduidade habitual, também será adotado o procedimento sumário a que se refere o art. 174-B, observando-se especialmente que: **__**
+
+I - a indicação da materialidade dar-se-á: **__**
+
 a) na hipótese de abandono de cargo, pela indicação precisa do período de ausência intencional do servidor ao serviço superior a 30 (trinta) dias;
 
 b) no caso de inassiduidade habitual, pela indicação dos dias de falta ao serviço sem causa justificada, por período igual ou superior a 60 (sessenta) dias interpoladamente, durante o período de 12 (doze) meses;
@@ -1784,9 +1876,13 @@ II - após a apresentação da defesa, a comissão elaborará relatório conclus
 
 **Art. 175**. O processo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, ou que tenha relação mediata com, as atribuições do cargo que se encontre investido.
 
+§ 1º **_(Revogado) _**
+
 **Redação original.** acrescentado pela LC [85/01](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/06a77ee3d368af2604256a86006784b3?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%2085%2C%20).
 
 § 1º O servidor que responde a processo administrativo disciplinar nos termos do _caput_ deste artigo, até decisão final da autoridade competente e independentemente do que dispõe o artigo anterior, deverá ser remanejado para exercer as atribuições do cargo em que se encontra investido em ambiente de trabalho diverso daquele em que as exercia quando da instauração do referido processo, sem prejuízo da remuneração.
+
+§ 2º **_(Revogado) _**
 
 **Redação anterior.** dada pela LC [85/01](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/250a3b130089c1cc042572ed0051d0a1/06a77ee3d368af2604256a86006784b3?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%2085%2C%20).
 
@@ -1796,7 +1892,15 @@ II - após a apresentação da defesa, a comissão elaborará relatório conclus
 
 Parágrafo único. Para aplicação das penas previstas no artigo 170, ensejará a instauração do processo de que trata este artigo.
 
+§ 3º O ato instaurador do processo administrativo disciplinar conterá a exposição do fato a ser apurado, com todas as suas circunstâncias até então conhecidas, a qualificação do acusado, a classificação provisória da infração e o número do procedimento que lhe deu causa. **__**
+
+§ 4º O extrato do ato de instauração, que será publicado no diário oficial ou em veículo de comunicação interna, indicará somente o número do protocolo ou outro elemento identificador do expediente que noticiou o fato. **__**
+
+§ 5º Compete à Comissão Processante comunicar o início do feito ao setor jurídico e à unidade de gestão de pessoas do órgão de vinculação do servidor processado. **__**
+
 **Art. 176** _Vetado_.
+
+**Art. 176-A** O processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente, observado o disposto no art. 170, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do acusado. **__**
 
 § 1º A comissão processante terá como secretário servidor designado pelo seu presidente, podendo a indicação recair em um de seus membros.
 
@@ -1813,6 +1917,8 @@ III - qualquer subordinado ou superior hierárquico do denunciante ou do acusado
 **Redação original.**
 
 **Art. 177**. A comissão de inquérito exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário a elucidação do fato ou exigido pelo interesse da administração.
+
+Parágrafo único As reuniões e as audiências das comissões terão caráter reservado **__**
 
 **Art. 178**. O processo discipIinar se desenvolve nas seguintes fases:
 
@@ -1833,6 +1939,10 @@ III - julgamento.
 § 2º Sempre que necessário, a comissão dedicará tempo integral aos seus trabalhos, ficando seus membros dispensados do ponto, até a entrega do relatório final.
 
 § 3º As reuniões da comissão serão registradas em atas que deverão detalhar as deliberações adotadas.
+
+§ 4º O processo administrativo será iniciado pelo presidente da comissão dentro do prazo improrrogável de 10 (dez) dias, a contar da publicação da portaria que determinar sua instauração. **__**
+
+§ 5º No âmbito dos procedimentos disciplinares instaurados no Poder Executivo, caso extrapolado o prazo de que trata o _caput_, a comissão processante deverá encaminhar justificativa fundamentada, com a descrição dos fatos e razões que deram causa à extrapolação, à Controladoria-Geral do Estado para fins de monitoramento, acompanhamento e demais atribuições de correição inerentes ao órgão **__**
 
 **SEÇÃO I**
 
@@ -1864,6 +1974,8 @@ Parágrafo único. Na hipótese do relatório da sindicância concluir que a inf
 
 **Art. 182**. Na fase do inquérito, a comissão promoverá a tomada de depoimentos, acareações, investigações diligências cabíveis, objetivando a coleta de prova, recorrendo quando necessário, a técnicos e peritos, de modo a permitir a completa elucidação dos fatos.
 
+Parágrafo único No curso do processo, tomando a comissão processante conhecimento de novos fatos em desfavor do processado, deverá de imediato dar ciência à autoridade que determinou a instauração do procedimento administrativo disciplinar, para determinação das seguintes providências: **__**
+
 I - quando forem atribuídos novos fatos pertinentes ao processo, o acusado será notificado com cópia de portaria complementar, reabrindo-lhe prazo para produção de provas;
 
 II - se os novos fatos atribuídos não tiverem ligação com o processo, será designada outra comissão para apuração do fato.
@@ -1882,6 +1994,10 @@ II - se os novos fatos atribuídos não tiverem ligação com o processo, será 
 
 § 2º Será indeferido o pedido de prova pericial, quando a comprovação do fato independer, de conhecimento especial de perito.
 
+§ 3º A comissão processante notificará a defesa quanto às provas produzidas nos autos e acerca das deliberações e diligências processuais que possam interferir no resultado do processo, para fins de ciência dos atos procedimentais praticados, sem direito de impugnação, observado o disposto nos §§ 1º e 2º deste artigo. **__**
+
+**Art. 183-A** Instaurado o processo disciplinar e adotadas as medidas preparatórias, o presidente da comissão processante expedirá mandado de citação e intimação ao acusado, para fins de ciência acerca da abertura do procedimento e para apresentação de defesa prévia, no prazo de 10 (dez) dias, observadas as disposições do § 4º do art. 188 e dos arts. 190 e 191 desta Lei Complementar. **__**
+
 **Art. 184** As citações, intimações e notificações nos procedimentos disciplinares serão realizadas preferencialmente por meio eletrônico, sendo válidos os atos direcionados ao endereço eletrônico oficial do servidor, ao endereço pessoal constante no banco de dados da repartição ou a outro endereço eletrônico informado pelo servidor ou seu defensor à comissão processante. **_(Nova redaçao dada pela Lei Complementar nº_** [**_845/2026_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c09c8c980124c8903258e12005e079a?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20845%2C%20DE%209)**_)_**
 
 **Redação original.**
@@ -1894,11 +2010,19 @@ II - se os novos fatos atribuídos não tiverem ligação com o processo, será 
 
 Parágrafo único. Se a testemunha for servidor público, a expedição do mandado será imediatamente comunicado ao chefe da repartição onde serve, com indicação do dia e hora marcados para a inquirição.
 
+§ 2º A ausência de confirmação, em até 5 (cinco) dias, contados do recebimento da citação eletrônica, implicará a realização da citação: **__**
+
 I - pela chefia imediata, no âmbito da repartição;
 
 II - pelo membro da comissão, no endereço pessoal;
 
 III - por edital.
+
+§ 3º A citação por edital será admitida somente após esgotadas as tentativas pelos meios previstos no _caput_ e nos incisos I e II do § 2º deste artigo, circunstância que deverá ser devidamente registrada pela comissão processante. **__**
+
+§ 4º Presumem-se efetivadas a intimação e notificação realizadas nos termos do _caput_ deste artigo após o prazo de 05 (cinco) dias, contados da data de envio, independentemente de confirmação expressa de recebimento pelo servidor **__**
+
+**Art. 185** Os depoimentos serão prestados oralmente, de forma presencial ou por videoconferência, e serão gravados por registro audiovisual, sendo desnecessária sua redução a termo. **__**
 
 **Redação original.**
 
@@ -1907,6 +2031,8 @@ III - por edital.
 § 1º As testemunhas serão inquiridas separadamente.
 
 § 2º Na hipótese de depoimentos contraditórios ou que se infirmem, proceder-se-á a acareacão,entre os depoentes.
+
+§ 3º Se a testemunha for servidor público, a comissão deverá providenciar a comunicação da chefia imediata **__**
 
 **Art. 186**. Concluída a inquirição das tentemunhas a comissão promoverá o interrogatório do acusado, observados os procedimentos previstos nos artigos 184 e 185.
 
@@ -1924,7 +2050,7 @@ Parágrafo único. O incidente de sanidade mental será processado em auto apart
 
 Art. 188. Tipificada a Infração disciplinar será formulada a indicação do servidor com a especificação dos fatos a ele imputados a das respectivas provas.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O indiciado será intimado, por mandado expedido pelo presidente da comissão processante, que deverá ser acompanhado de cópia integral dos autos, para apresentar alegações finais, no prazo de 10 (dez) dias. **__**
 
 **Redação original.**
 
@@ -1934,15 +2060,21 @@ Art. 188. Tipificada a Infração disciplinar será formulada a indicação do s
 
 § 3º O prazo de defesa poderá ser prorrogado pelo dobro, para diligências indispensáveis.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º No caso de recusa do indiciado em apor o ciente na cópia da intimação, o prazo para defesa contar-se-á da data declarada, em termo próprio, pelo servidor responsável pelo ato, com a assinatura de duas testemunhas **__**
 
 **Redação original.**
 
 § 4º No caso de recusa do indiciado em opor o ciente na cópia da citação, o prazo para defesa contar-se-á da data declarada em termo próprio, pelo membro da comissão que fez a citação.
 
+**Art. 189** É dever do acusado manter a comissão processante atualizada sobre eventual mudança de endereço ou de meio de comunicação, sob pena de serem consideradas válidas as comunicações direcionadas aos endereços previamente informados. **__**
+
 **Redação original.**
 
 **Art. 189** O indiciado que mudar de residência fica obrigado a comunicar à Comissão o lugar onde poderá ser encontrado.
+
+Parágrafo único O processo administrativo disciplinar não será interrompido durante o período de férias ou afastamentos legais do acusado, sendo válidos todos os atos processuais praticados nesse período, independentemente de sua presença. **__**
+
+**Art. 190** Achando-se o indiciado em lugar incerto e não sabido, será citado por edital, publicado no Diário Oficial do Estado ou em jornal de grande circulação na localidade do último domicílio conhecido, para apresentar defesa, observado o previsto no art. 184 desta Lei Complementar. **__**
 
 **Redação original.**
 
@@ -1954,7 +2086,7 @@ Parágrafo único Na hipótese deste artigo, o prazo para defesa será de 15 (qu
 
 § 1º A revelia será declarada por termo nos autos do processo e devolverá o prazo para a defesa.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Para defender o indiciado revel, o presidente da comissão processante designará um servidor como defensor dativo, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado. **__**
 
 **Redação original.**
 
@@ -1964,17 +2096,21 @@ Parágrafo único Na hipótese deste artigo, o prazo para defesa será de 15 (qu
 
 § 1º O relatório será conclusivo quanto a inocência ou responsabilidade do servidor.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Reconhecida a responsabilidade do servidor, a comissão processante indicará o dispositivo legal ou regulamentar transgredido, bem como as circunstâncias agravantes ou atenuantes. **__**
 
 **Redação original.**
 
 § 2º O processo disciplinar, com o relatório da comissão, indicará o dispositivo legal ou regulamentar transgredido, bem como as circunstâncias agravantes ou atenuantes.
+
+**Art. 192-A** As sindicâncias e os processos administrativos disciplinares de servidores do Poder Executivo Estadual, após a emissão do relatório final por parte da comissão processante, serão encaminhados à Secretaria Adjunta de Corregedoria-Geral para exarar parecer quanto à legalidade do procedimento disciplinar. **__**
 
 **Art. 193**. O processo disciplinar, com o relatório da comissão, será remetido á autoridade que determinou a instauração, para julgamento.
 
 **SEÇÃO II**
 
 **Do Julgamento**
+
+**Art. 194** Após emissão do parecer de legalidade, a autoridade julgadora proferirá a sua decisão no prazo de 20 (vinte) dias, contados do recebimento do processo. **__**
 
 **Redação original.**
 
@@ -1984,11 +2120,15 @@ Parágrafo único Na hipótese deste artigo, o prazo para defesa será de 15 (qu
 
 § 2º Havendo mais de um indiciado e diversidade de sanções, o julgamento caberá a autoridade competente para a imposição da pena mais grave.
 
-§ 3º [redação anterior não preservada na fonte]
+§ 3º Se a penalidade prevista for de demissão, destituição de cargo em comissão, cassação de aposentadoria ou disponibilidade, o julgamento caberá às autoridades tratadas no inciso I do artigo 168 desta Lei Complementar. **__**
 
 **Redação original.**
 
 § 3º Se a penalidade prevista for de demissão, o julgamento caberá às autoridades de que trata o inciso l, do artigo 169.
+
+§ 4º Nos casos em que o julgamento e a aplicação da sanção forem de competência do Governador do Estado, nos moldes definidos no art. 168 e no art. 170 desta Lei Complementar, ainda que eventualmente delegada a competência de julgamento na forma do que dispõe o § 5º do art. 170, a decisão será proferida amparada em parecer exarado pela Procuradoria-Geral do Estado. **__**
+
+§ 5º Reconhecida pela comissão processante a inocência do servidor, a autoridade instauradora do processo determinará o seu arquivamento, salvo se flagrantemente contrário à prova dos autos. **__**
 
 **Art. 195**. O julgamento acatará o relatório da comissão, salvo quando contrário às provas dos autos.
 
@@ -2008,6 +2148,10 @@ Parágrafo único Quando o relatório da comissão contrariar as provas dos auto
 
 § 2º A autoridade julgadora que der causa à prescrição de que trata o artigo 169, parágrafo 2º, será responsabilizada na forma do Capitulo V, do Título V desta. Lei.
 
+§ 3º É possível o aproveitamento de prova produzida em processo declarado nulo para a instrução de novo processo disciplinar, desde que seja assegurado o contraditório e a ampla defesa, e que o vício que ensejou referida nulidade não recaia sobre a prova que se pretende aproveitar. **__**
+
+**Art. 197_(Revogado) _**
+
 **Redação original**
 
 **Art. 197**. Extinta a punibilidade peIa prescrição, a autoridade julgadora determinará o registro do fato nos assentamentos individuais do servidor.
@@ -2026,9 +2170,23 @@ II - aos membros da comissão e ao secretário, quando obrigados a se deslocarem
 
 **Seção II-A**
 
+**__**
+
 **Do Recurso**
 
+**Art. 200-A** No âmbito dos procedimentos disciplinares, assegura-se ao servidor o direito de recorrer em defesa do direito ou interesse legítimo, aplicando-se, para tanto, as disposições desta Seção. **__**
+
+**Art. 200-B** O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar, o encaminhará, em 10 (dez) dias, à autoridade superior para julgamento. **__**
+
+Parágrafo único Contra decisões tomadas originariamente pelo Governador do Estado, somente caberá pedido de reconsideração, que não poderá ser renovado, observando-se, no que couber, os demais regramentos previstos nesta Seção. **__**
+
+**Art. 200**\-**C** O prazo para interposição do recurso é de 30 (trinta) dias, a contar da publicação ou ciência pelo servidor da penalidade imposta. **__**
+
+**Art. 200-D** O recurso será recebido com efeito devolutivo. **__**
+
 Parágrafo único O recurso poderá ser admitido, com efeito suspensivo, para evitar possíveis lesões ao direito do recorrente ou para salvaguardar interesses superiores da Administração.
+
+**Art. 200-E O** recurso será decidido no prazo de 20 (vinte) dias. **__**
 
 Parágrafo único Nos recursos endereçados ao Governador do Estado, o prazo para decisão será iniciado após apreciação pela Procuradoria-Geral do Estado, contado a partir do recebimento dos autos pela autoridade julgadora.”
 
@@ -2036,17 +2194,21 @@ Parágrafo único Nos recursos endereçados ao Governador do Estado, o prazo par
 
 **Da Revisão do Processo**
 
+**Art. 201** Os procedimentos disciplinares poderão ser revistos, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada. **__**
+
 **Redação original.**
 
 **Art. 201**. O processo disciplinar poderá ser revisto, a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstanciais suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Em caso de falecimento, ausência ou desaparecimento do servidor, qualquer pessoa da família poderá requerer a revisão do processo. **__**
 
 **Redação original.**
 
 § 1º Em caso de falecimento, ausência, ou desaparecimento do servidor, qualquer pessoa poderá requerer a revisão do processo.
 
 § 2º No caso de incapacidade mental do servidor, a revisão será requerida pelo respectivo curador.
+
+§ 3º Para fins de admissibilidade, o pedido de revisão deverá ser apresentado com fundamento em uma das seguintes hipóteses: **__**
 
 I - decisão proferida contra expressa disposição legal;
 
@@ -2057,6 +2219,8 @@ III - decisão fundada em depoimentos, exames periciais, vistorias e documentos 
 IV - surgirem, após a decisão, provas de inocência do punido;
 
 V - circunstâncias posteriores que autorizem o abrandamento da pena.
+
+§ 4º Os pedidos que não se fundarem nas hipóteses previstas no § 3º deste artigo serão indeferidos liminarmente pela autoridade de que trata o art. 204 desta Lei Complementar. **__**
 
 **Art. 201-A** O direito à revisão dos procedimentos disciplinares se extingue em 2 (dois) anos, contados da publicação da última decisão proferida no respectivo processo. (**_Acrescentado pela Lei Complementar nº_** [**_845/2026_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/3c09c8c980124c8903258e12005e079a?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20845%2C%20DE%209)**_)_**
 
@@ -2079,6 +2243,8 @@ V - circunstâncias posteriores que autorizem o abrandamento da pena.
 **Redação original.**
 
 Parágrafo único. Recebida a petição, o dirigente do órgão ou entidade providenciará a constituição da comissão na forma prevista no art. 176, desta lei.
+
+§ 2º Na hipótese de autorizada a abertura do procedimento de revisão pela autoridade mencionada no _caput_, o processo será encaminhado ao Secretário Controlador-Geral do Estado, ou autoridade equivalente no Poder onde se originou o processo disciplinar, que providenciará a constituição da comissão de revisão na forma prevista no art. 176-A desta Lei complementar. **__**
 
 **Art. 205**. A revisão correrá em apenso ao processo originário.
 
