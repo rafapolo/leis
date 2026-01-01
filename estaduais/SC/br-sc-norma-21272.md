@@ -46396,6 +46396,8 @@ Associação Missão Vida Nova
 
 42
 
+Leo Clube de Xanxerê
+
 19.918, de 2026
 
 **
