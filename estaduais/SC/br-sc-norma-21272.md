@@ -31040,6 +31040,8 @@ Associação Prol Restauração Catedral Diocesana (APRORESC)
 
 95
 
+Centro de Direitos Humanos e Cidadania Irmã Jandira Bettoni
+
 11.890, de 2001
 
 19.811, de 2026
