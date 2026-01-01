@@ -4264,6 +4264,8 @@ Instituto de Amparo às Crianças com Câncer e Vulnerabilidade Social
 
 89
 
+Associação para Transformação Social (Astra Social)
+
 19.923, de 2026
 
 **BALNEÁRIO GAIVOTA**
