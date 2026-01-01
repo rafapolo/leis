@@ -21578,6 +21578,8 @@ Instituto de Formação Popular Caeté
 
 1242
 
+Instituto Catarinense de Inovação Social (ICIS)
+
 19.835, de 2026
 
 1243
