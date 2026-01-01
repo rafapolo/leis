@@ -5102,6 +5102,8 @@ Associação Paradesportiva de Biguaçu (APAB)
 
 57
 
+Associação Limeira Futebol Clube
+
 20.006, de 2026
 
 **BLUMENAU**
