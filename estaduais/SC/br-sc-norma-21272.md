@@ -21524,6 +21524,8 @@ Academia de Medicina do Estado de Santa Catarina (ACAMESC)
 
 1236
 
+AMOSERVI - Associação dos Moradores da Servidão Vicentina Custódia dos Santos
+
 19.772, de 2026
 
 1237
