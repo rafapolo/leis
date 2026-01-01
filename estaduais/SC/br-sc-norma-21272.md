@@ -35618,6 +35618,8 @@ Liga Atlética Vale do Mampituba
 
 9
 
+Associação dos Moradores das Praias Balneário Tapera, Porto do Sol e Sumaré II de Passo de Torres - SC
+
 19.779, de 2026
 
 **PASSOS MAIA**
