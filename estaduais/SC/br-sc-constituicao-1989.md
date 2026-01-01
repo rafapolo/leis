@@ -4615,7 +4615,6 @@ privados, destinados a manifestações artístico-culturais;
 V – preservação da identidade e da memória
 catarinense;
 
-VI – concessão de apoio administrativo, técnico e financeiro às entidades
 culturais municipais e privadas, em especial à Academia Catarinense de
 Letras e ao Instituto Histórico e Geográfico de Santa Catarina;
 
@@ -4640,6 +4639,8 @@ Catarinense, à Federação Catarinense de Teatro e ao Instituto Escola do
 Teatro Bolshoi no Brasil;.
 
 – concessão de apoio administrativo, técnico e financeiro às entidades culturais estaduais, municipais e privadas, em especial à Academia Catarinense de Letras, à Academia Catarinense de Letras e Artes, ao Instituto Histórico e Geográfico de Santa Catarina, à Orquestra Sinfônica de Santa Catarina, à Associação Cultural Cinemateca Catarinense, à Federação Catarinense de Teatro, ao Instituto Escola do Teatro Bolshoi no Brasil e à Associação Filarmônica Camerata Florianópolis;
+
+VI – concessão de apoio administrativo, técnico e financeiro às entidades culturais estaduais, municipais e privadas, em especial à Academia Catarinense de Letras, à Academia Catarinense de Letras e Artes, ao Instituto Histórico e Geográfico de Santa Catarina, à Orquestra Sinfônica de Santa Catarina, à Associação Cultural Cinemateca Catarinense, à Federação Catarinense de Teatro, ao Instituto Escola do Teatro Bolshoi no Brasil, à Associação Filarmônica Camerata Florianópolis, à Sociedade Cultura Artística (SCAR) e à Associação Dramático Musical Carlos Gomes;
 
 VII – concessão de incentivos, nos termos da lei, para a produção e difusão
 de bens e valores culturais, como forma de garantir a preservação das
