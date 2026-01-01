@@ -21506,6 +21506,8 @@ Associação do Bairro de Sambaqui (ABS)
 
 1234
 
+Associação Folclórica Boi de Mamão do Pantanal
+
 19.718, de 2026
 
 1235
