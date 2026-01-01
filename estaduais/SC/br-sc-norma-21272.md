@@ -28114,6 +28114,8 @@ Instituto Travessia
 
 87
 
+Associação Jaraguá Mais Saudável
+
 20.060, de 2026
 
 **JOAÇABA**
