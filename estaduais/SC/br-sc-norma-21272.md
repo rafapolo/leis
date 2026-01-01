@@ -30342,6 +30342,8 @@ Associação Acolher Jardim Paraíso
 
 343
 
+Instituto Krona
+
 19.771, de 2026
 
 344
