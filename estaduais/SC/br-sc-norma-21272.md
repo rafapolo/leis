@@ -34256,6 +34256,8 @@ Comitato das Associações Venetas de Santa Catarina (COMVESC)
 
 12
 
+Associação Cultural - Camerata Di Venezia
+
 20.066, de 2026
 
 **NOVO HORIZONTE**
