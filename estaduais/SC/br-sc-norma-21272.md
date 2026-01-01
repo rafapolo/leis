@@ -32668,6 +32668,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE)
 
 3
 
+Associação Maracajaense de Proteção aos Animais (Amanymal)
+
 19.754, de 2026
 
 **MARAVILHA**
