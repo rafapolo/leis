@@ -11242,6 +11242,8 @@ Associação Beneficente Amor Sem Fronteiras (ABAF)
 
 130
 
+Rotary Club de Chapecó São Cristóvão
+
 20.033, de 2026
 
 131
