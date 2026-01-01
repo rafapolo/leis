@@ -26266,6 +26266,8 @@ Grupo de Estudos e Apoio à Adoção de Itajaí - Laços Encontrados
 
 209
 
+Foro da Região Metropolitana da Foz do Rio Itajaí Açu
+
 19.839, de 2026
 
 210
