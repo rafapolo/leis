@@ -38522,6 +38522,8 @@ Clube de Mães Nossa Senhora das Graças
 
 2
 
+Associação de Pais e Amigos do Autista de Rio Rufino - AMA
+
 20.032, de 2026
 
 **RODEIO**
