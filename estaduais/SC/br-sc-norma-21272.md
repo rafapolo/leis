@@ -32116,6 +32116,8 @@ Centro de Tradição Gaúcha Serra do Rio do Rastro
 
 13
 
+Associação dos Aposentados, Pensionistas e Idosos do Município de Lauro Müller
+
 19.892, de 2026
 
 **
