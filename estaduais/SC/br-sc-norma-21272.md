@@ -2884,6 +2884,8 @@ Centro de Tradições Gaúchas Campeiros da Amizade
 
 30
 
+Organização do Voluntariado para Combate à Corrupção em Santa Catarina (OLHO VIVO)
+
 20.035, de 2026
 
 **ARARANGUÁ**
