@@ -9328,6 +9328,8 @@ LEIS
 
 25
 
+Instituto Humaniza
+
 19.817, de 2026
 
 **CANELINHA**
