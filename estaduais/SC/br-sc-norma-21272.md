@@ -40044,6 +40044,8 @@ SOS Bichos da Vila - Associação de Proteção e Defesa de Animais do Segundo D
 
 50
 
+Associação Beneficente São Chico (ABSC)
+
 19.860, de 2026
 
 51
