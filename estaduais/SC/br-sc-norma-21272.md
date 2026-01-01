@@ -26288,6 +26288,8 @@ Foro da Região Metropolitana da Foz do Rio Itajaí Açu
 
 210
 
+Clube Esportivo Sab Vôlei Santa Catarina
+
 19.868, de 2026
 
 211
