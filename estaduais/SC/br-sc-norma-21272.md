@@ -21688,6 +21688,8 @@ Instituto Cachorro Quente São Francisco de Assis
 
 1249
 
+Associação Assistência Social Educacional Projeto Acreditar Ingleses (AASEPAI)
+
 20.022, de 2026
 
 1250
