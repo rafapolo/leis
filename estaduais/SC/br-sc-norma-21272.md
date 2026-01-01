@@ -26650,6 +26650,8 @@ Instituto Desenvolvimento Social Esperança
 
 43
 
+Dinâmica Associação de Esporte, Cultura, Lazer e Social
+
 19.993, de 2026
 
 44
