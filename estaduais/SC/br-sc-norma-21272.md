@@ -4278,6 +4278,8 @@ Associação de Pais e Amigos dos Excepcionais (APAE) de Balneário Gaivota
 
 5
 
+Associação Cultural Cultura em Movimento
+
 19.710, de 2026
 
 **BALNEÁRIO PIÇARRAS**
