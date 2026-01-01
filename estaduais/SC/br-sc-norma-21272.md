@@ -2644,6 +2644,8 @@ Associação Esportiva Istepô
 
 8
 
+Associação Coral Poesis
+
 19.987, de 2026
 
 9
