@@ -42764,6 +42764,8 @@ Associação Rádio Cultura Comunitária FM de São Miguel do Oeste
 
 84
 
+Instituto Parceiro Anjo
+
 19.858, de 2026
 
 85
