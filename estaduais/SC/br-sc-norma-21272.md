@@ -28042,6 +28042,8 @@ Sociedade Cultural, Esportiva e Recreativa Aliança
 
 86
 
+Instituto Travessia
+
 19.917, de 2026
 
 87
