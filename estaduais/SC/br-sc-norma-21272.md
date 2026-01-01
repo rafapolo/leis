@@ -45258,6 +45258,8 @@ Associação Atlética Banco do Brasil (AABB)
 
 127
 
+Instituto Rota Sul de Ciência e Tecnologia
+
 19.900, de 2026
 
 128
