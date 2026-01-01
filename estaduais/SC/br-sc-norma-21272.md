@@ -42278,6 +42278,8 @@ Associação São Lourenço Futsal Feminino
 
 28
 
+Associação Athlético São Lourenço
+
 20.011, de 2026
 
 **
