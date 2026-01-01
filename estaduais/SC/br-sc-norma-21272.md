@@ -21532,6 +21532,8 @@ AMOSERVI - Associação dos Moradores da Servidão Vicentina Custódia dos Santo
 
 1237
 
+Associação Brasileira de Incentivo ao Esporte e Cultura de Santa Catarina (ABIESC)
+
 19.783, de 2026
 
 1238
