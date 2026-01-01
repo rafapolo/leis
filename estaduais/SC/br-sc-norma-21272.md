@@ -45276,6 +45276,8 @@ Instituto Rota Sul de Ciência e Tecnologia
 
 128
 
+Associação Conexão Comunitária
+
 19.908, de 2026
 
 **
