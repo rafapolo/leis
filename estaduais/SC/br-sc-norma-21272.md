@@ -7318,6 +7318,8 @@ Associação Capitão Caverna
 
 368
 
+APLAM - Associação de Praticantes de Lutas e Artes Marciais
+
 20.002, de 2026
 
 369
