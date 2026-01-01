@@ -11218,6 +11218,8 @@ Centro de Tradições Gaúchas Sangue de Farrapos SC
 
 128
 
+Aeroclube de Chapecó
+
 20.001, de 2026
 
 129
