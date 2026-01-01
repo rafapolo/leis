@@ -2404,6 +2404,8 @@ ALTO BELA VISTA
 
 1
 
+Associação Cultural de Alto Bela Vista
+
 19.704, de 2026
 
 **
@@ -7630,8 +7632,6 @@ Associação de Pais e Professores (APP) do Colégio Dom Joaquim
 
 5
 
-Fundação Médico Social Rural de Rio Fortuna (Troca de [município](https://leis.alesc.sc.gov.br/html/2021/18278_2021_lei.html#:~:text=9.531%2C%20de%201994-,3,-Funda%C3%A7%C3%A3o%20M%C3%A9dico%20Social))
-
 5.743, de 1980
 
 6
@@ -9411,8 +9411,6 @@ Casa da Criança
 1.116, de 1954
 
 4
-
-Associação de Assistência Social e Religiosa Pia União de Santo Antônio Pia União de Santo Antônio
 
 1.858, de 1958; 19.260, de 2025
 
@@ -41435,8 +41433,6 @@ Associação de Pais, Amigos e Pessoas com Deficiência, de Funcionários do Ban
 15.794, de 2012
 
 183
-
-Instituto Lions do Distrito LD-9
 
 15.798, de 2012
 
