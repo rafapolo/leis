@@ -30494,6 +30494,8 @@ ONG Com Fé Pela Vida
 
 349
 
+Associação Cultural e Educacional Novo Destino (ACEND)
+
 19.920, de 2026
 
 350
