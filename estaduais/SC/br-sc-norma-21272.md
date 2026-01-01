@@ -41652,6 +41652,8 @@ Associação Nova Esperança Esporte Lazer e Cultura (ANEELC)
 
 215
 
+DS Team Associação Sócio-Esportiva
+
 19.745, de 2026
 
 216
