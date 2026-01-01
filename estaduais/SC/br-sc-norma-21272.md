@@ -30510,6 +30510,8 @@ Associação Cultural e Educacional Novo Destino (ACEND)
 
 350
 
+Instituto Somos do Bem (ISB)
+
 19.983, de 2026
 
 351
