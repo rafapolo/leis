@@ -21658,6 +21658,8 @@ Instituto Taffarel Lopes
 
 1247
 
+Instituto Arvoredo de Basquetebol (IAB)
+
 19.988, de 2026
 
 1248
