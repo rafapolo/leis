@@ -4248,6 +4248,8 @@ Associação dos Pacientes Renais BC (APARBC)
 
 88
 
+Instituto de Amparo às Crianças com Câncer e Vulnerabilidade Social
+
 19.853, de 2026
 
 89
