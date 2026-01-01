@@ -35562,6 +35562,8 @@ Associação Lar Vó Madalena
 
 10
 
+Associação Apoiar
+
 19.819, de 2026
 
 **PARAÍSO**
