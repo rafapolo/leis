@@ -11230,6 +11230,8 @@ Aeroclube de Chapecó
 
 129
 
+Associação Beneficente Amor Sem Fronteiras (ABAF)
+
 20.020, de 2026
 
 130
