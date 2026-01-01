@@ -45332,6 +45332,8 @@ Associação Desportiva Atlântico Futsal (ADAF)
 
 17
 
+Rotary Club de Urubici
+
 19.792, de 2026
 
 **
