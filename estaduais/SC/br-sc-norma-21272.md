@@ -22490,6 +22490,8 @@ Associação Esportiva Recreativa Moleques da Bola
 
 40
 
+Federação Catarinense de Corrida de Aventura
+
 19.831, de 2026
 
 41
