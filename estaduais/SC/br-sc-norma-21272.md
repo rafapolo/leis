@@ -26348,6 +26348,8 @@ Instituto - Inclusivo Social de Esportes Radicais (ISER)
 
 212
 
+Associação Itajaí Pró Vôlei
+
 19.922, de 2026
 
 213
