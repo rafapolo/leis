@@ -11262,6 +11262,8 @@ Associação Amigos da Orquestra Sinfônica de Chapecó (AAOSC)
 
 132
 
+Associação Beneficente Recomeço
+
 20.067, de 2026
 
 **COCAL DO SUL**
