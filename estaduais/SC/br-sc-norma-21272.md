@@ -21586,6 +21586,8 @@ Instituto Catarinense de Inovação Social (ICIS)
 
 1243
 
+Federação de Montanhismo e Escalada do Estado de Santa Catarina (FEMESC)
+
 19.843, de 2026
 
 1244
