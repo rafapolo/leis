@@ -40178,6 +40178,8 @@ Instituto Transformar [Redação incluída pela Lei 19.912, de 2026](https://lei
 
 52
 
+Associação Rede ao Mar
+
 20.010, de 2026
 
 53
