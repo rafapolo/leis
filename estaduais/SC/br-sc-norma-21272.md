@@ -41958,6 +41958,8 @@ Instituto de Estratégias para a Saúde e Assistência (IESA)
 
 221
 
+Associação Desportiva e Cultural OSS
+
 20.062, de 2026
 
 **
