@@ -28290,6 +28290,8 @@ Associação dos Amigos dos Autistas - AMA Joaçaba
 
 56
 
+Associação Pró Tênis de Mesa
+
 19.807, de 2026
 
 **JOINVILLE**
