@@ -13926,6 +13926,8 @@ Grupo Esperança e Luz
 
 26
 
+Sindicato dos Trabalhadores Rurais Agricultores e Agricultoras Familiares de Descanso - SC
+
 19.780, de 2026
 
 **DIONÍSIO CERQUEIRA**
