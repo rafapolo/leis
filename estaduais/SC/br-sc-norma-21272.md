@@ -41898,6 +41898,8 @@ Associação Desportiva e Cultural Xadrez São José (ADCXSJ)
 
 219
 
+Associação Cultural Esportiva Cazuá (ACEC)
+
 20.003, de 2026
 
 220
