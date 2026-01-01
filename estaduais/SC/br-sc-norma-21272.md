@@ -31994,6 +31994,8 @@ Associação de Surf de Laguna (ASL)
 
 83
 
+Associação dos Amigos da Praça Nelson Moreira Netto
+
 19.904, de 2026
 
 **LAURENTINO**
