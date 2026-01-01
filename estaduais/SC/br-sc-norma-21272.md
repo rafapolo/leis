@@ -13770,6 +13770,8 @@ AEDA - Aliança Educacional Humanitária pelo Bem-Estar e Direitos dos Animais
 
 58
 
+Instituto Tecnológico de Empreendedorismo e Inovação Araucária
+
 19.793, de 2026
 
 **DESCANSO**
