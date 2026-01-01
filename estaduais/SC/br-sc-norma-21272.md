@@ -7744,6 +7744,8 @@ Federação Interestilos Catarinense de Karatê (FICK)
 
 19
 
+Associação Braçonortense de Bocha
+
 19.907, de 2026
 
 **BRAÇO DO TROMBUDO**
