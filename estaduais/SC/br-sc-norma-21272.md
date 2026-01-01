@@ -27404,6 +27404,8 @@ Associação de Tow-In de Jaguaruna (ATOW-INJ)
 
 15
 
+Associação de Moradores da Praia do Arroio Corrente de Jaguaruna - AMOR-PRA-JAGUA
+
 19.769, de 2026
 
 **JARAGUÁ DO SUL**
