@@ -5096,6 +5096,8 @@ Associação Escola de Esportes Pró-Foot
 
 56
 
+Associação Paradesportiva de Biguaçu (APAB)
+
 19.999, de 2026
 
 57
