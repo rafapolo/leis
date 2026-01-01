@@ -44,6 +44,12 @@
 
 § 2º Na hipótese do parágrafo anterior, o convênio definirá o regime de assistência à saúde, que deverá ser o desta lei complementar, vedada qualquer prestação ou benefício sem a correspondente contribuição, calculada com base em cálculo atuarial, não podendo ser inferior à contribuição dos servidores estaduais.
 
+§ 3º O convênio deverá prever o aporte financeiro do concedente ao convenente (MTSAÚDE). **__**
+
+§ 4º O Instituto poderá estender as operações de assistência à saúde, previstas no caput deste artigo, aos agentes públicos, na condição de segurado do Plano. **__**
+
+§ 5º Para fins do disposto no § 4º deste artigo, considera-se agentes públicos os residentes técnicos e os estagiários que possuam vínculo com o Poder Executivo Estadual. **__**
+
 § 6º O MTSAÚDE poderá participar, inclusive com custeio, de programas voltados à promoção da saúde e do bem-estar físico e mental dos servidores públicos e outros serviços prestados por meio de sua rede credenciada. **__**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/b979ab18684846a403256733004e6f15/d49046ad8afc770d03258dd2004c7b94?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20838%2C%20DE%206%20DE)
 
 **Art. 3º** As fontes de Custeio para concessão dos benefícios e serviços que integram o sistema serão proporcionadas pelas contribuições do segurado, dos dependentes, do segurado conveniado, do segurado facultativo e do agregado previstas nesta lei complementar. **__**
@@ -172,7 +178,7 @@ VI - para os tutelados e curatelados, quando não comprovarem ou renovarem as re
 
 **Art. 6º** Perde a condição de segurado do MATO GROSSO SAÚDE, aquele que, por qualquer forma, perder a condição de servidor público do Estado, exceto se houver manifestação do desejo de continuidade da assistência à saúde, no prazo de 30 (trinta) dias a contar da perda do vínculo funcional, pagando a contribuição integral referente a esta nova condição de segurado facultativo.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º Os valores das mensalidades do segurado facultativo e respectivos prazos de permanência poderão ser estabelecidos e alterados nos termos do regulamento. **__**
 
 **Redação original.**
 
@@ -282,7 +288,7 @@ I - NÍVEL DE DECISÃO COLEGIADA
 
 2\. Conselho Deliberativo.
 
-II - [redação anterior não preservada na fonte]
+II - NÍVEL DE DIREÇÃO SUPERIOR **__**
 
 1\. Gabinete da Presidência
 
@@ -292,17 +298,21 @@ II - NÍVEL DE DIREÇÃO SUPERIOR
 
 1\. Presidência
 
-III - [redação anterior não preservada na fonte]
+III - NÍVEL DE APOIO ESTRATÉGICO E ESPECIALIZADO **__**
 
 **Redação original.**
 
 III - NÍVEL DE ASSESSORAMENTO SUPERIOR
 
-IV - [redação anterior não preservada na fonte]
+IV - NÍVEL DE ASSESSORAMENTO SUPERIOR **__**
 
 **Redação original.**
 
 IV - NÍVEL DE EXECUÇÃO PROGRAMÁTICA
+
+V - NÍVEL DE ADMINISTRAÇÃO SISTÊMICA **__**
+
+VI - NÍVEL DE EXECUÇÃO PROGRAMÁTICA **__**
 
 § 1º Os órgãos de decisão colegiada, o Conselho Deliberativo e o Conselho Fiscal são compostos de acordo com o seguinte:
 
@@ -318,7 +328,7 @@ d) 01 (um) representante dos servidores militares que forem beneficiários do Ma
 
 e) 01 (um) representante dos servidores inativos que forem beneficiários do Mato Grosso Saúde.
 
-II - [redação anterior não preservada na fonte]
+II - O Conselho Fiscal será composto por 03 (três) membros titulares e 03 (três) membros suplentes, observado o seguinte: **__**
 
 a) 01 (um) Conselheiro titular e 01 (um) Conselheiro suplente, indicados pelo Governador do Estado;
 
@@ -338,9 +348,11 @@ c) 03 (três) Conselheiros titulares e 02 (dois) suplentes indicados pelos servi
 
 § 2º Em caso de empate nas votações, os Presidentes dos Conselhos emitirão os votos decisivos.
 
+§ 2º\-A Os membros titulares do Conselho Fiscal, bem como os suplentes quando em substituição, terão direito a percepção de jeton equivalente a DGA-9 por reunião em que participarem, não podendo exceder a 04 (quatro) reuniões anuais, conforme regulamento.**__**
+
 § 3º O Poder Executivo regulamentará, mediante Decreto, os procedimentos para indicação, nomeação e atribuição dos membros dos Conselhos Deliberativo e Fiscal do MATO GROSSO SAÚDE.
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º Desde que não acarrete aumento de despesas, fica autorizada a alteração da estrutura organizacional básica e suas respectivas competências por meio de Decreto. **__**
 
 **Redação original**
 
@@ -356,7 +368,7 @@ c) 03 (três) Conselheiros titulares e 02 (dois) suplentes indicados pelos servi
 
 **Art. 17** A receita do MATO GROSSO SAÚDE será constituída pelos seguintes recursos:
 
-I - [redação anterior não preservada na fonte]
+I - contribuições dos usuários de acordo com a faixa etária e o modelo de assistência escolhido, inclusive coparticipação e demais valores devidos; **__**
 
 **Redação original.**
 
@@ -378,7 +390,7 @@ VI - prêmios e outras rendas provenientes de seguros e serviços efetuados pelo
 
 VII - contribuições pela prestação de serviços a outras instituições, legalmente autorizadas;
 
-VIII - [redação anterior não preservada na fonte]
+VIII - juros e multas de pagamentos de quantias devidas ao Instituto; **__**
 
 **Redação original.**
 
@@ -390,6 +402,8 @@ X - rendas resultantes de locação de imóveis;
 
 XI - rendas resultantes de aplicações financeiras, inclusive dos fundos de reserva.;
 
+XII - aporte financeiro do concedente relativo a cada beneficiário titular inscrito no plano. **__**
+
 § 1º A contribuição mensal do Estado de Mato Grosso a que se refere o inciso III deste artigo, tem por finalidade cobrir déficit orçamentário do Mato Grosso Saúde, sempre que as receitas próprias forem insuficientes. **_(Acrescentado pela_** [**_LC 378/09_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/54874f18f4482c77842576950043578b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20378%2C%20DE)**_)_**
 
 § 2º A receita formadora da contribuição tratada no inciso III deste artigo será, proveniente da fonte de recursos do tesouro estadual, conforme previsão na Lei Orçamentária Anual – LOA. **_(Acrescentado pela_** [**_LC 378/09_**](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/54874f18f4482c77842576950043578b?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%B0%20378%2C%20DE)**_)_**
@@ -398,7 +412,7 @@ XI - rendas resultantes de aplicações financeiras, inclusive dos fundos de res
 
 **Art. 18** O patrimônio do MATO GROSSO SAÚDE constitui-se de:
 
-I - [redação anterior não preservada na fonte]
+I - bens móveis, imóveis e intangíveis; **__**
 
 **Redação original.**
 
@@ -474,7 +488,7 @@ Parágrafo único. As contribuições recolhidas em atraso deverão ser acrescid
 
 **Art. 26** O MATO GROSSO SAÚDE, representado pelo seu Presidente, suspenderá o atendimento do segurado conveniado e do segurado facultativo, cujas contribuições estejam em atraso por mais de 30 (trinta) dias após a última data do vencimento.
 
-§ 1º [redação anterior não preservada na fonte]
+§ 1º O atraso de uma ou mais contribuição, decorridos 60 (sessenta) dias consecutivos do primeiro vencimento em aberto, acarretará a perda dos benefícios e a condição de segurado, dependente, segurado conveniado, segurado facultativo e agregado, estando, no caso de reingresso, sujeitos a novos prazos de carência, conforme regulamento. **__**
 
 **Redação anterior,** dada pela LC [539/14](https://app1.sefaz.mt.gov.br/sistema/legislacao/LeiComplEstadual.nsf/9733a1d3f5bb1ab384256710004d4754/02c9febdb37d21fc84257d0000581fc9?OpenDocument#LEI%20COMPLEMENTAR%20N%C2%BA%20539%2C%20DE%2018%20DE)
 
@@ -484,7 +498,7 @@ Parágrafo único. As contribuições recolhidas em atraso deverão ser acrescid
 
 § 1º O atraso de uma ou mais contribuição decorrido 60 (sessenta) dias, consecutivos ou não, do primeiro vencimento em aberto, mediante ato do Presidente do MATO GROSSO SAÚDE, acarretará a perda dos benefícios e a condição de segurado conveniado e facultativo, estando no caso de reingresso, sujeitos a novos prazos de carência.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º As quantias devidas ao MATO GROSSO SAÚDE e não recolhidas no prazo estipulado nesta lei complementar, ficam acrescidas de multa e juros. **__**
 
 **Redação original.**
 
@@ -497,6 +511,12 @@ Parágrafo único. As contribuições recolhidas em atraso deverão ser acrescid
 **Redação original.**
 
 **Art. 27** Compete ao MATO GROSSO SAÚDE fiscalizar a arrecadação e o recolhimento de qualquer importância que lhe seja devida e verificar as folhas de pagamento do segurado e segurado conveniado, ficando os responsáveis obrigados a prestarem os esclarecimentos e as informações que lhes forem solicitadas.
+
+§ 1º O beneficiário titular é responsável por quaisquer débitos decorrentes da utilização do plano, como também pelos seus dependentes e agregados, sem prejuízo dos termos previstos nos artigos 27-A e 27-B desta Lei Complementar. **__**
+
+§ 2º Em caso de falecimento do beneficiário titular do plano, seus dependentes e/ou agregados serão solidariamente responsáveis pelo pagamento de quaisquer débitos referentes ao cadastro do de cujus junto ao MATO GROSSO SAÚDE de acordo com os termos estabelecidos no Código Civil Brasileiro e na legislação vigente. **__**
+
+**Art. 27-A** O Mato Grosso Saúde deverá utilizar-se dos meios legais para cobrança administrativa ou judicial em caso de inadimplência dos valores de mensalidades atrasadas, coparticipações e demais obrigações, acrescidas de multa e de juros de mora previstos na legislação que rege o plano. **__**
 
 Parágrafo único Os débitos previstos no _caput_ poderão ser enviados para cobrança, inclusive por inscrição em Dívida Ativa, pela Procuradoria-Geral do Estado, na forma da Lei nº 10.496, de 17 de janeiro de 2017.
 
