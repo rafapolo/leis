@@ -46660,6 +46660,8 @@ Associação de Pais e Amigos do Voleibol Feminino Xaxim SC - APAV XAXIM
 
 21
 
+Clube Recreativo Esportivo Xaxiense (CREX)
+
 20.063, de 2026
 
 **
