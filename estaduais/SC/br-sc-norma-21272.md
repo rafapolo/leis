@@ -21562,6 +21562,8 @@ Associação Catarinense de Esportes Acessíveis (ACESA)
 
 1240
 
+Associação Desportiva Saca Essa (ADESE)
+
 19.829, de 2026
 
 1241
