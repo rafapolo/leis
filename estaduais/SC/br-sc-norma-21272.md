@@ -35370,6 +35370,8 @@ Rede Feminina de Combate ao Câncer de Palhoça
 
 132
 
+Comunidade Terapêutica Guerreiros de Deus
+
 20.015, de 2026
 
 133
