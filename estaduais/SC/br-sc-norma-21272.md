@@ -7328,6 +7328,8 @@ APLAM - Associação de Praticantes de Lutas e Artes Marciais
 
 369
 
+Associação de Pais e Professores da Escola de Educação Básica Bruno Hoeltgebaum
+
 20.029, de 2026
 
 370
