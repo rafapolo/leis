@@ -44028,6 +44028,8 @@ Rede Feminina de Combate ao Câncer Tijuquense - RFCC Tijuquense [
 
 34
 
+Associação Recreativa e Esportiva Everton Rodrigues de Bastos [
+
 19.989, de 2026
 
 35
