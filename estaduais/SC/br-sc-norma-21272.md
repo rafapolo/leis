@@ -35400,6 +35400,8 @@ Comunidade Terapêutica Guerreiros de Deus
 
 133
 
+Instituto Vó Francisca
+
 20.039, de 2026
 
 **PALMA SOLA**
