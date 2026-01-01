@@ -35956,6 +35956,8 @@ Associação Beneficente Aconchego
 
 18
 
+Associação Assistencial, Beneficente e Cultural dos Pescadores Artesanais do Município de Penha/Santa Catarina (APAPE)
+
 19.915, de 2026
 
 19
