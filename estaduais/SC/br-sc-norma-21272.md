@@ -4626,6 +4626,8 @@ Associação de Pais e Amigos do Autista, de Barra Velha
 
 23
 
+Associação de Capoeira CHAMAÊ Barra Velha
+
 19.833, de 2026
 
 24
