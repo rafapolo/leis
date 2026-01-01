@@ -41904,6 +41904,8 @@ Associação Cultural Esportiva Cazuá (ACEC)
 
 220
 
+Instituto de Estratégias para a Saúde e Assistência (IESA)
+
 20.005, de 2026
 
 221
