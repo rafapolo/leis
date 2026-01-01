@@ -21678,6 +21678,8 @@ Instituto Arvoredo de Basquetebol (IAB)
 
 1248
 
+Instituto Cachorro Quente São Francisco de Assis
+
 20.018, de 2026
 
 1249
