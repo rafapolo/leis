@@ -8406,6 +8406,8 @@ Associação de Professores de Caçador (APROC)
 
 15
 
+Fundação Universidade Alto Vale do Rio do Peixe (FUNIARP)
+
 4.711, de 1972
 
 19.871, de 2026
