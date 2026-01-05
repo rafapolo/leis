@@ -40,6 +40,24 @@ IX - promoção da cultura empreendedora, incluindo o desenvolvimento de campanh
 
 X - implementação de um sistema de avaliação e monitoramento para acompanhar o progresso e os resultados das iniciativas de empreendedorismo jovem.
 
+Art. 2º-A. A implementação da Política de que trata esta Lei deverá contemplar as seguintes ações:
+
+I - promoção de programas de capacitação empreendedora voltadas ao desenvolvimento de habilidades relacionadas ao empreendedorismo;
+
+II - disponibilização, no sítio eletrônico da Secretaria Estadual pertinente, de cartilha ou material informativo com recursos voltados a jovens empreendedores;
+
+III - realização de eventos e competições de empreendedorismo juvenil, a fim de fomentar a criação de novos negócios e a disseminação de ideias inovadoras;
+
+IV - estabelecimento de parcerias com instituições de ensino superior e centros de pesquisa para a promoção da interação entre jovens empreendedores e do ecossistema de inovação;
+
+V - o oferecimento de mentorias, com a participação de empreendedores experientes, consultores e especialistas no campo do empreendedorismo, oferecendo orientação e apoio aos jovens empreendedores.
+
+Parágrafo único. A cartilha ou material informativo de que trata inciso II deste artigo deverá atender aos seguintes requisitos:
+
+I - intersetorialidade, interdisciplinaridade e disponibilização gratuita, podendo ser reproduzida total ou parcialmente, desde que citada a fonte;
+
+II - utilização de publicações de instituições especializadas, as quais sejam de domínio público e de acesso gratuito.
+
 Art. 3º Para a consecução dos objetivos desta Lei poderão ser celebrados convênios, ajustes e parcerias com escolas públicas e particulares, pessoas físicas, jurídicas de direito público e privado, nacionais, estrangeiras ou internacionais, cujos objetivos tenham afinidade com os temas abrangidos pelo objeto desta Lei.
 
 Art. 4º Esta Lei entra em vigor na data de sua publicação.
