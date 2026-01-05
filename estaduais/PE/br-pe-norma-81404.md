@@ -30,6 +30,8 @@ Art. 3º Aos servidores efetivos lotados na estrutura da Consultoria Legislativa
 
 Parágrafo único. O servidor efetivo previamente lotado na Consultoria Legislativa na data de publicação desta Lei, que não tenha cumprido o tempo de lotação previsto no caput, somente passará a perceber a gratificação após completar o restante do período estabelecido, enquanto mantida a lotação.
 
+Art. 3º-A. Aos servidores efetivos integrantes da carreira de Agente Legislativo, lotados na estrutura da Consultoria Legislativa, fica assegurada a percepção da gratificação de apoio consultivo (GAC), com valor mensal idêntico ao da função símbolo PL-EXP, e natureza jurídica estabelecida pelo art. 1º da [Lei nº 15.828, de 2 de junho de 2016](https://legis.alepe.pe.gov.br/?lo158282016), vedada sua cumulação com a gratificação de que trata o art. 3º.
+
 Art. 4º O art. 2º da [Lei nº 13.299, de 21 de setembro de 2007](https://legis.alepe.pe.gov.br/?lo132992007), passa a vigorar com a seguinte redação:
 
 “Art. 2º Cria o Grupo Temporário de Trabalho para atuar no período de 1º de julho a 31 de dezembro junto à Comissão de Finanças, Orçamento e Tributação, na preparação e análise do Projeto de Lei Orçamentária Anual, do Projeto de Lei de Diretrizes Orçamentárias, do Projeto de Lei do Plano Plurianual e das Emendas Parlamentares Impositivas, com a seguinte composição:
