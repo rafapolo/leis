@@ -38,6 +38,18 @@ III - elaboração de cartilhas explicativas e folhetos para informação da pop
 
 IV - promoção de eventos, seminários e fóruns para debater e disseminar informações sobre a crise convulsiva.
 
+V - divulgação do Protocolo C.A.L.M.A., da Associação Brasileira de Epilepsia - ABE, ou de protocolos similares que venham a substituí-lo, contendo orientações de primeiros socorros em caso de crises convulsivas.
+
+Parágrafo único. A divulgação das orientações previstas no inciso V deverá ser assegurada, preferencialmente, nos seguintes locais de ampla circulação e acesso ao público:
+
+I - sítios eletrônicos oficiais dos órgãos da administração pública direta e indireta do Estado;
+
+II - veículos de transporte coletivo público intermunicipal, mediante afixação de material informativo ou por mídias digitais;
+
+III - instituições públicas estaduais de ensino, em locais de ampla circulação e fácil acesso;
+
+IV - estabelecimentos da rede pública estadual de saúde, especialmente nas áreas de atendimento ao público.
+
 Art. 6º Os órgãos e entidades responsáveis pela implementação da Política Estadual de Prevenção, Assistência e Informação à Crise Convulsiva deverão manter atualizados os dados da rede de atenção, bem como abrir protocolo para a identificação e compilação de dados para fins de acompanhamento dos pacientes e para fins estatísticos, garantindo-se o sigilo.
 
 Art. 7º O Poder Executivo regulamentará a presente Lei, nos aspectos necessários à sua efetiva aplicação.
