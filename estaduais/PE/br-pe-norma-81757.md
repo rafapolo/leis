@@ -46,6 +46,14 @@ V - promoção de campanhas educativas e a divulgação desta Lei e dos instrume
 
 VI - disponibilização, divulgação e integração dos serviços de notificação de situações de risco e de violência sexual contra crianças e adolescentes.
 
+Parágrafo único. Para fins do disposto no inciso V deste artigo, deverão ser exibidas, antes do início das sessões de cinema, mensagens educativas voltadas para a prevenção e o combate à pedofilia, ao abuso e à exploração sexual de crianças e adolescentes, observados os seguintes critérios:
+
+I - as mensagens deverão conter definições claras sobre o que é pedofilia, abuso e exploração sexual de menores, as consequências legais da prática de tais crimes, assim como a divulgação dos canais oficiais de denúncia;
+
+II - o material poderá ser veiculado em formato audiovisual, com duração mínima de 30 (trinta) segundos, e deverá ter linguagem acessível e conteúdo adequado ao público em geral;
+
+III - na ausência de mensagens oficiais, os gestores dos estabelecimentos poderão utilizar material próprio ou elaborado por outras instituições que abordem a temática prevista nesta Lei, sendo vedada a inserção de qualquer conteúdo ideológico ou partidário.
+
 Art. 5º No caso da ocorrência de abuso ou exploração sexual de crianças e adolescentes no âmbito de estabelecimentos comerciais ou de entretenimento, tais locais sofrerão as sanções previstas na [Lei nº 15.653, de 26 de novembro de 2015](https://legis.alepe.pe.gov.br/?lo156532015).
 
 Art. 6º As ações decorrentes da política pública prevista nesta Lei deverão ser realizadas de forma integrada com as demais políticas do Estado, visando a ampliar os resultados e o alcance dos objetivos estratégicos.
