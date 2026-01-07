@@ -56,9 +56,9 @@ Art. 10. (Revogado)
 
 § 4º
 
-Art. 11 [redação anterior não preservada na fonte]
+Art. 11. Sujeita-se à incidência do Imposto sobre a Renda na fonte o valor dos juros remetidos para o exterior devidos em razão da compra de bens a prazo, ainda quando o beneficiário do rendimento for o próprio vendedor.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. É responsável pela retenção e pelo recolhimento a fonte remetente do rendimento, que atuará como retentora do imposto, conforme o disposto no parágrafo único do art. 45 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
 
 Art. 12. Os aumentos de capital das pessoas jurídicas em geral, com recursos provenientes de reservas ou lucros em suspenso, realizados até 30 de junho de 1969, ficam isentos do impôsto de renda.
 
