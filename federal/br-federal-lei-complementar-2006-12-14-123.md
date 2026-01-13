@@ -1190,13 +1190,19 @@ Seção V
 
 Do Repasse do Produto da Arrecadação
 
-Art. 22. O Comitê Gestor definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o:
+Art. 22. O CGSN definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o:
 
 I - Município ou Distrito Federal, do valor correspondente ao ISS;
 
 II - Estado ou Distrito Federal, do valor correspondente ao ICMS;
 
 III - Instituto Nacional do Seguro Social, do valor correspondente à Contribuição para manutenção da Seguridade Social.
+
+IV - Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), do valor correspondente ao Imposto sobre Bens e Serviços (IBS), ressalvado o disposto nos incisos V e VI deste caput;
+
+V - Município, ou o Distrito Federal, do estabelecimento, do valor correspondente a 50% (cinquenta por cento) do valor do IBS recolhido pelo MEI; e
+
+VI - Estado, ou o Distrito Federal, do estabelecimento, do valor correspondente a 50% (cinquenta por cento) do valor do IBS recolhido pelo MEI.
 
 Parágrafo único. Enquanto o Comitê Gestor não regulamentar o prazo para o repasse previsto no inciso II do caput deste artigo, esse será efetuado nos prazos estabelecidos nos convênios celebrados no âmbito do colegiado a que se refere a [alínea g do inciso XII do § 2º do art. 155 da Constituição Federal](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm#art155§2xiig).
 
@@ -1462,7 +1468,7 @@ Seção IX
 
 Da Fiscalização
 
-Art. 33. A competência para fiscalizar o cumprimento das obrigações principais e acessórias relativas ao Simples Nacional e para verificar a ocorrência das hipóteses previstas no art. 29 desta Lei Complementar é da Secretaria da Receita Federal e das Secretarias de Fazenda ou de Finanças do Estado ou do Distrito Federal, segundo a localização do estabelecimento, e, tratando-se de prestação de serviços incluídos na competência tributária municipal, a competência será também do respectivo Município.
+Art. 33. A competência para fiscalizar o cumprimento das obrigações principais e acessórias relativas ao Simples Nacional e para verificar a ocorrência das hipóteses previstas no art. 29 desta Lei Complementar é da Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda e das secretarias de fazenda ou de finanças do Estado, do Distrito Federal ou do Município.
 
 § 1º As Secretarias de Fazenda ou Finanças dos Estados poderão celebrar convênio com os Municípios de sua jurisdição para atribuir a estes a fiscalização a que se refere o caput deste artigo.
 
@@ -1566,11 +1572,19 @@ Seção XII
 
 Do Processo Administrativo Fiscal
 
-Art. 39. O contencioso administrativo relativo ao Simples Nacional será de competência do órgão julgador integrante da estrutura administrativa do ente federativo que efetuar o lançamento, o indeferimento da opção ou a exclusão de ofício, observados os dispositivos legais atinentes aos processos administrativos fiscais desse ente.
+Art. 39. Observados os dispositivos legais relativos aos processos administrativos fiscais de cada ente federativo e o disposto em relação ao processo administrativo tributário do IBS, o contencioso administrativo relativo ao Simples Nacional será de competência:
 
-§ 1º O Município poderá, mediante convênio, transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza.
+I - dos órgãos julgadores integrantes da estrutura administrativa tributária da União, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício realizados pela Secretaria Especial da Receita Federal do Brasil;
+
+II - dos Estados, Distrito Federal e Municípios, por meio do CGIBS, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício por eles realizados em decorrência do IBS;
+
+III - dos órgãos julgadores integrantes da estrutura administrativa do Estado, Distrito Federal ou Município que efetuar o lançamento, o indeferimento da opção ou a exclusão de ofício não relacionados ao IBS.
+
+§ 1º No caso do inciso III do caput deste artigo, o Município poderá, mediante convênio, transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza.
 
 § 2º No caso em que o contribuinte do Simples Nacional exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de que não se consiga identificar a origem, a autuação será feita utilizando a maior alíquota prevista nesta Lei Complementar, e a parcela autuada que não seja correspondente aos tributos e contribuições federais será rateada entre Estados e Municípios ou Distrito Federal.
+
+§ 2º-A. No caso em que seja apurada omissão de receita, de que não se consiga identificar a origem em relação ao contribuinte do Simples Nacional, a autuação utilizará a maior alíquota prevista nesta Lei Complementar.
 
 § 3º Na hipótese referida no § 2º deste artigo, o julgamento caberá ao Estado ou ao Distrito Federal.
 
@@ -1578,7 +1592,7 @@ Art. 39. O contencioso administrativo relativo ao Simples Nacional será de comp
 
 § 5º A impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso do previsto no caput, na forma estabelecida pela respectiva administração tributária.
 
-§ 5º [redação anterior não preservada na fonte]
+§ 5º A impugnação relativa ao indeferimento da opção ou à exclusão poderá ser decidida em órgão diverso do previsto nos incisos I a III do caput deste artigo, na forma estabelecida pela respectiva administração tributária.
 
 § 6º Na hipótese prevista no § 5º, o CGSN poderá disciplinar procedimentos e prazos, bem como, no processo de exclusão, prever efeito suspensivo na hipótese de apresentação de impugnação, defesa ou recurso.
 
@@ -1596,11 +1610,15 @@ Art. 41. Os processos relativos a impostos e contribuições abrangidos pelo Sim
 
 § 3º Mediante convênio, a Procuradoria-Geral da Fazenda Nacional poderá delegar aos Estados e Municípios a inscrição em dívida ativa estadual e municipal e a cobrança judicial dos tributos estaduais e municipais a que se refere esta Lei Complementar.
 
-§ 4º Aplica-se o disposto neste artigo aos impostos e contribuições que não tenham sido recolhidos resultantes das informações prestadas nas declarações a que se referem os arts. 25 e 25-B.
+§ 4º Aplica-se o disposto neste artigo aos impostos e às contribuições que não tenham sido recolhidos resultantes das informações prestadas nas declarações a que se referem o § 15 do art. 18 e os arts. 25 e 25-B.
 
-I - [redação anterior não preservada na fonte]
+I - no sistema eletrônico de cálculo dos valores devidos no Simples Nacional de que trata o § 15 do art. 18; (Revogado)
 
-II - [redação anterior não preservada na fonte]
+I - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm#art181);
+
+II - na declaração a que se refere o art. 25. (Revogado)
+
+II - [(Revogado)](https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm#art181);
 
 § 5º Excetuam-se do disposto no caput deste artigo:
 

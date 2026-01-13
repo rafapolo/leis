@@ -802,6 +802,8 @@ Art. 82. Fica acrescentada ao § 1º do art. 29 da Lei nº 8.981, de 20 de janei
 
 Art. 83. Para efeito de apuração do lucro real e da base de cálculo da contribuição social sobre o lucro líquido, poderá ser deduzido o valor das provisões técnicas das operadoras de planos de assistência à saúde, cuja constituição é exigida pela legislação especial a elas aplicável.
 
+Art. 84. (Revogado)
+
 Art. 85. Aplicam-se as alíquotas do Imposto de Importação e do Imposto sobre Produtos Industrializados correspondentes ao código da Nomenclatura Comum do Mercosul, dentre aqueles tecnicamente possíveis de utilização, do qual resulte o maior crédito tributário, quando a informação prestada na declaração de importação for insuficiente para a conferência da classificação fiscal da mercadoria após sua entrega ao importador.
 
 Art. 86. O valor aduaneiro será apurado com base em método substitutivo ao valor de transação, quando o importador ou o adquirente da mercadoria não apresentar à fiscalização, em perfeita ordem e conservação, os documentos comprobatórios das informações prestadas na declaração de importação, a correspondência comercial, bem assim os respectivos registros contábeis, se obrigado à escrituração.
