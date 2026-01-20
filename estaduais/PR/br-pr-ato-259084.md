@@ -565,6 +565,8 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **VIII -** homologar o resultado da licitação;
 
+**X -** autorizar a abertura de processo administrativo de apuração de responsabilidade e julgá-lo, na forma da Lei nº 14.133, de 2021 e deste Regulamento. (Revogado)
+
 **XI -** aprovar, por meio de despacho motivado, o estudo técnico preliminar e o termo de referência nas contratações para aquisição de bens, prestação de serviços e de obras, a serem realizadas ou não via processo licitatório.
 
 **§ 1º** A autorização para a abertura do processo licitatório é o último ato anterior à publicação do edital;
@@ -1506,7 +1508,11 @@ Caberá à SEAP editar regulamento específico disciplinando o uso de plataforma
 
 **§ 2º** A justificativa para a realização da licitação com a utilização da forma presencial deverá ser aprovada pela autoridade superior.
 
+**§ 3º** Considera-se inviabilidade técnica a inexistência de funcionalidades do sistema oficialmente adotado pela Administração Pública para processamento eletrônico das licitações, as quais impeçam ou limitem a correta aplicação das disposições da Lei Federal nº 14.133, de 1º de abril de 2021, e deste Regulamento.
+
 **Art. 65.** Após a publicação do instrumento convocatório inicia-se a fase de apresentação de propostas ou lances.
+
+**§ 1º** A fase de habilitação poderá anteceder a fase de apresentação de propostas e lances, desde que justificado e previsto no instrumento convocatório.
 
 **§ 2º** A justificativa deverá ser feita pelo agente de contratação ou presidente de comissão de contratação e aprovada pela autoridade máxima do órgão ou entidade.
 
@@ -3030,7 +3036,13 @@ CAPÍTULO XI<br>
 
 **Art. 194.** A aplicação das sanções pelo cometimento de infração será precedida do devido processo legal, com garantias de contraditório e de ampla defesa.
 
+**§ 1º** A competência para determinar a instauração do processo administrativo, julgar e aplicar as sanções de advertência, multa e impedimento de licitar e contratar é do Diretor-Geral do órgão da Administração Direta ou autoridade equivalente nas entidades da Administração Indireta, ou da autoridade administrativa a quem delegar competência.
+
 **§ 2º** A aplicação das sanções previstas em Lei não exclui, em hipótese alguma, a obrigação de reparação integral do dano causado à Administração Pública.
+
+**§ 3º** A competência para determinar a instauração do processo administrativo, julgar e aplicar a sanção de declaração de inidoneidade é exclusiva da autoridade máxima do órgão ou entidade, vedada a delegação de competência.
+
+**§4º** Os atos previstos como infrações administrativas na Lei Federal nº 14.133, de 2021, ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei Federal nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, devendo-se observar o rito procedimental e a autoridade competente definidos na Lei Anticorrupção.
 
 **Art. 195.** A sanção de advertência será aplicada nas seguintes hipóteses:
 
@@ -4045,6 +4057,8 @@ CAPÍTULO XI<br>
 
 **II -** os processos de contratação de serviços contínuos com dedicação exclusiva de mão de obra e de aquisição de veículos serão instruídos com a manifestação da SEAP e atenderão as regras por ela estabelecidas;
 
+**III -** observarão a vedação estabelecida no §15 do art. 298 deste Decreto.
+
 **Art. 292.** Compete ao órgão ou entidade gerenciadora a prática de todos os atos de controle e administração do Sistema de Registro de Preços, e ainda o seguinte:
 
 **I -** registrar a intenção para registro de preços e dar publicidade aos demais órgãos e entidades para que manifestem seu interesse na aquisição de bens, contratação de obras ou serviços objeto de licitação para Registro de Preços, estabelecendo, quando for o caso, número máximo de participantes, em conformidade com sua capacidade de gerenciamento, observado o parágrafo único deste artigo;
@@ -4231,6 +4245,46 @@ CAPÍTULO XI<br>
 **§ 1º** O prazo de vigência da ata de registro de preços, contado a partir da publicação do extrato da ata no Portal Nacional de Contratações Públicas e Diário Oficial do Estado, será de 1 (um) ano, e poderá ser prorrogado, por igual período, desde que comprovado que as condições e o preço permanecem vantajosos. (Revogado)
 
 **§ 2º** A convocação para assinar a ata de registro de preços obedecerá a ordem de classificação na licitação correspondente.
+
+**§ 3º** Serão registrados na ata os preços e os quantitativos do adjudicatário, observado o disposto no § 6º do art. 297 deste Decreto.
+
+**§ 4º** Será incluído na ata, na forma de anexo, o registro:
+
+**I -** dos licitantes ou dos fornecedores que aceitarem cotar os bens, as obras ou os serviços com preços iguais aos do adjudicatário, observada a classificação na licitação;
+
+**II -** dos licitantes que mantiverem suas propostas, desde que o valor seja igual ou inferior ao orçamento estimado para a contratação;
+
+**III -** a habilitação dos fornecedores que comporão o cadastro de reserva, a que se refere o §4º do caput deste artigo, será efetuada quando houver necessidade de contratação de fornecedor remanescente. (Revogado)
+
+**§ 5º** O registro a que se refere o § 4º deste artigo tem por objetivo a formação de cadastro de reserva, para o caso de impossibilidade de atendimento pelo signatário da ata.
+
+**§ 6º** Para fins da ordem de classificação, os licitantes ou fornecedores de que trata o inciso I do § 4º deste artigo antecederão aqueles de que trata o inciso II desse dispositivo.
+
+**§ 7º** A habilitação dos licitantes que comporão o cadastro de reserva a que se referem os §§4º e 5º deste artigo somente será efetuada quando houver necessidade de contratação dos licitantes remanescentes, nas seguintes hipóteses:
+
+**I -** quando o licitante vencedor não assinar a ata de registro de preços no prazo e nas condições estabelecidos no edital;
+
+**II -** quando houver o cancelamento do registro do fornecedor ou do registro de preços, nas hipóteses previstas no art. 305, no inciso III do art. 306, e no art. 311, todos deste Regulamento;
+
+**§ 8º** A recusa do adjudicatário em assinar a ata, dentro do prazo estabelecido no edital, permitirá a convocação dos licitantes do cadastro de reserva a que se refere o § 4º deste artigo, sem prejuízo da aplicação das penalidades previstas em lei e no edital da licitação.
+
+**§ 9º** A recusa injustificada, ou cuja justificativa não seja aceita pelo órgão gerenciador, implicará na instauração de procedimento administrativo autônomo para, após garantidos o contraditório e a ampla defesa, eventual aplicação de penalidades administrativas.
+
+**§ 10.** Na hipótese de nenhum dos licitantes que compõem o cadastro de reserva a que se refere o § 4º deste artigo assinarem a ata de registro de preços, a Administração Pública poderá convocar os licitantes remanescentes, na ordem de classificação, para a assinatura da ata nas condições ofertadas por estes, desde que o valor seja igual ou inferior ao orçamento estimado para a contratação, inclusive quanto aos preços atualizados, nos termos do instrumento convocatório.
+
+**§ 11.** Os licitantes que compõem o cadastro de reserva, a que se refere o § 4º deste artigo, deverão assinar o anexo e, quando convocados para assumir a ata, apresentar proposta detalhada de preços, documentos de habilitação e, se for o caso, amostras, no mesmo prazo estabelecido no edital da licitação.
+
+**§ 12.** A desistência dos licitantes que integram o cadastro de reserva, durante a vigência da ata, poderá ensejar a aplicação das sanções previstas em lei e no instrumento convocatório.
+
+**§ 13.** O órgão gerenciador deverá, ainda, solicitar manifestação de interesse quanto à manutenção da participação no cadastro de reserva, por ocasião da prorrogação da ata.
+
+**§ 14.** É vedado efetuar acréscimos nos quantitativos fixados na ata de registro de preços, inclusive acréscimos do que trata o art. 124 da Lei Federal nº 14.133, de 2021.
+
+**§ 15.** É vedada a existência simultânea de mais de um registro de preços para o mesmo objeto no mesmo local, condições mercadológicas e de logística.
+
+**§ 16.** O preço registrado, com a indicação dos fornecedores, será divulgado pelo órgão gerenciador no Portal Nacional de Contratações Públicas, no Portal de Compras do Estado do Paraná e no Sistema de Gestão de Materiais e Serviços – GMS, durante a vigência da ata de registro de preços.
+
+**§ 17.** A ordem de classificação dos licitantes registrados na ata e em seu anexo deverá ser respeitada nas contratações.
 
 **Art. 299.** A ata de registro de preços terá vigência de um ano, passível de prorrogação por igual período.
 
@@ -9380,6 +9434,10 @@ que acarrete transferência voluntária de recursos aos municípios, nos três m
 **Art. 731.** Enquanto não for elaborado o Sistema ETP digital a que se refere o caput do art. 17 deste Regulamento, poderá ser adotado, nos termos da Portaria nº 355, de 9 de agosto de 2019 da Secretaria Especial de Desburocratização, Gestão e Governo Digital do Ministério de Economia, o Sistema ETP Digital do Governo Federal, ou o que vier a substituí-lo.
 
 **Art. 732.** Os órgãos e entidades de que trata o caput do art. 1º deste Regulamento ficam obrigados a adotar a Lei Federal n.º 14.133, de 2021 e este Decreto a partir de 1.º de abril de 2023.
+
+**Art. 732A.** Quando houver declaração ou reconhecimento do estado de calamidade pública pelo Chefe do Poder Executivo do Estado, nos termos da Lei Federal nº 14.981 de 20 de setembro de 2024, ou outra a que venha a substituí-la, os órgãos e entidades estão autorizados a aplicar as medidas excepcionais previstas na referida Lei enquanto durar o estado de calamidade
+
+**Parágrafo único.** A indicação de prazo superior poderá ser feita, excepcionalmente, por ato específico do Chefe do Poder Executivo, com a indicação do prazo dessa autorização, caso haja medidas excepcionais e cujo atendimento seja urgente para o enfrentamento das consequências decorrentes do estado de calamidade pública.
 
 **Art. 733.** Este Decreto entra em vigor na data da sua publicação.
 
