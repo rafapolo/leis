@@ -775,8 +775,6 @@ DO MOBILIÁRIO URBANO**
 
 Art. 85. A localização e o funcionamento do mobiliário urbano (bancas de jornais e revistas, pit-dogs e similares), em logradouros públicos dependem de prévia autorização de uso do local expedida pelo órgão próprio da Prefeitura.
 
-Parágrafo único.  A autorização que se refere neste artigo, depende de julgamento e interesse do Poder Público, quanto a viabilidade de sua localização.
-
 § 1º A instalação de mobiliário urbano destinado à prestação de informações de utilidade pública, como Relógios Eletrônicos Digitais - REDs, poderá ser objeto de concessão onerosa à iniciativa privada, mediante licitação, permitindo-se a exploração publicitária em suas faces como contrapartida.
 
 § 2º Entende-se por REDs os equipamentos dotados de, no mínimo, marcação de hora, temperatura, e telas digitais, de LED ou não, capazes de veicular anúncios.
@@ -802,8 +800,6 @@ V - outros documentos julgados necessários.
 Art. 87. Quando se tratar de área de lazer com projeto especial de urbanização ou reurbanização, a permissão será liberada de acordo com o estabelecido no respectivo projeto.
 
 Parágrafo único. A autorização não será expedida quando o passeio público possuir largura inferior a 4,0 m (quatro metros), excetuando-se destas limitações os equipamentos instalados sob regime de concessão.
-
-Parágrafo único. A autorização não será expedida quando o passeio público possuir largura inferior a 4,00 m (quatro metros).
 
 Art. 88.  É vedada a permissão de uso para localização de bancas de jornais e revistas, pit-dogs ou similares, nos passeios públicos, em rótulas, ilhas, áreas ajardinadas, arborizadas ou gramadas e nas áreas remanejadas para efeito de correção de trânsito.
 
@@ -1051,8 +1047,6 @@ VIII - ter na moldura placa de identificação constando o nome e telefone da em
 
 IX - painéis de LED deverão possuir metragem de, no mínimo, 7,0 m² e, no máximo, de 30,0 m² de área, excetuando-se os painéis instalados em mobiliário urbano de que trata o § 1º do art. 85 desta Lei, que deverão possuir área útil em cada face publicitária, entre 2,0 m² e 4,0 m², conforme especificações a serem definidas no edital de licitação.
 
-IX - painéis de Led deverão possuir metragem de no mínimo 7,0 m² e máximo de 30 m² de área, excluído desta metragem a estrutura de instalação. Tais equipamentos que tenha o consumo maior que 30A, não podendo ser instalados em postos de gasolina e ou    estabelecimentos   de    produtos inflamáveis. Os mesmos deverão ser desligados automaticamente até às 2 horas da manhã, possuindo equipamento de controle que regule o brilho automático com luminosidade de 15 a 35 % de brilho, durante o período noturno;
-
 X - é de responsabilidade da empresa proponente a confirmação do uso do sistema mensuração de brilho do painel durante a noite (luxímetro) devendo o mesmo ser enquadrado entre 1.000 NITS a 2.000 NITS, durante o período noturno, visando à segurança e conforto dos condutores no trânsito.
 
 § 1º Os painéis de LED de que trata o inciso IX deste artigo que tenham consumo maior que 30A não poderão ser instalados em postos de gasolina ou estabelecimentos de produtos inflamáveis.
@@ -1094,10 +1088,6 @@ DA PROPAGANDA EM MOBILIÁRIO URBANO**
 Art. 118. Para os efeitos da presente Lei é considerado mobiliário urbano, o veículo de divulgação formado pela existência do espaço destinado a anúncio, em equipamento prestador de serviço de utilidade pública, instalados nos logradouros públicos.
 
 Art. 119. A exploração comercial de espaços publicitários em mobiliário urbano de utilidade pública, a exemplo de orientadores de pedestres, lixeiras, porta avisos, abrigos de ônibus, placas de ruas, relógios, Relógios Eletrônicos Digitais - REDs e outros similares, poderá ser concedida à empresa privada mediante processo licitatório, pelo prazo estabelecido no contrato de concessão.
-
-Art. 119. O mobiliário urbano como veículo de divulgação a exemplo de orientadores de pedestres, lixeiras, porta avisos, abrigos de ônibus, cabines telefônicas, placas de ruas, relógios e outros, poderá ser explorado por empresa de divulgação, através de plano específico aprovado pelo órgão municipal competente e mediante processo licitatório.
-
-Parágrafo único. Deverá ser observado o inciso XI do artigo 106 desta Lei.
 
 §1º A exploração de que trata o caput deste artigo abrange a veiculação de anúncios promocionais e mistos, funcionando como fonte de custeio para a instalação e manutenção dos equipamentos e de outras contrapartidas que venham a ser definidas no edital de licitação respectivo.
 
