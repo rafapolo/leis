@@ -120,8 +120,6 @@ XII - via de circulação: é a via destinada a circulação de veículos e pede
 
 XIII - loteamento vizinho: é aquele contíguo e que esteja com, no mínimo, 60% (sessenta por cento) de seus lotes edificados.
 
-XIII - loteamento Vizinho: é aquele considerado ocupado em 60% (sessenta por cento) de suas unidades, quer seja pela posse direta ou indireta dos adquirentes, independentemente de efetiva edificação, em consonância com o parágrafo único, art. 148, da Lei Municipal Complementar n. 5.318, de 06 de setembro de 2007.
-
 **CAPÍTULO III**
 
 **DAS ÁREAS PARCELÁVEIS E NÃO PARCELÁVEIS**
@@ -131,8 +129,6 @@ Art. 4º Somente será admitido o parcelamento do solo para fins urbanos em Zona
 Parágrafo Único. Na Zona de Atividades Rurais - ZAR só será admitido o parcelamento com a prévia anuência da Prefeitura Municipal e aprovação do Órgão Federal Competente, ou dos órgãos Estadual e Federal de controle do meio ambiente, conforme Legislação Federal.
 
 Art. 4º - A Para que sejam aprovados novos loteamentos, a área a parcelar só poderá se distanciar em, no máximo, 1.000 m (mil metros) do perímetro do loteamento vizinho, definido no art. 3º, inciso XIII desta Lei, desde que interligados por via de acesso pavimentada.
-
-Art. 4º - A Para que sejam aprovados novos loteamentos, a área a parcelar só poderá se distanciar em, no máximo, 2.000 (dois mil metros) do perímetro do Loteamento Vizinho definido no art. 3°, inciso XIII, desta Lei, desde que estejam interligados por vias de acesso pavimentada.
 
 Parágrafo único. Não se aplica o regramento disposto no caput deste artigo aos loteamentos fechados, condomínios de lotes fechados, conjuntos residenciais fechados e loteamentos abertos integrantes de programas habitacionais dos governos federal, estadual e municipal.
 
