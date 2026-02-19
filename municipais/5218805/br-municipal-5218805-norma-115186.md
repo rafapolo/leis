@@ -1664,8 +1664,6 @@ Art. 78. Os Cargos de Confiança (CC) são graduados em 3 (três) níveis, confo
 
 § 2º Os ocupantes dos cargos mencionados no caput deste artigo terão jornada de trabalho de 8 (oito) horas diárias e 40 (quarenta) horas semanais, podendo essa jornada ser cumprida sob regime de escala ou plantão, inclusive aos sábados, domingos e feriados, quando a natureza e a necessidade do serviço assim exigir, exclusivamente para assegurar a continuidade da direção, coordenação ou assessoramento institucional, vedada a designação para atividades de natureza meramente operacional.
 
-§2º Os ocupantes dos Cargos mencionados no caput deste artigo terão jornada de trabalho de 8 (oito) horas diárias e 40 (quarenta) horas semanais.
-
 §3º O servidor público ocupante de cargo de provimento efetivo ou de função pública nomeado ou designado para o exercício dos cargos mencionados no caput deste artigo, poderá optar:
 
 I - pelo vencimento total do Cargo de Confiança (CC), mediante recusa da remuneração de seu cargo efetivo, ou,
@@ -1735,8 +1733,6 @@ III - alta complexidade: atividades estratégicas de alta relevância para a Adm
 Art. 83. Compete ao Prefeito Municipal prover as Funções Gratificadas (FG) no âmbito da Administração Pública Municipal, admitida a delegação de poderes, nos termos da Lei Orgânica Municipal.
 
 Art. 84. A designação para o desempenho de Função Gratificada (FG) importa a obrigatoriedade de cumprimento de jornada de trabalho de 8 (oito) horas diárias, podendo essa jornada ser cumprida sob regime de escala ou plantão, inclusive aos sábados, domingos e feriados, quando a natureza das atribuições de direção, chefia ou assessoramento assim o exigir, sem descaracterização das atribuições da função.
-
-Art. 84. A designação para o desempenho de Função Gratificada (FG) importa a obrigatoriedade de cumprimento de jornada de trabalho de 8 (oito) horas diárias.
 
 Art. 85. Os Servidores Públicos da Administração Pública Municipal são, em regra geral, regidos pelo (s) Estatuto (s) dos Servidores Públicos do Município de Rio Verde, e pela legislação específica que lhes seja aplicável, respeitado o regime jurídico da respectiva vinculação ao serviço público.
 
