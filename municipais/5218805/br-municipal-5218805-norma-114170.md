@@ -482,6 +482,8 @@ Art. 35. Os órgãos cujos serviços se fizerem necessários diuturnamente e / o
 
 Art. 36. Os ocupantes de cargos em comissão ou de função gratificada por encargo chefia, assessoramento superior, secretariado ou inspeção, estão sujeitos, qualquer que seja seu cargo ou emprego de origem, a jornada de 8 (oito) horas diárias de trabalho.
 
+Parágrafo único. A jornada de que trata o caput deste artigo poderá ser cumprida sob regime de escala ou plantão, inclusive aos sábados, domingos e feriados, quando a natureza das atribuições de direção, chefia ou assessoramento estratégico assim o exigir, sem descaracterização das atribuições do cargo ou função.
+
 Art. 37. A jornada de trabalho dos médicos, cirurgiões e professores municipais, é fixada de acordo com a legislação específica.
 
 Art. 38. Frequência é o comparecimento obrigatório do funcionário ao serviço dentro do horário fixado em lei ou regulamento do órgão de sua lotação, para cabal desempenho dos deveres inerentes ao cargo ou a função, observadas a natureza e condições do trabalho.
