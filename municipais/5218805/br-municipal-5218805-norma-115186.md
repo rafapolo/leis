@@ -1012,8 +1012,6 @@ Seção IV
 
 **Da Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SMDMU**
 
-Art. 61-A. A Secretaria Municipal de Desenvolvimento e Mobilidade Urbana – SDMU tem como objetivo principal o planejamento, gestão e implementação de políticas públicas voltadas ao desenvolvimento urbano, com vistas à mobilidade, acessibilidade, à eficiência e segurança das vias, da circulação viária e do transporte público no Município de Rio Verde, competindo-lhe, dentre outras atribuições a serem definidas em decreto regulamentar:
-
 **CAPÍTULO IV**
 
 **DAS SECRETARIAS MUNICIPAIS DE DESENVOLVIMENTO ECONÔMICO SUSTENTÁVEL E SUAS COMPETÊNCIAS**
@@ -1953,6 +1951,8 @@ Procurador-Geral
 **ANEXO I**
 
 **QUADRO DE CLASSIFICAÇÃO, QUANTITATIVO E VALORES DOS CARGOS DE CONFIANÇA (CC)**
+
+<table><thead></thead><tbody><tr><td rowspan="7">CARGO DE CONFIANÇA (CC)</td><th>ESPÉCIE/ NÍVEL</th><th>CARGO DE REFERÊNCIA</th><th>QUANTITATIVO</th><th>VALOR</th></tr><tr><td>CC-1</td><td>Secretário Municipal</td><td>18 <s>13 14 15 16 17 19 </s></td><td>17.729,41</td></tr><tr><td>CC-1</td><td>Controlador-Geral do Município</td><td>1</td><td>17.729,41</td></tr><tr><td>CC-1</td><td>Procurador-Geral do Município</td><td>1</td><td>17.729,41</td></tr><tr><td>CC-1</td><td>Chefe de Gabinete do Prefeito</td><td>1</td><td>17.729,41</td></tr><tr><td>CC-2</td><td>Presidente de Autarquias e Fundações – Nível 1</td><td>2 <s>1 2 1 </s></td><td>17.729,41</td></tr><tr><td>CC-3</td><td>Presidente de Autarquias e Fundações – Nível 2</td><td>3 <s>5 4 </s></td><td>12.755,55</td></tr></tbody></table>
 
 **ANEXO II**
 
