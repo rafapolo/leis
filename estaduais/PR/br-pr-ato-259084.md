@@ -3044,6 +3044,22 @@ CAPÍTULO XI<br>
 
 **§4º** Os atos previstos como infrações administrativas na Lei Federal nº 14.133, de 2021, ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei Federal nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, devendo-se observar o rito procedimental e a autoridade competente definidos na Lei Anticorrupção.
 
+**Art. 194A.** Os Processos Administrativos Sancionatórios - PAS relacionados à terceirização de mão de obra observarão as seguintes disposições:
+
+**§1º** Os órgãos e entidades da Administração Pública Estadual, ao identificarem indícios de infração passível de aplicação das sanções previstas nos incisos III e IV do caput do art. 156 da Lei Federal nº 14.133, de 2021, em contratos de terceirização de mão de obra, deverão encaminhar à SEAP, por intermédio do Departamento de Operações e Serviços - DOS, todas as informações e documentos necessários à instrução do PAS.
+
+**§2º** Compete ao DOS a fase de instrução preliminar, que compreenderá:
+
+**I -** análise prévia das informações e documentos recebidos para verificação da admissibilidade do processo;
+
+**II -** identificação de eventuais pendências ou documentos faltantes, cabendo-lhe solicitar, se necessário, complementações necessárias para a instrução completa do processo;
+
+**III -** remessa do processo à Comissão Permanente de Processos Administrativos – CPPA da SEAP para os procedimentos de responsabilização.
+
+**§ 3º** A competência para julgar e aplicar as sanções no âmbito dos Processos Administrativos Sancionatórios de que trata este artigo será do Secretário de Estado ou do Diretor-Geral da SEAP, conforme o caso.
+
+**§ 4º** A tramitação e os procedimentos aplicáveis ao PAS de que trata este artigo, e o Processo Administrativo Simplificado de que trata o art. 200 deste Decreto, serão definidos e regulamentados por Resolução da SEAP.
+
 **Art. 195.** A sanção de advertência será aplicada nas seguintes hipóteses:
 
 **I -** descumprimento, de pequena relevância, de obrigação legal ou infração à Lei quando não se justificar aplicação de sanção mais grave;
@@ -3131,6 +3147,8 @@ CAPÍTULO XI<br>
 **§ 4º** O licitante poderá apresentar, junto à defesa, eventuais provas que pretenda produzir.
 
 **§ 5º** Caso evidenciada, no curso do processo administrativo simplificado, ou se o caso envolver a prática de conduta que possa caracterizar infração punível com as sanções de impedimento de licitar ou contratar ou de declaração de inidoneidade de que tratam os arts. 196 a 197 deste Regulamento, será instaurado o processo de responsabilização, nos termos do previsto no art. 201 art. 203 deste Regulamento.
+
+**Art. 201.** A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 da Lei Federal nº 14.133, de 2021, ressalvado o disposto no art. 194A deste Decreto, para os casos de terceirização de mão de obra, requererá a instauração de processo de responsabilização de que trata o art. 158 da Lei Federal nº 14.133, de 2021, a ser conduzido por Comissão Processante, permanente ou ad hoc designada pela autoridade máxima do órgão ou entidade da Administração Pública do Estado do Paraná.
 
 **§ 1º** A instauração do processo se dará por ato de quem possui competência para aplicar a sanção e mencionará:
 
