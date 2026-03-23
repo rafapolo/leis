@@ -2220,6 +2220,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | --- | --- | --- |
 | FG-1 | 56
 
+35
+
 38
 
 41
@@ -2230,6 +2232,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 | 3.150,00 |
 | FG-2 | 99
+
+77
 
 80
 
@@ -2242,6 +2246,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | 2.625,00 |
 | FG-3 | 51
 
+3538
+
 41
 
 44
@@ -2252,6 +2258,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 | 2.100,00 |
 | FG-4 | 269
+
+196
 
 208
 
@@ -2266,6 +2274,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | 1.575,00 |
 | FG-5 | 164
 
+128
+
 139
 
 149
@@ -2276,6 +2286,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 | 1.050,00 |
 | FG-6 | 201
+
+167
 
 171
 
@@ -2294,7 +2306,10 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 158
 
+| 525,00 |
 | TOTAL | 998
+
+769
 
 773
 
@@ -2381,6 +2396,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | 2.100,00 |
 | FG-4 | 89
 
+50
+
 62
 
 70
@@ -2391,6 +2408,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 | 1.575,00 |
 | FG-5 | 64
+
+49
 
 47
 
@@ -2412,6 +2431,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 
 29 | 525,00 |
 | Total | 323
+
+215
 
 219
 
@@ -2478,6 +2499,8 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | --- | --- | --- |
 | FG-1 | 23
 
+1415
+
 16
 
 18
@@ -2485,31 +2508,45 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | 3.641,72 |
 | FG-2 | 19
 
+1009
+
 12
 
 | 2.625,00 |
 | FG-3 | 20
+
+0609
 
 12
 
 | 2.427,81 |
 | FG-4 | 99
 
+7484
+
 | 1.820,86 |
 | FG-5 | 35
 
+2030
+
 | 1.213,91 |
 | FG-6 | 16
+
+0405
 
 08
 
 | 787,50 |
 | FG-7 | 56
 
+3145
+
 46
 
 | 525,00 |
 | TOTAL | 268
+
+159177
 
 182
 
@@ -2609,7 +2646,14 @@ Exercer a chefia operacional, administrativa ou de equipes, das unidades de sua 
 | FG-5 | 1 | 1.213,91 |
 | FG-6
 
+| 1
+
+| R$ 1.117,73
+
+|
 | Total: | 3
+
+12
 
 |   |
 
@@ -2808,6 +2852,8 @@ FG-4 | Gestor de Contratos | Exercer atividades estratégicas relevantes para a 
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão de projetos únicos, de média complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 49
 
+4222
+
 70
 
 40
@@ -2869,6 +2915,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 |
 | FG-5 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal que envolvem a gestão dos processos administrativos de média complexidades. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. Seus atributos complementares deverão ser especificados no Decreto de designação. (Redação a pela Lei Complementar nº 304, de 28 de junho de 2023) Exercer atividades estratégicas relevantes para a Administração Pública Municipal, que envolvem a gestão dos processos administrativos de média complexidade. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 35
+
+38
 
 18
 
@@ -3064,6 +3112,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | 22
 
+10
+
 12
 
 14
@@ -3095,6 +3145,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | 10
 
+2
+
 05
 
 |
@@ -3105,6 +3157,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 | Exercer atividades estratégicas relevantes para a Administração Pública Municipal na área da Saúde, que envolvem a gestão do processo de compras governamentais na Secretaria Municipal de Saúde. É responsável condução do processo de cotação e compras de produtos e serviços específicos, a nível central, bem como pela instrução e organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | 4
+
+2
 
 |
 | FG-2
@@ -3133,6 +3187,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | 9
 
+2
+
 6
 
 |
@@ -3153,6 +3209,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 | 10
 
+2
+
 05
 
 |
@@ -3163,6 +3221,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão de compras governamentais. E responsável pela cotação e compras de produtos e serviços específicos, bem como pela instrução e organização do processo de aquisições. E atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | 15
+
+1
 
 9
 
@@ -3178,6 +3238,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúde, que envolvem a gestão dos processos administrativos de média e baixa complexidade. E responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Secretaria Municipal da Saúde de Rio Verde que exercem atividades no processo. E responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretária Municipal de Saúde. É atribuída a Servidores Públicos Municipais com nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. Atua conforme as diretrizes técnicas da Secretária Municipal de Saúde. Nível médio ou técnico profissionalizante de escolaridade. Desejáveis conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 | 84
+
+26
 
 30
 
@@ -3196,6 +3258,8 @@ Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúd
 
 | 35
 
+13
+
 20
 
 30
@@ -3203,10 +3267,14 @@ Exercer atividades estratégicas relevantes para a Secretaria Municipal da Saúd
 |
 | FG-6 | Gestor Geral de Área de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o planejamento das ações municipais de vigilância epidemiológica e combate aos vetores e endemias, a programação das atividades dos agentes de combate às endemias, realização de avaliação permanente de resultados, planejamento de estratégias, programas e ações comunitárias, mobilizações e campanhas preventivas, em conformidade com as diretrizes do SUS. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 7
 
+24
+
 |
 | FG-6 | Gestor de Processos Estratégicos | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
 
 Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem a gestão do processo de informatização da Secretaria. É responsável pela organização do processo, zela pelo seu desempenho e por sua melhoria contínua, interagindo com todas as áreas da Prefeitura Municipal de Rio Verde que exercem atividades no processo. É responsável também pela operação e gerenciamento do processo, por meio de indicadores de desempenho. Atua conforme as diretrizes técnicas da Secretaria Municipal de Planejamento e Gestão. É atribuída a Servidores Públicos Municipais com nível superior de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 9
+
+104
 
 |
 | FG-7
@@ -3223,6 +3291,8 @@ Exercer atividades estratégicas relevantes para a Administração Pública Muni
 
 |
 | FG-7 | Gestor de Equipe de Endemias | Exercer atividades estratégicas relevantes para a Administração Pública Municipal, no âmbito da Secretaria Municipal de Saúde, que envolvem o acompanhamento do desenvolvimento das ações programadas, atuação direta com a equipe nas operações de remoção de criadouros, coletas de recipientes e eventos de mobilização social. É atribuída a Servidores Públicos Municipais com o nível médio ou técnico profissionalizante de escolaridade. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação. | 24
+
+1314
 
 |
 
@@ -3403,6 +3473,14 @@ Tabela 6 – Controladoria-Geral do Município – CGM
 
 |
 | FG-6
+
+| Gestor de Processos Estratégicos
+
+| Exercer atividades estratégicas relevantes para a Administração Pública Municipal no âmbito da Agência Municipal de Mobilidade e Trânsito, que envolvem a gestão de projetos únicos, de baixa complexidade, com início e fim, gerando entregas exclusivas como um produto, um serviço público ou resultados específicos para a administração pública e para a sociedade. É responsável por planejar, controlar a execução e acompanhar um projeto de forma efetiva, garantindo os resultados desejados. Desejável habilidade gerencial, conhecimentos técnicos e experiência na função para a qual será designado. Seus atributos complementares deverão ser especificados no Decreto de designação.
+
+| 1
+
+|
 
 9\. Tabela 9 - Instituto de Previdência de Assistência dos Servidores Municipais de Rio Verde – IPARV
 
@@ -3830,12 +3908,16 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 | --- | --- | --- | --- |
 | FCAS | Função de Confiança de Assessoramento Superior | 14
 
+09
+
 10
 
 11
 
 | R$ 7.600,00 |
 | FCDS | Função de Confiança de Direção Superior | 27
+
+17
 
 20
 
@@ -3860,6 +3942,8 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 | FCCH | Função de Confiança de Chefia de Equipe ou Setor | 16 | R$ 2.220,24 |
 | Total: | 223
 
+226
+
 229
 
 217
@@ -3874,12 +3958,16 @@ Secretaria Municipal de Tecnologia, Inovação e Inteligência Artificial - SETI
 | --- | --- | --- | --- |
 | FCAS | Função de Confiança de Assessoramento Superior | Exercer atividades de assessoramento direto a autoridades superiores da Administração Pública Municipal. É responsável pela análise técnica de documentos, elaboração de pareceres estratégicos e suporte na tomada de decisões, assegurando o alinhamento das ações administrativas às diretrizes institucionais. | 14
 
+09
+
 10
 
 11
 
 |
 | FCDS | Função de Confiança de Direção Superior | Exercer atividades estratégicas de direção e supervisão de alto nível da Administração Pública Municipal, garantindo a eficiência e eficácia dos programas e ações. É responsável pela definição de metas, coordenação de equipes de alto desempenho e pela tomada de decisões estratégicas em alinhamento com as diretrizes do Executivo Municipal. | 27
+
+17
 
 20
 
