@@ -52,6 +52,8 @@ Art. 5º A concessão do direito real de uso ou a doação das áreas serão rea
 
 § 3º O Município poderá promover o chamamento público ou a licitação para a concessão de direito real de uso ou doação de área determinada e com destinação por ramo de atividade, por porte econômico, ou pela combinação de ambos os critérios, a fim de adequar o desenvolvimento econômico na região ao interesse público.
 
+§ 4º O Município poderá ainda destinar áreas específicas para a atração e instalação de empreendimentos voltados à sustentabilidade ambiental, economia circular e tecnologias limpas, política pública que se denomina PRODEN-RV Sustentabilidade.
+
 § 5º Poderão ser enquadradas no PRODEN-RV Sustentabilidade empresas cuja atividade principal esteja relacionada a:
 
 I - reciclagem, triagem e reaproveitamento de resíduos sólidos;
