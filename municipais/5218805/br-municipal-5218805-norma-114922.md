@@ -32,8 +32,6 @@ VI - atendimento humanizado.
 
 § 2º Sujeitam-se à presente lei todos os estabelecimentos, os produtos e a prestação de serviços de interesse à saúde de caráter privado, público ou filantrópico, dentro do Município de Rio Verde, assim como outros locais que ofereçam riscos à saúde, sem prejuízo das competências específicas atribuídas ao Serviço de Inspeção Municipal - SIM por legislação própria.
 
-§ 2º Sujeitam-se à presente lei todos os estabelecimentos, os produtos e a prestação de serviços de interesse à saúde de caráter privado, público ou filantrópico, dentro do Município de Rio Verde, assim como outros locais que ofereçam riscos à saúde.
-
 Art. 2º Esta lei obedecerá aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência e os demais que se fizerem necessários à devida prestação de um serviço efetivo, ético e transparente.
 
 Parágrafo único. A Administração Pública deverá, a fim de atender aos princípios expressos nesta lei, promover e instituir a articulação e a integração entre os diferentes órgãos de fiscalização, de cadastramento e outros que sejam direta ou indiretamente vinculados às ações de vigilância sanitária, inclusive sob o ponto de vista econômico, tecnológico e institucional.
