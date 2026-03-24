@@ -838,6 +838,8 @@ II - a incapacidade para o exercício do poder familiar, da tutela ou da curatel
 
 III - a inabilitação para dirigir veículo, quando utilizado como meio para a prática de crime doloso.
 
+IV - a suspensão, pelo prazo de 180 (cento e oitenta) dias, da eficácia da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) do estabelecimento que, no exercício de atividade comercial ou industrial, for constituída ou utilizada com o fim de permitir, facilitar ou ocultar a prática dos crimes definidos no caput e no § 1º do art. 180 deste Código.
+
 § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo. [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
 
 § 2º [redação anterior não preservada na fonte]
@@ -847,6 +849,10 @@ I - aplicados os efeitos previstos nos incisos I e II do caput deste artigo;
 II - vedadas a sua nomeação, designação ou diplomação em qualquer cargo, função pública ou mandato eletivo entre o trânsito em julgado da condenação até o efetivo cumprimento da pena;
 
 III - automáticos os efeitos dos incisos I e II do caput e do inciso II do § 2º deste artigo.
+
+§ 3º Em caso de reincidência da conduta prevista no inciso IV do caput deste artigo, a empresa será considerada inidônea e terá sua inscrição no CNPJ considerada inapta, com os efeitos previstos na Lei nº 9.430, de 27 de dezembro de 1996.
+
+§ 4º Na hipótese da reincidência descrita no § 3º deste artigo, o administrador, direta ou indiretamente responsável pela infração cometida, será interditado para o exercício do comércio pelo período de 5 (cinco) anos.
 
 CAPÍTULO VII
 
@@ -1170,6 +1176,8 @@ II - 2/3 (dois terços) se o autor é ascendente, padrasto ou madrasta, tio, irm
 
 § 2º-D. Se o homicídio doloso é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
 
+Pena - reclusão, de 20 (vinte) a 40 (quarenta anos).
+
 Homicídio culposo
 
 § 3º Se o homicídio é culposo:
@@ -1336,6 +1344,8 @@ Pena - reclusão, de quatro a doze anos.
 
 § 3º-A. No crime previsto no § 3º deste artigo, se cometido no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
 
+Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos.
+
 Diminuição de pena
 
 § 4º Se o agente comete o crime impelido por motivo de relevante valor social ou moral ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço.
@@ -1359,6 +1369,8 @@ Aumento de pena
 § 7º Aumenta-se a pena de 1/3 (um terço) se ocorrer qualquer das hipóteses dos §§ 4º e 6º do art. 121 deste Código.
 
 § 8º Aplica-se à lesão culposa o disposto no § 5º do art. 121. [
+
+§ 8º-A. Com exceção do disposto no § 3º-A deste artigo, aumenta-se a pena em 2/3 (dois terços) se a lesão é praticada por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
 
 Violência Doméstica
 
@@ -1674,6 +1686,8 @@ Parágrafo único. A pena é aumentada de metade se o crime é cometido mediante
 
 Art. 147-C. Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
 
+Pena - reclusão, de 1 (um) a 3 (três) anos.
+
 Seqüestro e cárcere privado
 
 Art. 148. Privar alguém de sua liberdade, mediante seqüestro ou cárcere privado:
@@ -1697,6 +1711,8 @@ V - se o crime é praticado com fins libidinosos.
 Pena - reclusão, de dois a oito anos.
 
 § 3º Se cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil:
+
+Pena - reclusão, de 12 (doze) a 20 (vinte) anos.
 
 Redução a condição análoga à de escravo
 
@@ -1926,6 +1942,8 @@ II - aumenta-se de 1/3 (um terço) ao dobro, se o crime é praticado contra idos
 
 § 8º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários, aplicável, em qualquer caso, o disposto no § 2º deste artigo.
 
+§ 9º A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se a subtração, para si ou para outrem, de coisa alheia móvel é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
+
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
 I - com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;
@@ -2002,7 +2020,11 @@ I - lesão corporal grave, a pena é de reclusão de 7 (sete) a 18 (dezoito) ano
 
 II - morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa.
 
+§ 4º Se a violência ou grave ameaça é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aplica-se em triplo a pena prevista no caput deste artigo, desprezadas as demais causas de aumento.
+
 § 5º Se o crime previsto no inciso II do § 3º deste artigo é cometido por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, e da violência resulta morte:
+
+Pena - reclusão, de 20 (vinte) a 40 (quarenta) anos, e multa.
 
 Extorsão
 
@@ -2015,6 +2037,8 @@ Pena - reclusão, de quatro a dez anos, e multa.
 § 2º Aplica-se à extorsão praticada mediante violência o disposto no § 3º do artigo anterior.
 
 § 3º Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica, a pena é de reclusão, de 6 (seis) a 12 (doze) anos, além da multa; se resulta lesão corporal grave ou morte, aplicam-se as penas previstas no art. 159, §§ 2º e 3º, respectivamente.
+
+§ 4º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas, aplica-se em triplo a respectiva pena.
 
 Extorsão mediante seqüestro
 
@@ -2035,6 +2059,8 @@ Pena - reclusão, de dezesseis a vinte e quatro anos.
 Pena - reclusão, de vinte e quatro a trinta anos.
 
 § 4º Se o crime é cometido em concurso, o concorrente que o denunciar à autoridade, facilitando a libertação do seqüestrado, terá sua pena reduzida de um a dois terços.
+
+§ 5º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aumenta-se a respectiva pena em 2/3 (dois terços).
 
 Extorsão indireta
 
@@ -2353,6 +2379,8 @@ Pena - detenção, de um mês a um ano, ou multa, ou ambas as penas.
 § 6º Tratando-se de bens do patrimônio da União, de Estado, do Distrito Federal, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa concessionária de serviços públicos, aplica-se em dobro a pena prevista no caput deste artigo.
 
 § 7º Se a receptação for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia, transferência de dados, ou de cargas transportadas em modais logísticos ferroviários ou metroviários, aplica-se em dobro a pena prevista no caput ou no § 1º deste artigo, conforme o caso.
+
+§ 8º Se os crimes previstos neste artigo são cometidos por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil, aumenta-se a respectiva pena em 2/3 (dois terços).
 
 Receptação de animal
 
