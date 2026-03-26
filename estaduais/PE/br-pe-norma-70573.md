@@ -22,6 +22,8 @@ IV - promoção de campanhas educativas que visem esclarecer a comunidade rural 
 
 V - apoio ao desenvolvimento de pesquisas científicas e tecnológicas voltadas à prevenção, controle e cura do câncer de pele.
 
+VI - estabelecimento de parcerias com entidades públicas e privadas, a fim de promover o fornecimento de protetores solares aos agricultores familiares devidamente inscritos no Cadastro Nacional da Agricultura Familiar (CAF) ou que possuam a Declaração de Aptidão ao Pronaf (DAP) ativa e aos trabalhadores rurais assalariados.
+
 Parágrafo único. Poderão ser firmados convênios com universidades, instituições, sindicatos e outras entidades não governamentais visando o desenvolvimento das ações previstas no _caput_.
 
 Art. 4º Esta Lei entra em vigor na data de sua publicação.
