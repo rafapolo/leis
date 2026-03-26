@@ -22,6 +22,10 @@ Art. 2º O atendimento especializado a que se refere o _caput_ do art. 1º dever
 
 § 4º Nas delegacias em que a estrutura física permita a destinação exclusiva, será reservada sala, em caráter permanente, para o atendimento de que trata esta Lei, a ser denominada de Núcleo de Atendimento Especializado.
 
+Art. 2º-A. Os agentes integrantes do Sistema de Segurança Púbica deverão encaminhar as vítimas a que se refere o art. 1º desta Lei aos serviços de acompanhamento psicológico e social oferecidos pelo Estado de Pernambuco, para o devido acompanhamento.
+
+Parágrafo único. As vítimas de que trata o caput terão prioridade no atendimento nos serviços de acompanhamento psicológico e social, respeitados os critérios a serem estabelecidos em Decreto Regulamentar.
+
 Art. 3º O Poder Público poderá promover programas, projetos e ações, no âmbito dos órgãos permanentes que integram o Sistema de Segurança Pública do Estado de Pernambuco, para consecução dos objetivos desta Lei.
 
 Art. 4º O descumprimento dos dispositivos desta Lei pelas instituições públicas ensejará a responsabilização administrativa de seus dirigentes, em conformidade com a legislação aplicável.
