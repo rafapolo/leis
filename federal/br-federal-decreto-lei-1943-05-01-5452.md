@@ -992,6 +992,8 @@ Art. 169 Será obrigatória a notificação das doenças profissionais e das pro
 
 Art. 169-A. É obrigação das empresas disponibilizar a seus empregados informações sobre campanhas oficiais de vacinação, sobre o papilomavírus humano (HPV) e sobre os cânceres de mama, de colo do útero e de próstata, em conformidade com as orientações e recomendações do Ministério da Saúde, bem como promover ações afirmativas de conscientização sobre essas doenças e orientar seus empregados sobre o acesso aos serviços de diagnósticos.
 
+Parágrafo único. As empresas deverão ainda informar a seus empregados sobre a possibilidade de deixar de comparecer ao serviço para a realização de exames preventivos do papilomavírus humano (HPV), bem como dos cânceres referidos no caput deste artigo, sem prejuízo do salário, nos termos do inciso XII do art. 473 desta Consolidação.
+
 # Seção VI
 
 # Das Edificações
@@ -2755,6 +2757,8 @@ XII - até 3 (três) dias, em cada 12 (doze) meses de trabalho, em caso de reali
 § 1º O prazo a que se refere o inciso III do caput deste artigo será contado a partir da data de nascimento do filho.
 
 § 2º Na hipótese de nascimento ou de adoção de criança com deficiência permanente decorrente de síndrome congênita associada à infecção pelo vírus Zika, o prazo a que se refere o inciso III do caput deste artigo será ampliado para 20 (vinte) dias.
+
+§ 3º O empregador informará o empregado sobre a possibilidade de deixar de comparecer ao serviço para a realização de exames preventivos do papilomavírus humano (HPV) e de câncer, nos termos do inciso XII do caput deste artigo.
 
 Art. 474. A suspensão do empregado por mais de 30 (trinta) dias consecutivos importa na rescisão injusta do contrato de trabalho.
 
