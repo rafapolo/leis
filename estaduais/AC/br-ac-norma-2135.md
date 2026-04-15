@@ -163,6 +163,14 @@ Subsecretário de Recursos Humanos
 
 Controlador-Geral
 
+Subsecretário de Publicidade e Comunicação Social
+
+Subsecretário de Patrimônio e Serviços
+
+Subsecretário de Tecnologia da Informação
+
+Contador-Geral
+
 R$ 23.400,00
 
 Consultor Jurídico-Administrativo Chefe
