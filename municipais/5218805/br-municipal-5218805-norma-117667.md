@@ -4577,6 +4577,7 @@ TAXA DE VISTORIA E DE LICENÇA PARA FUNCIONAMENTO EM HORÁRIO EXTRAORDINÁRIO |
 | 06.08 | Ocupação de ossuário por cinco anos | 286,44 |
 | 06.09 | Depósito, retirada ou remoção de ossada | 155,92 |
 | 06.10 | Título de perpetuidade (terreno jazigo 2,24 x 2,50m) | 9.876,65 |
+| 06.11 | Título de perpetuidade (terreno adulto 1,10 x 2,50m) | 278,81 2.032,751.232,75 |
 | 06.12 | Título de perpetuidade (terreno criança 1,20 x 0,80m) | 316,12 |
 | 06.13 | Licença para obras | 132,29 200,29 |
 | 06.14 | Aluguel de sala para velório | 304,54 |
