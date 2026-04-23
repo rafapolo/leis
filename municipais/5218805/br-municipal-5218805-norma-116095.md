@@ -7456,6 +7456,7 @@ TABELA DE CODIFICAÇÕES DOS CARGOS POR CATEGORIA FUNCIONAL
 | \- | OPERADOR DE MÁQUINAS PESADAS OPERADOR DE MÁQUINAS PESADAS II [(Nomenclatura alterada para Operador de Máquinas Pesadas II pela Lei Complementar nº. 288, de 17 de fevereiro de 2023)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116533/lei-complementar-288) | \- | sing. | VIII-A | \- |
 | 58 | ORIENTADOR ESPORTIVO | R$ 659,82 | I | III - A | R$ 899,47 |
 | II | IV - A | R$ 991,67 |
+| sing. | VIII-A X-A | \- |
 | 59 | PADEIRO | R$ 698,93 | I | II - A | R$ 815,85 |
 | II | III - A | R$ 899,47 |
 | 60 | PEDREIRO [(Em extinção pela Lei Complementar nº 160, de 30 de agosto de 2019)](https://legisla.casacivil.go.gov.br/rio-verde/pesquisa_legislacao/116462/lei-complementar-160) | R$ 698,93 | I | II - A | R$ 815,85 |
