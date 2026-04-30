@@ -1908,7 +1908,9 @@ Furto
 
 Art. 155. Subtrair, para si ou para outrem, coisa alheia móvel:
 
-§ 1º [redação anterior não preservada na fonte]
+Pena - reclusão, de 1 (um) a 6 (seis) anos, e multa.
+
+§ 1º A pena aumenta-se de metade, se o crime é praticado durante o repouso noturno.
 
 § 2º Se o criminoso é primário, e é de pequeno valor a coisa furtada, o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa.
 
@@ -1916,7 +1918,7 @@ Art. 155. Subtrair, para si ou para outrem, coisa alheia móvel:
 
 Furto qualificado
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se o crime é cometido:
 
 I - com destruição ou rompimento de obstáculo à subtração da coisa;
 
@@ -1942,7 +1944,15 @@ II - aumenta-se de 1/3 (um terço) ao dobro, se o crime é praticado contra idos
 
 § 6º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
 
+I - de semovente domesticável de produção, ainda que abatido ou dividido em partes no local da subtração, ou de animal doméstico;
+
+II - de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante.
+
 § 7º A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for:
+
+I - de substâncias explosivas ou de acessórios que, conjunta ou isoladamente, possibilitem sua fabricação, montagem ou emprego;
+
+II - de arma de fogo.
 
 § 8º A pena é de reclusão, de 2 (dois) a 8 (oito) anos, e multa, se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários, aplicável, em qualquer caso, o disposto no § 2º deste artigo.
 
@@ -1986,6 +1996,8 @@ Roubo
 
 Art. 157. Subtrair coisa móvel alheia, para si ou para outrem, mediante grave ameaça ou violência a pessoa, ou depois de havê-la, por qualquer meio, reduzido à impossibilidade de resistência:
 
+Pena - reclusão, de 6 (seis) a 10 (dez) anos, e multa.
+
 § 1º Na mesma pena incorre quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça, afim de assegurar a impunidade do crime ou a detenção da coisa para si ou para terceiro.
 
 § 1º-A. A pena é de reclusão, de 6 (seis) a 12 (doze) anos, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de órgãos da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem serviços públicos essenciais.
@@ -2007,6 +2019,10 @@ VI - se a subtração for de substâncias explosivas ou de acessórios que, conj
 VII -  se a violência ou grave ameaça é exercida com emprego de arma branca;
 
 VIII - se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica ou de telefonia ou para transferência de dados, bem como equipamentos ou materiais ferroviários ou metroviários.
+
+IX - se a subtração for de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta, ou de qualquer dispositivo eletrônico ou informático semelhante;
+
+X - se a subtração for de arma de fogo.
 
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
@@ -2222,6 +2238,8 @@ Estelionato
 
 Art. 171. Obter, para si ou para outrem, vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em erro, mediante artifício, ardil, ou qualquer outro meio fraudulento:
 
+Pena - reclusão, de 1 (um) a 5 (cinco) anos, e multa.
+
 § 1º Se o criminoso é primário, e é de pequeno valor o prejuízo, o juiz pode aplicar a pena conforme o disposto no art. 155, § 2º.
 
 § 2º Nas mesmas penas incorre quem:
@@ -2249,6 +2267,10 @@ V - destrói, total ou parcialmente, ou oculta coisa própria, ou lesa o própri
 Fraude no pagamento por meio de cheque
 
 VI - emite cheque, sem suficiente provisão de fundos em poder do sacado, ou lhe frustra o pagamento.
+
+Cessão de conta laranja
+
+VII - cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto.
 
 Fraude eletrônica
 
@@ -2363,6 +2385,8 @@ DA RECEPTAÇÃO
 Receptação
 
 Art. 180. Adquirir, receber, transportar, conduzir ou ocultar, em proveito próprio ou alheio, coisa que sabe ser produto de crime, ou influir para que terceiro, de boa-fé, a adquira, receba ou oculte:
+
+Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
 
 Receptação qualificada
 
@@ -3320,9 +3344,15 @@ Interrupção ou perturbação de serviço telegráfico, telefônico, informáti
 
 Art. 266. Interromper ou perturbar serviço telegráfico, radio-telegráfico ou telefônico, impedir ou dificultar-lhe o restabelecimento:
 
+Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
+
 § 1º Incorre na mesma pena quem interrompe serviço telemático ou de informação de utilidade pública, ou impede ou dificulta-lhe o restabelecimento.
 
 § 2º Aplicam-se as penas em dobro se o crime é cometido: [(Parágrafo único transformado em § 2º pela Lei nº 12.737, de 30/11/2012,](http://www2.camara.leg.br/legin/fed/lei/2012/lei-12737-30-novembro-2012-774695-norma-pl.html) [e com redação dada pela Lei nº 15.397, de 30/4/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15397-30-abril-2026-799020-publicacaooriginal-179083-pl.html)
+
+I - por ocasião de calamidade pública;
+
+II - mediante subtração, dano ou destruição de equipamento instalado em estrutura utilizada para a prestação de serviços de telecomunicações.
 
 CAPÍTULO III
 
