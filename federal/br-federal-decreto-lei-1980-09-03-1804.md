@@ -10,7 +10,7 @@ Art. 1º Fica instituído o regime de tributação simplificada para a cobrança
 
 § 1º Os bens compreendidos no regime previsto neste artigo ficam isentos do imposto sobre produtos industrializados.
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º A tributação simplificada poderá efetuar-se pela classificação genérica dos bens em um ou mais grupos, aplicando-se alíquotas constantes ou progressivas em função do valor das remessas, observado o disposto no § 2º-B, bem como limitadas ao valor máximo de US$ 3.000,00 (três mil dólares dos Estados Unidos da América) por bens contidos em remessas postais.
 
 § 2º-A O imposto de importação do regime de tributação simplificada de que dispõe o art. 1º deste Decreto-Lei será calculado conforme as alíquotas e a parcela a deduzir da seguinte tabela progressiva:
 
