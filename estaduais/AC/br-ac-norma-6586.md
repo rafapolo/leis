@@ -18,6 +18,8 @@ Dispõe sobre a contratação de operação de crédito com a Caixa Econômica F
 
 **Art. 2º** Fica o Poder Executivo autorizado a utilizar, para pagamento do principal, juros, tarifas bancárias e outros encargos da operação de crédito de que trata esta Lei, parcelas de quotas do Fundo de Participações dos Estados e ou do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Produção de Serviços de Transportes Interestadual e Intermunicipal e de Comunicações - ICMS e do produto da arrecadação de outros impostos, na forma da legislação em vigor.
 
+**Art. 2º** Fica o Poder Executivo autorizado a vincular, como garantia à operação de crédito de que trata esta Lei, as receitas do Fundo de Participações dos Estados - FPE, do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Produção de Serviços de Transportes Interestadual e Intermunicipal e de Comunicações - ICMS, e do produto da arrecadação de outros impostos, na forma da legislação em vigor e, na hipótese de sua extinção, os fundos ou impostos que venham a lhes substituir, bem como, na sua insuficiência, parte dos depósitos bancários.
+
 **Art. 3º** Fica determinada a consignação dos recursos provenientes da operação de crédito de que trata esta Lei como receita no orçamento ou em créditos adicionais, nos termos do inciso II do § 1º do art. 32 da Lei Complementar Federal nº 101, de 2000.
 
 **Art. 4º** Fica determinada a consignação das dotações necessárias às amortizações e aos pagamentos dos encargos anuais referentes à operação de crédito de que trata esta Lei nos orçamentos ou em créditos adicionais.
