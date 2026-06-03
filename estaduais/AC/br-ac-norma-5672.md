@@ -1288,6 +1288,10 @@ médica oficial.
 
 **Art. 152.** Fica assegurada a recomposição geral anual da remuneração dos servidores efetivos, na forma prevista no art. 37, inciso X, da Constituição Federal, e regulamentada por ato do Procurador-Geral de Justiça.
 
+**Art. 152.** Os valores do vencimento-base dos servidores efetivos constantes do Anexo IV desta Lei, bem como a remuneração das funções de confiança e dos cargos em comissão constantes do Anexo V, ficam reajustados nos valores previstos nos respectivos anexos, observada a implementação gradual das parcelas por ato do Procurador-Geral de Justiça, conforme disponibilidade orçamentária e financeira.
+
+**Parágrafo único.** Após a implementação da última parcela prevista no Anexo IV, será concedida revisão geral anual da remuneração dos servidores efetivos, observado o disposto no art. 37, inciso X, da Constituição Federal e a disponibilidade orçamentária e financeira.
+
 **Art. 153.** As vantagens nominalmente identificadas, incorporadas à remuneração de servidores ficam resguardadas por esta Lei, sendo majoradas, na mesma proporção, quando ocorrer recomposição geral dos vencimentos dos servidores.
 
 **Art. 154.** O disposto nesta Lei aplica-se aos aposentados e pensionistas, nos termos do art. 40, § 8º, da Constituição Federal.
