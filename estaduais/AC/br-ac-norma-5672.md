@@ -32,7 +32,11 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **VI -** nível: a posição do servidor público no escalonamento horizontal da carreira, representado por algarismos cardinais;
 
+**VI -** nível: a posição do servidor de provimento efetivo no escalonamento vertical da carreira, representado por algarismos cardinais;
+
 **VII -** classe: a posição do servidor público no escalonamento vertical da carreira, representado por letras, hierarquizadas segundo o grau de complexidade e escolaridade;
+
+**VII -** classe: a posição do servidor de provimento efetivo no escalonamento horizontal da carreira, representado por letras, hierarquizadas segundo o grau de complexidade e escolaridade;
 
 **VIII -** vencimento-base: retribuição pecuniária padronizada e fixada em lei, para o servidor, pelo exercício de um cargo público;
 
@@ -172,13 +176,33 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **XVIII –** cessão e/ou exercício de cargo em comissão ou função de direção ou chefia, em outro órgão ou entidade dos poderes da União, dos Estados, do Distrito Federal e dos municípios, devendo o servidor ser submetido à devida avaliação de desempenho pelo órgão cessionário, observando-se a disciplina desta Lei; e
 
+**XVIII -** cessão e/ou exercício de cargo em comissão ou função de direção ou chefia, em outro órgão ou entidade dos poderes da União, dos Estados, do Distrito Federal e dos municípios, devendo o servidor ser submetido à devida avaliação de desempenho, observando-se os termos previstos em Ato do Procurador-Geral de Justiça;
+
 **XIX -** desempenho de mandato eletivo federal, estadual ou municipal.
 
+**XX -** licença para tratamento da própria saúde;
+
+**XXI -** licença por motivo de doença em pessoa da família;
+
+**XXII -** estudo fora do Estado, devidamente autorizado; e
+
+**XXIII -** falta abonada, a critério do chefe imediato.
+
 **§ 3º** Para fins de progressão e promoção na carreira, não são considerados como dias efetivamente trabalhados os afastamentos decorrentes de:
+
+**I -** licença para tratamento da própria saúde; (Revogado)
+
+**II -** licença por motivo de doença em pessoa da família; (Revogado)
+
+**III -** estudo fora do Estado, devidamente autorizado; (Revogado)
+
+**IV -** falta abonada, a critério do chefe imediato; (Revogado)
 
 **V -** licença por motivo de afastamento do cônjuge, companheiro ou companheira;
 
 **VI -** licença para atividade política;
+
+**VI -** licença para atividade política, que não contemple o exercício de mandato eletivo;
 
 **VII -** licença para tratar de interesses particulares; e
 
@@ -193,6 +217,8 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 **III -** encontrar-se em efetivo exercício na data em que cumprir os requisitos previstos nos incisos I e II.
 
 **§ 5º** A promoção é a movimentação do servidor de uma classe para a subsequente no mesmo nível em que se encontrava na classe anterior, condicionada ao atendimento dos seguintes requisitos:
+
+**I -** ter completado o interstício de um mil e noventa e cinco dias efetivamente trabalhados no exercício das atribuições no nível, observado o disposto nos §§ 1º e 2º do art. 11, desta Lei; (Revogado)
 
 **II -** obter resultado igual ou maior que “satisfatório” nas avaliações de desempenho realizadas no período, cujos parâmetros serão definidos em ato do Procurador-Geral de Justiça;
 
@@ -212,7 +238,11 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **Art. 12.** Os cargos em comissão são direcionados às atribuições de direção e chefia de unidades administrativas, equipes de trabalho, projetos e programas, e o assessoramento nas atividades meio e finalísticas do MPAC e serão denominados Cargos em Comissão – CMP.
 
+**Art. 12.** Os cargos em comissão são direcionados às atribuições de direção e chefia de unidades administrativas, equipes de trabalho, projetos e programas, e o assessoramento nas atividades meio e finalísticas do MPAC e serão denominados Cargos em Comissão – CC-MP.
+
 **§ 1º** Os cargos em comissão estão descritos no Anexo III e distribuídos nas unidades do MPAC, cabendo ao Procurador-Geral de Justiça, por meio de ato, definir a estrutura interna das unidades respectivas.
+
+**§ 1º** Os cargos em comissão estão descritos no Anexo III e distribuídos, em quantidades mínimas, nas unidades constantes do Anexo VI desta Lei, cabendo ao Procurador-Geral de Justiça definir estruturas adicionais e complementares das unidades respectivas.
 
 **§ 2º** O servidor cedido que optar pela remuneração do órgão de origem, perceberá sessenta por cento do valor atribuído ao cargo comissionado para o qual foi nomeado, o qual será pago pelo MPAC.
 
@@ -220,17 +250,29 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **I -** nível médio de escolaridade, para os Cargos em Comissão CMP-1; e
 
+**I -** nível médio de escolaridade, para os Cargos em Comissão CC-MP-1; e
+
 **II -** nível superior de escolaridade, para os cargos escalonados de CMP2 a CMP-8.
+
+**II -** nível superior de escolaridade, para os cargos escalonados de CC-MP-2 a CC-MP-9.
 
 **§ 4º** O requisito de escolaridade estabelecido para o exercício do cargo previsto no inciso II do § 3º deste artigo poderá ser dispensado nos casos de comprovada capacitação funcional específica, qualificação e experiência para a função a ser exercida.
 
 **§ 5º** No mínimo dez por cento do quantitativo de cargos em comissão de que trata o Anexo III serão providos por servidores ocupantes de cargo de provimento efetivo.
 
+**§ 5º** No mínimo dez por cento do quantitativo de cargos em comissão preenchidos de que trata o Anexo III serão providos por servidores ocupantes de cargo de provimento efetivo.
+
 **Art. 13.** As Funções de Confiança – FMP serão exercidas exclusivamente por servidores ocupantes de cargo de provimento efetivo.
+
+**Art. 13.** As Funções de Confiança – FC-MP serão exercidas exclusivamente por servidores ocupantes de cargo de provimento efetivo.
+
+**Parágrafo único.** As Funções de Confiança estarão relacionadas às atribuições básicas descritas no Anexo II. (Revogado)
 
 **Art. 14.** Os cargos em comissão que compõem o gabinete militar de segurança institucional terão suas atribuições e responsabilidades disciplinadas em ato do Procurador-Geral de Justiça.
 
 **§ 1º** A chefia do gabinete será exercida exclusivamente por oficial militar superior.
+
+**§ 1º** A chefia do gabinete, bem como a da ajudância de ordens do Procurador-Geral de Justiça, serão exercidas exclusivamente por oficial militar.
 
 **§ 2º** Recaindo a nomeação em servidor militar da ativa, este fará jus à remuneração percebida na origem, acrescida de gratificação de sessenta por cento do valor atribuído ao cargo comissionado para o qual foi nomeado, o qual será pago pelo MPAC, sendo considerado para todos os efeitos legais, em serviço ativo.
 
@@ -248,6 +290,8 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **Art. 17.** A remuneração dos cargos efetivos dos servidores é composta pelo vencimento-base do cargo, acrescido das demais vantagens pecuniárias permanentes ou temporárias estabelecidas em lei.
 
+**Art. 17-A.** O adicional por tempo de serviço é devido à razão de um por cento por ano de serviço público efetivo prestado ao Ministério Público do Estado do Acre, incidente sobre o vencimento-base, a partir do mês que completar o anuênio, até o máximo de trinta e cinco por cento, não cumulativamente.
+
 **Art. 18.** A tabela de vencimento-base dos cargos de provimento efetivo é a constante do Anexo IV desta Lei.
 
 **Art. 19.** As remunerações correspondentes às funções de confiança e aos cargos em comissão estão descritas no Anexo V desta Lei.
@@ -256,9 +300,21 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **§ 2º** O servidor efetivo que ocupar os cargos em comissão na função de direção, superintendência, chefias de gabinete dos órgãos da administração superior e de assessoramento da Procuradoria-Geral de Justiça e chefia de departamento optará por receber a remuneração de seu cargo efetivo, acrescida de gratificação no percentual de cinquenta por cento do valor da remuneração do cargo em comissão correspondente.
 
+**§ 2º** Ao servidor efetivo que ocupar os cargos em comissão nos níveis de CC-MP-7 a CC-MP-9 poderá optar por receber a remuneração de seu cargo efetivo, acrescida de gratificação no percentual de sessenta por cento do valor da remuneração do cargo em comissão correspondente.
+
 **§ 3º** O servidor efetivo que ocupar os cargos em comissão para responder na função de direção, chefia ou assessoramento não previstos no § 2º deste artigo, quando a remuneração do servidor efetivo for igual ou superior à do cargo em comissão ocupado, este fará jus à remuneração de seu cargo efetivo, acrescido de gratificação no percentual de vinte e cinco por cento do valor da remuneração do cargo em comissão correspondente.
 
 **Art. 20.** Será concedido ao servidor auxílio-saúde para custeio de despesas médico-hospitalares, com caráter indenizatório, na forma regulamentada pelo Procurador-Geral de Justiça, **ad referendum** do Colégio de Procuradores.
+
+**Art. 20-A.** Fica instituído o Auxílio Extraordinário, de caráter não remuneratório, cujo valor será estipulado anualmente por meio de Ato do Procurador-Geral de Justiça, a ser pago, em parcela única, no mês de dezembro de cada exercício aos servidores ativos, mediante disponibilidade orçamentária e financeira.
+
+**Art. 20-B.** Aos servidores em exercício, será concedido Auxílio-Creche, desde que não oferecido o serviço de creche pelo Ministério Público do Estado do Acre, benefício de caráter não remuneratório, para custear despesas de filho ou dependente sob sua guarda ou tutela, com idade até seis anos incompletos.
+
+**Parágrafo único.** O valor mensal e os demais critérios de pagamento do Auxílio-Creche, condicionados à existência de disponibilidade orçamentária e financeira, serão fixados por Ato do Procurador-Geral de Justiça.
+
+**Art. 20-C.** Ao servidor efetivo designado como contador do Ministério Público do Estado do Acre, poderá ser concedida Gratificação de Atividade Contábil – GAC, no valor constante na Lei Estadual nº 3.224, de 15 de março de 2017, ou outra que vier a alterá-la ou substituí-la.
+
+**Parágrafo único.** O servidor efetivo que fizer jus à GAC, por pelo menos cinco anos consecutivos, incorporará o respectivo valor aos seus proventos no ato da aposentadoria.
 
 **Art. 21.** O servidor que a serviço se afastar de sua sede de lotação, em caráter eventual ou transitório, fará jus ao custeio de passagens e diárias, com o objetivo de cobrir despesas de estadia, alimentação e locomoção, cujos valores e condições de pagamento serão regulamentados em ato do Procurador-Geral de Justiça.
 
@@ -320,21 +376,53 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 
 **§ 4º** A gratificação de que trata este artigo poderá ser acumulada, a critério do Procurador-Geral de Justiça, com a gratificação do exercício do cargo em comissão ou da função de confiança até o limite máximo de dez por cento da remuneração do cargo em comissão ou da função de confiança.
 
+**§ 4º** A gratificação de que trata este artigo poderá ser acumulada, a critério do Procurador-Geral de Justiça, com a gratificação do exercício do cargo em comissão ou da função de confiança.
+
 **§ 5°** A gratificação de incentivo à interiorização não se incorporará à remuneração ou ao provento para qualquer efeito, não constituindo base de cálculo para nenhum outro benefício e contribuição previdenciária.
 
 **Seção VI**
 
 **Da Gratificação de Desempenho**
 
-**§ 1º** A gratificação de desempenho tem por finalidade fortalecer o comprometimento do servidor com o Ministério Público, visando a sua participação em programas, projetos e ações que objetivem ao alcance de metas estratégicas estabelecidas no planejamento estratégico e outras metas de resultados, estabelecidas pela administração do MPAC.
-
-**§ 2º** A gratificação de desempenho será devida quando o servidor estiver em exercício de atividades inerentes à atribuição do cargo, ou especificamente designado para atividades especiais, direcionada a execução de projetos estratégicos.
-
-**§ 3º** Para fazer jus à gratificação, o servidor será submetido à avaliação periódica de desempenho e deverá apresentar índice positivo, mensurados por meio da eficiência, eficácia e efetividade de sua ação, na forma disciplinada por ato do Procurador-Geral de Justiça.
+**Art. 29.** Fica instituída a retribuição temporária, sob a forma de gratificação de desempenho, aos servidores efetivos do MPAC. (Revogado)
 
 **SEÇÃO VI-A**
 
 **Da Licença Compensatória de Desempenho – LCD**
+
+**Art. 29-A.** Fica instituída a Licença Compensatória de Desempenho – LCD, a ser concedida aos ocupantes ativos dos cargos de provimento efetivo, de provimento exclusivamente em comissão, bem como aos servidores cedidos ou à disposição do Ministério Público do Estado do Acre.
+
+**§ 1º** A LCD tem por finalidade fortalecer o comprometimento do servidor com o Ministério Público do Estado do Acre, no sentido de estimulá-lo a participar de programas, projetos e ações que objetivem ao alcance de metas estabelecidas no planejamento estratégico e outras metas de resultados, estabelecidas pela administração.
+
+**§ 2º** O direito ao usufruto da licença a que se refere o _caput_ deste artigo somente será adquirido quando o servidor estiver em exercício de atividades inerentes às atribuições dos respectivos cargos, ou especificamente designado para atividades especiais, direcionadas à execução de projetos estratégicos.
+
+**§ 3º** Para fazer jus à LCD, o servidor será submetido à avaliação periódica de desempenho e deverá apresentar índice positivo, mensurado por meio da eficiência, eficácia e efetividade de sua ação, na forma disciplinada por Ato do Procurador-Geral de Justiça.
+
+**§ 4º** É vedada a percepção cumulativa de adicionais, prêmios, gratificações ou quaisquer outras verbas baseadas em resultados ou desempenho.
+
+**§ 5º** A requerimento do servidor e observada a necessidade de serviço, o usufruto da LCD poderá ser concedido integralmente, de uma só vez ou em até três períodos.
+
+**Art. 30.** A gratificação de desempenho basear-se-á na avaliação de resultados alcançados pelo MPAC, a partir da consecução de seus objetivos estratégicos e ao alcance de metas estabelecidas pela administração do MPAC, por projeto e por unidade executora em que o servidor atue. (Revogado)
+
+**Art. 30-A.** A LCD basear-se-á na avaliação dos resultados alcançados pelo MPAC, a partir da consecução dos seus objetivos estratégicos e do alcance das metas estabelecidas pela administração, por projeto e por unidade executora em que o servidor atue.
+
+**Art. 31.** O valor da gratificação de desempenho será estabelecido por ato do Procurador-Geral de Justiça. (Revogado)
+
+**Art. 31-A.** O direito à LCD e os critérios para sua conversão em pecúnia serão estabelecidos por Ato do Procurador-Geral de Justiça.
+
+**Art. 32.** A gratificação de desempenho, paga anualmente, será devida pelo interstício temporal de doze meses, iniciando no primeiro mês do exercício seguinte, correspondente ao resultado da avaliação do ano anterior. (Revogado)
+
+**Art. 32-A.** A LCD será devida pelo interstício temporal de doze meses, com início no primeiro mês do exercício seguinte, correspondente ao resultado da avaliação do ano anterior.
+
+**§ 1º** Havendo disponibilidade orçamentária e autorização da Procuradoria-Geral de Justiça, no primeiro dia útil de março a administração do MPAC consultará os servidores a respeito do interesse em converter, em pecúnia, a LCD reconhecida para o exercício anterior.
+
+**§ 2º** A conversão em pecúnia de que trata o parágrafo anterior poderá ser requerida integral ou parcialmente.
+
+**§ 3º** A base de cálculo da indenização da LCD dos servidores efetivos do MPAC será regulamentada por Ato do Procurador-Geral de Justiça.
+
+**§ 4º** A indenização da LCD não servirá de base de cálculo para quaisquer outros benefícios ou vantagens.
+
+**Art. 33.** A metodologia da avaliação periódica de desempenho e a fórmula de cálculo da gratificação de desempenho, condicionando-se aos dias efetivamente trabalhados e nota de avaliação de desempenho, será regulamentada por meio de ato do Procurador-Geral de Justiça. (Revogado)
 
 **Seção VII**
 
@@ -379,6 +467,8 @@ Dispõe sobre o Plano de Cargos, Carreira e Remuneração – PCCR, dos Servidor
 **Do Auxílio-Funeral**
 
 **Art. 41.** O auxílio-funeral é devido ao cônjuge ou, na falta deste aos familiares do servidor efetivo falecido na atividade ou aposentado, em valor equivalente a um mês da remuneração ou provento.
+
+**Art. 41.** O auxílio-funeral é devido ao cônjuge ou, na falta deste, aos familiares do servidor falecido na atividade ou servidor efetivo aposentado, em valor equivalente a um mês da remuneração ou provento.
 
 **§ 1º** O pagamento do auxílio-funeral será efetuado mediante apresentação do atestado de óbito e requerimento ao Procurador-Geral de Justiça.
 
@@ -592,6 +682,8 @@ médica oficial.
 
 **§ 2º** A requerimento do servidor e observadas as necessidades de serviço, a licença poderá ser concedida integralmente, de uma só vez, ou em duas ou três parcelas.
 
+**§ 2º** A requerimento do servidor e observadas as necessidades de serviço, a licença poderá ser concedida integralmente, de uma só vez, ou em períodos fracionados.
+
 **§ 3º** Os períodos de licença-prêmio já adquiridos e não gozados pelo servidor que for aposentado serão objeto de indenização por parte do Ministério Público.
 
 **§ 4º** A licença-prêmio poderá ser indenizada se, por necessidade de serviço, houver indeferimento do seu gozo, observada a disponibilidade orçamentária e financeira.
@@ -623,6 +715,8 @@ médica oficial.
 **Art. 74.** O direito de requerer licença-prêmio não prescreve, nem está sujeito a caducidade.
 
 **§ 1º** Dos períodos de licença-prêmio já adquiridos e não gozados pelo servidor que vier a falecer, apenas um período será convertido em pecúnia, em favor dos seus beneficiários da pensão, observado o prazo de cinco anos para o requerimento administrativo.
+
+**Parágrafo único.** Os períodos de licença-prêmio já adquiridos e não usufruídos pelo servidor que vier a falecer, for exonerado ou se aposentar, serão integralmente convertidos em pecúnia, observado o prazo de cinco anos para o requerimento administrativo.
 
 **§ 2º** Nos casos de aposentação, havendo saldo não usufruído, apenas um período será convertido em pecúnia, observado o prazo de cinco anos para o requerimento administrativo.
 
@@ -712,6 +806,10 @@ médica oficial.
 
 **Art. 81.** Fica instituído o banco de horas como forma de compensação em folgas para trabalhos realizados que excederem a carga horária fora do horário de expediente, conforme regulamentação própria prevista em ato do Procurador-Geral de Justiça.
 
+**Art. 81.** Fica instituído o banco de horas como forma de compensação em folgas para trabalhos realizados que excederem a carga horária fora do horário de expediente, conforme regulamentação própria prevista em Ato do Procurador-Geral de Justiça, observando-se o prazo de cinco anos para decadência do direito ao seu usufruto.
+
+**Parágrafo único.** O saldo constante do Banco de Horas será objeto de indenização nos casos de exoneração, falecimento ou aposentadoria do servidor que o detenha.
+
 **CAPÍTULO X**
 
 **Das Férias**
@@ -731,6 +829,12 @@ médica oficial.
 **§ 3º** O servidor que, na publicação desta Lei, estiver com períodos de férias acima do estabelecido no **caput** deste artigo, deverá, com a anuência da chefia imediata, ser colocado em gozo de férias durante o ano em curso.
 
 **§ 4º** Ato do Procurador-Geral de Justiça disciplinará as férias dos servidores.
+
+**§ 5º** É facultada ao servidor a conversão de um terço do período de férias a que tem direito em abono pecuniário, nele considerado o adicional de férias proporcional aos dias convertidos.
+
+**§ 6º** As férias poderão ser indenizadas, considerando o adicional de férias, se, por necessidade de serviço, houver indeferimento do seu usufruto.
+
+**§ 7º** Estendem-se aos servidores cedidos com ônus para o Ministério Público do Estado do Acre os benefícios constantes do presente artigo.
 
 **Art. 83.** No parcelamento de férias, o intervalo entre dois períodos fracionados não poderá ser inferior a quinze dias de efetivo exercício em seu cargo.
 
@@ -942,6 +1046,8 @@ médica oficial.
 
 **XV -** transgressão dos incisos VIII a XII do art. 90.
 
+**XV -** transgressão dos incisos IX a XVI do art. 90.
+
 **Parágrafo único.** Ocorrida a exoneração por não satisfeitas as condições exigidas do estágio probatório, o ato será convertido em demissão, se for o caso.
 
 **Art. 103.** Verificada em processo administrativo disciplinar acumulação proibida e provada a boa-fé, o servidor optará por um dos cargos.
@@ -1040,9 +1146,13 @@ médica oficial.
 
 **Art. 124.** A sindicância será processada na comissão permanente disciplinar do MPAC e terá como sindicante a autoridade competente instauradora.
 
+**Art. 124.** A sindicância será processada na comissão permanente disciplinar do MPAC.
+
 **Art. 125.** A sindicância, como meio sumário de verificação, é o instrumento destinado a apurar responsabilidades de servidor por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido.
 
 **Art. 126.** A sindicância será conduzida por servidor estável, de hierarquia igual, equivalente ou superior a do sindicado, designado pela autoridade competente.
+
+**Art. 126.** A sindicância será conduzida por membro ou servidor estável, de hierarquia igual, equivalente ou superior a do sindicado, designado pela autoridade competente.
 
 **§ 1º** Caberá ao sindicante designar servidor para secretariar os trabalhos.
 
@@ -1224,7 +1334,11 @@ médica oficial.
 
 **Art. 161.** Os atos que regulamentam a avaliação do estágio probatório, a avaliação periódica de desempenho e a gratificação de desempenho deverão ser expedidos até 31 de dezembro de 2023.
 
+**Art. 161.** Os Atos que regulamentam a avaliação do estágio probatório, a avaliação periódica de desempenho e a licença compensatória de desempenho serão expedidos até 31 de dezembro de 2026.
+
 **Art. 162.** O pagamento da gratificação de desempenho a que se refere o art. 29 desta lei, somente se dará sessenta dias após a publicação do primeiro resultado da avaliação periódica de desempenho, conforme critérios, periodicidade e fórmula de cálculo definidos em ato do Procurador-Geral de Justiça.
+
+**Art. 162.** O pagamento da licença compensatória de desempenho a que se refere o artigo 29-A desta Lei, somente se dará sessenta dias após a publicação do resultado da avaliação periódica de desempenho, desde que formalizado pedido de conversão em pecúnia pelo servidor beneficiário, conforme critérios, periodicidade e fórmula de cálculo definidos em Ato do Procurador-Geral de Justiça.
 
 **Art. 163.** As despesas resultantes da execução desta Lei correrão à conta das dotações orçamentárias consignadas ao MPAC.
 
