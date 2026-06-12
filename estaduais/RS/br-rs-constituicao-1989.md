@@ -3983,6 +3983,7 @@ fomento do turismo, da cultura e do desporto, reconhecendo-os como vetores
 estratégicos de desenvolvimento econômico e social do Estado e utilizando como
 critério orientador o potencial de arrecadação do Imposto sobre Bens e Serviços
 – IBS – decorrente do consumo nos destinos que atraiam eventos e festividades
+de grande fluxo de visitantes regionais e internacionais.
 
 Art.
 150.
@@ -5715,17 +5716,18 @@ IV - a garantia de condições para a
 prática de educação física, do lazer e do esporte ao deficiente físico,
 sensorial e mental.
 
-Parágrafo único. Os estabelecimentos especializados em
 atividades de educação física, esportes e recreação ficam sujeitos a registro,
 supervisão e orientação normativa do Estado, na forma da lei.
 
 § 1.º Os estabelecimentos especializados em
 atividades de educação física, esportes e recreação ficam sujeitos a registro,
+supervisão e orientação normativa do Estado, na forma da lei.
 
 § 2.º O Estado apoiará a realização de competições
 e eventos desportivos com grande potencial de atração de público externo,
 podendo, para tanto, destinar recursos orçamentários para incentivo ao esporte
 e para projetos que visem a esse objetivo, em articulação com a política
+estadual de turismo.
 
 Art. 233. Compete ao Estado legislar, concorrentemente,
 sobre a utilização das áreas de recreação e lazer, e sobre a demarcação dos
@@ -5832,7 +5834,6 @@ Universidades, órgãos culturais e de educação do Estado e do Município, bem
 como da sociedade civil e dos servidores, nos termos dos respectivos estatutos. (Declarada
 a inconstitucionalidade do dispositivo na ADI n.º 821/STF, DJE de 26/11/15)
 
-Art. 239.
 Os partidos políticos e as organizações sindicais, profissionais,
 comunitárias, culturais e ambientais dedicadas à defesa dos direitos humanos e
 à liberdade de expressão e informação social, de âmbito estadual, terão direito
@@ -5841,20 +5842,16 @@ Estado, de acordo com sua representatividade e critérios a serem definidos em
 lei. (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 821/STF, DJE de 26/11/15)
 
-Parágrafo único. Os partidos políticos representados na
 Assembleia Legislativa e que não façam parte do Governo terão direito, nos
 termos da lei: (Declarada a inconstitucionalidade do dispositivo na ADI n.º
 821/STF, DJE de 26/11/15)
 
-I - a ocupar espaços nas
 publicações pertencentes a entidade pública ou dela dependentes; (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 821/STF, DJE de 26/11/15)
 
-II - a ratear, de acordo com sua
 representatividade, a dimensão dos espaços concedidos ao Governo; (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 821/STF, DJE de 26/11/15)
 
-III - a responder, nos mesmos
 órgãos e no mesmo espaço, às declarações políticas do Governo. (Declarada a
 inconstitucionalidade do dispositivo na ADI n.º 821/STF, DJE de 26/11/15)
 
@@ -5913,7 +5910,6 @@ gestão compartilhada para seu desenvolvimento. (Incluído
 pela Emenda Constitucional n.º 86, de
 12/06/26 )
 
-§ 2.º As iniciativas previstas neste artigo
 estender-se-ão aos pequenos proprietários rurais, localizados em regiões
 demarcadas em lei, como forma de viabilizar alternativas econômicas que
 estimulem sua permanência no meio rural.
@@ -5928,6 +5924,7 @@ próprios para a execução de programas, projetos e ações que visem à promo�
 turismo, bem como à realização de eventos culturais e de desporto em seu
 território, em alinhamento com as diretrizes da política estadual de turismo e
 as finalidades do Fundo a que se refere este artigo, respeitada a autonomia
+municipal para dispor sobre a gestão de suas receitas e despesas.
 
 § 3.º As iniciativas previstas neste artigo, em
 conjunto com as políticas públicas de desenvolvimento rural e de fomento a
@@ -5941,6 +5938,7 @@ colaboração da extensão rural e assistência técnica oficial, incluindo o ap
 da EMATER no desenvolvimento de roteiros, produtos e serviços turísticos, na
 adequação sanitária e legal de empreendimentos e na comercialização integrada,
 com o objetivo de aumentar o fluxo turístico e a geração de renda nas
+comunidades rurais.
 
 § 4.º Fica estabelecido em nível constitucional o
 Fundo de Desenvolvimento do Turismo – FUNDETUR, com o objetivo de promover e
@@ -5960,11 +5958,13 @@ transparência, a eficiência na aplicação, inclusive em regime de parceria
 público-privada, cooperação ou colaboração institucional, e estabelecendo
 diretrizes para a execução de suas dotações orçamentárias anuais em nível
 mínimo de 75% (setenta e cinco por cento), buscando a máxima efetividade e
+eficiência, sem prejuízo da observância dos limites e metas fiscais;
 
 II - a alocação de recursos do
 Fundo priorizará a promoção turística, a atração de investimentos turísticos, a
 inovação e a sustentabilidade nos territórios com vocação turística, cultural e
 desportiva, em consonância com o Plano Plurianual e a Lei de Diretrizes
+Orçamentárias;
 
 III - o Estado poderá, mediante lei
 específica que observe o disposto no inciso VIII do § 1.º deste artigo,
@@ -5982,6 +5982,7 @@ civil e com o apoio das instituições, promoverá a integração dos calendári
 festividades culturais e de eventos de grande porte, inclusive os desportivos,
 visando à potencialização dos recursos orçamentários alocados setorialmente e
 os respectivos benefícios fiscais, a fim de incentivar o fluxo turístico e as
+viagens regionais e internacionais.
 
 Seção VII
 
@@ -6003,6 +6004,7 @@ de 20 de dezembro de 2023, cabendo ao Estado adotar medidas para assegurar que
 o Imposto sobre Bens e Serviços – IBS – tenha potencializada sua arrecadação
 derivada do fluxo turístico, seja este internacional, regional ou local,
 abrangendo viagens, bem como eventos e festividades culturais e desportivas,
+incrementando o consumo local e regional, observadas as seguintes diretrizes:
 
 I - adoção de ações de
 formação e qualificação direcionadas à população, em conjunto ou em parceria
@@ -6010,15 +6012,18 @@ com instituições nacionais de formação vinculadas ao Sistema S, com especial
 atenção à integração de alunos do ensino fundamental, do ensino médio e da Educação
 de Jovens e Adultos – EJA, com o objetivo de capacitá-los para o aprimoramento
 e a colaboração na elevação da qualidade dos serviços oferecidos aos
+visitantes;
 
 II - estímulo a
 projetos e iniciativas que promovam o fluxo de viagens internas e as originadas
 do exterior, reconhecendo o setor como estratégico para a geração de riqueza,
+emprego e renda no Estado;
 
 III - valorização do
 patrimônio natural, cultural, histórico e gastronômico do Rio Grande do Sul,
 por meio do fomento à diversificação da oferta turística regional, de forma a
 atrair diferentes perfis de visitantes e ampliar o período de permanência média
+no Estado;
 
 IV - individualização
 da execução das ações e dos programas de publicidade institucional
@@ -6026,11 +6031,13 @@ governamental daquelas destinadas à promoção turística, garantindo a
 continuidade e a consistência da imagem do destino a longo prazo, preservando
 sua identidade e valores como fator de propaganda e marketing mercadológico e
 cultural, utilizando a marca de destino como elemento central em ações de
+divulgação;
 
 V - adoção de
 políticas fiscais, administrativas e de incentivo ao turismo, em articulação
 com entes federativos e a iniciativa privada, que promovam o consumo de bens e
 serviços durante a realização de eventos e festividades de relevante interesse
+cultural ou desportivo;
 
 VI - a lei
 complementar prevista no § 2.º deste artigo estabelecerá os mecanismos e
@@ -6038,11 +6045,13 @@ critérios para a priorização de aplicação de recursos, considerando o
 incremento da receita do IBS gerada pelo fluxo turístico, em projetos de
 desenvolvimento local e regional, visando à sustentabilidade econômica, social
 e ambiental das regiões beneficiadas, incluídas as ações de promoção turística,
+observada a inconstitucionalidade da vinculação direta de receita de impostos;
 
 VII - fortalecimento
 da integração entre órgãos de turismo, cultura e desporto para planejamento e
 execução de ações voltadas à potencialização de suas ações, com consequente
 incremento da arrecadação do IBS, sem prejuízo da observância às normas gerais
+de direito financeiro.
 
 § 1.º O Estado priorizará a gestão otimizada,
 transparente e transversal dos recursos públicos, tanto orçamentários quanto
@@ -6059,6 +6068,7 @@ presente Seção por meio de lei complementar, estabelecendo os critérios e
 mecanismos de controle social para garantir a efetividade e a transparência na
 aplicação dos recursos, bem como para monitorar os resultados alcançados em
 termos de desenvolvimento turístico, cultural, desportivo e econômico do
+Estado.
 
 CAPÍTULO III
 
@@ -7482,6 +7492,7 @@ de cálculo do IBS pela Emenda Constitucional Federal n.º 132/23, o Estado do
 Rio Grande do Sul terá como meta orçamentária destinar montante de suas
 receitas próprias para o fomento do turismo, tomando como referência a
 importância da receita total dos municípios gaúchos advinda do ISSQN no
+exercício fiscal de 2026.
 
 Parágrafo único. Os critérios para a apuração desse percentual
 e sua aplicação, bem como a forma de alocação no FUNDETUR, previsto no § 4.º do
@@ -7490,6 +7501,7 @@ estrita observância às normas de finanças públicas e responsabilidade fiscal
 não vinculação de receitas e à autonomia municipal, terão como parâmetro base,
 para o orçamento fiscal do exercício de 2027, até um quinto do montante
 programado para as receitas dos municípios gaúchos advindas do ISSQN, no
+exercício fiscal de 2026.
 
 Porto Alegre, 3 de outubro de 1989 - Gleno Scherer,
 Presidente - Roberto Kunzel, 1.º Vice-Presidente - Luís Abadie, 2.º
