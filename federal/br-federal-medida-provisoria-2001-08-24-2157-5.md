@@ -38,6 +38,8 @@ II - em financiamento a estudantes regularmente matriculados em cursos superiore
 
 § 6º O financiamento de que trata o inciso II do caput deste artigo atenderá aos requisitos previstos na Lei nº 10.260, de 12 de julho de 2001, e terá a sua aplicação orientada pelo CG-Fies.
 
+§ 7º Os recursos para o financiamento de que trata o inciso I do caput deste artigo destinam-se a empreendimentos de interesse de pessoas jurídicas e das sociedades cooperativas de que trata a Lei nº 5.764, de 16 de dezembro de 1971, conforme regulamento.
+
 Art. 4º Constituem recursos do Fundo de Desenvolvimento da Amazônia - FDA:
 
 I - os recursos do Tesouro Nacional correspondentes às dotações que lhe foram consignadas no orçamento anual;
