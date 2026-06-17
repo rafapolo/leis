@@ -62,7 +62,7 @@ Gestores e fiscais de contratos
 
 Art. 8º Os gestores e os fiscais de contratos e os respectivos substitutos serão representantes da administração designados pela autoridade máxima do órgão ou da entidade, ou por quem as normas de organização administrativa indicarem, para exercer as funções estabelecidas no art. 21 ao art. 24, observados os requisitos estabelecidos no art. 10.
 
-§ 1º Para o exercício da função, o gestor e os fiscais de contratos deverão ser formalmente cientificados da indicação e das respectivas atribuições antes da formalização do ato de designação.
+§ 1º Para o exercício da função, os gestores e os fiscais de contratos deverão ser formalmente cientificados da indicação e das respectivas atribuições antes da formalização do ato de designação.
 
 § 2º Na designação de que trata o caput, serão considerados:
 
@@ -80,7 +80,7 @@ IV - a capacidade para o desempenho das atividades.
 
 § 5º Na hipótese prevista no § 4º, o titular do setor responderá pelas decisões e pelas ações tomadas no seu âmbito de atuação.
 
-§ 6º Nos casos de atraso ou de falta de designação, de desligamento e de afastamento extemporâneo e definitivo do gestor ou dos fiscais do contrato e dos respectivos substitutos, até que seja providenciada a designação, as atribuições de gestor ou de fiscal caberão ao responsável pela designação, ressalvada previsão em contrário em norma interna do órgão ou da entidade.
+§ 6º Nos casos de atraso ou de falta de designação, de desligamento e de afastamento extemporâneo e definitivo dos gestores ou dos fiscais do contrato e dos respectivos substitutos, até que seja providenciada a designação, as atribuições de gestor ou de fiscal caberão ao responsável pela designação, ressalvada previsão em contrário em norma interna do órgão ou da entidade.
 
 Art. 9º Os fiscais de contratos poderão ser assistidos e subsidiados por terceiros contratados pela administração, observado o disposto no art. 26.
 
@@ -214,15 +214,19 @@ I - gestão de contrato - a coordenação das atividades relacionadas à fiscali
 
 II - fiscalização técnica - o acompanhamento do contrato com o objetivo de avaliar a execução do objeto nos moldes contratados e, se for o caso, aferir se a quantidade, a qualidade, o tempo e o modo da prestação ou da execução do objeto estão compatíveis com os indicadores estabelecidos no edital, para fins de pagamento, conforme o resultado pretendido pela administração, com o eventual auxílio da fiscalização administrativa;
 
-III - fiscalização administrativa - o acompanhamento dos aspectos administrativos contratuais quanto às obrigações previdenciárias, fiscais e trabalhistas e quanto ao controle do contrato administrativo no que se refere a revisões, a reajustes, a repactuações e a providências tempestivas nas hipóteses de inadimplemento; e
+III - fiscalização administrativa - o acompanhamento dos aspectos administrativos contratuais quanto às obrigações previdenciárias, fiscais e trabalhistas e quanto ao controle do contrato administrativo no que se refere a revisões, a reajustes, a repactuações e a providências tempestivas nas hipóteses de inadimplemento;
 
-IV - fiscalização setorial - o acompanhamento da execução do contrato nos aspectos técnicos ou administrativos quando a prestação do objeto ocorrer concomitantemente em setores distintos ou em unidades desconcentradas de um órgão ou uma entidade.
+IV - fiscalização setorial - o acompanhamento da execução do contrato nos aspectos técnicos ou administrativos quando a prestação do objeto ocorrer concomitantemente em setores distintos ou em unidades desconcentradas de um órgão ou uma entidade; e
+
+V - gestão setorial - a coordenação das atividades de gestão de contrato, quando a prestação do objeto ocorrer concomitantemente em setores distintos, em unidades desconcentradas ou em diferentes órgãos e entidades.
 
 § 1º As atividades de gestão e de fiscalização dos contratos deverão ser realizadas de forma preventiva, rotineira e sistemática e exercidas por agentes públicos, por equipe de fiscalização ou por agente público único, assegurada a distinção das atividades.
 
 § 2º A distinção das atividades de que trata o § 1º não poderá comprometer o desempenho das ações relacionadas à gestão do contrato.
 
 § 3º Para fins da fiscalização setorial de que trata o inciso IV do caput, o órgão ou a entidade poderá designar representantes para atuarem como fiscais setoriais nos locais de execução do contrato.
+
+§ 4º A gestão setorial, de que trata o inciso V do caput, poderá ser utilizada em arranjos colaborativos entre Ministérios e modelos centralizados de compartilhamento dos serviços de suporte administrativo e em contratos cuja gestão centralizada seja atribuída exclusivamente à Central de Compras por ato do Secretário de Gestão e Inovação do Ministério da Gestão e da Inovação em Serviços Públicos.
 
 Art. 20. Deverão ser observados os procedimentos estabelecidos no manual técnico operacional para a execução das atividades de gestão e de fiscalização dos contratos, de que trata o art. 19, editado pela Secretaria de Gestão da Secretaria Especial de Desburocratização, Gestão e Governo Digital do Ministério da Economia.
 
@@ -249,6 +253,8 @@ VIII - emitir documento comprobatório da avaliação realizada pelos fiscais t�
 IX - realizar o recebimento definitivo do objeto do contrato referido no art. 25, mediante termo detalhado que comprove o atendimento das exigências contratuais; e
 
 X - tomar providências para a formalização de processo administrativo de responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o [art. 158 da Lei nº 14.133, de 2021,](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/Lei/L14133.htm#art158) ou pelo agente ou pelo setor competente para tal, conforme o caso.
+
+Art. 21-A. Caberá aos gestores setoriais do contrato e, em seus afastamentos e seus impedimentos legais, aos seus substitutos exercer as atribuições de que trata o art. 21, no âmbito dos respectivos órgãos ou entidades.
 
 Fiscal técnico
 
@@ -298,7 +304,7 @@ Art. 24. Caberá ao fiscal setorial do contrato e, nos seus afastamentos e seus 
 
 Recebimento provisório e definitivo
 
-Art. 25. O recebimento provisório ficará a cargo dos fiscais técnico, administrativo ou setorial e o recebimento definitivo, do gestor do contrato ou da comissão designada pela autoridade competente.
+Art. 25. O recebimento provisório ficará a cargo do fiscal técnico, administrativo ou setorial, e o recebimento definitivo ficará a cargo do gestor do contrato, do gestor setorial ou da comissão designada pela autoridade competente.
 
 Parágrafo único. Os prazos e os métodos para a realização dos recebimentos provisório e definitivo serão definidos em regulamento ou no contrato, nos termos no disposto no [§ 3º do art. 140 da Lei nº 14.133, de 2021.](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/Lei/L14133.htm#art140§3)
 
