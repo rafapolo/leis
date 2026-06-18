@@ -352,6 +352,8 @@ Art. 38. Salvo disposição em contrário, o ofendido, ou seu representante lega
 
 § 1º Verificar-se-á a decadência do direito de queixa ou representação, dentro do mesmo prazo, nos casos dos arts. 24, parágrafo único, e 31. [(Parágrafo único transformado em §1º pela Lei nº 15.438, de 18/6/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15438-18-junho-2026-799371-publicacaooriginal-179994-pl.html)
 
+§ 2º Nos crimes praticados no âmbito de violência doméstica e familiar contra a mulher, a ofendida decairá do direito de queixa ou de representação se não o exercer no prazo de 12 (doze) meses, contado do dia em que vier a saber quem é o autor do crime, ou, no caso do art. 29 deste Código, do dia em que se esgotar o prazo para o oferecimento de denúncia.
+
 Art. 39. O direito de representação poderá ser exercido, pessoalmente ou por procurador com poderes especiais, mediante declaração, escrita ou oral, feita ao juiz, ao órgão do Ministério Público, ou à autoridade policial.
 
 § 1º A representação feita oralmente ou por escrito, sem assinatura devidamente autenticada do ofendido, de seu representante legal ou procurador, será reduzida a termo, perante o juiz ou autoridade policial, presente o órgão do Ministério Público, quando a este houver sido dirigida.
