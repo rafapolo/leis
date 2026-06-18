@@ -2232,15 +2232,11 @@ XI – comprovante de pagamento da taxa administrativa prevista na legislação 
 
 Parágrafo único. Poderão ser exigidos outros documentos técnicos complementares, mediante justificativa expressa do órgão municipal de planejamento urbano, quando necessários à adequada análise do pedido.
 
-Art. 312 - O procedimento de aprovação dos desmembramentos e remembramentos consiste das seguintes etapas:
-
-I - avaliação técnica do projeto de desmembramento e remembramentos concluído com a emissão do “Parecer Técnico de Avaliação do Projeto de Desmembramento/Remembramento” pelo órgão público competente pelo planejamento;
-
-II - aprovação do desmembramento e remembramentos.
+.
 
 Art. 313. O órgão municipal de planejamento urbano procederá à análise do pedido, verificando a conformidade com os parâmetros urbanísticos, ambientais e cadastrais estabelecidos nesta Lei Complementar e na legislação correlata, emitindo, ao final, Parecer Técnico de Avaliação do Projeto de Desmembramento ou Remembramento.
 
-Art. 313 - A solicitação do Parecer Técnico de Avaliação do Projeto de Desmembramento/Remembramento ocorre por meio de requerimento específico e dos seguintes documentos, em duas vias assinadas pelo proprietário e pelo responsável técnico.
+.
 
 Art. 314. Aprovado o projeto, o órgão municipal de planejamento urbano emitirá a respectiva Certidão de Aprovação de Desmembramento ou Remembramento, contendo, no mínimo:
 
@@ -2256,51 +2252,17 @@ IV - quadro comparativo de áreas do imóvel antes e após a aprovação.
 
 § 2º Decorrido o prazo previsto no § 1º sem o devido registro, o interessado deverá protocolizar novo pedido, observadas as exigências legais vigentes à época, inclusive quanto ao recolhimento das taxas pertinentes.
 
-Art. 314 - Projeto de Desmembramento/Remembramento, em 4 (quatro) vias, contendo:
-
-I - planta na escala compatível com a legibilidade do projeto, assinadas por profissional habilitado e registrado no CREA ou no CAU e por todos os proprietários em meio físico e digital;
-
-II - planta da situação da área contendo as metragens dos diversos segmentos do perímetro e a metragem quadrada em escala de 1:500 em meio físico e digital;
-
-III - planta de divisão ou desmembramento pretendido em meio físico e digital;
-
-IV - dimensões lineares e angulares de toda a propriedade;
-
-V - indicação das vias existentes;
-
-VI - numeração de cada lote, dimensões de frente, fundo, laterais e chanfros e suas respectivas confrontações, área de cada lote e quadra a que pertence;
-
-VII - descrição e cálculo demonstrando que todos os novos lotes e suas construções atenderam às limitações urbanísticas da Zona onde se encontram;
-
-VIII - memorial Descritivo do Desmembramento/Remembramento;
-
-IX - título de propriedade, transcrito no registro de imóveis, constante de certidão com validade de 30 (trinta) dias, dos terrenos a serem desmembrados;
-
-X - Certidão Negativa de Ônus Reais;
-
-XI - Certidão Negativa de Débitos Municipais (CNDM);
-
-XII - Anotação de Responsabilidade Técnica dos profissionais responsáveis pelo Projeto de Desmembramento/Remembramento, junto ao CREA do Estado de Goiás ou ao CAU.
-
 .
 
 Art. 316 - Vetado.
 
-Art. 317 - Consideram-se indivisíveis em novos lotes as porções de terra inferiores a 180m² (cento e oitenta metros quadrados), consideradas as exceções estabelecidas nesta Lei.
+. (Revogado)
 
-Art. 318 - Nas áreas classificadas como Zonas Especiais de Interesse Social, os lotes podem ser desmembrados até a área mínima de 125m² (cento e vinte e cinco metros quadrados), devendo ser respeitados todos os parâmetros urbanísticos previstos para esta zona.
+. (Revogado)
 
-Art. 319 - Tendo sido executado de acordo com o “Parecer Técnico de Avaliação de Desmembramento/Remembramento”, o órgão público competente emitirá, num prazo máximo de 60 (sessenta) dias, o Decreto de Desmembramento/Remembramento.
+. (Revogado)
 
-Art. 320 - O Decreto de Desmembramento/Remembramento deverá conter:
-
-I - nome do proprietário;
-
-II - localização - bairro, rua, quadra e lote - e planta de situação - mapa;
-
-III - tabela de áreas do terreno anteriormente e após o Desmembramento/Remembramento.
-
-.
+. (Revogado)
 
 Subseção III
 
