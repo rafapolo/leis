@@ -20,8 +20,6 @@ III - promover a reflexão coletiva sobre a importância do Sistema Único de Sa
 
 IV - proceder o hasteamento das bandeiras nacional, estadual e municipal a meio-mastro em todos os órgãos públicos municipais.
 
-Art. 2º Nesta data as bandeiras nacional, estadual e municipal instaladas nos Órgãos Públicos do Município deverão ser hasteadas a meio mastro e prestadas honras fúnebres às vítimas da COVID-19.
-
 Art. 2º-A O Poder Executivo poderá instituir regime de mútua colaboração com entidades civis e órgãos de saúde para a realização de atos públicos, palestras educativas e momentos de homenagem.
 
 Art. 3º Esta Lei entra em vigor na data de sua publicação
