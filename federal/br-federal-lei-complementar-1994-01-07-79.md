@@ -36,7 +36,7 @@ I - construção, reforma, ampliação e aprimoramento de estabelecimentos penai
 
 II - manutenção dos serviços e realização de investimentos penitenciários, inclusive em informação e segurança;
 
-III - [redação anterior não preservada na fonte]
+III - formação, aperfeiçoamento, especialização e capacitação continuada dos servidores do sistema penitenciário nacional e dos policiais penais;
 
 IV - aquisição de material permanente, equipamentos e veículos especializados, imprescindíveis ao funcionamento e à segurança dos estabelecimentos penais;
 
@@ -79,6 +79,10 @@ XVII - financiamento e apoio a políticas e atividades preventivas, inclusive da
 § 6º É vedado o contingenciamento de recursos do FUNPEN.
 
 § 7º A União deverá aplicar preferencialmente os recursos de que trata o § 5º deste artigo em estabelecimentos penais federais de âmbito regional.
+
+§ 8º É obrigatória a destinação de recursos do Funpen às atividades previstas no inciso III do caput deste artigo, em valor definido na lei orçamentária, assegurada a atualização continuada em razão de necessidades decorrentes de alterações normativas ou de inovações tecnológicas.
+
+§ 9º As atividades previstas no inciso III do caput deste artigo serão conduzidas, preferencialmente, por instituições públicas, admitida sua execução mediante convênios, parcerias ou acordos de cooperação com instituições de ensino.
 
 Art. 3º-A. A União deverá repassar aos fundos dos Estados, do Distrito Federal e dos Municípios, a título de transferência obrigatória e independentemente de convênio ou instrumento congênere, os seguintes percentuais da dotação orçamentária do Funpen:
 
