@@ -26,6 +26,14 @@ VI - estimular palestras para a comunidade sobre a negativa familiar no processo
 
 VII - incentivar campanhas de doação de recipientes para os Bancos de Leite Materno.
 
+VIII - ampliar o acesso aos serviços de coleta de sangue, leite materno e aos postos de registro de doadores de órgãos e medula óssea, mediante sua descentralização e interiorização;
+
+IX - promover o adequado abastecimento dos bancos de sangue e de leite materno e aumentar o número de registros de doadores de órgãos e de medula óssea, de forma a atender às necessidades do estado;
+
+X - desenvolver estratégias para ampliar a cobertura das ações em todo o território pernambucano, com especial atenção ao atendimento das populações mais vulneráveis.
+
+Parágrafo único. Os bancos ou postos de coletas referidos nesta Lei devem ser prioritariamente implantados ou ampliados em estabelecimentos hospitalares públicos ou filantrópicos sem fins lucrativos, localizados preferencialmente nas Gerências Regionais de Saúde.
+
 Art. 3º Deverão ser adotadas as seguintes diretrizes para a efetiva implementação da Promoção 3D:
 
 I - promoção de parcerias com instituições especializadas em doação de sangue, órgãos, tecidos e leite materno, para a realização de palestras, oficinas e atividades educativas;
