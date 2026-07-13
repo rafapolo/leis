@@ -44,9 +44,9 @@ b) realizar imediatamente a denúncia, por meio telefônico, à Polícia Militar
 
 Art. 3º O Poder Executivo poderá firmar parceria com os demais Poderes, associações e entidades representativas a fim de promover ações que visem à integração e à cooperação de toda a sociedade para que o pedido de ajuda realizado por meio dos códigos de que trata esta Lei seja efetivo para coibir a violência contra pessoas em situação de vulnerabilidade.
 
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º As instituições ou estabelecimentos, públicos ou privados, participantes do Programa, deverão afixar cartaz em suas dependências administrativas, com o tamanho padrão mínimo de 29,7 cm (vinte e nove centímetros e sete milímetros) de altura por 42,0 cm (quarenta e dois centímetros) de largura (Folha A3), com caracteres em negrito, em local de acesso restrito aos seus funcionários, servidores ou colaboradores, informando sobre o Código “Sinal Vermelho” e o Código “Sinal de Vida” e a necessidade de sua identificação para a devida realização da denúncia através dos canais disponibilizados.
 
-Parágrafo único [redação anterior não preservada na fonte]
+Parágrafo único. A critério da administração dos estabelecimentos, os cartazes podem ser substituídos por tecnologias, mídias digitais ou audíveis, desde que assegurado, nos dispositivos utilizados para consulta, exibição ou audição, o mesmo teor do informativo..
 
 Art. 5º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 
