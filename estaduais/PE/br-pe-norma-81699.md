@@ -8,11 +8,15 @@ Faço saber que tendo em vista o disposto nos §§ 6º e 8º do art. 23, da Cons
 
 Art. 1º Fica instituída a Política de Atenção à Saúde Reprodutiva da Mulher Soropositiva e Prevenção da Transmissão Vertical do HIV no Estado de Pernambuco.
 
+Art. 2º São objetivos da Política de Atenção à Saúde Reprodutiva da Mulher Soropositiva e Prevenção da Transmissão Vertical do HIV no Estado de Pernambuco:
+
 I - garantir o acesso integral, gratuito e de qualidade aos serviços de saúde para mulheres soropositivas, ou que, embora não portem o vírus, convivam com parceiros que sejam soropositivos, especialmente no que tange à saúde reprodutiva;
 
 II - promover ações educativas para a prevenção da transmissão do HIV de mãe para filho;
 
 III - assegurar acompanhamento e suporte psicológico para mulheres soropositivas, em especial durante o pré-natal, parto e pós-parto;
+
+IV - fomentar a realização de pesquisas e estudos, bem como a elaboração de boletins e informes epidemiológicos e demais publicações sobre saúde reprodutiva de mulheres soropositivas e prevenção da transmissão vertical do HIV;
 
 V - estabelecer medidas de suporte e acompanhamento para mulheres soropositivas em situação de vulnerabilidade, incluindo a população carcerária;
 
@@ -23,6 +27,8 @@ VII - assegurar que mulheres soropositivas possam exercer plenamente seu direito
 VIII - promover a igualdade de acesso aos serviços de saúde para mulheres soropositivas, com atenção especial àquelas em situação de vulnerabilidade, incluindo a população carcerária feminina; e
 
 IX - implementar e fortalecer redes de apoio para mulheres soropositivas, promovendo a inclusão social e o combate ao estigma e à discriminação.
+
+Parágrafo único. Os boletins e informes epidemiológicos de que trata o inciso IV do caput, quando elaborados pelo Governo do Estado através da Secretaria ou Órgão pertinente, deverão incluir, dentre outros, dados sobre o monitoramento da prevenção da transmissão vertical, quantitativo de casos de gestantes e crianças com HIV, raça, cor e faixa etária dos acometidos, tratamentos realizados, mortalidade, contato das unidades estaduais de saúde de referência e demais informações de relevância à população.
 
 Art. 3º Para o cumprimento dos objetivos desta Lei, serão implementados os seguintes instrumentos de ação:
 
