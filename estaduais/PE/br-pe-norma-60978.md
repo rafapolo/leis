@@ -26,6 +26,18 @@ VII - desenvolvimento de programas de capacitação para profissionais de saúde
 
 VIII - promoção de ambientes de trabalho que sejam sensíveis às necessidades das mulheres em climatério, incluindo a consideração de adaptações razoáveis quando necessário.
 
+IX - estimular o atendimento multidisciplinar voltado à identificação precoce e ao tratamento de doenças crônicas comuns, prevenção de agravos, bem como ao manejo de sintomas no climatério.
+
+Art. 2º-A. São objetivos específicos da Política Estadual de Qualidade de Vida da Mulher em Climatério:
+
+I - facilitar o acesso a medicamentos hormonais e não hormonais, disponibilizados gratuitamente pelo Poder Executivo nas unidades de saúde pública estadual e privadas conveniadas ao Sistema Único de Saúde - SUS;
+
+II - assegurar a realização de exames diagnósticos necessários;
+
+III - garantir o acompanhamento psicológico e multidisciplinar especializado às mulheres, desde o diagnóstico;
+
+IV - disponibilizar tratamento contínuo e individualizado.
+
 Art. 3º Para o cumprimento dos objetivos da Política Estadual de Qualidade de Vida da Mulher em Climatério, poderão ser firmadas parcerias com a União, municípios, organizações e entidades privadas com atuação na área de saúde.
 
 Art. 4º O disposto nessa lei não exclui as demais normas relativas ao funcionamento dos serviços públicos e privados de saúde e deve ser aplicado de forma compatível com o restante da legislação.
