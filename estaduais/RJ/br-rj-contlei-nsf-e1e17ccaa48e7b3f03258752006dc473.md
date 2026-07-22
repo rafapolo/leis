@@ -12,7 +12,7 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **Art. 3º** A pessoa com transtorno do espectro autista é considerada pessoa com deficiência, para todos os efeitos legais.
 
 **Art. 4º** São objetivos da Política Estadual de Proteção dos Direitos dos Autistas:
-Art. 4º [redação anterior não preservada na fonte]
+Art. 4º São objetivos da Política Estadual de Proteção dos Direitos dos Autistas:.
 **I –** a intersetorialidade no desenvolvimento das ações e das políticas e no atendimento à pessoa com transtorno do espectro autista;
 
 **II –** a participação da comunidade na formulação de políticas públicas voltadas para as pessoas com transtorno do espectro autista e o controle social da sua implantação, acompanhamento e avaliação;
@@ -25,6 +25,7 @@ Art. 4º [redação anterior não preservada na fonte]
 
 **VIII –** o estímulo à pesquisa científica, com prioridade para estudos epidemiológicos tendentes a dimensionar a magnitude e as características do problema relativo ao transtorno do espectro autista no Estado;
 
+**IX –** o estímulo à inserção da pessoa com espectro autista no mercado de trabalho, observadas as peculiaridades da deficiência e as disposições da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente). XI – instituir campanha com o objetivo de conscientizar as pessoas sobre a existência do Transtorno do Espectro Autista (TEA) em adultos e idosos e sobre a importância do diagnóstico tardio..
 X – estimular na área de saúde a criação de parcerias público-privadas para formação de equipes multidisciplinares composta por médico, fonoaudiólogo, fisioterapeuta, terapeuta ocupacional, psicólogo, psicomotricista, psicopedagogo, musicoterapeuta, nutricionista e outros profissionais necessários, com vistas à oferta de tratamento mais completo.
 
 **Art. 5º** São direitos dos Autistas aqueles assegurados pela Constituição Federal, o previsto no Art. 3º, da Lei Federal nº 12.764, de 27 de dezembro de 2012, e as demais que tratam da pessoa com deficiência.
@@ -51,6 +52,9 @@ Parágrafo único. A utilização do Cordão de quebra-cabeça fica restrita às
 
 \\* ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=53&url;=L2NvbnRsZWkubnNmL2M4YWEwOTAwMDI1ZmVlZjYwMzI1NjRlYzAwNjBkZmZmL2I5ZGRhYzcwNzEzZWIzNzMwMzI1OGM2MTAwNDVmYzQwP09wZW5Eb2N1bWVudA==)
 
+Art. 5º-F. Fica criada a campanha para investigação, diagnóstico e divulgação do Transtorno do Espectro Autista (TEA) em adultos e idosos, no âmbito do Estado do Rio de Janeiro..
+
+Parágrafo único. No escopo do material informativo, deverão constar orientações para que as pessoas identifiquem os sinais mais frequentes do Transtorno do Espectro Autista (TEA) em adultos e idosos, sempre com destaque para a busca de um tratamento médico especializado..
 **Art. 6º** O Poder Público fomentará parcerias com entidades e instituições, públicas ou privadas, com vistas à promoção de atividades para a consecução dos objetivos previstos nesta Lei.
 
 **Art. 7º** A empresa com 100 (cem) ou mais empregados deverá observar o disposto no artigo 93 da Lei nº 8.213, de 24 de julho de 1991, de modo a fomentar a empregabilidade de benefícios reabilitados e pessoas com deficiência, inclusive autistas, desde que habilitados.
