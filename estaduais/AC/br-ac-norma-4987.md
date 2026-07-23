@@ -50,6 +50,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **XII -** afetação: destinação formal ou uso informal de bens imóveis públicos para a execução de serviço ou estabelecimento da administração pública estadual direta e indireta com averbação na matrícula do imóvel:
 
+**XII -** afetação: destinação formal ou uso informal de bens imóveis públicos para a execução de serviço ou estabelecimento da administração pública estadual direta e indireta;
+
 **XII-A -** afetação administrativa: destinação, por meio de ato publicado no Diário Oficial do Estado, de bens imóveis públicos para a execução de serviço ou estabelecimento da administração pública estadual direta e indireta;
 
 **XII-B -** afetação tácita: destinação, sem ato formal, de bens imóveis públicos para a execução de serviço ou estabelecimento da administração pública estadual direta e indireta;
@@ -88,7 +90,15 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **Art. 3º** Os recursos oriundos da alienação, locação, cessão, concessão, permissão e autorização de uso de bens imóveis públicos devem ser destinados a fundo de natureza especial ou conta separada do tesouro estadual, sob a administração do órgão central de gestão, vedada sua utilização para custeio de despesas correntes, salvo se destinadas por lei aos regimes de previdência social, geral e próprio de servidores públicos.
 
+**Art. 3º** Os recursos oriundos da alienação, locação, cessão, concessão, permissão e autorização de uso de bens imóveis públicos devem ser destinados ao Fundo de Gestão Patrimonial do Estado do Acre, instituído pela Lei nº 4.510, de 20 de dezembro de 2024.
+
 **Parágrafo único.** Os recursos oriundos da alienação de bens imóveis adquiridos em processos judiciais ou por dação em pagamento não se incluem na vedação para o custeio de despesas correntes prevista no _caput_.
+
+**§ 1º** O Fundo de que trata o _caput_ fica vinculado ao órgão central de gestão.
+
+**§ 2º** Os recursos do Fundo devem ser aplicados de acordo com a sua natureza, admitindo-se o pagamento de despesas de capital e despesas correntes estritamente necessárias à sua administração, arrecadação, operacionalização, manutenção, conservação, regularização e fiscalização patrimonial.
+
+**§ 3º** Os recursos oriundos da alienação de bens imóveis adquiridos em processos judiciais ou por dação em pagamento possuem destinação livre para despesas correntes, observando-se o disposto na legislação orçamentária e financeira.
 
 **Art. 4º** O sistema de gestão do patrimônio imobiliário estadual compreende:
 
@@ -115,6 +125,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 **g)** expedir e supervisionar as cessões de uso, concessões de uso, permissões de uso e autorizações de uso de bens imóveis públicos sob sua responsabilidade patrimonial;
 
 **h** administrar os bens imóveis públicos dominicais urbanos;
+
+**h)** supervisionar e destinar os bens imóveis públicos dominicais urbanos não afetados;
 
 **i)** promover a alienação de imóveis públicos dominicais urbanos, exceto para fins de regularização fundiária;
 
@@ -151,6 +163,10 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 **Parágrafo único.** Para fins de inventário, registro contábil e regularização documental, inexistindo avaliação na forma da alínea “j” do inciso I, os órgãos e entidades poderão realizar a avaliação do valor de mercado dos bens imóveis públicos sob sua responsabilidade patrimonial.
 
 **§ 1º** Compete ao dirigente máximo do órgão central de gestão, ou a quem designar, representar o Governador junto a órgãos e entidades de outros Poderes e/ou entes federativos no que diz respeito à matéria tratada nesta Lei, e assinar atos e documentos próprios das operações previstas nesta Lei em substituição ao Governador.
+
+**§ 1º** O Governador poderá editar ato delegando aos dirigentes máximos de órgãos e entidades da administração pública estadual direta e indireta para praticar atos ordinatórios, atos de mera execução, representação institucional perante órgãos e entidades de outros Poderes e de outros entes federativos, bem como assinar termos e documentos relativos à gestão patrimonial imobiliária que não importem disposição do patrimônio.
+
+**§ 1º-A** É vedada a delegação de atos de alienação, doação, permuta, dação em pagamento e quaisquer outros atos de disposição patrimonial, bem como de atos que dependam de autorização legislativa.
 
 **§ 2º** Para fins de inventário, registro contábil e regularização documental, inexistindo avaliação do valor de mercado, os órgãos e entidades da administração pública estadual direta e indireta podem adotar, provisoriamente, o valor venal adotado para fins tributários.
 
@@ -232,7 +248,11 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **IV -** mapa e memorial descritivo da área objeto da desapropriação;
 
+**IV -** mapa e memorial descritivo da área objeto da aquisição, dispensáveis quando a matrícula imobiliária contiver descrição georreferenciada suficiente à identificação do bem imóvel, mediante justificativa técnica nos autos;
+
 **V -** laudo de avaliação e vistoria da área a ser desapropriada;
+
+**V -** laudo de avaliação e vistoria do bem imóvel a ser adquirido;
 
 **VI -** declaração de adequação orçamentária;
 
@@ -253,6 +273,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 **Art. 10.** Fica instituída a Comissão de Desapropriação, órgão técnico competente para deliberar sobre o mérito de processos administrativos de desapropriação no âmbito do Poder Executivo.
 
 **Art. 10.** A Secretaria de Estado da Casa Civil deliberará sobre o mérito de processos administrativos de desapropriação no âmbito do Poder Executivo, ouvidos os órgãos responsáveis pela gestão patrimonial, orçamentária e financeira.
+
+**Art. 10.** A Secretaria de Estado da Casa Civil apreciará o mérito de processos administrativos de aquisição de bens imóveis no âmbito do Poder Executivo, ouvidos os órgãos responsáveis pela gestão patrimonial, orçamentária e financeira.
 
 **Parágrafo único.** O Chefe do Poder Executivo editará decreto regulamentando o funcionamento da Comissão de Desapropriação, a qual será composta por membros indicados pelos seguintes órgãos:
 
@@ -300,9 +322,15 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **§ 2º** O uso informal dos bens imóveis públicos nas atividades meio ou finalísticas dos órgãos ou entidades públicas implicará afetação tácita, incidindo as obrigações e responsabilidades do § 1º.
 
+**§ 2º** O uso informal dos bens imóveis públicos nas atividades-meio ou finalísticas dos órgãos ou entidades da administração pública estadual direta e indireta implicará afetação, incidindo as obrigações e responsabilidades de que trata o § 1º.
+
 **§ 3º** Quando não for exigida averbação em matrícula, o órgão central de gestão poderá realizar afetação administrativa de bens imóveis públicos, por meio do termo de que trata o _caput_, publicado no Diário Oficial do Estado.
 
+**§ 3º** Quando não for exigida averbação em matrícula, o órgão central de gestão poderá formalizar a afetação de bens imóveis públicos, por meio do termo de que trata o _caput_, publicado no Diário Oficial do Estado.
+
 **§ 4º** O órgão ou entidade ao qual estiver afetado formal ou tacitamente o bem imóvel público apenas se desincumbirá das respectivas obrigações e responsabilidades a partir da sua formal e efetiva devolução ao órgão central de gestão, ficando obrigado à guarda e ao pagamento das despesas incidentes pelo uso do bem até seu recebimento.
+
+**§ 4º** O órgão ou entidade ao qual estiver afetado, formalmente ou por uso informal, o bem imóvel público, apenas se desincumbirá das respectivas obrigações e responsabilidades a partir da sua formal e efetiva devolução ao órgão central de gestão, ficando obrigado à guarda e ao pagamento das despesas incidentes pelo uso do bem até seu recebimento.
 
 **§ 5º** A desafetação somente ocorrerá, efetivamente, quando da assinatura do termo de vistoria e recebimento do bem imóvel público por parte do órgão central de gestão.
 
@@ -482,7 +510,11 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 
 **§ 3º** A alienação onerosa, em quaisquer das modalidades previstas neste artigo, poderá ser parcelada, mediante pagamento de sinal correspondente a, no mínimo, trinta por cento do valor de aquisição, na formado regulamento.
 
+**§ 3º** A alienação onerosa, em quaisquer das modalidades previstas neste artigo, poderá ser parcelada, mediante pagamento de sinal correspondente a, no mínimo, 15% (quinze por cento) do valor de aquisição, na forma de regulamento.
+
 **§ 4º** O parcelamento poderá ser implementado em até quarenta e oito vezes, sendo as taxas e juros definido com base no Índice Nacional de Preços ao Consumidor Amplo - IPCA.
+
+**§ 4º** O parcelamento poderá ser implementado em até 120 (cento e vinte) vezes, sendo as taxas e juros definidos com base no Índice Nacional de Preços ao Consumidor Amplo - IPCA.
 
 **§ 5º** Será dispensada a autorização legislativa específica quando os bens imóveis públicos a serem alienados tiverem sido adquiridos em processos judiciais ou por dação em pagamento ou quando forem legalmente destinados à regularização fundiária, respeitada a legislação federal.
 
@@ -509,6 +541,8 @@ Dispõe sobre a política de gestão patrimonial dos bens imóveis do Estado.
 **DA FISCALIZAÇÃO ADMINISTRATIVA E DAS SANÇÕES**
 
 **Art. 20.** Compete ao órgão central de gestão, a fiscalização e o monitoramento do cumprimento desta lei, sendo o último em colaboração com cada órgão de controle interno nos temas inerentes às respectivas atribuições.
+
+**Art. 20.** Compete ao órgão central de gestão a fiscalização do cumprimento desta Lei pelos órgãos e entidades da administração pública estadual direta e indireta, sem prejuízo das competências dos órgãos de controle interno e externo.
 
 **Art. 21.** O órgão ou entidade da administração pública estadual direta ou indireta que descumprir esta lei deverá regularizar a situação no prazo de trinta dias, contados do recebimento formal da notificação emitida pelo órgão central de gestão.
 
