@@ -842,7 +842,7 @@ IV - a suspensão, pelo prazo de 180 (cento e oitenta) dias, da eficácia da ins
 
 § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo. [(Parágrafo único transformado em §1º e com redação dada pela Lei nº 14.994, de 9/10/2024)](https://www2.camara.leg.br/legin/fed/lei/2024/lei-14994-9-outubro-2024-796445-publicacaooriginal-173328-pl.html)
 
-§ 2º [redação anterior não preservada na fonte]
+§ 2º Ao condenado por crime praticado contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do art. 121-A deste Código, e ao condenado por crime previsto no caput e nos §§ 1º e 2º do art. 240, no caput e no parágrafo único do art. 241, no caput e nos §§ 1º e 3º do art. 241-A, no caput do art. 241-B, no caput e nos §§ 1º e 2º do art. 241-D e no caput e no § 1º do art. 244-A da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), serão:
 
 I - aplicados os efeitos previstos nos incisos I e II do caput deste artigo;
 
