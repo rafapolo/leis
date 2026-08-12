@@ -593,6 +593,44 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **V -** promover a internalização de tecnologias diferenciadas e sistemas construtivos inovadores que promovam a melhoria na produtividade, sustentabilidade ambiental, eficiência e qualidade.
 
+**Art. 14A.** Compete ao Comitê de Governança das Contratações Públicas – CGCP monitorar, avaliar e promover o controle estratégico das contratações públicas no âmbito estadual, com os seguintes objetivos:
+
+**I -** organizar um conjunto de mecanismos de liderança, estratégia e controle para avaliar, direcionar, monitorar a atuação da gestão das contratações públicas, visando agregar valor ao negócio dos órgãos ou entidades da Administração Pública Estadual e contribuir para o alcance de seus objetivos, com riscos aceitáveis;
+
+**II -** criar instrumento de governança de planejamento que estabeleça a estratégia das contratações e da logística no âmbito do órgão ou entidade, considerando objetivos e ações referentes a critérios e a práticas de sustentabilidade, nas dimensões econômica, social, ambiental e cultural;
+
+**III -** incentivar a inovação e o desenvolvimento nacional sustentável.
+
+**Art. 14B.** O CGCP será presidido pela Secretaria de Estado da Administração e da Previdência – SEAP e composto pelos seguintes órgãos e entidades da Administração Pública Estadual:
+
+**I -** Controladoria-Geral do Estado – CGE;
+
+**II -** Instituto Paranaense de Desenvolvimento Educacional – FUNDEPAR;
+
+**III -** Procuradoria-Geral do Estado – PGE;
+
+**IV -** Secretaria de Estado das Cidades – SECID;
+
+**V -** Secretaria de Estado da Educação – SEED;
+
+**VI -** Secretaria de Estado da Saúde – SESA;
+
+**VII -** Secretaria de Estado da Segurança Pública – SESP;
+
+**VIII -** Secretaria de Estado do Planejamento – SEPL;
+
+**IX -** Secretaria da Ciência, Tecnologia e Ensino Superior – SETI.
+
+**§ 1º** O comitê será uma instância autônoma, com natureza consultiva e deliberativa, responsável por definir diretrizes estratégicas e emitir recomendações no âmbito da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná.
+
+**§ 2º** Os membros do comitê serão indicados pelos titulares dos respectivos órgãos.
+
+**§ 3º** A participação no comitê será considerada prestação de serviço público relevante, não remunerado.
+
+**§ 4º** O comitê apresentará relatório de desempenho e conformidade a cada seis meses, propondo ações de melhoria e eficiência nas contratações públicas.
+
+**§5º** A regulamentação do funcionamento do comitê será definida por ato da SEAP.
+
 **Seção I**<br>
 
 **Do Estudo Técnico Preliminar**
@@ -876,6 +914,88 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 **Seção III**<br>
 
 **Da Centralização dos Procedimentos de Aquisição de Bens e Serviços**
+
+**Art. 20.** Compete à Central de Compras, no âmbito da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná, conforme previsão do inciso I, do art. 19 da Lei Federal nº 14.133, de 2021 e art. 12 da Lei nº 21.352, de 2023, a realização de procedimentos licitatórios e de contratação direta, bem como executar a política de Contratações Públicas.
+
+**I -** instituir instrumentos que permitam a centralização dos procedimentos de aquisição e contratação de bens e serviços; (Revogado)
+
+**II -** criar catálogo eletrônico de padronização de compras e serviços, admitida a adoção justificada do catálogo do Poder Executivo federal; (Revogado)
+
+**III -** estabelecer critérios para formação de preços para aquisições e serviços, e/ou criar banco de preços para os mesmos fins, podendo, para tanto, valer-se de banco de preços de âmbito federal ou estadual. (Revogado)
+
+**§ 1º** A Central de Compras do Estado do Paraná terá a SEAP, como seu órgão central, competindo-lhe a coordenação geral e a expedição de diretrizes sobre o seu funcionamento, sem prejuízo da autonomia administrativa e operacional dos demais órgãos e entidades de que trata o art. 20A deste Decreto.
+
+**§ 2º** A competência da Central de Compras será exercida sem prejuízo da competência dos órgãos e entidades da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná para realizar os próprios processos de contratação.
+
+**Art. 20A.** Integrarão a Central de Compras, em razão de suas especificidades, os seguintes órgãos e entidades competentes:
+
+**I -** a Secretaria de Estado da Administração e da Previdência – SEAP, responsável pelas aquisições de bens e serviços de interesse comum da Administração Pública Estadual, ressalvadas as competências específicas dos demais órgãos integrantes da Central de Compras;
+
+**II -** a Secretaria de Estado da Saúde – SESA, responsável pela aquisição de medicamentos, produtos para saúde, insumos, materiais bens e serviços cuja natureza e finalidade estejam diretamente relacionadas às ações e aos serviços de saúde, não abrangendo bens e serviços de uso administrativo ou comum, ainda que destinados a unidades ou estabelecimentos de saúde;
+
+**III -** a Secretaria de Estado das Cidades – SECID, responsável pela contratação de obras e serviços de engenharia e arquitetura;
+
+**IV -** a Secretaria de Estado da Segurança Pública – SESP, responsável pela aquisição de bens e serviços destinados à área da Segurança Pública, podendo avocar a responsabilidade pela aquisição de bens de interesse comum cujo fornecimento seja considerado essencial e de natureza crítica para a continuidade de suas atividades finalísticas; incluindo também a aquisição e locação de veículos especiais e contratação de obras e serviços de engenharia e arquitetura, nos termos do Decreto nº 12.136, de 4 de dezembro de 2025;
+
+**V -** a Secretaria de Estado da Educação – SEED, responsável pela aquisição de bens e serviços destinados à Rede Pública Estadual de Ensino, não abrangidos pela competência do Instituto Paranaense de Desenvolvimento Educacional – FUNDEPAR, incluindo a contratação de serviços educacionais especializados, a aquisição de livros, materiais e equipamentos didáticos-pedagógicos, serviços gráficos, plataformas educacionais, bens e soluções de tecnologia, serviços continuados com dedicação de mão de obra exclusiva, bem como serviços e equipamentos para a realização de eventos educacionais;
+
+**VI -** o Instituto Paranaense de Desenvolvimento Educacional – FUNDEPAR, responsável pela aquisição de bens, itens de consumo e serviços para a Rede Pública Estadual de Ensino, incluindo gêneros alimentícios, equipamentos e mobiliário, materiais de limpeza e higiene, gás GLP, contratação de serviços, contratação de obras e serviços de engenharia e arquitetura, veículos de transporte escola.
+
+**§ 1º** A operacionalização dos procedimentos de contratação pelos órgãos e entidades integrantes da Central de Compras, referidos neste artigo, observará a estrutura e as competências definidas em seus respectivos regulamentos, garantindo a segregação de funções.
+
+**§ 2º** Caberá ao CGCP deliberar sobre a definição de competência nos casos em que o objeto, em razão de suas características ou da logística de entrega, possa ser gerido por mais de um órgão gerenciador de registro de preços.
+
+**Art. 20B.** Compete aos órgãos integrantes da Central de Compras do Estado do Paraná, em suas áreas de atuação:
+
+**I -** programar e realizar licitações em conjunto com os órgãos e entidades da Administração Direta, Autárquica e Fundacional do Estado do Paraná, inclusive aquelas que utilizarem o procedimento auxiliar do Sistema de Registro de Preços;
+
+**II -** conduzir, realizar e acompanhar os procedimentos licitatórios, a partir das especificações das demandas ou pedidos dos órgãos da Administração Direta, Autarquias e Fundações Públicas da Administração Indireta;
+
+**III -** conduzir audiências públicas relacionadas aos processos licitatórios sob sua responsabilidade;
+
+**IV -** realizar os procedimentos auxiliares das licitações e das contratações previstos na legislação;
+
+**V -** organizar o calendário de compras e contratações a serem realizadas por meio do Sistema de Registro de Preços;
+
+**VI -** elaborar o orçamento estimativo e preço máximo para as licitações conduzidas pela Central de Compras;
+
+**VII -** emitir manifestação, via sistema de Gestão de Materiais e Serviços – GMS, nas contratações por licitação ou contratação direta não conduzidas pela Central de Compras, com vistas à verificação de processos em andamento e existência de registros de preços vigentes;
+
+**VIII -** emitir manifestação nas contratações diretas por dispensa de licitação em caráter emergencial, com fundamento no inciso VIII do art. 75 da Lei Federal nº 14.133, de 1º de abril de 2021, quando não conduzidas pela Central de Compras, com os mesmos critérios do inciso anterior;
+
+**IX -** realizar contratações diretas, quando solicitado pelos órgãos demandantes;
+
+**X -** gerenciar as atas de registro de preços, inclusive quanto à concessão de adesões e à condução de renegociações de preços registrados;
+
+**XI -** emitir manifestação de vantajosidade das atas de registro de preços;
+
+**XII-** comunicar à autoridade competente a ocorrência de fatos que possam ensejar a instauração de processo administrativo sancionador decorrente dos procedimentos conduzidos pela Central de Compras;
+
+**XIII-** registrar, no sistema informatizado de GMS, os procedimentos de licitação e contratações diretas sob sua responsabilidade;
+
+**XIV-** elaborar estudos e propor regulamentos relacionados aos procedimentos de contratação pública;
+
+**XV-** desempenhar outras atividades correlatas.
+
+**Parágrafo único.** A exigência da manifestação prevista no inciso VII deste artigo será disciplinada em regulamento próprio, cuja aplicação ficará condicionada à regulamentação específica e à viabilidade técnica do sistema, a ser definida por ato do Secretário de Estado da Administração e da Previdência.
+
+**Art. 20C.** Compete à SEAP como órgão coordenador da Central de Compras do Estado do Paraná, executar as atividades de administração de materiais e serviços e suas licitações, observadas as regras de competências e procedimentos para a realização de despesas da Administração direta, autárquica e fundacional do Estado do Paraná, estabelecer os parâmetros e procedimentos referentes aos respectivos contratos, bem como:
+
+**I -** instituir instrumentos que permitam a centralização dos procedimentos e das licitações de aquisição e contratação de bens e serviços;
+
+**II -** gerenciar o Catálogo Eletrônico de Padronização, previsto em legislação específica, bem como a centralização e padronização da catalogação de itens a serem adquiridos ou contratados, pelos órgãos da Administração Direta, autárquica e fundacional;
+
+**III -** a análise e manutenção de documentos para fins de emissão da Certidão de Regularidade do Cadastro Único de Fornecedores do Estado do Paraná, de prestadores de serviços, de pessoa natural, pessoa jurídica de direito público ou privado, nacional e estrangeira;
+
+**IV -** o gerenciamento do sistema operacional informatizado de GMS, bem como o suporte aos usuários da Administração Direta, autárquica e fundacional, para utilização deste sistema;
+
+**V -** o gerenciamento do Portal de Contratações Públicas do Estado do Paraná – Compras Paraná;
+
+**VI -** expedir normas, instruções e orientações relativas à utilização do sistema eletrônico de compras;
+
+**VII -** o desempenho de outras atividades correlatas.
+
+**Parágrafo único.** Os órgãos e entidades da Administração Direta, autárquica e fundacional do Estado do Paraná deverão adotar práticas sustentáveis ao solicitarem novos itens para o Catálogo Eletrônico de Padronização, com o intuito de incentivar compras públicas ecologicamente responsáveis, promover a eficiência no uso de recursos e reduzir impactos ambientais.
 
 **Seção IV**<br>
 
@@ -4061,6 +4181,12 @@ CAPÍTULO XI<br>
 
 **Das Atribuições do Órgão Gerenciador**
 
+**Art. 291.** São órgãos gerenciadores do Sistema de Registro de Preços, no âmbito da Administração Pública estadual, direta, autárquica e fundacional do Estado do Paraná, os órgãos e entidades de que trata o art. 20A deste Decreto e as Instituições Estaduais de Ensino Superior – IEES.
+
+**I -** a Secretaria de Estado da Administração e da Previdência – SEAP para aquisições de bens e contratação de serviços comuns, exceto os de engenharia; (Revogado)
+
+**II -** a Secretaria de Estado da Saúde - SESA, exclusivamente para aquisição de medicamentos, insumos, materiais e prestação de serviços de saúde; (Revogado)
+
 **III -** a Secretaria de Estado das Cidades - SECID, para contratação de obras e serviços de engenharia e arquitetura;e
 
 **IV -** O Instituto Paranaense de Desenvolvimento Educacional - FUNDEPAR, exclusivamente para a aquisição de bens e serviços para a Rede Pública Estadual de Ensino, não abrangidos pela competência da Secretaria de Estado da Educação - SEED, incluindo gêneros alimentícios, equipamentos e mobiliário, contratação de serviços, contratação de obras e serviços de engenharia e arquitetura, veículos de transporte escolar, bens e equipamentos para laboratório, bens e serviços para a educação profissional.
@@ -4071,11 +4197,19 @@ CAPÍTULO XI<br>
 
 **V -** a SEED, exclusivamente para a aquisição e contratação de serviços educacionais especializados, livros, sistemas e materiais didáticos e pedagógicos, serviços gráficos, plataformas educacionais, bens e soluções de tecnologia, serviços continuados com dedicação de mão de obra exclusiva, e serviços e equipamentos para realização de eventos para a Rede Pública Estadual de Ensino.
 
+**§ 1º** Ato do governador poderá autorizar que a instauração e homologação de licitações para formação de registro de preços sejam realizadas por órgão que não integre a Central de Compras.
+
+**§ 2º** O Sistema de Registro de Preços será operacionalizado no sistema GMS, que deverá ser utilizado pelos órgãos e entidades para registro dos itens a serem licitados e para o gerenciamento da ata de registro de preços.
+
+**§ 3º** As Instituições Estaduais de Ensino Superior – IEES poderão aderir à Central de Compras do Estado do Paraná ou realizar licitações e contratações diretas, inclusive por meio de registro de preços, para a aquisição de bens e contratação de serviços comuns, bem como para a aquisição de medicamentos, insumos, materiais, equipamentos médicos e serviços de saúde destinados às clínicas e hospitais universitários.
+
 **I -** serão exercidas sem prejuízo da possibilidade de adesão às atas de registro de preços gerenciadas pelos demais órgãos gerenciadores;
 
 **II -** os processos de contratação de serviços contínuos com dedicação exclusiva de mão de obra e de aquisição de veículos serão instruídos com a manifestação da SEAP e atenderão as regras por ela estabelecidas;
 
 **III -** observarão a vedação estabelecida no §15 do art. 298 deste Decreto.
+
+**§ 4º** Nos processos de registro de preços conduzidos pelas IEES, a publicidade da Intenção de Registro de Preços – IRP deverá contemplar, no mínimo, as demais IEES.
 
 **Art. 292.** Compete ao órgão ou entidade gerenciadora a prática de todos os atos de controle e administração do Sistema de Registro de Preços, e ainda o seguinte:
 
@@ -4112,6 +4246,8 @@ CAPÍTULO XI<br>
 **§ 4º** Para procedimentos iniciados pelo órgão gerenciador, este terá a atribuição de confeccionar o ETP, podendo exigir dos órgãos participantes o preenchimento de apenas alguns dos itens do art. 15 deste Decreto, ou ainda a simples declaração de adesão integral ao ETP.
 
 **§ 3º** O prazo de publicidade da intenção de registro de preços aos demais órgãos e entidades, prevista no inciso I do caput deste artigo, poderá ser reduzido para prazo não inferior a dois dias úteis quando houver solicitação de urgência pelo órgão demandante.
+
+**Art. 292A.** Os órgãos gerenciadores, independentemente de solicitação de outros órgãos ou entidades, poderão iniciar e/ou manter processos licitatórios ou de contratação direta para o registro de preços de objetos definidos como estruturais com a antecedência necessária para garantir a existência de atas de registro vigentes, evitando interrupção na disponibilidade do instrumento de contratação.
 
 **§ 1º** Os órgãos gerenciadores, juntamente com a Casa Civil, definirão os objetos considerados estruturais.
 
