@@ -8419,6 +8419,8 @@ DOS BENS IMÓVEIS<br>
 
 **Art. 639.** A concessão de uso é o contrato administrativo pelo qual a autoridade máxima do órgão ou entidade faculta ao particular a utilização privativa de bem público, para que este exerça o uso conforme sua destinação.
 
+**§ 1º** A concessão depende necessariamente de licitação na modalidadeconcorrência.
+
 **§ 2º** O prazo de vigência do contrato de concessão observará os limites estabelecidos em lei;
 
 **§ 3º** A concessão de uso requer remuneração ou contrapartida por parte do concessionário, podendo a compreender ainda:
