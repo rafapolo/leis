@@ -400,18 +400,6 @@ Art. 3º Ficam revogadas as disposições em contrário, especialmente o inciso 
 
 Art. 4º As disposições desta Lei Complementar, relativas à atualização monetária e aos juros de mora, aplicam-se aos créditos tributários e não tributários do Município, ainda que decorrentes de fatos geradores ocorridos anteriormente à sua vigência, passando a incidir exclusivamente a taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC, acumulada mensalmente, vedada a aplicação cumulativa de outros índices de correção monetária ou juros de mora.
 
-Art. 4º As mudanças promovidas no Código Tributário Municipal que alteraram o índice de atualização monetária pela taxa Selic obedecerão à seguinte regra de transição:
-
-I - para fatos geradores ocorridos anteriormente à vigência desta lei:
-
-a) serão aplicadas as regras vigentes à época de sua ocorrência até a data de vigência desta lei;
-
-b) a partir da vigência desta lei, será aplicada a Selic.
-
-II - para fatos geradores ocorridos após a vigência desta lei, aplica-se a alteração imediatamente;
-
-III - nos casos de créditos parcelados, aplicam-se os índices da época do parcelamento.
-
 § 1º O disposto no caput deste artigo não altera o índice adotado pela legislação municipal para a atualização anual de valores previstos em lei para o exercício seguinte, inclusive impostos, taxas, multas administrativas, preços públicos e demais valores expressos em moeda corrente, os quais permanecem sujeitos ao Índice Nacional de Preços ao Consumidor Amplo - IPCA, ou outro índice que venha a substituí-lo.
 
 § 2º Nos casos de créditos objeto de parcelamento regularmente formalizado, permanecem aplicáveis os critérios e encargos previstos no respectivo termo de parcelamento, sem prejuízo da atualização pela SELIC das parcelas vencidas e inadimplidas após a vigência da Lei Complementar nº 401, de 3 de julho de 2025, salvo se houver disposição em contrário no próprio termo, bem como da aplicação da multa moratória prevista no art. 190, § 2º, inciso III, da Lei Complementar nº 5.727, de 11 de dezembro de 2009 - Código Tributário do Município de Rio Verde, em caso de inadimplência do parcelamento.

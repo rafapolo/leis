@@ -3169,15 +3169,11 @@ I - em até 04 (quatro) parcelas, não haverá acréscimo;
 
 II - acima de 4 (quatro) parcelas, correção pela taxa referencial do Sistema Especial de Liquidação e de Custódia (SELIC), contada a partir do mês subsequente ao da consolidação do débito até o mês anterior ao pagamento, acrescentando-se 1% (um por cento) relativamente ao mês em que o pagamento for efetuado;
 
-II - a partir de 04 (quatro) parcelas, correção pela Taxa Referencial do Sistema Especial de Liquidação e de Custódia - Selic contada a partir do mês subsequente ao da consolidação do débito até a do mês anterior ao do pagamento, acrescentando-se 1% (um por cento) relativamente ao mês em que o pagamento for efetuado;
-
 III - em caso de inadimplência do parcelamento, multa de mora de 0,25% (vinte e cinco centésimos por cento), por dia de atraso, até o limite de 20% (vinte por cento).
 
 § 4º O número de parcelas não será superior a 60 (sessenta).
 
 § 5º O não pagamento de 1 (uma) ou mais parcelas, por período superior a 90 (noventa) dias, implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
-
-§ 5º O não pagamento de 03 (três) ou mais parcelas implica no vencimento antecipado das vincendas, independentemente de prévia notificação ou interpelação judicial ou extrajudicial.
 
 § 8º Ocorrendo o vencimento antecipado previsto no §5º deste artigo, o contribuinte perderá o benefício da redução da multa, ou se for o caso da espontaneidade, aplicando-se em ambos os casos o valor integral da multa que fora reduzida ou exonerada.
 
