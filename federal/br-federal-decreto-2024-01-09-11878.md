@@ -14,9 +14,7 @@ DISPOSIÇÕES PRELIMINARES
 
 Objeto e âmbito de aplicação
 
-Art. 1º Este Decreto regulamenta o
-
-[art. 79 da Lei nº 14.133, de 1º de abril de 2021,](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm#art79) para dispor sobre o procedimento auxiliar de credenciamento para a contratação de bens e serviços, no âmbito da administração pública federal direta, autárquica e fundacional.
+Art. 1º Este Decreto regulamenta o [art. 79, caput, incisos I a III, da Lei nº 14.133, de 1º de abril de 2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm#art79i), para dispor sobre o procedimento auxiliar de credenciamento para a contratação de bens e serviços, no âmbito da administração pública federal direta, autárquica e fundacional.
 
 Parágrafo único. O disposto neste Decreto não se aplica às contratações de obras e serviços especiais de engenharia.
 
