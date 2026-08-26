@@ -4365,6 +4365,8 @@ CAPÍTULO XI<br>
 
 **IV -** prazo de validade da ata de registro de preços;
 
+**V -** previsão das hipóteses de cancelamento do registro de preços do fornecedor, observado o disposto no art. 305 deste Regulamento.
+
 **§ 1º** Quando o edital prever o fornecimento de bens, contratação de obras ou serviços em locais diferentes, é facultada a apresentação de proposta diferenciada por região, de modo que aos preços sejam acrescidos os respectivos custos, variáveis por região.
 
 **§ 2º** O edital poderá admitir, como critério de julgamento, a oferta de maior desconto linear sobre planilha orçamentária ou tabela referencial de preços, inclusive para contratação de obras e serviços de engenharia, para o qual este critério será o preferencial, elaborada por órgão ou entidade de reconhecimento público, desde que tecnicamente justificado.
@@ -4511,6 +4513,30 @@ CAPÍTULO XI<br>
 **Art. 304.** O edital e a ata de registro de preços deverá conter cláusula que estabeleça a possibilidade de atualização periódica dos preços registrados, em conformidade com a realidade de mercado dos respectivos insumos.
 
 **Do Cancelamento da Ata ou do Preço Registrado**
+
+**Art. 305.** O registro de preços do fornecedor será cancelado pelo órgão gerenciador quando o fornecedor:
+
+**I -** for liberado;
+
+**II -** descumprir as condições da ata de registro de preços, sem justificativa aceitável;
+
+**III -** não aceitar reduzir o seu preço registrado, na hipótese deste se tornar superior àqueles praticados no mercado;
+
+**IV -** sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei Federal nº 14.133, de 2021;
+
+**V -** não aceitar o preço revisado pela Administração.
+
+**§ 1º** O disposto no inciso IV do caput deste artigo aplica-se, igualmente, às penalidades de suspensão temporária de participação em licitação e impedimento de contratar e de declaração de inidoneidade previstas nos incisos III e IV do art. 87 da Lei Federal nº 8.666, de 21 de junho de 1993, e nos incisos III e IV do art. 150 da Lei Estadual nº 15.608, de 16 de agosto de 2007, aplicadas em processos sancionadores regidos por esses diplomas.
+
+**§ 2º** O cancelamento de que trata o inciso IV do caput deste artigo pressupõe que a sanção esteja regularmente registrada nos sistemas oficiais de cadastramento e de sancionamento da Administração Pública e que produza efeitos perante a Administração Pública direta e indireta do Estado do Paraná, observados os §§ 4º e 5º do art. 156 da Lei Federal nº 14.133, de 2021, e os limites da legislação aplicável à época de sua imposição.
+
+**§ 3º** Na hipótese do inciso IV do caput deste artigo, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo de vigência da ata de registro de preços, o órgão gerenciador poderá, mediante decisão fundamentada, decidir pela manutenção do registro de preços, vedadas novas contratações derivadas da ata enquanto perdurarem os efeitos da sanção.
+
+**§ 4º** A decisão de que trata o §3º deste artigo será motivada e considerará os efeitos e o prazo da sanção aplicada, a continuidade da contratação, a existência de cadastro de reserva, a vantajosidade para a Administração e o interesse público.
+
+**§ 5º** Efetuado o cancelamento do registro de preços, a convocação dos integrantes do cadastro de reserva e, na sua inexistência ou na hipótese de recusa dos convocados, dos licitantes remanescentes observará o disposto no art. 298 deste Regulamento.
+
+**§ 6º** O cancelamento de que trata este artigo será formalizado por despacho do órgão gerenciador, observado o disposto no art. 307 deste Regulamento.
 
 **Art. 306.** A ata de registro de preços será cancelada, total ou parcialmente, pelo órgão gerenciador:
 
