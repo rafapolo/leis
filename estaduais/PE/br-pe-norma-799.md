@@ -30,6 +30,8 @@ VI - julgar os processos administrativo-tributários;
 
 VII - proceder à correição da Administração Tributária.
 
+VIII - representar o Estado de Pernambuco no Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS; e (AC) IX - gerir os recursos do Fundo Nacional de Desenvolvimento Regional - FNDR destinados a este Estado.
+
 Art. 2º Para os efeitos desta Lei Complementar:
 
 I - cargo público é a unidade básica do quadro, criado por lei, remunerado pelos cofres públicos, cujo provimento individualiza ao seu ocupante as atribuições, garantias, prerrogativas, direitos, deveres específicos e vencimentos de sua posição na carreira;
@@ -434,6 +436,12 @@ Art. 27. O desenvolvimento funcional do servidor dar-se-á por progressão e pro
 
 § 4º A antiguidade será aferida pelo tempo de efetiva permanência do servidor na classe.
 
+§ 5º A cessão do servidor para atuação no CGIBS, nos termos do inciso III do art. 26 da [Lei Complementar nº 49, de 31 de janeiro de 2003](https://legis.alepe.pe.gov.br/?lc492003):
+
+I - não prejudicará a progressão e promoção funcionais de que trata este artigo, sendo assegurada a contagem do tempo de efetivo exercício para fins de cumprimento do interstício mínimo na referência, bem como a observância dos demais requisitos legais e regulamentares aplicáveis; e
+
+II - implicará percepção de eventuais vantagens adicionais que forem estabelecidas pelo próprio CGIBS.
+
 Art. 28. A progressão funcional consiste na mudança do servidor da referência em que se encontra para a imediatamente superior dentro da mesma classe.
 
 Art. 29. As progressões serão realizadas anualmente, em data definida em portaria do Secretário da Fazenda.
@@ -564,7 +572,7 @@ j) licença para desempenho de mandato em entidade de representação classista 
 
 l) licença para atividade política ou exercício de candidatura a cargo eletivo, nos termos de legislação eleitoral e do art. 18;
 
-m) [redação anterior não preservada na fonte]
+m) cessão do servidor, nos termos do art. 23 e do inciso III do art. 26 da [Lei Complementar nº 49, de 2003](https://legis.alepe.pe.gov.br/?lc492003);
 
 III - o valor a ser percebido será considerado de forma isolada e autônoma, vedada a sua utilização para fins de cômputo de qualquer vantagem ou indenização, independentemente de sua natureza ou denominação, exceto para cálculo de gratificação natalina e de abono de férias;
 
@@ -686,6 +694,16 @@ b) a partir de 1º de setembro de 2012, 15% (quinze por cento).
 
 § 6º O servidor em exercício em órgão fazendário que tenha jurisdição em todo o território do Estado e que esteja, pela especificidade de suas tarefas, sujeito a, em cada mês e de forma permanente, desempenhá-las em diversas Regiões Fiscais, fará jus à gratificação de que trata o inciso II do _caput_ no percentual de 9% (nove por cento).
 
+§ 7º Os titulares de cargos do GOATE, enquanto cedidos para atuação no CGIBS, nos termos do inciso III do art. 26 da [Lei Complementar nº 49, de 2003](https://legis.alepe.pe.gov.br/?lc492003), farão jus à percepção das seguintes gratificações, com base no tipo de atividade desempenhada e no local de efetivo exercício no dia imediatamente anterior à mencionada cessão, observado o disposto no § 1º:
+
+I - Gratificação de Risco de Vida, de que trata o inciso I do caput;
+
+II - Gratificação de Operações Fiscais prevista no inciso II do caput;
+
+III - Gratificação de Administração Fiscal, de que trata o inciso III do caput, e
+
+IV - Gratificação de Responsabilidade Fiscal, de que trata o inciso IV do caput.
+
 **Seção III**
 
 **Indenizações**
@@ -747,6 +765,16 @@ I - aos vencimentos de que trata o art. 41, bem como à gratificação prevista 
 II - à avaliação de desempenho funcional, para efeito de promoção e progressão, nos termos desta Lei Complementar;
 
 III - quando de seu retorno à Secretaria da Fazenda, à garantia de exercício no órgão fazendário de origem, observada a respectiva Região Fiscal.
+
+Art. 53-A. Os titulares de cargos do GOATE, enquanto cedidos para atuação no CGIBS, nos termos do inciso III do art. 26 da [Lei Complementar nº 49, de 2003](https://legis.alepe.pe.gov.br/?lc492003), farão jus:
+
+I - ao vencimento-base de que trata o inciso I do art. 41;
+
+II - a avaliação de desempenho funcional, para efeito de promoção e progressão, nos termos desta Lei Complementar;
+
+III - à garantia de inocorrência de qualquer decesso remuneratório ou indenizatório, salvo eventuais verbas decorrentes de atividade privativa prevista no art. 50-A, cargo em comissão ou função gratificada incompatível com a atuação no referido Comitê; e
+
+IV - quando de seu retorno à SEFAZ, à garantia de exercício no órgão fazendário de origem, observada a respectiva Região Fiscal.
 
 Art. 54. As atividades de controle interno no âmbito do Poder Executivo Estadual, de competência da SECGE, poderão ser exercidas pelos servidores mencionados no art. 53, enquanto em exercício na mencionada Secretaria.
 

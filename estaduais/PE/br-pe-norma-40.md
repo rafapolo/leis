@@ -44,6 +44,18 @@ VI - 25 (vinte e cinco) cargos de Procurador do Estado, símbolo PE-VI.
 
 § 2º Os Procuradores do Estado, ativos e inativos, integrantes da carreira à data da publicação da presente Lei, a partir de 1º de janeiro de 2005 passarão a ocupar nível imediatamente superior ao que estejam ocupando na respectiva carreira naquela data.
 
+Art. 5º-A. A cessão do Procurador do Estado para atuação no Comitê Gestor do Imposto Sobre Bens e Serviços - CGIBS, nos termos da alínea “a” do inciso XVI do § 1º do art. 2º da Lei Complementar Federal nº 227, de 13 de janeiro de 2026, independente do previsto no art. 1º, parágrafo único, inciso VIII, da [Lei Complementar nº 107, de 14 de abril de 2008](https://legis.alepe.pe.gov.br/?lc1072008):
+
+I - não prejudicará direitos e vantagens obtidos no cargo de origem, nem as promoções funcionais, por antiguidade ou merecimento, sem prejuízo da observância dos demais requisitos legais e regulamentares aplicáveis;
+
+II - não implicará qualquer decesso remuneratório ou indenizatório, inclusive honorários e verbas de que trata a [Lei nº 11.091, de 29 de junho de 1994](https://legis.alepe.pe.gov.br/?lo110911994), salvo eventuais verbas decorrentes de cargo em comissão ou função gratificada incompatível com a atuação no referido Comitê; e
+
+III - implicará percepção de eventuais vantagens adicionais que forem estabelecidas pelo próprio Comitê Gestor.
+
+Parágrafo único. Aplica-se o disposto neste artigo, no que couber, inclusive quanto a progressões funcionais, aos servidores do Quadro Permanente de Apoio Técnico-Administrativo da Procuradoria-Geral do Estado de que trata a [Lei Complementar nº 275, de 30 de abril de 2014](https://legis.alepe.pe.gov.br/?lc2752014), cuja cessão for solicitada pelo CGIBS, nos termos da alínea “b” do inciso XVI do § 1º do art. 2º da Lei Complementar Federal nº 227, de 13 de janeiro de 2026.
+
+Art. 5º-B. Compete, privativamente, à Procuradoria-Geral do Estado, representar o Estado de Pernambuco no Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS.
+
 Art. 6º Os vencimentos-base dos níveis da carreira do Procurador do Estado de símbolos PE-V e PE-VI, criados pela presente Lei, correspondem aos valores abaixo indicados:
 
 I - PE V - R$ 2.636,41;

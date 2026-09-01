@@ -462,6 +462,8 @@ I - o exercício de cargo em comissão, ou função gratificada, de direção e 
 
 II - o desempenho de atividades correlatas às funções do cargo que ocupa.
 
+III - atuação no Comitê Gestor do Imposto Sobre Bens e Serviços - CGIBS, nos termos da alínea “a” do inciso XVI do § 1º do art. 2º da Lei Complementar Federal nº 227, de 13 de janeiro de 2026.
+
 Parágrafo único. Em qualquer dos casos previstos nos incisos I e II, a cessão só deve ser autorizada, após ouvida a Câmara de Política de Pessoal - CPP:
 
 I - sem ônus para o cedente; ou

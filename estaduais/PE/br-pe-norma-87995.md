@@ -18,6 +18,8 @@ Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotaç�
 
 Art. 5º Fica a Chefe do Poder Executivo autorizada a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.
 
+Art. 6º (REVOGADO)
+
 Art. 7º Esta Lei entra em vigor na data de sua publicação.
 
 Palácio do Campo das Princesas, Recife, 16 de março do ano de 2026, 210º da Revolução Republicana Constitucionalista e 204º da Independência do Brasil.
