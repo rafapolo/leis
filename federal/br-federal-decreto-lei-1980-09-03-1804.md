@@ -48,6 +48,16 @@ II - as alíquotas previstas no § 2º-A deste artigo, inclusive para reduzi-las
 
 I - não se aplicam os limites previstos nos §§ 2º-A e § 2º-B aos medicamentos classificados pela Anvisa como sem similar nacional; e
 
+II - a alíquota do Imposto sobre a Importação será reduzida a zero para os medicamentos de que trata o inciso I.
+
+§ 2º-D. Regulamento conjunto dos órgãos competentes disporá sobre os critérios, condições e procedimentos para aplicação do disposto no § 2º-C.
+
+§ 2º-E. O disposto no § 2º-C produzirá efeitos a partir da data estabelecida em ato do Poder Executivo, observado o prazo máximo de 180 (cento e oitenta) dias da publicação desta Lei.
+
+§ 2º-F. O Poder Executivo poderá estabelecer limites quantitativos ou de frequência para a aplicação da redução de alíquota prevista no inciso II do § 2º-B às remessas destinadas a pessoa física e critérios e procedimentos destinados a coibir o fracionamento de remessas e a utilização do regime para fins comerciais ou de revenda.
+
+§ 2º-G. As mercadorias estrangeiras adquiridas junto a plataformas de comércio eletrônico habilitadas no programa de conformidade a que se refere o inciso II do § 2º-B poderão ser nacionalizadas mediante a aplicação da taxa de câmbio vigente na data da compra.
+
 § 3º (Revogado)
 
 § 4º Poderão ser estabelecidos requisitos e condições para aplicação do disposto neste artigo.
@@ -84,7 +94,11 @@ V - cosméticos: itens abarcados no capítulo 33.
 
 § 4º A relação de que trata o § 3º poderá incluir outros setores.
 
+§ 5º O relatório de avaliação será publicado no sítio eletrônico do Ministério da Fazenda em até 15 (quinze) dias de sua conclusão.
+
 Art. 1º-B. O regime de tributação simplificada das remessas postais internacionais será objeto de avaliação anual pelo Congresso Nacional, com base em relatório de avaliação de impacto fiscal e econômico a ser apresentado pelo Poder Executivo até 30 de abril de cada exercício.
+
+Parágrafo único. O relatório de que trata o caput deverá conter a apuração da arrecadação do período, a avaliação do impacto sobre a indústria e o comércio nacionais e a estimativa de renúncia de receitas para o exercício financeiro subsequente.
 
 Art. 2º O Ministério da Fazenda, relativamente ao regime de que trata o art. 1º deste Decreto-Lei, estabelecerá a classificação genérica e fixará as alíquotas especiais a que se refere o § 2º do artigo 1º, bem como poderá:
 
@@ -123,6 +137,8 @@ II - monitoramento de padrões anômalos de remessas;
 III - manutenção de registros eletrônicos das operações; e
 
 IV - cooperação com a Secretaria Especial da Receita Federal do Brasil.
+
+§ 2º O descumprimento das obrigações previstas neste artigo sujeitará os responsáveis às sanções administrativas previstas na legislação aduaneira e tributária.
 
 Art. 4º Este Decreto-lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
