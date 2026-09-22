@@ -1960,6 +1960,8 @@ II - de arma de fogo.
 
 § 9º A pena é de reclusão de 4 (quatro) a 10 (dez) anos e multa, se a subtração, para si ou para outrem, de coisa alheia móvel é cometida por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas no art. 2º da lei que institui o marco legal do combate ao crime organizado no Brasil.
 
+§ 10. A pena é de reclusão, de 4 (quatro) a 10 (dez) anos, e multa, se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, removidos dos estabelecimentos de produção ou de quaisquer instalações de armazenamento e de transporte de combustíveis, incluídos dutos e unidades de transporte em qualquer modal.
+
 § 11. Na hipótese do § 10 deste artigo, a pena é aumentada de 1/3 (um terço), se o crime é praticado:
 
 I - com destruição, rompimento de obstáculo à subtração da coisa ou dano de qualquer natureza;
@@ -1967,6 +1969,8 @@ I - com destruição, rompimento de obstáculo à subtração da coisa ou dano d
 II - mediante o concurso de 2 (duas) ou mais pessoas;
 
 III - com abuso de confiança ou valendo-se de vínculo atual ou passado com o ente lesado; ou
+
+IV - por ocupante de cargo, de emprego ou de função pública.
 
 § 12. Na hipótese do § 10 deste artigo, a pena é aumentada de 2/3 (dois terços) se do crime resulta:
 
@@ -1979,6 +1983,8 @@ III - incêndio;
 IV - poluição efetiva ou potencial ao meio ambiente;
 
 V - lesão corporal grave; ou
+
+VI - morte.
 
 Furto de coisa comum
 
@@ -2026,11 +2032,23 @@ IX - se a subtração for de aparelho de telefonia celular, de computador, inclu
 
 X - se a subtração for de arma de fogo.
 
+XI - se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis, álcool etílico hidratado carburante e demais combustíveis fluidos carburantes, inclusive biocombustíveis, e óleos lubrificantes, removidos dos estabelecimentos de produção ou de quaisquer instalações de armazenamento e de transporte de combustíveis, incluídos dutos e unidades de transporte em qualquer modal.
+
 § 2º\-A. A pena aumenta-se de 2/3 (dois terços):
 
 I - se a violência ou ameaça é exercida com emprego de arma de fogo;
 
 II - se há destruição ou rompimento de obstáculo mediante o emprego de explosivo ou de artefato análogo que cause perigo comum.
+
+III - se do crime previsto no inciso XI do § 2º deste artigo resulta:
+
+a) suspensão ou paralisação das atividades do estabelecimento;
+
+b) desabastecimento;
+
+c) incêndio;
+
+d) poluição efetiva ou potencial ao meio ambiente; ou
 
 e) [(VETADA na Lei nº 15.517, de 22/9/2026)](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-veto-181459-pl.html)
 
