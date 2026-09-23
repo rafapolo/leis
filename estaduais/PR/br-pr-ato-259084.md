@@ -3579,6 +3579,8 @@ CAPÍTULO XI<br>
 
 **III -** em mercados fluidos.
 
+**IV -** Comércio eletrônico: procedimento destinado à aquisição de bens e à contratação de serviços comuns padronizados, disponíveis no mercado e regidos por regulamentação própria.
+
 **Da Concessão do Credenciamento**
 
 **Art. 235.** O edital deverá conter as exigências de habilitação, em conformidade com o Capítulo VI do Título II da Lei Federal n.º 14.133, de 2021, exigências específicas de qualificação técnica, regras da contratação, valores fixados para remuneração por categoria de atuação, minuta de termo contratual ou instrumento equivalente e modelos de declarações.
