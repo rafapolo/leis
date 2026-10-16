@@ -1288,7 +1288,7 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 
 § 3º As regras para cálculo de proventos de aposentadoria serão disciplinadas em lei do respectivo ente federativo. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
-§ 4º [redação anterior não preservada na fonte]
+§ 4º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios em regime próprio de previdência social, ressalvado o disposto nos §§ 4º-A, 4º-B, 4º-C, 5º e 5º-A deste artigo. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
 
 § 4º-A. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores com deficiência, previamente submetidos a avaliação biopsicossocial realizada por equipe multiprofissional e interdisciplinar. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
@@ -1297,6 +1297,8 @@ III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e
 § 4º-C. Poderão ser estabelecidos por lei complementar do respectivo ente federativo idade e tempo de contribuição diferenciados para aposentadoria de servidores cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, vedada a caracterização por categoria profissional ou ocupação. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
 § 5º Os ocupantes do cargo de professor terão idade mínima reduzida em 5 (cinco) anos em relação às idades decorrentes da aplicação do disposto no inciso III do § 1º, desde que comprovem tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar do respectivo ente federativo. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
+
+§ 5º-A. O requisito de idade a que se refere o inciso III do § 1º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
 
 § 6º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
 
@@ -4892,6 +4894,8 @@ II - atendimento integral, com prioridade para as atividades preventivas, sem pr
 
 III - participação da comunidade.
 
+IV - atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e exclusiva de Estado. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
+
 § 1º O sistema único de saúde será financiado, nos termos do art. 195, com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes. [_(Parágrafo único transformado em § 1º pela Emenda Constitucional nº 29, de 2000)_](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
 
 § 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre: [__](http://www2.camara.leg.br/legin/fed/emecon/2000/emendaconstitucional-29-13-setembro-2000-354961-publicacaooriginal-1-pl.html)
@@ -4913,6 +4917,10 @@ III - as normas de fiscalização, avaliação e controle das despesas com saúd
 IV - __
 
 § 4º Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação. [__](http://www2.camara.gov.br/internet/legislacao/legin.html/visualizarNorma.html?ideNorma=541080&PalavrasDestaque=)
+
+§ 4º-A. É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei. __
+
+§ 4º-B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
 
 § 5º Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial. _
 
@@ -5003,6 +5011,8 @@ I - 65 (sessenta e cinco) anos de idade, se homem, e 62 (sessenta e dois) anos d
 II - 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de idade, se mulher, para os trabalhadores rurais e para os que exerçam suas atividades em regime de economia familiar, nestes incluídos o produtor rural, o garimpeiro e o pescador artesanal. _
 
 § 8º O requisito de idade a que se refere o inciso I do § 7º será reduzido em 5 (cinco) anos, para o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar. [__](https://www2.camara.leg.br/legin/fed/emecon/2019/emendaconstitucional-103-12-novembro-2019-789412-publicacaooriginal-159409-pl.html)
+
+§ 8º-A. O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. [__](https://www2.camara.leg.br/legin/fed/emecon/2026/emendaconstitucional-140-16-outubro-2026-800061-publicacaooriginal-181621-pl.html)
 
 § 9º Para fins de aposentadoria, será assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si, observada a compensação financeira, de acordo com os critérios estabelecidos em lei. _
 
