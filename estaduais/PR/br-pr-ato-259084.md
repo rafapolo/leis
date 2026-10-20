@@ -565,9 +565,13 @@ Cabe ao fiscal do contrato acompanhar e fiscalizar a prestação dos serviços.
 
 **VIII -** homologar o resultado da licitação;
 
+**IX -** celebrar o contrato;
+
 **X -** autorizar a abertura de processo administrativo de apuração de responsabilidade e julgá-lo, na forma da Lei nº 14.133, de 2021 e deste Regulamento. (Revogado)
 
 **XI -** aprovar, por meio de despacho motivado, o estudo técnico preliminar e o termo de referência nas contratações para aquisição de bens, prestação de serviços e de obras, a serem realizadas ou não via processo licitatório.
+
+**XII-** assinar a ata de registro de preços.
 
 **§ 1º** A autorização para a abertura do processo licitatório é o último ato anterior à publicação do edital;
 
