@@ -32,6 +32,15 @@ git show "$(git rev-list -1 --before=2000-01-01 main)":federal/br-federal-decret
 git log --format= --name-only | sort | uniq -c | sort -rn | head
 ```
 
+### No GitHub
+
+O filtro `?author=` do GitHub só aceita e-mail ou usuário, não o nome do autor. Para filtrar pela norma alteradora, use o e-mail do commit, que é o nome da norma em minúsculas, com hífens, seguido de `@<jurisdição>.leis.invalid`:
+
+- [o que a Lei nº 12.010/2009 mudou](https://github.com/rafapolo/leis/commits/main?author=lei-n-12-010-2009%40federal.leis.invalid) → `lei-n-12-010-2009@federal.leis.invalid`
+- [o que a Lei nº 25.974/2026 de MG mudou na Lei 6.763/1975](https://github.com/rafapolo/leis/commits/main/estaduais/MG/br-mg-lei-1975-12-26-6763.md?author=lei-n-25-974-2026%40mg.leis.invalid) → `lei-n-25-974-2026@mg.leis.invalid`
+
+Um link com `?author=Lei nº …` sempre volta vazio. Para descobrir o e-mail de uma norma: `git log -1 --format=%ae --author='Lei nº 12.010/2009'`.
+
 As normas mais alteradas: a Lei 14.485/2007 de São Paulo, que consolida as datas comemorativas da cidade (1.240 commits); a lei catarinense que consolida os títulos de utilidade pública (632); a CLT (167); a Constituição de 1988 (105); o Código Penal (101).
 
 ## Mensagens de commit
