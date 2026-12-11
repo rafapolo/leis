@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>leis · git log de cada norma brasileira</title>
+<meta name="description" content="2.702 leis brasileiras vistas como git log: cada norma alteradora é um commit, com a data real da mudança.">
+<meta property="og:title" content="leis · git log de cada norma brasileira">
+<meta property="og:description" content="Cada norma alteradora vira um commit, com a data real da mudança.">
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<div class="idx">
+<h1>leis <span class="mono">git log</span></h1>
+<p class="lede">Cada norma brasileira com histórico de alterações, contada como um repositório git: cada lei que a altera é um commit, com a data real da mudança. Clique numa norma para ver o log. Dados de <a href="https://github.com/Licitei/leis">Licitei/leis</a> · repositório <a href="https://github.com/rafapolo/leis">rafapolo/leis</a>.</p>
+<div class="legend"><span><i style="background:var(--add)"></i>+ incluído</span><span><i style="background:var(--mod)"></i>~ nova redação</span><span><i style="background:var(--del)"></i>− revogado</span></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar: número, assunto, lugar (ex.: 8.069, trânsito, SP)" aria-label="Buscar norma" autocomplete="off">
+<div class="chips" role="group" aria-label="Esfera">
+<button class="chip" data-s="" aria-pressed="true">Todas</button>
+<button class="chip" data-s="federal" aria-pressed="false">Federal</button>
+<button class="chip" data-s="estaduais" aria-pressed="false">Estaduais</button>
+<button class="chip" data-s="municipais" aria-pressed="false">Municipais</button>
+</div>
+<div class="count" id="count"></div>
+</div>
+<ul class="list" id="list"></ul>
+<button class="moreb" id="more" hidden>Mostrar mais</button>
+</div>
+<script src="assets/index.js"></script>
+</body></html>
